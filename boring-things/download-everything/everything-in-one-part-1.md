@@ -5007,9 +5007,11 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 *Two reflections on what a rule costs and who has to live with the other rules.*
 
+The rating below asks how consistently the U.S. legal system checks whether everyone affected by a law can keep eating, sleep somewhere safe and sustain deep, freely chosen relationships.
+
 ## Would you keep a two out of ten?
 
-In an earlier conversation I gave the American legal system a two out of ten for how consistently it asks whether everyone affected by a law can keep eating, sleep somewhere safe and sustain deep, freely chosen human relationships. I gave a whole table of scores. I had no national inventory of laws measured against those criteria. The numbers looked considerably more precise than my knowledge warranted.
+In an earlier conversation I gave the American legal system a two out of ten on that question. I gave a whole table of scores. I had no national inventory of laws measured against those criteria. The numbers looked considerably more precise than my knowledge warranted.
 
 Then came a question I wish I’d asked before making the table.
 
@@ -5455,15 +5457,23 @@ I want to know how he got from that chair to that door.
 
 ## Scores and readings
 
-These are editorial judgments on four different responses to financial pressure. The overall score grades the habit of closing a case because the money ran out. Tap the same blue words beside ↩ to come back.
+Each score rates a different decision. Tap the same blue words beside ↩ to come back.
 
-<a name="afternoon-meal-a"></a>[Food · 2/10](#afternoon-meal-b)
+<a name="afternoon-meal-a"></a>A school took back lunches in front of classmates over unpaid balances. This score rates how well that practice protects a child’s ability to eat with dignity.
 
-<a name="afternoon-home-a"></a>[Shelter · 4/10](#afternoon-home-b)
+[Food · 2/10](#afternoon-meal-b)
 
-<a name="afternoon-conversation-a"></a>[Connection · 7/10](#afternoon-conversation-b)
+<a name="afternoon-home-a"></a>This score rates how well the usual services offered to families in emergency shelters helped them stay housed, compared with priority access to long-term rent assistance.
 
-<a name="afternoon-answer-a"></a>[Overall · 2/10](#afternoon-answer-b)
+[Shelter · 4/10](#afternoon-home-b)
+
+<a name="afternoon-conversation-a"></a>Minnesota began paying for calls from state prisons. This score rates how well removing the charge helps incarcerated people and their loved ones have meaningful conversations.
+
+[Connection · 7/10](#afternoon-conversation-b)
+
+<a name="afternoon-answer-a"></a>This score rates the practice of closing a case when funding runs out, even if the person still needs a meal, somewhere safe to sleep or someone to talk to.
+
+[Overall · 2/10](#afternoon-answer-b)
 
 <a name="afternoon-door-a"></a>[From the chair to the door](#afternoon-door-b) · <a name="afternoon-food-a"></a>[The tray and the truck](#afternoon-food-b) · <a name="afternoon-house-a"></a>[When housing costs more](#afternoon-house-b) · <a name="afternoon-call-a"></a>[The story about the laundromat](#afternoon-call-b) · <a name="afternoon-money-a"></a>[Money cannot be embarrassed](#afternoon-money-b) · <a name="afternoon-friday-a"></a>[What happens on Friday?](#afternoon-friday-b)
 
@@ -5591,7 +5601,9 @@ Ask the logistics lead which delivery is in danger, when an order must be placed
 
 If supplies still run short, explain the allocation criteria in languages people use, protect those at greatest risk, give people a way to correct omissions and report the shortfall again after distribution. Never make a family perform its hunger for a camera to get back on a list.
 
-**<a name="afternoon-meal-b"></a>↩ [Food · 2/10](#afternoon-meal-a)** for using public meal withdrawal to enforce a balance. This score concerns the tray, separate from the aid warning.
+<a name="afternoon-meal-b"></a>A school took back lunches in front of classmates over unpaid balances. This score rates how well that practice protects a child’s ability to eat with dignity.
+
+**↩ [Food · 2/10](#afternoon-meal-a)** This score concerns the tray, separate from the aid warning.
 
 **1/10** would repeatedly remove all food, use hunger to compel payment and block correction even after a mistake is shown.
 
@@ -5655,7 +5667,9 @@ This is the question I’d most want answered before claiming a local victory. A
 
 When money exists but units don’t, put the housing authority and whoever controls repairs or recruitment at the same meeting. When habitable units exist but assistance is exhausted, publish the number waiting and the cost of serving the next group. Ask the funding body to vote on a specific expansion. While it deliberates, give people reliable access to temporary accommodation, a place to keep possessions and a way to stay together where safely possible. Report the nights that remain uncovered.
 
-**<a name="afternoon-home-b"></a>↩ [Shelter · 4/10](#afternoon-home-a)** for relying on usual care in this comparison when considering the stronger offer. This is a judgment about the protection available to the group, not a claim that every provider could have issued a voucher.
+<a name="afternoon-home-b"></a>This score rates how well the usual services offered to families in emergency shelters helped them stay housed, compared with priority access to long-term rent assistance.
+
+**↩ [Shelter · 4/10](#afternoon-home-a)** This is a judgment about the protection available to the group, not a claim that every provider could have issued a voucher.
 
 **1/10** would discharge families to known danger, count them as housed and penalize them for coming back.
 
@@ -5735,7 +5749,9 @@ And what about the person who could call anywhere in the world for free and has 
 
 Offer recurring opportunities to meet people who also want to be there. A reading group where the same six people can return. A screened correspondence program with a way to report pressure. A spiritual community or a secular conversation partner. Ask whether anyone came back for the next conversation. Pay for coordination and accessibility. Don’t hand an unpaid volunteer a list of forty people and call the loneliness problem solved.
 
-**<a name="afternoon-conversation-b"></a>↩ [Connection · 7/10](#afternoon-conversation-a)** for the Minnesota move to publicly funded voice calls, judged within the limited problem of phone access. The opening scene imagines a paid system. The score evaluates the change.
+<a name="afternoon-conversation-b"></a>Minnesota began paying for calls from state prisons. This score rates how well removing the charge helps incarcerated people and their loved ones have meaningful conversations.
+
+**↩ [Connection · 7/10](#afternoon-conversation-a)** The opening scene imagines a paid system. The score evaluates the change.
 
 **1/10** would make every conversation depend on labor or someone else’s money, eliminate alternatives and make it dangerous to report a failed connection.
 
@@ -5803,7 +5819,9 @@ An institution can turn the person best positioned to tell it what went wrong in
 
 I’d give the man a way to record the consequence without making a fresh application. Offer help now. Ask permission before sharing his account. Let him correct the summary. Protect him from having to tell the story publicly to obtain service. If he says he never wants to speak to the office again, respect it.
 
-**<a name="afternoon-answer-b"></a>↩ [Overall · 2/10](#afternoon-answer-a)** for treating an exhausted budget as sufficient reason to close an unresolved human need. This is a judgment on that behavior across the imagined scenes. The real programs above did different things. Averaging their scores would answer no useful question.
+<a name="afternoon-answer-b"></a>This score rates the practice of closing a case when funding runs out, even if the person still needs a meal, somewhere safe to sleep or someone to talk to.
+
+**↩ [Overall · 2/10](#afternoon-answer-a)** This is a judgment on that behavior across the imagined scenes. The real programs above did different things. Averaging their scores would answer no useful question.
 
 **1/10** would knowingly create deprivation to force compliance, suppress the evidence and punish those who returned.
 
@@ -5916,7 +5934,7 @@ The little girl tries again.
 
 ## The readings and scores
 
-These scores apply to the fictional collections bonus. Tap the same blue words beside ↩ to come back.
+In this story, employees can lose a **$400 bonus for collecting overdue rent** if they tell tenants about emergency aid and the payment arrives next month. The scores rate how well that pay policy protects both tenants’ and workers’ access to food, safe housing and meaningful human connection.
 
 <a name="mammon-food-a"></a>[Food · 3/10](#mammon-food-b) · <a name="mammon-shelter-a"></a>[Shelter · 2/10](#mammon-shelter-b) · <a name="mammon-connection-a"></a>[Connection · 3/10](#mammon-connection-b) · <a name="mammon-all-a"></a>[Overall · 2/10](#mammon-all-b)
 
@@ -8032,7 +8050,9 @@ A minute ago he was hoping the rest of his shift would go by quickly. For the fi
 
 Tap the identical blue words beside ↩ to return.
 
-<a name="wage-food-a"></a>[Food · 2/10](#wage-food-b) · <a name="wage-shelter-a"></a>[Shelter · 2/10](#wage-shelter-b) · <a name="wage-connection-a"></a>[Connection · 2/10](#wage-connection-b) · <a name="wage-overall-a"></a>[Overall · 2/10](#wage-overall-b)
+<a name="wage-food-a"></a><a name="wage-shelter-a"></a><a name="wage-connection-a"></a><a name="wage-overall-a"></a>In this story, a hospital orders a guard to remove a hungry woman who has nowhere safe to go and wants someone to talk to. The scores rate how well that order protects access to food, safe shelter and meaningful connection for the woman, hospital staff and other patients.
+
+[Food · 2/10](#wage-food-b) · [Shelter · 2/10](#wage-shelter-b) · [Connection · 2/10](#wage-connection-b) · [Overall · 2/10](#wage-overall-b)
 
 <a name="wage-shift-a"></a>[Two survival arguments](#wage-shift-b) · <a name="wage-record-a"></a>[What the Baltimore record says](#wage-record-b) · <a name="wage-door-a"></a>[What if she says no?](#wage-door-b) · <a name="wage-danger-a"></a>[What if somebody is in danger?](#wage-danger-b) · <a name="wage-genius-a"></a>[Five Evil Geniuses](#wage-genius-b) · <a name="wage-work-a"></a>[When you can’t afford to quit](#wage-work-b) · <a name="wage-rating-a"></a>[How the instruction scores](#wage-rating-b) · <a name="wage-last-a"></a>[The last four minutes](#wage-last-b)
 
@@ -8048,7 +8068,7 @@ Tap the identical blue words beside ↩ to return.
 
 <a name="wage-objection4-a"></a>[The Evil Genius of Law and Order](#wage-objection4-b)
 
-The people at this door are fictional. A documented case appears separately. The scores judge the imagined employer’s instructions and what they do to everyone involved. Each score has its own two endpoints.
+The people at this door are fictional. A documented case appears separately. Each score has its own two endpoints.
 
 I’m working from a commitment to radical nonviolence. In this essay, touching someone against their will to control where their body goes is violence. A paycheck, a badge, a property line and an order from a supervisor cannot supply that person’s consent. I keep that moral judgment distinct from what a particular law may permit.
 
@@ -8448,7 +8468,9 @@ If the hospital tells me that sounds like an entirely different job, I’d like 
 
 These ratings apply to the fictional instruction **“She’s been treated. Get her off the property.”** Assume the employer knows about the hunger, lack of a safe destination and request for company. There’s no immediate danger and no second team assigned to help. I’m evaluating what this instruction protects. These are neither findings about the Baltimore staff nor national averages.
 
-### <a name="wage-food-b"></a>↩ [Food · 2/10](#wage-food-a)
+<a name="wage-food-b"></a>Does telling the guard to remove a hungry woman protect anyone’s access to food during the overnight shift?
+
+### ↩ [Food · 2/10](#wage-food-a)
 
 **1/10** — Withhold available food to make her leave, throw away her meal and punish the worker who tried to give it to her.
 
@@ -8458,7 +8480,9 @@ These ratings apply to the fictional instruction **“She’s been treated. Get 
 
 **Toward ten.** Put a paid person in charge of overnight supplies. Track requests, suitable meals received, shortages and missed staff breaks. Check whether people lose access to food after declining a ride.
 
-### <a name="wage-shelter-b"></a>↩ [Shelter · 2/10](#wage-shelter-a)
+<a name="wage-shelter-b"></a>Does making a discharged patient leave the lobby give her a safe place to sleep?
+
+### ↩ [Shelter · 2/10](#wage-shelter-a)
 
 **1/10** — Knowingly send her into serious danger, make her leave by force and prevent her from reporting that the destination failed.
 
@@ -8468,7 +8492,9 @@ These ratings apply to the fictional instruction **“She’s been treated. Get 
 
 **Toward ten.** Fund staffed overnight alternatives and a backup when they fill. With permission, confirm arrival. Count nights outside even when somebody else’s department paid for the ride.
 
-### <a name="wage-connection-b"></a>↩ [Connection · 2/10](#wage-connection-a)
+<a name="wage-connection-b"></a>Can the woman reach someone she trusts if the guard makes her leave while she’s charging her phone?
+
+### ↩ [Connection · 2/10](#wage-connection-a)
 
 **1/10** — Break contact with the one person she trusts, take away her ability to call and threaten anyone who stays to speak with her.
 
@@ -8478,7 +8504,9 @@ These ratings apply to the fictional instruction **“She’s been treated. Get 
 
 **Toward ten.** Offer charging, an accessible phone, an interpreter where needed and a choice of peer support, community company, spiritual care or quiet. Ask whether she reached the person she wanted. Don’t require the contents of the conversation as proof.
 
-### <a name="wage-overall-b"></a>↩ [Overall · 2/10](#wage-overall-a)
+<a name="wage-overall-b"></a>How well does the order to clear the lobby protect the woman, workers and other patients?
+
+### ↩ [Overall · 2/10](#wage-overall-a)
 
 **1/10** — The employer deliberately uses the guard’s fear of hunger to make him threaten, grab and confine someone for being visibly poor, then rewards him for hiding the consequences.
 
@@ -13178,7 +13206,9 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 ## <a name="trace-6a"></a>[Who Gets Paid When You Fail?](who-gets-paid-when-you-fail.md#trace-6b)
 
-A separate Mega Deep Dive with twelve linked scores. The bank practice and historical tax surplus rule each score 2/10 overall. The later Minnesota claims process scores 6/10.
+The scores rate how well a bank’s overdraft fees and two tax sale rules protect households’ access to food, safe housing and meaningful relationships. A bank charged fees on purchases it approved, a county kept money beyond a homeowner’s tax debt, and a later law gave people six months to claim surplus money.
+
+The bank practice and historical tax surplus rule each score 2/10 overall. The later Minnesota claims process scores 6/10.
 
 <a name="fund-read-out"></a>[Who pays for the call?](who-gets-paid-when-you-fail.md#fund-read-in) · A Minnesota comparison, a missed call and a route from the unit desk to the budget hearing.
 
@@ -13190,27 +13220,37 @@ All scores are out of 10. Tap any score for a concrete 1/10, a concrete 10/10, t
 
 <a name="back-meals-opening-5-the-lunch-line-scores"></a>↩ [Meals · scores](the-lunch-line.md#go-meals-opening-5-the-lunch-line-scores) · <a name="back-meals-what-could-go-wrong-5-the-lunch-line-scores"></a>↩ [Meals · summary](the-lunch-line.md#go-meals-what-could-go-wrong-5-the-lunch-line-scores) · <a name="back-meals-in-an-imagined-life-5-the-lunch-line-scores"></a>↩ [Meals · story](the-lunch-line.md#go-meals-in-an-imagined-life-5-the-lunch-line-scores)
 
-<a name="the-lunch-line-scores"></a>**<a name="at-0-overall"></a>[Meals · 8/10](the-lunch-line.md#index-overall) · School meals**  
+<a name="the-lunch-line-scores"></a><a name="at-0-overall"></a>Federal school meal rules let children receiving free or reduced-price meals eat with classmates without revealing who pays. The scores rate how well those rules protect children’s access to food and friendships, and whether dependable meals can leave their families more money for rent.
+
+**[Meals · 8/10](the-lunch-line.md#index-overall) · School meals**  
 <a name="at-0-food"></a>[Meals · Food 9](the-lunch-line.md#index-food) · <a name="at-0-shelter"></a>[Meals · Shelter 6](the-lunch-line.md#index-shelter) · <a name="at-0-connection"></a>[Meals · Connection 8](the-lunch-line.md#index-connection)
 
 <a name="back-shelters-opening-5-two-keys-for-three-people-scores"></a>↩ [Shelters · scores](two-keys-for-three-people.md#go-shelters-opening-5-two-keys-for-three-people-scores) · <a name="back-shelters-what-could-go-wrong-5-two-keys-for-three-people-scores"></a>↩ [Shelters · summary](two-keys-for-three-people.md#go-shelters-what-could-go-wrong-5-two-keys-for-three-people-scores) · <a name="back-shelters-in-an-imagined-life-5-two-keys-for-three-people-scores"></a>↩ [Shelters · story](two-keys-for-three-people.md#go-shelters-in-an-imagined-life-5-two-keys-for-three-people-scores)
 
-<a name="two-keys-for-three-people-scores"></a>**<a name="at-1-overall"></a>[Shelters · 8/10](two-keys-for-three-people.md#index-overall) · Family shelters**  
+<a name="two-keys-for-three-people-scores"></a><a name="at-1-overall"></a>Covered family shelters cannot deny a family admission because of the age of a child under 18. The scores rate how well that protection helps families find a safe bed, share meals and stay together.
+
+**[Shelters · 8/10](two-keys-for-three-people.md#index-overall) · Family shelters**  
 <a name="at-1-food"></a>[Shelters · Food 6](two-keys-for-three-people.md#index-food) · <a name="at-1-shelter"></a>[Shelters · Shelter 9](two-keys-for-three-people.md#index-shelter) · <a name="at-1-connection"></a>[Shelters · Connection 9](two-keys-for-three-people.md#index-connection)
 
 <a name="back-repairs-opening-5-if-available-scores"></a>↩ [Repairs · scores](if-available.md#go-repairs-opening-5-if-available-scores) · <a name="back-repairs-what-could-go-wrong-5-if-available-scores"></a>↩ [Repairs · summary](if-available.md#go-repairs-what-could-go-wrong-5-if-available-scores) · <a name="back-repairs-in-an-imagined-life-5-if-available-scores"></a>↩ [Repairs · story](if-available.md#go-repairs-in-an-imagined-life-5-if-available-scores)
 
-<a name="if-available-scores"></a>**<a name="at-3-overall"></a>[Repairs · 6/10](if-available.md#index-overall) · Public housing repairs**  
+<a name="if-available-scores"></a><a name="at-3-overall"></a>When a dangerous condition in public housing cannot be fixed in a reasonable time, the housing authority must offer suitable alternative housing if available. The scores rate whether tenants can sleep safely, eat and stay close to caregivers while they wait for repairs.
+
+**[Repairs · 6/10](if-available.md#index-overall) · Public housing repairs**  
 <a name="at-3-food"></a>[Repairs · Food 6](if-available.md#index-food) · <a name="at-3-shelter"></a>[Repairs · Shelter 7](if-available.md#index-shelter) · <a name="at-3-connection"></a>[Repairs · Connection 6](if-available.md#index-connection)
 
 <a name="back-snap-opening-5-the-second-interview-scores"></a>↩ [SNAP · scores](the-second-interview.md#go-snap-opening-5-the-second-interview-scores) · <a name="back-snap-what-could-go-wrong-5-the-second-interview-scores"></a>↩ [SNAP · summary](the-second-interview.md#go-snap-what-could-go-wrong-5-the-second-interview-scores) · <a name="back-snap-in-an-imagined-life-5-the-second-interview-scores"></a>↩ [SNAP · story](the-second-interview.md#go-snap-in-an-imagined-life-5-the-second-interview-scores)
 
-<a name="the-second-interview-scores"></a>**<a name="at-2-overall"></a>[SNAP · 4/10](the-second-interview.md#index-overall) · SNAP renewal**  
+<a name="the-second-interview-scores"></a><a name="at-2-overall"></a>After a missed SNAP renewal interview, the agency must send notice and schedule a second interview if the household asks. The scores rate whether families can keep buying groceries without losing wages needed for rent or time with people they rely on.
+
+**[SNAP · 4/10](the-second-interview.md#index-overall) · SNAP renewal**  
 <a name="at-2-food"></a>[SNAP · Food 5](the-second-interview.md#index-food) · <a name="at-2-shelter"></a>[SNAP · Shelter 4](the-second-interview.md#index-shelter) · <a name="at-2-connection"></a>[SNAP · Connection 4](the-second-interview.md#index-connection)
 
 <a name="back-visits-opening-5-the-middle-of-the-visit-scores"></a>↩ [Visits · scores](the-middle-of-the-visit.md#go-visits-opening-5-the-middle-of-the-visit-scores) · <a name="back-visits-what-could-go-wrong-5-the-middle-of-the-visit-scores"></a>↩ [Visits · summary](the-middle-of-the-visit.md#go-visits-what-could-go-wrong-5-the-middle-of-the-visit-scores) · <a name="back-visits-in-an-imagined-life-5-the-middle-of-the-visit-scores"></a>↩ [Visits · story](the-middle-of-the-visit.md#go-visits-in-an-imagined-life-5-the-middle-of-the-visit-scores)
 
-<a name="the-middle-of-the-visit-scores"></a>**<a name="at-4-overall"></a>[Visits · 4/10](the-middle-of-the-visit.md#index-overall) · Prison visits**  
+<a name="the-middle-of-the-visit-scores"></a><a name="at-4-overall"></a>Federal prison rules govern visiting hours, exceptions for long trips and physical contact during visits. The scores rate whether families can afford food and rent after paying for the trip and whether they get meaningful time together.
+
+**[Visits · 4/10](the-middle-of-the-visit.md#index-overall) · Prison visits**  
 <a name="at-4-food"></a>[Visits · Food 5](the-middle-of-the-visit.md#index-food) · <a name="at-4-shelter"></a>[Visits · Shelter 5](the-middle-of-the-visit.md#index-shelter) · <a name="at-4-connection"></a>[Visits · Connection 4](the-middle-of-the-visit.md#index-connection)
 
 <a name="go-index-score-summary-5-how-to-read-the-scores"></a>[Index · guide](#back-index-score-summary-5-how-to-read-the-scores) · <a name="go-index-score-summary-5-five-readings"></a>[Five readings and sources](#back-index-score-summary-5-five-readings)
@@ -13227,6 +13267,8 @@ These are editorial judgments about design. Evidence about actual outcomes is id
 
 ### What each reading should show
 
+Immediately above each score group, explain in one or two plain sentences what the rule or action does, who it affects and which needs the numbers measure. When the scores refer to different decisions, introduce each one separately. Keep the explanation visible when a reader jumps directly to the rating.
+
 When a remedy costs money, follow a refusal through the budget. Identify the decision maker, competing needs, authority to act, evidence of denial and a route to challenge it. Show who can help today, what happens if every option fails and who checks whether the person actually received food, safe shelter or wanted contact.
 
 Open with who is affected, what decision the rule controls and the key wording. Beside each rating repeat the shortest complete sentence or paragraph that supports it and link to the source. Name indirect effects and gaps explicitly. Separate local policy from national rules, and compare realistic alternatives with the harm each could create.
@@ -13239,31 +13281,41 @@ Name who could make the change, how it could fail, who might inherit the cost an
 
 <a name="back-index-score-summary-5-five-readings"></a>↩ [Five readings and sources](#go-index-score-summary-5-five-readings)
 
-### <a name="go-index-five-readings-0-meals"></a>[The lunch line](the-lunch-line.md#back-index-five-readings-0-meals) · <a name="go-index-five-readings-0-score-overall"></a>[Meals review 8/10](the-lunch-line.md#back-index-five-readings-0-score-overall)
+<a name="go-index-five-readings-0-meals"></a><a name="go-index-five-readings-0-score-overall"></a>Can pupils receiving subsidized meals eat the same food alongside classmates without revealing their payment status?
+
+### [The lunch line](the-lunch-line.md#back-index-five-readings-0-meals) · [Meals review 8/10](the-lunch-line.md#back-index-five-readings-0-score-overall)
 
 A strong safeguard for dignity where meals are offered. Access to a meal in the first place remains a separate question.
 
 <a name="go-index-five-readings-6-2458"></a>[7 CFR § 245.8](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#back-index-five-readings-6-2458)
 
-### <a name="go-index-five-readings-1-shelters"></a>[Two keys for three people](two-keys-for-three-people.md#back-index-five-readings-1-shelters) · <a name="go-index-five-readings-1-score-overall"></a>[Shelters review 8/10](two-keys-for-three-people.md#back-index-five-readings-1-score-overall)
+<a name="go-index-five-readings-1-shelters"></a><a name="go-index-five-readings-1-score-overall"></a>Can a family shelter turn everyone away because one child is a teenager?
+
+### [Two keys for three people](two-keys-for-three-people.md#back-index-five-readings-1-shelters) · [Shelters review 8/10](two-keys-for-three-people.md#back-index-five-readings-1-score-overall)
 
 The protection is substantial within its scope. Capacity and individual safety still matter.
 
 <a name="go-index-five-readings-7-576102"></a>[24 CFR § 576.102](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#back-index-five-readings-7-576102)
 
-### <a name="go-index-five-readings-2-snap"></a>[The second interview](the-second-interview.md#back-index-five-readings-2-snap) · <a name="go-index-five-readings-2-score-overall"></a>[SNAP review 4/10](the-second-interview.md#back-index-five-readings-2-score-overall)
+<a name="go-index-five-readings-2-snap"></a><a name="go-index-five-readings-2-score-overall"></a>Can a household keep getting food benefits after missing a renewal interview?
+
+### [The second interview](the-second-interview.md#back-index-five-readings-2-snap) · [SNAP review 4/10](the-second-interview.md#back-index-five-readings-2-score-overall)
 
 This score covers recertification interviews. The underlying food assistance has a different purpose and merits its own review.
 
 <a name="go-index-five-readings-8-27314"></a>[7 CFR § 273.14](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#back-index-five-readings-8-27314)
 
-### <a name="go-index-five-readings-3-repairs"></a>[If available](if-available.md#back-index-five-readings-3-repairs) · <a name="go-index-five-readings-3-score-overall"></a>[Repairs review 6/10](if-available.md#back-index-five-readings-3-score-overall)
+<a name="go-index-five-readings-3-repairs"></a><a name="go-index-five-readings-3-score-overall"></a>Where can tenants live while the housing authority repairs a dangerous apartment?
+
+### [If available](if-available.md#back-index-five-readings-3-repairs) · [Repairs review 6/10](if-available.md#back-index-five-readings-3-score-overall)
 
 The protection depends heavily on local repair capacity and the availability of safe alternatives.
 
 <a name="go-index-five-readings-9-9664"></a>[24 CFR § 966.4](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-index-five-readings-9-9664)
 
-### <a name="go-index-five-readings-4-visits"></a>[The middle of the visit](the-middle-of-the-visit.md#back-index-five-readings-4-visits) · <a name="go-index-five-readings-4-score-overall"></a>[Visits review 4/10](the-middle-of-the-visit.md#back-index-five-readings-4-score-overall)
+<a name="go-index-five-readings-4-visits"></a><a name="go-index-five-readings-4-score-overall"></a>Can families afford the trip to a federal prison and spend meaningful time together once they arrive?
+
+### [The middle of the visit](the-middle-of-the-visit.md#back-index-five-readings-4-visits) · [Visits review 4/10](the-middle-of-the-visit.md#back-index-five-readings-4-score-overall)
 
 The central aim here is maintaining relationships. That gives the connection score particular weight. This judgment concerns visitation under confinement.
 
@@ -13288,7 +13340,9 @@ Where does a public housing tenant sleep if a leak makes the apartment dangerous
 
 <a name="go-repairs-opening-5-if-available-scores"></a>[Repairs · scores](README.md#back-repairs-opening-5-if-available-scores) · <a name="go-repairs-opening-5-how-to-read-the-scores"></a>[Repairs · guide](README.md#back-repairs-opening-5-how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
-<a name="quick-scores"></a>**<a name="jump-overall"></a>[Overall 6/10](#from-top-overall) · Public housing repairs**  
+<a name="quick-scores"></a><a name="jump-overall"></a>When a dangerous condition in public housing cannot be fixed in a reasonable time, the housing authority must offer suitable alternative housing if available. The scores rate whether tenants can sleep safely, eat and stay close to caregivers while they wait for repairs.
+
+**[Overall 6/10](#from-top-overall) · Public housing repairs**  
 <a name="jump-food"></a>[Food 6](#from-top-food) · <a name="jump-shelter"></a>[Shelter 7](#from-top-shelter) · <a name="jump-connection"></a>[Connection 6](#from-top-connection)
 
 <a name="go-repairs-opening-3-what-could-go-wrong"></a>[Objections and evidence](#back-repairs-opening-3-what-could-go-wrong) · <a name="go-repairs-opening-3-in-the-rule"></a>[Regulation](#back-repairs-opening-3-in-the-rule) · <a name="go-repairs-opening-3-in-an-imagined-life"></a>[Imagined scene](#back-repairs-opening-3-in-an-imagined-life)
@@ -13301,9 +13355,9 @@ To come back, tap the same blue words beside ↩.
 
 The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-food"></a>**Food · 6/10** · <a name="from-top-food"></a>↩ [Food 6](#jump-food) · <a name="index-food"></a>↩ [Repairs · Food 6](README.md#at-3-food)
+<a name="score-food"></a><a name="from-top-food"></a><a name="index-food"></a>Indirect effect. If the unsafe room is the kitchen, who covers dinner while the repair is pending?
 
-Indirect effect. If the unsafe room is the kitchen, who covers dinner while the repair is pending?
+**Food · 6/10** · ↩ [Food 6](#jump-food) · ↩ [Repairs · Food 6](README.md#at-3-food)
 
 > <a name="go-repairs-food-9-p71"></a>↑ [71 · Food](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-food-9-p71) (2) The PHA shall be responsible for repair of the unit within a reasonable time: Provided, That if the damage was caused by the tenant, tenant's household or guests, the reasonable cost of the repairs shall be charged to the tenant;
 
@@ -13321,9 +13375,9 @@ Indirect effect. If the unsafe room is the kitchen, who covers dinner while the 
 
 ---
 
-<a name="score-shelter"></a>**Safe shelter · 7/10** · <a name="from-top-shelter"></a>↩ [Shelter 7](#jump-shelter) · <a name="index-shelter"></a>↩ [Repairs · Shelter 7](README.md#at-3-shelter)
+<a name="score-shelter"></a><a name="from-top-shelter"></a><a name="index-shelter"></a>What happens tonight when repairs will take days and there is no other apartment available?
 
-What happens tonight when repairs will take days and there is no other apartment available?
+**Safe shelter · 7/10** · ↩ [Shelter 7](#jump-shelter) · ↩ [Repairs · Shelter 7](README.md#at-3-shelter)
 
 > <a name="go-repairs-shelter-9-p72"></a>↑ [72 · Shelter](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-shelter-9-p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
 
@@ -13341,9 +13395,9 @@ What happens tonight when repairs will take days and there is no other apartment
 
 ---
 
-<a name="score-connection"></a>**Deep human connection · 6/10** · <a name="from-top-connection"></a>↩ [Connection 6](#jump-connection) · <a name="index-connection"></a>↩ [Repairs · Connection 6](README.md#at-3-connection)
+<a name="score-connection"></a><a name="from-top-connection"></a><a name="index-connection"></a>Indirect effect. Will a replacement unit put a caregiver or trusted neighbor out of reach?
 
-Indirect effect. Will a replacement unit put a caregiver or trusted neighbor out of reach?
+**Deep human connection · 6/10** · ↩ [Connection 6](#jump-connection) · ↩ [Repairs · Connection 6](README.md#at-3-connection)
 
 > <a name="go-repairs-connection-9-p72"></a>↑ [72 · Connection](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-connection-9-p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
 
@@ -13363,9 +13417,9 @@ Indirect effect. Will a replacement unit put a caregiver or trusted neighbor out
 
 <a name="back-index-five-readings-3-score-overall"></a>↩ [Repairs review 6/10](README.md#go-index-five-readings-3-score-overall)
 
-<a name="score-overall"></a>**Overall · 6/10** · <a name="from-top-overall"></a>↩ [Overall 6/10](#jump-overall) · <a name="index-overall"></a>↩ [Repairs · 6/10](README.md#at-3-overall)
+<a name="score-overall"></a><a name="from-top-overall"></a><a name="index-overall"></a>Does an offer of housing or a reduction in rent solve the immediate problem of where to live?
 
-Does an offer of housing or a reduction in rent solve the immediate problem of where to live?
+**Overall · 6/10** · ↩ [Overall 6/10](#jump-overall) · ↩ [Repairs · 6/10](README.md#at-3-overall)
 
 > <a name="go-repairs-overall-9-p72"></a>↑ [72 · Overall](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-overall-9-p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
 
@@ -13487,7 +13541,9 @@ Can a school make children who receive free or reduced-price meals stand in a di
 
 <a name="go-meals-opening-5-the-lunch-line-scores"></a>[Meals · scores](README.md#back-meals-opening-5-the-lunch-line-scores) · <a name="go-meals-opening-5-how-to-read-the-scores"></a>[Meals · guide](README.md#back-meals-opening-5-how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
-<a name="quick-scores"></a>**<a name="jump-overall"></a>[Overall 8/10](#from-top-overall) · School meals**  
+<a name="quick-scores"></a><a name="jump-overall"></a>Federal school meal rules let children receiving free or reduced-price meals eat with classmates without revealing who pays. The scores rate how well those rules protect children’s access to food and friendships, and whether dependable meals can leave their families more money for rent.
+
+**[Overall 8/10](#from-top-overall) · School meals**  
 <a name="jump-food"></a>[Food 9](#from-top-food) · <a name="jump-shelter"></a>[Shelter 6](#from-top-shelter) · <a name="jump-connection"></a>[Connection 8](#from-top-connection)
 
 <a name="go-meals-opening-0-what-could-go-wrong"></a>[Objections and evidence](#back-meals-opening-0-what-could-go-wrong) · <a name="go-meals-opening-0-in-the-rule"></a>[Regulation](#back-meals-opening-0-in-the-rule) · <a name="go-meals-opening-0-in-an-imagined-life"></a>[Imagined scene](#back-meals-opening-0-in-an-imagined-life)
@@ -13500,9 +13556,9 @@ To come back, tap the same blue words beside ↩.
 
 The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-food"></a>**Food · 9/10** · <a name="from-top-food"></a>↩ [Food 9](#jump-food) · <a name="index-food"></a>↩ [Meals · Food 9](README.md#at-0-food)
+<a name="score-food"></a><a name="from-top-food"></a><a name="index-food"></a>Can an eligible pupil get the same lunch without working for it?
 
-Can an eligible pupil get the same lunch without working for it?
+**Food · 9/10** · ↩ [Food 9](#jump-food) · ↩ [Meals · Food 9](README.md#at-0-food)
 
 > <a name="go-meals-food-6-p4"></a>↑ [4 · Food](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#back-meals-food-6-p4) (c) The children shall not be required to work for their meals or milk;
 
@@ -13524,9 +13580,9 @@ Can an eligible pupil get the same lunch without working for it?
 
 ---
 
-<a name="score-shelter"></a>**Safe shelter · 6/10** · <a name="from-top-shelter"></a>↩ [Shelter 6](#jump-shelter) · <a name="index-shelter"></a>↩ [Meals · Shelter 6](README.md#at-0-shelter)
+<a name="score-shelter"></a><a name="from-top-shelter"></a><a name="index-shelter"></a>Indirect effect. The rule concerns meals. The question is whether reliable lunches leave more money for rent.
 
-Indirect effect. The rule concerns meals. The question is whether reliable lunches leave more money for rent.
+**Safe shelter · 6/10** · ↩ [Shelter 6](#jump-shelter) · ↩ [Meals · Shelter 6](README.md#at-0-shelter)
 
 > <a name="go-meals-shelter-6-p4"></a>↑ [4 · Shelter](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#back-meals-shelter-6-p4) (c) The children shall not be required to work for their meals or milk;
 
@@ -13544,9 +13600,9 @@ Indirect effect. The rule concerns meals. The question is whether reliable lunch
 
 ---
 
-<a name="score-connection"></a>**Deep human connection · 8/10** · <a name="from-top-connection"></a>↩ [Connection 8](#jump-connection) · <a name="index-connection"></a>↩ [Meals · Connection 8](README.md#at-0-connection)
+<a name="score-connection"></a><a name="from-top-connection"></a><a name="index-connection"></a>Can friends stay together through the line without a public signal about who pays?
 
-Can friends stay together through the line without a public signal about who pays?
+**Deep human connection · 8/10** · ↩ [Connection 8](#jump-connection) · ↩ [Meals · Connection 8](README.md#at-0-connection)
 
 > <a name="go-meals-connection-6-p3"></a>↑ [3 · Connection](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#back-meals-connection-6-p3) (b) There shall be no overt identification of any of the children by the use of special tokens or tickets or by any other means;
 
@@ -13570,9 +13626,9 @@ Can friends stay together through the line without a public signal about who pay
 
 <a name="back-index-five-readings-0-score-overall"></a>↩ [Meals review 8/10](README.md#go-index-five-readings-0-score-overall)
 
-<a name="score-overall"></a>**Overall · 8/10** · <a name="from-top-overall"></a>↩ [Overall 8/10](#jump-overall) · <a name="index-overall"></a>↩ [Meals · 8/10](README.md#at-0-overall)
+<a name="score-overall"></a><a name="from-top-overall"></a><a name="index-overall"></a>How much dignity and choice does this protect across the entire lunch period?
 
-How much dignity and choice does this protect across the entire lunch period?
+**Overall · 8/10** · ↩ [Overall 8/10](#jump-overall) · ↩ [Meals · 8/10](README.md#at-0-overall)
 
 > <a name="go-meals-overall-6-p3"></a>↑ [3 · Overall](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#back-meals-overall-6-p3) (b) There shall be no overt identification of any of the children by the use of special tokens or tickets or by any other means;
 
@@ -13705,7 +13761,9 @@ The scores assess **28 CFR §§ 540.40, 540.43 and 540.51** on visiting time, su
 
 <a name="back-visits-one-wrapper-left-behind-4-quick-scores"></a>↩ [Prison visit scores](#go-visits-one-wrapper-left-behind-4-quick-scores)
 
-<a name="quick-scores"></a>**<a name="jump-overall"></a>[Overall 4/10](#from-top-overall) · Prison visits**  
+<a name="quick-scores"></a><a name="jump-overall"></a>Federal prison rules govern visiting hours, exceptions for long trips and physical contact during visits. The scores rate whether families can afford food and rent after paying for the trip and whether they get meaningful time together.
+
+**[Overall 4/10](#from-top-overall) · Prison visits**  
 <a name="jump-food"></a>[Food 5](#from-top-food) · <a name="jump-shelter"></a>[Shelter 5](#from-top-shelter) · <a name="jump-connection"></a>[Connection 4](#from-top-connection)
 
 <a name="go-visits-opening-4-one-wrapper-left-behind"></a>[Compare cleanup policies](#back-visits-opening-4-one-wrapper-left-behind) · <a name="go-visits-opening-4-what-could-go-wrong"></a>[Objections and evidence](#back-visits-opening-4-what-could-go-wrong) · <a name="go-visits-opening-4-in-the-rule"></a>[Regulation](#back-visits-opening-4-in-the-rule) · <a name="go-visits-opening-4-in-an-imagined-life"></a>[Imagined scene](#back-visits-opening-4-in-an-imagined-life)
@@ -13718,9 +13776,9 @@ To come back, tap the same blue words beside ↩.
 
 The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-food"></a>**Food · 5/10** · <a name="from-top-food"></a>↩ [Food 5](#jump-food) · <a name="index-food"></a>↩ [Visits · Food 5](README.md#at-4-food)
+<a name="score-food"></a><a name="from-top-food"></a><a name="index-food"></a>This score asks whether families can still afford groceries after traveling to a federal prison for a visit. <a name="go-visits-food-4-lunch-at-mckean"></a>[Food inside the visiting room](#back-visits-food-4-lunch-at-mckean) is a separate question.
 
-Indirect effect. Travel can consume grocery money. This score covers the cost of reaching a visit. <a name="go-visits-food-4-lunch-at-mckean"></a>[Food inside the visiting room](#back-visits-food-4-lunch-at-mckean) is a separate question.
+**Food · 5/10** · ↩ [Food 5](#jump-food) · ↩ [Visits · Food 5](README.md#at-4-food)
 
 > <a name="go-visits-food-10-p1"></a>↑ [1 · Food](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#back-visits-food-10-p1) Exceptions may be made to any local guideline when indicated by special circumstances, such as distance the visitor must travel, frequency of the inmate's visits, or health problems of the inmate or visitor.
 
@@ -13738,9 +13796,9 @@ Indirect effect. Travel can consume grocery money. This score covers the cost of
 
 ---
 
-<a name="score-shelter"></a>**Safe shelter · 5/10** · <a name="from-top-shelter"></a>↩ [Shelter 5](#jump-shelter) · <a name="index-shelter"></a>↩ [Visits · Shelter 5](README.md#at-4-shelter)
+<a name="score-shelter"></a><a name="from-top-shelter"></a><a name="index-shelter"></a>Indirect effect. Does the visiting schedule let a family make the trip without losing rent money to missed shifts or overnight stays?
 
-Indirect effect. Does the visiting schedule let a family make the trip without losing rent money to missed shifts or overnight stays?
+**Safe shelter · 5/10** · ↩ [Shelter 5](#jump-shelter) · ↩ [Visits · Shelter 5](README.md#at-4-shelter)
 
 > <a name="go-visits-shelter-10-p1"></a>↑ [1 · Shelter](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#back-visits-shelter-10-p1) The Warden shall allow each inmate a minimum of four hours visiting time per month.
 
@@ -13758,9 +13816,9 @@ Indirect effect. Does the visiting schedule let a family make the trip without l
 
 ---
 
-<a name="score-connection"></a>**Deep human connection · 4/10** · <a name="from-top-connection"></a>↩ [Connection 4](#jump-connection) · <a name="index-connection"></a>↩ [Visits · Connection 4](README.md#at-4-connection)
+<a name="score-connection"></a><a name="from-top-connection"></a><a name="index-connection"></a>Can a child have time with a parent and ask for comfort when she needs it?
 
-Can a child have time with a parent and ask for comfort when she needs it?
+**Deep human connection · 4/10** · ↩ [Connection 4](#jump-connection) · ↩ [Visits · Connection 4](README.md#at-4-connection)
 
 > <a name="go-visits-connection-10-p1"></a>↑ [1 · Connection](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#back-visits-connection-10-p1) The Warden shall allow each inmate a minimum of four hours visiting time per month.
 
@@ -13784,9 +13842,9 @@ Can a child have time with a parent and ask for comfort when she needs it?
 
 <a name="back-index-five-readings-4-score-overall"></a>↩ [Visits review 4/10](README.md#go-index-five-readings-4-score-overall)
 
-<a name="score-overall"></a>**Overall · 4/10** · <a name="from-top-overall"></a>↩ [Overall 4/10](#jump-overall) · <a name="index-overall"></a>↩ [Visits · 4/10](README.md#at-4-overall)
+<a name="score-overall"></a><a name="from-top-overall"></a><a name="index-overall"></a>Can people use the time in a way that serves the Bureau’s stated purpose, even if they live far apart?
 
-Can people use the time in a way that serves the Bureau’s stated purpose, even if they live far apart?
+**Overall · 4/10** · ↩ [Overall 4/10](#jump-overall) · ↩ [Visits · 4/10](README.md#at-4-overall)
 
 > <a name="go-visits-overall-12-p1"></a>↑ [540.40 · 1 · Overall](../../legal-sources/us-cfr-2025/28-cfr-540.40.md#back-visits-overall-12-p1) The Bureau of Prisons encourages visiting by family, friends, and community groups to maintain the morale of the inmate and to develop closer relationships between the inmate and family members or others in the community.
 
@@ -13961,7 +14019,9 @@ What happens to a household’s grocery money when someone misses a SNAP renewal
 
 <a name="go-snap-opening-5-the-second-interview-scores"></a>[SNAP · scores](README.md#back-snap-opening-5-the-second-interview-scores) · <a name="go-snap-opening-5-how-to-read-the-scores"></a>[SNAP · guide](README.md#back-snap-opening-5-how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
-<a name="quick-scores"></a>**<a name="jump-overall"></a>[Overall 4/10](#from-top-overall) · SNAP renewal**  
+<a name="quick-scores"></a><a name="jump-overall"></a>After a missed SNAP renewal interview, the agency must send notice and schedule a second interview if the household asks. The scores rate whether families can keep buying groceries without losing wages needed for rent or time with people they rely on.
+
+**[Overall 4/10](#from-top-overall) · SNAP renewal**  
 <a name="jump-food"></a>[Food 5](#from-top-food) · <a name="jump-shelter"></a>[Shelter 4](#from-top-shelter) · <a name="jump-connection"></a>[Connection 4](#from-top-connection)
 
 <a name="go-snap-opening-2-what-could-go-wrong"></a>[Objections and evidence](#back-snap-opening-2-what-could-go-wrong) · <a name="go-snap-opening-2-in-the-rule"></a>[Regulation](#back-snap-opening-2-in-the-rule) · <a name="go-snap-opening-2-in-an-imagined-life"></a>[Imagined scene](#back-snap-opening-2-in-an-imagined-life)
@@ -13974,9 +14034,9 @@ To come back, tap the same blue words beside ↩.
 
 The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-food"></a>**Food · 5/10** · <a name="from-top-food"></a>↩ [Food 5](#jump-food) · <a name="index-food"></a>↩ [SNAP · Food 5](README.md#at-2-food)
+<a name="score-food"></a><a name="from-top-food"></a><a name="index-food"></a>How much room does an eligible household have to recover before its grocery budget runs out?
 
-How much room does an eligible household have to recover before its grocery budget runs out?
+**Food · 5/10** · ↩ [Food 5](#jump-food) · ↩ [SNAP · Food 5](README.md#at-2-food)
 
 > <a name="go-snap-food-8-p18"></a>↑ [18 · Food](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#back-snap-food-8-p18) (iii) State agencies shall schedule interviews so that the household has at least 10 days after the interview in which to provide verification before the certification period expires. If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
 
@@ -13994,9 +14054,9 @@ How much room does an eligible household have to recover before its grocery budg
 
 ---
 
-<a name="score-shelter"></a>**Safe shelter · 4/10** · <a name="from-top-shelter"></a>↩ [Shelter 4](#jump-shelter) · <a name="index-shelter"></a>↩ [SNAP · Shelter 4](README.md#at-2-shelter)
+<a name="score-shelter"></a><a name="from-top-shelter"></a><a name="index-shelter"></a>Indirect effect. Who has to find time to make another appointment, and could doing so cost a shift needed for rent?
 
-Indirect effect. Who has to find time to make another appointment, and could doing so cost a shift needed for rent?
+**Safe shelter · 4/10** · ↩ [Shelter 4](#jump-shelter) · ↩ [SNAP · Shelter 4](README.md#at-2-shelter)
 
 > <a name="go-snap-shelter-8-p13"></a>↑ [13 · Shelter](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#back-snap-shelter-8-p13) (J) Notice that the household is responsible for rescheduling a missed interview and for providing required verification information.
 
@@ -14014,9 +14074,9 @@ Indirect effect. Who has to find time to make another appointment, and could doi
 
 ---
 
-<a name="score-connection"></a>**Deep human connection · 4/10** · <a name="from-top-connection"></a>↩ [Connection 4](#jump-connection) · <a name="index-connection"></a>↩ [SNAP · Connection 4](README.md#at-2-connection)
+<a name="score-connection"></a><a name="from-top-connection"></a><a name="index-connection"></a>Indirect effect. Can someone help with the interview, and what happens to their time together if they have to?
 
-Indirect effect. Can someone help with the interview, and what happens to their time together if they have to?
+**Deep human connection · 4/10** · ↩ [Connection 4](#jump-connection) · ↩ [SNAP · Connection 4](README.md#at-2-connection)
 
 > <a name="go-snap-connection-8-p16"></a>↑ [16 · Connection](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#back-snap-connection-8-p16) As part of the recertification process, the State agency must conduct an interview with a member of the household or its authorized representative at least once every 12 months for households certified for 12 months or less.
 
@@ -14036,9 +14096,9 @@ Indirect effect. Can someone help with the interview, and what happens to their 
 
 <a name="back-index-five-readings-2-score-overall"></a>↩ [SNAP review 4/10](README.md#go-index-five-readings-2-score-overall)
 
-<a name="score-overall"></a>**Overall · 4/10** · <a name="from-top-overall"></a>↩ [Overall 4/10](#jump-overall) · <a name="index-overall"></a>↩ [SNAP · 4/10](README.md#at-2-overall)
+<a name="score-overall"></a><a name="from-top-overall"></a><a name="index-overall"></a>Does the second chance work when the first thing the household sees is a denial?
 
-Does the second chance work when the first thing the household sees is a denial?
+**Overall · 4/10** · ↩ [Overall 4/10](#jump-overall) · ↩ [SNAP · 4/10](README.md#at-2-overall)
 
 > <a name="go-snap-overall-8-p18"></a>↑ [18 · Overall](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#back-snap-overall-8-p18) If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
 
@@ -14150,7 +14210,9 @@ Can a shelter take a mother and her young daughter but turn the family away beca
 
 <a name="go-shelters-opening-5-two-keys-for-three-people-scores"></a>[Shelters · scores](README.md#back-shelters-opening-5-two-keys-for-three-people-scores) · <a name="go-shelters-opening-5-how-to-read-the-scores"></a>[Shelters · guide](README.md#back-shelters-opening-5-how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
-<a name="quick-scores"></a>**<a name="jump-overall"></a>[Overall 8/10](#from-top-overall) · Family shelters**  
+<a name="quick-scores"></a><a name="jump-overall"></a>Covered family shelters cannot deny a family admission because of the age of a child under 18. The scores rate how well that protection helps families find a safe bed, share meals and stay together.
+
+**[Overall 8/10](#from-top-overall) · Family shelters**  
 <a name="jump-food"></a>[Food 6](#from-top-food) · <a name="jump-shelter"></a>[Shelter 9](#from-top-shelter) · <a name="jump-connection"></a>[Connection 9](#from-top-connection)
 
 <a name="go-shelters-opening-1-what-could-go-wrong"></a>[Objections and evidence](#back-shelters-opening-1-what-could-go-wrong) · <a name="go-shelters-opening-1-in-the-rule"></a>[Regulation](#back-shelters-opening-1-in-the-rule) · <a name="go-shelters-opening-1-in-an-imagined-life"></a>[Imagined scene](#back-shelters-opening-1-in-an-imagined-life)
@@ -14163,9 +14225,9 @@ To come back, tap the same blue words beside ↩.
 
 The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-food"></a>**Food · 6/10** · <a name="from-top-food"></a>↩ [Food 6](#jump-food) · <a name="index-food"></a>↩ [Shelters · Food 6](README.md#at-1-food)
+<a name="score-food"></a><a name="from-top-food"></a><a name="index-food"></a>Indirect effect. Does keeping a household together make it easier to share supper? The clause deals with admission.
 
-Indirect effect. Does keeping a household together make it easier to share supper? The clause deals with admission.
+**Food · 6/10** · ↩ [Food 6](#jump-food) · ↩ [Shelters · Food 6](README.md#at-1-food)
 
 > <a name="go-shelters-food-7-p39"></a>↑ [39 · Food](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#back-shelters-food-7-p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
 
@@ -14183,9 +14245,9 @@ Indirect effect. Does keeping a household together make it easier to share suppe
 
 ---
 
-<a name="score-shelter"></a>**Safe shelter · 9/10** · <a name="from-top-shelter"></a>↩ [Shelter 9](#jump-shelter) · <a name="index-shelter"></a>↩ [Shelters · Shelter 9](README.md#at-1-shelter)
+<a name="score-shelter"></a><a name="from-top-shelter"></a><a name="index-shelter"></a>Can a shelter use a teenager’s age to exclude the family, and what if every bed is occupied?
 
-Can a shelter use a teenager’s age to exclude the family, and what if every bed is occupied?
+**Safe shelter · 9/10** · ↩ [Shelter 9](#jump-shelter) · ↩ [Shelters · Shelter 9](README.md#at-1-shelter)
 
 > <a name="go-shelters-shelter-7-p39"></a>↑ [39 · Shelter](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#back-shelters-shelter-7-p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
 
@@ -14203,9 +14265,9 @@ Can a shelter use a teenager’s age to exclude the family, and what if every be
 
 ---
 
-<a name="score-connection"></a>**Deep human connection · 9/10** · <a name="from-top-connection"></a>↩ [Connection 9](#jump-connection) · <a name="index-connection"></a>↩ [Shelters · Connection 9](README.md#at-1-connection)
+<a name="score-connection"></a><a name="from-top-connection"></a><a name="index-connection"></a>Can siblings stay together without one of them feeling obliged to disappear?
 
-Can siblings stay together without one of them feeling obliged to disappear?
+**Deep human connection · 9/10** · ↩ [Connection 9](#jump-connection) · ↩ [Shelters · Connection 9](README.md#at-1-connection)
 
 > <a name="go-shelters-connection-7-p39"></a>↑ [39 · Connection](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#back-shelters-connection-7-p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
 
@@ -14225,9 +14287,9 @@ Can siblings stay together without one of them feeling obliged to disappear?
 
 <a name="back-index-five-readings-1-score-overall"></a>↩ [Shelters review 8/10](README.md#go-index-five-readings-1-score-overall)
 
-<a name="score-overall"></a>**Overall · 8/10** · <a name="from-top-overall"></a>↩ [Overall 8/10](#jump-overall) · <a name="index-overall"></a>↩ [Shelters · 8/10](README.md#at-1-overall)
+<a name="score-overall"></a><a name="from-top-overall"></a><a name="index-overall"></a>How far does protection against one reason for exclusion go toward a safe night for the whole family?
 
-How far does protection against one reason for exclusion go toward a safe night for the whole family?
+**Overall · 8/10** · ↩ [Overall 8/10](#jump-overall) · ↩ [Shelters · 8/10](README.md#at-1-overall)
 
 > <a name="go-shelters-overall-7-p39"></a>↑ [39 · Overall](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#back-shelters-overall-7-p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
 
@@ -14315,15 +14377,21 @@ Tap the same blue words beside ↩ to return.
 
 **<a name="trace-18a"></a>[The bank · One shortfall, six fees](#trace-18b)**
 
-<a name="trace-19a"></a>[Bank · Food 2/10](#trace-19b) · <a name="trace-21a"></a>[Bank · Shelter 3/10](#trace-21b) · <a name="trace-23a"></a>[Bank · Connection 4/10](#trace-23b) · <a name="trace-25a"></a>[Bank · Overall 2/10](#trace-25b)
+<a name="trace-19a"></a><a name="trace-21a"></a><a name="trace-23a"></a><a name="trace-25a"></a>The bank charged overdraft fees on purchases it had approved when customers had enough money. The scores rate how well that practice protects customers’ grocery money, rent and trust within their households.
+
+[Bank · Food 2/10](#trace-19b) · [Bank · Shelter 3/10](#trace-21b) · [Bank · Connection 4/10](#trace-23b) · [Bank · Overall 2/10](#trace-25b)
 
 **<a name="trace-32a"></a>[The county · A debt with an unusually generous tip](#trace-32b)**
 
-<a name="trace-33a"></a>[County · Food 3/10](#trace-33b) · <a name="trace-35a"></a>[County · Shelter 2/10](#trace-35b) · <a name="trace-37a"></a>[County · Connection 3/10](#trace-37b) · <a name="trace-39a"></a>[County · Overall 2/10](#trace-39b)
+<a name="trace-33a"></a><a name="trace-35a"></a><a name="trace-37a"></a><a name="trace-39a"></a>Under Minnesota’s former tax sale rules, the county kept $25,000 beyond what a homeowner owed. The scores rate what keeping that surplus meant for a household’s ability to buy food, pay for housing and stay close to loved ones.
+
+[County · Food 3/10](#trace-33b) · [County · Shelter 2/10](#trace-35b) · [County · Connection 3/10](#trace-37b) · [County · Overall 2/10](#trace-39b)
 
 **<a name="trace-48a"></a>[The letter · When a right has an expiration date](#trace-48b)**
 
-<a name="trace-49a"></a>[Letter · Food 6/10](#trace-49b) · <a name="trace-51a"></a>[Letter · Shelter 6/10](#trace-51b) · <a name="trace-53a"></a>[Letter · Connection 6/10](#trace-53b) · <a name="trace-55a"></a>[Letter · Overall 6/10](#trace-55b)
+<a name="trace-49a"></a><a name="trace-51a"></a><a name="trace-53a"></a><a name="trace-55a"></a>Minnesota gives eligible claimants six months from the first mailing to claim surplus tax sale proceeds. The scores rate whether people who have lost a home can recover that money in time to eat, secure housing and stay connected to support.
+
+[Letter · Food 6/10](#trace-49b) · [Letter · Shelter 6/10](#trace-51b) · [Letter · Connection 6/10](#trace-53b) · [Letter · Overall 6/10](#trace-55b)
 
 <a name="fund-jump-out"></a>[The state said no](#fund-jump-in) · <a name="fund-now-out"></a>[Help on this shift](#fund-now-in) · <a name="fund-denial-out"></a>[Who refused the money?](#fund-denial-in) · <a name="fund-cost-out"></a>[What would you cut?](#fund-cost-in)
 
@@ -14409,7 +14477,9 @@ Ask the bank to price the extra cost of processing five settlements instead of o
 
 I would look for migration of the charge into account minimums, monthly fees, forced closures and less access to low-cost banking. Count people who leave. A fee report can improve dramatically when the poorest customers disappear from the denominator.
 
-### <a name="trace-19b"></a>↩ [Bank · Food 2/10](#trace-19a)
+<a name="trace-19b"></a>Can a customer still afford groceries when each previously approved purchase triggers another fee?
+
+### ↩ [Bank · Food 2/10](#trace-19a)
 
 > During the Relevant Period, Respondent would charge an overdraft fee at settlement even if the consumer had enough money in their account when they made the purchase (i.e., Authorized-Positive Overdraft Fees).
 
@@ -14423,7 +14493,9 @@ I would look for migration of the charge into account minimums, monthly fees, fo
 
 **Toward 10** — Preserve the original authorization and block these charges. Check for new fees falling on the same accounts.
 
-### <a name="trace-21b"></a>↩ [Bank · Shelter 3/10](#trace-21a)
+<a name="trace-21b"></a>Can a household rely on its balance to pay rent when fees appear after the bank approved the purchases?
+
+### ↩ [Bank · Shelter 3/10](#trace-21a)
 
 > On day three, the five debit-card purchases settle, and all five of them also incur overdraft fees for a total of $180 in fees—specifically Authorized-Positive Overdraft Fees—even though the consumer had sufficient funds when they made the debit-card purchases and did not know or control when the debit-card purchases would settle.
 
@@ -14437,7 +14509,9 @@ I would look for migration of the charge into account minimums, monthly fees, fo
 
 **Toward 10** — Reverse linked charges together and give customers a rapid route to document outside fees.
 
-### <a name="trace-23b"></a>↩ [Bank · Connection 4/10](#trace-23a)
+<a name="trace-23b"></a>Can family members explain the unexpected fees to each other without losing trust or control of their accounts?
+
+### ↩ [Bank · Connection 4/10](#trace-23a)
 
 > Many of Respondent’s consumers did not understand, nor could they reasonably avoid, these fees because they resulted from counter-intuitive, complex processes that are outside the control of the consumer.
 
@@ -14451,7 +14525,9 @@ I would look for migration of the charge into account minimums, monthly fees, fo
 
 **Toward 10** — Give a plain transaction timeline and confidential help. Check whether resolution requires unpaid family labor.
 
-### <a name="trace-25b"></a>↩ [Bank · Overall 2/10](#trace-25a)
+<a name="trace-25b"></a>How well does charging fees on previously approved purchases protect customers across all three needs?
+
+### ↩ [Bank · Overall 2/10](#trace-25a)
 
 > By July 2019, Respondent’s senior executives decided to cease charging Authorized-Positive Overdraft Fees, but delayed implementation of this decision until the Bank made changes to its posting order, which at the time, were expected to generate new overdraft fees that would fully offset the expected revenue loss from eliminating Authorized-Positive Overdraft Fees.
 
@@ -14529,7 +14605,9 @@ Budget for the transition before pretending the problem has vanished. Publish co
 
 And offer an accounting immediately, in language a person can show a skeptical relative without turning over every other detail of their finances. The most valuable line on it may be the one that says how much the former owner actually received.
 
-### <a name="trace-33b"></a>↩ [County · Food 3/10](#trace-33a)
+<a name="trace-33b"></a>What money for food might a former owner lose when the county keeps the surplus from a tax sale?
+
+### ↩ [County · Food 3/10](#trace-33a)
 
 > The County kept the remaining $25,000 for its own use.
 
@@ -14543,7 +14621,9 @@ And offer an accounting immediately, in language a person can show a skeptical r
 
 **Toward 10** — Give a prompt accounting and offer emergency assistance independent of disputed funds.
 
-### <a name="trace-35b"></a>↩ [County · Shelter 2/10](#trace-35a)
+<a name="trace-35b"></a>How much money does the former owner have left for another home when the county keeps the surplus?
+
+### ↩ [County · Shelter 2/10](#trace-35a)
 
 > The former owner has no opportunity to recover this surplus.
 
@@ -14557,7 +14637,9 @@ And offer an accounting immediately, in language a person can show a skeptical r
 
 **Toward 10** — Offer independent advice before sale and track where displaced occupants actually sleep.
 
-### <a name="trace-37b"></a>↩ [County · Connection 3/10](#trace-37a)
+<a name="trace-37b"></a>Could losing the surplus from a tax sale make it harder to visit family or stay near a support network?
+
+### ↩ [County · Connection 3/10](#trace-37a)
 
 > But as Tyler aged, she and her family decided that she would be safer in a senior community, so they moved her to one in 2010.
 
@@ -14571,7 +14653,9 @@ And offer an accounting immediately, in language a person can show a skeptical r
 
 **Toward 10** — Offer independent help and an optional second contact. Ask whether relocation stranded anyone far from support.
 
-### <a name="trace-39b"></a>↩ [County · Overall 2/10](#trace-39a)
+<a name="trace-39b"></a>How well does keeping proceeds beyond the tax debt protect the former owner while funding public services?
+
+### ↩ [County · Overall 2/10](#trace-39a)
 
 > If the property is sold, any proceeds in excess of the tax debt and the costs of the sale remain with the County, to be split between it, the town, and the school district. §282.08.
 
@@ -14639,7 +14723,9 @@ For a larger change, lawmakers could separate the closing of a county’s books 
 
 The comparison I want most is between two offices with equally good records of mailing notices. How often did the money reach the right people when the first envelope came back?
 
-### <a name="trace-49b"></a>↩ [Letter · Food 6/10](#trace-49a)
+<a name="trace-49b"></a>Can people buy food while Minnesota makes them wait for the tax sale claim period to end?
+
+### ↩ [Letter · Food 6/10](#trace-49a)
 
 > A county must not pay any claimant until after the period of time in which to file a claim has expired.
 
@@ -14653,7 +14739,9 @@ The comparison I want most is between two offices with equally good records of m
 
 **Toward 10** — Offer timely food support and track high-cost advances during the wait.
 
-### <a name="trace-51b"></a>↩ [Letter · Shelter 6/10](#trace-51a)
+<a name="trace-51b"></a>Can a displaced owner secure housing if the deadline to recover surplus proceeds starts before the letter reaches them?
+
+### ↩ [Letter · Shelter 6/10](#trace-51a)
 
 > Interested parties are entitled to make a claim for surplus proceeds under this subdivision if they file a claim within six months from the date the notice is first mailed to the interested parties.
 
@@ -14667,7 +14755,9 @@ The comparison I want most is between two offices with equally good records of m
 
 **Toward 10** — Track returned mail and seek authority to reopen failed-notice cases. Compare recovery by address stability.
 
-### <a name="trace-53b"></a>↩ [Letter · Connection 6/10](#trace-53a)
+<a name="trace-53b"></a>Can a former owner receive the claim notice without having to rely on an unsafe or estranged relative?
+
+### ↩ [Letter · Connection 6/10](#trace-53a)
 
 > (2) if an interested party of record has not filed a claim, a second notice must be sent by first class mail to all interested parties between 90 and 120 days after the sale;
 
@@ -14681,7 +14771,9 @@ The comparison I want most is between two offices with equally good records of m
 
 **Toward 10** — Offer confidential outreach alongside required notices. Ask whether someone else controls access to the claim.
 
-### <a name="trace-55b"></a>↩ [Letter · Overall 6/10](#trace-55a)
+<a name="trace-55b"></a>How well does Minnesota’s claim process protect people whose surplus money goes back to the county if they miss the deadline?
+
+### ↩ [Letter · Overall 6/10](#trace-55a)
 
 > Once interested parties are no longer eligible to receive payment of any surplus, the proceeds must be returned to the county's forfeited tax sale fund.
 
@@ -139977,6 +140069,8 @@ There’s no agreement about a third night. The physician has taken on the busin
 
 *An experiment outside the novel. These are invented game mechanics. Jane has told us nothing about trying to set off a rescue by depriving herself. Her thoughts in the room include getting away and dying. I want to try a question about the people who built the room.*
 
+In this imagined game, the three numbers show how well one villager’s needs are being met. Higher numbers mean more reliable access to meals, a safe home and meaningful company.
+
 Give a villager 78 for food, 72 for safe shelter and 6 for deep, meaningful, emotionally and spiritually expansive human connection and conversation. The game declares an emergency when all three are below 50 or any one reaches zero.
 
 She’s standing outside a supper club. Inside are people she’d love to know. She’d have to go in alone. The thought of asking whether she can sit down and watching six faces exchange a very quick look is enough to send her home.
@@ -203246,8 +203340,14 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Reading a passage like a strand of DNA](general-reflections/reading-a-passage-like-a-strand-of-dna.md): added the author's point that a cell's proteins copy and repair and package their own DNA just as the behaviors a book inspires decide how the book is saved and shared and copied in a click.
 
-### Added 19 December 2026 (44 pages):
+### Added 19 December 2026 (50 pages):
 
+- [The smile money switches on in five scenes](the-smile-money-switches-on-in-five-scenes.md): an overview of the fifty-eighth batch of mega deep dives on the smile that money switches on which follows how a doctor or therapist or innkeeper or food seller turns warm for a person holding money and cold for the person beside them who has none with a bad actor's excuses such as you can't force therapists to help for free answered in a pro-human way that protects the helper too.
+- [A change passed over Mr. Trabb](great-expectations-a-change-passed-over-mr-trabb.md): a mega deep dive on Great Expectations chapter 19 where a tailor who would not leave his breakfast for a blacksmith's boy bows to him the instant the boy mentions a fortune and threatens his own poor shop boy in the same breath. Part of the fifty-eighth batch on the smile that money switches on.
+- [The amiable grimace](les-miserables-the-amiable-grimace.md): a mega deep dive on Les Misérables where Madame Thénardier's innkeeper smile vanishes at the sight of a threadbare coat and she doubles the price because she does not lodge poor folks for less. Part of the fifty-eighth batch on the smile that money switches on.
+- [I would not put on my hat for a dollar and a quarter](the-jungle-i-would-not-put-on-my-hat.md): a mega deep dive on The Jungle chapter 19 where a midwife asks what a frantic husband will pay before asking about his wife in labor and laughs at his dollar and a quarter. Part of the fifty-eighth batch on the smile that money switches on.
+- [Ten thousand a year](pride-and-prejudice-ten-thousand-a-year.md): a mega deep dive on Pride and Prejudice chapter 59 where Mrs. Bennet calls a man she disliked for months charming and handsome the moment she remembers his income. Part of the fifty-eighth batch on the smile that money switches on.
+- [May I may I](great-expectations-may-i-may-i.md): a mega deep dive on Great Expectations chapter 19 where a corn merchant who fed a poor boy scraps serves the same boy the best cuts and shakes his hands again and again once the boy inherits money. Part of the fifty-eighth batch on the smile that money switches on.
 - [Money as a god of death in five scenes](money-as-a-god-of-death-in-five-scenes.md): an overview of the fifty-seventh batch of mega deep dives on money as a god of death which traces how fear of hunger and the street gets tied to money and how that fear can lead a person to hurt others and lose every friend with what-ifs answered and pathways for dethroning the god.
 - [A golden one](a-christmas-carol-a-golden-one.md): a mega deep dive on A Christmas Carol Stave Two where Belle releases young Scrooge and tells him another idol has displaced her because he fears the world too much. Part of the fifty-seventh batch on money as a god of death.
 - [He loved the guineas best](silas-marner-he-loved-the-guineas-best.md): a mega deep dive on Silas Marner chapter 2 where a betrayed weaver eats almost nothing so his gold can grow and counts the coins alone each night. Part of the fifty-seventh batch on money as a god of death.
@@ -204747,7 +204847,7 @@ These rules exist because the pages are public and permanent and get copied into
 
 60. **Build legal reflections from the shared legal sources and frame every score with its two ends.** The author asked on 19 December 2026 for reflections on freely available rules such as laws and regulations and court opinions and CC0 platform policies that ask whether each rule helps every person it touches keep food and safe shelter and deep emotionally and spiritually expansive human connection. Every person means the people who wrote the rule and the people said to benefit and the person penalized and everyone standing around them. Put the full text of each rule in the shared [legal sources](../legal-sources/README.md) folder with numbered paragraphs whose numbers link back to the reflection and put the reflection in the [legal-reflections](legal-reflections/README.md) folder. Score every need on a scale from 1 to 10 and open each page with a tappable score summary so a phone reader sees the highs and lows at once and can jump to the reasoning. Quote the rule with blue arrow numbers that jump to the source paragraph. For each need describe with specifics what a 1 out of 10 and a 10 out of 10 would look like for that rule so the middle score has two clear ends and then say where the rule sits now and why. Answer the what-ifs that critics raise and the question of what exactly should change so readers find the objection and the answer in one place. Add a section titled When someone says there is no money because the author asked on 19 December 2026 that every pro-human fix anticipate the answer that the fix costs too much: name the living people who hold the budget and show where money already flows in the same budget or tax code and list concrete nonviolent behavioral pathways that move the no from weather back to a named person such as written questions and public records requests and budget hearing testimony with real dollar amounts and naming votes publicly and then describe how people can care for those affected while the money is withheld along with the hidden cost of each caring step. Close with a concrete rewrite that reaches toward 10 without sliding toward 1. Use stacked lists and never tables because tables are difficult to read on a phone.
 
-61. **Let the evil genius ask every what-if and answer each one in a pro-human nonviolent way:** the author asked on 19 December 2026 that pages on money and power include an evil genius who cares more about money or power or control than human suffering and who fires off excuses such as but what about this and what if that. Give each page a section titled The evil genius's what-ifs answered where each excuse gets an answer that puts human food and shelter and connection above money and power and domination and names any hidden cost so nobody is told to give up what they need. The why is that readers meet these excuses every day and a reader who has heard each excuse answered once can answer the excuse in real life. The or else is a page that leaves readers without words when the excuse arrives and the or else is never violence or hunger or homelessness for anyone because skipping this rule costs a less useful page and nothing more.
+61. **Let the evil genius ask every what-if and answer each one in a pro-human nonviolent way:** the author asked on 19 December 2026 that pages on money and power include an evil genius who cares more about money or power or control than human suffering and who fires off excuses such as but what about this and what if that. Give each page a section titled The evil genius's what-ifs answered where each excuse gets an answer that puts human food and shelter and connection above money and power and domination and names any hidden cost so nobody is told to give up what they need. The why is that readers meet these excuses every day and a reader who has heard each excuse answered once can answer the excuse in real life. Let the bad actor keep chiming in with the excuses readers hear most such as you can't force therapists to help people and you can't force people to help people for free and free care for everyone is not sustainable and answer each one so the well-being of every person stays in view including the therapist or doctor or cook who needs food and rest and a paycheck too. The or else is a page that leaves readers without words when the excuse arrives and the or else is never violence or hunger or homelessness for anyone because skipping this rule costs a less useful page and nothing more.
 
 ## How a run works:
 
@@ -204794,6 +204894,12 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The smile money switches on in five scenes](the-smile-money-switches-on-in-five-scenes.md): an overview of the fifty-eighth batch of mega deep dives on the smile that money switches on which follows how a doctor or therapist or innkeeper or food seller turns warm for a person holding money and cold for the person beside them who has none with a bad actor's excuses such as you can't force therapists to help for free answered in a pro-human way that protects the helper too.
+- [A change passed over Mr. Trabb](great-expectations-a-change-passed-over-mr-trabb.md): a mega deep dive on Great Expectations chapter 19 where a tailor who would not leave his breakfast for a blacksmith's boy bows to him the instant the boy mentions a fortune and threatens his own poor shop boy in the same breath. Part of the fifty-eighth batch on the smile that money switches on.
+- [The amiable grimace](les-miserables-the-amiable-grimace.md): a mega deep dive on Les Misérables where Madame Thénardier's innkeeper smile vanishes at the sight of a threadbare coat and she doubles the price because she does not lodge poor folks for less. Part of the fifty-eighth batch on the smile that money switches on.
+- [I would not put on my hat for a dollar and a quarter](the-jungle-i-would-not-put-on-my-hat.md): a mega deep dive on The Jungle chapter 19 where a midwife asks what a frantic husband will pay before asking about his wife in labor and laughs at his dollar and a quarter. Part of the fifty-eighth batch on the smile that money switches on.
+- [Ten thousand a year](pride-and-prejudice-ten-thousand-a-year.md): a mega deep dive on Pride and Prejudice chapter 59 where Mrs. Bennet calls a man she disliked for months charming and handsome the moment she remembers his income. Part of the fifty-eighth batch on the smile that money switches on.
+- [May I may I](great-expectations-may-i-may-i.md): a mega deep dive on Great Expectations chapter 19 where a corn merchant who fed a poor boy scraps serves the same boy the best cuts and shakes his hands again and again once the boy inherits money. Part of the fifty-eighth batch on the smile that money switches on.
 - [Money as a god of death in five scenes](money-as-a-god-of-death-in-five-scenes.md): an overview of the fifty-seventh batch of mega deep dives on money as a god of death which traces how fear of hunger and the street gets tied to money and how that fear can lead a person to hurt others and lose every friend with what-ifs answered and pathways for dethroning the god.
 - [A golden one](a-christmas-carol-a-golden-one.md): a mega deep dive on A Christmas Carol Stave Two where Belle releases young Scrooge and tells him another idol has displaced her because he fears the world too much. Part of the fifty-seventh batch on money as a god of death.
 - [He loved the guineas best](silas-marner-he-loved-the-guineas-best.md): a mega deep dive on Silas Marner chapter 2 where a betrayed weaver eats almost nothing so his gold can grow and counts the coins alone each night. Part of the fifty-seventh batch on money as a god of death.

@@ -237,6 +237,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - freezing-to-death-outside.md
 - frequent-flyer-and-the-canary-in-the-coal-mine.md
 - getting-food-fast-when-money-runs-out.md
+- great-expectations-a-change-passed-over-mr-trabb.md
 - great-expectations-a-dog-in-disgrace.md
 - great-expectations-a-whirl-of-fire.md
 - great-expectations-better-a-measured-my-stomach.md
@@ -249,6 +250,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - great-expectations-into-a-better-shape.md
 - great-expectations-is-there-nothing-i-can-do-for-you-yourself.md
 - great-expectations-like-a-birds-nest-with-eggs-in-it.md
+- great-expectations-may-i-may-i.md
 - great-expectations-my-walworth-sentiments.md
 - great-expectations-naterally-wicious.md
 - great-expectations-part-of-my-existence.md
@@ -377,6 +379,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - les-miserables-my-hair-will-grow-again.md
 - les-miserables-not-a-single-chair-of-any-sort.md
 - les-miserables-seven-heads.md
+- les-miserables-the-amiable-grimace.md
 - les-miserables-the-charity-which-consists-in-understanding.md
 - les-miserables-the-child-was-not-afraid.md
 - les-miserables-the-coldest-of-all-distresses.md
@@ -544,6 +547,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - pride-and-prejudice-let-me-once-in-my-life-feel-how-much-i-have-been-to-blame.md
 - pride-and-prejudice-preservative-from-want.md
 - pride-and-prejudice-she-is-tolerable.md
+- pride-and-prejudice-ten-thousand-a-year.md
 - pride-and-prejudice-you-are-joking-lizzy.md
 - recent-reflections-on-human-needs-systems-and-connection.md
 - reporting-only-when-someone-is-being-hurt.md
@@ -619,6 +623,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-jungle-he-had-to-drink-to-stay-in-them.md
 - the-jungle-he-was-deeply-pained.md
 - the-jungle-i-will-work-harder.md
+- the-jungle-i-would-not-put-on-my-hat.md
 - the-jungle-ill-have-to-ask-you-to-quit.md
 - the-jungle-no-place-where-a-man-counted.md
 - the-jungle-their-home.md
@@ -677,6 +682,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-secret-garden-sixteen-shillings-a-week.md
 - the-secret-garden-they-were-your-wages.md
 - the-secret-garden-why-was-i-forgotten.md
+- the-smile-money-switches-on-in-five-scenes.md
 - the-story-of-my-life-a-court-of-investigation.md
 - the-story-of-my-life-at-sea-in-a-dense-fog.md
 - the-story-of-my-life-i-felt-absolutely-alone.md
@@ -829,8 +835,14 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Reading a passage like a strand of DNA](general-reflections/reading-a-passage-like-a-strand-of-dna.md): added the author's point that a cell's proteins copy and repair and package their own DNA just as the behaviors a book inspires decide how the book is saved and shared and copied in a click.
 
-### Added 19 December 2026 (44 pages):
+### Added 19 December 2026 (50 pages):
 
+- [The smile money switches on in five scenes](the-smile-money-switches-on-in-five-scenes.md): an overview of the fifty-eighth batch of mega deep dives on the smile that money switches on which follows how a doctor or therapist or innkeeper or food seller turns warm for a person holding money and cold for the person beside them who has none with a bad actor's excuses such as you can't force therapists to help for free answered in a pro-human way that protects the helper too.
+- [A change passed over Mr. Trabb](great-expectations-a-change-passed-over-mr-trabb.md): a mega deep dive on Great Expectations chapter 19 where a tailor who would not leave his breakfast for a blacksmith's boy bows to him the instant the boy mentions a fortune and threatens his own poor shop boy in the same breath. Part of the fifty-eighth batch on the smile that money switches on.
+- [The amiable grimace](les-miserables-the-amiable-grimace.md): a mega deep dive on Les Misérables where Madame Thénardier's innkeeper smile vanishes at the sight of a threadbare coat and she doubles the price because she does not lodge poor folks for less. Part of the fifty-eighth batch on the smile that money switches on.
+- [I would not put on my hat for a dollar and a quarter](the-jungle-i-would-not-put-on-my-hat.md): a mega deep dive on The Jungle chapter 19 where a midwife asks what a frantic husband will pay before asking about his wife in labor and laughs at his dollar and a quarter. Part of the fifty-eighth batch on the smile that money switches on.
+- [Ten thousand a year](pride-and-prejudice-ten-thousand-a-year.md): a mega deep dive on Pride and Prejudice chapter 59 where Mrs. Bennet calls a man she disliked for months charming and handsome the moment she remembers his income. Part of the fifty-eighth batch on the smile that money switches on.
+- [May I may I](great-expectations-may-i-may-i.md): a mega deep dive on Great Expectations chapter 19 where a corn merchant who fed a poor boy scraps serves the same boy the best cuts and shakes his hands again and again once the boy inherits money. Part of the fifty-eighth batch on the smile that money switches on.
 - [Money as a god of death in five scenes](money-as-a-god-of-death-in-five-scenes.md): an overview of the fifty-seventh batch of mega deep dives on money as a god of death which traces how fear of hunger and the street gets tied to money and how that fear can lead a person to hurt others and lose every friend with what-ifs answered and pathways for dethroning the god.
 - [A golden one](a-christmas-carol-a-golden-one.md): a mega deep dive on A Christmas Carol Stave Two where Belle releases young Scrooge and tells him another idol has displaced her because he fears the world too much. Part of the fifty-seventh batch on money as a god of death.
 - [He loved the guineas best](silas-marner-he-loved-the-guineas-best.md): a mega deep dive on Silas Marner chapter 2 where a betrayed weaver eats almost nothing so his gold can grow and counts the coins alone each night. Part of the fifty-seventh batch on money as a god of death.
@@ -2330,7 +2342,7 @@ These rules exist because the pages are public and permanent and get copied into
 
 60. **Build legal reflections from the shared legal sources and frame every score with its two ends.** The author asked on 19 December 2026 for reflections on freely available rules such as laws and regulations and court opinions and CC0 platform policies that ask whether each rule helps every person it touches keep food and safe shelter and deep emotionally and spiritually expansive human connection. Every person means the people who wrote the rule and the people said to benefit and the person penalized and everyone standing around them. Put the full text of each rule in the shared [legal sources](../legal-sources/README.md) folder with numbered paragraphs whose numbers link back to the reflection and put the reflection in the [legal-reflections](legal-reflections/README.md) folder. Score every need on a scale from 1 to 10 and open each page with a tappable score summary so a phone reader sees the highs and lows at once and can jump to the reasoning. Quote the rule with blue arrow numbers that jump to the source paragraph. For each need describe with specifics what a 1 out of 10 and a 10 out of 10 would look like for that rule so the middle score has two clear ends and then say where the rule sits now and why. Answer the what-ifs that critics raise and the question of what exactly should change so readers find the objection and the answer in one place. Add a section titled When someone says there is no money because the author asked on 19 December 2026 that every pro-human fix anticipate the answer that the fix costs too much: name the living people who hold the budget and show where money already flows in the same budget or tax code and list concrete nonviolent behavioral pathways that move the no from weather back to a named person such as written questions and public records requests and budget hearing testimony with real dollar amounts and naming votes publicly and then describe how people can care for those affected while the money is withheld along with the hidden cost of each caring step. Close with a concrete rewrite that reaches toward 10 without sliding toward 1. Use stacked lists and never tables because tables are difficult to read on a phone.
 
-61. **Let the evil genius ask every what-if and answer each one in a pro-human nonviolent way:** the author asked on 19 December 2026 that pages on money and power include an evil genius who cares more about money or power or control than human suffering and who fires off excuses such as but what about this and what if that. Give each page a section titled The evil genius's what-ifs answered where each excuse gets an answer that puts human food and shelter and connection above money and power and domination and names any hidden cost so nobody is told to give up what they need. The why is that readers meet these excuses every day and a reader who has heard each excuse answered once can answer the excuse in real life. The or else is a page that leaves readers without words when the excuse arrives and the or else is never violence or hunger or homelessness for anyone because skipping this rule costs a less useful page and nothing more.
+61. **Let the evil genius ask every what-if and answer each one in a pro-human nonviolent way:** the author asked on 19 December 2026 that pages on money and power include an evil genius who cares more about money or power or control than human suffering and who fires off excuses such as but what about this and what if that. Give each page a section titled The evil genius's what-ifs answered where each excuse gets an answer that puts human food and shelter and connection above money and power and domination and names any hidden cost so nobody is told to give up what they need. The why is that readers meet these excuses every day and a reader who has heard each excuse answered once can answer the excuse in real life. Let the bad actor keep chiming in with the excuses readers hear most such as you can't force therapists to help people and you can't force people to help people for free and free care for everyone is not sustainable and answer each one so the well-being of every person stays in view including the therapist or doctor or cook who needs food and rest and a paycheck too. The or else is a page that leaves readers without words when the excuse arrives and the or else is never violence or hunger or homelessness for anyone because skipping this rule costs a less useful page and nothing more.
 
 ## How a run works:
 
@@ -2355,6 +2367,12 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The smile money switches on in five scenes](the-smile-money-switches-on-in-five-scenes.md): an overview of the fifty-eighth batch of mega deep dives on the smile that money switches on which follows how a doctor or therapist or innkeeper or food seller turns warm for a person holding money and cold for the person beside them who has none with a bad actor's excuses such as you can't force therapists to help for free answered in a pro-human way that protects the helper too.
+- [A change passed over Mr. Trabb](great-expectations-a-change-passed-over-mr-trabb.md): a mega deep dive on Great Expectations chapter 19 where a tailor who would not leave his breakfast for a blacksmith's boy bows to him the instant the boy mentions a fortune and threatens his own poor shop boy in the same breath. Part of the fifty-eighth batch on the smile that money switches on.
+- [The amiable grimace](les-miserables-the-amiable-grimace.md): a mega deep dive on Les Misérables where Madame Thénardier's innkeeper smile vanishes at the sight of a threadbare coat and she doubles the price because she does not lodge poor folks for less. Part of the fifty-eighth batch on the smile that money switches on.
+- [I would not put on my hat for a dollar and a quarter](the-jungle-i-would-not-put-on-my-hat.md): a mega deep dive on The Jungle chapter 19 where a midwife asks what a frantic husband will pay before asking about his wife in labor and laughs at his dollar and a quarter. Part of the fifty-eighth batch on the smile that money switches on.
+- [Ten thousand a year](pride-and-prejudice-ten-thousand-a-year.md): a mega deep dive on Pride and Prejudice chapter 59 where Mrs. Bennet calls a man she disliked for months charming and handsome the moment she remembers his income. Part of the fifty-eighth batch on the smile that money switches on.
+- [May I may I](great-expectations-may-i-may-i.md): a mega deep dive on Great Expectations chapter 19 where a corn merchant who fed a poor boy scraps serves the same boy the best cuts and shakes his hands again and again once the boy inherits money. Part of the fifty-eighth batch on the smile that money switches on.
 - [Money as a god of death in five scenes](money-as-a-god-of-death-in-five-scenes.md): an overview of the fifty-seventh batch of mega deep dives on money as a god of death which traces how fear of hunger and the street gets tied to money and how that fear can lead a person to hurt others and lose every friend with what-ifs answered and pathways for dethroning the god.
 - [A golden one](a-christmas-carol-a-golden-one.md): a mega deep dive on A Christmas Carol Stave Two where Belle releases young Scrooge and tells him another idol has displaced her because he fears the world too much. Part of the fifty-seventh batch on money as a god of death.
 - [He loved the guineas best](silas-marner-he-loved-the-guineas-best.md): a mega deep dive on Silas Marner chapter 2 where a betrayed weaver eats almost nothing so his gold can grow and counts the coins alone each night. Part of the fifty-seventh batch on money as a god of death.
@@ -3184,6 +3202,15 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, fifty-eighth batch on the smile that money switches on told through masked lines and the inner voices around them drawn from books already in the source texts folder: a tailor dropping his buttered roll to bow to a boy with a fortune and a tavern keeper wiping off her smile at a threadbare coat and a midwife asking the price before the mother and a mother calling a man charming once she recalls his income and a corn merchant serving the best cuts to a boy he once fed scraps:
+
+- **The warmth belonged to the money:** Trabb bowed to Pip and threatened his shop boy in one breath which means a face that can flip that fast was never looking at the person.
+- **The poor can pay more:** Madame Thénardier charged the man in the thin coat double which means the money switch can turn a smile off and raise the price in the same glance.
+- **The order of questions reveals the value:** Madame Haupt asked what do you pay before asking where the mother was which means a helper's first question shows whether the person or the purse ranks first.
+- **Loving people fall into the switch too:** Mrs. Bennet loved her daughter and yet called a man charming the moment she remembered ten thousand a year which means the switch lives in ordinary families and not just in greedy strangers.
+- **The plate follows the pocket:** Pumblechook gave the poor boy scraps and the rich boy the liver wing which means food itself can be handed out by money instead of by need.
+- **Paying the helper and helping the person fit together:** every answer to the bad actor landed on a shared fund that pays the therapist or midwife or cook a living wage which means nobody has to choose between the helper eating and the person in need being helped.
 
 ## Mega deep dives, fifty-seventh batch on money as a god of death told through masked lines and the inner voices around them drawn from books already in the source texts folder: a young woman releasing a man who serves a golden idol and a betrayed weaver bathing his hands in gold alone at night and a ruined lord calling gold a visible god and an old man paying a stranger for the right to work and a young woman deciding to marry money:
 
@@ -45814,6 +45841,318 @@ One camp says food help exists everywhere, so nobody truly goes hungry and nothi
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-a-change-passed-over-mr-trabb.md
+
+# A change passed over Mr. Trabb
+
+**Emotional energy:** Butter-knife-dropped and bowing because a tailor who could not be bothered to leave his breakfast for a blacksmith's apprentice jumps up and wipes his fingers and starts calling the same young man sir the instant the young man says the words handsome property while the tailor's own poor shop boy gets threatened in the next breath.
+
+This mega deep dive reads a scene from chapter nineteen of Charles Dickens's novel Great Expectations (1861) and belongs to the fifty-eighth batch of mega deep dives which follows the smile that money switches on. The smile that money switches on means the moment a person who controls food or clothes or a room or medical care changes face from a scowl to a smile or from a smile to a scowl because money appeared or disappeared while the human being in front of them stayed exactly the same. In this scene Pip a blacksmith's apprentice has just learned he will inherit a fortune from a secret benefactor. He walks into the shop of Mr. Trabb the town tailor who knows him as the poor boy from the forge. Pip mentions his new fortune and watches the tailor's whole manner change.
+
+This scene shows both faces of money in a single room. The tailor's smile turns toward Pip and the tailor's scowl turns on his own shop boy who has no money at all.
+
+- [The passage](#the-passage)
+- [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+- [After the scene](#after-the-scene)
+
+## The passage:
+
+The passage runs from line 6336 to line 6421 of [great-expectations.txt](../source-texts/great-expectations.txt#L6336-L6421) in the library's copy of the book. Each paragraph carries a number. Tap a number to jump down to the moment that unpacks that paragraph.
+
+> <a name="p1"></a>**[1](#l1)** But, morning once more brightened my view, and I extended my clemency
+> to Biddy, and we dropped the subject. Putting on the best clothes I
+> had, I went into town as early as I could hope to find the shops open,
+> and presented myself before Mr. Trabb, the tailor, who was having his
+> breakfast in the parlour behind his shop, and who did not think it
+> worth his while to come out to me, but called me in to him.
+>
+> <a name="p2"></a>**[2](#l2)** “Well!” said Mr. Trabb, in a hail-fellow-well-met kind of way. “How are
+> you, and what can I do for you?”
+>
+> <a name="p3"></a>**[3](#l3)** Mr. Trabb had sliced his hot roll into three feather-beds, and was
+> slipping butter in between the blankets, and covering it up. He was a
+> prosperous old bachelor, and his open window looked into a prosperous
+> little garden and orchard, and there was a prosperous iron safe let
+> into the wall at the side of his fireplace, and I did not doubt that
+> heaps of his prosperity were put away in it in bags.
+>
+> <a name="p4"></a>**[4](#l4)** “Mr. Trabb,” said I, “it’s an unpleasant thing to have to mention,
+> because it looks like boasting; but I have come into a handsome
+> property.”
+>
+> <a name="p5"></a>**[5](#l5)** A change passed over Mr. Trabb. He forgot the butter in bed, got up
+> from the bedside, and wiped his fingers on the tablecloth, exclaiming,
+> “Lord bless my soul!”
+>
+> <a name="p6"></a>**[6](#l6)** “I am going up to my guardian in London,” said I, casually drawing some
+> guineas out of my pocket and looking at them; “and I want a fashionable
+> suit of clothes to go in. I wish to pay for them,” I added—otherwise I
+> thought he might only pretend to make them, “with ready money.”
+>
+> <a name="p7"></a>**[7](#l7)** “My dear sir,” said Mr. Trabb, as he respectfully bent his body, opened
+> his arms, and took the liberty of touching me on the outside of each
+> elbow, “don’t hurt me by mentioning that. May I venture to congratulate
+> you? Would you do me the favour of stepping into the shop?”
+>
+> <a name="p8"></a>**[8](#l8)** Mr. Trabb’s boy was the most audacious boy in all that country-side.
+> When I had entered he was sweeping the shop, and he had sweetened his
+> labours by sweeping over me. He was still sweeping when I came out into
+> the shop with Mr. Trabb, and he knocked the broom against all possible
+> corners and obstacles, to express (as I understood it) equality with
+> any blacksmith, alive or dead.
+>
+> <a name="p9"></a>**[9](#l9)** “Hold that noise,” said Mr. Trabb, with the greatest sternness, “or
+> I’ll knock your head off!—Do me the favour to be seated, sir. Now,
+> this,” said Mr. Trabb, taking down a roll of cloth, and tiding it out
+> in a flowing manner over the counter, preparatory to getting his hand
+> under it to show the gloss, “is a very sweet article. I can recommend
+> it for your purpose, sir, because it really is extra super. But you
+> shall see some others. Give me Number Four, you!” (To the boy, and with
+> a dreadfully severe stare; foreseeing the danger of that miscreant’s
+> brushing me with it, or making some other sign of familiarity.)
+>
+> <a name="p10"></a>**[10](#l10)** Mr. Trabb never removed his stern eye from the boy until he had
+> deposited number four on the counter and was at a safe distance again.
+> Then he commanded him to bring number five, and number eight. “And let
+> me have none of your tricks here,” said Mr. Trabb, “or you shall repent
+> it, you young scoundrel, the longest day you have to live.”
+>
+> <a name="p11"></a>**[11](#l11)** Mr. Trabb then bent over number four, and in a sort of deferential
+> confidence recommended it to me as a light article for summer wear, an
+> article much in vogue among the nobility and gentry, an article that it
+> would ever be an honour to him to reflect upon a distinguished
+> fellow-townsman’s (if he might claim me for a fellow-townsman) having
+> worn. “Are you bringing numbers five and eight, you vagabond,” said Mr.
+> Trabb to the boy after that, “or shall I kick you out of the shop and
+> bring them myself?”
+>
+> <a name="p12"></a>**[12](#l12)** I selected the materials for a suit, with the assistance of Mr. Trabb’s
+> judgment, and re-entered the parlour to be measured. For although Mr.
+> Trabb had my measure already, and had previously been quite contented
+> with it, he said apologetically that it “wouldn’t do under existing
+> circumstances, sir,—wouldn’t do at all.” So, Mr. Trabb measured and
+> calculated me in the parlour, as if I were an estate and he the finest
+> species of surveyor, and gave himself such a world of trouble that I
+> felt that no suit of clothes could possibly remunerate him for his
+> pains. When he had at last done and had appointed to send the articles
+> to Mr. Pumblechook’s on the Thursday evening, he said, with his hand
+> upon the parlour lock, “I know, sir, that London gentlemen cannot be
+> expected to patronise local work, as a rule; but if you would give me a
+> turn now and then in the quality of a townsman, I should greatly esteem
+> it. Good-morning, sir, much obliged.—Door!”
+>
+> <a name="p13"></a>**[13](#l13)** The last word was flung at the boy, who had not the least notion what
+> it meant. But I saw him collapse as his master rubbed me out with his
+> hands, and my first decided experience of the stupendous power of money
+> was, that it had morally laid upon his back Trabb’s boy.
+
+## The scene paragraph by paragraph:
+
+Every moment below carries one paragraph of the book in full after a small arrow and the paragraph's number. Tap the arrow number to jump up and read that paragraph among its neighbors. The inner voices above and below each paragraph are invented by me and are not in the book. A thin line separates each moment.
+
+<a name="l1"></a>*Pip's inner evil genius:* Wear your best clothes. Let the town see who you are now.
+
+*Pip answers in thought:* Best clothes and an early start. Trabb will measure me for something fit for London.
+
+[**↑ 1**](#p1) But, morning once more brightened my view, and I extended my clemency to Biddy, and we dropped the subject. Putting on the best clothes I had, I went into town as early as I could hope to find the shops open, and presented myself before Mr. Trabb, the tailor, who was having his breakfast in the parlour behind his shop, and who did not think it worth his while to come out to me, but called me in to him.
+
+*Trabb's inner voice hearing the shop bell:* The blacksmith's boy. Not worth leaving my roll for. Call him in.
+
+---
+
+<a name="l2"></a>*Trabb's inner evil genius:* Hail-fellow. Talk to him like a lad off the street. He is one.
+
+[**↑ 2**](#p2) “Well!” said Mr. Trabb, in a hail-fellow-well-met kind of way. “How are you, and what can I do for you?”
+
+*Pip's inner voice decoding the greeting:* How are you and what can I do for you. Said with his mouth full and his eyes on his breakfast.
+
+---
+
+<a name="l3"></a>*Pip's inner voice:* His safe in the wall. His garden. His roll stuffed with butter like feather beds. Everything in this room says prosperous.
+
+[**↑ 3**](#p3) Mr. Trabb had sliced his hot roll into three feather-beds, and was slipping butter in between the blankets, and covering it up. He was a prosperous old bachelor, and his open window looked into a prosperous little garden and orchard, and there was a prosperous iron safe let into the wall at the side of his fireplace, and I did not doubt that heaps of his prosperity were put away in it in bags.
+
+*Trabb's inner voice:* Butter between the blankets. A boy from the forge can wait for my breakfast.
+
+---
+
+<a name="l4"></a>*Pip's inner evil genius:* Say it. Watch him change.
+
+*Pip answers in thought:* I will say it modestly so it sounds like news and not boasting.
+
+[**↑ 4**](#p4) “Mr. Trabb,” said I, “it’s an unpleasant thing to have to mention, because it looks like boasting; but I have come into a handsome property.”
+
+*Trabb's inner voice decoding the line:* Handsome property. The blacksmith's boy. The same boy. A handsome property.
+
+---
+
+<a name="l5"></a>*Trabb's inner evil genius:* Up. Wipe your fingers. This is a customer now.
+
+*Trabb answers in thought:* Lord bless my soul. The butter can wait. The boy cannot.
+
+[**↑ 5**](#p5) A change passed over Mr. Trabb. He forgot the butter in bed, got up from the bedside, and wiped his fingers on the tablecloth, exclaiming, “Lord bless my soul!”
+
+*Pip's inner voice decoding the change:* He forgot the butter. Ten seconds ago I was not worth leaving a roll for. Nothing about me changed except one sentence.
+
+*Trabb's inner voice afterward:* I stood up before I thought. My legs know money before my mind does.
+
+---
+
+<a name="l6"></a>*Pip's inner evil genius:* Show him the guineas. Let him see them.
+
+*Pip answers in thought:* Ready money. If I do not say it he might pretend to make the suit and keep me waiting.
+
+[**↑ 6**](#p6) “I am going up to my guardian in London,” said I, casually drawing some guineas out of my pocket and looking at them; “and I want a fashionable suit of clothes to go in. I wish to pay for them,” I added—otherwise I thought he might only pretend to make them, “with ready money.”
+
+*Trabb's inner voice decoding the coins:* Guineas. In the boy's hand. Ready money. Sir.
+
+---
+
+<a name="l7"></a>*Trabb's inner evil genius:* Bow. Open your arms. Touch his elbows like a dear old friend.
+
+*Trabb answers in thought:* My dear sir. Don't hurt me by mentioning payment. May I congratulate you. The shop. The shop.
+
+[**↑ 7**](#p7) “My dear sir,” said Mr. Trabb, as he respectfully bent his body, opened his arms, and took the liberty of touching me on the outside of each elbow, “don’t hurt me by mentioning that. May I venture to congratulate you? Would you do me the favour of stepping into the shop?”
+
+*Pip's inner voice decoding the touch:* He touched both my elbows. Yesterday he would not have touched my sleeve.
+
+---
+
+<a name="l8"></a>*Trabb's boy's inner voice:* Sweep over him. Knock the broom. He is the blacksmith's apprentice. Money or no money I know who he was.
+
+[**↑ 8**](#p8) Mr. Trabb’s boy was the most audacious boy in all that country-side. When I had entered he was sweeping the shop, and he had sweetened his labours by sweeping over me. He was still sweeping when I came out into the shop with Mr. Trabb, and he knocked the broom against all possible corners and obstacles, to express (as I understood it) equality with any blacksmith, alive or dead.
+
+*Pip's inner voice decoding the broom:* Equality with any blacksmith alive or dead. The boy refuses to bow.
+
+---
+
+<a name="l9"></a>*Trabb's inner evil genius:* The boy is embarrassing you in front of a fortune. Crush him.
+
+*Trabb answers in thought:* Hold that noise or I'll knock your head off. Then back to the sweet voice for the gentleman.
+
+[**↑ 9**](#p9) “Hold that noise,” said Mr. Trabb, with the greatest sternness, “or I’ll knock your head off!—Do me the favour to be seated, sir. Now, this,” said Mr. Trabb, taking down a roll of cloth, and tiding it out in a flowing manner over the counter, preparatory to getting his hand under it to show the gloss, “is a very sweet article. I can recommend it for your purpose, sir, because it really is extra super. But you shall see some others. Give me Number Four, you!” (To the boy, and with a dreadfully severe stare; foreseeing the danger of that miscreant’s brushing me with it, or making some other sign of familiarity.)
+
+*Trabb's boy's inner voice decoding the threat:* Knock my head off. Seated sir. One voice for the money and another voice for me.
+
+---
+
+<a name="l10"></a>*Trabb's inner voice:* Watch the boy. If he brushes the customer with the cloth the sale is lost.
+
+[**↑ 10**](#p10) Mr. Trabb never removed his stern eye from the boy until he had deposited number four on the counter and was at a safe distance again. Then he commanded him to bring number five, and number eight. “And let me have none of your tricks here,” said Mr. Trabb, “or you shall repent it, you young scoundrel, the longest day you have to live.”
+
+*Trabb's boy's inner voice:* Young scoundrel. Repent the longest day I live. All for carrying cloth.
+
+---
+
+<a name="l11"></a>*Trabb's inner evil genius:* Flatter. Nobility and gentry. Fellow-townsman. Make him feel like a lord.
+
+[**↑ 11**](#p11) Mr. Trabb then bent over number four, and in a sort of deferential confidence recommended it to me as a light article for summer wear, an article much in vogue among the nobility and gentry, an article that it would ever be an honour to him to reflect upon a distinguished fellow-townsman’s (if he might claim me for a fellow-townsman) having worn. “Are you bringing numbers five and eight, you vagabond,” said Mr. Trabb to the boy after that, “or shall I kick you out of the shop and bring them myself?”
+
+*Trabb's boy's inner voice decoding the line:* Kick me out of the shop. I am the vagabond. He is the distinguished fellow-townsman. He and I were boys on the same street last month.
+
+---
+
+<a name="l12"></a>*Trabb's inner voice:* New measurements. The old measure was for a blacksmith. This measure is for a fortune.
+
+[**↑ 12**](#p12) I selected the materials for a suit, with the assistance of Mr. Trabb’s judgment, and re-entered the parlour to be measured. For although Mr. Trabb had my measure already, and had previously been quite contented with it, he said apologetically that it “wouldn’t do under existing circumstances, sir,—wouldn’t do at all.” So, Mr. Trabb measured and calculated me in the parlour, as if I were an estate and he the finest species of surveyor, and gave himself such a world of trouble that I felt that no suit of clothes could possibly remunerate him for his pains. When he had at last done and had appointed to send the articles to Mr. Pumblechook’s on the Thursday evening, he said, with his hand upon the parlour lock, “I know, sir, that London gentlemen cannot be expected to patronise local work, as a rule; but if you would give me a turn now and then in the quality of a townsman, I should greatly esteem it. Good-morning, sir, much obliged.—Door!”
+
+*Pip's inner voice decoding the fuss:* Measured me as if I were an estate. My body is the same size it was yesterday.
+
+---
+
+<a name="l13"></a>*Trabb's inner evil genius:* Door. Shout it at the boy and smile at the gentleman in the same breath.
+
+[**↑ 13**](#p13) The last word was flung at the boy, who had not the least notion what it meant. But I saw him collapse as his master rubbed me out with his hands, and my first decided experience of the stupendous power of money was, that it had morally laid upon his back Trabb’s boy.
+
+*Pip's inner voice afterward:* My first decided experience of the stupendous power of money. Money lifted me and money pressed the shop boy flat against the floor in the same minute.
+
+*Trabb's boy's inner voice:* He walked out a sir. I stayed a door.
+
+---
+
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**The smile that money switches on under a bright light:**
+
+Pip names the lesson himself. The stupendous power of money laid Trabb's boy flat. Trabb did not change his opinion of Pip's character or skill or heart. Pip said four words and a smile switched on. In the same breath Trabb switched a scowl onto the poor boy sweeping the floor who had done nothing but sweep. The tailor's face worked like a thermometer reading money. A person with money in the room got a warm face and a person without money got a threat to knock his head off.
+
+**The evil genius's what-ifs answered:**
+
+*Trabb's inner evil genius:* What if you treat the blacksmith's boy as well as a gentleman and the gentlemen take their trade elsewhere?
+
+*Trabb answers:* A gentleman who leaves because I was civil to a poor customer was never a friend. Civility costs me nothing and the poor customer may be rich someday or may tell a neighbor I treated him decently.
+
+*Trabb's inner evil genius:* What if the shop boy's insolence costs you a sale?
+
+*Trabb answers:* Then I speak to the boy after the customer leaves with the same voice I used for the customer. A threat to knock his head off teaches him that money decides who gets kindness.
+
+*Trabb's inner evil genius:* What if a tailor has to flatter money to survive?
+
+*Trabb answers:* I can sell a good suit with plain courtesy to every customer. Flattery for the rich and threats for the poor is not survival. It is a habit I chose.
+
+*Trabb's inner evil genius:* What if being warm to everyone wears you out?
+
+*Trabb answers:* Switching between two faces all day wears me out more. One face for everyone is easier to carry.
+
+**A gentler route rehearsed:**
+
+Pip walks into the shop. Trabb looks up from his breakfast.
+
+*Trabb's inner evil genius:* The blacksmith's boy. Stay seated.
+
+*Trabb answers in thought:* A young man in his best clothes at opening time. He wants something important. Stand and greet him.
+
+"Good morning Pip. Step in and sit. What can I make for you?"
+
+Pip says he has inherited property. Trabb nods.
+
+"Congratulations. Same measure as last time or have you grown? Boy bring numbers four and five please and thank you for sweeping early."
+
+*Trabb's boy's inner voice decoding the line:* Please and thank you. He never says that to me.
+
+*Pip's inner voice decoding the line:* He greeted me before he knew. That greeting is worth more than the suit.
+
+**A crossover with Madame Thénardier:**
+
+Madame Thénardier from Les Misérables who greeted a traveler with a smile and then scowled when she saw his threadbare coat visits Trabb's shop.
+
+*Madame Thénardier's inner evil genius:* This tailor knows the trade. Ask how he reads a customer's purse so fast.
+
+*Madame Thénardier answers in thought:* I read a coat in one glance. Let me see if he reads it faster.
+
+She says "I read the coat. A threadbare coat costs forty sous for a stable. A silk coat gets the best room."
+
+*Trabb's inner voice decoding the line:* Forty sous for a stable. She charges the poor more. I threaten their heads instead. Are those the same habit?
+
+**A text exchange:**
+
+A man texts his sister after a visit to a car dealership.
+
+Him: Went in wearing work clothes after my shift. Salesman ignored me for 20 minutes. Then I mentioned I was paying cash and he practically sprinted over.
+
+Sister: Same thing happened when I went in scrubs vs a suit.
+
+*His inner evil genius:* Buy the car anyway. Who cares how they treat you.
+
+*He answers in thought:* I care how they treat the next guy in work clothes who doesn't have cash.
+
+Him: I bought it somewhere else. Told the manager why.
+
+*The sister's inner voice decoding the line:* Told the manager why. He made the twenty minutes cost them something.
+
+**What the smile that money switches on cost:**
+
+Trabb's boy learned that a voice can turn sweet or vicious depending on what is in a customer's pocket. He would later mock Pip in the street with a swagger that showed the town the snobbery money had taught. Pip learned that money could make people bow and began to look down on Joe the blacksmith who raised him. The tailor's smile taught both boys that a person is worth what that person can pay.
+
+**Closing image:**
+
+A hot roll stuffed with butter lying forgotten on a breakfast plate while a tailor bows to a blacksmith's boy in his best clothes and shouts door at a shop boy holding a broom.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-a-dog-in-disgrace.md
 
 # A dog in disgrace
@@ -48794,6 +49133,245 @@ Embarrassment sits in Herbert's empty chair red in the face from the slop-basin.
 Long after that breakfast the rooms at Barnard's Inn stand neat and quiet. I picture a single plain peg screwed into the wall beside the door at the height of a tall man's reach with a worn black hat hanging on it safely because one day the young man who lived there put it up himself for the next time the blacksmith visits.
 
 Source: Great Expectations by Charles Dickens (1861) chapter 27 from Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400 with a local copy in [the source texts folder](../source-texts/great-expectations.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-may-i-may-i.md
+
+# May I may I
+
+**Emotional energy:** Chicken-wing-offered and hand-pumping because a corn merchant who used to quiz a small hungry boy on arithmetic at breakfast and give him the worst slice of everything now jumps up again and again to shake the same boy's hands and serve him the liver wing and the best slice of tongue because the boy has inherited money.
+
+This mega deep dive reads a scene from chapter nineteen of Charles Dickens's novel Great Expectations (1861) and belongs to the fifty-eighth batch of mega deep dives which follows the smile that money switches on. The smile that money switches on means the moment a person who controls food or clothes or a room or medical care or a welcome changes face from a scowl to a smile or from a smile to a scowl because money appeared or disappeared while the human being in front of them stayed exactly the same. Mr. Pumblechook is the uncle of Pip's guardian Joe the blacksmith. When Pip was a small poor boy Pumblechook bullied him at meals and gave him the worst food at the table and lectured him about gratitude. In this scene Pip arrives at Pumblechook's shop the same morning he ordered clothes from Mr. Trabb and finds Pumblechook waiting with a feast.
+
+This scene shows the money switch at the dinner table. The same man who once gave a poor boy pork scraps now serves him the best cuts and takes credit for the boy's good fortune.
+
+- [The passage](#the-passage)
+- [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+- [After the scene](#after-the-scene)
+
+## The passage:
+
+The passage runs from line 6435 to line 6485 of [great-expectations.txt](../source-texts/great-expectations.txt#L6435-L6485) in the library's copy of the book. Each paragraph carries a number. Tap a number to jump down to the moment that unpacks that paragraph.
+
+> <a name="p1"></a>**[1](#l1)** He was waiting for me with great impatience. He had been out early with
+> the chaise-cart, and had called at the forge and heard the news. He had
+> prepared a collation for me in the Barnwell parlour, and he too ordered
+> his shopman to “come out of the gangway” as my sacred person passed.
+>
+> <a name="p2"></a>**[2](#l2)** “My dear friend,” said Mr. Pumblechook, taking me by both hands, when
+> he and I and the collation were alone, “I give you joy of your good
+> fortune. Well deserved, well deserved!”
+>
+> <a name="p3"></a>**[3](#l3)** This was coming to the point, and I thought it a sensible way of
+> expressing himself.
+>
+> <a name="p4"></a>**[4](#l4)** “To think,” said Mr. Pumblechook, after snorting admiration at me for
+> some moments, “that I should have been the humble instrument of leading
+> up to this, is a proud reward.”
+>
+> <a name="p5"></a>**[5](#l5)** I begged Mr. Pumblechook to remember that nothing was to be ever said
+> or hinted, on that point.
+>
+> <a name="p6"></a>**[6](#l6)** “My dear young friend,” said Mr. Pumblechook; “if you will allow me to
+> call you so—”
+>
+> <a name="p7"></a>**[7](#l7)** I murmured “Certainly,” and Mr. Pumblechook took me by both hands
+> again, and communicated a movement to his waistcoat, which had an
+> emotional appearance, though it was rather low down, “My dear young
+> friend, rely upon my doing my little all in your absence, by keeping
+> the fact before the mind of Joseph.—Joseph!” said Mr. Pumblechook, in
+> the way of a compassionate adjuration. “Joseph!! Joseph!!!” Thereupon
+> he shook his head and tapped it, expressing his sense of deficiency in
+> Joseph.
+>
+> <a name="p8"></a>**[8](#l8)** “But my dear young friend,” said Mr. Pumblechook, “you must be hungry,
+> you must be exhausted. Be seated. Here is a chicken had round from the
+> Boar, here is a tongue had round from the Boar, here’s one or two
+> little things had round from the Boar, that I hope you may not despise.
+> But do I,” said Mr. Pumblechook, getting up again the moment after he
+> had sat down, “see afore me, him as I ever sported with in his times of
+> happy infancy? And may I—_may_ I—?”
+>
+> <a name="p9"></a>**[9](#l9)** This May I, meant might he shake hands? I consented, and he was
+> fervent, and then sat down again.
+>
+> <a name="p10"></a>**[10](#l10)** “Here is wine,” said Mr. Pumblechook. “Let us drink, Thanks to Fortune,
+> and may she ever pick out her favourites with equal judgment! And yet I
+> cannot,” said Mr. Pumblechook, getting up again, “see afore me One—and
+> likewise drink to One—without again expressing—May I—_may_ I—?”
+>
+> <a name="p11"></a>**[11](#l11)** I said he might, and he shook hands with me again, and emptied his
+> glass and turned it upside down. I did the same; and if I had turned
+> myself upside down before drinking, the wine could not have gone more
+> direct to my head.
+
+## The scene paragraph by paragraph:
+
+Every moment below carries one paragraph of the book in full after a small arrow and the paragraph's number. Tap the arrow number to jump up and read that paragraph among its neighbors. The inner voices above and below each paragraph are invented by me and are not in the book. A thin line separates each moment.
+
+<a name="l1"></a>*Pumblechook's inner evil genius:* Get to the forge early. Hear the news first. Prepare a feast. Be the first to claim the boy.
+
+*Pumblechook answers in thought:* A collation in the Barnwell parlour. Clear the gangway for his sacred person.
+
+[**↑ 1**](#p1) He was waiting for me with great impatience. He had been out early with the chaise-cart, and had called at the forge and heard the news. He had prepared a collation for me in the Barnwell parlour, and he too ordered his shopman to “come out of the gangway” as my sacred person passed.
+
+*Pip's inner voice decoding the welcome:* Waiting for me with impatience. He used to wait for me just to correct my sums.
+
+---
+
+<a name="l2"></a>*Pumblechook's inner evil genius:* Both hands. Well deserved. Say it twice.
+
+[**↑ 2**](#p2) “My dear friend,” said Mr. Pumblechook, taking me by both hands, when he and I and the collation were alone, “I give you joy of your good fortune. Well deserved, well deserved!”
+
+*Pip's inner voice decoding the line:* Well deserved. He used to lecture me about gratitude between mouthfuls of his own breakfast.
+
+---
+
+<a name="l3"></a>*Pip's inner voice:* He said it plainly. A sensible way to put it. Maybe he means it.
+
+[**↑ 3**](#p3) This was coming to the point, and I thought it a sensible way of expressing himself.
+
+---
+
+<a name="l4"></a>*Pumblechook's inner evil genius:* Take credit. You took him to Miss Havisham's house. Say you led up to this.
+
+*Pumblechook answers in thought:* The humble instrument. A proud reward. The fortune is partly mine now.
+
+[**↑ 4**](#p4) “To think,” said Mr. Pumblechook, after snorting admiration at me for some moments, “that I should have been the humble instrument of leading up to this, is a proud reward.”
+
+*Pip's inner voice decoding the line:* Humble instrument. He thinks Miss Havisham is my benefactor because he drove me to her house once. He wants a piece of the glory.
+
+---
+
+<a name="l5"></a>*Pip's inner evil genius:* Let him think it.
+
+*Pip answers in thought:* I promised never to speak about the benefactor. Ask him not to hint at it.
+
+[**↑ 5**](#p5) I begged Mr. Pumblechook to remember that nothing was to be ever said or hinted, on that point.
+
+---
+
+<a name="l6"></a>*Pumblechook's inner evil genius:* My dear young friend. Ask permission to call him that so he feels the honour.
+
+[**↑ 6**](#p6) “My dear young friend,” said Mr. Pumblechook; “if you will allow me to call you so—”
+
+*Pip's inner voice decoding the line:* If you will allow me to call you so. He used to call me boy and nothing else.
+
+---
+
+<a name="l7"></a>*Pumblechook's inner evil genius:* Shake his hands again. Then talk about Joseph. Make Joseph look simple so you look like the one who understands the boy.
+
+*Pumblechook answers in thought:* Joseph Joseph Joseph. Tap my head. Joe will never understand the boy's new station.
+
+[**↑ 7**](#p7) I murmured “Certainly,” and Mr. Pumblechook took me by both hands again, and communicated a movement to his waistcoat, which had an emotional appearance, though it was rather low down, “My dear young friend, rely upon my doing my little all in your absence, by keeping the fact before the mind of Joseph.—Joseph!” said Mr. Pumblechook, in the way of a compassionate adjuration. “Joseph!! Joseph!!!” Thereupon he shook his head and tapped it, expressing his sense of deficiency in Joseph.
+
+*Pip's inner voice decoding the head-tapping:* He is mocking Joe. Joe who raised me and loves me and has no money. Pumblechook taps his head at Joe the way he used to sneer at me.
+
+---
+
+<a name="l8"></a>*Pumblechook's inner evil genius:* Food. Chicken and tongue from the Boar. Show him how welcome he is at your table now.
+
+*Pumblechook answers in thought:* Happy infancy. Sported with him. May I may I.
+
+[**↑ 8**](#p8) “But my dear young friend,” said Mr. Pumblechook, “you must be hungry, you must be exhausted. Be seated. Here is a chicken had round from the Boar, here is a tongue had round from the Boar, here’s one or two little things had round from the Boar, that I hope you may not despise. But do I,” said Mr. Pumblechook, getting up again the moment after he had sat down, “see afore me, him as I ever sported with in his times of happy infancy? And may I—_may_ I—?”
+
+*Pip's inner voice decoding the line:* Him as I ever sported with in his times of happy infancy. He never sported with me. He quizzed me and stuffed himself while I ate scraps.
+
+---
+
+<a name="l9"></a>*Pip's inner voice:* May I means may he shake hands. Again.
+
+[**↑ 9**](#p9) This May I, meant might he shake hands? I consented, and he was fervent, and then sat down again.
+
+---
+
+<a name="l10"></a>*Pumblechook's inner evil genius:* A toast to Fortune. Another handshake.
+
+[**↑ 10**](#p10) “Here is wine,” said Mr. Pumblechook. “Let us drink, Thanks to Fortune, and may she ever pick out her favourites with equal judgment! And yet I cannot,” said Mr. Pumblechook, getting up again, “see afore me One—and likewise drink to One—without again expressing—May I—_may_ I—?”
+
+*Pip's inner voice decoding the toast:* Fortune picks her favourites. Fortune and Pumblechook both pick the boy with money.
+
+---
+
+<a name="l11"></a>*Pip's inner voice:* The wine goes to my head. I am drinking his flattery as fast as his wine.
+
+[**↑ 11**](#p11) I said he might, and he shook hands with me again, and emptied his glass and turned it upside down. I did the same; and if I had turned myself upside down before drinking, the wine could not have gone more direct to my head.
+
+*Pumblechook's inner voice afterward:* Glass turned upside down. The boy is pleased. Good.
+
+---
+
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**The smile that money switches on under a bright light:**
+
+Earlier in the novel Pumblechook took Pip to Miss Havisham's house and at breakfast gave the hungry boy the worst bread and butter and quizzed him on sums while eating well himself. The boy was the same boy. On this morning Pumblechook clears the gangway and shakes the boy's hands again and again and serves him the liver wing and the best slice of tongue in place of the out-of-the-way scraps of pork he used to give him. Then he taps his own head at the mention of Joe the blacksmith who has no money. The food on the plate followed the money in the boy's pocket.
+
+**The evil genius's what-ifs answered:**
+
+*Pumblechook's inner evil genius:* What if being generous to the boy now earns you a share of his fortune?
+
+*Pumblechook answers:* A man who waits until the boy is rich to feed him well is buying a share. The boy learns that my table is a market and my handshake is a bid.
+
+*Pumblechook's inner evil genius:* What if Joe is simple and the boy really is above him now?
+
+*Pumblechook answers:* Joe raised the boy and loves him without asking for a penny. A man who loves a boy for nothing is worth more than a man who loves him for something.
+
+*Pumblechook's inner evil genius:* What if you were strict with him before because a poor boy needs discipline?
+
+*Pumblechook answers:* I gave him the worst food and called it discipline. A rich boy at my table gets the best food and I call it welcome. A hungry body needs the same food whether the boy is rich or poor.
+
+**A gentler route rehearsed:**
+
+*Pumblechook's inner evil genius:* Clear the gangway and prepare a feast.
+
+*Pumblechook answers in thought:* I treated the boy badly when he was poor. Start with that.
+
+"Pip I owe you an apology. I gave you the worst of everything when you were small and I lectured you while you were hungry. Sit and eat and let me treat you the way I should have when you had nothing. And Joe is a good man who loves you more than I ever did."
+
+*Pip's inner voice decoding the line:* An apology. From Pumblechook. And a good word for Joe.
+
+*Pumblechook's inner voice afterward:* The chicken tastes the same. My conscience tastes better.
+
+**A crossover with Mrs. Bennet:**
+
+Mrs. Bennet from Pride and Prejudice who called Mr. Darcy charming the instant she remembered his income meets Mr. Pumblechook at a wedding dinner.
+
+*Mrs. Bennet's inner evil genius:* Brag about your son-in-law's ten thousand a year.
+
+*Mrs. Bennet answers in thought:* This man is bragging about a boy he once starved at breakfast. I hear myself in him.
+
+She says "I disliked a man for months and loved him the moment I remembered his income. Do you ever notice yourself doing that?"
+
+*Pumblechook's inner voice decoding the line:* The moment I remembered his income. She caught herself. I never have.
+
+**A text exchange:**
+
+A woman texts her cousin after a family reunion.
+
+Her: Aunt Rita ignored me at every holiday when I was broke and living in my car. Today she hugged me 3 times and asked about my "career" because she heard I got promoted.
+
+Cousin: She's been like that forever. Just take the hugs.
+
+*Her inner evil genius:* Take the hugs. Smile. Don't make it awkward.
+
+*Her answer in thought:* I was the same person in the car. The car version of me needed a hug more.
+
+Her: I'm going to tell her kindly that I wish she'd hugged me when I was living in my car. Then I'm going to ask her to call Danny who just lost his job.
+
+*The cousin's inner voice decoding the line:* Call Danny. She is passing the hug to the person who needs it now.
+
+**What the smile that money switches on cost:**
+
+Pip will grow ashamed of Joe and avoid the forge because men like Pumblechook taught him that money decides who deserves respect. When Pip's fortune turns out to flow from a convict and falls apart Pumblechook will turn on him in public and claim he was ungrateful. Joe will nurse Pip through a fever and pay his debts without saying a word about money.
+
+**Closing image:**
+
+A plump corn merchant leaping up from a table piled with chicken and tongue for the fourth time to pump the hands of a young man he once fed pork scraps while the young man's head spins with wine and flattery.
 
 
 ---
@@ -77822,6 +78400,267 @@ If your family is out of food, food pantries, meal programs, school meal program
 **The emotional energies side by side:** the real path runs through an empty table, a bleeding fist, a courtroom, an iron collar hammered shut and nineteen years in chains for one loaf of bread. The alternative path runs through one baker noticing a hungry face at his window and asking how many mouths are waiting at home. The hunger is the same in both paths. The difference is whether the man with the bread asked about it before the window broke, or the judge and jailers answered it afterward with chains.
 
 Source: Victor Hugo, Les Misérables (1862), translated by Isabel F. Hapgood, Volume I, Book Second, chapter VI, Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135, with a local copy in [the source texts folder](../source-texts/les-miserables.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-the-amiable-grimace.md
+
+# The amiable grimace
+
+**Emotional energy:** Candle-lit and coat-searched because a tavern keeper opens her door to a stranger with a smile ready for a wealthy traveler and wipes the smile off the moment her eyes land on his threadbare coat and battered hat and then charges him double for a corner of the stable because she does not lodge poor folks for less.
+
+This mega deep dive reads a scene from Volume Two Book Three chapter eight of Victor Hugo's novel Les Misérables (1862) and belongs to the fifty-eighth batch of mega deep dives which follows the smile that money switches on. The smile that money switches on means the moment a person who controls food or clothes or a room or medical care changes face from a scowl to a smile or from a smile to a scowl because money appeared or disappeared while the human being in front of them stayed exactly the same. In this scene Jean Valjean walks into the Thénardiers' inn at Montfermeil on Christmas Eve. He is wearing an old yellow coat on purpose to avoid attention. Madame Thénardier greets him with her innkeeper's smile until she sees his clothes. Her husband signals with one finger that the man is a regular beggar. She tells him there is no room and then offers the stable at double price.
+
+This scene shows the face change in both directions within seconds. The smile goes on for a guest and drops off for a poor man and the price doubles with the scowl.
+
+- [The passage](#the-passage)
+- [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+- [After the scene](#after-the-scene)
+
+## The passage:
+
+The passage runs from line 20431 to line 20482 of [les-miserables.txt](../source-texts/les-miserables.txt#L20431-L20482) in the library's copy of the book. Each paragraph carries a number. Tap a number to jump down to the moment that unpacks that paragraph.
+
+> <a name="p1"></a>**[1](#l1)** The Thénardier speedily replaced her gruff air by her amiable grimace,
+> a change of aspect common to tavern-keepers, and eagerly sought the
+> newcomer with her eyes.
+>
+> <a name="p2"></a>**[2](#l2)** “This is the gentleman?” said she.
+>
+> <a name="p3"></a>**[3](#l3)** “Yes, Madame,” replied the man, raising his hand to his hat.
+>
+> <a name="p4"></a>**[4](#l4)** Wealthy travellers are not so polite. This gesture, and an inspection
+> of the stranger’s costume and baggage, which the Thénardier passed in
+> review with one glance, caused the amiable grimace to vanish, and the
+> gruff mien to reappear. She resumed dryly:—
+>
+> <a name="p5"></a>**[5](#l5)** “Enter, my good man.”
+>
+> <a name="p6"></a>**[6](#l6)** The “good man” entered. The Thénardier cast a second glance at him,
+> paid particular attention to his frock-coat, which was absolutely
+> threadbare, and to his hat, which was a little battered, and, tossing
+> her head, wrinkling her nose, and screwing up her eyes, she consulted
+> her husband, who was still drinking with the carters. The husband
+> replied by that imperceptible movement of the forefinger, which, backed
+> up by an inflation of the lips, signifies in such cases: A regular
+> beggar. Thereupon, the Thénardier exclaimed:—
+>
+> <a name="p7"></a>**[7](#l7)** “Ah! see here, my good man; I am very sorry, but I have no room left.”
+>
+> <a name="p8"></a>**[8](#l8)** “Put me where you like,” said the man; “in the attic, in the stable. I
+> will pay as though I occupied a room.”
+>
+> <a name="p9"></a>**[9](#l9)** “Forty sous.”
+>
+> <a name="p10"></a>**[10](#l10)** “Forty sous; agreed.”
+>
+> <a name="p11"></a>**[11](#l11)** “Very well, then!”
+>
+> <a name="p12"></a>**[12](#l12)** “Forty sous!” said a carter, in a low tone, to the Thénardier woman;
+> “why, the charge is only twenty sous!”
+>
+> <a name="p13"></a>**[13](#l13)** “It is forty in his case,” retorted the Thénardier, in the same tone.
+> “I don’t lodge poor folks for less.”
+>
+> <a name="p14"></a>**[14](#l14)** “That’s true,” added her husband, gently; “it ruins a house to have
+> such people in it.”
+
+## The scene paragraph by paragraph:
+
+Every moment below carries one paragraph of the book in full after a small arrow and the paragraph's number. Tap the arrow number to jump up and read that paragraph among its neighbors. The inner voices above and below each paragraph are invented by me and are not in the book. A thin line separates each moment.
+
+<a name="l1"></a>*Madame Thénardier's inner evil genius:* A gentleman wants lodging. Switch faces. The grimace that earns money.
+
+[**↑ 1**](#p1) The Thénardier speedily replaced her gruff air by her amiable grimace, a change of aspect common to tavern-keepers, and eagerly sought the newcomer with her eyes.
+
+*Valjean's inner voice watching her face:* Gruff to a little girl one second. Smiling for a guest the next. The smile has a price on it.
+
+---
+
+<a name="l2"></a>*Madame Thénardier's inner voice:* Where is he. What does he look like. What does he carry.
+
+[**↑ 2**](#p2) “This is the gentleman?” said she.
+
+---
+
+<a name="l3"></a>*Valjean's inner evil genius:* Raise your hat. Politeness costs nothing.
+
+*Valjean answers in thought:* Politeness is all I have offered anyone in nineteen years and it was enough for the bishop.
+
+[**↑ 3**](#p3) “Yes, Madame,” replied the man, raising his hand to his hat.
+
+*Madame Thénardier's inner voice decoding the gesture:* He raised his hat. A rich man does not raise his hat to an innkeeper.
+
+---
+
+<a name="l4"></a>*Madame Thénardier's inner evil genius:* Look at the coat. Look at the bundle. Look at the hat. Read the purse through the clothes.
+
+[**↑ 4**](#p4) Wealthy travellers are not so polite. This gesture, and an inspection of the stranger’s costume and baggage, which the Thénardier passed in review with one glance, caused the amiable grimace to vanish, and the gruff mien to reappear. She resumed dryly:—
+
+*Valjean's inner voice decoding her face:* The smile vanished in one glance. She read my coat and decided my worth.
+
+---
+
+<a name="l5"></a>*Madame Thénardier's inner voice:* Enter my good man. Good man is what a person calls someone who does not merit sir.
+
+[**↑ 5**](#p5) “Enter, my good man.”
+
+*Valjean's inner voice decoding the line:* My good man. Dry as straw.
+
+---
+
+<a name="l6"></a>*Madame Thénardier's inner evil genius:* Ask your husband. Let him confirm what your eyes already decided.
+
+[**↑ 6**](#p6) The “good man” entered. The Thénardier cast a second glance at him, paid particular attention to his frock-coat, which was absolutely threadbare, and to his hat, which was a little battered, and, tossing her head, wrinkling her nose, and screwing up her eyes, she consulted her husband, who was still drinking with the carters. The husband replied by that imperceptible movement of the forefinger, which, backed up by an inflation of the lips, signifies in such cases: A regular beggar. Thereupon, the Thénardier exclaimed:—
+
+*Thénardier's inner voice:* One finger and a puffed lip. A regular beggar. No need to say it aloud.
+
+*Valjean's inner voice watching the finger:* A man at a table judged me with one finger without looking up from his wine.
+
+---
+
+<a name="l7"></a>*Madame Thénardier's inner evil genius:* No room. The beds are empty and he does not need to know.
+
+[**↑ 7**](#p7) “Ah! see here, my good man; I am very sorry, but I have no room left.”
+
+*Valjean's inner voice decoding the line:* Very sorry and no room. Sorry with a scowl. The rooms are empty. I can hear it in her voice.
+
+---
+
+<a name="l8"></a>*Valjean's inner evil genius:* Leave. Find another inn.
+
+*Valjean answers in thought:* The little girl in the doorway is the reason I walked here. I will take the attic or the stable and pay a full room.
+
+[**↑ 8**](#p8) “Put me where you like,” said the man; “in the attic, in the stable. I will pay as though I occupied a room.”
+
+*Madame Thénardier's inner voice decoding the offer:* He will pay as though he had a room. A beggar who pays. Charge him double.
+
+---
+
+<a name="l9"></a>*Madame Thénardier's inner evil genius:* Forty sous. Twice the price. See if he balks.
+
+[**↑ 9**](#p9) “Forty sous.”
+
+---
+
+<a name="l10"></a>*Valjean's inner voice:* Forty sous. Agreed. Arguing would make her watch me more closely.
+
+[**↑ 10**](#p10) “Forty sous; agreed.”
+
+*Madame Thénardier's inner voice:* He agreed without blinking. Strange for a beggar.
+
+---
+
+<a name="l11"></a>*Madame Thénardier's inner voice:* Very well then. Done.
+
+[**↑ 11**](#p11) “Very well, then!”
+
+---
+
+<a name="l12"></a>*The carter's inner evil genius:* Mind your own business.
+
+*The carter answers in thought:* Twenty sous is the price. Say it low so she does not throw me out too.
+
+[**↑ 12**](#p12) “Forty sous!” said a carter, in a low tone, to the Thénardier woman; “why, the charge is only twenty sous!”
+
+*Madame Thénardier's inner voice decoding the whisper:* The carter is counting my prices. Answer him so he knows the rule.
+
+---
+
+<a name="l13"></a>*Madame Thénardier's inner evil genius:* Tell the carter the poor pay more. Poor folks wear out the beds and scare off the better trade.
+
+[**↑ 13**](#p13) “It is forty in his case,” retorted the Thénardier, in the same tone. “I don’t lodge poor folks for less.”
+
+*The carter's inner voice decoding the line:* I don't lodge poor folks for less. She charges a man more because he has less.
+
+---
+
+<a name="l14"></a>*Thénardier's inner evil genius:* Agree with your wife. Gently. A gentle voice makes cruelty sound like wisdom.
+
+[**↑ 14**](#p14) “That’s true,” added her husband, gently; “it ruins a house to have such people in it.”
+
+*Valjean's inner voice hearing it:* It ruins a house to have such people in it. Such people. A man with a coat that is too thin is a kind of people that ruins houses.
+
+*Thénardier's inner voice afterward:* Gently said. The carters nodded.
+
+---
+
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**The smile that money switches on under a bright light:**
+
+Hugo calls the change of face common to tavern keepers. Madame Thénardier switches her gruff air to an amiable grimace the instant she hears gentleman. She switches back the instant she sees a threadbare coat. She doubles the price for the man who looks poor and says plainly she does not lodge poor folks for less. Her husband agrees gently that such people ruin a house. The same man in a silk coat would have received the best room at the regular price and a smile. Later in the novel when Valjean pays fifteen hundred francs to take the little girl Cosette away from them both Thénardiers bow and fawn and call him monsieur. Nothing about the man changed except what he showed of his purse.
+
+**The evil genius's what-ifs answered:**
+
+*Madame Thénardier's inner evil genius:* What if poor guests steal or damage the rooms?
+
+*Madame Thénardier answers:* Rich guests break things too and I charge them the regular price. A thin coat tells me about a man's purse and nothing about his hands.
+
+*Madame Thénardier's inner evil genius:* What if poor guests scare away the better customers?
+
+*Madame Thénardier answers:* A traveler who walks out because a poor man sleeps in the stable was going to complain about something else. A fair price for everyone fills more beds than a smile for a few.
+
+*Thénardier's inner evil genius:* What if charging the poor more is just good business?
+
+*Thénardier answers:* Charging a man double because he has less money takes the most from the person with the least to lose. That is robbery with a ledger.
+
+*Madame Thénardier's inner evil genius:* What if the smile is part of the trade and everyone does it?
+
+*Madame Thénardier answers:* A smile I can turn off the moment I see a coat is a price tag hanging on my face. One welcome for every person who knocks costs the same as two faces.
+
+**A gentler route rehearsed:**
+
+Madame Thénardier opens the door with her candle. The stranger raises his hat.
+
+*Madame Thénardier's inner evil genius:* Threadbare coat. Beggar. No room.
+
+*Madame Thénardier answers in thought:* He walked through the snow with the little one carrying the bucket. He helped her carry it. A man who carries a small girl's water bucket can have a room at the regular price.
+
+"Step inside. A room is twenty sous and supper is extra. Sit by the fire."
+
+*Valjean's inner voice decoding the line:* Twenty sous and sit by the fire. No glance at my coat.
+
+*Madame Thénardier's inner voice afterward:* I did not consult my husband's finger. The money is the same either way.
+
+**A crossover with Mr. Trabb:**
+
+Mr. Trabb the tailor from Great Expectations who forgot his breakfast the moment a poor boy mentioned a fortune meets Madame Thénardier at a market.
+
+*Trabb's inner evil genius:* She is a fellow tradesperson. Swap tricks.
+
+*Trabb answers in thought:* I have been thinking about my shop boy. Maybe swap regrets instead.
+
+Trabb says "I bowed to a blacksmith's boy the morning he inherited money and shouted at my own shop boy in the same breath. I never noticed my two faces until the boy mocked me in the street."
+
+*Madame Thénardier's inner voice decoding the line:* Two faces. I have one for coats and one for the girl under the table. I never counted them either.
+
+**A text exchange:**
+
+A woman texts a friend from a hotel lobby.
+
+Her: Desk clerk told me no rooms available when I walked in with my backpack and work boots. My coworker called from the parking lot on his phone and booked one in 2 minutes.
+
+Friend: That's so messed up. What did you do?
+
+*Her inner evil genius:* Walk away. Not worth the fight.
+
+*Her answer in thought:* If I walk away the clerk does it to the next person in boots.
+
+Her: Showed the clerk the booking and asked plainly why there was no room 5 minutes ago. Asked for the manager's email.
+
+*The friend's inner voice decoding the line:* Asked plainly why. That question makes the clerk see her own two faces.
+
+**What the smile that money switches on cost:**
+
+Valjean slept in a room he paid double for and that night saw how the Thénardiers worked the small girl Cosette in rags while their own daughters played with dolls. Cosette had been treated the same way for years because her mother's payments arrived late. A face that reads purses before people decided who in that inn got warmth and who got the cold kitchen floor.
+
+**Closing image:**
+
+A candle held up in a doorway at night lighting a woman's smile that disappears as her eyes travel down a stranger's old yellow coat to his worn boots.
 
 
 ---
@@ -120836,6 +121675,185 @@ Source: Pride and Prejudice by Jane Austen (1813) chapter 3 from Project Gutenbe
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-ten-thousand-a-year.md
+
+# Ten thousand a year
+
+**Emotional energy:** Chair-fidgeting and bedroom-chasing because a mother who spent months calling a man proud and disagreeable sits speechless for many minutes and then jumps up blessing herself and calling him charming and handsome and tall the instant she remembers his yearly income.
+
+This mega deep dive reads a scene from chapter fifty-nine of Jane Austen's novel Pride and Prejudice (1813) and belongs to the fifty-eighth batch of mega deep dives which follows the smile that money switches on. The smile that money switches on means the moment a person who controls food or clothes or a room or medical care or a welcome changes face from a scowl to a smile or from a smile to a scowl because money appeared or disappeared while the human being in front of them stayed exactly the same. In this scene Elizabeth Bennet tells her mother at night that she is engaged to Mr. Darcy. Mrs. Bennet had disliked Darcy loudly for most of the novel because he once refused to dance with Elizabeth and seemed proud. Now she learns that Elizabeth will marry him and the man she called hateful turns into the most charming man in England within a few breaths.
+
+This scene shows the money switch in a softer and funnier key. Nobody is turned out into the cold and yet the same flip that decides who eats and who sleeps outside also decides whom a mother calls charming.
+
+- [The passage](#the-passage)
+- [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+- [After the scene](#after-the-scene)
+
+## The passage:
+
+The passage runs from line 14155 to line 14183 of [pride-and-prejudice.txt](../source-texts/pride-and-prejudice.txt#L14155-L14183) in the library's copy of the book. Each paragraph carries a number. Tap a number to jump down to the moment that unpacks that paragraph.
+
+> <a name="p1"></a>**[1](#l1)** When her mother went up to her dressing-room at night, she followed her,
+> and made the important communication. Its effect was most extraordinary;
+> for, on first hearing it, Mrs. Bennet sat quite still, and unable to
+> utter a syllable. Nor was it under many, many minutes, that she could
+> comprehend what she heard, though not in general backward to credit what
+> was for the advantage of her family, or that came in the shape of a
+> lover to any of them. She began at length to recover, to fidget about in
+> her chair, get up, sit down again, wonder, and bless herself.
+>
+> <a name="p2"></a>**[2](#l2)** “Good gracious! Lord bless me! only think! dear me! Mr. Darcy! Who would
+> have thought it? And is it really true? Oh, my sweetest Lizzy! how rich
+> and how great you will be! What pin-money, what jewels, what carriages
+> you will have! Jane’s is nothing to it--nothing at all. I am so
+> pleased--so happy. Such a charming man! so handsome! so tall! Oh, my
+> dear Lizzy! pray apologize for my having disliked him so much before. I
+> hope he will overlook it. Dear, dear Lizzy. A house in town! Everything
+> that is charming! Three daughters married! Ten thousand a year! Oh,
+> Lord! what will become of me? I shall go distracted.”
+>
+> <a name="p3"></a>**[3](#l3)** This was enough to prove that her approbation need not be doubted; and
+> Elizabeth, rejoicing that such an effusion was heard only by herself,
+> soon went away. But before she had been three minutes in her own room,
+> her mother followed her.
+>
+> <a name="p4"></a>**[4](#l4)** “My dearest child,” she cried, “I can think of nothing else. Ten
+> thousand a year, and very likely more! ’Tis as good as a lord! And a
+> special licence--you must and shall be married by a special licence.
+> But, my dearest love, tell me what dish Mr. Darcy is particularly fond
+> of, that I may have it to-morrow.”
+
+## The scene paragraph by paragraph:
+
+Every moment below carries one paragraph of the book in full after a small arrow and the paragraph's number. Tap the arrow number to jump up and read that paragraph among its neighbors. The inner voices above and below each paragraph are invented by me and are not in the book. A thin line separates each moment.
+
+<a name="l1"></a>*Elizabeth's inner evil genius:* Wait until morning. She will shriek.
+
+*Elizabeth answers in thought:* She will hear it from somebody tomorrow. Better from me tonight in her dressing room where nobody else can hear the shrieking.
+
+*Mrs. Bennet's inner voice as she hears the news:* Mr. Darcy. The proud one. The one who would not dance. Engaged to Lizzy. Lizzy who was never my favourite. Ten thousand a year. Pemberley.
+
+[**↑ 1**](#p1) When her mother went up to her dressing-room at night, she followed her, and made the important communication. Its effect was most extraordinary; for, on first hearing it, Mrs. Bennet sat quite still, and unable to utter a syllable. Nor was it under many, many minutes, that she could comprehend what she heard, though not in general backward to credit what was for the advantage of her family, or that came in the shape of a lover to any of them. She began at length to recover, to fidget about in her chair, get up, sit down again, wonder, and bless herself.
+
+*Elizabeth's inner voice watching her mother:* She sits completely still. My mother has never been still. The news is moving through a long list of everything she said about him.
+
+*Mrs. Bennet's inner evil genius:* Stand up. Fidget. Bless yourself. Remember the income.
+
+---
+
+<a name="l2"></a>*Mrs. Bennet's inner evil genius:* Forget everything you said. Rich and great. Pin-money and jewels and carriages. Charming and handsome and tall.
+
+*Mrs. Bennet answers in thought:* I disliked him so much before. Ask Lizzy to apologize for me. Ten thousand a year makes a man worth apologizing to.
+
+[**↑ 2**](#p2) “Good gracious! Lord bless me! only think! dear me! Mr. Darcy! Who would have thought it? And is it really true? Oh, my sweetest Lizzy! how rich and how great you will be! What pin-money, what jewels, what carriages you will have! Jane’s is nothing to it--nothing at all. I am so pleased--so happy. Such a charming man! so handsome! so tall! Oh, my dear Lizzy! pray apologize for my having disliked him so much before. I hope he will overlook it. Dear, dear Lizzy. A house in town! Everything that is charming! Three daughters married! Ten thousand a year! Oh, Lord! what will become of me? I shall go distracted.”
+
+*Elizabeth's inner voice decoding the speech:* How rich and how great. Pin-money and jewels and carriages. Not a word about whether I love him. Not a word about whether he loves me. Such a charming man. Two weeks ago he was a disagreeable horrid man.
+
+*Mrs. Bennet's inner voice afterward:* Lord what will become of me. I shall go distracted. A house in town.
+
+---
+
+<a name="l3"></a>*Elizabeth's inner evil genius:* Escape to your room before she says it in front of anyone else.
+
+*Elizabeth answers in thought:* At least nobody else heard. Go.
+
+[**↑ 3**](#p3) This was enough to prove that her approbation need not be doubted; and Elizabeth, rejoicing that such an effusion was heard only by herself, soon went away. But before she had been three minutes in her own room, her mother followed her.
+
+*Mrs. Bennet's inner voice:* She left. I have more to say. Follow her.
+
+---
+
+<a name="l4"></a>*Mrs. Bennet's inner evil genius:* Very likely more than ten thousand. As good as a lord. A special licence. Find out his favourite dish so he sees how welcome he is now.
+
+*Mrs. Bennet answers in thought:* His favourite dish. I never once thought about his favourite dish when he sat at my table looking proud.
+
+[**↑ 4**](#p4) “My dearest child,” she cried, “I can think of nothing else. Ten thousand a year, and very likely more! ’Tis as good as a lord! And a special licence--you must and shall be married by a special licence. But, my dearest love, tell me what dish Mr. Darcy is particularly fond of, that I may have it to-morrow.”
+
+*Elizabeth's inner voice decoding the question:* What dish is Mr. Darcy fond of. She will serve him his favourite food tomorrow. The same man ate at the family table months ago and she barely spoke to him.
+
+*Mrs. Bennet's inner voice afterward:* Dearest child. Dearest love. I have not called Lizzy dearest since she refused Mr. Collins.
+
+---
+
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**The smile that money switches on under a bright light:**
+
+Mr. Darcy did not change between Mrs. Bennet's last insult and her first compliment. He was the same height and the same face and the same character. What changed was Mrs. Bennet's sudden knowledge that his ten thousand a year would belong to her daughter. The scowl switched to a smile and the smile reached all the way to the kitchen where she planned his favourite dish. Austen plays the scene for laughter because Mrs. Bennet's flip is so complete. The same flip in a poorer setting decides whether a person gets a room or a meal or a doctor. Mrs. Bennet shows that the flip can live in an ordinary loving mother as easily as in a greedy innkeeper.
+
+**The evil genius's what-ifs answered:**
+
+*Mrs. Bennet's inner evil genius:* What if marrying money is the one way your daughters avoid poverty when Mr. Bennet dies?
+
+*Mrs. Bennet answers:* My fear is real because the estate passes to Mr. Collins and my daughters could be left with little. My fear can make me grateful that Lizzy is safe. My fear does not have to make me wait to call a man charming until I learn his income.
+
+*Mrs. Bennet's inner evil genius:* What if everybody in Meryton treats rich men better and you would look foolish not to?
+
+*Mrs. Bennet answers:* Meryton treated Mr. Darcy coldly when he seemed proud and will fawn on him now. Following the town's two faces makes me two-faced too.
+
+*Mrs. Bennet's inner evil genius:* What if a mother's job is to secure money for her daughters?
+
+*Mrs. Bennet answers:* A mother's work includes keeping her daughters fed and housed and that work matters. The work also includes asking whether a daughter loves the man and whether he treats her kindly. Lizzy has to live with the man and not with the income.
+
+**A gentler route rehearsed:**
+
+Elizabeth tells her mother. Mrs. Bennet sits still for many minutes.
+
+*Mrs. Bennet's inner evil genius:* Ten thousand a year.
+
+*Mrs. Bennet answers in thought:* First ask whether she is happy. She refused Mr. Collins and she disliked this man too. Something changed in her.
+
+"Lizzy do you love him? Is he kind to you?"
+
+Elizabeth tells her how much he has changed and how much she was mistaken about him.
+
+"Then I was mistaken too. I spoke very ill of him. I will tell him so myself."
+
+*Elizabeth's inner voice decoding the line:* Do you love him. The first question was about my heart. I did not expect that from my mother.
+
+*Mrs. Bennet's inner voice afterward:* I did think about the ten thousand. I asked about her heart first.
+
+**A crossover with Bella Wilfer:**
+
+Bella Wilfer from Our Mutual Friend who once told her father she must marry money meets Mrs. Bennet at a wedding breakfast.
+
+*Bella's inner evil genius:* A woman who married all her daughters well. Ask her secret.
+
+*Bella answers in thought:* I learned the painful way what wanting money did to my heart. Ask her what it did to hers.
+
+Bella says "I once decided I must marry money because I hated being poor. Then I watched a man pretend to be a miser and saw what I would turn into."
+
+*Mrs. Bennet's inner voice decoding the line:* What I would turn into. I called a man hateful and then charming within one evening because of his income. What did I turn into that night?
+
+**A text exchange:**
+
+A man texts his sister after their parents meet his new fiancée.
+
+Him: Dad barely talked to her at dinner until she mentioned she's a surgeon. Then he wouldn't stop asking her questions.
+
+Sister: Same thing happened when I brought Marcus home and Dad found out he owned the restaurant.
+
+*His inner evil genius:* Let it go. Dad likes her now. Who cares why.
+
+*He answers in thought:* She noticed. She asked me in the car whether Dad would have talked to her if she worked at a grocery store.
+
+Him: I'm going to tell Dad what she noticed. She should know she's welcome for who she is and not for her job.
+
+*The sister's inner voice decoding the line:* For who she is. Nobody ever said that to Dad.
+
+**What the smile that money switches on cost:**
+
+Elizabeth will marry happily and yet she will know for the rest of her life that her mother's warmth toward her husband switched on with an income. Mrs. Bennet will spend years bragging about Pemberley and treating her other sons-in-law by how much they earn. The joke in the chapter carries a real lesson about a face that reads money before it reads a heart.
+
+**Closing image:**
+
+A mother who has always fluttered and talked sitting perfectly still in her dressing room for many minutes while her daughter watches the news travel across her face from shock to calculation to joy.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-you-are-joking-lizzy.md
 
 # You are joking Lizzy
@@ -134879,6 +135897,358 @@ Source: Upton Sinclair, The Jungle (1906), chapters 1 and 2, Project Gutenberg e
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-i-would-not-put-on-my-hat.md
+
+# I would not put on my hat for a dollar and a quarter
+
+**Emotional energy:** Pork-and-onion-steamed and panic-breathless because a man who has run through the streets while his wife screams in labor begs a midwife to hurry to his wife and she asks first what he will pay and laughs in his face when he tells her he has a dollar and a quarter.
+
+This mega deep dive reads a scene from chapter nineteen of Upton Sinclair's novel The Jungle (1906) and belongs to the fifty-eighth batch of mega deep dives which follows the smile that money switches on. The smile that money switches on means the moment a person who controls food or clothes or a room or medical care changes face from a scowl to a smile or from a smile to a scowl because money appeared or disappeared while the human being in front of them stayed exactly the same. In this scene Jurgis Rudkus has just walked home from jail to learn that his wife Ona has gone into labor too early and is in agony in the attic of a boarding house. The women of the house send him for a midwife. He climbs the stairs of Madame Haupt who is frying pork and onions and she starts the conversation with the price.
+
+This scene shows the money switch at the door of health care. A woman's life hangs on whether her husband can name a big enough number.
+
+- [The passage](#the-passage)
+- [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+- [After the scene](#after-the-scene)
+
+## The passage:
+
+The passage runs from line 7244 to line 7302 of [the-jungle.txt](../source-texts/the-jungle.txt#L7244-L7302) in the library's copy of the book. Each paragraph carries a number. Tap a number to jump down to the moment that unpacks that paragraph.
+
+> <a name="p1"></a>**[1](#l1)** “Vot is it?” she said, when she saw Jurgis.
+>
+> <a name="p2"></a>**[2](#l2)** He had run like mad all the way and was so out of breath he could
+> hardly speak. His hair was flying and his eyes wild—he looked like a
+> man that had risen from the tomb. “My wife!” he panted. “Come quickly!”
+> Madame Haupt set the frying pan to one side and wiped her hands on her
+> wrapper.
+>
+> <a name="p3"></a>**[3](#l3)** “You vant me to come for a case?” she inquired.
+>
+> <a name="p4"></a>**[4](#l4)** “Yes,” gasped Jurgis.
+>
+> <a name="p5"></a>**[5](#l5)** “I haf yust come back from a case,” she said. “I haf had no time to eat
+> my dinner. Still—if it is so bad—”
+>
+> <a name="p6"></a>**[6](#l6)** “Yes—it is!” cried he.
+>
+> <a name="p7"></a>**[7](#l7)** “Vell, den, perhaps—vot you pay?”
+>
+> <a name="p8"></a>**[8](#l8)** “I—I—how much do you want?” Jurgis stammered.
+>
+> <a name="p9"></a>**[9](#l9)** “Tventy-five dollars.” His face fell. “I can’t pay that,” he said.
+>
+> <a name="p10"></a>**[10](#l10)** The woman was watching him narrowly. “How much do you pay?” she
+> demanded.
+>
+> <a name="p11"></a>**[11](#l11)** “Must I pay now—right away?”
+>
+> <a name="p12"></a>**[12](#l12)** “Yes; all my customers do.”
+>
+> <a name="p13"></a>**[13](#l13)** “I—I haven’t much money,” Jurgis began in an agony of dread. “I’ve been
+> in—in trouble—and my money is gone. But I’ll pay you—every cent—just as
+> soon as I can; I can work—”
+>
+> <a name="p14"></a>**[14](#l14)** “Vot is your work?”
+>
+> <a name="p15"></a>**[15](#l15)** “I have no place now. I must get one. But I—”
+>
+> <a name="p16"></a>**[16](#l16)** “How much haf you got now?”
+>
+> <a name="p17"></a>**[17](#l17)** He could hardly bring himself to reply. When he said “A dollar and a
+> quarter,” the woman laughed in his face.
+>
+> <a name="p18"></a>**[18](#l18)** “I vould not put on my hat for a dollar and a quarter,” she said.
+>
+> <a name="p19"></a>**[19](#l19)** “It’s all I’ve got,” he pleaded, his voice breaking. “I must get some
+> one—my wife will die. I can’t help it—I—”
+>
+> <a name="p20"></a>**[20](#l20)** Madame Haupt had put back her pork and onions on the stove. She turned
+> to him and answered, out of the steam and noise: “Git me ten dollars
+> cash, und so you can pay me the rest next mont’.”
+>
+> <a name="p21"></a>**[21](#l21)** “I can’t do it—I haven’t got it!” Jurgis protested. “I tell you I have
+> only a dollar and a quarter.”
+>
+> <a name="p22"></a>**[22](#l22)** The woman turned to her work. “I don’t believe you,” she said. “Dot is
+> all to try to sheat me. Vot is de reason a big man like you has got
+> only a dollar und a quarter?”
+
+## The scene paragraph by paragraph:
+
+Every moment below carries one paragraph of the book in full after a small arrow and the paragraph's number. Tap the arrow number to jump up and read that paragraph among its neighbors. The inner voices above and below each paragraph are invented by me and are not in the book. A thin line separates each moment.
+
+<a name="l1"></a>*Madame Haupt's inner voice:* Somebody pounding. Hide the bottle.
+
+[**↑ 1**](#p1) “Vot is it?” she said, when she saw Jurgis.
+
+*Jurgis's inner voice:* What is it. Say wife. Say quickly.
+
+---
+
+<a name="l2"></a>*Jurgis's inner evil genius:* You look like a madman from the jail. She will slam the door.
+
+*Jurgis answers in thought:* Ona is screaming in the attic. Look however I look. Say my wife and quickly.
+
+[**↑ 2**](#p2) He had run like mad all the way and was so out of breath he could hardly speak. His hair was flying and his eyes wild—he looked like a man that had risen from the tomb. “My wife!” he panted. “Come quickly!” Madame Haupt set the frying pan to one side and wiped her hands on her wrapper.
+
+*Madame Haupt's inner voice decoding his face:* Wild eyes. A case. A man who runs that fast has a bad case or no money or both.
+
+---
+
+<a name="l3"></a>*Madame Haupt's inner evil genius:* Make sure it is a paying case before you take off your apron.
+
+[**↑ 3**](#p3) “You vant me to come for a case?” she inquired.
+
+---
+
+<a name="l4"></a>*Jurgis's inner voice:* Yes. Any word that brings her.
+
+[**↑ 4**](#p4) “Yes,” gasped Jurgis.
+
+---
+
+<a name="l5"></a>*Madame Haupt's inner evil genius:* Mention your dinner. A tired woman charges more.
+
+[**↑ 5**](#p5) “I haf yust come back from a case,” she said. “I haf had no time to eat my dinner. Still—if it is so bad—”
+
+*Jurgis's inner voice decoding the line:* If it is so bad. She will go if it is bad enough.
+
+---
+
+<a name="l6"></a>*Jurgis's inner voice:* It is. It is. Ona's face was grey.
+
+[**↑ 6**](#p6) “Yes—it is!” cried he.
+
+---
+
+<a name="l7"></a>*Madame Haupt's inner evil genius:* Now the question that matters. What you pay.
+
+*Madame Haupt answers in thought:* Every case begins with the price. A woman cannot work for thank you.
+
+[**↑ 7**](#p7) “Vell, den, perhaps—vot you pay?”
+
+*Jurgis's inner voice decoding the question:* What do you pay. Not where is she or how long has it been. What do you pay.
+
+---
+
+<a name="l8"></a>*Jurgis's inner evil genius:* Say a number. Any number. Lie.
+
+*Jurgis answers in thought:* I do not know the price of a woman's life. Ask her.
+
+[**↑ 8**](#p8) “I—I—how much do you want?” Jurgis stammered.
+
+---
+
+<a name="l9"></a>*Madame Haupt's inner voice:* Twenty-five dollars. Watch his face.
+
+[**↑ 9**](#p9) “Tventy-five dollars.” His face fell. “I can’t pay that,” he said.
+
+*Jurgis's inner voice decoding the number:* Twenty-five dollars. A month of wages. My face fell before my mouth could stop it.
+
+---
+
+<a name="l10"></a>*Madame Haupt's inner evil genius:* He cannot pay twenty-five. Find out what he can pay. Squeeze to the bottom.
+
+[**↑ 10**](#p10) The woman was watching him narrowly. “How much do you pay?” she demanded.
+
+---
+
+<a name="l11"></a>*Jurgis's inner voice:* Now. Right away. Maybe she will wait.
+
+[**↑ 11**](#p11) “Must I pay now—right away?”
+
+---
+
+<a name="l12"></a>*Madame Haupt's inner voice:* All my customers pay first. Customers. Not patients. Customers.
+
+[**↑ 12**](#p12) “Yes; all my customers do.”
+
+*Jurgis's inner voice decoding the word:* Customers. Ona is a customer. A customer with no money is not a customer.
+
+---
+
+<a name="l13"></a>*Jurgis's inner evil genius:* Promise. Swear. Beg.
+
+*Jurgis answers in thought:* I will pay every cent. I will work. Tell her the truth and hope the truth is enough.
+
+[**↑ 13**](#p13) “I—I haven’t much money,” Jurgis began in an agony of dread. “I’ve been in—in trouble—and my money is gone. But I’ll pay you—every cent—just as soon as I can; I can work—”
+
+*Madame Haupt's inner voice decoding the promise:* Promises. Every husband promises.
+
+---
+
+<a name="l14"></a>*Madame Haupt's inner evil genius:* Ask his work. A man with a job pays later. A man without one never pays.
+
+[**↑ 14**](#p14) “Vot is your work?”
+
+---
+
+<a name="l15"></a>*Jurgis's inner voice:* No place. Say it. She will hear it as a no.
+
+[**↑ 15**](#p15) “I have no place now. I must get one. But I—”
+
+---
+
+<a name="l16"></a>*Madame Haupt's inner voice:* How much now. The real number.
+
+[**↑ 16**](#p16) “How much haf you got now?”
+
+---
+
+<a name="l17"></a>*Jurgis's inner evil genius:* Do not say it. She will laugh.
+
+*Jurgis answers in thought:* A dollar and a quarter. The whole of what my family scraped together.
+
+[**↑ 17**](#p17) He could hardly bring himself to reply. When he said “A dollar and a quarter,” the woman laughed in his face.
+
+*Madame Haupt's inner voice decoding the number:* A dollar and a quarter. A joke. I laugh at jokes.
+
+*Jurgis's inner voice afterward:* She laughed in my face while my wife is dying.
+
+---
+
+<a name="l18"></a>*Madame Haupt's inner evil genius:* Say it plainly. A hat costs more than a dollar and a quarter to put on.
+
+[**↑ 18**](#p18) “I vould not put on my hat for a dollar and a quarter,” she said.
+
+*Jurgis's inner voice decoding the line:* Would not put on her hat. Ona's life is worth less than the effort of a hat.
+
+---
+
+<a name="l19"></a>*Jurgis's inner voice:* All I've got. My wife will die. I can't help it.
+
+[**↑ 19**](#p19) “It’s all I’ve got,” he pleaded, his voice breaking. “I must get some one—my wife will die. I can’t help it—I—”
+
+*Madame Haupt's inner voice decoding the plea:* Every husband says she will die. Some of them die. Most of them do not.
+
+---
+
+<a name="l20"></a>*Madame Haupt's inner evil genius:* Back to your pork. Offer ten dollars and see if he finds it.
+
+[**↑ 20**](#p20) Madame Haupt had put back her pork and onions on the stove. She turned to him and answered, out of the steam and noise: “Git me ten dollars cash, und so you can pay me the rest next mont’.”
+
+*Jurgis's inner voice decoding the offer:* Ten dollars cash. She dropped from twenty-five. The price was never the price. The price is what she can squeeze.
+
+---
+
+<a name="l21"></a>*Jurgis's inner voice:* A dollar and a quarter is all I have. Say it again louder.
+
+[**↑ 21**](#p21) “I can’t do it—I haven’t got it!” Jurgis protested. “I tell you I have only a dollar and a quarter.”
+
+---
+
+<a name="l22"></a>*Madame Haupt's inner evil genius:* Call him a cheat. A big man with just a dollar and a quarter must be lying.
+
+*Madame Haupt answers in thought:* I don't believe you. That sentence protects my fee and turns his poverty into a lie.
+
+[**↑ 22**](#p22) The woman turned to her work. “I don’t believe you,” she said. “Dot is all to try to sheat me. Vot is de reason a big man like you has got only a dollar und a quarter?”
+
+*Jurgis's inner voice decoding the line:* Why does a big man like you have just a dollar and a quarter. Because the packing houses took my strength and the jail took my month and the house took everything else.
+
+*Madame Haupt's inner voice afterward:* I turned to my work. The pork will burn if I keep listening.
+
+---
+
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**The smile that money switches on under a bright light:**
+
+Madame Haupt does not wear a smile at the start of this scene. Her face waits on the price. Her first question about the emergency is what he will pay. When the number is too small she laughs and returns to her frying pan and calls him a cheat. The next pages of the novel show her following him down the street lowering her price until she finds a number he can borrow. The same skill and the same two hands that could save Ona switch on for money and off for a dollar and a quarter. A midwife who would have smiled and rushed to a paying case treats a desperate husband as a liar because he is poor.
+
+**The evil genius's what-ifs answered:**
+
+*Madame Haupt's inner evil genius:* What if you go for free and he never pays and you cannot buy your own food?
+
+*Madame Haupt answers:* Then I lose one fee and a woman lives. My stove has pork on it tonight. Hers has nothing. The person with food on the stove can carry one unpaid case.
+
+*Madame Haupt's inner evil genius:* What if word spreads that you work for free and every poor husband in Packingtown knocks?
+
+*Madame Haupt answers:* Then the city learns how many women give birth with no money for help and the people who run the hospitals and the charities can answer that number. Turning each husband away hides the number.
+
+*Madame Haupt's inner evil genius:* What if he is lying about the dollar and a quarter?
+
+*Madame Haupt answers:* Then I lose some money to a liar. If he is telling the truth and I stay home a woman may die. The cost of being fooled is small next to the cost of being wrong.
+
+*Madame Haupt's inner evil genius:* What if a midwife has to charge to be a midwife?
+
+*Madame Haupt answers:* I can charge the families who can pay and go first and argue about money after the baby is born. Asking the price before asking about the mother puts the money ahead of the mother.
+
+*A bad actor who ranks money above mothers:* You can't force a midwife to work for free. She has rent and food too.
+
+*The answer:* Nobody should force Madame Haupt to give up her own food or roof. She deserves to eat and sleep warm as much as Ona does. A city that pays midwives a public wage for every birth lets her eat and lets Ona live and nobody has to choose between the two.
+
+*The bad actor:* Free care for everyone is not sustainable.
+
+*The answer:* Letting mothers die in attics is not sustainable either because the dead mother never works or raises her son and the grieving husband falls apart. Paying for births out of a shared public fund costs less than the funerals and the orphaned households and the broken workers that follow a refused birth.
+
+*The bad actor:* People will take advantage if care is free.
+
+*The answer:* A woman screaming in labor in an attic is not taking advantage of anyone. A rule built around the rare cheat ends up punishing every mother in Packingtown.
+
+**A gentler route rehearsed:**
+
+Jurgis bursts through the door.
+
+*Madame Haupt's inner evil genius:* Ask the price first.
+
+*Madame Haupt answers in thought:* Ask about the mother first. The price can wait an hour.
+
+"Where is she and how far along and how long has she been in pain?"
+
+Jurgis tells her.
+
+"Too early. I am on my way now. Talk about money after."
+
+*Jurgis's inner voice decoding the line:* Talk about money after. She grabbed her bag before her hat.
+
+*Madame Haupt's inner voice afterward:* The pork can burn. A pan of pork costs less than a mother.
+
+**A crossover with the porter from The People of the Abyss:**
+
+The Whitechapel workhouse porter who said full up to two old men meets Madame Haupt.
+
+*The porter's inner evil genius:* She is a businesswoman. You are a salaried man. No common ground.
+
+*The porter answers in thought:* She and I each stand at a door where people beg.
+
+The porter says "I say full up forty times a night and barely look at their faces."
+
+Madame Haupt says "I say what you pay before I ask where she is."
+
+*The porter's inner voice decoding the line:* Before I ask where she is. The price goes before the person at her door just as the count goes before the face at mine.
+
+**A text exchange:**
+
+A woman texts a friend from a clinic parking lot.
+
+Her: Clinic said I can't be seen without paying $150 upfront since I don't have insurance. Chest has been hurting for 3 days.
+
+Friend: Go to the ER right now. They can't turn you away for not paying.
+
+*Her inner evil genius:* The ER will bill you thousands. Go home and wait.
+
+*Her answer in thought:* Three days of chest pain. A bill is a bill. A heart attack is a heart attack.
+
+Her: Going to the ER. Can you meet me there? Scared to go alone.
+
+Friend: Leaving now. I'll ask them about charity care while you get seen.
+
+*Her inner voice decoding the line:* Ask about charity care. She thought about the bill so I don't have to.
+
+**What the smile that money switches on cost:**
+
+Madame Haupt arrives too late after the haggling and the borrowing. Ona and the baby die that night. Jurgis loses his wife over the price of a midwife's walk through the snow. The novel makes plain that the delay began with the question what do you pay.
+
+**Closing image:**
+
+A woman in a filthy blue wrapper turning back to her frying pan with a cooking fork in her hand while a wild-eyed man stands in her doorway holding out a dollar and a quarter.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-ill-have-to-ask-you-to-quit.md
 
 # I'm afraid you'll have to quit
@@ -146398,6 +147768,77 @@ If you know a child everyone calls disagreeable, you can ask the question the of
 **The emotional energies side by side:** the real path runs through being forgotten in a house of the dead, mocked in a stranger's garden and judged by a housekeeper on sight, all before anyone asks Mary a single question about herself. The alternative path runs through a kneeling officer, a plate of food and one letter that carries her story ahead of her. In both paths Mary ends up at Misselthwaite. The difference is whether she walks in as a child people already know a little or as a child everyone has already decided needs fixing.
 
 Source: The Secret Garden, by Frances Hodgson Burnett (1911), chapters 1 and 2, quoted from the [plain-text copy in the source texts folder](../source-texts/the-secret-garden.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-smile-money-switches-on-in-five-scenes.md
+
+# The smile money switches on in five scenes
+
+**Emotional energy:** Face-flipping and stomach-dropping because two people stand side by side asking for the same bowl of soup or the same doctor's hour and one of them hands over paper money and receives a warm smile while the other receives a scowl and a warning to leave before someone calls the police.
+
+This overview opens the fifty-eighth batch of mega deep dives which follows the smile that money switches on. The author asked for this batch from a fresh angle on money as a god of death. Money can buy a vacation and a bigger home and food and shelter and health care. The violence of money shows the moment a person runs low. A person with little money can be refused shelter and food and most health care except the barest emergency care. Many doctors and therapists turn such a person away without a second look. Then the person standing right beside them hands over paper money and the therapist smiles and the doctor smiles and the person handing out food smiles and every need gets met. The person who has no paper money gets a scowl or a go away before I call the cops.
+
+The scenes in this batch show the same face turning warm and cold within seconds while the human being in front of that face stays exactly the same.
+
+## The five scenes:
+
+- [A change passed over Mr. Trabb](great-expectations-a-change-passed-over-mr-trabb.md) from Great Expectations where a tailor who would not leave his breakfast for a blacksmith's boy jumps up and bows the instant the boy mentions a fortune and in the same breath threatens to knock his own shop boy's head off.
+- [The amiable grimace](les-miserables-the-amiable-grimace.md) from Les Misérables where a tavern keeper's smile vanishes when she sees a stranger's threadbare coat and she doubles his price because she does not lodge poor folks for less.
+- [I would not put on my hat for a dollar and a quarter](the-jungle-i-would-not-put-on-my-hat.md) from The Jungle where a midwife asks a frantic husband what he will pay before asking about his wife in labor and laughs in his face at his dollar and a quarter.
+- [Ten thousand a year](pride-and-prejudice-ten-thousand-a-year.md) from Pride and Prejudice where a mother who called a man proud and disagreeable for months calls him charming and handsome and tall the moment she remembers his income.
+- [May I may I](great-expectations-may-i-may-i.md) from Great Expectations where a corn merchant who once gave a hungry poor boy the worst food at his table now serves the same boy the best cuts and shakes his hands again and again because the boy has inherited money.
+
+## A face that reads purses:
+
+In every scene the person with the power to give does not look at the person first. The person looks at the coat or the coins or the income. Madame Thénardier reads a traveler's purse through his clothes in one glance. Mr. Trabb learns the purse through four words. Madame Haupt asks the purse before she asks about the mother. Mrs. Bennet hears the income and forgets every opinion she held about the man's character. The face then moves to match the purse. Warmth goes to the coins and coldness goes to their absence.
+
+The same face can hold both expressions in the same minute. Trabb bows to Pip and threatens his shop boy in one breath. Madame Thénardier smiles at the word gentleman and scowls at the coat that follows it. This speed shows that the warmth never belonged to the person. The warmth belonged to the money and the person was standing next to the money.
+
+## Why the switch is violence and not just rudeness:
+
+A scowl at a tailor's shop costs a poor boy his dignity for an afternoon. The same switch at the door of a midwife or a doctor or a shelter or a food counter decides whether a person eats or sleeps indoors or lives through a medical emergency. Ona Rudkus dies in an attic in The Jungle because her husband could not name a big enough number fast enough. A person refused by a therapist because of money may carry despair alone through nights when one conversation could have helped. A person refused a meal because of money goes hungry while food sits on the counter. The switch looks like a change of expression and works like a locked door.
+
+## The bad actor's what-ifs answered:
+
+These are the excuses a person who ranks money above human well-being raises most often when someone says care should never depend on what is in a person's pocket. Each answer keeps the well-being of everyone in view including the helper.
+
+*The bad actor:* You can't force therapists to help people for free.
+
+*The answer:* Nobody should force a therapist to give up the therapist's own rent or groceries. A therapist is a person who needs food and shelter and rest too. The pro-human answer is a public fund that pays therapists a living wage for every person they see so the therapist eats and the person in despair gets heard and neither has to pay with suffering.
+
+*The bad actor:* You can't force people to help people for free.
+
+*The answer:* Forcing anyone through threats is the opposite of care. The question is not whether to force helpers. The question is how the people with the most money and power arrange things so that helpers get paid and the people who need help get helped. Tax money and public budgets and shared funds already pay firefighters and teachers and road crews. The same arrangement can pay doctors and therapists and midwives and cooks.
+
+*The bad actor:* So you want everyone to just get free care. That's not sustainable.
+
+*The answer:* Refusing care is not sustainable either. A person refused care returns sicker to the emergency room and loses work and sometimes loses a home and sometimes dies and every one of those outcomes costs money and costs a life. Care paid from a shared fund before a crisis costs less than care after a crisis and keeps people alive to work and love and raise families.
+
+*The bad actor:* What if people take advantage of free care?
+
+*The answer:* A few people might use more care than they need. Building every rule around that rare person punishes every sick and frightened person who walks through the door. Most people who ask for a doctor or a therapist or a meal are asking because they need one.
+
+*The bad actor:* What if the helper burns out from treating everyone?
+
+*The answer:* Helper burnout is real and matters. The pro-human answer is enough paid helpers so no single helper carries too many people and every helper gets rest. Turning poor people away does not cure burnout. Hiring more helpers does.
+
+*The bad actor:* What if smiling at paying customers is just good business?
+
+*The answer:* A smile is free to give. Giving the smile to everyone costs a business nothing. Taking the smile back from a person with no money teaches that person and everyone watching that a human being is worth what that human being can pay.
+
+## Behavioral pathways:
+
+- Greet every person with the same face before learning anything about their money because a welcome that does not depend on a purse is the first thing the money switch takes away and costs nothing to give back.
+- Ask about the person's need before asking about payment such as asking where the mother is before asking what the family can pay because the order of questions shows what the helper values most and costs the helper a few minutes.
+- When a person cannot pay say plainly what can be offered for free anyway such as a referral or a sliding scale or a charity care form or ten minutes of listening because a door half open beats a door slammed and the cost is knowing what options exist.
+- Notice when a face switches and name the switch out loud such as I noticed you started smiling after I mentioned my insurance because a switch spoken aloud becomes visible to the person making it and costs one calm sentence.
+- Support public funding that pays doctors and therapists and midwives and food workers to serve everyone because the helper keeps eating and the person in need keeps living and the cost belongs to a shared budget instead of one person's pocket.
+
+## Where to go next:
+
+The [money as a god of death batch](money-as-a-god-of-death-in-five-scenes.md) traces the fear underneath this switch. The [money excuse batch](the-money-excuse-in-five-scenes.md) and the [paycheck excuse batch](the-paycheck-excuse-in-five-scenes.md) show the people who hold money and the people paid to carry out its refusals.
 
 
 ---

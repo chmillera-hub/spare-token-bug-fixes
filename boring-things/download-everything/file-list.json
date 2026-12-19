@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-19",
- "file_count": 3896,
- "total_bytes": 478797008,
+ "file_count": 3902,
+ "total_bytes": 478998279,
  "files": [
   {
    "path": ".gitignore",
@@ -253,7 +253,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/everybody-needs-tuesday-at-two.md",
    "title": "Everybody Needs Tuesday at Two",
-   "bytes": 12254,
+   "bytes": 12306,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/everybody-needs-tuesday-at-two.md",
@@ -271,7 +271,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-you-manage-to-have-a-nice-afternoon.md",
    "title": "How Did You Manage to Have a Nice Afternoon?",
-   "bytes": 31497,
+   "bytes": 32387,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-you-manage-to-have-a-nice-afternoon.md",
@@ -280,7 +280,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-money-before-it-lets-us-live.md",
    "title": "How Much Money Do We Have to Give It Before It Lets Us Live?",
-   "bytes": 37199,
+   "bytes": 37394,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-money-before-it-lets-us-live.md",
@@ -325,7 +325,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-need-this-job-i-need-somewhere-to-go.md",
    "title": "I Need This Job. I Need Somewhere to Go.",
-   "bytes": 37315,
+   "bytes": 37881,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-need-this-job-i-need-somewhere-to-go.md",
@@ -532,7 +532,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/README.md",
    "title": "Who does the rule take care of?",
-   "bytes": 12722,
+   "bytes": 15005,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/README.md",
@@ -541,7 +541,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/if-available.md",
    "title": "If available",
-   "bytes": 18642,
+   "bytes": 18914,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/if-available.md",
@@ -550,7 +550,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-lunch-line.md",
    "title": "The lunch line",
-   "bytes": 19091,
+   "bytes": 19382,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-lunch-line.md",
@@ -559,7 +559,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-middle-of-the-visit.md",
    "title": "The middle of the visit",
-   "bytes": 30233,
+   "bytes": 30481,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-middle-of-the-visit.md",
@@ -568,7 +568,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-second-interview.md",
    "title": "The second interview",
-   "bytes": 18516,
+   "bytes": 18769,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-second-interview.md",
@@ -577,7 +577,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/two-keys-for-three-people.md",
    "title": "Two keys for three people",
-   "bytes": 16696,
+   "bytes": 16896,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/two-keys-for-three-people.md",
@@ -586,7 +586,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md",
    "title": "Who Gets Paid When You Fail?",
-   "bytes": 42870,
+   "bytes": 44835,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md",
@@ -1036,7 +1036,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-person-holding-the-candle.md",
    "title": "The Person Holding the Candle",
-   "bytes": 77107,
+   "bytes": 77288,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-person-holding-the-candle.md",
@@ -1540,7 +1540,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 688727,
+   "bytes": 691250,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -2890,7 +2890,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 478512,
+   "bytes": 480257,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
@@ -3707,6 +3707,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/getting-food-fast-when-money-runs-out.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-a-change-passed-over-mr-trabb.md",
+   "title": "A change passed over Mr. Trabb",
+   "bytes": 21335,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-a-change-passed-over-mr-trabb.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-a-change-passed-over-mr-trabb.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-a-dog-in-disgrace.md",
    "title": "A dog in disgrace",
    "bytes": 38451,
@@ -3813,6 +3822,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-like-a-birds-nest-with-eggs-in-it.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-like-a-birds-nest-with-eggs-in-it.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-may-i-may-i.md",
+   "title": "May I may I",
+   "bytes": 15192,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-may-i-may-i.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-may-i-may-i.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-my-walworth-sentiments.md",
@@ -4312,7 +4330,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 378477,
+   "bytes": 380630,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -5111,6 +5129,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-seven-heads.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-the-amiable-grimace.md",
+   "title": "The amiable grimace",
+   "bytes": 14612,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-the-amiable-grimace.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-the-amiable-grimace.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-the-charity-which-consists-in-understanding.md",
    "title": "The charity which consists in understanding",
    "bytes": 9938,
@@ -5509,7 +5536,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 244921,
+   "bytes": 246112,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -6238,7 +6265,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 18747849,
+   "bytes": 18844290,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -6630,6 +6657,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-she-is-tolerable.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-she-is-tolerable.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-ten-thousand-a-year.md",
+   "title": "Ten thousand a year",
+   "bytes": 12976,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-ten-thousand-a-year.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-ten-thousand-a-year.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-you-are-joking-lizzy.md",
@@ -7307,6 +7343,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-i-will-work-harder.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-i-would-not-put-on-my-hat.md",
+   "title": "I would not put on my hat for a dollar and a quarter",
+   "bytes": 17292,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-i-would-not-put-on-my-hat.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-i-would-not-put-on-my-hat.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-ill-have-to-ask-you-to-quit.md",
    "title": "I'm afraid you'll have to quit",
    "bytes": 15044,
@@ -7827,6 +7872,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-secret-garden-why-was-i-forgotten.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-secret-garden-why-was-i-forgotten.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-smile-money-switches-on-in-five-scenes.md",
+   "title": "The smile money switches on in five scenes",
+   "bytes": 8415,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-smile-money-switches-on-in-five-scenes.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-smile-money-switches-on-in-five-scenes.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-story-of-my-life-a-court-of-investigation.md",
