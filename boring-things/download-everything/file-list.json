@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-19",
- "file_count": 3845,
- "total_bytes": 477700371,
+ "file_count": 3846,
+ "total_bytes": 477718750,
  "files": [
   {
    "path": ".gitignore",
@@ -132,6 +132,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Latest Reflections on Con-Artist Law and Existence Proofs.md",
+   "title": "Latest Reflections: Con-Artist Law, Upward Extraction, and Existence Proofs",
+   "bytes": 15276,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Recent Literary and Systems Reflections.md",
@@ -451,7 +460,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/README.md",
    "title": "Who does the rule take care of?",
-   "bytes": 11153,
+   "bytes": 11925,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/README.md",
@@ -460,7 +469,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/if-available.md",
    "title": "If available",
-   "bytes": 18196,
+   "bytes": 18642,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/if-available.md",
@@ -469,7 +478,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-lunch-line.md",
    "title": "The lunch line",
-   "bytes": 18642,
+   "bytes": 19091,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-lunch-line.md",
@@ -478,7 +487,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-middle-of-the-visit.md",
    "title": "The middle of the visit",
-   "bytes": 29129,
+   "bytes": 29804,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-middle-of-the-visit.md",
@@ -487,7 +496,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-second-interview.md",
    "title": "The second interview",
-   "bytes": 18132,
+   "bytes": 18516,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-second-interview.md",
@@ -496,7 +505,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/two-keys-for-three-people.md",
    "title": "Two keys for three people",
-   "bytes": 16247,
+   "bytes": 16696,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/two-keys-for-three-people.md",
@@ -1180,7 +1189,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md",
    "title": "FCI McKean · Meals and cleanup",
-   "bytes": 2349,
+   "bytes": 2407,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md",
@@ -1189,7 +1198,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/24-cfr-576.102.md",
    "title": "24 CFR § 576.102 · Emergency shelter component.",
-   "bytes": 16311,
+   "bytes": 16278,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/24-cfr-576.102.md",
@@ -1198,7 +1207,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/24-cfr-966.4.md",
    "title": "24 CFR § 966.4 · Lease requirements.",
-   "bytes": 38099,
+   "bytes": 38097,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/24-cfr-966.4.md",
@@ -1207,7 +1216,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.40.md",
    "title": "28 CFR § 540.40 · Purpose and scope.",
-   "bytes": 1590,
+   "bytes": 1552,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.40.md",
@@ -1216,7 +1225,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.43.md",
    "title": "28 CFR § 540.43 · Frequency of visits and number of visitors.",
-   "bytes": 2273,
+   "bytes": 2255,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.43.md",
@@ -1225,7 +1234,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.51.md",
    "title": "28 CFR § 540.51 · Procedures.",
-   "bytes": 7687,
+   "bytes": 7664,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.51.md",
@@ -1234,7 +1243,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/7-cfr-245.8.md",
    "title": "7 CFR § 245.8 · Nondiscrimination practices for children eligible to receive free and reduced price meals and free milk.",
-   "bytes": 3802,
+   "bytes": 3805,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/7-cfr-245.8.md",
@@ -1243,7 +1252,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/7-cfr-273.14.md",
    "title": "7 CFR § 273.14 · Recertification.",
-   "bytes": 14366,
+   "bytes": 14347,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/7-cfr-273.14.md",
