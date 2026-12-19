@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="boil-astra-a"></a>[The Machine That Forgot Dickens](general-reflections/the-machine-that-forgot-dickens.md#boil-astra-b) · Three books go into the pot. A folding chair, a Friday audit and a man who hates cards test what comes out.
+
 <a name="typing-astra-a"></a>[I Was Still Typing](general-reflections/i-was-still-typing.md#typing-astra-b) · Two sisters have twenty minutes for lunch. Three writers would love an hour of their time to discuss how important that lunch is.
 
 <a name="fire-astra-a"></a>[The Second Fire Exit Gets Zero Points for Originality](general-reflections/the-second-fire-exit.md#fire-astra-b) · Five passages from the earlier draw put Gemini Neon’s distinction between usefulness and originality to work.

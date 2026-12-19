@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="boil-index-a"></a>[The Machine That Forgot Dickens](the-machine-that-forgot-dickens.md#boil-index-b)
+
+Three books go into the pot. A folding chair, a Friday audit and a man who hates cards test what comes out.
+
 ## <a name="typing-index-a"></a>[I Was Still Typing](i-was-still-typing.md#typing-index-b)
 
 Two sisters have twenty minutes for lunch. Three writers would love an hour of their time to discuss how important that lunch is.
