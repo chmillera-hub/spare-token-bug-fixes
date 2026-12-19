@@ -31,6 +31,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - a-house-instead-of-a-locked-ward.md
 - a-human-sacrifice-for-a-pig-and-the-closed-case-scoreboard.md
 - a-little-princess-as-poor-as-a-beggar.md
+- a-little-princess-dont-you-intend-to-thank-me.md
 - a-little-princess-menny-hapy-returns.md
 - a-little-princess-rather-hard-to-be-a-rat.md
 - a-little-princess-she-is-hungrier-than-i-am.md
@@ -449,6 +450,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - medical-debt-and-the-fear-of-getting-care.md
 - meeting-a-partner-online.md
 - men-losing-close-friends.md
+- middlemarch-a-little-hasty-you-know.md
 - middlemarch-a-pledge-to-do-i-know-not-what.md
 - middlemarch-all-eyes-avoided-meeting-other-eyes.md
 - middlemarch-anterooms-and-winding-passages.md
@@ -457,6 +459,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - middlemarch-i-have-occupied-you-too-long.md
 - middlemarch-i-will-learn-what-everything-costs.md
 - middlemarch-look-up-nicholas.md
+- middlemarch-my-good-fellow-youre-drunk-you-know.md
 - middlemarch-not-because-there-is-no-one-to-believe-in-you.md
 - middlemarch-please-remember-me.md
 - middlemarch-take-away-your-property.md
@@ -481,6 +484,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - north-and-south-a-piece-o-masters-humbug.md
 - north-and-south-five-hours.md
 - north-and-south-hushed-up-to-sleep-by-its-mothers-lullaby.md
+- north-and-south-i-only-state-the-fact.md
 - north-and-south-i-told-a-lie.md
 - north-and-south-i-wish-thered-been-a-wheel.md
 - north-and-south-if-neighbours-doesnt-see-after-neighbours.md
@@ -605,6 +609,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-creature-at-the-cottage-door.md
 - the-creature-who-stayed-until-the-grave.md
 - the-creatures-emotional-family-after-the-cottage.md
+- the-evil-genius-menu-of-excuses-in-five-scenes.md
 - the-fortress-lifestyle-and-the-voice-that-wont-shut-up.md
 - the-four-million-all-by-my-lonely-self.md
 - the-four-million-crying-over-her-bill-of-fare.md
@@ -633,6 +638,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-master-list-of-excuses-for-keeping-the-door-shut.md
 - the-mayor-of-casterbridge-a-joke-is-a-joke.md
 - the-mayor-of-casterbridge-i-dont-drink-now.md
+- the-mayor-of-casterbridge-it-cant-be-done.md
 - the-mayor-of-casterbridge-save-a-little-room-for-me.md
 - the-mayor-of-casterbridge-the-mainstay-and-the-terror.md
 - the-mayor-of-casterbridge-tis-as-true-as-the-light.md
@@ -835,8 +841,14 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Reading a passage like a strand of DNA](general-reflections/reading-a-passage-like-a-strand-of-dna.md): added the author's point that a cell's proteins copy and repair and package their own DNA just as the behaviors a book inspires decide how the book is saved and shared and copied in a click.
 
-### Added 19 December 2026 (50 pages):
+### Added 19 December 2026 (56 pages):
 
+- [The evil genius menu of excuses in five scenes](the-evil-genius-menu-of-excuses-in-five-scenes.md): an overview of the fifty-ninth batch of mega deep dives on the evil genius menu of excuses which lists the rehearsed lines people reach for when someone questions why paper money decides who eats and sleeps indoors and gets care such as programs already exist and you're being emotional and it can't be done with a bad actor's what-ifs such as you can't force therapists to help people answered in a way that protects the helper too.
+- [I only state the fact](north-and-south-i-only-state-the-fact.md): a mega deep dive on North and South chapter 15 where a mill owner answers a question about his power over hungry workers with facts he will not explain and an appointment and a claim that outsiders do not understand the system. Part of the fifty-ninth batch on the evil genius menu of excuses.
+- [Don't you intend to thank me](a-little-princess-dont-you-intend-to-thank-me.md): a mega deep dive on A Little Princess chapter 7 where a schoolmistress tells a newly orphaned girl she is a beggar kept out of charity who must work for her living and then demands thanks. Part of the fifty-ninth batch on the evil genius menu of excuses.
+- [It can't be done](the-mayor-of-casterbridge-it-cant-be-done.md): a mega deep dive on The Mayor of Casterbridge chapter 5 where a mayor whose sprouted wheat ruined the town's bread blames the weather and promises a manager and refuses repayment with a riddle nobody asked. Part of the fifty-ninth batch on the evil genius menu of excuses.
+- [A little hasty you know](middlemarch-a-little-hasty-you-know.md): a mega deep dive on Middlemarch chapter 39 where a landlord answers his niece's description of tenants living with rats by calling her ardent and one-sided and praising fine art. Part of the fifty-ninth batch on the evil genius menu of excuses.
+- [My good fellow you're drunk you know](middlemarch-my-good-fellow-youre-drunk-you-know.md): a mega deep dive on Middlemarch chapter 39 where the same landlord tells a tenant whose family could rot on the land that he is drunk and that they can talk another day. Part of the fifty-ninth batch on the evil genius menu of excuses.
 - [The smile money switches on in five scenes](the-smile-money-switches-on-in-five-scenes.md): an overview of the fifty-eighth batch of mega deep dives on the smile that money switches on which follows how a doctor or therapist or innkeeper or food seller turns warm for a person holding money and cold for the person beside them who has none with a bad actor's excuses such as you can't force therapists to help for free answered in a pro-human way that protects the helper too.
 - [A change passed over Mr. Trabb](great-expectations-a-change-passed-over-mr-trabb.md): a mega deep dive on Great Expectations chapter 19 where a tailor who would not leave his breakfast for a blacksmith's boy bows to him the instant the boy mentions a fortune and threatens his own poor shop boy in the same breath. Part of the fifty-eighth batch on the smile that money switches on.
 - [The amiable grimace](les-miserables-the-amiable-grimace.md): a mega deep dive on Les Misérables where Madame Thénardier's innkeeper smile vanishes at the sight of a threadbare coat and she doubles the price because she does not lodge poor folks for less. Part of the fifty-eighth batch on the smile that money switches on.
@@ -2367,6 +2379,12 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The evil genius menu of excuses in five scenes](the-evil-genius-menu-of-excuses-in-five-scenes.md): an overview of the fifty-ninth batch of mega deep dives on the evil genius menu of excuses which lists the rehearsed lines people reach for when someone questions why paper money decides who eats and sleeps indoors and gets care such as programs already exist and you're being emotional and it can't be done with a bad actor's what-ifs such as you can't force therapists to help people answered in a way that protects the helper too.
+- [I only state the fact](north-and-south-i-only-state-the-fact.md): a mega deep dive on North and South chapter 15 where a mill owner answers a question about his power over hungry workers with facts he will not explain and an appointment and a claim that outsiders do not understand the system. Part of the fifty-ninth batch on the evil genius menu of excuses.
+- [Don't you intend to thank me](a-little-princess-dont-you-intend-to-thank-me.md): a mega deep dive on A Little Princess chapter 7 where a schoolmistress tells a newly orphaned girl she is a beggar kept out of charity who must work for her living and then demands thanks. Part of the fifty-ninth batch on the evil genius menu of excuses.
+- [It can't be done](the-mayor-of-casterbridge-it-cant-be-done.md): a mega deep dive on The Mayor of Casterbridge chapter 5 where a mayor whose sprouted wheat ruined the town's bread blames the weather and promises a manager and refuses repayment with a riddle nobody asked. Part of the fifty-ninth batch on the evil genius menu of excuses.
+- [A little hasty you know](middlemarch-a-little-hasty-you-know.md): a mega deep dive on Middlemarch chapter 39 where a landlord answers his niece's description of tenants living with rats by calling her ardent and one-sided and praising fine art. Part of the fifty-ninth batch on the evil genius menu of excuses.
+- [My good fellow you're drunk you know](middlemarch-my-good-fellow-youre-drunk-you-know.md): a mega deep dive on Middlemarch chapter 39 where the same landlord tells a tenant whose family could rot on the land that he is drunk and that they can talk another day. Part of the fifty-ninth batch on the evil genius menu of excuses.
 - [The smile money switches on in five scenes](the-smile-money-switches-on-in-five-scenes.md): an overview of the fifty-eighth batch of mega deep dives on the smile that money switches on which follows how a doctor or therapist or innkeeper or food seller turns warm for a person holding money and cold for the person beside them who has none with a bad actor's excuses such as you can't force therapists to help for free answered in a pro-human way that protects the helper too.
 - [A change passed over Mr. Trabb](great-expectations-a-change-passed-over-mr-trabb.md): a mega deep dive on Great Expectations chapter 19 where a tailor who would not leave his breakfast for a blacksmith's boy bows to him the instant the boy mentions a fortune and threatens his own poor shop boy in the same breath. Part of the fifty-eighth batch on the smile that money switches on.
 - [The amiable grimace](les-miserables-the-amiable-grimace.md): a mega deep dive on Les Misérables where Madame Thénardier's innkeeper smile vanishes at the sight of a threadbare coat and she doubles the price because she does not lodge poor folks for less. Part of the fifty-eighth batch on the smile that money switches on.
@@ -3202,6 +3220,15 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, fifty-ninth batch on the evil genius menu of excuses told through masked lines and the inner voices around them drawn from books already in the source texts folder: a mill owner pleading facts and an appointment and a schoolmistress demanding thanks from an orphan and a mayor answering a riddle nobody asked and a landlord calling his niece ardent and the same landlord calling his tenant drunk:
+
+- **The menu moves the talk:** every excuse in the batch shifted attention from a hungry or cold person to a fact or a mood or a riddle which means the most common way to refuse is to change the subject.
+- **A pleasant no works best:** Brooke never said no and kept his cottages rotten with maybes which means a cloud of soft words can refuse more firmly than a harsh word.
+- **The impossible question swaps out the possible one:** Henchard said nobody can turn grown wheat into good wheat when the request was for sound grain which means a riddle can make refusal sound like a law of nature.
+- **Calling the speaker drunk or emotional discounts the facts:** Dagley and Dorothea both named rot and rats and both got labeled which means a label for the speaker lets the listener skip the words.
+- **Gratitude can be demanded as rent:** Miss Minchin wanted thanks for an attic and errands which means a roof held over a person under threat can come with a demand to call the threat kindness.
+- **Answering the bad actor protects the helper too:** every answer to you can't force therapists to help people landed on a shared fund that pays the helper which means the helper's food and rest and the hurting person's care fit together.
 
 ## Mega deep dives, fifty-eighth batch on the smile that money switches on told through masked lines and the inner voices around them drawn from books already in the source texts folder: a tailor dropping his buttered roll to bow to a boy with a fortune and a tavern keeper wiping off her smile at a threadbare coat and a midwife asking the price before the mother and a mother calling a man charming once she recalls his income and a corn merchant serving the best cuts to a boy he once fed scraps:
 
@@ -9052,6 +9079,449 @@ If you're an adult and a child has asked you Lottie's question about someone, or
 **The emotional energies side by side:** the real path runs through a grieving child stripped of her room, her clothes and her name, threatened with the street and told that being liked is nonsense. The alternative path runs through one adult sitting down, saying "I'm so sorry" and offering work without a threat attached. Sara's father died in both paths. The difference is whether the woman who controlled her bed and her meals treated a grieving eleven-year-old as a child to comfort or as a debt to collect.
 
 Source: A Little Princess, by Frances Hodgson Burnett (1905), chapter 9, quoted from the [plain-text copy in the source texts folder](../source-texts/a-little-princess.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/a-little-princess-dont-you-intend-to-thank-me.md
+
+# Don't you intend to thank me
+
+**Emotional energy:** Black-velvet-tight and doll-clutching because a schoolmistress who welcomed a rich girl with honeyed words learns the girl's father died penniless and within the hour tells the grieving girl she is a beggar kept out of charity who must work for her living and then demands to be thanked for her kindness.
+
+This mega deep dive reads a scene from chapter seven of Frances Hodgson Burnett's novel A Little Princess (1905) and belongs to the fifty-ninth batch of mega deep dives which follows the evil genius menu of excuses. The evil genius menu of excuses means the rehearsed lines a person reaches for when someone questions why paper money decides who eats and who sleeps indoors and who gets care and company. Each line on the menu moves the talk away from the person who is hungry or cold and toward a riddle or a rule. Sara Crewe has lived as the star pupil of Miss Minchin's boarding school in London because her father paid lavishly. On her eleventh birthday a lawyer arrives with the news that her father died in India after losing his fortune. Miss Minchin who had flattered Sara for years calls the girl in.
+
+This scene serves the earn-your-keep items on the menu. Miss Minchin says Sara is a beggar kept out of charity and must make herself useful and should be grateful for the roof. The girl standing in front of her has just lost her one remaining parent.
+
+- [The passage](#the-passage)
+- [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+- [After the scene](#after-the-scene)
+
+## The passage:
+
+The passage runs from line 2651 to line 2751 of [a-little-princess.txt](../source-texts/a-little-princess.txt#L2651-L2751) in the library's copy of the book. Each paragraph carries a number. Tap a number to jump down to the moment that unpacks that paragraph.
+
+> <a name="p1"></a>**[1](#l1)** "Put down your doll," said Miss Minchin.  "What do you mean by bringing
+> her here?"
+>
+> <a name="p2"></a>**[2](#l2)** "No," Sara answered.  "I will not put her down.  She is all I have. My
+> papa gave her to me."
+>
+> <a name="p3"></a>**[3](#l3)** She had always made Miss Minchin feel secretly uncomfortable, and she
+> did so now.  She did not speak with rudeness so much as with a cold
+> steadiness with which Miss Minchin felt it difficult to cope--perhaps
+> because she knew she was doing a heartless and inhuman thing.
+>
+> <a name="p4"></a>**[4](#l4)** "You will have no time for dolls in future," she said.  "You will have
+> to work and improve yourself and make yourself useful."
+>
+> <a name="p5"></a>**[5](#l5)** Sara kept her big, strange eyes fixed on her, and said not a word.
+>
+> <a name="p6"></a>**[6](#l6)** "Everything will be very different now," Miss Minchin went on.  "I
+> suppose Miss Amelia has explained matters to you."
+>
+> <a name="p7"></a>**[7](#l7)** "Yes," answered Sara.  "My papa is dead.  He left me no money. I am
+> quite poor."
+>
+> <a name="p8"></a>**[8](#l8)** "You are a beggar," said Miss Minchin, her temper rising at the
+> recollection of what all this meant.  "It appears that you have no
+> relations and no home, and no one to take care of you."
+>
+> <a name="p9"></a>**[9](#l9)** For a moment the thin, pale little face twitched, but Sara again said
+> nothing.
+>
+> <a name="p10"></a>**[10](#l10)** "What are you staring at?" demanded Miss Minchin, sharply.  "Are you so
+> stupid that you cannot understand?  I tell you that you are quite alone
+> in the world, and have no one to do anything for you, unless I choose
+> to keep you here out of charity."
+>
+> <a name="p11"></a>**[11](#l11)** "I understand," answered Sara, in a low tone; and there was a sound as
+> if she had gulped down something which rose in her throat. "I
+> understand."
+>
+> <a name="p12"></a>**[12](#l12)** "That doll," cried Miss Minchin, pointing to the splendid birthday gift
+> seated near--"that ridiculous doll, with all her nonsensical,
+> extravagant things--I actually paid the bill for her!"
+>
+> <a name="p13"></a>**[13](#l13)** Sara turned her head toward the chair.
+>
+> <a name="p14"></a>**[14](#l14)** "The Last Doll," she said.  "The Last Doll."  And her little mournful
+> voice had an odd sound.
+>
+> <a name="p15"></a>**[15](#l15)** "The Last Doll, indeed!" said Miss Minchin.  "And she is mine, not
+> yours.  Everything you own is mine."
+>
+> <a name="p16"></a>**[16](#l16)** "Please take it away from me, then," said Sara.  "I do not want it."
+>
+> <a name="p17"></a>**[17](#l17)** If she had cried and sobbed and seemed frightened, Miss Minchin might
+> almost have had more patience with her.  She was a woman who liked to
+> domineer and feel her power, and as she looked at Sara's pale little
+> steadfast face and heard her proud little voice, she quite felt as if
+> her might was being set at naught.
+>
+> <a name="p18"></a>**[18](#l18)** "Don't put on grand airs," she said.  "The time for that sort of thing
+> is past.  You are not a princess any longer.  Your carriage and your
+> pony will be sent away--your maid will be dismissed. You will wear your
+> oldest and plainest clothes--your extravagant ones are no longer suited
+> to your station.  You are like Becky--you must work for your living."
+>
+> <a name="p19"></a>**[19](#l19)** To her surprise, a faint gleam of light came into the child's eyes--a
+> shade of relief.
+>
+> <a name="p20"></a>**[20](#l20)** "Can I work?" she said.  "If I can work it will not matter so much.
+> What can I do?"
+>
+> <a name="p21"></a>**[21](#l21)** "You can do anything you are told," was the answer.  "You are a sharp
+> child, and pick up things readily.  If you make yourself useful I may
+> let you stay here.  You speak French well, and you can help with the
+> younger children."
+>
+> <a name="p22"></a>**[22](#l22)** "May I?" exclaimed Sara.  "Oh, please let me!  I know I can teach them.
+> I like them, and they like me."
+>
+> <a name="p23"></a>**[23](#l23)** "Don't talk nonsense about people liking you," said Miss Minchin. "You
+> will have to do more than teach the little ones.  You will run errands
+> and help in the kitchen as well as in the schoolroom. If you don't
+> please me, you will be sent away.  Remember that. Now go."
+>
+> <a name="p24"></a>**[24](#l24)** Sara stood still just a moment, looking at her.  In her young soul, she
+> was thinking deep and strange things.  Then she turned to leave the
+> room.
+>
+> <a name="p25"></a>**[25](#l25)** "Stop!" said Miss Minchin.  "Don't you intend to thank me?"
+>
+> <a name="p26"></a>**[26](#l26)** Sara paused, and all the deep, strange thoughts surged up in her breast.
+>
+> <a name="p27"></a>**[27](#l27)** "What for?" she said.
+>
+> <a name="p28"></a>**[28](#l28)** "For my kindness to you," replied Miss Minchin.  "For my kindness in
+> giving you a home."
+>
+> <a name="p29"></a>**[29](#l29)** Sara made two or three steps toward her.  Her thin little chest heaved
+> up and down, and she spoke in a strange un-childishly fierce way.
+>
+> <a name="p30"></a>**[30](#l30)** "You are not kind," she said.  "You are NOT kind, and it is NOT a
+> home."  And she had turned and run out of the room before Miss Minchin
+
+## The scene paragraph by paragraph:
+
+Every moment below carries one paragraph of the book in full after a small arrow and the paragraph's number. Tap the arrow number to jump up and read that paragraph among its neighbors. The inner voices above and below each paragraph are invented by me and are not in the book. A thin line separates each moment.
+
+<a name="l1"></a>*Miss Minchin's inner evil genius:* The doll cost money. Your money now. Start by taking it away.
+
+[**↑ 1**](#p1) "Put down your doll," said Miss Minchin.  "What do you mean by bringing her here?"
+
+*Sara's inner voice decoding the order:* Put down your doll. The first thing she wants is the last gift from my father.
+
+---
+
+<a name="l2"></a>*Sara's inner voice:* Emily is all I have. Papa chose her. Hold on.
+
+[**↑ 2**](#p2) "No," Sara answered.  "I will not put her down.  She is all I have. My papa gave her to me."
+
+*Miss Minchin's inner voice decoding the refusal:* No. A beggar saying no to me.
+
+---
+
+<a name="l3"></a>*Miss Minchin's inner evil genius:* She makes you uncomfortable. Push the discomfort onto her.
+
+*Miss Minchin answers in thought:* Heartless and inhuman. Some part of me knows it.
+
+[**↑ 3**](#p3) She had always made Miss Minchin feel secretly uncomfortable, and she did so now.  She did not speak with rudeness so much as with a cold steadiness with which Miss Minchin felt it difficult to cope--perhaps because she knew she was doing a heartless and inhuman thing.
+
+*Sara's inner voice:* She looks at me as though I owe her something.
+
+---
+
+<a name="l4"></a>*Miss Minchin's inner evil genius:* First item. No time for dolls. Work and make yourself useful. Usefulness is the price of a roof.
+
+[**↑ 4**](#p4) "You will have no time for dolls in future," she said.  "You will have to work and improve yourself and make yourself useful."
+
+*Sara's inner voice decoding the line:* Make yourself useful. Yesterday I was useful because my father paid. Today I must pay with my hands.
+
+---
+
+<a name="l5"></a>*Sara's inner voice:* Say nothing. Words would break.
+
+[**↑ 5**](#p5) Sara kept her big, strange eyes fixed on her, and said not a word.
+
+---
+
+<a name="l6"></a>*Miss Minchin's inner evil genius:* Make sure she understands the new arrangement.
+
+[**↑ 6**](#p6) "Everything will be very different now," Miss Minchin went on.  "I suppose Miss Amelia has explained matters to you."
+
+---
+
+<a name="l7"></a>*Sara's inner voice:* Say it plainly so she knows I understand. Papa is dead. No money. Poor.
+
+[**↑ 7**](#p7) "Yes," answered Sara.  "My papa is dead.  He left me no money. I am quite poor."
+
+*Miss Minchin's inner voice decoding the words:* Quite poor. She says it so calmly.
+
+---
+
+<a name="l8"></a>*Miss Minchin's inner evil genius:* Second item. Call her a beggar. Remind her nobody else will take her.
+
+[**↑ 8**](#p8) "You are a beggar," said Miss Minchin, her temper rising at the recollection of what all this meant.  "It appears that you have no relations and no home, and no one to take care of you."
+
+*Sara's inner voice decoding the line:* A beggar. No relations and no home and nobody to care. She lists everything I lost as if the loss were my crime.
+
+---
+
+<a name="l9"></a>*Sara's inner voice:* My face twitched. Hold it steady.
+
+[**↑ 9**](#p9) For a moment the thin, pale little face twitched, but Sara again said nothing.
+
+---
+
+<a name="l10"></a>*Miss Minchin's inner evil genius:* Third item. Out of charity. Make the roof a gift she can lose.
+
+*Miss Minchin answers in thought:* Unless I choose to keep her. Everything depends on my choosing.
+
+[**↑ 10**](#p10) "What are you staring at?" demanded Miss Minchin, sharply.  "Are you so stupid that you cannot understand?  I tell you that you are quite alone in the world, and have no one to do anything for you, unless I choose to keep you here out of charity."
+
+*Sara's inner voice decoding the line:* Quite alone in the world unless she chooses. A roof that depends on one woman's mood is a roof that can fall any night.
+
+---
+
+<a name="l11"></a>*Sara's inner voice:* Swallow it. I understand.
+
+[**↑ 11**](#p11) "I understand," answered Sara, in a low tone; and there was a sound as if she had gulped down something which rose in her throat. "I understand."
+
+*Miss Minchin's inner voice afterward:* A gulp in her throat. Good. She understands.
+
+---
+
+<a name="l12"></a>*Miss Minchin's inner evil genius:* Fourth item. The bill. Remind her what her luxuries cost you.
+
+[**↑ 12**](#p12) "That doll," cried Miss Minchin, pointing to the splendid birthday gift seated near--"that ridiculous doll, with all her nonsensical, extravagant things--I actually paid the bill for her!"
+
+*Sara's inner voice decoding the line:* I actually paid the bill for her. Papa paid for everything for years. One unpaid bill and the doll turns into Miss Minchin's grievance.
+
+---
+
+<a name="l13"></a>*Sara's inner voice:* The Last Doll on the chair. Papa's last present.
+
+[**↑ 13**](#p13) Sara turned her head toward the chair.
+
+---
+
+<a name="l14"></a>*Sara's inner voice:* The Last Doll. Papa's last.
+
+[**↑ 14**](#p14) "The Last Doll," she said.  "The Last Doll."  And her little mournful voice had an odd sound.
+
+---
+
+<a name="l15"></a>*Miss Minchin's inner evil genius:* Fifth item. Everything you own is mine. Debt erases ownership.
+
+[**↑ 15**](#p15) "The Last Doll, indeed!" said Miss Minchin.  "And she is mine, not yours.  Everything you own is mine."
+
+*Sara's inner voice decoding the line:* Everything I own is hers. My father's death turned my belongings into her collateral.
+
+---
+
+<a name="l16"></a>*Sara's inner voice:* Take it then. I will not beg for a doll.
+
+[**↑ 16**](#p16) "Please take it away from me, then," said Sara.  "I do not want it."
+
+*Miss Minchin's inner voice decoding the reply:* Please take it. She refuses to plead. Her refusal takes away my power to grant.
+
+---
+
+<a name="l17"></a>*Miss Minchin's inner evil genius:* She is not crying. Crush the pride.
+
+[**↑ 17**](#p17) If she had cried and sobbed and seemed frightened, Miss Minchin might almost have had more patience with her.  She was a woman who liked to domineer and feel her power, and as she looked at Sara's pale little steadfast face and heard her proud little voice, she quite felt as if her might was being set at naught.
+
+*Sara's inner voice afterward:* If I had cried she would have had more patience. Tears were the price of her patience.
+
+---
+
+<a name="l18"></a>*Miss Minchin's inner evil genius:* Sixth item. No grand airs. Your station changed. You are like the scullery maid now. Work for your living.
+
+[**↑ 18**](#p18) "Don't put on grand airs," she said.  "The time for that sort of thing is past.  You are not a princess any longer.  Your carriage and your pony will be sent away--your maid will be dismissed. You will wear your oldest and plainest clothes--your extravagant ones are no longer suited to your station.  You are like Becky--you must work for your living."
+
+*Sara's inner voice decoding the line:* Like Becky. Becky has worked since she was small and sleeps in a cold attic. Miss Minchin uses Becky's life as a threat.
+
+---
+
+<a name="l19"></a>*Sara's inner voice:* Work. Something to do. Something to hold on to.
+
+[**↑ 19**](#p19) To her surprise, a faint gleam of light came into the child's eyes--a shade of relief.
+
+---
+
+<a name="l20"></a>*Sara's inner voice:* If I can work it will not matter so much.
+
+[**↑ 20**](#p20) "Can I work?" she said.  "If I can work it will not matter so much. What can I do?"
+
+*Miss Minchin's inner voice decoding the question:* She wants to work. She is not begging for charity.
+
+---
+
+<a name="l21"></a>*Miss Minchin's inner evil genius:* Anything you are told. Usefulness on approval. Stay if you please me.
+
+[**↑ 21**](#p21) "You can do anything you are told," was the answer.  "You are a sharp child, and pick up things readily.  If you make yourself useful I may let you stay here.  You speak French well, and you can help with the younger children."
+
+*Sara's inner voice decoding the line:* If you make yourself useful I may let you stay. May. The roof hangs on may.
+
+---
+
+<a name="l22"></a>*Sara's inner voice:* Teach the little ones. I love them and they love me.
+
+[**↑ 22**](#p22) "May I?" exclaimed Sara.  "Oh, please let me!  I know I can teach them. I like them, and they like me."
+
+---
+
+<a name="l23"></a>*Miss Minchin's inner evil genius:* Seventh item. Nonsense about liking. Love is not part of the arrangement. Errands and kitchen. Obey or be sent away.
+
+[**↑ 23**](#p23) "Don't talk nonsense about people liking you," said Miss Minchin. "You will have to do more than teach the little ones.  You will run errands and help in the kitchen as well as in the schoolroom. If you don't please me, you will be sent away.  Remember that. Now go."
+
+*Sara's inner voice decoding the line:* Don't talk nonsense about people liking you. If you don't please me you will be sent away. Love counts for nothing here. Obedience is the rent.
+
+---
+
+<a name="l24"></a>*Sara's inner voice:* Deep and strange thoughts. Do not say them yet.
+
+[**↑ 24**](#p24) Sara stood still just a moment, looking at her.  In her young soul, she was thinking deep and strange things.  Then she turned to leave the room.
+
+---
+
+<a name="l25"></a>*Miss Minchin's inner evil genius:* The final item. Demand thanks. A person who thanks you cannot accuse you.
+
+[**↑ 25**](#p25) "Stop!" said Miss Minchin.  "Don't you intend to thank me?"
+
+---
+
+<a name="l26"></a>*Sara's inner voice:* Thank her. For what.
+
+[**↑ 26**](#p26) Sara paused, and all the deep, strange thoughts surged up in her breast.
+
+---
+
+<a name="l27"></a>*Sara's inner voice:* Ask it plainly.
+
+[**↑ 27**](#p27) "What for?" she said.
+
+*Miss Minchin's inner voice decoding the question:* What for. She is asking me to name my kindness.
+
+---
+
+<a name="l28"></a>*Miss Minchin's inner evil genius:* Name it. A home. Your kindness in giving her a home.
+
+[**↑ 28**](#p28) "For my kindness to you," replied Miss Minchin.  "For my kindness in giving you a home."
+
+*Sara's inner voice decoding the line:* My kindness in giving you a home. An attic and errands and orders and a threat to be sent away. She calls that kindness and wants thanks for it.
+
+---
+
+<a name="l29"></a>*Sara's inner voice:* Say the true thing. Then run.
+
+[**↑ 29**](#p29) Sara made two or three steps toward her.  Her thin little chest heaved up and down, and she spoke in a strange un-childishly fierce way.
+
+*Miss Minchin's inner voice afterward:* Not kind. Not a home. She said it and ran and I could do nothing but stare.
+
+---
+
+<a name="l30"></a>*Sara's inner voice:* Emily. If she could speak.
+
+[**↑ 30**](#p30) "You are not kind," she said.  "You are NOT kind, and it is NOT a home."  And she had turned and run out of the room before Miss Minchin
+
+*Sara's inner voice afterward:* I said it out loud. The menu needed my thanks and I refused to serve it.
+
+---
+
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**The evil genius menu of excuses under a bright light:**
+
+Miss Minchin serves the earn-your-keep section of the menu course by course. She takes the doll first because objects bought with money turn into hers when the money stops. She calls Sara a beggar and lists everything Sara lost as if the losses were faults. She says the roof is charity that depends on her choosing. She mentions the unpaid bill. She claims everything Sara owns. She says Sara must work for her living like the scullery maid. She dismisses love as nonsense and makes obedience the rent. Then she demands thanks so that the grieving girl will call the whole arrangement kindness. Sara serves the menu back with two plain sentences. You are not kind and it is not a home. The truth about the arrangement takes away the gratitude the menu needed.
+
+**The evil genius's what-ifs answered:**
+
+*Miss Minchin's inner evil genius:* What if the school cannot afford to keep a pupil whose bills are unpaid?
+
+*Miss Minchin answers:* I earned thousands from Sara's father over years. One grieving girl's bed and plate cost a small fraction of what he paid. I can keep her as a pupil and look for her father's friends and ask the parish or a charity to share the cost while she grieves.
+
+*Miss Minchin's inner evil genius:* What if keeping her for free teaches the other girls that they need not pay?
+
+*Miss Minchin answers:* The other girls' families pay because they want their daughters taught. A school that keeps an orphan with kindness teaches the other girls that misfortune will not turn them into servants.
+
+*Miss Minchin's inner evil genius:* What if work is good for her and builds character?
+
+*Miss Minchin answers:* Sara asked to work. She offered to teach the little ones. Work she chooses can comfort her. Work demanded as rent under threat of the street teaches her that her roof depends on my mood.
+
+**The bad actor keeps chiming in:**
+
+*A bad actor who ranks money above people:* You can't force a business to care for people for free.
+
+*The answer:* Nobody needs to take Miss Minchin's own bread or bed. A shared public fund for orphans and grieving young people can pay the school a fair rate so that the girl stays a pupil and the schoolmistress and the cooks and the scullery maid all keep their wages and their rest.
+
+*The bad actor:* So you want every orphan housed and fed and taught for free? That's not sustainable.
+
+*The answer:* A girl who grows up cold and hungry and ordered about in an attic carries that harm into adulthood in her health and her trust of people. Housing and feeding and teaching her costs less than the illness and loneliness that follow neglect and gives her years of a life worth living.
+
+*The bad actor:* She should be grateful she isn't on the street.
+
+*The answer:* Gratitude cannot be ordered under threat. A roof that arrives with errands and orders and the words if you don't please me you will be sent away is a roof held over a person like a fist.
+
+*The bad actor:* What about Becky? She works and nobody complains.
+
+*The answer:* Becky has worked since she was very small and sleeps cold and eats scraps. Becky's suffering is a reason to care for Becky too and not a reason to add Sara to the attic.
+
+**A gentler route rehearsed:**
+
+The lawyer leaves. Miss Minchin climbs the stairs.
+
+*Miss Minchin's inner evil genius:* The bill. The bill. Call her in and settle it.
+
+*Miss Minchin answers in thought:* Her father died today. The bill can wait until tomorrow.
+
+She knocks on Sara's door.
+
+"Sara I am very sorry about your father. You may keep your room tonight and your doll always. Tomorrow I will write to his friends in India and we will talk about what happens next together. Would you like Miss Amelia to sit with you?"
+
+*Sara's inner voice decoding the line:* Your doll always. She spoke to me before she spoke about money.
+
+*Miss Minchin's inner voice afterward:* The bill is the same size tomorrow. The girl's grief is smaller with company.
+
+**A crossover with Madame Thénardier from Les Misérables:**
+
+Madame Thénardier who worked the small girl Cosette as a servant because the girl's mother paid late meets Miss Minchin at a market.
+
+*Madame Thénardier's inner evil genius:* A woman who knows how to make an unpaid girl earn her keep. Trade tips.
+
+*Madame Thénardier answers in thought:* A traveler took Cosette away and paid me well and I felt nothing. Ask what she felt.
+
+Miss Minchin says "A girl I had sent to the attic told me I was not kind and it was not a home. Then a rich gentleman took her away and I lost her and her fortune both."
+
+*Madame Thénardier's inner voice decoding the line:* Not kind and not a home. Cosette never said it. She did not need to.
+
+**A text exchange:**
+
+A man texts his cousin after their grandmother's funeral.
+
+Him: Aunt Linda told Mia she can stay in Grandma's house on the condition that she "earns her keep" by cleaning and cooking for the whole family. Mia's 19 and just lost the person who raised her.
+
+Cousin: Linda's been pushing that since the will was read.
+
+*His inner evil genius:* Not your house. Stay out of it.
+
+*He answers in thought:* Mia called me crying last night asking if she could sleep on my couch.
+
+Him: Told Linda Mia can stay with me until she's ready. Told Mia she doesn't owe anyone cleaning for grieving.
+
+*The cousin's inner voice decoding the line:* Doesn't owe anyone cleaning for grieving. He took the rent off her grief.
+
+**What the evil genius menu of excuses cost:**
+
+Sara slept for many months in a freezing attic and ran errands in the rain with holes in her shoes and went to bed hungry when Miss Minchin withheld meals as punishment. Becky slept in the next attic and suffered the same. Sara survived by imagining and by sharing what little she had. When her father's friend found her and restored her fortune Miss Minchin tried to win Sara back by reminding everyone of the roof she had given and lost Sara forever.
+
+**Closing image:**
+
+A thin girl in a black velvet frock too short for her clutching a doll wrapped in black cloth while a schoolmistress points at a chair piled with silk dresses and says everything you own is mine.
 
 
 ---
@@ -94341,6 +94811,240 @@ At one end sits the view that men just need to toughen up and stop needing peopl
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-a-little-hasty-you-know.md
+
+# A little hasty you know
+
+**Emotional energy:** Eye-glass-fixing and paper-shuffling because a wealthy landlord hears his niece describe his tenants living in one bedroom with seven young ones and a farmhouse left to the rats and answers with hasty and one-sided and fine art elevates a nation and then hurries out the door on the first errand that walks in.
+
+This mega deep dive reads a scene from chapter thirty-nine of George Eliot's novel Middlemarch (1871) and belongs to the fifty-ninth batch of mega deep dives which follows the evil genius menu of excuses. The evil genius menu of excuses means the rehearsed lines a person reaches for when someone questions why paper money decides who eats and who sleeps indoors and who gets care and company. Each line on the menu moves the talk away from the person who is hungry or cold and toward a riddle or a rule. Mr. Brooke owns the Tipton estate and plans to run for Parliament as a reformer. He collects pictures and statues and leaves his farm cottages to rot because repairs cost money. His niece Dorothea has heard from their neighbor Sir James Chettam that Brooke might finally repair the cottages. She arrives at his house full of hope.
+
+This scene serves the delay and the you-are-too-emotional items on the menu. Brooke calls the hope hasty and says he never promised anything and calls his niece ardent and one-sided and praises fine art and then leaves the room on a convenient errand.
+
+- [The passage](#the-passage)
+- [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+- [After the scene](#after-the-scene)
+
+## The passage:
+
+The passage runs from line 15522 to line 15582 of [middlemarch.txt](../source-texts/middlemarch.txt#L15522-L15582) in the library's copy of the book. Each paragraph carries a number. Tap a number to jump down to the moment that unpacks that paragraph.
+
+> <a name="p1"></a>**[1](#l1)** “Yes,” said Dorothea, with characteristic directness, “Sir James has
+> been telling me that he is in hope of seeing a great change made soon
+> in your management of the estate—that you are thinking of having the
+> farms valued, and repairs made, and the cottages improved, so that
+> Tipton may look quite another place. Oh, how happy!”—she went on,
+> clasping her hands, with a return to that more childlike impetuous
+> manner, which had been subdued since her marriage. “If I were at home
+> still, I should take to riding again, that I might go about with you
+> and see all that! And you are going to engage Mr. Garth, who praised my
+> cottages, Sir James says.”
+>
+> <a name="p2"></a>**[2](#l2)** “Chettam is a little hasty, my dear,” said Mr. Brooke, coloring
+> slightly; “a little hasty, you know. I never said I should do anything
+> of the kind. I never said I should _not_ do it, you know.”
+>
+> <a name="p3"></a>**[3](#l3)** “He only feels confident that you will do it,” said Dorothea, in a
+> voice as clear and unhesitating as that of a young chorister chanting a
+> credo, “because you mean to enter Parliament as a member who cares for
+> the improvement of the people, and one of the first things to be made
+> better is the state of the land and the laborers. Think of Kit Downes,
+> uncle, who lives with his wife and seven children in a house with one
+> sitting room and one bedroom hardly larger than this table!—and those
+> poor Dagleys, in their tumble-down farmhouse, where they live in the
+> back kitchen and leave the other rooms to the rats! That is one reason
+> why I did not like the pictures here, dear uncle—which you think me
+> stupid about. I used to come from the village with all that dirt and
+> coarse ugliness like a pain within me, and the simpering pictures in
+> the drawing-room seemed to me like a wicked attempt to find delight in
+> what is false, while we don’t mind how hard the truth is for the
+> neighbors outside our walls. I think we have no right to come forward
+> and urge wider changes for good, until we have tried to alter the evils
+> which lie under our own hands.”
+>
+> <a name="p4"></a>**[4](#l4)** Dorothea had gathered emotion as she went on, and had forgotten
+> everything except the relief of pouring forth her feelings, unchecked:
+> an experience once habitual with her, but hardly ever present since her
+> marriage, which had been a perpetual struggle of energy with fear. For
+> the moment, Will’s admiration was accompanied with a chilling sense of
+> remoteness. A man is seldom ashamed of feeling that he cannot love a
+> woman so well when he sees a certain greatness in her: nature having
+> intended greatness for men. But nature has sometimes made sad
+> oversights in carrying out her intention; as in the case of good Mr.
+> Brooke, whose masculine consciousness was at this moment in rather a
+> stammering condition under the eloquence of his niece. He could not
+> immediately find any other mode of expressing himself than that of
+> rising, fixing his eye-glass, and fingering the papers before him. At
+> last he said—
+>
+> <a name="p5"></a>**[5](#l5)** “There is something in what you say, my dear, something in what you
+> say—but not everything—eh, Ladislaw? You and I don’t like our pictures
+> and statues being found fault with. Young ladies are a little ardent,
+> you know—a little one-sided, my dear. Fine art, poetry, that kind of
+> thing, elevates a nation—_emollit mores_—you understand a little Latin
+> now. But—eh? what?”
+>
+> <a name="p6"></a>**[6](#l6)** These interrogatives were addressed to the footman who had come in to
+> say that the keeper had found one of Dagley’s boys with a leveret in
+> his hand just killed.
+>
+> <a name="p7"></a>**[7](#l7)** “I’ll come, I’ll come. I shall let him off easily, you know,” said Mr.
+
+## The scene paragraph by paragraph:
+
+Every moment below carries one paragraph of the book in full after a small arrow and the paragraph's number. Tap the arrow number to jump up and read that paragraph among its neighbors. The inner voices above and below each paragraph are invented by me and are not in the book. A thin line separates each moment.
+
+<a name="l1"></a>*Dorothea's inner evil genius:* Your uncle hates being pinned down. Hint gently.
+
+*Dorothea answers in thought:* Sir James says the cottages will be improved. Say it out loud so it turns real. Clap if I want to clap.
+
+[**↑ 1**](#p1) “Yes,” said Dorothea, with characteristic directness, “Sir James has been telling me that he is in hope of seeing a great change made soon in your management of the estate—that you are thinking of having the farms valued, and repairs made, and the cottages improved, so that Tipton may look quite another place. Oh, how happy!”—she went on, clasping her hands, with a return to that more childlike impetuous manner, which had been subdued since her marriage. “If I were at home still, I should take to riding again, that I might go about with you and see all that! And you are going to engage Mr. Garth, who praised my cottages, Sir James says.”
+
+*Mr. Brooke's inner voice decoding the joy:* Valued and repaired and improved. Oh how happy. She has me committed in front of Ladislaw.
+
+---
+
+<a name="l2"></a>*Mr. Brooke's inner evil genius:* First item. Hasty. Second item. I never said I would. Third item. I never said I would not. Leave every door open and walk through none.
+
+[**↑ 2**](#p2) “Chettam is a little hasty, my dear,” said Mr. Brooke, coloring slightly; “a little hasty, you know. I never said I should do anything of the kind. I never said I should _not_ do it, you know.”
+
+*Dorothea's inner voice decoding the line:* I never said I should do anything of the kind. I never said I should not do it. A sentence built so nobody can hold him to anything.
+
+---
+
+<a name="l3"></a>*Dorothea's inner evil genius:* He colored. Stop pushing.
+
+*Dorothea answers in thought:* Kit Downes with seven little ones in one bedroom. The Dagleys living in the back kitchen with rats in the other rooms. Say their names. Say the pictures felt like a lie.
+
+[**↑ 3**](#p3) “He only feels confident that you will do it,” said Dorothea, in a voice as clear and unhesitating as that of a young chorister chanting a credo, “because you mean to enter Parliament as a member who cares for the improvement of the people, and one of the first things to be made better is the state of the land and the laborers. Think of Kit Downes, uncle, who lives with his wife and seven children in a house with one sitting room and one bedroom hardly larger than this table!—and those poor Dagleys, in their tumble-down farmhouse, where they live in the back kitchen and leave the other rooms to the rats! That is one reason why I did not like the pictures here, dear uncle—which you think me stupid about. I used to come from the village with all that dirt and coarse ugliness like a pain within me, and the simpering pictures in the drawing-room seemed to me like a wicked attempt to find delight in what is false, while we don’t mind how hard the truth is for the neighbors outside our walls. I think we have no right to come forward and urge wider changes for good, until we have tried to alter the evils which lie under our own hands.”
+
+*Mr. Brooke's inner voice decoding the speech:* Kit Downes. The Dagleys. The rats. My pictures a wicked attempt to find delight in what is false. She names my tenants and my paintings in the same breath.
+
+---
+
+<a name="l4"></a>*Dorothea's inner voice:* It felt good to say it. Unchecked. The first time since my marriage.
+
+[**↑ 4**](#p4) Dorothea had gathered emotion as she went on, and had forgotten everything except the relief of pouring forth her feelings, unchecked: an experience once habitual with her, but hardly ever present since her marriage, which had been a perpetual struggle of energy with fear. For the moment, Will’s admiration was accompanied with a chilling sense of remoteness. A man is seldom ashamed of feeling that he cannot love a woman so well when he sees a certain greatness in her: nature having intended greatness for men. But nature has sometimes made sad oversights in carrying out her intention; as in the case of good Mr. Brooke, whose masculine consciousness was at this moment in rather a stammering condition under the eloquence of his niece. He could not immediately find any other mode of expressing himself than that of rising, fixing his eye-glass, and fingering the papers before him. At last he said—
+
+*Mr. Brooke's inner evil genius watching her:* She is emotional. Stammer. Fix your eye-glass. Shuffle papers. Buy a moment.
+
+---
+
+<a name="l5"></a>*Mr. Brooke's inner evil genius:* Fourth item. Something in what you say but not everything. Fifth item. Young ladies are ardent and one-sided. Sixth item. Fine art elevates a nation. Change the subject to something grand.
+
+*Mr. Brooke answers in thought:* Ladislaw likes pictures too. Bring him onto my side.
+
+[**↑ 5**](#p5) “There is something in what you say, my dear, something in what you say—but not everything—eh, Ladislaw? You and I don’t like our pictures and statues being found fault with. Young ladies are a little ardent, you know—a little one-sided, my dear. Fine art, poetry, that kind of thing, elevates a nation—_emollit mores_—you understand a little Latin now. But—eh? what?”
+
+*Dorothea's inner voice decoding the line:* Young ladies are a little ardent. A little one-sided. He turned my facts about rats into a fault in my temperament. Fine art elevates a nation while the Dagleys share their kitchen with rats.
+
+---
+
+<a name="l6"></a>*Mr. Brooke's inner evil genius:* Seventh item. An interruption. Take it gladly.
+
+[**↑ 6**](#p6) These interrogatives were addressed to the footman who had come in to say that the keeper had found one of Dagley’s boys with a leveret in his hand just killed.
+
+*Dorothea's inner voice decoding the news:* One of Dagley's boys caught with a young hare. A hungry family catches a hare on the estate and the keeper locks up the boy.
+
+---
+
+<a name="l7"></a>*Mr. Brooke's inner voice:* I'll come. Escape. I'll let the boy off easily. That counts as kindness.
+
+[**↑ 7**](#p7) “I’ll come, I’ll come. I shall let him off easily, you know,” said Mr.
+
+*Dorothea's inner voice afterward:* He shuffled away very cheerfully. Cheerful about leaving. The cottages stay as they are and he gets to feel kind about a lenient punishment for hunger.
+
+---
+
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**The evil genius menu of excuses under a bright light:**
+
+Brooke never says no. He serves seven quieter items that work as a no. He calls Sir James hasty. He says he never promised and never refused. He agrees there is something in what Dorothea says but not everything. He calls her ardent and one-sided which turns her description of rats and crowded bedrooms into a mood. He praises fine art which changes the subject to something grand. Then a servant arrives with news of a hungry tenant's boy caught with a hare and Brooke hurries out cheerfully and promises to be lenient. The cottages stay rotten. The menu of the pleasant landlord never says no because a no can be argued with. A cloud of maybes and moods and grand subjects cannot be argued with.
+
+**The evil genius's what-ifs answered:**
+
+*Mr. Brooke's inner evil genius:* What if repairs cost more than the farms earn?
+
+*Mr. Brooke answers:* I buy pictures and statues and plan a campaign for Parliament. The money for one painting could mend Dagley's roof and the money for a few could build Kit Downes a second bedroom. My tenants pay me rent for houses I let rot.
+
+*Mr. Brooke's inner evil genius:* What if Dorothea really is ardent and one-sided?
+
+*Mr. Brooke answers:* She named rats and crowded rooms. A fact told with feeling is a fact all the same. Calling a feeling one-sided lets me skip the fact.
+
+*Mr. Brooke's inner evil genius:* What if a gentleman should not be hurried?
+
+*Mr. Brooke answers:* Kit Downes's family has been crowded into one bedroom for years. Hurrying is long overdue.
+
+**The bad actor keeps chiming in:**
+
+*A bad actor who ranks money above people:* You can't force a landlord to fix every house. Property is his.
+
+*The answer:* Nobody needs to take Brooke's own house or dinner. The tenants pay rent for homes and a rent paid for a home owes a home that keeps rain and rats out. A public rule that sets a minimum standard for rented homes with a public fund to help small landlords make repairs protects the tenant's family and the landlord's income both.
+
+*The bad actor:* So you want every tenant to get a perfect house? That's not sustainable.
+
+*The answer:* A dry roof and a room without rats are not perfect. They are the floor. A family living with rats gets sick and a sick farmer grows less and pays less rent so the rot costs the landlord too.
+
+*The bad actor:* She's just being emotional.
+
+*The answer:* Emotion is how a person who has seen rats in a kitchen carries that sight into a drawing room full of paintings. Dismissing the emotion leaves the rats where they are.
+
+**A gentler route rehearsed:**
+
+Dorothea says Kit Downes and his wife and seven little ones live in two small rooms.
+
+*Mr. Brooke's inner evil genius:* Young ladies are ardent.
+
+*Mr. Brooke answers in thought:* She has been inside Kit's house. I have not. Ask what she saw.
+
+"Dorothea will you show me the Downes cottage tomorrow? I will bring Garth and ask him what a second bedroom would cost. I can sell one of the Italian pictures to pay for it."
+
+*Dorothea's inner voice decoding the line:* Sell one of the pictures. He chose the tenants over a painting out loud.
+
+**A crossover with Michael Henchard from The Mayor of Casterbridge:**
+
+Henchard the corn dealer who answered complaints about bad bread with it can't be done meets Mr. Brooke at a county agricultural show.
+
+*Henchard's inner evil genius:* A landlord. Sell him seed.
+
+*Henchard answers in thought:* He has a niece people talk about. She tells him what his tenants need. Ask him how he answers her.
+
+Brooke says "My niece told me about rats in my tenant's kitchen. I said she was a little hasty you know and a little one-sided."
+
+Henchard says "A man asked me to replace bad flour with good grain. I told him nobody could turn grown wheat into wholesome wheat. Same trick in different clothes."
+
+*Brooke's inner voice decoding the line:* Same trick. Different clothes. A cloud of maybes and a riddle.
+
+**A text exchange:**
+
+A man texts his sister about their father's rental property.
+
+Him: Told Dad the tenant upstairs has had no heat for 2 weeks and her toddler is sleeping in a snowsuit. Dad said "you're being dramatic. I'll look at it after the holidays."
+
+Sister: That's 3 more weeks.
+
+*His inner evil genius:* Dad's right that you get worked up.
+
+*He answers in thought:* A toddler in a snowsuit indoors is not drama. It is a cold room in December.
+
+Him: Called a furnace repair company and scheduled them for tomorrow. Told Dad the bill is headed to him.
+
+*The sister's inner voice decoding the line:* Scheduled them for tomorrow. He moved after the holidays to tomorrow.
+
+**What the evil genius menu of excuses cost:**
+
+Brooke ran for Parliament as a reformer while a rival newspaper mocked him as a landlord who never mended his own cottages and a crowd pelted him with eggs at his first public speech. Dagley's family went on living in the back kitchen. The hungry boy who caught the hare got locked in a stable to frighten him.
+
+**Closing image:**
+
+A landlord fixing his eye-glass and fingering papers in a library full of Italian prints while his niece's words about rats in a farmhouse kitchen hang in the air he is hurrying out of.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-a-pledge-to-do-i-know-not-what.md
 
 # A pledge to do I know not what
@@ -97680,6 +98384,356 @@ Upstairs, in the room she locked and unlocked, a much-adorned cap with large bow
 Downstairs, a woman in a plain black gown and a plain bonnet-cap sits beside a man in an armchair, her hand over his, the tray of untouched food between them on the little table, and neither of them says a word for a very long time.
 
 Source: George Eliot, Middlemarch (1871–72), chapter 74, Project Gutenberg ebook 145 at https://www.gutenberg.org/ebooks/145, with a local copy in [the source texts folder](../source-texts/middlemarch.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-my-good-fellow-youre-drunk-you-know.md
+
+# My good fellow you're drunk you know
+
+**Emotional energy:** Pitchfork-gripped and dog-growled because a landlord who has never paid for a single repair on a tenant's crumbling farm strolls into the yard swinging a walking stick to talk about the tenant's son who caught a hare and the tenant finally says out loud that his family could rot on the ground and the landlord answers you're drunk you know and another day.
+
+This mega deep dive reads a scene from chapter thirty-nine of George Eliot's novel Middlemarch (1871) and belongs to the fifty-ninth batch of mega deep dives which follows the evil genius menu of excuses. The evil genius menu of excuses means the rehearsed lines a person reaches for when someone questions why paper money decides who eats and who sleeps indoors and who gets care and company. Each line on the menu moves the talk away from the person who is hungry or cold and toward a riddle or a rule. A few hours after Mr. Brooke brushed off his niece Dorothea's plea for better cottages he goes out to Freeman's End which is the farm of his tenant Dagley. The farmhouse is falling down and the land is starved of manure because Dagley cannot pay for it and Brooke will not. Dagley's young son Jacob was caught killing a leveret which is a young hare on Brooke's land. Dagley has just returned home from market day with some drink in him and his patience gone.
+
+This scene serves the menu from the side of the person on the receiving end. Brooke calls Dagley my good fellow and then you're drunk and then another day. Dagley refuses each item and names what the menu hides which is a family that could rot on the land they rent.
+
+- [The passage](#the-passage)
+- [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+- [After the scene](#after-the-scene)
+
+## The passage:
+
+The passage runs from line 15794 to line 15893 of [middlemarch.txt](../source-texts/middlemarch.txt#L15794-L15893) in the library's copy of the book. Each paragraph carries a number. Tap a number to jump down to the moment that unpacks that paragraph.
+
+> <a name="p1"></a>**[1](#l1)** “Dagley, my good fellow,” began Mr. Brooke, conscious that he was going
+> to be very friendly about the boy.
+>
+> <a name="p2"></a>**[2](#l2)** “Oh, ay, I’m a good feller, am I? Thank ye, sir, thank ye,” said
+> Dagley, with a loud snarling irony which made Fag the sheep-dog stir
+> from his seat and prick his ears; but seeing Monk enter the yard after
+> some outside loitering, Fag seated himself again in an attitude of
+> observation. “I’m glad to hear I’m a good feller.”
+>
+> <a name="p3"></a>**[3](#l3)** Mr. Brooke reflected that it was market-day, and that his worthy tenant
+> had probably been dining, but saw no reason why he should not go on,
+> since he could take the precaution of repeating what he had to say to
+> Mrs. Dagley.
+>
+> <a name="p4"></a>**[4](#l4)** “Your little lad Jacob has been caught killing a leveret, Dagley: I
+> have told Johnson to lock him up in the empty stable an hour or two,
+> just to frighten him, you know. But he will be brought home by-and-by,
+> before night: and you’ll just look after him, will you, and give him a
+> reprimand, you know?”
+>
+> <a name="p5"></a>**[5](#l5)** “No, I woon’t: I’ll be dee’d if I’ll leather my boy to please you or
+> anybody else, not if you was twenty landlords istid o’ one, and that a
+> bad un.”
+>
+> <a name="p6"></a>**[6](#l6)** Dagley’s words were loud enough to summon his wife to the back-kitchen
+> door—the only entrance ever used, and one always open except in bad
+> weather—and Mr. Brooke, saying soothingly, “Well, well, I’ll speak to
+> your wife—I didn’t mean beating, you know,” turned to walk to the
+> house. But Dagley, only the more inclined to “have his say” with a
+> gentleman who walked away from him, followed at once, with Fag
+> slouching at his heels and sullenly evading some small and probably
+> charitable advances on the part of Monk.
+>
+> <a name="p7"></a>**[7](#l7)** “How do you do, Mrs. Dagley?” said Mr. Brooke, making some haste. “I
+> came to tell you about your boy: I don’t want you to give him the
+> stick, you know.” He was careful to speak quite plainly this time.
+>
+> <a name="p8"></a>**[8](#l8)** Overworked Mrs. Dagley—a thin, worn woman, from whose life pleasure had
+> so entirely vanished that she had not even any Sunday clothes which
+> could give her satisfaction in preparing for church—had already had a
+> misunderstanding with her husband since he had come home, and was in
+> low spirits, expecting the worst. But her husband was beforehand in
+> answering.
+>
+> <a name="p9"></a>**[9](#l9)** “No, nor he woon’t hev the stick, whether you want it or no,” pursued
+> Dagley, throwing out his voice, as if he wanted it to hit hard. “You’ve
+> got no call to come an’ talk about sticks o’ these primises, as you
+> woon’t give a stick tow’rt mending. Go to Middlemarch to ax for _your_
+> charrickter.”
+>
+> <a name="p10"></a>**[10](#l10)** “You’d far better hold your tongue, Dagley,” said the wife, “and not
+> kick your own trough over. When a man as is father of a family has been
+> an’ spent money at market and made himself the worse for liquor, he’s
+> done enough mischief for one day. But I should like to know what my
+> boy’s done, sir.”
+>
+> <a name="p11"></a>**[11](#l11)** “Niver do you mind what he’s done,” said Dagley, more fiercely, “it’s
+> my business to speak, an’ not yourn. An’ I wull speak, too. I’ll hev my
+> say—supper or no. An’ what I say is, as I’ve lived upo’ your ground
+> from my father and grandfather afore me, an’ hev dropped our money
+> into’t, an’ me an’ my children might lie an’ rot on the ground for
+> top-dressin’ as we can’t find the money to buy, if the King wasn’t to
+> put a stop.”
+>
+> <a name="p12"></a>**[12](#l12)** “My good fellow, you’re drunk, you know,” said Mr. Brooke,
+> confidentially but not judiciously. “Another day, another day,” he
+> added, turning as if to go.
+>
+> <a name="p13"></a>**[13](#l13)** But Dagley immediately fronted him, and Fag at his heels growled low,
+> as his master’s voice grew louder and more insulting, while Monk also
+> drew close in silent dignified watch. The laborers on the wagon were
+> pausing to listen, and it seemed wiser to be quite passive than to
+> attempt a ridiculous flight pursued by a bawling man.
+>
+> <a name="p14"></a>**[14](#l14)** “I’m no more drunk nor you are, nor so much,” said Dagley. “I can carry
+> my liquor, an’ I know what I meean. An’ I meean as the King ’ull put a
+> stop to ’t, for them say it as knows it, as there’s to be a Rinform,
+> and them landlords as never done the right thing by their tenants ’ull
+> be treated i’ that way as they’ll hev to scuttle off. An’ there’s them
+> i’ Middlemarch knows what the Rinform is—an’ as knows who’ll hev to
+> scuttle. Says they, ‘I know who _your_ landlord is.’ An’ says I, ‘I
+> hope you’re the better for knowin’ him, I arn’t.’ Says they, ‘He’s a
+> close-fisted un.’ ‘Ay ay,’ says I. ‘He’s a man for the Rinform,’ says
+> they. That’s what they says. An’ I made out what the Rinform were—an’
+> it were to send you an’ your likes a-scuttlin’ an’ wi’ pretty
+> strong-smellin’ things too. An’ you may do as you like now, for I’m
+> none afeard on you. An’ you’d better let my boy aloan, an’ look to
+> yoursen, afore the Rinform has got upo’ your back. That’s what I’n got
+> to say,” concluded Mr. Dagley, striking his fork into the ground with a
+> firmness which proved inconvenient as he tried to draw it up again.
+>
+> <a name="p15"></a>**[15](#l15)** At this last action Monk began to bark loudly, and it was a moment for
+> Mr. Brooke to escape. He walked out of the yard as quickly as he could,
+> in some amazement at the novelty of his situation. He had never been
+> insulted on his own land before, and had been inclined to regard
+> himself as a general favorite (we are all apt to do so, when we think
+> of our own amiability more than of what other people are likely to want
+> of us). When he had quarrelled with Caleb Garth twelve years before he
+> had thought that the tenants would be pleased at the landlord’s taking
+> everything into his own hands.
+
+## The scene paragraph by paragraph:
+
+Every moment below carries one paragraph of the book in full after a small arrow and the paragraph's number. Tap the arrow number to jump up and read that paragraph among its neighbors. The inner voices above and below each paragraph are invented by me and are not in the book. A thin line separates each moment.
+
+<a name="l1"></a>*Mr. Brooke's inner evil genius:* First item. A friendly name. My good fellow. Warmth that costs nothing.
+
+[**↑ 1**](#p1) “Dagley, my good fellow,” began Mr. Brooke, conscious that he was going to be very friendly about the boy.
+
+*Dagley's inner voice decoding the greeting:* My good fellow. He calls me good and lets my roof fall in.
+
+---
+
+<a name="l2"></a>*Dagley's inner evil genius:* Take the compliment. He owns the land under your feet.
+
+*Dagley answers in thought:* Throw the compliment back. Thank ye sir. Let him hear how it sounds.
+
+[**↑ 2**](#p2) “Oh, ay, I’m a good feller, am I? Thank ye, sir, thank ye,” said Dagley, with a loud snarling irony which made Fag the sheep-dog stir from his seat and prick his ears; but seeing Monk enter the yard after some outside loitering, Fag seated himself again in an attitude of observation. “I’m glad to hear I’m a good feller.”
+
+*Mr. Brooke's inner voice decoding the irony:* A snarl inside the thank you. The dog pricked its ears.
+
+---
+
+<a name="l3"></a>*Mr. Brooke's inner evil genius:* Second item. He has been drinking. Discount what he says. Repeat it to the wife instead.
+
+[**↑ 3**](#p3) Mr. Brooke reflected that it was market-day, and that his worthy tenant had probably been dining, but saw no reason why he should not go on, since he could take the precaution of repeating what he had to say to Mrs. Dagley.
+
+*Dagley's inner voice watching his face:* He decided I'm drunk before I said ten words.
+
+---
+
+<a name="l4"></a>*Mr. Brooke's inner evil genius:* Third item. Make the boy the problem. Locked in a stable to frighten him. Ask the father to scold him.
+
+*Mr. Brooke answers in thought:* An hour or two at most. Kindly meant.
+
+[**↑ 4**](#p4) “Your little lad Jacob has been caught killing a leveret, Dagley: I have told Johnson to lock him up in the empty stable an hour or two, just to frighten him, you know. But he will be brought home by-and-by, before night: and you’ll just look after him, will you, and give him a reprimand, you know?”
+
+*Dagley's inner voice decoding the line:* Locked up my lad for catching a hare on land where my family can't afford manure. Then asks me to leather him.
+
+---
+
+<a name="l5"></a>*Dagley's inner evil genius:* Nod. Say yes sir. Keep the lease.
+
+*Dagley answers in thought:* I'll not beat my boy to please a landlord who never mended a gate.
+
+[**↑ 5**](#p5) “No, I woon’t: I’ll be dee’d if I’ll leather my boy to please you or anybody else, not if you was twenty landlords istid o’ one, and that a bad un.”
+
+*Mr. Brooke's inner voice decoding the refusal:* Twenty landlords instead of one and that a bad one. Bad. He called me bad.
+
+---
+
+<a name="l6"></a>*Mr. Brooke's inner evil genius:* Fourth item. Soothe and walk away. I didn't mean beating you know.
+
+[**↑ 6**](#p6) Dagley’s words were loud enough to summon his wife to the back-kitchen door—the only entrance ever used, and one always open except in bad weather—and Mr. Brooke, saying soothingly, “Well, well, I’ll speak to your wife—I didn’t mean beating, you know,” turned to walk to the house. But Dagley, only the more inclined to “have his say” with a gentleman who walked away from him, followed at once, with Fag slouching at his heels and sullenly evading some small and probably charitable advances on the part of Monk.
+
+*Dagley's inner voice decoding the walk:* He walks away from me. A gentleman who walks away from a man has to be followed.
+
+---
+
+<a name="l7"></a>*Mr. Brooke's inner evil genius:* Reach the wife. She will be calmer.
+
+[**↑ 7**](#p7) “How do you do, Mrs. Dagley?” said Mr. Brooke, making some haste. “I came to tell you about your boy: I don’t want you to give him the stick, you know.” He was careful to speak quite plainly this time.
+
+---
+
+<a name="l8"></a>*Mrs. Dagley's inner voice:* Thin and worn. No Sunday clothes. Expecting the worst. The landlord in my doorway means the worst.
+
+[**↑ 8**](#p8) Overworked Mrs. Dagley—a thin, worn woman, from whose life pleasure had so entirely vanished that she had not even any Sunday clothes which could give her satisfaction in preparing for church—had already had a misunderstanding with her husband since he had come home, and was in low spirits, expecting the worst. But her husband was beforehand in answering.
+
+*Mr. Brooke's inner voice decoding her face:* Thin. Worn. Her face says something my pictures never show.
+
+---
+
+<a name="l9"></a>*Dagley's inner evil genius:* Quiet. He'll raise the rent.
+
+*Dagley answers in thought:* Say it. He won't give a stick toward mending and he talks about sticks for my lad.
+
+[**↑ 9**](#p9) “No, nor he woon’t hev the stick, whether you want it or no,” pursued Dagley, throwing out his voice, as if he wanted it to hit hard. “You’ve got no call to come an’ talk about sticks o’ these primises, as you woon’t give a stick tow’rt mending. Go to Middlemarch to ax for _your_ charrickter.”
+
+*Mr. Brooke's inner voice decoding the line:* You won't give a stick toward mending. He turned my word stick into a ledger of repairs I never paid.
+
+---
+
+<a name="l10"></a>*Mrs. Dagley's inner evil genius:* Hush him. Don't kick over the trough that feeds the family.
+
+*Mrs. Dagley answers in thought:* Ask what the boy did. Somebody in this yard should ask about Jacob.
+
+[**↑ 10**](#p10) “You’d far better hold your tongue, Dagley,” said the wife, “and not kick your own trough over. When a man as is father of a family has been an’ spent money at market and made himself the worse for liquor, he’s done enough mischief for one day. But I should like to know what my boy’s done, sir.”
+
+*Dagley's inner voice decoding his wife:* Kick your own trough over. She fears the lease. She has every reason.
+
+---
+
+<a name="l11"></a>*Dagley's inner evil genius:* Say it all now. Supper or no.
+
+*Dagley answers in thought:* My father and grandfather on this ground. My family's money dropped into it. Me and my children could lie and rot for want of top-dressing.
+
+[**↑ 11**](#p11) “Niver do you mind what he’s done,” said Dagley, more fiercely, “it’s my business to speak, an’ not yourn. An’ I wull speak, too. I’ll hev my say—supper or no. An’ what I say is, as I’ve lived upo’ your ground from my father and grandfather afore me, an’ hev dropped our money into’t, an’ me an’ my children might lie an’ rot on the ground for top-dressin’ as we can’t find the money to buy, if the King wasn’t to put a stop.”
+
+*Mr. Brooke's inner voice decoding the speech:* Lie and rot on the ground for top-dressing. A family rotting as manure on land they cannot afford to feed. He said it to my face.
+
+---
+
+<a name="l12"></a>*Mr. Brooke's inner evil genius:* Fifth item. You're drunk. Sixth item. Another day. Discount and delay. Turn and leave.
+
+*Mr. Brooke answers in thought:* Confidentially. Kindly. Another day.
+
+[**↑ 12**](#p12) “My good fellow, you’re drunk, you know,” said Mr. Brooke, confidentially but not judiciously. “Another day, another day,” he added, turning as if to go.
+
+*Dagley's inner voice decoding the line:* You're drunk you know. Another day. Two items to make my words disappear. One says my words don't count and the other says my words can wait.
+
+---
+
+<a name="l13"></a>*Mr. Brooke's inner evil genius:* The laborers are watching. Running would look ridiculous. Stand firm.
+
+[**↑ 13**](#p13) But Dagley immediately fronted him, and Fag at his heels growled low, as his master’s voice grew louder and more insulting, while Monk also drew close in silent dignified watch. The laborers on the wagon were pausing to listen, and it seemed wiser to be quite passive than to attempt a ridiculous flight pursued by a bawling man.
+
+*Dagley's inner voice:* He can't run now. Say the rest.
+
+---
+
+<a name="l14"></a>*Dagley's inner evil genius:* The Reform. Tell him the Reform will send his kind scuttling.
+
+*Dagley answers in thought:* I'm no more drunk than he is. I know what I mean. Close-fisted. Look to yourself.
+
+[**↑ 14**](#p14) “I’m no more drunk nor you are, nor so much,” said Dagley. “I can carry my liquor, an’ I know what I meean. An’ I meean as the King ’ull put a stop to ’t, for them say it as knows it, as there’s to be a Rinform, and them landlords as never done the right thing by their tenants ’ull be treated i’ that way as they’ll hev to scuttle off. An’ there’s them i’ Middlemarch knows what the Rinform is—an’ as knows who’ll hev to scuttle. Says they, ‘I know who _your_ landlord is.’ An’ says I, ‘I hope you’re the better for knowin’ him, I arn’t.’ Says they, ‘He’s a close-fisted un.’ ‘Ay ay,’ says I. ‘He’s a man for the Rinform,’ says they. That’s what they says. An’ I made out what the Rinform were—an’ it were to send you an’ your likes a-scuttlin’ an’ wi’ pretty strong-smellin’ things too. An’ you may do as you like now, for I’m none afeard on you. An’ you’d better let my boy aloan, an’ look to yoursen, afore the Rinform has got upo’ your back. That’s what I’n got to say,” concluded Mr. Dagley, striking his fork into the ground with a firmness which proved inconvenient as he tried to draw it up again.
+
+*Mr. Brooke's inner voice decoding the speech:* A man for the Reform says the town and Dagley hopes the Reform sends me scuttling. I'm running for Parliament as a reformer and my own tenant thinks reform means my ruin.
+
+---
+
+<a name="l15"></a>*Mr. Brooke's inner evil genius:* The dog is barking. Escape now.
+
+[**↑ 15**](#p15) At this last action Monk began to bark loudly, and it was a moment for Mr. Brooke to escape. He walked out of the yard as quickly as he could, in some amazement at the novelty of his situation. He had never been insulted on his own land before, and had been inclined to regard himself as a general favorite (we are all apt to do so, when we think of our own amiability more than of what other people are likely to want of us). When he had quarrelled with Caleb Garth twelve years before he had thought that the tenants would be pleased at the landlord’s taking everything into his own hands.
+
+*Mr. Brooke's inner voice afterward:* Insulted on my own land. I thought I was a general favorite. I thought about my own amiability more than about what my tenants wanted.
+
+*Dagley's inner voice afterward:* The fork stuck in the ground. He left. The roof is falling in all the same.
+
+---
+
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**The evil genius menu of excuses under a bright light:**
+
+Brooke serves the pleasant landlord's menu to the man who lives with the consequences. He opens with my good fellow which costs nothing. He decides Dagley is drunk which lets him discount whatever Dagley says. He makes the boy who caught a hare the problem which moves attention from an empty pantry to a broken rule. He walks away soothingly. When Dagley names the real trouble Brooke reaches for the two items that end conversations. You're drunk you know discounts the speaker. Another day delays the subject. Dagley refuses both. He says he is no more drunk than Brooke and that he knows what he means. Eliot's narrator then explains Brooke's blindness plainly. People who think about their own amiability more than about what others want of them start to believe they are a general favorite.
+
+**The evil genius's what-ifs answered:**
+
+*Mr. Brooke's inner evil genius:* What if Dagley really is drunk and his words don't count?
+
+*Mr. Brooke answers:* A man with drink in him can describe a falling roof as clearly as a sober man. Saying he is drunk lets me avoid looking at the roof. I can look at the roof tomorrow morning when both of us are sober.
+
+*Mr. Brooke's inner evil genius:* What if the boy really broke the law by killing a hare?
+
+*Mr. Brooke answers:* A boy on a hungry farm catches a hare because his family needs meat. Locking him in a stable punishes hunger. Mending the farm so his family eats would end the poaching.
+
+*Mr. Brooke's inner evil genius:* What if yielding to an insulting tenant teaches all tenants to insult you?
+
+*Mr. Brooke answers:* Tenants insult a landlord who lets their houses rot. Mending houses ends the insults faster than punishing them.
+
+**The bad actor keeps chiming in:**
+
+*A bad actor who ranks money above people:* You can't let people steal just because they're hungry.
+
+*The answer:* A hungry boy catching a hare is a signal that a family lacks meat. Feeding the family through fair rents and repaired farms and a public food guarantee removes the reason to take the hare and nobody has to lock up a boy.
+
+*The bad actor:* You can't force landlords to pay for tenants' manure.
+
+*The answer:* Nobody needs to take Brooke's own dinner. A landlord who collects rent from a farm for generations owes the farm enough upkeep that the family on it can grow food. Shared public loans for farm improvement can help any landlord who truly lacks the money.
+
+*The bad actor:* He was drunk and rude. Why should anyone listen to him?
+
+*The answer:* A man whose family might rot on the land is allowed to be rude. The rudeness is the sound a long silence makes when it breaks. Listening to the content matters more than grading the tone.
+
+**A gentler route rehearsed:**
+
+Brooke walks into the yard.
+
+*Mr. Brooke's inner evil genius:* Dagley my good fellow.
+
+*Mr. Brooke answers in thought:* Look at the farmhouse first. Look at the woman's face.
+
+"Dagley I came about Jacob. I've told Johnson to let him go home now. I was wrong to lock him up. Your boy caught a hare because your table needs meat and the farm needs mending. Tell me what the farm needs most and I'll send Garth on Monday with the money."
+
+*Dagley's inner voice decoding the line:* Send Garth with the money. He looked at the house before he looked at my breath.
+
+*Mrs. Dagley's inner voice afterward:* He asked what the family needs. Nobody has asked in twenty years.
+
+**A crossover with Sara Crewe from A Little Princess:**
+
+Sara Crewe who told Miss Minchin you are not kind and it is not a home meets Dagley at a market years later.
+
+*Sara's inner evil genius:* A rough farmer. Keep walking.
+
+*Sara answers in thought:* He has the face of someone who said a true thing to a powerful person. Ask.
+
+Dagley says "I told my landlord my family could rot on his ground. He said I was drunk."
+
+Sara says "I told a schoolmistress she was not kind. She said I was putting on grand airs."
+
+*Dagley's inner voice decoding the line:* Grand airs. Drunk. They find a word for the speaker so they don't have to hear the words.
+
+**A text exchange:**
+
+A woman texts her friend after a meeting with her apartment manager.
+
+Her: Finally told the manager the bathroom ceiling has been leaking into the outlet for 6 weeks and I'm scared of a fire. He said "you seem really stressed today. Let's talk next week."
+
+Friend: Oh my god. The outlet.
+
+*Her inner evil genius:* You were stressed. Maybe calm down first.
+
+*Her answer in thought:* Water running into an outlet would stress anyone. The stress is the right reaction.
+
+Her: Sent him a photo of the water in the outlet and cc'd the city housing inspector's email. Said I'm calm and the outlet is wet.
+
+*The friend's inner voice decoding the line:* I'm calm and the outlet is wet. She took his word for her and handed back the fact.
+
+**What the evil genius menu of excuses cost:**
+
+Dagley's family went on living in the back kitchen with the rats. Brooke's campaign for Parliament collapsed after a rival newspaper mocked his neglect of his own tenants and a crowd at his first public speech pelted him with eggs. The pleasant menu kept Brooke feeling kind while the people on his land grew thinner.
+
+**Closing image:**
+
+A pitchfork driven into the dirt of a broken farmyard and stuck fast while a gentleman with a walking stick hurries out the gate and a thin woman in the kitchen doorway watches him go.
 
 
 ---
@@ -103500,6 +104554,335 @@ If you breathe dust or fumes at work, you can ask for masks, ventilation or wet-
 If you're sitting with someone near death, you can ask, "Do you want me to read, or do you want to tell me what's on your mind?" Hospice teams, which in the United States Medicare usually covers, can also send nurses, chaplains and volunteers to sit with a person and their family.
 
 Source: North and South, by Elizabeth Gaskell (1855), chapter 25, quoted from the [plain-text copy in the source texts folder](../source-texts/north-and-south.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-i-only-state-the-fact.md
+
+# I only state the fact
+
+**Emotional energy:** Teacup-rattling and watch-checking because a mill owner who holds the wages and the bread of hundreds of workers answers a young woman's question about his power over them with a fact and an appointment and a claim that outsiders do not understand the system and then reddens and calls himself the unquestioned master of his workers.
+
+This mega deep dive reads a scene from chapter fifteen of Elizabeth Gaskell's novel North and South (1855) and belongs to the fifty-ninth batch of mega deep dives which follows the evil genius menu of excuses. The evil genius menu of excuses means the rehearsed lines a person reaches for when someone questions why paper money decides who eats and who sleeps indoors and who gets care and company. Each line on the menu moves the talk away from the person who is hungry or cold and toward a riddle or a rule. In this scene John Thornton who owns a cotton mill in the northern town of Milton takes tea with Margaret Hale and her father. A strike is coming. Margaret has visited workers' homes and watched families go hungry. She asks Thornton whether the distance between masters and workers grows from fear and isolation. Thornton reaches for one excuse after another.
+
+This scene lays out several items on the menu in a single conversation. Thornton names facts without explaining them and pleads a time limit and calls the questioner a stranger who does not understand and claims that what happens outside working hours is none of his business.
+
+- [The passage](#the-passage)
+- [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+- [After the scene](#after-the-scene)
+
+## The passage:
+
+The passage runs from line 5186 to line 5280 of [north-and-south.txt](../source-texts/north-and-south.txt#L5186-L5280) in the library's copy of the book. Each paragraph carries a number. Tap a number to jump down to the moment that unpacks that paragraph.
+
+> <a name="p1"></a>**[1](#l1)** “I beg your pardon, but is not that because there has been none of the
+> equality of friendship between the adviser and advised classes? Because
+> every man has had to stand in an unchristian and isolated position,
+> apart from and jealous of his brother-man: constantly afraid of his
+> rights being trenched upon?”
+>
+> <a name="p2"></a>**[2](#l2)** “I only state the fact. I am sorry to say, I have an appointment at
+> eight o’clock, and I must just take facts as I find them to-night,
+> without trying to account for them; which, indeed, would make no
+> difference in determining how to act as things stand—the facts must be
+> granted.”
+>
+> <a name="p3"></a>**[3](#l3)** “But,” said Margaret in a low voice, “it seems to me that it makes all
+> the difference in the world—.” Her father made a sign to her to be
+> silent, and allow Mr. Thornton to finish what he had to say. He was
+> already standing up and preparing to go.
+>
+> <a name="p4"></a>**[4](#l4)** “You must grant me this one point. Given a strong feeling of
+> independence in every Darkshire man, have I any right to obtrude my
+> views, of the manner in which he shall act, upon another (hating it as
+> I should do most vehemently myself), merely because he has labour to
+> sell and I capital to buy?”
+>
+> <a name="p5"></a>**[5](#l5)** “Not in the least,” said Margaret, determined to say just this one
+> thing; “not in the least because of your labour and capital positions,
+> whatever they are, but because you are a man, dealing with a set of men
+> over whom you have, whether you reject the use of it or not, immense
+> power, just because your lives and your welfare are so constantly and
+> intimately interwoven. God has made us so that we must be mutually
+> dependent. We may ignore our own dependence, or refuse to acknowledge
+> that others depend upon us in more respects than the payment of weekly
+> wages; but the thing must be, nevertheless. Neither you nor any other
+> master can help yourselves. The most proudly independent man depends on
+> those around him for their insensible influence on his character—his
+> life. And the most isolated of all your Darkshire Egos has dependants
+> clinging to him on all sides; he cannot shake them off, any more than
+> the great rock he resembles can shake off—”
+>
+> <a name="p6"></a>**[6](#l6)** “Pray don’t go into similes, Margaret; you have led us off once
+> already,” said her father, smiling, yet uneasy at the thought that they
+> were detaining Mr. Thornton against his will, which was a mistake; for
+> he rather liked it, as long as Margaret would talk, although what she
+> said only irritated him.
+>
+> <a name="p7"></a>**[7](#l7)** “Just tell me, Miss Hale, are you yourself ever influenced—no, that is
+> not a fair way of putting it;—but if you are ever conscious of being
+> influenced by others, and not by circumstances, have those others been
+> working directly or indirectly? Have they been labouring to exhort, to
+> enjoin, to act rightly for the sake of example, or have they been
+> simple, true men, taking up their duty, and doing it unflinchingly,
+> without a thought of how their actions were to make this man
+> industrious, that man saving? Why, if I were a workman, I should be
+> twenty times more impressed by the knowledge that my master was honest,
+> punctual, quick, resolute in all his doings (and hands are keener spies
+> even than valets), than by any amount of interference, however kindly
+> meant, with my ways of going on out of work-hours. I do not choose to
+> think too closely on what I am myself; but, I believe, I rely on the
+> straightforward honesty of my hands, and the open nature of their
+> opposition, in contra-distinction to the way in which the turn-out will
+> be managed in some mills, just because they know I scorn to take a
+> single dishonourable advantage, or do an underhand thing myself. It goes
+> farther than a whole course of lectures on ‘Honesty is the Best
+> Policy’—life diluted into words. No, no! What the master is, that will
+> the men be, without over-much taking thought on his part.”
+>
+> <a name="p8"></a>**[8](#l8)** “That is a great admission,” said Margaret, laughing. “When I see men
+> violent and obstinate, in pursuit of their rights, I may safely infer
+> that the master is the same; that he is a little ignorant of that spirit
+> which suffereth long, and is kind, and seeketh not her own.”
+>
+> <a name="p9"></a>**[9](#l9)** “You are just like all strangers who don’t understand the working of our
+> system, Miss Hale,” said he, hastily. “You suppose that our men are
+> puppets of dough, ready to be moulded into any amiable form we please.
+> You forget we have only to do with them for less than a third of their
+> lives; and you seem not to perceive that the duties of a manufacturer
+> are far larger and wider than those merely of an employer of labour: we
+> have a wide commercial character to maintain, which makes us into the
+> great pioneers of civilisation.”
+>
+> <a name="p10"></a>**[10](#l10)** “It strikes me,” said Mr. Hale, smiling, “that you might pioneer a
+> little at home. They are a rough, heathenish set of fellows, these
+> Milton men of yours.”
+>
+> <a name="p11"></a>**[11](#l11)** “They are that,” replied Mr. Thornton. “Rose-water surgery won’t do for
+> them. Cromwell would have made a capital mill-owner, Miss Hale. I wish
+> we had him to put down this strike for us.”
+>
+> <a name="p12"></a>**[12](#l12)** “Cromwell is no hero of mine,” she said, coldly. “But I am trying to
+> reconcile your admiration of despotism with your respect for other men’s
+> independence of character.”
+>
+> <a name="p13"></a>**[13](#l13)** He reddened at her tone. “I choose to be the unquestioned and
+> irresponsible master of my hands, during the hours they labour for me.
+> But those hours past, our relation ceases; and then comes in the same
+> respect for their independence that I myself exact.”
+
+## The scene paragraph by paragraph:
+
+Every moment below carries one paragraph of the book in full after a small arrow and the paragraph's number. Tap the arrow number to jump up and read that paragraph among its neighbors. The inner voices above and below each paragraph are invented by me and are not in the book. A thin line separates each moment.
+
+<a name="l1"></a>*Margaret's inner evil genius:* He is a guest. Let it go.
+
+*Margaret answers in thought:* He talks about his workers' independence as if they chose to stand apart from him. Ask why they stand apart.
+
+[**↑ 1**](#p1) “I beg your pardon, but is not that because there has been none of the equality of friendship between the adviser and advised classes? Because every man has had to stand in an unchristian and isolated position, apart from and jealous of his brother-man: constantly afraid of his rights being trenched upon?”
+
+*Thornton's inner voice decoding the question:* Unchristian and isolated. Afraid of his rights being trenched upon. She is asking whether the masters made the workers afraid.
+
+---
+
+<a name="l2"></a>*Thornton's inner evil genius:* Two items from the menu. Say you only state facts. Then say you have an appointment.
+
+*Thornton answers in thought:* Facts must be granted. I have no time tonight to explain them. Both are true enough.
+
+[**↑ 2**](#p2) “I only state the fact. I am sorry to say, I have an appointment at eight o’clock, and I must just take facts as I find them to-night, without trying to account for them; which, indeed, would make no difference in determining how to act as things stand—the facts must be granted.”
+
+*Margaret's inner voice decoding the line:* I only state the fact. Without trying to account for them. Which would make no difference in how to act. He decided before I finished asking that the reason for the workers' fear changes nothing.
+
+---
+
+<a name="l3"></a>*Margaret's inner evil genius:* Your father is signaling you to stop. Stop.
+
+*Margaret answers in thought:* It makes all the difference in the world. If the masters caused the fear the masters can end it.
+
+[**↑ 3**](#p3) “But,” said Margaret in a low voice, “it seems to me that it makes all the difference in the world—.” Her father made a sign to her to be silent, and allow Mr. Thornton to finish what he had to say. He was already standing up and preparing to go.
+
+*Mr. Hale's inner voice decoding his own sign:* I silenced her for a guest's comfort. She had the stronger point.
+
+---
+
+<a name="l4"></a>*Thornton's inner evil genius:* Make it about freedom. Nobody can argue against independence. You sell nothing and buy labour and that is all.
+
+[**↑ 4**](#p4) “You must grant me this one point. Given a strong feeling of independence in every Darkshire man, have I any right to obtrude my views, of the manner in which he shall act, upon another (hating it as I should do most vehemently myself), merely because he has labour to sell and I capital to buy?”
+
+*Margaret's inner voice decoding the line:* Merely because he has labour to sell and I capital to buy. Merely. As if the capital did not decide whether the labourer's family eats this week.
+
+---
+
+<a name="l5"></a>*Margaret's inner evil genius:* Say one thing and stop.
+
+*Margaret answers in thought:* Say the one thing that matters. He has immense power over them whether he uses it or not.
+
+[**↑ 5**](#p5) “Not in the least,” said Margaret, determined to say just this one thing; “not in the least because of your labour and capital positions, whatever they are, but because you are a man, dealing with a set of men over whom you have, whether you reject the use of it or not, immense power, just because your lives and your welfare are so constantly and intimately interwoven. God has made us so that we must be mutually dependent. We may ignore our own dependence, or refuse to acknowledge that others depend upon us in more respects than the payment of weekly wages; but the thing must be, nevertheless. Neither you nor any other master can help yourselves. The most proudly independent man depends on those around him for their insensible influence on his character—his life. And the most isolated of all your Darkshire Egos has dependants clinging to him on all sides; he cannot shake them off, any more than the great rock he resembles can shake off—”
+
+*Thornton's inner voice decoding the line:* Immense power whether you reject the use of it or not. Mutually dependent. She refuses to let me call my power a simple trade.
+
+---
+
+<a name="l6"></a>*Mr. Hale's inner evil genius:* She is detaining your guest. Interrupt with a smile.
+
+[**↑ 6**](#p6) “Pray don’t go into similes, Margaret; you have led us off once already,” said her father, smiling, yet uneasy at the thought that they were detaining Mr. Thornton against his will, which was a mistake; for he rather liked it, as long as Margaret would talk, although what she said only irritated him.
+
+*Thornton's inner voice afterward:* He thinks I want to leave. I want her to keep talking even though she irritates me.
+
+---
+
+<a name="l7"></a>*Thornton's inner evil genius:* Turn the question back on her. Talk about example. Say a good master teaches by being upright and leaves the rest alone.
+
+*Thornton answers in thought:* My own straightforwardness is the best lesson. No lectures. No interference.
+
+[**↑ 7**](#p7) “Just tell me, Miss Hale, are you yourself ever influenced—no, that is not a fair way of putting it;—but if you are ever conscious of being influenced by others, and not by circumstances, have those others been working directly or indirectly? Have they been labouring to exhort, to enjoin, to act rightly for the sake of example, or have they been simple, true men, taking up their duty, and doing it unflinchingly, without a thought of how their actions were to make this man industrious, that man saving? Why, if I were a workman, I should be twenty times more impressed by the knowledge that my master was honest, punctual, quick, resolute in all his doings (and hands are keener spies even than valets), than by any amount of interference, however kindly meant, with my ways of going on out of work-hours. I do not choose to think too closely on what I am myself; but, I believe, I rely on the straightforward honesty of my hands, and the open nature of their opposition, in contra-distinction to the way in which the turn-out will be managed in some mills, just because they know I scorn to take a single dishonourable advantage, or do an underhand thing myself. It goes farther than a whole course of lectures on ‘Honesty is the Best Policy’—life diluted into words. No, no! What the master is, that will the men be, without over-much taking thought on his part.”
+
+*Margaret's inner voice decoding the speech:* What the master is that will the men be. He means it as a defense of leaving the workers alone. He just said the master shapes the men.
+
+---
+
+<a name="l8"></a>*Margaret's inner evil genius:* Laugh and let it pass.
+
+*Margaret answers in thought:* Laugh and catch the admission. If the master shapes the men then violent men point at a violent master.
+
+[**↑ 8**](#p8) “That is a great admission,” said Margaret, laughing. “When I see men violent and obstinate, in pursuit of their rights, I may safely infer that the master is the same; that he is a little ignorant of that spirit which suffereth long, and is kind, and seeketh not her own.”
+
+*Thornton's inner voice decoding the laugh:* She turned my own words into a mirror. Suffereth long and is kind and seeketh not her own.
+
+---
+
+<a name="l9"></a>*Thornton's inner evil genius:* The stranger card. She does not understand our system. Pull it now.
+
+[**↑ 9**](#p9) “You are just like all strangers who don’t understand the working of our system, Miss Hale,” said he, hastily. “You suppose that our men are puppets of dough, ready to be moulded into any amiable form we please. You forget we have only to do with them for less than a third of their lives; and you seem not to perceive that the duties of a manufacturer are far larger and wider than those merely of an employer of labour: we have a wide commercial character to maintain, which makes us into the great pioneers of civilisation.”
+
+*Margaret's inner voice decoding the line:* Just like all strangers who don't understand the working of our system. Puppets of dough. Great pioneers of civilisation. When the question gets close he says I am an outsider and then praises his own trade.
+
+---
+
+<a name="l10"></a>*Mr. Hale's inner voice:* Pioneer a little at home. A gentle joke to bring him back to the workers.
+
+[**↑ 10**](#p10) “It strikes me,” said Mr. Hale, smiling, “that you might pioneer a little at home. They are a rough, heathenish set of fellows, these Milton men of yours.”
+
+---
+
+<a name="l11"></a>*Thornton's inner evil genius:* Rough men. Rose-water surgery won't do. Say they need a heavy hand.
+
+*Thornton answers in thought:* Cromwell would put down the strike. A strong man keeps order.
+
+[**↑ 11**](#p11) “They are that,” replied Mr. Thornton. “Rose-water surgery won’t do for them. Cromwell would have made a capital mill-owner, Miss Hale. I wish we had him to put down this strike for us.”
+
+*Margaret's inner voice decoding the line:* Rose-water surgery won't do for them. A rough set of heathenish fellows. Hungry workers asking for a better wage turn into a rough set needing Cromwell.
+
+---
+
+<a name="l12"></a>*Margaret's inner evil genius:* Say nothing more. He is reddening.
+
+*Margaret answers in thought:* He praises independence and despotism in the same breath. Ask him to reconcile them.
+
+[**↑ 12**](#p12) “Cromwell is no hero of mine,” she said, coldly. “But I am trying to reconcile your admiration of despotism with your respect for other men’s independence of character.”
+
+---
+
+<a name="l13"></a>*Thornton's inner evil genius:* The last item. Unquestioned master during working hours and none of your business afterward.
+
+[**↑ 13**](#p13) He reddened at her tone. “I choose to be the unquestioned and irresponsible master of my hands, during the hours they labour for me. But those hours past, our relation ceases; and then comes in the same respect for their independence that I myself exact.”
+
+*Margaret's inner voice decoding the line:* Unquestioned and irresponsible master during the hours they labour. Those hours past our relation ceases. The wage he pays decides what they eat during every hour of the night. The relation never ceases for a family whose bread depends on his choices.
+
+*Thornton's inner voice afterward:* I said irresponsible out loud. I meant free from interference. It sounded like free from caring.
+
+---
+
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**The evil genius menu of excuses under a bright light:**
+
+Thornton serves at least five items from the menu in this one evening. He says he only states the fact and refuses to ask why the fact exists. He pleads an appointment at eight so the question gets no time. He frames a mill owner's power over hungry families as a simple trade between equals with labour to sell and capital to buy. He calls Margaret a stranger who does not understand the system. He calls the workers a rough heathenish set who need a heavy hand. Then he finishes by claiming that his responsibility ends when the workers leave the mill. Every item moves the talk away from the families Margaret has watched go hungry and toward Thornton's freedom and his trade's greatness. Margaret answers each item calmly and keeps pointing at the immense power and the shared dependence that his excuses try to hide.
+
+**The evil genius's what-ifs answered:**
+
+*Thornton's inner evil genius:* What if facts really are facts and explaining them changes nothing?
+
+*Thornton answers:* Knowing why a worker fears me tells me what I could change. A fact without a reason is a wall. A fact with a reason is a door.
+
+*Thornton's inner evil genius:* What if interfering in the workers' lives really would insult their independence?
+
+*Thornton answers:* Asking a worker what his family needs and paying a wage that covers it respects his independence more than a wage that leaves him begging. Independence on an empty stomach is a word without a meal behind it.
+
+*Thornton's inner evil genius:* What if the trade really does require low wages to compete with other mills?
+
+*Thornton answers:* Then the mill owners across the region can agree together on a wage floor so no single owner loses by paying fairly. A competition that requires hungry families is a race to the bottom run by men who could agree to stop running.
+
+**The bad actor keeps chiming in:**
+
+*A bad actor who ranks money above people:* You can't force mill owners to pay more than the market rate.
+
+*The answer:* Nobody needs to take Thornton's own food or house from him. The question is whether the owners who hold the wages arrange a floor that lets every worker eat and rest. A wage floor set by agreement or by public rule protects the worker's family and protects the fair owner from being undercut.
+
+*The bad actor:* So you want every worker paid enough to live well no matter what? That's not sustainable.
+
+*The answer:* Hungry workers strike and get sick and die young and every one of those losses costs the mill too. A wage that feeds a family keeps workers healthy and steady at the looms which sustains the mill and the town.
+
+*The bad actor:* The workers chose that job. Nobody forced them.
+
+*The answer:* A choice between a low wage and hunger is a choice with a hand at the throat. Margaret named that hand when she said Thornton has immense power whether he uses it or not.
+
+**A gentler route rehearsed:**
+
+Margaret asks whether the distance between masters and workers grows from fear.
+
+*Thornton's inner evil genius:* I only state the fact. I have an appointment.
+
+*Thornton answers in thought:* She has sat in the workers' kitchens. I have not. Ask what she saw.
+
+"You have visited some of my hands' homes. What did you see?"
+
+Margaret tells him about Bessy Higgins coughing from the cotton fluff and her father out of work.
+
+"I did not know about the fluff in the carding rooms. I will look at the wheels that draw it out. And I will move my appointment."
+
+*Margaret's inner voice decoding the line:* Move my appointment. The facts got a reason and the reason got time.
+
+**A crossover with Mr. Brooke from Middlemarch:**
+
+Mr. Brooke the landlord who answered his niece's plea for better cottages with a little hasty you know meets Mr. Thornton at a railway inn.
+
+*Brooke's inner evil genius:* A man of business. Talk about how ardent young ladies are.
+
+*Brooke answers in thought:* He looks troubled. Ask about the young lady instead.
+
+Brooke says "My niece told me my tenants lived in rooms full of rats. I told her she was a little hasty and a little one-sided."
+
+Thornton says "A young woman told me I had immense power over my workers whether I used it or not. I told her she was a stranger who did not understand the system."
+
+*Brooke's inner voice decoding the line:* A stranger who did not understand. Hasty and one-sided. Different words for the same door closing.
+
+**A text exchange:**
+
+A woman texts a friend after a meeting at work.
+
+Her: Asked my manager why the warehouse temps don't get sick days. He said "that's just the facts of the staffing model" and then said he had another meeting.
+
+Friend: The facts and the next meeting. Classic.
+
+*Her inner evil genius:* Drop it. He's busy.
+
+*Her answer in thought:* Rosa worked through the flu last week because missing a day meant missing groceries.
+
+Her: Sent him an email asking for 15 minutes next week. Named Rosa's flu and asked who decides the staffing model.
+
+*The friend's inner voice decoding the line:* Who decides. She turned the fact into a person who can be asked.
+
+**What the evil genius menu of excuses cost:**
+
+The strike started and families of the strikers went hungry for weeks. Workers brought in from Ireland to break the strike were attacked by a crowd and Margaret was struck by a stone while trying to shield Thornton. A worker named Boucher who could not feed his family was later found drowned in a shallow brook. Thornton later learned to sit with his workers and started a dining room at the mill where masters and men ate together. The talking and the shared meals followed the losses.
+
+**Closing image:**
+
+A mill owner standing up from a tea table with his hat in his hand and his face red while a young woman who has sat in hungry kitchens refuses to let his last word be the word irresponsible.
 
 
 ---
@@ -133084,6 +134467,84 @@ Writing, as the creature's family discovers, can be a way to be heard before bei
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-evil-genius-menu-of-excuses-in-five-scenes.md
+
+# The evil genius menu of excuses in five scenes
+
+**Emotional energy:** Napkin-folding and subject-changing because a person asks why a hungry or sick or cold human being is turned away for lack of paper money and the person who holds the money reaches for a rehearsed line and within three seconds the talk is about something else and the human being has vanished from the room.
+
+This overview opens the fifty-ninth batch of mega deep dives which follows the evil genius menu of excuses. The evil genius menu of excuses means the rehearsed lines a person reaches for when someone questions why paper money decides who eats and who sleeps indoors and who gets care and company. Almost nobody who holds the money says I want people without money to suffer. They pick a line off the menu. Each line moves the talk away from the person who is hungry or cold and toward a riddle or a rule or a mood so the person who asked ends up defending the question and the person who needed help drops out of the conversation.
+
+## The five scenes:
+
+- [I only state the fact](north-and-south-i-only-state-the-fact.md) from North and South where a mill owner answers a question about his power over hungry workers with facts he refuses to explain and an appointment at eight and a claim that outsiders do not understand the system and that his responsibility ends when the workers leave the mill.
+- [Don't you intend to thank me](a-little-princess-dont-you-intend-to-thank-me.md) from A Little Princess where a schoolmistress tells a newly orphaned girl she is a beggar kept out of charity who must work for her living and then demands thanks for her kindness.
+- [It can't be done](the-mayor-of-casterbridge-it-cant-be-done.md) from The Mayor of Casterbridge where a mayor whose sprouted wheat made the town's bread inedible says he was fooled too and blames the weather and promises a better manager and refuses repayment with a riddle nobody asked.
+- [A little hasty you know](middlemarch-a-little-hasty-you-know.md) from Middlemarch where a landlord answers his niece's description of tenants living with rats by calling her ardent and one-sided and praising fine art and hurrying out on an errand.
+- [My good fellow you're drunk you know](middlemarch-my-good-fellow-youre-drunk-you-know.md) from Middlemarch where the same landlord tells a tenant whose family could rot on the land that he is drunk and that they can talk another day.
+
+## The menu itself:
+
+Here is the menu as it appears across the five scenes and in daily life. Each item is named with what it does to the conversation.
+
+- **Programs already exist:** the speaker points at an institution such as a shelter or a hotline or a workhouse so the person in front of them turns into the institution's problem even when the shelter is full and the hotline has a waitlist.
+- **I only state the facts:** the speaker names a fact and refuses to ask why the fact exists so nobody can trace the fact back to a person who chose it.
+- **I have an appointment:** the speaker runs out of time at the moment the question gets close so the question never gets an answer.
+- **You don't understand the system:** the speaker calls the questioner an outsider or naive so the question sounds ignorant instead of urgent.
+- **Not my department:** the speaker sends the need to an overlooker or a manager or another office so nobody in the room owns the refusal.
+- **I was fooled too:** the speaker joins the victims so the person who sold the bad wheat stands beside the people who ate it.
+- **The weather and the size of the business:** the speaker blames nature or scale so no living person chose anything.
+- **A better system next quarter:** the speaker promises a fix in the future so nobody repays the people harmed in the past.
+- **It can't be done:** the speaker answers an impossible question nobody asked so the possible thing someone did ask disappears.
+- **You're being emotional:** the speaker calls the questioner ardent or one-sided or dramatic or drunk so the facts get discounted along with the mood.
+- **Another day:** the speaker delays so the cold room stays cold until the speaker feels ready.
+- **Earn your keep:** the speaker makes a roof or a meal depend on work and obedience so the person in need pays with their body and their silence.
+- **Be grateful:** the speaker demands thanks so the person in need cannot name the harm without sounding ungrateful.
+- **A token:** the speaker hands over five shillings or an out-patient slip or a gift card so the speaker can keep walking.
+
+## The bad actor keeps chiming in:
+
+These are the excuses a person who ranks money above human well-being raises again and again whenever someone says food and shelter and care and company should never depend on paper money. Each answer keeps every person's well-being in view including the helper's.
+
+*The bad actor:* You can't force therapists to help people.
+
+*The answer:* Nobody needs to force a therapist to do anything or take away a therapist's own food or rest. The request is that the hurting person stop paying the therapist's rent at the door. A public fund pays therapists a living wage for every person they see the way taxes pay firefighters for every house they save. The therapist eats and sleeps and the person in despair gets heard.
+
+*The bad actor:* You can't force people to help people for free.
+
+*The answer:* Nobody works for free under this plan. Cooks and nurses and builders get paid from a shared purse that every person with plenty pays into. The change is who pays. The person with the most need stops paying at the moment of need and the people with the most money pay a fair share ahead of time.
+
+*The bad actor:* What you want everyone to just be able to get free care? That's not sustainable.
+
+*The answer:* Turning people away is what fails to last. A person refused care returns to the emergency room sicker and a person refused shelter gets cold and sick and a person refused food grows weak and every one of those outcomes costs more money and more lives than care at the start. Many wealthy countries already pay for care for everyone from shared funds and spend less per person than countries that charge at the door.
+
+*The bad actor:* People will take advantage.
+
+*The answer:* A few might take more than they need. Building every door around the rare cheat locks out every person who is hungry or sick or cold. Simple shared norms handle the rare cheat without starving the many.
+
+*The bad actor:* Why don't you pay for it out of your own pocket then?
+
+*The answer:* One person's pocket cannot replace a shared fund for a whole town and nobody should have to give up their own food or roof to cover what the wealthiest people in a region could pay together. Asking one person to fund everything is a way of saying nobody should.
+
+*The bad actor:* Grow up. Money runs the world.
+
+*The answer:* People wrote the rules about paper money and people can rewrite them. Calling a rule that people chose the real world hides the people who chose it and keeps them from being asked to choose differently.
+
+## Behavioral pathways:
+
+- When someone serves an item from the menu name the move out loud such as saying this talk started with my neighbor who has no heat and now the talk is about whether therapists should work for free because naming the jump pulls the human being back into the conversation and costs one calm sentence.
+- When someone says programs already exist ask for the program's phone number and whether it has a bed tonight because a full shelter turns the excuse back into the need and the cost is one phone call.
+- When someone says not my department ask for the name of the person who decides because a refusal with a name attached can be asked to change and costs the asker a little nerve.
+- When someone calls the question emotional answer with the fact again in a calm voice such as I am calm and the outlet is wet because repeating the fact without arguing about the mood leaves the fact standing.
+- When advocating for free care always include fair pay and rest for the helpers in the same sentence because that one habit answers the forcing-therapists item before the bad actor serves it.
+
+## Where to go next:
+
+[When the mask slips off at the register](general-reflections/when-the-mask-slips-off-at-the-register.md) plays the menu out in modern scenes where a bad actor doubles and triples and quadruples down. The [smile money switches on batch](the-smile-money-switches-on-in-five-scenes.md) shows the face that changes when money appears. The [money as a god of death batch](money-as-a-god-of-death-in-five-scenes.md) traces the fear underneath both.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-fortress-lifestyle-and-the-voice-that-wont-shut-up.md
 
 # The fortress lifestyle and the voice that won't shut up
@@ -138327,6 +139788,280 @@ Henchard masked his apology as I don't drink now and his love as a practical pla
 Long after that evening the Ring at Casterbridge is grassed over and full of thistledown in late summer. I picture two figures standing alone in the middle of a vast earthen bowl in the dusk with the woman's head bowed against the man's coat and the grass around them bearded with withered stalks that bend in the wind like a crowd of ancient spectators turning to watch.
 
 Source: The Mayor of Casterbridge by Thomas Hardy (1886) chapter 11 from Project Gutenberg ebook 143 at https://www.gutenberg.org/ebooks/143 with a local copy in [the source texts folder](../source-texts/the-mayor-of-casterbridge.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-it-cant-be-done.md
+
+# It can't be done
+
+**Emotional energy:** Wine-glass-ringing and water-gulping because a mayor laughing at the head of a banquet table hears a voice ask about the bad bread his wheat made for the whole town and answers with one excuse after another until he sits down on the words it can't be done.
+
+This mega deep dive reads a scene from chapter five of Thomas Hardy's novel The Mayor of Casterbridge (1886) and belongs to the fifty-ninth batch of mega deep dives which follows the evil genius menu of excuses. The evil genius menu of excuses means the rehearsed lines a person reaches for when someone questions why paper money decides who eats and who sleeps indoors and who gets care and company. Each line on the menu moves the talk away from the person who is hungry or cold and toward a riddle or a rule. Michael Henchard is the mayor of Casterbridge and its biggest corn dealer. He sold the town's bakers wheat that had sprouted in the wet harvest and the bread baked from it turned out flat and sticky with a heavy layer at the bottom of every loaf. The poor of the town ate the bad bread because they could afford no other. In this scene Henchard sits at a grand public dinner at the King's Arms hotel with the windows open while townspeople who could not afford a ticket listen from the street.
+
+This scene serves the excuses a powerful person reaches for when a mistake made other people hungry. Henchard says he was fooled too. He blames the size of his business and the weather. He promises a better manager in the future. He refuses to repay anyone for the past and closes with a riddle he says nobody can answer.
+
+- [The passage](#the-passage)
+- [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+- [After the scene](#after-the-scene)
+
+## The passage:
+
+The passage runs from line 1371 to line 1424 of [the-mayor-of-casterbridge.txt](../source-texts/the-mayor-of-casterbridge.txt#L1371-L1424) in the library's copy of the book. Each paragraph carries a number. Tap a number to jump down to the moment that unpacks that paragraph.
+
+> <a name="p1"></a>**[1](#l1)** “Ha-ha-ha!” responded his audience at the upshot of the story; and
+> hilarity was general till a new voice arose with, “This is all very
+> well; but how about the bad bread?”
+>
+> <a name="p2"></a>**[2](#l2)** It came from the lower end of the table, where there sat a group of
+> minor tradesmen who, although part of the company, appeared to be a
+> little below the social level of the others; and who seemed to nourish
+> a certain independence of opinion and carry on discussions not quite in
+> harmony with those at the head; just as the west end of a church is
+> sometimes persistently found to sing out of time and tune with the
+> leading spirits in the chancel.
+>
+> <a name="p3"></a>**[3](#l3)** This interruption about the bad bread afforded infinite satisfaction to
+> the loungers outside, several of whom were in the mood which finds its
+> pleasure in others’ discomfiture; and hence they echoed pretty freely,
+> “Hey! How about the bad bread, Mr. Mayor?” Moreover, feeling none of
+> the restraints of those who shared the feast, they could afford to add,
+> “You rather ought to tell the story o’ that, sir!”
+>
+> <a name="p4"></a>**[4](#l4)** The interruption was sufficient to compel the Mayor to notice it.
+>
+> <a name="p5"></a>**[5](#l5)** “Well, I admit that the wheat turned out badly,” he said. “But I was
+> taken in in buying it as much as the bakers who bought it o’ me.”
+>
+> <a name="p6"></a>**[6](#l6)** “And the poor folk who had to eat it whether or no,” said the
+> inharmonious man outside the window.
+>
+> <a name="p7"></a>**[7](#l7)** Henchard’s face darkened. There was temper under the thin bland
+> surface—the temper which, artificially intensified, had banished a wife
+> nearly a score of years before.
+>
+> <a name="p8"></a>**[8](#l8)** “You must make allowances for the accidents of a large business,” he
+> said. “You must bear in mind that the weather just at the harvest of
+> that corn was worse than we have known it for years. However, I have
+> mended my arrangements on account o’t. Since I have found my business
+> too large to be well looked after by myself alone, I have advertised
+> for a thorough good man as manager of the corn department. When I’ve
+> got him you will find these mistakes will no longer occur—matters will
+> be better looked into.”
+>
+> <a name="p9"></a>**[9](#l9)** “But what are you going to do to repay us for the past?” inquired the
+> man who had before spoken, and who seemed to be a baker or miller.
+> “Will you replace the grown flour we’ve still got by sound grain?”
+>
+> <a name="p10"></a>**[10](#l10)** Henchard’s face had become still more stern at these interruptions, and
+> he drank from his tumbler of water as if to calm himself or gain time.
+> Instead of vouchsafing a direct reply, he stiffly observed—
+>
+> <a name="p11"></a>**[11](#l11)** “If anybody will tell me how to turn grown wheat into wholesome wheat
+> I’ll take it back with pleasure. But it can’t be done.”
+>
+> <a name="p12"></a>**[12](#l12)** Henchard was not to be drawn again. Having said this, he sat down.
+
+## The scene paragraph by paragraph:
+
+Every moment below carries one paragraph of the book in full after a small arrow and the paragraph's number. Tap the arrow number to jump up and read that paragraph among its neighbors. The inner voices above and below each paragraph are invented by me and are not in the book. A thin line separates each moment.
+
+<a name="l1"></a>*Henchard's inner voice:* A story about outwitting a sharper. They laugh. The room is mine.
+
+*The tradesman's inner voice at the low end of the table:* My customers chewed his sprouted bread for weeks. Ask.
+
+[**↑ 1**](#p1) “Ha-ha-ha!” responded his audience at the upshot of the story; and hilarity was general till a new voice arose with, “This is all very well; but how about the bad bread?”
+
+*Henchard's inner evil genius hearing the question:* How about the bad bread. In front of the whole council. Ignore it.
+
+---
+
+<a name="l2"></a>*The tradesman's inner evil genius:* You are at the low end of the table. Small men stay quiet.
+
+*The tradesman answers in thought:* The low end of the table is where the bread gets eaten. Ask again if he ignores it.
+
+[**↑ 2**](#p2) It came from the lower end of the table, where there sat a group of minor tradesmen who, although part of the company, appeared to be a little below the social level of the others; and who seemed to nourish a certain independence of opinion and carry on discussions not quite in harmony with those at the head; just as the west end of a church is sometimes persistently found to sing out of time and tune with the leading spirits in the chancel.
+
+---
+
+<a name="l3"></a>*A listener outside the window:* Nobody out here is at the feast. Everybody out here ate the bread. Shout.
+
+[**↑ 3**](#p3) This interruption about the bad bread afforded infinite satisfaction to the loungers outside, several of whom were in the mood which finds its pleasure in others’ discomfiture; and hence they echoed pretty freely, “Hey! How about the bad bread, Mr. Mayor?” Moreover, feeling none of the restraints of those who shared the feast, they could afford to add, “You rather ought to tell the story o’ that, sir!”
+
+*Henchard's inner voice decoding the street:* The street is laughing at me. The people who could not buy a ticket are the people who ate the loaves.
+
+---
+
+<a name="l4"></a>*Henchard's inner evil genius:* You must answer now. Start with the softest item on the menu.
+
+[**↑ 4**](#p4) The interruption was sufficient to compel the Mayor to notice it.
+
+---
+
+<a name="l5"></a>*Henchard's inner evil genius:* First item. Admit a little. Then say you were a victim too. I was taken in as much as the bakers.
+
+*Henchard answers in thought:* I was fooled. That is true. Being fooled makes me one of the wronged.
+
+[**↑ 5**](#p5) “Well, I admit that the wheat turned out badly,” he said. “But I was taken in in buying it as much as the bakers who bought it o’ me.”
+
+*The tradesman's inner voice decoding the line:* Taken in as much as the bakers. He puts himself beside the bakers. He forgot the people below the bakers.
+
+---
+
+<a name="l6"></a>*The man outside's inner voice:* Say who he forgot. The poor folk who had to eat it.
+
+[**↑ 6**](#p6) “And the poor folk who had to eat it whether or no,” said the inharmonious man outside the window.
+
+*Henchard's inner voice decoding the line:* Whether or no. They had no other bread to choose. That sentence reached me.
+
+---
+
+<a name="l7"></a>*Henchard's inner evil genius:* Temper. Hold it under the bland surface.
+
+[**↑ 7**](#p7) Henchard’s face darkened. There was temper under the thin bland surface—the temper which, artificially intensified, had banished a wife nearly a score of years before.
+
+*The narrator's thread decoded by me:* The same temper once sold a wife at a fair. Temper under a thin bland surface is what the menu sits on top of.
+
+---
+
+<a name="l8"></a>*Henchard's inner evil genius:* Second item. Accidents of a large business. Third item. The weather. Fourth item. A future fix. A new manager. Talk about tomorrow so nobody talks about last month.
+
+*Henchard answers in thought:* The weather was the worst in years. The business is too large for one man. A manager will fix it.
+
+[**↑ 8**](#p8) “You must make allowances for the accidents of a large business,” he said. “You must bear in mind that the weather just at the harvest of that corn was worse than we have known it for years. However, I have mended my arrangements on account o’t. Since I have found my business too large to be well looked after by myself alone, I have advertised for a thorough good man as manager of the corn department. When I’ve got him you will find these mistakes will no longer occur—matters will be better looked into.”
+
+*The tradesman's inner voice decoding the speech:* Allowances for a large business. Bear in mind the weather. You will find these mistakes will no longer occur. Every sentence points somewhere except at the families who ate the loaves.
+
+---
+
+<a name="l9"></a>*The tradesman's inner evil genius:* You have pushed enough. He is the mayor.
+
+*The tradesman answers in thought:* He spoke about the future. Ask about the past. Ask what he will do to repay the town.
+
+[**↑ 9**](#p9) “But what are you going to do to repay us for the past?” inquired the man who had before spoken, and who seemed to be a baker or miller. “Will you replace the grown flour we’ve still got by sound grain?”
+
+*Henchard's inner voice decoding the question:* Repay us for the past. Replace the grown flour with sound grain. A plain request with a number attached.
+
+---
+
+<a name="l10"></a>*Henchard's inner evil genius:* Drink water. Buy time. Do not answer directly.
+
+[**↑ 10**](#p10) Henchard’s face had become still more stern at these interruptions, and he drank from his tumbler of water as if to calm himself or gain time. Instead of vouchsafing a direct reply, he stiffly observed—
+
+*The tradesman's inner voice watching:* He drinks water to gain time. Water at a table full of wine. He knows the answer costs money.
+
+---
+
+<a name="l11"></a>*Henchard's inner evil genius:* Fifth item. The impossible riddle. If anybody can turn grown wheat into wholesome wheat I'll take it back. Nobody can. So nobody gets anything.
+
+*Henchard answers in thought:* It can't be done. True about the wheat. Nothing said about money or fresh grain.
+
+[**↑ 11**](#p11) “If anybody will tell me how to turn grown wheat into wholesome wheat I’ll take it back with pleasure. But it can’t be done.”
+
+*The tradesman's inner voice decoding the riddle:* Turn grown wheat into wholesome wheat. I did not ask him to fix the wheat. I asked him to give the bakers sound grain for the bad. He answered a question nobody asked so he could say it can't be done.
+
+---
+
+<a name="l12"></a>*Henchard's inner evil genius:* Sit down. The menu is finished. Silence closes the matter.
+
+[**↑ 12**](#p12) Henchard was not to be drawn again. Having said this, he sat down.
+
+*Henchard's inner voice afterward:* Not to be drawn again. I sat down and the dinner went on. The bakers have sacks of bad flour and the poor have nothing better to buy.
+
+---
+
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**The evil genius menu of excuses under a bright light:**
+
+Henchard serves five excuses in a row and each one slides the talk away from the hungry people who ate his bad bread. He says he was taken in too which places him among the victims. He calls the trouble an accident of a large business which makes it nobody's choice. He blames the weather which makes it nature's fault. He promises a manager which moves the talk into the future. Then he answers a question nobody asked. The tradesman asked for sound grain to replace the bad flour. Henchard says nobody can turn grown wheat back into good wheat which is true and beside the point. The riddle lets him refuse repayment while sounding like a man stating a law of nature. The poor folk who had to eat the bread whether or no never get mentioned again.
+
+**The evil genius's what-ifs answered:**
+
+*Henchard's inner evil genius:* What if replacing all the bad flour would ruin you?
+
+*Henchard answers:* I sit at the head of a banquet table and I am the biggest corn dealer in the region. I can replace the flour over months and take a smaller profit this season. A smaller profit leaves me fed and housed and leaves the town's poor with bread they can digest.
+
+*Henchard's inner evil genius:* What if admitting fault opens the door to every complaint?
+
+*Henchard answers:* A town that knows I repay honest losses trusts my wheat more. Trust brings more trade than a reputation for riddles.
+
+*Henchard's inner evil genius:* What if the weather really was to blame?
+
+*Henchard answers:* The weather sprouted the wheat. I chose to sell sprouted wheat to bakers who fed the poor. The weather did not choose the sale.
+
+**The bad actor keeps chiming in:**
+
+*A bad actor who ranks money above people:* Every business has bad seasons. You can't expect businesses to eat every loss.
+
+*The answer:* Nobody needs to take Henchard's own dinner or house. A town fund paid into by the corn dealers in good years can replace bad flour in bad years so the bakers keep baking and the poor keep eating and no single dealer carries a ruinous loss.
+
+*The bad actor:* So you want everyone guaranteed good bread no matter what happens to the harvest? That's not sustainable.
+
+*The answer:* People who eat sour bread get sick and miss work and grow weaker and the town loses their labor. Guaranteeing sound bread through shared stores of grain costs less than the illness and the lost work that follow bad bread.
+
+*The bad actor:* He promised a better manager. What more do you want?
+
+*The answer:* A promise about next season leaves the families who ate last season's bread with nothing. Fixing the future and repaying the past are two separate debts and a powerful person can pay both.
+
+*The bad actor:* It can't be done. He said so.
+
+*The answer:* Turning grown wheat into good wheat can't be done. Giving bakers good grain in exchange for bad grain can be done by any corn dealer with a full barn. The riddle swaps the possible thing for the impossible thing so that refusal sounds like science.
+
+**A gentler route rehearsed:**
+
+The voice at the low end of the table asks about the bad bread.
+
+*Henchard's inner evil genius:* I was taken in too.
+
+*Henchard answers in thought:* I was taken in. The people who ate the bread were taken in by me. Start there.
+
+"The wheat I sold was bad and the poor of this town ate it because they had nothing else. I will replace every sack of grown flour the bakers hold with sound grain from my barns starting tomorrow. And I will give a week of free loaves at the market to any family who ate the bad bread."
+
+*The tradesman's inner voice decoding the line:* Starting tomorrow. He answered the question I asked.
+
+*Henchard's inner voice afterward:* The table went quiet and then applauded. The street outside applauded loudest.
+
+**A crossover with Mr. Thornton from North and South:**
+
+Mr. Thornton the mill owner who told Margaret Hale he only states the fact visits Casterbridge to buy grain from Henchard.
+
+*Thornton's inner evil genius:* Talk about prices and leave.
+
+*Thornton answers in thought:* I hear his bread made the town sick. Ask what he said when they asked him about it.
+
+Henchard says "I told them I was taken in too and the weather was bad and the business too large. Then I said nobody can turn grown wheat into wholesome wheat."
+
+Thornton says "I once told a young woman I only state the fact and had an appointment at eight. She told me I had immense power over my workers whether I used it or not."
+
+*Henchard's inner voice decoding the line:* Immense power whether I use it or not. My barns are full tonight.
+
+**A text exchange:**
+
+A woman texts her neighbor about their building.
+
+Her: Landlord finally answered about the mold in the girls' room. Said it's because of the wet spring and he's "hiring a new property management company" next quarter.
+
+Neighbor: And what about the doctor bills from your daughter's asthma?
+
+*Her inner evil genius:* Take the new company and be grateful.
+
+*Her answer in thought:* My daughter has used her inhaler four times this week.
+
+Her: Wrote back asking him to pay for a mold remediation crew this week and to cover the urgent care visit. Said the new company can handle the next problem. This one is already in her lungs.
+
+*The neighbor's inner voice decoding the line:* Already in her lungs. She pulled the talk back from next quarter to her daughter's breath.
+
+**What the evil genius menu of excuses cost:**
+
+The town's trust in Henchard began to crack that night. He hired a young Scotsman named Donald Farfrae who knew a method for improving grown wheat and then grew jealous of him and drove him away and lost his business and his place and his family one by one. The poor folk who ate the bad bread disappear from the story because nobody at the banquet looked at them again.
+
+**Closing image:**
+
+A heavy man at the head of a long table full of wine glasses drinking from a tumbler of water while faces in the dark street below an open window wait for him to say a word about the bread.
 
 
 ---

@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-19",
- "file_count": 3906,
- "total_bytes": 479180234,
+ "file_count": 3916,
+ "total_bytes": 479387401,
  "files": [
   {
    "path": ".gitignore",
@@ -125,6 +125,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-comment-reflections/words-not-eyebrows.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/00-All Smiles Until the Money Runs Out - Velvet Ropes Turnstiles and the Speed of Coercion.md",
+   "title": "00-All Smiles Until the Money Runs Out: Velvet Ropes, Turnstiles, and the Speed of Coercion",
+   "bytes": 16954,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-All%20Smiles%20Until%20the%20Money%20Runs%20Out%20-%20Velvet%20Ropes%20Turnstiles%20and%20the%20Speed%20of%20Coercion.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-All%20Smiles%20Until%20the%20Money%20Runs%20Out%20-%20Velvet%20Ropes%20Turnstiles%20and%20the%20Speed%20of%20Coercion.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/00-Mega Deep Dive on Money as the God of Death.md",
    "title": "Mega Deep Dive: Money as the God of Death",
    "bytes": 15741,
@@ -168,6 +177,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-The%20Paper-Money%20Smile%20Switch%20and%20the%20Instant%20Bucket%20of%20Discard.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-The%20Paper-Money%20Smile%20Switch%20and%20the%20Instant%20Bucket%20of%20Discard.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register.md",
+   "title": "00-When the Mask Drops: Doubling, Tripling, and Quadrupling Down at the Register",
+   "bytes": 12138,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md",
@@ -217,7 +235,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 25113,
+   "bytes": 25265,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -226,7 +244,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
    "title": "General Reflections",
-   "bytes": 10903,
+   "bytes": 11249,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
@@ -361,7 +379,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-here-when-you-didnt-like-me.md",
    "title": "I Was Here When You Didn’t Like Me",
-   "bytes": 35228,
+   "bytes": 35362,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-here-when-you-didnt-like-me.md",
@@ -375,6 +393,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-talking-to-you.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-talking-to-you.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-pay-for-it.md",
+   "title": "If I Pay for It, What Will Your Objection Be Then?",
+   "bytes": 36048,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-pay-for-it.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-pay-for-it.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-you-find-the-same-lesson-twice.md",
@@ -1576,7 +1603,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 691250,
+   "bytes": 693474,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -1797,6 +1824,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/a-little-princess-as-poor-as-a-beggar.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/a-little-princess-as-poor-as-a-beggar.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/a-little-princess-dont-you-intend-to-thank-me.md",
+   "title": "Don't you intend to thank me",
+   "bytes": 24313,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/a-little-princess-dont-you-intend-to-thank-me.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/a-little-princess-dont-you-intend-to-thank-me.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/a-little-princess-menny-hapy-returns.md",
@@ -2926,7 +2962,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 480257,
+   "bytes": 481907,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
@@ -3655,7 +3691,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/README.md",
    "title": "General reflections:",
-   "bytes": 2765,
+   "bytes": 3252,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/README.md",
@@ -3732,6 +3768,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/what-the-deep-dives-might-do-for-models-and-readers.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/what-the-deep-dives-might-do-for-models-and-readers.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/when-the-mask-slips-off-at-the-register.md",
+   "title": "When the mask slips off at the register",
+   "bytes": 14484,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/when-the-mask-slips-off-at-the-register.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/when-the-mask-slips-off-at-the-register.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/getting-food-fast-when-money-runs-out.md",
@@ -4366,7 +4411,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 380630,
+   "bytes": 382854,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -5572,7 +5617,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 246112,
+   "bytes": 247619,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -5804,6 +5849,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/men-losing-close-friends.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-a-little-hasty-you-know.md",
+   "title": "A little hasty you know",
+   "bytes": 17776,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-a-little-hasty-you-know.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-a-little-hasty-you-know.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-a-pledge-to-do-i-know-not-what.md",
    "title": "A pledge to do I know not what",
    "bytes": 49952,
@@ -5874,6 +5928,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-look-up-nicholas.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-look-up-nicholas.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-my-good-fellow-youre-drunk-you-know.md",
+   "title": "My good fellow you're drunk you know",
+   "bytes": 24812,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-my-good-fellow-youre-drunk-you-know.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-my-good-fellow-youre-drunk-you-know.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-not-because-there-is-no-one-to-believe-in-you.md",
@@ -6090,6 +6153,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-hushed-up-to-sleep-by-its-mothers-lullaby.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-hushed-up-to-sleep-by-its-mothers-lullaby.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-i-only-state-the-fact.md",
+   "title": "I only state the fact",
+   "bytes": 24703,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-i-only-state-the-fact.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-i-only-state-the-fact.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-i-told-a-lie.md",
@@ -7217,6 +7289,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-creatures-emotional-family-after-the-cottage.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-evil-genius-menu-of-excuses-in-five-scenes.md",
+   "title": "The evil genius menu of excuses in five scenes",
+   "bytes": 8651,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-evil-genius-menu-of-excuses-in-five-scenes.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-evil-genius-menu-of-excuses-in-five-scenes.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-fortress-lifestyle-and-the-voice-that-wont-shut-up.md",
    "title": "The fortress lifestyle and the voice that won't shut up",
    "bytes": 9904,
@@ -7467,6 +7548,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-i-dont-drink-now.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-i-dont-drink-now.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-it-cant-be-done.md",
+   "title": "It can't be done",
+   "bytes": 18564,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-it-cant-be-done.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-it-cant-be-done.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-save-a-little-room-for-me.md",
