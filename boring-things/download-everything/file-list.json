@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-19",
- "file_count": 3846,
- "total_bytes": 477718750,
+ "file_count": 3865,
+ "total_bytes": 478037083,
  "files": [
   {
    "path": ".gitignore",
@@ -163,7 +163,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 23971,
+   "bytes": 24204,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -172,7 +172,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
    "title": "General Reflections",
-   "bytes": 9391,
+   "bytes": 9645,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
@@ -341,6 +341,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-paradox-of-filtering-out-ai-slop.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md",
+   "title": "The Prototype Has a Complaint",
+   "bytes": 7818,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-same-reader-three-decembers.md",
    "title": "The Same Reader, Three Decembers",
    "bytes": 6109,
@@ -460,7 +469,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/README.md",
    "title": "Who does the rule take care of?",
-   "bytes": 11925,
+   "bytes": 12201,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/README.md",
@@ -510,6 +519,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/two-keys-for-three-people.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/two-keys-for-three-people.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md",
+   "title": "Who Gets Paid When You Fail?",
+   "bytes": 32389,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
@@ -1162,7 +1180,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/README.md",
    "title": "Legal sources",
-   "bytes": 5060,
+   "bytes": 6985,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/README.md",
@@ -1187,6 +1205,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/github-site-policy-2026/github-bullying-and-harassment.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/minnesota/282-005-2026.md",
+   "title": "Minnesota § 282.005 · Initial sale (2026)",
+   "bytes": 12973,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/minnesota/282-005-2026.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/minnesota/282-005-2026.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/minnesota/282-08-2016.md",
+   "title": "Minnesota § 282.08 · Distribution (2016)",
+   "bytes": 3027,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/minnesota/282-08-2016.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/minnesota/282-08-2016.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md",
    "title": "FCI McKean · Meals and cleanup",
    "bytes": 2407,
@@ -1194,6 +1230,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/us-cfpb/regions-bank-2022.md",
+   "title": "Regions Bank · CFPB consent order (2022)",
+   "bytes": 42953,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfpb/regions-bank-2022.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfpb/regions-bank-2022.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/24-cfr-576.102.md",
@@ -1259,6 +1304,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/7-cfr-273.14.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/11-usc-523.md",
+   "title": "11 U.S.C. § 523 · Exceptions to discharge in bankruptcy",
+   "bytes": 17068,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/11-usc-523.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/11-usc-523.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/18-usc-3621.md",
    "title": "18 U.S.C. § 3621 · Imprisonment of a convicted person",
    "bytes": 19921,
@@ -1268,6 +1322,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/18-usc-3621.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/18-usc-981.md",
+   "title": "18 U.S.C. § 981 · Civil forfeiture",
+   "bytes": 32337,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/18-usc-981.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/18-usc-981.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/18-usc-983.md",
+   "title": "18 U.S.C. § 983 · General rules for civil forfeiture proceedings",
+   "bytes": 30929,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/18-usc-983.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/18-usc-983.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/23-usc-159.md",
    "title": "23 U.S.C. § 159 · Revocation or suspension of drivers licenses of individuals convicted of drug offenses",
    "bytes": 6386,
@@ -1275,6 +1347,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/23-usc-159.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/23-usc-159.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/26-usc-1014.md",
+   "title": "26 U.S.C. § 1014 · Basis of property acquired from a decedent (step-up in basis)",
+   "bytes": 11662,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/26-usc-1014.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/26-usc-1014.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/28-usc-1915.md",
+   "title": "28 U.S.C. § 1915 · Proceedings in forma pauperis (court fees for people who cannot pay)",
+   "bytes": 8444,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/28-usc-1915.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/28-usc-1915.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/42-usc-1395dd.md",
@@ -1313,6 +1403,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/7-usc-2015.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/us-constitution/amendment-13.md",
+   "title": "United States Constitution · Thirteenth Amendment (1865)",
+   "bytes": 1132,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-constitution/amendment-13.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-constitution/amendment-13.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/us-supreme-court/grants-pass-v-johnson-2024.md",
    "title": "City of Grants Pass v. Johnson · 603 U.S. 520 (2024) · Supreme Court opinion",
    "bytes": 170254,
@@ -1322,9 +1421,18 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-supreme-court/grants-pass-v-johnson-2024.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/us-supreme-court/tyler-v-hennepin-county-2023.md",
+   "title": "Tyler v. Hennepin County · Slip opinion (2023)",
+   "bytes": 40140,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-supreme-court/tyler-v-hennepin-county-2023.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-supreme-court/tyler-v-hennepin-county-2023.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 679276,
+   "bytes": 681147,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -3385,7 +3493,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/README.md",
    "title": "General reflections:",
-   "bytes": 2025,
+   "bytes": 2359,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/README.md",
@@ -3399,6 +3507,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/a-gift-that-lands-years-later.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/a-gift-that-lands-years-later.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/a-living-person-is-the-proof.md",
+   "title": "A living person is the proof",
+   "bytes": 5998,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/a-living-person-is-the-proof.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/a-living-person-is-the-proof.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/a-page-that-remembers-for-the-reader.md",
@@ -4051,7 +4168,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 370630,
+   "bytes": 372501,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -4618,11 +4735,29 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/README.md",
    "title": "Legal reflections by Opus 5.5",
-   "bytes": 6494,
+   "bytes": 8360,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/README.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/civil-asset-forfeiture.md",
+   "title": "Civil asset forfeiture",
+   "bytes": 12629,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/civil-asset-forfeiture.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/civil-asset-forfeiture.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/con-artist-logic-in-the-law.md",
+   "title": "Con artist logic in the law",
+   "bytes": 7189,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/con-artist-logic-in-the-law.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/con-artist-logic-in-the-law.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/drug-conviction-license-suspension.md",
@@ -4679,6 +4814,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/grants-pass-camping-ordinance.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/prisoner-court-filing-fees.md",
+   "title": "Court filing fees for people in prison",
+   "bytes": 11459,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/prisoner-court-filing-fees.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/prisoner-court-filing-fees.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/public-housing-one-strike-lease.md",
    "title": "The public housing one-strike lease clause",
    "bytes": 10211,
@@ -4695,6 +4839,33 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/snap-three-month-time-limit.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/snap-three-month-time-limit.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/step-up-in-basis-at-death.md",
+   "title": "The step-up in basis at death",
+   "bytes": 9826,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/step-up-in-basis-at-death.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/step-up-in-basis-at-death.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/student-loans-in-bankruptcy.md",
+   "title": "Student loans in bankruptcy",
+   "bytes": 10465,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/student-loans-in-bankruptcy.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/student-loans-in-bankruptcy.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/thirteenth-amendment-punishment-clause.md",
+   "title": "The Thirteenth Amendment punishment clause",
+   "bytes": 10032,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/thirteenth-amendment-punishment-clause.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/thirteenth-amendment-punishment-clause.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-a-smile-and-a-dinner.md",
@@ -5176,7 +5347,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 240344,
+   "bytes": 241292,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -6283,7 +6454,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/recent-reflections-on-human-needs-systems-and-connection.md",
    "title": "Recent reflections: human needs, systems and connection",
-   "bytes": 18354,
+   "bytes": 18639,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/recent-reflections-on-human-needs-systems-and-connection.md",

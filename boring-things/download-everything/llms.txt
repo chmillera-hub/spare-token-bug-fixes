@@ -5,8 +5,8 @@
 ## Download everything
 
 - [Zip of the whole repository](https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip): one download that holds every file
-- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 798 pages joined into one plain text file
-- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 3846 files
+- [Every reading page in one text file](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt): 810 pages joined into one plain text file
+- [List of every file as JSON](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.json): path and title and size and direct download address for 3865 files
 - [List of direct download addresses](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/file-list.txt): one address per line
 - [Guide to nearly all the written text in Markdown parts](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one.md): lists the parts that join the reading pages and data files and public domain books for upload to a chatbot
 - Any single file: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path of the file>
@@ -48,6 +48,7 @@
 - [The First Place My No Worked](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-place-my-no-worked.md)
 - [The Literary Holodeck](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-literary-holodeck.md)
 - [The Paradox of Filtering Out AI Slop](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-paradox-of-filtering-out-ai-slop.md)
+- [The Prototype Has a Complaint](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md)
 - [The Same Reader, Three Decembers](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-same-reader-three-decembers.md)
 - [Twenty Unhinged Reactions](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-unhinged-reactions.md)
 - [We Did It, Patrick! We Saved the City!](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-did-it-patrick-we-saved-the-city.md)
@@ -67,6 +68,7 @@
 - [The middle of the visit](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-middle-of-the-visit.md)
 - [The second interview](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-second-interview.md)
 - [Two keys for three people](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/two-keys-for-three-people.md)
+- [Who Gets Paid When You Fail?](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md)
 - [Literary Deep Dives](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md)
 - [A Chance of Doing Right](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/a-chance-of-doing-right.md)
 - [A Minute with You Alone](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/a-minute-with-you-alone.md)
@@ -142,7 +144,10 @@
 - [Legal sources](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/README.md)
 - [GitHub Appeal and Reinstatement policy](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/github-site-policy-2026/github-appeal-and-reinstatement.md)
 - [GitHub Bullying and Harassment policy](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/github-site-policy-2026/github-bullying-and-harassment.md)
+- [Minnesota § 282.005 · Initial sale (2026)](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/minnesota/282-005-2026.md)
+- [Minnesota § 282.08 · Distribution (2016)](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/minnesota/282-08-2016.md)
 - [FCI McKean · Meals and cleanup](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md)
+- [Regions Bank · CFPB consent order (2022)](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfpb/regions-bank-2022.md)
 - [24 CFR § 576.102 · Emergency shelter component.](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/24-cfr-576.102.md)
 - [24 CFR § 966.4 · Lease requirements.](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/24-cfr-966.4.md)
 - [28 CFR § 540.40 · Purpose and scope.](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.40.md)
@@ -150,13 +155,20 @@
 - [28 CFR § 540.51 · Procedures.](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.51.md)
 - [7 CFR § 245.8 · Nondiscrimination practices for children eligible to receive free and reduced price meals and free milk.](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/7-cfr-245.8.md)
 - [7 CFR § 273.14 · Recertification.](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/7-cfr-273.14.md)
+- [11 U.S.C. § 523 · Exceptions to discharge in bankruptcy](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/11-usc-523.md)
 - [18 U.S.C. § 3621 · Imprisonment of a convicted person](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/18-usc-3621.md)
+- [18 U.S.C. § 981 · Civil forfeiture](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/18-usc-981.md)
+- [18 U.S.C. § 983 · General rules for civil forfeiture proceedings](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/18-usc-983.md)
 - [23 U.S.C. § 159 · Revocation or suspension of drivers licenses of individuals convicted of drug offenses](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/23-usc-159.md)
+- [26 U.S.C. § 1014 · Basis of property acquired from a decedent (step-up in basis)](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/26-usc-1014.md)
+- [28 U.S.C. § 1915 · Proceedings in forma pauperis (court fees for people who cannot pay)](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/28-usc-1915.md)
 - [42 U.S.C. § 1395dd · Examination and treatment for emergency medical conditions and women in labor (EMTALA)](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/42-usc-1395dd.md)
 - [42 U.S.C. § 1437d · Contract provisions and requirements for public housing](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/42-usc-1437d.md)
 - [42 U.S.C. § 3604 · Discrimination in the sale or rental of housing (Fair Housing Act)](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/42-usc-3604.md)
 - [7 U.S.C. § 2015 · Conditions of participation in SNAP](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/7-usc-2015.md)
+- [United States Constitution · Thirteenth Amendment (1865)](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-constitution/amendment-13.md)
 - [City of Grants Pass v. Johnson · 603 U.S. 520 (2024) · Supreme Court opinion](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-supreme-court/grants-pass-v-johnson-2024.md)
+- [Tyler v. Hennepin County · Slip opinion (2023)](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-supreme-court/tyler-v-hennepin-county-2023.md)
 - [Opus 5.5](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md)
 - [General reflections:](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/README.md)
 - [Index of the AI research library](https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md)

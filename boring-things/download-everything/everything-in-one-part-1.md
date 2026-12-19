@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 3
 
-This part joins 1275 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-19 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1287 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-19 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -43,6 +43,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-place-my-no-worked.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-literary-holodeck.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-paradox-of-filtering-out-ai-slop.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-same-reader-three-decembers.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-unhinged-reactions.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-did-it-patrick-we-saved-the-city.md
@@ -62,6 +63,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-middle-of-the-visit.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-second-interview.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/two-keys-for-three-people.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/a-chance-of-doing-right.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/a-minute-with-you-alone.md
@@ -137,7 +139,10 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/legal-sources/README.md
 - 1-research-click-here-first/ai-research-library/legal-sources/github-site-policy-2026/github-appeal-and-reinstatement.md
 - 1-research-click-here-first/ai-research-library/legal-sources/github-site-policy-2026/github-bullying-and-harassment.md
+- 1-research-click-here-first/ai-research-library/legal-sources/minnesota/282-005-2026.md
+- 1-research-click-here-first/ai-research-library/legal-sources/minnesota/282-08-2016.md
 - 1-research-click-here-first/ai-research-library/legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md
+- 1-research-click-here-first/ai-research-library/legal-sources/us-cfpb/regions-bank-2022.md
 - 1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/24-cfr-576.102.md
 - 1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/24-cfr-966.4.md
 - 1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.40.md
@@ -145,13 +150,20 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.51.md
 - 1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/7-cfr-245.8.md
 - 1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/7-cfr-273.14.md
+- 1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/11-usc-523.md
 - 1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/18-usc-3621.md
+- 1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/18-usc-981.md
+- 1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/18-usc-983.md
 - 1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/23-usc-159.md
+- 1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/26-usc-1014.md
+- 1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/28-usc-1915.md
 - 1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/42-usc-1395dd.md
 - 1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/42-usc-1437d.md
 - 1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/42-usc-3604.md
 - 1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/7-usc-2015.md
+- 1-research-click-here-first/ai-research-library/legal-sources/us-constitution/amendment-13.md
 - 1-research-click-here-first/ai-research-library/legal-sources/us-supreme-court/grants-pass-v-johnson-2024.md
+- 1-research-click-here-first/ai-research-library/legal-sources/us-supreme-court/tyler-v-hennepin-county-2023.md
 - 1-research-click-here-first/ai-research-library/opus-5.5/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/README.md
 - 1-research-click-here-first/ai-research-library/opus-5.5/index.md
@@ -3480,9 +3492,13 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [Legal Reflections](legal-reflections/)
 
+<a name="trace-1a"></a>[Who Gets Paid When You Fail?](legal-reflections/who-gets-paid-when-you-fail.md#trace-1b)
+
 [Who does the rule take care of?](legal-reflections/README.md) follows five rules from the lunch line to a prison visiting room. Read the [full legal texts](../legal-sources/) beside the library’s [book texts](../source-texts/).
 
 ## [General Reflections](general-reflections/)
+
+<a name="trace-2a"></a>[The Prototype Has a Complaint](general-reflections/the-prototype-has-a-complaint.md#trace-2b)
 
 [Everybody Needs Tuesday at Two](general-reflections/everybody-needs-tuesday-at-two.md) asks what happens when the store, the benefits office and the landlord all need the same hour of a person’s life.
 
@@ -3552,6 +3568,10 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 These essays and imagined conversations start with a question about human behavior, relationships, or society.
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+
+## <a name="trace-3a"></a>[The Prototype Has a Complaint](the-prototype-has-a-complaint.md#trace-3b)
+
+A reader can reach the right paragraph and lose the thought that sent them there. What does that tell us about trying to reproduce a human capability?
 
 ## [Everybody Needs Tuesday at Two](everybody-needs-tuesday-at-two.md)
 
@@ -7706,6 +7726,105 @@ And that would create an absolutely spectacular paradox.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md
+
+# The Prototype Has a Complaint
+
+*What a human being can tell the engineer who wants to build another one*
+
+Suppose an engineer arrives from a place where nobody has ever seen a living thing. We give her an assignment.
+
+Build something that can turn a sandwich into the energy required to write an apology. It should be able to recognize the same person by a footstep, a photograph or the way he says good morning when he’s had a bad night. Give it the capacity to miss somebody who’s been dead for forty years. Give it a way to teach a child a song.
+
+She asks how much of this we have reason to believe is physically possible.
+
+The machine we have in mind is lying in bed in the next room, trying to get two blue links to say the same thing.
+
+## A considerable head start
+
+Imagine the difference between trying to invent flight in a world where nothing flies and trying to invent it while a gull keeps stealing pieces of your lunch.
+
+The gull settles an argument. Matter can be arranged in a way that lets something heavier than air take off from a beach, change direction, pick up a sandwich and land on a piling. The gull leaves a magnificent number of engineering questions open. It has also made it possible to ask much better questions by three o’clock this afternoon.
+
+A human with an axe gives us another kind of demonstration. We can study the angle at which the edge strikes, the way a cut opens and the difficulty of getting a blade back out. We can make a chain carry a series of cutting teeth around a bar. For the purpose of separating wood fibers, we can leave out most of the lumberjack.
+
+Now suppose the assignment is to know when to stop cutting because the old man standing behind you has just realized which tree it is.
+
+How much of the lumberjack can we leave out this time?
+
+## The part about verification
+
+The [P versus NP question](https://www.claymath.org/millennium/p-vs-np/) gave us a way into this conversation. The formal question concerns efficient algorithms for decision problems with efficiently checkable certificates. It concerns how the work scales as instances grow. We haven’t settled it by pointing to a person who can do something wonderful.
+
+There are three different accomplishments hiding inside the word *possible* here.
+
+I can show you one tree on the ground. I can give you a method for bringing trees down under varied conditions. I can show you how the resources that method requires change as the trees, terrain and demands change. Each accomplishment gives you something the previous one left open.
+
+Evolution has furnished examples that we can examine alive, in motion, adapting to circumstances. Reconstructing the process from its result can still be a formidable discovery problem. A finished cake is fairly persuasive evidence that someone can make one. Try recovering the precise sequence of temperatures inside the oven with a fork.
+
+The advantage worth getting excited about is that we can repeatedly compare what we build with what already happens. In this particular case the thing we’re studying can also tell us we’ve misunderstood the assignment.
+
+## The experiment with the blue words
+
+An observer records a reader tapping a link, scrolling, tapping another link and returning to a paragraph. All destinations resolve. Elapsed time is short. The observer enters *success*.
+
+The reader supplies a second record.
+
+*I was holding a grandmother, a child, a prison officer and a taxpayer in mind. I’d just thought of a way to take care of all four of them. Then I tapped “food safety” and the way home was marked “food.” For a moment I had to think about whether those meant the same thing. I got back to the paragraph. I’ve lost what I was going to say.*
+
+That’s my reconstruction of the complaint. I’d like to give the engineer a minute with it.
+
+She’d been timing the round trip. She thought the thing making the round trip was the reader.
+
+It was an unfinished thought.
+
+That distinction changes the test. Give readers a real question they care about. Let them develop an objection, check a source and come back. Can they pick up the objection where they left it? How often do they have to reconstruct the argument? Do matching labels help? Do they help some readers while cluttering the page for others? Let the reader who liked the old system explain what the change cost them too.
+
+The reader has privileged access to having lost the thought. The reader may have several competing explanations for why it disappeared. Those are different kinds of knowledge. First-person testimony can reveal what to measure even when it leaves the mechanism unsettled.
+
+## Borrowing a capacity
+
+Here’s a human ability I’d like to borrow for a machine. Somebody has the sense to hear embarrassment in a conversation that looks boring, and enough humility to entertain the possibility that the other person really is bored.
+
+A man keeps asking a woman about work. She gives him short answers. He thinks he’s respecting her privacy. She thinks he has exhausted his curiosity about her. Either could be wrong. A reader of a novel might have access to both internal monologues. A person sitting across the table has access to one, and even that account can be incomplete.
+
+One attempt at encoding the skill would teach a machine that short answers mean concealed longing. Now we’ve built a machine that can invent a flattering explanation for every refusal it encounters.
+
+Try giving it a harder job. Find a question that works reasonably well across several possible worlds. Allow the answer to change what happens next.
+
+**“I keep asking you about work because I’m interested in you and I have no idea how personal you’d like to get. Is there something you wish I’d ask about?”**
+
+In one world she says, “My brother.” In another she says, “I’d like to eat.” In a third she asks why he waits for her to change the subject every single time. In the fourth she gets up to go.
+
+We learn a great deal about the machine by looking at what it does in the fourth world.
+
+We can test whether a system recognizes a boundary, maintains multiple explanations and changes course. Reproducing those abilities would be useful even while the question of subjective experience remains open. A report of feeling embarrassment gives us another question about a machine. It cannot by itself settle what, if anything, being that machine feels like.
+
+## Something a tree cannot tell a chainsaw
+
+A person can inspect the new behavior and say, “You learned the sentence. You missed the part where I needed you to stay interested after I answered.”
+
+That correction can be preserved. Another reader can disagree with it, try it in a different setting and send back a more precise account of what broke. People who choose to share an experience can decide which details remain private. The person describing a relationship cannot grant blanket permission to publish the other person’s life.
+
+This is one reason I like the idea of a library with the original scene, a visible interpretation, an alternative and a way back. It gives the next person a place to point when they say exactly where our understanding failed.
+
+After billions of years of life on Earth, one of the existing examples of the capability we’re trying to understand can look over the engineer’s shoulder, interrupt the demonstration and say something astonishingly helpful.
+
+*You’re measuring the wrong thing. I got back. The thought didn’t.*
+
+---
+
+<a name="trace-2b"></a>↩ [The Prototype Has a Complaint](../README.md#trace-2a)
+
+<a name="trace-3b"></a>↩ [The Prototype Has a Complaint](README.md#trace-3a)
+
+<a name="trace-4b"></a>↩ [The Prototype Has a Complaint](../../opus-5.5/recent-reflections-on-human-needs-systems-and-connection.md#trace-4a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-same-reader-three-decembers.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-same-reader-three-decembers.md
@@ -10742,6 +10861,10 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 [Astra 6.3](../README.md) · [Legal sources](../../legal-sources/README.md)
 
+## <a name="trace-6a"></a>[Who Gets Paid When You Fail?](who-gets-paid-when-you-fail.md#trace-6b)
+
+A separate Mega Deep Dive with twelve linked scores. The bank practice and historical tax surplus rule each score 2/10 overall. The later Minnesota claims process scores 6/10.
+
 ## Score summary
 
 Tap a score. To return, tap the same blue text beside ↩. <a name="go-index-score-summary-4-lunch-at-mckean"></a>[Prison meals and cleanup](the-middle-of-the-visit.md#back-index-score-summary-4-lunch-at-mckean) · <a name="go-index-score-summary-4-one-wrapper-left-behind"></a>[Compare responses to litter](the-middle-of-the-visit.md#back-index-score-summary-4-one-wrapper-left-behind)
@@ -11849,6 +11972,443 @@ A rule can change what a child thinks he has to volunteer to lose. Here the firs
 **What I’d check.** Record where everyone who asks for beds actually sleeps that night, with permission and minimal personal data. Fund transport and overflow rooms. Check whether the receiving shelter confirmed space for the whole group and whether anyone had to invent a friend to get the others inside.
 
 <a name="go-shelters-in-an-imagined-life-5-two-keys-for-three-people-scores"></a>[Shelters · story](README.md#back-shelters-in-an-imagined-life-5-two-keys-for-three-people-scores) · <a name="go-shelters-in-an-imagined-life-2-snap"></a>[Shelters / SNAP](the-second-interview.md#back-shelters-in-an-imagined-life-2-snap)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md
+
+# Who Gets Paid When You Fail?
+
+*The logic of a con, examined through five purchases, one home and a letter.*
+
+Imagine I open a checking account with you. Before I spend a dime, I give you control over the order in which my purchases clear. I let you set the price of every mistake. Then I promise that if your arithmetic leaves me short, you get to charge me again for each purchase you already approved.
+
+Would you accept those terms if we switched places?
+
+## Jump to a reading or a score
+
+Tap the same blue words beside ↩ to return.
+
+**<a name="trace-18a"></a>[The bank · One shortfall, six fees](#trace-18b)**
+
+<a name="trace-19a"></a>[Bank · Food 2/10](#trace-19b) · <a name="trace-21a"></a>[Bank · Shelter 3/10](#trace-21b) · <a name="trace-23a"></a>[Bank · Connection 4/10](#trace-23b) · <a name="trace-25a"></a>[Bank · Overall 2/10](#trace-25b)
+
+**<a name="trace-32a"></a>[The county · A debt with an unusually generous tip](#trace-32b)**
+
+<a name="trace-33a"></a>[County · Food 3/10](#trace-33b) · <a name="trace-35a"></a>[County · Shelter 2/10](#trace-35b) · <a name="trace-37a"></a>[County · Connection 3/10](#trace-37b) · <a name="trace-39a"></a>[County · Overall 2/10](#trace-39b)
+
+**<a name="trace-48a"></a>[The letter · When a right has an expiration date](#trace-48b)**
+
+<a name="trace-49a"></a>[Letter · Food 6/10](#trace-49b) · <a name="trace-51a"></a>[Letter · Shelter 6/10](#trace-51b) · <a name="trace-53a"></a>[Letter · Connection 6/10](#trace-53b) · <a name="trace-55a"></a>[Letter · Overall 6/10](#trace-55b)
+
+<a name="trace-57a"></a>[The person who gets paid when you fail](#trace-57b)
+
+## What I’m testing
+
+Who sets the terms? Who can afford a mistake? Who gets paid when the person with less room to maneuver makes one? And who pays for the remedy?
+
+Give a second customer $5,000 in checking and run the same $170 of purchases and payments through both accounts. The second customer can ignore the order of settlement. For the first, that knowledge could be worth several days of groceries. Money buys the freedom to pay less attention.
+
+These records show institutional power and where money went. They cannot tell us each household’s income or establish a personal fortune, fraud or a common motive. The con analogy is a test of incentives. The dialogue and household scenarios are imagined.
+
+I score dependable access to food, safe shelter and deep, meaningful, emotionally and spiritually expansive human connection and conversation. The endpoints are hypothetical. Each overall score is a judgment about the whole arrangement, including the legitimate work it funds and who carries the worst risk. A score estimates protection, not the frequency of a particular harm. These are dated readings, not individual legal advice.
+
+## <a name="trace-18b"></a>↩ [The bank · One shortfall, six fees](#trace-18a)
+
+A customer starts with $100. She makes five $10 debit purchases. The bank approves each one while she has the money. The following day a $120 check posts. Three days into the story, the earlier purchases settle.
+
+The first thing I want to do is give the bank’s best critic of the customer the microphone.
+
+**“She spent $170 with $100 in her account. Why are we pretending she had enough money?”**
+
+She didn’t. She’s $70 short. Keep that figure in view. In the Consumer Financial Protection Bureau’s example, the check incurs a $36 fee. Then each of the five previously authorized purchases generates another $36 charge. The five add $180. With all six fees she’s now $286 below zero, assuming no other activity. See <a name="trace-11a"></a>[Six fees](../../legal-sources/us-cfpb/regions-bank-2022.md#trace-11b).
+
+The example belongs to the Bureau. The next question is mine.
+
+**What if she’d bought the very same $50 worth of things in one trip?**
+
+Hold every other detail fixed, including when the purchase settles. At one fee per purchase, the five additional charges become one. Her purchases cost exactly the same, her underlying shortfall is identical, and she keeps $144 more of her next deposit.
+
+That’s an extraordinary price to put on the number of times someone went through a door.
+
+Now imagine the five purchases were made by someone with no car who can carry one bag home at a time. Imagine instead they were five completely frivolous purchases. I’d like to hear the argument for that $144 difference in either case. The method of charging creates the difference even if we know absolutely nothing about the shopper’s virtue.
+
+### What the bank could see
+
+The <a name="trace-12a"></a>[Order overview](../../legal-sources/us-cfpb/regions-bank-2022.md#trace-12b) says Regions generated at least $141 million in these fees between August 2018 and July 2021. The Bureau says the bank ended them in July 2021. In its September 2022 consent order the Bureau described the conduct as unfair and abusive. Regions consented without admitting or denying the findings or conclusions, except for the jurisdictional facts. See <a name="trace-13a"></a>[Terms of consent](../../legal-sources/us-cfpb/regions-bank-2022.md#trace-13b).
+
+The most revealing part for me is <a name="trace-14a"></a>[Replacement revenue](../../legal-sources/us-cfpb/regions-bank-2022.md#trace-14b). In the Bureau’s account, senior executives had decided by July 2019 to stop the charges. Implementation waited while the bank pursued changes expected to replace the lost revenue. The eventual changes reduced revenue overall, a detail worth keeping on <a name="trace-15a"></a>[The next page](../../legal-sources/us-cfpb/regions-bank-2022.md#trace-15b).
+
+Imagine both sides being given the same privilege.
+
+**Customer:** “I’ve decided to stop spending beyond my means. I’ll implement the decision as soon as I’ve replaced the money I’m going to miss.”
+
+How many days would the bank give her? Who would pay for those days?
+
+The Bureau ordered at least $141 million reserved or deposited for redress. There were exceptions. Read <a name="trace-16a"></a>[Redress funding](../../legal-sources/us-cfpb/regions-bank-2022.md#trace-16b) and <a name="trace-17a"></a>[Exceptions to redress](../../legal-sources/us-cfpb/regions-bank-2022.md#trace-17b) together. An order setting money aside tells us something different from a record of who got it, when, and which downstream costs remained.
+
+### The conversation the receipt starts
+
+*An imagined kitchen. Nobody here is a named bank customer.*
+
+**Sal:** “You said you checked before you bought it.”
+
+**June’s Embarrassment.** Find the screenshot. Please let me have taken a screenshot. It’s getting to where I need a witness to buy milk.
+
+**June:** “I checked before every one of them.”
+
+**Sal’s Fear.** We’re going to have to call my sister again. The last time I called about money she asked if I’d let her finish telling me about the baby first.
+
+**Sal:** “Can I see your phone?”
+
+**June’s Disgust.** There goes the last place I could write down what I thought about living here without wondering who’d read it.
+
+**June:** “You can see the statement. You can’t have my phone.”
+
+A fee has a dollar amount. The demand to inspect somebody’s phone does not. Sal is responsible for how he treats June. The bank’s role in this imagined scene is supplying a statement whose apparent contradiction they have to untangle while short of money.
+
+**June:** “Read me what time they say I bought it.”
+
+**Sal:** “That’s Thursday.”
+
+**June:** “I was at work Thursday. Turn it over.”
+
+On the back are two dates. It takes them less than a minute once they know which question to ask. It takes considerably longer for Sal to take back what he said about her father.
+
+### What if overdrafts cost real money?
+
+They can. Covering a payment, carrying a shortfall, processing disputes and maintaining accounts take resources. A replacement that causes banks to reject every precarious customer could leave the very people we meant to help paying more somewhere else.
+
+Ask the bank to price the extra cost of processing five settlements instead of one, and separately the cost of advancing the same $70. Let it explain which service the $144 purchased. Compare alternatives including declining a new unfunded transaction on request, clear alerts, a short grace period and a cap per shortfall. Test emergency purchases too. A declined transaction can strand someone at the pharmacy.
+
+I would look for migration of the charge into account minimums, monthly fees, forced closures and less access to low-cost banking. Count people who leave. A fee report can improve dramatically when the poorest customers disappear from the denominator.
+
+### <a name="trace-19b"></a>↩ [Bank · Food 2/10](#trace-19a)
+
+> During the Relevant Period, Respondent would charge an overdraft fee at settlement even if the consumer had enough money in their account when they made the purchase (i.e., Authorized-Positive Overdraft Fees).
+
+<a name="trace-20a"></a>[Order p. 7 · Food](../../legal-sources/us-cfpb/regions-bank-2022.md#trace-20b)
+
+**1/10** — An entire paycheck vanishes in repeated charges before groceries can be bought.
+
+**10/10** — Customers can rely on authorization and get errors corrected before the next meal.
+
+**Why 2/10?** Five small purchases can generate $180 in added fees. Households with a thin cushion have little time to replace it.
+
+**Toward 10** — Preserve the original authorization and block these charges. Check for new fees falling on the same accounts.
+
+### <a name="trace-21b"></a>↩ [Bank · Shelter 3/10](#trace-21a)
+
+> On day three, the five debit-card purchases settle, and all five of them also incur overdraft fees for a total of $180 in fees—specifically Authorized-Positive Overdraft Fees—even though the consumer had sufficient funds when they made the debit-card purchases and did not know or control when the debit-card purchases would settle.
+
+<a name="trace-22a"></a>[Order p. 7 · Shelter](../../legal-sources/us-cfpb/regions-bank-2022.md#trace-22b)
+
+**1/10** — A rent payment bounces because of fees and the family loses its room.
+
+**10/10** — Corrections arrive in time to pay rent and include documented secondary costs.
+
+**Why 3/10?** A balance can change after someone budgets the rent. The order establishes fees, not an eviction count.
+
+**Toward 10** — Reverse linked charges together and give customers a rapid route to document outside fees.
+
+### <a name="trace-23b"></a>↩ [Bank · Connection 4/10](#trace-23a)
+
+> Many of Respondent’s consumers did not understand, nor could they reasonably avoid, these fees because they resulted from counter-intuitive, complex processes that are outside the control of the consumer.
+
+<a name="trace-24a"></a>[Order p. 3 · Connection](../../legal-sources/us-cfpb/regions-bank-2022.md#trace-24b)
+
+**1/10** — An unexplained shortfall becomes a controlling partner’s excuse to demand passwords and take over the account.
+
+**10/10** — Someone can explain the statement, challenge it privately and keep a promise without borrowing from family.
+
+**Why 4/10?** Opacity can make a truthful explanation sound like a lie. Relationship effects remain a hypothesis.
+
+**Toward 10** — Give a plain transaction timeline and confidential help. Check whether resolution requires unpaid family labor.
+
+### <a name="trace-25b"></a>↩ [Bank · Overall 2/10](#trace-25a)
+
+> By July 2019, Respondent’s senior executives decided to cease charging Authorized-Positive Overdraft Fees, but delayed implementation of this decision until the Bank made changes to its posting order, which at the time, were expected to generate new overdraft fees that would fully offset the expected revenue loss from eliminating Authorized-Positive Overdraft Fees.
+
+<a name="trace-26a"></a>[Order p. 13 · Overall](../../legal-sources/us-cfpb/regions-bank-2022.md#trace-26b)
+
+**1/10** — A known harmful fee continues indefinitely while its replacement is designed.
+
+**10/10** — Avoidable charges stop promptly and total costs fall for exposed households without closing their accounts.
+
+**Why 2/10?** The Bureau linked the delay to replacement revenue. The practice eventually ended. This grades the historical practice.
+
+**Toward 10** — Give an independent reviewer authority to suspend charges. Audit total costs by balance range, including closed accounts.
+
+---
+
+## <a name="trace-32b"></a>↩ [The county · A debt with an unusually generous tip](#trace-32a)
+
+In 2010 Geraldine Tyler moved from her Minneapolis condominium to a senior community. She and her family thought she’d be safer there. The taxes on the condo went unpaid. The Supreme Court describes roughly $2,300 in unpaid taxes plus about $13,000 in penalties and interest. It uses a rounded debt of $15,000. The county sold the condo for $40,000 and retained the remaining $25,000. See <a name="trace-27a"></a>[The sale](../../legal-sources/us-supreme-court/tyler-v-hennepin-county-2023.md#trace-27b).
+
+Keep the move in its proper place. She had already moved. Inventing a scene in which somebody dragged her out of her home would make this story easier to tell and less honest.
+
+What the county took away from her was the opportunity to decide what else that value might do.
+
+### Follow the money all the way to a sympathetic recipient
+
+Under the historical Minnesota arrangement, public bodies could benefit. The <a name="trace-28a"></a>[Historical distribution](../../legal-sources/minnesota/282-08-2016.md#trace-28b) allocated the balance remaining after earlier items and possible set-asides among the county, town or city, and school district, with a special rule for unorganized territory. The formula applied to remaining balances. Without the ledger I would never assign precise shares of Tyler’s $25,000 to particular recipients.
+
+Put a classroom at the receiving end. Put a child in it who eats one dependable meal a day. Put a teacher beside her who buys supplies out of her own pocket. They have a claim on our concern as real as Tyler’s.
+
+Here’s the question I’d take to the school board.
+
+**If the classroom needs $25,000, why should the size of one older woman’s contribution depend on what her condominium happened to fetch at auction?**
+
+We can want that child fed and still insist that the public say out loud how it proposes to divide the expense. A sympathetic beneficiary can make a very poor collection method extraordinarily difficult to challenge.
+
+### The strongest objection in the case
+
+The county pointed to possible mortgage and association obligations that could have exceeded the surplus. That matters. The story in which Tyler certainly would have had $25,000 in spending money is too easy.
+
+The Court explained that the records had not been entered below or supplied to it. It also distinguished wiping out a lien on the property from wiping out personal responsibility for a debt. Money applied to a valid debt could matter to Tyler even if she never held a check. Read <a name="trace-29a"></a>[The county’s objection](../../legal-sources/us-supreme-court/tyler-v-hennepin-county-2023.md#trace-29b) and <a name="trace-30a"></a>[What the debt survives](../../legal-sources/us-supreme-court/tyler-v-hennepin-county-2023.md#trace-30b).
+
+On May 25, 2023 the Supreme Court reversed the judgment below. It held that Tyler had plausibly alleged a taking under the Fifth Amendment. It left the excessive-fines question undecided. See <a name="trace-31a"></a>[What the Court decided](../../legal-sources/us-supreme-court/tyler-v-hennepin-county-2023.md#trace-31b). This was a ruling about the sufficiency of her claim. It was no receipt showing final compensation.
+
+### Two people at the library
+
+*An imagined conversation about another sale.*
+
+**Father:** “Can you get the printer to work? I need two copies.”
+
+**Daughter:** “Of what?”
+
+**Father:** “The page where it says what they got for it.”
+
+**His Shame.** Tell her the amount of the unpaid bill first. She’ll ask when you knew and there’s a perfectly good answer if we can just remember which winter it was.
+
+**Daughter:** “I thought you said you owed them nine.”
+
+**Father:** “I did.”
+
+**Daughter:** “Then where’s the rest?”
+
+**His Relief.** Thank God. For six months I’ve been trying to get somebody to start with that question.
+
+**Father:** “Could I have a second copy for your brother?”
+
+**Daughter:** “Why?”
+
+**Father:** “He thinks I got it.”
+
+I can imagine six months of a son wondering why his father kept asking him for money after the sale. A government can account for every dollar in its own books and leave two relatives with completely false ideas about each other.
+
+### What if the county can’t afford to lose the revenue?
+
+Budget for the transition before pretending the problem has vanished. Publish collections from taxes, verified costs and excess proceeds separately. Identify the services currently supported by the last category. Offer bridge funding to the most exposed districts while elected officials debate replacement revenue in public. Check the incidence of the replacement. A flat charge on every low-income tenant could recreate much of the original injustice.
+
+And offer an accounting immediately, in language a person can show a skeptical relative without turning over every other detail of their finances. The most valuable line on it may be the one that says how much the former owner actually received.
+
+### <a name="trace-33b"></a>↩ [County · Food 3/10](#trace-33a)
+
+> The County kept the remaining $25,000 for its own use.
+
+<a name="trace-34a"></a>[Opinion PDF p. 5 · Food](../../legal-sources/us-supreme-court/tyler-v-hennepin-county-2023.md#trace-34b)
+
+**1/10** — Collection takes the last reserve and the household skips meals for months.
+
+**10/10** — Verified obligations are paid and the household can afford food through a transition.
+
+**Why 3/10?** A return or debt reduction could protect future spending. We have no record of Tyler’s groceries.
+
+**Toward 10** — Give a prompt accounting and offer emergency assistance independent of disputed funds.
+
+### <a name="trace-35b"></a>↩ [County · Shelter 2/10](#trace-35a)
+
+> The former owner has no opportunity to recover this surplus.
+
+<a name="trace-36a"></a>[Opinion PDF p. 5 · Shelter](../../legal-sources/us-supreme-court/tyler-v-hennepin-county-2023.md#trace-36b)
+
+**1/10** — The sale consumes both the dwelling and every dollar available for a new room.
+
+**10/10** — Affordable repayment is explored first. If a sale occurs, lawful proceeds reach the right people in time to arrange housing.
+
+**Why 2/10?** The old rule could take the asset and the remaining equity. Tyler already lived elsewhere.
+
+**Toward 10** — Offer independent advice before sale and track where displaced occupants actually sleep.
+
+### <a name="trace-37b"></a>↩ [County · Connection 3/10](#trace-37a)
+
+> But as Tyler aged, she and her family decided that she would be safer in a senior community, so they moved her to one in 2010.
+
+<a name="trace-38a"></a>[Opinion PDF p. 5 · Connection](../../legal-sources/us-supreme-court/tyler-v-hennepin-county-2023.md#trace-38b)
+
+**1/10** — A move for care severs local ties and a depleted reserve prevents visits.
+
+**10/10** — A move preserves chosen support, community and worship alongside safe housing.
+
+**Why 3/10?** The move came first. Losing value afterward can narrow future choices. This indirect score carries considerable uncertainty.
+
+**Toward 10** — Offer independent help and an optional second contact. Ask whether relocation stranded anyone far from support.
+
+### <a name="trace-39b"></a>↩ [County · Overall 2/10](#trace-39a)
+
+> If the property is sold, any proceeds in excess of the tax debt and the costs of the sale remain with the County, to be split between it, the town, and the school district. §282.08.
+
+<a name="trace-40a"></a>[Opinion PDF p. 5 · Overall](../../legal-sources/us-supreme-court/tyler-v-hennepin-county-2023.md#trace-40b)
+
+**1/10** — The more value a struggling owner loses beyond the debt, the more the collector receives, without recourse.
+
+**10/10** — Taxes and costs are paid, competing rights resolved and remaining value returned independently.
+
+**Why 2/10?** Public services matter. Their cost does not explain why the bill should rise with one owner’s remaining equity.
+
+**Toward 10** — Separate collection from surplus custody and publish where each dollar goes.
+
+---
+
+## <a name="trace-48b"></a>↩ [The letter · When a right has an expiration date](#trace-48a)
+
+I want to give a reform credit for exactly what it accomplishes. Minnesota’s 2026 text of § 282.005 gives interested parties a route to claim a surplus on sales covered by the section. That is a substantial change from the historical account we just read. This is a separate reading of the later statute, with no assumption it governed Tyler’s own remedy.
+
+The minimum bid includes delinquent taxes, special assessments, penalties, interest and assigned costs. Excess proceeds are available for distribution. Owners and lienholders can both have interests. Start at <a name="trace-41a"></a>[Minimum bid](../../legal-sources/minnesota/282-005-2026.md#trace-41b) and <a name="trace-42a"></a>[Where the proceeds go](../../legal-sources/minnesota/282-005-2026.md#trace-42b).
+
+The county auditor must notify interested parties of a surplus and send a claim form within 60 days of the sale. The six-month claim period runs from the first mailing. There are multiple notice requirements, including certified mail to interested parties of record, a follow-up in specified circumstances, a notice to occupants unless the land is vacant, and a county website listing. See <a name="trace-43a"></a>[When the clock starts](../../legal-sources/minnesota/282-005-2026.md#trace-43b) and <a name="trace-44a"></a>[How notice travels](../../legal-sources/minnesota/282-005-2026.md#trace-44b).
+
+For an undisputed single claim, payment is required, but even that claimant must wait until the filing period expires. Multiple interests complicate the distribution. Disputed matters can go to court. Read <a name="trace-45a"></a>[One claimant](../../legal-sources/minnesota/282-005-2026.md#trace-45b) and <a name="trace-46a"></a>[Competing rights](../../legal-sources/minnesota/282-005-2026.md#trace-46b).
+
+When nobody claims in time or no claimant is determined entitled, the statute directs the expired balance to the county’s forfeited tax sale fund. See <a name="trace-47a"></a>[Who keeps an expired balance](../../legal-sources/minnesota/282-005-2026.md#trace-47b).
+
+The destination is a reason to audit performance. It doesn’t tell us that a county employee ever delayed an envelope deliberately.
+
+### A thought experiment with two mailboxes
+
+Imagine two interested parties with equal valid interests in different properties. Each has $12,000 at stake. Each works the same hours. The same clerk sends both notices on the same morning.
+
+One person has lived at the same address since 1998. She puts the envelope under a magnet on her refrigerator because her son is coming Sunday and he’s good at forms.
+
+The second has slept at four addresses since the sale. At the third, a man she no longer trusts opens the envelope.
+
+**His Curiosity.** Twelve thousand dollars. I wonder if she knows.
+
+**Her Fear.** He says he has something of mine. If I ask what it is, he’ll know I still read his messages.
+
+**Her Anger.** I spent the winter getting him out of my life. What the hell have I got to do to keep him out of my mail?
+
+**The clerk’s Conscience.** We’ve sent everything on the list. I can tell you what time the letters went out. I wish I could tell you who opened them.
+
+Here a person’s success in protecting a boundary can work against her financial interest. The government can send a second envelope. The same person can open it.
+
+A third interested party gets all the notices, understands every word and does nothing because the only copy of the paperwork that establishes his interest is in a storage unit he can’t afford to reopen.
+
+Treating all three cases as a reading-comprehension problem would produce a beautiful new brochure.
+
+### The objection I’d be most worried about
+
+Publish a list of unclaimed money and somebody may see a customer list. A stranger could offer to recover a vulnerable person’s money for a large percentage. That is a foreseeable risk in this thought experiment. I have no evidence here about its frequency in Minnesota.
+
+Would private assistance always be wrong? Suppose a researcher spends twelve months untangling a disputed inheritance. That can be valuable work. I’d want the claimant to see the route available directly from the county, the fee in dollars, the limits of the researcher’s authority and the option of independent advice before agreeing. Let the value of the work survive an informed comparison.
+
+### What if a stranger claims the money?
+
+There’s a reason to verify identity and allow other parties time to come forward. Sending the entire amount to the first caller could injure a legitimate creditor, another owner or an heir. A ten has to protect them too.
+
+Within existing authority, I’d start by separately recording mailed, returned, safely reached, claim received, disputed, paid and expired. Respect confidential addresses. Let people verify the office through an independently published number. Keep a staffed route for people without a smartphone. Test the process with a claimant who has neither an address nor a helpful relative.
+
+For a larger change, lawmakers could separate the closing of a county’s books from the extinction of an individual’s financial interest. An independent custodian could hold unresolved balances under explicit rules for identity, priority, review and final disposition. That would require legislation, funding and a decision about how long to preserve records. Measure mistaken payments, administrative expense, attempts at exploitation and rightful recoveries together.
+
+The comparison I want most is between two offices with equally good records of mailing notices. How often did the money reach the right people when the first envelope came back?
+
+### <a name="trace-49b"></a>↩ [Letter · Food 6/10](#trace-49a)
+
+> A county must not pay any claimant until after the period of time in which to file a claim has expired.
+
+<a name="trace-50a"></a>[Statute block 17 · Food](../../legal-sources/minnesota/282-005-2026.md#trace-50b)
+
+**1/10** — A claimant cannot eat during the wait and sells the claim for pennies.
+
+**10/10** — People can eat through the review period without surrendering their claim.
+
+**Why 6/10?** Eventual recovery can replenish a budget but cannot feed a family tonight.
+
+**Toward 10** — Offer timely food support and track high-cost advances during the wait.
+
+### <a name="trace-51b"></a>↩ [Letter · Shelter 6/10](#trace-51a)
+
+> Interested parties are entitled to make a claim for surplus proceeds under this subdivision if they file a claim within six months from the date the notice is first mailed to the interested parties.
+
+<a name="trace-52a"></a>[Statute block 16 · Shelter](../../legal-sources/minnesota/282-005-2026.md#trace-52b)
+
+**1/10** — The entire claim period runs at an address someone lost with the property.
+
+**10/10** — A displaced person can recover after proven failed delivery without a permanent address.
+
+**Why 6/10?** There is a route to payment. The clock starts at mailing, even when housing is unstable.
+
+**Toward 10** — Track returned mail and seek authority to reopen failed-notice cases. Compare recovery by address stability.
+
+### <a name="trace-53b"></a>↩ [Letter · Connection 6/10](#trace-53a)
+
+> (2) if an interested party of record has not filed a claim, a second notice must be sent by first class mail to all interested parties between 90 and 120 days after the sale;
+
+<a name="trace-54a"></a>[Statute block 23 · Connection](../../legal-sources/minnesota/282-005-2026.md#trace-54b)
+
+**1/10** — An estranged relative controls the only mailbox and demands contact in exchange for the letter.
+
+**10/10** — Claimants can choose a safe helper or act independently in confidence.
+
+**Why 6/10?** A second attempt helps. Another envelope can meet the same obstacle. This is an indirect judgment.
+
+**Toward 10** — Offer confidential outreach alongside required notices. Ask whether someone else controls access to the claim.
+
+### <a name="trace-55b"></a>↩ [Letter · Overall 6/10](#trace-55a)
+
+> Once interested parties are no longer eligible to receive payment of any surplus, the proceeds must be returned to the county's forfeited tax sale fund.
+
+<a name="trace-56a"></a>[Statute block 33 · Overall](../../legal-sources/minnesota/282-005-2026.md#trace-56b)
+
+**1/10** — The office benefits whenever delivery fails and need only print a letter.
+
+**10/10** — An independent custodian protects valid balances while the county closes its books and prevents duplicate payments.
+
+**Why 6/10?** Meaningful notice and claims procedures improve recovery. The destination of expired funds leaves a conflict worth checking.
+
+**Toward 10** — Consider independent custody through legislation. Audit failed contact, fraud, false denials and costs together.
+
+---
+
+## <a name="trace-57b"></a>↩ [The person who gets paid when you fail](#trace-57a)
+
+A con artist would be delighted to be paid whenever a stranger misunderstands a clock. A decent public employee could spend a career trying to make that same clock intelligible. The person sitting across the desk deserves to know what happens to the money either way.
+
+Look at the three clocks.
+
+At the bank, the customer acts when a purchase is authorized. The financial consequence arrives at settlement. In the historical tax case, the government’s claim could be satisfied while the owner had no further opportunity to recover the balance. Under the later statute, a new clock starts with the mailing of a letter, even if getting mail is one of the things that losing an address has made difficult.
+
+What these arrangements share is a question about error. One side can sometimes afford a department of people whose job is to understand the process. On the other side a person may be trying to work it out on a phone with nine percent battery while deciding whether to buy milk. Money can move toward the party that understands the mechanism better.
+
+I’d take six questions into the next institution.
+
+**Who sets the clock?** Pick the exact event that starts it. Ask whether the affected person can see that event.
+
+**Who can correct a mistake?** Run the process after the office has closed, with a dead phone and no fixed address.
+
+**Where does the last dollar land?** Follow it through set-asides, contractors, public funds and refunds. Distinguish gross receipts from profit and a public institution from an individual pocket.
+
+**What would the institution lose if everybody understood the rule perfectly tomorrow?** If the budget needs confusion, somebody ought to have to defend that budget in daylight.
+
+**Who gets hurt by the obvious fix?** A creditor can have a valid claim. A school can need money. A low-cost account can disappear. Put those people in the room before declaring victory.
+
+**What evidence would change the verdict?** I’d raise these scores for verified recoveries among people who are hardest to reach, steady access to basic services and fewer secondary losses. I’d lower them if apparent savings came from closing accounts, shifting charges or counting a family as served on the day an envelope went out. Ask separately about food, a safe place to stay, and whether there’s anyone left whose call can begin with “I wanted to hear your voice.”
+
+There’s a seventh question for a person who has just finished explaining that everybody received exactly the same treatment.
+
+**If I gave you the power to choose which side of this transaction your own family would be on, how much would you pay to choose?**
+
+---
+
+<a name="trace-1b"></a>↩ [Who Gets Paid When You Fail?](../README.md#trace-1a)
+
+<a name="trace-5b"></a>↩ [Who Gets Paid When You Fail?](../../opus-5.5/recent-reflections-on-human-needs-systems-and-connection.md#trace-5a)
+
+<a name="trace-6b"></a>↩ [Who Gets Paid When You Fail?](README.md#trace-6a)
 
 
 ---
@@ -194616,6 +195176,26 @@ This shared shelf keeps legal texts separate from the readings. Each file contai
 [42 U.S.C. § 3604](us-code-2026/42-usc-3604.md) · Discrimination in the sale or rental of housing (Fair Housing Act).  
 [Read the Opus 5.5 reflection](../opus-5.5/legal-reflections/fair-housing-discrimination-ban.md)
 
+[18 U.S.C. § 981](us-code-2026/18-usc-981.md) · Civil forfeiture including the transfer of forfeited property to local police in subsection (e).  
+[Read the Opus 5.5 reflection](../opus-5.5/legal-reflections/civil-asset-forfeiture.md)
+
+[18 U.S.C. § 983](us-code-2026/18-usc-983.md) · General rules for civil forfeiture proceedings including the burden of proof and the innocent owner defense.  
+[Read the Opus 5.5 reflection](../opus-5.5/legal-reflections/civil-asset-forfeiture.md)
+
+[28 U.S.C. § 1915](us-code-2026/28-usc-1915.md) · Court fees for people who cannot pay including the full fee rule for people in prison.  
+[Read the Opus 5.5 reflection](../opus-5.5/legal-reflections/prisoner-court-filing-fees.md)
+
+[11 U.S.C. § 523](us-code-2026/11-usc-523.md) · Exceptions to discharge in bankruptcy including student loans in paragraph (a)(8).  
+[Read the Opus 5.5 reflection](../opus-5.5/legal-reflections/student-loans-in-bankruptcy.md)
+
+[26 U.S.C. § 1014](us-code-2026/26-usc-1014.md) · Basis of property acquired from a decedent (step-up in basis).  
+[Read the Opus 5.5 reflection](../opus-5.5/legal-reflections/step-up-in-basis-at-death.md)
+
+## United States · Constitution
+
+[Thirteenth Amendment](us-constitution/amendment-13.md) · The 1865 ban on slavery and its exception for punishment after a conviction.  
+[Read the Opus 5.5 reflection](../opus-5.5/legal-reflections/thirteenth-amendment-punishment-clause.md)
+
 ## United States · Supreme Court opinions
 
 [City of Grants Pass v. Johnson (2024)](us-supreme-court/grants-pass-v-johnson-2024.md) · The full opinion with the concurrence and the dissent which quotes the Grants Pass camping and park ordinances and their fines.  
@@ -194632,6 +195212,16 @@ This shared shelf keeps legal texts separate from the readings. Each file contai
 ## United States · Federal prison supplements
 
 [FCI McKean · Meals and cleanup · August 25, 2025](us-bop-2025/mckean-visiting-meals-and-cleanup.md) · Sections 20 and 21. [Read the policy comparison](../astra-6.3/legal-reflections/the-middle-of-the-visit.md#lunch-at-mckean)
+
+## Bank fees and tax sale proceeds
+
+<a name="trace-7a"></a>[Regions Bank · CFPB consent order (2022)](us-cfpb/regions-bank-2022.md#trace-7b)
+
+<a name="trace-8a"></a>[Tyler v. Hennepin County · Slip opinion (2023)](us-supreme-court/tyler-v-hennepin-county-2023.md#trace-8b)
+
+<a name="trace-9a"></a>[Minnesota § 282.08 · Distribution (2016)](minnesota/282-08-2016.md#trace-9b)
+
+<a name="trace-10a"></a>[Minnesota § 282.005 · Initial sale (2026)](minnesota/282-005-2026.md#trace-10b)
 
 ## Adding a source
 
@@ -194732,6 +195322,258 @@ Local paragraph numbers link to the reading where used. Parenthetical labels ins
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/legal-sources/minnesota/282-005-2026.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/minnesota/282-005-2026.md
+
+# Minnesota § 282.005 · Initial sale (2026)
+
+[Official text](https://www.revisor.mn.gov/statutes/2026/cite/282.005) · Block numbers are local navigation aids. Use the statutory subdivisions for citations. Web navigation omitted. Check the original for exact typography. Return links are editorial.
+
+## Block 0
+
+282\.005 TAX-FORFEITED LAND; INITIAL SALE.
+
+## Block 1
+
+Subdivision 1.Public auction required.
+
+## Block 2
+
+Prior to managing tax-forfeited lands as otherwise provided in this chapter, a county must first offer tax-forfeited parcels for sale pursuant to this section, except that any interests in iron-bearing stockpiles, minerals, or mineral interests are reserved for the state as provided under subdivision 8, and any parcel withdrawn from sale by the commissioner of natural resources under section 282.007 must be managed as provided in section 282.007. If a property cannot be sold under this section for more than the minimum bid, the state is deemed to have purchased the property through a credit bid and the parcels may be disposed of as otherwise provided in this chapter.
+
+## Block 3
+
+Subd. 2. Definitions.
+
+## Block 4
+
+For the purposes of this section, the following terms have the meanings given:
+
+## Block 5
+
+(1) "interested party" means any party with an interest in the real estate including but not limited to an owner of the property, a lienholder, or any other party who has filed their name according to section 276.041;
+
+## Block 6
+
+(2) "mineral interest" means an interest in any minerals, including but not limited to iron, gas, coal, oil, copper, gold, or other valuable minerals; and
+
+## Block 7
+
+<a name="trace-41b"></a>↩ [Minimum bid](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-41a)
+
+(3) "minimum bid" means the sum of delinquent taxes, special assessments, penalties, interests, and costs assigned to the parcel.
+
+## Block 8
+
+Subd. 3. Repurchase.
+
+## Block 9
+
+Prior to the public sale required under this section, an interested party may repurchase the property by payment of the sum of all delinquent taxes and assessments computed under section 282.251, together with penalties, interest, and costs, that accrued or would have accrued if the parcel of land had not forfeited. A property repurchased under this subdivision is no longer subject to the requirements of this section. All rights and interests of all interested parties remain unaffected if a property is repurchased under this subdivision.
+
+## Block 10
+
+Subd. 4. Public auction.
+
+## Block 11
+
+(a) The county auditor must sell the property at a public auction to the highest bidder in a manner reasonably calculated to facilitate public participation, including by online auction. The sale under this section must occur within six months of either the filing of the certificate of forfeiture pursuant to section 281.23, subdivision 9, or the date the property is vacated by the occupant, whichever is later. Notice of the sale under this subdivision must be provided by publication in newspapers, websites, and other forums that serve diverse communities in the county where the property is located at least 30 days before the commencement of the sale.
+
+## Block 12
+
+(b) At auction, the county auditor must calculate the minimum bid and make the figure available to those participating in the auction. The county auditor must also calculate and make available the initial price of the property, which is equal to the estimated market value, as determined by the most recent assessment. The property must not be sold for less than the initial price for 30 days after it is initially made available at auction. If no buyer is willing to pay the initial price, the price for the property must be reduced to the minimum bid. If no buyer is willing to pay the minimum bid, the state is deemed to have purchased the property through a credit bid and the parcels may be disposed of as otherwise provided in this chapter.
+
+## Block 13
+
+Subd. 5. Sale proceeds.
+
+## Block 14
+
+<a name="trace-42b"></a>↩ [Where the proceeds go](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-42a)
+
+The auction proceeds must be collected by the county auditor. The amount of the minimum bid shall be deposited into a county's forfeited tax sale fund. The proceeds in excess of the minimum bid shall be available for distribution pursuant to subdivision 6.
+
+## Block 15
+
+Subd. 6. Claims for surplus proceeds.
+
+## Block 16
+
+<a name="trace-43b"></a>↩ [When the clock starts](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-43a) · <a name="trace-52b"></a>↩ [Statute block 16 · Shelter](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-52a)
+
+(a) If a sale under this section results in a surplus, within 60 days of the sale, the county auditor must notify interested parties, in a manner described in subdivision 7, of the surplus by sending notice of the surplus and a claim form to the interested parties. The commissioner of revenue must prescribe the form and manner of the claim form. The notice must indicate that the sale of the property resulted in a surplus, the amount of the surplus, that parties with an interest in the property are entitled to the surplus amount, and that interested parties have an obligation to submit a claim for the surplus. Interested parties are entitled to make a claim for surplus proceeds under this subdivision if they file a claim within six months from the date the notice is first mailed to the interested parties.
+
+## Block 17
+
+<a name="trace-45b"></a>↩ [One claimant](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-45a) · <a name="trace-50b"></a>↩ [Statute block 17 · Food](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-50a)
+
+(b) Unless disputed by the county auditor, if a single claim is filed, the county auditor must pay the surplus to the interested party filing the claim. A county must not pay any claimant until after the period of time in which to file a claim has expired.
+
+## Block 18
+
+<a name="trace-46b"></a>↩ [Competing rights](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-46a)
+
+(c) If there are multiple claims for a given property, the county must divide payments under this subdivision among the claimants according to each claimant's interest in proportion to the interest of all claimants. If the county auditor disputes a claim, or if there is a dispute as to how to divide the surplus among multiple claimants, the county auditor may deposit the surplus funds in district court and file a petition pursuant to Rule 67 of the Minnesota Rules of Civil Procedure, asking the court to determine claimants' rights to the funds deposited. The county auditor is entitled to recover the costs it reasonably incurs in commencing and maintaining this action from the amount of funds submitted to the court in the action. If the court determines that no claimant is entitled to the surplus, the surplus must be returned to the county and deposited into the county's forfeited tax sale fund.
+
+## Block 19
+
+(d) The county and the county auditor are entitled to absolute immunity related to any claim predicated on distribution of surplus if the county auditor distributed proceeds consistent with this subdivision.
+
+## Block 20
+
+Subd. 7. Manner of service.
+
+## Block 21
+
+(a) A notice provided under subdivision 6 or 8 must be served as follows:
+
+## Block 22
+
+<a name="trace-44b"></a>↩ [How notice travels](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-44a)
+
+(1) by certified mail to all interested parties of record within 60 days of the sale;
+
+## Block 23
+
+<a name="trace-54b"></a>↩ [Statute block 23 · Connection](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-54a)
+
+(2) if an interested party of record has not filed a claim, a second notice must be sent by first class mail to all interested parties between 90 and 120 days after the sale;
+
+## Block 24
+
+(3) unless the property is vacant land, within 60 days of the sale, by first class mail to the property addressed to the attention of the occupants of the property; and
+
+## Block 25
+
+(4) within 60 days of the sale, by publishing a list of property sales with surplus with unexpired claims periods to the county's website.
+
+## Block 26
+
+(b) In addition, solely at the discretion of the county, a list of property sales with surplus with unexpired claims periods may be published in the county's designated newspaper for publication of required public notices.
+
+## Block 27
+
+Subd. 8. Claims for mineral interests; payments; appropriation.
+
+## Block 28
+
+(a) Upon forfeiture, any iron-bearing stockpiles, minerals, and mineral interests shall be sold to the state for $50. The county auditor must notify interested parties within 60 days of the sale by sending notice and a claim form. The commissioner of revenue must prescribe the form and manner of the claim form. Notice must be provided in a manner described in subdivision 7. An interested party may submit a claim alleging that the value of the iron-bearing stockpiles, minerals, or mineral interests in the property exceeds the minimum bid. Claims must be submitted within six months from the date the notice under this subdivision is first mailed to the interested parties.
+
+## Block 29
+
+(b) If a claim is filed under this subdivision, the commissioner of natural resources must determine the value of the forfeited iron-bearing stockpiles, minerals, and mineral interests. If the value of the iron-bearing stockpiles, minerals, and mineral interests does not exceed the minimum bid, the claimant is not entitled to any payment under this subdivision. If the value of the iron-bearing stockpiles, minerals, and mineral interests exceeds the minimum bid, the claimant is entitled to a payment from the commissioner of natural resources equal to this excess amount.
+
+## Block 30
+
+(c) If there are multiple claims, the county must divide payments under this subdivision among the claimants according to each claimant's ownership interest in proportion to the ownership interest of all claimants. If the county auditor disputes a claim, or if there is a dispute as to how to divide the surplus among multiple claimants, the commissioner of natural resources must transfer the amount due to the claimants under this subdivision to the county auditor. The county auditor must then deposit the transferred amount in district court and file a petition pursuant to Rule 67 of the Minnesota Rules of Civil Procedure, asking the court to determine claimants' rights to the funds deposited. The county auditor is entitled to recover the costs it reasonably incurs in commencing and maintaining this action from the amount of funds submitted to the court in the action. If the court determines that no party that filed a claim is entitled to the surplus, the payment must be returned to the commissioner of natural resources and is canceled to the general fund.
+
+## Block 31
+
+(d) An amount necessary to make payments under this subdivision is annually appropriated from the general fund to the commissioner of natural resources.
+
+## Block 32
+
+Subd. 9. Expiration of surplus.
+
+## Block 33
+
+<a name="trace-47b"></a>↩ [Who keeps an expired balance](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-47a) · <a name="trace-56b"></a>↩ [Statute block 33 · Overall](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-56a)
+
+If a sale under this section results in a surplus and either (1) no interested party makes a claim for the proceeds within the time allowed under subdivision 6, or (2) it is determined that no claimant was entitled to the surplus proceeds, then interested parties are no longer eligible to receive payment of any surplus. Once interested parties are no longer eligible to receive payment of any surplus, the proceeds must be returned to the county's forfeited tax sale fund.
+
+## Block 34
+
+Subd. 10. Rights affected by forfeiture.
+
+## Block 35
+
+The forfeiture of the property extinguishes all liens, claims, and encumbrances other than:
+
+## Block 36
+
+(1) the rights of interested parties to surplus proceeds under this section;
+
+## Block 37
+
+(2) rights of redemption provided under federal law;
+
+## Block 38
+
+(3) easements and rights-of-way holders who are not interested parties; and
+
+## Block 39
+
+(4) benefits or burdens of any real covenants filed of record as of the date of forfeiture.
+
+## Block 40
+
+Subd. 11. Property bought by the state.
+
+## Block 41
+
+Property deemed to be purchased by the state pursuant to this section shall be held in trust for the benefit of the taxing districts. All land becoming property of the state pursuant to this chapter shall be managed in accordance with chapters 93 and 282 and other applicable law.
+
+---
+
+<a name="trace-10b"></a>↩ [Minnesota § 282.005 · Initial sale (2026)](../README.md#trace-10a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/legal-sources/minnesota/282-08-2016.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/minnesota/282-08-2016.md
+
+# Minnesota § 282.08 · Distribution (2016)
+
+[Official text](https://www.revisor.mn.gov/statutes/2016/cite/282.08) · Block numbers are local navigation aids. Use the statutory subdivisions for citations. Web navigation omitted. Check the original for exact typography. Return links are editorial.
+
+## Block 0
+
+282\.08 APPORTIONMENT OF PROCEEDS TO TAXING DISTRICTS.
+
+## Block 1
+
+The net proceeds from the sale or rental of any parcel of forfeited land, or from the sale of products from the forfeited land, must be apportioned by the county auditor to the taxing districts interested in the land, as follows:
+
+## Block 2
+
+(1) the portion required to pay any amounts included in the appraised value under section 282.01, subdivision 3, as representing increased value due to any public improvement made after forfeiture of the parcel to the state, but not exceeding the amount certified by the appropriate governmental authority must be apportioned to the governmental subdivision entitled to it;
+
+## Block 3
+
+(2) the portion required to pay any amount included in the appraised value under section 282.019, subdivision 5, representing increased value due to response actions taken after forfeiture of the parcel to the state, but not exceeding the amount of expenses certified by the Pollution Control Agency or the commissioner of agriculture, must be apportioned to the agency or the commissioner of agriculture and deposited in the fund from which the expenses were paid;
+
+## Block 4
+
+(3) the portion of the remainder required to discharge any special assessment chargeable against the parcel for drainage or other purpose whether due or deferred at the time of forfeiture, must be apportioned to the governmental subdivision entitled to it; and
+
+## Block 5
+
+(4) any balance must be apportioned as follows:
+
+## Block 6
+
+(i) The county board may annually by resolution set aside no more than 30 percent of the receipts remaining to be used for forest development on tax-forfeited land and dedicated memorial forests, to be expended under the supervision of the county board. It must be expended only on projects improving the health and management of the forest resource.
+
+## Block 7
+
+(ii) The county board may annually by resolution set aside no more than 20 percent of the receipts remaining to be used for the acquisition and maintenance of county parks or recreational areas as defined in sections 398.31 to 398.36, to be expended under the supervision of the county board.
+
+## Block 8
+
+<a name="trace-28b"></a>↩ [Historical distribution](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-28a)
+
+(iii) Any balance remaining must be apportioned as follows: county, 40 percent; town or city, 20 percent; and school district, 40 percent, provided, however, that in unorganized territory that portion which would have accrued to the township must be administered by the county board of commissioners.
+
+---
+
+<a name="trace-9b"></a>↩ [Minnesota § 282.08 · Distribution (2016)](../README.md#trace-9a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md
@@ -194760,6 +195602,341 @@ These are the complete sections 20 and 21 from the dated local supplement. Line 
 <a name="p3"></a>**↩ [3](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#mck3)** All trash generated by visitors is considered HOT TRASH. All trash containers will be emptied by the VISITING ROOM OFFICER and will be carried to the designated area.
 
 <a name="p4"></a>**↩ [4](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#mck4)** Orderlies will not be permitted access to the Visiting Room until all hot trash has been disposed of and the Visiting Room has been completely searched following each visit.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/legal-sources/us-cfpb/regions-bank-2022.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfpb/regions-bank-2022.md
+
+# Regions Bank · CFPB consent order (2022)
+
+[Official text](https://files.consumerfinance.gov/f/documents/cfpb_Regions_Bank-_Consent-Order_2022-09.pdf) · Page numbers count from the first PDF page. Text extraction can change spacing, hyphenation, footnotes and reading order. Check the original for exact typography. Return links are editorial.
+
+## PDF page 1
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 1 of 32 UNITED STATES OF AMERICA CONSUMER FINANCIAL PROTECTION BUREAU ADMINISTRATIVE PROCEEDING File No. 2022-CFPB-0008 In the Matter of: CONSENT ORDER REGIONS BANK The Consumer Financial Protection Bureau (Bureau) has reviewed the overdraft-fee practices of Regions Bank (Respondent or Bank, as defined below) and has identified the following law violations: the Bank committed unfair and abusive acts and practices when it charged overdraft fees on transactions that had a sufficient balance at the time the Bank authorized the transaction but then later settled with an insufficient balance (i.e. , "Authorized-Positive Overdraft Fees"). Under Sections 1053 and 1055 of the Consumer Financial Protection Act of2010 (CFPA), 12 U.S.C. §§ 5563, 5565, the Bureau issues this Consent Order (Consent Order). 1
+
+## PDF page 2
+
+<a name="trace-12b"></a>↩ [Order overview](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-12a)
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 2 of 32 I. Overview
+
+1\. Until July 2021, Respondent charged consumers overdraft fees for debit-card purchases and ATM withdrawals even when consumers had enough money in their accounts when they made those purchases or withdrawals if the transaction later settled with insufficient funds.
+
+2\. Respondent was aware that government agencies previously had found that one or more financial institutions violated the law when they charged these Authorized-Positive Overdraft Fees. Respondent could have stopped charging these fees sooner, but instead the Bank continued to charge them for years while it pursued changes to generate alternative fee revenue that would fully offset its expected revenue loss from eventually eliminating the Authorized-Positive Overdraft Fees. Ultimately, the Bank adopted revenue negative changes that included eliminating the Authorized-Positive Overdraft Fees in July 2021.
+
+3\. From August 2018 through July 2021, Respondent generated at least $141 million in Authorized-Positive Overdraft Fees. These fees substantially harmed consumers. 2
+
+## PDF page 3
+
+<a name="trace-13b"></a>↩ [Terms of consent](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-13a) · <a name="trace-24b"></a>↩ [Order p. 3 · Connection](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-24a)
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 3 of 32
+
+4\. Many of Respondent’s consumers did not understand, nor could they reasonably avoid, these fees because they resulted from counter-intuitive, complex processes that are outside the control of the consumer. II. Jurisdiction
+
+5\. The Bureau has jurisdiction over this matter under Sections 1053 and 1055 of the CFPA, 12 U.S.C. §§ 5563 and
+
+5565\. III. Stipulation
+
+6\. Respondent has executed a “Stipulation and Consent to the Issuance of a Consent Order,” dated September 27, 2022 (Stipulation), which is incorporated by reference and is accepted by the Bureau. By this Stipulation, Respondent has consented to the issuance of this Consent Order by the Bureau under §§ 1053 and 1055 of the CFPA, 12 U.S.C. §§ 5563, 5565, without admitting or denying any of the findings of fact or conclusions of law, except that Respondent admits the facts necessary to establish the Bureau’s jurisdiction over Respondent and the subject matter of this action. IV. Definitions
+
+7\. The following definitions apply to this Consent Order: 3
+
+## PDF page 4
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 4 of 32 a. “Affected Consumers” includes all consumers who were assessed any Authorized-Positive Overdraft Fee between August 1, 2018 and July 14, 2021. b. “Authorized-Positive Overdraft Fee” means an Overdraft Fee assessed on an Authorized-Positive Overdraft Transaction. c. “Authorized-Positive Overdraft Transaction” means a transaction for which the customer’s account had sufficient available funds for the transaction at the time that Respondent authorized the transaction, but lacked sufficient available funds when the transaction later settled. d. “Board” means Respondent’s duly-elected and acting Board of Directors. e. “Effective Date” means the date on which the Consent Order is entered on the administrative docket. f. “Enforcement Director” means the Assistant Director of the Office of Enforcement for the Consumer Financial Protection Bureau, or his or her delegate. g. “Overdraft Fees” include (1) fees that Respondent assesses for items that Respondent pays on a customer’s behalf when a checking account does not have sufficient available funds at settlement; and (2) fees that Respondent assesses when Respondent draws funds from a linked 4
+
+## PDF page 5
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 5 of 32 account to cover items when the checking account does not have sufficient available funds at settlement (“Overdraft Protection Transfer Fees”). h. “Regional Director” means the Regional Director for the Southeast Region for the Office of Supervision Examination for the Consumer Financial Protection Bureau, or his or her delegate. i. “Related Consumer Action” means a private action by or on behalf of one or more consumers or an enforcement action by another governmental agency brought against Respondent based on substantially the same facts as described in Section V of this Consent Order. j. “Relevant Period” is August 1, 2018 to July 14, 2021. k. “Respondent” means Regions Bank and its successors and assigns. V. Bureau Findings and Conclusions The Bureau finds the following:
+
+8\. Respondent is an insured depository institution with assets greater than $10,000,000,000 within the meaning of 12 U.S.C. § 5515(a).
+
+9\. Respondent is a “covered person” under 12 U.S.C. § 5481(6). 5
+
+## PDF page 6
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 6 of 32 Respondent’s Overdraft Practices
+
+10\. When a consumer uses their debit card, the merchant normally sends the transaction to Respondent for authorization. If the consumer has sufficient available funds at that time, Respondent authorizes the transaction and the consumer makes the purchase.
+
+11\. After Respondent authorizes the debit-card transaction, the merchant sends the transaction to Respondent for settlement (i.e., payment to the merchant) at a later time. Debit-card transactions where the consumer enters their PIN number (“PIN-based transactions”) and ATM transactions generally settle on the night that the transaction occurred. Debit-card transactions where the consumer signs rather than enters their PIN (“signature-based transactions”), on the other hand, typically settle one-to-three days later. Consumers do not control, and have no way to know, when a particular transaction they executed will settle because the merchant controls this process.
+
+12\. Each night, Respondent processes the transactions received from merchants that day for settlement (which is also referred to as “posting”). Until July 2021, after reducing the customer’s balance by the amount of pending transactions, Respondent settled all credits, followed by debits in different batches. Effective July 14, 2021 Regions has settled all credits first, followed by all debits in near chronological order. 6
+
+## PDF page 7
+
+<a name="trace-11b"></a>↩ [Six fees](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-11a) · <a name="trace-20b"></a>↩ [Order p. 7 · Food](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-20a) · <a name="trace-22b"></a>↩ [Order p. 7 · Shelter](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-22a)
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 7 of 32
+
+13\. During its nightly settlement process, Respondent would assess a $36 overdraft fee if a transaction had insufficient available funds at the time it settled (or a $12–$15 overdraft fee if Respondent drew funds from a consumer’s linked account, such as a savings account, to try to avoid an overdraft). Respondent charged Authorized-Positive Overdraft Fees.
+
+14\. During the Relevant Period, Respondent would charge an overdraft fee at settlement even if the consumer had enough money in their account when they made the purchase (i.e., Authorized-Positive Overdraft Fees).
+
+15\. For example, a consumer starts with $100 in their checking account. The consumer makes five $10 purchases with their debit card. The next day, a $120 check that the consumer wrote posts to their account, bringing the consumer’s account negative and incurring a $36 overdraft fee. On day three, the five debit-card purchases settle, and all five of them also incur overdraft fees for a total of $180 in fees—specifically Authorized-Positive Overdraft Fees—even though the consumer had sufficient funds when they made the debit-card purchases and did not know or control when the debit-card purchases would settle. 7
+
+## PDF page 8
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 8 of 32
+
+16\. During the Relevant Period, Respondent’s consumers paid at least $141 million in Authorized-Positive Overdraft Fees. Respondent has not reimbursed consumers these fees. Consumers did not expect Authorized-Positive Overdraft Fees.
+
+17\. Many consumers did not understand Regions’ overdraft practices or how to reasonably avoid Authorized-Positive Overdraft Fees—and the Bank knew this.
+
+18\. In a 2016 survey of Respondent’s associates, nearly seven hundred associates identified overdraft/non-sufficient funds fees as the hardest problem to resolve with consumers.
+
+19\. Many of these associates explained that consumers checked their balance when they made a purchase but unexpectedly received overdraft fees because they did not understand how the fees were assessed.
+
+20\. Associates explained, for example, that overdraft fees are the hardest issue to resolve with consumers because: a. “At times customers will have issues with overdraft because they check their [online balance] before making a purchase and the funds are available, but once everything posts they are charged an overdraft fee. . . Explaining to a customer why they received the fee is hard 8
+
+## PDF page 9
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 9 of 32 because they KNOW they checked their balance before making their purchase and it showed the funds available.” b. “Customers are provided the mobile app and online banking as a tool to help them keep up with their balance/available balance but the available balance shown to them is not always their true balance. So then they come in the branch and we show them a report that they do not have access to showing the TRUE order items were posted in and their TRUE balance at that time. They always complain that they should be able to see things the way we are able to see them here at the branch.” c. “A fee is [assessed] according to how transactions are posted. . . . But I am told that when the balance was checked it showed available funds.” d. “A lot of customers use the automated system for their balance and simply do not understand the posting process clearly enough therefore they [overdraft]. I try to explain but it really confuses a lot of them.” e. “[S]ometimes the way they are incurred make no sense to me, much less the customer.” f. “Clients do not understand posting balance and a running balance. . . they think when they use their debit cards it is paid right then. . .” 9
+
+## PDF page 10
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 10 of 32 g. “Explaining to the customer why their online banking shows the funds were available and then when it posts the customer receives an overdraft charge. We give the customer the transaction history and they reply they don’t understand because online banking showed them something different.” h. “Funds availability at time debit card transaction is conducted shows available on customer online and then posting shows overdraft especially on weekend transactions.”
+
+21\. A series of consumer and associate focus groups in 2020 found similar results. Respondent found, for example, that consumers “who are digitally active are checking their account online quickly to . . . [u]nderstand their current balance available to spend at that moment.” But “most customers do not understand posting order,” and as one associate explained, “[t]here’s a big misconception with a lot of clients that what they see online is their true balance, and it’s not. It’s just what they have at that moment, it’s not really what’s available. . . . It’s not transparent. . . . it can look deceiving to a customer.”
+
+22\. Consumer complaints to the Bureau also indicate that consumers tried to monitor their balance but unexpectedly received overdraft fees. Examples include: 10
+
+## PDF page 11
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 11 of 32 a. “I went to the ATM on 01/10/19 and withdrew $120. At that time the ATM advised me I would be overdrawing my account. . . I have 5 pending debit card transactions on my account at the same time. Even though the funds were being “held” and not at all accessable [sic] to me, I was charged FIVE NSF fees at $36 each. This left my account at $-215. . . . I went to the branch and spoke with a woman on 01/28/19 in an attempt to understand how I can be charged if my money is being held already. She said it’s all based on when the transactions post. What does that have to do with anything? When I swiped my card the funds were there and being held. . . . How is this legal?” b. “Being a first time, single mother, I had to make the decision to use my overdraft protection. I check my balance before every transaction so I knew that I would be over drafting that transaction but the $36 dollar fee was worth it to keep my son in daycare for the week. Especially when I would be getting paid in a couple of days and it would all even out. No big deal. Imagine my surprise when I checked my balance and it was more than 400 dollars in the negative. Apparently, Regions decided to reorder transactions for the past few days to incur overdraft charges on 10 transactions instead of just the one transaction. This resulted in $360 in overdraft charges. Instead of $36. When my paycheck hit my account, it was ENTIRELY gone because of this. That was money to pay bills and feed my baby.” Federal bank regulators repeatedly informed banks that various Authorized- Positive Overdraft Fees violate federal law.
+
+23\. In a supervisory highlights document published in early 2015, the Bureau explained that one or more institutions had acted unfairly and deceptively when they charged certain Authorized-Positive Overdraft Fees: Examiners also observed at one or more institutions the following sequence of events . . . a financial institution 11
+
+## PDF page 12
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 12 of 32 authorized an electronic transaction, which reduced a customer’s available balance but did not result in an overdraft at the time of authorization; settlement of a subsequent unrelated transaction that further lowered the customer’s available balance and pushed the account into overdraft status; and when the original electronic transaction was later presented for settlement, because of the intervening transaction and overdraft fee, the electronic transaction also posted as an overdraft and an additional overdraft fee was charged. Because such fees caused harm to consumers, one or more supervised entities were found to have acted unfairly when they charged fees in the manner described above. Consumers likely had no reason to anticipate this practice, which was not appropriately disclosed. They therefore could not reasonably avoid incurring the overdraft fees charged. Consistent with the deception findings summarized above, examiners found that the failure to properly disclose the practice of charging overdraft fees in these circumstances was deceptive.
+
+24\. In a November 2016 presentation by federal banking regulators on complying with consumer-protection law, the Bureau reiterated the findings from its supervisory highlights, while the Federal Reserve’s portion of the presentation stated: “Unfair practice: Assessing an overdraft fee based on the available balance at the time a transaction is posted when there were sufficient funds in the available balance to cover the transaction when it was authorized.”
+
+25\. Then in July 2018, the Federal Reserve, in a supervisory bulletin, again observed that a bank had violated the law when it charged Authorized- Positive Overdraft Fees: an “[unfair or deceptive act or practice (“UDAP”)] 12
+
+## PDF page 13
+
+<a name="trace-14b"></a>↩ [Replacement revenue](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-14a) · <a name="trace-26b"></a>↩ [Order p. 13 · Overall](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-26a)
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 13 of 32 violation occurred when a bank-imposed overdraft fees on POS transactions based on insufficient funds in the account’s available balance at the time of posting, even though the bank had previously authorized the transaction based on sufficient funds in the account’s available balance when the consumer entered into the transaction.” The Federal Reserve further explained that banks could identify and manage their legal risk by, among other things, “refrain[ing]” from assessing such “unfair overdraft fees.”
+
+26\. And in a supervisory highlights published in June 2019, the FDIC gave examples of steps institutions had taken to mitigate overdraft risk, including “when using an available balance method, ensuring that any transaction authorized against a positive available balance does not incur an overdraft fee, even if the transaction later settles against a negative available balance.” Respondent continued charging Authorized-Positive Overdraft Fees while it pursued alternatives to make up for its expected revenue loss.
+
+27\. By July 2019, Respondent’s senior executives decided to cease charging Authorized-Positive Overdraft Fees, but delayed implementation of this decision until the Bank made changes to its posting order, which at the time, were expected to generate new overdraft fees that would fully offset the expected revenue loss from eliminating Authorized-Positive Overdraft Fees. Ultimately, the Bank elected to implement a different posting order where 13
+
+## PDF page 14
+
+<a name="trace-15b"></a>↩ [The next page](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-15a)
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 14 of 32 all credits post first followed by all debits in near chronological order. The net of all made changes was revenue negative.
+
+28\. The Bank made this decision to wait despite being informed by its compliance staff that eliminating Authorized-Positive Overdraft Fees before making the other changes presented less compliance risk “by implementing corrective action of a known issue with timeliness and urgency,” since “[r]egulators have opined on the UDA(A)P risk associated with charging” Authorized-Positive Overdraft Fees.
+
+29\. The compliance staff explained that, if Regions waited to stop charging Authorized-Positive Overdraft Fees, regulators “will likely expect” Respondent “to refund[] customers who received overdraft fees prior to the posting order change.” Respondent’s assessment of Authorized-Positive Overdraft Fees was unfair.
+
+30\. During the Relevant Period, Respondent assessed overdraft fees on transactions where consumers had sufficient funds when they executed the transactions.
+
+31\. Respondent’s assessment of Authorized-Positive Overdraft Fees caused substantial injury because consumers paid at least $141 million in such fees during the Relevant Period. 14
+
+## PDF page 15
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 15 of 32
+
+32\. Authorized-Positive Overdraft Fees were not reasonably avoidable because they were caused by counter-intuitive, complex processes that consumers did not understand or control and were contrary to consumers’ reasonable expectations.
+
+33\. The substantial injury caused by Respondent’s assessment of Authorized- Positive Overdraft Fees was not outweighed by countervailing benefits to consumers or competition.
+
+34\. Respondent’s assessment of Authorized-Positive Overdraft Fees constituted unfair acts or practices in violation of Sections 1031 and 1036 of the CFPA, 12 U.S.C. §§ 5531(a) and (c)(1), and 5536(a)(1)(B). Respondent’s assessment of Authorized-Positive Overdraft Fees was abusive.
+
+35\. During the Relevant Period, Respondent assessed overdraft fees on transactions for which consumers had sufficient funds when they executed the transaction.
+
+36\. Due to Respondent’s counter-intuitive, complex transaction processing, many consumers did not understand Respondent’s overdraft practices or expect Authorized-Positive Overdraft Fees.
+
+37\. Respondent took unreasonable advantage of this lack of understanding by assessing at least $141 million in Authorized-Positive Overdraft Fees during the Relevant Period. 15
+
+## PDF page 16
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 16 of 32
+
+38\. Respondent’s acts and practices constituted abusive acts or practices in violation of Sections 1031 and 1036 of the CFPA, 12 U.S.C. §§ 5531(a) and (d)(2)(A) and 5536(a)(1)(B). CONDUCT PROVISIONS VI. Prohibited Conduct IT IS ORDERED, under Sections 1053 and 1055 of the CFPA, that:
+
+39\. Respondent and its officers, agents, servants, and employees who have actual notice of this Consent Order, whether acting directly or indirectly, may not violate Sections 1031 and 1036 of the CFPA, 12 U.S.C. §§ 5531 and 5536, by assessing an overdraft fee on a transaction when the balance used to assess an overdraft fee was sufficient at the time the Bank authorized the transaction. VII. Role of the Board IT IS FURTHER ORDERED that:
+
+40\. The Board must review all submissions (including plans and reports) required by this Consent Order prior to submission to the Bureau.
+
+41\. Although this Consent Order requires Respondent to submit certain documents for review or non-objection by the Enforcement Director or 16
+
+## PDF page 17
+
+<a name="trace-16b"></a>↩ [Redress funding](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-16a)
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 17 of 32 Regional Director, the Board will have the ultimate responsibility for proper and sound management of Respondent and for ensuring that Respondent complies with the laws that the Bureau enforces, including Federal consumer financial laws and this Consent Order.
+
+42\. In each instance that this Consent Order requires the Board to ensure adherence to, or perform certain obligations of Respondent, the Board must: a. Authorize whatever actions are necessary for Respondent to fully comply with the Consent Order; b. Require timely reporting by management to the Board on the status of compliance obligations; and c. Require timely and appropriate corrective action to remedy any material non-compliance with Board directives related to this Section. MONETARY PROVISIONS VIII. Order to Pay Redress IT IS FURTHER ORDERED that:
+
+43\. Within 10 days of the Effective Date, Respondent must reserve or deposit into a segregated deposit account not less than $141,000,000 for the purpose of providing redress to Affected Consumers as required by this Section. 17
+
+## PDF page 18
+
+<a name="trace-17b"></a>↩ [Exceptions to redress](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-17a)
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 18 of 32
+
+44\. Respondent must redress all Affected Consumers for all unreimbursed Authorized-Positive Overdraft Fees except: a. Authorized-Positive Overdraft Fees that were included in account balances that were charged off when the customer’s account was closed, provided that Respondent does not or did not sell or attempt to collect any debt related to the Authorized-Positive Overdraft Fees; b. Authorized-Positive Overdraft Fees on transactions for which there were insufficient available funds at authorization for the amount of the final purchase, such as purchases that were authorized for $0 and for which there were insufficient available funds at the time of authorization for the amount of the product purchased; c. Overdraft Protection Transfer Fees that would have been assessed even if no Authorized-Positive Overdraft Transactions had occurred on the day the Overdraft Protection Transfer Fee was assessed; and d. Authorized-Positive Overdraft Fees that displaced other overdraft or non-sufficient funds fees that would have occurred but for Respondent’s daily cap on such fees.
+
+45\. Respondent must reimburse Affected Consumers by direct deposit whenever feasible. Whenever direct deposit is not feasible, Respondent must reimburse Affected Consumers by paper check. 18
+
+## PDF page 19
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 19 of 32
+
+46\. Within 90 days of the Effective Date, Respondent must submit to the Enforcement Director for review and non-objection a comprehensive written plan for providing redress consistent with this Consent Order (Redress Plan). The Enforcement Director will have the discretion to make a determination of non-objection to the Redress Plan or direct Respondent to revise it. If the Enforcement Director directs Respondent to revise the Redress Plan, Respondent must revise and resubmit the Redress Plan to the Enforcement Director within 15 days. After receiving notification that the Enforcement Director has made a determination of non-objection to the Redress Plan, Respondent must implement and adhere to the steps, recommendations, deadlines, and timeframes outlined in the Redress Plan.
+
+47\. The Redress Plan must: a. Describe the methodology Respondent proposes to use to identify Affected Consumers and the amount of redress to be provided to each Affected Consumers; b. Identify the amount of redress that would be provided to each Affected Consumer under the methodology described in subsection (a); c. Describe how Respondent proposes to remediate Affected Consumers, including how Respondent proposes to identify current mailing 19
+
+## PDF page 20
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 20 of 32 addresses for Affected Consumers for whom redress by direct deposit is not feasible, which must include reasonable efforts to identify current addresses prior to mailing redress checks and once any redress checks are returned as undeliverable; and d. Specify that Respondent will provide a notification explaining that Respondent’s redress payment is in accordance with the terms of this Consent Order and provide an exemplar of this notification.
+
+48\. Respondent must provide the redress and notification described in this section within 60 days of the Enforcement Director’s non-objection to the Redress Plan.
+
+49\. Within 30 days of the completion of the Redress Plan, if the amount of redress provided to Affected Consumers is less than the redress amount identified in the Redress Plan to which the Bureau non-objects, Respondent must pay to the Bureau, by wire transfer to the Bureau or to the Bureau’s agent, and according to the Bureau’s wiring instructions, the difference between the amount of redress provided to Affected Consumers and the amount of redress identified in the Redress Plan to which the Bureau nonobjects.
+
+50\. The Bureau may use these remaining funds to pay additional redress to Affected Consumers. If the Bureau determines, in its sole discretion, that 20
+
+## PDF page 21
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 21 of 32 additional redress is wholly or partially impracticable or otherwise inappropriate, or if funds remain after the additional redress is completed, the Bureau will deposit any remaining funds in the U.S. Treasury as disgorgement. Respondent will have no right to challenge any actions that the Bureau or its representatives may take under this Section.
+
+51\. Respondent may not condition the payment of any redress to any Affected Consumer under this Consent Order on that Affected Consumer waiving any right. IX. Order to Pay Civil Money Penalty IT IS FURTHER ORDERED that:
+
+52\. Under § 1055(c) of the CFPA, 12 U.S.C. § 5565(c), by reason of the violations of law described in Section V of this Consent Order, Respondent must pay a civil money penalty of $50,000,000 to the Bureau.
+
+53\. Within 10 days of the Effective Date, Respondent must pay the civil money penalty by wire transfer to the Bureau or to the Bureau’s agent in compliance with the Bureau’s wiring instructions.
+
+54\. The civil money penalty paid under this Consent Order will be deposited in the Civil Penalty Fund of the Bureau as required by § 1017(d) of the CFPA, 12 U.S.C. § 5497(d). 21
+
+## PDF page 22
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 22 of 32
+
+55\. Respondent, for all purposes, must treat the civil money penalty paid under this Consent Order as a penalty paid to the government. Regardless of how the Bureau ultimately uses those funds, Respondent may not: a. Claim, assert, or apply for a tax deduction, tax credit, or any other tax benefit for any civil money penalty paid under this Consent Order; or b. Seek or accept, directly or indirectly, reimbursement or indemnification from any source, including but not limited to payment made under any insurance policy, with regard to any civil money penalty paid under this Consent Order.
+
+56\. To preserve the deterrent effect of the civil money penalty in any Related Consumer Action, Respondent may not argue that Respondent is entitled to, nor may Respondent benefit by, any offset or reduction of any compensatory monetary remedies imposed in the Related Consumer Action because of the civil money penalty paid in this action or because of any payment that the Bureau makes from the Civil Penalty Fund. If the court in any Related Consumer Action offsets or otherwise reduces the amount of compensatory monetary remedies imposed against Respondent based on the civil money penalty paid in this action or based on any payment that the Bureau makes from the Civil Penalty Fund, Respondent must, within 30 days after entry of a final order granting such offset or reduction, notify the Bureau, and pay the 22
+
+## PDF page 23
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 23 of 32 amount of the offset or reduction to the U.S. Treasury. Such a payment will not be considered an additional civil money penalty and will not change the amount of the civil money penalty imposed in this action. X. Additional Monetary Provisions IT IS FURTHER ORDERED that:
+
+57\. In the event of any default on Respondent’s obligations to make payment under this Consent Order, interest, computed under 28 U.S.C. § 1961, as amended, will accrue on any outstanding amounts not paid from the date of default to the date of payment, and will immediately become due and payable.
+
+58\. Respondent must relinquish all dominion, control, and title to the funds paid to the fullest extent permitted by law and no part of the funds may be returned to Respondent.
+
+59\. Under 31 U.S.C. § 7701, Respondent, unless it already has done so, must furnish to the Bureau its taxpayer-identification numbers, which may be used for purposes of collecting and reporting on any delinquent amount arising out of this Consent Order.
+
+60\. Within 30 days of the entry of a final judgment, consent order, or settlement in a Related Consumer Action, Respondent must notify the Regional 23
+
+## PDF page 24
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 24 of 32 Director of the final judgment, consent order, or settlement in writing. That notification must indicate the amount of redress, if any, that Respondent paid or is required to pay to consumers and describe the consumers or classes of consumers to whom that redress has been or will be paid. COMPLIANCE PROVISIONS XI. Reporting Requirements IT IS FURTHER ORDERED that:
+
+61\. Respondent must notify the Bureau of any development that may affect compliance obligations arising under this Consent Order, including but not limited to a dissolution, assignment, sale, merger, or other action that would result in the emergence of a successor company; the creation or dissolution of a subsidiary, parent, or affiliate that engages in any acts or practices subject to this Consent Order; the filing of any bankruptcy or insolvency proceeding by or against Respondent; or a change in Respondent’s name or address. Respondent must provide this notice, if practicable, at least 30 days before the development, but in any case no later than 14 days after the development. 24
+
+## PDF page 25
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 25 of 32
+
+62\. Within 7 days of the Effective Date, Respondent must designate at least one telephone number and email, physical, and postal addresses as points of contact that the Bureau may use to communicate with Respondent;
+
+63\. Respondent must report any change in the information required to be submitted under Paragraph 61 at least 30 days before the change or as soon as practicable after the learning about the change, whichever is sooner.
+
+64\. Within 90 days of the Effective Date, and again one year after the Effective Date, Respondent must submit to the Regional Director an accurate written compliance progress report (Compliance Report) that has been approved by the Board, sworn to under penalty of perjury, which, at a minimum: a. lists each applicable paragraph and subparagraph of the Order and describes in detail the manner and form in which Respondent has complied with each such paragraph and subparagraph of the Consent Order; b. describes in detail the manner and form in which Respondent has complied with the Redress Plan; and c. attaches a copy of each Order Acknowledgment obtained under Section XII, unless previously submitted to the Bureau. 25
+
+## PDF page 26
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 26 of 32 XII. Order Distribution and Acknowledgment IT IS FURTHER ORDERED that:
+
+65\. Within 7 days of the Effective Date, Respondent must submit to the Regional Director an acknowledgment of receipt of this Consent Order, sworn under penalty of perjury.
+
+66\. Within 30 days of the Effective Date, Respondent must deliver a copy of this Consent Order to each of its board members and senior executive officers, as well as to any managers, employees, service providers, or other agents and representatives who have responsibilities related to the subject matter of the Consent Order.
+
+67\. For 5 years from the Effective Date, Respondent must deliver a copy of this Consent Order to any business entity resulting from any change in structure referred to in Section XI, any future board members and senior executive officers, as well as to any managers, employees, Service Providers, or other agents and representatives who will have responsibilities related to the subject matter of the Consent Order before they assume their responsibilities.
+
+68\. Respondent must secure a signed and dated statement acknowledging receipt of a copy of this Consent Order, ensuring that any electronic signatures 26
+
+## PDF page 27
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 27 of 32 comply with the requirements of the E-Sign Act, 15 U.S.C. § 7001 et seq., within 30 days of delivery, from all persons receiving a copy of this Consent Order under this Section.
+
+69\. Within 90 days of the Effective Date, Respondent must provide the Bureau with a list of all persons and their titles to whom this Consent Order was delivered through that date under Paragraphs 66–67 and a copy of all signed and dated statements acknowledging receipt of this Consent Order under Paragraph
+
+68\. XIII. Recordkeeping IT IS FURTHER ORDERED that:
+
+70\. Respondent must create and retain the following business records: a. all documents and records necessary to demonstrate full compliance with each provision of this Consent Order, including all submissions to the Bureau; and b. all documents and records pertaining to the Redress Plan, including but not limited to all data and information that Respondent relied on to identify Affected Consumers and determine the amount of redress to be provided to each Affected Consumer. 27
+
+## PDF page 28
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 28 of 32
+
+71\. Respondent must make the documents identified in Paragraph 70 available to the Bureau upon the Bureau's request. XIV. Notices IT IS FURTHER ORDERED that:
+
+72\. Unless otherwise directed in writing by the Bureau, Respondent must provide all submissions, requests, communications, or other documents relating to this Consent Order in writing, with the subject line, "In re Regions Bank, File No. 2022-CFPB-0008," and send them by overnight courier or first-class mail to the appropriate address below and contemporaneously by email to Enforcement_Compliance@cfpb.gov: Regional Director, Bureau Southeast Region Consumer Financial Protection Bureau Peachtree Summit Federal Building 401 West Peachtree Street NW, Suite 3000 Atlanta, GA 30308 xv. Compliance Monitoring IT IS FURTHER ORDERED that:
+
+73\. Within 14 days of receipt of a written request from the Bureau, Respondent must submit additional Compliance Reports or other requested information, 28
+
+## PDF page 29
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 29 of 32 which must be made under penalty of perjury; provide sworn testimony; or produce documents.
+
+74\. Respondent must permit Bureau representatives to interview any employee or other person affiliated with Respondent who has agreed to such an interview regarding: (a) this matter; (b) anything related to or associated with the conduct described in Section V; or (c) compliance with the Consent Order. The person interviewed may have counsel present.
+
+75\. Nothing in this Consent Order will limit the Bureau’s lawful use of civil investigative demands under 12 C.F.R. § 1080.6 or other compulsory process. XVI. Modifications to Non-Material Requirements IT IS FURTHER ORDERED that:
+
+76\. Respondent may seek a modification to non-material requirements of this Consent Order (e.g., reasonable extensions of time and changes to reporting requirements) by submitting a written request to the Regional Director.
+
+77\. The Regional Director may, in his or her discretion, modify any nonmaterial requirements of this Consent Order (e.g., reasonable extensions of time and changes to reporting requirements) if he or she determines good 29
+
+## PDF page 30
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 30 of 32 cause justifies the modification. Any such modification by the Regional Director must be in writing. ADMINISTRATIVE PROVISIONS XVII. IT IS FURTHER ORDERED that:
+
+78\. The provisions of this Consent Order do not bar, estop, or otherwise prevent the Bureau from taking any other action against Respondent, except as described in Paragraph 79 immediately below. Further, for the avoidance of doubt, the provisions of this Consent Order do not bar, estop, or otherwise prevent any other person or governmental agency from taking any action against Respondent.
+
+79\. The Bureau releases and discharges Respondent from all potential liability for law violations that the Bureau has or might have asserted based on the practices described in Section V of this Consent Order, to the extent such practices occurred before the Effective Date and the Bureau knows about them as of the Effective Date. The Bureau may use the practices described in this Consent Order in future enforcement actions against Respondent and its affiliates, including, without limitation, to establish a pattern or practice of violations or the continuation of a pattern or practice of violations or to calculate the amount of any penalty. This release does not preclude or affect 30
+
+## PDF page 31
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 31 of 32 any right of the Bureau to determine and ensure compliance with the Consent Order, or to seek penalties for any violations of the Consent Order.
+
+80\. This Consent Order is intended to be, and will be construed as, a final Consent Order issued under § 1053 of the CFPA, 12 U.S.C. § 5563, and expressly does not form, and may not be construed to form, a contract binding the Bureau or the United States.
+
+81\. This Consent Order will remain effective and enforceable, except to the extent that, and until such time as, any provisions of this Consent Order have been amended, suspended, waived, or terminated in writing by the Bureau.
+
+82\. Calculation of time limitations will run from the Effective Date and be based on calendar days, unless otherwise noted.
+
+83\. Should Respondent seek to transfer or assign all or part of its operations that are subject to this Consent Order, Respondent must, as a condition of sale, obtain the written agreement of the transferee or assignee to comply with all applicable provisions of this Consent Order.
+
+84\. The provisions of this Consent Order will be enforceable by the Bureau. For any violation of this Consent Order, the Bureau may impose the maximum amount of civil money penalties allowed under §1055(c) of the CFPA, 12 U.S.C. § 5565(c). In connection with any attempt by the Bureau to enforce this Consent Order in federal district court, the Bureau may serve 31
+
+## PDF page 32
+
+2022-CFPB-0008 Document 1 Filed 09/28/2022 Page 32 of 32 Respondent wherever Respondent may be found and Respondent may not contest that court's personal jurisdiction over Respondent.
+
+85\. This Consent Order and the accompanying Stipulation contain the complete agreement between the parties. The parties have made no promises, representations, or warranties other than what is contained in this Consent Order and the accompanying Stipulation. This Consent Order and the accompanying Stipulation supersede any prior oral or written communications, discussions, or understandings.
+
+86\. Nothing in this Consent Order or the accompanying Stipulation may be construed as allowing Respondent, its Board, officers, or employees to violate any law, rule, or regulation. IT IS SO ORDERED, this 28th day of September,
+
+2022\. RohitChopfa Director Consumer Financial Protection Bureau 32
+
+---
+
+<a name="trace-7b"></a>↩ [Regions Bank · CFPB consent order (2022)](../README.md#trace-7a)
 
 
 ---
@@ -195430,6 +196607,160 @@ Tap the matching blue label beside ↩ to return to the reading. The parenthetic
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/11-usc-523.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/11-usc-523.md
+
+# 11 U.S.C. § 523 · Exceptions to discharge in bankruptcy
+
+[Legal sources](../README.md) · [Reading · student loans in bankruptcy](../../opus-5.5/legal-reflections/student-loans-in-bankruptcy.md)
+
+United States Code · current text as published by the Legal Information Institute and retrieved 19 December 2026  
+[Legal Information Institute](https://www.law.cornell.edu/uscode/text/11/523) · [Office of the Law Revision Counsel](https://uscode.house.gov/)
+
+The United States Code is a work of the United States government and free of copyright. Editorial notes were left out and the source credit line stays at the end. Check the official text and effective dates before relying on a provision today.
+
+Local paragraph numbers link to the reading where used. Parenthetical labels inside the text belong to the source.
+
+---
+
+<a name="p1"></a>**1** (a) A discharge under section 727, 1141, 1192 [1] 1228(a), 1228(b), or 1328(b) of this title does not discharge an individual debtor from any debt—
+
+<a name="p2"></a>**2** (1) for a tax or a customs duty—
+
+<a name="p3"></a>**3** (A) of the kind and for the periods specified in section 507(a)(3) or 507(a)(8) of this title, whether or not a claim for such tax was filed or allowed;
+
+<a name="p4"></a>**4** (B) with respect to which a return, or equivalent report or notice, if required—
+
+<a name="p5"></a>**5** (i) was not filed or given; or
+
+<a name="p6"></a>**6** (ii) was filed or given after the date on which such return, report, or notice was last due, under applicable law or under any extension, and after two years before the date of the filing of the petition; or
+
+<a name="p7"></a>**7** (C) with respect to which the debtor made a fraudulent return or willfully attempted in any manner to evade or defeat such tax;
+
+<a name="p8"></a>**8** (2) for money, property, services, or an extension, renewal, or refinancing of credit, to the extent obtained by—
+
+<a name="p9"></a>**9** (A) false pretenses, a false representation, or actual fraud, other than a statement respecting the debtor’s or an insider’s financial condition;
+
+<a name="p10"></a>**10** (B) use of a statement in writing—
+
+<a name="p11"></a>**11** (i) that is materially false;
+
+<a name="p12"></a>**12** (ii) respecting the debtor’s or an insider’s financial condition;
+
+<a name="p13"></a>**13** (iii) on which the creditor to whom the debtor is liable for such money, property, services, or credit reasonably relied; and
+
+<a name="p14"></a>**14** (iv) that the debtor caused to be made or published with intent to deceive; or
+
+<a name="p15"></a>**15** (C)
+
+<a name="p16"></a>**16** (i) for purposes of subparagraph (A)—
+
+<a name="p17"></a>**17** (I) consumer debts owed to a single creditor and aggregating more than $500 [2] for luxury goods or services incurred by an individual debtor on or within 90 days before the order for relief under this title are presumed to be nondischargeable; and
+
+<a name="p18"></a>**18** (II) cash advances aggregating more than $750 2 that are extensions of consumer credit under an open end credit plan obtained by an individual debtor on or within 70 days before the order for relief under this title, are presumed to be nondischargeable; and
+
+<a name="p19"></a>**19** (ii) for purposes of this subparagraph—
+
+<a name="p20"></a>**20** (I) the terms “consumer”, “credit”, and “open end credit plan” have the same meanings as in section 103 of the Truth in Lending Act; and
+
+<a name="p21"></a>**21** (II) the term “luxury goods or services” does not include goods or services reasonably necessary for the support or maintenance of the debtor or a dependent of the debtor;
+
+<a name="p22"></a>**22** (3) neither listed nor scheduled under section 521(a)(1) of this title, with the name, if known to the debtor, of the creditor to whom such debt is owed, in time to permit—
+
+<a name="p23"></a>**23** (A) if such debt is not of a kind specified in paragraph (2), (4), or (6) of this subsection, timely filing of a proof of claim, unless such creditor had notice or actual knowledge of the case in time for such timely filing; or
+
+<a name="p24"></a>**24** (B) if such debt is of a kind specified in paragraph (2), (4), or (6) of this subsection, timely filing of a proof of claim and timely request for a determination of dis­chargeability of such debt under one of such paragraphs, unless such creditor had notice or actual knowledge of the case in time for such timely filing and request;
+
+<a name="p25"></a>**25** (4) for fraud or defalcation while acting in a fiduciary capacity, embezzlement, or larceny;
+
+<a name="p26"></a>**26** (5) for a domestic support obligation;
+
+<a name="p27"></a>**27** (6) for willful and malicious injury by the debtor to another entity or to the property of another entity;
+
+<a name="p28"></a>**28** (7) to the extent such debt is for a fine, penalty, or forfeiture payable to and for the benefit of a governmental unit, and is not compensation for actual pecuniary loss, other than a tax penalty—
+
+<a name="p29"></a>**29** (A) relating to a tax of a kind not specified in paragraph (1) of this subsection; or
+
+<a name="p30"></a>**30** (B) imposed with respect to a transaction or event that occurred before three years before the date of the filing of the petition;
+
+<a name="p31"></a>**[31](../../opus-5.5/legal-reflections/student-loans-in-bankruptcy.md#r-11-usc-523-31)** (8) unless excepting such debt from discharge under this paragraph would impose an undue hardship on the debtor and the debtor’s dependents, for—
+
+<a name="p32"></a>**[32](../../opus-5.5/legal-reflections/student-loans-in-bankruptcy.md#r-11-usc-523-32)** (A)
+
+<a name="p33"></a>**[33](../../opus-5.5/legal-reflections/student-loans-in-bankruptcy.md#r-11-usc-523-33)** (i) an educational benefit overpayment or loan made, insured, or guaranteed by a governmental unit, or made under any program funded in whole or in part by a governmental unit or nonprofit institution; or
+
+<a name="p34"></a>**[34](../../opus-5.5/legal-reflections/student-loans-in-bankruptcy.md#r-11-usc-523-34)** (ii) an obligation to repay funds received as an educational benefit, scholarship, or stipend; or
+
+<a name="p35"></a>**[35](../../opus-5.5/legal-reflections/student-loans-in-bankruptcy.md#r-11-usc-523-35)** (B) any other educational loan that is a qualified education loan, as defined in section 221(d)(1) of the Internal Revenue Code of 1986, incurred by a debtor who is an individual;
+
+<a name="p36"></a>**36** (9) for death or personal injury caused by the debtor’s operation of a motor vehicle, vessel, or aircraft if such operation was unlawful because the debtor was intoxicated from using alcohol, a drug, or another substance;
+
+<a name="p37"></a>**37** (10) that was or could have been listed or scheduled by the debtor in a prior case concerning the debtor under this title or under the Bankruptcy Act in which the debtor waived discharge, or was denied a discharge under section 727(a)(2), (3), (4), (5), (6), or (7) of this title, or under section 14c(1), (2), (3), (4), (6), or (7) of such Act;
+
+<a name="p38"></a>**38** (11) provided in any final judgment, unreviewable order, or consent order or decree entered in any court of the United States or of any State, issued by a Federal depository institutions regulatory agency, or contained in any settlement agreement entered into by the debtor, arising from any act of fraud or defalcation while acting in a fiduciary capacity committed with respect to any depository institution or insured credit union;
+
+<a name="p39"></a>**39** (12) for malicious or reckless failure to fulfill any commitment by the debtor to a Federal depository institutions regulatory agency to maintain the capital of an insured depository institution, except that this paragraph shall not extend any such commitment which would otherwise be terminated due to any act of such agency;
+
+<a name="p40"></a>**40** (13) for any payment of an order of restitution issued under title 18, United States Code;
+
+<a name="p41"></a>**41** (14) incurred to pay a tax to the United States that would be nondischargeable pursuant to paragraph (1);
+
+<a name="p42"></a>**42** (14A) incurred to pay a tax to a governmental unit, other than the United States, that would be nondischargeable under paragraph (1);
+
+<a name="p43"></a>**43** (14B) incurred to pay fines or penalties imposed under Federal election law;
+
+<a name="p44"></a>**44** (15) to a spouse, former spouse, or child of the debtor and not of the kind described in paragraph (5) that is incurred by the debtor in the course of a divorce or separation or in connection with a separation agreement, divorce decree or other order of a court of record, or a determination made in accordance with State or territorial law by a governmental unit;
+
+<a name="p45"></a>**45** (16) for a fee or assessment that becomes due and payable after the order for relief to a membership association with respect to the debtor’s interest in a unit that has condominium ownership, in a share of a cooperative corporation, or a lot in a homeowners association, for as long as the debtor or the trustee has a legal, equitable, or possessory ownership interest in such unit, such corporation, or such lot, but nothing in this paragraph shall except from discharge the debt of a debtor for a membership association fee or assessment for a period arising before entry of the order for relief in a pending or subsequent bankruptcy case;
+
+<a name="p46"></a>**46** (17) for a fee imposed on a prisoner by any court for the filing of a case, motion, complaint, or appeal, or for other costs and expenses assessed with respect to such filing, regardless of an assertion of poverty by the debtor under subsection (b) or (f)(2) of section 1915 of title 28 (or a similar non-Federal law), or the debtor’s status as a prisoner, as defined in section 1915(h) of title 28 (or a similar non-Federal law);
+
+<a name="p47"></a>**47** (18) owed to a pension, profit-sharing, stock bonus, or other plan established under section 401, 403, 408, 408A, 414, 457, or 501(c) of the Internal Revenue Code of 1986, under—
+
+<a name="p48"></a>**48** (A) a loan permitted under section 408(b)(1) of the Employee Retirement Income Security Act of 1974, or subject to section 72(p) of the Internal Revenue Code of 1986; or
+
+<a name="p49"></a>**49** (B) a loan from a thrift savings plan permitted under subchapter III of chapter 84 of title 5, that satisfies the requirements of section 8433(g) of such title;
+
+<a name="p50"></a>**50** but nothing in this paragraph may be construed to provide that any loan made under a governmental plan under section 414(d), or a contract or account under section 403(b), of the Internal Revenue Code of 1986 constitutes a claim or a debt under this title;
+
+<a name="p51"></a>**51** (19) that—
+
+<a name="p52"></a>**52** (A) is for—
+
+<a name="p53"></a>**53** (i) the violation of any of the Federal securities laws (as that term is defined in section 3(a)(47) of the Securities Exchange Act of 1934), any of the State securities laws, or any regulation or order issued under such Federal or State securities laws; or
+
+<a name="p54"></a>**54** (ii) common law fraud, deceit, or manipulation in connection with the purchase or sale of any security; and
+
+<a name="p55"></a>**55** (B) results, before, on, or after the date on which the petition was filed, from—
+
+<a name="p56"></a>**56** (i) any judgment, order, consent order, or decree entered in any Federal or State judicial or administrative proceeding;
+
+<a name="p57"></a>**57** (ii) any settlement agreement entered into by the debtor; or
+
+<a name="p58"></a>**58** (iii) any court or administrative order for any damages, fine, penalty, citation, restitutionary payment, disgorgement payment, attorney fee, cost, or other payment owed by the debtor; or
+
+<a name="p59"></a>**59** (20) for injury to an individual by the debtor relating to a violation of chapter 77 of title 18, including injury caused by an instance in which the debtor knowingly benefitted financially, or by receiving anything of value, from participation in a venture that the debtor knew or should have known engaged in an act in violation of chapter 77 of title 18.
+
+<a name="p60"></a>**60** For purposes of this subsection, the term “return” means a return that satisfies the requirements of applicable nonbankruptcy law (including applicable filing requirements). Such term includes a return prepared pursuant to section 6020(a) of the Internal Revenue Code of 1986, or similar State or local law, or a written stipulation to a judgment or a final order entered by a nonbankruptcy tribunal, but does not include a return made pursuant to section 6020(b) of the Internal Revenue Code of 1986, or a similar State or local law.
+
+<a name="p61"></a>**61** (b) Notwithstanding subsection (a) of this section, a debt that was excepted from discharge under subsection (a)(1), (a)(3), or (a)(8) of this section, under section 17a(1), 17a(3), or 17a(5) of the Bankruptcy Act, under section 439A [3] of the Higher Education Act of 1965, or under section 733(g) [3] of the Public Health Service Act in a prior case concerning the debtor under this title, or under the Bankruptcy Act, is dischargeable in a case under this title unless, by the terms of subsection (a) of this section, such debt is not dischargeable in the case under this title.
+
+<a name="p62"></a>**62** (c)
+
+<a name="p63"></a>**63** (1) Except as provided in subsection (a)(3)(B) of this section, the debtor shall be discharged from a debt of a kind specified in paragraph (2), (4), or (6) of subsection (a) of this section, unless, on request of the creditor to whom such debt is owed, and after notice and a hearing, the court determines such debt to be excepted from discharge under paragraph (2), (4), or (6), as the case may be, of subsection (a) of this section.
+
+<a name="p64"></a>**64** (2) Paragraph (1) shall not apply in the case of a Federal depository institutions regulatory agency seeking, in its capacity as conservator, receiver, or liquidating agent for an insured depository institution, to recover a debt described in subsection (a)(2), (a)(4), (a)(6), or (a)(11) owed to such institution by an institution-affiliated party unless the receiver, conservator, or liquidating agent was appointed in time to reasonably comply, or for a Federal depository institutions regulatory agency acting in its corporate capacity as a successor to such receiver, conservator, or liquidating agent to reasonably comply, with subsection (a)(3)(B) as a creditor of such institution-affiliated party with respect to such debt.
+
+<a name="p65"></a>**65** (d) If a creditor requests a determination of dischargeability of a consumer debt under subsection (a)(2) of this section, and such debt is discharged, the court shall grant judgment in favor of the debtor for the costs of, and a reasonable attorney’s fee for, the proceeding if the court finds that the position of the creditor was not substantially justified, except that the court shall not award such costs and fees if special circumstances would make the award unjust.
+
+<a name="p66"></a>**66** (e) Any institution-affiliated party of an insured depository institution shall be considered to be acting in a fiduciary capacity with respect to the purposes of subsection (a)(4) or (11).
+
+<a name="p67"></a>**67** (Pub. L. 95–598, Nov. 6, 1978, 92 Stat. 2590; Pub. L. 96–56, § 3, Aug. 14, 1979, 93 Stat. 387; Pub. L. 97–35, title XXIII, § 2334(b), Aug. 13, 1981, 95 Stat. 863; Pub. L. 98–353, title III, §§ 307, 371, 454, July 10, 1984, 98 Stat. 353, 364, 375; Pub. L. 99–554, title II, §§ 257(n), 281, 283(j), Oct. 27, 1986, 100 Stat. 3115–3117; Pub. L. 101–581, § 2(a), Nov. 15, 1990, 104 Stat. 2865; Pub. L. 101–647, title XXV, § 2522(a), title XXXI, § 3102(a), title XXXVI, § 3621, Nov. 29, 1990, 104 Stat. 4865, 4916, 4964; Pub. L. 103–322, title XXXII, § 320934, Sept. 13, 1994, 108 Stat. 2135; Pub. L. 103–394, title II, § 221, title III, §§ 304(e), (h)(3), 306, 309, title V, § 501(d)(13), Oct. 22, 1994, 108 Stat. 4129, 4133–4135, 4137, 4145; Pub. L. 104–134, title I, § 101[(a)] [title VIII, § 804(b)], Apr. 26, 1996, 110 Stat. 1321, 1321–74; renumbered title I, Pub. L. 104–140, § 1(a), May 2, 1996, 110 Stat. 1327; Pub. L. 104–193, title III, § 374(a), Aug. 22, 1996, 110 Stat. 2255; Pub. L. 105–244, title IX, § 971(a), Oct. 7, 1998, 112 Stat. 1837; Pub. L. 107–204, title VIII, § 803, July 30, 2002, 116 Stat. 801; Pub. L. 109–8, title II, §§ 215, 220, 224(c), title III, §§ 301, 310, 314(a), title IV, § 412, title VII, § 714, title XII, §§ 1209, 1235, title XIV, § 1404(a), title XV, § 1502(a)(2), Apr. 20, 2005, 119 Stat. 54, 59, 64, 75, 84, 88, 107, 128, 194, 204, 215, 216; Pub. L. 111–327, § 2(a)(18), Dec. 22, 2010, 124 Stat. 3559; Pub. L. 116–54, § 4(a)(8), Aug. 23, 2019, 133 Stat. 1086; Pub. L. 117–347, title II, § 201, Jan. 5, 2023, 136 Stat. 6205.)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/18-usc-3621.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/18-usc-3621.md
@@ -195598,6 +196929,572 @@ Local paragraph numbers link to the reading where used. Parenthetical labels ins
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/18-usc-981.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/18-usc-981.md
+
+# 18 U.S.C. § 981 · Civil forfeiture
+
+[Legal sources](../README.md) · [Reading · civil asset forfeiture](../../opus-5.5/legal-reflections/civil-asset-forfeiture.md)
+
+United States Code · current text as published by the Legal Information Institute and retrieved 19 December 2026  
+[Legal Information Institute](https://www.law.cornell.edu/uscode/text/18/981) · [Office of the Law Revision Counsel](https://uscode.house.gov/)
+
+The United States Code is a work of the United States government and free of copyright. Editorial notes were left out and the source credit line stays at the end. Check the official text and effective dates before relying on a provision today.
+
+Local paragraph numbers link to the reading where used. Parenthetical labels inside the text belong to the source.
+
+---
+
+<a name="p1"></a>**1** (a)
+
+<a name="p2"></a>**[2](../../opus-5.5/legal-reflections/civil-asset-forfeiture.md#r-18-usc-981-2)** (1) The following property is subject to forfeiture to the United States:
+
+<a name="p3"></a>**[3](../../opus-5.5/legal-reflections/civil-asset-forfeiture.md#r-18-usc-981-3)** (A) Any property, real or personal, involved in a transaction or attempted transaction in violation of section 1956, 1957 or 1960 of this title, or any property traceable to such property.
+
+<a name="p4"></a>**4** (B) Any property, real or personal, within the jurisdiction of the United States, constituting, derived from, or traceable to, any proceeds obtained directly or indirectly from an offense against a foreign nation, or any property used to facilitate such an offense, if the offense—
+
+<a name="p5"></a>**5** (i) involves trafficking in nuclear, chemical, biological, or radiological weapons technology or material, or the manufacture, importation, sale, or distribution of a controlled substance (as that term is defined for purposes of the Controlled Substances Act), or any other conduct described in section 1956(c)(7)(B);
+
+<a name="p6"></a>**6** (ii) would be punishable within the jurisdiction of the foreign nation by death or imprisonment for a term exceeding 1 year; and
+
+<a name="p7"></a>**7** (iii) would be punishable under the laws of the United States by imprisonment for a term exceeding 1 year, if the act or activity constituting the offense had occurred within the jurisdiction of the United States.
+
+<a name="p8"></a>**8** (C) Any property, real or personal, which constitutes or is derived from proceeds traceable to a violation of section 215, 471, 472, 473, 474, 476, 477, 478, 479, 480, 481, 485, 486, 487, 488, 501, 502, 510, 542, 545, 656, 657, 670, 842, 844, 1005, 1006, 1007, 1014, 1028, 1029, 1030, 1032, or 1344 of this title or any offense constituting “specified unlawful activity” (as defined in section 1956(c)(7) of this title), or a conspiracy to commit such offense.
+
+<a name="p9"></a>**9** (D) Any property, real or personal, which represents or is traceable to the gross receipts obtained, directly or indirectly, from a violation of—
+
+<a name="p10"></a>**10** (i) section 666(a)(1) (relating to Federal program fraud);
+
+<a name="p11"></a>**11** (ii) section 1001 (relating to fraud and false statements);
+
+<a name="p12"></a>**12** (iii) section 1031 (relating to major fraud against the United States);
+
+<a name="p13"></a>**13** (iv) section 1032 (relating to concealment of assets from conservator or receiver of insured financial institution);
+
+<a name="p14"></a>**14** (v) section 1341 (relating to mail fraud); or
+
+<a name="p15"></a>**15** (vi) section 1343 (relating to wire fraud),
+
+<a name="p16"></a>**16** if such violation relates to the sale of assets acquired or held by the the [1] Federal Deposit Insurance Corporation, as conservator or receiver for a financial institution, or any other conservator for a financial institution appointed by the Office of the Comptroller of the Currency or the National Credit Union Administration, as conservator or liquidating agent for a financial institution.
+
+<a name="p17"></a>**17** (E) With respect to an offense listed in subsection (a)(1)(D) committed for the purpose of executing or attempting to execute any scheme or artifice to defraud, or for obtaining money or property by means of false or fraudulent statements, pretenses, representations or promises, the gross receipts of such an offense shall include all property, real or personal, tangible or intangible, which thereby is obtained, directly or indirectly.
+
+<a name="p18"></a>**18** (F) Any property, real or personal, which represents or is traceable to the gross proceeds obtained, directly or indirectly, from a violation of—
+
+<a name="p19"></a>**19** (i) section 511 (altering or removing motor vehicle identification numbers);
+
+<a name="p20"></a>**20** (ii) section 553 (importing or exporting stolen motor vehicles);
+
+<a name="p21"></a>**21** (iii) section 2119 (armed robbery of automobiles);
+
+<a name="p22"></a>**22** (iv) section 2312 (transporting stolen motor vehicles in interstate commerce); or
+
+<a name="p23"></a>**23** (v) section 2313 (possessing or selling a stolen motor vehicle that has moved in interstate commerce).
+
+<a name="p24"></a>**24** (G) All assets, foreign or domestic—
+
+<a name="p25"></a>**25** (i) of any individual, entity, or organization engaged in planning or perpetrating any any 1 Federal crime of terrorism (as defined in section 2332b(g)(5)) against the United States, citizens or residents of the United States, or their property, and all assets, foreign or domestic, affording any person a source of influence over any such entity or organization;
+
+<a name="p26"></a>**26** (ii) acquired or maintained by any person with the intent and for the purpose of supporting, planning, conducting, or concealing any Federal crime of terrorism (as defined in section 2332b(g)(5) [2] against the United States, citizens or residents of the United States, or their property;
+
+<a name="p27"></a>**27** (iii) derived from, involved in, or used or intended to be used to commit any Federal crime of terrorism (as defined in section 2332b(g)(5)) against the United States, citizens or residents of the United States, or their property; or
+
+<a name="p28"></a>**28** (iv) of any individual, entity, or organization engaged in planning or perpetrating any act of international terrorism (as defined in section 2331) against any international organization (as defined in section 209 of the State Department Basic Authorities Act of 1956 (22 U.S.C. 4309(b)) or against any foreign Government.[3] Where the property sought for forfeiture is located beyond the territorial boundaries of the United States, an act in furtherance of such planning or perpetration must have occurred within the jurisdiction of the United States.
+
+<a name="p29"></a>**29** (H) Any property, real or personal, involved in a violation or attempted violation, or which constitutes or is derived from proceeds traceable to a violation, of section 2339C of this title.
+
+<a name="p30"></a>**30** (I) Any property, real or personal, that is involved in a violation or attempted violation, or which constitutes or is derived from proceeds traceable to a prohibition imposed pursuant to section 104(a) of the North Korea Sanctions and Policy Enhancement Act of 2016.
+
+<a name="p31"></a>**31** (2) For purposes of paragraph (1), the term “proceeds” is defined as follows:
+
+<a name="p32"></a>**32** (A) In cases involving illegal goods, illegal services, unlawful activities, and telemarketing and health care fraud schemes, the term “proceeds” means property of any kind obtained directly or indirectly, as the result of the commission of the offense giving rise to forfeiture, and any property traceable thereto, and is not limited to the net gain or profit realized from the offense.
+
+<a name="p33"></a>**33** (B) In cases involving lawful goods or lawful services that are sold or provided in an illegal manner, the term “proceeds” means the amount of money acquired through the illegal transactions resulting in the forfeiture, less the direct costs incurred in providing the goods or services. The claimant shall have the burden of proof with respect to the issue of direct costs. The direct costs shall not include any part of the overhead expenses of the entity providing the goods or services, or any part of the income taxes paid by the entity.
+
+<a name="p34"></a>**34** (C) In cases involving fraud in the process of obtaining a loan or extension of credit, the court shall allow the claimant a deduction from the forfeiture to the extent that the loan was repaid, or the debt was satisfied, without any financial loss to the victim.
+
+<a name="p35"></a>**35** (b)
+
+<a name="p36"></a>**36** (1) Except as provided in section 985, any property subject to forfeiture to the United States under subsection (a) may be seized by the Attorney General and, in the case of property involved in a violation investigated by the Secretary of the Treasury or the United States Postal Service, the property may also be seized by the Secretary of the Treasury or the Postal Service, respectively.
+
+<a name="p37"></a>**37** (2) Seizures pursuant to this section shall be made pursuant to a warrant obtained in the same manner as provided for a search warrant under the Federal Rules of Criminal Procedure, except that a seizure may be made without a warrant if—
+
+<a name="p38"></a>**38** (A) a complaint for forfeiture has been filed in the United States district court and the court issued an arrest warrant in rem pursuant to the Supplemental Rules for Certain Admiralty and Maritime Claims;
+
+<a name="p39"></a>**39** (B) there is probable cause to believe that the property is subject to forfeiture and—
+
+<a name="p40"></a>**40** (i) the seizure is made pursuant to a lawful arrest or search; or
+
+<a name="p41"></a>**41** (ii) another exception to the Fourth Amendment warrant requirement would apply; or
+
+<a name="p42"></a>**42** (C) the property was lawfully seized by a State or local law enforcement agency and transferred to a Federal agency.
+
+<a name="p43"></a>**43** (3) Notwithstanding the provisions of rule 41(a) [4] of the Federal Rules of Criminal Procedure, a seizure warrant may be issued pursuant to this subsection by a judicial officer in any district in which a forfeiture action against the property may be filed under section 1355(b) of title 28, and may be executed in any district in which the property is found, or transmitted to the central authority of any foreign state for service in accordance with any treaty or other international agreement. Any motion for the return of property seized under this section shall be filed in the district court in which the seizure warrant was issued or in the district court for the district in which the property was seized.
+
+<a name="p44"></a>**44** (4)
+
+<a name="p45"></a>**45** (A) If any person is arrested or charged in a foreign country in connection with an offense that would give rise to the forfeiture of property in the United States under this section or under the Controlled Substances Act, the Attorney General may apply to any Federal judge or magistrate judge in the district in which the property is located for an ex parte order restraining the property subject to forfeiture for not more than 30 days, except that the time may be extended for good cause shown at a hearing conducted in the manner provided in rule 43(e) of the Federal Rules of Civil Procedure.
+
+<a name="p46"></a>**46** (B) The application for the restraining order shall set forth the nature and circumstances of the foreign charges and the basis for belief that the person arrested or charged has property in the United States that would be subject to forfeiture, and shall contain a statement that the restraining order is needed to preserve the availability of property for such time as is necessary to receive evidence from the foreign country or elsewhere in support of probable cause for the seizure of the property under this subsection.
+
+<a name="p47"></a>**47** (c) Property taken or detained under this section shall not be repleviable, but shall be deemed to be in the custody of the Attorney General, the Secretary of the Treasury, or the Postal Service, as the case may be, subject only to the orders and decrees of the court or the official having jurisdiction thereof. Whenever property is seized under this subsection, the Attorney General, the Secretary of the Treasury, or the Postal Service, as the case may be, may—
+
+<a name="p48"></a>**48** (1) place the property under seal;
+
+<a name="p49"></a>**49** (2) remove the property to a place designated by him; or
+
+<a name="p50"></a>**50** (3) require that the General Services Administration take custody of the property and remove it, if practicable, to an appropriate location for disposition in accordance with law.
+
+<a name="p51"></a>**51** (d) For purposes of this section, the provisions of the customs laws relating to the seizure, summary and judicial forfeiture, condemnation of property for violation of the customs laws, the disposition of such property or the proceeds from the sale of such property under this section, the remission or mitigation of such forfeitures, and the compromise of claims (19 U.S.C. 1602 et seq.), insofar as they are applicable and not inconsistent with the provisions of this section, shall apply to seizures and forfeitures incurred, or alleged to have been incurred, under this section, except that such duties as are imposed upon the customs officer or any other person with respect to the seizure and forfeiture of property under the customs laws shall be performed with respect to seizures and forfeitures of property under this section by such officers, agents, or other persons as may be authorized or designated for that purpose by the Attorney General, the Secretary of the Treasury, or the Postal Service, as the case may be. The Attorney General shall have sole responsibility for disposing of petitions for remission or mitigation with respect to property involved in a judicial forfeiture proceeding.
+
+<a name="p52"></a>**[52](../../opus-5.5/legal-reflections/civil-asset-forfeiture.md#r-18-usc-981-52)** (e) Notwithstanding any other provision of the law, except section 3 of the Anti Drug Abuse Act of 1986, the Attorney General, the Secretary of the Treasury, or the Postal Service, as the case may be, is authorized to retain property forfeited pursuant to this section, or to transfer such property on such terms and conditions as he may determine—
+
+<a name="p53"></a>**[53](../../opus-5.5/legal-reflections/civil-asset-forfeiture.md#r-18-usc-981-53)** (1) to any other Federal agency;
+
+<a name="p54"></a>**[54](../../opus-5.5/legal-reflections/civil-asset-forfeiture.md#r-18-usc-981-54)** (2) to any State or local law enforcement agency which participated directly in any of the acts which led to the seizure or forfeiture of the property;
+
+<a name="p55"></a>**55** (3) in the case of property referred to in subsection (a)(1)(C), to any Federal financial institution regulatory agency—
+
+<a name="p56"></a>**56** (A) to reimburse the agency for payments to claimants or creditors of the institution; and
+
+<a name="p57"></a>**57** (B) to reimburse the insurance fund of the agency for losses suffered by the fund as a result of the receivership or liquidation;
+
+<a name="p58"></a>**58** (4) in the case of property referred to in subsection (a)(1)(C), upon the order of the appropriate Federal financial institution regulatory agency, to the financial institution as restitution, with the value of the property so transferred to be set off against any amount later recovered by the financial institution as compensatory damages in any State or Federal proceeding;
+
+<a name="p59"></a>**59** (5) in the case of property referred to in subsection (a)(1)(C), to any Federal financial institution regulatory agency, to the extent of the agency’s contribution of resources to, or expenses involved in, the seizure and forfeiture, and the investigation leading directly to the seizure and forfeiture, of such property;
+
+<a name="p60"></a>**60** (6) as restoration to any victim of the offense giving rise to the forfeiture, including, in the case of a money laundering offense, any offense constituting the underlying specified unlawful activity; or
+
+<a name="p61"></a>**61** (7) In 3 the case of property referred to in subsection (a)(1)(D), to the Resolution Trust Corporation, the Federal Deposit Insurance Corporation, or any other Federal financial institution regulatory agency (as defined in section 8(e)(7)(D) of the Federal Deposit Insurance Act).
+
+<a name="p62"></a>**62** The Attorney General, the Secretary of the Treasury, or the Postal Service, as the case may be, shall ensure the equitable transfer pursuant to paragraph (2) of any forfeited property to the appropriate State or local law enforcement agency so as to reflect generally the contribution of any such agency participating directly in any of the acts which led to the seizure or forfeiture of such property. A decision by the Attorney General, the Secretary of the Treasury, or the Postal Service pursuant to paragraph (2) shall not be subject to review. The United States shall not be liable in any action arising out of the use of any property the custody of which was transferred pursuant to this section to any non-Federal agency. The Attorney General, the Secretary of the Treasury, or the Postal Service may order the discontinuance of any forfeiture proceedings under this section in favor of the institution of forfeiture proceedings by State or local authorities under an appropriate State or local statute. After the filing of a complaint for forfeiture under this section, the Attorney General may seek dismissal of the complaint in favor of forfeiture proceedings under State or local law. Whenever forfeiture proceedings are discontinued by the United States in favor of State or local proceedings, the United States may transfer custody and possession of the seized property to the appropriate State or local official immediately upon the initiation of the proper actions by such officials. Whenever forfeiture proceedings are discontinued by the United States in favor of State or local proceedings, notice shall be sent to all known interested parties advising them of the discontinuance or dismissal. The United States shall not be liable in any action arising out of the seizure, detention, and transfer of seized property to State or local officials. The United States shall not be liable in any action arising out of a transfer under paragraph (3), (4), or (5) of this subsection.
+
+<a name="p63"></a>**63** (f) All right, title, and interest in property described in subsection (a) of this section shall vest in the United States upon commission of the act giving rise to forfeiture under this section.
+
+<a name="p64"></a>**64** (g)
+
+<a name="p65"></a>**65** (1) Upon the motion of the United States, the court shall stay the civil forfeiture proceeding if the court determines that civil discovery will adversely affect the ability of the Government to conduct a related criminal investigation or the prosecution of a related criminal case.
+
+<a name="p66"></a>**66** (2) Upon the motion of a claimant, the court shall stay the civil forfeiture proceeding with respect to that claimant if the court determines that—
+
+<a name="p67"></a>**67** (A) the claimant is the subject of a related criminal investigation or case;
+
+<a name="p68"></a>**68** (B) the claimant has standing to assert a claim in the civil forfeiture proceeding; and
+
+<a name="p69"></a>**69** (C) continuation of the forfeiture proceeding will burden the right of the claimant against self-incrimination in the related investigation or case.
+
+<a name="p70"></a>**70** (3) With respect to the impact of civil discovery described in paragraphs (1) and (2), the court may determine that a stay is unnecessary if a protective order limiting discovery would protect the interest of one party without unfairly limiting the ability of the opposing party to pursue the civil case. In no case, however, shall the court impose a protective order as an alternative to a stay if the effect of such protective order would be to allow one party to pursue discovery while the other party is substantially unable to do so.
+
+<a name="p71"></a>**71** (4) In this subsection, the terms “related criminal case” and “related criminal investigation” mean an actual prosecution or investigation in progress at the time at which the request for the stay, or any subsequent motion to lift the stay is made. In determining whether a criminal case or investigation is “related” to a civil forfeiture proceeding, the court shall consider the degree of similarity between the parties, witnesses, facts, and circumstances involved in the two proceedings, without requiring an identity with respect to any one or more factors.
+
+<a name="p72"></a>**72** (5) In requesting a stay under paragraph (1), the Government may, in appropriate cases, submit evidence ex parte in order to avoid disclosing any matter that may adversely affect an ongoing criminal investigation or pending criminal trial.
+
+<a name="p73"></a>**73** (6) Whenever a civil forfeiture proceeding is stayed pursuant to this subsection, the court shall enter any order necessary to preserve the value of the property or to protect the rights of lienholders or other persons with an interest in the property while the stay is in effect.
+
+<a name="p74"></a>**74** (7) A determination by the court that the claimant has standing to request a stay pursuant to paragraph (2) shall apply only to this subsection and shall not preclude the Government from objecting to the standing of the claimant by dispositive motion or at the time of trial.
+
+<a name="p75"></a>**75** (h) In addition to the venue provided for in section 1395 of title 28 or any other provision of law, in the case of property of a defendant charged with a violation that is the basis for forfeiture of the property under this section, a proceeding for forfeiture under this section may be brought in the judicial district in which the defendant owning such property is found or in the judicial district in which the criminal prosecution is brought.
+
+<a name="p76"></a>**76** (i)
+
+<a name="p77"></a>**77** (1) Whenever property is civilly or criminally forfeited under this chapter, the Attorney General or the Secretary of the Treasury, as the case may be, may transfer the forfeited personal property or the proceeds of the sale of any forfeited personal or real property to any foreign country which participated directly or indirectly in the seizure or forfeiture of the property, if such a transfer—
+
+<a name="p78"></a>**78** (A) has been agreed to by the Secretary of State;
+
+<a name="p79"></a>**79** (B) is authorized in an international agreement between the United States and the foreign country; and
+
+<a name="p80"></a>**80** (C) is made to a country which, if applicable, has been certified under section 481(h) 4 of the Foreign Assistance Act of 1961.
+
+<a name="p81"></a>**81** A decision by the Attorney General or the Secretary of the Treasury pursuant to this paragraph shall not be subject to review. The foreign country shall, in the event of a transfer of property or proceeds of sale of property under this subsection, bear all expenses incurred by the United States in the seizure, maintenance, inventory, storage, forfeiture, and disposition of the property, and all transfer costs. The payment of all such expenses, and the transfer of assets pursuant to this paragraph, shall be upon such terms and conditions as the Attorney General or the Secretary of the Treasury may, in his discretion, set.
+
+<a name="p82"></a>**82** (2) The provisions of this section shall not be construed as limiting or superseding any other authority of the United States to provide assistance to a foreign country in obtaining property related to a crime committed in the foreign country, including property which is sought as evidence of a crime committed in the foreign country.
+
+<a name="p83"></a>**83** (3) A certified order or judgment of forfeiture by a court of competent jurisdiction of a foreign country concerning property which is the subject of forfeiture under this section and was determined by such court to be the type of property described in subsection (a)(1)(B) of this section, and any certified recordings or transcripts of testimony taken in a foreign judicial proceeding concerning such order or judgment of forfeiture, shall be admissible in evidence in a proceeding brought pursuant to this section. Such certified order or judgment of forfeiture, when admitted into evidence, shall constitute probable cause that the property forfeited by such order or judgment of forfeiture is subject to forfeiture under this section and creates a rebuttable presumption of the forfeitability of such property under this section.
+
+<a name="p84"></a>**84** (4) A certified order or judgment of conviction by a court of competent jurisdiction of a foreign country concerning an unlawful drug activity which gives rise to forfeiture under this section and any certified recordings or transcripts of testimony taken in a foreign judicial proceeding concerning such order or judgment of conviction shall be admissible in evidence in a proceeding brought pursuant to this section. Such certified order or judgment of conviction, when admitted into evidence, creates a rebuttable presumption that the unlawful drug activity giving rise to forfeiture under this section has occurred.
+
+<a name="p85"></a>**85** (5) The provisions of paragraphs (3) and (4) of this subsection shall not be construed as limiting the admissibility of any evidence otherwise admissible, nor shall they limit the ability of the United States to establish probable cause that property is subject to forfeiture by any evidence otherwise admissible.
+
+<a name="p86"></a>**86** (j) For purposes of this section—
+
+<a name="p87"></a>**87** (1) the term “Attorney General” means the Attorney General or his delegate; and
+
+<a name="p88"></a>**88** (2) the term “Secretary of the Treasury” means the Secretary of the Treasury or his delegate.
+
+<a name="p89"></a>**89** (k) Interbank Accounts.—
+
+<a name="p90"></a>**90** (1) In general.—
+
+<a name="p91"></a>**91** (A) In general.— For the purpose of a forfeiture under this section or under the Controlled Substances Act (21 U.S.C. 801 et seq.), if funds are deposited into an account at a foreign financial institution (as defined in section 984(c)(2)(A) of this title), and that foreign financial institution (as defined in section 984(c)(2)(A) of this title) has an interbank account in the United States with a covered financial institution (as defined in section 5318(j)(1) of title 31), the funds shall be deemed to have been deposited into the interbank account in the United States, and any restraining order, seizure warrant, or arrest warrant in rem regarding the funds may be served on the covered financial institution, and funds in the interbank account, up to the value of the funds deposited into the account at the foreign financial institution (as defined in section 984(c)(2)(A) of this title), may be restrained, seized, or arrested.
+
+<a name="p92"></a>**92** (B) Authority to suspend.— The Attorney General, in consultation with the Secretary of the Treasury, may suspend or terminate a forfeiture under this section if the Attorney General determines that a conflict of law exists between the laws of the jurisdiction in which the foreign financial institution (as defined in section 984(c)(2)(A) of this title) is located and the laws of the United States with respect to liabilities arising from the restraint, seizure, or arrest of such funds, and that such suspension or termination would be in the interest of justice and would not harm the national interests of the United States.
+
+<a name="p93"></a>**93** (2) No requirement for government to trace funds.— If a forfeiture action is brought against funds that are restrained, seized, or arrested under paragraph (1), it shall not be necessary for the Government to establish that the funds are directly traceable to the funds that were deposited into the foreign financial institution (as defined in section 984(c)(2)(A) of this title), nor shall it be necessary for the Government to rely on the application of section 984.
+
+<a name="p94"></a>**94** (3) Claims brought by owner of the funds.— If a forfeiture action is instituted against funds restrained, seized, or arrested under paragraph (1), the owner of the funds deposited into the account at the foreign financial institution (as defined in section 984(c)(2)(A) of this title) may contest the forfeiture by filing a claim under section 983.
+
+<a name="p95"></a>**95** (4) Definitions.—For purposes of this subsection, the following definitions shall apply:
+
+<a name="p96"></a>**96** (A) Interbank account.— The term “interbank account” has the same meaning as in section 984(c)(2)(B).
+
+<a name="p97"></a>**97** (B) Owner.—
+
+<a name="p98"></a>**98** (i) In general.—Except as provided in clause (ii), the term “owner”—
+
+<a name="p99"></a>**99** (I) means the person who was the owner, as that term is defined in section 983(d)(6), of the funds that were deposited into the foreign financial institution (as defined in section 984(c)(2)(A) of this title) at the time such funds were deposited; and
+
+<a name="p100"></a>**100** (II) does not include either the foreign financial institution (as defined in section 984(c)(2)(A) of this title) or any financial institution acting as an intermediary in the transfer of the funds into the interbank account.
+
+<a name="p101"></a>**101** (ii) Exception.—The foreign financial institution (as defined in section 984(c)(2)(A) of this title) may be considered the “owner” of the funds (and no other person shall qualify as the owner of such funds) only if—
+
+<a name="p102"></a>**102** (I) the basis for the forfeiture action is wrongdoing committed by the foreign financial institution (as defined in section 984(c)(2)(A) of this title); or
+
+<a name="p103"></a>**103** (II) the foreign financial institution (as defined in section 984(c)(2)(A) of this title) establishes, by a preponderance of the evidence, that prior to the restraint, seizure, or arrest of the funds, the foreign financial institution (as defined in section 984(c)(2)(A) of this title) had discharged all or part of its obligation to the prior owner of the funds, in which case the foreign financial institution (as defined in section 984(c)(2)(A) of this title) shall be deemed the owner of the funds to the extent of such discharged obligation.
+
+<a name="p104"></a>**104** (Added Pub. L. 99–570, title I, § 1366(a), Oct. 27, 1986, 100 Stat. 3207–35; amended Pub. L. 100–690, title VI, §§ 6463(a), (b), 6469(b), 6470(b), (e), (f), 6471(c), Nov. 18, 1988, 102 Stat. 4374, 4377, 4378; Pub. L. 101–73, title IX, § 963(a), (b), Aug. 9, 1989, 103 Stat. 504; Pub. L. 101–647, title I, § 103, title XXV, §§ 2508, 2524, 2525(a), title XXXV, § 3531, Nov. 29, 1990, 104 Stat. 4791, 4862, 4873, 4874, 4924; Pub. L. 102–393, title VI, § 638(d), Oct. 6, 1992, 106 Stat. 1788; Pub. L. 102–519, title I, § 104(a), Oct. 25, 1992, 106 Stat. 3385; Pub. L. 102–550, title XV, §§ 1525(c)(1), 1533, Oct. 28, 1992, 106 Stat. 4065, 4066; Pub. L. 103–322, title XXXIII, § 330011(s)(2), Sept. 13, 1994, 108 Stat. 2146; Pub. L. 103–447, title I, § 102(b), Nov. 2, 1994, 108 Stat. 4693; Pub. L. 106–185, §§ 2(c)(1), 5(a), 6, 8(a), 20, Apr. 25, 2000, 114 Stat. 210, 213–215, 224; Pub. L. 107–56, title III, §§ 319(a), 320, 372(b)(1), 373(b), title VIII, § 806, Oct. 26, 2001, 115 Stat. 311, 315, 339, 340, 378; Pub. L. 107–197, title III, § 301(d), June 25, 2002, 116 Stat. 728; Pub. L. 107–273, div. B, title IV, § 4002(a)(2), Nov. 2, 2002, 116 Stat. 1806; Pub. L. 109–177, title I, §§ 111, 120, title IV, §§ 404, 406(a)(3), Mar. 9, 2006, 120 Stat. 209, 221, 244; Pub. L. 111–203, title III, § 377(3), July 21, 2010, 124 Stat. 1569; Pub. L. 112–186, § 3, Oct. 5, 2012, 126 Stat. 1428; Pub. L. 114–122, title I, § 105(a), Feb. 18, 2016, 130 Stat. 101.)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/18-usc-983.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/18-usc-983.md
+
+# 18 U.S.C. § 983 · General rules for civil forfeiture proceedings
+
+[Legal sources](../README.md) · [Reading · civil asset forfeiture](../../opus-5.5/legal-reflections/civil-asset-forfeiture.md)
+
+United States Code · current text as published by the Legal Information Institute and retrieved 19 December 2026  
+[Legal Information Institute](https://www.law.cornell.edu/uscode/text/18/983) · [Office of the Law Revision Counsel](https://uscode.house.gov/)
+
+The United States Code is a work of the United States government and free of copyright. Editorial notes were left out and the source credit line stays at the end. Check the official text and effective dates before relying on a provision today.
+
+Local paragraph numbers link to the reading where used. Parenthetical labels inside the text belong to the source.
+
+---
+
+<a name="p1"></a>**1** (a) Notice; Claim; Complaint.—
+
+<a name="p2"></a>**2** (1)
+
+<a name="p3"></a>**3** (A)
+
+<a name="p4"></a>**4** (i) Except as provided in clauses (ii) through (v), in any nonjudicial civil forfeiture proceeding under a civil forfeiture statute, with respect to which the Government is required to send written notice to interested parties, such notice shall be sent in a manner to achieve proper notice as soon as practicable, and in no case more than 60 days after the date of the seizure.
+
+<a name="p5"></a>**5** (ii) No notice is required if, before the 60-day period expires, the Government files a civil judicial forfeiture action against the property and provides notice of that action as required by law.
+
+<a name="p6"></a>**6** (iii) If, before the 60-day period expires, the Government does not file a civil judicial forfeiture action, but does obtain a criminal indictment containing an allegation that the property is subject to forfeiture, the Government shall either—
+
+<a name="p7"></a>**7** (I) send notice within the 60 days and continue the nonjudicial civil forfeiture proceeding under this section; or
+
+<a name="p8"></a>**8** (II) terminate the nonjudicial civil forfeiture proceeding, and take the steps necessary to preserve its right to maintain custody of the property as provided in the applicable criminal forfeiture statute.
+
+<a name="p9"></a>**9** (iv) In a case in which the property is seized by a State or local law enforcement agency and turned over to a Federal law enforcement agency for the purpose of forfeiture under Federal law, notice shall be sent not more than 90 days after the date of seizure by the State or local law enforcement agency.
+
+<a name="p10"></a>**10** (v) If the identity or interest of a party is not determined until after the seizure or turnover but is determined before a declaration of forfeiture is entered, notice shall be sent to such interested party not later than 60 days after the determination by the Government of the identity of the party or the party’s interest.
+
+<a name="p11"></a>**11** (B) A supervisory official in the headquarters office of the seizing agency may extend the period for sending notice under subparagraph (A) for a period not to exceed 30 days (which period may not be further extended except by a court), if the official determines that the conditions in subparagraph (D) are present.
+
+<a name="p12"></a>**12** (C) Upon motion by the Government, a court may extend the period for sending notice under subparagraph (A) for a period not to exceed 60 days, which period may be further extended by the court for 60-day periods, as necessary, if the court determines, based on a written certification of a supervisory official in the headquarters office of the seizing agency, that the conditions in subparagraph (D) are present.
+
+<a name="p13"></a>**13** (D) The period for sending notice under this paragraph may be extended only if there is reason to believe that notice may have an adverse result, including—
+
+<a name="p14"></a>**14** (i) endangering the life or physical safety of an individual;
+
+<a name="p15"></a>**15** (ii) flight from prosecution;
+
+<a name="p16"></a>**16** (iii) destruction of or tampering with evidence;
+
+<a name="p17"></a>**17** (iv) intimidation of potential witnesses; or
+
+<a name="p18"></a>**18** (v) otherwise seriously jeopardizing an investigation or unduly delaying a trial.
+
+<a name="p19"></a>**19** (E) Each of the Federal seizing agencies conducting nonjudicial forfeitures under this section shall report periodically to the Committees on the Judiciary of the House of Representatives and the Senate the number of occasions when an extension of time is granted under subparagraph (B).
+
+<a name="p20"></a>**20** (F) If the Government does not send notice of a seizure of property in accordance with subparagraph (A) to the person from whom the property was seized, and no extension of time is granted, the Government shall return the property to that person without prejudice to the right of the Government to commence a forfeiture proceeding at a later time. The Government shall not be required to return contraband or other property that the person from whom the property was seized may not legally possess.
+
+<a name="p21"></a>**21** (2)
+
+<a name="p22"></a>**22** (A) Any person claiming property seized in a nonjudicial civil forfeiture proceeding under a civil forfeiture statute may file a claim with the appropriate official after the seizure.
+
+<a name="p23"></a>**23** (B) A claim under subparagraph (A) may be filed not later than the deadline set forth in a personal notice letter (which deadline may be not earlier than 35 days after the date the letter is mailed), except that if that letter is not received, then a claim may be filed not later than 30 days after the date of final publication of notice of seizure.
+
+<a name="p24"></a>**24** (C) A claim shall—
+
+<a name="p25"></a>**25** (i) identify the specific property being claimed;
+
+<a name="p26"></a>**26** (ii) state the claimant’s interest in such property; and
+
+<a name="p27"></a>**27** (iii) be made under oath, subject to penalty of perjury.
+
+<a name="p28"></a>**28** (D) A claim need not be made in any particular form. Each Federal agency conducting nonjudicial forfeitures under this section shall make claim forms generally available on request, which forms shall be written in easily understandable language.
+
+<a name="p29"></a>**29** (E) Any person may make a claim under subparagraph (A) without posting bond with respect to the property which is the subject of the claim.
+
+<a name="p30"></a>**30** (3)
+
+<a name="p31"></a>**31** (A) Not later than 90 days after a claim has been filed, the Government shall file a complaint for forfeiture in the manner set forth in the Supplemental Rules for Certain Admiralty and Maritime Claims or return the property pending the filing of a complaint, except that a court in the district in which the complaint will be filed may extend the period for filing a complaint for good cause shown or upon agreement of the parties.
+
+<a name="p32"></a>**32** (B) If the Government does not—
+
+<a name="p33"></a>**33** (i) file a complaint for forfeiture or return the property, in accordance with subparagraph (A); or
+
+<a name="p34"></a>**34** (ii) before the time for filing a complaint has expired—
+
+<a name="p35"></a>**35** (I) obtain a criminal indictment containing an allegation that the property is subject to forfeiture; and
+
+<a name="p36"></a>**36** (II) take the steps necessary to preserve its right to maintain custody of the property as provided in the applicable criminal forfeiture statute,
+
+<a name="p37"></a>**37** the Government shall promptly release the property pursuant to regulations promulgated by the Attorney General, and may not take any further action to effect the civil forfeiture of such property in connection with the underlying offense.
+
+<a name="p38"></a>**38** (C) In lieu of, or in addition to, filing a civil forfeiture complaint, the Government may include a forfeiture allegation in a criminal indictment. If criminal forfeiture is the only forfeiture proceeding commenced by the Government, the Government’s right to continued possession of the property shall be governed by the applicable criminal forfeiture statute.
+
+<a name="p39"></a>**39** (D) No complaint may be dismissed on the ground that the Government did not have adequate evidence at the time the complaint was filed to establish the forfeitability of the property.
+
+<a name="p40"></a>**40** (4)
+
+<a name="p41"></a>**41** (A) In any case in which the Government files in the appropriate United States district court a complaint for forfeiture of property, any person claiming an interest in the seized property may file a claim asserting such person’s interest in the property in the manner set forth in the Supplemental Rules for Certain Admiralty and Maritime Claims, except that such claim may be filed not later than 30 days after the date of service of the Government’s complaint or, as applicable, not later than 30 days after the date of final publication of notice of the filing of the complaint.
+
+<a name="p42"></a>**42** (B) A person asserting an interest in seized property, in accordance with subparagraph (A), shall file an answer to the Government’s complaint for forfeiture not later than 20 days after the date of the filing of the claim.
+
+<a name="p43"></a>**43** (b) Representation.—
+
+<a name="p44"></a>**44** (1)
+
+<a name="p45"></a>**45** (A) If a person with standing to contest the forfeiture of property in a judicial civil forfeiture proceeding under a civil forfeiture statute is financially unable to obtain representation by counsel, and the person is represented by counsel appointed under section 3006A of this title in connection with a related criminal case, the court may authorize counsel to represent that person with respect to the claim.
+
+<a name="p46"></a>**46** (B) In determining whether to authorize counsel to represent a person under subparagraph (A), the court shall take into account such factors as—
+
+<a name="p47"></a>**47** (i) the person’s standing to contest the forfeiture; and
+
+<a name="p48"></a>**48** (ii) whether the claim appears to be made in good faith.
+
+<a name="p49"></a>**49** (2)
+
+<a name="p50"></a>**50** (A) If a person with standing to contest the forfeiture of property in a judicial civil forfeiture proceeding under a civil forfeiture statute is financially unable to obtain representation by counsel, and the property subject to forfeiture is real property that is being used by the person as a primary residence, the court, at the request of the person, shall insure that the person is represented by an attorney for the Legal Services Corporation with respect to the claim.
+
+<a name="p51"></a>**51** (B)
+
+<a name="p52"></a>**52** (i) At appropriate times during a representation under subparagraph (A), the Legal Services Corporation shall submit a statement of reasonable attorney fees and costs to the court.
+
+<a name="p53"></a>**53** (ii) The court shall enter a judgment in favor of the Legal Services Corporation for reasonable attorney fees and costs submitted pursuant to clause (i) and treat such judgment as payable under section 2465 of title 28, United States Code, regardless of the outcome of the case.
+
+<a name="p54"></a>**54** (3) The court shall set the compensation for representation under this subsection, which shall be equivalent to that provided for court-appointed representation under section 3006A of this title.
+
+<a name="p55"></a>**55** (c) Burden of Proof.—In a suit or action brought under any civil forfeiture statute for the civil forfeiture of any property—
+
+<a name="p56"></a>**[56](../../opus-5.5/legal-reflections/civil-asset-forfeiture.md#r-18-usc-983-56)** (1) the burden of proof is on the Government to establish, by a preponderance of the evidence, that the property is subject to forfeiture;
+
+<a name="p57"></a>**57** (2) the Government may use evidence gathered after the filing of a complaint for forfeiture to establish, by a preponderance of the evidence, that property is subject to forfeiture; and
+
+<a name="p58"></a>**58** (3) if the Government’s theory of forfeiture is that the property was used to commit or facilitate the commission of a criminal offense, or was involved in the commission of a criminal offense, the Government shall establish that there was a substantial connection between the property and the offense.
+
+<a name="p59"></a>**59** (d) Innocent Owner Defense.—
+
+<a name="p60"></a>**[60](../../opus-5.5/legal-reflections/civil-asset-forfeiture.md#r-18-usc-983-60)** (1) An innocent owner’s interest in property shall not be forfeited under any civil forfeiture statute. The claimant shall have the burden of proving that the claimant is an innocent owner by a preponderance of the evidence.
+
+<a name="p61"></a>**61** (2)
+
+<a name="p62"></a>**62** (A) With respect to a property interest in existence at the time the illegal conduct giving rise to forfeiture took place, the term “innocent owner” means an owner who—
+
+<a name="p63"></a>**63** (i) did not know of the conduct giving rise to forfeiture; or
+
+<a name="p64"></a>**64** (ii) upon learning of the conduct giving rise to the forfeiture, did all that reasonably could be expected under the circumstances to terminate such use of the property.
+
+<a name="p65"></a>**65** (B)
+
+<a name="p66"></a>**66** (i) For the purposes of this paragraph, ways in which a person may show that such person did all that reasonably could be expected may include demonstrating that such person, to the extent permitted by law—
+
+<a name="p67"></a>**67** (I) gave timely notice to an appropriate law enforcement agency of information that led the person to know the conduct giving rise to a forfeiture would occur or has occurred; and
+
+<a name="p68"></a>**68** (II) in a timely fashion revoked or made a good faith attempt to revoke permission for those engaging in such conduct to use the property or took reasonable actions in consultation with a law enforcement agency to discourage or prevent the illegal use of the property.
+
+<a name="p69"></a>**69** (ii) A person is not required by this subparagraph to take steps that the person reasonably believes would be likely to subject any person (other than the person whose conduct gave rise to the forfeiture) to physical danger.
+
+<a name="p70"></a>**70** (3)
+
+<a name="p71"></a>**71** (A) With respect to a property interest acquired after the conduct giving rise to the forfeiture has taken place, the term “innocent owner” means a person who, at the time that person acquired the interest in the property—
+
+<a name="p72"></a>**72** (i) was a bona fide purchaser or seller for value (including a purchaser or seller of goods or services for value); and
+
+<a name="p73"></a>**73** (ii) did not know and was reasonably without cause to believe that the property was subject to forfeiture.
+
+<a name="p74"></a>**74** (B) An otherwise valid claim under subparagraph (A) shall not be denied on the ground that the claimant gave nothing of value in exchange for the property if—
+
+<a name="p75"></a>**75** (i) the property is the primary residence of the claimant;
+
+<a name="p76"></a>**76** (ii) depriving the claimant of the property would deprive the claimant of the means to maintain reasonable shelter in the community for the claimant and all dependents residing with the claimant;
+
+<a name="p77"></a>**77** (iii) the property is not, and is not traceable to, the proceeds of any criminal offense; and
+
+<a name="p78"></a>**78** (iv) the claimant acquired his or her interest in the property through marriage, divorce, or legal separation, or the claimant was the spouse or legal dependent of a person whose death resulted in the transfer of the property to the claimant through inheritance or probate,
+
+<a name="p79"></a>**79** except that the court shall limit the value of any real property interest for which innocent ownership is recognized under this subparagraph to the value necessary to maintain reasonable shelter in the community for such claimant and all dependents residing with the claimant.
+
+<a name="p80"></a>**80** (4) Notwithstanding any provision of this subsection, no person may assert an ownership interest under this subsection in contraband or other property that it is illegal to possess.
+
+<a name="p81"></a>**81** (5) If the court determines, in accordance with this section, that an innocent owner has a partial interest in property otherwise subject to forfeiture, or a joint tenancy or tenancy by the entirety in such property, the court may enter an appropriate order—
+
+<a name="p82"></a>**82** (A) severing the property;
+
+<a name="p83"></a>**83** (B) transferring the property to the Government with a provision that the Government compensate the innocent owner to the extent of his or her ownership interest once a final order of forfeiture has been entered and the property has been reduced to liquid assets; or
+
+<a name="p84"></a>**84** (C) permitting the innocent owner to retain the property subject to a lien in favor of the Government to the extent of the forfeitable interest in the property.
+
+<a name="p85"></a>**85** (6) In this subsection, the term “owner”—
+
+<a name="p86"></a>**86** (A) means a person with an ownership interest in the specific property sought to be forfeited, including a leasehold, lien, mortgage, recorded security interest, or valid assignment of an ownership interest; and
+
+<a name="p87"></a>**87** (B) does not include—
+
+<a name="p88"></a>**88** (i) a person with only a general unsecured interest in, or claim against, the property or estate of another;
+
+<a name="p89"></a>**89** (ii) a bailee unless the bailor is identified and the bailee shows a colorable legitimate interest in the property seized; or
+
+<a name="p90"></a>**90** (iii) a nominee who exercises no dominion or control over the property.
+
+<a name="p91"></a>**91** (e) Motion To Set Aside Forfeiture.—
+
+<a name="p92"></a>**92** (1) Any person entitled to written notice in any nonjudicial civil forfeiture proceeding under a civil forfeiture statute who does not receive such notice may file a motion to set aside a declaration of forfeiture with respect to that person’s interest in the property, which motion shall be granted if—
+
+<a name="p93"></a>**93** (A) the Government knew, or reasonably should have known, of the moving party’s interest and failed to take reasonable steps to provide such party with notice; and
+
+<a name="p94"></a>**94** (B) the moving party did not know or have reason to know of the seizure within sufficient time to file a timely claim.
+
+<a name="p95"></a>**95** (2)
+
+<a name="p96"></a>**96** (A) Notwithstanding the expiration of any applicable statute of limitations, if the court grants a motion under paragraph (1), the court shall set aside the declaration of forfeiture as to the interest of the moving party without prejudice to the right of the Government to commence a subsequent forfeiture proceeding as to the interest of the moving party.
+
+<a name="p97"></a>**97** (B) Any proceeding described in subparagraph (A) shall be commenced—
+
+<a name="p98"></a>**98** (i) if nonjudicial, within 60 days of the entry of the order granting the motion; or
+
+<a name="p99"></a>**99** (ii) if judicial, within 6 months of the entry of the order granting the motion.
+
+<a name="p100"></a>**100** (3) A motion under paragraph (1) may be filed not later than 5 years after the date of final publication of notice of seizure of the property.
+
+<a name="p101"></a>**101** (4) If, at the time a motion made under paragraph (1) is granted, the forfeited property has been disposed of by the Government in accordance with law, the Government may institute proceedings against a substitute sum of money equal to the value of the moving party’s interest in the property at the time the property was disposed of.
+
+<a name="p102"></a>**102** (5) A motion filed under this subsection shall be the exclusive remedy for seeking to set aside a declaration of forfeiture under a civil forfeiture statute.
+
+<a name="p103"></a>**103** (f) Release Of Seized Property.—
+
+<a name="p104"></a>**104** (1) A claimant under subsection (a) is entitled to immediate release of seized property if—
+
+<a name="p105"></a>**105** (A) the claimant has a possessory interest in the property;
+
+<a name="p106"></a>**106** (B) the claimant has sufficient ties to the community to provide assurance that the property will be available at the time of the trial;
+
+<a name="p107"></a>**107** (C) the continued possession by the Government pending the final disposition of forfeiture proceedings will cause substantial hardship to the claimant, such as preventing the functioning of a business, preventing an individual from working, or leaving an individual homeless;
+
+<a name="p108"></a>**108** (D) the claimant’s likely hardship from the continued possession by the Government of the seized property outweighs the risk that the property will be destroyed, damaged, lost, concealed, or transferred if it is returned to the claimant during the pendency of the proceeding; and
+
+<a name="p109"></a>**109** (E) none of the conditions set forth in paragraph (8) applies.
+
+<a name="p110"></a>**110** (2) A claimant seeking release of property under this subsection must request possession of the property from the appropriate official, and the request must set forth the basis on which the requirements of paragraph (1) are met.
+
+<a name="p111"></a>**111** (3)
+
+<a name="p112"></a>**112** (A) If not later than 15 days after the date of a request under paragraph (2) the property has not been released, the claimant may file a petition in the district court in which the complaint has been filed or, if no complaint has been filed, in the district court in which the seizure warrant was issued or in the district court for the district in which the property was seized.
+
+<a name="p113"></a>**113** (B) The petition described in subparagraph (A) shall set forth—
+
+<a name="p114"></a>**114** (i) the basis on which the requirements of paragraph (1) are met; and
+
+<a name="p115"></a>**115** (ii) the steps the claimant has taken to secure release of the property from the appropriate official.
+
+<a name="p116"></a>**116** (4) If the Government establishes that the claimant’s claim is frivolous, the court shall deny the petition. In responding to a petition under this subsection on other grounds, the Government may in appropriate cases submit evidence ex parte in order to avoid disclosing any matter that may adversely affect an ongoing criminal investigation or pending criminal trial.
+
+<a name="p117"></a>**117** (5) The court shall render a decision on a petition filed under paragraph (3) not later than 30 days after the date of the filing, unless such 30-day limitation is extended by consent of the parties or by the court for good cause shown.
+
+<a name="p118"></a>**118** (6) If—
+
+<a name="p119"></a>**119** (A) a petition is filed under paragraph (3); and
+
+<a name="p120"></a>**120** (B) the claimant demonstrates that the requirements of paragraph (1) have been met,
+
+<a name="p121"></a>**121** the district court shall order that the property be returned to the claimant, pending completion of proceedings by the Government to obtain forfeiture of the property.
+
+<a name="p122"></a>**122** (7) If the court grants a petition under paragraph (3)—
+
+<a name="p123"></a>**123** (A) the court may enter any order necessary to ensure that the value of the property is maintained while the forfeiture action is pending, including—
+
+<a name="p124"></a>**124** (i) permitting the inspection, photographing, and inventory of the property;
+
+<a name="p125"></a>**125** (ii) fixing a bond in accordance with rule E(5) of the Supplemental Rules for Certain Admiralty and Maritime Claims; and
+
+<a name="p126"></a>**126** (iii) requiring the claimant to obtain or maintain insurance on the subject property; and
+
+<a name="p127"></a>**127** (B) the Government may place a lien against the property or file a lis pendens to ensure that the property is not transferred to another person.
+
+<a name="p128"></a>**128** (8) This subsection shall not apply if the seized property—
+
+<a name="p129"></a>**129** (A) is contraband, currency, or other monetary instrument, or electronic funds unless such currency or other monetary instrument or electronic funds constitutes the assets of a legitimate business which has been seized;
+
+<a name="p130"></a>**130** (B) is to be used as evidence of a violation of the law;
+
+<a name="p131"></a>**131** (C) by reason of design or other characteristic, is particularly suited for use in illegal activities; or
+
+<a name="p132"></a>**132** (D) is likely to be used to commit additional criminal acts if returned to the claimant.
+
+<a name="p133"></a>**133** (g) Proportionality.—
+
+<a name="p134"></a>**134** (1) The claimant under subsection (a)(4) may petition the court to determine whether the forfeiture was constitutionally excessive.
+
+<a name="p135"></a>**135** (2) In making this determination, the court shall compare the forfeiture to the gravity of the offense giving rise to the forfeiture.
+
+<a name="p136"></a>**136** (3) The claimant shall have the burden of establishing that the forfeiture is grossly disproportional by a preponderance of the evidence at a hearing conducted by the court without a jury.
+
+<a name="p137"></a>**137** (4) If the court finds that the forfeiture is grossly disproportional to the offense it shall reduce or eliminate the forfeiture as necessary to avoid a violation of the Excessive Fines Clause of the Eighth Amendment of the Constitution.
+
+<a name="p138"></a>**138** (h) Civil Fine.—
+
+<a name="p139"></a>**139** (1) In any civil forfeiture proceeding under a civil forfeiture statute in which the Government prevails, if the court finds that the claimant’s assertion of an interest in the property was frivolous, the court may impose a civil fine on the claimant of an amount equal to 10 percent of the value of the forfeited property, but in no event shall the fine be less than $250 or greater than $5,000.
+
+<a name="p140"></a>**140** (2) Any civil fine imposed under this subsection shall not preclude the court from imposing sanctions under rule 11 of the Federal Rules of Civil Procedure.
+
+<a name="p141"></a>**141** (3) In addition to the limitations of section 1915 of title 28, United States Code, in no event shall a prisoner file a claim under a civil forfeiture statute or appeal a judgment in a civil action or proceeding based on a civil forfeiture statute if the prisoner has, on three or more prior occasions, while incarcerated or detained in any facility, brought an action or appeal in a court of the United States that was dismissed on the grounds that it is frivolous or malicious, unless the prisoner shows extraordinary and exceptional circumstances.
+
+<a name="p142"></a>**142** (i) Civil Forfeiture Statute Defined.—In this section, the term “civil forfeiture statute”—
+
+<a name="p143"></a>**143** (1) means any provision of Federal law providing for the forfeiture of property other than as a sentence imposed upon conviction of a criminal offense; and
+
+<a name="p144"></a>**144** (2) does not include—
+
+<a name="p145"></a>**145** (A) the Tariff Act of 1930 or any other provision of law codified in title 19;
+
+<a name="p146"></a>**146** (B) the Internal Revenue Code of 1986;
+
+<a name="p147"></a>**147** (C) the Federal Food, Drug, and Cosmetic Act (21 U.S.C. 301 et seq.);
+
+<a name="p148"></a>**148** (D) the Trading with the Enemy Act (50 U.S.C. 4301 et seq.), the International Emergency Economic Powers Act (50 U.S.C. 1701 et seq.), or the North Korea Sanctions Enforcement Act of 2016; [1] or
+
+<a name="p149"></a>**149** (E) section 1 of title VI of the Act of June 15, 1917 (40 Stat. 233; 22 U.S.C. 401).
+
+<a name="p150"></a>**150** (j) Restraining Orders; Protective Orders.—
+
+<a name="p151"></a>**151** (1) Upon application of the United States, the court may enter a restraining order or injunction, require the execution of satisfactory performance bonds, create receiverships, appoint conservators, custodians, appraisers, accountants, or trustees, or take any other action to seize, secure, maintain, or preserve the availability of property subject to civil forfeiture—
+
+<a name="p152"></a>**152** (A) upon the filing of a civil forfeiture complaint alleging that the property with respect to which the order is sought is subject to civil forfeiture; or
+
+<a name="p153"></a>**153** (B) prior to the filing of such a complaint, if, after notice to persons appearing to have an interest in the property and opportunity for a hearing, the court determines that—
+
+<a name="p154"></a>**154** (i) there is a substantial probability that the United States will prevail on the issue of forfeiture and that failure to enter the order will result in the property being destroyed, removed from the jurisdiction of the court, or otherwise made unavailable for forfeiture; and
+
+<a name="p155"></a>**155** (ii) the need to preserve the availability of the property through the entry of the requested order outweighs the hardship on any party against whom the order is to be entered.
+
+<a name="p156"></a>**156** (2) An order entered pursuant to paragraph (1)(B) shall be effective for not more than 90 days, unless extended by the court for good cause shown, or unless a complaint described in paragraph (1)(A) has been filed.
+
+<a name="p157"></a>**157** (3) A temporary restraining order under this subsection may be entered upon application of the United States without notice or opportunity for a hearing when a complaint has not yet been filed with respect to the property, if the United States demonstrates that there is probable cause to believe that the property with respect to which the order is sought is subject to civil forfeiture and that provision of notice will jeopardize the availability of the property for forfeiture. Such a temporary order shall expire not more than 14 days after the date on which it is entered, unless extended for good cause shown or unless the party against whom it is entered consents to an extension for a longer period. A hearing requested concerning an order entered under this paragraph shall be held at the earliest possible time and prior to the expiration of the temporary order.
+
+<a name="p158"></a>**158** (4) The court may receive and consider, at a hearing held pursuant to this subsection, evidence and information that would be inadmissible under the Federal Rules of Evidence.
+
+<a name="p159"></a>**159** (Added and amended Pub. L. 106–185, §§ 2(a), 9, Apr. 25, 2000, 114 Stat. 202, 216; Pub. L. 106–561, § 3(a), Dec. 21, 2000, 114 Stat. 2791; Pub. L. 107–56, title III, § 316(d), Oct. 26, 2001, 115 Stat. 310; Pub. L. 111–16, § 3(1), May 7, 2009, 123 Stat. 1607; Pub. L. 114–122, title I, § 105(b), Feb. 18, 2016, 130 Stat. 101.)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/23-usc-159.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/23-usc-159.md
@@ -195654,6 +197551,196 @@ Local paragraph numbers link to the reading where used. Parenthetical labels ins
 <a name="p19"></a>**[19](../../opus-5.5/legal-reflections/drug-conviction-license-suspension.md#r-23-usc-159-19)** (3) Convicted.— The term “convicted” includes adjudicated under juvenile proceedings.
 
 <a name="p20"></a>**20** (Added Pub. L. 102–143, title III, § 333(a), Oct. 28, 1991, 105 Stat. 944; amended Pub. L. 102–388, title III, § 327(a), Oct. 6, 1992, 106 Stat. 1547; Pub. L. 105–178, title I, § 1103(l)(3)(E), June 9, 1998, 112 Stat. 126; Pub. L. 112–141, div. A, title I, § 1404(g), July 6, 2012, 126 Stat. 558.)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/26-usc-1014.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/26-usc-1014.md
+
+# 26 U.S.C. § 1014 · Basis of property acquired from a decedent (step-up in basis)
+
+[Legal sources](../README.md) · [Reading · step up in basis at death](../../opus-5.5/legal-reflections/step-up-in-basis-at-death.md)
+
+United States Code · current text as published by the Legal Information Institute and retrieved 19 December 2026  
+[Legal Information Institute](https://www.law.cornell.edu/uscode/text/26/1014) · [Office of the Law Revision Counsel](https://uscode.house.gov/)
+
+The United States Code is a work of the United States government and free of copyright. Editorial notes were left out and the source credit line stays at the end. Check the official text and effective dates before relying on a provision today.
+
+Local paragraph numbers link to the reading where used. Parenthetical labels inside the text belong to the source.
+
+---
+
+<a name="p1"></a>**[1](../../opus-5.5/legal-reflections/step-up-in-basis-at-death.md#r-26-usc-1014-1)** (a) In general — Except as otherwise provided in this section, the basis of property in the hands of a person acquiring the property from a decedent or to whom the property passed from a decedent shall, if not sold, exchanged, or otherwise disposed of before the decedent’s death by such person, be—
+
+<a name="p2"></a>**[2](../../opus-5.5/legal-reflections/step-up-in-basis-at-death.md#r-26-usc-1014-2)** (1) the fair market value of the property at the date of the decedent’s death,
+
+<a name="p3"></a>**3** (2) in the case of an election under section 2032, its value at the applicable valuation date prescribed by such section,
+
+<a name="p4"></a>**4** (3) in the case of an election under section 2032A, its value determined under such section, or
+
+<a name="p5"></a>**5** (4) to the extent of the applicability of the exclusion described in section 2031(c), the basis in the hands of the decedent.
+
+<a name="p6"></a>**6** (b) Property acquired from the decedent — For purposes of subsection (a), the following property shall be considered to have been acquired from or to have passed from the decedent:
+
+<a name="p7"></a>**7** (1) Property acquired by bequest, devise, or inheritance, or by the decedent’s estate from the decedent;
+
+<a name="p8"></a>**8** (2) Property transferred by the decedent during his lifetime in trust to pay the income for life to or on the order or direction of the decedent, with the right reserved to the decedent at all times before his death to revoke the trust;
+
+<a name="p9"></a>**9** (3) In the case of decedents dying after December 31, 1951, property transferred by the decedent during his lifetime in trust to pay the income for life to or on the order or direction of the decedent with the right reserved to the decedent at all times before his death to make any change in the enjoyment thereof through the exercise of a power to alter, amend, or terminate the trust;
+
+<a name="p10"></a>**10** (4) Property passing without full and adequate consideration under a general power of appointment exercised by the decedent by will;
+
+<a name="p11"></a>**11** (5) In the case of decedents dying after August 26, 1937, and before January 1, 2005, property acquired by bequest, devise, or inheritance or by the decedent’s estate from the decedent, if the property consists of stock or securities of a foreign corporation, which with respect to its taxable year next preceding the date of the decedent’s death was, under the law applicable to such year, a foreign personal holding company. In such case, the basis shall be the fair market value of such property at the date of the decedent’s death or the basis in the hands of the decedent, whichever is lower;
+
+<a name="p12"></a>**12** (6) In the case of decedents dying after December 31, 1947, property which represents the surviving spouse’s one-half share of community property held by the decedent and the surviving spouse under the community property laws of any State, or possession of the United States or any foreign country, if at least one-half of the whole of the community interest in such property was includible in determining the value of the decedent’s gross estate under chapter 11 of subtitle B (section 2001 and following, relating to estate tax) or section 811 of the Internal Revenue Code of 1939;
+
+<a name="p13"></a>**13** [(7) , (8) Repealed. Pub. L. 113–295, div. A, title II, § 221(a)(74)(B), Dec. 19, 2014, 128 Stat. 4049]
+
+<a name="p14"></a>**14** (9) In the case of decedents dying after December 31, 1953, property acquired from the decedent by reason of death, form of ownership, or other conditions (including property acquired through the exercise or non-exercise of a power of appointment), if by reason thereof the property is required to be included in determining the value of the decedent’s gross estate under chapter 11 of subtitle B or under the Internal Revenue Code of 1939. In such case, if the property is acquired before the death of the decedent, the basis shall be the amount determined under subsection (a) reduced by the amount allowed to the taxpayer as deductions in computing taxable income under this subtitle or prior income tax laws for exhaustion, wear and tear, obsolescence, amortization, and depletion on such property before the death of the decedent. Such basis shall be applicable to the property commencing on the death of the decedent. This paragraph shall not apply to—
+
+<a name="p15"></a>**15** (A) annuities described in section 72;
+
+<a name="p16"></a>**16** (B) property to which paragraph (5) would apply if the property had been acquired by bequest; and
+
+<a name="p17"></a>**17** (C) property described in any other paragraph of this subsection.
+
+<a name="p18"></a>**18** (10) Property includible in the gross estate of the decedent under section 2044 (relating to certain property for which marital deduction was previously allowed). In any such case, the last 3 sentences of paragraph (9) shall apply as if such property were described in the first sentence of paragraph (9).
+
+<a name="p19"></a>**19** (c) Property representing income in respect of a decedent —
+
+<a name="p20"></a>**20** This section shall not apply to property which constitutes a right to receive an item of income in respect of a decedent under section 691.
+
+<a name="p21"></a>**21** (d) Special rule with respect to DISC stock —
+
+<a name="p22"></a>**22** If stock owned by a decedent in a DISC or former DISC (as defined in section 992(a)) acquires a new basis under subsection (a), such basis (determined before the application of this subsection) shall be reduced by the amount (if any) which would have been included in gross income under section 995(c) as a dividend if the decedent had lived and sold the stock at its fair market value on the estate tax valuation date. In computing the gain the decedent would have had if he had lived and sold the stock, his basis shall be determined without regard to the last sentence of section 996(e)(2) (relating to reductions of basis of DISC stock). For purposes of this subsection, the estate tax valuation date is the date of the decedent’s death or, in the case of an election under section 2032, the applicable valuation date prescribed by that section.
+
+<a name="p23"></a>**23** (e) Appreciated property acquired by decedent by gift within 1 year of death —
+
+<a name="p24"></a>**24** (1) In general — In the case of a decedent dying after December 31, 1981, if—
+
+<a name="p25"></a>**25** (A) appreciated property was acquired by the decedent by gift during the 1-year period ending on the date of the decedent’s death, and
+
+<a name="p26"></a>**26** (B) such property is acquired from the decedent by (or passes from the decedent to) the donor of such property (or the spouse of such donor),
+
+<a name="p27"></a>**27** the basis of such property in the hands of such donor (or spouse) shall be the adjusted basis of such property in the hands of the decedent immediately before the death of the decedent.
+
+<a name="p28"></a>**28** (2) Definitions — For purposes of paragraph (1)—
+
+<a name="p29"></a>**29** (A) Appreciated property —
+
+<a name="p30"></a>**30** The term “appreciated property” means any property if the fair market value of such property on the day it was transferred to the decedent by gift exceeds its adjusted basis.
+
+<a name="p31"></a>**31** (B) Treatment of certain property sold by estate —
+
+<a name="p32"></a>**32** In the case of any appreciated property described in subparagraph (A) of paragraph (1) sold by the estate of the decedent or by a trust of which the decedent was the grantor, rules similar to the rules of paragraph (1) shall apply to the extent the donor of such property (or the spouse of such donor) is entitled to the proceeds from such sale.
+
+<a name="p33"></a>**33** (f) Basis must be consistent with estate tax return — For purposes of this section—
+
+<a name="p34"></a>**34** (1) In general — The basis of any property to which subsection (a) applies shall not exceed—
+
+<a name="p35"></a>**35** (A) in the case of property the final value of which has been determined for purposes of the tax imposed by chapter 11 on the estate of such decedent, such value, and
+
+<a name="p36"></a>**36** (B) in the case of property not described in subparagraph (A) and with respect to which a statement has been furnished under section 6035(a) identifying the value of such property, such value.
+
+<a name="p37"></a>**37** (2) Exception —
+
+<a name="p38"></a>**38** Paragraph (1) shall only apply to any property whose inclusion in the decedent’s estate increased the liability for the tax imposed by chapter 11 (reduced by credits allowable against such tax) on such estate.
+
+<a name="p39"></a>**39** (3) Determination — For purposes of paragraph (1), the basis of property has been determined for purposes of the tax imposed by chapter 11 if—
+
+<a name="p40"></a>**40** (A) the value of such property is shown on a return under section 6018 and such value is not contested by the Secretary before the expiration of the time for assessing a tax under chapter 11,
+
+<a name="p41"></a>**41** (B) in a case not described in subparagraph (A), the value is specified by the Secretary and such value is not timely contested by the executor of the estate, or
+
+<a name="p42"></a>**42** (C) the value is determined by a court or pursuant to a settlement agreement with the Secretary.
+
+<a name="p43"></a>**43** (4) Regulations —
+
+<a name="p44"></a>**44** The Secretary may by regulations provide exceptions to the application of this subsection.
+
+<a name="p45"></a>**45** (Aug. 16, 1954, ch. 736, 68A Stat. 296; Pub. L. 85–320, § 2, Feb. 11, 1958, 72 Stat. 5; Pub. L. 92–178, title V, § 502(f), Dec. 10, 1971, 85 Stat. 550; Pub. L. 94–455, title XIX, § 1901(c)(8), title XX, § 2005(a)(1), Oct. 4, 1976, 90 Stat. 1803, 1872; Pub. L. 95–600, title V, § 515(1), title VII, § 702(c)(1)(A), Nov. 6, 1978, 92 Stat. 2884, 2926; Pub. L. 96–222, title I, § 107(a)(2)(A), Apr. 1, 1980, 94 Stat. 222; Pub. L. 96–223, title IV, § 401(a), Apr. 2, 1980, 94 Stat. 299; Pub. L. 97–34, title IV, § 425(a), Aug. 13, 1981, 95 Stat. 318; Pub. L. 97–448, title I, § 104(a)(1)(A), Jan. 12, 1983, 96 Stat. 2379; Pub. L. 105–34, title V, § 508(b), Aug. 5, 1997, 111 Stat. 860; Pub. L. 107–16, title V, § 541, June 7, 2001, 115 Stat. 76; Pub. L. 108–357, title IV, § 413(c)(18), Oct. 22, 2004, 118 Stat. 1508; Pub. L. 111–312, title III, § 301(a), Dec. 17, 2010, 124 Stat. 3300; Pub. L. 113–295, div. A, title II, § 221(a)(74), Dec. 19, 2014, 128 Stat. 4049; Pub. L. 114–41, title II, § 2004(a), July 31, 2015, 129 Stat. 454.)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/28-usc-1915.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/28-usc-1915.md
+
+# 28 U.S.C. § 1915 · Proceedings in forma pauperis (court fees for people who cannot pay)
+
+[Legal sources](../README.md) · [Reading · prisoner court filing fees](../../opus-5.5/legal-reflections/prisoner-court-filing-fees.md)
+
+United States Code · current text as published by the Legal Information Institute and retrieved 19 December 2026  
+[Legal Information Institute](https://www.law.cornell.edu/uscode/text/28/1915) · [Office of the Law Revision Counsel](https://uscode.house.gov/)
+
+The United States Code is a work of the United States government and free of copyright. Editorial notes were left out and the source credit line stays at the end. Check the official text and effective dates before relying on a provision today.
+
+Local paragraph numbers link to the reading where used. Parenthetical labels inside the text belong to the source.
+
+---
+
+<a name="p1"></a>**1** (a)
+
+<a name="p2"></a>**2** (1) Subject to subsection (b), any court of the United States may authorize the commencement, prosecution or defense of any suit, action or proceeding, civil or criminal, or appeal therein, without prepayment of fees or security therefor, by a person who submits an affidavit that includes a statement of all assets such prisoner possesses that the person is unable to pay such fees or give security therefor. Such affidavit shall state the nature of the action, defense or appeal and affiant’s belief that the person is entitled to redress.
+
+<a name="p3"></a>**3** (2) A prisoner seeking to bring a civil action or appeal a judgment in a civil action or proceeding without prepayment of fees or security therefor, in addition to filing the affidavit filed under paragraph (1), shall submit a certified copy of the trust fund account statement (or institutional equivalent) for the prisoner for the 6-month period immediately preceding the filing of the complaint or notice of appeal, obtained from the appropriate official of each prison at which the prisoner is or was confined.
+
+<a name="p4"></a>**4** (3) An appeal may not be taken in forma pauperis if the trial court certifies in writing that it is not taken in good faith.
+
+<a name="p5"></a>**5** (b)
+
+<a name="p6"></a>**[6](../../opus-5.5/legal-reflections/prisoner-court-filing-fees.md#r-28-usc-1915-6)** (1) Notwithstanding subsection (a), if a prisoner brings a civil action or files an appeal in forma pauperis, the prisoner shall be required to pay the full amount of a filing fee. The court shall assess and, when funds exist, collect, as a partial payment of any court fees required by law, an initial partial filing fee of 20 percent of the greater of—
+
+<a name="p7"></a>**[7](../../opus-5.5/legal-reflections/prisoner-court-filing-fees.md#r-28-usc-1915-7)** (A) the average monthly deposits to the prisoner’s account; or
+
+<a name="p8"></a>**[8](../../opus-5.5/legal-reflections/prisoner-court-filing-fees.md#r-28-usc-1915-8)** (B) the average monthly balance in the prisoner’s account for the 6-month period immediately preceding the filing of the complaint or notice of appeal.
+
+<a name="p9"></a>**[9](../../opus-5.5/legal-reflections/prisoner-court-filing-fees.md#r-28-usc-1915-9)** (2) After payment of the initial partial filing fee, the prisoner shall be required to make monthly payments of 20 percent of the preceding month’s income credited to the prisoner’s account. The agency having custody of the prisoner shall forward payments from the prisoner’s account to the clerk of the court each time the amount in the account exceeds $10 until the filing fees are paid.
+
+<a name="p10"></a>**10** (3) In no event shall the filing fee collected exceed the amount of fees permitted by statute for the commencement of a civil action or an appeal of a civil action or criminal judgment.
+
+<a name="p11"></a>**[11](../../opus-5.5/legal-reflections/prisoner-court-filing-fees.md#r-28-usc-1915-11)** (4) In no event shall a prisoner be prohibited from bringing a civil action or appealing a civil or criminal judgment for the reason that the prisoner has no assets and no means by which to pay the initial partial filing fee.
+
+<a name="p12"></a>**12** (c) Upon the filing of an affidavit in accordance with subsections (a) and (b) and the prepayment of any partial filing fee as may be required under subsection (b), the court may direct payment by the United States of the expenses of (1) printing the record on appeal in any civil or criminal case, if such printing is required by the appellate court; (2) preparing a transcript of proceedings before a United States magistrate judge in any civil or criminal case, if such transcript is required by the district court, in the case of proceedings conducted under section 636(b) of this title or under section 3401(b) of title 18, United States Code; and (3) printing the record on appeal if such printing is required by the appellate court, in the case of proceedings conducted pursuant to section 636(c) of this title. Such expenses shall be paid when authorized by the Director of the Administrative Office of the United States Courts.
+
+<a name="p13"></a>**13** (d) The officers of the court shall issue and serve all process, and perform all duties in such cases. Witnesses shall attend as in other cases, and the same remedies shall be available as are provided for by law in other cases.
+
+<a name="p14"></a>**14** (e)
+
+<a name="p15"></a>**15** (1) The court may request an attorney to represent any person unable to afford counsel.
+
+<a name="p16"></a>**16** (2) Notwithstanding any filing fee, or any portion thereof, that may have been paid, the court shall dismiss the case at any time if the court determines that—
+
+<a name="p17"></a>**17** (A) the allegation of poverty is untrue; or
+
+<a name="p18"></a>**18** (B) the action or appeal—
+
+<a name="p19"></a>**19** (i) is frivolous or malicious;
+
+<a name="p20"></a>**20** (ii) fails to state a claim on which relief may be granted; or
+
+<a name="p21"></a>**21** (iii) seeks monetary relief against a defendant who is immune from such relief.
+
+<a name="p22"></a>**22** (f)
+
+<a name="p23"></a>**23** (1) Judgment may be rendered for costs at the conclusion of the suit or action as in other proceedings, but the United States shall not be liable for any of the costs thus incurred. If the United States has paid the cost of a stenographic transcript or printed record for the prevailing party, the same shall be taxed in favor of the United States.
+
+<a name="p24"></a>**24** (2)
+
+<a name="p25"></a>**25** (A) If the judgment against a prisoner includes the payment of costs under this subsection, the prisoner shall be required to pay the full amount of the costs ordered.
+
+<a name="p26"></a>**26** (B) The prisoner shall be required to make payments for costs under this subsection in the same manner as is provided for filing fees under subsection (a)(2).
+
+<a name="p27"></a>**27** (C) In no event shall the costs collected exceed the amount of the costs ordered by the court.
+
+<a name="p28"></a>**[28](../../opus-5.5/legal-reflections/prisoner-court-filing-fees.md#r-28-usc-1915-28)** (g) In no event shall a prisoner bring a civil action or appeal a judgment in a civil action or proceeding under this section if the prisoner has, on 3 or more prior occasions, while incarcerated or detained in any facility, brought an action or appeal in a court of the United States that was dismissed on the grounds that it is frivolous, malicious, or fails to state a claim upon which relief may be granted, unless the prisoner is under imminent danger of serious physical injury.
+
+<a name="p29"></a>**29** (h) As used in this section, the term “prisoner” means any person incarcerated or detained in any facility who is accused of, convicted of, sentenced for, or adjudicated delinquent for, violations of criminal law or the terms and conditions of parole, probation, pretrial release, or diversionary program.
+
+<a name="p30"></a>**30** (June 25, 1948, ch. 646, 62 Stat. 954; May 24, 1949, ch. 139, § 98, 63 Stat. 104; Oct. 31, 1951, ch. 655, § 51(b), (c), 65 Stat. 727; Pub. L. 86–320, Sept. 21, 1959, 73 Stat. 590; Pub. L. 96–82, § 6, Oct. 10, 1979, 93 Stat. 645; Pub. L. 101–650, title III, § 321, Dec. 1, 1990, 104 Stat. 5117; Pub. L. 104–134, title I, § 101[(a)] [title VIII, § 804(a), (c)–(e)], Apr. 26, 1996, 110 Stat. 1321, 1321–73 to 1321–75; renumbered title I, Pub. L. 104–140, § 1(a), May 2, 1996, 110 Stat. 1327.)
 
 
 ---
@@ -197200,6 +199287,30 @@ Local paragraph numbers link to the reading where used. Parenthetical labels ins
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/legal-sources/us-constitution/amendment-13.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-constitution/amendment-13.md
+
+# United States Constitution · Thirteenth Amendment (1865)
+
+[Legal sources](../README.md) · [Reading · thirteenth amendment punishment clause](../../opus-5.5/legal-reflections/thirteenth-amendment-punishment-clause.md)
+
+United States Constitution · ratified 6 December 1865  
+[National Archives transcription](https://www.archives.gov/founding-docs/amendments-11-27) · [Legal Information Institute](https://www.law.cornell.edu/constitution/amendmentxiii)
+
+The Constitution is a public domain text free of copyright. The two sections are copied unchanged.
+
+Local paragraph numbers link to the reading where used. Parenthetical labels inside the text belong to the source.
+
+---
+
+<a name="p1"></a>**[1](../../opus-5.5/legal-reflections/thirteenth-amendment-punishment-clause.md#r-amendment-13-1)** Section 1. Neither slavery nor involuntary servitude, except as a punishment for crime whereof the party shall have been duly convicted, shall exist within the United States, or any place subject to their jurisdiction.
+
+<a name="p2"></a>**2** Section 2. Congress shall have power to enforce this article by appropriate legislation.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/legal-sources/us-supreme-court/grants-pass-v-johnson-2024.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-supreme-court/grants-pass-v-johnson-2024.md
@@ -198360,6 +200471,221 @@ Local paragraph numbers link to the reading where used. Parenthetical labels ins
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/legal-sources/us-supreme-court/tyler-v-hennepin-county-2023.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-supreme-court/tyler-v-hennepin-county-2023.md
+
+# Tyler v. Hennepin County · Slip opinion (2023)
+
+[Official text](https://www.supremecourt.gov/opinions/22pdf/22-166_8n59.pdf) · Page numbers count from the first PDF page. Text extraction can change spacing, hyphenation, footnotes and reading order. Check the original for exact typography. Return links are editorial.
+
+## PDF page 1
+
+(Slip Opinion) OCTOBER TERM, 2022 1
+
+Syllabus
+
+NOTE: Where it is feasible, a syllabus (headnote) will be released, as is being done in connection with this case, at the time the opinion is issued. The syllabus constitutes no part of the opinion of the Court but has been prepared by the Reporter of Decisions for the convenience of the reader. See United States v. Detroit Timber & Lumber Co., 200 U. S. 321, 337.
+
+SUPREME COURT OF THE UNITED STATES
+
+Syllabus
+
+TYLER v. HENNEPIN COUNTY, MINNESOTA, ET AL.
+
+CERTIORARI TO THE UNITED STATES COURT OF APPEALS FOR THE EIGHTH CIRCUIT
+
+No. 22–166. Argued April 26, 2023—Decided May 25, 2023 Geraldine Tyler owned a condominium in Hennepin County, Minnesota, that accumulated about $15,000 in unpaid real estate taxes along with interest and penalties. The County seized the condo and sold it for $40,000, keeping the $25,000 excess over Tyler’s tax debt for itself. Minn. Stat. §§281.18, 282.07, 282.08. Tyler filed suit, alleging that the County had unconstitutionally retained the excess value of her home above her tax debt in violation of the Takings Clause of the Fifth Amendment and the Excessive Fines Clause of the Eighth Amendment. The District Court dismissed the suit for failure to state a claim, and the Eighth Circuit affirmed. Held: Tyler plausibly alleges that Hennepin County’s retention of the excess value of her home above her tax debt violated the Takings Clause. Pp. 3–14. (a) Tyler’s claim that the County illegally appropriated the $25,000 surplus constitutes a classic pocketbook injury sufficient to give her standing. TransUnion LLC v. Ramirez, 594 U. S. ___, ___. Even if there are debts on her home, as the County claims, Tyler still plausibly alleges a financial harm, for the County has kept $25,000 that she could have used to reduce her personal liability for those debts. Pp. 3– 4. (b) Tyler has stated a claim under the Takings Clause, which provides that “private property [shall not] be taken for public use, without just compensation.” Whether remaining value from a tax sale is property protected under the Takings Clause depends on state law, “traditional property law principles,” historical practice, and the Court’s precedents. Phillips v. Washington Legal Foundation, 524 U. S. 156, 165–168. Though state law is an important source of property rights, it cannot be the only one because otherwise a State could “sidestep the
+
+## PDF page 2
+
+2 TYLER v. HENNEPIN COUNTY
+
+Syllabus
+
+Takings Clause by disavowing traditional property interests” in assets it wishes to appropriate. Id., at 167. History and precedent dictate that, while the County had the power to sell Tyler’s home to recover the unpaid property taxes, it could not use the tax debt to confiscate more property than was due. Doing so effected a “classic taking in which the government directly appropriates private property for its own use.” Tahoe-Sierra Preservation Council, Inc. v. Tahoe Regional Planning Agency, 535 U. S. 302, 324 (internal quotation marks omitted). The principle that a government may not take from a taxpayer more than she owes is rooted in English law and can trace its origins at least as far back as the Magna Carta. From the founding, the new Government of the United States could seize and sell only “so much of [a] tract of land . . . as may be necessary to satisfy the taxes due thereon.” Act of July 14, 1798, §13, 1 Stat. 601. Ten States adopted similar statutes around the same time, and the consensus that a government could not take more property than it was owed held true through the ratification of the Fourteenth Amendment. Today, most States and the Federal Government require excess value to be returned to the taxpayer whose property is sold to satisfy outstanding tax debt. The Court’s precedents have long recognized the principle that a taxpayer is entitled to the surplus in excess of the debt owed. See United States v. Taylor, 104 U. S. 216; United States v. Lawton, 110 U. S. 146. Nelson v. City of New York, 352 U. S. 103, did not change that. The ordinance challenged there did not “absolutely preclud[e] an owner from obtaining the surplus proceeds of a judicial sale,” but instead simply defined the process through which the owner could claim the surplus. Id., at 110. Minnesota’s scheme, in comparison, provides no opportunity for the taxpayer to recover the excess value from the State. Significantly, Minnesota law itself recognizes in many other contexts that a property owner is entitled to the surplus in excess of her debt. If a bank forecloses on a mortgaged property, state law entitles the homeowner to the surplus from the sale. And in collecting past due taxes on income or personal property, Minnesota protects the taxpayer’s right to surplus. Minnesota may not extinguish a property interest that it recognizes everywhere else to avoid paying just compensation when the State does the taking. Phillips, 524 U. S., at 167. Pp. 4–12. (c) The Court rejects the County’s argument that Tyler has no property interest in the surplus because she constructively abandoned her home by failing to pay her taxes. Abandonment requires the “surrender or relinquishment or disclaimer of” all rights in the property, Rowe v. Minneapolis, 51 N. W. 907, 908. Minnesota’s forfeiture law is not concerned about the taxpayer’s use or abandonment of the property, only her failure to pay taxes. The County cannot frame that failure as
+
+## PDF page 3
+
+Cite as: 598 U. S. ____ (2023) 3
+
+Syllabus
+
+abandonment to avoid the demands of the Takings Clause. Pp. 12–14. 26 F. 4th 789, reversed.
+
+ROBERTS, C. J., delivered the opinion for a unanimous Court. GOR- SUCH, J., filed a concurring opinion, in which JACKSON, J., joined.
+
+## PDF page 4
+
+Cite as: 598 U. S. ____ (2023) 1
+
+Opinion of the Court
+
+NOTICE: This opinion is subject to formal revision before publication in the United States Reports. Readers are requested to notify the Reporter of Decisions, Supreme Court of the United States, Washington, D. C. 20543, pio@supremecourt.gov, of any typographical or other formal errors.
+
+SUPREME COURT OF THE UNITED STATES _________________
+
+No. 22–166 _________________
+
+GERALDINE TYLER, PETITIONER v. HENNEPIN COUNTY, MINNESOTA, ET AL. ON WRIT OF CERTIORARI TO THE UNITED STATES COURT OF APPEALS FOR THE EIGHTH CIRCUIT [May 25, 2023]
+
+CHIEF JUSTICE ROBERTS delivered the opinion of the Court. Hennepin County, Minnesota, sold Geraldine Tyler’s home for $40,000 to satisfy a $15,000 tax bill. Instead of returning the remaining $25,000, the County kept it for itself. The question presented is whether this constituted a taking of property without just compensation, in violation of the Fifth Amendment. I Hennepin County imposes an annual tax on real property. Minn. Stat. §273.01 (2022). The taxpayer has one year to pay before the taxes become delinquent. §279.02. If she does not timely pay, the tax accrues interest and penalties, and the County obtains a judgment against the property, transferring limited title to the State. See §§279.03, 279.18, 280.01. The delinquent taxpayer then has three years to redeem the property and regain title by paying all the taxes and late fees. §§281.17(a), 281.18. During this time, the taxpayer remains the beneficial owner of the property and can continue to live in her home. See §281.70. But
+
+## PDF page 5
+
+<a name="trace-27b"></a>↩ [The sale](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-27a) · <a name="trace-34b"></a>↩ [Opinion PDF p. 5 · Food](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-34a) · <a name="trace-36b"></a>↩ [Opinion PDF p. 5 · Shelter](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-36a) · <a name="trace-38b"></a>↩ [Opinion PDF p. 5 · Connection](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-38a) · <a name="trace-40b"></a>↩ [Opinion PDF p. 5 · Overall](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-40a)
+
+2 TYLER v. HENNEPIN COUNTY
+
+Opinion of the Court
+
+if at the end of three years the bill has not been paid, absolute title vests in the State, and the tax debt is extinguished. §§281.18, 282.07. The State may keep the property for public use or sell it to a private party. §282.01 subds. 1a, 3. If the property is sold, any proceeds in excess of the tax debt and the costs of the sale remain with the County, to be split between it, the town, and the school district. §282.08. The former owner has no opportunity to recover this surplus. Geraldine Tyler is 94 years old. In 1999, she bought a one-bedroom condominium in Minneapolis and lived alone there for more than a decade. But as Tyler aged, she and her family decided that she would be safer in a senior community, so they moved her to one in 2010. Nobody paid the property taxes on the condo in Tyler’s absence and, by 2015, it had accumulated about $2300 in unpaid taxes and $13,000 in interest and penalties. Acting under Minnesota’s forfeiture procedures, Hennepin County seized the condo and sold it for $40,000, extinguishing the $15,000 debt. App. 5. The County kept the remaining $25,000 for its own use. Tyler filed a putative class action against Hennepin County and its officials, asserting that the County had unconstitutionally retained the excess value of her home above her tax debt. As relevant, she brought claims under the Takings Clause of the Fifth Amendment and the Excessive Fines Clause of the Eighth Amendment. The District Court dismissed the suit for failure to state a claim. 505 F. Supp. 3d 879, 883 (Minn. 2020). The Eighth Circuit affirmed. 26 F. 4th 789, 790 (2022). It held that “[w]here state law recognizes no property interest in surplus proceeds from a tax-foreclosure sale conducted after adequate notice to the owner, there is no unconstitutional taking.” Id., at 793. The court also rejected Tyler’s claim under the Excessive Fines Clause, adopting the District Court’s reasoning that the forfeiture was not a fine because
+
+## PDF page 6
+
+<a name="trace-29b"></a>↩ [The county’s objection](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-29a)
+
+Cite as: 598 U. S. ____ (2023) 3
+
+Opinion of the Court
+
+it was intended to remedy the State’s tax losses, not to punish delinquent property owners. Id., at 794 (citing 505 F. Supp. 3d, at 895–899). We granted certiorari. 598 U. S. ___ (2023). II The County asserts that Tyler does not have standing to bring her takings claim. To bring suit, a plaintiff must plead an injury in fact attributable to the defendant’s conduct and redressable by the court. Lujan v. Defenders of Wildlife, 504 U. S. 555, 560–561 (1992). This case comes to us on a motion to dismiss for failure to state a claim. At this initial stage, we take the facts in the complaint as true. Warth v. Seldin, 422 U. S. 490, 501 (1975). Tyler claims that the County has illegally appropriated the $25,000 surplus beyond her $15,000 tax debt. App. 5. This is a classic pocketbook injury sufficient to give her standing. TransUnion LLC v. Ramirez, 594 U. S. ___, ___ (2021) (slip op., at 9). The County objects that Tyler does not have standing because she did not affirmatively “disclaim the existence of other debts or encumbrances” on her home worth more than the $25,000 surplus. Brief for Respondents 12–13, and n. 5. According to the County, public records suggest that the condo may be subject to a $49,000 mortgage and a $12,000 lien for unpaid homeowners’ association fees. See ibid. The County argues that these potential encumbrances exceed the value of any interest Tyler has in the home above her $15,000 tax debt, and that she therefore ultimately suffered no financial harm from the sale of her home. Without such harm she would have no standing. But the County never entered these records below, nor has it submitted them to this Court. Even if there were encumbrances on the home worth more than the surplus, Tyler still plausibly alleges a financial harm: The County has kept $25,000 that belongs to her. In Minnesota, a tax sale extinguishes all other liens on a property. See Minn.
+
+## PDF page 7
+
+<a name="trace-30b"></a>↩ [What the debt survives](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-30a)
+
+4 TYLER v. HENNEPIN COUNTY
+
+Opinion of the Court
+
+Stat. §281.18; County of Blue Earth v. Turtle, 593 N. W. 2d 258, 261 (Minn. App. 1999). That sale does not extinguish the taxpayer’s debts. Instead, the borrower remains personally liable. See St. Paul v. St. Anthony Flats Ltd. Partnership, 517 N. W. 2d 58, 62 (Minn. App. 1994). Had Tyler received the surplus from the tax sale, she could have at the very least used it to reduce any such liability. At this initial stage of the case, Tyler need not definitively prove her injury or disprove the County’s defenses. She has plausibly pleaded on the face of her complaint that she suffered financial harm from the County’s action, and that is enough for now. See Lujan, 504 U. S., at 561. III A The Takings Clause, applicable to the States through the Fourteenth Amendment, provides that “private property [shall not] be taken for public use, without just compensation.” U. S. Const., Amdt. 5. States have long imposed taxes on property. Such taxes are not themselves a taking, but are a mandated “contribution from individuals . . . for the support of the government . . . for which they receive compensation in the protection which government affords.” County of Mobile v. Kimball, 102 U. S. 691, 703 (1881). In collecting these taxes, the State may impose interest and late fees. It may also seize and sell property, including land, to recover the amount owed. See Jones v. Flowers, 547 U. S. 220, 234 (2006). Here there was money remaining after Tyler’s home was seized and sold by the County to satisfy her past due taxes, along with the costs of collecting them. The question is whether that remaining value is property under the Takings Clause, protected from uncompensated appropriation by the State. The Takings Clause does not itself define property. Phillips v. Washington Legal Foundation, 524 U. S. 156, 164
+
+## PDF page 8
+
+Cite as: 598 U. S. ____ (2023) 5
+
+Opinion of the Court
+
+(1998). For that, the Court draws on “existing rules or understandings” about property rights. Ibid. (internal quotation marks omitted). State law is one important source. Ibid.; see also Stop the Beach Renourishment, Inc. v. Florida Dept. of Environmental Protection, 560 U. S. 702, 707 (2010). But state law cannot be the only source. Otherwise, a State could “sidestep the Takings Clause by disavowing traditional property interests” in assets it wishes to appropriate. Phillips, 524 U. S., at 167; see also Webb’s Fabulous Pharmacies, Inc. v. Beckwith, 449 U. S. 155, 164 (1980); Hall v. Meisner, 51 F. 4th 185, 190 (CA6 2022) (Kethledge, J., for the Court) (“[T]he Takings Clause would be a dead letter if a state could simply exclude from its definition of property any interest that the state wished to take.”). So we also look to “traditional property law principles,” plus historical practice and this Court’s precedents. Phillips, 524 U. S., at 165–168; see, e.g., United States v. Causby, 328 U. S. 256, 260–267 (1946); Ruckelshaus v. Monsanto Co., 467 U. S. 986, 1001–1004 (1984). Minnesota recognizes a homeowner’s right to real property, like a house, and to financial interests in that property, like home equity. Cf. Armstrong v. United States, 364 U. S. 40, 44 (1960) (lien on boats); Louisville Joint Stock Land Bank v. Radford, 295 U. S. 555, 590 (1935) (mortgage on farm). Historically, Minnesota also recognized that a homeowner whose property has been sold to satisfy delinquent property taxes had an interest in the excess value of her home above the debt owed. See Farnham v. Jones, 32 Minn. 7, 11, 19 N. W. 83, 85 (1884). But in 1935, the State purported to extinguish that property interest by enacting a law providing that an owner forfeits her interest in her home when she falls behind on her property taxes. See 1935 Minn. Laws pp. 713–714, §8. This means, the County reasons, that Tyler has no property interest protected by the Takings Clause. History and precedent say otherwise. The County had
+
+## PDF page 9
+
+6 TYLER v. HENNEPIN COUNTY
+
+Opinion of the Court
+
+the power to sell Tyler’s home to recover the unpaid property taxes. But it could not use the toehold of the tax debt to confiscate more property than was due. By doing so, it effected a “classic taking in which the government directly appropriates private property for its own use.” Tahoe-Sierra Preservation Council, Inc. v. Tahoe Regional Planning Agency, 535 U. S. 302, 324 (2002) (internal quotation marks and alteration omitted). Tyler has stated a claim under the Takings Clause and is entitled to just compensation. B The principle that a government may not take more from a taxpayer than she owes can trace its origins at least as far back as Runnymeade in 1215, where King John swore in the Magna Carta that when his sheriff or bailiff came to collect any debts owed him from a dead man, they could remove property “until the debt which is evident shall be fully paid to us; and the residue shall be left to the executors to fulfil the will of the deceased.” W. McKechnie, Magna Carta, A Commentary on the Great of King John, ch. 26, p. 322 (rev. 2d ed. 1914) (footnote omitted). That doctrine became rooted in English law. Parliament gave the Crown the power to seize and sell a taxpayer’s property to recover a tax debt, but dictated that any “Overplus” from the sale “be immediately restored to the Owner.” 4 W. & M., ch. 1, §12, in 3 Eng. Stat. at Large 488–489 (1692). As Blackstone explained, the common law demanded the same: If a tax collector seized a taxpayer’s property, he was “bound by an implied contract in law to restore [the property] on payment of the debt, duty, and expenses, before the time of sale; or, when sold, to render back the overplus.” 2 Commentaries on the Laws of England 453 (1771). This principle made its way across the Atlantic. In collecting taxes, the new Government of the United States could seize and sell only “so much of [a] tract of land . . . as
+
+## PDF page 10
+
+Cite as: 598 U. S. ____ (2023) 7
+
+Opinion of the Court
+
+may be necessary to satisfy the taxes due thereon.” Act of July 14, 1798, §13, 1 Stat. 601. Ten States adopted similar statutes shortly after the founding.1 For example, Maryland required that only so much land be sold “as may be sufficient to discharge the taxes thereon due,” and provided that if the sale produced more than needed for the taxes, “such overplus of money” shall be paid to the owner. 1797 Md. Laws ch. 90, §§4–5. This Court enforced one such state statute against a Georgia tax collector, reasoning that “if a whole tract of land was sold when a small part of it would have been sufficient for the taxes, which at present appears to be the case, the collector unquestionably exceeded his authority.” Stead’s Executors v. Course, 4 Cranch 403, 414 (1808) (Marshall, C. J., for the Court). Like its sister States, Virginia originally provided that the Commonwealth could seize and sell “so much” of the delinquent tracts “as shall be sufficient to discharge the said taxes.” 1781 Va. Acts p. 153, §4. But about a decade later, Virginia enacted a new scheme, which provided for the forfeiture of any delinquent land to the Commonwealth. Virginia passed this harsh forfeiture regime in response to the “loose, cheap and unguarded system of disposing of her public lands” that the Commonwealth had adopted immediately following statehood. McClure v. Maitland, 24 W. Va. 561, 564 (1884). To encourage settlement, Virginia permitted “any person [to] acquire title to so much . . . unappropriated lands as he or she shall desire to purchase” at the price of 40 pounds per 100 acres. 1779 Va. Acts p. 95, §2. Within two decades, nearly all of Virginia’s land had been claimed, —————— 1 1796 Conn. Acts p. 356–357, §§32, 36; 1797 Del. Laws p. 1260, §26;
+
+1791 Ga. Laws p. 14; 1801 Ky. Acts pp. 78–79, §4; 1797 Md. Laws ch. 90, §§4–5; 1786 Mass. Acts pp. 360–361; 1792 N. H. Laws p. 194; 1792 N. C. Sess. Laws p. 23, §5; 1801 N. Y. Laws pp. 498–499, §17; 1787 Vt. Acts & Resolves p. 126. Kentucky made an exception for unregistered land, or land that the owner had “fail[ed] to list . . . for taxation,” with such land forfeiting to the State. 1801 Ky. Acts p. 80, §5.
+
+## PDF page 11
+
+8 TYLER v. HENNEPIN COUNTY
+
+Opinion of the Court
+
+much of it by nonresidents who did not live on or farm the land but instead hoped to sell it for a profit. McClure, 24 W. Va., at 564. Many of these nonresidents “wholly neglected to pay the taxes” on the land, id., at 565, so Virginia provided that title to any taxpayer’s land was completely “lost, forfeited and vested in the Commonwealth” if the taxpayer failed to pay taxes within a set period, 1790 Va. Acts p. 5, §5. This solution was short lived, however; the Commonwealth repealed the forfeiture scheme in 1814 and once again sold “so much only of each tract of land . . . as will be sufficient to discharge the” debt. 1813 Va. Acts p. 21, §27. Virginia’s “exceptional” and temporary forfeiture scheme carries little weight against the overwhelming consensus of its sister States. See Martin v. Snowden, 59 Va. 100, 138 (1868). The consensus that a government could not take more property than it was owed held true through the passage of the Fourteenth Amendment. States, including Minnesota, continued to require that no more than the minimum amount of land be sold to satisfy the outstanding tax debt.2 The County identifies just three States that deemed delinquent property entirely forfeited for failure to pay taxes. See 1836 Me. Laws p. 325, §4; 1869 La. Acts p. 159, §63; 1850 Miss. Laws p. 52, §4.3 Two of these laws did not last.
+
+—————— 2 Many of these new States required that the land be sold to whichever
+
+buyer would “pay [the tax debt] for the least number of acres” and provided that the land forfeited to the State only if it failed to sell “for want of bidders” because the land was worth less than the taxes owed. 1821 Ohio pp. 27–28, §§7, 10; see also 1837 Ark. Acts pp. 14–17, §§83, 100; 1844 Ill. Laws pp. 13, 18, §§51, 77; 1859 Minn. Laws pp. 58, 61, §§23, 38; 1859 Wis. Laws Ch. 22, pp. 22–23, §§7, 9; cf. Iowa Code pp. 120–121, §§766, 773 (1860) (requiring that property be offered for sale “until all the taxes shall have been paid”); see also O’Brien v. Coulter, 2 Blackf. 421, 425 (Ind. 1831) (per curiam) (“[S]o much only of the defendant’s property shall be sold at one time, as a sound judgment would dictate to be sufficient to pay the debt.”). 3 North Carolina amended its laws in 1842 to permit the forfeiture of
+
+## PDF page 12
+
+Cite as: 598 U. S. ____ (2023) 9
+
+Opinion of the Court
+
+Maine amended its law a decade later to permit the former owner to recover the surplus. 1848 Me. Laws p. 56, §4. And Mississippi’s highest court promptly struck down its law for violating the Due Process and Takings Clauses of the Mississippi Constitution. See Griffin v. Mixon, 38 Miss. 424, 439, 451–452 (Ct. Err. & App. 1860). Louisiana’s statute remained on the books, but the County cites no case showing that the statute was actually enforced against a taxpayer to take his entire property. The minority rule then remains the minority rule today: Thirty-six States and the Federal Government require that the excess value be returned to the taxpayer. C Our precedents have also recognized the principle that a taxpayer is entitled to the surplus in excess of the debt owed. In United States v. Taylor, 104 U. S. 216 (1881), an Arkansas taxpayer whose property had been sold to satisfy a tax debt sought to recover the surplus from the sale. A nationwide tax had been imposed by Congress in 1861 to raise funds for the Civil War. Under that statute, if a taxpayer did not pay, his property would be sold and “the surplus of the proceeds of the sale [would] be paid to the owner.” Act of Aug. 5, 1861, §36, 12 Stat. 304. The next year, Congress added a 50 percent penalty in the rebelling States, but made no mention of the owner’s right to surplus after a tax sale. See Act of June 7, 1862, §1, 12 Stat. 422. Taylor’s property had been sold for failure to pay taxes under the 1862 Act, but he sought to recover the surplus under the 1861 Act. Though the 1862 Act “ma[de] no mention of the right of the owner of the lands to receive the surplus proceeds of their sale,” we held that the taxpayer was entitled to the surplus because nothing in the 1862 Act took —————— unregistered “swamp lands,” 1842 N. C. Sess. Laws p. 64, §1, but otherwise continued to follow the majority rule, see 1792 N. C. Sess. Laws p. 23, §5.
+
+## PDF page 13
+
+10 TYLER v. HENNEPIN COUNTY
+
+Opinion of the Court
+
+“from the owner the right accorded him by the act of 1861, of applying for and receiving from the treasury the surplus proceeds of the sale of his lands.” Taylor, 104 U. S., at 218– 219. We extended a taxpayer’s right to surplus even further in United States v. Lawton, 110 U. S. 146 (1884). The property owner had an unpaid tax bill under the 1862 Act for $170.50. Id., at 148. The Federal Government seized the taxpayer’s property and, instead of selling it to a private buyer, kept the property for itself at a value of $1100. Ibid. The property owner sought to recover the excess value from the Government, but the Government refused. Ibid. The 1861 Act explicitly provided that any surplus from tax sales to private parties had to be returned to the owner, but it did not mention paying the property owner the excess value where the Government kept the property for its own use instead of selling it. See 12 Stat. 304. We held that the taxpayer was still entitled to the surplus under the statute, just as if the Government had sold the property. Lawton, 110 U. S., at 149–150. Though the 1861 statute did not explicitly provide the right to the surplus under such circumstances, “[t]o withhold the surplus from the owner would be to violate the Fifth Amendment to the Constitution and to deprive him of his property without due process of law, or to take his property for public use without just compensation.” Id., at 150. The County argues that Taylor and Lawton were superseded by Nelson v. City of New York, 352 U. S. 103 (1956), but that case is readily distinguished. There New York City foreclosed on properties for unpaid water bills. Under the governing ordinance, a property owner had almost two months after the city filed for foreclosure to pay off the tax debt, and an additional 20 days to ask for the surplus from any tax sale. Id., at 104–105, n. 1. No property owner requested his surplus within the required time. The owners later sued the city, claiming that it had denied them due
+
+## PDF page 14
+
+Cite as: 598 U. S. ____ (2023) 11
+
+Opinion of the Court
+
+process and equal protection of the laws. Id., at 109. In their reply brief before this Court, the owners also argued for the first time that they had been denied just compensation under the Takings Clause. Ibid. We rejected this belated argument. Lawton had suggested that withholding the surplus from a property owner always violated the Fifth Amendment, but there was no specific procedure there for recovering the surplus. Nelson, 352 U. S., at 110. New York City’s ordinance, in comparison, permitted the owner to recover the surplus but required that the owner have “filed a timely answer in [the] foreclosure proceeding, asserting his property had a value substantially exceeding the tax due.” Ibid. (citing New York v. Chapman Docks Co., 1 App. Div. 2d 895, 149 N. Y. S. 2d 679 (1956)). Had the owners challenging the ordinance done so, “a separate sale” could have taken place “so that [they] might receive the surplus.” 352 U. S., at 110. The owners did not take advantage of this procedure, so they forfeited their right to the surplus. Because the New York City ordinance did not “absolutely preclud[e] an owner from obtaining the surplus proceeds of a judicial sale,” but instead simply defined the process through which the owner could claim the surplus, we found no Takings Clause violation. Ibid. Unlike in Nelson, Minnesota’s scheme provides no opportunity for the taxpayer to recover the excess value; once absolute title has transferred to the State, any excess value always remains with the State. The County argues that the delinquent taxpayer could sell her house to pay her tax debt before the County itself seizes and sells the house. But requiring a taxpayer to sell her house to avoid a taking is not the same as providing her an opportunity to recover the excess value of her house once the State has sold it.
+
+## PDF page 15
+
+12 TYLER v. HENNEPIN COUNTY
+
+Opinion of the Court
+
+D Finally, Minnesota law itself recognizes that in other contexts a property owner is entitled to the surplus in excess of her debt. Under state law, a private creditor may enforce a judgment against a debtor by selling her real property, but “[n]o more shall be sold than is sufficient to satisfy” the debt, and the creditor may receive only “so much [of the proceeds] as will satisfy” the debt. Minn. Stat. §§550.20, 550.08 (2022). Likewise, if a bank forecloses on a home because the homeowner fails to pay the mortgage, the homeowner is entitled to the surplus from the sale. §580.10. In collecting all other taxes, Minnesota protects the taxpayer’s right to surplus. If a taxpayer falls behind on her income tax and the State seizes and sells her property, “[a]ny surplus proceeds . . . shall . . . be credited or refunded” to the owner. §§270C.7101, 270C.7108, subd. 2. So too if a taxpayer does not pay taxes on her personal property, like a car. §277.21, subd. 13. Until 1935, Minnesota followed the same rule for the sale of real property. The State could sell only the “least quantity” of land sufficient to satisfy the debt, 1859 Minn. Laws p. 58, §23, and “any surplus realized from the sale must revert to the owner,” Farnham, 32 Minn., at 11, 19 N. W., at 85. The State now makes an exception only for itself, and only for taxes on real property. But “property rights cannot be so easily manipulated.” Cedar Point Nursery v. Hassid, 594 U. S. ___, ___ (2021) (slip op., at 13) (internal quotation marks omitted). Minnesota may not extinguish a property interest that it recognizes everywhere else to avoid paying just compensation when it is the one doing the taking. Phillips, 524 U. S., at 167. IV The County argues that Tyler has no interest in the surplus because she constructively abandoned her home by
+
+## PDF page 16
+
+Cite as: 598 U. S. ____ (2023) 13
+
+Opinion of the Court
+
+failing to pay her taxes. States and localities have long imposed “reasonable conditions” on property ownership. Texaco, Inc. v. Short, 454 U. S. 516, 526 (1982). In Minnesota, one of those conditions is paying property taxes. By neglecting this reasonable condition, the County argues, the owner can be considered to have abandoned her property and is therefore not entitled to any compensation for its taking. See Minn. Stat. §282.08. The County portrays this as just another example in the long tradition of States taking title to abandoned property. We upheld one such statutory scheme in Texaco. There, Indiana law dictated that a mineral interest automatically reverted to the owner of the land if not used for 20 years. 454 U. S., at 518. Use included excavating minerals, renting out the right to excavate, paying taxes, or simply filing a “statement of claim with the local recorder of deeds.” Id., at 519. Owners who lost their mineral interests challenged the statute as unconstitutional. We held that the statute did not violate the Takings Clause because the State “has the power to condition the permanent retention of [a] property right on the performance of reasonable conditions that indicate a present intention to retain the interest.” Id., at 526 (emphasis added). Indiana reasonably “treat[ed] a mineral interest that ha[d] not been used for 20 years and for which no statement of claim ha[d] been filed as abandoned.” Id., at 530. There was thus no taking, for “after abandonment, the former owner retain[ed] no interest for which he may claim compensation.” Ibid. The County suggests that here, too, Tyler constructively abandoned her property by failing to comply with a reasonable condition imposed by the State. But the County cites no case suggesting that failing to pay property taxes is itself sufficient for abandonment. Cf. Krueger v. Market, 124 Minn. 393, 397, 145 N. W. 30, 32 (1914) (owner did not abandon property despite failing to pay taxes for 30 years). Abandonment requires the “surrender or relinquishment or
+
+## PDF page 17
+
+<a name="trace-31b"></a>↩ [What the Court decided](../../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-31a)
+
+14 TYLER v. HENNEPIN COUNTY
+
+Opinion of the Court
+
+disclaimer of ” all rights in the property. Rowe v. Minneapolis, 49 Minn. 148, 157, 51 N. W. 907, 908 (1892). “It is the owner’s failure to make any use of the property”—and for a lengthy period of time—“that causes the lapse of the property right.” Texaco, 454 U. S., at 530 (emphasis added). In Texaco, the owners lost their property because they made no use of their interest for 20 years and then failed to take the simple step of filing paperwork indicating that they still claimed ownership over the interest. In comparison, Minnesota’s forfeiture scheme is not about abandonment at all. It gives no weight to the taxpayer’s use of the property. Indeed, the delinquent taxpayer can continue to live in her house for years after falling behind in taxes, up until the government sells it. See §281.70. Minnesota cares only about the taxpayer’s failure to contribute her share to the public fisc. The County cannot frame that failure as abandonment to avoid the demands of the Takings Clause. * * * The Takings Clause “was designed to bar Government from forcing some people alone to bear public burdens which, in all fairness and justice, should be borne by the public as a whole.” Armstrong, 364 U. S., at 49. A taxpayer who loses her $40,000 house to the State to fulfill a $15,000 tax debt has made a far greater contribution to the public fisc than she owed. The taxpayer must render unto Caesar what is Caesar’s, but no more. Because we find that Tyler has plausibly alleged a taking under the Fifth Amendment, and she agrees that relief under “the Takings Clause would fully remedy [her] harm,” we need not decide whether she has also alleged an excessive fine under the Eighth Amendment. Tr. of Oral Arg. 27. The judgment of the Court of Appeals for the Eighth Circuit is reversed. It is so ordered.
+
+## PDF page 18
+
+Cite as: 598 U. S. ____ (2023) 1
+
+GORSUCH, J., concurring
+
+SUPREME COURT OF THE UNITED STATES _________________
+
+No. 22–166 _________________
+
+GERALDINE TYLER, PETITIONER v. HENNEPIN COUNTY, MINNESOTA, ET AL. ON WRIT OF CERTIORARI TO THE UNITED STATES COURT OF APPEALS FOR THE EIGHTH CIRCUIT [May 25, 2023]
+
+JUSTICE GORSUCH, with whom JUSTICE JACKSON joins, concurring. The Court reverses the Eighth Circuit’s dismissal of Geraldine Tyler’s suit and holds that she has plausibly alleged a violation of the Fifth Amendment’s Takings Clause. I agree. Given its Takings Clause holding, the Court understandably declines to pass on the question whether the Eighth Circuit committed a further error when it dismissed Ms. Tyler’s claim under the Eighth Amendment’s Excessive Fines Clause. Ante, at 14. But even a cursory review of the District Court’s excessive-fines analysis—which the Eighth Circuit adopted as “well-reasoned,” 26 F. 4th 789, 794 (2022)—reveals that it too contains mistakes future lower courts should not be quick to emulate. First, the District Court concluded that the Minnesota tax-forfeiture scheme is not punitive because “its primary purpose” is “remedial”—aimed, in other words, at “compensat[ing] the government for lost revenues due to the nonpayment of taxes.” 505 F. Supp. 3d 879, 896 (Minn. 2020). That primary-purpose test finds no support in our law. Because “sanctions frequently serve more than one purpose,” this Court has said that the Excessive Fines Clause applies to any statutory scheme that “serv[es] in part to punish.” Austin v. United States, 509 U. S. 602, 610 (1993) (emphasis added). It matters not whether the scheme has a remedial
+
+## PDF page 19
+
+2 TYLER v. HENNEPIN COUNTY
+
+GORSUCH, J., concurring
+
+purpose, even a predominantly remedial purpose. So long as the law “cannot fairly be said solely to serve a remedial purpose,” the Excessive Fines Clause applies. Ibid. (emphasis added; internal quotation marks omitted). Nor, this Court has held, is it appropriate to label sanctions as “remedial” when (as here) they bear “ ‘no correlation to any damages sustained by society or to the cost of enforcing the law,’ ” and “any relationship between the Government’s actual costs and the amount of the sanction is merely coincidental.” Id., at 621–622, and n. 14. Second, the District Court asserted that the Minnesota tax-forfeiture scheme cannot “be punitive because it actually confers a windfall on the delinquent taxpayer when the value of the property that is forfeited is less than the amount of taxes owed.” 505 F. Supp. 3d, at 896. That observation may be factually true, but it is legally irrelevant. Some prisoners better themselves behind bars; some addicts credit court-ordered rehabilitation with saving their lives. But punishment remains punishment all the same. See Tr. of Oral Arg. 61. Of course, no one thinks that an individual who profits from an economic penalty has a winning excessive-fines claim. But nor has this Court ever held that a scheme producing fines that punishes some individuals can escape constitutional scrutiny merely because it does not punish others. Third, the District Court appears to have inferred that the Minnesota scheme is not “punitive” because it does not turn on the “culpability” of the individual property owner. 505 F. Supp. 3d, at 897. But while a focus on “culpability” can sometimes make a provision “look more like punishment,” this Court has never endorsed the converse view. Austin, 509 U. S., at 619. Even without emphasizing culpability, this Court has said a statutory scheme may still be punitive where it serves another “goal of punishment,” such as “[d]eterrence.” United States v. Bajakajian, 524 U. S. 321, 329 (1998). And the District Court expressly approved
+
+## PDF page 20
+
+Cite as: 598 U. S. ____ (2023) 3
+
+GORSUCH, J., concurring
+
+the Minnesota tax-forfeiture scheme in this case in large part because “ ‘the ultimate possibility of loss of property serves as a deterrent to those taxpayers considering tax delinquency.’ ” 505 F. Supp. 3d, at 899 (emphasis added). Economic penalties imposed to deter willful noncompliance with the law are fines by any other name. And the Constitution has something to say about them: They cannot be excessive.
+
+---
+
+<a name="trace-8b"></a>↩ [Tyler v. Hennepin County · Slip opinion (2023)](../README.md#trace-8a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/README.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md
@@ -198386,8 +200712,15 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Reading a passage like a strand of DNA](general-reflections/reading-a-passage-like-a-strand-of-dna.md): added the author's point that a cell's proteins copy and repair and package their own DNA just as the behaviors a book inspires decide how the book is saved and shared and copied in a click.
 
-### Added 19 December 2026 (18 pages):
+### Added 19 December 2026 (25 pages):
 
+- [Con artist logic in the law](legal-reflections/con-artist-logic-in-the-law.md): an overview reflection on how a street con works step by step and how the same steps show up in rules that move money and security from people with little to people with much with a Wisconsin example of license suspensions for unpaid fines.
+- [Civil asset forfeiture](legal-reflections/civil-asset-forfeiture.md): a legal reflection scoring federal civil forfeiture at 2 out of 10 because officers can take cash and cars from people never charged and the seizing agency can receive part of the money.
+- [The Thirteenth Amendment punishment clause](legal-reflections/thirteenth-amendment-punishment-clause.md): a legal reflection scoring the exception that permits forced labor after a conviction at 2 out of 10 because people in prison work for pay counted in cents.
+- [Court filing fees for people in prison](legal-reflections/prisoner-court-filing-fees.md): a legal reflection scoring the rule that makes people in prison pay full court fees out of their prison accounts at 2 out of 10.
+- [Student loans in bankruptcy](legal-reflections/student-loans-in-bankruptcy.md): a legal reflection scoring the undue hardship bar on erasing student loans in bankruptcy at 3 out of 10.
+- [The step-up in basis at death](legal-reflections/step-up-in-basis-at-death.md): a legal reflection scoring the tax rule that wipes out income tax on investment gains at death at 3 out of 10 because most of the benefit flows to the wealthiest households.
+- [A living person is the proof](general-reflections/a-living-person-is-the-proof.md): a reflection on the idea that copying human minds and behavior is a checking problem and not an invention problem because every living person proves the solution exists and on flight and tree cutting as proofs that let people reach the same goal by a different road.
 - [Legal reflections folder](legal-reflections/README.md): a folder of reflections that score freely available rules from 1 to 10 for how well each rule protects the food and shelter and deep connection of every person it touches with a score summary sorted from highest to lowest.
 - [The SNAP three-month time limit](legal-reflections/snap-three-month-time-limit.md): a legal reflection scoring the SNAP work requirement at 3 out of 10 for food and shelter and connection across everyone it touches with the worst and best versions of such a rule and answers to common objections and a concrete rewrite.
 - [The Grants Pass camping ordinances](legal-reflections/grants-pass-camping-ordinance.md): a legal reflection scoring the Oregon city ordinances that fine and ban and jail people for sleeping outside with a blanket at 2 out of 10 and laying out what an indoor bed for everyone first would change.
@@ -199882,6 +202215,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [A living person is the proof](a-living-person-is-the-proof.md): a reflection on the idea that copying human minds and behavior is a checking problem and not an invention problem because every living person proves the solution exists and on flight and tree cutting as proofs that let people reach the same goal by a different road.
 - [Reading a passage like a strand of DNA](reading-a-passage-like-a-strand-of-dna.md): a reflection comparing a mega deep dive to a cell reading its genes: the book as genome and the passage as an unwound stretch of chromosome and each numbered paragraph as a gene with an address and the inner voices as the switches that decide what gets said and the behavioral nugget as a folded protein a person can use.
 - [A page that remembers for the reader](a-page-that-remembers-for-the-reader.md): a reflection on why numbered paragraphs and arrow links beside every book line help a reader who can hold a paragraph in mind for a few seconds and how a heavy unmet need for connection may crowd the small workbench of a mind.
 - [The silence trap of embarrassment](the-silence-trap-of-embarrassment.md): a reflection on two people who each fear being left and so each hide the information the other needs until the connection ends in a slow fade that leaves both with a blank instead of one unmasked sentence.
@@ -199904,6 +202238,13 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Con artist logic in the law](legal-reflections/con-artist-logic-in-the-law.md): an overview reflection on how a street con works step by step and how the same steps show up in rules that move money and security from people with little to people with much with a Wisconsin example of license suspensions for unpaid fines.
+- [Civil asset forfeiture](legal-reflections/civil-asset-forfeiture.md): a legal reflection scoring federal civil forfeiture at 2 out of 10 because officers can take cash and cars from people never charged and the seizing agency can receive part of the money.
+- [The Thirteenth Amendment punishment clause](legal-reflections/thirteenth-amendment-punishment-clause.md): a legal reflection scoring the exception that permits forced labor after a conviction at 2 out of 10 because people in prison work for pay counted in cents.
+- [Court filing fees for people in prison](legal-reflections/prisoner-court-filing-fees.md): a legal reflection scoring the rule that makes people in prison pay full court fees out of their prison accounts at 2 out of 10.
+- [Student loans in bankruptcy](legal-reflections/student-loans-in-bankruptcy.md): a legal reflection scoring the undue hardship bar on erasing student loans in bankruptcy at 3 out of 10.
+- [The step-up in basis at death](legal-reflections/step-up-in-basis-at-death.md): a legal reflection scoring the tax rule that wipes out income tax on investment gains at death at 3 out of 10 because most of the benefit flows to the wealthiest households.
+- [A living person is the proof](general-reflections/a-living-person-is-the-proof.md): a reflection on the idea that copying human minds and behavior is a checking problem and not an invention problem because every living person proves the solution exists and on flight and tree cutting as proofs that let people reach the same goal by a different road.
 - [Legal reflections folder](legal-reflections/README.md): a folder of reflections that score freely available rules from 1 to 10 for how well each rule protects the food and shelter and deep connection of every person it touches with a score summary sorted from highest to lowest.
 - [The SNAP three-month time limit](legal-reflections/snap-three-month-time-limit.md): a legal reflection scoring the SNAP work requirement at 3 out of 10 for food and shelter and connection across everyone it touches with the worst and best versions of such a rule and answers to common objections and a concrete rewrite.
 - [The Grants Pass camping ordinances](legal-reflections/grants-pass-camping-ordinance.md): a legal reflection scoring the Oregon city ordinances that fine and ban and jail people for sleeping outside with a blanket at 2 out of 10 and laying out what an indoor bed for everyone first would change.
@@ -200710,7 +203051,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 Each page in this folder takes one freely available rule and asks whether the rule helps every person it touches keep steady food and safe shelter and deep emotionally and spiritually expansive human connection and conversation. Every person means the people who wrote the rule and the people said to benefit from the rule and the person penalized by the rule and everyone standing around all of them. The full text of each rule sits in the shared [legal sources](../../legal-sources/README.md) folder so every quoted line on a page links to its numbered paragraph there and the paragraph number links back to the page.
 
-## Score summary:
+## Score summary for the first eight rules:
 
 Highest overall score first. Every score is my best guess on a scale from 1 to 10 where 1 means the rule pushes the three needs away from people and 10 means the rule protects all three needs firmly for everyone. Tap a score to jump to the reasoning behind that score.
 
@@ -200722,6 +203063,16 @@ Highest overall score first. Every score is my best guess on a scale from 1 to 1
 - [3 out of 10 · The public housing one-strike lease clause](public-housing-one-strike-lease.md#overall-score) because staff can evict a tenant over a guest's act the tenant never knew about which makes every family visit a gamble with the home.
 - [2 out of 10 · The drug conviction license suspension mandate](drug-conviction-license-suspension.md#overall-score) because states that keep the suspension take away driving for offenses that had nothing to do with driving which can cost a person a job and a home.
 - [2 out of 10 · The Grants Pass camping ordinances](grants-pass-camping-ordinance.md#overall-score) because the ordinances fine and ban and jail people for sleeping with a blanket on public ground on nights when no bed exists for them.
+
+## Con artist logic batch:
+
+These five pages look at rules that promise safety or fairness while moving money and security from people with little toward people with much. The [overview reflection](con-artist-logic-in-the-law.md) explains step by step how a street con works and how the same steps show up in these rules. Lowest score first.
+
+- [2 out of 10 · Civil asset forfeiture](civil-asset-forfeiture.md#overall-score) because officers can take cash and cars from people never charged and the seizing agency can receive part of the money.
+- [2 out of 10 · The Thirteenth Amendment punishment clause](thirteenth-amendment-punishment-clause.md#overall-score) because people convicted of crimes can be forced to work for pay counted in cents.
+- [2 out of 10 · Court filing fees for people in prison](prisoner-court-filing-fees.md#overall-score) because people in prison pay the full court fee out of wages counted in cents.
+- [3 out of 10 · Student loans in bankruptcy](student-loans-in-bankruptcy.md#overall-score) because student loans stay after bankruptcy unless the borrower proves undue hardship.
+- [3 out of 10 · The step-up in basis at death](step-up-in-basis-at-death.md#overall-score) because the largest investment gains can pass to heirs without ever being taxed.
 
 ## What the eight rules show when read together:
 
@@ -200739,6 +203090,12 @@ Each page opens with a score summary whose lines jump to the reasoning. The page
 
 ## Pages:
 
+- [Con artist logic in the law](con-artist-logic-in-the-law.md) overview of the con artist logic batch
+- [Civil asset forfeiture](civil-asset-forfeiture.md) on 18 U.S.C. 981 and 983
+- [The Thirteenth Amendment punishment clause](thirteenth-amendment-punishment-clause.md) on the 1865 amendment
+- [Court filing fees for people in prison](prisoner-court-filing-fees.md) on 28 U.S.C. 1915
+- [Student loans in bankruptcy](student-loans-in-bankruptcy.md) on 11 U.S.C. 523(a)(8)
+- [The step-up in basis at death](step-up-in-basis-at-death.md) on 26 U.S.C. 1014
 - [The SNAP three-month time limit](snap-three-month-time-limit.md) on 7 U.S.C. 2015(o)
 - [The Grants Pass camping ordinances](grants-pass-camping-ordinance.md) on the city ordinances upheld in City of Grants Pass v. Johnson (2024)
 - [The public housing one-strike lease clause](public-housing-one-strike-lease.md) on 42 U.S.C. 1437d(l)(6)

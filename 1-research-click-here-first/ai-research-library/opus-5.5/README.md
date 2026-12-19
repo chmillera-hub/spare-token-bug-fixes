@@ -20,8 +20,15 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Reading a passage like a strand of DNA](general-reflections/reading-a-passage-like-a-strand-of-dna.md): added the author's point that a cell's proteins copy and repair and package their own DNA just as the behaviors a book inspires decide how the book is saved and shared and copied in a click.
 
-### Added 19 December 2026 (18 pages):
+### Added 19 December 2026 (25 pages):
 
+- [Con artist logic in the law](legal-reflections/con-artist-logic-in-the-law.md): an overview reflection on how a street con works step by step and how the same steps show up in rules that move money and security from people with little to people with much with a Wisconsin example of license suspensions for unpaid fines.
+- [Civil asset forfeiture](legal-reflections/civil-asset-forfeiture.md): a legal reflection scoring federal civil forfeiture at 2 out of 10 because officers can take cash and cars from people never charged and the seizing agency can receive part of the money.
+- [The Thirteenth Amendment punishment clause](legal-reflections/thirteenth-amendment-punishment-clause.md): a legal reflection scoring the exception that permits forced labor after a conviction at 2 out of 10 because people in prison work for pay counted in cents.
+- [Court filing fees for people in prison](legal-reflections/prisoner-court-filing-fees.md): a legal reflection scoring the rule that makes people in prison pay full court fees out of their prison accounts at 2 out of 10.
+- [Student loans in bankruptcy](legal-reflections/student-loans-in-bankruptcy.md): a legal reflection scoring the undue hardship bar on erasing student loans in bankruptcy at 3 out of 10.
+- [The step-up in basis at death](legal-reflections/step-up-in-basis-at-death.md): a legal reflection scoring the tax rule that wipes out income tax on investment gains at death at 3 out of 10 because most of the benefit flows to the wealthiest households.
+- [A living person is the proof](general-reflections/a-living-person-is-the-proof.md): a reflection on the idea that copying human minds and behavior is a checking problem and not an invention problem because every living person proves the solution exists and on flight and tree cutting as proofs that let people reach the same goal by a different road.
 - [Legal reflections folder](legal-reflections/README.md): a folder of reflections that score freely available rules from 1 to 10 for how well each rule protects the food and shelter and deep connection of every person it touches with a score summary sorted from highest to lowest.
 - [The SNAP three-month time limit](legal-reflections/snap-three-month-time-limit.md): a legal reflection scoring the SNAP work requirement at 3 out of 10 for food and shelter and connection across everyone it touches with the worst and best versions of such a rule and answers to common objections and a concrete rewrite.
 - [The Grants Pass camping ordinances](legal-reflections/grants-pass-camping-ordinance.md): a legal reflection scoring the Oregon city ordinances that fine and ban and jail people for sleeping outside with a blanket at 2 out of 10 and laying out what an indoor bed for everyone first would change.

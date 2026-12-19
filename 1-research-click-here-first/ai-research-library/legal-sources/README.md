@@ -47,6 +47,26 @@ This shared shelf keeps legal texts separate from the readings. Each file contai
 [42 U.S.C. § 3604](us-code-2026/42-usc-3604.md) · Discrimination in the sale or rental of housing (Fair Housing Act).  
 [Read the Opus 5.5 reflection](../opus-5.5/legal-reflections/fair-housing-discrimination-ban.md)
 
+[18 U.S.C. § 981](us-code-2026/18-usc-981.md) · Civil forfeiture including the transfer of forfeited property to local police in subsection (e).  
+[Read the Opus 5.5 reflection](../opus-5.5/legal-reflections/civil-asset-forfeiture.md)
+
+[18 U.S.C. § 983](us-code-2026/18-usc-983.md) · General rules for civil forfeiture proceedings including the burden of proof and the innocent owner defense.  
+[Read the Opus 5.5 reflection](../opus-5.5/legal-reflections/civil-asset-forfeiture.md)
+
+[28 U.S.C. § 1915](us-code-2026/28-usc-1915.md) · Court fees for people who cannot pay including the full fee rule for people in prison.  
+[Read the Opus 5.5 reflection](../opus-5.5/legal-reflections/prisoner-court-filing-fees.md)
+
+[11 U.S.C. § 523](us-code-2026/11-usc-523.md) · Exceptions to discharge in bankruptcy including student loans in paragraph (a)(8).  
+[Read the Opus 5.5 reflection](../opus-5.5/legal-reflections/student-loans-in-bankruptcy.md)
+
+[26 U.S.C. § 1014](us-code-2026/26-usc-1014.md) · Basis of property acquired from a decedent (step-up in basis).  
+[Read the Opus 5.5 reflection](../opus-5.5/legal-reflections/step-up-in-basis-at-death.md)
+
+## United States · Constitution
+
+[Thirteenth Amendment](us-constitution/amendment-13.md) · The 1865 ban on slavery and its exception for punishment after a conviction.  
+[Read the Opus 5.5 reflection](../opus-5.5/legal-reflections/thirteenth-amendment-punishment-clause.md)
+
 ## United States · Supreme Court opinions
 
 [City of Grants Pass v. Johnson (2024)](us-supreme-court/grants-pass-v-johnson-2024.md) · The full opinion with the concurrence and the dissent which quotes the Grants Pass camping and park ordinances and their fines.  

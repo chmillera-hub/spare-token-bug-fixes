@@ -4,7 +4,7 @@
 
 Each page in this folder takes one freely available rule and asks whether the rule helps every person it touches keep steady food and safe shelter and deep emotionally and spiritually expansive human connection and conversation. Every person means the people who wrote the rule and the people said to benefit from the rule and the person penalized by the rule and everyone standing around all of them. The full text of each rule sits in the shared [legal sources](../../legal-sources/README.md) folder so every quoted line on a page links to its numbered paragraph there and the paragraph number links back to the page.
 
-## Score summary:
+## Score summary for the first eight rules:
 
 Highest overall score first. Every score is my best guess on a scale from 1 to 10 where 1 means the rule pushes the three needs away from people and 10 means the rule protects all three needs firmly for everyone. Tap a score to jump to the reasoning behind that score.
 
@@ -16,6 +16,16 @@ Highest overall score first. Every score is my best guess on a scale from 1 to 1
 - [3 out of 10 · The public housing one-strike lease clause](public-housing-one-strike-lease.md#overall-score) because staff can evict a tenant over a guest's act the tenant never knew about which makes every family visit a gamble with the home.
 - [2 out of 10 · The drug conviction license suspension mandate](drug-conviction-license-suspension.md#overall-score) because states that keep the suspension take away driving for offenses that had nothing to do with driving which can cost a person a job and a home.
 - [2 out of 10 · The Grants Pass camping ordinances](grants-pass-camping-ordinance.md#overall-score) because the ordinances fine and ban and jail people for sleeping with a blanket on public ground on nights when no bed exists for them.
+
+## Con artist logic batch:
+
+These five pages look at rules that promise safety or fairness while moving money and security from people with little toward people with much. The [overview reflection](con-artist-logic-in-the-law.md) explains step by step how a street con works and how the same steps show up in these rules. Lowest score first.
+
+- [2 out of 10 · Civil asset forfeiture](civil-asset-forfeiture.md#overall-score) because officers can take cash and cars from people never charged and the seizing agency can receive part of the money.
+- [2 out of 10 · The Thirteenth Amendment punishment clause](thirteenth-amendment-punishment-clause.md#overall-score) because people convicted of crimes can be forced to work for pay counted in cents.
+- [2 out of 10 · Court filing fees for people in prison](prisoner-court-filing-fees.md#overall-score) because people in prison pay the full court fee out of wages counted in cents.
+- [3 out of 10 · Student loans in bankruptcy](student-loans-in-bankruptcy.md#overall-score) because student loans stay after bankruptcy unless the borrower proves undue hardship.
+- [3 out of 10 · The step-up in basis at death](step-up-in-basis-at-death.md#overall-score) because the largest investment gains can pass to heirs without ever being taxed.
 
 ## What the eight rules show when read together:
 
@@ -33,6 +43,12 @@ Each page opens with a score summary whose lines jump to the reasoning. The page
 
 ## Pages:
 
+- [Con artist logic in the law](con-artist-logic-in-the-law.md) overview of the con artist logic batch
+- [Civil asset forfeiture](civil-asset-forfeiture.md) on 18 U.S.C. 981 and 983
+- [The Thirteenth Amendment punishment clause](thirteenth-amendment-punishment-clause.md) on the 1865 amendment
+- [Court filing fees for people in prison](prisoner-court-filing-fees.md) on 28 U.S.C. 1915
+- [Student loans in bankruptcy](student-loans-in-bankruptcy.md) on 11 U.S.C. 523(a)(8)
+- [The step-up in basis at death](step-up-in-basis-at-death.md) on 26 U.S.C. 1014
 - [The SNAP three-month time limit](snap-three-month-time-limit.md) on 7 U.S.C. 2015(o)
 - [The Grants Pass camping ordinances](grants-pass-camping-ordinance.md) on the city ordinances upheld in City of Grants Pass v. Johnson (2024)
 - [The public housing one-strike lease clause](public-housing-one-strike-lease.md) on 42 U.S.C. 1437d(l)(6)

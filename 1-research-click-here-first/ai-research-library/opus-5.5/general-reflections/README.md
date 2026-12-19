@@ -2,6 +2,7 @@
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [A living person is the proof](a-living-person-is-the-proof.md): a reflection on the idea that copying human minds and behavior is a checking problem and not an invention problem because every living person proves the solution exists and on flight and tree cutting as proofs that let people reach the same goal by a different road.
 - [Reading a passage like a strand of DNA](reading-a-passage-like-a-strand-of-dna.md): a reflection comparing a mega deep dive to a cell reading its genes: the book as genome and the passage as an unwound stretch of chromosome and each numbered paragraph as a gene with an address and the inner voices as the switches that decide what gets said and the behavioral nugget as a folded protein a person can use.
 - [A page that remembers for the reader](a-page-that-remembers-for-the-reader.md): a reflection on why numbered paragraphs and arrow links beside every book line help a reader who can hold a paragraph in mind for a few seconds and how a heavy unmet need for connection may crowd the small workbench of a mind.
 - [The silence trap of embarrassment](the-silence-trap-of-embarrassment.md): a reflection on two people who each fear being left and so each hide the information the other needs until the connection ends in a slow fade that leaves both with a blank instead of one unmasked sentence.
