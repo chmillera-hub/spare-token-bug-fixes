@@ -237,6 +237,20 @@ Score: **nine out of ten.** Martin keeps food and shelter and his friendships an
 
 The push toward stepping aside stays inside words and letters and votes and public comment and workers declining to carry out force. Any threat of physical harm or any non-consensual touch or any hounding that endangers Martin's family's food or shelter drops the score to the bottom no matter how good the new policy looks.
 
+**After the worst night the guard commits to never again:**
+
+On a different freezing night before any protocol existed a man named Hollis refused to leave the lobby after Ray asked him four times. Ray panicked about the footage and grabbed Hollis by the jacket and pushed him toward the door. Another night Ray called the police on a woman sleeping on the couch and watched officers pull her arms behind her back. Those nights score one or two out of ten and nothing written below changes what happened to Hollis or to the woman on the couch.
+
+*Ray's inner evil genius the next morning:* Forget it. You followed the post orders. Everybody does this.
+
+*Ray answers in thought:* My hands were on a man who said no four times. A woman got cuffed because I picked up the phone. I don't want my hands on anybody again and I don't want to call that number again. Figure out how.
+
+Ray does not wait for anyone to demand a confession and nobody needs one from him. He acts. He writes down both nights in full detail while the memory is fresh including the time and what Hollis said and what the officers did. He asks a chatbot to help him think through every point where the nights could have gone differently such as the moment he could have called an outreach line or the moment he could have called Dana for a weather exception. He emails Dana and the general manager asking for a cold-night protocol and a no-hands policy for non-guests with the two nights as examples of what the current policy produces. He reads his post orders and learns that his post was written as observe-and-report all along. He asks the hotel whether a written statement from him could help the woman fight the trespass charge if she wants that help and leaves the choice with her. He starts looking for a job in a field that doesn't ask him to remove people from warm rooms such as a hospital transport role or a warehouse or an outreach team that hires former guards and he keeps his current job while he searches so his own rent stays paid.
+
+*Ray's inner voice a month later:* A new job offer on the table. A protocol draft on Dana's desk. My hands open.
+
+Score: **four out of ten.** The force on Hollis and the arrest of the woman on the couch stay at the bottom because a person's mind and body took harm that no later effort undoes. The score for Ray's whole path climbs to four because Ray turned those nights into a commitment that no person in that lobby meets force from his hands or his phone again. He keeps his own rent safe by searching while employed instead of quitting blindly. He pushes the people with power over the post orders to write a policy that protects the next person. He offers practical help to the woman who was arrested and leaves the choice with her. The score cannot climb past four because Hollis and the woman went into the cold or into a cell and their food and shelter and connection were harmed on those nights. Every rung above four belongs to paths where nobody was touched or caged in the first place.
+
 ## Every path ranked in tiers:
 
 The tiers below rank every path in this reflection by how fully the paths meet food and shelter and deep connection for Curtis and Ray and Dana and the hotel's managers. Tier one holds the best outcomes and tier five holds the worst. Any path that involves non-consensual touching or caging or threats of physical harm or any physical harm lands in tier five no matter what else happens.
@@ -262,8 +276,9 @@ The tiers below rank every path in this reflection by how fully the paths meet f
 - Curtis turns down a crowded shelter and Ray respects the no and arranges a weather exception and a morning outreach meeting.
 - Ray talks a shouting and frightened Curtis down with distance and a low voice and then follows the outreach path.
 
-**Tier four scores three or four out of ten because nobody used force and at least one person is left in danger:**
+**Tier four scores three or four out of ten because nobody used force and at least one person is left in danger or because force happened once and the guard turned that night into a lasting commitment that no person meets force from his hands or his phone again:**
 
+- Ray grabbed a man or called the police on a woman on earlier nights and then documented both nights and worked through them with a chatbot and pushed management for a no-hands cold-night protocol and offered the arrested woman a written statement if she wants one and searched for a job without force while keeping his rent paid which scores a four for the path while the nights of force stay at the bottom.
 - Ray politely tells Curtis to leave and offers nothing and Curtis walks back into fourteen degrees.
 - Ray lets Curtis sleep all night without telling anyone and loses his job and faces his own eviction.
 - Ray looks the other way and gambles his rent on the camera footage while Curtis gets warmth and no plan.
