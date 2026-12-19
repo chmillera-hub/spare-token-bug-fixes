@@ -6,6 +6,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The pen at the door](general-reflections/the-pen-at-the-door.md): a mega deep dive on how the words in incident reports and police warnings and charts and eviction judgments follow people with no money toward closed apartments and jobs and how true records and corrections and same-day accounts can protect everyone in the room.
 - [After the line has been crossed](general-reflections/after-the-line-has-been-crossed.md): a mega deep dive following a restaurant manager who called the police over a fourteen-dollar meal and a night nurse who called security on a discharged patient in the rain and a property manager whose eviction filing brought deputies to a door along the shallow road that repeats the force and the core-value road that builds a community tab and a discharge lounge and a payment plan and drops the charge or judgment against the person harmed.
 - [Reaction to Core-Value Awakening and the six-tier Security Guard's Dilemma](reactions-to-gemini-neon/core-value-awakening-and-the-six-tier-guard.md): an unhinged reaction to two Gemini Neon documents on what happens after a guard crosses the line compared with Opus's rule 63 and its new deep dive.
 - [Reaction to The Asymmetry of Quitting](reactions-to-gemini-neon/the-asymmetry-of-quitting.md): an unhinged reaction to Gemini Neon's tiers of a powerful person stepping aside compared with Opus's rule 62 and the general manager branch of the guard reflection.
