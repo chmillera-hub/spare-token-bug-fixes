@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-19",
  "file_count": 3802,
- "total_bytes": 476785056,
+ "total_bytes": 476786055,
  "files": [
   {
    "path": ".gitignore",
@@ -1054,7 +1054,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 672647,
+   "bytes": 672933,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -2206,7 +2206,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/daniel-deronda-i-saw-my-wish-outside-me.md",
    "title": "I saw my wish outside me",
-   "bytes": 27979,
+   "bytes": 27498,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/daniel-deronda-i-saw-my-wish-outside-me.md",
@@ -5275,7 +5275,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-i-told-a-lie.md",
    "title": "I told a lie",
-   "bytes": 32831,
+   "bytes": 32461,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-i-told-a-lie.md",
@@ -5482,7 +5482,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 18523360,
+   "bytes": 18526007,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -5869,7 +5869,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-you-are-joking-lizzy.md",
    "title": "You are joking Lizzy",
-   "bytes": 24664,
+   "bytes": 24155,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-you-are-joking-lizzy.md",
@@ -6742,7 +6742,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-picture-of-dorian-gray-it-was-a-confession.md",
    "title": "It was a confession",
-   "bytes": 29661,
+   "bytes": 29368,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-picture-of-dorian-gray-it-was-a-confession.md",
@@ -7453,7 +7453,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-woman-in-white-a-change-in-me.md",
    "title": "A change in me",
-   "bytes": 31567,
+   "bytes": 31286,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-woman-in-white-a-change-in-me.md",

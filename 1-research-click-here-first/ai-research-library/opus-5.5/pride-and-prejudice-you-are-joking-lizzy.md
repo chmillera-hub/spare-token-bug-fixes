@@ -25,7 +25,7 @@ Elizabeth Bennet is the clever and spirited second of five daughters in a family
 > <a name="p1"></a>**1** knowledge. She coloured as she spoke; but neither that, nor anything
 > else, awakened a suspicion of the truth.
 >
-> <a name="p2"></a>**[2](#u0)** The evening passed quietly, unmarked by anything extraordinary. The
+> <a name="p2"></a>**[2](#l15x)** The evening passed quietly, unmarked by anything extraordinary. The
 > acknowledged lovers talked and laughed; the unacknowledged were silent.
 > Darcy was not of a disposition in which happiness overflows in mirth;
 > and Elizabeth, agitated and confused, rather _knew_ that she was happy
@@ -38,18 +38,18 @@ Elizabeth Bennet is the clever and spirited second of five daughters in a family
 > <a name="p3"></a>**3** At night she opened her heart to Jane. Though suspicion was very far
 > from Miss Bennet’s general habits, she was absolutely incredulous here.
 >
-> <a name="p4"></a>**[4](#u1)** “You are joking, Lizzy. This cannot be! Engaged to Mr. Darcy! No, no,
+> <a name="p4"></a>**[4](#l0)** “You are joking, Lizzy. This cannot be! Engaged to Mr. Darcy! No, no,
 > you shall not deceive me: I know it to be impossible.”
 >
-> <a name="p5"></a>**[5](#u2)** “This is a wretched beginning, indeed! My sole dependence was on you;
+> <a name="p5"></a>**[5](#l2)** “This is a wretched beginning, indeed! My sole dependence was on you;
 > and I am sure nobody else will believe me, if you do not. Yet, indeed, I
 > am in earnest. I speak nothing but the truth. He still loves me, and we
 > are engaged.”
 >
-> <a name="p6"></a>**[6](#u3)** Jane looked at her doubtingly. “Oh, Lizzy! it cannot be. I know how much
+> <a name="p6"></a>**[6](#l3)** Jane looked at her doubtingly. “Oh, Lizzy! it cannot be. I know how much
 > you dislike him.”
 >
-> <a name="p7"></a>**[7](#u4)** “You know nothing of the matter. _That_ is all to be forgot. Perhaps I
+> <a name="p7"></a>**[7](#l4)** “You know nothing of the matter. _That_ is all to be forgot. Perhaps I
 > did not always love him so well as I do now; but in such cases as these
 > a good memory is unpardonable. This is the last time I shall ever
 > remember it myself.”
@@ -57,34 +57,34 @@ Elizabeth Bennet is the clever and spirited second of five daughters in a family
 > <a name="p8"></a>**8** Miss Bennet still looked all amazement. Elizabeth again, and more
 > seriously, assured her of its truth.
 >
-> <a name="p9"></a>**[9](#u5)** “Good heaven! can it be really so? Yet now I must believe you,” cried
+> <a name="p9"></a>**[9](#l5)** “Good heaven! can it be really so? Yet now I must believe you,” cried
 > Jane. “My dear, dear Lizzy, I would, I do congratulate you; but are you
 > certain--forgive the question--are you quite certain that you can be
 > happy with him?”
 >
-> <a name="p10"></a>**[10](#u6)** “There can be no doubt of that. It is settled between us already that we
+> <a name="p10"></a>**[10](#l6)** “There can be no doubt of that. It is settled between us already that we
 > are to be the happiest couple in the world. But are you pleased, Jane?
 > Shall you like to have such a brother?”
 >
-> <a name="p11"></a>**[11](#u6)** “Very, very much. Nothing could give either Bingley or myself more
+> <a name="p11"></a>**[11](#l7)** “Very, very much. Nothing could give either Bingley or myself more
 > delight. But we considered it, we talked of it as impossible. And do you
 > really love him quite well enough? Oh, Lizzy! do anything rather than
 > marry without affection. Are you quite sure that you feel what you ought
 > to do?”
 >
-> <a name="p12"></a>**[12](#u7)** “Oh, yes! You will only think I feel _more_ than I ought to do when I
+> <a name="p12"></a>**[12](#l8)** “Oh, yes! You will only think I feel _more_ than I ought to do when I
 > tell you all.”
 >
-> <a name="p13"></a>**[13](#u7)** “What do you mean?”
+> <a name="p13"></a>**[13](#l9)** “What do you mean?”
 >
-> <a name="p14"></a>**[14](#u7)** “Why, I must confess that I love him better than I do Bingley. I am
+> <a name="p14"></a>**[14](#l10)** “Why, I must confess that I love him better than I do Bingley. I am
 > afraid you will be angry.”
 >
-> <a name="p15"></a>**[15](#u8)** “My dearest sister, now be, _be_ serious. I want to talk very seriously.
+> <a name="p15"></a>**[15](#l11)** “My dearest sister, now be, _be_ serious. I want to talk very seriously.
 > Let me know everything that I am to know without delay. Will you tell me
 > how long you have loved him?”
 >
-> <a name="p16"></a>**[16](#u8)** “It has been coming on so gradually, that I hardly know when it began;
+> <a name="p16"></a>**[16](#l12)** “It has been coming on so gradually, that I hardly know when it began;
 > but I believe I must date it from my first seeing his beautiful grounds
 > at Pemberley.”
 >
@@ -93,7 +93,7 @@ Elizabeth Bennet is the clever and spirited second of five daughters in a family
 > attachment. When convinced on that article, Miss Bennet had nothing
 > further to wish.
 >
-> <a name="p18"></a>**[18](#u9)** “Now I am quite happy,” said she, “for you will be as happy as myself. I
+> <a name="p18"></a>**[18](#l13)** “Now I am quite happy,” said she, “for you will be as happy as myself. I
 > always had a value for him. Were it for nothing but his love of you, I
 > must always have esteemed him; but now, as Bingley’s friend and your
 > husband, there can be only Bingley and yourself more dear to me. But,
@@ -101,7 +101,7 @@ Elizabeth Bennet is the clever and spirited second of five daughters in a family
 > tell me of what passed at Pemberley and Lambton! I owe all that I know
 > of it to another, not to you.”
 >
-> <a name="p19"></a>**19** Elizabeth told her the motives of her secrecy. She had been unwilling to
+> <a name="p19"></a>**[19](#l14)** Elizabeth told her the motives of her secrecy. She had been unwilling to
 > mention Bingley; and the unsettled state of her own feelings had made
 > her equally avoid the name of his friend: but now she would no longer
 > conceal from her his share in Lydia’s marriage. All was acknowledged,
@@ -109,11 +109,11 @@ Elizabeth Bennet is the clever and spirited second of five daughters in a family
 
 ## The scene paragraph by paragraph:
 
-Each part below starts with the number of the passage paragraph it unpacks and the first words of that paragraph. Tap the number with the arrow to jump up and read the paragraph in the original text. Tap a number in the passage to jump down to the part that unpacks it.
+Every line taken from the book carries a small arrow and the number of its paragraph in the passage above. Tap the arrow number to jump up and read that paragraph and the ones around it. Tap a number in the passage to jump down to the line that unpacks it. A thin line separates each moment of the scene.
 
-<a name="u0"></a>**[↑ Paragraph 2](#p2)** which begins *The evening passed quietly, unmarked by anything extraordinary. The...*
+---
 
-The evening passes quietly. Jane and Bingley talk and laugh. Darcy and Elizabeth sit silent.
+<a name="l15x"></a>[**↑ 2**](#p2) The evening passes quietly. Jane and Bingley talk and laugh. Darcy and Elizabeth sit silent.
 
 *Elizabeth's inner evil genius: Look at the family. Mamma calls him disagreeable every day. Papa laughs at him. Lydia's married to the man who slandered him. They'll think you sold yourself for Pemberley.*
 
@@ -123,7 +123,7 @@ The evening passes quietly. Jane and Bingley talk and laugh. Darcy and Elizabeth
 
 *Darcy answers in his head: She smiled once at me across the room. Wait.*
 
-<a name="u1"></a>**[↑ Paragraph 4](#p4)** which begins *“You are joking, Lizzy. This cannot be! Engaged to...*
+---
 
 The two sisters sit on the edge of their bed by one candle.
 
@@ -131,55 +131,55 @@ The two sisters sit on the edge of their bed by one candle.
 
 *Elizabeth answers in her head: Just say it. It's Jane.*
 
-**Elizabeth:** In an invented line drawn from the book's report. "Jane. I'm engaged to Mr. Darcy."
+<a name="l0"></a>[**↑ 4**](#p4) **Elizabeth:** In an invented line drawn from the book's report. "Jane. I'm engaged to Mr. Darcy."
 
 *Jane's inner evil genius: She's teasing. Lizzy teases about everything.*
 
 *Jane answers in her head: She must be teasing. It's impossible.*
 
-**Jane:** "You are joking Lizzy. This cannot be! Engaged to Mr. Darcy! No no you shall not deceive me. I know it to be impossible."
+<a name="l1"></a>[**↑ 4**](#p4) **Jane:** "You are joking Lizzy. This cannot be! Engaged to Mr. Darcy! No no you shall not deceive me. I know it to be impossible."
 
 *Elizabeth decodes in her head: Impossible. If Jane won't believe me nobody will.*
 
 *Jane worries afterward: Have I hurt her? She looks stricken.*
 
-<a name="u2"></a>**[↑ Paragraph 5](#p5)** which begins *“This is a wretched beginning, indeed! My sole dependence...*
+---
 
 *Elizabeth's inner evil genius: Laugh. Agree it's a joke. Try again tomorrow.*
 
 *Elizabeth answers in her head: No. I need her now.*
 
-**Elizabeth:** "This is a wretched beginning indeed! My sole dependence was on you. And I am sure nobody else will believe me if you do not. Yet indeed I am in earnest. I speak nothing but the truth. He still loves me and we are engaged."
+<a name="l2"></a>[**↑ 5**](#p5) **Elizabeth:** "This is a wretched beginning indeed! My sole dependence was on you. And I am sure nobody else will believe me if you do not. Yet indeed I am in earnest. I speak nothing but the truth. He still loves me and we are engaged."
 
 *Jane decodes in her head: My sole dependence. She needs me. She's not joking.*
 
 *Elizabeth worries afterward: He loves me yet. Did that sound proud? I meant I can barely believe it myself.*
 
-<a name="u3"></a>**[↑ Paragraph 6](#p6)** which begins *Jane looked at her doubtingly. “Oh, Lizzy! it cannot...*
+---
 
 *Jane's inner evil genius: Remind her. She told you he was proud and cruel. She told you about Wickham. Remind her what she said.*
 
 *Jane answers in her head: Remind her gently. I'm frightened for her.*
 
-**Jane:** Looking at her doubtingly. "Oh Lizzy! It cannot be. I know how much you dislike him."
+<a name="l3"></a>[**↑ 6**](#p6) **Jane:** Looking at her doubtingly. "Oh Lizzy! It cannot be. I know how much you dislike him."
 
 *Elizabeth decodes in her head: How much you dislike him. She's carried every angry word I ever said about him. I put them there.*
 
 *Jane worries afterward: Did that sound like an accusation? I meant to protect her.*
 
-<a name="u4"></a>**[↑ Paragraph 7](#p7)** which begins *“You know nothing of the matter. _That_ is all...*
+---
 
 *Elizabeth's inner evil genius: Explain everything. The letter. Pemberley. Lydia. Prove it with facts.*
 
 *Elizabeth answers in her head: Not yet. First tell her the past doesn't count. Lightly.*
 
-**Elizabeth:** "You know nothing of the matter. That is all to be forgot. Perhaps I did not always love him so well as I do now. But in such cases as these a good memory is unpardonable. This is the last time I shall ever remember it myself."
+<a name="l4"></a>[**↑ 7**](#p7) **Elizabeth:** "You know nothing of the matter. That is all to be forgot. Perhaps I did not always love him so well as I do now. But in such cases as these a good memory is unpardonable. This is the last time I shall ever remember it myself."
 
 *Jane decodes in her head: All to be forgot. She's asking me to throw away everything she taught me to think of him.*
 
 *Elizabeth worries afterward: You know nothing of the matter. That sounded sharp. And it's true because I told her nothing.*
 
-<a name="u5"></a>**[↑ Paragraph 9](#p9)** which begins *“Good heaven! can it be really so? Yet now...*
+---
 
 Elizabeth assures her again more seriously.
 
@@ -187,55 +187,55 @@ Elizabeth assures her again more seriously.
 
 *Jane answers in her head: Ask. If she's marrying for Pemberley I have to ask.*
 
-**Jane:** "Good heaven! Can it be really so? Yet now I must believe you. My dear dear Lizzy I would I do congratulate you. But are you certain? Forgive the question. Are you quite certain that you can be happy with him?"
+<a name="l5"></a>[**↑ 9**](#p9) **Jane:** "Good heaven! Can it be really so? Yet now I must believe you. My dear dear Lizzy I would I do congratulate you. But are you certain? Forgive the question. Are you quite certain that you can be happy with him?"
 
 *Elizabeth decodes in her head: Forgive the question. She's afraid I'm marrying for money. Like Charlotte. She loves me enough to ask.*
 
 *Jane worries afterward: Have I insulted her?*
 
-<a name="u6"></a>**[↑ Paragraphs 10 and 11](#p10)** which begins *“There can be no doubt of that. It is...*
+---
 
 *Elizabeth's inner evil genius: Answer with facts. The settled happiness. The couple.*
 
 *Elizabeth answers in her head: Answer playfully. Then ask her if she's pleased.*
 
-**Elizabeth:** "There can be no doubt of that. It is settled between us already that we are to be the happiest couple in the world. But are you pleased Jane? Shall you like to have such a brother?"
+<a name="l6"></a>[**↑ 10**](#p10) **Elizabeth:** "There can be no doubt of that. It is settled between us already that we are to be the happiest couple in the world. But are you pleased Jane? Shall you like to have such a brother?"
 
-**Jane:** "Very very much. Nothing could give either Bingley or myself more delight. But we considered it. We talked of it as impossible. And do you really love him quite well enough? Oh Lizzy! Do anything rather than marry without affection. Are you quite sure that you feel what you ought to do?"
+<a name="l7"></a>[**↑ 11**](#p11) **Jane:** "Very very much. Nothing could give either Bingley or myself more delight. But we considered it. We talked of it as impossible. And do you really love him quite well enough? Oh Lizzy! Do anything rather than marry without affection. Are you quite sure that you feel what you ought to do?"
 
 *Elizabeth decodes in her head: Do anything rather than marry without affection. She'd rather I stayed poor than married coldly. That's the whole of Jane.*
 
 *Jane worries afterward: Did I sound as if I don't trust her heart?*
 
-<a name="u7"></a>**[↑ Paragraphs 12 to 14](#p12)** which begins *“Oh, yes! You will only think I feel _more_...*
+---
 
 *Elizabeth's inner evil genius: Tease her. Say something outrageous. It'll make her laugh and believe.*
 
 *Elizabeth answers in her head: Say the real thing wrapped in a joke.*
 
-**Elizabeth:** "Oh yes! You will only think I feel more than I ought to do when I tell you all."
+<a name="l8"></a>[**↑ 12**](#p12) **Elizabeth:** "Oh yes! You will only think I feel more than I ought to do when I tell you all."
 
-**Jane:** "What do you mean?"
+<a name="l9"></a>[**↑ 13**](#p13) **Jane:** "What do you mean?"
 
-**Elizabeth:** "Why I must confess that I love him better than I do Bingley. I am afraid you will be angry."
+<a name="l10"></a>[**↑ 14**](#p14) **Elizabeth:** "Why I must confess that I love him better than I do Bingley. I am afraid you will be angry."
 
 *Jane decodes in her head: Better than Bingley. She's teasing. But under the teasing she's telling me she loves him enormously.*
 
 *Elizabeth worries afterward: Will she hear the love under the joke?*
 
-<a name="u8"></a>**[↑ Paragraphs 15 and 16](#p15)** which begins *“My dearest sister, now be, _be_ serious. I want...*
+---
 
 *Jane's inner evil genius: She's joking again. Make her stop.*
 
 *Jane answers in her head: Ask her plainly. When did it begin?*
 
-**Jane:** "My dearest sister now be be serious. I want to talk very seriously. Let me know everything that I am to know without delay. Will you tell me how long you have loved him?"
+<a name="l11"></a>[**↑ 15**](#p15) **Jane:** "My dearest sister now be be serious. I want to talk very seriously. Let me know everything that I am to know without delay. Will you tell me how long you have loved him?"
 
 *Elizabeth's inner evil genius: Make the Pemberley joke. It's irresistible.*
 
 *Elizabeth answers in her head: It's irresistible. And Jane will hear that I'm teasing myself as much as anyone.*
 
-**Elizabeth:** "It has been coming on so gradually that I hardly know when it began. But I believe I must date it from my first seeing his beautiful grounds at Pemberley."
+<a name="l12"></a>[**↑ 16**](#p16) **Elizabeth:** "It has been coming on so gradually that I hardly know when it began. But I believe I must date it from my first seeing his beautiful grounds at Pemberley."
 
 *Jane decodes in her head: Pemberley. A joke against herself. She knows how it looks. She's laughing at what Mamma will think.*
 
@@ -243,19 +243,19 @@ Elizabeth assures her again more seriously.
 
 Another entreaty to be serious and Elizabeth at last gives Jane her solemn assurances.
 
-<a name="u9"></a>**[↑ Paragraph 18](#p18)** which begins *“Now I am quite happy,” said she, “for you...*
+---
 
 *Jane's inner evil genius: Tell her how hurt you are that she hid it.*
 
 *Jane answers in her head: Tell her lightly. And tell her I'm happy first.*
 
-**Jane:** "Now I am quite happy for you will be as happy as myself. I always had a value for him. Were it for nothing but his love of you I must always have esteemed him. But Lizzy you have been very sly very reserved with me. How little did you tell me of what passed at Pemberley and Lambton! I owe all that I know of it to another not to you."
+<a name="l13"></a>[**↑ 18**](#p18) **Jane:** "Now I am quite happy for you will be as happy as myself. I always had a value for him. Were it for nothing but his love of you I must always have esteemed him. But Lizzy you have been very sly very reserved with me. How little did you tell me of what passed at Pemberley and Lambton! I owe all that I know of it to another not to you."
 
 *Elizabeth decodes in her head: Very sly. She's hurt. I hid my heart from the person I share a bed with.*
 
 *Jane worries afterward: Did that sound like a complaint on her happiest night?*
 
-Elizabeth tells her the reasons for her secrecy. She would not mention Bingley while Jane was unhappy. She was unsure of her own feelings. And now she tells Jane what Darcy did for Lydia. Half the night passes in talk.
+<a name="l14"></a>[**↑ 19**](#p19) Elizabeth tells her the reasons for her secrecy. She would not mention Bingley while Jane was unhappy. She was unsure of her own feelings. And now she tells Jane what Darcy did for Lydia. Half the night passes in talk.
 
 ## After the scene:
 

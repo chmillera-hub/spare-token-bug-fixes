@@ -22,7 +22,7 @@ Laura Fairlie is a gentle young heiress who lives at Limmeridge House in Cumberl
 
 [Read lines 6707–6880 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-woman-in-white.txt#L6707-L6880) · [Project Gutenberg 583](https://www.gutenberg.org/ebooks/583)
 
-> <a name="p1"></a>**[1](#u0)** “I wish to speak to you, Sir Percival,” she said, “on a subject that
+> <a name="p1"></a>**[1](#l0)** “I wish to speak to you, Sir Percival,” she said, “on a subject that
 > is very important to us both. My sister is here, because her presence
 > helps me and gives me confidence. She has not suggested one word of
 > what I am going to say—I speak from my own thoughts, not from hers.
@@ -34,18 +34,18 @@ Laura Fairlie is a gentle young heiress who lives at Limmeridge House in Cumberl
 > he looked at her. They seemed, at the outset, at least, resolved to
 > understand one another plainly.
 >
-> <a name="p3"></a>**[3](#u1)** “I have heard from Marian,” she went on, “that I have only to claim my
+> <a name="p3"></a>**[3](#l1)** “I have heard from Marian,” she went on, “that I have only to claim my
 > release from our engagement to obtain that release from you. It was
 > forbearing and generous on your part, Sir Percival, to send me such a
 > message. It is only doing you justice to say that I am grateful for the
 > offer, and I hope and believe that it is only doing myself justice to
 > tell you that I decline to accept it.”
 >
-> <a name="p4"></a>**4** His attentive face relaxed a little. But I saw one of his feet, softly,
+> <a name="p4"></a>**[4](#l2)** His attentive face relaxed a little. But I saw one of his feet, softly,
 > quietly, incessantly beating on the carpet under the table, and I felt
 > that he was secretly as anxious as ever.
 >
-> <a name="p5"></a>**[5](#u2)** “I have not forgotten,” she said, “that you asked my father’s
+> <a name="p5"></a>**[5](#l3)** “I have not forgotten,” she said, “that you asked my father’s
 > permission before you honoured me with a proposal of marriage. Perhaps
 > you have not forgotten either what I said when I consented to our
 > engagement? I ventured to tell you that my father’s influence and
@@ -57,15 +57,15 @@ Laura Fairlie is a gentle young heiress who lives at Limmeridge House in Cumberl
 > believed, that he knew what was best, and that his hopes and wishes
 > ought to be my hopes and wishes too.”
 >
-> <a name="p6"></a>**[6](#u2)** Her voice trembled for the first time. Her restless fingers stole their
+> <a name="p6"></a>**[6](#l4)** Her voice trembled for the first time. Her restless fingers stole their
 > way into my lap, and held fast by one of my hands. There was another
 > moment of silence, and then Sir Percival spoke.
 >
-> <a name="p7"></a>**[7](#u2)** “May I ask,” he said, “if I have ever proved myself unworthy of the
+> <a name="p7"></a>**[7](#l5)** “May I ask,” he said, “if I have ever proved myself unworthy of the
 > trust which it has been hitherto my greatest honour and greatest
 > happiness to possess?”
 >
-> <a name="p8"></a>**[8](#u3)** “I have found nothing in your conduct to blame,” she answered. “You
+> <a name="p8"></a>**[8](#l6)** “I have found nothing in your conduct to blame,” she answered. “You
 > have always treated me with the same delicacy and the same forbearance.
 > You have deserved my trust, and, what is of far more importance in my
 > estimation, you have deserved my father’s trust, out of which mine
@@ -78,26 +78,26 @@ Laura Fairlie is a gentle young heiress who lives at Limmeridge House in Cumberl
 > engagement must be entirely your wish and your act, Sir Percival—not
 > mine.”
 >
-> <a name="p9"></a>**[9](#u3)** The uneasy beating of his foot suddenly stopped, and he leaned forward
+> <a name="p9"></a>**9** The uneasy beating of his foot suddenly stopped, and he leaned forward
 > eagerly across the table.
 >
-> <a name="p10"></a>**[10](#u3)** “My act?” he said. “What reason can there be on my side for
+> <a name="p10"></a>**[10](#l7)** “My act?” he said. “What reason can there be on my side for
 > withdrawing?”
 >
 > <a name="p11"></a>**11** I heard her breath quickening—I felt her hand growing cold. In spite
 > of what she had said to me when we were alone, I began to be afraid of
 > her. I was wrong.
 >
-> <a name="p12"></a>**[12](#u4)** “A reason that it is very hard to tell you,” she answered. “There is a
+> <a name="p12"></a>**[12](#l8)** “A reason that it is very hard to tell you,” she answered. “There is a
 > change in me, Sir Percival—a change which is serious enough to justify
 > you, to yourself and to me, in breaking off our engagement.”
 >
-> <a name="p13"></a>**[13](#u4)** His face turned so pale again that even his lips lost their colour.
+> <a name="p13"></a>**[13](#l9)** His face turned so pale again that even his lips lost their colour.
 > He raised the arm which lay on the table, turned a little away in his
 > chair, and supported his head on his hand, so that his profile only was
 > presented to us.
 >
-> <a name="p14"></a>**14** “What change?” he asked. The tone in which he put the question jarred
+> <a name="p14"></a>**[14](#l10)** “What change?” he asked. The tone in which he put the question jarred
 > on me—there was something painfully suppressed in it.
 >
 > <a name="p15"></a>**15** She sighed heavily, and leaned towards me a little, so as to rest her
@@ -106,14 +106,14 @@ Laura Fairlie is a gentle young heiress who lives at Limmeridge House in Cumberl
 > then addressed Sir Percival one more, but this time without looking at
 > him.
 >
-> <a name="p16"></a>**[16](#u5)** “I have heard,” she said, “and I believe it, that the fondest and
+> <a name="p16"></a>**[16](#l11)** “I have heard,” she said, “and I believe it, that the fondest and
 > truest of all affections is the affection which a woman ought to bear
 > to her husband. When our engagement began that affection was mine to
 > give, if I could, and yours to win, if you could. Will you pardon me,
 > and spare me, Sir Percival, if I acknowledge that it is not so any
 > longer?”
 >
-> <a name="p17"></a>**[17](#u5)** A few tears gathered in her eyes, and dropped over her cheeks slowly as
+> <a name="p17"></a>**[17](#l12)** A few tears gathered in her eyes, and dropped over her cheeks slowly as
 > she paused and waited for his answer. He did not utter a word. At the
 > beginning of her reply he had moved the hand on which his head rested,
 > so that it hid his face. I saw nothing but the upper part of his figure
@@ -126,15 +126,15 @@ Laura Fairlie is a gentle young heiress who lives at Limmeridge House in Cumberl
 >
 > <a name="p18"></a>**18** I was determined to make him declare himself, for Laura’s sake.
 >
-> <a name="p19"></a>**[19](#u6)** “Sir Percival!” I interposed sharply, “have you nothing to say when
+> <a name="p19"></a>**[19](#l13)** “Sir Percival!” I interposed sharply, “have you nothing to say when
 > my sister has said so much? More, in my opinion,” I added, my unlucky
 > temper getting the better of me, “than any man alive, in your position,
 > has a right to hear from her.”
 >
-> <a name="p20"></a>**[20](#u6)** That last rash sentence opened a way for him by which to escape me if
+> <a name="p20"></a>**20** That last rash sentence opened a way for him by which to escape me if
 > he chose, and he instantly took advantage of it.
 >
-> <a name="p21"></a>**[21](#u6)** “Pardon me, Miss Halcombe,” he said, still keeping his hand over his
+> <a name="p21"></a>**[21](#l14)** “Pardon me, Miss Halcombe,” he said, still keeping his hand over his
 > face, “pardon me if I remind you that I have claimed no such right.”
 >
 > <a name="p22"></a>**22** The few plain words which would have brought him back to the point from
@@ -151,7 +151,7 @@ Laura Fairlie is a gentle young heiress who lives at Limmeridge House in Cumberl
 > eager and expectant—it expressed nothing but the most intense anxiety
 > to hear her next words.
 >
-> <a name="p25"></a>**[25](#u7)** “I wish you to understand that I have not spoken from any selfish
+> <a name="p25"></a>**[25](#l15)** “I wish you to understand that I have not spoken from any selfish
 > motive,” she said. “If you leave me, Sir Percival, after what you
 > have just heard, you do not leave me to marry another man, you only
 > allow me to remain a single woman for the rest of my life. My fault
@@ -169,21 +169,21 @@ Laura Fairlie is a gentle young heiress who lives at Limmeridge House in Cumberl
 > hear, at any sacrifice of my own feelings. I trust to his generosity to
 > pardon me, and to his honour to keep my secret.”
 >
-> <a name="p26"></a>**[26](#u7)** “Both those trusts are sacred to me,” he said, “and both shall be
+> <a name="p26"></a>**[26](#l16)** “Both those trusts are sacred to me,” he said, “and both shall be
 > sacredly kept.”
 >
 > <a name="p27"></a>**27** After answering in those terms he paused, and looked at her as if he
 > was waiting to hear more.
 >
-> <a name="p28"></a>**[28](#u8)** “I have said all I wish to say,” she added quietly—“I have said more
+> <a name="p28"></a>**[28](#l17)** “I have said all I wish to say,” she added quietly—“I have said more
 > than enough to justify you in withdrawing from your engagement.”
 >
-> <a name="p29"></a>**[29](#u8)** “You have said more than enough,” he answered, “to make it the dearest
+> <a name="p29"></a>**[29](#l18)** “You have said more than enough,” he answered, “to make it the dearest
 > object of my life to KEEP the engagement.” With those words he rose
 > from his chair, and advanced a few steps towards the place where she
 > was sitting.
 >
-> <a name="p30"></a>**[30](#u8)** She started violently, and a faint cry of surprise escaped her. Every
+> <a name="p30"></a>**30** She started violently, and a faint cry of surprise escaped her. Every
 > word she had spoken had innocently betrayed her purity and truth to a
 > man who thoroughly understood the priceless value of a pure and true
 > woman. Her own noble conduct had been the hidden enemy, throughout, of
@@ -193,15 +193,15 @@ Laura Fairlie is a gentle young heiress who lives at Limmeridge House in Cumberl
 > word from Sir Percival that would give me the opportunity of putting
 > him in the wrong.
 >
-> <a name="p31"></a>**[31](#u8)** “You have left it to ME, Miss Fairlie, to resign you,” he continued. “I
+> <a name="p31"></a>**[31](#l19)** “You have left it to ME, Miss Fairlie, to resign you,” he continued. “I
 > am not heartless enough to resign a woman who has just shown herself to
 > be the noblest of her sex.”
 
 ## The scene paragraph by paragraph:
 
-Each part below starts with the number of the passage paragraph it unpacks and the first words of that paragraph. Tap the number with the arrow to jump up and read the paragraph in the original text. Tap a number in the passage to jump down to the part that unpacks it.
+Every line taken from the book carries a small arrow and the number of its paragraph in the passage above. Tap the arrow number to jump up and read that paragraph and the ones around it. Tap a number in the passage to jump down to the line that unpacks it. A thin line separates each moment of the scene.
 
-<a name="u0"></a>**[↑ Paragraph 1](#p1)** which begins *“I wish to speak to you, Sir Percival,” she...*
+---
 
 Sir Percival sits across the table. His dry cough troubles him. He is paler than either of them.
 
@@ -209,37 +209,37 @@ Sir Percival sits across the table. His dry cough troubles him. He is paler than
 
 *Laura answers in her head: Tell him first that these are my own words.*
 
-**Laura:** "I wish to speak to you Sir Percival on a subject that is very important to us both. My sister is here because her presence helps me and gives me confidence. She has not suggested one word of what I am going to say. I speak from my own thoughts not from hers."
+<a name="l0"></a>[**↑ 1**](#p1) **Laura:** "I wish to speak to you Sir Percival on a subject that is very important to us both. My sister is here because her presence helps me and gives me confidence. She has not suggested one word of what I am going to say. I speak from my own thoughts not from hers."
 
 *Sir Percival decodes in his head: Her own thoughts. Then she's decided something. Her money. Her twenty thousand pounds. Careful.*
 
 *Laura worries afterward: Did I sound too formal? Too cold?*
 
-<a name="u1"></a>**[↑ Paragraph 3](#p3)** which begins *“I have heard from Marian,” she went on, “that...*
+---
 
 *Laura's inner evil genius: Take the release. He offered it. Walk out free.*
 
 *Laura answers in her head: If I ask for it I break my promise to papa. I won't break papa's promise.*
 
-**Laura:** "I have heard from Marian that I have only to claim my release from our engagement to obtain that release from you. It was forbearing and generous on your part Sir Percival to send me such a message. I am grateful for the offer. And I hope and believe that it is only doing myself justice to tell you that I decline to accept it."
+<a name="l1"></a>[**↑ 3**](#p3) **Laura:** "I have heard from Marian that I have only to claim my release from our engagement to obtain that release from you. It was forbearing and generous on your part Sir Percival to send me such a message. I am grateful for the offer. And I hope and believe that it is only doing myself justice to tell you that I decline to accept it."
 
 *Sir Percival decodes in his head: Decline. She won't ask to be released. Good. Very good.*
 
 *Marian decodes in her head: She's turning down the door he opened. For papa.*
 
-His face relaxes. But under the table one foot beats softly and quietly and endlessly on the carpet.
+<a name="l2"></a>[**↑ 4**](#p4) His face relaxes. But under the table one foot beats softly and quietly and endlessly on the carpet.
 
 *Marian decodes the foot: He's anxious as ever. His face lies. His foot doesn't.*
 
-<a name="u2"></a>**[↑ Paragraphs 5 to 7](#p5)** which begins *“I have not forgotten,” she said, “that you asked...*
+---
 
 *Laura's inner evil genius: Don't mention papa. You'll cry.*
 
 *Laura answers in her head: Papa is the reason. Say it.*
 
-**Laura:** "I ventured to tell you that my father's influence and advice had mainly decided me to give you my promise. I was guided by my father because I had always found him the truest of all advisers. I have lost him now. I have only his memory to love. But my faith in that dear dead friend has never been shaken."
+<a name="l3"></a>[**↑ 5**](#p5) **Laura:** "I ventured to tell you that my father's influence and advice had mainly decided me to give you my promise. I was guided by my father because I had always found him the truest of all advisers. I have lost him now. I have only his memory to love. But my faith in that dear dead friend has never been shaken."
 
-Her voice trembles for the first time. Her fingers steal into Marian's lap and hold fast to one of her hands.
+<a name="l4"></a>[**↑ 6**](#p6) Her voice trembles for the first time. Her fingers steal into Marian's lap and hold fast to one of her hands.
 
 *Marian decodes the hand: She's holding on. She's frightened. Let her hold.*
 
@@ -247,27 +247,27 @@ Her voice trembles for the first time. Her fingers steal into Marian's lap and h
 
 *Sir Percival answers in his head: Ask gently.*
 
-**Sir Percival:** "May I ask if I have ever proved myself unworthy of the trust which it has been hitherto my greatest honour and greatest happiness to possess?"
+<a name="l5"></a>[**↑ 7**](#p7) **Sir Percival:** "May I ask if I have ever proved myself unworthy of the trust which it has been hitherto my greatest honour and greatest happiness to possess?"
 
 *Laura decodes in her head: Unworthy. He wants me to say he's blameless. He is. As far as I know.*
 
-<a name="u3"></a>**[↑ Paragraphs 8 to 10](#p8)** which begins *“I have found nothing in your conduct to blame,”...*
+---
 
 *Laura's inner evil genius: Say he's been perfect. Then ask him to leave anyway. He'll think you're mad.*
 
 *Laura answers in her head: Say he's done nothing wrong. Then put the choice in his hands.*
 
-**Laura:** "I have found nothing in your conduct to blame. My regard for that obligation and my regard for my father's memory and my regard for my own promise all forbid me to set the example on my side of withdrawing. The breaking of our engagement must be entirely your wish and your act Sir Percival. Not mine."
+<a name="l6"></a>[**↑ 8**](#p8) **Laura:** "I have found nothing in your conduct to blame. My regard for that obligation and my regard for my father's memory and my regard for my own promise all forbid me to set the example on my side of withdrawing. The breaking of our engagement must be entirely your wish and your act Sir Percival. Not mine."
 
 *Sir Percival decodes in his head: My act. She's asking me to throw her away so she can stay honorable. Why?*
 
 The foot stops. He leans forward eagerly.
 
-**Sir Percival:** "My act? What reason can there be on my side for withdrawing?"
+<a name="l7"></a>[**↑ 10**](#p10) **Sir Percival:** "My act? What reason can there be on my side for withdrawing?"
 
 *Laura worries afterward: Now I have to tell him why.*
 
-<a name="u4"></a>**[↑ Paragraphs 12 and 13](#p12)** which begins *“A reason that it is very hard to tell...*
+---
 
 *Laura's inner evil genius: Make something up. Say you're ill. Say you're afraid of marriage. Anything but the truth.*
 
@@ -275,17 +275,17 @@ The foot stops. He leans forward eagerly.
 
 Marian feels Laura's breath quicken and her hand grow cold.
 
-**Laura:** "A reason that it is very hard to tell you. There is a change in me Sir Percival. A change which is serious enough to justify you to yourself and to me in breaking off our engagement."
+<a name="l8"></a>[**↑ 12**](#p12) **Laura:** "A reason that it is very hard to tell you. There is a change in me Sir Percival. A change which is serious enough to justify you to yourself and to me in breaking off our engagement."
 
 *Sir Percival decodes in his head: A change. Another man.*
 
-His face turns so pale even his lips lose their color. He turns a little away and rests his head on his hand so they can see nothing but his profile.
+<a name="l9"></a>[**↑ 13**](#p13) His face turns so pale even his lips lose their color. He turns a little away and rests his head on his hand so they can see nothing but his profile.
 
-**Sir Percival:** In a painfully suppressed tone. "What change?"
+<a name="l10"></a>[**↑ 14**](#p14) **Sir Percival:** In a painfully suppressed tone. "What change?"
 
 *Marian decodes his voice: Suppressed. Something is being held down. Anger. Or fear.*
 
-<a name="u5"></a>**[↑ Paragraphs 16 and 17](#p16)** which begins *“I have heard,” she said, “and I believe it,...*
+---
 
 Laura sighs heavily and leans her shoulder against Marian. Marian tries to speak for her. Laura stops her with a warning press of the hand.
 
@@ -293,57 +293,57 @@ Laura sighs heavily and leans her shoulder against Marian. Marian tries to speak
 
 *Laura answers in her head: It's mine to say.*
 
-**Laura:** Without looking at him. "I have heard and I believe it that the fondest and truest of all affections is the affection which a woman ought to bear to her husband. When our engagement began that affection was mine to give if I could and yours to win if you could. Will you pardon me and spare me Sir Percival if I acknowledge that it is not so any longer?"
+<a name="l11"></a>[**↑ 16**](#p16) **Laura:** Without looking at him. "I have heard and I believe it that the fondest and truest of all affections is the affection which a woman ought to bear to her husband. When our engagement began that affection was mine to give if I could and yours to win if you could. Will you pardon me and spare me Sir Percival if I acknowledge that it is not so any longer?"
 
 *Sir Percival decodes in his head: Not mine to win. She loves someone else. And she's telling me. Who tells the truth like that?*
 
 *Laura worries afterward: I've said it. Will he hate me?*
 
-A few tears drop slowly down her cheeks. He does not move. His hand hides his face. The fingers are dented deep in his hair.
+<a name="l12"></a>[**↑ 17**](#p17) A few tears drop slowly down her cheeks. He does not move. His hand hides his face. The fingers are dented deep in his hair.
 
 *Marian decodes the fingers: Anger or grief. I can't tell which.*
 
-<a name="u6"></a>**[↑ Paragraphs 19 to 21](#p19)** which begins *“Sir Percival!” I interposed sharply, “have you nothing to...*
+---
 
 *Marian's inner evil genius: Make him speak. Shame him for his silence.*
 
 *Marian answers in her head: Make him declare himself for her sake.*
 
-**Marian:** Sharply. "Sir Percival! Have you nothing to say when my sister has said so much? More in my opinion than any man alive in your position has a right to hear from her."
+<a name="l13"></a>[**↑ 19**](#p19) **Marian:** Sharply. "Sir Percival! Have you nothing to say when my sister has said so much? More in my opinion than any man alive in your position has a right to hear from her."
 
 *Sir Percival decodes in his head: A right to hear. She's given me a door to escape through.*
 
 *Marian worries afterward: My temper. I've given him an escape.*
 
-**Sir Percival:** With his hand over his face. "Pardon me Miss Halcombe. Pardon me if I remind you that I have claimed no such right."
+<a name="l14"></a>[**↑ 21**](#p21) **Sir Percival:** With his hand over his face. "Pardon me Miss Halcombe. Pardon me if I remind you that I have claimed no such right."
 
 *Marian decodes in her head: No such right. He's slipped out of the question.*
 
-<a name="u7"></a>**[↑ Paragraphs 25 and 26](#p25)** which begins *“I wish you to understand that I have not...*
+---
 
 *Laura's inner evil genius: Stop. You've said enough.*
 
 *Laura answers in her head: He must know I won't shame him. Say I will marry no one.*
 
-**Laura:** "If you leave me Sir Percival after what you have just heard you do not leave me to marry another man. You only allow me to remain a single woman for the rest of my life. My fault towards you has begun and ended in my own thoughts. It can never go any farther. No word has passed between myself and the person to whom I am now referring of my feelings towards him or of his feelings towards me. No word ever can pass. Neither he nor I are likely in this world to meet again. I trust to his generosity to pardon me and to his honour to keep my secret."
+<a name="l15"></a>[**↑ 25**](#p25) **Laura:** "If you leave me Sir Percival after what you have just heard you do not leave me to marry another man. You only allow me to remain a single woman for the rest of my life. My fault towards you has begun and ended in my own thoughts. It can never go any farther. No word has passed between myself and the person to whom I am now referring of my feelings towards him or of his feelings towards me. No word ever can pass. Neither he nor I are likely in this world to meet again. I trust to his generosity to pardon me and to his honour to keep my secret."
 
 *Sir Percival decodes in his head: A single woman for the rest of her life. No word passed. They'll never meet again. She's pure. She's truthful. She's richer for it.*
 
-**Sir Percival:** "Both those trusts are sacred to me and both shall be sacredly kept."
+<a name="l16"></a>[**↑ 26**](#p26) **Sir Percival:** "Both those trusts are sacred to me and both shall be sacredly kept."
 
 *Laura decodes in her head: Sacredly kept. He'll keep my secret. He'll let me go.*
 
 *Laura worries afterward: Have I said enough? Too much?*
 
-<a name="u8"></a>**[↑ Paragraphs 28 to 31](#p28)** which begins *“I have said all I wish to say,” she...*
+---
 
-**Laura:** Quietly. "I have said all I wish to say. I have said more than enough to justify you in withdrawing from your engagement."
+<a name="l17"></a>[**↑ 28**](#p28) **Laura:** Quietly. "I have said all I wish to say. I have said more than enough to justify you in withdrawing from your engagement."
 
 *Sir Percival's inner evil genius: Keep her. She just told you she'll never betray you. She's the most truthful woman in England and she has twenty thousand pounds.*
 
 *Sir Percival answers in his head: Call it admiration. Rise.*
 
-**Sir Percival:** Rising and advancing toward her. "You have said more than enough to make it the dearest object of my life to keep the engagement."
+<a name="l18"></a>[**↑ 29**](#p29) **Sir Percival:** Rising and advancing toward her. "You have said more than enough to make it the dearest object of my life to keep the engagement."
 
 She starts violently. A faint cry escapes her.
 
@@ -351,7 +351,7 @@ She starts violently. A faint cry escapes her.
 
 *Marian decodes in her head: Her own noble conduct has been her hidden enemy. I dreaded this from the first.*
 
-**Sir Percival:** "You have left it to me Miss Fairlie to resign you. I am not heartless enough to resign a woman who has just shown herself to be the noblest of her sex."
+<a name="l19"></a>[**↑ 31**](#p31) **Sir Percival:** "You have left it to me Miss Fairlie to resign you. I am not heartless enough to resign a woman who has just shown herself to be the noblest of her sex."
 
 *Laura decodes in her head: Not heartless enough. He's calling his cage a compliment.*
 

@@ -22,12 +22,12 @@ Basil Hallward is a gifted and gentle painter who met the beautiful young Dorian
 
 [Read lines 4335–4487 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-picture-of-dorian-gray.txt#L4335-L4487) · [Project Gutenberg 174](https://www.gutenberg.org/ebooks/174)
 
-> <a name="p1"></a>**[1](#u0)** “Basil,” he said, coming over quite close and looking him straight in
+> <a name="p1"></a>**[1](#l0)** “Basil,” he said, coming over quite close and looking him straight in
 > the face, “we have each of us a secret. Let me know yours, and I shall
 > tell you mine. What was your reason for refusing to exhibit my
 > picture?”
 >
-> <a name="p2"></a>**[2](#u1)** The painter shuddered in spite of himself. “Dorian, if I told you, you
+> <a name="p2"></a>**[2](#l1)** The painter shuddered in spite of himself. “Dorian, if I told you, you
 > might like me less than you do, and you would certainly laugh at me. I
 > could not bear your doing either of those two things. If you wish me
 > never to look at your picture again, I am content. I have always you to
@@ -35,20 +35,20 @@ Basil Hallward is a gifted and gentle painter who met the beautiful young Dorian
 > the world, I am satisfied. Your friendship is dearer to me than any
 > fame or reputation.”
 >
-> <a name="p3"></a>**[3](#u1)** “No, Basil, you must tell me,” insisted Dorian Gray. “I think I have a
+> <a name="p3"></a>**[3](#l2)** “No, Basil, you must tell me,” insisted Dorian Gray. “I think I have a
 > right to know.” His feeling of terror had passed away, and curiosity
 > had taken its place. He was determined to find out Basil Hallward’s
 > mystery.
 >
-> <a name="p4"></a>**[4](#u2)** “Let us sit down, Dorian,” said the painter, looking troubled. “Let us
+> <a name="p4"></a>**[4](#l3)** “Let us sit down, Dorian,” said the painter, looking troubled. “Let us
 > sit down. And just answer me one question. Have you noticed in the
 > picture something curious?—something that probably at first did not
 > strike you, but that revealed itself to you suddenly?”
 >
-> <a name="p5"></a>**[5](#u2)** “Basil!” cried the lad, clutching the arms of his chair with trembling
+> <a name="p5"></a>**[5](#l4)** “Basil!” cried the lad, clutching the arms of his chair with trembling
 > hands and gazing at him with wild startled eyes.
 >
-> <a name="p6"></a>**[6](#u3)** “I see you did. Don’t speak. Wait till you hear what I have to say.
+> <a name="p6"></a>**[6](#l5)** “I see you did. Don’t speak. Wait till you hear what I have to say.
 > Dorian, from the moment I met you, your personality had the most
 > extraordinary influence over me. I was dominated, soul, brain, and
 > power, by you. You became to me the visible incarnation of that unseen
@@ -97,7 +97,7 @@ Basil Hallward is a gifted and gentle painter who met the beautiful young Dorian
 > Dorian, for what I have told you. As I said to Harry, once, you are
 > made to be worshipped.”
 >
-> <a name="p7"></a>**[7](#u6)** Dorian Gray drew a long breath. The colour came back to his cheeks, and
+> <a name="p7"></a>**[7](#l8)** Dorian Gray drew a long breath. The colour came back to his cheeks, and
 > a smile played about his lips. The peril was over. He was safe for the
 > time. Yet he could not help feeling infinite pity for the painter who
 > had just made this strange confession to him, and wondered if he
@@ -113,33 +113,33 @@ Basil Hallward is a gifted and gentle painter who met the beautiful young Dorian
 > <a name="p9"></a>**9** “I saw something in it,” he answered, “something that seemed to me very
 > curious.”
 >
-> <a name="p10"></a>**[10](#u7)** “Well, you don’t mind my looking at the thing now?”
+> <a name="p10"></a>**[10](#l9)** “Well, you don’t mind my looking at the thing now?”
 >
-> <a name="p11"></a>**[11](#u7)** Dorian shook his head. “You must not ask me that, Basil. I could not
+> <a name="p11"></a>**[11](#l10)** Dorian shook his head. “You must not ask me that, Basil. I could not
 > possibly let you stand in front of that picture.”
 >
-> <a name="p12"></a>**[12](#u7)** “You will some day, surely?”
+> <a name="p12"></a>**[12](#l11)** “You will some day, surely?”
 >
-> <a name="p13"></a>**[13](#u7)** “Never.”
+> <a name="p13"></a>**[13](#l12)** “Never.”
 >
-> <a name="p14"></a>**[14](#u7)** “Well, perhaps you are right. And now good-bye, Dorian. You have been
+> <a name="p14"></a>**[14](#l13)** “Well, perhaps you are right. And now good-bye, Dorian. You have been
 > the one person in my life who has really influenced my art. Whatever I
 > have done that is good, I owe to you. Ah! you don’t know what it cost
 > me to tell you all that I have told you.”
 >
-> <a name="p15"></a>**[15](#u7)** “My dear Basil,” said Dorian, “what have you told me? Simply that you
+> <a name="p15"></a>**[15](#l14)** “My dear Basil,” said Dorian, “what have you told me? Simply that you
 > felt that you admired me too much. That is not even a compliment.”
 >
-> <a name="p16"></a>**[16](#u8)** “It was not intended as a compliment. It was a confession. Now that I
+> <a name="p16"></a>**[16](#l15)** “It was not intended as a compliment. It was a confession. Now that I
 > have made it, something seems to have gone out of me. Perhaps one
 > should never put one’s worship into words.”
 >
-> <a name="p17"></a>**[17](#u8)** “It was a very disappointing confession.”
+> <a name="p17"></a>**[17](#l16)** “It was a very disappointing confession.”
 >
-> <a name="p18"></a>**[18](#u8)** “Why, what did you expect, Dorian? You didn’t see anything else in the
+> <a name="p18"></a>**[18](#l17)** “Why, what did you expect, Dorian? You didn’t see anything else in the
 > picture, did you? There was nothing else to see?”
 >
-> <a name="p19"></a>**[19](#u8)** “No; there was nothing else to see. Why do you ask? But you mustn’t
+> <a name="p19"></a>**[19](#l18)** “No; there was nothing else to see. Why do you ask? But you mustn’t
 > talk about worship. It is foolish. You and I are friends, Basil, and we
 > must always remain so.”
 >
@@ -178,59 +178,59 @@ Basil Hallward is a gifted and gentle painter who met the beautiful young Dorian
 
 ## The scene paragraph by paragraph:
 
-Each part below starts with the number of the passage paragraph it unpacks and the first words of that paragraph. Tap the number with the arrow to jump up and read the paragraph in the original text. Tap a number in the passage to jump down to the part that unpacks it.
+Every line taken from the book carries a small arrow and the number of its paragraph in the passage above. Tap the arrow number to jump up and read that paragraph and the ones around it. Tap a number in the passage to jump down to the line that unpacks it. A thin line separates each moment of the scene.
 
-<a name="u0"></a>**[↑ Paragraph 1](#p1)** which begins *“Basil,” he said, coming over quite close and looking...*
+---
 
 *Dorian's inner evil genius: Turn it on him. Harry said Basil has a secret about the picture. Make him tell his so he forgets yours.*
 
 *Dorian answers in his head: Ask him straight. Look him in the face.*
 
-**Dorian:** Coming over quite close and looking him straight in the face. "Basil we have each of us a secret. Let me know yours and I shall tell you mine. What was your reason for refusing to exhibit my picture?"
+<a name="l0"></a>[**↑ 1**](#p1) **Dorian:** Coming over quite close and looking him straight in the face. "Basil we have each of us a secret. Let me know yours and I shall tell you mine. What was your reason for refusing to exhibit my picture?"
 
 *Basil decodes in his head: Each of us a secret. He has one too. And he's asking for mine.*
 
 *Dorian worries afterward: I said I'd tell him mine. I won't. Will he hold me to it?*
 
-<a name="u1"></a>**[↑ Paragraphs 2 and 3](#p2)** which begins *The painter shuddered in spite of himself. “Dorian, if...*
+---
 
 *Basil's inner evil genius: Don't tell him. He'll laugh. Or worse he'll pity you. He'll stop sitting for you. He'll stop calling.*
 
 *Basil answers in his head: Tell him I'd rather keep it. Tell him his friendship matters more than fame.*
 
-**Basil:** Shuddering in spite of himself. "Dorian if I told you you might like me less than you do and you would certainly laugh at me. I could not bear your doing either of those two things. If you wish me never to look at your picture again I am content. I have always you to look at. Your friendship is dearer to me than any fame or reputation."
+<a name="l1"></a>[**↑ 2**](#p2) **Basil:** Shuddering in spite of himself. "Dorian if I told you you might like me less than you do and you would certainly laugh at me. I could not bear your doing either of those two things. If you wish me never to look at your picture again I am content. I have always you to look at. Your friendship is dearer to me than any fame or reputation."
 
 *Dorian decodes in his head: Always you to look at. Dearer than fame. He's already confessing without knowing it.*
 
 *Basil worries afterward: I have always you to look at. Did I say too much in that line by itself?*
 
-**Dorian:** "No Basil you must tell me. I think I have a right to know."
+<a name="l2"></a>[**↑ 3**](#p3) **Dorian:** "No Basil you must tell me. I think I have a right to know."
 
 *Basil decodes in his head: A right to know. He's never insisted on anything with me. His face is strange.*
 
-<a name="u2"></a>**[↑ Paragraphs 4 and 5](#p4)** which begins *“Let us sit down, Dorian,” said the painter, looking...*
+---
 
 *Basil's inner evil genius: Ask if he saw it. If he saw it you won't have to say it.*
 
 *Basil answers in his head: Ask. Let him lead me in.*
 
-**Basil:** Looking troubled. "Let us sit down Dorian. And just answer me one question. Have you noticed in the picture something curious? Something that probably at first did not strike you but that revealed itself to you suddenly?"
+<a name="l3"></a>[**↑ 4**](#p4) **Basil:** Looking troubled. "Let us sit down Dorian. And just answer me one question. Have you noticed in the picture something curious? Something that probably at first did not strike you but that revealed itself to you suddenly?"
 
 *Dorian decodes in his head: Something curious. He knows. He knows the face has changed.*
 
-**Dorian:** Clutching the arms of his chair with trembling hands and gazing at him with wild startled eyes. "Basil!"
+<a name="l4"></a>[**↑ 5**](#p5) **Dorian:** Clutching the arms of his chair with trembling hands and gazing at him with wild startled eyes. "Basil!"
 
 *Basil decodes in his head: He's frightened. He saw it. He saw my love in the paint.*
 
 *Dorian worries afterward: My face. My hands. He's read them.*
 
-<a name="u3"></a>**[↑ Paragraph 6](#p6)** which begins *“I see you did. Don’t speak. Wait till you...*
+---
 
 *Basil's inner evil genius: Make it about art. Ideals. Beauty. Greek myths. Anything but your heart.*
 
 *Basil answers in his head: Start with art. Then say worship. It's the truest word I have that I'm allowed to say.*
 
-**Basil:** "I see you did. Don't speak. Wait till you hear what I have to say. Dorian from the moment I met you your personality had the most extraordinary influence over me. I was dominated soul brain and power by you. I worshipped you. I grew jealous of every one to whom you spoke. I wanted to have you all to myself. I was only happy when I was with you."
+<a name="l5"></a>[**↑ 6**](#p6) **Basil:** "I see you did. Don't speak. Wait till you hear what I have to say. Dorian from the moment I met you your personality had the most extraordinary influence over me. I was dominated soul brain and power by you. I worshipped you. I grew jealous of every one to whom you spoke. I wanted to have you all to myself. I was only happy when I was with you."
 
 *Dorian decodes in his head: Worshipped. Jealous. All to myself. That's what he means. That's his secret. Not the face.*
 
@@ -238,33 +238,33 @@ Each part below starts with the number of the passage paragraph it unpacks and t
 
 The library names this plainly because Basil wraps his love in the words worship and idolatry and art which means a man in a time when the law could send him to prison with heavy labor for loving another man had to dress his deepest confession in the costume of painting and Greek myth so that it could be spoken at all.
 
-<a name="u4"></a>**[↑ Paragraph 6](#p6)** which begins *“I see you did. Don’t speak. Wait till you...*
+---
 
 *Basil's inner evil genius: Now explain. The portrait. Why you hid it.*
 
 *Basil answers in his head: Tell him the paint told my secret.*
 
-**Basil:** "I determined to paint a wonderful portrait of you as you actually are. As I worked at it every flake and film of colour seemed to me to reveal my secret. I grew afraid that others would know of my idolatry. I felt Dorian that I had told too much. That I had put too much of myself into it. Then it was that I resolved never to allow the picture to be exhibited."
+<a name="l6"></a>[**↑ 6**](#p6) **Basil:** "I determined to paint a wonderful portrait of you as you actually are. As I worked at it every flake and film of colour seemed to me to reveal my secret. I grew afraid that others would know of my idolatry. I felt Dorian that I had told too much. That I had put too much of myself into it. Then it was that I resolved never to allow the picture to be exhibited."
 
 *Dorian decodes in his head: Put too much of himself into it. He thinks the secret in the portrait is his love. He doesn't know the portrait holds my soul.*
 
 *Basil worries afterward: He's breathing again. Is that relief? Or disgust?*
 
-<a name="u5"></a>**[↑ Paragraph 6](#p6)** which begins *“I see you did. Don’t speak. Wait till you...*
+---
 
 *Basil's inner evil genius: Apologize. Take it back. Say Harry laughed at you. Make it a joke.*
 
 *Basil answers in his head: Ask him not to be angry. And say the thing I said to Harry.*
 
-**Basil:** "The picture cannot be shown. You must not be angry with me Dorian for what I have told you. As I said to Harry once you are made to be worshipped."
+<a name="l7"></a>[**↑ 6**](#p6) **Basil:** "The picture cannot be shown. You must not be angry with me Dorian for what I have told you. As I said to Harry once you are made to be worshipped."
 
 *Dorian decodes in his head: Made to be worshipped. Harry says the same. They all say it. Nobody says I'm made to be known.*
 
 *Basil worries afterward: Made to be worshipped. That's a cage too. I've put him in a frame with words.*
 
-<a name="u6"></a>**[↑ Paragraph 7](#p7)** which begins *Dorian Gray drew a long breath. The colour came...*
+---
 
-Dorian draws a long breath. The colour comes back to his cheeks. A smile plays about his lips.
+<a name="l8"></a>[**↑ 7**](#p7) Dorian draws a long breath. The colour comes back to his cheeks. A smile plays about his lips.
 
 *Dorian's inner evil genius: Safe. He doesn't know. His secret is so small next to yours. Pity him. Then send him away.*
 
@@ -274,55 +274,55 @@ Dorian draws a long breath. The colour comes back to his cheeks. A smile plays a
 
 *Dorian answers in his head: Harry is too clever to be really fond of. Maybe I am too.*
 
-<a name="u7"></a>**[↑ Paragraphs 10 to 15](#p10)** which begins *“Well, you don’t mind my looking at the thing...*
+---
 
 *Basil's inner evil genius: Ask to see the portrait. Now. He owes you.*
 
 *Basil answers in his head: Ask. Gently.*
 
-**Basil:** "Well you don't mind my looking at the thing now?"
+<a name="l9"></a>[**↑ 10**](#p10) **Basil:** "Well you don't mind my looking at the thing now?"
 
-**Dorian:** Shaking his head. "You must not ask me that Basil. I could not possibly let you stand in front of that picture."
+<a name="l10"></a>[**↑ 11**](#p11) **Dorian:** Shaking his head. "You must not ask me that Basil. I could not possibly let you stand in front of that picture."
 
-**Basil:** "You will some day surely?"
+<a name="l11"></a>[**↑ 12**](#p12) **Basil:** "You will some day surely?"
 
-**Dorian:** "Never."
+<a name="l12"></a>[**↑ 13**](#p13) **Dorian:** "Never."
 
 *Basil decodes in his head: Never. One word. After all I said.*
 
-**Basil:** "Well perhaps you are right. And now good-bye Dorian. You have been the one person in my life who has really influenced my art. Ah! You don't know what it cost me to tell you all that I have told you."
+<a name="l13"></a>[**↑ 14**](#p14) **Basil:** "Well perhaps you are right. And now good-bye Dorian. You have been the one person in my life who has really influenced my art. Ah! You don't know what it cost me to tell you all that I have told you."
 
 *Dorian's inner evil genius: Make it small. If it stays small you're safe.*
 
 *Dorian answers in his head: Make it small.*
 
-**Dorian:** "My dear Basil what have you told me? Simply that you felt that you admired me too much. That is not even a compliment."
+<a name="l14"></a>[**↑ 15**](#p15) **Dorian:** "My dear Basil what have you told me? Simply that you felt that you admired me too much. That is not even a compliment."
 
 *Basil decodes in his head: Not even a compliment. He's shrinking it. He's shrinking me.*
 
 *Dorian worries afterward: Was that cruel? It was meant to be light.*
 
-<a name="u8"></a>**[↑ Paragraphs 16 to 19](#p16)** which begins *“It was not intended as a compliment. It was...*
+---
 
 *Basil's inner evil genius: Agree. Say it was nothing. Save your dignity.*
 
 *Basil answers in his head: No. Say what it was.*
 
-**Basil:** "It was not intended as a compliment. It was a confession. Now that I have made it something seems to have gone out of me. Perhaps one should never put one's worship into words."
+<a name="l15"></a>[**↑ 16**](#p16) **Basil:** "It was not intended as a compliment. It was a confession. Now that I have made it something seems to have gone out of me. Perhaps one should never put one's worship into words."
 
 *Dorian decodes in his head: Gone out of him. He's emptier now. Because of me.*
 
-**Dorian:** "It was a very disappointing confession."
+<a name="l16"></a>[**↑ 17**](#p17) **Dorian:** "It was a very disappointing confession."
 
 *Basil decodes in his head: Disappointing. What did he expect? What is he hiding?*
 
-**Basil:** "Why what did you expect Dorian? You didn't see anything else in the picture did you? There was nothing else to see?"
+<a name="l17"></a>[**↑ 18**](#p18) **Basil:** "Why what did you expect Dorian? You didn't see anything else in the picture did you? There was nothing else to see?"
 
 *Dorian's inner evil genius: Lie.*
 
 *Dorian answers in his head: Lie. And call Basil and me friends.*
 
-**Dorian:** "No. There was nothing else to see. Why do you ask? But you mustn't talk about worship. It is foolish. You and I are friends Basil and we must always remain so."
+<a name="l18"></a>[**↑ 19**](#p19) **Dorian:** "No. There was nothing else to see. Why do you ask? But you mustn't talk about worship. It is foolish. You and I are friends Basil and we must always remain so."
 
 *Basil decodes in his head: Friends. Forever. He's drawing a line. I'll stay on my side of it.*
 

@@ -22,14 +22,14 @@ Gwendolen Harleth is a proud clever young woman who married the rich and coldly 
 
 [Read lines 27293–27409 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/daniel-deronda.txt#L27293-L27409) · [Project Gutenberg 7469](https://www.gutenberg.org/ebooks/7469)
 
-> <a name="p1"></a>**[1](#u0)** Suddenly loosing Deronda’s hand, she started up, stretching her arms to
+> <a name="p1"></a>**[1](#l0)** Suddenly loosing Deronda’s hand, she started up, stretching her arms to
 > their full length upward, and said with a sort of moan,
 >
-> <a name="p2"></a>**[2](#u0)** “I have been a cruel woman! What can _I_ do but cry for help? _I_ am
+> <a name="p2"></a>**[2](#l1)** “I have been a cruel woman! What can _I_ do but cry for help? _I_ am
 > sinking. Die—die—you are forsaken—go down, go down into darkness.
 > Forsaken—no pity—_I_ shall be forsaken.”
 >
-> <a name="p3"></a>**[3](#u1)** She sank in her chair again and broke into sobs. Even Deronda had no
+> <a name="p3"></a>**[3](#l13x)** She sank in her chair again and broke into sobs. Even Deronda had no
 > place in her consciousness at that moment. He was completely unmanned.
 > Instead of finding, as he had imagined, that his late experience had
 > dulled his susceptibility to fresh emotion, it seemed that the lot of
@@ -45,7 +45,7 @@ Gwendolen Harleth is a proud clever young woman who married the rich and coldly 
 > in secret. At last he felt impelled to turn his back toward her and
 > walk to a distance.
 >
-> <a name="p4"></a>**[4](#u2)** But presently there was stillness. Her mind had opened to the sense
+> <a name="p4"></a>**[4](#l2)** But presently there was stillness. Her mind had opened to the sense
 > that he had gone away from her. When Deronda turned round to approach
 > her again, he saw her face bent toward him, her eyes dilated, her lips
 > parted. She was an image of timid forlorn beseeching—too timid to
@@ -57,13 +57,13 @@ Gwendolen Harleth is a proud clever young woman who married the rich and coldly 
 > side again in the same attitude—without turning his face toward her
 > and without again taking her hand.
 >
-> <a name="p5"></a>**[5](#u3)** Once more Gwendolen was pierced, as she had been by his face of sorrow
+> <a name="p5"></a>**[5](#l5)** Once more Gwendolen was pierced, as she had been by his face of sorrow
 > at the Abbey, with a compunction less egoistic than that which urged
 > her to confess, and she said, in a tone of loving regret,
 >
-> <a name="p6"></a>**[6](#u3)** “I make you very unhappy.”
+> <a name="p6"></a>**[6](#l5)** “I make you very unhappy.”
 >
-> <a name="p7"></a>**[7](#u3)** Deronda gave an indistinct “Oh,” just shrinking together and changing
+> <a name="p7"></a>**[7](#l6)** Deronda gave an indistinct “Oh,” just shrinking together and changing
 > his attitude a little. Then he had gathered resolution enough to say
 > clearly, “There is no question of being happy or unhappy. What I most
 > desire at this moment is what will most help you. Tell me all you feel
@@ -78,10 +78,10 @@ Gwendolen Harleth is a proud clever young woman who married the rich and coldly 
 > impulse, and she was kept silent and motionless by the pressure of
 > opposing needs. Her stillness made Deronda at last say,
 >
-> <a name="p9"></a>**[9](#u4)** “Perhaps you are too weary. Shall I go away, and come again whenever
+> <a name="p9"></a>**[9](#l7)** “Perhaps you are too weary. Shall I go away, and come again whenever
 > you wish it?”
 >
-> <a name="p10"></a>**[10](#u5)** “No, no,” said Gwendolen—the dread of his leaving her bringing back
+> <a name="p10"></a>**[10](#l8)** “No, no,” said Gwendolen—the dread of his leaving her bringing back
 > her power of speech. She went on with her low-toned eagerness, “I want
 > to tell you what it was that came over me in that boat. I was full of
 > rage at being obliged to go—full of rage—and I could do nothing but
@@ -106,7 +106,7 @@ Gwendolen Harleth is a proud clever young woman who married the rich and coldly 
 > <a name="p11"></a>**11** She sank into silence for a minute, submerged by the weight of memory
 > which no words could represent.
 >
-> <a name="p12"></a>**[12](#u7)** “But yet, all the while I felt that I was getting more wicked. And what
+> <a name="p12"></a>**[12](#l11)** “But yet, all the while I felt that I was getting more wicked. And what
 > had been with me so much, came to me just then—what you once
 > said—about dreading to increase my wrong-doing and my remorse—I
 > should hope for nothing then. It was all like a writing of fire within
@@ -120,9 +120,9 @@ Gwendolen Harleth is a proud clever young woman who married the rich and coldly 
 > turning the sail—there was a gust—he was struck—I know nothing—I
 > only know that I saw my wish outside me.”
 >
-> <a name="p13"></a>**[13](#u8)** She began to speak more hurriedly, and in more of a whisper.
+> <a name="p13"></a>**13** She began to speak more hurriedly, and in more of a whisper.
 >
-> <a name="p14"></a>**[14](#u8)** “I saw him sink, and my heart gave a leap as if it were going out of
+> <a name="p14"></a>**[14](#l12)** “I saw him sink, and my heart gave a leap as if it were going out of
 > me. I think I did not move. I kept my hands tight. It was long enough
 > for me to be glad, and yet to think it was no use—he would come up
 > again. And he _was_ come—farther off—the boat had moved. It was all
@@ -142,17 +142,17 @@ Gwendolen Harleth is a proud clever young woman who married the rich and coldly 
 
 ## The scene paragraph by paragraph:
 
-Each part below starts with the number of the passage paragraph it unpacks and the first words of that paragraph. Tap the number with the arrow to jump up and read the paragraph in the original text. Tap a number in the passage to jump down to the part that unpacks it.
+Every line taken from the book carries a small arrow and the number of its paragraph in the passage above. Tap the arrow number to jump up and read that paragraph and the ones around it. Tap a number in the passage to jump down to the line that unpacks it. A thin line separates each moment of the scene.
 
-<a name="u0"></a>**[↑ Paragraphs 1 and 2](#p1)** which begins *Suddenly loosing Deronda’s hand, she started up, stretching her...*
+---
 
-Gwendolen lets go of Deronda's hand and starts up stretching her arms high above her.
+<a name="l0"></a>[**↑ 1**](#p1) Gwendolen lets go of Deronda's hand and starts up stretching her arms high above her.
 
 *Gwendolen's inner evil genius: Say it. You're a cruel woman. You're forsaken. Go down into the dark. That's where you belong.*
 
 *Gwendolen answers in her head: I don't want to go down. I want someone to stop me going down.*
 
-**Gwendolen:** With a sort of moan. "I have been a cruel woman! What can I do but cry for help? I am sinking. Die. Die. You are forsaken. Go down go down into darkness. Forsaken. No pity. I shall be forsaken."
+<a name="l1"></a>[**↑ 2**](#p2) **Gwendolen:** With a sort of moan. "I have been a cruel woman! What can I do but cry for help? I am sinking. Die. Die. You are forsaken. Go down go down into darkness. Forsaken. No pity. I shall be forsaken."
 
 *Deronda decodes in his head: Forsaken. She's telling herself she'll be abandoned. By God. By me. She's begging me not to.*
 
@@ -162,41 +162,41 @@ She sinks back in her chair and breaks into sobs.
 
 The library names this plainly because Gwendolen tells herself to die and go down into darkness while she confesses which means a person carrying unbearable guilt can turn the words of punishment on herself and that cry deserves to be answered with presence and not with judgment. If a person reading this feels that same pull toward darkness in their own life the feeling is worth saying aloud to someone who can listen and a crisis line can be one such listener as long as the person reads the line's page first to learn what it does.
 
-<a name="u1"></a>**[↑ Paragraph 3](#p3)** which begins *She sank in her chair again and broke into...*
+---
 
 *Deronda's inner evil genius: Leave. This is too much. You can't hold this. You've had your own grief this week. Your mother.*
 
 *Deronda answers in his head: I can't bear to watch. I'll step away a moment. Not leave. Step away.*
 
-He rises and turns his back and walks to a distance.
+<a name="l13x"></a>[**↑ 3**](#p3) He rises and turns his back and walks to a distance.
 
 *Gwendolen decodes his back: He's gone. He's walking away. The one person. Forsaken.*
 
 *Deronda worries afterward: She'll think I'm abandoning her.*
 
-<a name="u2"></a>**[↑ Paragraph 4](#p4)** which begins *But presently there was stillness. Her mind had opened...*
+---
 
-Stillness falls. When Deronda turns round he sees her face turned toward him with her eyes wide and her lips parted. Too timid to ask aloud.
+<a name="l2"></a>[**↑ 4**](#p4) Stillness falls. When Deronda turns round he sees her face turned toward him with her eyes wide and her lips parted. Too timid to ask aloud.
 
 *Deronda's inner evil genius: She's guilty. Keep your distance. A wise man keeps his distance.*
 
 *Deronda answers in his head: She's forlorn. Look at her. Let my face say what I can't.*
 
-His eyes meet hers fully for the first time since she said you know I am a guilty woman.
+<a name="l3"></a>[**↑ 4**](#p4) His eyes meet hers fully for the first time since she said you know I am a guilty woman.
 
 *Gwendolen decodes his eyes: I know it. But I shall all the less forsake you.*
 
-He sits beside her again without turning toward her and without taking her hand.
+<a name="l4"></a>[**↑ 4**](#p4) He sits beside her again without turning toward her and without taking her hand.
 
 *Deronda worries afterward: Is sitting enough? Will she know I'm staying?*
 
-<a name="u3"></a>**[↑ Paragraphs 5 to 7](#p5)** which begins *Once more Gwendolen was pierced, as she had been...*
+---
 
 *Gwendolen's inner evil genius: Think about yourself. Your guilt. Your fear.*
 
 *Gwendolen answers in her head: Look at his face. I've hurt him by telling him.*
 
-**Gwendolen:** In a tone of loving regret. "I make you very unhappy."
+<a name="l5"></a>[**↑ 5 and 6**](#p5) **Gwendolen:** In a tone of loving regret. "I make you very unhappy."
 
 *Deronda decodes in his head: Very unhappy. She's thinking of me. In the middle of all this.*
 
@@ -204,13 +204,13 @@ He sits beside her again without turning toward her and without taking her hand.
 
 *Deronda answers in his head: Tell her my happiness isn't the question.*
 
-**Deronda:** "There is no question of being happy or unhappy. What I most desire at this moment is what will most help you. Tell me all you feel it a relief to tell."
+<a name="l6"></a>[**↑ 7**](#p7) **Deronda:** "There is no question of being happy or unhappy. What I most desire at this moment is what will most help you. Tell me all you feel it a relief to tell."
 
 *Gwendolen decodes in her head: What will most help you. He's here. But he sounds far away. Like a priest.*
 
 *Deronda worries afterward: Did that sound cold? I meant it with everything I have.*
 
-<a name="u4"></a>**[↑ Paragraph 9](#p9)** which begins *“Perhaps you are too weary. Shall I go away,...*
+---
 
 She is silent and motionless.
 
@@ -218,19 +218,19 @@ She is silent and motionless.
 
 *Deronda answers in his head: Offer. Let her choose.*
 
-**Deronda:** "Perhaps you are too weary. Shall I go away and come again whenever you wish it?"
+<a name="l7"></a>[**↑ 9**](#p9) **Deronda:** "Perhaps you are too weary. Shall I go away and come again whenever you wish it?"
 
 *Gwendolen decodes in her head: Go away. If he goes I'll never say it.*
 
-**Gwendolen:** "No no."
+<a name="l8"></a>[**↑ 10**](#p10) **Gwendolen:** "No no."
 
-<a name="u5"></a>**[↑ Paragraph 10](#p10)** which begins *“No, no,” said Gwendolen—the dread of his leaving her...*
+---
 
 *Gwendolen's inner evil genius: Skip the boat. Skip the thoughts. Say it was an accident.*
 
 *Gwendolen answers in her head: Tell him what seized me. All of it.*
 
-**Gwendolen:** "I want to tell you what it was that came over me in that boat. I was full of rage at being obliged to go. And I could do nothing but sit there like a galley slave. We never looked at each other. Only he spoke to order me. When I was a little girl I used to fancy sailing away into a world where people were not forced to live with anyone they did not like. And now just the opposite had come to me. I had stepped into a boat and my life was a sailing away into solitude with him away from deliverance."
+<a name="l9"></a>[**↑ 10**](#p10) **Gwendolen:** "I want to tell you what it was that came over me in that boat. I was full of rage at being obliged to go. And I could do nothing but sit there like a galley slave. We never looked at each other. Only he spoke to order me. When I was a little girl I used to fancy sailing away into a world where people were not forced to live with anyone they did not like. And now just the opposite had come to me. I had stepped into a boat and my life was a sailing away into solitude with him away from deliverance."
 
 *Deronda decodes in his head: Galley slave. Solitude with him. She was a prisoner in that marriage.*
 
@@ -238,37 +238,37 @@ She is silent and motionless.
 
 The library names this plainly because Grandcourt forced Gwendolen into the boat and gave her orders and kept her isolated from everyone who might help her which means a husband with power over her body and her money and her days made her marriage into a prison and her rage was the rage of a person trapped.
 
-<a name="u6"></a>**[↑ Paragraph 10](#p10)** which begins *“No, no,” said Gwendolen—the dread of his leaving her...*
+---
 
 *Gwendolen's inner evil genius: Don't say it. He'll hate you. Nobody could forgive a thought like that.*
 
 *Gwendolen answers in her head: If he doesn't know this he doesn't know me. Say it.*
 
-**Gwendolen:** "My thoughts went out over worse things. I longed for worse things. I had cruel wishes. I did not want to die myself. I should have prayed that he might sink out of my sight and leave me alone. I knew no way of killing him there. But I did. I did kill him in my thoughts."
+<a name="l10"></a>[**↑ 10**](#p10) **Gwendolen:** "My thoughts went out over worse things. I longed for worse things. I had cruel wishes. I did not want to die myself. I should have prayed that he might sink out of my sight and leave me alone. I knew no way of killing him there. But I did. I did kill him in my thoughts."
 
 *Deronda decodes in his head: Killed him in her thoughts. She's confessing a wish. A wish isn't an act.*
 
 *Gwendolen worries afterward: There. It's said. He'll go now.*
 
-<a name="u7"></a>**[↑ Paragraph 12](#p12)** which begins *“But yet, all the while I felt that I...*
+---
 
 *Gwendolen's inner evil genius: Tell him you're wicked through and through.*
 
 *Gwendolen answers in her head: Tell him I tried. I remembered his words.*
 
-**Gwendolen:** "But all the while I felt that I was getting more wicked. And what you once said came to me. About dreading to increase my wrong-doing and my remorse. It was all like a writing of fire within me. I remember then letting go the tiller and saying God help me! But then I was forced to take it again and go on."
+<a name="l11"></a>[**↑ 12**](#p12) **Gwendolen:** "But all the while I felt that I was getting more wicked. And what you once said came to me. About dreading to increase my wrong-doing and my remorse. It was all like a writing of fire within me. I remember then letting go the tiller and saying God help me! But then I was forced to take it again and go on."
 
 *Deronda decodes in his head: My words. In the boat. She held onto them. She let go of the tiller and prayed.*
 
 *Gwendolen worries afterward: Does he believe I tried?*
 
-<a name="u8"></a>**[↑ Paragraphs 12 to 14](#p12)** which begins *“But yet, all the while I felt that I...*
+---
 
 *Gwendolen's inner evil genius: Say you froze. Say you didn't know what to do.*
 
 *Gwendolen answers in her head: Say exactly what happened. The rope. My hand.*
 
-**Gwendolen:** In a hurried whisper. "He was turning the sail. There was a gust. He was struck. I know nothing. I only know that I saw my wish outside me. I saw him sink and my heart gave a leap. I kept my hands tight. He called out the rope! in a voice not his own. I hear it now. I stooped for the rope. I felt I must. But he was gone down again and I had the rope in my hand. And he cried again and I held my hand and my heart said die! And he sank. And I felt it is done. I am wicked I am lost. I don't know what I thought. I was leaping away from myself. I would have saved him then. And there was the dead face. Dead dead. It can never be altered. That was what happened. That was what I did. You know it all."
+<a name="l12"></a>[**↑ 14**](#p14) **Gwendolen:** In a hurried whisper. "He was turning the sail. There was a gust. He was struck. I know nothing. I only know that I saw my wish outside me. I saw him sink and my heart gave a leap. I kept my hands tight. He called out the rope! in a voice not his own. I hear it now. I stooped for the rope. I felt I must. But he was gone down again and I had the rope in my hand. And he cried again and I held my hand and my heart said die! And he sank. And I felt it is done. I am wicked I am lost. I don't know what I thought. I was leaping away from myself. I would have saved him then. And there was the dead face. Dead dead. It can never be altered. That was what happened. That was what I did. You know it all."
 
 *Deronda decodes in his head: She held her hand for a moment. Then she leaped. She doesn't know whether the rope would have reached him. She's taken the whole death on herself.*
 
