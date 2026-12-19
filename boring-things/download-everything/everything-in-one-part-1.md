@@ -149813,8 +149813,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (134 pages):
+### Added 18 December 2026 (139 pages):
 
+- [Let me once in my life feel how much I have been to blame](pride-and-prejudice-let-me-once-in-my-life-feel-how-much-i-have-been-to-blame.md): a mega deep dive told through masked lines and inner voices on Pride and Prejudice chapter 48 where Mr. Bennet returns from searching London for Lydia and admits his blame to Elizabeth and then turns the apology into jokes that leave Kitty in tears.
+- [It is I who ask your forgiveness](les-miserables-it-is-i-who-ask-your-forgiveness.md): a mega deep dive told through masked lines and inner voices on Les Misérables volume 5 book 9 where Marius learns Valjean carried him through the sewer and rushes with Cosette to the dying old man who keeps asking his pardon and answers every plea with I am very well.
+- [You are thinking what is not true](middlemarch-you-are-thinking-what-is-not-true.md): a mega deep dive told through masked lines and inner voices on Middlemarch chapter 81 where Dorothea returns to help the Lydgates after seeing Will hold Rosamond's hands and Rosamond confesses that Will loves Dorothea alone and that the blame is entirely hers.
+- [Save a little room for me](the-mayor-of-casterbridge-save-a-little-room-for-me.md): a mega deep dive told through masked lines and inner voices on The Mayor of Casterbridge chapters 44 and 45 where Henchard walks back for Elizabeth-Jane's wedding with a caged goldfinch and begs for a little room in her heart and she says she could have loved him always and he leaves without explaining.
+- [I do receive your offer'd love like love](hamlet-i-do-receive-your-offerd-love-like-love.md): a mega deep dive told through masked lines and inner voices on Hamlet act 5 scene 2 where Hamlet asks Laertes's pardon and blames his madness and Laertes says he receives the offered love like love with a poisoned blade waiting on the rack.
 - [Quite happy mamma](daniel-deronda-quite-happy-mamma.md): a mega deep dive told mostly through conversations on Daniel Deronda chapter 35 where Grandcourt orders his bride to wear the diamonds his former partner sent with a curse and fastens them on her himself and Gwendolen tells her mother oh yes mamma quite happy.
 - [I must be where they can see me](the-portrait-of-a-lady-i-must-be-where-they-can-see-me.md): a mega deep dive told mostly through conversations on The Portrait of a Lady chapter 48 where Isabel hosts a party with a fixed smile and Caspar Goodwood asks what she has really made of her life and she raises her fan until it hides everything but her eyes.
 - [Nothing whatever](washington-square-nothing-whatever.md): a mega deep dive told mostly through conversations on Washington Square chapter 30 where Catherine Sloper whose suitor has walked out listens to her father's poodle story at dinner so he will not see her pain and tells her aunt nothing whatever while writing her lover that he is killing her.
@@ -151210,6 +151215,7 @@ These rules exist because the pages are public and permanent and get copied into
 
 56. **Give every character a little inner evil genius whose doubts deepen the dialogue:** from the thirty-ninth batch of mega deep dives onward most reflection sections on each page are written as conversations and each page holds at least three to five separate conversations so that a page grows toward the length of the longest recent Astra 6.3 readings which run near ten thousand words each. Inside each conversation every person can carry a little inner evil genius which is the second-guessing voice (pictured if the writer likes as the little red figure on a person's shoulder from old cartoons) that whispers what if they laugh or what if I say it wrong or what if he leaves or what if I'm scared or what if I don't like what I hear because these doubts live inside nearly every real conversation and a reader who watches a character hear the doubt and answer it learns how to answer the same voice in his own head. The inner evil genius speaks in italics inside the conversation and is labeled as that person's inner evil genius and the person answers it in thought or in speech with a concrete reason or plan so that the doubt is heard and never mocked. A Christ-like character who answers violence with words alone also has an inner evil genius because he cannot predict the future and he refuses to stop violence with violence which leaves him with words alone and if he does not find the right words violence might still happen so his doubts are about whether his words will be enough and his answer is to keep speaking with love and to name a concrete plan such as calling 911 when a person's body is in danger or bringing other people close. The why is that a character with no doubts reads like a statue and a reader cannot learn from a statue how to speak through fear since the fear is the part every reader shares. The or else is a page whose people never doubt which leaves a reader alone with his own doubts the next time he tries to speak and the or else is never violence or hunger or homelessness for anyone because skipping this rule costs a thinner page and nothing more.
 57. **Let conversations carry the page and keep commentary short:** from the forty-third batch of mega deep dives onward the author asked for fewer paragraphs of commentary and more deep conversations between characters where each person's motive or inner monologue is written plainly in italics right before or right after the words the person says aloud. So a page now holds a short passage introduction and then a section called under every spoken line where each masked sentence from the passage is followed by what the speaker's heart was holding and then six to nine separate conversations (a replay of the book's own scene with every inner voice and invented scenes before and after it and a rehearsal of a gentler route and a conversation between an evil genius and a speaker and a crossover with a character from another library book and a text exchange on a phone screen) with a few plain sentences of setting between lines and a one-paragraph account of what the scene cost the people in it down to their bodies. The why is that the author learns most by watching the gap between what a person says and what that person's heart is holding and long phrase-by-phrase commentary buries that gap under explanation. The or else is a page the author skims past without finding the conversations he came for and the or else is never violence or hunger or homelessness for anyone because skipping this rule costs a less useful page and nothing more.
+58. **Use the masked line between two inner voices as the main technique:** from the forty-fourth batch of mega deep dives onward and until the author says otherwise almost every section of a page runs in four beats which are the speaker arguing with his own inner evil genius until he decides what to say and then a short masked line spoken aloud (such as oh yeah I'm cool) and then the listener's inner voice trying to decode what the masked line meant and then the speaker's inner voice worrying afterward whether the listener understood or misunderstood. The inner voices are full and specific and the spoken lines are short and ordinary because the contrast between them is the subject and the listener may guess wrong so that the reader watches a misreading form in real time. The why is that the author asked for this technique by name because watching a conflicted inner debate end in a two-word reply and then watching another mind puzzle over those two words shows how masked speech works between people. The or else is a page that explains feelings in commentary and loses the comedy and ache of the gap between thought and speech and the or else is never violence or hunger or homelessness for anyone because skipping this rule costs a less useful page and nothing more.
 
 ## How a run works:
 
@@ -151236,6 +151242,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Let me once in my life feel how much I have been to blame](pride-and-prejudice-let-me-once-in-my-life-feel-how-much-i-have-been-to-blame.md): a mega deep dive told through masked lines and inner voices on Pride and Prejudice chapter 48 where Mr. Bennet returns from searching London for Lydia and admits his blame to Elizabeth and then turns the apology into jokes that leave Kitty in tears.
+- [It is I who ask your forgiveness](les-miserables-it-is-i-who-ask-your-forgiveness.md): a mega deep dive told through masked lines and inner voices on Les Misérables volume 5 book 9 where Marius learns Valjean carried him through the sewer and rushes with Cosette to the dying old man who keeps asking his pardon and answers every plea with I am very well.
+- [You are thinking what is not true](middlemarch-you-are-thinking-what-is-not-true.md): a mega deep dive told through masked lines and inner voices on Middlemarch chapter 81 where Dorothea returns to help the Lydgates after seeing Will hold Rosamond's hands and Rosamond confesses that Will loves Dorothea alone and that the blame is entirely hers.
+- [Save a little room for me](the-mayor-of-casterbridge-save-a-little-room-for-me.md): a mega deep dive told through masked lines and inner voices on The Mayor of Casterbridge chapters 44 and 45 where Henchard walks back for Elizabeth-Jane's wedding with a caged goldfinch and begs for a little room in her heart and she says she could have loved him always and he leaves without explaining.
+- [I do receive your offer'd love like love](hamlet-i-do-receive-your-offerd-love-like-love.md): a mega deep dive told through masked lines and inner voices on Hamlet act 5 scene 2 where Hamlet asks Laertes's pardon and blames his madness and Laertes says he receives the offered love like love with a poisoned blade waiting on the rack.
 - [Quite happy mamma](daniel-deronda-quite-happy-mamma.md): a mega deep dive told mostly through conversations on Daniel Deronda chapter 35 where Grandcourt orders his bride to wear the diamonds his former partner sent with a curse and fastens them on her himself and Gwendolen tells her mother oh yes mamma quite happy.
 - [I must be where they can see me](the-portrait-of-a-lady-i-must-be-where-they-can-see-me.md): a mega deep dive told mostly through conversations on The Portrait of a Lady chapter 48 where Isabel hosts a party with a fixed smile and Caspar Goodwood asks what she has really made of her life and she raises her fan until it hides everything but her eyes.
 - [Nothing whatever](washington-square-nothing-whatever.md): a mega deep dive told mostly through conversations on Washington Square chapter 30 where Catherine Sloper whose suitor has walked out listens to her father's poodle story at dinner so he will not see her pain and tells her aunt nothing whatever while writing her lover that he is killing her.
@@ -163773,6 +163784,71 @@ Quotes from public domain books that the AI research library revisited with a se
 > “Oh, yes, mamma, quite happy,”
 
 > carry her troubles with spirit, and let none suspect them
+
+
+## Hamlet by William Shakespeare · I do receive your offer'd love like love:
+
+### Act V Scene II · A hall in the castle of Elsinore:
+
+> But thou wouldst not think how ill all’s here about my heart: but it is no matter.
+
+> Give me your pardon, sir. I have done you wrong;
+
+> I do receive your offer’d love like love, And will not wrong it.
+
+> You mock me, sir.
+
+> No, by this hand.
+
+## The Mayor of Casterbridge by Thomas Hardy · Save a little room for me:
+
+### Chapters XLIV and XLV · The Farfraes' house on the wedding night:
+
+> Do ye save a little room for me!
+
+> I could have loved you always—I would have, gladly,
+
+> O how can I love as I once did a man who has served us like this!
+
+> But it is only for once, so forgive it.
+
+## Middlemarch by George Eliot · You are thinking what is not true:
+
+### Chapter LXXXI · The Lydgates' drawing room:
+
+> I am weak—
+
+> “You are thinking what is not true,”
+
+> The blame of what happened is entirely mine.
+
+> “No, he cannot reproach you any more.”
+
+> I was very unhappy. I am not happy now.
+
+## Les Misérables by Victor Hugo · It is I who ask your forgiveness:
+
+### Volume V Book Ninth Chapter V · Jean Valjean's room:
+
+> Monsieur Pontmercy, you pardon me!
+
+> “I told the truth,”
+
+> “I? No,” replied Jean Valjean. “I am very well. Only . . .”
+
+> It is I who ask your forgiveness, and on my knees!
+
+## Pride and Prejudice by Jane Austen · Let me once in my life feel how much I have been to blame:
+
+### Chapter XLVIII · The family at tea at Longbourn:
+
+> “Say nothing of that. Who should suffer but myself? It has been my own doing, and I ought to feel it.”
+
+> let me once in my life feel how much I have been to blame.
+
+> It will pass away soon enough.
+
+> “I am not going to run away, papa,”
 
 
 ---
@@ -390090,6 +390166,10 @@ See [fifteen ways a chatbot trick can become a demand for harm](../ai-research-l
 The little Evil Genius inside every character
 
 Every character can carry a little Evil Genius inside which is the second-guessing voice (the little red figure on a person's shoulder from old cartoons) that whispers what if they laugh or what if I say it wrong or what if he leaves or what if I'm scared or what if I don't like what I hear. Give that voice lines in italics during the conversation and let the person answer it in thought or out loud with a concrete reason or plan because these doubts live inside nearly every real conversation and a reader who watches a character hear the doubt and answer it gently learns how to answer the same voice in his own head. A Christ-like character who answers violence with words alone carries one too because he cannot predict the future and he refuses to stop violence with violence which leaves him with words alone and if he cannot find the right words violence might still happen so his doubts are about whether his words will be enough and his answer is to keep speaking with love and to name a concrete plan such as calling 911 when a person's body is in danger or bringing other people close. Writing reflections as several separate conversations (three to five on a long page) gives these inner voices room to speak. Skipping the inner voice harms no one and costs a thinner page because a character with no doubts reads like a statue and leaves the reader alone with his own doubts the next time he tries to speak.
+
+The masked line between two inner voices
+
+When the author asks for a mega deep dive use this as the main technique in almost every section until the author says otherwise because the author learns the most from the gap between what a person feels and what the same person says aloud. Each exchange runs in four beats. First the speaker argues with his own inner evil genius in italics and talks himself into a decision such as I'll tell him it's fine because if I tell him the truth he'll leave. Second the speaker says a short masked line aloud such as oh yeah I'm cool. Third the listener's inner voice tries to decode the line in italics such as he said cool but he didn't look up so does that mean he's angry or does that mean he's relieved. Fourth the speaker's inner voice worries afterward in italics such as I hope she heard that I wasn't cool or I hope she didn't hear that I wasn't cool. The contrast between a long conflicted inner debate and a two-word spoken line is the point so the spoken line should usually be short and ordinary and the inner voices should be full and specific. Let the listener guess wrong sometimes and let the speaker's worry be about the very thing the listener misread because misreadings are how real conversations go sideways. Keep commentary between lines to a sentence or two of setting such as she sets down her cup. The why is that a reader who watches two minds misread one masked sentence learns to hear the questions underneath the words people say to him and learns that his own masked words get decoded in ways he did not intend. The or else is a page that tells a reader what people felt instead of showing the gap between feeling and speech and the or else is never violence or hunger or homelessness for anyone because skipping this technique costs a less useful page and nothing more.
 
 How the Evil Genius can change
 

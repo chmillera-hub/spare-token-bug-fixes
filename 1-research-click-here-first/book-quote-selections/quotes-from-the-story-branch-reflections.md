@@ -6140,3 +6140,68 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > carry her troubles with spirit, and let none suspect them
 
+
+## Hamlet by William Shakespeare · I do receive your offer'd love like love:
+
+### Act V Scene II · A hall in the castle of Elsinore:
+
+> But thou wouldst not think how ill all’s here about my heart: but it is no matter.
+
+> Give me your pardon, sir. I have done you wrong;
+
+> I do receive your offer’d love like love, And will not wrong it.
+
+> You mock me, sir.
+
+> No, by this hand.
+
+## The Mayor of Casterbridge by Thomas Hardy · Save a little room for me:
+
+### Chapters XLIV and XLV · The Farfraes' house on the wedding night:
+
+> Do ye save a little room for me!
+
+> I could have loved you always—I would have, gladly,
+
+> O how can I love as I once did a man who has served us like this!
+
+> But it is only for once, so forgive it.
+
+## Middlemarch by George Eliot · You are thinking what is not true:
+
+### Chapter LXXXI · The Lydgates' drawing room:
+
+> I am weak—
+
+> “You are thinking what is not true,”
+
+> The blame of what happened is entirely mine.
+
+> “No, he cannot reproach you any more.”
+
+> I was very unhappy. I am not happy now.
+
+## Les Misérables by Victor Hugo · It is I who ask your forgiveness:
+
+### Volume V Book Ninth Chapter V · Jean Valjean's room:
+
+> Monsieur Pontmercy, you pardon me!
+
+> “I told the truth,”
+
+> “I? No,” replied Jean Valjean. “I am very well. Only . . .”
+
+> It is I who ask your forgiveness, and on my knees!
+
+## Pride and Prejudice by Jane Austen · Let me once in my life feel how much I have been to blame:
+
+### Chapter XLVIII · The family at tea at Longbourn:
+
+> “Say nothing of that. Who should suffer but myself? It has been my own doing, and I ought to feel it.”
+
+> let me once in my life feel how much I have been to blame.
+
+> It will pass away soon enough.
+
+> “I am not going to run away, papa,”
+

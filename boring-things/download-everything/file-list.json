@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-18",
- "file_count": 3733,
- "total_bytes": 471151628,
+ "file_count": 3738,
+ "total_bytes": 471321641,
  "files": [
   {
    "path": ".gitignore",
@@ -946,7 +946,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 648671,
+   "bytes": 651789,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -2206,7 +2206,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 434580,
+   "bytes": 438029,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
@@ -3149,6 +3149,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/hamlet-draw-thy-breath-in-pain-to-tell-my-story.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/hamlet-i-do-receive-your-offerd-love-like-love.md",
+   "title": "I do receive your offer'd love like love",
+   "bytes": 26489,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/hamlet-i-do-receive-your-offerd-love-like-love.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/hamlet-i-do-receive-your-offerd-love-like-love.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/hamlet-i-have-lost-all-my-mirth.md",
    "title": "I have lost all my mirth",
    "bytes": 11659,
@@ -3457,7 +3466,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 345199,
+   "bytes": 347034,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -4049,6 +4058,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-it-is-i-i-am-jean-valjean.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-it-is-i-who-ask-your-forgiveness.md",
+   "title": "It is I who ask your forgiveness",
+   "bytes": 33185,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-it-is-i-who-ask-your-forgiveness.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-it-is-i-who-ask-your-forgiveness.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-like-the-sunlight-to-me.md",
    "title": "Like the sunlight to me",
    "bytes": 50645,
@@ -4438,7 +4456,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 230712,
+   "bytes": 231627,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -4778,6 +4796,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-we-want-the-bill.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-you-are-thinking-what-is-not-true.md",
+   "title": "You are thinking what is not true",
+   "bytes": 41229,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-you-are-thinking-what-is-not-true.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-you-are-thinking-what-is-not-true.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/moby-dick-holding-up-hope.md",
    "title": "Holding up hope",
    "bytes": 36020,
@@ -5032,7 +5059,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 16826307,
+   "bytes": 16826317,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -5352,6 +5379,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-in-vain-have-i-struggled.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-in-vain-have-i-struggled.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-let-me-once-in-my-life-feel-how-much-i-have-been-to-blame.md",
+   "title": "Let me once in my life feel how much I have been to blame",
+   "bytes": 26186,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-let-me-once-in-my-life-feel-how-much-i-have-been-to-blame.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-let-me-once-in-my-life-feel-how-much-i-have-been-to-blame.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-preservative-from-want.md",
@@ -6054,6 +6090,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-a-joke-is-a-joke.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-a-joke-is-a-joke.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-save-a-little-room-for-me.md",
+   "title": "Save a little room for me",
+   "bytes": 29972,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-save-a-little-room-for-me.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-save-a-little-room-for-me.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-the-mainstay-and-the-terror.md",
@@ -8902,7 +8947,7 @@
   {
    "path": "1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",
    "title": "Quotes from the story branch reflections",
-   "bytes": 255331,
+   "bytes": 257116,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",
@@ -21871,7 +21916,7 @@
   {
    "path": "1-research-click-here-first/writing-rules/writing-rules.md",
    "title": "Writing rules that make chatbot replies easier to read",
-   "bytes": 37693,
+   "bytes": 39533,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/writing-rules/writing-rules.md",

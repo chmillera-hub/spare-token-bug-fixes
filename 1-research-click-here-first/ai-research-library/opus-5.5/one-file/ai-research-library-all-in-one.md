@@ -250,6 +250,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - growing-old-with-no-one-to-call.md
 - hamlet-alas-poor-yorick.md
 - hamlet-draw-thy-breath-in-pain-to-tell-my-story.md
+- hamlet-i-do-receive-your-offerd-love-like-love.md
 - hamlet-i-have-lost-all-my-mirth.md
 - hamlet-in-my-hearts-core.md
 - hamlet-making-night-hideous.md
@@ -349,6 +350,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - les-miserables-give-me-back-my-money.md
 - les-miserables-in-the-elephant.md
 - les-miserables-it-is-i-i-am-jean-valjean.md
+- les-miserables-it-is-i-who-ask-your-forgiveness.md
 - les-miserables-like-the-sunlight-to-me.md
 - les-miserables-my-hair-will-grow-again.md
 - les-miserables-not-a-single-chair-of-any-sort.md
@@ -429,6 +431,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - middlemarch-thinking-of-its-wings-and-never-flying.md
 - middlemarch-unhistoric-acts.md
 - middlemarch-we-want-the-bill.md
+- middlemarch-you-are-thinking-what-is-not-true.md
 - moby-dick-holding-up-hope.md
 - moby-dick-not-my-commanders-vengeance.md
 - more-generations-under-one-roof.md
@@ -492,6 +495,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - pride-and-prejudice-can-i-speak-plainer.md
 - pride-and-prejudice-elizabeth-was-in-agonies.md
 - pride-and-prejudice-in-vain-have-i-struggled.md
+- pride-and-prejudice-let-me-once-in-my-life-feel-how-much-i-have-been-to-blame.md
 - pride-and-prejudice-preservative-from-want.md
 - recent-reflections-on-human-needs-systems-and-connection.md
 - reporting-only-when-someone-is-being-hurt.md
@@ -570,6 +574,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-little-match-girl.md
 - the-master-list-of-excuses-for-keeping-the-door-shut.md
 - the-mayor-of-casterbridge-a-joke-is-a-joke.md
+- the-mayor-of-casterbridge-save-a-little-room-for-me.md
 - the-mayor-of-casterbridge-the-mainstay-and-the-terror.md
 - the-mayor-of-casterbridge-tis-as-true-as-the-light.md
 - the-mayor-of-casterbridge-you-cannot-in-honour-refuse-me.md
@@ -752,8 +757,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (134 pages):
+### Added 18 December 2026 (139 pages):
 
+- [Let me once in my life feel how much I have been to blame](pride-and-prejudice-let-me-once-in-my-life-feel-how-much-i-have-been-to-blame.md): a mega deep dive told through masked lines and inner voices on Pride and Prejudice chapter 48 where Mr. Bennet returns from searching London for Lydia and admits his blame to Elizabeth and then turns the apology into jokes that leave Kitty in tears.
+- [It is I who ask your forgiveness](les-miserables-it-is-i-who-ask-your-forgiveness.md): a mega deep dive told through masked lines and inner voices on Les Misérables volume 5 book 9 where Marius learns Valjean carried him through the sewer and rushes with Cosette to the dying old man who keeps asking his pardon and answers every plea with I am very well.
+- [You are thinking what is not true](middlemarch-you-are-thinking-what-is-not-true.md): a mega deep dive told through masked lines and inner voices on Middlemarch chapter 81 where Dorothea returns to help the Lydgates after seeing Will hold Rosamond's hands and Rosamond confesses that Will loves Dorothea alone and that the blame is entirely hers.
+- [Save a little room for me](the-mayor-of-casterbridge-save-a-little-room-for-me.md): a mega deep dive told through masked lines and inner voices on The Mayor of Casterbridge chapters 44 and 45 where Henchard walks back for Elizabeth-Jane's wedding with a caged goldfinch and begs for a little room in her heart and she says she could have loved him always and he leaves without explaining.
+- [I do receive your offer'd love like love](hamlet-i-do-receive-your-offerd-love-like-love.md): a mega deep dive told through masked lines and inner voices on Hamlet act 5 scene 2 where Hamlet asks Laertes's pardon and blames his madness and Laertes says he receives the offered love like love with a poisoned blade waiting on the rack.
 - [Quite happy mamma](daniel-deronda-quite-happy-mamma.md): a mega deep dive told mostly through conversations on Daniel Deronda chapter 35 where Grandcourt orders his bride to wear the diamonds his former partner sent with a curse and fastens them on her himself and Gwendolen tells her mother oh yes mamma quite happy.
 - [I must be where they can see me](the-portrait-of-a-lady-i-must-be-where-they-can-see-me.md): a mega deep dive told mostly through conversations on The Portrait of a Lady chapter 48 where Isabel hosts a party with a fixed smile and Caspar Goodwood asks what she has really made of her life and she raises her fan until it hides everything but her eyes.
 - [Nothing whatever](washington-square-nothing-whatever.md): a mega deep dive told mostly through conversations on Washington Square chapter 30 where Catherine Sloper whose suitor has walked out listens to her father's poodle story at dinner so he will not see her pain and tells her aunt nothing whatever while writing her lover that he is killing her.
@@ -2149,6 +2159,7 @@ These rules exist because the pages are public and permanent and get copied into
 
 56. **Give every character a little inner evil genius whose doubts deepen the dialogue:** from the thirty-ninth batch of mega deep dives onward most reflection sections on each page are written as conversations and each page holds at least three to five separate conversations so that a page grows toward the length of the longest recent Astra 6.3 readings which run near ten thousand words each. Inside each conversation every person can carry a little inner evil genius which is the second-guessing voice (pictured if the writer likes as the little red figure on a person's shoulder from old cartoons) that whispers what if they laugh or what if I say it wrong or what if he leaves or what if I'm scared or what if I don't like what I hear because these doubts live inside nearly every real conversation and a reader who watches a character hear the doubt and answer it learns how to answer the same voice in his own head. The inner evil genius speaks in italics inside the conversation and is labeled as that person's inner evil genius and the person answers it in thought or in speech with a concrete reason or plan so that the doubt is heard and never mocked. A Christ-like character who answers violence with words alone also has an inner evil genius because he cannot predict the future and he refuses to stop violence with violence which leaves him with words alone and if he does not find the right words violence might still happen so his doubts are about whether his words will be enough and his answer is to keep speaking with love and to name a concrete plan such as calling 911 when a person's body is in danger or bringing other people close. The why is that a character with no doubts reads like a statue and a reader cannot learn from a statue how to speak through fear since the fear is the part every reader shares. The or else is a page whose people never doubt which leaves a reader alone with his own doubts the next time he tries to speak and the or else is never violence or hunger or homelessness for anyone because skipping this rule costs a thinner page and nothing more.
 57. **Let conversations carry the page and keep commentary short:** from the forty-third batch of mega deep dives onward the author asked for fewer paragraphs of commentary and more deep conversations between characters where each person's motive or inner monologue is written plainly in italics right before or right after the words the person says aloud. So a page now holds a short passage introduction and then a section called under every spoken line where each masked sentence from the passage is followed by what the speaker's heart was holding and then six to nine separate conversations (a replay of the book's own scene with every inner voice and invented scenes before and after it and a rehearsal of a gentler route and a conversation between an evil genius and a speaker and a crossover with a character from another library book and a text exchange on a phone screen) with a few plain sentences of setting between lines and a one-paragraph account of what the scene cost the people in it down to their bodies. The why is that the author learns most by watching the gap between what a person says and what that person's heart is holding and long phrase-by-phrase commentary buries that gap under explanation. The or else is a page the author skims past without finding the conversations he came for and the or else is never violence or hunger or homelessness for anyone because skipping this rule costs a less useful page and nothing more.
+58. **Use the masked line between two inner voices as the main technique:** from the forty-fourth batch of mega deep dives onward and until the author says otherwise almost every section of a page runs in four beats which are the speaker arguing with his own inner evil genius until he decides what to say and then a short masked line spoken aloud (such as oh yeah I'm cool) and then the listener's inner voice trying to decode what the masked line meant and then the speaker's inner voice worrying afterward whether the listener understood or misunderstood. The inner voices are full and specific and the spoken lines are short and ordinary because the contrast between them is the subject and the listener may guess wrong so that the reader watches a misreading form in real time. The why is that the author asked for this technique by name because watching a conflicted inner debate end in a two-word reply and then watching another mind puzzle over those two words shows how masked speech works between people. The or else is a page that explains feelings in commentary and loses the comedy and ache of the gap between thought and speech and the or else is never violence or hunger or homelessness for anyone because skipping this rule costs a less useful page and nothing more.
 
 ## How a run works:
 
@@ -2173,6 +2184,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Let me once in my life feel how much I have been to blame](pride-and-prejudice-let-me-once-in-my-life-feel-how-much-i-have-been-to-blame.md): a mega deep dive told through masked lines and inner voices on Pride and Prejudice chapter 48 where Mr. Bennet returns from searching London for Lydia and admits his blame to Elizabeth and then turns the apology into jokes that leave Kitty in tears.
+- [It is I who ask your forgiveness](les-miserables-it-is-i-who-ask-your-forgiveness.md): a mega deep dive told through masked lines and inner voices on Les Misérables volume 5 book 9 where Marius learns Valjean carried him through the sewer and rushes with Cosette to the dying old man who keeps asking his pardon and answers every plea with I am very well.
+- [You are thinking what is not true](middlemarch-you-are-thinking-what-is-not-true.md): a mega deep dive told through masked lines and inner voices on Middlemarch chapter 81 where Dorothea returns to help the Lydgates after seeing Will hold Rosamond's hands and Rosamond confesses that Will loves Dorothea alone and that the blame is entirely hers.
+- [Save a little room for me](the-mayor-of-casterbridge-save-a-little-room-for-me.md): a mega deep dive told through masked lines and inner voices on The Mayor of Casterbridge chapters 44 and 45 where Henchard walks back for Elizabeth-Jane's wedding with a caged goldfinch and begs for a little room in her heart and she says she could have loved him always and he leaves without explaining.
+- [I do receive your offer'd love like love](hamlet-i-do-receive-your-offerd-love-like-love.md): a mega deep dive told through masked lines and inner voices on Hamlet act 5 scene 2 where Hamlet asks Laertes's pardon and blames his madness and Laertes says he receives the offered love like love with a poisoned blade waiting on the rack.
 - [Quite happy mamma](daniel-deronda-quite-happy-mamma.md): a mega deep dive told mostly through conversations on Daniel Deronda chapter 35 where Grandcourt orders his bride to wear the diamonds his former partner sent with a curse and fastens them on her himself and Gwendolen tells her mother oh yes mamma quite happy.
 - [I must be where they can see me](the-portrait-of-a-lady-i-must-be-where-they-can-see-me.md): a mega deep dive told mostly through conversations on The Portrait of a Lady chapter 48 where Isabel hosts a party with a fixed smile and Caspar Goodwood asks what she has really made of her life and she raises her fan until it hides everything but her eyes.
 - [Nothing whatever](washington-square-nothing-whatever.md): a mega deep dive told mostly through conversations on Washington Square chapter 30 where Catherine Sloper whose suitor has walked out listens to her father's poodle story at dinner so he will not see her pain and tells her aunt nothing whatever while writing her lover that he is killing her.
@@ -2906,6 +2922,19 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, forty-fourth batch on apology and forgiveness told through masked lines and the inner voices around them drawn only from books already in the source texts folder: a prince asking pardon of the man he wronged while that man holds a poisoned blade and an old man begging his stepdaughter for a little room in her heart and a rival confessing the truth that frees another woman and a young husband on his knees before a dying man he shut out and a father who admits his blame and turns it into jokes within a minute:
+
+- **An apology can carry its own mask inside it:** Hamlet said I have done you wrong and then said it was his madness and not Hamlet which means Laertes heard a real sorry and an excuse at the same time and could choose which one to believe.
+- **Receiving an apology can be a mask too:** Laertes said he received Hamlet's offered love like love and would not wrong it while the poisoned foil waited on the rack which means the most dangerous answer to sorry is a warm one that hides a plan.
+- **A request can stand in for a sorry and fail:** Henchard asked Elizabeth-Jane to save a little room for him without ever saying I lied to your father because I could not bear to lose you which means a person who asks for love without naming the harm leaves the hurt one nothing to forgive.
+- **How can I is not the same as I won't:** Elizabeth-Jane said how can I love as I once did and Henchard heard a closed door which means a wounded person's question can be heard as a verdict when it was an open question.
+- **A confession can be an apology without the word sorry:** Rosamond said the blame of what happened is entirely mine and freed Dorothea from a false belief which means telling the truth that clears another person can be the fullest apology a person knows how to give.
+- **Another person's unmasked pain can unlock a confession:** Dorothea said I am weak with her face gone deathly pale and that sentence moved Rosamond to tell the truth which means the most powerful thing a helper can do is let her own suffering show.
+- **A dying person may mask to protect the people asking forgiveness:** Valjean answered Cosette's are you ill with I am very well and then I am going to die presently which means a person can give his loved ones one breath of peace before the truth.
+- **Being asked for pardon by the person you wronged is its own kind of shame:** Valjean asked Marius's pardon again and again until Marius burst out that it was he who must ask on his knees which means an injured person's gentleness can be the thing that finally breaks the injurer open.
+- **Feeling blame for one breath is not the same as changing:** Mr. Bennet said let me once in my life feel how much I have been to blame and then said it would pass away soon enough which means an apology that the speaker himself predicts will fade has already begun to fade.
+- **The single moment that stood out most in this batch:** Laertes's inner voice in the gap between his two sentences where he says I am satisfied in nature and then I do receive your offered love like love while his hand knows where the poisoned blade is and that gap holds the whole batch because it shows the four beats at their most deadly which means a heart that is satisfied and a mouth that says the right warm words can be attached to a hand that has already chosen harm and the surest way to close that gap is to say the plan out loud before the first pass.
 
 ## Mega deep dives, forty-third batch on masked speech with every character carrying a little inner evil genius drawn only from books already in the source texts folder: a young mother overruled by her physician husband at night and an orphan defending her walk to the post office at a dinner party and an heiress hiding her grief from her father over a story about a poodle and a wife hiding her marriage behind a fan and a bride telling her mother she is quite happy with a cursed necklace at her ears:
 
@@ -46207,6 +46236,444 @@ Source: Hamlet by William Shakespeare act 5 scene 2 from Project Gutenberg ebook
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/hamlet-i-do-receive-your-offerd-love-like-love.md
+
+# I do receive your offer'd love like love
+
+**Emotional energy:** Torchlit and courtly and poisoned because a prince who killed a young man's father and drove his sister to her death stands in a crowded hall and asks his pardon and blames his own madness while the young man takes his hand and says he receives the offered love like love and will not wrong it with a sharpened poisoned blade waiting on the rack behind him.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to apology and forgiveness which means the moment one person finally says sorry and the other person decides what to do with the sorry. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short masked line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the apology Hamlet chose to make and the flicker of conscience in Laertes and names plainly the poisoned blade and the poisoned cup and the king who arranged both and cheers none of the killing that follows.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine. Other moments from the same play are read in the Opus 5.5 pages whose file names begin with hamlet.
+
+1. [The passage](#the-passage)
+2. [It is no matter](#it-is-no-matter)
+3. [Give me your pardon sir](#give-me-your-pardon-sir)
+4. [I do receive your offer'd love like love](#i-do-receive-your-offerd-love-like-love-1)
+5. [You mock me sir](#you-mock-me-sir)
+6. [This is too heavy let me see another](#this-is-too-heavy-let-me-see-another)
+7. [The king and queen on the dais](#the-king-and-queen-on-the-dais)
+8. [A rehearsal at the rack](#a-rehearsal-at-the-rack)
+9. [The gallery where the courtiers lay bets](#the-gallery-where-the-courtiers-lay-bets)
+10. [An island shore with Prospero](#an-island-shore-with-prospero)
+11. [The same hall on a phone screen](#the-same-hall-on-a-phone-screen)
+12. [What the masks cost](#what-the-masks-cost)
+13. [A blunted foil on the rack](#a-blunted-foil-on-the-rack)
+
+---
+
+## The passage:
+
+**William Shakespeare · *Hamlet* · Act V Scene II · A hall in the castle of Elsinore**
+
+Prince Hamlet learned from his father's ghost that his uncle Claudius murdered his father and married his mother Queen Gertrude and took the crown. Hamlet pretended to be mad while he decided what to do and in a rage he stabbed through a curtain and killed the old counselor Polonius thinking he was the king. Polonius's daughter Ophelia whom Hamlet had once courted lost her mind with grief and drowned. Polonius's son Laertes returned from France wanting revenge and Claudius persuaded him to fight Hamlet in a friendly fencing match where Laertes would use a sharpened blade dipped in deadly poison and Claudius would keep a poisoned cup of wine ready in case the blade missed. Hamlet's friend Horatio is with him as the court gathers.
+
+[Read lines 6291–6386 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/hamlet.txt#L6291-L6386) · [Project Gutenberg 1524](https://www.gutenberg.org/ebooks/1524)
+
+> I do not think so. Since he went into France, I have been in continual
+> practice. I shall win at the odds. But thou wouldst not think how ill
+> all’s here about my heart: but it is no matter.
+>
+> HORATIO.
+> Nay, good my lord.
+>
+> HAMLET.
+> It is but foolery; but it is such a kind of gain-giving as would
+> perhaps trouble a woman.
+>
+> HORATIO.
+> If your mind dislike anything, obey it. I will forestall their repair
+> hither, and say you are not fit.
+>
+> HAMLET.
+> Not a whit, we defy augury. There’s a special providence in the fall of
+> a sparrow. If it be now, ’tis not to come; if it be not to come, it
+> will be now; if it be not now, yet it will come. The readiness is all.
+> Since no man has aught of what he leaves, what is’t to leave betimes?
+>
+> Enter King, Queen, Laertes, Lords, Osric and Attendants with foils &c.
+>
+> KING.
+> Come, Hamlet, come, and take this hand from me.
+>
+> [_The King puts Laertes’s hand into Hamlet’s._]
+>
+> HAMLET.
+> Give me your pardon, sir. I have done you wrong;
+> But pardon’t as you are a gentleman.
+> This presence knows, and you must needs have heard,
+> How I am punish’d with sore distraction.
+> What I have done
+> That might your nature, honour, and exception
+> Roughly awake, I here proclaim was madness.
+> Was’t Hamlet wrong’d Laertes? Never Hamlet.
+> If Hamlet from himself be ta’en away,
+> And when he’s not himself does wrong Laertes,
+> Then Hamlet does it not, Hamlet denies it.
+> Who does it, then? His madness. If’t be so,
+> Hamlet is of the faction that is wrong’d;
+> His madness is poor Hamlet’s enemy.
+> Sir, in this audience,
+> Let my disclaiming from a purpos’d evil
+> Free me so far in your most generous thoughts
+> That I have shot my arrow o’er the house
+> And hurt my brother.
+>
+> LAERTES.
+> I am satisfied in nature,
+> Whose motive in this case should stir me most
+> To my revenge. But in my terms of honour
+> I stand aloof, and will no reconcilement
+> Till by some elder masters of known honour
+> I have a voice and precedent of peace
+> To keep my name ungor’d. But till that time
+> I do receive your offer’d love like love,
+> And will not wrong it.
+>
+> HAMLET.
+> I embrace it freely,
+> And will this brother’s wager frankly play.—
+> Give us the foils; come on.
+>
+> LAERTES.
+> Come, one for me.
+>
+> HAMLET.
+> I’ll be your foil, Laertes; in mine ignorance
+> Your skill shall like a star i’ th’ darkest night,
+> Stick fiery off indeed.
+>
+> LAERTES.
+> You mock me, sir.
+>
+> HAMLET.
+> No, by this hand.
+>
+> KING.
+> Give them the foils, young Osric. Cousin Hamlet,
+> You know the wager?
+>
+> HAMLET.
+> Very well, my lord.
+> Your Grace has laid the odds o’ the weaker side.
+>
+> KING.
+> I do not fear it. I have seen you both;
+> But since he is better’d, we have therefore odds.
+>
+> LAERTES.
+> This is too heavy. Let me see another.
+>
+> HAMLET.
+> This likes me well. These foils have all a length?
+
+### It is no matter:
+
+*The book's moment before the court enters with each person's inner voices around the masked line*
+
+Hamlet and Horatio stand alone in the hall waiting for the king.
+
+*Hamlet's inner evil genius: Something is wrong. Your heart is heavy as lead. What if this match is a trap? What if Claudius means to kill you here in front of everyone? Tell Horatio. Tell him you're afraid.*
+
+*Hamlet answers in his head: If I tell him I'm afraid he'll call it off and I'll look a coward before Laertes whose father I killed. I'll tell him a little. Then I'll laugh it away.*
+
+**Hamlet:** "But thou wouldst not think how ill all's here about my heart. But it is no matter."
+
+*Horatio decodes in his head: How ill all's here about my heart. He never says that. He jokes about graves and skulls but never about his own heart. And then it is no matter. That is the part that matters. He's frightened and he's asking me to let him pretend he isn't.*
+
+*Hamlet worries afterward: Did he hear it? I hope he heard it. I hope he didn't hear it. If he heard it he'll try to stop me.*
+
+**Horatio:** "Nay good my lord. If your mind dislike anything obey it. I will forestall their repair hither and say you are not fit."
+
+*Hamlet's inner evil genius: Take the offer. Let Horatio say you're ill. Live one more day.*
+
+*Hamlet answers in his head: If it is my death it will find me tomorrow or the next day. A sparrow doesn't fall without being seen. I'll be ready.*
+
+**Hamlet:** "Not a whit. We defy augury. The readiness is all."
+
+*Horatio decodes in his head: The readiness is all. He's not talking about fencing. He's talking about dying. And he's telling me not to stop him.*
+
+*Hamlet worries afterward: Now he looks at me like a man at a graveside. I said too much.*
+
+### Give me your pardon sir:
+
+*The book's apology with each person's inner voices around the masked lines*
+
+The court enters with trumpets and Claudius places Laertes's hand in Hamlet's.
+
+*Hamlet's inner evil genius: Look at him. You killed his father. You drove his sister into the river. What can you possibly say? Say you were mad. Everyone thinks you were mad anyway. Blame the madness and you won't have to say I killed your father with my own hands.*
+
+*Hamlet answers in his head: I owe him the word sorry before anything else. I'll start there. Then I'll give him the excuse because I don't know how to stand in front of him without it.*
+
+**Hamlet:** "Give me your pardon sir. I have done you wrong."
+
+*Laertes decodes in his head: I have done you wrong. He said it plainly. In front of the whole court. My father would have wanted this. My father would have wanted me to take his hand and walk out of this hall alive. And the blade is waiting on the rack.*
+
+*Hamlet worries afterward: He didn't move. His hand is cold. Did he hear I have done you wrong or did he hear the prince who killed his father asking him to make it easy?*
+
+*Hamlet's inner evil genius: Now the excuse. Give it to him. Madness. It was the madness.*
+
+*Hamlet answers in his head: Half the madness was a mask I put on. He doesn't know that. I'll give him the mask because I can't give him my father's ghost.*
+
+**Hamlet:** "What I have done that might your nature honour and exception roughly awake I here proclaim was madness. Was't Hamlet wronged Laertes? Never Hamlet."
+
+*Laertes decodes in his head: Never Hamlet. So it was his madness that killed my father and not him. A madman can't be blamed. How convenient. And yet he looks at me as if he means it. As if he truly doesn't know which part of him did it.*
+
+*Hamlet worries afterward: That sounded like I was hiding. It was hiding. I hope he hears the first sentence louder than this one.*
+
+**Hamlet:** "Let my disclaiming from a purposed evil free me so far in your most generous thoughts that I have shot my arrow o'er the house and hurt my brother."
+
+*Laertes decodes in his head: Hurt my brother. He called me brother. Ophelia would have made him my brother if she had lived. Does he know what he just said?*
+
+*Hamlet worries afterward: I called him brother. I meant it. I wonder if he heard Ophelia in that word. I wonder if it hurt.*
+
+### I do receive your offer'd love like love:
+
+*The book's answer from Laertes with each person's inner voices around the masked lines*
+
+*Laertes's inner evil genius: Take his hand. Say something gracious. The king is watching. The blade is sharp and the poison is on it. One scratch and he's dead. Don't let your face show anything.*
+
+*Laertes answers in his head: My heart is satisfied. My heart would let him go. It's my honor that won't. I'll say both. I'll say my nature is satisfied and my honor stands aloof. Let it be the truth and a lie at the same time.*
+
+**Laertes:** "I am satisfied in nature whose motive in this case should stir me most to my revenge. But in my terms of honour I stand aloof and will no reconcilement till by some elder masters of known honour I have a voice and precedent of peace to keep my name ungored."
+
+*Hamlet decodes in his head: Satisfied in nature. Good. Aloof in honor. Fair enough. He's a Frenchman now. He wants the right gentlemen to bless it. That's proper enough.*
+
+*Laertes worries afterward: He believed me. He believed me so easily. How can a man who killed my father trust me like that?*
+
+*Laertes's inner evil genius: Now say the rest. Make it warm. Let him walk to the foils smiling.*
+
+*Laertes answers in his head: Say I receive his love. Then say I won't wrong it. God forgive me.*
+
+**Laertes:** "But till that time I do receive your offered love like love and will not wrong it."
+
+*Hamlet decodes in his head: He receives it. He says he won't wrong it. Then the quarrel is over and the match can start.*
+
+*Laertes worries afterward: Will not wrong it. I said will not wrong it with a poisoned blade on the rack. If he lives to remember that sentence he'll know I lied. He won't live to remember it.*
+
+**Hamlet:** "I embrace it freely and will this brother's wager frankly play."
+
+*Laertes decodes in his head: Brother again. Freely. Frankly. Every word he says is open and every word I say is a trap. I can't look at him.*
+
+*Hamlet worries afterward: He won't meet my eyes. Perhaps it's too soon. Perhaps he needs the elder masters after all.*
+
+### You mock me sir:
+
+*The book's next exchange with each person's inner voices around the masked lines*
+
+*Hamlet's inner evil genius: Lighten it. Make a joke. Flatter him. Say he's the better swordsman.*
+
+*Hamlet answers in his head: He is the better swordsman. I'll say so with a joke so he can laugh.*
+
+**Hamlet:** "I'll be your foil Laertes. In mine ignorance your skill shall like a star i' th' darkest night stick fiery off indeed."
+
+*Laertes decodes in his head: Foil. A blade and a setting for a jewel. He's playing with words while my father is in the ground. Is he laughing at me?*
+
+*Hamlet worries afterward: Did that land wrong? I meant it kindly.*
+
+**Laertes:** "You mock me sir."
+
+*Hamlet decodes in his head: He thinks I'm mocking him. I wasn't. Swear it.*
+
+*Laertes worries afterward: Why did I say that? If he swears he isn't mocking me I'll have to believe him. I don't want to believe him.*
+
+**Hamlet:** "No by this hand."
+
+*Laertes decodes in his head: By this hand. The hand I'm about to cut. He swears on it.*
+
+*Hamlet worries afterward: He looks as if I struck him. I'll stop joking.*
+
+### This is too heavy let me see another:
+
+*The book's choosing of the foils with each person's inner voices around the masked lines*
+
+Osric brings the foils. Claudius speaks of the wager.
+
+*Laertes's inner evil genius: Find it. The sharp one. The one with no button on the point. Don't hesitate or Osric will notice.*
+
+*Laertes answers in his head: I'll pick one up and put it down. Then take the right one. Like a fussy fencer.*
+
+**Laertes:** "This is too heavy. Let me see another."
+
+*Hamlet decodes in his head: He's particular about his blade. Of course. He's trained in Paris.*
+
+*Laertes worries afterward: Did the king see my hand shake? Did Osric see the point?*
+
+*Hamlet's inner evil genius: Check your own. Check his. These foils have no buttons on some of them. Look.*
+
+*Hamlet answers in his head: I won't insult him by checking. He received my love like love.*
+
+**Hamlet:** "This likes me well. These foils have all a length?"
+
+*Laertes decodes in his head: All a length. He's asking about length and not about points. He has no idea. He trusts me.*
+
+*Hamlet worries afterward: Nothing. I'm worried about nothing. The readiness is all.*
+
+### The king and queen on the dais:
+
+*An invented scene on the royal dais as the match begins with each person's inner voices around the masked lines*
+
+Gertrude sits beside Claudius with the jeweled cup on the table between them.
+
+*Claudius's inner evil genius: Smile. Look fond. You put their hands together. You're the peacemaker. If anything goes wrong the cup is there.*
+
+*Claudius answers in his head: A king who reconciles two young men in public is a king nobody suspects.*
+
+**Claudius:** To Gertrude. "A fair beginning."
+
+*Gertrude decodes in her head: A fair beginning. He says it as if he arranged a wedding. Why does he keep glancing at Laertes's blade?*
+
+*Claudius worries afterward: She looked at the blade. Did she look at the blade?*
+
+*Gertrude's inner evil genius: Say nothing. Hamlet's apologized. Let it be. Don't stir anything up.*
+
+*Gertrude answers in her head: My son is pale. He said sorry with his whole face. I'll drink to him when he wins a hit.*
+
+**Gertrude:** "He's fat and scant of breath. I'll give him my napkin."
+
+*Claudius decodes in his head: She's fussing over him. Good. She sees nothing.*
+
+*Gertrude worries afterward: Did that sound like a mother mocking her son? I meant it lovingly. He's sweating like a little boy.*
+
+### A rehearsal at the rack:
+
+*An invented rehearsal of the moment after Laertes says he will not wrong Hamlet's love*
+
+Laertes stands at the rack of foils with his hand on the poisoned blade.
+
+*Laertes's inner evil genius: Pick it up. Your father. Your sister. Pick it up and finish it.*
+
+*Laertes answers in his head: He said I have done you wrong. He called me brother. My father would never have wanted me to murder a man who apologized in front of the whole court.*
+
+In this invented rehearsal he takes his hand off the blade and turns.
+
+**Laertes:** Loud enough for the hall. "My lord Hamlet. Before the first pass I must tell you this foil has no button and its point is poisoned. And the cup on the king's table is poisoned too. I agreed to it. I am ashamed."
+
+*Hamlet decodes in his head: He agreed to kill me. And then he told me. Which of those is Laertes?*
+
+*Laertes worries afterward: The king will have me killed before I reach the door.*
+
+*Claudius's inner evil genius: Call the guard. Seize him. Say he's mad with grief.*
+
+*Claudius answers in his head: Everyone heard. Every lord in Denmark heard.*
+
+**Hamlet:** "Then you've just forgiven me more than I asked for. Horatio. Take the cup from the king's table and hold it where everyone can see."
+
+*Laertes decodes in his head: He didn't reach for a sword. He reached for the cup.*
+
+*Hamlet worries afterward: I hope he understands I'm not going to kill him for this. I'm done killing.*
+
+The rehearsal ends with a poisoned cup set on the floor of the hall in front of the whole court and two young men who each lost a father standing side by side with no blades in their hands.
+
+### The gallery where the courtiers lay bets:
+
+*An invented conversation in the gallery above the hall where two courtiers place wagers and a third answers with each person's inner voices around the masked lines*
+
+**The evil genius:** A young courtier with a purse of gold. "Six Barbary horses on the table! Laertes will run him through. Hamlet killed his father behind a curtain like a rat. He deserves a few holes. I've got ten crowns that Laertes draws blood in the first three passes. Who'll take it?"
+
+*The evil genius's inner evil genius: What if the prince actually dies down there? What if it's not a game?*
+
+*The evil genius answers in his head: It's a match with blunted foils. Nobody dies at a match.*
+
+*The speaker's inner evil genius: You're an old steward. These young lords will laugh at you. You can't stop the betting. Words won't stop a match. What if they report you to the king for sympathizing with the prince?*
+
+*The speaker answers in his head: Words are what I'll use. If they bet anyway one of them will remember an old man asked them to stop.*
+
+**The speaker:** An old steward who served Hamlet's father. "Holes is a word for a man's body opened. Like a rat means killed without a trial. And who'll take it means making a young man's grief into a bet."
+
+*The evil genius decodes in his head: The old man's lecturing. He's sentimental about the old king. Ignore him.*
+
+*The speaker worries afterward: He's smirking. He didn't hear me. Or he heard me and doesn't want to.*
+
+**The evil genius:** "You're a wise old man. You know Laertes has the better arm."
+
+**The speaker:** "Thank you for calling me wise and a wise man can see that the prince just asked for pardon in front of the whole court and Laertes said he received it like love. Here's what I'd do. Put the purse away. Watch Laertes's face instead of his blade. If you see something wrong shout it from this gallery because nobody else will."
+
+*The evil genius decodes in his head: Watch his face. Why would I watch his face? What's wrong with his face?*
+
+*The speaker worries afterward: I hope he looks. I hope I'm wrong about what I saw at the rack.*
+
+**The evil genius:** After a long pause and quieter. "My father was killed in a duel in Wittenberg when I was twelve. Nobody apologized. The man who did it danced at court the next winter. I suppose I wanted someone to pay."
+
+**The speaker:** "A father killed in a duel and a man dancing at court the next winter and nobody apologizing sounds so lonely and I'm sorry. You've kept your father's memory sharp all these years and you speak up loudly in a crowded hall and those are real gifts. You could stand beside me at this rail and tell me about him while the match goes on because I'd rather hear about a good man than a wager."
+
+### An island shore with Prospero:
+
+*An invented crossover where Prospero from The Tempest finds Laertes in a corridor before the match*
+
+Prospero is a deposed duke from another play in this library who was cast adrift with his little daughter by his own brother and who years later held that brother and the king who helped him entirely in his power on an island and chose to forgive them saying the rarer action is in virtue than in vengeance.
+
+*Prospero's inner evil genius: He's a stranger's son in a stranger's castle. He won't listen. He has a blade in his belt and grief in his eyes. Leave him.*
+
+*Prospero answers in his head: I had my enemies weeping at my feet and I chose to set them free. He should hear that a man can choose that.*
+
+**Prospero:** "You'll fight the prince this afternoon."
+
+*Laertes's inner evil genius: Lie. Say it's a friendly match. Say nothing about the poison.*
+
+*Laertes answers in his head: Say the true part. The part about my father.*
+
+**Laertes:** "He killed my father."
+
+*Prospero decodes in his head: He killed my father. Not he wronged me. Not I want justice. He's a son first. He hasn't made up his mind.*
+
+*Laertes worries afterward: Why did I tell a stranger that?*
+
+**Prospero:** "My brother stole my dukedom and set me and my baby girl adrift in a rotten boat to die. Twelve years later I had him in my hand. I could have drowned him. I forgave him instead."
+
+*Laertes's inner evil genius: He's soft. His brother didn't kill his father.*
+
+*Laertes answers in his head: His brother tried to kill him and his little girl. And he forgave him.*
+
+**Laertes:** "Why?"
+
+**Prospero:** "Because the rarer action is in virtue than in vengeance. Because drowning my brother wouldn't have given me back twelve years. And because my daughter was watching. Who's watching you this afternoon?"
+
+*Laertes decodes in his head: Who's watching. Ophelia would be watching. If she were alive. She'd be at the rail with flowers in her hair.*
+
+*Prospero worries afterward: I hope that wasn't cruel. I hope he heard his sister and not my sermon.*
+
+### The same hall on a phone screen:
+
+The hall has a modern twin in a young man whose former friend caused the accident that killed his father and sent his sister into a grief she did not survive and who has agreed to meet that friend at a charity boxing match where a powerful relative has secretly arranged for the gloves to be tampered with. Before the match the friend walks up in front of the crowd and says I'm sorry I did you wrong and the young man shakes his hand and says it's all good man.
+
+*An invented text exchange the night before the match*
+
+*The friend's inner evil genius: Don't text him. He'll screenshot it. He'll post it. He'll say you apologized for the cameras.*
+
+*The friend answers in his head: I'll say it now in private so he knows tomorrow isn't for the cameras.*
+
+**The friend texts him:** I'm sorry. for your dad. for your sister. I know sorry doesn't fix it. I'll say it again tomorrow in front of everyone but I wanted you to have it first.
+
+*The young man decodes in his head: Sorry. In private. Before the cameras. So he means it. Or he wants me to think he means it. And the gloves are already done.*
+
+*The friend worries afterward: Two blue checks and no answer. He read it and he hates me.*
+
+*The young man's inner evil genius: Say nothing. Or say something short. Let him walk into it.*
+
+*The young man answers in his head: If I say something short he'll feel better and I'll feel worse.*
+
+**The young man replies:** it's all good.
+
+*The friend decodes in his head: It's all good. Three words. He forgave me. Or he wants me to stop texting. Or he's being polite. I'll take the three words.*
+
+*The young man worries afterward: It's all good. That's the worst lie I've ever told. I have to call my uncle tonight and tell him to stop it.*
+
+### What the masks cost:
+
+Hamlet's apology was the one moment in the play where he tried to make peace with a person he had harmed and he masked half of it with the madness that he had partly performed which means Laertes heard both a real sorry and an excuse and could choose which to believe. Laertes masked his murder plan behind I do receive your offered love like love which means a man who apologized trusted the hand that was about to cut him. The play shows where the masks lead because Laertes wounds Hamlet with the poisoned blade and in the scuffle they exchange blades and Hamlet wounds Laertes with it and Gertrude drinks the poisoned cup and dies and Laertes dying confesses that the king is to blame and asks Hamlet to exchange forgiveness with him and Hamlet kills Claudius and dies in Horatio's arms and the library cheers none of that killing. The library gives Claudius no benefit of the doubt because he held the crown and the guards and arranged two poisonings at a ceremony he called a reconciliation. The pro-human answer is a hall where an apology is spoken without a mask and received without a blade and where the young man who has the poisoned foil speaks the truth before the first pass.
+
+### A blunted foil on the rack:
+
+Long after that afternoon the hall at Elsinore is swept and quiet. I picture a rack of fencing foils in a dim corner with every point capped with a leather button except one empty hook where the sharpened blade once hung and a smear of dried dark residue on the wood beneath it.
+
+Source: Hamlet by William Shakespeare (about 1600) act 5 scene 2 from Project Gutenberg ebook 1524 at https://www.gutenberg.org/ebooks/1524 with a local copy in [the source texts folder](../source-texts/hamlet.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/hamlet-i-have-lost-all-my-mirth.md
 
 # I have lost all my mirth
@@ -65299,6 +65766,601 @@ Source: Les Misérables by Victor Hugo (1862) in Isabel F. Hapgood's translation
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-it-is-i-who-ask-your-forgiveness.md
+
+# It is I who ask your forgiveness
+
+**Emotional energy:** Candlelit and cold-handed and overflowing because a young husband who froze an old ex-convict out of his home learns that the old man carried him unconscious through the sewers of Paris and rushes with his wife to the shabby room where the old man is dying alone and the old man keeps thanking him and asking his pardon while the young man bursts out that the old man is an angel and begs his forgiveness on his knees and the old man answers every plea with I am very well and a smile that holds back one tear.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to apology and forgiveness which means the moment one person finally says sorry and the other person decides what to do with the sorry. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short masked line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Marius's apology and Cosette's love and Valjean's lifelong gentleness and names plainly the exclusion that left an old man alone in a cold room while his daughter lived in comfort across the city.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Victor Hugo's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with les-miserables.
+
+1. [The passage](#the-passage)
+2. [Was not I an idiot](#was-not-i-an-idiot)
+3. [What a naughty father](#what-a-naughty-father)
+4. [He asks my forgiveness](#he-asks-my-forgiveness)
+5. [I told the truth](#i-told-the-truth)
+6. [To-morrow I shall not be here](#to-morrow-i-shall-not-be-here)
+7. [It is a pity](#it-is-a-pity)
+8. [I am very well only](#i-am-very-well-only)
+9. [It is I who ask your forgiveness](#it-is-i-who-ask-your-forgiveness-1)
+10. [Marius's study the week before](#mariuss-study-the-week-before)
+11. [A rehearsal at the study door](#a-rehearsal-at-the-study-door)
+12. [The porter's lodge](#the-porters-lodge)
+13. [A cold room with Silas Marner](#a-cold-room-with-silas-marner)
+14. [The same room on a phone screen](#the-same-room-on-a-phone-screen)
+15. [What the masks cost](#what-the-masks-cost)
+16. [Two silver candlesticks](#two-silver-candlesticks)
+
+---
+
+## The passage:
+
+**Victor Hugo · *Les Misérables* · Volume V Book Ninth Chapter V · Jean Valjean's room in the Rue de l'Homme Armé in Paris**
+
+Jean Valjean is a former convict who served nineteen years in the galleys for stealing bread and was transformed by a bishop's mercy and who rescued a little orphan named Cosette from cruel innkeepers and raised her as his own daughter. When Cosette grew up she fell in love with a young lawyer named Marius and during the street fighting of 1832 Valjean carried the wounded unconscious Marius through the sewers of Paris to safety without telling anyone. After Marius and Cosette married Valjean told Marius that he was an escaped convict and Marius horrified slowly made it clear that Valjean was not welcome and Valjean stopped visiting and began to waste away in his rented room. Just now Marius learned by accident that the man who carried him through the sewer was Valjean and he and Cosette have rushed to the old man's room.
+
+[Read lines 72273–72499 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/les-miserables.txt#L72273-L72499) · [Project Gutenberg 135](https://www.gutenberg.org/ebooks/135)
+
+> Cosette tore off her shawl and tossed her hat on the bed.
+>
+> “It embarrasses me,” said she.
+>
+> And, seating herself on the old man’s knees, she put aside his white
+> locks with an adorable movement, and kissed his brow.
+>
+> Jean Valjean, bewildered, let her have her own way.
+>
+> Cosette, who only understood in a very confused manner, redoubled her
+> caresses, as though she desired to pay Marius’ debt.
+>
+> Jean Valjean stammered:
+>
+> “How stupid people are! I thought that I should never see her again.
+> Imagine, Monsieur Pontmercy, at the very moment when you entered, I was
+> saying to myself: ‘All is over. Here is her little gown, I am a
+> miserable man, I shall never see Cosette again,’ and I was saying that
+> at the very moment when you were mounting the stairs. Was not I an
+> idiot? Just see how idiotic one can be! One reckons without the good
+> God. The good God says:
+>
+> “‘You fancy that you are about to be abandoned, stupid! No. No, things
+> will not go so. Come, there is a good man yonder who is in need of an
+> angel.’ And the angel comes, and one sees one’s Cosette again! and one
+> sees one’s little Cosette once more! Ah! I was very unhappy.”
+>
+> For a moment he could not speak, then he went on:
+>
+> “I really needed to see Cosette a little bit now and then. A heart
+> needs a bone to gnaw. But I was perfectly conscious that I was in the
+> way. I gave myself reasons: ‘They do not want you, keep in your own
+> course, one has not the right to cling eternally.’ Ah! God be praised,
+> I see her once more! Dost thou know, Cosette, thy husband is very
+> handsome? Ah! what a pretty embroidered collar thou hast on, luckily. I
+> am fond of that pattern. It was thy husband who chose it, was it not?
+> And then, thou shouldst have some cashmere shawls. Let me call her
+> thou, Monsieur Pontmercy. It will not be for long.”
+>
+> And Cosette began again:
+>
+> “How wicked of you to have left us like that! Where did you go? Why
+> have you stayed away so long? Formerly your journeys only lasted three
+> or four days. I sent Nicolette, the answer always was: ‘He is absent.’
+> How long have you been back? Why did you not let us know? Do you know
+> that you are very much changed? Ah! what a naughty father! he has been
+> ill, and we have not known it! Stay, Marius, feel how cold his hand
+> is!”
+>
+> “So you are here! Monsieur Pontmercy, you pardon me!” repeated Jean
+> Valjean.
+>
+> At that word which Jean Valjean had just uttered once more, all that
+> was swelling Marius’ heart found vent.
+>
+> He burst forth:
+>
+> “Cosette, do you hear? he has come to that! he asks my forgiveness! And
+> do you know what he has done for me, Cosette? He has saved my life. He
+> has done more—he has given you to me. And after having saved me, and
+> after having given you to me, Cosette, what has he done with himself?
+> He has sacrificed himself. Behold the man. And he says to me the
+> ingrate, to me the forgetful, to me the pitiless, to me the guilty one:
+> Thanks! Cosette, my whole life passed at the feet of this man would be
+> too little. That barricade, that sewer, that furnace, that
+> cesspool,—all that he traversed for me, for thee, Cosette! He carried
+> me away through all the deaths which he put aside before me, and
+> accepted for himself. Every courage, every virtue, every heroism, every
+> sanctity he possesses! Cosette, that man is an angel!”
+>
+> “Hush! hush!” said Jean Valjean in a low voice. “Why tell all that?”
+>
+> “But you!” cried Marius with a wrath in which there was veneration,
+> “why did you not tell it to me? It is your own fault, too. You save
+> people’s lives, and you conceal it from them! You do more, under the
+> pretext of unmasking yourself, you calumniate yourself. It is
+> frightful.”
+>
+> “I told the truth,” replied Jean Valjean.
+>
+> “No,” retorted Marius, “the truth is the whole truth; and that you did
+> not tell. You were Monsieur Madeleine, why not have said so? You saved
+> Javert, why not have said so? I owed my life to you, why not have said
+> so?”
+>
+> “Because I thought as you do. I thought that you were in the right. It
+> was necessary that I should go away. If you had known about that
+> affair, of the sewer, you would have made me remain near you. I was
+> therefore forced to hold my peace. If I had spoken, it would have
+> caused embarrassment in every way.”
+>
+> “It would have embarrassed what? embarrassed whom?” retorted Marius.
+> “Do you think that you are going to stay here? We shall carry you off.
+> Ah! good heavens! when I reflect that it was by an accident that I have
+> learned all this. You form a part of ourselves. You are her father, and
+> mine. You shall not pass another day in this dreadful house. Do not
+> imagine that you will be here to-morrow.”
+>
+> “To-morrow,” said Jean Valjean, “I shall not be here, but I shall not
+> be with you.”
+>
+> “What do you mean?” replied Marius. “Ah! come now, we are not going to
+> permit any more journeys. You shall never leave us again. You belong to
+> us. We shall not loose our hold of you.”
+>
+> “This time it is for good,” added Cosette. “We have a carriage at the
+> door. I shall run away with you. If necessary, I shall employ force.”
+>
+> And she laughingly made a movement to lift the old man in her arms.
+>
+> “Your chamber still stands ready in our house,” she went on. “If you
+> only knew how pretty the garden is now! The azaleas are doing very well
+> there. The walks are sanded with river sand; there are tiny violet
+> shells. You shall eat my strawberries. I water them myself. And no more
+> ‘madame,’ no more ‘Monsieur Jean,’ we are living under a Republic,
+> everybody says _thou_, don’t they, Marius? The programme is changed. If
+> you only knew, father, I have had a sorrow, there was a robin redbreast
+> which had made her nest in a hole in the wall, and a horrible cat ate
+> her. My poor, pretty, little robin red-breast which used to put her
+> head out of her window and look at me! I cried over it. I should have
+> liked to kill the cat. But now nobody cries any more. Everybody laughs,
+> everybody is happy. You are going to come with us. How delighted
+> grandfather will be! You shall have your plot in the garden, you shall
+> cultivate it, and we shall see whether your strawberries are as fine as
+> mine. And, then, I shall do everything that you wish, and then, you
+> will obey me prettily.”
+>
+> Jean Valjean listened to her without hearing her. He heard the music of
+> her voice rather than the sense of her words; one of those large tears
+> which are the sombre pearls of the soul welled up slowly in his eyes.
+>
+> He murmured:
+>
+> “The proof that God is good is that she is here.”
+>
+> “Father!” said Cosette.
+>
+> Jean Valjean continued:
+>
+> “It is quite true that it would be charming for us to live together.
+> Their trees are full of birds. I would walk with Cosette. It is sweet
+> to be among living people who bid each other ‘good-day,’ who call to
+> each other in the garden. People see each other from early morning. We
+> should each cultivate our own little corner. She would make me eat her
+> strawberries. I would make her gather my roses. That would be charming.
+> Only . . .”
+>
+> He paused and said gently:
+>
+> “It is a pity.”
+>
+> The tear did not fall, it retreated, and Jean Valjean replaced it with
+> a smile.
+>
+> Cosette took both the old man’s hands in hers.
+>
+> “My God!” said she, “your hands are still colder than before. Are you
+> ill? Do you suffer?”
+>
+> “I? No,” replied Jean Valjean. “I am very well. Only . . .”
+>
+> He paused.
+>
+> “Only what?”
+>
+> “I am going to die presently.”
+>
+> Cosette and Marius shuddered.
+>
+> “To die!” exclaimed Marius.
+>
+> “Yes, but that is nothing,” said Jean Valjean.
+>
+> He took breath, smiled and resumed:
+>
+> “Cosette, thou wert talking to me, go on, so thy little robin
+> red-breast is dead? Speak, so that I may hear thy voice.”
+>
+> Marius gazed at the old man in amazement.
+>
+> Cosette uttered a heartrending cry.
+>
+> “Father! my father! you will live. You are going to live. I insist upon
+> your living, do you hear?”
+>
+> Jean Valjean raised his head towards her with adoration.
+>
+> “Oh! yes, forbid me to die. Who knows? Perhaps I shall obey. I was on
+> the verge of dying when you came. That stopped me, it seemed to me that
+> I was born again.”
+>
+> “You are full of strength and life,” cried Marius. “Do you imagine that
+> a person can die like this? You have had sorrow, you shall have no
+> more. It is I who ask your forgiveness, and on my knees! You are going
+> to live, and to live with us, and to live a long time. We take
+> possession of you once more. There are two of us here who will
+> henceforth have no other thought than your happiness.”
+>
+> “You see,” resumed Cosette, all bathed in tears, “that Marius says that
+> you shall not die.”
+>
+> Jean Valjean continued to smile.
+
+### Was not I an idiot:
+
+*The book's first moments after Cosette sits on his knee with each person's inner voices around the masked lines*
+
+Cosette tosses her hat on the bed and sits on the old man's knees and kisses his brow.
+
+*Valjean's inner evil genius: Don't tell them how much you suffered. Don't tell them you were holding her little gown when they knocked. They'll feel guilty. Make it a joke. Call yourself stupid.*
+
+*Valjean answers in his head: I'll tell them a little. Then I'll laugh at myself so they can laugh too.*
+
+**Valjean:** Stammering. "How stupid people are! I thought that I should never see her again. Was not I an idiot? Ah! I was very unhappy."
+
+*Marius decodes in his head: I was very unhappy. He says it lightly. He says it after calling himself an idiot so it lands soft. But he was holding her old dress when Cosette and I walked in. He was dying of loneliness and I did it.*
+
+*Valjean worries afterward: I said I was very unhappy. Too much. Now the boy is pale. I should have said nothing.*
+
+*Valjean's inner evil genius: Cover it. Talk about her collar. Talk about cashmere shawls.*
+
+*Valjean answers in his head: Yes. Her collar. Pretty things. Easy things.*
+
+**Valjean:** "Dost thou know Cosette thy husband is very handsome? Ah what a pretty embroidered collar thou hast on. Let me call her thou Monsieur Pontmercy. It will not be for long."
+
+*Cosette decodes in her head: It will not be for long. What does he mean? A visit? He thinks Marius and I are staying an hour?*
+
+*Valjean worries afterward: It will not be for long. Did they hear it?*
+
+### What a naughty father:
+
+*The book's scolding from Cosette with each person's inner voices around the masked lines*
+
+*Cosette's inner evil genius: Don't cry. Scold him. If you scold him he'll laugh and it'll feel like home again. Don't ask why he stayed away. You might not want to know.*
+
+*Cosette answers in her head: I'll scold him like a little girl. He loves when I scold him.*
+
+**Cosette:** "How wicked of you to have left us like that! Where did you go? Why have you stayed away so long? Ah what a naughty father! Stay Marius feel how cold his hand is!"
+
+*Valjean decodes in his head: Why have you stayed away so long. She doesn't know. Marius never told her. She thinks I wandered off. Good. Let her think that.*
+
+*Cosette worries afterward: His hand is like ice. Something's wrong. Why isn't Marius saying anything?*
+
+**Valjean:** "So you are here! Monsieur Pontmercy you pardon me!"
+
+*Marius decodes in his head: You pardon me. He's asking my pardon. The man who carried me through the sewer is asking me to forgive him. For what? For being a convict? For saving my life?*
+
+*Valjean worries afterward: I said it twice now. He hasn't answered. Perhaps he hasn't pardoned me.*
+
+### He asks my forgiveness:
+
+*The book's outburst from Marius with each person's inner voices around the masked lines*
+
+*Marius's inner evil genius: Say nothing about the sewer. Cosette will know you sent him away. She'll know you knew he was a convict and kept it from her. She'll see you for what you were.*
+
+*Marius answers in his head: She has to know. He has to hear it said. I've been a coward long enough.*
+
+**Marius:** Bursting forth. "Cosette do you hear? He has come to that! He asks my forgiveness! And do you know what he has done for me Cosette? He has saved my life. He has done more. He has given you to me. He has sacrificed himself. Cosette that man is an angel!"
+
+*Cosette decodes in her head: Saved his life? When? The barricade. The sewer. And Marius knew he'd sacrificed himself and Father stayed away. Did Marius send him away?*
+
+*Marius worries afterward: She's looking at me. She'll ask why he stayed away. And I'll have to tell her it was me.*
+
+*Valjean's inner evil genius: Stop him. Don't let him praise you. Praise makes you feel like a thief again.*
+
+*Valjean answers in his head: Hush him. Gently.*
+
+**Valjean:** In a low voice. "Hush! hush! Why tell all that?"
+
+*Marius decodes in his head: Why tell all that. He doesn't want praise. He doesn't want my apology. He wants me to stop because it hurts him to hear it.*
+
+*Valjean worries afterward: Now he'll think I'm refusing him.*
+
+### I told the truth:
+
+*The book's argument about the truth with each person's inner voices around the masked lines*
+
+*Marius's inner evil genius: Blame him. It's his fault too. He hid everything. If he'd told you about the sewer you'd never have shut him out.*
+
+*Marius answers in his head: It's my fault. But it's his too. I'll say both because both are true.*
+
+**Marius:** With wrath in which there is veneration. "Why did you not tell it to me? It is your own fault too. You save people's lives and you conceal it from them! Under the pretext of unmasking yourself you calumniate yourself."
+
+*Valjean decodes in his head: He's angry. Good. Anger I can understand. Anger means he cares.*
+
+*Marius worries afterward: I'm shouting at a dying man. Why am I shouting?*
+
+**Valjean:** "I told the truth."
+
+*Marius decodes in his head: I told the truth. He did tell the truth. He told me he was a convict. He just didn't tell me the rest. He told me the worst part and kept the best part secret.*
+
+*Valjean worries afterward: He'll say the truth is the whole truth. He's right.*
+
+**Marius:** "No. The truth is the whole truth and that you did not tell. You were Monsieur Madeleine why not have said so? You saved Javert why not have said so? I owed my life to you why not have said so?"
+
+*Valjean's inner evil genius: Tell him why. Tell him you didn't want to stay where you weren't wanted. Tell him he'd have kept you out of pity.*
+
+*Valjean answers in his head: Tell him plainly. He was right to send me away. I believed it.*
+
+**Valjean:** "Because I thought as you do. I thought that you were in the right. It was necessary that I should go away."
+
+*Marius decodes in his head: He agreed with me. He agreed that he should be thrown out. He took my cruelty as justice.*
+
+*Valjean worries afterward: That sounded like a reproach. I didn't intend a reproach.*
+
+### To-morrow I shall not be here:
+
+*The book's invitation home with each person's inner voices around the masked lines*
+
+*Marius's inner evil genius: Promise him everything. A room. A carriage. Forever. Make it up all at once so you can stop feeling this.*
+
+*Marius answers in his head: I'll take him home tonight. Not tomorrow. Tonight.*
+
+**Marius:** "Do you think that you are going to stay here? You are her father and mine. You shall not pass another day in this dreadful house."
+
+*Valjean decodes in his head: Her father and mine. Mine. He called me his father.*
+
+*Marius worries afterward: Did I say too much? Is mine too much from the man who threw him out?*
+
+*Valjean's inner evil genius: Tell him the truth. You're dying. Tonight.*
+
+*Valjean answers in his head: Not plainly yet. A hint. Let them hear it slowly.*
+
+**Valjean:** "To-morrow I shall not be here but I shall not be with you."
+
+*Marius decodes in his head: Not here and not in my house. Where then? He means another journey. No more journeys.*
+
+*Valjean worries afterward: He didn't understand. Good. Let them have a few more minutes.*
+
+**Cosette:** Laughing and pretending to lift him. "This time it is for good. We have a carriage at the door. I shall run away with you. If necessary I shall employ force. You shall eat my strawberries. I water them myself."
+
+*Valjean decodes in his head: Strawberries. Azaleas. Violet shells in the garden. She's describing heaven to me.*
+
+*Cosette worries afterward: He isn't laughing. Why isn't he laughing?*
+
+### It is a pity:
+
+*The book's quiet refusal with each person's inner voices around the masked lines*
+
+A large tear wells up slowly in Valjean's eyes.
+
+*Valjean's inner evil genius: Let the tear fall. Let them see. Let them know what they cost you.*
+
+*Valjean answers in his head: If the tear falls she'll be frightened. Smile. Say something gentle.*
+
+**Valjean:** "It is quite true that it would be charming for us to live together. I would walk with Cosette. She would make me eat her strawberries. I would make her gather my roses. That would be charming. Only . . . It is a pity."
+
+*Cosette decodes in her head: It is a pity. A pity that what? That he can't live with Marius and me? Why not?*
+
+*Valjean worries afterward: The tear didn't fall. Good. I put a smile where it was.*
+
+### I am very well only:
+
+*The book's confession of dying with each person's inner voices around the masked lines*
+
+Cosette takes both his hands.
+
+**Cosette:** "My God your hands are colder than before. Are you ill? Do you suffer?"
+
+*Valjean's inner evil genius: Say no. Say you're well. Spare her. And then say it.*
+
+*Valjean answers in his head: Both. I'll say both. First the lie then the truth so she has one breath of peace in between.*
+
+**Valjean:** "I? No. I am very well. Only . . ."
+
+*Cosette decodes in her head: Only. He paused at only. Something comes after only.*
+
+*Valjean worries afterward: She heard the pause. Of course she did. I taught her to hear everything.*
+
+**Cosette:** "Only what?"
+
+**Valjean:** "I am going to die presently."
+
+*Marius decodes in his head: Die. He's dying. He's been dying while I sat in my comfortable house deciding he wasn't fit to visit.*
+
+*Valjean worries afterward: There. I've said it. Now they'll have to carry that.*
+
+**Marius:** "To die!"
+
+*Valjean's inner evil genius: Make it small. Tell them it's nothing. Ask about the robin.*
+
+*Valjean answers in his head: Yes. The robin. Let her talk about the robin so I can hear her voice.*
+
+**Valjean:** "Yes but that is nothing. Cosette thou wert talking to me. Go on. So thy little robin redbreast is dead? Speak so that I may hear thy voice."
+
+*Cosette decodes in her head: That is nothing. He thinks dying is nothing and he wants to hear about a bird.*
+
+*Valjean worries afterward: She's crying. I wanted her voice and I got her tears.*
+
+### It is I who ask your forgiveness:
+
+*The book's apology on his knees with each person's inner voices around the masked lines*
+
+*Marius's inner evil genius: It's too late. He's dying. An apology now is just for you. To make yourself feel better.*
+
+*Marius answers in his head: Then it's for me and for him both. He asked my pardon three times. I'll ask his once on my knees.*
+
+**Marius:** "You are full of strength and life. You have had sorrow. You shall have no more. It is I who ask your forgiveness and on my knees! You are going to live and to live with us and to live a long time."
+
+*Valjean decodes in his head: On his knees. The young man who looked at me as if I were filth. On his knees asking my forgiveness. He's asking for something I gave him long ago.*
+
+*Marius worries afterward: Did he hear it? He's smiling. Is that yes? Is a smile yes?*
+
+Jean Valjean continues to smile.
+
+*Valjean's inner evil genius: Tell him. Tell him you forgive him so he doesn't carry this his whole life.*
+
+*Valjean answers in his head: I'll tell him. In a moment. When I have breath.*
+
+### Marius's study the week before:
+
+*An invented scene in Marius's study the week before the passage where Cosette asks about her father with each person's inner voices around the masked lines*
+
+Cosette stands in the doorway of the study where Marius is reading.
+
+*Cosette's inner evil genius: Don't ask again. You asked twice. Marius gets that look.*
+
+*Cosette answers in her head: Father hasn't visited in nine days. Ask.*
+
+**Cosette:** "Has Father sent word?"
+
+*Marius's inner evil genius: Say nothing about the convict. Let him fade. It's best for her. You're protecting her.*
+
+*Marius answers in his head: I'm protecting her.*
+
+**Marius:** Without looking up. "I believe he's traveling."
+
+*Cosette decodes in her head: Traveling. He didn't look up. He looks up every other time.*
+
+*Marius worries afterward: She didn't believe me. She's going to send Nicolette again.*
+
+### A rehearsal at the study door:
+
+*An invented rehearsal of the same moment in Marius's study*
+
+Cosette asks whether her father has sent word.
+
+*Marius's inner evil genius: Say traveling. Keep her safe from the truth.*
+
+*Marius answers in his head: I'm not keeping her safe. I'm keeping myself comfortable. She loves him. She has the right to know he's alone.*
+
+In this invented rehearsal he closes the book and looks up.
+
+**Marius:** "He hasn't. Because I made it clear he wasn't welcome. He told me something about his past that frightened me. I was wrong to keep it from you. Walk with me. I'll take you to his rooms tonight and I'll tell you on the way."
+
+*Cosette decodes in her head: Wasn't welcome. My father. He sent my father away. And now he's telling me. And now he's taking me there.*
+
+*Marius worries afterward: She'll hate me. She has every right to hate me.*
+
+**Cosette:** "Then now. Before supper."
+
+The rehearsal ends with an old man in a cold room hearing the stairs creak nine days early and a young man arriving to ask forgiveness before the sewer and the barricade ever need to be explained.
+
+### The porter's lodge:
+
+*An invented conversation in the porter's lodge downstairs where the old porter woman gossips and a neighbor answers with each person's inner voices around the masked lines*
+
+**The evil genius:** The old porter woman of the building. "The old fellow upstairs hasn't eaten in days. Won't let me fetch the doctor. His fine daughter married a lawyer and forgot him. That's the rich for you. Tell the whole street. Shame them when their carriage pulls up."
+
+*The evil genius's inner evil genius: What if the daughter doesn't know? What if someone kept it from her?*
+
+*The evil genius answers in her head: Daughters know.*
+
+*The speaker's inner evil genius: You're a poor seamstress on the fifth floor. You can't climb those stairs every hour. Words won't put soup in him.*
+
+*The speaker answers in her head: Words are what I'll use and soup is what I'll bring.*
+
+**The speaker:** A seamstress who lives on the fifth floor. "Forgot him is a way of blaming a daughter you've never met. That's the rich for you means she's guilty because she's comfortable. And shame them when their carriage pulls up means meeting grief with a crowd."
+
+*The evil genius decodes in her head: She's soft. Ignore her.*
+
+*The speaker worries afterward: She'll do it anyway when the carriage arrives.*
+
+**The evil genius:** "You're a kind girl. You know the old ones get left."
+
+**The speaker:** "Thank you for calling me kind and a kind girl can see that an old man who won't eat and won't let you fetch a doctor is grieving something nobody in this lodge knows about. Here's what I'd do. Write a note to the daughter at her address and say he's ill and asking for nobody but she should visit. And I'll bring him a bowl of soup tonight whether he wants it or not."
+
+*The evil genius decodes in her head: Write to the daughter. I never thought of writing.*
+
+*The speaker worries afterward: I hope she writes it.*
+
+**The evil genius:** After a long pause and quieter. "My own boy went to Algeria with the army. Twelve years. Not one letter. I tell everyone he forgot me. Easier than thinking something happened."
+
+**The speaker:** "A son in Algeria for twelve years and not one letter sounds so lonely and I'm sorry. You know every person who climbs these stairs and you've kept this house running for thirty years and those are real gifts. You could write to the army office tomorrow and ask about your boy because I'll help you with the words."
+
+### A cold room with Silas Marner:
+
+*An invented crossover where Silas Marner from Silas Marner visits Valjean's room on the evening before Marius and Cosette arrive*
+
+Silas Marner is a weaver from another novel in this library who was falsely accused of theft and driven from his chapel and lived alone for fifteen years until a little orphan girl named Eppie toddled to his cottage and he raised her as his own and who later heard her real father ask to take her back.
+
+*Silas's inner evil genius: He's a stranger. He's dying. Don't intrude.*
+
+*Silas answers in his head: He's holding a little dress. I know that look.*
+
+**Silas:** "Is that hers?"
+
+*Valjean's inner evil genius: Hide it. Say it's nothing.*
+
+*Valjean answers in his head: This man has a weaver's hands and a father's eyes.*
+
+**Valjean:** "She wore it when I took her from the innkeepers. She was eight. She's married now."
+
+*Silas decodes in his head: Married now. And he's here alone with the dress. So the husband shut him out.*
+
+*Valjean worries afterward: I said too much to a stranger.*
+
+**Silas:** "Eppie's real father asked to take her back when she was eighteen. A gentleman. She said she wouldn't leave me. She said I was her father."
+
+**Valjean:** "Mine has a husband who knows what I was."
+
+*Silas decodes in his head: Knows what I was. A thief. Or worse. And he's stayed away to protect her from it.*
+
+**Silas:** "Then send for her. Let her decide. Eppie decided. They know who their father is."
+
+*Silas worries afterward: I hope that didn't sound like I'm telling him he's wrong to protect her.*
+
+### The same room on a phone screen:
+
+The room has a modern twin in an older man who raised his adopted daughter after rescuing her from abusive foster parents and who told her new husband about his own prison record and was gradually frozen out of family dinners and is now in hospice when the husband learns the older man once pulled him from a car wreck without telling anyone.
+
+*An invented text exchange that night*
+
+*The husband's inner evil genius: Don't text. Just drive there. Texting is cowardly.*
+
+*The husband answers in his head: Text first so he isn't startled at the door. Then drive.*
+
+**The husband texts him:** I know about the car. driving over tonight. I'm so sorry for everything.
+
+*The older man decodes in his head: I know about the car. Someone told him. And I'm so sorry. He's sorry. They're on their way.*
+
+*The husband worries afterward: Seen. No reply. He's too weak. Or he doesn't want visitors.*
+
+*The older man's inner evil genius: Tell him to stay home. Spare her seeing you like this.*
+
+*The older man answers in his head: I want to see her face one more time more than I want to spare her anything.*
+
+**The older man replies:** I'm fine. drive over anyway.
+
+*The husband decodes in his head: I'm fine means he's not fine. Drive over anyway means hurry.*
+
+*The older man worries afterward: I hope he drives fast.*
+
+### What the masks cost:
+
+Valjean masked his loneliness as I was an idiot and his dying as I am very well and his forgiveness as a smile which means the young man on his knees received love without the word forgive and Cosette heard about a robin instead of a farewell. Marius masked his own guilt for months as protecting Cosette which means an old man wasted away in a cold room believing he deserved to be alone. The novel shows where the masks lead because Valjean asks them to draw near and tells Cosette the name of her mother Fantine and that she suffered greatly and loved her greatly and gives her the two silver candlesticks the bishop gave him and dies with their hands in his and the light of the candles on his face. The library names plainly that Marius's exclusion of a man for his past left that man without visitors and without appetite in a cold room which is harm to a living mind and body. The pro-human answer is a family table where an old man's past is heard in full and his place at dinner is kept and where an apology arrives before the hands turn cold.
+
+### Two silver candlesticks:
+
+Long after that night the room in the Rue de l'Homme Armé is rented to strangers. I picture two tall silver candlesticks on a bare wooden table with their candles burned down to stubs and a little girl's black dress folded beside them and a young woman's hat lying where she tossed it on the narrow bed.
+
+Source: Les Misérables by Victor Hugo (1862) volume 5 book 9 chapter 5 translated by Isabel F. Hapgood from Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135 with a local copy in [the source texts folder](../source-texts/les-miserables.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-like-the-sunlight-to-me.md
 
 # Like the sunlight to me
@@ -83197,6 +84259,649 @@ Source: Middlemarch by George Eliot (1871–72) chapter 51 from Project Gutenber
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-you-are-thinking-what-is-not-true.md
+
+# You are thinking what is not true
+
+**Emotional energy:** Pale and trembling and finally clear as rain-washed glass because a young widow who walked in on the man she loves holding another woman's hands spends a night in anguish and then walks back the next morning to help that same woman's struggling husband and pours out her heart about the danger of loving someone outside a marriage until the two women cling together as if in a shipwreck and the other woman whispers you are thinking what is not true and confesses that the man loves the widow alone and that the blame is entirely her own.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to apology and forgiveness which means the moment one person finally says sorry and the other person decides what to do with the sorry. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with her own inner evil genius (the little red figure on a person's shoulder from old cartoons) until she decides what to say and then says a short masked line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Dorothea's choice to return with kindness instead of jealousy and Rosamond's confession that freed another woman from a false belief and names plainly the misunderstanding that nearly cost two people their happiness.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell George Eliot's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with middlemarch.
+
+1. [The passage](#the-passage)
+2. [Pray tell Martha not to bring any one else](#pray-tell-martha-not-to-bring-any-one-else)
+3. [She bowed at three yards' distance](#she-bowed-at-three-yards-distance)
+4. [I shall like to hear anything you will say to me about Tertius](#i-shall-like-to-hear-anything-you-will-say-to-me-about-tertius)
+5. [Thank you you are very kind](#thank-you-you-are-very-kind)
+6. [Tertius is so angry and impatient](#tertius-is-so-angry-and-impatient)
+7. [I am weak](#i-am-weak)
+8. [You are thinking what is not true](#you-are-thinking-what-is-not-true-1)
+9. [No he cannot reproach you any more](#no-he-cannot-reproach-you-any-more)
+10. [Will's lodgings the night before](#wills-lodgings-the-night-before)
+11. [A rehearsal by the bedroom stairs](#a-rehearsal-by-the-bedroom-stairs)
+12. [Martha at the door](#martha-at-the-door)
+13. [An afternoon call from Emma Woodhouse](#an-afternoon-call-from-emma-woodhouse)
+14. [The same drawing room on a phone screen](#the-same-drawing-room-on-a-phone-screen)
+15. [What the masks cost](#what-the-masks-cost)
+16. [Two chairs close together](#two-chairs-close-together)
+
+---
+
+## The passage:
+
+**George Eliot · *Middlemarch* · Chapter LXXXI · The Lydgates' drawing room in Middlemarch**
+
+Dorothea Casaubon is a young widow whose cold elderly husband left a will forbidding her to marry his young cousin Will Ladislaw and Dorothea and Will love each other without having said so. The town doctor Tertius Lydgate is ruined by suspicion after the banker Bulstrode's scandal and Dorothea alone believes him innocent and has offered to pay his debt. Lydgate's beautiful and self-centered wife Rosamond has been flirting with Will to console herself for her disappointing marriage. Yesterday Dorothea arrived at the Lydgates' house and found Will holding Rosamond's hands and left believing that Will loved Rosamond. After she left Will turned on Rosamond with bitter words and told her he loved Dorothea alone. Dorothea spent the night on the floor of her room in grief and in the morning decided to go back and finish her errand of kindness to the Lydgates.
+
+[Read lines 31472–31730 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/middlemarch.txt#L31472-L31730) · [Project Gutenberg 145](https://www.gutenberg.org/ebooks/145)
+
+> Rosamond, wrapping her soft shawl around her as she walked towards
+> Dorothea, was inwardly wrapping her soul in cold reserve. Had Mrs.
+> Casaubon come to say anything to her about Will? If so, it was a
+> liberty that Rosamond resented; and she prepared herself to meet every
+> word with polite impassibility. Will had bruised her pride too sorely
+> for her to feel any compunction towards him and Dorothea: her own
+> injury seemed much the greater. Dorothea was not only the “preferred”
+> woman, but had also a formidable advantage in being Lydgate’s
+> benefactor; and to poor Rosamond’s pained confused vision it seemed
+> that this Mrs. Casaubon—this woman who predominated in all things
+> concerning her—must have come now with the sense of having the
+> advantage, and with animosity prompting her to use it. Indeed, not
+> Rosamond only, but any one else, knowing the outer facts of the case,
+> and not the simple inspiration on which Dorothea acted, might well have
+> wondered why she came.
+>
+> Looking like the lovely ghost of herself, her graceful slimness wrapped
+> in her soft white shawl, the rounded infantine mouth and cheek
+> inevitably suggesting mildness and innocence, Rosamond paused at three
+> yards’ distance from her visitor and bowed. But Dorothea, who had taken
+> off her gloves, from an impulse which she could never resist when she
+> wanted a sense of freedom, came forward, and with her face full of a
+> sad yet sweet openness, put out her hand. Rosamond could not avoid
+> meeting her glance, could not avoid putting her small hand into
+> Dorothea’s, which clasped it with gentle motherliness; and immediately
+> a doubt of her own prepossessions began to stir within her. Rosamond’s
+> eye was quick for faces; she saw that Mrs. Casaubon’s face looked pale
+> and changed since yesterday, yet gentle, and like the firm softness of
+> her hand. But Dorothea had counted a little too much on her own
+> strength: the clearness and intensity of her mental action this morning
+> were the continuance of a nervous exaltation which made her frame as
+> dangerously responsive as a bit of finest Venetian crystal; and in
+> looking at Rosamond, she suddenly found her heart swelling, and was
+> unable to speak—all her effort was required to keep back tears. She
+> succeeded in that, and the emotion only passed over her face like the
+> spirit of a sob; but it added to Rosamond’s impression that Mrs.
+> Casaubon’s state of mind must be something quite different from what
+> she had imagined.
+>
+> So they sat down without a word of preface on the two chairs that
+> happened to be nearest, and happened also to be close together; though
+> Rosamond’s notion when she first bowed was that she should stay a long
+> way off from Mrs. Casaubon. But she ceased thinking how anything would
+> turn out—merely wondering what would come. And Dorothea began to speak
+> quite simply, gathering firmness as she went on.
+>
+> “I had an errand yesterday which I did not finish; that is why I am
+> here again so soon. You will not think me too troublesome when I tell
+> you that I came to talk to you about the injustice that has been shown
+> towards Mr. Lydgate. It will cheer you—will it not?—to know a great
+> deal about him, that he may not like to speak about himself just
+> because it is in his own vindication and to his own honor. You will
+> like to know that your husband has warm friends, who have not left off
+> believing in his high character? You will let me speak of this without
+> thinking that I take a liberty?”
+>
+> The cordial, pleading tones which seemed to flow with generous
+> heedlessness above all the facts which had filled Rosamond’s mind as
+> grounds of obstruction and hatred between her and this woman, came as
+> soothingly as a warm stream over her shrinking fears. Of course Mrs.
+> Casaubon had the facts in her mind, but she was not going to speak of
+> anything connected with them. That relief was too great for Rosamond to
+> feel much else at the moment. She answered prettily, in the new ease of
+> her soul—
+>
+> “I know you have been very good. I shall like to hear anything you will
+> say to me about Tertius.”
+>
+> “The day before yesterday,” said Dorothea, “when I had asked him to
+> come to Lowick to give me his opinion on the affairs of the Hospital,
+> he told me everything about his conduct and feelings in this sad event
+> which has made ignorant people cast suspicions on him. The reason he
+> told me was because I was very bold and asked him. I believed that he
+> had never acted dishonorably, and I begged him to tell me the history.
+> He confessed to me that he had never told it before, not even to you,
+> because he had a great dislike to say, ‘I was not wrong,’ as if that
+> were proof, when there are guilty people who will say so. The truth is,
+> he knew nothing of this man Raffles, or that there were any bad secrets
+> about him; and he thought that Mr. Bulstrode offered him the money
+> because he repented, out of kindness, of having refused it before. All
+> his anxiety about his patient was to treat him rightly, and he was a
+> little uncomfortable that the case did not end as he had expected; but
+> he thought then and still thinks that there may have been no wrong in
+> it on any one’s part. And I have told Mr. Farebrother, and Mr. Brooke,
+> and Sir James Chettam: they all believe in your husband. That will
+> cheer you, will it not? That will give you courage?”
+>
+> Dorothea’s face had become animated, and as it beamed on Rosamond very
+> close to her, she felt something like bashful timidity before a
+> superior, in the presence of this self-forgetful ardor. She said, with
+> blushing embarrassment, “Thank you: you are very kind.”
+>
+> “And he felt that he had been so wrong not to pour out everything about
+> this to you. But you will forgive him. It was because he feels so much
+> more about your happiness than anything else—he feels his life bound
+> into one with yours, and it hurts him more than anything, that his
+> misfortunes must hurt you. He could speak to me because I am an
+> indifferent person. And then I asked him if I might come to see you;
+> because I felt so much for his trouble and yours. That is why I came
+> yesterday, and why I am come to-day. Trouble is so hard to bear, is it
+> not?— How can we live and think that any one has trouble—piercing
+> trouble—and we could help them, and never try?”
+>
+> Dorothea, completely swayed by the feeling that she was uttering,
+> forgot everything but that she was speaking from out the heart of her
+> own trial to Rosamond’s. The emotion had wrought itself more and more
+> into her utterance, till the tones might have gone to one’s very
+> marrow, like a low cry from some suffering creature in the darkness.
+> And she had unconsciously laid her hand again on the little hand that
+> she had pressed before.
+>
+> Rosamond, with an overmastering pang, as if a wound within her had been
+> probed, burst into hysterical crying as she had done the day before
+> when she clung to her husband. Poor Dorothea was feeling a great wave
+> of her own sorrow returning over her—her thought being drawn to the
+> possible share that Will Ladislaw might have in Rosamond’s mental
+> tumult. She was beginning to fear that she should not be able to
+> suppress herself enough to the end of this meeting, and while her hand
+> was still resting on Rosamond’s lap, though the hand underneath it was
+> withdrawn, she was struggling against her own rising sobs. She tried to
+> master herself with the thought that this might be a turning-point in
+> three lives—not in her own; no, there the irrevocable had happened,
+> but—in those three lives which were touching hers with the solemn
+> neighborhood of danger and distress. The fragile creature who was
+> crying close to her—there might still be time to rescue her from the
+> misery of false incompatible bonds; and this moment was unlike any
+> other: she and Rosamond could never be together again with the same
+> thrilling consciousness of yesterday within them both. She felt the
+> relation between them to be peculiar enough to give her a peculiar
+> influence, though she had no conception that the way in which her own
+> feelings were involved was fully known to Mrs. Lydgate.
+>
+> It was a newer crisis in Rosamond’s experience than even Dorothea could
+> imagine: she was under the first great shock that had shattered her
+> dream-world in which she had been easily confident of herself and
+> critical of others; and this strange unexpected manifestation of
+> feeling in a woman whom she had approached with a shrinking aversion
+> and dread, as one who must necessarily have a jealous hatred towards
+> her, made her soul totter all the more with a sense that she had been
+> walking in an unknown world which had just broken in upon her.
+>
+> When Rosamond’s convulsed throat was subsiding into calm, and she
+> withdrew the handkerchief with which she had been hiding her face, her
+> eyes met Dorothea’s as helplessly as if they had been blue flowers.
+> What was the use of thinking about behavior after this crying? And
+> Dorothea looked almost as childish, with the neglected trace of a
+> silent tear. Pride was broken down between these two.
+>
+> “We were talking about your husband,” Dorothea said, with some
+> timidity. “I thought his looks were sadly changed with suffering the
+> other day. I had not seen him for many weeks before. He said he had
+> been feeling very lonely in his trial; but I think he would have borne
+> it all better if he had been able to be quite open with you.”
+>
+> “Tertius is so angry and impatient if I say anything,” said Rosamond,
+> imagining that he had been complaining of her to Dorothea. “He ought
+> not to wonder that I object to speak to him on painful subjects.”
+>
+> “It was himself he blamed for not speaking,” said Dorothea. “What he
+> said of you was, that he could not be happy in doing anything which
+> made you unhappy—that his marriage was of course a bond which must
+> affect his choice about everything; and for that reason he refused my
+> proposal that he should keep his position at the Hospital, because that
+> would bind him to stay in Middlemarch, and he would not undertake to do
+> anything which would be painful to you. He could say that to me,
+> because he knows that I had much trial in my marriage, from my
+> husband’s illness, which hindered his plans and saddened him; and he
+> knows that I have felt how hard it is to walk always in fear of hurting
+> another who is tied to us.”
+>
+> Dorothea waited a little; she had discerned a faint pleasure stealing
+> over Rosamond’s face. But there was no answer, and she went on, with a
+> gathering tremor, “Marriage is so unlike everything else. There is
+> something even awful in the nearness it brings. Even if we loved some
+> one else better than—than those we were married to, it would be no
+> use”—poor Dorothea, in her palpitating anxiety, could only seize her
+> language brokenly—“I mean, marriage drinks up all our power of giving
+> or getting any blessedness in that sort of love. I know it may be very
+> dear—but it murders our marriage—and then the marriage stays with us
+> like a murder—and everything else is gone. And then our husband—if he
+> loved and trusted us, and we have not helped him, but made a curse in
+> his life—”
+>
+> Her voice had sunk very low: there was a dread upon her of presuming
+> too far, and of speaking as if she herself were perfection addressing
+> error. She was too much preoccupied with her own anxiety, to be aware
+> that Rosamond was trembling too; and filled with the need to express
+> pitying fellowship rather than rebuke, she put her hands on Rosamond’s,
+> and said with more agitated rapidity,—“I know, I know that the feeling
+> may be very dear—it has taken hold of us unawares—it is so hard, it may
+> seem like death to part with it—and we are weak—I am weak—”
+>
+> The waves of her own sorrow, from out of which she was struggling to
+> save another, rushed over Dorothea with conquering force. She stopped
+> in speechless agitation, not crying, but feeling as if she were being
+> inwardly grappled. Her face had become of a deathlier paleness, her
+> lips trembled, and she pressed her hands helplessly on the hands that
+> lay under them.
+>
+> Rosamond, taken hold of by an emotion stronger than her own—hurried
+> along in a new movement which gave all things some new, awful,
+> undefined aspect—could find no words, but involuntarily she put her
+> lips to Dorothea’s forehead which was very near her, and then for a
+> minute the two women clasped each other as if they had been in a
+> shipwreck.
+>
+> “You are thinking what is not true,” said Rosamond, in an eager
+> half-whisper, while she was still feeling Dorothea’s arms round
+> her—urged by a mysterious necessity to free herself from something that
+> oppressed her as if it were blood guiltiness.
+>
+> They moved apart, looking at each other.
+>
+> “When you came in yesterday—it was not as you thought,” said Rosamond
+> in the same tone.
+>
+> There was a movement of surprised attention in Dorothea. She expected a
+> vindication of Rosamond herself.
+>
+> “He was telling me how he loved another woman, that I might know he
+> could never love me,” said Rosamond, getting more and more hurried as
+> she went on. “And now I think he hates me because—because you mistook
+> him yesterday. He says it is through me that you will think ill of
+> him—think that he is a false person. But it shall not be through me. He
+> has never had any love for me—I know he has not—he has always thought
+> slightly of me. He said yesterday that no other woman existed for him
+> beside you. The blame of what happened is entirely mine. He said he
+> could never explain to you—because of me. He said you could never think
+> well of him again. But now I have told you, and he cannot reproach me
+> any more.”
+>
+> Rosamond had delivered her soul under impulses which she had not known
+> before. She had begun her confession under the subduing influence of
+> Dorothea’s emotion; and as she went on she had gathered the sense that
+> she was repelling Will’s reproaches, which were still like a
+> knife-wound within her.
+>
+> The revulsion of feeling in Dorothea was too strong to be called joy.
+> It was a tumult in which the terrible strain of the night and morning
+> made a resistant pain:—she could only perceive that this would be joy
+> when she had recovered her power of feeling it. Her immediate
+> consciousness was one of immense sympathy without check; she cared for
+> Rosamond without struggle now, and responded earnestly to her last
+> words—
+>
+> “No, he cannot reproach you any more.”
+>
+> With her usual tendency to over-estimate the good in others, she felt a
+> great outgoing of her heart towards Rosamond, for the generous effort
+> which had redeemed her from suffering, not counting that the effort was
+> a reflex of her own energy. After they had been silent a little, she
+> said—
+>
+> “You are not sorry that I came this morning?”
+>
+> “No, you have been very good to me,” said Rosamond. “I did not think
+> that you would be so good. I was very unhappy. I am not happy now.
+> Everything is so sad.”
+
+### Pray tell Martha not to bring any one else:
+
+*The book's moment upstairs just before the passage with each person's inner voices around the masked lines*
+
+Lydgate climbs the stairs and finds Rosamond sitting listlessly in her bedroom.
+
+**Lydgate:** Very gently. "Rosy dear Mrs. Casaubon is come to see you again. You would like to see her would you not?"
+
+*Rosamond's inner evil genius: She's here to punish you. She saw Will holding your hands. She knows Will loves her. She's here to gloat with all her money and her goodness. Refuse. Say you're ill.*
+
+*Rosamond answers in her head: If I refuse Tertius will ask why. Then everything spills out. I'll go down. But I'll make sure no one else is there to see what she says.*
+
+She rises and lets him put a light shawl over her shoulders.
+
+**Rosamond:** "Pray tell Martha not to bring any one else into the drawing-room."
+
+*Lydgate decodes in his head: She wants privacy with Mrs. Casaubon. Of course. She's been so moved by her visit yesterday. She's turning toward me again because of that good woman. I'm a blundering husband to need another woman to win my wife's trust.*
+
+*Rosamond worries afterward: He thinks he understands. He understands nothing. Good. Let him not understand.*
+
+### She bowed at three yards' distance:
+
+*The book's first meeting in the drawing room with each person's inner voices around the masked lines*
+
+Rosamond walks toward Dorothea wrapping her soft white shawl around her and wrapping her soul in cold reserve.
+
+*Rosamond's inner evil genius: Stay far away. Bow politely. Meet every word with polite impassibility. She has every advantage over you. She's the preferred woman. She's your husband's benefactor. Don't let her see you shake.*
+
+*Rosamond answers in her head: Three yards. I'll stop at three yards and bow.*
+
+She pauses three yards away and bows.
+
+*Dorothea's inner evil genius: She's the woman Will loves. Look at her. So lovely. So young. Turn around. Say your errand coldly and go.*
+
+*Dorothea answers in her head: I walked here to help three lives. Not my own. Mine is over. Take off the gloves. Hold out your hand.*
+
+Dorothea takes off her gloves and steps forward with her face full of a sad yet sweet openness and puts out her hand.
+
+*Rosamond decodes in her head: Her hand. She's holding out her hand. Her face isn't triumphant. It's pale and changed and gentle. Is this a trap? It doesn't feel like a trap.*
+
+*Dorothea worries afterward: My heart is swelling. I can't speak. If I cry now she'll think I'm here about Will.*
+
+Rosamond cannot avoid putting her small hand into Dorothea's and the larger hand clasps it with gentle motherliness.
+
+### I shall like to hear anything you will say to me about Tertius:
+
+*The book's beginning of the errand with each person's inner voices around the masked lines*
+
+They sit on the two nearest chairs which happen to be close together.
+
+*Dorothea's inner evil genius: Say nothing about yesterday. If you mention yesterday you'll break. Talk about Lydgate. Nothing but Lydgate.*
+
+*Dorothea answers in her head: That is my errand. Lydgate's innocence. Her husband's friends. Give her something good.*
+
+**Dorothea:** "I had an errand yesterday which I did not finish. That is why I am here again so soon. I came to talk to you about the injustice that has been shown towards Mr. Lydgate. You will let me speak of this without thinking that I take a liberty?"
+
+*Rosamond decodes in her head: The injustice to Tertius. Not Will. Not yesterday. She isn't going to speak of it. Oh thank heaven. She has the facts in her mind and she isn't going to use them.*
+
+*Dorothea worries afterward: Her face just eased. Did she think I was here to accuse her?*
+
+*Rosamond's inner evil genius: Answer prettily. Charm her. You know how.*
+
+*Rosamond answers in her head: Yes. I'll be gracious.*
+
+**Rosamond:** Prettily in the new ease of her soul. "I know you have been very good. I shall like to hear anything you will say to me about Tertius."
+
+*Dorothea decodes in her head: She sounds calm. Perhaps she doesn't know how much Lydgate has suffered. I'll tell her.*
+
+*Rosamond worries afterward: I sounded too easy. Too relieved. Did she notice?*
+
+### Thank you you are very kind:
+
+*The book's account of Lydgate's innocence with each person's inner voices around the masked lines*
+
+Dorothea tells her everything Lydgate confided about the money and the patient Raffles and that Mr. Farebrother and Mr. Brooke and Sir James believe in him.
+
+*Rosamond's inner evil genius: She knows more about your husband than you do. He told her everything and told you nothing. Feel humiliated.*
+
+*Rosamond answers in her head: He never told me. Because I never asked. Because I didn't want to hear.*
+
+**Rosamond:** With blushing embarrassment. "Thank you. You are very kind."
+
+*Dorothea decodes in her head: She blushed. She's moved. Now I'll tell her what he said about her.*
+
+*Rosamond worries afterward: Very kind. That's what I say to the vicar's wife. She'll think I don't care.*
+
+**Dorothea:** "And he felt that he had been so wrong not to pour out everything about this to you. But you will forgive him. Trouble is so hard to bear is it not? How can we live and think that any one has trouble and we could help them and never try?"
+
+*Rosamond decodes in her head: Trouble. Piercing trouble. She's talking about Tertius and she's talking about herself. Her voice sounds like a creature crying in the dark. Why is she suffering? What has she lost?*
+
+*Dorothea worries afterward: My hand is on hers again. I didn't mean to do that. I'm about to break.*
+
+Rosamond bursts into crying as she had the day before.
+
+### Tertius is so angry and impatient:
+
+*The book's talk about the marriage with each person's inner voices around the masked lines*
+
+When Rosamond's throat calms she withdraws the handkerchief and her eyes meet Dorothea's helplessly.
+
+*Dorothea's inner evil genius: She's been crying about Will. Ask her nothing. Talk about the husband. Keep to the husband.*
+
+*Dorothea answers in her head: Lydgate is lonely. Tell her that gently.*
+
+**Dorothea:** Timidly. "He said he had been feeling very lonely in his trial. But I think he would have borne it all better if he had been able to be quite open with you."
+
+*Rosamond decodes in her head: Lonely. Open with me. He's been complaining about me to her. He told her I'm a bad wife.*
+
+*Dorothea worries afterward: Did that sound like blame? I didn't mean it as blame.*
+
+*Rosamond's inner evil genius: Defend yourself. Blame him first.*
+
+*Rosamond answers in her head: It's his temper. It's not my fault.*
+
+**Rosamond:** "Tertius is so angry and impatient if I say anything. He ought not to wonder that I object to speak to him on painful subjects."
+
+*Dorothea decodes in her head: She thinks he complained. He didn't. He blamed himself. I'll tell her so.*
+
+*Rosamond worries afterward: She's looking at me as if I've misunderstood something.*
+
+**Dorothea:** "It was himself he blamed for not speaking. What he said of you was that he could not be happy in doing anything which made you unhappy."
+
+*Rosamond decodes in her head: He said that? About me? To her?*
+
+*Dorothea worries afterward: A faint pleasure on her face. Good. Now I must say the painful part. The part about Will.*
+
+### I am weak:
+
+*The book's broken speech about marriage with each person's inner voices around the masked lines*
+
+*Dorothea's inner evil genius: Don't say it. You'll sound like a saint lecturing a sinner. And you love Will yourself. You're the last woman who should say this.*
+
+*Dorothea answers in her head: I'm saying it as someone who knows the feeling. Not as someone above it. Say I am weak. Say it plainly.*
+
+**Dorothea:** With a gathering tremor. "Marriage is so unlike everything else. Even if we loved some one else better than those we were married to it would be no use. I know it may be very dear. But it murders our marriage. I know I know that the feeling may be very dear. It has taken hold of us unawares. It may seem like death to part with it. And we are weak. I am weak."
+
+*Rosamond decodes in her head: I am weak. She means she loves him. She loves Will. She thinks I love him and she thinks he loves me and she's giving him up to save my marriage. She's suffering because of a lie. Because of what she saw yesterday.*
+
+*Dorothea worries afterward: I can't go on. My lips are trembling. She'll know. She'll know everything.*
+
+Dorothea stops in speechless agitation with her face gone deathly pale and presses her hands helplessly on Rosamond's.
+
+*Rosamond's inner evil genius: Let her believe it. Let her suffer. Will said cruel things to you. Let her pay.*
+
+*Rosamond answers in her head: She walked in here to save me. After what she saw. Nobody has ever been this good to me.*
+
+Rosamond puts her lips to Dorothea's forehead and for a minute the two women clasp each other as if they were in a shipwreck.
+
+### You are thinking what is not true:
+
+*The book's confession with each person's inner voices around the masked lines*
+
+*Rosamond's inner evil genius: Say nothing. If you confess Tertius may learn you flirted. If you confess Will wins. If you confess you lose the one thing you had over her.*
+
+*Rosamond answers in her head: There's something on me like blood. I have to get it off. Tell her. Now while her arms are around me.*
+
+**Rosamond:** In an eager half-whisper. "You are thinking what is not true."
+
+*Dorothea decodes in her head: What is not true. She's going to defend herself. She's going to say she did nothing wrong.*
+
+*Rosamond worries afterward: She thinks I'm about to make excuses. I can see it. Say the rest fast.*
+
+They move apart and look at each other.
+
+**Rosamond:** "When you came in yesterday it was not as you thought. He was telling me how he loved another woman that I might know he could never love me. He said yesterday that no other woman existed for him beside you. The blame of what happened is entirely mine. He said he could never explain to you because of me. But now I have told you and he cannot reproach me any more."
+
+*Dorothea decodes in her head: No other woman existed for him beside you. Beside me. Will loves me. Will loves me. The night on the floor was for nothing. And this woman just gave me that. Why?*
+
+*Rosamond worries afterward: I said it was all my fault. Did she hear that I'm sorry? I didn't say sorry. I couldn't say sorry. I said the blame is mine. Is that the same?*
+
+### No he cannot reproach you any more:
+
+*The book's answer and parting words with each person's inner voices around the masked lines*
+
+*Dorothea's inner evil genius: Joy. Run to him. Leave this house and go find Will.*
+
+*Dorothea answers in her head: Not yet. She just did something brave. Answer her last words first.*
+
+**Dorothea:** Earnestly. "No he cannot reproach you any more."
+
+*Rosamond decodes in her head: She's on my side. She heard that I took the blame and she's answering the part about Will reproaching me. She's protecting me.*
+
+*Dorothea worries afterward: I hope she knows I'm not thanking her for Will. I'm thanking her for herself.*
+
+After a silence Dorothea speaks again.
+
+**Dorothea:** "You are not sorry that I came this morning?"
+
+*Rosamond's inner evil genius: Say something light. Say it was a pleasure. Smile.*
+
+*Rosamond answers in her head: I don't have a smile left. Tell her the truth.*
+
+**Rosamond:** "No you have been very good to me. I did not think that you would be so good. I was very unhappy. I am not happy now. Everything is so sad."
+
+*Dorothea decodes in her head: I am not happy now. She didn't pretend. That's the first plain thing she's said that isn't pretty.*
+
+*Rosamond worries afterward: Everything is so sad. That sounded like a little girl. I hope she didn't think I was asking for more.*
+
+### Will's lodgings the night before:
+
+*An invented scene in Will Ladislaw's rented room the night before the passage with his inner voices around the masked lines*
+
+Will sits on his narrow bed with his face in his hands and Lydgate's knock sounds at the door.
+
+*Will's inner evil genius: Tell Lydgate nothing. He'll learn his wife was flirting with you. Say you're tired.*
+
+*Will answers in his head: I said terrible things to Rosamond. I called her a ruin. And Dorothea thinks I'm the kind of man who holds another man's wife's hands. Both of those are true enough to make me sick.*
+
+**Lydgate:** "Ladislaw. You look battered. Will you sit with me a while?"
+
+**Will:** "I'm well enough."
+
+*Lydgate decodes in his head: Well enough. He looks like a man who's lost something. Perhaps the Middlemarch gossip about the Bulstrode money has reached him too.*
+
+*Will worries afterward: Well enough. I'm the worst I've ever been and I said well enough to the husband of the woman I wronged.*
+
+### A rehearsal by the bedroom stairs:
+
+*An invented rehearsal of the moment Lydgate tells Rosamond that Mrs. Casaubon has called again*
+
+Lydgate says Mrs. Casaubon is downstairs and Rosamond rises with her shawl.
+
+*Rosamond's inner evil genius: Go down and be impassible. Tell Martha to keep everyone out.*
+
+*Rosamond answers in her head: Tertius is about to leave. If I go down without telling him Mrs. Casaubon will carry my secret for me. Tell him first.*
+
+In this invented rehearsal she turns on the stair.
+
+**Rosamond:** "Tertius. Yesterday Mrs. Casaubon saw Mr. Ladislaw holding my hands. It was my fault. I wanted him to admire me because I was so unhappy. He doesn't love me. He told me so."
+
+*Lydgate decodes in his head: Her fault. She said her fault. She has never once said that about anything.*
+
+*Rosamond worries afterward: He'll hate me. He'll go out and never forgive me.*
+
+**Lydgate:** After a long silence. "Thank you for telling me. I've been so wretched that I left you alone in this. I'm sorry for that."
+
+*Rosamond decodes in her head: He's sorry. He's apologizing to me. After what I just said.*
+
+*Lydgate worries afterward: I hope she heard that I'm not walking away.*
+
+The rehearsal ends with a husband and wife walking down the stairs together to greet a visitor and with no secret left for anyone to carry.
+
+### Martha at the door:
+
+*An invented conversation at the Lydgates' front door where Martha the maid turns away a gossiping neighbor with each person's inner voices around the masked lines*
+
+**The evil genius:** A neighbor's wife at the door with a basket. "Mrs. Casaubon's carriage again! Two days running! Everyone says it's about that young Ladislaw. Mrs. Plymdale saw him leave here yesterday looking like thunder. Let me in for a minute Martha. I'll just bring these eggs to the drawing room."
+
+*The evil genius's inner evil genius: What if there's nothing in it? What if those two women are in trouble and you're about to walk into it?*
+
+*The evil genius answers in her head: Then I'll be the first to know there's nothing in it.*
+
+*The speaker's inner evil genius: You're a maid. She's a doctor's patient's wife. If you're rude she'll complain to Mrs. Lydgate. You can't block her bodily. Words are all you have.*
+
+*The speaker answers in her head: Words are what I'll use. Mistress said nobody else. I'll say it kindly.*
+
+**The speaker:** Martha the Lydgates' maid. "Looking like thunder is a way of turning a young man's bad day into a story. Everyone says means you've heard it from one person. And I'll just bring these eggs means a basket used as a key."
+
+*The evil genius decodes in her head: She's cheeky. She's protecting something.*
+
+*The speaker worries afterward: Now she's sure there's a secret. I made it worse.*
+
+**The evil genius:** "You're a sharp girl Martha. You know the town will talk anyway."
+
+**The speaker:** "Thank you for calling me sharp and a sharp girl can see that Mrs. Casaubon is paying the doctor's debts while the whole town has abandoned him. Here's what I'd do. Leave the eggs with me and I'll give them to Mistress with your name. Tell Mrs. Plymdale that Mrs. Casaubon visits because she believes in Dr. Lydgate. That's the news worth carrying."
+
+*The evil genius decodes in her head: Paying his debts. Believes in him. That's a bigger story than Ladislaw.*
+
+*The speaker worries afterward: I hope she carries that one instead.*
+
+**The evil genius:** After a long pause and quieter. "When my husband's shop failed nobody called but the creditors. Two years. I suppose I like to be the first at a door because nobody knocked at mine."
+
+**The speaker:** "A shop that failed and two years of nobody but creditors at the door sounds so lonely and I'm sorry. You notice every carriage on this street and you brought eggs when you could have brought nothing and those are real gifts. You could call on Dr. Lydgate's wife next week with the eggs and stay for tea because you know what an empty doorstep feels like."
+
+### An afternoon call from Emma Woodhouse:
+
+*An invented crossover where Emma Woodhouse from Emma calls on Rosamond the afternoon after the passage*
+
+Emma Woodhouse is a young woman from another novel in this library who mocked a kind poor old friend named Miss Bates in front of a picnic party and was rebuked by Mr. Knightley and who drove to Miss Bates's door the very next morning to make amends without being able to find the words to say sorry and instead sat and listened with all her heart.
+
+*Emma's inner evil genius: She's a stranger and you're the last person to talk about apologies. You never said sorry to Miss Bates. You just visited.*
+
+*Emma answers in her head: That's exactly why I can talk about it.*
+
+**Emma:** "I hear Mrs. Casaubon called on you twice."
+
+*Rosamond's inner evil genius: Say nothing. She's fishing.*
+
+*Rosamond answers in her head: She has the face of someone who's been ashamed of herself recently.*
+
+**Rosamond:** "She was very good to me."
+
+*Emma decodes in her head: Very good to me. Said like a girl who's been forgiven for something.*
+
+*Rosamond worries afterward: Did I say too much?*
+
+**Emma:** "I was cruel once to someone who'd never been anything but kind to me. In front of everyone. I couldn't say sorry. The words stuck in my throat. So I went to her house and listened to her talk for an hour."
+
+**Rosamond:** "Did she forgive you?"
+
+**Emma:** "She never knew I was apologizing. But I knew. And the man who rebuked me knew. Sometimes the apology is what you do and not what you say."
+
+*Rosamond decodes in her head: What you do. I told her the truth. I didn't say sorry. But I did something.*
+
+*Emma worries afterward: I hope she didn't hear that as an excuse not to say it. I wish I had said it.*
+
+### The same drawing room on a phone screen:
+
+The drawing room has a modern twin in a young widow who walked into a colleague's apartment and saw the man she loves holding the colleague's hands and who returns the next day anyway to deliver help for the colleague's husband's legal trouble.
+
+*An invented text exchange that night*
+
+*The colleague's inner evil genius: Don't text her. You said enough today. She'll show it to him and he'll know you confessed everything.*
+
+*The colleague answers in her head: I told her the blame was mine. I never said I'm sorry. She deserves the word.*
+
+**The colleague texts her:** I'm sorry. for yesterday. for making you think what you thought. he's never looked at me the way he looks at you.
+
+*The widow decodes in her head: Sorry. She said it. And the way he looks at me. She noticed how he looks at me. She was watching that while she was holding his hands.*
+
+*The colleague worries afterward: Read and no reply. She's angry. She's realized I was trying to take him.*
+
+*The widow's inner evil genius: Don't answer. You owe her nothing. She caused your worst night.*
+
+*The widow answers in her head: She gave me the truth when she didn't have to. Two words back.*
+
+**The widow replies:** thank you.
+
+*The colleague decodes in her head: Thank you. Not I forgive you. But thank you.*
+
+*The widow worries afterward: I hope she heard that I'm not angry. I'm too relieved to be angry.*
+
+### What the masks cost:
+
+Rosamond masked her dread as polite impassibility and her relief as pretty gratitude which means she nearly let Dorothea leave believing a lie that would have cost Dorothea and Will their love. Dorothea masked her own heartbreak as an errand about Lydgate until her voice broke which means her unmasked I am weak was the sentence that made Rosamond confess. The novel shows where the confession leads because soon after Will calls at Lowick during a storm and Dorothea tells him she will give up her fortune and marry him and Lydgate and Rosamond leave Middlemarch and Lydgate dies at fifty and Rosamond remarries a wealthy man. The library names plainly that Rosamond's flirtation and Will's cruel words hurt her and that her confession was an act of real courage from a woman who had rarely set her own advantage aside. The pro-human answer is a drawing room where each woman says the plain thing first which is I'm suffering and I'm sorry.
+
+### Two chairs close together:
+
+Long after that morning the Lydgates' drawing room in Middlemarch belongs to another family. I picture two small chairs pulled close together in a bright room with a crumpled handkerchief on the seat of one and a pair of gloves dropped on the carpet in front of the other.
+
+Source: Middlemarch by George Eliot (1871–1872) chapter 81 from Project Gutenberg ebook 145 at https://www.gutenberg.org/ebooks/145 with a local copy in [the source texts folder](../source-texts/middlemarch.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/moby-dick-holding-up-hope.md
 
 # Holding up hope
@@ -96880,6 +98585,424 @@ Here is a possibility drawn from what the book shows of Mr. Darcy: he may be a m
 The parsonage is quiet in the evening and Charlotte's carriage has not yet returned. I picture a parlour with a single candle burning low and Jane's letters lying open on the table where Elizabeth left them and the faint sound of a front door closing on the hall while a young woman sits in a chair with her face in her hands and the clock on the mantel ticks through thirty minutes of tears.
 
 Source: Pride and Prejudice by Jane Austen (1813) chapter 34 from Project Gutenberg ebook 1342 at https://www.gutenberg.org/ebooks/1342 with a local copy in [the source texts folder](../source-texts/pride-and-prejudice.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/pride-and-prejudice-let-me-once-in-my-life-feel-how-much-i-have-been-to-blame.md
+
+# Let me once in my life feel how much I have been to blame
+
+**Emotional energy:** Teacup-quiet and dry and aching underneath because a clever father who laughed off his second daughter's warning and let his sixteen-year-old girl go to a seaside camp full of soldiers returns from a failed search in London after a grown officer has carried her off and sits at tea with his usual composure and says let me once in my life feel how much I have been to blame and then within a minute turns the apology into jokes and teases his seventeen-year-old daughter with threats until she cries.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to apology and forgiveness which means the moment one person finally says sorry and the other person decides what to do with the sorry. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short masked line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Mr. Bennet's rare admission of blame and Elizabeth's gentleness toward him and names plainly the grown man who took a sixteen-year-old girl away from her family and the father whose jokes left his younger daughter in tears.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Jane Austen's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with pride-and-prejudice.
+
+1. [The passage](#the-passage)
+2. [His usual philosophic composure](#his-usual-philosophic-composure)
+3. [Say nothing of that](#say-nothing-of-that)
+4. [Let me once in my life](#let-me-once-in-my-life)
+5. [She is happy then](#she-is-happy-then)
+6. [I bear you no ill-will](#i-bear-you-no-ill-will)
+7. [This is a parade](#this-is-a-parade)
+8. [I am not going to run away papa](#i-am-not-going-to-run-away-papa)
+9. [Elizabeth and Jane by candlelight](#elizabeth-and-jane-by-candlelight)
+10. [A rehearsal at the tea table](#a-rehearsal-at-the-tea-table)
+11. [Mrs. Philips's parlor in Meryton](#mrs-philipss-parlor-in-meryton)
+12. [A library with Mr. Gradgrind](#a-library-with-mr-gradgrind)
+13. [The same tea table on a phone screen](#the-same-tea-table-on-a-phone-screen)
+14. [What the masks cost](#what-the-masks-cost)
+15. [A teacup cooling on the saucer](#a-teacup-cooling-on-the-saucer)
+
+---
+
+## The passage:
+
+**Jane Austen · *Pride and Prejudice* · Chapter XLVIII · The family at tea at Longbourn**
+
+Mr. Bennet is a clever and sarcastic country gentleman with five daughters who long ago withdrew from his foolish wife into his library and his jokes. In May his second daughter Elizabeth begged him not to let his youngest daughter Lydia who is sixteen and wild go to the seaside town of Brighton where a regiment of soldiers was camped and he laughed and let her go. In Brighton the officer George Wickham who is a grown man with heavy gambling debts ran away with Lydia without marrying her which in that era meant that Lydia's name and her sisters' chances of marriage could be ruined. Mr. Bennet went to London to search for them and found nothing and his brother-in-law Mr. Gardiner persuaded him to return home. Jane is the eldest daughter and Kitty who is seventeen was Lydia's closest companion.
+
+[Read lines 11180–11235 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/pride-and-prejudice.txt#L11180-L11235) · [Project Gutenberg 1342](https://www.gutenberg.org/ebooks/1342)
+
+> When Mr. Bennet arrived, he had all the appearance of his usual
+> philosophic composure. He said as little as he had ever been in the
+> habit of saying; made no mention of the business that had taken him
+> away; and it was some time before his daughters had courage to speak of
+> it.
+>
+> It was not till the afternoon, when he joined them at tea, that
+> Elizabeth ventured to introduce the subject; and then, on her briefly
+> expressing her sorrow for what he must have endured, he replied, “Say
+> nothing of that. Who should suffer but myself? It has been my own doing,
+> and I ought to feel it.”
+>
+> “You must not be too severe upon yourself,” replied Elizabeth.
+>
+> “You may well warn me against such an evil. Human nature is so prone to
+> fall into it! No, Lizzy, let me once in my life feel how much I have
+> been to blame. I am not afraid of being overpowered by the impression.
+> It will pass away soon enough.”
+>
+> “Do you suppose them to be in London?”
+>
+> “Yes; where else can they be so well concealed?”
+>
+> “And Lydia used to want to go to London,” added Kitty.
+>
+> “She is happy, then,” said her father, drily; “and her residence there
+> will probably be of some duration.”
+>
+> Then, after a short silence, he continued, “Lizzy, I bear you no
+> ill-will for being justified in your advice to me last May, which,
+> considering the event, shows some greatness of mind.”
+>
+> They were interrupted by Miss Bennet, who came to fetch her mother’s
+> tea.
+>
+> “This is a parade,” cried he, “which does one good; it gives such an
+> elegance to misfortune! Another day I will do the same; I will sit in my
+> library, in my nightcap and powdering gown, and give as much trouble as
+> I can,--or perhaps I may defer it till Kitty runs away.”
+>
+> “I am not going to run away, papa,” said Kitty, fretfully. “If _I_
+> should ever go to Brighton, I would behave better than Lydia.”
+>
+> “_You_ go to Brighton! I would not trust you so near it as Eastbourne,
+> for fifty pounds! No, Kitty, I have at least learnt to be cautious, and
+> you will feel the effects of it. No officer is ever to enter my house
+> again, nor even to pass through the village. Balls will be absolutely
+> prohibited, unless you stand up with one of your sisters. And you are
+> never to stir out of doors, till you can prove that you have spent ten
+> minutes of every day in a rational manner.”
+>
+> Kitty, who took all these threats in a serious light, began to cry.
+>
+> “Well, well,” said he, “do not make yourself unhappy. If you are a good
+> girl for the next ten years, I will take you to a review at the end of
+> them.”
+
+### His usual philosophic composure:
+
+*The book's arrival home with each person's inner voices around the silence*
+
+Mr. Bennet steps down from the coach with all the appearance of his usual philosophic composure and says nothing about London.
+
+*Mr. Bennet's inner evil genius: Say nothing. If you speak of it you'll have to admit you were wrong. Lizzy warned you. You laughed at her. Go to the library and shut the door.*
+
+*Mr. Bennet answers in his head: Not a word at the door. Let them see I'm calm. Calm is something I can give them.*
+
+**Mr. Bennet:** To the servant. "Take my bag to the library."
+
+*Elizabeth decodes in her head: The library. Of course. He's calm as a pond. That means he's in agony. Papa is never calmest except when something is unbearable.*
+
+*Mr. Bennet worries afterward: Lizzy is watching me. She can read me every time. I hope she can't read me this time.*
+
+His daughters do not have the courage to speak of London for some hours.
+
+### Say nothing of that:
+
+*The book's first words at tea with each person's inner voices around the masked lines*
+
+*Elizabeth's inner evil genius: Don't mention it. He'll be cutting. He'll make a joke and you'll want to cry. Leave it.*
+
+*Elizabeth answers in her head: He went alone to London and searched the streets for her. Someone should say they're sorry for what he went through.*
+
+**Elizabeth:** Briefly. "I'm so sorry Papa for what you must have endured."
+
+*Mr. Bennet's inner evil genius: Deflect. She's being kind and you don't deserve kindness. Tell her to stop.*
+
+*Mr. Bennet answers in his head: I'll tell her the truth. Then I'll stop her before she says it was not my fault.*
+
+**Mr. Bennet:** "Say nothing of that. Who should suffer but myself? It has been my own doing and I ought to feel it."
+
+*Elizabeth decodes in her head: My own doing. He's never said that. Not once in my whole life. He means it.*
+
+*Mr. Bennet worries afterward: She looks stricken. I didn't mean to frighten her. I meant to stop her pitying me.*
+
+### Let me once in my life:
+
+*The book's apology with each person's inner voices around the masked lines*
+
+*Elizabeth's inner evil genius: Comfort him. Tell him he couldn't have known. Tell him it was Wickham's fault and Lydia's.*
+
+*Elizabeth answers in her head: He could have known. I told him. But he's so gray. I'll ask him to be gentle with himself.*
+
+**Elizabeth:** "You must not be too severe upon yourself."
+
+*Mr. Bennet decodes in his head: She's forgiving me already. Before I've finished feeling it. I don't want to be forgiven yet. I want to feel how wrong I was.*
+
+*Elizabeth worries afterward: That was too quick. He hasn't finished.*
+
+*Mr. Bennet's inner evil genius: Take the excuse. She offered it. Say thank you and talk of something else.*
+
+*Mr. Bennet answers in his head: Not this time. For once in my life I'll let it land on me.*
+
+**Mr. Bennet:** "You may well warn me against such an evil. Human nature is so prone to fall into it! No Lizzy let me once in my life feel how much I have been to blame."
+
+*Elizabeth decodes in her head: Once in my life. He knows he's never done this. He's apologizing and apologizing for never apologizing.*
+
+*Mr. Bennet worries afterward: That sounded like a sermon. And she's my favorite. I've never lectured her.*
+
+*Mr. Bennet's inner evil genius: Now soften it. Make it small. Say it'll pass.*
+
+*Mr. Bennet answers in his head: It will pass. I know myself.*
+
+**Mr. Bennet:** "I am not afraid of being overpowered by the impression. It will pass away soon enough."
+
+*Elizabeth decodes in her head: It will pass away soon enough. He's already putting the mask back on. He felt it for one breath and now he's telling me it won't last.*
+
+*Mr. Bennet worries afterward: Did she hear that as a joke? It wasn't a joke. It was a confession that I'm too light to keep even my guilt.*
+
+### She is happy then:
+
+*The book's mention of London with each person's inner voices around the masked lines*
+
+**Elizabeth:** "Do you suppose them to be in London?"
+
+**Mr. Bennet:** "Yes. Where else can they be so well concealed?"
+
+*Kitty's inner evil genius: Say something. Everyone's ignoring you. Lydia told you everything and you said nothing. They'll blame you.*
+
+*Kitty answers in her head: Say something about Lydia. Show you know her.*
+
+**Kitty:** "And Lydia used to want to go to London."
+
+*Mr. Bennet's inner evil genius: Cut her. She's a silly girl like Lydia. She kept Lydia's secret. Be dry.*
+
+*Mr. Bennet answers in his head: If I'm not dry I'll weep at the tea table.*
+
+**Mr. Bennet:** Drily. "She is happy then. And her residence there will probably be of some duration."
+
+*Elizabeth decodes in her head: She is happy then. He means he's terrified she isn't. He means she may never return. He's made a joke out of the worst fear in this house.*
+
+*Kitty decodes in her head: He's angry at me. He's sneering because I spoke.*
+
+*Mr. Bennet worries afterward: Kitty's face fell. I hit the wrong daughter.*
+
+### I bear you no ill-will:
+
+*The book's private word to Elizabeth with each person's inner voices around the masked lines*
+
+After a short silence Mr. Bennet speaks again.
+
+*Mr. Bennet's inner evil genius: Thank her. No. Don't thank her. Say something clever that sounds like praise. A gentleman doesn't grovel to his daughter.*
+
+*Mr. Bennet answers in his head: I'll say she was right. In a way that lets her keep her dignity and me keep mine.*
+
+**Mr. Bennet:** "Lizzy I bear you no ill-will for being justified in your advice to me last May which considering the event shows some greatness of mind."
+
+*Elizabeth decodes in her head: Greatness of mind. His own mind for not resenting me. He's praising himself for forgiving me for being right. That's his apology. That's as close as he can get.*
+
+*Mr. Bennet worries afterward: Did she hear I'm sorry inside that? I put it there. I hope she can dig it out.*
+
+*Elizabeth's inner evil genius: Point out that he's turned it around. Say you don't need his forgiveness.*
+
+*Elizabeth answers in her head: He's trying. In his own crooked way. Let him have it.*
+
+Elizabeth says nothing and smiles at him and the smile is the forgiveness.
+
+### This is a parade:
+
+*The book's joke when Jane appears with each person's inner voices around the masked lines*
+
+Jane steps in to fetch tea for their mother who has kept to her room since the news.
+
+*Mr. Bennet's inner evil genius: Your wife is upstairs in her dressing gown giving trouble. Mock it. If you mock it you won't have to feel anything about her suffering either.*
+
+*Mr. Bennet answers in his head: She's frightened too. But I can't speak of that. Joke.*
+
+**Mr. Bennet:** "This is a parade which does one good. It gives such an elegance to misfortune! Another day I will do the same. I will sit in my library in my nightcap and powdering gown and give as much trouble as I can. Or perhaps I may defer it till Kitty runs away."
+
+*Jane decodes in her head: He's mocking Mamma. And Kitty. He's in pain and making everyone smaller to bear it.*
+
+*Kitty decodes in her head: Till Kitty runs away. He thinks I'll run off like Lydia. He thinks I'm next.*
+
+*Mr. Bennet worries afterward: That one landed on Kitty too. Twice in five minutes.*
+
+### I am not going to run away papa:
+
+*The book's exchange with Kitty with each person's inner voices around the masked lines*
+
+*Kitty's inner evil genius: He's going to punish you for Lydia. Defend yourself. Say you'd be better. Say you'd never.*
+
+*Kitty answers in her head: Say I'm not going to run away. Say I'd behave better.*
+
+**Kitty:** Fretfully. "I am not going to run away papa. If I should ever go to Brighton I would behave better than Lydia."
+
+*Mr. Bennet's inner evil genius: Now's your chance. Be strict. Show everyone you've learned. Make big rules. Make them ridiculous so nobody can see you're frightened.*
+
+*Mr. Bennet answers in his head: I should have been strict with Lydia. I'll be strict with Kitty. In my voice. Which means a joke.*
+
+**Mr. Bennet:** "You go to Brighton! I would not trust you so near it as Eastbourne for fifty pounds! No officer is ever to enter my house again nor even to pass through the village. Balls will be absolutely prohibited. And you are never to stir out of doors till you can prove that you have spent ten minutes of every day in a rational manner."
+
+*Kitty decodes in her head: Never out of doors. No balls. No officers. He means it. He's going to shut me in. I've done nothing and I'm the one punished.*
+
+*Mr. Bennet worries afterward: She's taken it seriously. She's crying. I didn't mean her to cry.*
+
+Kitty begins to cry.
+
+*Mr. Bennet's inner evil genius: Laugh it off. Tell her you'll take her to a review if she's good for ten years. Make it a joke again.*
+
+*Mr. Bennet answers in his head: I'll comfort her. In the one way I know. A joke with a promise inside.*
+
+**Mr. Bennet:** "Well well do not make yourself unhappy. If you are a good girl for the next ten years I will take you to a review at the end of them."
+
+*Kitty decodes in her head: Ten years. A review. He's laughing at me again. Or he's saying he'll take me somewhere. I can't tell.*
+
+*Mr. Bennet worries afterward: She can't tell if I'm joking. Neither can I.*
+
+### Elizabeth and Jane by candlelight:
+
+*An invented scene in the sisters' bedroom that night with each person's inner voices around the masked lines*
+
+Jane brushes her hair by the window and Elizabeth sits on the bed with her knees drawn up.
+
+*Elizabeth's inner evil genius: Tell Jane about Darcy. Tell her you'd have borne this better if you'd never met him. Tell her he'll never speak to this family now.*
+
+*Elizabeth answers in her head: Jane has enough to carry. Tell her about Papa instead.*
+
+**Elizabeth:** "Papa said he was to blame."
+
+*Jane decodes in her head: She's surprised. So am I. But she has another sorrow too. She's been sleepless every other night since Derbyshire.*
+
+*Elizabeth worries afterward: She's looking at me like she knows there's more.*
+
+*Jane's inner evil genius: Say something kind about Papa. Say he did his best. Don't make Lizzy feel worse.*
+
+*Jane answers in her head: Lizzy knows he didn't do his best. Say what's true and kind both.*
+
+**Jane:** "He meant it. And then he couldn't bear having meant it. Poor Kitty."
+
+*Elizabeth decodes in her head: Poor Kitty. Jane noticed. Of course Jane noticed.*
+
+*Jane worries afterward: I hope she doesn't think I'm blaming Papa.*
+
+### A rehearsal at the tea table:
+
+*An invented rehearsal of the moment Mr. Bennet says it will pass away soon enough*
+
+Mr. Bennet opens his mouth to say I am not afraid of being overpowered by the impression.
+
+*Mr. Bennet's inner evil genius: Say it. It'll pass. Make light of yourself.*
+
+*Mr. Bennet answers in his head: I've made light of everything for twenty years and my youngest daughter is in a lodging house in London with a gambler. Stop.*
+
+In this invented rehearsal he puts down his cup.
+
+**Mr. Bennet:** "No. It mustn't pass. I laughed at your warning Lizzy and I let a sixteen-year-old girl go to a camp full of soldiers because it was easier than listening to your mother. I'm frightened for Lydia. I don't know if I'll see her again. And Kitty. Sit by me."
+
+*Kitty decodes in her head: Sit by me. Not a joke. He said sit by me.*
+
+*Mr. Bennet worries afterward: She looks terrified. Of course she does. I've never called her to me.*
+
+**Mr. Bennet:** "I'm not angry with you. Lydia chose. Wickham chose. I chose. You didn't choose anything. You may go to Meryton tomorrow and I'll walk with you."
+
+*Kitty's inner evil genius: It's a trick. He'll laugh at you in a minute.*
+
+*Kitty answers in her head: He's holding my hand. He's never held my hand.*
+
+The rehearsal ends with a father holding his seventeen-year-old daughter's hand at the tea table and his second daughter weeping quietly beside him because he finally said frightened.
+
+### Mrs. Philips's parlor in Meryton:
+
+*An invented conversation in Mrs. Philips's parlor in Meryton where two neighbors discuss the news and a third answers with each person's inner voices around the masked lines*
+
+**The evil genius:** Mrs. Long's niece over the card table. "The Bennets are ruined. That wild youngest girl has run off with Wickham and they say he never meant to marry her. And her father got back from London and sat at tea as cool as you like. I said for years the whole family was wanting. Tell everyone at the assembly. The Lucases will drop them now."
+
+*The evil genius's inner evil genius: What if Lydia never returns? What if your own sister made one stupid choice at sixteen?*
+
+*The evil genius answers in her head: My sister isn't foolish.*
+
+*The speaker's inner evil genius: You're the girls' aunt. They'll say you're defending your own blood. Words won't stop an assembly.*
+
+*The speaker answers in her head: Words are what I'll use. If they talk anyway they'll remember Lydia's aunt said she was taken.*
+
+**The speaker:** Mrs. Philips who is Mrs. Bennet's sister. "Run off is a way of saying a grown officer with debts took a sixteen-year-old girl away from her family. Ruined means her sisters can't marry. And cool as you like means a father in pain who doesn't cry in front of his daughters."
+
+*The evil genius decodes in her head: Took. She said took. Not ran off.*
+
+*The speaker worries afterward: I sounded like I'm making excuses for Lydia. I'm not. I'm naming Wickham.*
+
+**The evil genius:** "You're a sensible woman Mrs. Philips. You know a girl's character can't be mended."
+
+**The speaker:** "Thank you for calling me sensible and a sensible woman can see that Wickham is a grown man in his twenties and owes money to every tradesman in Meryton and Brighton and that a girl of sixteen doesn't have a character yet. She has a future. Here's what I'd do. Say nothing at the assembly. Call on Jane and Elizabeth next week and ask them to walk with you so the town sees you haven't dropped them."
+
+*The evil genius decodes in her head: A grown man. I never thought of how old he was.*
+
+*The speaker worries afterward: I hope she calls on them. I hope she doesn't just stay quiet.*
+
+**The evil genius:** After a long pause and quieter. "My sister was sent away when she was fifteen. Nobody spoke of her again. I suppose I learned to talk about other girls so nobody would talk about her."
+
+**The speaker:** "A sister sent away at fifteen and nobody speaking of her again sounds so lonely and I'm sorry. You notice every scrap of news in this town and you tell a story so everyone listens and those are real gifts. You could write to your sister because I'll help you find where she went."
+
+### A library with Mr. Gradgrind:
+
+*An invented crossover where Mr. Gradgrind from Hard Times sits with Mr. Bennet in the library at Longbourn that night*
+
+Mr. Gradgrind is a stern father from another novel in this library who raised his daughter Louisa on facts alone and forbade her any fancy or wonder and married her to a cold man because the arrangement made sense and who watched her return home in despair and fall at his feet saying his philosophy had brought her to this and who finally said that he had been wrong.
+
+*Mr. Bennet's inner evil genius: Make a joke. He's a dull man. He'll take everything literally.*
+
+*Mr. Bennet answers in his head: He has the face of a father who's been told the truth by his daughter.*
+
+**Gradgrind:** "You let your daughter go."
+
+**Mr. Bennet:** "I laughed and let her go. It was easier than arguing with her mother."
+
+*Gradgrind decodes in his head: Easier. He chose ease. I chose facts. Each of the two fathers chose himself.*
+
+*Mr. Bennet worries afterward: He's not laughing. Good.*
+
+**Gradgrind:** "My daughter fell at my feet and told me my system had failed her. I said Louisa I have been wrong. It was the first time I ever said those words. They were the one true sentence I had left."
+
+*Mr. Bennet's inner evil genius: He's lecturing you. You already apologized today.*
+
+*Mr. Bennet answers in his head: I apologized and then I took it back with a joke. He didn't take it back.*
+
+**Mr. Bennet:** "I told Lizzy I was to blame. And then I told her it would pass."
+
+**Gradgrind:** "Don't let it pass. Go to the younger one. The one who cried. Tell her without a joke. I learned too late with my son. Don't learn too late with yours."
+
+*Gradgrind worries afterward: I said yours. He has no son. I hope he heard daughters.*
+
+### The same tea table on a phone screen:
+
+The tea table has a modern twin in a father whose second daughter warned him not to let her younger sister go on an unsupervised trip and who laughed it off and whose younger daughter was then taken away by a much older man with money troubles and who has just returned from searching the city and sits at the kitchen table making jokes about the news coverage.
+
+*An invented text exchange that night*
+
+*The father's inner evil genius: Don't text her. You said it at dinner. It'll look weak to say it twice.*
+
+*The father answers in his head: At dinner I said it and then joked it away. I'll say it once without the joke.*
+
+**The father texts his second daughter:** you were right in May. I was wrong. no punchline.
+
+*She decodes in her head: No punchline. He knows he adds one every time. He's telling me this one doesn't have one.*
+
+*The father worries afterward: Is no punchline itself a punchline? God. I can't even apologize without a quip.*
+
+*Her inner evil genius: Tell him it's fine. Make him feel better.*
+
+*She answers in her head: It's not fine. But he tried.*
+
+**She replies:** thank you. please go talk to her younger sister. she thinks you blame her.
+
+*The father decodes in his head: She thinks I blame her. Because I joked about her running off next. I'll go now.*
+
+*She worries afterward: I hope he goes tonight and doesn't wait for a clever moment.*
+
+### What the masks cost:
+
+Mr. Bennet's apology was real for exactly one sentence and then he masked the rest as it will pass away soon enough and she is happy then and a joke about his wife and a mock sentence of house arrest for Kitty which means Elizabeth heard her father's sorrow and Kitty heard nothing but that she was suspected. The novel shows where the masks lead because Mr. Gardiner and secretly Mr. Darcy find Lydia and Wickham in London and Darcy pays Wickham's debts so he will marry her and Mr. Bennet believes his brother-in-law paid and frets that he can never repay him and the family is saved from disgrace by a man they misjudged and Mr. Bennet's sense of blame does indeed pass soon enough. The library names plainly that Wickham was a grown man in his twenties who took a girl of sixteen away from her family for his own pleasure and convenience and that Mr. Bennet held the authority to keep her home and chose the easier path of laughing. The pro-human answer is a father who keeps his guilt long enough to change and who comforts a frightened daughter without a joke.
+
+### A teacup cooling on the saucer:
+
+Long after that summer the breakfast parlor at Longbourn has seen many quieter teas. I picture a father's teacup cooling untouched on its saucer and beside it a younger daughter's handkerchief balled up on the cloth where she left it when she ran upstairs.
+
+Source: Pride and Prejudice by Jane Austen (1813) chapter 48 from Project Gutenberg ebook 1342 at https://www.gutenberg.org/ebooks/1342 with a local copy in [the source texts folder](../source-texts/pride-and-prejudice.txt).
 
 
 ---
@@ -110949,6 +113072,439 @@ Grief walks beside Susan with tears running down her face and says two years of 
 Long after that night the fair at Weydon-Priors is quiet and the furmity tent is folded away. I picture a thin wedding ring lying in the trampled straw where it landed beside an empty basin catching the last light of the setting sun because the woman who threw it walked out of that tent with her baby and her dignity and never let anyone sell her again.
 
 Source: The Mayor of Casterbridge by Thomas Hardy (1886) chapter 1 from Project Gutenberg ebook 143 at https://www.gutenberg.org/ebooks/143 with a local copy in [the source texts folder](../source-texts/the-mayor-of-casterbridge.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-save-a-little-room-for-me.md
+
+# Save a little room for me
+
+**Emotional energy:** Fiddle-bright and festive and then cold as a closed door because a ruined old hay-trusser walks back into town on his stepdaughter's wedding night with a caged goldfinch for a present and waits in a side room and sees through the doorway that her real father has returned and is dancing in his place and when she finds him she calls him Mister Henchard and he begs her to save a little room for him and she says she could have loved him for the rest of her life but how can she love a man who deceived her so and he shuts his mouth on every explanation and asks her to forgive this one visit and says that he will never trouble her again and walks out the back way and a month later her maid finds the cage in a corner of the garden with a little ball of feathers at the bottom.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to apology and forgiveness which means the moment one person finally says sorry and the other person decides what to do with the sorry. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short masked line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Henchard's longing to be forgiven and Elizabeth-Jane's right to her own hurt and names plainly the lie that kept a father from his daughter and the old man who walked out to die alone because he could not plead for himself.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Thomas Hardy's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with the-mayor-of-casterbridge.
+
+1. [The passage](#the-passage)
+2. [The back room and the dancing](#the-back-room-and-the-dancing)
+3. [Oh it is Mr. Henchard](#oh-it-is-mr-henchard)
+4. [Do ye save a little room for me](#do-ye-save-a-little-room-for-me)
+5. [How can I love as I once did](#how-can-i-love-as-i-once-did)
+6. [Waiving his privilege of self-defence](#waiving-his-privilege-of-self-defence)
+7. [The bird-cage in the corner](#the-bird-cage-in-the-corner)
+8. [Newson in the doorway](#newson-in-the-doorway)
+9. [A rehearsal with his lips parted](#a-rehearsal-with-his-lips-parted)
+10. [The kitchen at the wedding](#the-kitchen-at-the-wedding)
+11. [A heath at dusk with King Lear](#a-heath-at-dusk-with-king-lear)
+12. [The same doorway on a phone screen](#the-same-doorway-on-a-phone-screen)
+13. [What the masks cost](#what-the-masks-cost)
+14. [A cage in the garden corner](#a-cage-in-the-garden-corner)
+
+---
+
+## The passage:
+
+**Thomas Hardy · *The Mayor of Casterbridge* · Chapters XLIV and XLV · The Farfraes' house on Elizabeth-Jane's wedding night and a month later**
+
+Michael Henchard once sold his wife and baby daughter at a fair and years later rose to be mayor and took back his wife Susan and the grown girl Elizabeth-Jane whom he believed was his own daughter until Susan's letter after her death told him that his own baby had died and this Elizabeth-Jane was the sailor Newson's girl. Henchard kept that secret and grew to love Elizabeth-Jane deeply after he lost his fortune and his reputation and they lived together in his ruin. When the sailor Newson arrived to find his daughter Henchard told him that she was dead and Newson left in grief. Later Newson returned and Henchard left town as a laborer with his tools on his back rather than face the exposure. Now Elizabeth-Jane is marrying Donald Farfrae who was once Henchard's manager and then his rival and Henchard has walked back to Casterbridge with a goldfinch in a little cage as a wedding gift and slipped into a back room while the dancing goes on.
+
+[Read lines 12775–12890 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-mayor-of-casterbridge.txt#L12775-L12890) · [Project Gutenberg 143](https://www.gutenberg.org/ebooks/143)
+
+> With the progress of the dance the performers spread out somewhat, and
+> then for the first time he caught a glimpse of the once despised
+> daughter who had mastered him, and made his heart ache. She was in a
+> dress of white silk or satin, he was not near enough to say which—snowy
+> white, without a tinge of milk or cream; and the expression of her face
+> was one of nervous pleasure rather than of gaiety. Presently Farfrae
+> came round, his exuberant Scotch movement making him conspicuous in a
+> moment. The pair were not dancing together, but Henchard could discern
+> that whenever the chances of the figure made them the partners of a
+> moment their emotions breathed a much subtler essence than at other
+> times.
+>
+> By degrees Henchard became aware that the measure was trod by some one
+> who out-Farfraed Farfrae in saltatory intenseness. This was strange,
+> and it was stranger to find that the eclipsing personage was
+> Elizabeth-Jane’s partner. The first time that Henchard saw him he was
+> sweeping grandly round, his head quivering and low down, his legs in
+> the form of an X and his back towards the door. The next time he came
+> round in the other direction, his white waist-coat preceding his face,
+> and his toes preceding his white waistcoat. That happy face—Henchard’s
+> complete discomfiture lay in it. It was Newson’s, who had indeed come
+> and supplanted him.
+>
+> Henchard pushed to the door, and for some seconds made no other
+> movement. He rose to his feet, and stood like a dark ruin, obscured by
+> “the shade from his own soul up-thrown.”
+>
+> But he was no longer the man to stand these reverses unmoved. His
+> agitation was great, and he would fain have been gone, but before he
+> could leave the dance had ended, the housekeeper had informed
+> Elizabeth-Jane of the stranger who awaited her, and she entered the
+> room immediately.
+>
+> “Oh—it is—Mr. Henchard!” she said, starting back.
+>
+> “What, Elizabeth?” he cried, as he seized her hand. “What do you
+> say?—_Mr._ Henchard? Don’t, don’t scourge me like that! Call me
+> worthless old Henchard—anything—but don’t ’ee be so cold as this! O my
+> maid—I see you have another—a real father in my place. Then you know
+> all; but don’t give all your thought to him! Do ye save a little room
+> for me!”
+>
+> She flushed up, and gently drew her hand away. “I could have loved you
+> always—I would have, gladly,” she said. “But how can I when I know you
+> have deceived me so—so bitterly deceived me! You persuaded me that my
+> father was not my father—allowed me to live on in ignorance of the
+> truth for years; and then when he, my warm-hearted real father, came to
+> find me, cruelly sent him away with a wicked invention of my death,
+> which nearly broke his heart. O how can I love as I once did a man who
+> has served us like this!”
+>
+> Henchard’s lips half parted to begin an explanation. But he shut them
+> up like a vice, and uttered not a sound. How should he, there and then,
+> set before her with any effect the palliatives of his great faults—that
+> he had himself been deceived in her identity at first, till informed by
+> her mother’s letter that his own child had died; that, in the second
+> accusation, his lie had been the last desperate throw of a gamester who
+> loved her affection better than his own honour? Among the many
+> hindrances to such a pleading not the least was this, that he did not
+> sufficiently value himself to lessen his sufferings by strenuous appeal
+> or elaborate argument.
+>
+> Waiving, therefore, his privilege of self-defence, he regarded only his
+> discomposure. “Don’t ye distress yourself on my account,” he said, with
+> proud superiority. “I would not wish it—at such a time, too, as this. I
+> have done wrong in coming to ’ee—I see my error. But it is only for
+> once, so forgive it. I’ll never trouble ’ee again, Elizabeth-Jane—no,
+> not to my dying day! Good-night. Good-bye!”
+>
+> Then, before she could collect her thoughts, Henchard went out from her
+> rooms, and departed from the house by the back way as he had come; and
+> she saw him no more.
+>
+> XLV.
+>
+> It was about a month after the day which closed as in the last chapter.
+> Elizabeth-Jane had grown accustomed to the novelty of her situation,
+> and the only difference between Donald’s movements now and formerly was
+> that he hastened indoors rather more quickly after business hours than
+> he had been in the habit of doing for some time.
+>
+> Newson had stayed in Casterbridge three days after the wedding party
+> (whose gaiety, as might have been surmised, was of his making rather
+> than of the married couple’s), and was stared at and honoured as became
+> the returned Crusoe of the hour. But whether or not because
+> Casterbridge was difficult to excite by dramatic returns and
+> disappearances through having been for centuries an assize town, in
+> which sensational exits from the world, antipodean absences, and such
+> like, were half-yearly occurrences, the inhabitants did not altogether
+> lose their equanimity on his account. On the fourth morning he was
+> discovered disconsolately climbing a hill, in his craving to get a
+> glimpse of the sea from somewhere or other. The contiguity of salt
+> water proved to be such a necessity of his existence that he preferred
+> Budmouth as a place of residence, notwithstanding the society of his
+> daughter in the other town. Thither he went, and settled in lodgings in
+> a green-shuttered cottage which had a bow-window, jutting out
+> sufficiently to afford glimpses of a vertical strip of blue sea to any
+> one opening the sash, and leaning forward far enough to look through a
+> narrow lane of tall intervening houses.
+>
+> Elizabeth-Jane was standing in the middle of her upstairs parlour,
+> critically surveying some re-arrangement of articles with her head to
+> one side, when the housemaid came in with the announcement, “Oh, please
+> ma’am, we know now how that bird-cage came there.”
+>
+> In exploring her new domain during the first week of residence, gazing
+> with critical satisfaction on this cheerful room and that, penetrating
+> cautiously into dark cellars, sallying forth with gingerly tread to the
+> garden, now leaf-strewn by autumn winds, and thus, like a wise
+> field-marshal, estimating the capabilities of the site whereon she was
+> about to open her housekeeping campaign—Mrs. Donald Farfrae had
+> discovered in a screened corner a new bird-cage, shrouded in newspaper,
+> and at the bottom of the cage a little ball of feathers—the dead body
+> of a goldfinch. Nobody could tell her how the bird and cage had come
+
+### The back room and the dancing:
+
+*The book's moment before Elizabeth-Jane arrives with each person's inner voices around the masked lines*
+
+Henchard sits in a side room with the door ajar. He has set the birdcage down in a corner of the garden on his way in.
+
+*Henchard's inner evil genius: Look at her through the door. White silk. Happy. She doesn't need you. And who is that dancing like a whirlwind with his white waistcoat? You know that face. It's Newson. He's returned. She knows everything now. She knows you lied. Get out before she sees you.*
+
+*Henchard answers in his head: I walked two days to get here. I'll see her once. I'll ask for a corner of her heart. That's all.*
+
+The housekeeper looks in at him.
+
+**The housekeeper:** "Shall I tell Mrs. Farfrae you're here sir? What name?"
+
+*Henchard's inner evil genius: Give no name. Say an old acquaintance. Then if she won't see you no one will know.*
+
+*Henchard answers in his head: If I say Henchard she'll know before she walks in. Let her be surprised. Let her have no time to harden.*
+
+**Henchard:** "An old friend. I'll wait."
+
+*The housekeeper decodes in her head: An old friend in a laborer's coat at a wedding. Something's wrong here. He looks like he's waiting for a sentence in court.*
+
+*Henchard worries afterward: An old friend. That was a coward's answer. Now she'll walk in expecting someone kind.*
+
+### Oh it is Mr. Henchard:
+
+*The book's first words between them with each person's inner voices around the masked lines*
+
+The dance ends and Elizabeth-Jane steps into the room flushed from dancing.
+
+*Elizabeth-Jane's inner evil genius: It's him. The man who lied to your father and told him you were dead. The man who let you live in ignorance for years. Don't call him father. Don't you dare.*
+
+*Elizabeth-Jane answers in her head: He looks so old. So shabby. But Father nearly died of grief because of him. I can't. Not father. Mister.*
+
+**Elizabeth-Jane:** Starting back. "Oh it is Mr. Henchard!"
+
+*Henchard decodes in his head: Mister. Not father. Not even Henchard. Mister. Like a tradesman at the door. She knows everything and she's closed the door before I can say a word.*
+
+*Elizabeth-Jane worries afterward: His face. I struck him with one word. I meant it to strike. Did I mean it to strike that deep?*
+
+### Do ye save a little room for me:
+
+*The book's plea with each person's inner voices around the masked lines*
+
+*Henchard's inner evil genius: Grab her hand. Beg. Beg properly. You've nothing left to lose. Say you'll be worthless old Henchard. Anything. Make her pity you.*
+
+*Henchard answers in his head: I'll ask for a little. Not her whole heart. Just a little room. A corner.*
+
+He seizes her hand.
+
+**Henchard:** "What Elizabeth? What do you say? Mr. Henchard? Don't don't scourge me like that! Call me worthless old Henchard. Anything. But don't 'ee be so cold as this! O my maid. I see you have another. A real father in my place. Then you know all. But don't give all your thought to him! Do ye save a little room for me!"
+
+*Elizabeth-Jane decodes in her head: Save a little room. As if my heart were a cottage and he wanted the back bedroom. He doesn't say I'm sorry. He doesn't say I lied. He asks for room. Is that his apology? Is that all of it?*
+
+*Henchard worries afterward: I didn't say sorry. I said scourge. I said cold. I made it sound like she was hurting me. I hope she heard the sorry underneath. There was a sorry underneath.*
+
+### How can I love as I once did:
+
+*The book's answer with each person's inner voices around the masked lines*
+
+She flushes and gently draws her hand away.
+
+*Elizabeth-Jane's inner evil genius: Tell him everything. Every year he let you believe. Every tear your father shed. Make him hear it all.*
+
+*Elizabeth-Jane answers in her head: I'll tell him the truth. That I would have loved him. Then why I can't. Let him know both.*
+
+**Elizabeth-Jane:** "I could have loved you always. I would have gladly. But how can I when I know you have deceived me so? So bitterly deceived me! You persuaded me that my father was not my father. Allowed me to live on in ignorance of the truth for years. And then when he my warm-hearted real father came to find me cruelly sent him away with a wicked invention of my death which nearly broke his heart. O how can I love as I once did a man who has served us like this!"
+
+*Henchard decodes in his head: She could have loved me all her life. She would have. She would have. And I ruined it with one lie at the door. She doesn't know I believed she was mine at first. She doesn't know why I lied. She doesn't know I lied because I couldn't bear to lose her.*
+
+*Elizabeth-Jane worries afterward: I said how can I. I didn't say I won't. Did he hear the difference? I hope he heard the difference. I don't know if there is a difference.*
+
+### Waiving his privilege of self-defence:
+
+*The book's silence and goodbye with each person's inner voices around the masked lines*
+
+Henchard's lips part to explain.
+
+*Henchard's inner evil genius: Tell her. Tell her you thought she was your own girl. Tell her Susan's letter arrived too late. Tell her you lied to Newson because she was all you had left in the world. Make her see.*
+
+*Henchard answers in his head: If I plead she'll pity me and pity isn't love. I don't value myself enough to argue for myself. I never have. Shut it. Shut it like a vice.*
+
+He shuts his mouth and utters not a sound.
+
+*Elizabeth-Jane decodes in her head: He was going to speak. He stopped. Is he ashamed? Is he angry? Is there something I don't know?*
+
+*Henchard worries afterward: She's waiting. She's waiting for me to say something and I've said nothing and now it's too late to start.*
+
+*Henchard's inner evil genius: Then be proud. Leave like a king. Don't let her see you broken.*
+
+*Henchard answers in his head: Proud it is. And let her not feel guilty for this. It's her wedding night.*
+
+**Henchard:** With proud superiority. "Don't ye distress yourself on my account. I would not wish it. At such a time too as this. I have done wrong in coming to 'ee. I see my error. But it is only for once so forgive it. I'll never trouble 'ee again Elizabeth-Jane. No not to my dying day! Good-night. Good-bye!"
+
+*Elizabeth-Jane decodes in her head: Forgive it. Forgive his visit. Not forgive his lie. He's apologizing for walking into my wedding and not for what he did to Father. Or is that what he meant? Is it all one thing to him?*
+
+*Henchard worries afterward as he walks out the back way: Not to my dying day. I said that. I meant it. I hope she doesn't think I'm threatening her with my death. I'm not. I'm promising her peace.*
+
+She opens her mouth to answer and he is already gone through the back door and she sees him no more.
+
+### The bird-cage in the corner:
+
+*The book's discovery a month later with each person's inner voices around the masked lines*
+
+Elizabeth-Jane has found a new birdcage shrouded in newspaper in a screened corner of the garden with the dead body of a goldfinch at the bottom.
+
+**The housemaid:** "Oh please ma'am we know now how that bird-cage came there."
+
+*Elizabeth-Jane's inner evil genius: Don't ask. You know already. If you ask you'll have to feel it.*
+
+*Elizabeth-Jane answers in her head: I need to know. Ask plainly.*
+
+**Elizabeth-Jane:** "How did it get there?"
+
+**The housemaid:** "That farmer's man who called on the evening of the wedding ma'am. He was seen with it in his hand. He must have put it down there and forgotten it."
+
+*Elizabeth-Jane decodes in her head: He brought me a wedding present. A goldfinch. A little living thing that sings. He set it down in the corner before he walked in to ask for a little room. And when I said no he walked out the back without it. And it sat in the corner for a month with no seed and no water and died.*
+
+*Elizabeth-Jane worries afterward: He was trying to say sorry with a bird. I was so busy being right that I never let him finish. I have to find him.*
+
+### Newson in the doorway:
+
+*An invented scene the evening after the bird-cage is found where Elizabeth-Jane tells her father Newson with each person's inner voices around the masked lines*
+
+Newson has traveled up from Budmouth for a visit and sits by the fire with a pipe.
+
+*Elizabeth-Jane's inner evil genius: Don't mention Henchard. Father hates him. He lied to Father's face and told him you were dead.*
+
+*Elizabeth-Jane answers in her head: Father is the most forgiving man I know. He'll tell me what he thinks.*
+
+**Elizabeth-Jane:** "Father. He brought a goldfinch. On the wedding night. I found it dead in the garden."
+
+*Newson decodes in his head: Henchard. She's grieving him. She sent him off and now she's grieving.*
+
+*Elizabeth-Jane worries afterward: Will he think I'm disloyal to him for caring?*
+
+*Newson's inner evil genius: Tell her he deserved it. He stole years from you. He sent you away to drown in your grief.*
+
+*Newson answers in his head: He did. And then he lived with her through his worst years and loved her when I couldn't. That's worth something.*
+
+**Newson:** "Then I'll walk out with you to find him."
+
+*Elizabeth-Jane decodes in her head: With you. He's not angry. He's not asking me to choose.*
+
+*Newson worries afterward: I hope I haven't said too much. I hope she doesn't think I want to share her.*
+
+### A rehearsal with his lips parted:
+
+*An invented rehearsal of the moment Henchard's lips half part to explain*
+
+Elizabeth-Jane has just said how can I love as I once did. Henchard's lips part.
+
+*Henchard's inner evil genius: Shut them. Pride. Leave.*
+
+*Henchard answers in his head: I've shut my mouth my whole life and every time it cost me someone. Susan. Farfrae. Lucetta. Not her. Not tonight.*
+
+In this invented rehearsal he speaks.
+
+**Henchard:** "I'm sorry. I lied to your father. I told him you were dead because I couldn't bear to lose you. You were the one thing I had left. That's not a defense. It's the truth."
+
+*Elizabeth-Jane decodes in her head: I couldn't bear to lose you. He lied because he loved me. That's a wicked reason and it's love all the same.*
+
+*Henchard worries afterward: Now she knows how weak I am. I hope weakness is better than silence.*
+
+**Elizabeth-Jane:** "And at the very beginning? When you told me you were my father?"
+
+**Henchard:** "I believed it. Your mother's letter arrived after. I kept believing it because I wanted to."
+
+*Elizabeth-Jane's inner evil genius: Send him away anyway. He lied twice.*
+
+*Elizabeth-Jane answers in her head: He lied twice and both times he was holding on to me.*
+
+**Elizabeth-Jane:** "Stay for supper. Sit with Father. You two need to talk and I'll be in the next room."
+
+*Henchard decodes in his head: Stay. She said stay.*
+
+*Elizabeth-Jane worries afterward: I hope he heard stay and not that I've forgiven everything. I haven't. But he can stay.*
+
+The rehearsal ends with a goldfinch singing in its cage on the parlor windowsill and two old fathers sitting on either side of the fire.
+
+### The kitchen at the wedding:
+
+*An invented conversation in the Farfraes' kitchen on the wedding night where a hired waiter gossips and the cook answers with each person's inner voices around the masked lines*
+
+**The evil genius:** A hired waiter carrying empty glasses. "Did you see the old ruin in the side room? That's Henchard. The one who sold his wife. Bankrupt drunk. Mrs. Farfrae sent him packing in two minutes. Good riddance. Let's spread it at the King's Arms tomorrow. Everyone'll laugh."
+
+*The evil genius's inner evil genius: What if he's somewhere out on the road tonight with nothing? What if your own father ended like that?*
+
+*The evil genius answers in his head: He brought it on himself.*
+
+*The speaker's inner evil genius: You're the cook. You need this house. You can't chase after an old man in the dark. Words won't fetch him back.*
+
+*The speaker answers in her head: Words are what I'll use. If the waiter spreads it anyway he'll remember I said it was cruel.*
+
+**The speaker:** The cook who worked for Henchard when he was mayor. "Old ruin is a way of calling a man rubbish. Sent him packing means a hurt young woman said a painful thing on her wedding night. And everyone'll laugh means making a broken man into a joke at the inn."
+
+*The evil genius decodes in his head: She's soft on him. She worked for him. Ignore her.*
+
+*The speaker worries afterward: He's smirking. But he put the glasses down.*
+
+**The evil genius:** "You're a sensible woman. You know a man like that can't change."
+
+**The speaker:** "Thank you for calling me sensible and a sensible woman can see that a man who walked all the way here with a little bird for a present was trying to change. Here's what I'd do. Don't say a word at the King's Arms. And in the morning go out along the Melchester road and see if he's sheltering in a barn. Take bread and cheese from this kitchen because I'll give it you."
+
+*The evil genius decodes in his head: Bread and cheese. She'd give him food. After everything.*
+
+*The speaker worries afterward: I hope he goes. I hope he doesn't think I'm sending him on a fool's errand.*
+
+**The evil genius:** After a long pause and quieter. "My father went off one winter and never returned. Mother said he was a drunk. I used to look for him in every barn."
+
+**The speaker:** "A father who went off one winter and a boy looking in every barn sounds so lonely and I'm sorry. You carry a full tray steadier than any waiter in Casterbridge and you notice every face at a party and those are real gifts. You could take the bread out to the road tomorrow because you know which barns a man might shelter in."
+
+### A heath at dusk with King Lear:
+
+*An invented crossover where King Lear from another play in this library sits beside Henchard on Egdon Heath the night after the wedding*
+
+King Lear is an old king from another play in this library who banished the one daughter who loved him truly and was later turned out into a storm by the two daughters he trusted and who finally knelt before the banished daughter and asked her to forgive him saying he was a very foolish fond old man.
+
+*Henchard's inner evil genius: Another old fool. Don't talk to him. You have nothing to say to anyone.*
+
+*Henchard answers in his head: He looks the way I feel.*
+
+**Lear:** "You have the look of a man who asked for forgiveness and didn't get it."
+
+*Henchard decodes in his head: He knows. How does he know?*
+
+**Henchard:** "I didn't ask. Not properly. I asked for a little room in her heart. She said she could have loved me all her life."
+
+*Lear's inner evil genius: Tell him to go back. Tell him to kneel. He'll laugh at an old king kneeling.*
+
+*Lear answers in his head: I knelt. It was the best thing I ever did.*
+
+**Lear:** "I knelt to my daughter. I told her I was a very foolish fond old man. I told her if she had poison for me I would drink it because her sisters had cause to hate me and she had more. And she said no cause no cause."
+
+*Henchard decodes in his head: No cause. She forgave him without him having to explain. Mine wanted an explanation and I gave her none.*
+
+*Lear worries afterward: I didn't tell him the rest. That she died in my arms a few days later. He doesn't need that tonight.*
+
+**Henchard:** "I said I'd never trouble her again. Not to my dying day."
+
+**Lear:** "Then trouble her once more. On your knees if you need to. And this time say every word you kept behind your teeth."
+
+### The same doorway on a phone screen:
+
+The doorway has a modern twin in a stepfather who raised his stepdaughter for years and lied to her biological father that she had died when he tried to find her and who shows up uninvited at the back of her wedding reception with a small wrapped gift and sees through the glass that her biological father is dancing with her.
+
+*An invented text exchange that night*
+
+*The stepfather's inner evil genius: Don't text her. She said everything she needed to say. You'll ruin her honeymoon.*
+
+*The stepfather answers in his head: I'll say one thing I didn't say at the door. Then I'll leave her alone.*
+
+**The stepfather texts her:** I'm sorry I lied to your dad. I did it because I couldn't stand losing you. that's not an excuse. I left something for you in the garden. you don't have to answer.
+
+*She decodes in her head: Sorry. Finally. And couldn't stand losing you. He lied because he loved me. And something in the garden. What did he leave in the garden?*
+
+*The stepfather worries afterward: Read at 11:42. No reply. She hates me. Or she's crying. Or she's dancing and doesn't care.*
+
+*Her inner evil genius: Don't answer. He lied for years. Let him feel it.*
+
+*She answers in her head: I'll answer short. Then I'll go look in the garden.*
+
+**She replies:** I'm not ready. but I read it.
+
+*The stepfather decodes in his head: Not ready. Not never. Read it. She read it.*
+
+*She worries afterward: I hope he heard not ready and not go away forever.*
+
+### What the masks cost:
+
+Henchard masked his apology as a request for a little room and then masked his heartbreak as proud superiority and promised never to trouble her again which means the woman who could have loved him all her life heard a demand and then a farewell and never heard why he lied. Elizabeth-Jane masked her own wavering as how can I which means the old man heard a closed door when she may have been holding it half open. The novel shows where the masks lead because Elizabeth-Jane finds the dead goldfinch and understands and goes with Farfrae to search the heath for Henchard and finds the poor laborer Abel Whittle who tells them that Henchard died in a hut half an hour before they arrived and that he left a will saying that Elizabeth-Jane should not be told of his death or made to grieve and that no one should remember him. The library names plainly that Henchard's lie to Newson was a real harm that cost a father years with his daughter and that the lie was told by a man who could not bear to be alone. The pro-human answer is a doorway where an apology is spoken in full without pride and heard in full without a verdict and where a little bird is carried indoors before anyone says goodbye.
+
+### A cage in the garden corner:
+
+Long after that autumn the Farfraes' garden in Casterbridge is full of other flowers. I picture a small wire birdcage wrapped in yellowed newspaper behind a garden screen with a scattering of seed husks on its floor and a little ball of feathers in one corner and the cage door latched shut.
+
+Source: The Mayor of Casterbridge by Thomas Hardy (1886) chapters 44 and 45 from Project Gutenberg ebook 143 at https://www.gutenberg.org/ebooks/143 with a local copy in [the source texts folder](../source-texts/the-mayor-of-casterbridge.txt).
 
 
 ---
