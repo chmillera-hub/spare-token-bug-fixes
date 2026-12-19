@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="wage-index-a"></a>[I Need This Job. I Need Somewhere to Go.](i-need-this-job-i-need-somewhere-to-go.md#wage-index-b)
+
+A hospital guard, a woman waiting for a bus and five Evil Geniuses who would like to know how much his conscience costs.
+
 ## <a name="afternoon-index-a"></a>[How Did You Manage to Have a Nice Afternoon?](how-did-you-manage-to-have-a-nice-afternoon.md#afternoon-index-b)
 
 A Mega Deep Dive into the moment a budget refusal becomes permission to stop thinking about somebody.

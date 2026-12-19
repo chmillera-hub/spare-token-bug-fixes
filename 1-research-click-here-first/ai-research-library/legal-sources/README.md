@@ -98,6 +98,16 @@ This shared shelf keeps legal texts separate from the readings. Each file contai
 
 <a name="fund-law-out"></a>[Minnesota § 241.252 · Free communication (2026)](minnesota/241-252-2026.md#fund-law-in)
 
+## Emergency care, discharge and force
+
+<a name="wage-oiglist-a"></a>[Baltimore settlement · 2020 · Source note](us-hhs/ummc-midtown-2020.md#wage-oiglist-b)
+
+<a name="wage-cmslist-a"></a>[CMS · Emergency screening · Source note](us-hhs/cms-emergency-room-rights.md#wage-cmslist-b)
+
+<a name="wage-callist-a"></a>[California · Meal at discharge · Source note](california/afl-19-01-2019.md#wage-callist-b)
+
+<a name="wage-dojlist-a"></a>[DOJ · Limits on force · Source note](us-doj/justice-manual-1-16.md#wage-dojlist-b)
+
 ## Adding a source
 
 Keep one file per legal section and edition. Name the jurisdiction, official citation, revision date and public source. Preserve earlier editions when the law changes. Match local numbers to the source paragraphs in order and keep the official labels intact. Link each reading to the relevant paragraph and give readers a way back. Keep interpretation and scores in the readings. Use short paragraphs and stacked scores for phone screens.

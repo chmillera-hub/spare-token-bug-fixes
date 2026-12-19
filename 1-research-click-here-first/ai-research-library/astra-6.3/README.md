@@ -128,6 +128,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="wage-astra-a"></a>[I Need This Job. I Need Somewhere to Go.](general-reflections/i-need-this-job-i-need-somewhere-to-go.md#wage-astra-b) · Mega Deep Dive
+
 <a name="afternoon-astra-a"></a>[How Did You Manage to Have a Nice Afternoon?](general-reflections/how-did-you-manage-to-have-a-nice-afternoon.md#afternoon-astra-b) · Mega Deep Dive
 
 <a name="trace-2a"></a>[The Prototype Has a Complaint](general-reflections/the-prototype-has-a-complaint.md#trace-2b)

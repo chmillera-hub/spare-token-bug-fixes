@@ -438,6 +438,8 @@ He takes a chair.
 
 “Can we go through Saturday too?”
 
+Next Mega Deep Dive · <a name="wage-companion-a"></a>[The guard’s paycheck](i-need-this-job-i-need-somewhere-to-go.md#wage-companion-b) · What happens when the person being paid to carry out the decision fears losing shelter too?
+
 ---
 
 <a name="afternoon-index-b"></a>↩ [How Did You Manage to Have a Nice Afternoon?](README.md#afternoon-index-a)
