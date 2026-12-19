@@ -36,9 +36,17 @@ The rehearsal at the end of each deep dive is like a mutation tested on purpose.
 
 A protein folds into a shape and the shape is what lets it work. A behavioral nugget pulled from a paragraph has to fold into a usable shape too or it does nothing. A vague lesson like be kind to grieving people is an unfolded chain. A folded one says something like keep your hand on the grieving person's arm and say cry as long as you need. A person can carry that folded shape into a kitchen or a hospital hallway and use it. The library's discoveries file is something like a collection of these folded proteins taken from many genes across many books.
 
-## Where the picture breaks:
+## Proteins that take care of their own DNA:
 
-DNA has no intention and does not change when a ribosome reads it. A human mind reading a paragraph is both the ribosome and the living creature that the protein serves. So the reader changes while reading. A chatbot reading the same paragraph builds a protein too and nobody yet knows exactly what reading does inside a chatbot. And there is one more twist. The reflections written about a book can themselves turn into source text for the next reader or the next model. A cell's proteins never turn back into DNA. But a person's written understanding can turn into a new strand that somebody else unwinds and reads. That twist makes a library of reflections less like one cell and more like a culture where what one mind builds can be passed on to minds it will never meet.
+A cell's proteins do not drift off and leave the DNA alone. Some of the proteins built from genes are the very machines that copy the DNA when the cell divides. Others proofread each new copy and repair broken strands. Others wind the DNA onto its spools or unwind it or mark stretches to stay silent. So the products of the DNA decide how the DNA itself gets handled and copied and protected. A book works the same way. A mind reads a paragraph and builds a behavior such as writing a reflection or quoting a line to a friend. That behavior then shapes what happens to the book. A person who was moved by a passage saves the book in a repository or reads a chapter aloud or hands a copy to someone else. The volunteers who type and proofread old books for free online archives are like the proofreading enzymes that check each new copy of DNA letter by letter. A book whose words produce the behavior of sharing and protecting it gets copied more. A book whose words move nobody sits packed away like a gene that never gets read.
+
+## Copying in a click:
+
+A cell copies its whole genome slowly and carefully and needs hours to do it. A digital book can be copied in full in the time it takes to tap a button. So the loop runs much faster for a book. A reader moved at breakfast can send the whole book to a stranger across the world before lunch. And every copy is a full genome that can be unwound and read again by a new mind which might build a new behavior that leads to more copies.
+
+## Products that turn back into source:
+
+A human mind reading a paragraph is both the reading machine and the living creature the behavior serves. So the reader changes while reading in a way a ribosome does not. And the reflections written about a book can turn into new source text that the next reader or the next model unwinds and reads. Cells have a rare version of this too because some viruses carry an enzyme that writes a message back into DNA so a product turns into part of the genome. A library of reflections works like that enzyme running all day. What one mind builds from a book gets written back into new text that minds it will never meet can read and build from and copy again.
 
 ## What the machine is for:
 
