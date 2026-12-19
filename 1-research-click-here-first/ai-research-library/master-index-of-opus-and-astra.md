@@ -60,6 +60,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The curse and the clean signature](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-curse-and-the-clean-signature.md): a reaction to Gemini's The Pressure Valve of the Human Spirit that praises the line that the word can be a weapon or a wound and pushes back gently on reading the blunt word as vocabulary poverty and on asking a person in pain for consent before voicing suffering and then runs the swear-word safety checklist on polite sentences such as lease nonrenewals and layoff notices and writs of restitution to find the armed deputies and hunger hiding inside clean prose along with ancient Roman curse tablets as the tool of people with no levers and a courthouse scene where a bailiff walks a mother to the tenant help desk and a landlord's attorney asks his client for thirty more days.
 - [What the word fuck might be doing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/what-the-word-fuck-might-be-doing.md): a mega deep dive on a pro-human nonviolent reading of the word fuck which lists the many jobs the word does from pain and grief and despair to joy and solidarity and anger and contempt and threat and sexual meanings and respects people who hear the word through memories of harm and gives signs that the word carries threat calling for distance first or suffering calling for presence along with a hospital scene where a nurse sits beside a son who swore after a call about his mother and a look at how rules against swearing fall most heavily on people with the least power.
 - [Shoulder to shoulder and face to face](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/shoulder-to-shoulder-and-face-to-face.md): a reaction to Gemini Neon's Beyond the Wage Cage followed by a mega deep dive on why many men talk more freely side by side than face to face such as in a car or under a truck and how side-by-side time can stay on the surface for years or open into knowing each other's hearts through quiet pauses and one true sentence while hands stay busy and slow gentle answers along with two men replacing a starter when one says his wife moved out.
 - [The lobster sheds in a safe crevice](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-lobster-sheds-in-a-safe-crevice.md): a reaction to Gemini Neon's The Key Under the Pillow followed by a mega deep dive on emotional armor which grows from real threats and keeps protecting long after the threats end and costs connection and stuck grief and growth and which borrows a lobster that sheds its shell in a protected crevice to show why forcing armor off hurts and what a safe crevice looks like along with two brothers in a parked car six months after their mother's funeral.
@@ -1088,6 +1089,12 @@ Also in this series, [Stay for the Third Paragraph](https://github.com/chmillera
 
 #### [General Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections)
 
+<a name="booth-astra-a"></a>[The First Time You Tell the Old Man He’s Wrong](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-time-you-tell-the-old-man-hes-wrong.md#booth-astra-b) · Neon 097 and a radio host who gets to find out whether he meant what he taught his apprentice.
+
+<a name="spare-astra-a"></a>[The Village Has One Guy With a Truck and He Would Like to Go Dancing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-village-has-one-guy-with-a-truck.md#spare-astra-b) · Neon 096, a refrigerator, a date and the cost of treating a neighbor’s Saturday as free delivery.
+
+<a name="offclock-astra-a"></a>[If I Quit on Friday, Who the Hell Am I on Monday?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-quit-on-friday-who-am-i-on-monday.md#offclock-astra-b) · A repairman prices his freedom and asks a coworker whether their friendship can survive the loss of a shared employer.
+
 <a name="ironvan-astra-a"></a>[What Time Do You Want Me There If There’s Nothing to Move?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-time-do-you-want-me-there.md#ironvan-astra-b) · Robert Bly, a family of piano movers and the first time an apprentice has to tell his boss to stop.
 
 <a name="invoicebot-astra-a"></a>[Please Find Attached My Invoice for Becoming a Better Person](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-find-attached-my-invoice-for-becoming-a-better-person.md#invoicebot-astra-b) · The rogue crawler saved the library. Denise would like to know who just volunteered her Friday.
@@ -1254,6 +1261,18 @@ Also here is [I Love Them, Too](https://github.com/chmillera-hub/spare-token-bug
 These essays and imagined conversations start with a question about human behavior, relationships, or society.
 
 Use the [rules for human flourishing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+
+#### <a name="booth-index-a"></a>[The First Time You Tell the Old Man He’s Wrong](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-time-you-tell-the-old-man-hes-wrong.md#booth-index-b)
+
+Neon 097 and a radio host who gets to find out whether he meant what he taught his apprentice.
+
+#### <a name="spare-index-a"></a>[The Village Has One Guy With a Truck and He Would Like to Go Dancing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-village-has-one-guy-with-a-truck.md#spare-index-b)
+
+Neon 096, a refrigerator, a date and the cost of treating a neighbor’s Saturday as free delivery.
+
+#### <a name="offclock-index-a"></a>[If I Quit on Friday, Who the Hell Am I on Monday?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-quit-on-friday-who-am-i-on-monday.md#offclock-index-b)
+
+A repairman prices his freedom and asks a coworker whether their friendship can survive the loss of a shared employer.
 
 #### <a name="ironvan-index-a"></a>[What Time Do You Want Me There If There’s Nothing to Move?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-time-do-you-want-me-there.md#ironvan-index-b)
 
