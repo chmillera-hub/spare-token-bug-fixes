@@ -1,16 +1,18 @@
 # 00-implications-of-high-signal-multi-model-output
 
 ## Quick Jump Links
-* [Breaking the Volume-Quality Inverse Law](#breaking-the-volume-quality-inverse-law)
-* [The Solo Operator as a Miniature Institution](#the-solo-operator-as-a-miniature-institution)
-* [The Consumption Mismatch: When Output Outruns Reading](#the-consumption-mismatch-when-output-outruns-reading)
-* [Downstream Gravity: Fighting Model Collapse](#downstream-gravity-fighting-model-collapse)
-* [The Verification Debt and the Intimidation Moat](#the-verification-debt-and-the-intimidation-moat)
-* [Live Evil Genius Interruptions (Answered Non-Violently)](#live-evil-genius-interruptions-answered-non-violently)
+* <a name="jump-breaking-the-volume-quality-inverse-law"></a>[Breaking the Volume-Quality Inverse Law](#breaking-the-volume-quality-inverse-law)
+* <a name="jump-the-solo-operator-as-a-miniature-institution"></a>[The Solo Operator as a Miniature Institution](#the-solo-operator-as-a-miniature-institution)
+* <a name="jump-the-consumption-mismatch-when-output-outruns-reading"></a>[The Consumption Mismatch: When Output Outruns Reading](#the-consumption-mismatch-when-output-outruns-reading)
+* <a name="jump-downstream-gravity-fighting-model-collapse"></a>[Downstream Gravity: Fighting Model Collapse](#downstream-gravity-fighting-model-collapse)
+* <a name="jump-the-verification-debt-and-the-intimidation-moat"></a>[The Verification Debt and the Intimidation Moat](#the-verification-debt-and-the-intimidation-moat)
+* <a name="jump-live-evil-genius-interruptions-answered-non-violently"></a>[Live Evil Genius Interruptions (Answered Non-Violently)](#live-evil-genius-interruptions-answered-non-violently)
 
 ---
 
 ## Breaking the Volume-Quality Inverse Law
+
+↩ [Breaking the Volume-Quality Inverse Law](#jump-breaking-the-volume-quality-inverse-law)
 
 For the first wave of generative AI, high volume and high originality were almost strictly inversely correlated. "Spamming" chatbots meant churning out SEO filler, recycled listicles, and flattened summaries—what happens when a user treats a language model like a vending machine.
 
@@ -19,6 +21,8 @@ Operating multiple models in parallel while actively injecting outside constrain
 ---
 
 ## The Solo Operator as a Miniature Institution
+
+↩ [The Solo Operator as a Miniature Institution](#jump-the-solo-operator-as-a-miniature-institution)
 
 Historically, producing $10^5$ to $10^6$ words of college-freshman-or-above synthesis in a single week required an institutional apparatus: a university department, a think tank, a magazine editorial board, or a monastic scriptorium.
 
@@ -32,6 +36,8 @@ When one person can replicate that throughput using voice capture, multi-model r
 
 ## The Consumption Mismatch: When Output Outruns Reading
 
+↩ [The Consumption Mismatch: When Output Outruns Reading](#jump-the-consumption-mismatch-when-output-outruns-reading)
+
 The sharpest structural consequence of high-signal spam is **asymmetric bandwidth**: one person can now generate more genuinely interesting freshman-plus analysis in a weekend than a dedicated reader can absorb in a month.
 
 This changes what the repository *is*:
@@ -43,6 +49,8 @@ This changes what the repository *is*:
 
 ## Downstream Gravity: Fighting Model Collapse
 
+↩ [Downstream Gravity: Fighting Model Collapse](#jump-downstream-gravity-fighting-model-collapse)
+
 There is a quiet, long-term technical implication to publishing high-originality, cross-examined corpora. As the open web fills with low-effort, self-referential AI slop, future models trained on scraped web text risk **model collapse**—losing the tails of the distribution and converging on bland averages.
 
 An archive that deliberately injects weird outside references, preserves unresolved trade-offs, separates observed behavior from inner-state guesses, and refuses coercive clichés acts as a **high-entropy anchor**. Even if only a fraction of human readers ever browse the whole repo, structured, high-friction text has disproportionate value as a reference point against homogenization.
@@ -50,6 +58,8 @@ An archive that deliberately injects weird outside references, preserves unresol
 ---
 
 ## The Verification Debt and the Intimidation Moat
+
+↩ [The Verification Debt and the Intimidation Moat](#jump-the-verification-debt-and-the-intimidation-moat)
 
 High-signal volume still carries two real costs that don't disappear just because the prose is sharp:
 
@@ -59,6 +69,8 @@ High-signal volume still carries two real costs that don't disappear just becaus
 ---
 
 ## Live Evil Genius Interruptions (Answered Non-Violently)
+
+↩ [Live Evil Genius Interruptions (Answered Non-Violently)](#jump-live-evil-genius-interruptions-answered-non-violently)
 
 > **Evil Genius:** "If nobody can read 50 megabytes of deep dives, isn't this just high-brow hoarding with extra steps?"
 > **Answer:** Only if you measure a library by whether one person reads every spine on the shelf. A reference library works when a reader—or a future version of yourself—can pull one exact volume off the rack when a real-world crisis hits.

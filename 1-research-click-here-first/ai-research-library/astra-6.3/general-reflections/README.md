@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="typing-index-a"></a>[I Was Still Typing](i-was-still-typing.md#typing-index-b)
+
+Two sisters have twenty minutes for lunch. Three writers would love an hour of their time to discuss how important that lunch is.
+
 ## <a name="fire-index-a"></a>[The Second Fire Exit Gets Zero Points for Originality](the-second-fire-exit.md#fire-index-b)
 
 Five passages from the earlier draw put Gemini Neon’s distinction between usefulness and originality to work.
