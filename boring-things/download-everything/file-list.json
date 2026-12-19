@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-19",
- "file_count": 3843,
- "total_bytes": 477574472,
+ "file_count": 3845,
+ "total_bytes": 477700371,
  "files": [
   {
    "path": ".gitignore",
@@ -123,6 +123,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/words-not-eyebrows.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-comment-reflections/words-not-eyebrows.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md",
+   "title": "A Universal Human-Flourishing Audit of Public Laws, Ordinances, and Open Rules",
+   "bytes": 28250,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Recent Literary and Systems Reflections.md",
@@ -442,7 +451,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/README.md",
    "title": "Who does the rule take care of?",
-   "bytes": 4160,
+   "bytes": 11153,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/README.md",
@@ -451,7 +460,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/if-available.md",
    "title": "If available",
-   "bytes": 5093,
+   "bytes": 18196,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/if-available.md",
@@ -460,7 +469,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-lunch-line.md",
    "title": "The lunch line",
-   "bytes": 5083,
+   "bytes": 18642,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-lunch-line.md",
@@ -469,7 +478,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-middle-of-the-visit.md",
    "title": "The middle of the visit",
-   "bytes": 6696,
+   "bytes": 29129,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-middle-of-the-visit.md",
@@ -478,7 +487,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-second-interview.md",
    "title": "The second interview",
-   "bytes": 5410,
+   "bytes": 18132,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-second-interview.md",
@@ -487,7 +496,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/two-keys-for-three-people.md",
    "title": "Two keys for three people",
-   "bytes": 3671,
+   "bytes": 16247,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/two-keys-for-three-people.md",
@@ -1144,7 +1153,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/README.md",
    "title": "Legal sources",
-   "bytes": 4781,
+   "bytes": 5060,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/README.md",
@@ -1169,9 +1178,18 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/github-site-policy-2026/github-bullying-and-harassment.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md",
+   "title": "FCI McKean · Meals and cleanup",
+   "bytes": 2349,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/24-cfr-576.102.md",
    "title": "24 CFR § 576.102 · Emergency shelter component.",
-   "bytes": 15273,
+   "bytes": 16311,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/24-cfr-576.102.md",
@@ -1180,7 +1198,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/24-cfr-966.4.md",
    "title": "24 CFR § 966.4 · Lease requirements.",
-   "bytes": 36986,
+   "bytes": 38099,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/24-cfr-966.4.md",
@@ -1189,7 +1207,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.40.md",
    "title": "28 CFR § 540.40 · Purpose and scope.",
-   "bytes": 1156,
+   "bytes": 1590,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.40.md",
@@ -1198,7 +1216,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.43.md",
    "title": "28 CFR § 540.43 · Frequency of visits and number of visitors.",
-   "bytes": 1267,
+   "bytes": 2273,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.43.md",
@@ -1207,7 +1225,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.51.md",
    "title": "28 CFR § 540.51 · Procedures.",
-   "bytes": 7066,
+   "bytes": 7687,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.51.md",
@@ -1216,7 +1234,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/7-cfr-245.8.md",
    "title": "7 CFR § 245.8 · Nondiscrimination practices for children eligible to receive free and reduced price meals and free milk.",
-   "bytes": 2448,
+   "bytes": 3802,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/7-cfr-245.8.md",
@@ -1225,7 +1243,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/7-cfr-273.14.md",
    "title": "7 CFR § 273.14 · Recertification.",
-   "bytes": 13380,
+   "bytes": 14366,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/7-cfr-273.14.md",
@@ -5860,7 +5878,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 18515416,
+   "bytes": 18522499,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",

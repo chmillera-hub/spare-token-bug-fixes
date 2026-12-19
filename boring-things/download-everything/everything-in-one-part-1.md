@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 3
 
-This part joins 1272 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-19 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1274 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-19 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -19,6 +19,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-comment-reflections/reply-gallery.md
 - 1-research-click-here-first/ai-comment-reflections/tag-guide.md
 - 1-research-click-here-first/ai-comment-reflections/words-not-eyebrows.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/Recent Literary and Systems Reflections.md
 - 1-research-click-here-first/ai-research-library/README.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/README.md
@@ -135,6 +136,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/legal-sources/README.md
 - 1-research-click-here-first/ai-research-library/legal-sources/github-site-policy-2026/github-appeal-and-reinstatement.md
 - 1-research-click-here-first/ai-research-library/legal-sources/github-site-policy-2026/github-bullying-and-harassment.md
+- 1-research-click-here-first/ai-research-library/legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md
 - 1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/24-cfr-576.102.md
 - 1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/24-cfr-966.4.md
 - 1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.40.md
@@ -2751,6 +2753,294 @@ A lesson that sounds wise can carry whatever values the people who tuned the cha
 The reply a speaker hopes for quotes one of the speaker's own lines back and says what that line opened up in the person reading the line. That kind of reply shows that someone listened to the speaker's heart and mind instead of watching the speaker's face so the speaker knows the words reached a real reader.
 
 A request to a chatbot can ask for exactly that. A request that says "base your whole reply on the words the speaker says out loud" and "quote one sentence the speaker says" points the chatbot at what the speaker chose to share. The request should also avoid listing faces and eyebrows and bodies because the request sits in public under the creator's video and a list of body parts makes readers wonder why the commenter is talking about body parts. The ready-to-copy versions sit in [prompts-to-copy.txt](prompts-to-copy.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md
+
+# A Universal Human-Flourishing Audit of Public Laws, Ordinances, and Open Rules
+
+Most legal and institutional audits ask a narrow question: *Does this rule achieve its stated policy goal at an acceptable financial cost?* That question leaves out how rules shape human nervous systems, neighborhoods, and basic survival.
+
+This document audits **nine real, freely available rules, statutes, and open-source frameworks** drawn from the U.S. Code (public domain), municipal codes (public domain), GitHub open-source repositories (CC0 and Creative Commons), and standard institutional handbooks.
+
+To extract maximum nuance—and to answer the two most common criticisms (*"What do you actually want us to do?"* and *"What if someone abuses it?"*)—every single reflection follows the **1-to-10 Anchor Method**:
+
+1. **What a 1 / 10 Looks Like (The Floor):** A concrete picture of the worst-case failure across food, shelter, and deep human connection.
+2. **What a 10 / 10 Looks Like (The Ceiling):** A concrete picture of universal human flourishing for every party involved—rulemaker, enforcer, beneficiary, rule-breaker, and bystander.
+3. **What Is Actually Happening & Why It Gets Its Score:** Where the real rule sits between the floor and the ceiling, including the unseen parties it affects.
+4. **How to Reach 10 / 10 Without Dropping to 1 / 10:** Specific, actionable steps and built-in guardrails that get ahead of real-world criticisms.
+
+---
+
+## Quick Score Summary (Tap Any Score to Jump)
+
+### High-Scoring Rules (Nurturing & Barrier-Removing)
+* [**8 / 10** — CC0 1.0 Universal (Public Domain Dedication)](#rule-1)
+* [**7.5 / 10** — The Bill Emerson Good Samaritan Food Donation Act](#rule-2)
+* [**7 / 10** — The OSHA General Duty Clause](#rule-3)
+
+### Mid-Scoring Rules (Protective Floor, Flawed Enforcement)
+* [**6.5 / 10** — The Fair Housing Act](#rule-4)
+* [**6.5 / 10** — The Contributor Covenant Code of Conduct (v2.1)](#rule-5)
+
+### Low-Scoring Rules (Punitive, Isolating, or Extractive)
+* [**2 / 10** — Exclusive Single-Family Zoning (R-1 Codes)](#rule-6)
+* [**1.5 / 10** — Standard "No-Fault" Corporate Attendance & Points Policies](#rule-9)
+* [**1 / 10** — Municipal Public-Camping Bans (Grants Pass)](#rule-7)
+* [**1 / 10** — Federal Simple Possession of a Controlled Substance](#rule-8)
+
+### Closing Analysis
+* [Synthesis: What Separates a 1/10 Rule from a 10/10 Rule?](#synthesis)
+
+---
+
+<a id="rule-1"></a>
+
+## 1. CC0 1.0 Universal (Public Domain Dedication)
+
+* **Source & Availability:** Creative Commons / GitHub (freely available worldwide; public domain dedication tool).
+* **What It Does:** Lets any creator waive all copyright and related rights to their work so anyone on earth can copy, translate, remix, and share it freely without permission or fear of lawsuits.
+
+### What a 1 / 10 Looks Like (The Floor)
+* **Food:** Agricultural manuals, seed-saving guides, and nutrition research are locked behind corporate patents and paywalls; a struggling farmer is sued into bankruptcy for sharing a saved seed variety or a translated growing guide.
+* **Shelter:** Basic architectural safety plans and low-cost housing designs are aggressively policed by copyright trolls, forcing communities to pay steep licensing fees just to adapt a floor plan.
+* **Connection:** Every quote, song, folk tale, or teaching handout triggers automated takedowns and statutory fines. People stop sharing, remixing, and building on each other's ideas out of fear of legal letters.
+
+### What a 10 / 10 Looks Like (The Ceiling)
+* **Food:** All essential knowledge—farming techniques, recipes, medical and nutrition research—flows freely into the public commons, while creators are stably fed through community patronage, public grants, or basic income so sharing never threatens their own groceries.
+* **Shelter:** Open-source housing blueprints and municipal housing data are freely shared and adapted locally, paired with community land trusts so wealthy speculators cannot weaponize open data to price people out.
+* **Connection:** Human expression functions as an intergenerational conversation—anyone can translate, adapt, teach, and build upon culture without permission, while norms of gratitude and credit flourish voluntarily rather than through threats of lawsuits.
+
+### What Is Actually Happening & Why It Scores **8 / 10**
+CC0 actively dismantles punitive barriers to human conversation and shared culture without putting anyone in a cage, issuing fines, or requiring an enforcement police force. It turns human thought into a shared commons. It stops at 8/10—rather than 10/10—because CC0 operates inside a wider market economy where creators still have to pay rent and buy groceries. Giving work away under CC0 is spiritually liberating, yet it offers zero financial safety net for the person who made it.
+
+### How to Move to 10 / 10 (And Guardrails Against Criticisms)
+* **What if big corporations scrape CC0 work to make billions while the creator starves?** Pair CC0 dedications with public arts/research stipends, cooperative patronage models, or municipal grants that pay creators *upfront* to produce public-domain works—separating a creator's food and rent from the need to lock up culture.
+* **What if someone takes CC0 work and strips the original author's name off it?** Build voluntary attribution norms and open-ledger credit trails into repositories (like GitHub's commit history) so communities celebrate originators socially without needing courts or fines to enforce it.
+
+---
+
+<a id="rule-2"></a>
+
+## 2. The Bill Emerson Good Samaritan Food Donation Act (42 U.S.C. § 1791)
+
+* **Source & Availability:** United States Code, Title 42, Section 1791 (public domain federal statute, enacted 1996 and expanded in 2023).
+* **What It Does:** Protects grocers, restaurants, farmers, schools, and nonprofits from civil and criminal liability when they donate "apparently wholesome food" in good faith, unless there is gross negligence or intentional misconduct.
+
+### What a 1 / 10 Looks Like (The Floor)
+* **Food:** Businesses pour bleach over edible surplus groceries in dumpsters to avoid lawsuits; cities arrest volunteers for handing out warm meals in parks; hungry people dig through locked trash bins at night.
+* **Shelter:** Families spend their last rent dollars on overpriced groceries while tons of edible food rot in landfills a mile away, accelerating evictions.
+* **Connection:** Legal fear turns every hungry neighbor into a perceived liability. Business owners and residents never look each other in the eye over a shared meal.
+
+### What a 10 / 10 Looks Like (The Ceiling)
+* **Food:** Zero edible food is wasted; surplus groceries and restaurant meals flow seamlessly to neighborhood fridges, community kitchens, and ultra-low-cost cafes where anyone can eat with dignity and choice.
+* **Shelter:** Reliable, stigma-free nourishment frees up household income so families stay stably housed.
+* **Connection:** Sharing food is treated as a normal, celebrated neighborhood act—grocers, farmers, volunteers, and neighbors cook and eat together at the same tables rather than across institutional counters.
+
+### What Is Actually Happening & Why It Scores **7.5 / 10**
+This is one of the clearest pro-nourishment laws in the U.S. Code. It lowers the wall of legal fear between a business owner and a hungry neighbor across all 50 states. It loses 2.5 points because:
+* It does **not** override local municipal ordinances that ban serving food outdoors or operating community fridges.
+* It relies entirely on voluntary corporate surplus rather than guaranteeing nourishment.
+* Corporate risk-management handbooks still frequently forbid employees from taking home or sharing leftovers, even when federal law protects them.
+
+### How to Move to 10 / 10 (And Guardrails Against Criticisms)
+* **What if someone donates genuinely spoiled food and makes people sick?** Keep the existing "gross negligence and intentional misconduct" guardrail firmly in place, paired with free, simple municipal food-safety training and temperature-monitored community fridges—preventing illness through education and equipment rather than fear of lawsuits.
+* **What specifically should change?** Pass a federal preemption clause protecting neighborhood food-sharing and community fridges from local anti-feeding bans, and allow social-enterprise kitchens to turn donated surplus into pay-what-you-can hot meals so recipients have dignity and choice.
+
+---
+
+<a id="rule-3"></a>
+
+## 3. The OSHA General Duty Clause (29 U.S.C. § 654(a)(1))
+
+* **Source & Availability:** Occupational Safety and Health Act of 1970, 29 U.S.C. § 654(a)(1) (public domain federal statute).
+* **What It Does:** Requires every employer to furnish a workplace "free from recognized hazards that are causing or are likely to cause death or serious physical harm."
+
+### What a 1 / 10 Looks Like (The Floor)
+* **Food:** Workers are maimed or killed on the job with no compensation, instantly plunging their families into hunger.
+* **Shelter:** Workplaces are toxic, unventilated, or structurally lethal; injured workers lose their paychecks and their homes within weeks.
+* **Connection:** Management treats workers as disposable parts; anyone who points out a broken machine is fired on the spot, silencing coworkers into terrified isolation.
+
+### What a 10 / 10 Looks Like (The Ceiling)
+* **Food:** Every worker comes home whole and paid, with zero pressure to choose between physical safety and feeding their family.
+* **Shelter:** Both the job site (daytime shelter) and the worker's home are secure; small employers receive free technical help and grants to upgrade dangerous equipment.
+* **Connection:** Safety is a daily, collaborative conversation between workers and managers—any worker can pause a dangerous task without losing pay or facing retaliation, and hazards are fixed together before anyone gets hurt.
+
+### What Is Actually Happening & Why It Scores **7 / 10**
+The General Duty Clause is a genuine, life-saving guardrail that protects human bodies. It drops from a 10 to a 7 because OSHA is chronically understaffed and relies heavily on adversarial after-the-fact inspections and fines. That dynamic turns safety into a covert war: companies hide hazards or pressure workers not to report injuries, while whistleblowers—though protected on paper—often face quiet social isolation or firing.
+
+### How to Move to 10 / 10 (And Guardrails Against Criticisms)
+* **What if a small business genuinely cannot afford an expensive safety upgrade?** Pair strict safety standards with low-interest public safety grants and free non-punitive safety consultations so small shops fix hazards instead of hiding them or shutting down.
+* **What if a worker abuses the right to pause unsafe work just to slack off?** Establish joint worker-management safety committees where any work pause triggers an immediate, transparent 10-minute check by both a peer and a supervisor—protecting honest warnings while keeping accountability peer-led and fair.
+
+---
+
+<a id="rule-4"></a>
+
+## 4. The Fair Housing Act (42 U.S.C. § 3604)
+
+* **Source & Availability:** Civil Rights Act of 1968, Title VIII, 42 U.S.C. § 3604 (public domain federal statute).
+* **What It Does:** Prohibits refusing to rent or sell housing—or setting worse terms—based on race, color, religion, sex, familial status, national origin, or disability.
+
+### What a 1 / 10 Looks Like (The Floor)
+* **Food:** Explicit segregation and redlining trap entire racial and disabled communities in food deserts with no grocery stores or transit.
+* **Shelter:** Landlords openly post signs barring families with children, people with disabilities, or racial minorities; whole groups are locked out of safe neighborhoods.
+* **Connection:** Cities are legally carved into hostile, segregated enclaves where neighbors never meet across lines of race, age, or ability.
+
+### What a 10 / 10 Looks Like (The Ceiling)
+* **Food:** Every neighborhood is mixed, walkable, and close to fresh food and transit.
+* **Shelter:** Housing is treated as a guaranteed human baseline—no one is rejected for race, disability, voucher use, past eviction, or old court debt, and small landlords have a public risk-mitigation fund so taking a chance on a struggling tenant never threatens the landlord's own mortgage.
+* **Connection:** Landlords and tenants can actually talk like neighbors rather than hiding behind automated rejection algorithms; communities are genuinely integrated across income, race, and ability.
+
+### What Is Actually Happening & Why It Scores **6.5 / 10**
+The Fair Housing Act sets an essential moral floor against overt discrimination. It scores 6.5/10 because:
+* It leaves massive loopholes: federally, landlords can still reject people for using housing vouchers, having a past eviction, or carrying an old criminal record.
+* Enforcement puts the entire burden on a rejected, stressed-out tenant to prove secret bias in court, which simply pushes discrimination underground into polite, coded rejections and impersonal credit-score software.
+
+### How to Move to 10 / 10 (And Guardrails Against Criticisms)
+* **What if a small landlord rents to someone with a past eviction and the tenant stops paying rent, causing the landlord to lose their own house?** Create municipal **Landlord Risk-Mitigation Funds** (already proven in several U.S. cities) that cover unpaid rent or minor damages for landlords who rent to voucher holders or tenants with past evictions—protecting *both* the tenant's roof and the small landlord's stability.
+* **What specifically should change?** Expand federal protection to cover source of income (vouchers), replace automated credit-score rejections with individualized review, and offer free mediation before any eviction filing hits a public record.
+
+---
+
+<a id="rule-5"></a>
+
+## 5. The Contributor Covenant Code of Conduct (Version 2.1)
+
+* **Source & Availability:** Ethical Source / GitHub (`EthicalSource/contributor_covenant`), freely available under CC BY 4.0.
+* **What It Does:** Adopted by tens of thousands of open-source software projects, it pledges a harassment-free community experience and outlines an enforcement ladder for maintainers.
+
+### What a 1 / 10 Looks Like (The Floor)
+* **Food & Shelter:** Open-source tech spaces are relentlessly hostile, driving away newcomers, women, and marginalized developers from career-building networks that pay for food and rent.
+* **Connection:** Public threads devolve into cruel mockery, dogpiling, and gatekeeping; asking a beginner question gets you humiliated in front of thousands of strangers.
+
+### What a 10 / 10 Looks Like (The Ceiling)
+* **Food & Shelter:** Welcoming open-source communities act as an accessible on-ramp to stable livelihoods for anyone willing to learn.
+* **Connection:** Clear boundaries protect people from harassment *and* built-in restorative pathways help people who make honest mistakes learn, apologize, and repair trust without immediate social exile. Volunteer maintainers are supported by trained community mediators so they do not burn out.
+
+### What Is Actually Happening & Why It Scores **6.5 / 10**
+The opening pledge is genuinely warm—asking for empathy, kindness, and constructive feedback. However, the moment conflict escalates, its Enforcement Guidelines revert to a punitive state-style ladder: *Correction → Warning → Temporary Ban → Permanent Ban*. There is very little built-in guidance for facilitated dialogue or repair, leaving burned-out volunteer maintainers to act as judge and jury and sometimes permanently exiling neurodivergent or culturally out-of-step contributors who simply needed a clear conversation.
+
+### How to Move to 10 / 10 (And Guardrails Against Criticisms)
+* **What if a bad-faith troll weaponizes "restorative dialogue" to keep harassing people indefinitely?** Keep a firm, fast safety guardrail: intentional harassment, threats, or repeated refusal to respect a clear boundary still results in immediate removal from the space.
+* **What specifically should change?** Add a **Repair & Re-entry Track** alongside the enforcement ladder—offering a private, plain-English check-in ("Here is how that comment landed; here is what we need going forward") and a clear path back after a cooling-off period for people who genuinely want to make amends.
+
+---
+
+<a id="rule-6"></a>
+
+## 6. Exclusive Single-Family Zoning (Standard R-1 Municipal Zoning Codes)
+
+* **Source & Availability:** Municipal zoning codes across roughly 70–75% of residential land in U.S. cities and suburbs (public domain local law).
+* **What It Does:** Legally restricts residential land to detached single-family homes, outlawing duplexes, triplexes, corner stores, backyard cottages, and small apartments.
+
+### What a 1 / 10 Looks Like (The Floor)
+* **Food:** Corner groceries, bakeries, and cafes are illegal inside neighborhoods; anyone without a car—elders, disabled residents, low-income workers—is stranded in a food desert.
+* **Shelter:** Artificial scarcity drives rents sky-high; teachers, nurses, and adult children of homeowners are priced out of town; building a backyard cottage for an aging parent is a code violation.
+* **Connection:** Car-only cul-de-sacs eliminate sidewalks, front-porch density, and walkable third places, trapping households in isolated boxes behind garage doors.
+
+### What a 10 / 10 Looks Like (The Ceiling)
+* **Food:** Small neighborhood grocers, bakeries, and cafes are legal on residential corners so fresh food is a five-minute walk away for every age and ability.
+* **Shelter:** Gentle density—duplexes, fourplexes, courtyard apartments, and backyard cottages—is legal by right, keeping housing affordable across generations and allowing extended families or caregivers to live close by.
+* **Connection:** Walkable, mixed-use streets naturally create daily spontaneous encounters—kids walking to friends' houses, elders sitting on stoops, neighbors bumping into each other at the corner shop.
+
+### What Is Actually Happening & Why It Scores **2 / 10**
+R-1 zoning protects a narrow slice of quiet and property-value appreciation for existing owners, while imposing massive hidden costs on everyone else—including existing owners themselves, who often suffer suburban loneliness, long commutes, and watching their own kids get priced out.
+
+### How to Move to 10 / 10 (And Guardrails Against Criticisms)
+* **What if lifting R-1 zoning causes developers to build giant luxury towers that block sunlight and overwhelm local water pipes?** Legalize *gentle, human-scale density* first—duplexes, triplexes, backyard cottages (ADUs), and small corner shops capped at 2–3 stories—while upgrading infrastructure with impact fees on large luxury builds.
+* **What if long-time low-income homeowners get displaced by rising property taxes?** Pair zoning reform with property-tax circuit breakers for long-time residents and community land trusts so new housing adds neighbors without pushing existing ones out.
+
+---
+
+<a id="rule-7"></a>
+
+## 7. Municipal Public-Camping Bans (e.g., Grants Pass Municipal Code §§ 5.61.030 & 6.46.090)
+
+* **Source & Availability:** City of Grants Pass, Oregon Municipal Code (public domain; upheld by the U.S. Supreme Court in *City of Grants Pass v. Johnson*, June 2024).
+* **What It Does:** Outlaws sleeping or using a blanket, pillow, or cardboard box on public property, escalating from civil fines to park exclusions to 30 days in jail—even when the city lacks enough shelter beds.
+
+### What a 1 / 10 Looks Like (The Floor)
+* **Food:** Fines drain the last dollars unhoused people have for groceries; sweeps destroy coolers, camp stoves, and IDs needed for food assistance.
+* **Shelter:** Sleeping outdoors is a crime even with nowhere else to go; 30 days in jail leaves people with a criminal record that legally bars them from future apartments.
+* **Connection:** Armed sweeps shatter mutual-aid networks among unhoused neighbors, exhaust police officers forced to ticket freezing people at 4:00 a.m., and train housed residents to view visible human distress as a "nuisance" to be erased.
+
+### What a 10 / 10 Looks Like (The Ceiling)
+* **Food:** Cities pair low-barrier shelter and housing with warm community kitchens and storage lockers so no one loses groceries or IDs.
+* **Shelter:** Guaranteed, dignified, low-barrier housing and safe-sleep sites (allowing partners, pets, and belongings) exist for every resident before any public-space restriction is ever enforced.
+* **Connection:** Unhoused neighbors are greeted by name by unarmed outreach teams, peer navigators, and housed neighbors; parks remain clean, safe, and welcoming for children and families *because* nobody is forced to sleep on a slide or in a bush.
+
+### What Is Actually Happening & Why It Scores **1 / 10**
+Grants Pass-style bans sit directly on the 1/10 floor. They punish the biological necessity of sleep with fines and cages, making food insecurity, homelessness, and community alienation worse for every party—unhoused residents, police officers, and housed neighbors alike.
+
+### How to Move to 10 / 10 (And Guardrails Against Criticisms)
+* **What if parks become unsanitary or unsafe for families and children if camping isn't banned?** A ban does not make a person disappear—it just moves them three blocks away. To keep parks clean *and* keep people alive, cities must first open safe, dignified alternatives (24/7 public restrooms, trash service, low-barrier tiny-home villages, and Housing First apartments). Once a real, safe indoor option is actually offered to a specific person, keeping playgrounds clear becomes a matter of care rather than cruelty.
+* **What if someone refuses shelter because of past trauma, pets, or not wanting to be separated from their partner?** Design shelter around real human needs—private rooms with doors that lock, pet-friendly spaces, and couples' units—so saying yes feels safe.
+
+---
+
+<a id="rule-8"></a>
+
+## 8. Federal Simple Possession of a Controlled Substance (21 U.S.C. § 844)
+
+* **Source & Availability:** Controlled Substances Act, 21 U.S.C. § 844 (public domain federal statute).
+* **What It Does:** Makes personal possession of a controlled substance a federal misdemeanor carrying up to a year in prison and a $1,000 minimum fine for a first offense, escalating to steeper fines and mandatory prison time.
+
+### What a 1 / 10 Looks Like (The Floor)
+* **Food:** A $1,000+ fine drains household grocery money; convictions block employment and historically restricted food-stamp access.
+* **Shelter:** A drug record bars people from public housing and private leases; incarceration causes families to lose their apartments while a loved one is locked up.
+* **Connection:** People coping with trauma or chronic pain are caged, shamed, and severed from their children; friends are too terrified of arrest to call 911 during an overdose.
+
+### What a 10 / 10 Looks Like (The Ceiling)
+* **Food & Shelter:** Health struggles never trigger fines, evictions, or loss of food assistance; recovery programs include stable housing and warm meals as standard care.
+* **Connection:** Substance use is met with immediate, stigma-free medical care, peer support, and family inclusion. Friends call for help without fear of police cages, and people struggling with addiction stay connected to the people who love them.
+
+### What Is Actually Happening & Why It Scores **1 / 10**
+Decades of evidence show that caging people for simple possession does not heal addiction or improve public safety. It systematically destroys food security, housing stability, and family bonds—sitting squarely at 1/10.
+
+### How to Move to 10 / 10 (And Guardrails Against Criticisms)
+* **What if decriminalizing simple possession leads to more open drug use on sidewalks or untreated addiction?** Decriminalization without treatment is half a bridge. Moving to 10/10 means pairing the removal of criminal penalties with **immediate, on-demand medical detox, mental-health care, housing support, and Good Samaritan overdose laws**—shifting money currently spent on jails and courts directly into clinics and peer recovery teams.
+* **What if someone commits a violent act or steals while using?** Address actual harm to another person's body or safety through targeted, non-punitive intervention and accountability—without caging millions of nonviolent people simply for what is in their pocket.
+
+---
+
+<a id="rule-9"></a>
+
+## 9. Standard "No-Fault" Corporate Attendance & Points Policies
+
+* **Source & Availability:** Widely archived in public HR templates, union grievance databases, and corporate handbooks across retail, warehousing, and logistics.
+* **What It Does:** Assigns automatic "points" for any unplanned absence or tardiness—even with a doctor's note or a sick child—triggering automatic firing at a set threshold (usually 5–8 points).
+
+### What a 1 / 10 Looks Like (The Floor)
+* **Food & Shelter:** Hourly workers are automatically fired over a child's fever or a bout of flu, losing their grocery money and next month's rent overnight.
+* **Connection:** Workers drag themselves in sick, infecting coworkers and customers; frontline managers are forced to fire loyal employees on their worst week of the year because "the algorithm generated the termination," killing workplace trust.
+
+### What a 10 / 10 Looks Like (The Ceiling)
+* **Food & Shelter:** Paid sick leave and family-care days are built into every job from day one, so a fever never threatens a paycheck or a roof.
+* **Connection:** Schedules are built with enough float staff that calling in sick does not crush coworkers. Managers are trusted to listen like human beings—saying *"Take care of your kid, we've got your shift covered"*—which builds fierce loyalty and lower turnover.
+
+### What Is Actually Happening & Why It Scores **1.5 / 10**
+It gets a tiny half-point above 1/10 only because it is slightly more predictable than a boss firing people on a pure whim. Otherwise, it is a textbook example of a rule scoring 9/10 on spreadsheet convenience and 1/10 on human well-being—putting every worker's nervous system on permanent high alert.
+
+### How to Move to 10 / 10 (And Guardrails Against Criticisms)
+* **What if workers abuse flexible attendance and constantly leave their coworkers stranded on busy shifts?** Separate **genuine health/family emergencies** from **chronic uncommunicated no-shows**. Guarantee paid sick and family-care days, maintain a paid on-call float pool (so covering a shift is a welcome bonus, not a punishment), and replace automatic points with a plain human check-in (*"We noticed you've missed four Mondays—what's going on, and does your schedule need to change?"*).
+* **What if a company worries that giving managers discretion will lead to favoritism or discrimination lawsuits?** Use clear, universal baselines (paid sick days + shift-swap apps + transparent scheduling) so fairness comes from generous minimums rather than universal harshness.
+
+---
+
+<a id="synthesis"></a>
+
+## 10. Synthesis: What Separates a 1/10 Rule from a 10/10 Rule?
+
+Looking across all nine case studies—from the 1/10 floor to the 10/10 ceiling—reveals a clear design test that any lawmaker, city council, open-source maintainer, or business owner can run before putting a rule on the books:
+
+1. **Does it remove a barrier or lay a tripwire?** High-scoring rules (*CC0 1.0*, *Bill Emerson Act*) clear away fear so people can share food and knowledge. Low-scoring rules (*camping bans*, *simple possession*, *no-fault points*) lay tripwires that trigger fines, firing, or cages the moment someone stumbles.
+2. **Does it protect survival without using survival as leverage?** A 10/10 rule never threatens a person's groceries, roof, or family ties as a way to force compliance.
+3. **Does it protect *both* sides of the criticism?** Moving from 1/10 to 10/10 is not about ignoring real problems like spoiled food, unsafe workplaces, unpaid rent, or short-staffed shifts. It is about solving those problems with **equipment, risk-mitigation funds, float staff, and honest human conversation** instead of cages, fines, and automated exile.
 
 
 ---
@@ -10307,64 +10597,88 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 ## Score summary
 
-Highest overall first. All scores are out of 10. Tap any score to read why.
+Tap a score, then ↩ Index to return to that score. <a name="go-index-score-summary-4-lunch-at-mckean"></a>[Prison meals and cleanup](the-middle-of-the-visit.md#back-index-score-summary-4-lunch-at-mckean) · <a name="go-index-score-summary-4-one-wrapper-left-behind"></a>[Compare responses to litter](the-middle-of-the-visit.md#back-index-score-summary-4-one-wrapper-left-behind)
 
-<a name="the-lunch-line-scores"></a>**[8/10](the-lunch-line.md#score-overall) · School meals**  
-[Food 9](the-lunch-line.md#score-food) · [Shelter 6](the-lunch-line.md#score-shelter) · [Connection 8](the-lunch-line.md#score-connection)
+All scores are out of 10. Tap any score for a concrete 1/10, a concrete 10/10, the reason for the current rating and a practical way to improve it.
 
-<a name="two-keys-for-three-people-scores"></a>**[8/10](two-keys-for-three-people.md#score-overall) · Family shelters**  
-[Food 6](two-keys-for-three-people.md#score-food) · [Shelter 9](two-keys-for-three-people.md#score-shelter) · [Connection 9](two-keys-for-three-people.md#score-connection)
+<a name="back-meals-opening-5-the-lunch-line-scores"></a>[↩ Opening](the-lunch-line.md#go-meals-opening-5-the-lunch-line-scores) · <a name="back-meals-what-could-go-wrong-5-the-lunch-line-scores"></a>[↩ Objections](the-lunch-line.md#go-meals-what-could-go-wrong-5-the-lunch-line-scores) · <a name="back-meals-in-an-imagined-life-5-the-lunch-line-scores"></a>[↩ Story](the-lunch-line.md#go-meals-in-an-imagined-life-5-the-lunch-line-scores)
 
-<a name="if-available-scores"></a>**[6/10](if-available.md#score-overall) · Public housing repairs**  
-[Food 6](if-available.md#score-food) · [Shelter 7](if-available.md#score-shelter) · [Connection 6](if-available.md#score-connection)
+<a name="the-lunch-line-scores"></a>**<a name="at-0-overall"></a>[8/10](the-lunch-line.md#index-overall) · School meals**  
+<a name="at-0-food"></a>[Food 9](the-lunch-line.md#index-food) · <a name="at-0-shelter"></a>[Shelter 6](the-lunch-line.md#index-shelter) · <a name="at-0-connection"></a>[Connection 8](the-lunch-line.md#index-connection)
 
-<a name="the-second-interview-scores"></a>**[4/10](the-second-interview.md#score-overall) · SNAP renewal**  
-[Food 5](the-second-interview.md#score-food) · [Shelter 4](the-second-interview.md#score-shelter) · [Connection 4](the-second-interview.md#score-connection)
+<a name="back-shelters-opening-5-two-keys-for-three-people-scores"></a>[↩ Opening](two-keys-for-three-people.md#go-shelters-opening-5-two-keys-for-three-people-scores) · <a name="back-shelters-what-could-go-wrong-5-two-keys-for-three-people-scores"></a>[↩ Objections](two-keys-for-three-people.md#go-shelters-what-could-go-wrong-5-two-keys-for-three-people-scores) · <a name="back-shelters-in-an-imagined-life-5-two-keys-for-three-people-scores"></a>[↩ Story](two-keys-for-three-people.md#go-shelters-in-an-imagined-life-5-two-keys-for-three-people-scores)
 
-<a name="the-middle-of-the-visit-scores"></a>**[4/10](the-middle-of-the-visit.md#score-overall) · Prison visits**  
-[Food 5](the-middle-of-the-visit.md#score-food) · [Shelter 5](the-middle-of-the-visit.md#score-shelter) · [Connection 4](the-middle-of-the-visit.md#score-connection)
+<a name="two-keys-for-three-people-scores"></a>**<a name="at-1-overall"></a>[8/10](two-keys-for-three-people.md#index-overall) · Family shelters**  
+<a name="at-1-food"></a>[Food 6](two-keys-for-three-people.md#index-food) · <a name="at-1-shelter"></a>[Shelter 9](two-keys-for-three-people.md#index-shelter) · <a name="at-1-connection"></a>[Connection 9](two-keys-for-three-people.md#index-connection)
 
-[Scoring guide](#how-to-read-the-scores) · [Five readings and sources](#five-readings)
+<a name="back-repairs-opening-5-if-available-scores"></a>[↩ Opening](if-available.md#go-repairs-opening-5-if-available-scores) · <a name="back-repairs-what-could-go-wrong-5-if-available-scores"></a>[↩ Objections](if-available.md#go-repairs-what-could-go-wrong-5-if-available-scores) · <a name="back-repairs-in-an-imagined-life-5-if-available-scores"></a>[↩ Story](if-available.md#go-repairs-in-an-imagined-life-5-if-available-scores)
+
+<a name="if-available-scores"></a>**<a name="at-3-overall"></a>[6/10](if-available.md#index-overall) · Public housing repairs**  
+<a name="at-3-food"></a>[Food 6](if-available.md#index-food) · <a name="at-3-shelter"></a>[Shelter 7](if-available.md#index-shelter) · <a name="at-3-connection"></a>[Connection 6](if-available.md#index-connection)
+
+<a name="back-snap-opening-5-the-second-interview-scores"></a>[↩ Opening](the-second-interview.md#go-snap-opening-5-the-second-interview-scores) · <a name="back-snap-what-could-go-wrong-5-the-second-interview-scores"></a>[↩ Objections](the-second-interview.md#go-snap-what-could-go-wrong-5-the-second-interview-scores) · <a name="back-snap-in-an-imagined-life-5-the-second-interview-scores"></a>[↩ Story](the-second-interview.md#go-snap-in-an-imagined-life-5-the-second-interview-scores)
+
+<a name="the-second-interview-scores"></a>**<a name="at-2-overall"></a>[4/10](the-second-interview.md#index-overall) · SNAP renewal**  
+<a name="at-2-food"></a>[Food 5](the-second-interview.md#index-food) · <a name="at-2-shelter"></a>[Shelter 4](the-second-interview.md#index-shelter) · <a name="at-2-connection"></a>[Connection 4](the-second-interview.md#index-connection)
+
+<a name="back-visits-opening-5-the-middle-of-the-visit-scores"></a>[↩ Opening](the-middle-of-the-visit.md#go-visits-opening-5-the-middle-of-the-visit-scores) · <a name="back-visits-what-could-go-wrong-5-the-middle-of-the-visit-scores"></a>[↩ Objections](the-middle-of-the-visit.md#go-visits-what-could-go-wrong-5-the-middle-of-the-visit-scores) · <a name="back-visits-in-an-imagined-life-5-the-middle-of-the-visit-scores"></a>[↩ Story](the-middle-of-the-visit.md#go-visits-in-an-imagined-life-5-the-middle-of-the-visit-scores)
+
+<a name="the-middle-of-the-visit-scores"></a>**<a name="at-4-overall"></a>[4/10](the-middle-of-the-visit.md#index-overall) · Prison visits**  
+<a name="at-4-food"></a>[Food 5](the-middle-of-the-visit.md#index-food) · <a name="at-4-shelter"></a>[Shelter 5](the-middle-of-the-visit.md#index-shelter) · <a name="at-4-connection"></a>[Connection 4](the-middle-of-the-visit.md#index-connection)
+
+<a name="go-index-score-summary-5-how-to-read-the-scores"></a>[Scoring guide](#back-index-score-summary-5-how-to-read-the-scores) · <a name="go-index-score-summary-5-five-readings"></a>[Five readings and sources](#back-index-score-summary-5-five-readings)
 
 Five readings of seven federal regulations. The people and conversations are imagined. The legal paragraphs come from the 2025 annual edition.
 
 ## How to read the scores
 
+<a name="back-meals-opening-5-how-to-read-the-scores"></a>[↩ Meals](the-lunch-line.md#go-meals-opening-5-how-to-read-the-scores) · <a name="back-shelters-opening-5-how-to-read-the-scores"></a>[↩ Shelters](two-keys-for-three-people.md#go-shelters-opening-5-how-to-read-the-scores) · <a name="back-snap-opening-5-how-to-read-the-scores"></a>[↩ SNAP](the-second-interview.md#go-snap-opening-5-how-to-read-the-scores) · <a name="back-repairs-opening-5-how-to-read-the-scores"></a>[↩ Repairs](if-available.md#go-repairs-opening-5-how-to-read-the-scores) · <a name="back-visits-opening-5-how-to-read-the-scores"></a>[↩ Visits](the-middle-of-the-visit.md#go-visits-opening-5-how-to-read-the-scores) · <a name="back-index-score-summary-5-how-to-read-the-scores"></a>[↩ Index](#go-index-score-summary-5-how-to-read-the-scores)
+
 Each score runs from 1 to 10. A 1 means severe damage to access, 5 means mixed, uncertain or little direct effect, and 10 means unusually reliable protection across the people affected. The overall score is a judgment about the provision’s main purpose and the severity of any remaining harm. A good average can hide a family left without a bed.
 
 These are editorial judgments about design. Evidence about actual outcomes is identified separately. Consider everyone affected, including people who decline contact, workers, bystanders and whoever takes on a displaced burden. For deep connection ask whether people have time, privacy, trust and freedom to explore grief, love, belief and meaning with someone willing. A visit count alone cannot tell us that.
 
+### What each reading should show
+
+Open with who is affected, what decision the rule controls and the key wording. Beside each rating repeat the shortest complete sentence or paragraph that supports it and link to the source. Name indirect effects and gaps explicitly. Separate local policy from national rules, and compare realistic alternatives with the harm each could create.
+
+For food, shelter, meaningful connection and the overall judgment, give both extremes for the same situation before explaining the score. Distinguish the actual provision, evidence about outcomes and imagined consequences. Say what remains unknown. Keep the scores stacked for phone reading.
+
+Name who could make the change, how it could fail, who might inherit the cost and what would prevent that. Give the hardest objection a fair hearing. Identify what evidence would raise or lower the rating, including what happened to people who disappeared from the records. A 10 for connection protects the freedom to refuse as carefully as the opportunity to connect.
+
 ## Five readings
 
-### [The lunch line](the-lunch-line.md) · [8/10](the-lunch-line.md#score-overall)
+<a name="back-index-score-summary-5-five-readings"></a>[↩ Index](#go-index-score-summary-5-five-readings)
+
+### <a name="go-index-five-readings-0-meals"></a>[The lunch line](the-lunch-line.md#back-index-five-readings-0-meals) · <a name="go-index-five-readings-0-score-overall"></a>[8/10](the-lunch-line.md#back-index-five-readings-0-score-overall)
 
 A strong safeguard for dignity where meals are offered. Access to a meal in the first place remains a separate question.
 
-[7 CFR § 245.8](../../legal-sources/us-cfr-2025/7-cfr-245.8.md)
+<a name="go-index-five-readings-6-2458"></a>[7 CFR § 245.8](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#back-index-five-readings-6-2458)
 
-### [Two keys for three people](two-keys-for-three-people.md) · [8/10](two-keys-for-three-people.md#score-overall)
+### <a name="go-index-five-readings-1-shelters"></a>[Two keys for three people](two-keys-for-three-people.md#back-index-five-readings-1-shelters) · <a name="go-index-five-readings-1-score-overall"></a>[8/10](two-keys-for-three-people.md#back-index-five-readings-1-score-overall)
 
 The protection is substantial within its scope. Capacity and individual safety still matter.
 
-[24 CFR § 576.102](../../legal-sources/us-cfr-2025/24-cfr-576.102.md)
+<a name="go-index-five-readings-7-576102"></a>[24 CFR § 576.102](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#back-index-five-readings-7-576102)
 
-### [The second interview](the-second-interview.md) · [4/10](the-second-interview.md#score-overall)
+### <a name="go-index-five-readings-2-snap"></a>[The second interview](the-second-interview.md#back-index-five-readings-2-snap) · <a name="go-index-five-readings-2-score-overall"></a>[4/10](the-second-interview.md#back-index-five-readings-2-score-overall)
 
 This score covers recertification interviews. The underlying food assistance has a different purpose and merits its own review.
 
-[7 CFR § 273.14](../../legal-sources/us-cfr-2025/7-cfr-273.14.md)
+<a name="go-index-five-readings-8-27314"></a>[7 CFR § 273.14](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#back-index-five-readings-8-27314)
 
-### [If available](if-available.md) · [6/10](if-available.md#score-overall)
+### <a name="go-index-five-readings-3-repairs"></a>[If available](if-available.md#back-index-five-readings-3-repairs) · <a name="go-index-five-readings-3-score-overall"></a>[6/10](if-available.md#back-index-five-readings-3-score-overall)
 
 The protection depends heavily on local repair capacity and the availability of safe alternatives.
 
-[24 CFR § 966.4](../../legal-sources/us-cfr-2025/24-cfr-966.4.md)
+<a name="go-index-five-readings-9-9664"></a>[24 CFR § 966.4](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-index-five-readings-9-9664)
 
-### [The middle of the visit](the-middle-of-the-visit.md) · [4/10](the-middle-of-the-visit.md#score-overall)
+### <a name="go-index-five-readings-4-visits"></a>[The middle of the visit](the-middle-of-the-visit.md#back-index-five-readings-4-visits) · <a name="go-index-five-readings-4-score-overall"></a>[4/10](the-middle-of-the-visit.md#back-index-five-readings-4-score-overall)
 
 The central aim here is maintaining relationships. That gives the connection score particular weight. This judgment concerns visitation under confinement.
 
-[28 CFR § 540.40](../../legal-sources/us-cfr-2025/28-cfr-540.40.md) · [28 CFR § 540.43](../../legal-sources/us-cfr-2025/28-cfr-540.43.md) · [28 CFR § 540.51](../../legal-sources/us-cfr-2025/28-cfr-540.51.md)
+<a name="go-index-five-readings-12-54040"></a>[28 CFR § 540.40](../../legal-sources/us-cfr-2025/28-cfr-540.40.md#back-index-five-readings-12-54040) · <a name="go-index-five-readings-10-54043"></a>[28 CFR § 540.43](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#back-index-five-readings-10-54043) · <a name="go-index-five-readings-11-54051"></a>[28 CFR § 540.51](../../legal-sources/us-cfr-2025/28-cfr-540.51.md#back-index-five-readings-11-54051)
 
 
 ---
@@ -10375,58 +10689,175 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # If available
 
-[All scores](README.md#score-summary) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
+<a name="back-snap-in-an-imagined-life-3-repairs"></a>[↩ Previous reading](the-second-interview.md#go-snap-in-an-imagined-life-3-repairs) · <a name="back-index-five-readings-3-repairs"></a>[↩ Reading list](README.md#go-index-five-readings-3-repairs)
 
-**[6/10](#score-overall) · Public housing repairs**  
-[Food 6](#score-food) · [Shelter 7](#score-shelter) · [Connection 6](#score-connection)
+Where does a public housing tenant sleep if a leak makes the apartment dangerous? **24 CFR § 966.4(h)** covers notice, repairs, alternative housing and rent relief. The test is what happens between the call for help and the day the family can safely go home.
+
+> <a name="go-repairs-opening-9-p72"></a>[**↑ 72**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-opening-9-p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
+
+<a name="context-intro-r24-966-4-72"></a>[24 CFR § 966.4 · full context](#return-context-intro-r24-966-4-72)
+
+<a name="go-repairs-opening-5-if-available-scores"></a>[All scores](README.md#back-repairs-opening-5-if-available-scores) · <a name="go-repairs-opening-5-how-to-read-the-scores"></a>[Scoring guide](README.md#back-repairs-opening-5-how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
+
+<a name="quick-scores"></a>**<a name="jump-overall"></a>[6/10](#from-top-overall) · Public housing repairs**  
+<a name="jump-food"></a>[Food 6](#from-top-food) · <a name="jump-shelter"></a>[Shelter 7](#from-top-shelter) · <a name="jump-connection"></a>[Connection 6](#from-top-connection)
+
+<a name="go-repairs-opening-3-what-could-go-wrong"></a>[Objections and evidence](#back-repairs-opening-3-what-could-go-wrong) · <a name="go-repairs-opening-3-in-the-rule"></a>[Regulation](#back-repairs-opening-3-in-the-rule) · <a name="go-repairs-opening-3-in-an-imagined-life"></a>[Imagined scene](#back-repairs-opening-3-in-an-imagined-life)
+
+Section ends · <a name="back-end-food"></a>[↩ Food](#end-food) · <a name="back-end-shelter"></a>[↩ Shelter](#end-shelter) · <a name="back-end-connection"></a>[↩ Connection](#end-connection) · <a name="back-end-overall"></a>[↩ Overall](#end-overall)
+
+Tap a link, then tap its matching ↩ label to come back.
 
 ## Why these scores
 
-<a name="score-food"></a>**Food · 6/10** · [↑ All scores](README.md#if-available-scores)  
-Repairs can restore a working kitchen. Interim meals are unresolved.
+The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-shelter"></a>**Safe shelter · 7/10** · [↑ All scores](README.md#if-available-scores)  
-The landlord has duties, but another unit may be unavailable.
+<a name="score-food"></a>**Food · 6/10** · <a name="from-top-food"></a>[↩ Scores](#jump-food) · <a name="index-food"></a>[↩ Index](README.md#at-3-food)
 
-<a name="score-connection"></a>**Deep human connection · 6/10** · [↑ All scores](README.md#if-available-scores)  
-Repairs can preserve community ties. Relocation can interrupt care.
+Indirect effect. If the unsafe room is the kitchen, who covers dinner while the repair is pending?
 
-<a name="score-overall"></a>**Overall · 6/10** · [↑ All scores](README.md#if-available-scores)  
-The protection depends heavily on local repair capacity and the availability of safe alternatives.
+> <a name="go-repairs-food-9-p71"></a>[**↑ 71**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-food-9-p71) (2) The PHA shall be responsible for repair of the unit within a reasonable time: Provided, That if the damage was caused by the tenant, tenant's household or guests, the reasonable cost of the repairs shall be charged to the tenant;
+
+<a name="context-food-r24-966-4-71"></a>[24 CFR § 966.4 · full context](#return-context-food-r24-966-4-71)
+
+**1/10** · The stove is unusable for a week. The family pays full rent, loses refrigerated food and eats one cold meal a day to afford repairs.
+
+**10/10** · Before the next meal the household has safe cooking access or suitable prepared food. Spoiled groceries are replaced, including food needed for a restricted diet.
+
+**Why 6/10?** A <a name="read-food-r24-966-4-71"></a>[repair duty](#return-read-food-r24-966-4-71) can restore a kitchen. Six recognizes that concrete benefit. A reasonable repair timeline can still span several dinners, and this paragraph supplies no interim meal plan.
+
+**Toward 10** · Have dispatch ask whether anyone can cook and store food safely. Arrange meal delivery or a unit with a usable kitchen. Check again at the next mealtime, including for neighbors affected by the same damage.
+
+<a name="end-food"></a>[↑ Scores](#back-end-food) · <a name="go-repairs-food-3-what-could-go-wrong"></a>[Objections](#back-repairs-food-3-what-could-go-wrong)
+
+---
+
+<a name="score-shelter"></a>**Safe shelter · 7/10** · <a name="from-top-shelter"></a>[↩ Scores](#jump-shelter) · <a name="index-shelter"></a>[↩ Index](README.md#at-3-shelter)
+
+What happens tonight when repairs will take days and there is no other apartment available?
+
+> <a name="go-repairs-shelter-9-p72"></a>[**↑ 72**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-shelter-9-p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
+
+<a name="context-shelter-r24-966-4-72"></a>[24 CFR § 966.4 · full context](#return-context-shelter-r24-966-4-72)
+
+**1/10** · A family reports a dangerous ceiling. Management keeps collecting full rent while everyone sleeps beneath it because no unit is free.
+
+**10/10** · The hazard is assessed immediately. Everyone has safe accessible lodging that night, a documented repair plan and a checked route home. Nobody must accept an unsafe room to avoid losing financial relief.
+
+**Why 7/10?** The <a name="read-shelter-r24-966-4-71"></a>[repair duty](#return-read-shelter-r24-966-4-71), <a name="read-shelter-r24-966-4-72"></a>[conditional relocation offer](#return-read-shelter-r24-966-4-72) and <a name="read-shelter-r24-966-4-73"></a>[rent provisions](#return-read-shelter-r24-966-4-73) have real value. Seven leaves a substantial gap where safe lodging is unavailable. Rent relief has exceptions and cannot itself unlock a room.
+
+**Toward 10** · Contract for emergency rooms and transport, including accessible units. Assign a named contact until residents confirm safe arrival. Escalate any night without safe accommodation to a supervisor with spending authority.
+
+<a name="end-shelter"></a>[↑ Scores](#back-end-shelter) · <a name="go-repairs-shelter-3-what-could-go-wrong"></a>[Objections](#back-repairs-shelter-3-what-could-go-wrong)
+
+---
+
+<a name="score-connection"></a>**Deep human connection · 6/10** · <a name="from-top-connection"></a>[↩ Scores](#jump-connection) · <a name="index-connection"></a>[↩ Index](README.md#at-3-connection)
+
+Indirect effect. Will a replacement unit put a caregiver or trusted neighbor out of reach?
+
+> <a name="go-repairs-connection-9-p72"></a>[**↑ 72**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-connection-9-p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
+
+<a name="context-connection-r24-966-4-72"></a>[24 CFR § 966.4 · full context](#return-context-connection-r24-966-4-72)
+
+**1/10** · An older resident is sent across town with no reachable phone or bus route. Her daily caregiver cannot get there. She eats alone and misses the conversations that helped her endure a recent death.
+
+**10/10** · She chooses a safe placement that preserves care and visits. If distance is unavoidable, staff fund accessible transport and help maintain chosen routines and spiritual community.
+
+**Why 6/10?** <a name="read-connection-r24-966-4-72"></a>[Alternative housing](#return-read-connection-r24-966-4-72) can preserve stability during repairs. Six gives modest credit because the text does not say how a resident will reach a caregiver or keep a community nearby.
+
+**Toward 10** · Ask privately who needs to remain reachable and what help is welcome. Confirm actual travel arrangements. Protect the location of anyone who needs privacy from a former partner or relative.
+
+<a name="end-connection"></a>[↑ Scores](#back-end-connection) · <a name="go-repairs-connection-3-what-could-go-wrong"></a>[Objections](#back-repairs-connection-3-what-could-go-wrong)
+
+---
+
+<a name="back-index-five-readings-3-score-overall"></a>[↩ Reading list](README.md#go-index-five-readings-3-score-overall)
+
+<a name="score-overall"></a>**Overall · 6/10** · <a name="from-top-overall"></a>[↩ Scores](#jump-overall) · <a name="index-overall"></a>[↩ Index](README.md#at-3-overall)
+
+Does an offer of housing or a reduction in rent solve the immediate problem of where to live?
+
+> <a name="go-repairs-overall-9-p72"></a>[**↑ 72**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-overall-9-p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
+
+<a name="context-overall-r24-966-4-72"></a>[24 CFR § 966.4 · full context](#return-context-overall-r24-966-4-72)
+
+> <a name="go-repairs-overall-9-p73"></a>[**↑ 73**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-overall-9-p73) (4) Provisions shall be made for abatement of rent in proportion to the seriousness of the damage and loss in value as a dwelling if repairs are not made in accordance with paragraph (h)(2) of this section or alternative accommodations not provided in accordance with paragraph (h)(3) of this section, except that no abatement of rent shall occur if the tenant rejects the alternative accommodation or if the damage was caused by the tenant, tenant's household or guests.
+
+<a name="context-overall-r24-966-4-73"></a>[24 CFR § 966.4 · full context](#return-context-overall-r24-966-4-73)
+
+**1/10** · A household pays rent on dangerous rooms, loses its food and loses access to care. A rushed worker gets hurt and the leak spreads downstairs.
+
+**10/10** · Everyone affected gets through the repair safely, fed and connected. Crews have enough staff, the neighbor’s unit is checked and the family returns to a verified repair.
+
+**Why 6/10?** Seven for housing reflects a real duty. Six overall reflects the time between reporting and repair, when several needs can fail together. A later credit on the rent cannot recover those nights.
+
+**Toward 10** · Run a weekend exercise with no vacant units and two damaged kitchens. Require an actual available room, meal provider, safe transport and rested crew for each household. Budget for whatever fails before the next call.
+
+<a name="end-overall"></a>[↑ Scores](#back-end-overall) · <a name="go-repairs-overall-3-what-could-go-wrong"></a>[Objections](#back-repairs-overall-3-what-could-go-wrong)
+
+---
+
+## What could go wrong?
+
+<a name="back-repairs-opening-3-what-could-go-wrong"></a>[↩ Opening](#go-repairs-opening-3-what-could-go-wrong) · <a name="back-repairs-food-3-what-could-go-wrong"></a>[↩ Food](#go-repairs-food-3-what-could-go-wrong) · <a name="back-repairs-shelter-3-what-could-go-wrong"></a>[↩ Shelter](#go-repairs-shelter-3-what-could-go-wrong) · <a name="back-repairs-connection-3-what-could-go-wrong"></a>[↩ Connection](#go-repairs-connection-3-what-could-go-wrong) · <a name="back-repairs-overall-3-what-could-go-wrong"></a>[↩ Overall](#go-repairs-overall-3-what-could-go-wrong)
+
+**What if a guest caused the damage, or the tenant refuses the room?**
+
+The regulation assigns reasonable repair costs to the tenant for specified damage and describes exceptions to rent relief. Keep records of cause and cost. In the proposed response, arrange protection for occupants and neighbors while responsibility is resolved. Children and downstairs tenants have no control over how quickly adults settle a dispute.
+
+A tenant who declines a room might have found that the bathroom is inaccessible. Record the reason, seek a workable alternative and arrange prompt review before drawing conclusions about the refusal. The proposed safety net would need funding beyond what this paragraph promises.
+
+**What would move the six?** Verified safe nights and continuity of meals and care through full-capacity weekends would raise it. Repeated cases closed at the moment a room was offered, with no check that anyone could use it, would lower it.
+
+<a name="go-repairs-what-could-go-wrong-5-if-available-scores"></a>[↑ Score summary](README.md#back-repairs-what-could-go-wrong-5-if-available-scores) · <a name="go-repairs-what-could-go-wrong-3-in-an-imagined-life"></a>[Read the scene](#back-repairs-what-could-go-wrong-3-in-an-imagined-life)
 
 ## In the rule
 
-2025 annual edition · Tap ↑ to see the complete section. The blue number there returns to this reading.
+<a name="back-repairs-opening-3-in-the-rule"></a>[↩ Opening](#go-repairs-opening-3-in-the-rule) · <a name="back-9664-opening-3-in-the-rule"></a>[↩ 966.4](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#go-9664-opening-3-in-the-rule)
+
+2025 annual edition · Tap ↩ beside the words you came from to jump back to that exact link. Tap ↑ to see the complete section. The blue number there returns to this reading.
 
 <a name="r24-966-4-69"></a>**24 CFR § 966.4**
 
-[**↑ 69**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p69) (h) Defects hazardous to life, health, or safety. The lease shall set forth the rights and obligations of the tenant and the PHA if the dwelling unit is damaged to the extent that conditions are created which are hazardous to life, health, or safety of the occupants and shall provide that:
+<a name="source-r24-966-4-69"></a>[**↑ 69**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p69) (h) Defects hazardous to life, health, or safety. The lease shall set forth the rights and obligations of the tenant and the PHA if the dwelling unit is damaged to the extent that conditions are created which are hazardous to life, health, or safety of the occupants and shall provide that:
 
 ---
 
 <a name="r24-966-4-70"></a>**24 CFR § 966.4**
 
-[**↑ 70**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p70) (1) The tenant shall immediately notify project management of the damage;
+<a name="source-r24-966-4-70"></a>[**↑ 70**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p70) (1) The tenant shall immediately notify project management of the damage;
 
 ---
 
 <a name="r24-966-4-71"></a>**24 CFR § 966.4**
 
-[**↑ 71**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p71) (2) The PHA shall be responsible for repair of the unit within a reasonable time: Provided, That if the damage was caused by the tenant, tenant's household or guests, the reasonable cost of the repairs shall be charged to the tenant;
+<a name="return-read-food-r24-966-4-71"></a>[↩ food · repair duty](#read-food-r24-966-4-71) · <a name="return-read-shelter-r24-966-4-71"></a>[↩ shelter · repair duty](#read-shelter-r24-966-4-71)  
+<a name="return-context-food-r24-966-4-71"></a>[↩ Food](#context-food-r24-966-4-71)
+
+<a name="source-r24-966-4-71"></a>[**↑ 71**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p71) (2) The PHA shall be responsible for repair of the unit within a reasonable time: Provided, That if the damage was caused by the tenant, tenant's household or guests, the reasonable cost of the repairs shall be charged to the tenant;
 
 ---
 
 <a name="r24-966-4-72"></a>**24 CFR § 966.4**
 
-[**↑ 72**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
+<a name="return-read-shelter-r24-966-4-72"></a>[↩ conditional relocation offer](#read-shelter-r24-966-4-72) · <a name="return-read-connection-r24-966-4-72"></a>[↩ Alternative housing](#read-connection-r24-966-4-72)  
+<a name="return-context-intro-r24-966-4-72"></a>[↩ Opening](#context-intro-r24-966-4-72) · <a name="return-context-shelter-r24-966-4-72"></a>[↩ Shelter](#context-shelter-r24-966-4-72) · <a name="return-context-connection-r24-966-4-72"></a>[↩ Connection](#context-connection-r24-966-4-72) · <a name="return-context-overall-r24-966-4-72"></a>[↩ Overall](#context-overall-r24-966-4-72)
+
+<a name="source-r24-966-4-72"></a>[**↑ 72**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
 
 ---
 
 <a name="r24-966-4-73"></a>**24 CFR § 966.4**
 
-[**↑ 73**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p73) (4) Provisions shall be made for abatement of rent in proportion to the seriousness of the damage and loss in value as a dwelling if repairs are not made in accordance with paragraph (h)(2) of this section or alternative accommodations not provided in accordance with paragraph (h)(3) of this section, except that no abatement of rent shall occur if the tenant rejects the alternative accommodation or if the damage was caused by the tenant, tenant's household or guests.
+<a name="return-read-shelter-r24-966-4-73"></a>[↩ rent provisions](#read-shelter-r24-966-4-73)  
+<a name="return-context-overall-r24-966-4-73"></a>[↩ Overall](#context-overall-r24-966-4-73)
+
+<a name="source-r24-966-4-73"></a>[**↑ 73**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p73) (4) Provisions shall be made for abatement of rent in proportion to the seriousness of the damage and loss in value as a dwelling if repairs are not made in accordance with paragraph (h)(2) of this section or alternative accommodations not provided in accordance with paragraph (h)(3) of this section, except that no abatement of rent shall occur if the tenant rejects the alternative accommodation or if the damage was caused by the tenant, tenant's household or guests.
 
 ## In an imagined life
+
+<a name="back-repairs-opening-3-in-an-imagined-life"></a>[↩ Opening](#go-repairs-opening-3-in-an-imagined-life) · <a name="back-repairs-what-could-go-wrong-3-in-an-imagined-life"></a>[↩ Objections](#go-repairs-what-could-go-wrong-3-in-an-imagined-life)
 
 **If available**
 
@@ -10446,7 +10877,7 @@ Read the repair obligation alongside the availability condition and the exceptio
 
 **What I’d check.** Measure nights spent in unsafe conditions, meals missed, support visits lost, hazards spreading to adjacent units and injuries or overtime among repair staff. Price emergency lodging with cooking access and transportation before the next leak. A waiting list can tell us who is waiting. It takes another question to learn where they waited.
 
-[Back to the scores](README.md) · [Next reading](the-middle-of-the-visit.md)
+<a name="go-repairs-in-an-imagined-life-5-if-available-scores"></a>[Back to the scores](README.md#back-repairs-in-an-imagined-life-5-if-available-scores) · <a name="go-repairs-in-an-imagined-life-4-visits"></a>[Next reading](the-middle-of-the-visit.md#back-repairs-in-an-imagined-life-4-visits)
 
 
 ---
@@ -10457,64 +10888,190 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # The lunch line
 
-[All scores](README.md#score-summary) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
+<a name="back-visits-in-an-imagined-life-0-meals"></a>[↩ Previous reading](the-middle-of-the-visit.md#go-visits-in-an-imagined-life-0-meals) · <a name="back-index-five-readings-0-meals"></a>[↩ Reading list](README.md#go-index-five-readings-0-meals)
 
-**[8/10](#score-overall) · School meals**  
-[Food 9](#score-food) · [Shelter 6](#score-shelter) · [Connection 8](#score-connection)
+Can a school make children who receive free or reduced-price meals stand in a different line? **7 CFR § 245.8** bars that practice in covered programs. It also protects children from being identified by their payment status. The test here is whether a child can eat with friends without having to reveal what the family earns.
+
+> <a name="go-meals-opening-6-p5"></a>[**↑ 5**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#back-meals-opening-6-p5) (d) The children shall not be required to use a separate dining area, go through a separate serving line, enter the dining area through a separate entrance or consume their meals or milk at a different time;
+
+<a name="context-intro-r7-245-8-5"></a>[7 CFR § 245.8 · full context](#return-context-intro-r7-245-8-5)
+
+<a name="go-meals-opening-5-the-lunch-line-scores"></a>[All scores](README.md#back-meals-opening-5-the-lunch-line-scores) · <a name="go-meals-opening-5-how-to-read-the-scores"></a>[Scoring guide](README.md#back-meals-opening-5-how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
+
+<a name="quick-scores"></a>**<a name="jump-overall"></a>[8/10](#from-top-overall) · School meals**  
+<a name="jump-food"></a>[Food 9](#from-top-food) · <a name="jump-shelter"></a>[Shelter 6](#from-top-shelter) · <a name="jump-connection"></a>[Connection 8](#from-top-connection)
+
+<a name="go-meals-opening-0-what-could-go-wrong"></a>[Objections and evidence](#back-meals-opening-0-what-could-go-wrong) · <a name="go-meals-opening-0-in-the-rule"></a>[Regulation](#back-meals-opening-0-in-the-rule) · <a name="go-meals-opening-0-in-an-imagined-life"></a>[Imagined scene](#back-meals-opening-0-in-an-imagined-life)
+
+Section ends · <a name="back-end-food"></a>[↩ Food](#end-food) · <a name="back-end-shelter"></a>[↩ Shelter](#end-shelter) · <a name="back-end-connection"></a>[↩ Connection](#end-connection) · <a name="back-end-overall"></a>[↩ Overall](#end-overall)
+
+Tap a link, then tap its matching ↩ label to come back.
 
 ## Why these scores
 
-<a name="score-food"></a>**Food · 9/10** · [↑ All scores](README.md#the-lunch-line-scores)  
-The rule removes a reason a hungry child might skip lunch.
+The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-shelter"></a>**Safe shelter · 6/10** · [↑ All scores](README.md#the-lunch-line-scores)  
-A meal can ease pressure on rent indirectly.
+<a name="score-food"></a>**Food · 9/10** · <a name="from-top-food"></a>[↩ Scores](#jump-food) · <a name="index-food"></a>[↩ Index](README.md#at-0-food)
 
-<a name="score-connection"></a>**Deep human connection · 8/10** · [↑ All scores](README.md#the-lunch-line-scores)  
-Friends can keep talking without a public sorting by income.
+Can an eligible pupil get the same lunch without working for it?
 
-<a name="score-overall"></a>**Overall · 8/10** · [↑ All scores](README.md#the-lunch-line-scores)  
-A strong safeguard for dignity where meals are offered. Access to a meal in the first place remains a separate question.
+> <a name="go-meals-food-6-p4"></a>[**↑ 4**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#back-meals-food-6-p4) (c) The children shall not be required to work for their meals or milk;
+
+<a name="context-food-r7-245-8-4"></a>[7 CFR § 245.8 · full context](#return-context-food-r7-245-8-4)
+
+> <a name="go-meals-food-6-p6"></a>[**↑ 6**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#back-meals-food-6-p6) (e) When more than one lunch or breakfast or type of milk is offered which meets the requirements prescribed in § 210.10, § 220.8 or the definition of Milk in § 215.2 of this chapter, the children shall have the same choice of meals or milk that is available to those children who pay the full price for their meal or milk.
+
+<a name="context-food-r7-245-8-6"></a>[7 CFR § 245.8 · full context](#return-context-food-r7-245-8-6)
+
+**1/10** · Children who qualify must announce their family’s income in line and work through lunch for food. A child who fears ridicule regularly goes hungry.
+
+**10/10** · Every eligible child can eat a suitable meal with the same choices and time as classmates. A broken scanner or missing record never costs a meal.
+
+**Why 9/10?** The <a name="read-food-r7-245-8-3"></a>[identification safeguard](#return-read-food-r7-245-8-3), <a name="read-food-r7-245-8-4"></a>[ban on compulsory work](#return-read-food-r7-245-8-4) and <a name="read-food-r7-245-8-6"></a>[equal choice](#return-read-food-r7-245-8-6) remove several predictable barriers at once. Nine reflects strong protection at the counter. This section alone gives the cashier no fallback plan for an account error.
+
+**Toward 10** · Have the district fund a serve-first procedure and settle discrepancies privately afterward. Test it with the network offline. Count meals missed and trays replaced, including those involving dietary needs.
+
+<a name="end-food"></a>[↑ Scores](#back-end-food) · <a name="go-meals-food-0-what-could-go-wrong"></a>[Objections](#back-meals-food-0-what-could-go-wrong)
+
+---
+
+<a name="score-shelter"></a>**Safe shelter · 6/10** · <a name="from-top-shelter"></a>[↩ Scores](#jump-shelter) · <a name="index-shelter"></a>[↩ Index](README.md#at-0-shelter)
+
+Indirect effect. The rule concerns meals. The question is whether reliable lunches leave more money for rent.
+
+> <a name="go-meals-shelter-6-p4"></a>[**↑ 4**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#back-meals-shelter-6-p4) (c) The children shall not be required to work for their meals or milk;
+
+<a name="context-shelter-r7-245-8-4"></a>[7 CFR § 245.8 · full context](#return-context-shelter-r7-245-8-4)
+
+**1/10** · An account error repeatedly forces a parent to leave paid shifts and buy replacement lunches. On rent day the family has to choose between paying the landlord and feeding the children.
+
+**10/10** · An error costs the household no wages, fees or replacement meals. Even a family staying temporarily with friends can resolve it remotely without losing money set aside for housing.
+
+**Why 6/10?** The <a name="read-shelter-r7-245-8-5"></a>[shared service rules](#return-read-shelter-r7-245-8-5) help a family rely on school meals without stigma. That can spare grocery money. The housing benefit depends on the meal actually reaching the child, and this provision says little about the family’s housing costs. That earns a modest six.
+
+**Toward 10** · Give parents a choice of callback times and a way to contest mistakes without leaving work. Review unresolved charges and lost shifts privately. Correct billing errors before another payment cycle.
+
+<a name="end-shelter"></a>[↑ Scores](#back-end-shelter) · <a name="go-meals-shelter-0-what-could-go-wrong"></a>[Objections](#back-meals-shelter-0-what-could-go-wrong)
+
+---
+
+<a name="score-connection"></a>**Deep human connection · 8/10** · <a name="from-top-connection"></a>[↩ Scores](#jump-connection) · <a name="index-connection"></a>[↩ Index](README.md#at-0-connection)
+
+Can friends stay together through the line without a public signal about who pays?
+
+> <a name="go-meals-connection-6-p3"></a>[**↑ 3**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#back-meals-connection-6-p3) (b) There shall be no overt identification of any of the children by the use of special tokens or tickets or by any other means;
+
+<a name="context-connection-r7-245-8-3"></a>[7 CFR § 245.8 · full context](#return-context-connection-r7-245-8-3)
+
+> <a name="go-meals-connection-6-p5"></a>[**↑ 5**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#back-meals-connection-6-p5) (d) The children shall not be required to use a separate dining area, go through a separate serving line, enter the dining area through a separate entrance or consume their meals or milk at a different time;
+
+<a name="context-connection-r7-245-8-5"></a>[7 CFR § 245.8 · full context](#return-context-connection-r7-245-8-5)
+
+**1/10** · A separate queue publicly identifies poor children. One child stops sitting with friends because every lunch begins with questions about money.
+
+**10/10** · Friends can walk in together, pick their food and finish a difficult conversation. A child who prefers a quieter space can choose it without disclosing family finances.
+
+**Why 8/10?** <a name="read-connection-r7-245-8-5"></a>[Equal entrances, lines, places and times](#return-read-connection-r7-245-8-5) protect a surprisingly large part of the social life of lunch. Eight leaves room for less visible barriers such as a distinctive register tone and adults discussing accounts within earshot.
+
+**Toward 10** · Test registers with fictional accounts, remove audible status signals and ask children privately where classmates can tell who receives assistance. Offer quiet seating to anyone and check that staff never steer subsidized children there.
+
+<a name="end-connection"></a>[↑ Scores](#back-end-connection) · <a name="go-meals-connection-0-what-could-go-wrong"></a>[Objections](#back-meals-connection-0-what-could-go-wrong)
+
+---
+
+<a name="back-index-five-readings-0-score-overall"></a>[↩ Reading list](README.md#go-index-five-readings-0-score-overall)
+
+<a name="score-overall"></a>**Overall · 8/10** · <a name="from-top-overall"></a>[↩ Scores](#jump-overall) · <a name="index-overall"></a>[↩ Index](README.md#at-0-overall)
+
+How much dignity and choice does this protect across the entire lunch period?
+
+> <a name="go-meals-overall-6-p3"></a>[**↑ 3**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#back-meals-overall-6-p3) (b) There shall be no overt identification of any of the children by the use of special tokens or tickets or by any other means;
+
+<a name="context-overall-r7-245-8-3"></a>[7 CFR § 245.8 · full context](#return-context-overall-r7-245-8-3)
+
+> <a name="go-meals-overall-6-p5"></a>[**↑ 5**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#back-meals-overall-6-p5) (d) The children shall not be required to use a separate dining area, go through a separate serving line, enter the dining area through a separate entrance or consume their meals or milk at a different time;
+
+<a name="context-overall-r7-245-8-5"></a>[7 CFR § 245.8 · full context](#return-context-overall-r7-245-8-5)
+
+**1/10** · The district balances its meal accounts by humiliating children, shifting costs to families and making cashiers turn hungry pupils away.
+
+**10/10** · Meals continue through errors. Children retain dignity, parents keep paid hours, workers get paid time to reconcile accounts and the public can audit spending without identifying children.
+
+**Why 8/10?** The strongest protections operate where food and belonging meet. Their direct reach justifies eight even though the shelter benefit is indirect. I reserve ten for a system that also works on a bad day at the register.
+
+**Toward 10** · Start with a funded fallback meal and confidential reconciliation. Have a supervisor review every missed meal that day. Check whether mistakes move from the counter into threatening letters home or unpaid staff work.
+
+<a name="end-overall"></a>[↑ Scores](#back-end-overall) · <a name="go-meals-overall-0-what-could-go-wrong"></a>[Objections](#back-meals-overall-0-what-could-go-wrong)
+
+---
+
+## What could go wrong?
+
+<a name="back-meals-opening-0-what-could-go-wrong"></a>[↩ Opening](#go-meals-opening-0-what-could-go-wrong) · <a name="back-meals-food-0-what-could-go-wrong"></a>[↩ Food](#go-meals-food-0-what-could-go-wrong) · <a name="back-meals-shelter-0-what-could-go-wrong"></a>[↩ Shelter](#go-meals-shelter-0-what-could-go-wrong) · <a name="back-meals-connection-0-what-could-go-wrong"></a>[↩ Connection](#go-meals-connection-0-what-could-go-wrong) · <a name="back-meals-overall-0-what-could-go-wrong"></a>[↩ Overall](#go-meals-overall-0-what-could-go-wrong)
+
+**What if a family reports the same error every week?**
+
+Keep the child’s lunch separate from the investigation. Assign an adult to check duplicate accounts, data entry and eligibility through the appropriate existing process. A recurring discrepancy deserves attention. Having the child explain it in front of a queue supplies poor evidence and creates a new cost.
+
+**What would move the eight?** I’d raise it if children report that they can eat with friends through outages and adults resolve disputes without sacrificing wages. I’d lower it if children can still identify recipients or begin skipping lunch, even with one perfectly integrated line.
+
+<a name="go-meals-what-could-go-wrong-5-the-lunch-line-scores"></a>[↑ Score summary](README.md#back-meals-what-could-go-wrong-5-the-lunch-line-scores) · <a name="go-meals-what-could-go-wrong-0-in-an-imagined-life"></a>[Read the scene](#back-meals-what-could-go-wrong-0-in-an-imagined-life)
 
 ## In the rule
 
-2025 annual edition · Tap ↑ to see the complete section. The blue number there returns to this reading.
+<a name="back-meals-opening-0-in-the-rule"></a>[↩ Opening](#go-meals-opening-0-in-the-rule) · <a name="back-2458-opening-0-in-the-rule"></a>[↩ 245.8](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#go-2458-opening-0-in-the-rule)
+
+2025 annual edition · Tap ↩ beside the words you came from to jump back to that exact link. Tap ↑ to see the complete section. The blue number there returns to this reading.
 
 <a name="r7-245-8-1"></a>**7 CFR § 245.8**
 
-[**↑ 1**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p1) School Food Authorities and local educational agencies of schools participating in the National School Lunch Program, School Breakfast Program or Special Milk Program or of commodity only schools shall take all actions that are necessary to insure compliance with the following nondiscrimination practices for children eligible to receive free and reduced price meals or free milk:
+<a name="source-r7-245-8-1"></a>[**↑ 1**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p1) School Food Authorities and local educational agencies of schools participating in the National School Lunch Program, School Breakfast Program or Special Milk Program or of commodity only schools shall take all actions that are necessary to insure compliance with the following nondiscrimination practices for children eligible to receive free and reduced price meals or free milk:
 
 ---
 
 <a name="r7-245-8-2"></a>**7 CFR § 245.8**
 
-[**↑ 2**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p2) (a) The names of the children shall not be published, posted or announced in any manner;
+<a name="source-r7-245-8-2"></a>[**↑ 2**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p2) (a) The names of the children shall not be published, posted or announced in any manner;
 
 ---
 
 <a name="r7-245-8-3"></a>**7 CFR § 245.8**
 
-[**↑ 3**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p3) (b) There shall be no overt identification of any of the children by the use of special tokens or tickets or by any other means;
+<a name="return-read-food-r7-245-8-3"></a>[↩ identification safeguard](#read-food-r7-245-8-3)  
+<a name="return-context-connection-r7-245-8-3"></a>[↩ Connection](#context-connection-r7-245-8-3) · <a name="return-context-overall-r7-245-8-3"></a>[↩ Overall](#context-overall-r7-245-8-3)
+
+<a name="source-r7-245-8-3"></a>[**↑ 3**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p3) (b) There shall be no overt identification of any of the children by the use of special tokens or tickets or by any other means;
 
 ---
 
 <a name="r7-245-8-4"></a>**7 CFR § 245.8**
 
-[**↑ 4**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p4) (c) The children shall not be required to work for their meals or milk;
+<a name="return-read-food-r7-245-8-4"></a>[↩ ban on compulsory work](#read-food-r7-245-8-4)  
+<a name="return-context-food-r7-245-8-4"></a>[↩ Food](#context-food-r7-245-8-4) · <a name="return-context-shelter-r7-245-8-4"></a>[↩ Shelter](#context-shelter-r7-245-8-4)
+
+<a name="source-r7-245-8-4"></a>[**↑ 4**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p4) (c) The children shall not be required to work for their meals or milk;
 
 ---
 
 <a name="r7-245-8-5"></a>**7 CFR § 245.8**
 
-[**↑ 5**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p5) (d) The children shall not be required to use a separate dining area, go through a separate serving line, enter the dining area through a separate entrance or consume their meals or milk at a different time;
+<a name="return-read-shelter-r7-245-8-5"></a>[↩ shared service rules](#read-shelter-r7-245-8-5) · <a name="return-read-connection-r7-245-8-5"></a>[↩ Equal entrances, lines, places and times](#read-connection-r7-245-8-5)  
+<a name="return-context-intro-r7-245-8-5"></a>[↩ Opening](#context-intro-r7-245-8-5) · <a name="return-context-connection-r7-245-8-5"></a>[↩ Connection](#context-connection-r7-245-8-5) · <a name="return-context-overall-r7-245-8-5"></a>[↩ Overall](#context-overall-r7-245-8-5)
+
+<a name="source-r7-245-8-5"></a>[**↑ 5**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p5) (d) The children shall not be required to use a separate dining area, go through a separate serving line, enter the dining area through a separate entrance or consume their meals or milk at a different time;
 
 ---
 
 <a name="r7-245-8-6"></a>**7 CFR § 245.8**
 
-[**↑ 6**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p6) (e) When more than one lunch or breakfast or type of milk is offered which meets the requirements prescribed in § 210.10, § 220.8 or the definition of Milk in § 215.2 of this chapter, the children shall have the same choice of meals or milk that is available to those children who pay the full price for their meal or milk.
+<a name="return-read-food-r7-245-8-6"></a>[↩ equal choice](#read-food-r7-245-8-6)  
+<a name="return-context-food-r7-245-8-6"></a>[↩ Food](#context-food-r7-245-8-6)
+
+<a name="source-r7-245-8-6"></a>[**↑ 6**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p6) (e) When more than one lunch or breakfast or type of milk is offered which meets the requirements prescribed in § 210.10, § 220.8 or the definition of Milk in § 215.2 of this chapter, the children shall have the same choice of meals or milk that is available to those children who pay the full price for their meal or milk.
 
 ## In an imagined life
+
+<a name="back-meals-opening-0-in-an-imagined-life"></a>[↩ Opening](#go-meals-opening-0-in-an-imagined-life) · <a name="back-meals-what-could-go-wrong-0-in-an-imagined-life"></a>[↩ Objections](#go-meals-what-could-go-wrong-0-in-an-imagined-life)
 
 **The part of lunch that happens in line**
 
@@ -10534,7 +11091,7 @@ That third voice is why I’d keep the rule about the line even in a school that
 
 **What I’d check.** Ask children privately whether they can tell who receives assistance and whether they’ve ever skipped the meal to avoid being identified. Check that errors get resolved during paid work time. The cashier’s lunch counts too.
 
-[Back to the scores](README.md) · [Next reading](two-keys-for-three-people.md)
+<a name="go-meals-in-an-imagined-life-5-the-lunch-line-scores"></a>[Back to the scores](README.md#back-meals-in-an-imagined-life-5-the-lunch-line-scores) · <a name="go-meals-in-an-imagined-life-1-shelters"></a>[Next reading](two-keys-for-three-people.md#back-meals-in-an-imagined-life-1-shelters)
 
 
 ---
@@ -10545,58 +11102,234 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # The middle of the visit
 
-[All scores](README.md#score-summary) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
+<a name="back-repairs-in-an-imagined-life-4-visits"></a>[↩ Previous reading](if-available.md#go-repairs-in-an-imagined-life-4-visits) · <a name="back-index-five-readings-4-visits"></a>[↩ Reading list](README.md#go-index-five-readings-4-visits)
 
-**[4/10](#score-overall) · Prison visits**  
-[Food 5](#score-food) · [Shelter 5](#score-shelter) · [Connection 4](#score-connection)
+A child travels four hours to see her father in federal prison. How long can they talk? Can she hug him halfway through? What happens if lunch falls in the middle of their visit?
+
+The scores assess **28 CFR §§ 540.40, 540.43 and 540.51** on visiting time, supervision and contact. A <a name="go-visits-opening-4-lunch-at-mckean"></a>[separate example from FCI McKean](#back-visits-opening-4-lunch-at-mckean) shows how one prison handles meals and trash. Its local policy does not set the national scores.
+
+> <a name="go-visits-opening-10-p1"></a>[**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#back-visits-opening-10-p1) The Warden shall allow each inmate a minimum of four hours visiting time per month.
+
+<a name="context-intro-r28-540-43-1"></a>[28 CFR § 540.43 · full context](#return-context-intro-r28-540-43-1)
+
+<a name="go-visits-opening-5-the-middle-of-the-visit-scores"></a>[All scores](README.md#back-visits-opening-5-the-middle-of-the-visit-scores) · <a name="go-visits-opening-5-how-to-read-the-scores"></a>[Scoring guide](README.md#back-visits-opening-5-how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
+
+<a name="back-visits-one-wrapper-left-behind-4-quick-scores"></a>[↩ Cleanup](#go-visits-one-wrapper-left-behind-4-quick-scores)
+
+<a name="quick-scores"></a>**<a name="jump-overall"></a>[4/10](#from-top-overall) · Prison visits**  
+<a name="jump-food"></a>[Food 5](#from-top-food) · <a name="jump-shelter"></a>[Shelter 5](#from-top-shelter) · <a name="jump-connection"></a>[Connection 4](#from-top-connection)
+
+<a name="go-visits-opening-4-one-wrapper-left-behind"></a>[Compare cleanup policies](#back-visits-opening-4-one-wrapper-left-behind) · <a name="go-visits-opening-4-what-could-go-wrong"></a>[Objections and evidence](#back-visits-opening-4-what-could-go-wrong) · <a name="go-visits-opening-4-in-the-rule"></a>[Regulation](#back-visits-opening-4-in-the-rule) · <a name="go-visits-opening-4-in-an-imagined-life"></a>[Imagined scene](#back-visits-opening-4-in-an-imagined-life)
+
+Section ends · <a name="back-end-food"></a>[↩ Food](#end-food) · <a name="back-end-shelter"></a>[↩ Shelter](#end-shelter) · <a name="back-end-connection"></a>[↩ Connection](#end-connection) · <a name="back-end-overall"></a>[↩ Overall](#end-overall)
+
+Tap a link, then tap its matching ↩ label to come back.
 
 ## Why these scores
 
-<a name="score-food"></a>**Food · 5/10** · [↑ All scores](README.md#the-middle-of-the-visit-scores)  
-The rule offers no direct food provision. Travel can strain a visitor’s budget.
+The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-shelter"></a>**Safe shelter · 5/10** · [↑ All scores](README.md#the-middle-of-the-visit-scores)  
-Housing effects are indirect and uncertain.
+<a name="score-food"></a>**Food · 5/10** · <a name="from-top-food"></a>[↩ Scores](#jump-food) · <a name="index-food"></a>[↩ Index](README.md#at-4-food)
 
-<a name="score-connection"></a>**Deep human connection · 4/10** · [↑ All scores](README.md#the-middle-of-the-visit-scores)  
-A visiting floor protects time, but distance, cost and restrictions can leave it unusable.
+Indirect effect. Travel can consume grocery money. This score covers the cost of reaching a visit. <a name="go-visits-food-4-lunch-at-mckean"></a>[Food inside the visiting room](#back-visits-food-4-lunch-at-mckean) is a separate question.
 
-<a name="score-overall"></a>**Overall · 4/10** · [↑ All scores](README.md#the-middle-of-the-visit-scores)  
-The central aim here is maintaining relationships. That gives the connection score particular weight. This judgment concerns visitation under confinement.
+> <a name="go-visits-food-10-p1"></a>[**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#back-visits-food-10-p1) Exceptions may be made to any local guideline when indicated by special circumstances, such as distance the visitor must travel, frequency of the inmate's visits, or health problems of the inmate or visitor.
+
+<a name="context-food-r28-540-43-1"></a>[28 CFR § 540.43 · full context](#return-context-food-r28-540-43-1)
+
+**1/10** · A grandmother spends the week’s grocery money getting a child to a federal prison. The visit is canceled at the gate. They go home hungry and must pay again to rebook.
+
+**10/10** · The family can eat on the road and at home, even after a cancellation. An advance travel allowance covers meals, and a child with a food allergy can eat safely during a long visit.
+
+**Why 5/10?** The <a name="read-food-r28-540-43-1"></a>[travel exception](#return-read-food-r28-540-43-1) lets a warden take distance into account in local guidelines. These sections leave the cost of feeding a family on the road unaddressed. Five marks an indirect effect with uncertain reach. We need evidence about missed meals to assess the burden.
+
+**Toward 10** · The Bureau could fund meals before departure and cover canceled trips without requiring a second application. Offer a paper option. If families still skip meals, ask who had to pay first and change that step.
+
+<a name="end-food"></a>[↑ Scores](#back-end-food) · <a name="go-visits-food-4-what-could-go-wrong"></a>[Objections](#back-visits-food-4-what-could-go-wrong)
+
+---
+
+<a name="score-shelter"></a>**Safe shelter · 5/10** · <a name="from-top-shelter"></a>[↩ Scores](#jump-shelter) · <a name="index-shelter"></a>[↩ Index](README.md#at-4-shelter)
+
+Indirect effect. Does the visiting schedule let a family make the trip without losing rent money to missed shifts or overnight stays?
+
+> <a name="go-visits-shelter-10-p1"></a>[**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#back-visits-shelter-10-p1) The Warden shall allow each inmate a minimum of four hours visiting time per month.
+
+<a name="context-shelter-r28-540-43-1"></a>[28 CFR § 540.43 · full context](#return-context-shelter-r28-540-43-1)
+
+**1/10** · A visitor has to take two unpaid weekdays and book a hotel every month. After a date changes, she loses the deposit, falls behind on rent and sleeps in her car on the next trip.
+
+**10/10** · She can choose a confirmed day off, make the round trip safely or use prepaid lodging. A transferred prisoner’s family gets a new plan before committing money. Staying in touch never takes the rent.
+
+**Why 5/10?** A monthly minimum leaves the day and hour of a visit open. The <a name="read-shelter-r28-540-43-1"></a>[same provision](#return-read-shelter-r28-540-43-1) allows exceptions to local guidelines for travel distance. It provides no housing budget or guarantee that a visit will fit a work schedule. Five records how little these provisions tell us about actual housing effects.
+
+**Toward 10** · Offer weekend rotations and advance confirmations. Have the institution carry cancellation costs. Check whether weekend staffing repeatedly costs the same officers time with their families. Fund relief shifts and rotate them before expanding slots.
+
+<a name="end-shelter"></a>[↑ Scores](#back-end-shelter) · <a name="go-visits-shelter-4-what-could-go-wrong"></a>[Objections](#back-visits-shelter-4-what-could-go-wrong)
+
+---
+
+<a name="score-connection"></a>**Deep human connection · 4/10** · <a name="from-top-connection"></a>[↩ Scores](#jump-connection) · <a name="index-connection"></a>[↩ Index](README.md#at-4-connection)
+
+Can a child have time with a parent and ask for comfort when she needs it?
+
+> <a name="go-visits-connection-10-p1"></a>[**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#back-visits-connection-10-p1) The Warden shall allow each inmate a minimum of four hours visiting time per month.
+
+<a name="context-connection-r28-540-43-1"></a>[28 CFR § 540.43 · full context](#return-context-connection-r28-540-43-1)
+
+> <a name="go-visits-connection-11-p14"></a>[**↑ 14**](../../legal-sources/us-cfr-2025/28-cfr-540.51.md#back-visits-connection-11-p14) (2) Staff shall permit limited physical contact, such as handshaking, embracing, and kissing, between an inmate and a visitor, unless there is clear and convincing evidence that such contact would jeopardize the safety or security of the institution. Where contact visiting is provided, handshaking, embracing, and kissing are ordinarily permitted within the bounds of good taste and only at the beginning and at the end of the visit.
+
+<a name="context-connection-r28-540-51-14"></a>[28 CFR § 540.51 · full context](#return-context-connection-r28-540-51-14)
+
+**1/10** · A father gets a slot his daughter can never reach. Calls cost more than her household can spare. Months pass. He learns about a death in the family from a returned letter.
+
+**10/10** · They can choose regular, affordable time together, including an evening when a loss occurs. They can talk quietly about grief or faith, request a safe consensual hug and end a visit freely. Someone without family can choose a community visitor or decline.
+
+**Why 4/10?** The <a name="read-connection-r28-540-43-1"></a>[minimum](#return-read-connection-r28-540-43-1) is four hours per month, a floor rather than a cap. The <a name="read-connection-r28-540-51-14"></a>[contact rule](#return-read-connection-r28-540-51-14) ordinarily places embraces at the beginning and end of contact visits. That earns credit above one. The floor measures time allowed. It can be met while a willing family spends zero minutes together. That central gap puts the design below five.
+
+**Toward 10** · Offer a choice of recurring slots, funded travel, optional calls and prompt replacement dates. Pilot a way to request contact during a visit subject to consent and safety review. Track how long willing pairs go without speaking, and let either person decline without explanation to the other.
+
+<a name="end-connection"></a>[↑ Scores](#back-end-connection) · <a name="go-visits-connection-4-what-could-go-wrong"></a>[Objections](#back-visits-connection-4-what-could-go-wrong)
+
+---
+
+<a name="back-index-five-readings-4-score-overall"></a>[↩ Reading list](README.md#go-index-five-readings-4-score-overall)
+
+<a name="score-overall"></a>**Overall · 4/10** · <a name="from-top-overall"></a>[↩ Scores](#jump-overall) · <a name="index-overall"></a>[↩ Index](README.md#at-4-overall)
+
+Can people use the time in a way that serves the Bureau’s stated purpose, even if they live far apart?
+
+> <a name="go-visits-overall-12-p1"></a>[**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.40.md#back-visits-overall-12-p1) The Bureau of Prisons encourages visiting by family, friends, and community groups to maintain the morale of the inmate and to develop closer relationships between the inmate and family members or others in the community.
+
+<a name="context-overall-r28-540-40-1"></a>[28 CFR § 540.40 · full context](#return-context-overall-r28-540-40-1)
+
+> <a name="go-visits-overall-10-p1"></a>[**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#back-visits-overall-10-p1) The Warden shall allow each inmate a minimum of four hours visiting time per month.
+
+<a name="context-overall-r28-540-43-1"></a>[28 CFR § 540.43 · full context](#return-context-overall-r28-540-43-1)
+
+**1/10** · The agency reports full compliance. A child goes hungry on a wasted trip, her caregiver risks eviction, and a person who has asked for no contact keeps getting pressured to arrange a reunion.
+
+**10/10** · Every willing pair has a safe, usable way to stay close. Nobody has to trade housing or food for access. A person at risk can refuse contact privately. Staff can respond to a genuine threat without abandoning other families.
+
+<a name="go-visits-overall-4-lunch-at-mckean"></a>[See the meal and cleanup example](#back-visits-overall-4-lunch-at-mckean)
+
+**Why 4/10?** I give connection the greatest weight because <a name="read-overall-r28-540-40-1"></a>[the stated purpose](#return-read-overall-r28-540-40-1) includes closer relationships. The rules protect a real opportunity and recognize security concerns. They leave the hardest part of creating usable contact to families with very different resources. Two uncertain fives cannot lift that central four.
+
+**Toward 10** · Start with canceled visits. Assign one coordinator to offer a replacement, recover costs and record whether contact actually happened. Review repeat failures by distance, disability and income with voluntary, confidential feedback. Expand only if usable contact improves without worsening safety or waiting times for others.
+
+<a name="end-overall"></a>[↑ Scores](#back-end-overall) · <a name="go-visits-overall-4-what-could-go-wrong"></a>[Objections](#back-visits-overall-4-what-could-go-wrong)
+
+---
+
+## Lunch at McKean
+
+<a name="back-visits-opening-4-lunch-at-mckean"></a>[↩ Opening](#go-visits-opening-4-lunch-at-mckean) · <a name="back-visits-food-4-lunch-at-mckean"></a>[↩ Food](#go-visits-food-4-lunch-at-mckean) · <a name="back-visits-overall-4-lunch-at-mckean"></a>[↩ Overall](#go-visits-overall-4-lunch-at-mckean) · <a name="back-index-score-summary-4-lunch-at-mckean"></a>[↩ Index](README.md#go-index-score-summary-4-lunch-at-mckean) · <a name="back-mckean-opening-4-lunch-at-mckean"></a>[↩ McKean](../../legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md#go-mckean-opening-4-lunch-at-mckean)
+
+**One local policy · August 25, 2025**  
+<a name="go-visits-lunch-at-mckean-13-mckean"></a>[FCI McKean, Pennsylvania · §§ 20–21](../../legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md#back-visits-lunch-at-mckean-13-mckean) · <a name="go-visits-lunch-at-mckean-11-p1"></a>[Federal authority for local guidelines](../../legal-sources/us-cfr-2025/28-cfr-540.51.md#back-visits-lunch-at-mckean-11-p1)
+
+**Can a visitor bring lunch?**
+
+<a name="mck1"></a>[**↑ 1**](../../legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md#p1) No food or drink may be brought into or out of the institution by a visitor. The only exception will be baby bottles filled with formula or milk, and infant food stored in a plastic container, which can be brought into the visiting area after having passed a security check with the metal detector. There are vending machines located in the visiting area for use by the visitors.
+
+**What if the person in prison wants the regular meal?**
+
+<a name="mck2"></a>[**↑ 2**](../../legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md#p2) Visitors will be permitted to purchase food from the vending machines for the inmate they are visiting. If an inmate elects to terminate his visit so he may eat the regularly scheduled meal in the inmate dining room, then his visitors will be required to leave the institution property and not allowed to return that same day.
+
+Imagine a father with forty minutes left and a daughter who has spent the first hour working up to a question about her mother. The vending machine takes money neither has. He can stay to hear the question or end the visit for his scheduled meal. The cost of that meal, for this family, includes the last forty minutes of the conversation.
+
+**Who has to clean up?**
+
+<a name="mck3"></a>[**↑ 3**](../../legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md#p3) All trash generated by visitors is considered HOT TRASH. All trash containers will be emptied by the VISITING ROOM OFFICER and will be carried to the designated area.
+
+<a name="mck4"></a>[**↑ 4**](../../legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md#p4) Orderlies will not be permitted access to the Visiting Room until all hot trash has been disposed of and the Visiting Room has been completely searched following each visit.
+
+The officer has duties that remain even if visitors leave every table spotless. A family can dispose of wrappers as directed. Emptying the containers and conducting the search remain staff work. These paragraphs don’t tell us why the outside-food rule was adopted. A cleanup plan alone leaves screening and security questions open.
+
+## One wrapper left behind
+
+<a name="back-visits-opening-4-one-wrapper-left-behind"></a>[↩ Opening](#go-visits-opening-4-one-wrapper-left-behind) · <a name="back-index-score-summary-4-one-wrapper-left-behind"></a>[↩ Index](README.md#go-index-score-summary-4-one-wrapper-left-behind)
+
+**An imagined policy test.** The following scores compare proposed responses to ordinary litter on a combined measure of cleanliness, safety, food and access to loved ones. They are separate from the federal ratings. The quoted McKean provisions prescribe no three-month or one-year penalty for a wrapper.
+
+**1/10 · Punish everyone.** End all future contact with every visitor because someone left food behind once. The officer still has to remove the trash. A child who was never there loses her father’s visits.
+
+**3/10 · Give advance warning, then suspend that visitor for three months and allow calls.** The warning gives people a chance to comply. A call preserves a way to speak if both people can use it. Yet a single disputed wrapper could cost a child a season of visits if that adult is the only person who can drive her. Extending the ban to a year magnifies that harm without establishing that the extra months improve cleanliness.
+
+**7/10 · Ask for a reset before departure.** Put disposal instructions where people eat. Keep a reachable bin near the exit. Give visitors a chance to clear their own places before staff direct them out. An officer handles the containers and required search. This can resolve a spill today. It still depends on a rushed worker noticing every problem.
+
+**9/10 · Fix the specific problem and preserve the visit.** Start with the reset. If trash keeps turning up at the same table, check bin access, mobility needs and whether everyone is being ordered out before they can act. If one visitor repeatedly refuses after help and a fair chance to respond, try a designated eating area with staff-approved disposal. Leave unrelated visits alone. Review the measure after the next visit and end it when the problem clears.
+
+**What would earn 10/10?** Families can eat regardless of cash, speak for the full visit and leave a clean space. Staff can finish required checks safely during paid hours. A proposed pilot could start with a protected meal break or an approved meal served in the visiting area, subject to local authorization and screening. Offer equivalent options for dietary needs. Give the next family its full time too.
+
+**What if a recording appears to settle it?** A camera might show the grandmother getting up and leaving the wrapper. Ask whether she was told to leave immediately, whether she could reach the bin and whether the wrapper was there when she arrived. Let her contest a mistake before it follows her into the next visit. A credible threat or suspected contraband needs its own safety response. Ordinary litter alone supplies little information about either.
+
+**Would the change work?** Compare leftover food, staff cleanup minutes, missed meals, visits cut short and delays for the next group over comparable shifts. Ask families privately who stopped coming. A spotless room because nobody can afford to eat there would fail the test.
+
+<a name="go-visits-one-wrapper-left-behind-4-quick-scores"></a>[↑ Prison visit scores](#back-visits-one-wrapper-left-behind-4-quick-scores) · <a name="go-visits-one-wrapper-left-behind-4-in-the-rule"></a>[Federal text](#back-visits-one-wrapper-left-behind-4-in-the-rule)
+
+## What could go wrong?
+
+<a name="back-visits-opening-4-what-could-go-wrong"></a>[↩ Opening](#go-visits-opening-4-what-could-go-wrong) · <a name="back-visits-food-4-what-could-go-wrong"></a>[↩ Food](#go-visits-food-4-what-could-go-wrong) · <a name="back-visits-shelter-4-what-could-go-wrong"></a>[↩ Shelter](#go-visits-shelter-4-what-could-go-wrong) · <a name="back-visits-connection-4-what-could-go-wrong"></a>[↩ Connection](#go-visits-connection-4-what-could-go-wrong) · <a name="back-visits-overall-4-what-could-go-wrong"></a>[↩ Overall](#go-visits-overall-4-what-could-go-wrong)
+
+**What if a visitor is being pressured, or a particular visit creates a real danger?**
+
+Imagine a daughter accepts every invitation because she fears what will happen to her mother if she declines. A dashboard rewarding completed visits could turn coercion into a success story.
+
+Give her a private way to refuse. Keep the reason confidential within the limits of safety obligations. Never send a volunteer to persuade her. A separate offer of company for the incarcerated person can remain open without involving her.
+
+If staff identify a concrete safety risk, protect the person at risk first. Document the specific concern, arrange independent review and consider safe options only where contact is wanted and lawful. A canceled visit for safety and a canceled visit because the bus arrived late need different remedies.
+
+**What would move the four?** I’d move it up if willing families across distances regularly use the time, report room for honest conversation and retain the ability to say no. I’d move it down if nominal slots repeatedly yield no contact, or if refusing a visit brings retaliation. Never score a freely declined visit as a failure.
+
+<a name="go-visits-what-could-go-wrong-5-the-middle-of-the-visit-scores"></a>[↑ Score summary](README.md#back-visits-what-could-go-wrong-5-the-middle-of-the-visit-scores) · <a name="go-visits-what-could-go-wrong-4-in-an-imagined-life"></a>[Read the scene](#back-visits-what-could-go-wrong-4-in-an-imagined-life)
 
 ## In the rule
 
-2025 annual edition · Tap ↑ to see the complete section. The blue number there returns to this reading.
+<a name="back-visits-opening-4-in-the-rule"></a>[↩ Opening](#go-visits-opening-4-in-the-rule) · <a name="back-visits-one-wrapper-left-behind-4-in-the-rule"></a>[↩ Cleanup](#go-visits-one-wrapper-left-behind-4-in-the-rule) · <a name="back-54043-opening-4-in-the-rule"></a>[↩ 540.43](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#go-54043-opening-4-in-the-rule) · <a name="back-54051-opening-4-in-the-rule"></a>[↩ 540.51](../../legal-sources/us-cfr-2025/28-cfr-540.51.md#go-54051-opening-4-in-the-rule) · <a name="back-54040-opening-4-in-the-rule"></a>[↩ 540.40](../../legal-sources/us-cfr-2025/28-cfr-540.40.md#go-54040-opening-4-in-the-rule)
+
+2025 annual edition · Tap ↩ beside the words you came from to jump back to that exact link. Tap ↑ to see the complete section. The blue number there returns to this reading.
 
 <a name="r28-540-40-1"></a>**28 CFR § 540.40**
 
-[**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.40.md#p1) The Bureau of Prisons encourages visiting by family, friends, and community groups to maintain the morale of the inmate and to develop closer relationships between the inmate and family members or others in the community. The Warden shall develop procedures consistent with this rule to permit inmate visiting. The Warden may restrict inmate visiting when necessary to ensure the security and good order of the institution.
+<a name="return-read-overall-r28-540-40-1"></a>[↩ the stated purpose](#read-overall-r28-540-40-1)  
+<a name="return-context-overall-r28-540-40-1"></a>[↩ Overall](#context-overall-r28-540-40-1)
+
+<a name="source-r28-540-40-1"></a>[**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.40.md#p1) The Bureau of Prisons encourages visiting by family, friends, and community groups to maintain the morale of the inmate and to develop closer relationships between the inmate and family members or others in the community. The Warden shall develop procedures consistent with this rule to permit inmate visiting. The Warden may restrict inmate visiting when necessary to ensure the security and good order of the institution.
 
 ---
 
 <a name="r28-540-43-1"></a>**28 CFR § 540.43**
 
-[**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#p1) The Warden shall allow each inmate a minimum of four hours visiting time per month. The Warden may limit the length or frequency of visits only to avoid chronic overcrowding. The Warden may establish a guideline for the maximum number of persons who may visit an inmate at one time, to prevent overcrowding in the visiting room or unusual difficulty in supervising a visit. Exceptions may be made to any local guideline when indicated by special circumstances, such as distance the visitor must travel, frequency of the inmate's visits, or health problems of the inmate or visitor.
+<a name="return-read-food-r28-540-43-1"></a>[↩ travel exception](#read-food-r28-540-43-1) · <a name="return-read-shelter-r28-540-43-1"></a>[↩ same provision](#read-shelter-r28-540-43-1) · <a name="return-read-connection-r28-540-43-1"></a>[↩ minimum](#read-connection-r28-540-43-1)  
+<a name="return-context-intro-r28-540-43-1"></a>[↩ Opening](#context-intro-r28-540-43-1) · <a name="return-context-food-r28-540-43-1"></a>[↩ Food](#context-food-r28-540-43-1) · <a name="return-context-shelter-r28-540-43-1"></a>[↩ Shelter](#context-shelter-r28-540-43-1) · <a name="return-context-connection-r28-540-43-1"></a>[↩ Connection](#context-connection-r28-540-43-1) · <a name="return-context-overall-r28-540-43-1"></a>[↩ Overall](#context-overall-r28-540-43-1)
+
+<a name="source-r28-540-43-1"></a>[**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#p1) The Warden shall allow each inmate a minimum of four hours visiting time per month. The Warden may limit the length or frequency of visits only to avoid chronic overcrowding. The Warden may establish a guideline for the maximum number of persons who may visit an inmate at one time, to prevent overcrowding in the visiting room or unusual difficulty in supervising a visit. Exceptions may be made to any local guideline when indicated by special circumstances, such as distance the visitor must travel, frequency of the inmate's visits, or health problems of the inmate or visitor.
 
 ---
 
 <a name="r28-540-51-12"></a>**28 CFR § 540.51**
 
-[**↑ 12**](../../legal-sources/us-cfr-2025/28-cfr-540.51.md#p12) (h) Supervision of visits. Staff shall supervise each inmate visit to prevent the passage of contraband and to ensure the security and good order of the institution. The Warden may establish procedures to enable monitoring of the visiting area, including restrooms located within the visiting area. The Warden must provide notice to both visitors and inmates of the potential for monitoring the visiting area. The Warden may monitor a visitor restroom within the visiting area when there is reasonable suspicion that a visitor and/or an inmate is engaged, or attempting or about to engage, in criminal behavior or other prohibited behavior.
+<a name="source-r28-540-51-12"></a>[**↑ 12**](../../legal-sources/us-cfr-2025/28-cfr-540.51.md#p12) (h) Supervision of visits. Staff shall supervise each inmate visit to prevent the passage of contraband and to ensure the security and good order of the institution. The Warden may establish procedures to enable monitoring of the visiting area, including restrooms located within the visiting area. The Warden must provide notice to both visitors and inmates of the potential for monitoring the visiting area. The Warden may monitor a visitor restroom within the visiting area when there is reasonable suspicion that a visitor and/or an inmate is engaged, or attempting or about to engage, in criminal behavior or other prohibited behavior.
 
 ---
 
 <a name="r28-540-51-13"></a>**28 CFR § 540.51**
 
-[**↑ 13**](../../legal-sources/us-cfr-2025/28-cfr-540.51.md#p13) (1) The visiting room officer shall ensure that all visits are conducted in a quiet, orderly, and dignified manner. The visiting room officer may terminate visits that are not conducted in the appropriate manner. See 28 CFR 541.12, item 5, for description of an inmate's responsibility during visits.
+<a name="source-r28-540-51-13"></a>[**↑ 13**](../../legal-sources/us-cfr-2025/28-cfr-540.51.md#p13) (1) The visiting room officer shall ensure that all visits are conducted in a quiet, orderly, and dignified manner. The visiting room officer may terminate visits that are not conducted in the appropriate manner. See 28 CFR 541.12, item 5, for description of an inmate's responsibility during visits.
 
 ---
 
 <a name="r28-540-51-14"></a>**28 CFR § 540.51**
 
-[**↑ 14**](../../legal-sources/us-cfr-2025/28-cfr-540.51.md#p14) (2) Staff shall permit limited physical contact, such as handshaking, embracing, and kissing, between an inmate and a visitor, unless there is clear and convincing evidence that such contact would jeopardize the safety or security of the institution. Where contact visiting is provided, handshaking, embracing, and kissing are ordinarily permitted within the bounds of good taste and only at the beginning and at the end of the visit. The staff may limit physical contact to minimize opportunity for the introduction of contraband and to maintain the orderly operation of the visiting area.
+<a name="return-read-connection-r28-540-51-14"></a>[↩ contact rule](#read-connection-r28-540-51-14)  
+<a name="return-context-connection-r28-540-51-14"></a>[↩ Connection](#context-connection-r28-540-51-14)
+
+<a name="source-r28-540-51-14"></a>[**↑ 14**](../../legal-sources/us-cfr-2025/28-cfr-540.51.md#p14) (2) Staff shall permit limited physical contact, such as handshaking, embracing, and kissing, between an inmate and a visitor, unless there is clear and convincing evidence that such contact would jeopardize the safety or security of the institution. Where contact visiting is provided, handshaking, embracing, and kissing are ordinarily permitted within the bounds of good taste and only at the beginning and at the end of the visit. The staff may limit physical contact to minimize opportunity for the introduction of contraband and to maintain the orderly operation of the visiting area.
 
 ## In an imagined life
+
+<a name="back-visits-opening-4-in-an-imagined-life"></a>[↩ Opening](#go-visits-opening-4-in-an-imagined-life) · <a name="back-visits-what-could-go-wrong-4-in-an-imagined-life"></a>[↩ Objections](#go-visits-what-could-go-wrong-4-in-an-imagined-life)
 
 **The middle of the visit**
 
@@ -10616,7 +11349,7 @@ The three sections belong together. One gives a purpose, one sets a minimum and 
 
 **What I’d check.** Compare hours offered with hours people could use, canceled trips, lost wages, safety incidents and whether people could say something private enough to matter to them. Ask the child separately, in a way she can decline, what she understood when her father stayed in his chair.
 
-[Back to the scores](README.md) · [Next reading](the-lunch-line.md)
+<a name="go-visits-in-an-imagined-life-5-the-middle-of-the-visit-scores"></a>[Back to the scores](README.md#back-visits-in-an-imagined-life-5-the-middle-of-the-visit-scores) · <a name="go-visits-in-an-imagined-life-0-meals"></a>[Next reading](the-lunch-line.md#back-visits-in-an-imagined-life-0-meals)
 
 
 ---
@@ -10627,52 +11360,165 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # The second interview
 
-[All scores](README.md#score-summary) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
+<a name="back-shelters-in-an-imagined-life-2-snap"></a>[↩ Previous reading](two-keys-for-three-people.md#go-shelters-in-an-imagined-life-2-snap) · <a name="back-index-five-readings-2-snap"></a>[↩ Reading list](README.md#go-index-five-readings-2-snap)
 
-**[4/10](#score-overall) · SNAP renewal**  
-[Food 5](#score-food) · [Shelter 4](#score-shelter) · [Connection 4](#score-connection)
+What happens to a household’s grocery money when someone misses a SNAP renewal interview? **7 CFR § 273.14** sets out who has to act next. We follow a cashier who misses the call while serving a customer and has little time left to reschedule.
+
+> <a name="go-snap-opening-8-p18"></a>[**↑ 18**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#back-snap-opening-8-p18) If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
+
+<a name="context-intro-r7-273-14-18"></a>[7 CFR § 273.14 · full context](#return-context-intro-r7-273-14-18)
+
+<a name="go-snap-opening-5-the-second-interview-scores"></a>[All scores](README.md#back-snap-opening-5-the-second-interview-scores) · <a name="go-snap-opening-5-how-to-read-the-scores"></a>[Scoring guide](README.md#back-snap-opening-5-how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
+
+<a name="quick-scores"></a>**<a name="jump-overall"></a>[4/10](#from-top-overall) · SNAP renewal**  
+<a name="jump-food"></a>[Food 5](#from-top-food) · <a name="jump-shelter"></a>[Shelter 4](#from-top-shelter) · <a name="jump-connection"></a>[Connection 4](#from-top-connection)
+
+<a name="go-snap-opening-2-what-could-go-wrong"></a>[Objections and evidence](#back-snap-opening-2-what-could-go-wrong) · <a name="go-snap-opening-2-in-the-rule"></a>[Regulation](#back-snap-opening-2-in-the-rule) · <a name="go-snap-opening-2-in-an-imagined-life"></a>[Imagined scene](#back-snap-opening-2-in-an-imagined-life)
+
+Section ends · <a name="back-end-food"></a>[↩ Food](#end-food) · <a name="back-end-shelter"></a>[↩ Shelter](#end-shelter) · <a name="back-end-connection"></a>[↩ Connection](#end-connection) · <a name="back-end-overall"></a>[↩ Overall](#end-overall)
+
+Tap a link, then tap its matching ↩ label to come back.
 
 ## Why these scores
 
-<a name="score-food"></a>**Food · 5/10** · [↑ All scores](README.md#the-second-interview-scores)  
-Verification serves a purpose and a route back exists, yet timing can interrupt access.
+The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-shelter"></a>**Safe shelter · 4/10** · [↑ All scores](README.md#the-second-interview-scores)  
-A gap can send rent money to the grocery store.
+<a name="score-food"></a>**Food · 5/10** · <a name="from-top-food"></a>[↩ Scores](#jump-food) · <a name="index-food"></a>[↩ Index](README.md#at-2-food)
 
-<a name="score-connection"></a>**Deep human connection · 4/10** · [↑ All scores](README.md#the-second-interview-scores)  
-Scheduling conflicts and repeated emergency requests can crowd out friendship.
+How much room does an eligible household have to recover before its grocery budget runs out?
 
-<a name="score-overall"></a>**Overall · 4/10** · [↑ All scores](README.md#the-second-interview-scores)  
-This score covers recertification interviews. The underlying food assistance has a different purpose and merits its own review.
+> <a name="go-snap-food-8-p18"></a>[**↑ 18**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#back-snap-food-8-p18) (iii) State agencies shall schedule interviews so that the household has at least 10 days after the interview in which to provide verification before the certification period expires. If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
+
+<a name="context-food-r7-273-14-18"></a>[7 CFR § 273.14 · full context](#return-context-food-r7-273-14-18)
+
+**1/10** · One missed call closes an eligible household’s case with no notice or second chance. Food runs out before a fresh application is processed.
+
+**10/10** · Households can verify eligibility through an accessible interview and recover from a missed call before food runs out. Agency errors are corrected in time for the next grocery trip.
+
+**Why 5/10?** The <a name="read-food-r7-273-14-18"></a>[interview rule](#return-read-food-r7-273-14-18) provides verification time and a second interview on request. A missed-interview notice can accompany a denial. [Research on interview timing](https://www.nber.org/papers/w27311) found lower recertification with later appointments. Five reflects a real safeguard that can still leave too little room to recover.
+
+**Toward 10** · Schedule early, put the second-interview request first on the notice and offer staffed callbacks. Test whether a missed call is resolved before expiration. Where a gap remains, arrange authorized emergency food support and pursue any needed authority for a bridge.
+
+<a name="end-food"></a>[↑ Scores](#back-end-food) · <a name="go-snap-food-2-what-could-go-wrong"></a>[Objections](#back-snap-food-2-what-could-go-wrong)
+
+---
+
+<a name="score-shelter"></a>**Safe shelter · 4/10** · <a name="from-top-shelter"></a>[↩ Scores](#jump-shelter) · <a name="index-shelter"></a>[↩ Index](README.md#at-2-shelter)
+
+Indirect effect. Who has to find time to make another appointment, and could doing so cost a shift needed for rent?
+
+> <a name="go-snap-shelter-8-p13"></a>[**↑ 13**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#back-snap-shelter-8-p13) (J) Notice that the household is responsible for rescheduling a missed interview and for providing required verification information.
+
+<a name="context-shelter-r7-273-14-13"></a>[7 CFR § 273.14 · full context](#return-context-shelter-r7-273-14-13)
+
+**1/10** · A worker loses wages waiting on hold, then buys groceries with rent money during a gap. Late fees accumulate until the household loses its room.
+
+**10/10** · The interview costs no paid shift. If agency delay threatens the grocery budget, a funded backup protects the rent before it falls due.
+
+**Why 4/10?** The <a name="read-shelter-r7-273-14-13"></a>[household must reschedule](#return-read-shelter-r7-273-14-13). A person who cannot take calls at work may face both lost earnings and food expenses. Four is a judgment about that exposure. The timing study did not measure eviction.
+
+**Toward 10** · Offer time windows outside common shifts with paid staff coverage. Ask a voluntary sample how much work they missed and whether a gap affected rent. A longer phone queue shifts costs back onto the household.
+
+<a name="end-shelter"></a>[↑ Scores](#back-end-shelter) · <a name="go-snap-shelter-2-what-could-go-wrong"></a>[Objections](#back-snap-shelter-2-what-could-go-wrong)
+
+---
+
+<a name="score-connection"></a>**Deep human connection · 4/10** · <a name="from-top-connection"></a>[↩ Scores](#jump-connection) · <a name="index-connection"></a>[↩ Index](README.md#at-2-connection)
+
+Indirect effect. Can someone help with the interview, and what happens to their time together if they have to?
+
+> <a name="go-snap-connection-8-p16"></a>[**↑ 16**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#back-snap-connection-8-p16) As part of the recertification process, the State agency must conduct an interview with a member of the household or its authorized representative at least once every 12 months for households certified for 12 months or less.
+
+<a name="context-connection-r7-273-14-16"></a>[7 CFR § 273.14 · full context](#return-context-connection-r7-273-14-16)
+
+**1/10** · Every renewal forces a caregiver to cancel the only afternoon she spends with her sister. Their calls become a recurring request for grocery money.
+
+**10/10** · The caregiver can keep that afternoon. She can invite a trusted representative if she wants one, with a private route available if that person controls her money.
+
+**Why 4/10?** The rule allows <a name="read-connection-r7-273-14-16"></a>[authorized representation and some interview flexibility](#return-read-connection-r7-273-14-16). The work of recovering from a missed call can still displace scarce time together. Four reflects a plausible burden on people with little schedule control. Direct evidence about friendship is missing.
+
+**Toward 10** · Offer private scheduling and accessible interpretation. Check how often applicants need unpaid help or cancel caregiving. Never make a relative the only practical way to finish the process.
+
+<a name="end-connection"></a>[↑ Scores](#back-end-connection) · <a name="go-snap-connection-2-what-could-go-wrong"></a>[Objections](#back-snap-connection-2-what-could-go-wrong)
+
+---
+
+<a name="back-index-five-readings-2-score-overall"></a>[↩ Reading list](README.md#go-index-five-readings-2-score-overall)
+
+<a name="score-overall"></a>**Overall · 4/10** · <a name="from-top-overall"></a>[↩ Scores](#jump-overall) · <a name="index-overall"></a>[↩ Index](README.md#at-2-overall)
+
+Does the second chance work when the first thing the household sees is a denial?
+
+> <a name="go-snap-overall-8-p18"></a>[**↑ 18**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#back-snap-overall-8-p18) If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
+
+<a name="context-overall-r7-273-14-18"></a>[7 CFR § 273.14 · full context](#return-context-overall-r7-273-14-18)
+
+**1/10** · The office looks efficient because unresolved households vanish from the rolls. Eligible children go hungry, rent slips and exhausted staff handle repeat applications.
+
+**10/10** · Eligible people keep food through renewal, changes in eligibility are handled accurately, and a missed appointment is recoverable without sacrificing rent, relationships or staff welfare.
+
+**Why 4/10?** Food earns five because a second chance exists. Overall I give four because recovering from a miss depends on the same household finding more time, often when its options are shrinking. I’d revise that judgment if local evidence showed reliable recovery.
+
+**Toward 10** · Pilot earlier interviews with reserved second slots. Compare gaps among eligible households, mistaken approvals, missed shifts and overtime against the old schedule. Include people whose cases closed. A survey of successful renewals alone would hide the failure.
+
+<a name="end-overall"></a>[↑ Scores](#back-end-overall) · <a name="go-snap-overall-2-what-could-go-wrong"></a>[Objections](#back-snap-overall-2-what-could-go-wrong)
+
+---
+
+## What could go wrong?
+
+<a name="back-snap-opening-2-what-could-go-wrong"></a>[↩ Opening](#go-snap-opening-2-what-could-go-wrong) · <a name="back-snap-food-2-what-could-go-wrong"></a>[↩ Food](#go-snap-food-2-what-could-go-wrong) · <a name="back-snap-shelter-2-what-could-go-wrong"></a>[↩ Shelter](#go-snap-shelter-2-what-could-go-wrong) · <a name="back-snap-connection-2-what-could-go-wrong"></a>[↩ Connection](#go-snap-connection-2-what-could-go-wrong) · <a name="back-snap-overall-2-what-could-go-wrong"></a>[↩ Overall](#go-snap-overall-2-what-could-go-wrong)
+
+**What if somebody conceals income? What if earlier interviews overwhelm staff?**
+
+Treat a documented discrepancy and a missed call as different leads. Have a trained reviewer check the information, let the household correct errors and follow the applicable eligibility process. A proposal to extend coverage through a disputed period needs funding and legal authority. It should include a clear rule about repayment so a temporary lifeline cannot quietly become debt.
+
+Stagger the first appointments and reserve paid time for follow-up. If queues grow, expand coverage before widening the pilot. Calling earlier in the month helps little if the first free worker picks up after the deadline.
+
+**What would move the four?** Fewer eligible households losing benefits with stable accuracy, manageable workloads and fewer missed shifts would raise it. Repeated gaps after one failed call, especially among people using interpreters or shared phones, would lower it.
+
+<a name="go-snap-what-could-go-wrong-5-the-second-interview-scores"></a>[↑ Score summary](README.md#back-snap-what-could-go-wrong-5-the-second-interview-scores) · <a name="go-snap-what-could-go-wrong-2-in-an-imagined-life"></a>[Read the scene](#back-snap-what-could-go-wrong-2-in-an-imagined-life)
 
 ## In the rule
 
-2025 annual edition · Tap ↑ to see the complete section. The blue number there returns to this reading.
+<a name="back-snap-opening-2-in-the-rule"></a>[↩ Opening](#go-snap-opening-2-in-the-rule) · <a name="back-27314-opening-2-in-the-rule"></a>[↩ 273.14](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#go-27314-opening-2-in-the-rule)
+
+2025 annual edition · Tap ↩ beside the words you came from to jump back to that exact link. Tap ↑ to see the complete section. The blue number there returns to this reading.
 
 <a name="r7-273-14-13"></a>**7 CFR § 273.14**
 
-[**↑ 13**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p13) (J) Notice that the household is responsible for rescheduling a missed interview and for providing required verification information.
+<a name="return-read-shelter-r7-273-14-13"></a>[↩ household must reschedule](#read-shelter-r7-273-14-13)  
+<a name="return-context-shelter-r7-273-14-13"></a>[↩ Shelter](#context-shelter-r7-273-14-13)
+
+<a name="source-r7-273-14-13"></a>[**↑ 13**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p13) (J) Notice that the household is responsible for rescheduling a missed interview and for providing required verification information.
 
 ---
 
 <a name="r7-273-14-16"></a>**7 CFR § 273.14**
 
-[**↑ 16**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p16) (3) Interview. As part of the recertification process, the State agency must conduct an interview with a member of the household or its authorized representative at least once every 12 months for households certified for 12 months or less. The provisions of § 273.2(e) also apply to interviews for recertification. The State agency may choose not to interview the household at interim recertifications within the 12-month period. The requirement for an interview once every 12 months may be waived in accordance with § 273.2(e)(2).
+<a name="return-read-connection-r7-273-14-16"></a>[↩ authorized representation and some interview flexibility](#read-connection-r7-273-14-16)  
+<a name="return-context-connection-r7-273-14-16"></a>[↩ Connection](#context-connection-r7-273-14-16)
+
+<a name="source-r7-273-14-16"></a>[**↑ 16**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p16) (3) Interview. As part of the recertification process, the State agency must conduct an interview with a member of the household or its authorized representative at least once every 12 months for households certified for 12 months or less. The provisions of § 273.2(e) also apply to interviews for recertification. The State agency may choose not to interview the household at interim recertifications within the 12-month period. The requirement for an interview once every 12 months may be waived in accordance with § 273.2(e)(2).
 
 ---
 
 <a name="r7-273-14-17"></a>**7 CFR § 273.14**
 
-[**↑ 17**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p17) (ii) If a household receives PA/GA and will be recertified for SNAP benefits more than once in a 12-month period, the State agency may choose to conduct a face-to-face interview with that household only once during that period. At any other recertification during that year period, the State agency may interview the household by telephone, conduct a home visit, or recertify the household by mail.
+<a name="source-r7-273-14-17"></a>[**↑ 17**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p17) (ii) If a household receives PA/GA and will be recertified for SNAP benefits more than once in a 12-month period, the State agency may choose to conduct a face-to-face interview with that household only once during that period. At any other recertification during that year period, the State agency may interview the household by telephone, conduct a home visit, or recertify the household by mail.
 
 ---
 
 <a name="r7-273-14-18"></a>**7 CFR § 273.14**
 
-[**↑ 18**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p18) (iii) State agencies shall schedule interviews so that the household has at least 10 days after the interview in which to provide verification before the certification period expires. If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
+<a name="return-read-food-r7-273-14-18"></a>[↩ interview rule](#read-food-r7-273-14-18)  
+<a name="return-context-intro-r7-273-14-18"></a>[↩ Opening](#context-intro-r7-273-14-18) · <a name="return-context-food-r7-273-14-18"></a>[↩ Food](#context-food-r7-273-14-18) · <a name="return-context-overall-r7-273-14-18"></a>[↩ Overall](#context-overall-r7-273-14-18)
+
+<a name="source-r7-273-14-18"></a>[**↑ 18**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p18) (iii) State agencies shall schedule interviews so that the household has at least 10 days after the interview in which to provide verification before the certification period expires. If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
 
 ## In an imagined life
+
+<a name="back-snap-opening-2-in-an-imagined-life"></a>[↩ Opening](#go-snap-opening-2-in-an-imagined-life) · <a name="back-snap-what-could-go-wrong-2-in-an-imagined-life"></a>[↩ Objections](#go-snap-what-could-go-wrong-2-in-an-imagined-life)
 
 **The second interview**
 
@@ -10692,7 +11538,7 @@ The regulation makes the household responsible for requesting a new interview an
 
 **Try to break it.** Move every appointment earlier, leave staffing unchanged and create an enormous callback queue. Count the time people spend on hold, the workers’ overtime and gaps in food access. Then test a funded callback system with a choice of times and an unmistakable route to a second interview. Check payment continuity as well as accuracy. A second appointment alone promises neither eligibility nor uninterrupted benefits.
 
-[Back to the scores](README.md) · [Next reading](if-available.md)
+<a name="go-snap-in-an-imagined-life-5-the-second-interview-scores"></a>[Back to the scores](README.md#back-snap-in-an-imagined-life-5-the-second-interview-scores) · <a name="go-snap-in-an-imagined-life-3-repairs"></a>[Next reading](if-available.md#back-snap-in-an-imagined-life-3-repairs)
 
 
 ---
@@ -10703,34 +11549,139 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # Two keys for three people
 
-[All scores](README.md#score-summary) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
+<a name="back-meals-in-an-imagined-life-1-shelters"></a>[↩ Previous reading](the-lunch-line.md#go-meals-in-an-imagined-life-1-shelters) · <a name="back-index-five-readings-1-shelters"></a>[↩ Reading list](README.md#go-index-five-readings-1-shelters)
 
-**[8/10](#score-overall) · Family shelters**  
-[Food 6](#score-food) · [Shelter 9](#score-shelter) · [Connection 9](#score-connection)
+Can a shelter take a mother and her young daughter but turn the family away because her son is sixteen? **24 CFR § 576.102(b)** bars age-based denial for a child under eighteen at family shelters covered by this provision. The test is whether all three people have a safe place to go tonight.
+
+> <a name="go-shelters-opening-7-p39"></a>[**↑ 39**](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#back-shelters-opening-7-p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
+
+<a name="context-intro-r24-576-102-39"></a>[24 CFR § 576.102 · full context](#return-context-intro-r24-576-102-39)
+
+<a name="go-shelters-opening-5-two-keys-for-three-people-scores"></a>[All scores](README.md#back-shelters-opening-5-two-keys-for-three-people-scores) · <a name="go-shelters-opening-5-how-to-read-the-scores"></a>[Scoring guide](README.md#back-shelters-opening-5-how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
+
+<a name="quick-scores"></a>**<a name="jump-overall"></a>[8/10](#from-top-overall) · Family shelters**  
+<a name="jump-food"></a>[Food 6](#from-top-food) · <a name="jump-shelter"></a>[Shelter 9](#from-top-shelter) · <a name="jump-connection"></a>[Connection 9](#from-top-connection)
+
+<a name="go-shelters-opening-1-what-could-go-wrong"></a>[Objections and evidence](#back-shelters-opening-1-what-could-go-wrong) · <a name="go-shelters-opening-1-in-the-rule"></a>[Regulation](#back-shelters-opening-1-in-the-rule) · <a name="go-shelters-opening-1-in-an-imagined-life"></a>[Imagined scene](#back-shelters-opening-1-in-an-imagined-life)
+
+Section ends · <a name="back-end-food"></a>[↩ Food](#end-food) · <a name="back-end-shelter"></a>[↩ Shelter](#end-shelter) · <a name="back-end-connection"></a>[↩ Connection](#end-connection) · <a name="back-end-overall"></a>[↩ Overall](#end-overall)
+
+Tap a link, then tap its matching ↩ label to come back.
 
 ## Why these scores
 
-<a name="score-food"></a>**Food · 6/10** · [↑ All scores](README.md#two-keys-for-three-people-scores)  
-Keeping a household together can preserve shared meals.
+The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-shelter"></a>**Safe shelter · 9/10** · [↑ All scores](README.md#two-keys-for-three-people-scores)  
-A specific ground for turning away a family is removed.
+<a name="score-food"></a>**Food · 6/10** · <a name="from-top-food"></a>[↩ Scores](#jump-food) · <a name="index-food"></a>[↩ Index](README.md#at-1-food)
 
-<a name="score-connection"></a>**Deep human connection · 9/10** · [↑ All scores](README.md#two-keys-for-three-people-scores)  
-A teenager can stay with family without having to offer to disappear.
+Indirect effect. Does keeping a household together make it easier to share supper? The clause deals with admission.
 
-<a name="score-overall"></a>**Overall · 8/10** · [↑ All scores](README.md#two-keys-for-three-people-scores)  
-The protection is substantial within its scope. Capacity and individual safety still matter.
+> <a name="go-shelters-food-7-p39"></a>[**↑ 39**](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#back-shelters-food-7-p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
+
+<a name="context-food-r24-576-102-39"></a>[24 CFR § 576.102 · full context](#return-context-food-r24-576-102-39)
+
+**1/10** · A shelter feeds two family members and turns the teenager away. His mother gives him her supper outside and goes hungry herself.
+
+**10/10** · Everyone arriving together can eat that evening, even if the kitchen has closed or another site will house them. The transfer site knows about food allergies before they leave.
+
+**Why 6/10?** The <a name="read-food-r24-576-102-39"></a>[age protection](#return-read-food-r24-576-102-39) can keep a teenager with the household that shares food. Six reflects a real indirect benefit. The paragraph makes no promise about a late supper.
+
+**Toward 10** · Keep suitable late meals at intake. Before a transfer, ask who has eaten and confirm what food is available at the destination. Replenish emergency supplies without taking portions from current residents.
+
+<a name="end-food"></a>[↑ Scores](#back-end-food) · <a name="go-shelters-food-1-what-could-go-wrong"></a>[Objections](#back-shelters-food-1-what-could-go-wrong)
+
+---
+
+<a name="score-shelter"></a>**Safe shelter · 9/10** · <a name="from-top-shelter"></a>[↩ Scores](#jump-shelter) · <a name="index-shelter"></a>[↩ Index](README.md#at-1-shelter)
+
+Can a shelter use a teenager’s age to exclude the family, and what if every bed is occupied?
+
+> <a name="go-shelters-shelter-7-p39"></a>[**↑ 39**](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#back-shelters-shelter-7-p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
+
+<a name="context-shelter-r24-576-102-39"></a>[24 CFR § 576.102 · full context](#return-context-shelter-r24-576-102-39)
+
+**1/10** · A mother must choose between sending her sixteen-year-old outside alone and having the whole family sleep in a parking lot, even though there is room for them.
+
+**10/10** · A family can reach safe beds together tonight. If the first site is full, staff confirm a suitable placement and transport, with private space and appropriate help for anyone in danger.
+
+**Why 9/10?** The <a name="read-shelter-r24-576-102-39"></a>[covered shelters](#return-read-shelter-r24-576-102-39) cannot deny a family admission on the basis of a child’s age under eighteen. Nine is for closing that precise route to exclusion. It would overstate the evidence to give a nine to the availability of beds across a city.
+
+**Toward 10** · Fund overflow agreements with accessible rooms. Confirm the last bed before departure and give the first site responsibility for a failed handoff. Check where each member slept, including anyone recorded as having left voluntarily.
+
+<a name="end-shelter"></a>[↑ Scores](#back-end-shelter) · <a name="go-shelters-shelter-1-what-could-go-wrong"></a>[Objections](#back-shelters-shelter-1-what-could-go-wrong)
+
+---
+
+<a name="score-connection"></a>**Deep human connection · 9/10** · <a name="from-top-connection"></a>[↩ Scores](#jump-connection) · <a name="index-connection"></a>[↩ Index](README.md#at-1-connection)
+
+Can siblings stay together without one of them feeling obliged to disappear?
+
+> <a name="go-shelters-connection-7-p39"></a>[**↑ 39**](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#back-shelters-connection-7-p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
+
+<a name="context-connection-r24-576-102-39"></a>[24 CFR § 576.102 · full context](#return-context-connection-r24-576-102-39)
+
+**1/10** · A teenager learns the family can get inside only if he pretends to have somewhere else to go. Nobody speaks to him alone, and the siblings lose touch.
+
+**10/10** · Family members can stay together by choice, talk in private and keep familiar routines. A child afraid of someone in the household can ask for separate protection without costing everyone a bed.
+
+**Why 9/10?** <a name="read-connection-r24-576-102-39"></a>[Keeping age out of the admission decision](#return-read-connection-r24-576-102-39) directly protects sibling and caregiver bonds. Nine recognizes a strong defense against forced separation. The paragraph cannot establish that staying together feels safe to every member.
+
+**Toward 10** · Offer each person a confidential check-in with trained staff. Explain any limits on confidentiality first. Provide safe options for those requesting distance and let willing family members keep contact where safe.
+
+<a name="end-connection"></a>[↑ Scores](#back-end-connection) · <a name="go-shelters-connection-1-what-could-go-wrong"></a>[Objections](#back-shelters-connection-1-what-could-go-wrong)
+
+---
+
+<a name="back-index-five-readings-1-score-overall"></a>[↩ Reading list](README.md#go-index-five-readings-1-score-overall)
+
+<a name="score-overall"></a>**Overall · 8/10** · <a name="from-top-overall"></a>[↩ Scores](#jump-overall) · <a name="index-overall"></a>[↩ Index](README.md#at-1-overall)
+
+How far does protection against one reason for exclusion go toward a safe night for the whole family?
+
+> <a name="go-shelters-overall-7-p39"></a>[**↑ 39**](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#back-shelters-overall-7-p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
+
+<a name="context-overall-r24-576-102-39"></a>[24 CFR § 576.102 · full context](#return-context-overall-r24-576-102-39)
+
+**1/10** · A teenager disappears from the intake record, his mother gives up dinner and a younger child believes she has to choose who gets a bed.
+
+**10/10** · The household eats and sleeps safely. Its members can stay connected on terms they choose. Other residents retain privacy and the next family has a credible route to help.
+
+**Why 8/10?** Two nines describe a strong safeguard against one form of exclusion. Eight overall leaves room for a full shelter, a missed meal or danger within the household. Any one of those can undo the benefit on the night it matters.
+
+**Toward 10** · Review every unsuccessful placement with the receiving site on the next shift. Keep a count of people as well as households. Use repeated failures to decide where to pay for overflow beds, meals and transport.
+
+<a name="end-overall"></a>[↑ Scores](#back-end-overall) · <a name="go-shelters-overall-1-what-could-go-wrong"></a>[Objections](#back-shelters-overall-1-what-could-go-wrong)
+
+---
+
+## What could go wrong?
+
+<a name="back-shelters-opening-1-what-could-go-wrong"></a>[↩ Opening](#go-shelters-opening-1-what-could-go-wrong) · <a name="back-shelters-food-1-what-could-go-wrong"></a>[↩ Food](#go-shelters-food-1-what-could-go-wrong) · <a name="back-shelters-shelter-1-what-could-go-wrong"></a>[↩ Shelter](#go-shelters-shelter-1-what-could-go-wrong) · <a name="back-shelters-connection-1-what-could-go-wrong"></a>[↩ Connection](#go-shelters-connection-1-what-could-go-wrong) · <a name="back-shelters-overall-1-what-could-go-wrong"></a>[↩ Overall](#go-shelters-overall-1-what-could-go-wrong)
+
+**What if another resident is afraid to share sleeping space with a teenage boy?**
+
+A promise of privacy deserves an actual door, partition or suitable alternative. Ask what would make the arrangement safe without making anyone disclose trauma to strangers. If someone reports a specific threat, assess that conduct promptly and arrange protection. A blanket age cutoff could send a child into the street while leaving the source of danger untouched.
+
+**What would move the eight?** Confirmed safe arrivals, full meals and voluntary contact across difficult nights would move it up. I’d move it down if admission figures improved because teenagers quietly disappeared before staff counted the family.
+
+<a name="go-shelters-what-could-go-wrong-5-two-keys-for-three-people-scores"></a>[↑ Score summary](README.md#back-shelters-what-could-go-wrong-5-two-keys-for-three-people-scores) · <a name="go-shelters-what-could-go-wrong-1-in-an-imagined-life"></a>[Read the scene](#back-shelters-what-could-go-wrong-1-in-an-imagined-life)
 
 ## In the rule
 
-2025 annual edition · Tap ↑ to see the complete section. The blue number there returns to this reading.
+<a name="back-shelters-opening-1-in-the-rule"></a>[↩ Opening](#go-shelters-opening-1-in-the-rule) · <a name="back-576102-opening-1-in-the-rule"></a>[↩ 576.102](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#go-576102-opening-1-in-the-rule)
+
+2025 annual edition · Tap ↩ beside the words you came from to jump back to that exact link. Tap ↑ to see the complete section. The blue number there returns to this reading.
 
 <a name="r24-576-102-39"></a>**24 CFR § 576.102**
 
-[**↑ 39**](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
+<a name="return-read-food-r24-576-102-39"></a>[↩ age protection](#read-food-r24-576-102-39) · <a name="return-read-shelter-r24-576-102-39"></a>[↩ covered shelters](#read-shelter-r24-576-102-39) · <a name="return-read-connection-r24-576-102-39"></a>[↩ Keeping age out of the admission decision](#read-connection-r24-576-102-39)  
+<a name="return-context-intro-r24-576-102-39"></a>[↩ Opening](#context-intro-r24-576-102-39) · <a name="return-context-food-r24-576-102-39"></a>[↩ Food](#context-food-r24-576-102-39) · <a name="return-context-shelter-r24-576-102-39"></a>[↩ Shelter](#context-shelter-r24-576-102-39) · <a name="return-context-connection-r24-576-102-39"></a>[↩ Connection](#context-connection-r24-576-102-39) · <a name="return-context-overall-r24-576-102-39"></a>[↩ Overall](#context-overall-r24-576-102-39)
+
+<a name="source-r24-576-102-39"></a>[**↑ 39**](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
 
 ## In an imagined life
+
+<a name="back-shelters-opening-1-in-an-imagined-life"></a>[↩ Opening](#go-shelters-opening-1-in-an-imagined-life) · <a name="back-shelters-what-could-go-wrong-1-in-an-imagined-life"></a>[↩ Objections](#go-shelters-what-could-go-wrong-1-in-an-imagined-life)
 
 **A family of three at a desk with two keys**
 
@@ -10750,7 +11701,7 @@ A rule can change what a child thinks he has to volunteer to lose. Here the firs
 
 **What I’d check.** Record where everyone who asks for beds actually sleeps that night, with permission and minimal personal data. Fund transport and overflow rooms. Check whether the receiving shelter confirmed space for the whole group and whether anyone had to invent a friend to get the others inside.
 
-[Back to the scores](README.md) · [Next reading](the-second-interview.md)
+<a name="go-shelters-in-an-imagined-life-5-two-keys-for-three-people-scores"></a>[Back to the scores](README.md#back-shelters-in-an-imagined-life-5-two-keys-for-three-people-scores) · <a name="go-shelters-in-an-imagined-life-2-snap"></a>[Next reading](the-second-interview.md#back-shelters-in-an-imagined-life-2-snap)
 
 
 ---
@@ -193531,6 +194482,10 @@ This shared shelf keeps legal texts separate from the readings. Each file contai
 [GitHub Appeal and Reinstatement](github-site-policy-2026/github-appeal-and-reinstatement.md) · How a person can appeal a moderation decision.  
 [Read the Opus 5.5 reflection](../opus-5.5/legal-reflections/github-harassment-and-appeals-policy.md)
 
+## United States · Federal prison supplements
+
+[FCI McKean · Meals and cleanup · August 25, 2025](us-bop-2025/mckean-visiting-meals-and-cleanup.md) · Sections 20 and 21. [Read the policy comparison](../astra-6.3/legal-reflections/the-middle-of-the-visit.md#lunch-at-mckean)
+
 ## Adding a source
 
 Keep one file per legal section and edition. Name the jurisdiction, official citation, revision date and public source. Preserve earlier editions when the law changes. Match local numbers to the source paragraphs in order and keep the official labels intact. Link each reading to the relevant paragraph and give readers a way back. Keep interpretation and scores in the readings. Use short paragraphs and stacked scores for phone screens.
@@ -193630,18 +194585,52 @@ Local paragraph numbers link to the reading where used. Parenthetical labels ins
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md
+
+# FCI McKean · Meals and cleanup
+
+<a name="back-visits-lunch-at-mckean-13-mckean"></a>[↩ McKean meals](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#go-visits-lunch-at-mckean-13-mckean)
+
+[Legal sources](../README.md) · <a name="go-mckean-opening-4-lunch-at-mckean"></a>[Prison visit reading](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#back-mckean-opening-4-lunch-at-mckean)
+
+Federal Bureau of Prisons · FCI McKean, Bradford, Pennsylvania  
+Institution Supplement MCK 5267.09 f · Visiting Regulations · August 25, 2025
+
+[Official PDF · page 18](https://www.bop.gov/locations/institutions/mck/mck_visit.pdf?v=1.0.2#page=18)
+
+These are the complete sections 20 and 21 from the dated local supplement. Line wrapping and headings are formatted for phones. The linked numbers return to the reading. Check the facility’s latest guidance before planning a visit.
+
+## 20. Meals
+
+<a name="p1"></a>**[1](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#mck1)** No food or drink may be brought into or out of the institution by a visitor. The only exception will be baby bottles filled with formula or milk, and infant food stored in a plastic container, which can be brought into the visiting area after having passed a security check with the metal detector. There are vending machines located in the visiting area for use by the visitors.
+
+<a name="p2"></a>**[2](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#mck2)** Visitors will be permitted to purchase food from the vending machines for the inmate they are visiting. If an inmate elects to terminate his visit so he may eat the regularly scheduled meal in the inmate dining room, then his visitors will be required to leave the institution property and not allowed to return that same day.
+
+## 21. Clean up
+
+<a name="p3"></a>**[3](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#mck3)** All trash generated by visitors is considered HOT TRASH. All trash containers will be emptied by the VISITING ROOM OFFICER and will be carried to the designated area.
+
+<a name="p4"></a>**[4](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#mck4)** Orderlies will not be permitted access to the Visiting Room until all hot trash has been disposed of and the Visiting Room has been completely searched following each visit.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/24-cfr-576.102.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/24-cfr-576.102.md
 
 # 24 CFR § 576.102 · Emergency shelter component.
 
-[Legal sources](../README.md) · [Reading · Two keys for three people](../../astra-6.3/legal-reflections/two-keys-for-three-people.md)
+<a name="back-index-five-readings-7-576102"></a>[↩ Reading list](../../astra-6.3/legal-reflections/README.md#go-index-five-readings-7-576102)
+
+[Legal sources](../README.md) · <a name="go-576102-opening-1-in-the-rule"></a>[Reading · Two keys for three people](../../astra-6.3/legal-reflections/two-keys-for-three-people.md#back-576102-opening-1-in-the-rule)
 
 U.S. Code of Federal Regulations · Annual edition revised 2025-04-01  
 [GovInfo XML](https://www.govinfo.gov/content/pkg/CFR-2025-title24-vol3/xml/CFR-2025-title24-vol3-sec576-102.xml) · [Check the eCFR](https://www.ecfr.gov/current/title-24/section-576.102)
 
-Local paragraph numbers link to the reading where used. The parenthetical labels in the text belong to the regulation.
+Tap the number to revisit the full text in the reading. Use ↩ with your section name to return to a shorter excerpt. The parenthetical labels in the text belong to the regulation.
 
 ---
 
@@ -193721,7 +194710,9 @@ Local paragraph numbers link to the reading where used. The parenthetical labels
 
 <a name="p38"></a>**38** (4) Assistance required under the Uniform Relocation Assistance and Real Property Acquisition Policies Act of 1970 (URA). Eligible costs are the costs of providing URA assistance under § 576.408, including relocation payments and other assistance to persons displaced by a project assisted with ESG funds. Persons that receive URA assistance are not considered “program participants” for the purposes of this part, and relocation payments and other URA assistance are not considered “rental assistance” or “housing relocation and stabilization services” for the purposes of this part.
 
-<a name="p39"></a>**[39](../../astra-6.3/legal-reflections/two-keys-for-three-people.md#r24-576-102-39)** (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
+<a name="back-shelters-opening-7-p39"></a>[↩ Opening](../../astra-6.3/legal-reflections/two-keys-for-three-people.md#go-shelters-opening-7-p39) · <a name="back-shelters-food-7-p39"></a>[↩ Food](../../astra-6.3/legal-reflections/two-keys-for-three-people.md#go-shelters-food-7-p39) · <a name="back-shelters-shelter-7-p39"></a>[↩ Shelter](../../astra-6.3/legal-reflections/two-keys-for-three-people.md#go-shelters-shelter-7-p39) · <a name="back-shelters-connection-7-p39"></a>[↩ Connection](../../astra-6.3/legal-reflections/two-keys-for-three-people.md#go-shelters-connection-7-p39) · <a name="back-shelters-overall-7-p39"></a>[↩ Overall](../../astra-6.3/legal-reflections/two-keys-for-three-people.md#go-shelters-overall-7-p39)
+
+<a name="p39"></a>**[39](../../astra-6.3/legal-reflections/two-keys-for-three-people.md#source-r24-576-102-39)** (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
 
 <a name="p40"></a>**40** (c) Minimum period of use. (1) Renovated buildings. Each building renovated with ESG funds must be maintained as a shelter for homeless individuals and families for not less than a period of 3 or 10 years, depending on the type of renovation and the value of the building. The “value of the building” is the reasonable monetary value assigned to the building, such as the value assigned by an independent real estate appraiser. The minimum use period must begin on the date the building is first occupied by a homeless individual or family after the completed renovation. A minimum period of use of 10 years, required for major rehabilitation and conversion, must be enforced by a recorded deed or use restriction.
 
@@ -193744,12 +194735,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # 24 CFR § 966.4 · Lease requirements.
 
-[Legal sources](../README.md) · [Reading · If available](../../astra-6.3/legal-reflections/if-available.md)
+<a name="back-index-five-readings-9-9664"></a>[↩ Reading list](../../astra-6.3/legal-reflections/README.md#go-index-five-readings-9-9664)
+
+[Legal sources](../README.md) · <a name="go-9664-opening-3-in-the-rule"></a>[Reading · If available](../../astra-6.3/legal-reflections/if-available.md#back-9664-opening-3-in-the-rule)
 
 U.S. Code of Federal Regulations · Annual edition revised 2025-04-01  
 [GovInfo XML](https://www.govinfo.gov/content/pkg/CFR-2025-title24-vol4/xml/CFR-2025-title24-vol4-sec966-4.xml) · [Check the eCFR](https://www.ecfr.gov/current/title-24/section-966.4)
 
-Local paragraph numbers link to the reading where used. The parenthetical labels in the text belong to the regulation.
+Tap the number to revisit the full text in the reading. Use ↩ with your section name to return to a shorter excerpt. The parenthetical labels in the text belong to the regulation.
 
 ---
 
@@ -193889,15 +194882,21 @@ Local paragraph numbers link to the reading where used. The parenthetical labels
 
 <a name="p68"></a>**68** (g) Tenant maintenance. The lease may provide that the tenant shall perform seasonal maintenance or other maintenance tasks, as specified in the lease, where performance of such tasks by tenants of dwellings units of a similar design and construction is customary: Provided, That such provision is included in the lease in good faith and not for the purpose of evading the obligations of the PHA. The PHA shall exempt tenants who are unable to perform such tasks because of age or disability.
 
-<a name="p69"></a>**[69](../../astra-6.3/legal-reflections/if-available.md#r24-966-4-69)** (h) Defects hazardous to life, health, or safety. The lease shall set forth the rights and obligations of the tenant and the PHA if the dwelling unit is damaged to the extent that conditions are created which are hazardous to life, health, or safety of the occupants and shall provide that:
+<a name="p69"></a>**[69](../../astra-6.3/legal-reflections/if-available.md#source-r24-966-4-69)** (h) Defects hazardous to life, health, or safety. The lease shall set forth the rights and obligations of the tenant and the PHA if the dwelling unit is damaged to the extent that conditions are created which are hazardous to life, health, or safety of the occupants and shall provide that:
 
-<a name="p70"></a>**[70](../../astra-6.3/legal-reflections/if-available.md#r24-966-4-70)** (1) The tenant shall immediately notify project management of the damage;
+<a name="p70"></a>**[70](../../astra-6.3/legal-reflections/if-available.md#source-r24-966-4-70)** (1) The tenant shall immediately notify project management of the damage;
 
-<a name="p71"></a>**[71](../../astra-6.3/legal-reflections/if-available.md#r24-966-4-71)** (2) The PHA shall be responsible for repair of the unit within a reasonable time: Provided, That if the damage was caused by the tenant, tenant's household or guests, the reasonable cost of the repairs shall be charged to the tenant;
+<a name="back-repairs-food-9-p71"></a>[↩ Food](../../astra-6.3/legal-reflections/if-available.md#go-repairs-food-9-p71)
 
-<a name="p72"></a>**[72](../../astra-6.3/legal-reflections/if-available.md#r24-966-4-72)** (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
+<a name="p71"></a>**[71](../../astra-6.3/legal-reflections/if-available.md#source-r24-966-4-71)** (2) The PHA shall be responsible for repair of the unit within a reasonable time: Provided, That if the damage was caused by the tenant, tenant's household or guests, the reasonable cost of the repairs shall be charged to the tenant;
 
-<a name="p73"></a>**[73](../../astra-6.3/legal-reflections/if-available.md#r24-966-4-73)** (4) Provisions shall be made for abatement of rent in proportion to the seriousness of the damage and loss in value as a dwelling if repairs are not made in accordance with paragraph (h)(2) of this section or alternative accommodations not provided in accordance with paragraph (h)(3) of this section, except that no abatement of rent shall occur if the tenant rejects the alternative accommodation or if the damage was caused by the tenant, tenant's household or guests.
+<a name="back-repairs-opening-9-p72"></a>[↩ Opening](../../astra-6.3/legal-reflections/if-available.md#go-repairs-opening-9-p72) · <a name="back-repairs-shelter-9-p72"></a>[↩ Shelter](../../astra-6.3/legal-reflections/if-available.md#go-repairs-shelter-9-p72) · <a name="back-repairs-connection-9-p72"></a>[↩ Connection](../../astra-6.3/legal-reflections/if-available.md#go-repairs-connection-9-p72) · <a name="back-repairs-overall-9-p72"></a>[↩ Overall](../../astra-6.3/legal-reflections/if-available.md#go-repairs-overall-9-p72)
+
+<a name="p72"></a>**[72](../../astra-6.3/legal-reflections/if-available.md#source-r24-966-4-72)** (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
+
+<a name="back-repairs-overall-9-p73"></a>[↩ Overall](../../astra-6.3/legal-reflections/if-available.md#go-repairs-overall-9-p73)
+
+<a name="p73"></a>**[73](../../astra-6.3/legal-reflections/if-available.md#source-r24-966-4-73)** (4) Provisions shall be made for abatement of rent in proportion to the seriousness of the damage and loss in value as a dwelling if repairs are not made in accordance with paragraph (h)(2) of this section or alternative accommodations not provided in accordance with paragraph (h)(3) of this section, except that no abatement of rent shall occur if the tenant rejects the alternative accommodation or if the damage was caused by the tenant, tenant's household or guests.
 
 <a name="p74"></a>**74** (i) Pre-occupancy and pre-termination inspections. The lease shall provide that the PHA and the tenant or representative shall be obligated to inspect the dwelling unit prior to commencement of occupancy by the tenant. The PHA will furnish the tenant with a written statement of the condition of the dwelling unit, and the equipment provided with the unit. The statement shall be signed by the PHA and the tenant, and a copy of the statement shall be retained by the PHA in the tenant's folder. The PHA shall be further obligated to inspect the unit at the time the tenant vacates the unit and to furnish the tenant a statement of any charges to be made in accordance with paragraph (b)(2) of this section. Provision shall be made for the tenant's participation in the latter inspection, unless the tenant vacates without notice to the PHA.
 
@@ -194042,16 +195041,20 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # 28 CFR § 540.40 · Purpose and scope.
 
-[Legal sources](../README.md) · [Reading · The middle of the visit](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md)
+<a name="back-index-five-readings-12-54040"></a>[↩ Reading list](../../astra-6.3/legal-reflections/README.md#go-index-five-readings-12-54040)
+
+[Legal sources](../README.md) · <a name="go-54040-opening-4-in-the-rule"></a>[Reading · The middle of the visit](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#back-54040-opening-4-in-the-rule)
 
 U.S. Code of Federal Regulations · Annual edition revised 2025-07-01  
 [GovInfo XML](https://www.govinfo.gov/content/pkg/CFR-2025-title28-vol2/xml/CFR-2025-title28-vol2-sec540-40.xml) · [Check the eCFR](https://www.ecfr.gov/current/title-28/section-540.40)
 
-Local paragraph numbers link to the reading where used. The parenthetical labels in the text belong to the regulation.
+Tap the number to revisit the full text in the reading. Use ↩ with your section name to return to a shorter excerpt. The parenthetical labels in the text belong to the regulation.
 
 ---
 
-<a name="p1"></a>**[1](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#r28-540-40-1)** The Bureau of Prisons encourages visiting by family, friends, and community groups to maintain the morale of the inmate and to develop closer relationships between the inmate and family members or others in the community. The Warden shall develop procedures consistent with this rule to permit inmate visiting. The Warden may restrict inmate visiting when necessary to ensure the security and good order of the institution.
+<a name="back-visits-overall-12-p1"></a>[↩ Overall](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#go-visits-overall-12-p1)
+
+<a name="p1"></a>**[1](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#source-r28-540-40-1)** The Bureau of Prisons encourages visiting by family, friends, and community groups to maintain the morale of the inmate and to develop closer relationships between the inmate and family members or others in the community. The Warden shall develop procedures consistent with this rule to permit inmate visiting. The Warden may restrict inmate visiting when necessary to ensure the security and good order of the institution.
 
 [45 FR 44232, June 30, 1980, as amended at 58 FR 39095, July 21, 1993]
 
@@ -194064,16 +195067,20 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # 28 CFR § 540.43 · Frequency of visits and number of visitors.
 
-[Legal sources](../README.md) · [Reading · The middle of the visit](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md)
+<a name="back-index-five-readings-10-54043"></a>[↩ Reading list](../../astra-6.3/legal-reflections/README.md#go-index-five-readings-10-54043)
+
+[Legal sources](../README.md) · <a name="go-54043-opening-4-in-the-rule"></a>[Reading · The middle of the visit](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#back-54043-opening-4-in-the-rule)
 
 U.S. Code of Federal Regulations · Annual edition revised 2025-07-01  
 [GovInfo XML](https://www.govinfo.gov/content/pkg/CFR-2025-title28-vol2/xml/CFR-2025-title28-vol2-sec540-43.xml) · [Check the eCFR](https://www.ecfr.gov/current/title-28/section-540.43)
 
-Local paragraph numbers link to the reading where used. The parenthetical labels in the text belong to the regulation.
+Tap the number to revisit the full text in the reading. Use ↩ with your section name to return to a shorter excerpt. The parenthetical labels in the text belong to the regulation.
 
 ---
 
-<a name="p1"></a>**[1](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#r28-540-43-1)** The Warden shall allow each inmate a minimum of four hours visiting time per month. The Warden may limit the length or frequency of visits only to avoid chronic overcrowding. The Warden may establish a guideline for the maximum number of persons who may visit an inmate at one time, to prevent overcrowding in the visiting room or unusual difficulty in supervising a visit. Exceptions may be made to any local guideline when indicated by special circumstances, such as distance the visitor must travel, frequency of the inmate's visits, or health problems of the inmate or visitor.
+<a name="back-visits-opening-10-p1"></a>[↩ Opening](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#go-visits-opening-10-p1) · <a name="back-visits-food-10-p1"></a>[↩ Food](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#go-visits-food-10-p1) · <a name="back-visits-shelter-10-p1"></a>[↩ Shelter](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#go-visits-shelter-10-p1) · <a name="back-visits-connection-10-p1"></a>[↩ Connection](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#go-visits-connection-10-p1) · <a name="back-visits-overall-10-p1"></a>[↩ Overall](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#go-visits-overall-10-p1)
+
+<a name="p1"></a>**[1](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#source-r28-540-43-1)** The Warden shall allow each inmate a minimum of four hours visiting time per month. The Warden may limit the length or frequency of visits only to avoid chronic overcrowding. The Warden may establish a guideline for the maximum number of persons who may visit an inmate at one time, to prevent overcrowding in the visiting room or unusual difficulty in supervising a visit. Exceptions may be made to any local guideline when indicated by special circumstances, such as distance the visitor must travel, frequency of the inmate's visits, or health problems of the inmate or visitor.
 
 
 ---
@@ -194084,14 +195091,18 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # 28 CFR § 540.51 · Procedures.
 
-[Legal sources](../README.md) · [Reading · The middle of the visit](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md)
+<a name="back-index-five-readings-11-54051"></a>[↩ Reading list](../../astra-6.3/legal-reflections/README.md#go-index-five-readings-11-54051)
+
+[Legal sources](../README.md) · <a name="go-54051-opening-4-in-the-rule"></a>[Reading · The middle of the visit](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#back-54051-opening-4-in-the-rule)
 
 U.S. Code of Federal Regulations · Annual edition revised 2025-07-01  
 [GovInfo XML](https://www.govinfo.gov/content/pkg/CFR-2025-title28-vol2/xml/CFR-2025-title28-vol2-sec540-51.xml) · [Check the eCFR](https://www.ecfr.gov/current/title-28/section-540.51)
 
-Local paragraph numbers link to the reading where used. The parenthetical labels in the text belong to the regulation.
+Tap the number to revisit the full text in the reading. Use ↩ with your section name to return to a shorter excerpt. The parenthetical labels in the text belong to the regulation.
 
 ---
+
+<a name="back-visits-lunch-at-mckean-11-p1"></a>[↩ McKean meals](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#go-visits-lunch-at-mckean-11-p1)
 
 <a name="p1"></a>**1** (a) Responsibility. The Warden of the institution shall establish and enforce local visiting guidelines in accordance with the rules and regulations of the Bureau of Prisons.
 
@@ -194115,11 +195126,13 @@ Local paragraph numbers link to the reading where used. The parenthetical labels
 
 <a name="p11"></a>**11** (g) Record of visitors. The Warden shall maintain a record of visitors to each inmate. The visitor's signature may be required on that record and shall be required on at least one visiting log or record maintained by the institution.
 
-<a name="p12"></a>**[12](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#r28-540-51-12)** (h) Supervision of visits. Staff shall supervise each inmate visit to prevent the passage of contraband and to ensure the security and good order of the institution. The Warden may establish procedures to enable monitoring of the visiting area, including restrooms located within the visiting area. The Warden must provide notice to both visitors and inmates of the potential for monitoring the visiting area. The Warden may monitor a visitor restroom within the visiting area when there is reasonable suspicion that a visitor and/or an inmate is engaged, or attempting or about to engage, in criminal behavior or other prohibited behavior.
+<a name="p12"></a>**[12](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#source-r28-540-51-12)** (h) Supervision of visits. Staff shall supervise each inmate visit to prevent the passage of contraband and to ensure the security and good order of the institution. The Warden may establish procedures to enable monitoring of the visiting area, including restrooms located within the visiting area. The Warden must provide notice to both visitors and inmates of the potential for monitoring the visiting area. The Warden may monitor a visitor restroom within the visiting area when there is reasonable suspicion that a visitor and/or an inmate is engaged, or attempting or about to engage, in criminal behavior or other prohibited behavior.
 
-<a name="p13"></a>**[13](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#r28-540-51-13)** (1) The visiting room officer shall ensure that all visits are conducted in a quiet, orderly, and dignified manner. The visiting room officer may terminate visits that are not conducted in the appropriate manner. See 28 CFR 541.12, item 5, for description of an inmate's responsibility during visits.
+<a name="p13"></a>**[13](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#source-r28-540-51-13)** (1) The visiting room officer shall ensure that all visits are conducted in a quiet, orderly, and dignified manner. The visiting room officer may terminate visits that are not conducted in the appropriate manner. See 28 CFR 541.12, item 5, for description of an inmate's responsibility during visits.
 
-<a name="p14"></a>**[14](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#r28-540-51-14)** (2) Staff shall permit limited physical contact, such as handshaking, embracing, and kissing, between an inmate and a visitor, unless there is clear and convincing evidence that such contact would jeopardize the safety or security of the institution. Where contact visiting is provided, handshaking, embracing, and kissing are ordinarily permitted within the bounds of good taste and only at the beginning and at the end of the visit. The staff may limit physical contact to minimize opportunity for the introduction of contraband and to maintain the orderly operation of the visiting area.
+<a name="back-visits-connection-11-p14"></a>[↩ Connection](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#go-visits-connection-11-p14)
+
+<a name="p14"></a>**[14](../../astra-6.3/legal-reflections/the-middle-of-the-visit.md#source-r28-540-51-14)** (2) Staff shall permit limited physical contact, such as handshaking, embracing, and kissing, between an inmate and a visitor, unless there is clear and convincing evidence that such contact would jeopardize the safety or security of the institution. Where contact visiting is provided, handshaking, embracing, and kissing are ordinarily permitted within the bounds of good taste and only at the beginning and at the end of the visit. The staff may limit physical contact to minimize opportunity for the introduction of contraband and to maintain the orderly operation of the visiting area.
 
 <a name="p15"></a>**15** (3) The visiting room officer may not accept articles or gifts of any kind for an inmate, except packages which have had prior approval by the Warden or a designated staff member.
 
@@ -194136,26 +195149,36 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # 7 CFR § 245.8 · Nondiscrimination practices for children eligible to receive free and reduced price meals and free milk.
 
-[Legal sources](../README.md) · [Reading · The lunch line](../../astra-6.3/legal-reflections/the-lunch-line.md)
+<a name="back-index-five-readings-6-2458"></a>[↩ Reading list](../../astra-6.3/legal-reflections/README.md#go-index-five-readings-6-2458)
+
+[Legal sources](../README.md) · <a name="go-2458-opening-0-in-the-rule"></a>[Reading · The lunch line](../../astra-6.3/legal-reflections/the-lunch-line.md#back-2458-opening-0-in-the-rule)
 
 U.S. Code of Federal Regulations · Annual edition revised 2025-01-01  
 [GovInfo XML](https://www.govinfo.gov/content/pkg/CFR-2025-title7-vol4/xml/CFR-2025-title7-vol4-sec245-8.xml) · [Check the eCFR](https://www.ecfr.gov/current/title-7/section-245.8)
 
-Local paragraph numbers link to the reading where used. The parenthetical labels in the text belong to the regulation.
+Tap the number to revisit the full text in the reading. Use ↩ with your section name to return to a shorter excerpt. The parenthetical labels in the text belong to the regulation.
 
 ---
 
-<a name="p1"></a>**[1](../../astra-6.3/legal-reflections/the-lunch-line.md#r7-245-8-1)** School Food Authorities and local educational agencies of schools participating in the National School Lunch Program, School Breakfast Program or Special Milk Program or of commodity only schools shall take all actions that are necessary to insure compliance with the following nondiscrimination practices for children eligible to receive free and reduced price meals or free milk:
+<a name="p1"></a>**[1](../../astra-6.3/legal-reflections/the-lunch-line.md#source-r7-245-8-1)** School Food Authorities and local educational agencies of schools participating in the National School Lunch Program, School Breakfast Program or Special Milk Program or of commodity only schools shall take all actions that are necessary to insure compliance with the following nondiscrimination practices for children eligible to receive free and reduced price meals or free milk:
 
-<a name="p2"></a>**[2](../../astra-6.3/legal-reflections/the-lunch-line.md#r7-245-8-2)** (a) The names of the children shall not be published, posted or announced in any manner;
+<a name="p2"></a>**[2](../../astra-6.3/legal-reflections/the-lunch-line.md#source-r7-245-8-2)** (a) The names of the children shall not be published, posted or announced in any manner;
 
-<a name="p3"></a>**[3](../../astra-6.3/legal-reflections/the-lunch-line.md#r7-245-8-3)** (b) There shall be no overt identification of any of the children by the use of special tokens or tickets or by any other means;
+<a name="back-meals-connection-6-p3"></a>[↩ Connection](../../astra-6.3/legal-reflections/the-lunch-line.md#go-meals-connection-6-p3) · <a name="back-meals-overall-6-p3"></a>[↩ Overall](../../astra-6.3/legal-reflections/the-lunch-line.md#go-meals-overall-6-p3)
 
-<a name="p4"></a>**[4](../../astra-6.3/legal-reflections/the-lunch-line.md#r7-245-8-4)** (c) The children shall not be required to work for their meals or milk;
+<a name="p3"></a>**[3](../../astra-6.3/legal-reflections/the-lunch-line.md#source-r7-245-8-3)** (b) There shall be no overt identification of any of the children by the use of special tokens or tickets or by any other means;
 
-<a name="p5"></a>**[5](../../astra-6.3/legal-reflections/the-lunch-line.md#r7-245-8-5)** (d) The children shall not be required to use a separate dining area, go through a separate serving line, enter the dining area through a separate entrance or consume their meals or milk at a different time;
+<a name="back-meals-food-6-p4"></a>[↩ Food](../../astra-6.3/legal-reflections/the-lunch-line.md#go-meals-food-6-p4) · <a name="back-meals-shelter-6-p4"></a>[↩ Shelter](../../astra-6.3/legal-reflections/the-lunch-line.md#go-meals-shelter-6-p4)
 
-<a name="p6"></a>**[6](../../astra-6.3/legal-reflections/the-lunch-line.md#r7-245-8-6)** (e) When more than one lunch or breakfast or type of milk is offered which meets the requirements prescribed in § 210.10, § 220.8 or the definition of Milk in § 215.2 of this chapter, the children shall have the same choice of meals or milk that is available to those children who pay the full price for their meal or milk.
+<a name="p4"></a>**[4](../../astra-6.3/legal-reflections/the-lunch-line.md#source-r7-245-8-4)** (c) The children shall not be required to work for their meals or milk;
+
+<a name="back-meals-opening-6-p5"></a>[↩ Opening](../../astra-6.3/legal-reflections/the-lunch-line.md#go-meals-opening-6-p5) · <a name="back-meals-connection-6-p5"></a>[↩ Connection](../../astra-6.3/legal-reflections/the-lunch-line.md#go-meals-connection-6-p5) · <a name="back-meals-overall-6-p5"></a>[↩ Overall](../../astra-6.3/legal-reflections/the-lunch-line.md#go-meals-overall-6-p5)
+
+<a name="p5"></a>**[5](../../astra-6.3/legal-reflections/the-lunch-line.md#source-r7-245-8-5)** (d) The children shall not be required to use a separate dining area, go through a separate serving line, enter the dining area through a separate entrance or consume their meals or milk at a different time;
+
+<a name="back-meals-food-6-p6"></a>[↩ Food](../../astra-6.3/legal-reflections/the-lunch-line.md#go-meals-food-6-p6)
+
+<a name="p6"></a>**[6](../../astra-6.3/legal-reflections/the-lunch-line.md#source-r7-245-8-6)** (e) When more than one lunch or breakfast or type of milk is offered which meets the requirements prescribed in § 210.10, § 220.8 or the definition of Milk in § 215.2 of this chapter, the children shall have the same choice of meals or milk that is available to those children who pay the full price for their meal or milk.
 
 [Amdt. 6, 39 FR 30339, Aug. 22, 1974, as amended at 72 FR 63796, Nov. 13, 2007]
 
@@ -194168,12 +195191,14 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 # 7 CFR § 273.14 · Recertification.
 
-[Legal sources](../README.md) · [Reading · The second interview](../../astra-6.3/legal-reflections/the-second-interview.md)
+<a name="back-index-five-readings-8-27314"></a>[↩ Reading list](../../astra-6.3/legal-reflections/README.md#go-index-five-readings-8-27314)
+
+[Legal sources](../README.md) · <a name="go-27314-opening-2-in-the-rule"></a>[Reading · The second interview](../../astra-6.3/legal-reflections/the-second-interview.md#back-27314-opening-2-in-the-rule)
 
 U.S. Code of Federal Regulations · Annual edition revised 2025-01-01  
 [GovInfo XML](https://www.govinfo.gov/content/pkg/CFR-2025-title7-vol4/xml/CFR-2025-title7-vol4-sec273-14.xml) · [Check the eCFR](https://www.ecfr.gov/current/title-7/section-273.14)
 
-Local paragraph numbers link to the reading where used. The parenthetical labels in the text belong to the regulation.
+Tap the number to revisit the full text in the reading. Use ↩ with your section name to return to a shorter excerpt. The parenthetical labels in the text belong to the regulation.
 
 ---
 
@@ -194201,17 +195226,23 @@ Local paragraph numbers link to the reading where used. The parenthetical labels
 
 <a name="p12"></a>**12** (I) Notice that failure to attend an interview may result in delay or denial of benefits; and
 
-<a name="p13"></a>**[13](../../astra-6.3/legal-reflections/the-second-interview.md#r7-273-14-13)** (J) Notice that the household is responsible for rescheduling a missed interview and for providing required verification information.
+<a name="back-snap-shelter-8-p13"></a>[↩ Shelter](../../astra-6.3/legal-reflections/the-second-interview.md#go-snap-shelter-8-p13)
+
+<a name="p13"></a>**[13](../../astra-6.3/legal-reflections/the-second-interview.md#source-r7-273-14-13)** (J) Notice that the household is responsible for rescheduling a missed interview and for providing required verification information.
 
 <a name="p14"></a>**14** (iii) To expedite the recertification process, State agencies are encouraged to send a recertification form, an interview appointment letter that allows for either in-person or telephone interviews, and a statement of needed verification required by § 273.2(c)(5) with the NOE.
 
 <a name="p15"></a>**15** (2) Application. The State agency must develop an application to be used by households when applying for recertification. It may be the same as the initial application, a simplified version, a monthly reporting form, or other method such as annotating changes on the initial application form. A new household signature and date is required at the time of application for recertification. The provisions of § 273.2(c)(7) regarding acceptable signatures on applications also apply to applications used at recertification. The recertification process can only be used for those households which apply for recertification prior to the end of their current certification period, except for delayed applications as specified in paragraph (e)(3) of this section. The process, at a minimum, must elicit from the household sufficient information that, when added to information already contained in the casefile, will ensure an accurate determination of eligibility and benefits. The State agency must notify the applicant of information which is specified in § 273.2(b)(2), and provide the household with a notice of required verification as specified in § 273.2(c)(5).
 
-<a name="p16"></a>**[16](../../astra-6.3/legal-reflections/the-second-interview.md#r7-273-14-16)** (3) Interview. As part of the recertification process, the State agency must conduct an interview with a member of the household or its authorized representative at least once every 12 months for households certified for 12 months or less. The provisions of § 273.2(e) also apply to interviews for recertification. The State agency may choose not to interview the household at interim recertifications within the 12-month period. The requirement for an interview once every 12 months may be waived in accordance with § 273.2(e)(2).
+<a name="back-snap-connection-8-p16"></a>[↩ Connection](../../astra-6.3/legal-reflections/the-second-interview.md#go-snap-connection-8-p16)
 
-<a name="p17"></a>**[17](../../astra-6.3/legal-reflections/the-second-interview.md#r7-273-14-17)** (ii) If a household receives PA/GA and will be recertified for SNAP benefits more than once in a 12-month period, the State agency may choose to conduct a face-to-face interview with that household only once during that period. At any other recertification during that year period, the State agency may interview the household by telephone, conduct a home visit, or recertify the household by mail.
+<a name="p16"></a>**[16](../../astra-6.3/legal-reflections/the-second-interview.md#source-r7-273-14-16)** (3) Interview. As part of the recertification process, the State agency must conduct an interview with a member of the household or its authorized representative at least once every 12 months for households certified for 12 months or less. The provisions of § 273.2(e) also apply to interviews for recertification. The State agency may choose not to interview the household at interim recertifications within the 12-month period. The requirement for an interview once every 12 months may be waived in accordance with § 273.2(e)(2).
 
-<a name="p18"></a>**[18](../../astra-6.3/legal-reflections/the-second-interview.md#r7-273-14-18)** (iii) State agencies shall schedule interviews so that the household has at least 10 days after the interview in which to provide verification before the certification period expires. If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
+<a name="p17"></a>**[17](../../astra-6.3/legal-reflections/the-second-interview.md#source-r7-273-14-17)** (ii) If a household receives PA/GA and will be recertified for SNAP benefits more than once in a 12-month period, the State agency may choose to conduct a face-to-face interview with that household only once during that period. At any other recertification during that year period, the State agency may interview the household by telephone, conduct a home visit, or recertify the household by mail.
+
+<a name="back-snap-opening-8-p18"></a>[↩ Opening](../../astra-6.3/legal-reflections/the-second-interview.md#go-snap-opening-8-p18) · <a name="back-snap-food-8-p18"></a>[↩ Food](../../astra-6.3/legal-reflections/the-second-interview.md#go-snap-food-8-p18) · <a name="back-snap-overall-8-p18"></a>[↩ Overall](../../astra-6.3/legal-reflections/the-second-interview.md#go-snap-overall-8-p18)
+
+<a name="p18"></a>**[18](../../astra-6.3/legal-reflections/the-second-interview.md#source-r7-273-14-18)** (iii) State agencies shall schedule interviews so that the household has at least 10 days after the interview in which to provide verification before the certification period expires. If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
 
 <a name="p19"></a>**19** (4) Verification. Information provided by the household shall be verified in accordance with § 273.2(f)(8)(i). The State agency shall provide the household a notice of required verification as provided in § 273.2(c)(5) and notify the household of the date by which the verification requirements must be satisfied. The household must be allowed a minimum of 10 days to provide required verification information. Any household whose eligibility is not determined by the end of its current certification period due to the time period allowed for submitting any missing verification shall receive an opportunity to participate, if eligible, within 5 working days after the household submits the missing verification and benefits cannot be prorated.
 
