@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="twenty-astra-a"></a>[Neon, We’re Going to Need Another Wall](general-reflections/neon-were-going-to-need-another-wall.md#twenty-astra-b) · An open letter to Neon, a carpenter with an urgent question and a visitor with forty minutes before her train.
+
 <a name="bly183-astra-a"></a>[Who Bought the Bread the Day After Nellie Bly Left?](general-reflections/who-bought-the-bread-the-day-after-nellie-bly-left.md#bly183-astra-b) · The three folders measured against Bly’s asylum narrative, with one field question for each of 183 full book-lengths.
 
 <a name="rescuebot-astra-a"></a>[We Sent a Second Agent to Look for the First One](general-reflections/we-sent-a-second-agent-to-look-for-the-first-one.md#rescuebot-astra-b) · A four-second link check, a nine-day parliamentary inquiry and the first video game where the boss fight is a follow-up question.

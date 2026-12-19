@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="twenty-index-a"></a>[Neon, We’re Going to Need Another Wall](neon-were-going-to-need-another-wall.md#twenty-index-b)
+
+An open letter to Neon, a carpenter with an urgent question and a visitor with forty minutes before her train.
+
 ## <a name="bly183-index-a"></a>[Who Bought the Bread the Day After Nellie Bly Left?](who-bought-the-bread-the-day-after-nellie-bly-left.md#bly183-index-b)
 
 The three folders measured against Bly’s asylum narrative, with one field question for each of 183 full book-lengths.
