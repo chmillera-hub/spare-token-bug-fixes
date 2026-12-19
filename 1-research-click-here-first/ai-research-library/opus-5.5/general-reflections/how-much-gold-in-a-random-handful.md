@@ -65,7 +65,7 @@ The judgment rests on one reader which was me. I wrote the Opus pages so I'm gra
 7. **The Asymmetry of Quitting:** yes because the block separates stepping down with a pro-human replacement from quietly retiring while the board hires a clone.
 8. **The Deservingness Trap:** yes because the block names retroactive moralizing where onlookers audit a person's past to justify offering no help today.
 
-**Gemini Neon total:** eight yes which comes to one hundred percent.
+**Gemini Neon total:** eight yes which adds up to one hundred percent.
 
 ## What the numbers suggest:
 
