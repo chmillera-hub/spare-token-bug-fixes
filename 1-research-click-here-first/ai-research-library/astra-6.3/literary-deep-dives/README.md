@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[Did Anybody Ask for Me?](did-anybody-ask-for-me.md) follows Huck at his own funeral in *The Adventures of Tom Sawyer*, a house that misses Mole in *The Wind in the Willows*, a dress in *Anne of Green Gables*, a sailor’s private timetable in *Persuasion* and a second animal at the edge of the wood in *The Velveteen Rabbit*. In a sold lunchroom a woman finds out what happened to the pause in her impersonation of a regular.
+
 [Who Came Down With You?](who-came-down-with-you.md) follows a vanishing crew in *Dracula*, an uninvited reader in *The Woman in White*, a knock in *Macbeth*, a lost matchbox in *The Time Machine* and a boy left in open water in *Moby-Dick*. At two in the morning a hotel clerk sees her sister twice.
 
 [Is It All Right If I Bring Somebody?](is-it-all-right-if-i-bring-somebody.md) follows an envelope of stamps in *The Railway Children*, two last handshakes in *A Christmas Carol*, a question nobody else will ask in *David Copperfield*, a parcel of books in *The Tempest* and twenty arms under a cart in *Les Misérables*. In the second collection about restoring faith in humanity, a man in a yellow raincoat offers two sisters a ride. They turn him down. What he does next stays in the family for decades.

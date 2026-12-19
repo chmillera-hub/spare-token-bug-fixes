@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [Who Came Down With You?](literary-deep-dives/who-came-down-with-you.md) Five readings about fear. A woman comes to the night desk with a bruised ankle. On the monitor behind her she’s just getting out of the pool.
+Start with [Did Anybody Ask for Me?](literary-deep-dives/did-anybody-ask-for-me.md) Five readings about the wish to find out who thinks of you when you’re gone. A former waitress hears a familiar voice on a late-night radio show recorded two years ago.
+
+[Who Came Down With You?](literary-deep-dives/who-came-down-with-you.md) Five readings about fear. A woman comes to the night desk with a bruised ankle. On the monitor behind her she’s just getting out of the pool.
 
 [Is It All Right If I Bring Somebody?](literary-deep-dives/is-it-all-right-if-i-bring-somebody.md) Five more readings on the people who restore our faith in one another without finding out. The stranger who comes home from the laundromat knows exactly where to find the kitchen light switch.
 
