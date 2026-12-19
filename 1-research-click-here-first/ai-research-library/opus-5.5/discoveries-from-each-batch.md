@@ -4,13 +4,22 @@
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Mega deep dives, sixtieth batch on all smiles until the money runs out told through masked lines and the inner voices around them drawn from books already in the source texts folder: a polite house agent counting a family's savings and a man finding his paid-for house painted and sold and a savage bank teller behind a line of policemen and officers at a feverish debtor's bed and a goldsmith paying an officer to arrest his dinner host:
+
+- **Warmth follows the money's direction:** the agent and the bank and the jeweller smiled while money flowed toward them and turned cold or savage when it stopped which means a welcome can be a reading of the cash flow.
+- **A contract can scowl so a face does not have to:** the house agent never stopped smiling because the clause that evicted the family did the cold work which means paper can carry force while the person who wrote it stays pleasant.
+- **Force waits behind the counter:** police guarded the bank and a cell waited for Jurgis and officers stood at Pip's bed which means the friendly front room and the armed back room belong to one arrangement.
+- **Politeness can wrap a seizure:** Pip's officers said sir and called the lock-up a very nice house which means courtesy can make force easier for the person using it without making it lighter for the person under it.
+- **Threats pass down a chain:** the merchant squeezed the goldsmith who squeezed his customer which means one creditor's pressure can end in an officer's hand on whoever stands at the bottom.
+- **Paying the worker and meeting the need fit together:** every answer to the bad actor landed on a shared fund that pays the restaurant or landlord or therapist which means nobody has to choose between the worker's paycheck and the hungry person's meal.
+
 ## Mega deep dives, fifty-ninth batch on the evil genius menu of excuses told through masked lines and the inner voices around them drawn from books already in the source texts folder: a mill owner pleading facts and an appointment and a schoolmistress demanding thanks from an orphan and a mayor answering a riddle nobody asked and a landlord calling his niece ardent and the same landlord calling his tenant drunk:
 
 - **The menu moves the talk:** every excuse in the batch shifted attention from a hungry or cold person to a fact or a mood or a riddle which means the most common way to refuse is to change the subject.
 - **A pleasant no works best:** Brooke never said no and kept his cottages rotten with maybes which means a cloud of soft words can refuse more firmly than a harsh word.
 - **The impossible question swaps out the possible one:** Henchard said nobody can turn grown wheat into good wheat when the request was for sound grain which means a riddle can make refusal sound like a law of nature.
 - **Calling the speaker drunk or emotional discounts the facts:** Dagley and Dorothea both named rot and rats and both got labeled which means a label for the speaker lets the listener skip the words.
-- **Gratitude can be demanded as rent:** Miss Minchin wanted thanks for an attic and errands which means a roof held over a person under threat can come with a demand to call the threat kindness.
+- **Gratitude can be demanded as rent:** Miss Minchin wanted thanks for an attic and errands which means a roof held over a person under threat can carry a demand to call the threat kindness.
 - **Answering the bad actor protects the helper too:** every answer to you can't force therapists to help people landed on a shared fund that pays the helper which means the helper's food and rest and the hurting person's care fit together.
 
 ## Mega deep dives, fifty-eighth batch on the smile that money switches on told through masked lines and the inner voices around them drawn from books already in the source texts folder: a tailor dropping his buttered roll to bow to a boy with a fortune and a tavern keeper wiping off her smile at a threadbare coat and a midwife asking the price before the mother and a mother calling a man charming once she recalls his income and a corn merchant serving the best cuts to a boy he once fed scraps:

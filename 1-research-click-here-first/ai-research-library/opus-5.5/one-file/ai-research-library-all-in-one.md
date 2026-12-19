@@ -57,6 +57,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - alices-adventures-in-wonderland-off-with-her-head.md
 - alices-adventures-in-wonderland-sentence-first.md
 - alices-adventures-in-wonderland-speak-roughly-to-your-little-boy.md
+- all-smiles-until-the-money-runs-out-in-five-scenes.md
 - alls-well-that-ends-well-for-want-of-language.md
 - alls-well-that-ends-well-i-say-i-am-your-mother.md
 - andersens-fairy-tales-a-fine-exterior-is-what-people-look-at.md
@@ -247,6 +248,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - great-expectations-ever-so-many-partings.md
 - great-expectations-faces-of-sheep.md
 - great-expectations-glad-you-enjoy-it.md
+- great-expectations-i-keep-a-very-nice-house.md
 - great-expectations-i-will-never-stir-from-your-side.md
 - great-expectations-into-a-better-shape.md
 - great-expectations-is-there-nothing-i-can-do-for-you-yourself.md
@@ -602,6 +604,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-call-of-the-wild-a-man-with-a-club.md
 - the-call-of-the-wild-go-buck-go.md
 - the-comedy-of-errors-beg-thou-or-borrow.md
+- the-comedy-of-errors-i-do-arrest-you-sir.md
 - the-comedy-of-errors-not-know-my-voice.md
 - the-comedy-of-errors-the-great-wart-on-my-left-arm.md
 - the-comedy-of-errors-were-not-my-doors-lockd-up.md
@@ -625,12 +628,15 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-happy-prince-and-other-tales-the-selfish-giant.md
 - the-happy-prince-and-other-tales-there-is-no-mystery-so-great-as-misery.md
 - the-hidden-weapon-behind-use-the-system.md
+- the-jungle-as-smooth-and-polite-as-at-the-beginning.md
 - the-jungle-he-had-to-drink-to-stay-in-them.md
 - the-jungle-he-was-deeply-pained.md
+- the-jungle-heres-a-fellow-says-he-owns-this-house.md
 - the-jungle-i-will-work-harder.md
 - the-jungle-i-would-not-put-on-my-hat.md
 - the-jungle-ill-have-to-ask-you-to-quit.md
 - the-jungle-no-place-where-a-man-counted.md
+- the-jungle-the-man-at-the-window-was-savage.md
 - the-jungle-their-home.md
 - the-jungle-they-were-simply-not-counting-him-at-all.md
 - the-jungle-we-dont-feed-tramps-here.md
@@ -841,8 +847,14 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Reading a passage like a strand of DNA](general-reflections/reading-a-passage-like-a-strand-of-dna.md): added the author's point that a cell's proteins copy and repair and package their own DNA just as the behaviors a book inspires decide how the book is saved and shared and copied in a click.
 
-### Added 19 December 2026 (56 pages):
+### Added 19 December 2026 (62 pages):
 
+- [All smiles until the money runs out in five scenes](all-smiles-until-the-money-runs-out-in-five-scenes.md): an overview of the sixtieth batch of mega deep dives on all smiles until the money runs out which follows places that greet a person warmly while money flows in and turn to threats and shunning and officers' hands on a person's body the moment that person cannot pay with the four rungs of escalation and a bad actor's what-ifs answered in a way that keeps the server and the therapist paid too.
+- [As smooth and polite as at the beginning](the-jungle-as-smooth-and-polite-as-at-the-beginning.md): a mega deep dive on The Jungle chapter 4 where a house agent stays patient and polite while an immigrant family hands over its life savings on a contract that lets the company take everything after one missed month. Part of the sixtieth batch on all smiles until the money runs out.
+- [Here's a fellow says he owns this house](the-jungle-heres-a-fellow-says-he-owns-this-house.md): a mega deep dive on The Jungle chapter 19 where a man walks home from jail to find his family turned out into the snow and the house they paid for painted and sold to strangers. Part of the sixtieth batch on all smiles until the money runs out.
+- [The man at the window was savage](the-jungle-the-man-at-the-window-was-savage.md): a mega deep dive on The Jungle chapter 9 where a bank that welcomed a young worker's deposits lines its doors with policemen when she wants her savings back and bans her from depositing again. Part of the sixtieth batch on all smiles until the money runs out.
+- [I keep a very nice house](great-expectations-i-keep-a-very-nice-house.md): a mega deep dive on Great Expectations chapter 57 where officers sent by shops that once smiled at a young man's credit touch his shoulder in a fever and invite him to a debtors' lock-up. Part of the sixtieth batch on all smiles until the money runs out.
+- [I do arrest you sir](the-comedy-of-errors-i-do-arrest-you-sir.md): a mega deep dive on The Comedy of Errors Act 4 Scene 1 where a friendly goldsmith pays an officer to arrest his dinner host once a merchant threatens the goldsmith over a debt. Part of the sixtieth batch on all smiles until the money runs out.
 - [The evil genius menu of excuses in five scenes](the-evil-genius-menu-of-excuses-in-five-scenes.md): an overview of the fifty-ninth batch of mega deep dives on the evil genius menu of excuses which lists the rehearsed lines people reach for when someone questions why paper money decides who eats and sleeps indoors and gets care such as programs already exist and you're being emotional and it can't be done with a bad actor's what-ifs such as you can't force therapists to help people answered in a way that protects the helper too.
 - [I only state the fact](north-and-south-i-only-state-the-fact.md): a mega deep dive on North and South chapter 15 where a mill owner answers a question about his power over hungry workers with facts he will not explain and an appointment and a claim that outsiders do not understand the system. Part of the fifty-ninth batch on the evil genius menu of excuses.
 - [Don't you intend to thank me](a-little-princess-dont-you-intend-to-thank-me.md): a mega deep dive on A Little Princess chapter 7 where a schoolmistress tells a newly orphaned girl she is a beggar kept out of charity who must work for her living and then demands thanks. Part of the fifty-ninth batch on the evil genius menu of excuses.
@@ -2379,6 +2391,12 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [All smiles until the money runs out in five scenes](all-smiles-until-the-money-runs-out-in-five-scenes.md): an overview of the sixtieth batch of mega deep dives on all smiles until the money runs out which follows places that greet a person warmly while money flows in and turn to threats and shunning and officers' hands on a person's body the moment that person cannot pay with the four rungs of escalation and a bad actor's what-ifs answered in a way that keeps the server and the therapist paid too.
+- [As smooth and polite as at the beginning](the-jungle-as-smooth-and-polite-as-at-the-beginning.md): a mega deep dive on The Jungle chapter 4 where a house agent stays patient and polite while an immigrant family hands over its life savings on a contract that lets the company take everything after one missed month. Part of the sixtieth batch on all smiles until the money runs out.
+- [Here's a fellow says he owns this house](the-jungle-heres-a-fellow-says-he-owns-this-house.md): a mega deep dive on The Jungle chapter 19 where a man walks home from jail to find his family turned out into the snow and the house they paid for painted and sold to strangers. Part of the sixtieth batch on all smiles until the money runs out.
+- [The man at the window was savage](the-jungle-the-man-at-the-window-was-savage.md): a mega deep dive on The Jungle chapter 9 where a bank that welcomed a young worker's deposits lines its doors with policemen when she wants her savings back and bans her from depositing again. Part of the sixtieth batch on all smiles until the money runs out.
+- [I keep a very nice house](great-expectations-i-keep-a-very-nice-house.md): a mega deep dive on Great Expectations chapter 57 where officers sent by shops that once smiled at a young man's credit touch his shoulder in a fever and invite him to a debtors' lock-up. Part of the sixtieth batch on all smiles until the money runs out.
+- [I do arrest you sir](the-comedy-of-errors-i-do-arrest-you-sir.md): a mega deep dive on The Comedy of Errors Act 4 Scene 1 where a friendly goldsmith pays an officer to arrest his dinner host once a merchant threatens the goldsmith over a debt. Part of the sixtieth batch on all smiles until the money runs out.
 - [The evil genius menu of excuses in five scenes](the-evil-genius-menu-of-excuses-in-five-scenes.md): an overview of the fifty-ninth batch of mega deep dives on the evil genius menu of excuses which lists the rehearsed lines people reach for when someone questions why paper money decides who eats and sleeps indoors and gets care such as programs already exist and you're being emotional and it can't be done with a bad actor's what-ifs such as you can't force therapists to help people answered in a way that protects the helper too.
 - [I only state the fact](north-and-south-i-only-state-the-fact.md): a mega deep dive on North and South chapter 15 where a mill owner answers a question about his power over hungry workers with facts he will not explain and an appointment and a claim that outsiders do not understand the system. Part of the fifty-ninth batch on the evil genius menu of excuses.
 - [Don't you intend to thank me](a-little-princess-dont-you-intend-to-thank-me.md): a mega deep dive on A Little Princess chapter 7 where a schoolmistress tells a newly orphaned girl she is a beggar kept out of charity who must work for her living and then demands thanks. Part of the fifty-ninth batch on the evil genius menu of excuses.
@@ -3221,13 +3239,22 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
 
+## Mega deep dives, sixtieth batch on all smiles until the money runs out told through masked lines and the inner voices around them drawn from books already in the source texts folder: a polite house agent counting a family's savings and a man finding his paid-for house painted and sold and a savage bank teller behind a line of policemen and officers at a feverish debtor's bed and a goldsmith paying an officer to arrest his dinner host:
+
+- **Warmth follows the money's direction:** the agent and the bank and the jeweller smiled while money flowed toward them and turned cold or savage when it stopped which means a welcome can be a reading of the cash flow.
+- **A contract can scowl so a face does not have to:** the house agent never stopped smiling because the clause that evicted the family did the cold work which means paper can carry force while the person who wrote it stays pleasant.
+- **Force waits behind the counter:** police guarded the bank and a cell waited for Jurgis and officers stood at Pip's bed which means the friendly front room and the armed back room belong to one arrangement.
+- **Politeness can wrap a seizure:** Pip's officers said sir and called the lock-up a very nice house which means courtesy can make force easier for the person using it without making it lighter for the person under it.
+- **Threats pass down a chain:** the merchant squeezed the goldsmith who squeezed his customer which means one creditor's pressure can end in an officer's hand on whoever stands at the bottom.
+- **Paying the worker and meeting the need fit together:** every answer to the bad actor landed on a shared fund that pays the restaurant or landlord or therapist which means nobody has to choose between the worker's paycheck and the hungry person's meal.
+
 ## Mega deep dives, fifty-ninth batch on the evil genius menu of excuses told through masked lines and the inner voices around them drawn from books already in the source texts folder: a mill owner pleading facts and an appointment and a schoolmistress demanding thanks from an orphan and a mayor answering a riddle nobody asked and a landlord calling his niece ardent and the same landlord calling his tenant drunk:
 
 - **The menu moves the talk:** every excuse in the batch shifted attention from a hungry or cold person to a fact or a mood or a riddle which means the most common way to refuse is to change the subject.
 - **A pleasant no works best:** Brooke never said no and kept his cottages rotten with maybes which means a cloud of soft words can refuse more firmly than a harsh word.
 - **The impossible question swaps out the possible one:** Henchard said nobody can turn grown wheat into good wheat when the request was for sound grain which means a riddle can make refusal sound like a law of nature.
 - **Calling the speaker drunk or emotional discounts the facts:** Dagley and Dorothea both named rot and rats and both got labeled which means a label for the speaker lets the listener skip the words.
-- **Gratitude can be demanded as rent:** Miss Minchin wanted thanks for an attic and errands which means a roof held over a person under threat can come with a demand to call the threat kindness.
+- **Gratitude can be demanded as rent:** Miss Minchin wanted thanks for an attic and errands which means a roof held over a person under threat can carry a demand to call the threat kindness.
 - **Answering the bad actor protects the helper too:** every answer to you can't force therapists to help people landed on a shared fund that pays the helper which means the helper's food and rest and the hurting person's care fit together.
 
 ## Mega deep dives, fifty-eighth batch on the smile that money switches on told through masked lines and the inner voices around them drawn from books already in the source texts folder: a tailor dropping his buttered roll to bow to a boy with a fortune and a tavern keeper wiping off her smile at a threadbare coat and a midwife asking the price before the mother and a mother calling a man charming once she recalls his income and a corn merchant serving the best cuts to a boy he once fed scraps:
@@ -14927,6 +14954,67 @@ Here is a possibility drawn from what the book shows of the Duchess: the Duchess
 The Duchess's kitchen falls quiet after the frying-pan hits the doorframe and the pepper smoke drifts out through the open door. I picture a small pig trotting between the trees in the cool air sneezing one last time and then breathing easily for the first time in its life.
 
 Source: Alice's Adventures in Wonderland by Lewis Carroll (1865) chapter 6 from Project Gutenberg ebook 11 at https://www.gutenberg.org/ebooks/11 with a local copy in [the source texts folder](../source-texts/alices-adventures-in-wonderland.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/all-smiles-until-the-money-runs-out-in-five-scenes.md
+
+# All smiles until the money runs out in five scenes
+
+**Emotional energy:** Welcome-mat-warm and handcuff-cold because a restaurant or a bank or a landlord's office or a shop counter treats a person like an honored guest while money flows in and the instant that person says I don't have enough money the same room fills with threats and shunning and a phone call that brings security guards or police to put hands on a person who asked for food or shelter or care.
+
+This overview opens the sixtieth batch of mega deep dives which follows all smiles until the money runs out. All smiles until the money runs out means the places that greet a person warmly while money flows in and turn to threats and coercion and shunning and officers' hands on a person's body the moment that person cannot pay. The author asked for this batch after the fifty-ninth batch on the evil genius menu of excuses. The author described a server who hands over food with a kind and respectable smile and then berates a customer who cannot pay and calls the police and bans the customer under threat of armed officers or staff. The mask slips off fast because the warmth was tied to the money all along.
+
+## The five scenes:
+
+- [As smooth and polite as at the beginning](the-jungle-as-smooth-and-polite-as-at-the-beginning.md) from The Jungle where a house agent stays patient and polite while an immigrant family hands over its life savings for a house sold on a contract that lets the company take everything after one missed month.
+- [Here's a fellow says he owns this house](the-jungle-heres-a-fellow-says-he-owns-this-house.md) from The Jungle where the same family's breadwinner walks home from jail to find the house painted a new color and sold to strangers after his family was turned out into the snow and knows that raising a hand would send him back to a cell.
+- [The man at the window was savage](the-jungle-the-man-at-the-window-was-savage.md) from The Jungle where a bank that welcomed a young worker's deposits lines its doors with half a hundred policemen when she wants her own savings back and bans her from ever depositing again.
+- [I keep a very nice house](great-expectations-i-keep-a-very-nice-house.md) from Great Expectations where shops that smiled at a young gentleman's credit send two officers to touch his shoulder in a fever and invite him to a debtors' lock-up described as a very nice house.
+- [I do arrest you sir](the-comedy-of-errors-i-do-arrest-you-sir.md) from The Comedy of Errors where a friendly goldsmith pays an officer to arrest his own dinner host in the street once a merchant threatens the goldsmith over a debt.
+
+## How the switch works:
+
+The places in this batch share one pattern. Warmth flows in the same direction as money. A house agent smiles while taking a down payment. A bank teller smiles while taking a deposit. A jeweller smiles while selling a ring on credit. A goldsmith smiles while expecting payment. The warmth is real and it is also conditional. When money stops flowing toward the person who controls the door the warmth reverses. Sometimes the reversal looks like a contract doing the scowling so the agent's face never has to change. Sometimes it looks like a savage teller. Sometimes it looks like a polite officer touching a sick man's shoulder. In every scene the final step is force. Police guard the bank. A cell waits for Jurgis if he protests. Officers stand at Pip's bed. An officer holds Antipholus's arm. The kind face at the front of the room and the armed person at the back of the room belong to the same arrangement.
+
+## The four rungs of escalation in everyday places:
+
+A diner or a pharmacy or a motel or a clinic often climbs four rungs once a person says I can't pay. The first rung is a policy or a machine such as the register won't let me. The second rung is a flood such as if I let you then everyone will. The third rung is shame such as calling the person a thief or a scammer in front of other customers. The fourth rung is force such as a ban under threat of arrest or a security guard's hand on an arm or a call that brings armed officers. A person can be standing in the warmest room in town and reach the fourth rung within two minutes for the price of a bowl of soup or a night's rent or an inhaler. The general reflection [When the mask slips off at the register](general-reflections/when-the-mask-slips-off-at-the-register.md) plays the four rungs out at a diner and a motel desk and a therapist's front window.
+
+## The bad actor keeps chiming in:
+
+*The bad actor:* You can't force restaurants and stores to give stuff away. Businesses have bills.
+
+*The answer:* Nobody needs to take the owner's food or the server's wages. A city fund that pays a restaurant back for a meal served to a person whose card declined or a pharmacy back for an inhaler handed to a parent who is short lets the business get paid and lets the person eat or breathe. Nobody calls the police and nobody gets touched.
+
+*The bad actor:* You can't force therapists or doctors to help people for free.
+
+*The answer:* The therapist and the doctor get paid from a public fund for every person they see the way firefighters get paid for every fire. The therapist eats and rests and the person in despair never meets a security guard in a waiting room.
+
+*The bad actor:* What you want everyone to just get free food and shelter and care? That's not sustainable.
+
+*The answer:* A police call and a jail booking and an emergency room visit and a family in a shelter each cost the public more than a meal or a month of rent or an hour of therapy. Paying for the need at the start is cheaper than paying for the force and the wreckage at the end.
+
+*The bad actor:* Security touches nobody except people who refuse to leave. Just leave and nobody gets hurt.
+
+*The answer:* A person told to walk out into the cold without food or medicine or else be grabbed is facing force whether or not the hand lands. Obeying a threat of force is how force works on the first try. The hunger or the cold that follows the walk out the door is harm too.
+
+*The bad actor:* The workers are just following policy. Don't blame them.
+
+*The answer:* A server or clerk or guard who calls the police on a hungry person owns that phone call and also deserves a job that never asks for it. Public funds that cover the meal or the room free the worker from playing bouncer and leave the worker's own paycheck safe.
+
+## Behavioral pathways:
+
+- When a card declines at a counter and the room goes cold step closer to the person and offer what can be spared such as covering the meal or standing beside them because a witness who stays makes the fourth rung slower to reach and the cost depends on what the bystander has to spare.
+- When working a counter and a customer says I can't pay ask what they need most and check whether a manager or a fund or a sliding scale can cover it before reaching for a phone because a call to the person who can say yes costs less than a call that brings armed officers and nobody gets touched.
+- When reading any contract for a home or a loan ask in writing what happens if a payment is missed because the clause that does the scowling is easier to change before signing than after and the cost is one question.
+- When a creditor threatens to pass a debt down to someone else suggest that everyone in the chain sit at one table for a payment plan because a table replaces a chain of threats and costs an hour of talking.
+- Support public funds that pay restaurants and pharmacies and landlords and clinics for people who cannot pay because then the warm face at the front of the room never has to turn into a guard at the back and the cost belongs to a shared budget.
+
+## Where to go next:
+
+The [evil genius menu of excuses batch](the-evil-genius-menu-of-excuses-in-five-scenes.md) lists the lines people reach for before the force arrives. The [smile money switches on batch](the-smile-money-switches-on-in-five-scenes.md) shows the face that turns warm when money appears. The [paycheck excuse batch](the-paycheck-excuse-in-five-scenes.md) shows the guards and officers who carry out the force and say the job made them do it.
 
 
 ---
@@ -48134,6 +48222,235 @@ The tender moment at the top of this page, Pip saying "I am glad you enjoyed it"
 **Prediction and alternative route:** A reader who heard "your heart and your liver shall be tore out" might predict that Pip would run straight home and tell Joe, and instead the boy keeps the secret out of terror and does exactly what he is told. An alternative route could have Joe, the gentle blacksmith, walking past the churchyard that evening, seeing a shivering man in irons and a crying boy, and saying, "Put the boy down, friend, and walk with me to the forge. There's bread and a fire," so the file and the food are given freely and no threat is ever spoken. What really happened is that the frightened boy fed the man anyway, spoke to him gently, and planted a gratitude in a hunted man's heart that shaped the rest of both their lives, though no adult in Pip's world ever learned of the terror he carried that night.
 
 Source: Charles Dickens, Great Expectations (1860-1861), chapters 1 and 3, Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400, with a local copy in [the source texts folder](../source-texts/great-expectations.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-i-keep-a-very-nice-house.md
+
+# I keep a very nice house
+
+**Emotional energy:** Fever-drenched and shoulder-touched because a young man burning with fever and half lost in nightmares opens his eyes to two strangers at his bedside and one bends down and touches his shoulder and tells him politely that he is arrested for a jeweller's bill and invites him along to a very nice house.
+
+This mega deep dive reads a scene from chapter fifty-seven of Charles Dickens's novel Great Expectations (1861) and belongs to the sixtieth batch of mega deep dives which follows all smiles until the money runs out. All smiles until the money runs out means the places that greet a person warmly while money flows in and turn to threats and coercion and shunning and officers' hands on a person's body the moment that person cannot pay. For years Pip lived as a young gentleman in London on money from a secret benefactor. Shops and tailors and jewellers smiled and extended credit because they expected the money to keep flowing. The benefactor turned out to be the convict Magwitch whose fortune went to the Crown when he was caught. Magwitch died. Pip is alone in his rooms with a fever and debts he cannot pay.
+
+This scene shows how gently the hand can arrive. The officers speak politely and call the debt a matter Pip will soon arrange and describe the debtors' lock-up as a very nice house. The polite words wrap a hand on the shoulder of a man too sick to stand.
+
+- [The passage](#the-passage)
+- [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+- [After the scene](#after-the-scene)
+
+## The passage:
+
+The passage runs from line 19372 to line 19414 of [great-expectations.txt](../source-texts/great-expectations.txt#L19372-L19414) in the library's copy of the book. Each paragraph carries a number. Tap a number to jump down to the moment that unpacks that paragraph.
+
+> <a name="p1"></a>**[1](#l1)** Whether I really had been down in Garden Court in the dead of the
+> night, groping about for the boat that I supposed to be there; whether
+> I had two or three times come to myself on the staircase with great
+> terror, not knowing how I had got out of bed; whether I had found
+> myself lighting the lamp, possessed by the idea that he was coming up
+> the stairs, and that the lights were blown out; whether I had been
+> inexpressibly harassed by the distracted talking, laughing, and
+> groaning of some one, and had half suspected those sounds to be of my
+> own making; whether there had been a closed iron furnace in a dark
+> corner of the room, and a voice had called out, over and over again,
+> that Miss Havisham was consuming within it,—these were things that I
+> tried to settle with myself and get into some order, as I lay that
+> morning on my bed. But the vapour of a limekiln would come between me
+> and them, disordering them all, and it was through the vapour at last
+> that I saw two men looking at me.
+>
+> <a name="p2"></a>**[2](#l2)** “What do you want?” I asked, starting; “I don’t know you.”
+>
+> <a name="p3"></a>**[3](#l3)** “Well, sir,” returned one of them, bending down and touching me on the
+> shoulder, “this is a matter that you’ll soon arrange, I dare say, but
+> you’re arrested.”
+>
+> <a name="p4"></a>**[4](#l4)** “What is the debt?”
+>
+> <a name="p5"></a>**[5](#l5)** “Hundred and twenty-three pound, fifteen, six. Jeweller’s account, I
+> think.”
+>
+> <a name="p6"></a>**[6](#l6)** “What is to be done?”
+>
+> <a name="p7"></a>**[7](#l7)** “You had better come to my house,” said the man. “I keep a very nice
+> house.”
+>
+> <a name="p8"></a>**[8](#l8)** I made some attempt to get up and dress myself. When I next attended to
+> them, they were standing a little off from the bed, looking at me. I
+> still lay there.
+>
+> <a name="p9"></a>**[9](#l9)** “You see my state,” said I. “I would come with you if I could; but
+> indeed I am quite unable. If you take me from here, I think I shall die
+> by the way.”
+>
+> <a name="p10"></a>**[10](#l10)** Perhaps they replied, or argued the point, or tried to encourage me to
+> believe that I was better than I thought. Forasmuch as they hang in my
+> memory by only this one slender thread, I don’t know what they did,
+
+## The scene paragraph by paragraph:
+
+Every moment below carries one paragraph of the book in full after a small arrow and the paragraph's number. Tap the arrow number to jump up and read that paragraph among its neighbors. The inner voices above and below each paragraph are invented by me and are not in the book. A thin line separates each moment.
+
+<a name="l1"></a>*Pip's inner voice:* Garden Court at night. The boat. Miss Havisham in a furnace. Which of it happened. Two men through the vapour.
+
+[**↑ 1**](#p1) Whether I really had been down in Garden Court in the dead of the night, groping about for the boat that I supposed to be there; whether I had two or three times come to myself on the staircase with great terror, not knowing how I had got out of bed; whether I had found myself lighting the lamp, possessed by the idea that he was coming up the stairs, and that the lights were blown out; whether I had been inexpressibly harassed by the distracted talking, laughing, and groaning of some one, and had half suspected those sounds to be of my own making; whether there had been a closed iron furnace in a dark corner of the room, and a voice had called out, over and over again, that Miss Havisham was consuming within it,—these were things that I tried to settle with myself and get into some order, as I lay that morning on my bed. But the vapour of a limekiln would come between me and them, disordering them all, and it was through the vapour at last that I saw two men looking at me.
+
+*The officer's inner voice:* The gentleman looks poorly. A fever. The paper says take him.
+
+---
+
+<a name="l2"></a>*Pip's inner voice:* Strangers. In my room. Who.
+
+[**↑ 2**](#p2) “What do you want?” I asked, starting; “I don’t know you.”
+
+---
+
+<a name="l3"></a>*The officer's inner evil genius:* Touch his shoulder. Gentle. Say sir. Say it's a matter he'll soon arrange. Then say the word.
+
+*The officer answers in thought:* Polite costs nothing. Arrested.
+
+[**↑ 3**](#p3) “Well, sir,” returned one of them, bending down and touching me on the shoulder, “this is a matter that you’ll soon arrange, I dare say, but you’re arrested.”
+
+*Pip's inner voice decoding the touch:* A hand on my shoulder and the word sir and the word arrested in one sentence. Courtesy wrapped around a seizure.
+
+---
+
+<a name="l4"></a>*Pip's inner voice:* What do I owe.
+
+[**↑ 4**](#p4) “What is the debt?”
+
+---
+
+<a name="l5"></a>*The officer's inner voice:* Read the figure. A jeweller. Pounds and shillings and pence. The paper does the talking.
+
+[**↑ 5**](#p5) “Hundred and twenty-three pound, fifteen, six. Jeweller’s account, I think.”
+
+*Pip's inner voice decoding the figure:* A jeweller's account. Rings and pins from the years when every shop bowed when I walked in. The jeweller smiled every time I bought. Now the jeweller sends two men to my sickbed.
+
+---
+
+<a name="l6"></a>*Pip's inner voice:* What happens now.
+
+[**↑ 6**](#p6) “What is to be done?”
+
+---
+
+<a name="l7"></a>*The officer's inner evil genius:* Make the lock-up sound like a lodging. A very nice house. A smile on the threat.
+
+[**↑ 7**](#p7) “You had better come to my house,” said the man. “I keep a very nice house.”
+
+*Pip's inner voice decoding the invitation:* My house. I keep a very nice house. A sponging house where debtors wait for prison. Described like a hotel.
+
+---
+
+<a name="l8"></a>*Pip's inner voice:* Try to stand. Dress. Cannot.
+
+[**↑ 8**](#p8) I made some attempt to get up and dress myself. When I next attended to them, they were standing a little off from the bed, looking at me. I still lay there.
+
+*The officer's inner voice watching:* He cannot stand. He is lying back down.
+
+---
+
+<a name="l9"></a>*Pip's inner voice:* Tell them. Moving me may kill me.
+
+[**↑ 9**](#p9) “You see my state,” said I. “I would come with you if I could; but indeed I am quite unable. If you take me from here, I think I shall die by the way.”
+
+*The officer's inner evil genius:* Debtors keep saying they are dying. Carry him if he will not walk.
+
+*The officer answers in thought:* His face is grey and wet. This one may mean it.
+
+---
+
+<a name="l10"></a>*Pip's inner voice:* The thread is slender. What did they do.
+
+[**↑ 10**](#p10) Perhaps they replied, or argued the point, or tried to encourage me to believe that I was better than I thought. Forasmuch as they hang in my memory by only this one slender thread, I don’t know what they did,
+
+*Pip's inner voice afterward:* They forbore to remove me. Somebody decided I was too sick to drag. The decision was theirs and they chose not to.
+
+---
+
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**All smiles until the money runs out under a bright light:**
+
+The jeweller smiled at Pip for years because Pip's benefactor's money kept flowing. The tailor Trabb bowed and the merchant Pumblechook served the best cuts. When the fortune vanished the smiles did not turn into scowls in Pip's presence. They turned into two officers at his bedside. And the officers keep the smile on their own faces. They call him sir and say the matter will soon be arranged and describe the debtors' lock-up as a very nice house. The polite voice and the hand on the shoulder arrive together. A person who cannot pay receives the same courtesy he received while buying except that now the courtesy leads to a locked room. The officers do one decent thing. They see he is too sick to move and they leave him in his bed.
+
+**The evil genius's what-ifs answered:**
+
+*The officer's inner evil genius:* What if every debtor fakes illness to avoid the lock-up?
+
+*The officer answers:* Then I call a doctor and the doctor decides. Dragging a feverish man through the cold might kill him over a jeweller's bill. A wrong guess in the cruel direction costs a life and a wrong guess in the kind direction costs a few days of waiting.
+
+*The jeweller's inner evil genius:* What if you never get paid unless you send the officers?
+
+*The jeweller answers:* A debtor in a lock-up earns nothing and pays nothing. A debtor at home who recovers can work and pay over time. The lock-up punishes him and does not pay me.
+
+**The bad actor keeps chiming in:**
+
+*A bad actor who ranks money above people:* You can't let people buy things and never pay. Businesses would collapse.
+
+*The answer:* Businesses can collect debts through payment plans and court judgments that take a share of future income. Locking up a person for debt or seizing a sick person from a bed adds pain and collects nothing. Debtors' prisons were abolished in England later in the nineteenth century and shops kept selling.
+
+*The bad actor:* So you want people to buy jewellery on credit and walk away? That's not sustainable.
+
+*The answer:* A person who can never pay a debt can be released from it through bankruptcy while keeping enough to eat and sleep indoors. A fair bankruptcy lets the jeweller recover what exists and lets the person live. Grabbing a body recovers nothing.
+
+*The bad actor:* The officers were polite. Where's the violence?
+
+*The answer:* A hand on a sick man's shoulder that says walk with us or else is force with good manners. The politeness makes the force easier to swallow for the person using it. The man in the bed has no choice either way.
+
+**A gentler route rehearsed:**
+
+The jeweller receives no payment for three months.
+
+*The jeweller's inner evil genius:* Send the officers.
+
+*The jeweller answers in thought:* Ask what happened to the young gentleman first.
+
+The jeweller sends a note. "Mr. Pip I heard your fortune has gone. Write to me when you are well and tell me what you can pay each month. There is no hurry while you are ill."
+
+*Pip's inner voice decoding the note:* No hurry while you are ill. The same smile as when I bought the rings. This time the smile lasted past the money.
+
+**A crossover with Marija from The Jungle:**
+
+Marija who stood all night in a bank line guarded by police meets Pip in a dream fever.
+
+*Marija's inner evil genius:* A gentleman. Nothing in common.
+
+*Marija answers in thought:* He has the same look as the people in my line. The look of a person who learned the smile was rented.
+
+Marija says "The bank smiled when I brought money in and sent police when I wanted it out."
+
+Pip says "The jeweller smiled when I bought and sent two men to my bed when I couldn't pay."
+
+*Marija's inner voice decoding the line:* Two men to his bed. A rich man and a poor girl meeting the same hand once the money stopped.
+
+**A text exchange:**
+
+A woman texts her sister from a hospital bed.
+
+Her: Collections agency called 3 times while I was in surgery recovery. Lady was super sweet on the phone. "I just want to help you resolve this hon." Then said they'd report me to the credit bureaus tomorrow if I didn't pay $800 today.
+
+Sister: While you're in the hospital??
+
+*Her inner evil genius:* Pay it so they stop.
+
+*Her answer in thought:* Paying $800 today means no rent next week. Ask for the rules.
+
+Her: Asked them to send everything in writing. Also asked the hospital social worker about financial assistance and whether the medical bills behind the debt can be reduced.
+
+*The sister's inner voice decoding the line:* Super sweet on the phone. A hon with a threat in it. She asked for paper and a person who helps instead of a person who calls.
+
+**What all smiles until the money runs out cost:**
+
+Pip lay in a fever for weeks and nearly died. Joe Gargery the blacksmith who raised him travelled to London and nursed him and quietly paid the debt so the officers would leave. The jeweller and the tailor and the merchant who smiled at Pip's money never visited. The man who loved Pip for nothing paid what the smiling shops demanded.
+
+**Closing image:**
+
+Two men in coats standing a little way off from a sickbed in a dim London room watching a young man in a sweat-soaked nightshirt try and fail to lift himself while a warrant for a jeweller's bill waits in one man's pocket.
 
 
 ---
@@ -133616,6 +133933,317 @@ Source: William Shakespeare, The Comedy of Errors (about 1594), Act 1, Scene 1 a
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-comedy-of-errors-i-do-arrest-you-sir.md
+
+# I do arrest you sir
+
+**Emotional energy:** Ship-waiting and credit-cornered because a goldsmith who chatted pleasantly with a customer an hour earlier pays an officer on the spot to arrest that same customer in the street the moment a merchant leaning on the goldsmith for his own debt threatens to have the goldsmith arrested first.
+
+This mega deep dive reads a scene from Act Four Scene One of William Shakespeare's play The Comedy of Errors (written about 1594) and belongs to the sixtieth batch of mega deep dives which follows all smiles until the money runs out. All smiles until the money runs out means the places that greet a person warmly while money flows in and turn to threats and coercion and shunning and officers' hands on a person's body the moment that person cannot pay. In the city of Ephesus a goldsmith named Angelo made a gold chain for a citizen named Antipholus and was invited to dinner. Through a mix-up with Antipholus's long-lost twin who arrived in town that same day the chain went to the wrong brother. A merchant who needs money for a voyage to Persia now demands that Angelo pay an old debt and has brought an officer. Angelo turns to Antipholus for the price of the chain.
+
+This scene is a comedy and the confusion is funny. Under the laughter the play shows how fast friendly trade turns to an officer's hand once money is owed. Each person squeezed by a creditor passes the squeeze down to the next person and the officer arrests whoever stands at the bottom.
+
+- [The passage](#the-passage)
+- [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+- [After the scene](#after-the-scene)
+
+## The passage:
+
+The passage runs from line 1679 to line 1747 of [the-comedy-of-errors.txt](../source-texts/the-comedy-of-errors.txt#L1679-L1747) in the library's copy of the play. Each paragraph carries a number. Tap a number to jump down to the moment that unpacks that paragraph.
+
+> <a name="p1"></a>**[1](#l1)** ANGELO.
+> You hear how he importunes me. The chain!
+>
+> <a name="p2"></a>**[2](#l2)** ANTIPHOLUS OF EPHESUS.
+> Why, give it to my wife, and fetch your money.
+>
+> <a name="p3"></a>**[3](#l3)** ANGELO.
+> Come, come, you know I gave it you even now.
+> Either send the chain or send by me some token.
+>
+> <a name="p4"></a>**[4](#l4)** ANTIPHOLUS OF EPHESUS.
+> Fie, now you run this humour out of breath.
+> Come, where’s the chain? I pray you, let me see it.
+>
+> <a name="p5"></a>**[5](#l5)** MERCHANT.
+> My business cannot brook this dalliance.
+> Good sir, say whe’er you’ll answer me or no;
+> If not, I’ll leave him to the officer.
+>
+> <a name="p6"></a>**[6](#l6)** ANTIPHOLUS OF EPHESUS.
+> I answer you? What should I answer you?
+>
+> <a name="p7"></a>**[7](#l7)** ANGELO.
+> The money that you owe me for the chain.
+>
+> <a name="p8"></a>**[8](#l8)** ANTIPHOLUS OF EPHESUS.
+> I owe you none till I receive the chain.
+>
+> <a name="p9"></a>**[9](#l9)** ANGELO.
+> You know I gave it you half an hour since.
+>
+> <a name="p10"></a>**[10](#l10)** ANTIPHOLUS OF EPHESUS.
+> You gave me none. You wrong me much to say so.
+>
+> <a name="p11"></a>**[11](#l11)** ANGELO.
+> You wrong me more, sir, in denying it.
+> Consider how it stands upon my credit.
+>
+> <a name="p12"></a>**[12](#l12)** MERCHANT.
+> Well, officer, arrest him at my suit.
+>
+> <a name="p13"></a>**[13](#l13)** OFFICER.
+> I do, and charge you in the duke’s name to obey me.
+>
+> <a name="p14"></a>**[14](#l14)** ANGELO.
+> This touches me in reputation.
+> Either consent to pay this sum for me,
+> Or I attach you by this officer.
+>
+> <a name="p15"></a>**[15](#l15)** ANTIPHOLUS OF EPHESUS.
+> Consent to pay thee that I never had?
+> Arrest me, foolish fellow, if thou dar’st.
+>
+> <a name="p16"></a>**[16](#l16)** ANGELO.
+> Here is thy fee; arrest him, officer.
+> I would not spare my brother in this case
+> If he should scorn me so apparently.
+>
+> <a name="p17"></a>**[17](#l17)** OFFICER.
+> I do arrest you, sir. You hear the suit.
+>
+> <a name="p18"></a>**[18](#l18)** ANTIPHOLUS OF EPHESUS.
+> I do obey thee till I give thee bail.
+> But, sirrah, you shall buy this sport as dear
+> As all the metal in your shop will answer.
+>
+> <a name="p19"></a>**[19](#l19)** ANGELO.
+> Sir, sir, I shall have law in Ephesus,
+> To your notorious shame, I doubt it not.
+
+## The scene paragraph by paragraph:
+
+Every moment below carries one speech of the play in full after a small arrow and the speech's number. Tap the arrow number to jump up and read that speech among its neighbors. The inner voices above and below each speech are invented by me and are not in the play. A thin line separates each moment.
+
+<a name="l1"></a>*Angelo's inner evil genius:* The merchant's officer is standing right here. Point at the customer. The chain. Now.
+
+[**↑ 1**](#p1) ANGELO. You hear how he importunes me. The chain!
+
+*Antipholus's inner voice:* He was cheerful about dinner an hour ago. Now he snaps about the chain.
+
+---
+
+<a name="l2"></a>*Antipholus's inner voice:* Give it to my wife. She'll pay. Simple.
+
+[**↑ 2**](#p2) ANTIPHOLUS OF EPHESUS. Why, give it to my wife, and fetch your money.
+
+---
+
+<a name="l3"></a>*Angelo's inner evil genius:* He's stalling. You handed him the chain. Demand it or a token.
+
+[**↑ 3**](#p3) ANGELO. Come, come, you know I gave it you even now. Either send the chain or send by me some token.
+
+*Antipholus's inner voice decoding the line:* You gave it me even now. I have no chain. Somebody here is losing his mind.
+
+---
+
+<a name="l4"></a>*Antipholus's inner evil genius:* Joke it off. He's playing a game.
+
+[**↑ 4**](#p4) ANTIPHOLUS OF EPHESUS. Fie, now you run this humour out of breath. Come, where’s the chain? I pray you, let me see it.
+
+---
+
+<a name="l5"></a>*The merchant's inner evil genius:* My ship is waiting. Threaten. Answer or the officer takes the goldsmith.
+
+[**↑ 5**](#p5) MERCHANT. My business cannot brook this dalliance. Good sir, say whe’er you’ll answer me or no; If not, I’ll leave him to the officer.
+
+*Angelo's inner voice decoding the threat:* If not I'll leave him to the officer. Him. Me. The merchant will have me arrested unless I squeeze this man.
+
+---
+
+<a name="l6"></a>*Antipholus's inner voice:* Answer you? For what?
+
+[**↑ 6**](#p6) ANTIPHOLUS OF EPHESUS. I answer you? What should I answer you?
+
+---
+
+<a name="l7"></a>*Angelo's inner voice:* The money. Say it.
+
+[**↑ 7**](#p7) ANGELO. The money that you owe me for the chain.
+
+---
+
+<a name="l8"></a>*Antipholus's inner voice:* No chain no money. Fair.
+
+[**↑ 8**](#p8) ANTIPHOLUS OF EPHESUS. I owe you none till I receive the chain.
+
+---
+
+<a name="l9"></a>*Angelo's inner voice:* Half an hour since. I put it in his hand.
+
+[**↑ 9**](#p9) ANGELO. You know I gave it you half an hour since.
+
+---
+
+<a name="l10"></a>*Antipholus's inner voice:* You wrong me. Say so plainly.
+
+[**↑ 10**](#p10) ANTIPHOLUS OF EPHESUS. You gave me none. You wrong me much to say so.
+
+---
+
+<a name="l11"></a>*Angelo's inner evil genius:* Your credit. Your reputation. Think about your name in the market. Not his.
+
+[**↑ 11**](#p11) ANGELO. You wrong me more, sir, in denying it. Consider how it stands upon my credit.
+
+*Antipholus's inner voice decoding the line:* How it stands upon my credit. His name in the market matters more to him than my word.
+
+---
+
+<a name="l12"></a>*The merchant's inner evil genius:* Enough talk. Officer. Now.
+
+[**↑ 12**](#p12) MERCHANT. Well, officer, arrest him at my suit.
+
+*Angelo's inner voice decoding the order:* Arrest him at my suit. Me. The officer is turning toward me.
+
+---
+
+<a name="l13"></a>*The officer's inner voice:* The duke's name. Obey. A hand on the goldsmith's arm.
+
+[**↑ 13**](#p13) OFFICER. I do, and charge you in the duke’s name to obey me.
+
+---
+
+<a name="l14"></a>*Angelo's inner evil genius:* Pass it down. Either he pays or the officer takes him too.
+
+*Angelo answers in thought:* This touches my reputation. Better him in a cell than me.
+
+[**↑ 14**](#p14) ANGELO. This touches me in reputation. Either consent to pay this sum for me, Or I attach you by this officer.
+
+*Antipholus's inner voice decoding the line:* Either consent to pay or I attach you. The goldsmith who dined at my table offers me an officer.
+
+---
+
+<a name="l15"></a>*Antipholus's inner evil genius:* Dare him. Arrest me if you dare.
+
+[**↑ 15**](#p15) ANTIPHOLUS OF EPHESUS. Consent to pay thee that I never had? Arrest me, foolish fellow, if thou dar’st.
+
+---
+
+<a name="l16"></a>*Angelo's inner evil genius:* Pay the officer's fee. Say you'd arrest your own brother. Prove the debt matters more than any bond.
+
+[**↑ 16**](#p16) ANGELO. Here is thy fee; arrest him, officer. I would not spare my brother in this case If he should scorn me so apparently.
+
+*Antipholus's inner voice decoding the line:* I would not spare my brother. He just told me there is no person on earth he would not hand to an officer for this sum.
+
+---
+
+<a name="l17"></a>*The officer's inner voice:* The fee is paid. Do the work. Sir. You hear the suit.
+
+[**↑ 17**](#p17) OFFICER. I do arrest you, sir. You hear the suit.
+
+*Antipholus's inner voice decoding the hand on his arm:* I do arrest you sir. Polite and final. The fee bought the officer's hand.
+
+---
+
+<a name="l18"></a>*Antipholus's inner evil genius:* Threaten him back. Make him pay for this sport.
+
+*Antipholus answers in thought:* I'll obey until bail. Then I'll make him regret every carat.
+
+[**↑ 18**](#p18) ANTIPHOLUS OF EPHESUS. I do obey thee till I give thee bail. But, sirrah, you shall buy this sport as dear As all the metal in your shop will answer.
+
+---
+
+<a name="l19"></a>*Angelo's inner voice:* Law in Ephesus. Notorious shame. Shout louder so the street hears who is in the wrong.
+
+[**↑ 19**](#p19) ANGELO. Sir, sir, I shall have law in Ephesus, To your notorious shame, I doubt it not.
+
+*Antipholus's inner voice afterward:* An hour ago he was my goldsmith and my dinner guest. Now he and I are two men shouting about shame while an officer holds my arm.
+
+---
+
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**All smiles until the money runs out under a bright light:**
+
+Angelo and Antipholus were on friendly terms. Angelo made the chain and was expected at dinner. The merchant had been patient since Pentecost. The friendliness held until money stood between them and an officer stood beside the money. Then each man protected his own credit by pushing the threat down to the next man. The merchant threatened Angelo and Angelo threatened Antipholus and paid the officer a fee to make the arrest. Angelo says he would not spare his own brother. The scene is funny because the audience knows the chain went to the twin. The same chain of threats happens with no mix-up in any town where each person is squeezed by a creditor above and squeezes a person below. The officer takes whoever stands at the bottom.
+
+**The evil genius's what-ifs answered:**
+
+*Angelo's inner evil genius:* What if the merchant really does have you arrested and you lose your shop?
+
+*Angelo answers:* My fear is real. The answer to my fear is asking the merchant for a day to sort out the mix-up and asking Antipholus's wife who he says has the money. Paying an officer to grab my customer moves my fear onto his arm.
+
+*The merchant's inner evil genius:* What if you miss your ship and lose your voyage?
+
+*The merchant answers:* A delayed voyage costs me money. A man in a cell over a misunderstanding costs him his freedom. Waiting a tide costs less than a cell.
+
+**The bad actor keeps chiming in:**
+
+*A bad actor who ranks money above people:* Creditors have rights. You can't force a goldsmith to give away chains for free.
+
+*The answer:* Nobody needs to take the goldsmith's gold or his bread. A court can hear the dispute and order payment from whoever owes. The question is whether a person gets grabbed by an officer before anyone asks who has the chain.
+
+*The bad actor:* If you can't arrest debtors then nobody pays. That's not sustainable.
+
+*The answer:* Plenty of debts get paid through written agreements and courts that take a share of future income. Arresting a debtor stops the debtor from earning and pays nobody. And arresting the wrong man as here proves how fast force outruns the facts.
+
+*The bad actor:* It's just a comedy. Nobody gets hurt.
+
+*The answer:* The play keeps going. Antipholus's wife sends money for bail and the money goes to the wrong twin and the confusion grows until a doctor ties up Antipholus and his servant as madmen and locks them in a dark room. The comedy shows how fast officers and ropes arrive once money is owed.
+
+**A gentler route rehearsed:**
+
+The merchant says his ship is waiting.
+
+*Angelo's inner evil genius:* Point at Antipholus. The chain.
+
+*Angelo answers in thought:* Something is wrong. Antipholus looks truly confused. Ask before accusing.
+
+"Sir I swear I put a chain in your hand. You say I didn't. Walk with me to your wife and see who has it. Merchant I will pay you by tonight whatever happens."
+
+*Antipholus's inner voice decoding the line:* Walk with me. He walked beside me instead of pointing an officer at me.
+
+**A crossover with Pip from Great Expectations:**
+
+Pip on the morning two officers arrested him in his fever meets Antipholus in a story he reads while recovering.
+
+*Pip's inner evil genius:* A comedy. Laugh.
+
+*Pip answers in thought:* A friendly tradesman turning to an officer over a debt. I lived that last month.
+
+Pip writes in the margin "The jeweller smiled for years. Then the officer said sir and touched my shoulder."
+
+*Pip's inner voice decoding his own note:* Sir and a hand on the shoulder. The same politeness the officer used in Ephesus.
+
+**A text exchange:**
+
+A woman texts her coworker about their small bakery.
+
+Her: Supplier threatened to send the bakery to collections if the boss doesn't pay the $2000 invoice by Friday. Boss says she'll have to send the bakery's biggest customer to collections too since the cafe owes the same.
+
+Coworker: So everyone just passes the threat down.
+
+*Her inner evil genius:* Not your problem. Do your shift.
+
+*Her answer in thought:* The biggest customer is the cafe that hired my cousin. Collections might close it.
+
+Her: Suggested to the boss that she call the supplier and the cafe together and set up a payment plan so nobody gets sent to collections.
+
+*The coworker's inner voice decoding the line:* Call them together. She suggested a table instead of a chain of threats.
+
+**What all smiles until the money runs out cost:**
+
+Antipholus spent the afternoon under arrest and was later tied up and locked in a dark room as a madman when his wife's hired doctor decided his rage was insanity. Angelo lost a customer and nearly his credit. The play ends happily when the twins appear together and everyone sees the error. Outside a play nobody appears to clear the error and the person at the bottom of the chain of threats stays in the cell.
+
+**Closing image:**
+
+A goldsmith in a busy street pressing a coin into an officer's palm while a citizen he dined with an hour ago stands with an officer's hand on his arm and a ship's bell rings in the harbor.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-comedy-of-errors-not-know-my-voice.md
 
 # Not know my voice!
@@ -136903,6 +137531,223 @@ This page is a reflection, written from conversation with the library's owner ab
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-as-smooth-and-polite-as-at-the-beginning.md
+
+# As smooth and polite as at the beginning
+
+**Emotional energy:** Desk-drumming and palm-sweating because a house agent who smiles and explains with infinite patience while a frightened immigrant family reads a deed full of strange words picks up their life savings and counts it and shakes every hand as smooth and polite as at the beginning.
+
+This mega deep dive reads a scene from chapter four of Upton Sinclair's novel The Jungle (1906) and belongs to the sixtieth batch of mega deep dives which follows all smiles until the money runs out. All smiles until the money runs out means the places that greet a person warmly while money flows in and turn to threats and coercion and shunning and officers' hands on a person's body the moment that person cannot pay. Jurgis Rudkus and his family arrived in Chicago from Lithuania and saw a bright advertisement for a new home of their own for fifteen hundred dollars. They scraped together three hundred dollars which was everything they owned. In this scene the women and an old friend named Jokubas Szedvilas who can read a little English sit in the agent's office to sign the papers while Jurgis is at work.
+
+This scene shows the smile at its widest. The agent stays polite at every step because money is flowing toward him. The next scenes in this batch show what that same company does when the payments stop.
+
+- [The passage](#the-passage)
+- [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+- [After the scene](#after-the-scene)
+
+## The passage:
+
+The passage runs from line 1945 to line 2021 of [the-jungle.txt](../source-texts/the-jungle.txt#L1945-L2021) in the library's copy of the book. Each paragraph carries a number. Tap a number to jump down to the moment that unpacks that paragraph.
+
+> <a name="p1"></a>**[1](#l1)** The agent had the deed all ready, and invited them to sit down and read
+> it; this Szedvilas proceeded to do—a painful and laborious process,
+> during which the agent drummed upon the desk. Teta Elzbieta was so
+> embarrassed that the perspiration came out upon her forehead in beads;
+> for was not this reading as much as to say plainly to the gentleman’s
+> face that they doubted his honesty? Yet Jokubas Szedvilas read on and
+> on; and presently there developed that he had good reason for doing so.
+> For a horrible suspicion had begun dawning in his mind; he knitted his
+> brows more and more as he read. This was not a deed of sale at all, so
+> far as he could see—it provided only for the renting of the property!
+> It was hard to tell, with all this strange legal jargon, words he had
+> never heard before; but was not this plain—“the party of the first part
+> hereby covenants and agrees to rent to the said party of the second
+> part!” And then again—“a monthly _rental_ of twelve dollars, for a
+> period of eight years and four months!” Then Szedvilas took off his
+> spectacles, and looked at the agent, and stammered a question.
+>
+> <a name="p2"></a>**[2](#l2)** The agent was most polite, and explained that that was the usual
+> formula; that it was always arranged that the property should be merely
+> rented. He kept trying to show them something in the next paragraph;
+> but Szedvilas could not get by the word “rental”—and when he translated
+> it to Teta Elzbieta, she too was thrown into a fright. They would not
+> own the home at all, then, for nearly nine years! The agent, with
+> infinite patience, began to explain again; but no explanation would do
+> now. Elzbieta had firmly fixed in her mind the last solemn warning of
+> Jurgis: “If there is anything wrong, do not give him the money, but go
+> out and get a lawyer.” It was an agonizing moment, but she sat in the
+> chair, her hands clenched like death, and made a fearful effort,
+> summoning all her powers, and gasped out her purpose.
+>
+> <a name="p3"></a>**[3](#l3)** Jokubas translated her words. She expected the agent to fly into a
+> passion, but he was, to her bewilderment, as ever imperturbable; he
+> even offered to go and get a lawyer for her, but she declined this.
+> They went a long way, on purpose to find a man who would not be a
+> confederate. Then let any one imagine their dismay, when, after half an
+> hour, they came in with a lawyer, and heard him greet the agent by his
+> first name! They felt that all was lost; they sat like prisoners
+> summoned to hear the reading of their death warrant. There was nothing
+> more that they could do—they were trapped! The lawyer read over the
+> deed, and when he had read it he informed Szedvilas that it was all
+> perfectly regular, that the deed was a blank deed such as was often
+> used in these sales. And was the price as agreed? the old man
+> asked—three hundred dollars down, and the balance at twelve dollars a
+> month, till the total of fifteen hundred dollars had been paid? Yes,
+> that was correct. And it was for the sale of such and such a house—the
+> house and lot and everything? Yes,—and the lawyer showed him where that
+> was all written. And it was all perfectly regular—there were no tricks
+> about it of any sort? They were poor people, and this was all they had
+> in the world, and if there was anything wrong they would be ruined. And
+> so Szedvilas went on, asking one trembling question after another,
+> while the eyes of the women folks were fixed upon him in mute agony.
+> They could not understand what he was saying, but they knew that upon
+> it their fate depended. And when at last he had questioned until there
+> was no more questioning to be done, and the time came for them to make
+> up their minds, and either close the bargain or reject it, it was all
+> that poor Teta Elzbieta could do to keep from bursting into tears.
+> Jokubas had asked her if she wished to sign; he had asked her twice—and
+> what could she say? How did she know if this lawyer were telling the
+> truth—that he was not in the conspiracy? And yet, how could she say
+> so—what excuse could she give? The eyes of every one in the room were
+> upon her, awaiting her decision; and at last, half blind with her
+> tears, she began fumbling in her jacket, where she had pinned the
+> precious money. And she brought it out and unwrapped it before the men.
+> All of this Ona sat watching, from a corner of the room, twisting her
+> hands together, meantime, in a fever of fright. Ona longed to cry out
+> and tell her stepmother to stop, that it was all a trap; but there
+> seemed to be something clutching her by the throat, and she could not
+> make a sound. And so Teta Elzbieta laid the money on the table, and the
+> agent picked it up and counted it, and then wrote them a receipt for it
+> and passed them the deed. Then he gave a sigh of satisfaction, and rose
+> and shook hands with them all, still as smooth and polite as at the
+> beginning. Ona had a dim recollection of the lawyer telling Szedvilas
+> that his charge was a dollar, which occasioned some debate, and more
+> agony; and then, after they had paid that, too, they went out into the
+> street, her stepmother clutching the deed in her hand. They were so
+> weak from fright that they could not walk, but had to sit down on the
+> way.
+
+## The scene paragraph by paragraph:
+
+Every moment below carries one paragraph of the book in full after a small arrow and the paragraph's number. Tap the arrow number to jump up and read that paragraph among its neighbors. The inner voices above and below each paragraph are invented by me and are not in the book. A thin line separates each moment.
+
+<a name="l1"></a>*The agent's inner evil genius:* Let them read. Drum the desk. Impatience makes people sign faster than pressure does.
+
+*Szedvilas's inner voice:* Rental. Monthly rental. Eight years and four months. This is not a sale.
+
+*Elzbieta's inner evil genius:* Reading the paper insults the gentleman. Sign and trust him.
+
+[**↑ 1**](#p1) The agent had the deed all ready, and invited them to sit down and read it; this Szedvilas proceeded to do—a painful and laborious process, during which the agent drummed upon the desk. Teta Elzbieta was so embarrassed that the perspiration came out upon her forehead in beads; for was not this reading as much as to say plainly to the gentleman’s face that they doubted his honesty? Yet Jokubas Szedvilas read on and on; and presently there developed that he had good reason for doing so. For a horrible suspicion had begun dawning in his mind; he knitted his brows more and more as he read. This was not a deed of sale at all, so far as he could see—it provided only for the renting of the property! It was hard to tell, with all this strange legal jargon, words he had never heard before; but was not this plain—“the party of the first part hereby covenants and agrees to rent to the said party of the second part!” And then again—“a monthly _rental_ of twelve dollars, for a period of eight years and four months!” Then Szedvilas took off his spectacles, and looked at the agent, and stammered a question.
+
+*Elzbieta's inner voice decoding the room:* The perspiration on my forehead. The agent's fingers on the desk. Every tap says hurry.
+
+---
+
+<a name="l2"></a>*The agent's inner evil genius:* Polite. Infinitely patient. The usual formula. Point to the next paragraph. A smile keeps money moving.
+
+*Elzbieta answers in thought:* Jurgis said if anything is wrong do not give him the money. Go get a lawyer. Say it.
+
+[**↑ 2**](#p2) The agent was most polite, and explained that that was the usual formula; that it was always arranged that the property should be merely rented. He kept trying to show them something in the next paragraph; but Szedvilas could not get by the word “rental”—and when he translated it to Teta Elzbieta, she too was thrown into a fright. They would not own the home at all, then, for nearly nine years! The agent, with infinite patience, began to explain again; but no explanation would do now. Elzbieta had firmly fixed in her mind the last solemn warning of Jurgis: “If there is anything wrong, do not give him the money, but go out and get a lawyer.” It was an agonizing moment, but she sat in the chair, her hands clenched like death, and made a fearful effort, summoning all her powers, and gasped out her purpose.
+
+*The agent's inner voice decoding her clenched hands:* She wants a lawyer. Fine. Every lawyer on this street knows my first name.
+
+---
+
+<a name="l3"></a>*The agent's inner evil genius:* Offer to fetch a lawyer yourself. Imperturbable. Then let them find one. The lawyer will say it is regular because it is regular. The trap is regular.
+
+*Elzbieta answers in thought:* Three hundred dollars pinned in my jacket. All that stands between this family and starving. Every eye in the room on me.
+
+[**↑ 3**](#p3) Jokubas translated her words. She expected the agent to fly into a passion, but he was, to her bewilderment, as ever imperturbable; he even offered to go and get a lawyer for her, but she declined this. They went a long way, on purpose to find a man who would not be a confederate. Then let any one imagine their dismay, when, after half an hour, they came in with a lawyer, and heard him greet the agent by his first name! They felt that all was lost; they sat like prisoners summoned to hear the reading of their death warrant. There was nothing more that they could do—they were trapped! The lawyer read over the deed, and when he had read it he informed Szedvilas that it was all perfectly regular, that the deed was a blank deed such as was often used in these sales. And was the price as agreed? the old man asked—three hundred dollars down, and the balance at twelve dollars a month, till the total of fifteen hundred dollars had been paid? Yes, that was correct. And it was for the sale of such and such a house—the house and lot and everything? Yes,—and the lawyer showed him where that was all written. And it was all perfectly regular—there were no tricks about it of any sort? They were poor people, and this was all they had in the world, and if there was anything wrong they would be ruined. And so Szedvilas went on, asking one trembling question after another, while the eyes of the women folks were fixed upon him in mute agony. They could not understand what he was saying, but they knew that upon it their fate depended. And when at last he had questioned until there was no more questioning to be done, and the time came for them to make up their minds, and either close the bargain or reject it, it was all that poor Teta Elzbieta could do to keep from bursting into tears. Jokubas had asked her if she wished to sign; he had asked her twice—and what could she say? How did she know if this lawyer were telling the truth—that he was not in the conspiracy? And yet, how could she say so—what excuse could she give? The eyes of every one in the room were upon her, awaiting her decision; and at last, half blind with her tears, she began fumbling in her jacket, where she had pinned the precious money. And she brought it out and unwrapped it before the men. All of this Ona sat watching, from a corner of the room, twisting her hands together, meantime, in a fever of fright. Ona longed to cry out and tell her stepmother to stop, that it was all a trap; but there seemed to be something clutching her by the throat, and she could not make a sound. And so Teta Elzbieta laid the money on the table, and the agent picked it up and counted it, and then wrote them a receipt for it and passed them the deed. Then he gave a sigh of satisfaction, and rose and shook hands with them all, still as smooth and polite as at the beginning. Ona had a dim recollection of the lawyer telling Szedvilas that his charge was a dollar, which occasioned some debate, and more agony; and then, after they had paid that, too, they went out into the street, her stepmother clutching the deed in her hand. They were so weak from fright that they could not walk, but had to sit down on the way.
+
+*Ona's inner voice decoding the handshake:* He shook every hand as smooth and polite as at the beginning. The smile never changed because the money moved the way he wanted.
+
+*Elzbieta's inner voice afterward:* So weak from fright that the family had to sit down in the street.
+
+---
+
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**All smiles until the money runs out under a bright light:**
+
+The agent never raises his voice. He drums the desk and explains with infinite patience and offers to fetch a lawyer and shakes every hand. His politeness is real in the way a fishing lure is real. The contract he hands over calls the family renters until the last payment so a single missed month lets the company take the house and keep every dollar paid. The smile in this office is the front half of a machine whose back half is an empty house painted a new color. A family with money to hand over meets the patient face. The same family a few years later with no money meets the clause in paragraph two.
+
+**The evil genius's what-ifs answered:**
+
+*The agent's inner evil genius:* What if the contract is legal and every house in the city is sold this way?
+
+*The agent answers:* Legal means some person in a legislature allowed it. A contract that lets a company keep years of payments and take back the house after one missed month takes food and shelter from a family that paid in good faith. I can tell them plainly what happens if they miss a month before they sign.
+
+*The agent's inner evil genius:* What if explaining the risk loses the sale?
+
+*The agent answers:* Then this family keeps three hundred dollars and finds a safer home. A sale built on a family not understanding the trap is a theft with a handshake.
+
+**The bad actor keeps chiming in:**
+
+*A bad actor who ranks money above people:* You can't force companies to give people houses.
+
+*The answer:* Nobody needs to take the agent's own home or wages. A public rule that every payment toward a home counts as ownership and a public fund that covers a family's missed payments during illness or a layoff would let the company get paid and let the family keep the roof they paid for.
+
+*The bad actor:* What you want everyone to just get a house no matter what? That's not sustainable.
+
+*The answer:* A family thrown into the snow after paying for years loses its health and its work and sometimes its members. Housing that a family keeps through a bad season costs far less than the hospital beds and shelters and funerals that follow eviction.
+
+*The bad actor:* They signed it. Nobody forced them.
+
+*The answer:* A family that speaks little English and holds every dollar it owns in a jacket pocket while a room full of men waits for an answer is signing under pressure. Elzbieta could barely keep from crying. A signature given in fear is a signature with a hand on the shoulder.
+
+**A gentler route rehearsed:**
+
+Szedvilas looks up from the word rental.
+
+*The agent's inner evil genius:* The usual formula.
+
+*The agent answers in thought:* Tell them the truth about the clause.
+
+"This paper says you rent until you pay the full fifteen hundred. If you miss payments the company can take the house and keep what you paid. Many families lose their homes this way. Take the paper home and talk with your family before you give me any money."
+
+*Elzbieta's inner voice decoding the line:* Take it home. The first person in this country who told this family about the trap before the family stepped in it.
+
+**A crossover with Madame Thénardier from Les Misérables:**
+
+Madame Thénardier whose innkeeper smile vanished at a threadbare coat meets the house agent at a hotel bar in Chicago.
+
+*Madame Thénardier's inner evil genius:* A fellow merchant of smiles. Compare tricks.
+
+*Madame Thénardier answers in thought:* He keeps smiling all the way through. I drop mine too early. Ask how.
+
+The agent says "I never stop smiling. The contract does the scowling for me later."
+
+*Madame Thénardier's inner voice decoding the line:* The contract does the scowling. He hides his cold face inside a paper so his own face never has to change.
+
+**A text exchange:**
+
+A man texts his sister after signing for a car.
+
+Him: Dealer was super friendly the whole time. Just read the loan paperwork at home. 24% interest and they can repossess after one late payment.
+
+Sister: Did they explain any of that?
+
+*His inner evil genius:* You signed. Too late.
+
+*He answers in thought:* Most states give a few days to cancel some contracts. Find out before panicking.
+
+Him: Calling a legal aid line tomorrow to ask whether I can cancel. Also leaving a review warning people to read page 3.
+
+*The sister's inner voice decoding the line:* Warning people to read page 3. He turned his trap into somebody else's warning.
+
+**What all smiles until the money runs out cost:**
+
+The family paid for years and lost an old father to the work that paid the house. When Jurgis went to jail and the payments stopped the company turned the family out into the snow and painted the house and sold it again within a week.
+
+**Closing image:**
+
+A man with smooth hands counting three hundred dollars in bills on a polished desk while a woman who unpinned them from her jacket sits with her hands clenched in her lap.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-he-had-to-drink-to-stay-in-them.md
 
 # He had to drink to stay in them
@@ -137275,6 +138120,478 @@ Stanislovas will go to work in a lard-canning room at an age when he should be i
 **Closing image:**
 
 A deed spread on a kitchen table under a lamp while a whole family sits around it scarcely breathing and an old woman's finger rests on seven words in a language none of them can read.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-heres-a-fellow-says-he-owns-this-house.md
+
+# Here's a fellow says he owns this house
+
+**Emotional energy:** Railing-gripped and snow-blind because a man walks home from a month in jail to the house his family paid for with years of wages and finds it painted yellow with new curtains in the windows and a stranger's boy on the steps and learns his family was turned out into the snow the week the payments stopped.
+
+This mega deep dive reads a scene from chapter nineteen of Upton Sinclair's novel The Jungle (1906) and belongs to the sixtieth batch of mega deep dives which follows all smiles until the money runs out. All smiles until the money runs out means the places that greet a person warmly while money flows in and turn to threats and coercion and shunning and officers' hands on a person's body the moment that person cannot pay. Years earlier a smooth and polite agent sold the Rudkus family a house on a contract that called them renters until the last payment. Jurgis was jailed for thirty days after attacking the boss who had abused his wife Ona. With his wages gone the family missed the payments. In this scene Jurgis walks home through the slush.
+
+This scene shows the back half of the smile. The company that smiled while taking the down payment let the contract do the evicting. Jurgis sees the result in fresh paint and white curtains and understands that raising a hand against the people who did it would send him straight back to a cell.
+
+- [The passage](#the-passage)
+- [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+- [After the scene](#after-the-scene)
+
+## The passage:
+
+The passage runs from line 6905 to line 7070 of [the-jungle.txt](../source-texts/the-jungle.txt#L6905-L7070) in the library's copy of the book. Each paragraph carries a number. Tap a number to jump down to the moment that unpacks that paragraph.
+
+> <a name="p1"></a>**[1](#l1)** He was half running as he came round the corner. There was the house,
+> at any rate—and then suddenly he stopped and stared. What was the
+> matter with the house?
+>
+> <a name="p2"></a>**[2](#l2)** Jurgis looked twice, bewildered; then he glanced at the house next door
+> and at the one beyond—then at the saloon on the corner. Yes, it was the
+> right place, quite certainly—he had not made any mistake. But the
+> house—the house was a different color!
+>
+> <a name="p3"></a>**[3](#l3)** He came a couple of steps nearer. Yes; it had been gray and now it was
+> yellow! The trimmings around the windows had been red, and now they
+> were green! It was all newly painted! How strange it made it seem!
+>
+> <a name="p4"></a>**[4](#l4)** Jurgis went closer yet, but keeping on the other side of the street. A
+> sudden and horrible spasm of fear had come over him. His knees were
+> shaking beneath him, and his mind was in a whirl. New paint on the
+> house, and new weatherboards, where the old had begun to rot off, and
+> the agent had got after them! New shingles over the hole in the roof,
+> too, the hole that had for six months been the bane of his soul—he
+> having no money to have it fixed and no time to fix it himself, and the
+> rain leaking in, and overflowing the pots and pans he put to catch it,
+> and flooding the attic and loosening the plaster. And now it was fixed!
+> And the broken windowpane replaced! And curtains in the windows! New,
+> white curtains, stiff and shiny!
+>
+> <a name="p5"></a>**[5](#l5)** Then suddenly the front door opened. Jurgis stood, his chest heaving as
+> he struggled to catch his breath. A boy had come out, a stranger to
+> him; a big, fat, rosy-cheeked youngster, such as had never been seen in
+> his home before.
+>
+> <a name="p6"></a>**[6](#l6)** Jurgis stared at the boy, fascinated. He came down the steps whistling,
+> kicking off the snow. He stopped at the foot, and picked up some, and
+> then leaned against the railing, making a snowball. A moment later he
+> looked around and saw Jurgis, and their eyes met; it was a hostile
+> glance, the boy evidently thinking that the other had suspicions of the
+> snowball. When Jurgis started slowly across the street toward him, he
+> gave a quick glance about, meditating retreat, but then he concluded to
+> stand his ground.
+>
+> <a name="p7"></a>**[7](#l7)** Jurgis took hold of the railing of the steps, for he was a little
+> unsteady. “What—what are you doing here?” he managed to gasp.
+>
+> <a name="p8"></a>**[8](#l8)** “Go on!” said the boy.
+>
+> <a name="p9"></a>**[9](#l9)** “You—” Jurgis tried again. “What do you want here?”
+>
+> <a name="p10"></a>**[10](#l10)** “Me?” answered the boy, angrily. “I live here.”
+>
+> <a name="p11"></a>**[11](#l11)** “You live here!” Jurgis panted. He turned white and clung more tightly
+> to the railing. “You live here! Then where’s my family?”
+>
+> <a name="p12"></a>**[12](#l12)** The boy looked surprised. “Your family!” he echoed.
+>
+> <a name="p13"></a>**[13](#l13)** And Jurgis started toward him. “I—this is my house!” he cried.
+>
+> <a name="p14"></a>**[14](#l14)** “Come off!” said the boy; then suddenly the door upstairs opened, and
+> he called: “Hey, ma! Here’s a fellow says he owns this house.”
+>
+> <a name="p15"></a>**[15](#l15)** A stout Irishwoman came to the top of the steps. “What’s that?” she
+> demanded.
+>
+> <a name="p16"></a>**[16](#l16)** Jurgis turned toward her. “Where is my family?” he cried, wildly. “I
+> left them here! This is my home! What are you doing in my home?”
+>
+> <a name="p17"></a>**[17](#l17)** The woman stared at him in frightened wonder, she must have thought she
+> was dealing with a maniac—Jurgis looked like one. “Your home!” she
+> echoed.
+>
+> <a name="p18"></a>**[18](#l18)** “My home!” he half shrieked. “I lived here, I tell you.”
+>
+> <a name="p19"></a>**[19](#l19)** “You must be mistaken,” she answered him. “No one ever lived here. This
+> is a new house. They told us so. They—”
+>
+> <a name="p20"></a>**[20](#l20)** “What have they done with my family?” shouted Jurgis, frantically.
+>
+> <a name="p21"></a>**[21](#l21)** A light had begun to break upon the woman; perhaps she had had doubts
+> of what “they” had told her. “I don’t know where your family is,” she
+> said. “I bought the house only three days ago, and there was nobody
+> here, and they told me it was all new. Do you really mean you had ever
+> rented it?”
+>
+> <a name="p22"></a>**[22](#l22)** “Rented it!” panted Jurgis. “I bought it! I paid for it! I own it! And
+> they—my God, can’t you tell me where my people went?”
+>
+> <a name="p23"></a>**[23](#l23)** She made him understand at last that she knew nothing. Jurgis’ brain
+> was so confused that he could not grasp the situation. It was as if his
+> family had been wiped out of existence; as if they were proving to be
+> dream people, who never had existed at all. He was quite lost—but then
+> suddenly he thought of Grandmother Majauszkiene, who lived in the next
+> block. She would know! He turned and started at a run.
+>
+> <a name="p24"></a>**[24](#l24)** Grandmother Majauszkiene came to the door herself. She cried out when
+> she saw Jurgis, wild-eyed and shaking. Yes, yes, she could tell him.
+> The family had moved; they had not been able to pay the rent and they
+> had been turned out into the snow, and the house had been repainted and
+> sold again the next week. No, she had not heard how they were, but she
+> could tell him that they had gone back to Aniele Jukniene, with whom
+> they had stayed when they first came to the yards. Wouldn’t Jurgis come
+> in and rest? It was certainly too bad—if only he had not got into jail—
+>
+> <a name="p25"></a>**[25](#l25)** And so Jurgis turned and staggered away. He did not go very far round
+> the corner he gave out completely, and sat down on the steps of a
+> saloon, and hid his face in his hands, and shook all over with dry,
+> racking sobs.
+>
+> <a name="p26"></a>**[26](#l26)** Their home! Their home! They had lost it! Grief, despair, rage,
+> overwhelmed him—what was any imagination of the thing to this
+> heartbreaking, crushing reality of it—to the sight of strange people
+> living in his house, hanging their curtains to his windows, staring at
+> him with hostile eyes! It was monstrous, it was unthinkable—they could
+> not do it—it could not be true! Only think what he had suffered for
+> that house—what miseries they had all suffered for it—the price they
+> had paid for it!
+>
+> <a name="p27"></a>**[27](#l27)** The whole long agony came back to him. Their sacrifices in the
+> beginning, their three hundred dollars that they had scraped together,
+> all they owned in the world, all that stood between them and
+> starvation! And then their toil, month by month, to get together the
+> twelve dollars, and the interest as well, and now and then the taxes,
+> and the other charges, and the repairs, and what not! Why, they had put
+> their very souls into their payments on that house, they had paid for
+> it with their sweat and tears—yes, more, with their very lifeblood.
+> Dede Antanas had died of the struggle to earn that money—he would have
+> been alive and strong today if he had not had to work in Durham’s dark
+> cellars to earn his share. And Ona, too, had given her health and
+> strength to pay for it—she was wrecked and ruined because of it; and so
+> was he, who had been a big, strong man three years ago, and now sat
+> here shivering, broken, cowed, weeping like a hysterical child. Ah!
+> they had cast their all into the fight; and they had lost, they had
+> lost! All that they had paid was gone—every cent of it. And their house
+> was gone—they were back where they had started from, flung out into the
+> cold to starve and freeze!
+>
+> <a name="p28"></a>**[28](#l28)** Jurgis could see all the truth now—could see himself, through the whole
+> long course of events, the victim of ravenous vultures that had torn
+> into his vitals and devoured him; of fiends that had racked and
+> tortured him, mocking him, meantime, jeering in his face. Ah, God, the
+> horror of it, the monstrous, hideous, demoniacal wickedness of it! He
+> and his family, helpless women and children, struggling to live,
+> ignorant and defenseless and forlorn as they were—and the enemies that
+> had been lurking for them, crouching upon their trail and thirsting for
+> their blood! That first lying circular, that smooth-tongued slippery
+> agent! That trap of the extra payments, the interest, and all the other
+> charges that they had not the means to pay, and would never have
+> attempted to pay! And then all the tricks of the packers, their
+> masters, the tyrants who ruled them—the shutdowns and the scarcity of
+> work, the irregular hours and the cruel speeding-up, the lowering of
+> wages, the raising of prices! The mercilessness of nature about them,
+> of heat and cold, rain and snow; the mercilessness of the city, of the
+> country in which they lived, of its laws and customs that they did not
+> understand! All of these things had worked together for the company
+> that had marked them for its prey and was waiting for its chance. And
+> now, with this last hideous injustice, its time had come, and it had
+> turned them out bag and baggage, and taken their house and sold it
+> again! And they could do nothing, they were tied hand and foot—the law
+> was against them, the whole machinery of society was at their
+> oppressors’ command! If Jurgis so much as raised a hand against them,
+> back he would go into that wild-beast pen from which he had just
+> escaped!
+>
+> <a name="p29"></a>**[29](#l29)** To get up and go away was to give up, to acknowledge defeat, to leave
+> the strange family in possession; and Jurgis might have sat shivering
+> in the rain for hours before he could do that, had it not been for the
+> thought of his family. It might be that he had worse things yet to
+> learn—and so he got to his feet and started away, walking on, wearily,
+> half-dazed.
+
+## The scene paragraph by paragraph:
+
+Every moment below carries one paragraph of the book in full after a small arrow and the paragraph's number. Tap the arrow number to jump up and read that paragraph among its neighbors. The inner voices above and below each paragraph are invented by me and are not in the book. A thin line separates each moment.
+
+<a name="l1"></a>*Jurgis's inner voice:* Home. Ona. The baby. Run.
+
+[**↑ 1**](#p1) He was half running as he came round the corner. There was the house, at any rate—and then suddenly he stopped and stared. What was the matter with the house?
+
+---
+
+<a name="l2"></a>*Jurgis's inner voice:* The house next door. The saloon. Right place. Wrong color.
+
+[**↑ 2**](#p2) Jurgis looked twice, bewildered; then he glanced at the house next door and at the one beyond—then at the saloon on the corner. Yes, it was the right place, quite certainly—he had not made any mistake. But the house—the house was a different color!
+
+---
+
+<a name="l3"></a>*Jurgis's inner voice:* Gray turned yellow. Red turned green. Somebody spent money on this house.
+
+[**↑ 3**](#p3) He came a couple of steps nearer. Yes; it had been gray and now it was yellow! The trimmings around the windows had been red, and now they were green! It was all newly painted! How strange it made it seem!
+
+---
+
+<a name="l4"></a>*Jurgis's inner evil genius:* Maybe the company fixed it for your family. Maybe good news.
+
+*Jurgis answers in thought:* Six months of rain through that hole and nobody fixed it. Now new shingles and white curtains. Somebody fixed it for somebody who can pay.
+
+[**↑ 4**](#p4) Jurgis went closer yet, but keeping on the other side of the street. A sudden and horrible spasm of fear had come over him. His knees were shaking beneath him, and his mind was in a whirl. New paint on the house, and new weatherboards, where the old had begun to rot off, and the agent had got after them! New shingles over the hole in the roof, too, the hole that had for six months been the bane of his soul—he having no money to have it fixed and no time to fix it himself, and the rain leaking in, and overflowing the pots and pans he put to catch it, and flooding the attic and loosening the plaster. And now it was fixed! And the broken windowpane replaced! And curtains in the windows! New, white curtains, stiff and shiny!
+
+*Jurgis's inner voice afterward:* The repairs arrived the moment my family left. The company had money for shingles all along.
+
+---
+
+<a name="l5"></a>*Jurgis's inner voice:* The door. Ona. Please.
+
+[**↑ 5**](#p5) Then suddenly the front door opened. Jurgis stood, his chest heaving as he struggled to catch his breath. A boy had come out, a stranger to him; a big, fat, rosy-cheeked youngster, such as had never been seen in his home before.
+
+---
+
+<a name="l6"></a>*The boy's inner voice:* A wild-looking man staring at me. He thinks I'll throw the snowball at him.
+
+[**↑ 6**](#p6) Jurgis stared at the boy, fascinated. He came down the steps whistling, kicking off the snow. He stopped at the foot, and picked up some, and then leaned against the railing, making a snowball. A moment later he looked around and saw Jurgis, and their eyes met; it was a hostile glance, the boy evidently thinking that the other had suspicions of the snowball. When Jurgis started slowly across the street toward him, he gave a quick glance about, meditating retreat, but then he concluded to stand his ground.
+
+---
+
+<a name="l7"></a>*Jurgis's inner voice:* Hold the railing. Ask.
+
+[**↑ 7**](#p7) Jurgis took hold of the railing of the steps, for he was a little unsteady. “What—what are you doing here?” he managed to gasp.
+
+---
+
+<a name="l8"></a>*The boy's inner evil genius:* Tell him to scram.
+
+[**↑ 8**](#p8) “Go on!” said the boy.
+
+---
+
+<a name="l9"></a>*Jurgis's inner voice:* Ask again.
+
+[**↑ 9**](#p9) “You—” Jurgis tried again. “What do you want here?”
+
+---
+
+<a name="l10"></a>*The boy's inner voice:* I live here. Ma says so.
+
+[**↑ 10**](#p10) “Me?” answered the boy, angrily. “I live here.”
+
+---
+
+<a name="l11"></a>*Jurgis's inner voice:* He lives here. Then where. Where.
+
+[**↑ 11**](#p11) “You live here!” Jurgis panted. He turned white and clung more tightly to the railing. “You live here! Then where’s my family?”
+
+---
+
+<a name="l12"></a>*The boy's inner voice:* His family. What family.
+
+[**↑ 12**](#p12) The boy looked surprised. “Your family!” he echoed.
+
+---
+
+<a name="l13"></a>*Jurgis's inner voice:* My house. Mine.
+
+[**↑ 13**](#p13) And Jurgis started toward him. “I—this is my house!” he cried.
+
+---
+
+<a name="l14"></a>*The boy's inner voice:* Get Ma.
+
+[**↑ 14**](#p14) “Come off!” said the boy; then suddenly the door upstairs opened, and he called: “Hey, ma! Here’s a fellow says he owns this house.”
+
+*Jurgis's inner voice decoding the shout:* A fellow says he owns this house. A boy laughing at a man who paid for every board under his feet.
+
+---
+
+<a name="l15"></a>*The woman's inner voice:* A crazy man on my steps.
+
+[**↑ 15**](#p15) A stout Irishwoman came to the top of the steps. “What’s that?” she demanded.
+
+---
+
+<a name="l16"></a>*Jurgis's inner voice:* Ask her. Where is my family.
+
+[**↑ 16**](#p16) Jurgis turned toward her. “Where is my family?” he cried, wildly. “I left them here! This is my home! What are you doing in my home?”
+
+---
+
+<a name="l17"></a>*The woman's inner evil genius:* He looks like a maniac. Get inside.
+
+[**↑ 17**](#p17) The woman stared at him in frightened wonder, she must have thought she was dealing with a maniac—Jurgis looked like one. “Your home!” she echoed.
+
+---
+
+<a name="l18"></a>*Jurgis's inner voice:* I lived here. Make her believe it.
+
+[**↑ 18**](#p18) “My home!” he half shrieked. “I lived here, I tell you.”
+
+---
+
+<a name="l19"></a>*The woman's inner voice:* A new house. The sellers said so. The sellers said nobody ever lived here.
+
+[**↑ 19**](#p19) “You must be mistaken,” she answered him. “No one ever lived here. This is a new house. They told us so. They—”
+
+*Jurgis's inner voice decoding the line:* No one ever lived here. The company erased my family from the walls and sold the erasure.
+
+---
+
+<a name="l20"></a>*Jurgis's inner voice:* What did they do with them.
+
+[**↑ 20**](#p20) “What have they done with my family?” shouted Jurgis, frantically.
+
+---
+
+<a name="l21"></a>*The woman's inner voice:* They. They told me. Doubts about what they told me.
+
+[**↑ 21**](#p21) A light had begun to break upon the woman; perhaps she had had doubts of what “they” had told her. “I don’t know where your family is,” she said. “I bought the house only three days ago, and there was nobody here, and they told me it was all new. Do you really mean you had ever rented it?”
+
+*Jurgis's inner voice decoding the question:* Rented it. She thinks a man like me could do no more than rent.
+
+---
+
+<a name="l22"></a>*Jurgis's inner voice:* Bought it. Paid for it. Own it.
+
+[**↑ 22**](#p22) “Rented it!” panted Jurgis. “I bought it! I paid for it! I own it! And they—my God, can’t you tell me where my people went?”
+
+*The woman's inner voice afterward:* He paid for it. Then whose house did I buy three days ago?
+
+---
+
+<a name="l23"></a>*Jurgis's inner voice:* Dream people. As if they never existed. Grandmother Majauszkiene will know.
+
+[**↑ 23**](#p23) She made him understand at last that she knew nothing. Jurgis’ brain was so confused that he could not grasp the situation. It was as if his family had been wiped out of existence; as if they were proving to be dream people, who never had existed at all. He was quite lost—but then suddenly he thought of Grandmother Majauszkiene, who lived in the next block. She would know! He turned and started at a run.
+
+---
+
+<a name="l24"></a>*Grandmother Majauszkiene's inner voice:* Jurgis. Tell him gently. Turned out into the snow.
+
+[**↑ 24**](#p24) Grandmother Majauszkiene came to the door herself. She cried out when she saw Jurgis, wild-eyed and shaking. Yes, yes, she could tell him. The family had moved; they had not been able to pay the rent and they had been turned out into the snow, and the house had been repainted and sold again the next week. No, she had not heard how they were, but she could tell him that they had gone back to Aniele Jukniene, with whom they had stayed when they first came to the yards. Wouldn’t Jurgis come in and rest? It was certainly too bad—if only he had not got into jail—
+
+*Jurgis's inner voice decoding the words:* Turned out into the snow. Repainted and sold again the next week. One week.
+
+---
+
+<a name="l25"></a>*Jurgis's inner voice:* Sit. My legs. Sobs with no tears.
+
+[**↑ 25**](#p25) And so Jurgis turned and staggered away. He did not go very far round the corner he gave out completely, and sat down on the steps of a saloon, and hid his face in his hands, and shook all over with dry, racking sobs.
+
+---
+
+<a name="l26"></a>*Jurgis's inner evil genius:* Strangers in your house with your curtains on your windows. Rage.
+
+[**↑ 26**](#p26) Their home! Their home! They had lost it! Grief, despair, rage, overwhelmed him—what was any imagination of the thing to this heartbreaking, crushing reality of it—to the sight of strange people living in his house, hanging their curtains to his windows, staring at him with hostile eyes! It was monstrous, it was unthinkable—they could not do it—it could not be true! Only think what he had suffered for that house—what miseries they had all suffered for it—the price they had paid for it!
+
+*Jurgis's inner voice afterward:* Hostile eyes on me from my own doorway. The house is warm for the people who paid this week.
+
+---
+
+<a name="l27"></a>*Jurgis's inner voice:* The whole long agony. Three hundred dollars. Twelve a month. The interest. Dede Antanas dead from the work that paid for it.
+
+[**↑ 27**](#p27) The whole long agony came back to him. Their sacrifices in the beginning, their three hundred dollars that they had scraped together, all they owned in the world, all that stood between them and starvation! And then their toil, month by month, to get together the twelve dollars, and the interest as well, and now and then the taxes, and the other charges, and the repairs, and what not! Why, they had put their very souls into their payments on that house, they had paid for it with their sweat and tears—yes, more, with their very lifeblood. Dede Antanas had died of the struggle to earn that money—he would have been alive and strong today if he had not had to work in Durham’s dark cellars to earn his share. And Ona, too, had given her health and strength to pay for it—she was wrecked and ruined because of it; and so was he, who had been a big, strong man three years ago, and now sat here shivering, broken, cowed, weeping like a hysterical child. Ah! they had cast their all into the fight; and they had lost, they had lost! All that they had paid was gone—every cent of it. And their house was gone—they were back where they had started from, flung out into the cold to starve and freeze!
+
+---
+
+<a name="l28"></a>*Jurgis's inner evil genius:* That smooth-tongued slippery agent. Find him. Hurt him.
+
+*Jurgis answers in thought:* Raise a hand and back I go into the wild-beast pen. The law is on their side. The smile at the desk and the cell behind it belong to the same machine.
+
+[**↑ 28**](#p28) Jurgis could see all the truth now—could see himself, through the whole long course of events, the victim of ravenous vultures that had torn into his vitals and devoured him; of fiends that had racked and tortured him, mocking him, meantime, jeering in his face. Ah, God, the horror of it, the monstrous, hideous, demoniacal wickedness of it! He and his family, helpless women and children, struggling to live, ignorant and defenseless and forlorn as they were—and the enemies that had been lurking for them, crouching upon their trail and thirsting for their blood! That first lying circular, that smooth-tongued slippery agent! That trap of the extra payments, the interest, and all the other charges that they had not the means to pay, and would never have attempted to pay! And then all the tricks of the packers, their masters, the tyrants who ruled them—the shutdowns and the scarcity of work, the irregular hours and the cruel speeding-up, the lowering of wages, the raising of prices! The mercilessness of nature about them, of heat and cold, rain and snow; the mercilessness of the city, of the country in which they lived, of its laws and customs that they did not understand! All of these things had worked together for the company that had marked them for its prey and was waiting for its chance. And now, with this last hideous injustice, its time had come, and it had turned them out bag and baggage, and taken their house and sold it again! And they could do nothing, they were tied hand and foot—the law was against them, the whole machinery of society was at their oppressors’ command! If Jurgis so much as raised a hand against them, back he would go into that wild-beast pen from which he had just escaped!
+
+*Jurgis's inner voice decoding the trap:* The lying circular and the smooth agent and the extra payments and the shutdowns and the speeding-up and the raised prices. Each piece smiled until the money ran out. Then each piece turned out to have a lock on it.
+
+---
+
+<a name="l29"></a>*Jurgis's inner voice:* Get up. The family. Worse things may be waiting.
+
+[**↑ 29**](#p29) To get up and go away was to give up, to acknowledge defeat, to leave the strange family in possession; and Jurgis might have sat shivering in the rain for hours before he could do that, had it not been for the thought of his family. It might be that he had worse things yet to learn—and so he got to his feet and started away, walking on, wearily, half-dazed.
+
+*Jurgis's inner voice afterward:* Walking on. Half dazed. Two miles to Aniele's.
+
+---
+
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**All smiles until the money runs out under a bright light:**
+
+In the agent's office the company wore a patient smile. On the day the payments stopped the company sent nobody to ask what happened and offered nobody a month of grace. The family was turned out into the snow and the house was repainted and sold again the next week to a family told that nobody had ever lived there. The repairs the Rudkus family begged for during six months of rain appeared the moment a new payer arrived. And the threat of force stands behind every step. Jurgis knows that if he raises a hand against the people who took his home he goes back to the cell he just left. The smile and the cell belong to the same arrangement. The smile greets a person while money flows and the cell waits for the person who protests when it stops.
+
+**The evil genius's what-ifs answered:**
+
+*The company owner's inner evil genius:* What if letting one family miss payments means every family stops paying?
+
+*The company owner answers:* One family's breadwinner went to jail. A grace period for families whose income stopped through illness or jail or a layoff keeps the family housed and keeps the payments resuming later. Most families pay as soon as they can because the house is their home.
+
+*The company owner's inner evil genius:* What if the contract says renters until the last payment and the law agrees?
+
+*The company owner answers:* The family paid for years in good faith. Keeping every dollar and the house too takes twice from the same people. A fair contract returns what was paid or lets the family keep the share they paid for.
+
+**The bad actor keeps chiming in:**
+
+*A bad actor who ranks money above people:* You can't force a company to let people live in houses for free.
+
+*The answer:* Nobody needs to take the company's own buildings or the owner's dinner. A public fund that covers a family's payments during a crisis keeps the company paid and the family indoors. The company receives its money and the family keeps its roof.
+
+*The bad actor:* So you want everyone to keep their house even when they can't pay? That's not sustainable.
+
+*The answer:* A family turned out into the snow in Chicago in winter loses its health and sometimes its members. Ona and the baby died within weeks of this scene. Keeping the family indoors for a month would have cost a fraction of the funeral and the shattered household that followed.
+
+*The bad actor:* Jurgis assaulted a man. Actions have consequences.
+
+*The answer:* Jurgis struck a man who abused his wife and served thirty days for it. Taking the house from his wife and the baby and the old women and the young ones adds a punishment the court never sentenced and lands it on people who did nothing.
+
+**A gentler route rehearsed:**
+
+The first payment is missed. A clerk at the company reaches for the eviction form.
+
+*The clerk's inner evil genius:* The contract says.
+
+*The clerk answers in thought:* Ask why first.
+
+The clerk walks to the house and knocks. Elzbieta explains that Jurgis is in jail for thirty days.
+
+"The company can hold the payments for two months. Pay a little when you can. I'll mark the account so nobody knocks."
+
+*Elzbieta's inner voice decoding the line:* Nobody knocks. The first knock on this door that did not bring a bill.
+
+**A crossover with Sara Crewe from A Little Princess:**
+
+Sara Crewe who was moved to a freezing attic the day her father's money stopped meets Jurgis at a soup kitchen in Chicago.
+
+*Sara's inner evil genius:* He is a rough laboring man. Keep to your table.
+
+*Sara answers in thought:* He has the face of someone who lost a home in an afternoon. Ask.
+
+Jurgis says "I walked home from jail and my house was painted yellow and a stranger's boy lived in it."
+
+Sara says "I went to my birthday party a pupil and went to bed in an attic. Everybody smiled at me until the money stopped."
+
+*Jurgis's inner voice decoding the line:* Until the money stopped. Her house too. The same smile turned off in a different city.
+
+**A text exchange:**
+
+A woman texts her brother from a storage unit.
+
+Her: Landlord was friendly every single day. Waved every morning. Missed one month after I got laid off and got home to a lockout notice and my stuff on the curb.
+
+Brother: Did he talk to you first?
+
+*Her inner evil genius:* You missed rent. It's your fault.
+
+*Her answer in thought:* Some states require a court order before a landlord can lock a tenant out. Check.
+
+Her: Called the tenant rights hotline. They said a lockout without a court order may be illegal here. Going to the courthouse self-help desk Monday.
+
+*The brother's inner voice decoding the line:* May be illegal here. She found the rule the friendly wave was hiding.
+
+**What all smiles until the money runs out cost:**
+
+The family crowded into a garret at Aniele's. Ona went into labor too early that night and the midwife haggled over the price and Ona and the baby died. The house that took four people's labor for years went to strangers for the price of a coat of paint.
+
+**Closing image:**
+
+A big man in a thin coat clinging to the railing of a yellow house while a rosy-cheeked boy packs a snowball on the steps his family paid for.
 
 
 ---
@@ -138136,6 +139453,218 @@ Dede Antanas will pay a third of his wages and work in a damp pickle room where 
 **Closing image:**
 
 An old man in a dim corridor of a packing plant nodding yes to a stranger with his hand out while a ladder of frightened men stretches up into the dark above him.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-the-man-at-the-window-was-savage.md
+
+# The man at the window was savage
+
+**Emotional energy:** Rain-soaked and bankbook-clutching because a young woman who trusted a big imposing bank with every dollar she saved stands in a line of three thousand frightened workers guarded by half a hundred policemen for a day and a night and when she finally reaches the window the man behind it is savage and tells her the bank will never take her money again.
+
+This mega deep dive reads a scene from chapter nine of Upton Sinclair's novel The Jungle (1906) and belongs to the sixtieth batch of mega deep dives which follows all smiles until the money runs out. All smiles until the money runs out means the places that greet a person warmly while money flows in and turn to threats and coercion and shunning and officers' hands on a person's body the moment that person cannot pay. Marija Berczynskas is a cousin in the Rudkus household. She works long days in a canning factory and saved her wages in a bank on Ashland Avenue that looked big and safe. One morning a crowd fills the street in front of the bank because rumor says the bank might fail.
+
+This scene shows the switch from the other direction. The bank welcomed Marija while she was putting money in. The moment she and thousands like her wanted their own money out the doors filled with police and the teller turned savage and banned her from ever depositing again.
+
+- [The passage](#the-passage)
+- [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+- [After the scene](#after-the-scene)
+
+## The passage:
+
+The passage runs from line 4301 to line 4362 of [the-jungle.txt](../source-texts/the-jungle.txt#L4301-L4362) in the library's copy of the book. Each paragraph carries a number. Tap a number to jump down to the moment that unpacks that paragraph.
+
+> <a name="p1"></a>**[1](#l1)** However, one morning Marija took her usual detour, and, to her horror
+> and dismay, saw a crowd of people in front of the bank, filling the
+> avenue solid for half a block. All the blood went out of her face for
+> terror. She broke into a run, shouting to the people to ask what was
+> the matter, but not stopping to hear what they answered, till she had
+> come to where the throng was so dense that she could no longer advance.
+> There was a “run on the bank,” they told her then, but she did not know
+> what that was, and turned from one person to another, trying in an
+> agony of fear to make out what they meant. Had something gone wrong
+> with the bank? Nobody was sure, but they thought so. Couldn’t she get
+> her money? There was no telling; the people were afraid not, and they
+> were all trying to get it. It was too early yet to tell anything—the
+> bank would not open for nearly three hours. So in a frenzy of despair
+> Marija began to claw her way toward the doors of this building, through
+> a throng of men, women, and children, all as excited as herself. It was
+> a scene of wild confusion, women shrieking and wringing their hands and
+> fainting, and men fighting and trampling down everything in their way.
+> In the midst of the mêlée Marija recollected that she did not have her
+> bankbook, and could not get her money anyway, so she fought her way out
+> and started on a run for home. This was fortunate for her, for a few
+> minutes later the police reserves arrived.
+>
+> <a name="p2"></a>**[2](#l2)** In half an hour Marija was back, Teta Elzbieta with her, both of them
+> breathless with running and sick with fear. The crowd was now formed in
+> a line, extending for several blocks, with half a hundred policemen
+> keeping guard, and so there was nothing for them to do but to take
+> their places at the end of it. At nine o’clock the bank opened and
+> began to pay the waiting throng; but then, what good did that do
+> Marija, who saw three thousand people before her—enough to take out the
+> last penny of a dozen banks?
+>
+> <a name="p3"></a>**[3](#l3)** To make matters worse a drizzling rain came up, and soaked them to the
+> skin; yet all the morning they stood there, creeping slowly toward the
+> goal—all the afternoon they stood there, heartsick, seeing that the
+> hour of closing was coming, and that they were going to be left out.
+> Marija made up her mind that, come what might, she would stay there and
+> keep her place; but as nearly all did the same, all through the long,
+> cold night, she got very little closer to the bank for that. Toward
+> evening Jurgis came; he had heard the story from the children, and he
+> brought some food and dry wraps, which made it a little easier.
+>
+> <a name="p4"></a>**[4](#l4)** The next morning, before daybreak, came a bigger crowd than ever, and
+> more policemen from downtown. Marija held on like grim death, and
+> toward afternoon she got into the bank and got her money—all in big
+> silver dollars, a handkerchief full. When she had once got her hands on
+> them her fear vanished, and she wanted to put them back again; but the
+> man at the window was savage, and said that the bank would receive no
+> more deposits from those who had taken part in the run. So Marija was
+> forced to take her dollars home with her, watching to right and left,
+> expecting every instant that some one would try to rob her; and when
+> she got home she was not much better off. Until she could find another
+> bank there was nothing to do but sew them up in her clothes, and so
+> Marija went about for a week or more, loaded down with bullion, and
+> afraid to cross the street in front of the house, because Jurgis told
+> her she would sink out of sight in the mud. Weighted this way she made
+> her way to the yards, again in fear, this time to see if she had lost
+> her place; but fortunately about ten per cent of the working people of
+> Packingtown had been depositors in that bank, and it was not convenient
+> to discharge that many at once. The cause of the panic had been the
+> attempt of a policeman to arrest a drunken man in a saloon next door,
+> which had drawn a crowd at the hour the people were on their way to
+> work, and so started the “run.”
+
+## The scene paragraph by paragraph:
+
+Every moment below carries one paragraph of the book in full after a small arrow and the paragraph's number. Tap the arrow number to jump up and read that paragraph among its neighbors. The inner voices above and below each paragraph are invented by me and are not in the book. A thin line separates each moment.
+
+<a name="l1"></a>*Marija's inner voice:* The bank. Check that it is there. Every morning. My savings are in there.
+
+*Marija's inner evil genius seeing the crowd:* Something happened to your money. Claw your way to the door.
+
+[**↑ 1**](#p1) However, one morning Marija took her usual detour, and, to her horror and dismay, saw a crowd of people in front of the bank, filling the avenue solid for half a block. All the blood went out of her face for terror. She broke into a run, shouting to the people to ask what was the matter, but not stopping to hear what they answered, till she had come to where the throng was so dense that she could no longer advance. There was a “run on the bank,” they told her then, but she did not know what that was, and turned from one person to another, trying in an agony of fear to make out what they meant. Had something gone wrong with the bank? Nobody was sure, but they thought so. Couldn’t she get her money? There was no telling; the people were afraid not, and they were all trying to get it. It was too early yet to tell anything—the bank would not open for nearly three hours. So in a frenzy of despair Marija began to claw her way toward the doors of this building, through a throng of men, women, and children, all as excited as herself. It was a scene of wild confusion, women shrieking and wringing their hands and fainting, and men fighting and trampling down everything in their way. In the midst of the mêlée Marija recollected that she did not have her bankbook, and could not get her money anyway, so she fought her way out and started on a run for home. This was fortunate for her, for a few minutes later the police reserves arrived.
+
+*Marija's inner voice afterward:* Women fainting and men trampling. Then the police reserves. I ran home for my bankbook a few minutes before the police reserves arrived.
+
+---
+
+<a name="l2"></a>*Marija's inner voice:* Back with Elzbieta. A line for blocks. Policemen guarding it. Guarding the bank from the people whose money is inside it.
+
+[**↑ 2**](#p2) In half an hour Marija was back, Teta Elzbieta with her, both of them breathless with running and sick with fear. The crowd was now formed in a line, extending for several blocks, with half a hundred policemen keeping guard, and so there was nothing for them to do but to take their places at the end of it. At nine o’clock the bank opened and began to pay the waiting throng; but then, what good did that do Marija, who saw three thousand people before her—enough to take out the last penny of a dozen banks?
+
+*Marija's inner voice decoding the line:* Half a hundred policemen. Three thousand people ahead of me. The bank had polite clerks when I brought my money in. The bank has police now that I want my money out.
+
+---
+
+<a name="l3"></a>*Marija's inner evil genius:* Go home. Out of the rain. You'll never reach the window.
+
+*Marija answers in thought:* If I leave my place I lose everything. Stay all night. Jurgis will bring food.
+
+[**↑ 3**](#p3) To make matters worse a drizzling rain came up, and soaked them to the skin; yet all the morning they stood there, creeping slowly toward the goal—all the afternoon they stood there, heartsick, seeing that the hour of closing was coming, and that they were going to be left out. Marija made up her mind that, come what might, she would stay there and keep her place; but as nearly all did the same, all through the long, cold night, she got very little closer to the bank for that. Toward evening Jurgis came; he had heard the story from the children, and he brought some food and dry wraps, which made it a little easier.
+
+*Elzbieta's inner voice:* Dry wraps and bread. Jurgis arrived. A night on the sidewalk in a line to reach the family's own savings.
+
+---
+
+<a name="l4"></a>*The teller's inner evil genius:* These people ran on the bank. Punish them. No more deposits from any of them.
+
+*The teller answers in thought:* Savage. Let her feel it.
+
+[**↑ 4**](#p4) The next morning, before daybreak, came a bigger crowd than ever, and more policemen from downtown. Marija held on like grim death, and toward afternoon she got into the bank and got her money—all in big silver dollars, a handkerchief full. When she had once got her hands on them her fear vanished, and she wanted to put them back again; but the man at the window was savage, and said that the bank would receive no more deposits from those who had taken part in the run. So Marija was forced to take her dollars home with her, watching to right and left, expecting every instant that some one would try to rob her; and when she got home she was not much better off. Until she could find another bank there was nothing to do but sew them up in her clothes, and so Marija went about for a week or more, loaded down with bullion, and afraid to cross the street in front of the house, because Jurgis told her she would sink out of sight in the mud. Weighted this way she made her way to the yards, again in fear, this time to see if she had lost her place; but fortunately about ten per cent of the working people of Packingtown had been depositors in that bank, and it was not convenient to discharge that many at once. The cause of the panic had been the attempt of a policeman to arrest a drunken man in a saloon next door, which had drawn a crowd at the hour the people were on their way to work, and so started the “run.”
+
+*Marija's inner voice decoding the teller:* Savage. A handkerchief full of silver dollars and a ban. The window that smiled at me every payday snarled when I asked for what was mine.
+
+*Marija's inner voice afterward:* The whole panic began because a policeman tried to arrest a drunk man in a saloon next door. A police arrest started the run and a police line held it.
+
+---
+
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**All smiles until the money runs out under a bright light:**
+
+A bank smiles at a depositor because the deposit is money flowing in. Marija never had trouble at the window when she brought her wages. The moment she and thousands of poor workers wanted their own savings back the street filled with police reserves and the line was guarded by half a hundred officers and the man at the window turned savage. He punished her for wanting her own money by banning her from depositing again. The scene shows that the smile at a counter belongs to the direction the money moves. Money flowing in earns warmth. Money flowing out earns guards and a scowl. Sinclair adds that the whole panic started when a policeman tried to arrest a drunken man next door. Force started the fear and force managed the crowd the fear produced.
+
+**The evil genius's what-ifs answered:**
+
+*The bank owner's inner evil genius:* What if paying everyone at once would sink the bank?
+
+*The bank owner answers:* Then the bankers who chose to lend out the workers' savings are the people who created that risk. A shared public insurance fund that guarantees small deposits lets every worker know their savings are safe so nobody needs to stand in the rain all night and no police line is needed.
+
+*The bank owner's inner evil genius:* What if the police are there to keep order and stop a riot?
+
+*The bank owner answers:* People who fear losing every dollar they own will push. A clear public promise that their savings are safe calms the crowd faster than clubs. The police line guards the bank's doors and not the workers' money.
+
+*The teller's inner evil genius:* What if banning the panickers teaches people not to run?
+
+*The teller answers:* Banning a frightened woman teaches her that the bank was never her friend. Her fear was reasonable because she had no guarantee. A guarantee would have kept her money in the bank.
+
+**The bad actor keeps chiming in:**
+
+*A bad actor who ranks money above people:* You can't force banks to guarantee everyone's money. Banking is risky.
+
+*The answer:* Many countries now insure small deposits through a public fund that the banks themselves pay into. The bank pays a small fee and the worker sleeps at home instead of on the sidewalk. Nobody's savings disappear and nobody gets clubbed at a bank door.
+
+*The bad actor:* So you want everyone's money guaranteed no matter what? That's not sustainable.
+
+*The answer:* Bank runs that wipe out workers' savings push families into hunger and eviction and the costs spread through the whole town. A guarantee on small savings costs far less than the ruin a panic causes.
+
+*The bad actor:* She panicked. She deserves the ban.
+
+*The answer:* She had saved every dollar she owned and heard rumors that it might vanish. Fear for food and shelter is the right reaction to losing savings. Punishing the fear teaches poor people to keep their money sewn in their clothes where it can be stolen.
+
+**A gentler route rehearsed:**
+
+Marija reaches the window with her bankbook.
+
+*The teller's inner evil genius:* No more deposits from runners.
+
+*The teller answers in thought:* She waited all night in the rain. The run was not her doing.
+
+"Here is your money. I'm sorry you had to wait all night. If you ever want to bring it back you're welcome here and I'll tell you plainly how safe it is."
+
+*Marija's inner voice decoding the line:* Welcome here. He said it while handing me my money and not while taking it.
+
+**A crossover with Jurgis Rudkus on the yellow house steps:**
+
+Jurgis on the day he finds his house sold meets Marija in his memory of this bank line.
+
+*Jurgis's inner evil genius:* The bank was nothing compared to the house.
+
+*Jurgis answers in thought:* The bank and the house are one lesson. They smile when money goes in. They lock the door when money stops.
+
+Jurgis says "Marija the bank turned savage when you wanted your own money. The house company turned the family into the snow when the money stopped."
+
+*Marija's inner voice decoding the line:* When the money stopped. In both places the police stood behind the window.
+
+**A text exchange:**
+
+A man texts his friend about his credit union.
+
+Him: Got a fraud alert on my card and the bank froze my checking account. Rent is due tomorrow. Customer service bot keeps saying "your request is being reviewed."
+
+Friend: Ugh. Can you go to a branch?
+
+*His inner evil genius:* Wait. The bot will fix it.
+
+*He answers in thought:* Waiting means a late fee and a landlord notice. Find a person.
+
+Him: Going to the branch at 9 with my ID. Also emailing my landlord now to say rent is on its way and why so he hears it from me first.
+
+*The friend's inner voice decoding the line:* So he hears it from me first. He's getting ahead of the lock that might follow.
+
+**What all smiles until the money runs out cost:**
+
+Marija walked around Packingtown for weeks with silver dollars sewn into her clothes and terrified of robbery. The family lost faith in banks and later spent the savings on illness and injury and the extra charges on the house. The run taught a household of workers that a bank smiles on the way in and calls the police on the way out.
+
+**Closing image:**
+
+A young woman in a wet shawl walking home through the mud with her shoulders weighed down by a handkerchief full of silver dollars while half a hundred policemen stand along the bank's brick wall behind her.
 
 
 ---
