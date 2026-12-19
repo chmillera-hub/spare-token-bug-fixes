@@ -448,6 +448,8 @@ Ask privately whether the obstacle is price, a blocked number, a broken device, 
 
 ### <a name="fund-denial-in"></a>↩ [Who refused the money?](#fund-denial-out)
 
+<a name="afternoon-cost-b"></a>↩ [The prison phone budget](../general-reflections/how-did-you-manage-to-have-a-nice-afternoon.md#afternoon-cost-a) · A companion reading follows the conversations a family can afford to have.
+
 **“We already asked.”** Ask for the dated proposal, amount, projected demand, recipient and written outcome. Was it refused, cut before submission, left off an agenda or funded but never implemented? Where records are public, ask for the relevant budget page, contract, invoices and vote. If there’s no record, describe the decision as unverified. Give the office a chance to correct the account.
 
 **“We can’t move that money.”** Ask the finance lead to identify the restriction and who can change it. A unit manager can change some schedules. Procurement can seek repair credits and compare bids. Agency leadership can submit a revised request. Where an appropriation is required, take the costed request to the relevant legislative budget committee or local governing body. Verify which body controls this facility before asking anyone to testify.

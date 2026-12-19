@@ -128,6 +128,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="afternoon-astra-a"></a>[How Did You Manage to Have a Nice Afternoon?](general-reflections/how-did-you-manage-to-have-a-nice-afternoon.md#afternoon-astra-b) · Mega Deep Dive
+
 <a name="trace-2a"></a>[The Prototype Has a Complaint](general-reflections/the-prototype-has-a-complaint.md#trace-2b)
 
 [Everybody Needs Tuesday at Two](general-reflections/everybody-needs-tuesday-at-two.md) asks what happens when the store, the benefits office and the landlord all need the same hour of a person’s life.

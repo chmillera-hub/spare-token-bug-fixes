@@ -128,6 +128,8 @@ She might be glad somebody finally did. She might also have a question for every
 
 **“Did any of you find out where I slept?”**
 
+Continue with the Mega Deep Dive · <a name="afternoon-companion-a"></a>[The vote and the eleven families](how-did-you-manage-to-have-a-nice-afternoon.md#afternoon-companion-b)
+
 ---
 
 <a name="fund-index-in"></a>↩ [The Money Ran Out. When Did the Conversation End?](README.md#fund-index-out)
