@@ -6075,3 +6075,68 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > A colour that I fear you will die in, Sir John.
 
+
+## The Yellow Wallpaper by Charlotte Perkins Gilman · Better in body perhaps:
+
+### The nursery at the top of a rented colonial mansion:
+
+> I told him that I really was not gaining here, and that I wished he would take me away.
+
+> you really are better, dear, whether you can see it or not. I am a doctor, dear, and I know.
+
+> “Better in body perhaps”—I began, and stopped short
+
+> So of course I said no more on that score
+
+## Emma by Jane Austen · The post-office is a wonderful establishment:
+
+### Volume II Chapter XVI · The dining party at Hartfield:
+
+> I must not hope to be ever situated as you are, in the midst of every dearest connexion
+
+> till I have outlived all my affections, a post-office, I think, must always have power to draw me out
+
+> a blush, a quivering lip, a tear in the eye, shewed that it was felt beyond a laugh
+
+> “The post-office is a wonderful establishment!”
+
+## Washington Square by Henry James · Nothing whatever:
+
+### Chapter XXX · The Sloper house on Washington Square:
+
+> she was sustained at table by the immensity of her desire that her father should not perceive that anything had happened
+
+> “Nothing whatever.”
+
+> “Nothing, aunt, but kindly leave me alone,”
+
+> Dear Morris, you are killing me!
+
+> “If I have, I shall keep it!”
+
+## The Portrait of a Lady by Henry James · I must be where they can see me:
+
+### Chapter XLVIII · An evening reception at the Palazzo Roccanera:
+
+> I must be where they can see me.
+
+> what have you really made of your life?
+
+> “You’ve behaved so well; don’t spoil it,”
+
+> “Don’t give your life to it; but give a thought to it every now and then.”
+
+## Daniel Deronda by George Eliot · Quite happy mamma:
+
+### Chapter XXXV · The drawing room and dressing room at Diplow:
+
+> “Am I altogether as you like?”
+
+> “Put on the diamonds,”
+
+> I will not say to the world, ‘Pity me.’
+
+> “Oh, yes, mamma, quite happy,”
+
+> carry her troubles with spirit, and let none suspect them
+

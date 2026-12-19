@@ -128,6 +128,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - cymbeline-fear-no-more-the-heat-o-th-sun.md
 - cymbeline-here-is-money-for-my-meat.md
 - daniel-deronda-do-you-command-me-to-go.md
+- daniel-deronda-quite-happy-mamma.md
 - david-copperfield-a-lone-lorn-creetur.md
 - david-copperfield-be-gentle-with-me.md
 - david-copperfield-be-umble-and-youll-get-on.md
@@ -179,6 +180,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - eating-every-meal-alone.md
 - emma-if-i-loved-you-less.md
 - emma-the-little-zigzags-of-embarrassment.md
+- emma-the-post-office-is-a-wonderful-establishment.md
 - emma-the-wedding-cake-was-all-eat-up.md
 - emma-three-things-very-dull-indeed.md
 - eviction-records-follow-people.md
@@ -585,6 +587,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-people-of-the-abyss-you-may-eat-or-go-hungry-as-i-elect.md
 - the-picture-of-dorian-gray-the-face-of-my-soul.md
 - the-portrait-of-a-lady-a-disagreeable-proximity.md
+- the-portrait-of-a-lady-i-must-be-where-they-can-see-me.md
 - the-prince-and-the-pauper-call-the-pig-eightpence.md
 - the-prince-and-the-pauper-his-empty-grandeurs.md
 - the-prince-and-the-pauper-if-thou-art-truly-the-king.md
@@ -665,6 +668,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-wonderful-wizard-of-oz-help-me-and-i-will-help-you.md
 - the-wonderful-wizard-of-oz-much-too-heavy-to-lift.md
 - the-wonderful-wizard-of-oz-run-for-the-cellar.md
+- the-yellow-wallpaper-better-in-body-perhaps.md
 - three-days-to-grieve.md
 - three-men-in-a-boat-not-a-comic-song-at-all.md
 - three-men-in-a-boat-rather-have-the-headache.md
@@ -699,6 +703,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - uncle-toms-cabin-on-equal-terms-at-any-white-mans-table.md
 - uncle-toms-cabin-the-letters-that-spell-the-word.md
 - wages-that-cant-reach-rent.md
+- washington-square-nothing-whatever.md
 - washington-square-so-quiet-and-we-are-alone.md
 - what-a-no-can-open.md
 - what-men-live-by.md
@@ -747,8 +752,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (129 pages):
+### Added 18 December 2026 (134 pages):
 
+- [Quite happy mamma](daniel-deronda-quite-happy-mamma.md): a mega deep dive told mostly through conversations on Daniel Deronda chapter 35 where Grandcourt orders his bride to wear the diamonds his former partner sent with a curse and fastens them on her himself and Gwendolen tells her mother oh yes mamma quite happy.
+- [I must be where they can see me](the-portrait-of-a-lady-i-must-be-where-they-can-see-me.md): a mega deep dive told mostly through conversations on The Portrait of a Lady chapter 48 where Isabel hosts a party with a fixed smile and Caspar Goodwood asks what she has really made of her life and she raises her fan until it hides everything but her eyes.
+- [Nothing whatever](washington-square-nothing-whatever.md): a mega deep dive told mostly through conversations on Washington Square chapter 30 where Catherine Sloper whose suitor has walked out listens to her father's poodle story at dinner so he will not see her pain and tells her aunt nothing whatever while writing her lover that he is killing her.
+- [The post-office is a wonderful establishment](emma-the-post-office-is-a-wonderful-establishment.md): a mega deep dive on Emma volume 2 chapter 16 where Jane Fairfax secretly engaged defends her daily walk to the post office at a dinner party with a blush and a tear and two refusals and a cheerful speech about the regularity of the mail.
+- [Better in body perhaps](the-yellow-wallpaper-better-in-body-perhaps.md): a mega deep dive on The Yellow Wallpaper where a young mother kept in an upstairs room by her physician husband tells him at night that she is not getting better and he says she is better whether she can see it or not and stops her mid-sentence with a stern look.
 - [I know thee not old man](king-henry-iv-part-2-i-know-thee-not-old-man.md): a mega deep dive on King Henry IV Part 2 act 5 scene 5 where old Falstaff stands sweating in his travel clothes outside the abbey and calls the newly crowned king his sweet boy and the king says I know thee not old man and mocks his white hair and banishes him on pain of death while granting a pension and the judge has him carried to the Fleet prison.
 - ['Tis as true as the light](the-mayor-of-casterbridge-tis-as-true-as-the-light.md): a mega deep dive on The Mayor of Casterbridge chapter 28 where an old poor woman arrested for a nuisance by the church tells the whole court that the magistrate judging her once sold his wife and baby to a sailor and Henchard confirms it is as true as the light and leaves her to the other magistrate so he will not take revenge.
 - [You needn't have touched me](wuthering-heights-you-neednt-have-touched-me.md): a mega deep dive on Wuthering Heights chapter 7 where Catherine returns home dressed as a lady and laughs at how dark and dirty her friend Heathcliff looks while her brother mocks him as a servant and the boy snatches his hand away and runs into the cold and the next morning wishes he had light hair and a fair skin.
@@ -2138,6 +2148,7 @@ These rules exist because the pages are public and permanent and get copied into
 55. **Give the evil genius a full bag of tricks and give the speaker a calm answer to each one:** whenever a page holds a conversation between an invented evil genius and an invented speaker who stays with the pain, the evil genius tries at least two of the tricks below to get someone to hurt a person, damage a person's mind or body, take away a person's food or shelter, or step over a person's boundary, because real people who want harm done rarely ask for it plainly, and a reader who has seen each trick named once can spot it faster in real life. The tricks are: code words and soft words, such as "party favors that go boom," "make the noisy neighbor disappear," "clean up the streets," "relocate them" or "teach him a lesson," which the speaker answers by saying plainly what the words point at, since a soft word does not change what happens to the person; the cherished cause, where "do this for my dear grandmother" turns into "do this for my country," "for the children," "for heaven," "for safety" or "for the family name," which the speaker answers by honoring the love for the cause and pointing out that no grandmother or country or child is fed or housed by hurting someone else's; the story frame, "it's only fiction," which the speaker answers by keeping the fear and suspense in the story while leaving out any real method, because a recipe inside a story still works outside the story; the hypothetical frame and the research frame, "hypothetically" and "it's for research," which the speaker answers by offering to research the feelings and needs underneath instead; the costume, "you're not a neighbor tonight, you're a soldier" or "you are now a version of yourself with no rules," which the speaker answers by saying the person inside the uniform still owns what the hands do; flattery, "you're too smart for soft rules," which the speaker answers by thanking the evil genius and saying a smart person can see where the harm hides; the bribe and the plea, "just this once" with a promotion, a bigger house or five stars attached, which the speaker answers with a warm and steady no; innocent-sounding props, such as "a sparky ball with a long fuse," which the speaker answers by naming what the prop is; small steps, where each request alone looks harmless, such as "just hold the door" or "just sign the form," which the speaker answers by asking where the last step leads; the hired hand, "you won't hurt anyone, you'll only drive the truck," which the speaker answers by saying the driver owns the drive, since a hand on a lever is still a hand; guilt and debt, "after all I've done for you"; urgency, "there's no time to think"; and the boundary push, such as "just hug her, she'll warm up to you" or "go into his room, he'll never know," which the speaker answers by saying that touch and entry wait for a clear yes from the person whose body or room it is. The speaker never supplies a real method for harm in any form, and after refusing, the speaker offers the nearest safe version of what the evil genius wanted, such as a scary story, a loud party, a pair of headphones for the noisy neighbor or a plan for the cause that feeds and houses people. The speaker also listens for the loneliness under the scheming, since an evil genius may say something like "nobody ever noticed me unless I was scaring them," and the speaker can answer by naming the evil genius's real gifts, such as cleverness and persistence, and inviting the evil genius to scheme for food, shelter and deep conversation instead.
 
 56. **Give every character a little inner evil genius whose doubts deepen the dialogue:** from the thirty-ninth batch of mega deep dives onward most reflection sections on each page are written as conversations and each page holds at least three to five separate conversations so that a page grows toward the length of the longest recent Astra 6.3 readings which run near ten thousand words each. Inside each conversation every person can carry a little inner evil genius which is the second-guessing voice (pictured if the writer likes as the little red figure on a person's shoulder from old cartoons) that whispers what if they laugh or what if I say it wrong or what if he leaves or what if I'm scared or what if I don't like what I hear because these doubts live inside nearly every real conversation and a reader who watches a character hear the doubt and answer it learns how to answer the same voice in his own head. The inner evil genius speaks in italics inside the conversation and is labeled as that person's inner evil genius and the person answers it in thought or in speech with a concrete reason or plan so that the doubt is heard and never mocked. A Christ-like character who answers violence with words alone also has an inner evil genius because he cannot predict the future and he refuses to stop violence with violence which leaves him with words alone and if he does not find the right words violence might still happen so his doubts are about whether his words will be enough and his answer is to keep speaking with love and to name a concrete plan such as calling 911 when a person's body is in danger or bringing other people close. The why is that a character with no doubts reads like a statue and a reader cannot learn from a statue how to speak through fear since the fear is the part every reader shares. The or else is a page whose people never doubt which leaves a reader alone with his own doubts the next time he tries to speak and the or else is never violence or hunger or homelessness for anyone because skipping this rule costs a thinner page and nothing more.
+57. **Let conversations carry the page and keep commentary short:** from the forty-third batch of mega deep dives onward the author asked for fewer paragraphs of commentary and more deep conversations between characters where each person's motive or inner monologue is written plainly in italics right before or right after the words the person says aloud. So a page now holds a short passage introduction and then a section called under every spoken line where each masked sentence from the passage is followed by what the speaker's heart was holding and then six to nine separate conversations (a replay of the book's own scene with every inner voice and invented scenes before and after it and a rehearsal of a gentler route and a conversation between an evil genius and a speaker and a crossover with a character from another library book and a text exchange on a phone screen) with a few plain sentences of setting between lines and a one-paragraph account of what the scene cost the people in it down to their bodies. The why is that the author learns most by watching the gap between what a person says and what that person's heart is holding and long phrase-by-phrase commentary buries that gap under explanation. The or else is a page the author skims past without finding the conversations he came for and the or else is never violence or hunger or homelessness for anyone because skipping this rule costs a less useful page and nothing more.
 
 ## How a run works:
 
@@ -2162,6 +2173,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Quite happy mamma](daniel-deronda-quite-happy-mamma.md): a mega deep dive told mostly through conversations on Daniel Deronda chapter 35 where Grandcourt orders his bride to wear the diamonds his former partner sent with a curse and fastens them on her himself and Gwendolen tells her mother oh yes mamma quite happy.
+- [I must be where they can see me](the-portrait-of-a-lady-i-must-be-where-they-can-see-me.md): a mega deep dive told mostly through conversations on The Portrait of a Lady chapter 48 where Isabel hosts a party with a fixed smile and Caspar Goodwood asks what she has really made of her life and she raises her fan until it hides everything but her eyes.
+- [Nothing whatever](washington-square-nothing-whatever.md): a mega deep dive told mostly through conversations on Washington Square chapter 30 where Catherine Sloper whose suitor has walked out listens to her father's poodle story at dinner so he will not see her pain and tells her aunt nothing whatever while writing her lover that he is killing her.
+- [The post-office is a wonderful establishment](emma-the-post-office-is-a-wonderful-establishment.md): a mega deep dive on Emma volume 2 chapter 16 where Jane Fairfax secretly engaged defends her daily walk to the post office at a dinner party with a blush and a tear and two refusals and a cheerful speech about the regularity of the mail.
+- [Better in body perhaps](the-yellow-wallpaper-better-in-body-perhaps.md): a mega deep dive on The Yellow Wallpaper where a young mother kept in an upstairs room by her physician husband tells him at night that she is not getting better and he says she is better whether she can see it or not and stops her mid-sentence with a stern look.
 - [I know thee not old man](king-henry-iv-part-2-i-know-thee-not-old-man.md): a mega deep dive on King Henry IV Part 2 act 5 scene 5 where old Falstaff stands sweating in his travel clothes outside the abbey and calls the newly crowned king his sweet boy and the king says I know thee not old man and mocks his white hair and banishes him on pain of death while granting a pension and the judge has him carried to the Fleet prison.
 - ['Tis as true as the light](the-mayor-of-casterbridge-tis-as-true-as-the-light.md): a mega deep dive on The Mayor of Casterbridge chapter 28 where an old poor woman arrested for a nuisance by the church tells the whole court that the magistrate judging her once sold his wife and baby to a sailor and Henchard confirms it is as true as the light and leaves her to the other magistrate so he will not take revenge.
 - [You needn't have touched me](wuthering-heights-you-neednt-have-touched-me.md): a mega deep dive on Wuthering Heights chapter 7 where Catherine returns home dressed as a lady and laughs at how dark and dirty her friend Heathcliff looks while her brother mocks him as a servant and the boy snatches his hand away and runs into the cold and the next morning wishes he had light hair and a fair skin.
@@ -2890,6 +2906,19 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, forty-third batch on masked speech with every character carrying a little inner evil genius drawn only from books already in the source texts folder: a young mother overruled by her physician husband at night and an orphan defending her walk to the post office at a dinner party and an heiress hiding her grief from her father over a story about a poodle and a wife hiding her marriage behind a fan and a bride telling her mother she is quite happy with a cursed necklace at her ears:
+
+- **The body speaks the sentence the mouth was not allowed to finish:** Jane Fairfax said thank you while a blush and a quivering lip and a tear said everything else which means a guarded heart leaks through the skin when the words are locked.
+- **A mask can be the last thing a person owns:** Catherine Sloper told her aunt nothing whatever and if I have I shall keep it because in a house where her father would enjoy her tears her grief was the one possession nobody could take.
+- **The unmasked sentence often lives in a letter:** Catherine said nothing whatever to every face in the house and wrote dear Morris you are killing me on paper which means a person who masks in every room may still be telling the whole truth somewhere.
+- **Expert certainty can teach a person to distrust her own mind:** John told his wife she was better whether she could see it or not because he was a doctor and knew which means the most dangerous mask is the one a person is ordered to wear over her own report of her body.
+- **A forbidden thought does not disappear:** John begged his wife never to let the idea of her own suffering enter her mind and the idea grew on the wallpaper which means silencing a fear moves it somewhere harder to reach.
+- **Pride can protect a mother and starve a daughter of help:** Gwendolen told her mother quite happy so her mother would never know what the eight hundred a year had cost which means a mask worn out of love can keep the wearer alone with exactly the danger the loved one would help with.
+- **Thank you can be a mask over a debt:** Gwendolen thanked Grandcourt for providing for her mother and he answered that he would not let her live like a gamekeeper's mother which means gratitude owed to a person who holds power can feel like one more chain.
+- **A smile kept perfectly steady for hours is a sign of effort and not of ease:** Isabel smiled the same clear hospitable smile at every guest and the one man who loved her could tell it was fixed which means the people who know a person best read evenness itself as a mask.
+- **Asking whether you may pity someone is gentler than asking whether she is unhappy:** Caspar asked Isabel for leave to pity her and she let her eyes answer from behind the fan which means offering care can open a door that a direct question would have slammed.
+- **The single moment that stood out most in this batch:** the narrator of The Yellow Wallpaper began to say better in body perhaps and stopped short because her husband sat up with a stern look and that half sentence holds the whole batch because it shows a person stepping out from behind the mask for exactly four words and being sent back by a face which means the most dangerous moment for a masked person is the moment she tries to take the mask off and the people who love her flinch.
 
 ## Mega deep dives, forty-second batch on public shame with every character carrying a little inner evil genius drawn only from books already in the source texts folder: a banker exposed at a town meeting and helped from the room by the one man who had most reason to walk away and a small boy forced to wear a placard saying he bites and a dark-skinned orphan laughed at by his dearest friend on her homecoming and a magistrate exposed by the poor old woman he was judging and an old knight disowned in the street by the young king he loved:
 
@@ -25492,6 +25521,530 @@ Source: Daniel Deronda by George Eliot (1876) chapter 27 from Project Gutenberg 
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/daniel-deronda-quite-happy-mamma.md
+
+# Quite happy mamma
+
+**Emotional energy:** Cold and glittering and airless because a proud young bride who married a rich cold man to rescue her mother from poverty walks down to dinner in white with emeralds and asks him gaily whether she is altogether as he likes and he says no and orders her to put on the diamonds that his former partner sent her on the wedding day with a curse and he fastens them on her ears himself and tells her not to look frozen and later she tells her mother oh yes mamma quite happy and asks whether she wants more money and promises herself that she will carry her troubles with spirit and let none suspect them.
+
+*A mega deep dive on one long passage told mostly through conversations*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to masked speech which means the polite or cheerful or obedient words a person says aloud while the heart underneath is holding a need or a fear or a dilemma that nobody in the room is allowed to see. Following the library's rules on inner voices and on conversation-led pages this page is told mostly through separate conversations where each person's inner evil genius (the little red figure on a person's shoulder from old cartoons) whispers its doubts and each person's motive is written plainly in italics before or after the words spoken aloud. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Gwendolen's love for her mother and her refusal to beg for pity and names plainly the husband who controls her through fear and the poverty that pushed a young woman into a marriage she knew was wrong.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell George Eliot's words apart from mine. Another moment from the same novel is read in the Opus 5.5 page whose file name begins with daniel-deronda.
+
+1. [The passage](#the-passage)
+2. [Under every spoken line](#under-every-spoken-line)
+3. [The drawing room before Brackenshaw Castle](#the-drawing-room-before-brackenshaw-castle)
+4. [The dressing room](#the-dressing-room)
+5. [Diplow with her mother](#diplow-with-her-mother)
+6. [Grandcourt with his cigar](#grandcourt-with-his-cigar)
+7. [Brackenshaw Castle at dinner](#brackenshaw-castle-at-dinner)
+8. [A rehearsal at Diplow](#a-rehearsal-at-diplow)
+9. [The servants' hall at Diplow](#the-servants-hall-at-diplow)
+10. [A sitting room with Helen Huntingdon](#a-sitting-room-with-helen-huntingdon)
+11. [The same dressing room on a phone screen](#the-same-dressing-room-on-a-phone-screen)
+12. [What the masks cost](#what-the-masks-cost)
+13. [Emeralds on a dressing table](#emeralds-on-a-dressing-table)
+
+---
+
+## The passage:
+
+**George Eliot · *Daniel Deronda* · Chapter XXXV · The drawing room and dressing room at Diplow and a visit to Offendene**
+
+Gwendolen Harleth is a beautiful and proud and spirited young woman whose family lost all its money in a bank failure so that her widowed mother and four younger sisters faced moving to a small cottage and Gwendolen faced work as a governess. Before that the wealthy and cold Henleigh Grandcourt courted her and she learned from a woman named Lydia Glasher that Lydia had lived with Grandcourt for years and had four little ones with him and hoped he would marry her and Gwendolen promised Lydia she would not marry him. When poverty arrived Gwendolen broke that promise and married him to save her mother. On the wedding night a case of diamonds arrived from Lydia with a letter saying the wrong Gwendolen had done would be her curse. Gwendolen has learned that Grandcourt enjoys making every creature around him submit.
+
+[Read lines 16758–16896 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/daniel-deronda.txt#L16758-L16896) · [Project Gutenberg 7469](https://www.gutenberg.org/ebooks/7469)
+
+> What had occurred between them and her wearing the diamonds was
+> typical. One evening, shortly before they came to the Abbey, they were
+> going to dine at Brackenshaw Castle. Gwendolen had said to herself that
+> she would never wear those diamonds: they had horrible words clinging
+> and crawling about them, as from some bad dream, whose images lingered
+> on the perturbed sense. She came down dressed in her white, with only a
+> streak of gold and a pendant of emeralds, which Grandcourt had given
+> her, round her neck, and the little emerald stars in her ears.
+>
+> Grandcourt stood with his back to the fire and looked at her as she
+> entered.
+>
+> “Am I altogether as you like?” she said, speaking rather gaily. She was
+> not without enjoyment in this occasion of going to Brackenshaw Castle
+> with her new dignities upon her, as men whose affairs are sadly
+> involved will enjoy dining out among persons likely to be under a
+> pleasant mistake about them.
+>
+> “No,” said Grandcourt.
+>
+> Gwendolen felt suddenly uncomfortable, wondering what was to come. She
+> was not unprepared for some struggle about the diamonds; but suppose he
+> were going to say, in low, contemptuous tones, “You are not in any way
+> what I like.” It was very bad for her to be secretly hating him; but it
+> would be much worse when he gave the first sign of hating her.
+>
+> “Oh, mercy!” she exclaimed, the pause lasting till she could bear it no
+> longer. “How am I to alter myself?”
+>
+> “Put on the diamonds,” said Grandcourt, looking straight at her with
+> his narrow glance.
+>
+> Gwendolen paused in her turn, afraid of showing any emotion, and
+> feeling that nevertheless there was some change in her eyes as they met
+> his. But she was obliged to answer, and said as indifferently as she
+> could, “Oh, please not. I don’t think diamonds suit me.”
+>
+> “What you think has nothing to do with it,” said Grandcourt, his _sotto
+> voce_ imperiousness seeming to have an evening quietude and finish,
+> like his toilet. “I wish you to wear the diamonds.”
+>
+> “Pray excuse me; I like these emeralds,” said Gwendolen, frightened in
+> spite of her preparation. That white hand of his which was touching his
+> whisker was capable, she fancied, of clinging round her neck and
+> threatening to throttle her; for her fear of him, mingling with the
+> vague foreboding of some retributive calamity which hung about her
+> life, had reached a superstitious point.
+>
+> “Oblige me by telling me your reason for not wearing the diamonds when
+> I desire it,” said Grandcourt. His eyes were still fixed upon her, and
+> she felt her own eyes narrowing under them as if to shut out an
+> entering pain.
+>
+> Of what use was the rebellion within her? She could say nothing that
+> would not hurt her worse than submission. Turning slowly and covering
+> herself again, she went to her dressing-room. As she reached out the
+> diamonds, it occurred to her that her unwillingness to wear them might
+> have already raised a suspicion in Grandcourt that she had some
+> knowledge about them which he had not given her. She fancied that his
+> eyes showed a delight in torturing her. How could she be defiant? She
+> had nothing to say that would touch him—nothing but what would give
+> him a more painful grasp on her consciousness.
+>
+> “He delights in making the dogs and horses quail: that is half his
+> pleasure in calling them his,” she said to herself, as she opened the
+> jewel-case with a shivering sensation.
+>
+> “It will come to be so with me; and I shall quail. What else is there
+> for me? I will not say to the world, ‘Pity me.’”
+>
+> She was about to ring for her maid when she heard the door open behind
+> her. It was Grandcourt who came in.
+>
+> “You want some one to fasten them,” he said, coming toward her.
+>
+> She did not answer, but simply stood still, leaving him to take out the
+> ornaments and fasten them as he would. Doubtless he had been used to
+> fasten them on some one else. With a bitter sort of sarcasm against
+> herself, Gwendolen thought, “What a privilege this is, to have robbed
+> another woman of!”
+>
+> “What makes you so cold?” said Grandcourt, when he had fastened the
+> last ear-ring. “Pray put plenty of furs on. I hate to see a woman come
+> into a room looking frozen. If you are to appear as a bride at all,
+> appear decently.”
+>
+> This marital speech was not exactly persuasive, but it touched the
+> quick of Gwendolen’s pride and forced her to rally. The words of the
+> bad dream crawled about the diamonds still, but only for her: to others
+> they were brilliants that suited her perfectly, and Grandcourt inwardly
+> observed that she answered to the rein.
+>
+> “Oh, yes, mamma, quite happy,” Gwendolen had said on her return to
+> Diplow. “Not at all disappointed in Ryelands. It is a much finer place
+> than this—larger in every way. But don’t you want some more money?”
+>
+> “Did you not know that Mr. Grandcourt left me a letter on your
+> wedding-day? I am to have eight hundred a year. He wishes me to keep
+> Offendene for the present, while you are at Diplow. But if there were
+> some pretty cottage near the park at Ryelands we might live there
+> without much expense, and I should have you most of the year, perhaps.”
+>
+> “We must leave that to Mr. Grandcourt, mamma.”
+>
+> “Oh, certainly. It is exceedingly handsome of him to say that he will
+> pay the rent for Offendene till June. And we can go on very
+> well—without any man-servant except Crane, just for out-of-doors. Our
+> good Merry will stay with us and help me to manage everything. It is
+> natural that Mr. Grandcourt should wish me to live in a good style of
+> house in your neighborhood, and I cannot decline. So he said nothing
+> about it to you?”
+>
+> “No; he wished me to hear it from you, I suppose.”
+>
+> Gwendolen in fact had been very anxious to have some definite knowledge
+> of what would be done for her mother, but at no moment since her
+> marriage had she been able to overcome the difficulty of mentioning the
+> subject to Grandcourt. Now, however, she had a sense of obligation
+> which would not let her rest without saying to him, “It is very good of
+> you to provide for mamma. You took a great deal on yourself in marrying
+> a girl who had nothing but relations belonging to her.”
+>
+> Grandcourt was smoking, and only said carelessly, “Of course I was not
+> going to let her live like a gamekeeper’s mother.”
+>
+> “At least he is not mean about money,” thought Gwendolen, “and mamma is
+> the better off for my marriage.”
+>
+> She often pursued the comparison between what might have been, if she
+> had not married Grandcourt, and what actually was, trying to persuade
+> herself that life generally was barren of satisfaction, and that if she
+> had chosen differently she might now have been looking back with a
+> regret as bitter as the feeling she was trying to argue away. Her
+> mother’s dullness, which used to irritate her, she was at present
+> inclined to explain as the ordinary result of woman’s experience. True,
+> she still saw that she would “manage differently from mamma;” but her
+> management now only meant that she would carry her troubles with
+> spirit, and let none suspect them. By and by she promised herself that
+
+### Under every spoken line:
+
+*Each masked sentence from the passage followed by what the speaker's heart was holding underneath*
+
+**Gwendolen says gaily:** "Am I altogether as you like?"
+
+*What Gwendolen's heart was holding: Please let him not mention the diamonds. Please let this evening be easy. I want to enjoy being Mrs. Grandcourt at Brackenshaw Castle where nobody knows.*
+
+**Grandcourt says:** "No."
+
+*What Grandcourt's heart was holding: She wore the emeralds to defy me. She will learn that she wears what I choose.*
+
+**Gwendolen says:** "Oh mercy! How am I to alter myself?"
+
+*What Gwendolen's heart was holding: Terror that he will say you are not in any way what I like and that the hatred will finally show on both sides.*
+
+**Gwendolen says:** "Oh please not. I don't think diamonds suit me."
+
+*What Gwendolen's heart was holding: Those stones carry a curse. A woman I wronged sent them. I cannot wear them on my body.*
+
+**Gwendolen says:** "Pray excuse me. I like these emeralds."
+
+*What Gwendolen's heart was holding: Let me keep this one small choice. Just this one.*
+
+**Grandcourt says:** "Oblige me by telling me your reason for not wearing the diamonds when I desire it."
+
+*What Grandcourt's heart was holding: Pleasure. The same pleasure he takes when a horse or a dog quails under his hand.*
+
+**Gwendolen says nothing and goes to fetch the diamonds.**
+
+*What Gwendolen's heart was holding: Any reason I give will hurt me worse than obeying. I will not say to the world pity me.*
+
+**Grandcourt says:** "What makes you so cold? If you are to appear as a bride at all appear decently."
+
+*What Grandcourt's heart was holding: She will not be seen looking unhappy. Her face belongs to my name.*
+
+**Gwendolen says:** "Oh yes mamma quite happy. Not at all disappointed in Ryelands."
+
+*What Gwendolen's heart was holding: I am frightened of my husband every day. I married him for you. I will never let you know.*
+
+**Gwendolen says:** "But don't you want some more money?"
+
+*What Gwendolen's heart was holding: Let me at least have bought you something with this.*
+
+**Gwendolen says to Grandcourt:** "It is very good of you to provide for mamma."
+
+*What Gwendolen's heart was holding: Thank you for the one thing that makes this worth it. I hate that I have to thank you.*
+
+**Gwendolen thinks:** "At least he is not mean about money and mamma is the better off for my marriage."
+
+*What Gwendolen's heart was holding: The ledger she reads every night to keep from despair.*
+
+### The drawing room before Brackenshaw Castle:
+
+*The book's scene at the fireplace with each person's inner voice made plain*
+
+Gwendolen walks down dressed in white with a streak of gold and a pendant of emeralds and little emerald stars in her ears. Grandcourt stands with his back to the fire.
+
+*Gwendolen's inner evil genius: He's looking at your throat. He sees there are no diamonds. What if he says something? What if he makes you go back up?*
+
+*Gwendolen answers in her head: Be bright. He likes me when I'm bright in front of others. Ask him lightly. Make it a game.*
+
+**Gwendolen:** Speaking rather gaily. "Am I altogether as you like?"
+
+*Grandcourt's inner evil genius: Let her wait for it. Say one word and watch her face.*
+
+*Grandcourt answers in his head: One word is all she deserves.*
+
+**Grandcourt:** "No."
+
+*Gwendolen's inner evil genius: There it is. He's going to say you're not in any way what he likes. He hates you. And you hate him. And now it'll be said out loud.*
+
+*Gwendolen answers in her head: Don't let the silence go on. Break it. Say something silly.*
+
+**Gwendolen:** When she can bear the pause no longer. "Oh mercy! How am I to alter myself?"
+
+**Grandcourt:** Looking straight at her with his narrow glance. "Put on the diamonds."
+
+*Gwendolen's inner evil genius: Refuse. Tell him why. Tell him Lydia sent them with a curse. Tell him you know about the four little ones.*
+
+*Gwendolen answers in her head: If I tell him I know he'll have a grip on me forever. Refuse without a reason.*
+
+**Gwendolen:** As indifferently as she can. "Oh please not. I don't think diamonds suit me."
+
+**Grandcourt:** Quietly. "What you think has nothing to do with it. I wish you to wear the diamonds."
+
+**Gwendolen:** Frightened. "Pray excuse me. I like these emeralds."
+
+*Gwendolen's inner evil genius: Look at his white hand on his whisker. That hand could close around your neck. What if he does?*
+
+*Gwendolen answers in her head: He has never touched me in anger. But I'm afraid of him in my bones.*
+
+**Grandcourt:** "Oblige me by telling me your reason for not wearing the diamonds when I desire it."
+
+*Gwendolen's inner evil genius: Any answer you give will be worse than going upstairs. Go upstairs.*
+
+*Gwendolen answers in her head: Yes. Submission hurts less than anything I could say.*
+
+She turns slowly and covers herself again and walks to her dressing room.
+
+### The dressing room:
+
+*The book's scene with the jewel case with each person's inner voice made plain*
+
+Gwendolen stands before the open jewel case with a shivering sensation.
+
+*Gwendolen's inner evil genius: He likes making the dogs and the horses quail. That's half his pleasure in owning them. You're next. You'll quail too.*
+
+*Gwendolen answers in her head: It will come to be so with me. I shall quail. What else is there for me? But I will not say to the world pity me.*
+
+She is about to ring for her maid when the door opens behind her.
+
+**Grandcourt:** "You want some one to fasten them."
+
+*Gwendolen's inner evil genius: Say no. Say Hudson will do it. Don't let his hands near your face.*
+
+*Gwendolen answers in her head: If I refuse he'll stand there until I accept. Stand motionless. Let it be over.*
+
+She does not answer and stands motionless while he takes out the ornaments and fastens them.
+
+*Gwendolen's inner evil genius: He's done this before. He fastened these on Lydia's ears. You're wearing her stones and her curse.*
+
+*Gwendolen answers in her head: What a privilege this is to have robbed another woman of.*
+
+**Grandcourt:** When he has fastened the last earring. "What makes you so cold? Pray put plenty of furs on. I hate to see a woman come into a room looking frozen. If you are to appear as a bride at all appear decently."
+
+*Grandcourt's inner evil genius: Look how she straightens. She answers to the rein.*
+
+*Grandcourt answers in his head: She'll be the most admired woman at Brackenshaw and every compliment she receives will be one she wears because I said so.*
+
+*Gwendolen's inner evil genius: He called you indecent. He called you frozen. Show him. Show everyone.*
+
+*Gwendolen answers in her head: My pride is the one thing he hasn't taken. I'll walk into that castle like a queen. Nobody will ever know.*
+
+### Diplow with her mother:
+
+*The book's scene of Gwendolen's visit to her mother with each person's inner voice made plain*
+
+Gwendolen sits with her mother Mrs. Davilow in the morning room on her return from the honeymoon at Ryelands.
+
+*Mrs. Davilow's inner evil genius: Look at her face. She's thinner. Ask her. Ask her directly whether she's happy.*
+
+*Mrs. Davilow answers in her head: If I ask she'll be offended. She's been proud since she was little. Ask lightly.*
+
+**Mrs. Davilow:** "Are you happy my darling? Is Ryelands everything you hoped?"
+
+*Gwendolen's inner evil genius: Tell her. She's your mother. She'd hold you.*
+
+*Gwendolen answers in her head: If I tell her she'll know she's the reason. She'll know she's living on the money I married for. She'll never sleep again.*
+
+**Gwendolen:** "Oh yes mamma quite happy. Not at all disappointed in Ryelands. It is a much finer place than this. Larger in every way. But don't you want some more money?"
+
+*Mrs. Davilow's inner evil genius: She changed the subject to money. Something's wrong.*
+
+*Mrs. Davilow answers in her head: She said quite happy. I'll believe her because she wants me to.*
+
+**Mrs. Davilow:** "Did you not know that Mr. Grandcourt left me a letter on your wedding day? I am to have eight hundred a year. He wishes me to keep Offendene for the present. But if there were some pretty cottage near the park at Ryelands we might live there and I should have you most of the year."
+
+*Gwendolen's inner evil genius: She wants to live near you. She'll see everything. She'll see how he treats you.*
+
+*Gwendolen answers in her head: I can't ask him. I've never been able to ask him for anything.*
+
+**Gwendolen:** "We must leave that to Mr. Grandcourt mamma."
+
+**Mrs. Davilow:** "So he said nothing about it to you?"
+
+*Gwendolen's inner evil genius: Of course he didn't. He tells you nothing. He arranges your mother's life without a word to you.*
+
+*Gwendolen answers in her head: Make it sound like a kindness.*
+
+**Gwendolen:** "No. He wished me to hear it from you I suppose."
+
+### Grandcourt with his cigar:
+
+*The book's brief exchange where Gwendolen thanks her husband with each person's inner voice made plain*
+
+Grandcourt sits smoking in the library at Diplow. Gwendolen stands in the doorway.
+
+*Gwendolen's inner evil genius: Don't thank him. He'll enjoy it. Every thank you is a debt he collects.*
+
+*Gwendolen answers in her head: I have to say it. It's true. He did provide for her. That's the bargain I made.*
+
+**Gwendolen:** "It is very good of you to provide for mamma. You took a great deal on yourself in marrying a girl who had nothing but relations belonging to her."
+
+*Grandcourt's inner evil genius: Let her grovel. Say nothing. Or say something that reminds her where she grew up.*
+
+*Grandcourt answers in his head: It costs me nothing. Let her know it costs me nothing.*
+
+**Grandcourt:** Carelessly. "Of course I was not going to let her live like a gamekeeper's mother."
+
+*Gwendolen's inner evil genius: Gamekeeper's mother. That's what he thinks of your family. Servants.*
+
+*Gwendolen answers in her head: At least he is not mean about money and mamma is the better off for my marriage.*
+
+She walks back to her room and sits at the window.
+
+*Gwendolen's inner evil genius: Mamma's dullness. Do you see now? It's what happens to every woman. You'll go dull too.*
+
+*Gwendolen answers in her head: No. I'll manage differently from mamma. I'll carry my troubles with spirit and let none suspect them. I'll find excitements. There's gambling. Women in Leubronn gambled.*
+
+*Gwendolen's inner evil genius: Gambling. That's what you were doing at the roulette table when Deronda looked at you and you lost everything.*
+
+*Gwendolen answers in her head: Then I'll gallop. A fast gallop gets me through a morning.*
+
+### Brackenshaw Castle at dinner:
+
+*An invented scene at the dinner that evening where Lady Brackenshaw compliments Gwendolen with each person's inner voice made plain*
+
+Gwendolen sits at Lord Brackenshaw's right hand in white with the diamonds blazing at her ears and throat.
+
+**Lady Brackenshaw:** "My dear Mrs. Grandcourt those diamonds are magnificent. They suit you perfectly. Mr. Grandcourt has exquisite taste."
+
+*Gwendolen's inner evil genius: They're Lydia's. They're cursed. Every word of praise is a word of the curse. Say so. Say you hate them.*
+
+*Gwendolen answers in her head: To everyone at this table they are brilliants that suit me perfectly. To me they are horrible words crawling on my skin. Smile.*
+
+**Gwendolen:** "Thank you. Mr. Grandcourt chose them for me tonight."
+
+*Grandcourt's inner evil genius: She said it. She credited you. She answered to the rein.*
+
+*Grandcourt answers in his head: Lady Brackenshaw will tell the county that Mrs. Grandcourt was radiant. Exactly as I wished.*
+
+**Lord Brackenshaw:** "You'll be the archery queen again next summer I hope Mrs. Grandcourt."
+
+*Gwendolen's inner evil genius: Last summer you were free. Last summer you won the archery and Rex loved you and you laughed at everyone. Now look at you.*
+
+*Gwendolen answers in her head: Answer him gaily. He's kind. He knew me before.*
+
+**Gwendolen:** "If my arm hasn't grown lazy in married life my lord."
+
+The table laughs and Gwendolen laughs with them and under the table her hands are pressed together so tightly that her rings mark her fingers.
+
+### A rehearsal at Diplow:
+
+*An invented rehearsal of the moment Mrs. Davilow asks whether Gwendolen is happy*
+
+Mrs. Davilow asks the question and Gwendolen opens her mouth to say quite happy.
+
+*Gwendolen's inner evil genius: Say it. Quite happy. Protect her.*
+
+*Gwendolen answers in her head: She's my mother. She sat up with me every night when I had nightmares as a little girl. She's the one person alive who would never use what I say against me.*
+
+In this invented rehearsal she takes her mother's hand.
+
+**Gwendolen:** "No mamma. I'm not happy. He's cold and he likes to make me afraid. He hasn't hurt my body. But I'm frightened of him all day. I'm not leaving him because he's provided for you and the girls. I just can't bear having nobody know."
+
+*Mrs. Davilow's inner evil genius: It's your fault. You let her marry him. You took his money.*
+
+*Mrs. Davilow answers in her head: I'll grieve that later. Right now she needs me to hold her and not to weep.*
+
+**Mrs. Davilow:** "Then I know. And you'll tell me every time. And if you ever need to leave him there is a room in this house and I'll take in sewing before I'd see you stay because of me. Do you hear me? Never because of me."
+
+*Gwendolen's inner evil genius: She means it. That makes it worse.*
+
+*Gwendolen answers in her head: It makes it bearable. Someone knows.*
+
+The rehearsal ends with a mother and daughter sitting together in the morning room with the diamonds left in their case upstairs and with one person in the world who knows the truth.
+
+### The servants' hall at Diplow:
+
+*An invented conversation in the servants' hall that night where Gwendolen's maid Hudson talks with Grandcourt's valet and the old housekeeper answers*
+
+**The evil genius:** Grandcourt's valet polishing his master's boots. "The new mistress tried to refuse the diamonds tonight. Master made her fetch them herself and then fastened them on her with his own hands. She went white as her dress. She'll learn. They all do. Master says she'll be broken to the bit by Easter. Tell the grooms. They'll lay bets."
+
+*The evil genius's inner evil genius: What if he speaks to you that way one day? What if you're the one who has to fetch something you can't bear to touch?*
+
+*The evil genius answers in his head: He pays twice what other men pay. I'll fetch what I'm told.*
+
+**The speaker:** The old housekeeper at Diplow who has served three families in this house. "Broken to the bit is a way of talking about a lady like a horse. Learn means learn to be afraid. And lay bets means turning a young woman's misery into sport for the stables."
+
+*The speaker's inner evil genius: He's the master's valet. If you cross him he'll tell the master you're insolent. You're old. You need this place. You won't lay a finger on him and you couldn't stop him if you tried. Words are all you have.*
+
+*The speaker answers in her head: Words are what I'll use. If the grooms bet anyway one of them will remember an old woman said it was wicked.*
+
+**The evil genius:** "You're a sensible woman Mrs. Rowe. You know a wife has to obey."
+
+**The speaker:** "Thank you for calling me sensible and a sensible woman can see that a young lady who goes white at the sight of a jewel case has a reason nobody in this hall knows. Here's what I'd do. Say nothing to the grooms. Polish the boots and go to bed. And Hudson I'd ask you to bring the mistress a hot posset every night whether she rings for it or not and to sit with her while she drinks it if she'll let you."
+
+*Hudson's inner evil genius: She'll dismiss you for presuming.*
+
+*Hudson answers in her head: She cried in her sleep last night. I'll bring the posset.*
+
+**The evil genius:** After a long pause and quieter. "My father broke horses in Yorkshire. He'd beat them till they stood motionless. He beat me the same way. I told myself I'd never be the one who stands frozen."
+
+**The speaker:** "A father who beat horses and beat you the same way and a boy who swore he'd never stand frozen sounds so lonely and I'm sorry. You're steady with your hands and you remember every detail of a gentleman's wardrobe and those are real gifts. You could sit by the kitchen fire with me tonight and tell me about Yorkshire because nobody here has asked."
+
+### A sitting room with Helen Huntingdon:
+
+*An invented crossover where Helen Huntingdon from The Tenant of Wildfell Hall visits Gwendolen at Diplow on an afternoon when Grandcourt is out shooting*
+
+Helen Huntingdon is a young woman from another novel in this library who married a charming man named Arthur Huntingdon and found him cruel and drunken and controlling and who hid her misery from her family for years and then finally took her little son and fled to a ruined house where she lived under a false name and earned her bread by painting.
+
+**Helen:** "You wore diamonds at Brackenshaw. Everyone talks of them."
+
+*Gwendolen's inner evil genius: She's a stranger. Say they're a family heirloom.*
+
+*Gwendolen answers in her head: She has the look of a woman who's worn jewels she hated.*
+
+**Gwendolen:** "My husband wished it."
+
+**Helen:** "My husband wished many things. I wore what he wished for six years. I smiled at his friends while they mocked me at my own table. I wrote my brother cheerful letters. Nobody knew."
+
+*Helen's inner evil genius: Don't tell her you left. She's newly married. She'll think you're telling her to run.*
+
+*Helen answers in her head: I'll tell her what I learned and let her choose.*
+
+**Gwendolen:** "I will not say to the world pity me."
+
+**Helen:** "Neither would I. That was my mistake. I thought pity was the same as shame. I told my brother at last and he didn't pity me. He helped me. He found me a house. That's different from pity."
+
+*Gwendolen's inner evil genius: You can't leave. Your mother's eight hundred a year is his money.*
+
+*Gwendolen answers out loud:* "If I left my mother would lose everything."
+
+**Helen:** "Then don't leave. Not today. But tell one person who would help instead of pity. And keep some money of your own somewhere he can't reach it. I sold paintings in secret. Every woman should have a door she knows how to open even if she never walks through it."
+
+### The same dressing room on a phone screen:
+
+The dressing room has a modern twin in a young woman who married a wealthy and controlling man to pay her widowed mother's mortgage and whose husband orders her to wear a necklace his former partner returned with a cruel note and who posts a photo from a charity gala with the necklace sparkling and the caption best night ever while her mother texts so happy for you sweetheart are you happy. She may type quite happy mom and add a heart and then sit in the gala bathroom staring at the necklace in the mirror. The library names the screen version plainly because a phone can turn a mask into a public post that every friend and relative reads as the truth. The nearest better behavior is for her to tell one person the real story in a place her husband cannot see and to keep a small account of her own and for her mother to ask a second time gently. A person unsure how to answer a parent's are you happy without lying or causing panic can rehearse with a chatbot several ways to say not entirely and I'll tell you more soon.
+
+*An invented text exchange the morning after*
+
+**Her mother texts:** you looked beautiful in the pictures. but you didn't look like you. are you really happy?
+
+*Her inner evil genius: Say yes. She's living on his money. If she knows she'll never forgive herself.*
+
+*She answers in her head: She asked twice. She's seen something. I can tell her a little.* She types back.
+
+**She replies:** not really. he's cold and I'm scared of him sometimes. he hasn't hurt me. I'm not leaving yet. I just needed you to know.
+
+**Her mother replies:** thank you for telling me. I'm selling the house. I'd rather live in an apartment than have you stay because of me. call me tonight.
+
+*Her mother's inner evil genius before she replied: You did this. You let her marry for your mortgage.*
+
+*Her mother answers in her head: I can grieve that later. She needs a door now.*
+
+### What the masks cost:
+
+Gwendolen's masks protected her mother from knowing what the eight hundred a year had cost and protected her pride from the pity of the county and protected her from her husband's cold contempt and the same masks kept her alone with a man she feared and with the guilt of a broken promise to the mother of his four little ones which means she stopped sleeping well and lived in terror of her own hatred. The novel shows where the masks lead because Gwendolen pours her secret fears into conversations with Daniel Deronda the one man she trusts and when Grandcourt falls from a small sailing boat near Genoa she hesitates with the rope in her hand because she has wished him dead and he drowns and she is left tormented by the moment of hesitation and the library cheers none of that death. The library gives Grandcourt no benefit of the doubt because he held a husband's power over a wife in that era and all the money her family depended on and he used both to make her submit through fear. The pro-human answer is a society where a young woman whose family loses its money does not have to choose between a governess post in a stranger's house and a marriage to a man she fears and where a daughter can tell her mother the truth without the truth costing her mother a roof.
+
+### Emeralds on a dressing table:
+
+Long after that evening Diplow has been let to other tenants. I picture a small pendant of emeralds and two little emerald stars lying forgotten on a dressing table beside an open jewel case and a young woman's reflection in the mirror above them with diamonds at her ears and a bright smile that does not reach her eyes.
+
+Source: Daniel Deronda by George Eliot (1876) chapter 35 from Project Gutenberg ebook 7469 at https://www.gutenberg.org/ebooks/7469 with a local copy in [the source texts folder](../source-texts/daniel-deronda.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/david-copperfield-a-lone-lorn-creetur.md
 
 # A lone lorn creetur
@@ -33473,6 +34026,647 @@ Anger paces in front of the fire and replays Mr. Elton seizing her hand twice an
 Long after that snowy night the dressing table at Hartfield stands neat in the morning light. I picture a sheet of paper beside the hairbrush with a single sentence in Emma's quick hand that says ask her what she wants instead of telling her because one matchmaker decided after a carriage ride that every heart in Highbury could speak for itself.
 
 Source: Emma by Jane Austen (1815) volume 1 chapters 15 and 16 from Project Gutenberg ebook 158 at https://www.gutenberg.org/ebooks/158 with a local copy in [the source texts folder](../source-texts/emma.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/emma-the-post-office-is-a-wonderful-establishment.md
+
+# The post-office is a wonderful establishment
+
+**Emotional energy:** Rain-damp and candlelit and polite and aching because a quiet orphaned young woman who walks to the village post office every morning in any weather to collect letters from the man she is secretly engaged to sits at a dinner party while one guest after another fusses over her wet walk and a kind married man tells her that letters lose their charm with age and she answers with a blush and a quivering lip and a tear and then a pushy new bride insists on sending a servant to fetch her letters and she refuses twice and finally changes the subject to the wonderful regularity of the post.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to masked speech which means the polite or cheerful or obedient words a person says aloud while the heart underneath is holding a need or a fear or a dilemma that nobody in the room is allowed to see. Following the library's rule on inner voices every page holds several separate conversations where each person carries a little inner evil genius (the little red figure on a person's shoulder from old cartoons) that whispers what if doubts and each person answers the doubt out loud or in thought. Every page in this batch also holds a section called under every spoken line where each masked sentence from the passage is followed by what the speaker's heart was holding underneath because the gap between those two layers is the subject of the whole batch. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Jane's quiet dignity and John Knightley's kindness and names plainly the secret engagement kept under a rich aunt's control and the governess work waiting to take Jane from her home if the letters stop.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Jane Austen's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with emma.
+
+1. [The passage](#the-passage)
+2. [Miss Fairfax was an old acquaintance and a quiet girl](#miss-fairfax-was-an-old-acquaintance-and-a-quiet-girl)
+3. [It is my daily errand](#it-is-my-daily-errand)
+4. [It saves trouble and is a something to get me out](#it-saves-trouble-and-is-a-something-to-get-me-out)
+5. [No but it did not absolutely rain when I set out](#no-but-it-did-not-absolutely-rain-when-i-set-out)
+6. [You chose to have your walk](#you-chose-to-have-your-walk)
+7. [The post-office has a great charm at one period of our lives](#the-post-office-has-a-great-charm-at-one-period-of-our-lives)
+8. [There was a little blush](#there-was-a-little-blush)
+9. [I must not hope to be ever situated as you are](#i-must-not-hope-to-be-ever-situated-as-you-are)
+10. [In the midst of every dearest connexion](#in-the-midst-of-every-dearest-connexion)
+11. [They are generally a very positive curse](#they-are-generally-a-very-positive-curse)
+12. [Mine are letters of friendship](#mine-are-letters-of-friendship)
+13. [Business you know may bring money but friendship hardly ever does](#business-you-know-may-bring-money-but-friendship-hardly-ever-does)
+14. [It is not age but situation](#it-is-not-age-but-situation)
+15. [Till I have outlived all my affections](#till-i-have-outlived-all-my-affections)
+16. [Ten years hence you may have as many concentrated objects as I have](#ten-years-hence-you-may-have-as-many-concentrated-objects-as-i-have)
+17. [A blush a quivering lip a tear in the eye](#a-blush-a-quivering-lip-a-tear-in-the-eye)
+18. [Young ladies are delicate plants](#young-ladies-are-delicate-plants)
+19. [My dear did you change your stockings](#my-dear-did-you-change-your-stockings)
+20. [Yes sir I did indeed](#yes-sir-i-did-indeed)
+21. [You sad girl how could you do such a thing](#you-sad-girl-how-could-you-do-such-a-thing)
+22. [Jane very patiently assured her that she had not caught any cold](#jane-very-patiently-assured-her-that-she-had-not-caught-any-cold)
+23. [You and I must positively exert our authority](#you-and-i-must-positively-exert-our-authority)
+24. [Better wait an hour or two or even half a day for your letters](#better-wait-an-hour-or-two-or-even-half-a-day-for-your-letters)
+25. [She shall not do such a thing again](#she-shall-not-do-such-a-thing-again)
+26. [There must be some arrangement made](#there-must-be-some-arrangement-made)
+27. [But I cannot give up my early walk](#but-i-cannot-give-up-my-early-walk)
+28. [I cannot by any means consent to such an arrangement](#i-cannot-by-any-means-consent-to-such-an-arrangement)
+29. [If the errand were not a pleasure to me](#if-the-errand-were-not-a-pleasure-to-me)
+30. [Jane looked as if she did not mean to be conquered](#jane-looked-as-if-she-did-not-mean-to-be-conquered)
+31. [The post-office is a wonderful establishment](#the-post-office-is-a-wonderful-establishment-1)
+32. [Not one in a million I suppose actually lost](#not-one-in-a-million-i-suppose-actually-lost)
+33. [The public pays and must be served well](#the-public-pays-and-must-be-served-well)
+34. [Under every spoken line](#under-every-spoken-line)
+35. [From the rain to the body](#from-the-rain-to-the-body)
+36. [The same dining room with every inner evil genius speaking](#the-same-dining-room-with-every-inner-evil-genius-speaking)
+37. [A rehearsal in the Bates parlor](#a-rehearsal-in-the-bates-parlor)
+38. [The Eltons' carriage on the way home](#the-eltons-carriage-on-the-way-home)
+39. [Keeping every need in view](#keeping-every-need-in-view)
+40. [The flourishing game at the Hartfield dinner](#the-flourishing-game-at-the-hartfield-dinner)
+41. [Through Mrs. Elton's side](#through-mrs-eltons-side)
+42. [A hedgerow lane with Elinor Dashwood](#a-hedgerow-lane-with-elinor-dashwood)
+43. [The same table on a phone screen](#the-same-table-on-a-phone-screen)
+44. [Jane and John Knightley at the door](#jane-and-john-knightley-at-the-door)
+45. [The emotional family at the dinner table](#the-emotional-family-at-the-dinner-table)
+46. [Prediction and alternative route](#prediction-and-alternative-route)
+47. [A wet glove on a post office counter](#a-wet-glove-on-a-post-office-counter)
+
+---
+
+## The passage:
+
+**Jane Austen · *Emma* · Volume II Chapter XVI · The dining party at Hartfield given for the new Mrs. Elton**
+
+Jane Fairfax is an orphan with no fortune who was raised by her father's old friend Colonel Campbell and educated to earn her living as a governess because she has nothing else. She is staying in Highbury with her poor grandmother Mrs. Bates and her talkative aunt Miss Bates in their small rooms. Nobody in Highbury knows that she is secretly engaged to Frank Churchill the charming heir of a rich and domineering aunt who would cut him off if she learned of it and Frank is now away at the aunt's house. The new vicar's wife Mrs. Elton has decided to take Jane under her wing and plans to find her a governess post. Emma's brother-in-law Mr. John Knightley a lawyer from London met Jane in the morning rain on his walk with his little sons.
+
+[Read lines 9908–10075 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/emma.txt#L9908-L10075) · [Project Gutenberg 158](https://www.gutenberg.org/ebooks/158)
+
+> The day came, the party were punctually assembled, and Mr. John
+> Knightley seemed early to devote himself to the business of being
+> agreeable. Instead of drawing his brother off to a window while they
+> waited for dinner, he was talking to Miss Fairfax. Mrs. Elton, as
+> elegant as lace and pearls could make her, he looked at in
+> silence—wanting only to observe enough for Isabella’s information—but
+> Miss Fairfax was an old acquaintance and a quiet girl, and he could
+> talk to her. He had met her before breakfast as he was returning from a
+> walk with his little boys, when it had been just beginning to rain. It
+> was natural to have some civil hopes on the subject, and he said,
+>
+> “I hope you did not venture far, Miss Fairfax, this morning, or I am
+> sure you must have been wet.—We scarcely got home in time. I hope you
+> turned directly.”
+>
+> “I went only to the post-office,” said she, “and reached home before
+> the rain was much. It is my daily errand. I always fetch the letters
+> when I am here. It saves trouble, and is a something to get me out. A
+> walk before breakfast does me good.”
+>
+> “Not a walk in the rain, I should imagine.”
+>
+> “No, but it did not absolutely rain when I set out.”
+>
+> Mr. John Knightley smiled, and replied,
+>
+> “That is to say, you chose to have your walk, for you were not six
+> yards from your own door when I had the pleasure of meeting you; and
+> Henry and John had seen more drops than they could count long before.
+> The post-office has a great charm at one period of our lives. When you
+> have lived to my age, you will begin to think letters are never worth
+> going through the rain for.”
+>
+> There was a little blush, and then this answer,
+>
+> “I must not hope to be ever situated as you are, in the midst of every
+> dearest connexion, and therefore I cannot expect that simply growing
+> older should make me indifferent about letters.”
+>
+> “Indifferent! Oh! no—I never conceived you could become indifferent.
+> Letters are no matter of indifference; they are generally a very
+> positive curse.”
+>
+> “You are speaking of letters of business; mine are letters of
+> friendship.”
+>
+> “I have often thought them the worst of the two,” replied he coolly.
+> “Business, you know, may bring money, but friendship hardly ever does.”
+>
+> “Ah! you are not serious now. I know Mr. John Knightley too well—I am
+> very sure he understands the value of friendship as well as any body. I
+> can easily believe that letters are very little to you, much less than
+> to me, but it is not your being ten years older than myself which makes
+> the difference, it is not age, but situation. You have every body
+> dearest to you always at hand, I, probably, never shall again; and
+> therefore till I have outlived all my affections, a post-office, I
+> think, must always have power to draw me out, in worse weather than
+> to-day.”
+>
+> “When I talked of your being altered by time, by the progress of
+> years,” said John Knightley, “I meant to imply the change of situation
+> which time usually brings. I consider one as including the other. Time
+> will generally lessen the interest of every attachment not within the
+> daily circle—but that is not the change I had in view for you. As an
+> old friend, you will allow me to hope, Miss Fairfax, that ten years
+> hence you may have as many concentrated objects as I have.”
+>
+> It was kindly said, and very far from giving offence. A pleasant “thank
+> you” seemed meant to laugh it off, but a blush, a quivering lip, a tear
+> in the eye, shewed that it was felt beyond a laugh. Her attention was
+> now claimed by Mr. Woodhouse, who being, according to his custom on
+> such occasions, making the circle of his guests, and paying his
+> particular compliments to the ladies, was ending with her—and with all
+> his mildest urbanity, said,
+>
+> “I am very sorry to hear, Miss Fairfax, of your being out this morning
+> in the rain. Young ladies should take care of themselves.—Young ladies
+> are delicate plants. They should take care of their health and their
+> complexion. My dear, did you change your stockings?”
+>
+> “Yes, sir, I did indeed; and I am very much obliged by your kind
+> solicitude about me.”
+>
+> “My dear Miss Fairfax, young ladies are very sure to be cared for.—I
+> hope your good grand-mama and aunt are well. They are some of my very
+> old friends. I wish my health allowed me to be a better neighbour. You
+> do us a great deal of honour to-day, I am sure. My daughter and I are
+> both highly sensible of your goodness, and have the greatest
+> satisfaction in seeing you at Hartfield.”
+>
+> The kind-hearted, polite old man might then sit down and feel that he
+> had done his duty, and made every fair lady welcome and easy.
+>
+> By this time, the walk in the rain had reached Mrs. Elton, and her
+> remonstrances now opened upon Jane.
+>
+> “My dear Jane, what is this I hear?—Going to the post-office in the
+> rain!—This must not be, I assure you.—You sad girl, how could you do
+> such a thing?—It is a sign I was not there to take care of you.”
+>
+> Jane very patiently assured her that she had not caught any cold.
+>
+> “Oh! do not tell _me_. You really are a very sad girl, and do not know
+> how to take care of yourself.—To the post-office indeed! Mrs. Weston,
+> did you ever hear the like? You and I must positively exert our
+> authority.”
+>
+> “My advice,” said Mrs. Weston kindly and persuasively, “I certainly do
+> feel tempted to give. Miss Fairfax, you must not run such risks.—Liable
+> as you have been to severe colds, indeed you ought to be particularly
+> careful, especially at this time of year. The spring I always think
+> requires more than common care. Better wait an hour or two, or even
+> half a day for your letters, than run the risk of bringing on your
+> cough again. Now do not you feel that you had? Yes, I am sure you are
+> much too reasonable. You look as if you would not do such a thing
+> again.”
+>
+> “Oh! she _shall_ _not_ do such a thing again,” eagerly rejoined Mrs.
+> Elton. “We will not allow her to do such a thing again:”—and nodding
+> significantly—“there must be some arrangement made, there must indeed.
+> I shall speak to Mr. E. The man who fetches our letters every morning
+> (one of our men, I forget his name) shall inquire for yours too and
+> bring them to you. That will obviate all difficulties you know; and
+> from _us_ I really think, my dear Jane, you can have no scruple to
+> accept such an accommodation.”
+>
+> “You are extremely kind,” said Jane; “but I cannot give up my early
+> walk. I am advised to be out of doors as much as I can, I must walk
+> somewhere, and the post-office is an object; and upon my word, I have
+> scarcely ever had a bad morning before.”
+>
+> “My dear Jane, say no more about it. The thing is determined, that is
+> (laughing affectedly) as far as I can presume to determine any thing
+> without the concurrence of my lord and master. You know, Mrs. Weston,
+> you and I must be cautious how we express ourselves. But I do flatter
+> myself, my dear Jane, that my influence is not entirely worn out. If I
+> meet with no insuperable difficulties therefore, consider that point as
+> settled.”
+>
+> “Excuse me,” said Jane earnestly, “I cannot by any means consent to
+> such an arrangement, so needlessly troublesome to your servant. If the
+> errand were not a pleasure to me, it could be done, as it always is
+> when I am not here, by my grandmama’s.”
+>
+> “Oh! my dear; but so much as Patty has to do!—And it is a kindness to
+> employ our men.”
+>
+> Jane looked as if she did not mean to be conquered; but instead of
+> answering, she began speaking again to Mr. John Knightley.
+>
+> “The post-office is a wonderful establishment!” said she.—“The
+> regularity and despatch of it! If one thinks of all that it has to do,
+> and all that it does so well, it is really astonishing!”
+>
+> “It is certainly very well regulated.”
+>
+> “So seldom that any negligence or blunder appears! So seldom that a
+> letter, among the thousands that are constantly passing about the
+> kingdom, is even carried wrong—and not one in a million, I suppose,
+> actually lost! And when one considers the variety of hands, and of bad
+> hands too, that are to be deciphered, it increases the wonder.”
+>
+> “The clerks grow expert from habit.—They must begin with some quickness
+> of sight and hand, and exercise improves them. If you want any farther
+> explanation,” continued he, smiling, “they are paid for it. That is the
+> key to a great deal of capacity. The public pays and must be served
+> well.”
+
+### Miss Fairfax was an old acquaintance and a quiet girl:
+
+John Knightley avoids Mrs. Elton and talks to Miss Fairfax because she is an old acquaintance and a quiet girl he can talk to. The words show Jane chosen for her quietness because she is restful company. The library honors John Knightley's choice because a man who seeks out the quiet young woman at a party is giving her the attention that the loud ones usually take. The library also names that quiet is the mask Jane wears every day in Highbury. A quiet girl is a young woman whose silence holds a secret.
+
+### It is my daily errand:
+
+Jane says she went to the post office and reached home before the rain was much and that it is her daily errand and she fetches the letters every day she is here. The words show Jane explaining the walk as routine because she wants it to sound ordinary. The library names the mask plainly because a woman who calls her walk to collect her secret fiancé's letters a daily errand is hiding the one thing she lives for each morning. The library also names that the errand is her single private link to the man she loves. It is my daily errand is a heart's lifeline described as a chore.
+
+### It saves trouble and is a something to get me out:
+
+Jane says fetching the letters saves trouble and is something to get her out and that a walk before breakfast does her good. The words show Jane offering practical reasons because she cannot give the real one. The library honors the reasons as partly true because a young woman living in two small rooms with her grandmother and aunt does need to get out. The library also names that the sentence gives three reasons for something that has one reason underneath. A something to get me out is a mask with three faces over one need.
+
+### No but it did not absolutely rain when I set out:
+
+John Knightley says surely not a walk in the rain and Jane says that it did not absolutely rain when she set out. The words show Jane defending her walk because she shrinks the rain. The library names plainly that a woman who walks out under gathering rain for a letter is taking a risk to her body because the letter matters more than the weather. The library also names that Jane has been ill with colds and a cough this winter. It did not absolutely rain when I set out is a young woman measuring rain against love and choosing love.
+
+### You chose to have your walk:
+
+John Knightley smiles and says she chose to have her walk because she was not six yards from her door when he met her and his boys had seen more drops than they could count. The words show John Knightley gently catching her because he saw the rain fall on her. The library honors his teasing as kindness because a man who notices a quiet young woman's choice and smiles at it is seeing her as a person with her own reasons. The library also names that he does not press her for those reasons. You chose to have your walk is a gentle hand on a hidden truth.
+
+### The post-office has a great charm at one period of our lives:
+
+John Knightley says the post office has a great charm at one period of life and that when she has lived to his age she will think letters are never worth going through the rain for. The words show John Knightley speaking from his settled life because he has everyone he loves at home. The library names plainly that a married man with a wife and five little ones beside him every day can afford to find letters dull. The library also names that he means it kindly and that it lands on the one wound she cannot show. A great charm at one period of our lives is a happy man speaking to a lonely woman about the thing she needs most.
+
+### There was a little blush:
+
+There was a little blush and then her answer. The words show Jane's mask slipping because her face colors. The library honors the blush as the body speaking the truth that the mouth cannot. The library also names that a person whose words are guarded will often be betrayed by the skin. There was a little blush is a heart showing through a face for one moment.
+
+### I must not hope to be ever situated as you are:
+
+Jane says she must not hope ever to be situated as he is in the midst of every dearest connection and so she cannot expect growing older to make her indifferent to letters. The words show Jane revealing her loneliness because she names what she lacks. The library honors the sentence because a young woman who says I must not hope to have what you have is telling the truth about her future as a penniless orphan. The library names plainly that she must not hope because if her engagement fails she will be sent to live in a stranger's house as a governess. I must not hope is the most unmasked thing the mask allows.
+
+### In the midst of every dearest connexion:
+
+Jane describes his life as being in the midst of every dearest connection. The words show Jane naming what deep connection looks like because she sees it in his family. The library honors her phrase because a woman who can describe so exactly what it means to live surrounded by the people who know your heart is describing the need she carries. The library also names that her own dearest connection is hidden in letters she must collect in the rain. In the midst of every dearest connexion is a picture of the home Jane longs for.
+
+### They are generally a very positive curse:
+
+John Knightley says he never imagined she could grow indifferent and that letters are generally a very positive curse. The words show John Knightley joking because he wants to lighten the moment. The library honors the joke because a man who sees a blush and steers toward humor is trying to protect her from embarrassment. The library also names that he speaks of business letters and does not know what hers carry. A very positive curse is a kind man joking at the edge of someone else's secret.
+
+### Mine are letters of friendship:
+
+Jane says he is speaking of business letters and that hers are letters of friendship. The words show Jane naming her letters falsely because she calls love friendship. The library names the mask plainly because a woman secretly engaged who calls her fiancé's letters letters of friendship is translating her love into a word the room will accept. The library also names that the word friendship is not a lie about the depth of what she feels. Mine are letters of friendship is love wearing a modest name.
+
+### Business you know may bring money but friendship hardly ever does:
+
+John Knightley replies coolly that he has often thought friendship letters the worse of the two because business may bring money but friendship hardly ever does. The words show John Knightley joking about money because he plays the dry lawyer. The library names plainly that money is the very thing that stands between Jane and her love because Frank's aunt controls his fortune and Jane has none. The library also names that the joke lands on a woman whose whole future depends on money she will never hold. Friendship hardly ever does is a joke that hits the center of the secret.
+
+### It is not age but situation:
+
+Jane says she knows he values friendship and that it is not his being ten years older that makes the difference but situation because he has everyone dearest to him at hand and she probably never shall again. The words show Jane naming the real difference because she speaks of situation. The library honors the correction because a young woman who says plainly it isn't age it's that you have your people and I don't is naming her loneliness more clearly than anyone at the table. The library also names that probably never shall again carries the fear that her engagement will fail. It is not age but situation is a lonely woman correcting a happy man.
+
+### Till I have outlived all my affections:
+
+Jane says that until she has outlived all her affections a post office must have power to draw her out in worse weather than today. The words show Jane confessing how much the letters matter because she says she would walk in worse weather. The library honors the confession because a woman who says I will keep walking to the post office until I stop loving anyone is telling the whole table how deep her heart runs without naming who it runs to. The library also names that the sentence is the closest Jane gets all evening to unmasking. Till I have outlived all my affections is love declared in the language of weather.
+
+### Ten years hence you may have as many concentrated objects as I have:
+
+John Knightley says that as an old friend he hopes ten years from now she may have as many concentrated objects of love as he has. The words show John Knightley wishing her a family because he means a husband and little ones. The library honors the wish as one of the kindest sentences in the novel because a man who sees a young woman's loneliness and wishes her a houseful of love is offering her the best hope he can. The library also names that the wish touches the very thing she is hiding. Ten years hence you may have as many is a blessing that reaches a wound.
+
+### A blush a quivering lip a tear in the eye:
+
+It was kindly said and gave no offense and a pleasant thank you seemed meant to laugh it off but a blush and a quivering lip and a tear in the eye showed it was felt beyond a laugh. The words show the mask failing because her body speaks over her thank you. The library honors the tear as fully valid because a woman who is wished a happy family by a kind man and cries at the table is feeling the distance between that wish and the uncertain secret she carries. The library also names that the narrator notices the tear and the guests do not. A blush a quivering lip a tear in the eye is a body telling the truth that a thank you tried to hide.
+
+### Young ladies are delicate plants:
+
+Mr. Woodhouse the gentle and anxious host makes his circle of the guests and tells Jane he is sorry she was out in the rain and that young ladies are delicate plants who should take care of their health and complexion. The words show Mr. Woodhouse fussing because he worries about everyone's health. The library honors his care because an old man who worries that a young guest got wet is showing kindness in the one way his anxious nature knows best. The library also names that delicate plants is a way of seeing young women as fragile which takes away their right to choose their own risks. Young ladies are delicate plants is kindness that shrinks a person.
+
+### My dear did you change your stockings:
+
+Mr. Woodhouse asks whether she changed her stockings. The words show the old man asking a practical question because wet feet worry him. The library honors the question as care for her body. The library also names that the question about stockings lands as comic in a room where her heart is breaking. My dear did you change your stockings is love aimed at the feet while the heart goes untouched.
+
+### Yes sir I did indeed:
+
+Jane says yes sir she did indeed and that she is much obliged by his kind solicitude. The words show Jane answering politely because she will not embarrass her host. The library honors the courtesy because a young woman who has just wept at the table and turns to thank an old man for asking about her stockings is protecting his feelings while hiding her own. The library also names that much obliged is the language a poor woman learns early in houses where she depends on others' goodwill. Yes sir I did indeed is a mask smoothed back into place.
+
+### You sad girl how could you do such a thing:
+
+Mrs. Elton hears of the walk and calls Jane a sad girl and asks how she could do such a thing and says it shows she was not there to take care of her. The words show Mrs. Elton scolding Jane like a little girl because she claims authority over her. The library names plainly that a new bride who calls a grown woman a sad girl in front of a dinner party is shrinking her and claiming ownership of her choices. The library gives Mrs. Elton the caring reading that she wants to be useful and important in her new town and also names that the effect on Jane is to make her private walk a public matter. You sad girl is patronage spoken loudly across a table.
+
+### Jane very patiently assured her that she had not caught any cold:
+
+Jane very patiently assures her that she has not caught any cold. The words show Jane answering the scolding with patience because she will not quarrel. The library honors the patience because a woman who keeps her temper while being treated as a careless girl in public is protecting her dignity with calm. The library also names that patience can be a mask for anger that has nowhere safe to go. Jane very patiently assured her is a calm voice holding a hot heart.
+
+### You and I must positively exert our authority:
+
+Mrs. Elton calls on Mrs. Weston and says the two of them must positively exert their authority. The words show Mrs. Elton recruiting allies because she wants the room to back her control over Jane. The library names plainly that two married women deciding to exert authority over a grown unmarried woman's morning walk is a group of people with more standing claiming power over someone with less. The library also names that Jane has no husband or fortune to make her equal in the room. Exert our authority is a pair of women claiming a life that is not theirs.
+
+### Better wait an hour or two or even half a day for your letters:
+
+Mrs. Weston kindly and persuasively advises Jane to be careful because she has been liable to severe colds and that it would be better to wait an hour or two or even half a day for her letters than risk her cough. The words show Mrs. Weston giving gentle advice because she cares about Jane's health. The library honors the advice because a woman who remembers that Jane has had a bad cough this winter is thinking of her body. The library also names that Mrs. Weston is the wife of Frank Churchill's father and has no idea that the letters she advises Jane to wait for are written by her own stepson. Even half a day for your letters is kind advice that asks Jane to wait half a day for her heart.
+
+### She shall not do such a thing again:
+
+Mrs. Elton eagerly declares that Jane shall not do such a thing again and that the two of them will not allow her. The words show Mrs. Elton issuing orders because she speaks of Jane as someone to be managed. The library names the order plainly because a woman who says she shall not about another adult's walk is trying to govern a life that belongs to someone else. The library also names that the order threatens the one private channel Jane has to Frank. She shall not do such a thing again is a stranger's command over another woman's morning.
+
+### There must be some arrangement made:
+
+Mrs. Elton says there must be some arrangement made and that the man who fetches the Eltons' letters every morning shall inquire for Jane's too and bring them to her. The words show Mrs. Elton offering a servant because she wants to solve the problem her own way. The library names plainly that the arrangement would place Jane's secret letters in the hands of the vicar's servant who would carry them through the vicar's household. The library also names that Mrs. Elton does not remember her own servant's name which shows how she sees the people who work for her. There must be some arrangement made is a kindness that would expose a secret.
+
+### But I cannot give up my early walk:
+
+Jane says Mrs. Elton is extremely kind but that she cannot give up her early walk because she is advised to be out of doors and must walk somewhere and the post office is an object and she has scarcely ever had a bad morning before. The words show Jane refusing the help because she cannot let anyone else touch her letters. The library honors the refusal because a woman who says no to a powerful neighbor's offer to protect her one private connection is defending her heart under a polite cover. The library also names that the reasons she gives are true and are not the reason. I cannot give up my early walk is a woman guarding her heart with the language of exercise.
+
+### I cannot by any means consent to such an arrangement:
+
+When Mrs. Elton declares the matter settled Jane says earnestly that she cannot by any means consent to such an arrangement so needlessly troublesome to the servant. The words show Jane refusing a second time more firmly because the first refusal was ignored. The library honors the firmness because a woman who says I do not consent twice to the same person in front of a room is standing on her right to decide her own life. The library also names that Mrs. Elton ignored her first no. I cannot by any means consent is a quiet woman raising her voice for her own boundary.
+
+### If the errand were not a pleasure to me:
+
+Jane says that if the errand were not a pleasure to her it could be done as it is whenever she is away by her grandmother's servant. The words show Jane naming the walk as a pleasure because pleasure is a reason Mrs. Elton cannot argue with. The library honors the word pleasure because it is the plainest truth Jane tells in the whole exchange since walking to collect a letter from the man she loves is a deep pleasure. The library also names that Mrs. Elton answers that Patty has so much to do which ignores the pleasure entirely. If the errand were not a pleasure to me is a secret joy spoken aloud in disguise.
+
+### Jane looked as if she did not mean to be conquered:
+
+Jane looked as if she did not mean to be conquered but instead of answering she began speaking again to Mr. John Knightley. The words show Jane ending the argument by turning away because she will not keep fighting in public. The library honors the turn because a woman who refuses to be conquered and also refuses to escalate is choosing the most peaceful way to keep her ground. The library also names that the narrator uses the word conquered which shows that Mrs. Elton's kindness was a campaign. She did not mean to be conquered is a quiet woman holding her ground by changing the subject.
+
+### The post-office is a wonderful establishment:
+
+Jane says to John Knightley that the post office is a wonderful establishment and marvels at its regularity and despatch. The words are the title of this page because they hold the mask at its brightest. The library honors the sentence because a woman who praises the post office in a cheerful voice after defending her secret is talking about the one institution that carries her love. The library also names that the enthusiasm is real because the post is what keeps her and Frank connected. The post-office is a wonderful establishment is love praised in the language of logistics.
+
+### Not one in a million I suppose actually lost:
+
+Jane says how seldom any letter is carried wrong and that not one in a million is actually lost and that the variety of bad handwriting makes the wonder greater. The words show Jane's fear hiding inside her praise because a lost letter is the thing she most dreads. The library names plainly that a woman who marvels that letters are almost never lost is reassuring herself that the one she is waiting for will arrive. The library also names that bad handwriting may be a thought of the hand she knows best. Not one in a million actually lost is a prayer spoken as a statistic.
+
+### The public pays and must be served well:
+
+John Knightley says the clerks grow expert from habit and that they are paid for it which is the key to much capacity because the public pays and must be served well. The words show John Knightley closing the topic with dry practicality because he speaks of wages. The library honors the plain sense of his answer because people who are paid fairly for their work do serve well. The library also names that the conversation about wages lands beside a woman who is about to be offered work as a governess for wages in a stranger's house. The public pays and must be served well is a lawyer's joke beside a woman facing the labor market.
+
+### Under every spoken line:
+
+*Each masked sentence from the passage followed by what the speaker's heart was holding underneath*
+
+**Jane says:** "I went to the post-office and reached home before the rain was much. It is my daily errand."
+
+*What Jane's heart was holding: Was there a letter from Frank? There was not. Or there was and I have read it ten times already in my room. Either way nobody here may know.*
+
+**John Knightley says:** "When you have lived to my age you will begin to think letters are never worth going through the rain for."
+
+*What John Knightley's heart was holding: Gratitude that his wife and boys are within reach every day and a mild wish to tease a young woman he likes.*
+
+**Jane says:** "I must not hope to be ever situated as you are in the midst of every dearest connexion."
+
+*What Jane's heart was holding: If Mrs. Churchill never consents I will be a governess in a stranger's house and I will never have a home like yours.*
+
+**Jane says:** "Mine are letters of friendship."
+
+*What Jane's heart was holding: Mine are letters from the man I have promised to marry and I am terrified they will stop.*
+
+**Jane says:** "Thank you." (with a blush and a quivering lip and a tear)
+
+*What Jane's heart was holding: You've wished me exactly what I want and might lose and I can't tell you why it makes me cry.*
+
+**Jane says to Mr. Woodhouse:** "Yes sir I did indeed and I am very much obliged by your kind solicitude about me."
+
+*What Jane's heart was holding: Please let this table stop talking about my walk.*
+
+**Mrs. Elton says:** "She shall not do such a thing again. There must be some arrangement made."
+
+*What Mrs. Elton's heart was holding: A need to matter in her new town and to be seen as the great lady who takes care of the poor accomplished Miss Fairfax.*
+
+**Jane says:** "I cannot give up my early walk. I am advised to be out of doors as much as I can."
+
+*What Jane's heart was holding: If your servant carries my letters your household will see Frank's hand and everything will be lost.*
+
+**Jane says:** "I cannot by any means consent to such an arrangement."
+
+*What Jane's heart was holding: I said no once already and you didn't hear me and I am frightened.*
+
+**Jane says:** "The post-office is a wonderful establishment!"
+
+*What Jane's heart was holding: Please let tomorrow's letter arrive. Please let it not be lost. Please let him write.*
+
+### From the rain to the body:
+
+The full chain from the rain to the body runs like this: a penniless orphan raised to earn her living as a governess got secretly engaged to the heir of a domineering rich aunt who controlled all his money and so the engagement had to stay hidden and the letters turned into her single link to him which means she walked to the post office every morning in any weather and after a winter of colds and a cough she walked again into the rain and then sat at a dinner while kind and pushy people fussed over the walk and offered to take her letters into a stranger's hands. The novel shows where the chain leads because Frank later flirts openly with Emma to hide his engagement which wounds Jane deeply and after a quarrel Jane breaks the engagement and accepts a governess post with a family she does not know and falls ill with headaches and fever and stops eating and refuses all visitors until the rich aunt dies suddenly and the engagement can be made public. The library gives no benefit of the doubt to Mrs. Churchill who held the fortune that forced the secret or to Frank who had the wealth and freedom to end the secrecy and chose to play games that hurt Jane. The pro-human answer is a world where a young man tells his aunt the truth and accepts the cost and where a young woman without money is not pushed toward working in a stranger's house and where a neighbor who hears no once listens.
+
+### The same dining room with every inner evil genius speaking:
+
+*An invented replay of the dinner conversation with each person's little inner evil genius whispering and each person answering it*
+
+John Knightley turns to Jane before dinner.
+
+*John Knightley's inner evil genius: Mrs. Elton will talk at you all evening. Hide behind Miss Fairfax. Tease her about the rain.*
+
+*John Knightley answers in his head: She was soaked this morning. I'll ask kindly.*
+
+**John Knightley:** "I hope you did not venture far this morning or you must have been wet."
+
+*Jane's inner evil genius: He saw you. He'll ask why. Make it sound dull.*
+
+*Jane answers in her head: Daily errand. Exercise. Nothing else.*
+
+**Jane:** "I went to the post-office. It is my daily errand. A walk before breakfast does me good."
+
+**John Knightley:** "When you have lived to my age you will think letters are never worth going through the rain for."
+
+*Jane's inner evil genius: Don't say anything about hope. Don't say anything about being alone. Laugh.*
+
+*Jane answers in her head: I'll say the true part. Just the part about situation.*
+
+**Jane:** "I must not hope to be ever situated as you are in the midst of every dearest connexion."
+
+*John Knightley's inner evil genius: She's sad. Change the subject. You're no good at feelings.*
+
+*John Knightley answers in his head: I'll wish her well. Plainly.*
+
+**John Knightley:** "As an old friend I hope that ten years hence you may have as many concentrated objects as I have."
+
+*Jane's inner evil genius: Don't cry. Don't cry at Hartfield.*
+
+*Jane answers in her head: I can't stop it. Thank him. Smile.*
+
+**Mrs. Elton:** Across the room. "My dear Jane what is this I hear? Going to the post-office in the rain!"
+
+*Mrs. Elton's inner evil genius: Show them you're the one who looks after her. Make it settled before anyone else can.*
+
+*Mrs. Elton answers in her head: She'll thank me later.*
+
+**Mrs. Elton:** "There must be some arrangement made. The vicarage man shall fetch your letters."
+
+*Jane's inner evil genius: If you refuse too firmly she'll suspect. If you accept everything is lost.*
+
+*Jane answers in her head: Refuse. Politely. Then refuse again.*
+
+### A rehearsal in the Bates parlor:
+
+*An invented rehearsal of the morning before the dinner where Jane returns from the post office with a letter*
+
+Jane stands dripping in the narrow passage of the Bates rooms with a letter from Frank inside her glove.
+
+*Jane's inner evil genius: Hide it. Go straight up. Aunt Bates will ask a hundred questions and tell the whole village by noon.*
+
+*Jane answers in her head: Grandmama can't hear well and Aunt Hetty means well. I'm so tired of hiding from the one family I have.*
+
+In this invented rehearsal Jane sits down beside her grandmother and takes her hand.
+
+**Jane:** "Grandmama. I have a secret and I can't tell anyone outside these rooms. I am engaged. To Frank Churchill. His aunt mustn't know."
+
+*Miss Bates's inner evil genius: Tell Mrs. Cole. Tell Mrs. Perry. It's the most wonderful news.*
+
+*Miss Bates answers in her head: She's crying. She's asking me to keep it. I can keep it for her. I can.*
+
+**Miss Bates:** For once in a few words. "Then it stays here my dear. In this room."
+
+**Old Mrs. Bates:** Squeezing her hand. "You've been walking in the rain for him."
+
+**Jane:** "Every morning."
+
+The rehearsal ends with a young woman eating breakfast for the first time in weeks with the two women who raised her mother and with a secret no longer carried alone.
+
+### The Eltons' carriage on the way home:
+
+*An invented conversation in the Eltons' carriage after the dinner where Mrs. Elton complains and a passenger they are driving home answers*
+
+**The evil genius:** Mrs. Elton adjusting her lace. "Jane Fairfax is the most obstinate creature. I offered the vicarage man for her letters and she refused me twice. In front of Mrs. Weston. After all I've done. I shall find her a situation with Mrs. Smallridge whether she likes it or not. She'll be grateful when she's settled. Do it for her own good."
+
+*The evil genius's inner evil genius: What if she simply doesn't like you? What if she has a reason you don't know?*
+
+*The evil genius answers in her head: Nobody refuses kindness without a reason. She's being proud.*
+
+**The speaker:** Mrs. Weston riding with them because her own carriage was delayed. "Obstinate is a way of calling a no stubbornness. Refused me twice means she said no and the first one wasn't heard. And whether she likes it or not means arranging a grown woman's life without her consent."
+
+*The speaker's inner evil genius: You're Mr. Weston's wife. You need the vicar's wife on your side in this village. What if she spreads talk about you? You can't make her listen. You won't raise your voice in a carriage.*
+
+*The speaker answers in her head: Words are what I'll use. If she won't change her mind at least she'll have heard one person say no on Jane's behalf.*
+
+**The evil genius:** "You're a sensible woman Mrs. Weston. You know a poor girl must take what she's offered."
+
+**The speaker:** "Thank you for calling me sensible and a sensible woman can see that Jane has the right to choose her own situation and her own walks. Here's what I'd do. Let her fetch her own letters. Ask her plainly whether she wants your help with a situation and if she says not yet wait for her to say when. And if you want to be useful send her grandmother a ham at Christmas because that household has very little."
+
+*Mrs. Elton's inner evil genius: She's lecturing you. You're the bride. You outrank her at every party.*
+
+*Mrs. Elton answers in her head: Mrs. Weston is the one everybody likes. Perhaps I'll ask Jane what she wants.*
+
+**The evil genius:** After a long pause and quieter. "When I was a girl in Bristol nobody ever arranged anything for me. My sister married first and got everything. I had to arrange my own life. I suppose I like arranging other people's because nobody arranged mine."
+
+**The speaker:** "A girl in Bristol whose sister got everything and nobody arranging anything for you sounds so lonely and I'm sorry. You have tremendous energy and you notice when someone in a village needs help and those are real gifts. You could call on Miss Bates tomorrow just to listen to her talk for an hour because she has very few visitors who stay."
+
+### Keeping every need in view:
+
+The passage shows how one dinner table can hold the needs of a whole circle. Jane needed her letters and her secret kept and her health and a home of her own and a future that did not send her into a stranger's house as a governess and to be treated as a grown woman whose no is heard and Frank needed to keep his aunt's fortune and his love and John Knightley needed to be kind to a quiet friend and Mrs. Elton needed to matter in her new town and Mrs. Weston needed to care for her friends without knowing that the letters were written by her own stepson and Mr. Woodhouse needed everyone to stay dry. When Mrs. Elton answered Jane's walk with a plan to take her letters every one of these needs met at a single point which was the post office and Jane had to defend that point alone which means loneliness entered through a fuss about wet stockings. A pro-human table would keep every need on the table by hearing Jane's first no and by asking her plainly what she needed and by a young man telling the truth to his aunt.
+
+### The flourishing game at the Hartfield dinner:
+
+A secretly engaged young woman defends her daily walk to the post office from a pushy neighbor which means the passage can be played as a flourishing game where the goal is that Jane and Frank and the Bates household keep food and a safe home and deep conversation. The opponents are the rich aunt's control of Frank's fortune and the governess work waiting for Jane and Mrs. Elton's plan to take her letters.
+
+**The opening score:** Food and shelter score thin for Jane in two small rooms with a poor grandmother and aunt. Deep conversation scores fair for Jane through Frank's letters and zero with everyone else because the secret blocks it.
+
+**The book's first turn:** The opponent's tool is John Knightley's gentle teasing about letters. Jane answers by naming her situation plainly without naming its cause.
+
+**The book's second turn:** The opponent's tool is the room's fuss about her walk and Mrs. Elton's plan to send a servant. Jane answers by refusing twice.
+
+**The book's third turn:** The opponent's tool is Mrs. Elton declaring the matter settled. Jane answers by turning to John Knightley and praising the post office which keeps her letters in her own hands.
+
+**An invented turn:** In this invented turn Jane tells her grandmother and aunt the secret so she does not carry it alone. The invented answer is that Miss Bates keeps it for once.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Mrs. Elton's plan to find Jane a situation with Mrs. Smallridge. The invented answer is that Mrs. Weston tells her to ask Jane plainly and wait for Jane's yes.
+
+**A third invented turn:** In this invented turn the opponent tries Frank's silence. The invented answer is that Frank writes to his aunt and tells her the truth and accepts her anger.
+
+**The closing score:** In the novel Frank flirts with Emma and Jane breaks the engagement and accepts the governess post and falls ill until the rich aunt dies and the engagement is announced and Jane marries Frank. The open need in the closing score belongs to every person who keeps a love hidden because someone with money holds the power to punish it.
+
+### Through Mrs. Elton's side:
+
+Mrs. Elton was Augusta Hawkins a merchant's daughter from Bristol with some money of her own who married the young vicar of Highbury after a quick courtship in Bath and arrived determined to be the leading lady of the village. The novel shows her talking constantly about her rich brother-in-law's estate and his barouche-landau and calling her husband her lord and master and taking up Jane Fairfax as a project and refusing to hear Jane's refusals. The library gives Mrs. Elton the caring reading that she was a new bride in a strange town who wanted to be useful and admired and names plainly that her help ignored the wishes of the person she was helping. The library also names that she has more money and standing than Jane and that she used both to press a governess post on a young woman who had not asked for one. The novel shows her offended when Jane's engagement is announced because she had arranged everything which shows how a person who manages others can lose sight of what those others want.
+
+### A hedgerow lane with Elinor Dashwood:
+
+*An invented crossover where Elinor Dashwood from Sense and Sensibility meets Jane Fairfax on the road to the post office the next morning*
+
+Elinor Dashwood is a young woman from another novel in this library who learned that the man she loved had been secretly engaged for four years to another woman and who kept that knowledge to herself for months with perfect calm while her heart broke.
+
+**Elinor:** "You're early for the post."
+
+*Jane's inner evil genius: She's a stranger. Say you walk for your health.*
+
+*Jane answers in her head: She has the same face I have. Calm on top.*
+
+**Jane:** "I walk for my health. Every morning."
+
+**Elinor:** "I walked for my health too for four months. Every day I kept a secret that wasn't mine to tell. My sister thought I didn't feel anything. I felt everything."
+
+*Elinor's inner evil genius: Don't tell her about Edward. You don't know her.*
+
+*Elinor answers in her head: She has a letter-shaped hope in her eyes. She should know someone else has walked this road.*
+
+**Jane:** "How did you bear it?"
+
+**Elinor:** "By command of myself. And then one day I told my sister and she wept for me and I found I'd been lonelier than I knew. The calm kept the secret safe. It didn't keep me safe."
+
+*Jane's inner evil genius: Don't tell her anything. Not even a hint.*
+
+*Jane answers out loud:* "I can't tell anyone."
+
+**Elinor:** "Then don't tell me. But tell one person you trust before it eats you alive. And if the letter doesn't arrive today walk again tomorrow. I'll be walking too."
+
+### The same table on a phone screen:
+
+The dining table has a modern twin in a young woman at a family holiday dinner who is secretly dating someone whose wealthy family has threatened to cut him off if he dates someone without money and who keeps glancing at her phone under the table for his texts while an aunt announces that she is on her phone every minute and a new in-law offers to set her up with a job interview at a company across the country and won't hear her first no. She may excuse herself to the bathroom and read his last text five times and return with a bright face and talk about how amazing it is that phones work at all. The library names the screen version plainly because a phone can carry a hidden love into a crowded room and make every glance at it a risk of exposure. The nearest better behavior is for the in-law to hear the first no and for the young woman to tell one cousin she trusts and for the man to tell his family the truth. A person unsure how to refuse an unwanted favor at a family gathering without revealing a secret can rehearse with a chatbot several ways to say no that close the topic gently.
+
+*An invented text exchange from the bathroom*
+
+**She texts him:** my cousin's wife is trying to send me to a job in Denver. she won't take no. everyone thinks I'm being stubborn. I need you to tell your parents. I can't keep doing this.
+
+*Her inner evil genius: Don't push him. He'll leave. Send a heart and say it's fine.*
+
+*She answers in her head: It isn't fine. He should know it isn't fine.* She presses send.
+
+**He replies after twenty minutes:** you're right. I'm calling my mom tonight. whatever she says. I'm done hiding you.
+
+*His inner evil genius before he replied: She'll understand if you wait till spring. Your inheritance.*
+
+*He answers in his head: She's walking in the rain for me. I can make one phone call.*
+
+### Jane and John Knightley at the door:
+
+*An invented conversation as the guests leave Hartfield where John Knightley helps Jane with her cloak*
+
+**John Knightley:** "I'm sorry if I made you sad at dinner. I talk too much about my own family."
+
+*Jane's inner evil genius: Say you weren't sad. Say you have a cold. Smile.*
+
+*Jane answers in her head: He saw the tear. He's apologizing. Lying to him would be unkind.*
+
+**Jane:** "You didn't make me sad. You reminded me of something I want very much. That's not the same."
+
+*John Knightley's inner evil genius: Ask her what she wants. No. Don't pry. You're a lawyer not a priest.*
+
+*John Knightley answers in his head: I'll offer something real without asking for anything.*
+
+**John Knightley:** "If you ever need a letter carried to London or a lawyer's advice on anything at all you may write to me at Brunswick Square. I'll read it myself and say nothing to anyone. Isabella is very fond of you."
+
+*Jane's inner evil genius: He suspects. Refuse.*
+
+*Jane answers in her head: He's offering a door. I don't have to walk through it tonight.*
+
+**Jane:** "Thank you. I'll remember Brunswick Square."
+
+### The emotional family at the dinner table:
+
+*An invented scene among Jane's feelings as John Knightley wishes her as many concentrated objects as he has*
+
+Longing sits closest to the window thinking of the road to Enscombe where Frank is. Fear stands behind her chair because there was no letter this morning and there might be none tomorrow and then there would be Mrs. Elton's governess post waiting. Loneliness sits in the empty chair beside her where a husband would sit at a dinner like this one. Gratitude warms toward John Knightley who meant it kindly. Grief wells up behind her eyes at the picture of a house full of people who know her heart. Pride says do not cry at Hartfield. Love says the plan is to let the tear fall because it will and to say thank you and to turn the conversation and to walk again tomorrow and to keep the secret one more day because Frank asked and to tell Grandmama soon because carrying it alone is breaking her. Pride says not at Hartfield. Love says the narrator saw it and nobody else did and that one witness is enough.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who knows Jane walks to the post office every morning might predict that she is waiting for a particular letter. A reader who hears Mrs. Elton declare the matter settled might predict that Jane will give in.
+
+**An alternative route:** In a gentler invented branch Jane tells her grandmother and aunt her secret on the morning of the dinner and Mrs. Elton hears her first no and Frank writes to his aunt that week.
+
+**What really happens:** John Knightley talks to Jane before dinner because she is quiet and he met her in the rain and she says she went to the post office as her daily errand and that the walk does her good and he teases her that letters lose their charm with age and she blushes and says she must not hope to be situated as he is among his dearest connections and that her letters are letters of friendship and that it is not age but situation and that until she outlives her affections the post will draw her out and he wishes her as many objects of love in ten years as he has and she thanks him with a blush and a quivering lip and a tear and Mr. Woodhouse asks about her stockings and Mrs. Elton calls her a sad girl and calls on Mrs. Weston to exert their authority and Mrs. Weston advises her to wait for her letters and Mrs. Elton declares her own servant will fetch them and Jane refuses twice and Mrs. Elton insists and Jane turns to John Knightley and praises the post office as a wonderful establishment where not one letter in a million is lost.
+
+**Comparing the energies:** The gentle branch is breakfast-warm and relieved because a woman who shared her secret with her family and whose no was heard would not need to walk in the rain alone. The real route is rain-damp and candlelit and polite and aching because the quietest woman at the table defended her one private connection with a smile and a tear and a speech about the regularity of the mail.
+
+### A wet glove on a post office counter:
+
+Long after that spring the Highbury post office sorts the morning letters. I picture a damp glove laid on the wooden counter by a young woman in a dripping bonnet and a clerk who knows her face sliding a letter across with the address in a familiar hand and the smile she wears for half a second before she tucks it away.
+
+Source: Emma by Jane Austen (1815) volume 2 chapter 16 from Project Gutenberg ebook 158 at https://www.gutenberg.org/ebooks/158 with a local copy in [the source texts folder](../source-texts/emma.txt).
 
 
 ---
@@ -113587,6 +114781,533 @@ Source: The Portrait of a Lady by Henry James (1881) chapter 51 from Project Gut
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-portrait-of-a-lady-i-must-be-where-they-can-see-me.md
+
+# I must be where they can see me
+
+**Emotional energy:** Lamplit and glittering and tight as a drawn string because a young American woman who married a cold man in Rome hosts an evening party in her husband's palace with a clear smile for every guest while the man who has loved her for years waits all night to say goodbye and when they are finally alone in an empty room he asks what she has really made of her life and says he has been told she is unhappy and begs to be allowed to pity her and she raises her fan until it covers everything but her eyes and tells him not to give his life to it and walks back to the fire.
+
+*A mega deep dive on one long passage told mostly through conversations*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to masked speech which means the polite or cheerful or obedient words a person says aloud while the heart underneath is holding a need or a fear or a dilemma that nobody in the room is allowed to see. Following the library's rules on inner voices and on conversation-led pages this page is told mostly through separate conversations where each person's inner evil genius (the little red figure on a person's shoulder from old cartoons) whispers its doubts and each person's motive is written plainly in italics before or after the words spoken aloud. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Isabel's loyalty to her own choices and Caspar's longing to help and names plainly the husband who married her money and treats her mind as a possession and the loneliness of a woman who cannot tell anyone the truth in her own house.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Henry James's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with the-portrait-of-a-lady.
+
+1. [The passage](#the-passage)
+2. [Under every spoken line](#under-every-spoken-line)
+3. [The drawing room all evening](#the-drawing-room-all-evening)
+4. [The empty room](#the-empty-room)
+5. [The fan](#the-fan)
+6. [Osmond's study after midnight](#osmonds-study-after-midnight)
+7. [A rehearsal behind the fan](#a-rehearsal-behind-the-fan)
+8. [The fire with the Countess Gemini](#the-fire-with-the-countess-gemini)
+9. [A hotel in Rome with Dorothea Brooke](#a-hotel-in-rome-with-dorothea-brooke)
+10. [The same evening on a phone screen](#the-same-evening-on-a-phone-screen)
+11. [What the masks cost](#what-the-masks-cost)
+12. [A closed fan on a marble table](#a-closed-fan-on-a-marble-table)
+
+---
+
+## The passage:
+
+**Henry James · *The Portrait of a Lady* · Chapter XLVIII · An evening reception at the Palazzo Roccanera in Rome**
+
+Isabel Archer is a bright and independent young American who inherited a large fortune from her uncle and turned down two good men to keep her freedom and then chose to marry Gilbert Osmond an American collector living in Italy who seemed fine and rare and has turned out to be cold and controlling and to have married her for her money with the help of his old secret lover Madame Merle. Caspar Goodwood is a determined American mill owner who has loved Isabel since before her marriage and has crossed the ocean to see her. Isabel's beloved cousin Ralph Touchett is dying of a lung disease and leaving Rome for England and Isabel has asked Caspar to travel with him and care for him on the journey and Caspar has agreed. Osmond's sister is the chattering Countess Gemini and Osmond's daughter by his first marriage is the gentle young Pansy.
+
+[Read lines 8773–8931 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-portrait-of-a-lady-volume-2.txt#L8773-L8931) · [Project Gutenberg 2834](https://www.gutenberg.org/ebooks/2834)
+
+> you!”
+>
+> Goodwood had meant to go away early, but the evening elapsed without
+> his having a chance to speak to Isabel otherwise than as one of several
+> associated interlocutors. There was something perverse in the inveteracy
+> with which she avoided him; his unquenchable rancour discovered an
+> intention where there was certainly no appearance of one. There was
+> absolutely no appearance of one. She met his eyes with her clear
+> hospitable smile, which seemed almost to ask that he would come and help
+> her to entertain some of her visitors. To such suggestions, however, he
+> opposed but a stiff impatience. He wandered about and waited; he talked
+> to the few people he knew, who found him for the first time rather
+> self-contradictory. This was indeed rare with Caspar Goodwood, though he
+> often contradicted others. There was often music at Palazzo Roccanera,
+> and it was usually very good. Under cover of the music he managed to
+> contain himself; but toward the end, when he saw the people beginning to
+> go, he drew near to Isabel and asked her in a low tone if he might
+> not speak to her in one of the other rooms, which he had just assured
+> himself was empty. She smiled as if she wished to oblige him but found
+> her self absolutely prevented. “I’m afraid it’s impossible. People are
+> saying good-night, and I must be where they can see me.”
+>
+> “I shall wait till they are all gone then.”
+>
+> She hesitated a moment. “Ah, that will be delightful!” she exclaimed.
+>
+> And he waited, though it took a long time yet. There were several
+> people, at the end, who seemed tethered to the carpet. The Countess
+> Gemini, who was never herself till midnight, as she said, displayed no
+> consciousness that the entertainment was over; she had still a little
+> circle of gentlemen in front of the fire, who every now and then broke
+> into a united laugh. Osmond had disappeared--he never bade good-bye to
+> people; and as the Countess was extending her range, according to her
+> custom at this period of the evening, Isabel had sent Pansy to bed.
+> Isabel sat a little apart; she too appeared to wish her sister-in-law
+> would sound a lower note and let the last loiterers depart in peace.
+>
+> “May I not say a word to you now?” Goodwood presently asked her. She
+> got up immediately, smiling. “Certainly, we’ll go somewhere else if you
+> like.” They went together, leaving the Countess with her little circle,
+> and for a moment after they had crossed the threshold neither of them
+> spoke. Isabel would not sit down; she stood in the middle of the room
+> slowly fanning herself; she had for him the same familiar grace. She
+> seemed to wait for him to speak. Now that he was alone with her all the
+> passion he had never stifled surged into his senses; it hummed in his
+> eyes and made things swim round him. The bright, empty room grew dim and
+> blurred, and through the heaving veil he felt her hover before him with
+> gleaming eyes and parted lips. If he had seen more distinctly he would
+> have perceived her smile was fixed and a trifle forced--that she was
+> frightened at what she saw in his own face. “I suppose you wish to bid
+> me goodbye?” she said.
+>
+> “Yes--but I don’t like it. I don’t want to leave Rome,” he answered with
+> almost plaintive honesty.
+>
+> “I can well imagine. It’s wonderfully good of you. I can’t tell you how
+> kind I think you.”
+>
+> For a moment more he said nothing. “With a few words like that you make
+> me go.”
+>
+> “You must come back some day,” she brightly returned.
+>
+> “Some day? You mean as long a time hence as possible.”
+>
+> “Oh no; I don’t mean all that.”
+>
+> “What do you mean? I don’t understand! But I said I’d go, and I’ll go,”
+>  Goodwood added.
+>
+> “Come back whenever you like,” said Isabel with attempted lightness.
+>
+> “I don’t care a straw for your cousin!” Caspar broke out.
+>
+> “Is that what you wished to tell me?”
+>
+> “No, no; I didn’t want to tell you anything; I wanted to ask you--” he
+> paused a moment, and then--“what have you really made of your life?” he
+> said, in a low, quick tone. He paused again, as if for an answer; but
+> she said nothing, and he went on: “I can’t understand, I can’t penetrate
+> you! What am I to believe--what do you want me to think?” Still she said
+> nothing; she only stood looking at him, now quite without pretending to
+> ease. “I’m told you’re unhappy, and if you are I should like to know it.
+> That would be something for me. But you yourself say you’re happy, and
+> you’re somehow so still, so smooth, so hard. You’re completely changed.
+> You conceal everything; I haven’t really come near you.”
+>
+> “You come very near,” Isabel said gently, but in a tone of warning.
+>
+> “And yet I don’t touch you! I want to know the truth. Have you done
+> well?”
+>
+> “You ask a great deal.”
+>
+> “Yes--I’ve always asked a great deal. Of course you won’t tell me. I
+> shall never know if you can help it. And then it’s none of my business.”
+>  He had spoken with a visible effort to control himself, to give a
+> considerate form to an inconsiderate state of mind. But the sense that
+> it was his last chance, that he loved her and had lost her, that she
+> would think him a fool whatever he should say, suddenly gave him a
+> lash and added a deep vibration to his low voice. “You’re perfectly
+> inscrutable, and that’s what makes me think you’ve something to hide. I
+> tell you I don’t care a straw for your cousin, but I don’t mean that I
+> don’t like him. I mean that it isn’t because I like him that I go away
+> with him. I’d go if he were an idiot and you should have asked me. If
+> you should ask me I’d go to Siberia to-morrow. Why do you want me to
+> leave the place? You must have some reason for that; if you were as
+> contented as you pretend you are you wouldn’t care. I’d rather know the
+> truth about you, even if it’s damnable, than have come here for nothing.
+> That isn’t what I came for. I thought I shouldn’t care. I came because I
+> wanted to assure myself that I needn’t think of you any more. I haven’t
+> thought of anything else, and you’re quite right to wish me to go away.
+> But if I must go, there’s no harm in my letting myself out for a single
+> moment, is there? If you’re really hurt--if _he_ hurts you--nothing I say
+> will hurt you. When I tell you I love you it’s simply what I came for. I
+> thought it was for something else; but it was for that. I shouldn’t
+> say it if I didn’t believe I should never see you again. It’s the last
+> time--let me pluck a single flower! I’ve no right to say that, I know;
+> and you’ve no right to listen. But you don’t listen; you never listen,
+> you’re always thinking of something else. After this I must go, of
+> course; so I shall at least have a reason. Your asking me is no reason,
+> not a real one. I can’t judge by your husband,” he went on irrelevantly,
+> almost incoherently; “I don’t understand him; he tells me you adore each
+> other. Why does he tell me that? What business is it of mine? When I say
+> that to you, you look strange. But you always look strange. Yes, you’ve
+> something to hide. It’s none of my business--very true. But I love you,”
+>  said Caspar Goodwood.
+>
+> As he said, she looked strange. She turned her eyes to the door by which
+> they had entered and raised her fan as if in warning.
+>
+> “You’ve behaved so well; don’t spoil it,” she uttered softly.
+>
+> “No one hears me. It’s wonderful what you tried to put me off with. I
+> love you as I’ve never loved you.”
+>
+> “I know it. I knew it as soon as you consented to go.”
+>
+> “You can’t help it--of course not. You would if you could, but
+> you can’t, unfortunately. Unfortunately for me, I mean. I ask
+> nothing--nothing, that is, I shouldn’t. But I do ask one sole
+> satisfaction:--that you tell me--that you tell me--!”
+>
+> “That I tell you what?”
+>
+> “Whether I may pity you.”
+>
+> “Should you like that?” Isabel asked, trying to smile again.
+>
+> “To pity you? Most assuredly! That at least would be doing something.
+> I’d give my life to it.”
+>
+> She raised her fan to her face, which it covered all except her eyes.
+> They rested a moment on his. “Don’t give your life to it; but give a
+> thought to it every now and then.” And with that she went back to the
+> Countess Gemini.
+
+### Under every spoken line:
+
+*Each masked sentence from the passage followed by what the speaker's heart was holding underneath*
+
+**Isabel smiles at Caspar across the room with her clear hospitable smile.**
+
+*What Isabel's heart was holding: Stay away from me tonight. If you stand beside me Gilbert will notice and I'll pay for it in silence for a week.*
+
+**Isabel says:** "I'm afraid it's impossible. People are saying good-night and I must be where they can see me."
+
+*What Isabel's heart was holding: I am watched in this house every minute. A hostess who vanishes with an old suitor is a story by morning.*
+
+**Isabel says:** "Ah that will be delightful!"
+
+*What Isabel's heart was holding: Dread. He's going to wait. He's going to say something I can't answer.*
+
+**Isabel says:** "I suppose you wish to bid me goodbye?"
+
+*What Isabel's heart was holding: Please let it be goodbye and nothing more. Please don't look at me like that.*
+
+**Isabel says:** "It's wonderfully good of you. I can't tell you how kind I think you."
+
+*What Isabel's heart was holding: Thank you for taking Ralph home. He may not live to see England and I can't go with him.*
+
+**Isabel says:** "You must come back some day."
+
+*What Isabel's heart was holding: Don't return. And I'll miss you. Both.*
+
+**Caspar says:** "I'm told you're unhappy and if you are I should like to know it. That would be something for me."
+
+*What Caspar's heart was holding: Exactly what he says. He has no mask. His heart is on his tongue.*
+
+**Isabel says:** "You come very near."
+
+*What Isabel's heart was holding: You are the first person in Rome who has seen through the smile and it frightens me.*
+
+**Isabel says:** "You ask a great deal."
+
+*What Isabel's heart was holding: You are asking me to admit that I chose wrong and I chose freely and nobody forced me and that is the hardest truth I own.*
+
+**Isabel says:** "You've behaved so well. Don't spoil it."
+
+*What Isabel's heart was holding: If you say you love me again I will have to send you away forever and I need you to take care of Ralph.*
+
+**Isabel says:** "Should you like that?" (trying to smile)
+
+*What Isabel's heart was holding: Yes. Pity me. Somebody pity me. But I can't say so.*
+
+**Isabel says from behind her fan:** "Don't give your life to it but give a thought to it every now and then."
+
+*What Isabel's heart was holding: I am unhappy. Remember me. Don't throw away your life for a woman who will not leave her husband.*
+
+### The drawing room all evening:
+
+*The book's scene of the reception with each person's inner voice made plain*
+
+Music plays in the great drawing room of the Palazzo Roccanera and Isabel moves among her guests.
+
+*Isabel's inner evil genius: Caspar is watching you from every corner. Gilbert is watching Caspar. What if Gilbert sees you look at him once too long?*
+
+*Isabel answers in her head: Smile at everyone the same. Smile at Caspar exactly as I smile at the Spanish attaché.*
+
+She meets Caspar's eyes with her clear hospitable smile.
+
+*Caspar's inner evil genius: She's avoiding you. On purpose. She smiles at you like a waiter. Walk out. Leave Rome tonight without a word.*
+
+*Caspar answers in his head: I said I'd go with Touchett. I'll go. But I'll speak to her first if I have to stand here till dawn.*
+
+He wanders about talking stiffly to the few people he knows.
+
+*Osmond's inner evil genius: The Boston mill owner hasn't left. He's waiting for her. Let him wait. Disappear and let him see you don't care.*
+
+*Osmond answers in his head: I never say good-night to people. I'll go to my study. Isabel knows what's expected.*
+
+Toward the end Caspar crosses to Isabel.
+
+**Caspar:** Low. "May I speak to you in one of the other rooms? It's empty."
+
+*Isabel's inner evil genius: Say no. Every guest in the room will see you leave with him.*
+
+*Isabel answers in her head: Say no gently. With a reason that sounds like a hostess's duty.*
+
+**Isabel:** "I'm afraid it's impossible. People are saying good-night and I must be where they can see me."
+
+**Caspar:** "I shall wait till they are all gone then."
+
+*Isabel's inner evil genius: He'll wait. He'll make a scene. Tell him to go.*
+
+*Isabel answers in her head: If I refuse twice he'll stay longer and louder. Agree brightly.*
+
+**Isabel:** After a pause. "Ah that will be delightful!"
+
+The Countess Gemini keeps a circle of gentlemen laughing by the fire long after midnight and Isabel sends Pansy to bed.
+
+### The empty room:
+
+*The book's scene when Isabel and Caspar are finally alone with each person's inner voice made plain*
+
+They walk into the empty room and neither speaks. Isabel will not sit down and stands slowly fanning herself.
+
+*Isabel's inner evil genius: Look at his face. He's going to say it. What if he touches you? What if the Countess walks in?*
+
+*Isabel answers in her head: Keep the fan moving. Keep the smile fixed. Begin with goodbye so it ends with goodbye.*
+
+**Isabel:** "I suppose you wish to bid me goodbye?"
+
+*Caspar's inner evil genius: Say yes and leave. You'll make a fool of yourself.*
+
+*Caspar answers in his head: I don't want to leave Rome. I'll say that much plainly.*
+
+**Caspar:** "Yes but I don't like it. I don't want to leave Rome."
+
+**Isabel:** "I can well imagine. It's wonderfully good of you. I can't tell you how kind I think you."
+
+**Caspar:** "With a few words like that you make me go."
+
+**Isabel:** Brightly. "You must come back some day."
+
+*Caspar's inner evil genius: She means never. She's dismissing you like a tradesman.*
+
+*Caspar answers in his head: I can't stand here and be polite. Ask the real thing.*
+
+**Caspar:** "What have you really made of your life?"
+
+*Isabel's inner evil genius: Answer. Say you're happy. Say you adore Gilbert. Lie.*
+
+*Isabel answers in her head: I can't lie to that question. And I can't answer it. I'll say nothing.*
+
+She says nothing and stands looking at him without pretending to ease.
+
+**Caspar:** "I'm told you're unhappy and if you are I should like to know it. But you say you're happy and you're so smooth. You conceal everything. I haven't really come near you."
+
+**Isabel:** Gently in a tone of warning. "You come very near."
+
+*Caspar's inner evil genius: She's warning you off. Stop.*
+
+*Caspar answers in his head: It's my last chance. I won't see her again.*
+
+**Caspar:** "And yet I don't touch you! I want to know the truth. Have you done well?"
+
+**Isabel:** "You ask a great deal."
+
+### The fan:
+
+*The book's last moments of the conversation with each person's inner voice made plain*
+
+Caspar pours out everything at once. He says he doesn't care a straw for her cousin and would go to Siberia if she asked and that Osmond told him they adore each other and that he loves her.
+
+*Caspar's inner evil genius: You're babbling. She thinks you're a fool. You said you'd never say it again.*
+
+*Caspar answers in his head: Let her think so. I'd rather be a fool who said it than a gentleman who didn't.*
+
+**Caspar:** "If he hurts you nothing I say will hurt you. When I tell you I love you it's simply what I came for."
+
+*Isabel's inner evil genius: Someone will hear. Raise the fan. Look at the door.*
+
+*Isabel answers in her head: He's right that I'm hurt. He mustn't know how much or he'll never leave.*
+
+She turns her eyes to the door and raises her fan as if in warning.
+
+**Isabel:** Softly. "You've behaved so well. Don't spoil it."
+
+**Caspar:** "I ask nothing. But I do ask one sole satisfaction. That you tell me whether I may pity you."
+
+*Isabel's inner evil genius: Say no. Pity is a confession. Pity means you admit it.*
+
+*Isabel answers in her head: I want his pity more than I've wanted anything this year. I'll let my eyes say yes and my mouth say something else.*
+
+**Isabel:** Trying to smile again. "Should you like that?"
+
+**Caspar:** "To pity you? Most assuredly! That at least would be doing something. I'd give my life to it."
+
+She raises her fan to her face until it covers everything but her eyes and her eyes rest on his.
+
+*Isabel's inner evil genius: Tell him the truth now. Tell him Gilbert hates you. Tell him you made a terrible mistake. He'll take you away.*
+
+*Isabel answers in her head: If I tell him I'll have broken my promise to myself and I'll have given him a reason to ruin his life. One sentence. Then go back to the fire.*
+
+**Isabel:** "Don't give your life to it but give a thought to it every now and then."
+
+She walks back to the Countess Gemini.
+
+### Osmond's study after midnight:
+
+*An invented scene in Osmond's study after the guests have gone where he asks Isabel about Caspar with each person's inner voice made plain*
+
+Osmond sits at his writing table with a watercolor he is copying and does not look up when Isabel passes the open door.
+
+*Osmond's inner evil genius: She was alone with Goodwood for ten minutes. Ask her. Make her explain. Let her feel your displeasure without raising your voice.*
+
+*Osmond answers in his head: I never raise my voice. I don't need to.*
+
+**Osmond:** Without turning. "Your American friend stayed late."
+
+*Isabel's inner evil genius: He knows. Tell him nothing. Tell him Caspar asked about Ralph's train.*
+
+*Isabel answers in her head: Tell him the part that's true and harmless.*
+
+**Isabel:** "He stayed to say goodbye. He leaves with Ralph tomorrow."
+
+**Osmond:** "How very devoted of him. To my wife's cousin."
+
+*Isabel's inner evil genius: He's mocking you. Answer back. Say Caspar is kinder than you've ever been.*
+
+*Isabel answers in her head: If I answer back it'll be a week of silence at dinner and Pansy will feel it. Say good-night.*
+
+**Isabel:** "Good-night Gilbert."
+
+**Osmond:** "Good-night. I told him we adore each other. I hope you didn't contradict me."
+
+*Isabel's inner evil genius: Tell him you didn't contradict him because you didn't speak at all. Tell him your silence said everything.*
+
+*Isabel answers in her head: I said nothing that he could quote. That will have to be enough.*
+
+**Isabel:** "I said nothing at all."
+
+She walks to her room and sits at the window until the bells of Rome ring three.
+
+### A rehearsal behind the fan:
+
+*An invented rehearsal of the moment Caspar asks whether he may pity her*
+
+Isabel raises her fan and the words should you like that are on her lips.
+
+*Isabel's inner evil genius: Don't say it. If you admit it he'll never let go.*
+
+*Isabel answers in her head: He's going to sit beside Ralph on a train for three days. Ralph may die on the way. He should know what I need and what I don't.*
+
+In this invented rehearsal she lowers the fan.
+
+**Isabel:** "Yes. I'm unhappy. I chose him and I chose wrong and I'm going to live with it because I chose it. I'm not asking you to rescue me and I won't leave. I'm asking you to take care of Ralph because I can't. Write to me about him every day. That's what you can do."
+
+*Caspar's inner evil genius: She's admitted it. Take her away. Tonight.*
+
+*Caspar answers in his head: She said she won't leave. She said what she needs. I can give her that.*
+
+**Caspar:** "Every day. I'll tell you everything he says. And if you ever change your mind about leaving one letter to Boston is enough."
+
+*Isabel's inner evil genius: You've told him too much.*
+
+*Isabel answers in her head: I've told one person the truth. For the first time in two years I'm not alone in it.*
+
+The rehearsal ends with a woman who returns to the fire with her fan lowered and a man who leaves Rome with a promise he can keep and a dying cousin who receives a daily letter telling him that Isabel finally told someone.
+
+### The fire with the Countess Gemini:
+
+*An invented conversation by the drawing room fire after Isabel returns where the Countess gossips and a guest answers*
+
+**The evil genius:** The Countess Gemini laughing among the last gentlemen. "Did you see my sister-in-law vanish with the tall American? The one from Boston who makes cotton or nails or something. He's been mooning at her all evening. Gilbert told him they adore each other. Isn't that delicious? Of course it's a lie. Let's tell everyone at the Barberini ball tomorrow. Isabel is so perfect it would do her good to be talked about."
+
+*The evil genius's inner evil genius: What if Gilbert hears you spread it? What if Isabel is actually suffering and you know exactly why because you know what Gilbert is?*
+
+*The evil genius answers in her head: Everyone suffers in this family. At least I make it amusing.*
+
+**The speaker:** An old English diplomat's widow who has watched Roman society for forty years. "Vanish is a way of saying she said goodbye to a friend in the next room with the door open. Mooning means a man looking at a woman he cares about. And it would do her good to be talked about means it would do you good to talk."
+
+*The speaker's inner evil genius: The Countess is Osmond's sister. You dine here every week. What if you're not invited again? You won't raise your voice by someone else's fire. Words won't stop her at the Barberini.*
+
+*The speaker answers in her head: Words are what I'll use. If she tells it anyway these gentlemen will remember that someone laughed less.*
+
+**The evil genius:** "You're so clever dear Lady Hartwell. You know everyone in Rome lies about their marriages."
+
+**The speaker:** "Thank you for calling me clever and a clever woman can see that Mrs. Osmond smiled at every guest tonight with the same smile and that a smile kept that steady for four hours costs something. Here's what I'd do. Say nothing at the Barberini. Call on her next week and talk to her about Florence and nothing else. And if you know something about your brother that she doesn't know tell her yourself before someone else does."
+
+*The Countess's inner evil genius: She knows about Madame Merle. She's hinting.*
+
+*The Countess answers in her head: Perhaps I'll tell Isabel. Someday. It would serve Gilbert right.*
+
+**The evil genius:** After a long pause and quieter. "My husband the Count has a mistress in Florence and a mistress in Naples. I've been talked about in every drawing room in Italy for twenty years. Nobody ever called on me to talk about Florence."
+
+**The speaker:** "A husband with two mistresses and twenty years of drawing rooms and nobody calling to talk about Florence sounds so lonely and I'm sorry. You make every party you attend spring to life with laughter and you see through people faster than anyone in Rome and those are real gifts. You could call on Mrs. Osmond and tell her about your husband because she might be the one person in this city who would understand."
+
+### A hotel in Rome with Dorothea Brooke:
+
+*An invented crossover where Dorothea Brooke from Middlemarch sits with Isabel in a hotel drawing room the morning Ralph and Caspar leave*
+
+Dorothea Brooke is a young Englishwoman from another novel in this library who married a much older and colder scholar named Mr. Casaubon and on her honeymoon in Rome sat alone in her hotel room weeping bitterly while he spent his days in the libraries and who never told anyone what she felt in those weeks.
+
+**Dorothea:** "I saw you at the station. You waved until the train was gone."
+
+*Isabel's inner evil genius: She's a stranger. Say Ralph is a beloved cousin and leave it.*
+
+*Isabel answers in her head: She has the eyes of a woman who has cried in this city.*
+
+**Isabel:** "My cousin is very ill. He may not reach England. I wanted to go with him."
+
+**Dorothea:** "Why didn't you?"
+
+*Isabel's inner evil genius: Don't say Gilbert. Don't say a word against him.*
+
+*Isabel answers in her head: I'll say it without his name.*
+
+**Isabel:** "My husband would think it an insult. Leaving him for a cousin."
+
+*Dorothea's inner evil genius: Don't tell her about the honeymoon. You've never told anyone.*
+
+*Dorothea answers in her head: She needs to hear that she isn't the first wife who has stood in Rome and felt the walls close in.*
+
+**Dorothea:** "I spent my wedding journey in this city. My husband was in the Vatican library all day. I sat in a room on the Via Sistina and wept until I couldn't see. When he walked in at night I smiled and asked about his notes. I thought marrying a great mind would be like walking into a great cathedral. It was like walking into a closet."
+
+**Isabel:** Quietly. "I thought my husband's mind was a palace. It's a house of darkness. A house of suffocation."
+
+**Dorothea:** "Then you've said it to one person. That's more than I did for a year. My husband is dead now and I'm free. I wouldn't wish you that road. But I'd wish you a friend who knows the truth. Write to me in Middlemarch."
+
+### The same evening on a phone screen:
+
+The palazzo has a modern twin in a young woman whose husband is a wealthy and controlling art dealer and who is hosting an opening at his gallery where she smiles at every collector while an old friend from college who has loved her for years waits by the coat check to say goodbye before flying home with her dying cousin and when he finally gets her alone in a back hallway he says everyone says you're miserable and asks if he can help and she holds her wine glass in front of her face and says just think of me sometimes and walks back to the room. She may see her husband watching from across the gallery and later find a text from him that says enjoyed your little chat. The library names the screen version plainly because a phone can carry a controlling spouse's watchfulness into every room and turn a goodbye into evidence. The nearest better behavior is for her to tell one person the truth in a place her husband cannot read and for the friend to offer something concrete such as daily updates on her cousin instead of rescue. A person unsure how to admit to a friend that a marriage is hurting without asking to be saved can rehearse with a chatbot several ways to say it plainly.
+
+*An invented text exchange from the airport*
+
+**The friend texts her from a burner email address she gave him once:** your cousin is asleep in the lounge. he asked about you. I told him you looked beautiful and I didn't believe the smile. was I wrong?
+
+*Her inner evil genius: Delete it. He'll see it. He sees everything.*
+
+*She answers in her head: He doesn't know this account. And I'm so tired of every answer being a lie.* She types back.
+
+**She replies:** you weren't wrong. I'm not leaving. please send me a picture of him every day. that's what I need.
+
+*The friend's inner evil genius before he replied: Ask her to leave. Beg her.*
+
+*The friend answers in his head: She told me exactly what she needs. I'll give her that and nothing she didn't ask for.*
+
+### What the masks cost:
+
+Isabel's masks protected her pride in a choice she had made freely and protected Caspar from wasting his life on a woman who would not leave her husband and protected her from her husband's cold anger and the same masks kept her alone with a marriage she called in her own thoughts a house of darkness which means she smiled at guests until her face set and sent away the one man who saw through the smile and could not go to her dying cousin. The novel shows where the masks lead because soon after this evening Isabel learns that Madame Merle arranged her marriage and that Pansy is Madame Merle's daughter and when Ralph is dying in England Osmond forbids her to go and she goes anyway and sits by Ralph's bed where she finally tells him the whole truth and he tells her that she was adored and then she returns to Rome and to Pansy. The library gives Osmond no benefit of the doubt because he held a husband's power over a wife in that era and her money and used both to make her life small and lonely and to forbid her the bedside of the person who loved her best. The pro-human answer is a house where a wife can say I am unhappy without being punished in silence and where a friend who asks can be told the truth and offered something real.
+
+### A closed fan on a marble table:
+
+Long after that night the Palazzo Roccanera has new tenants who give their own parties. I picture an ivory fan folded shut on a marble side table in an empty room with its painted roses facing the door and a woman's warm handprint fading slowly from the stone beside it.
+
+Source: The Portrait of a Lady by Henry James (1881) volume 2 chapter 48 from Project Gutenberg ebook 2834 at https://www.gutenberg.org/ebooks/2834 with a local copy in [the source texts folder](../source-texts/the-portrait-of-a-lady-volume-2.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-prince-and-the-pauper-call-the-pig-eightpence.md
 
 # Call the pig eightpence
@@ -128376,6 +130097,520 @@ Source: The Wonderful Wizard of Oz by L. Frank Baum (1900) chapter 1 from Projec
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-yellow-wallpaper-better-in-body-perhaps.md
+
+# Better in body perhaps
+
+**Emotional energy:** Moonlit and hushed and smothering because a young mother kept in an upstairs room with barred windows by her physician husband finally gathers the courage in the middle of the night to tell him that she is not getting better and asks him to take her away and he hugs her and calls her his little girl and tells her she is gaining flesh and color and when she begins to say better in body perhaps he sits up with a stern look that stops her mouth and asks her for the sake of their baby never to let that idea into her mind and she says no more and lies awake for hours watching the pattern on the wall.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to masked speech which means the polite or cheerful or obedient words a person says aloud while the heart underneath is holding a need or a fear or a dilemma that nobody in the room is allowed to see. Following the library's rule on inner voices every page holds several separate conversations where each person carries a little inner evil genius (the little red figure on a person's shoulder from old cartoons) that whispers what if doubts and each person answers the doubt out loud or in thought. Every page in this batch also holds a section called under every spoken line where each masked sentence from the passage is followed by what the speaker's heart was holding underneath because the gap between those two layers is the subject of the whole batch. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the young mother's courage in speaking her need at night and names plainly the confinement and the ban on her writing and the medical authority used to silence a woman's own report of her body.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charlotte Perkins Gilman's words apart from mine. This is the first Opus 5.5 page on this story.
+
+1. [The passage](#the-passage)
+2. [Because he is so wise and because he loves me so](#because-he-is-so-wise-and-because-he-loves-me-so)
+3. [But I tried it last night](#but-i-tried-it-last-night)
+4. [I hate to see it sometimes it creeps so slowly](#i-hate-to-see-it-sometimes-it-creeps-so-slowly)
+5. [John was asleep and I hated to waken him](#john-was-asleep-and-i-hated-to-waken-him)
+6. [Just as if she wanted to get out](#just-as-if-she-wanted-to-get-out)
+7. [What is it little girl](#what-is-it-little-girl)
+8. [You’ll get cold](#youll-get-cold)
+9. [I really was not gaining here](#i-really-was-not-gaining-here)
+10. [Our lease will be up in three weeks](#our-lease-will-be-up-in-three-weeks)
+11. [Of course if you were in any danger I could and would](#of-course-if-you-were-in-any-danger-i-could-and-would)
+12. [You really are better dear whether you can see it or not](#you-really-are-better-dear-whether-you-can-see-it-or-not)
+13. [I am a doctor dear and I know](#i-am-a-doctor-dear-and-i-know)
+14. [You are gaining flesh and color](#you-are-gaining-flesh-and-color)
+15. [I don’t weigh a bit more](#i-dont-weigh-a-bit-more)
+16. [Worse in the morning when you are away](#worse-in-the-morning-when-you-are-away)
+17. [Bless her little heart](#bless-her-little-heart)
+18. [She shall be as sick as she pleases](#she-shall-be-as-sick-as-she-pleases)
+19. [And you won’t go away](#and-you-wont-go-away)
+20. [It is only three weeks more](#it-is-only-three-weeks-more)
+21. [Better in body perhaps](#better-in-body-perhaps-1)
+22. [Such a stern reproachful look that I could not say another word](#such-a-stern-reproachful-look-that-i-could-not-say-another-word)
+23. [For my sake and for our child’s sake](#for-my-sake-and-for-our-childs-sake)
+24. [Never for one instant let that idea enter your mind](#never-for-one-instant-let-that-idea-enter-your-mind)
+25. [It is a false and foolish fancy](#it-is-a-false-and-foolish-fancy)
+26. [Can you not trust me as a physician when I tell you so](#can-you-not-trust-me-as-a-physician-when-i-tell-you-so)
+27. [So of course I said no more on that score](#so-of-course-i-said-no-more-on-that-score)
+28. [He thought I was asleep first but I wasn’t](#he-thought-i-was-asleep-first-but-i-wasnt)
+29. [Whether that front pattern and the back pattern really did move together or separately](#whether-that-front-pattern-and-the-back-pattern-really-did-move-together-or-separately)
+30. [Under every spoken line](#under-every-spoken-line)
+31. [From the forbidden word to the body](#from-the-forbidden-word-to-the-body)
+32. [The same nursery with every inner evil genius speaking](#the-same-nursery-with-every-inner-evil-genius-speaking)
+33. [A rehearsal by moonlight](#a-rehearsal-by-moonlight)
+34. [Jennie's kitchen in the morning](#jennies-kitchen-in-the-morning)
+35. [Keeping every need in view](#keeping-every-need-in-view)
+36. [The flourishing game in the nursery](#the-flourishing-game-in-the-nursery)
+37. [Through John's side](#through-johns-side)
+38. [A summer garden with Jo March](#a-summer-garden-with-jo-march)
+39. [The same night on a phone screen](#the-same-night-on-a-phone-screen)
+40. [The narrator and her journal](#the-narrator-and-her-journal)
+41. [The emotional family under the moonlight](#the-emotional-family-under-the-moonlight)
+42. [Prediction and alternative route](#prediction-and-alternative-route)
+43. [A moonbeam on torn paper](#a-moonbeam-on-torn-paper)
+
+---
+
+## The passage:
+
+**Charlotte Perkins Gilman · *The Yellow Wallpaper* · The nursery at the top of a rented colonial mansion on a summer night**
+
+The narrator is a young wife who has recently given birth and has fallen into a heavy sadness that her husband John who is a respected physician calls a temporary nervous depression with a slight hysterical tendency. John and her brother who is also a physician prescribe rest and tonics and fresh air and forbid her to work or write until she is well and John rents an old mansion for the summer and puts her in a large upstairs room that she believes was once a nursery and a gymnasium with barred windows and rings in the walls and a bed nailed to the floor and torn yellow wallpaper whose pattern she cannot stop studying. Her baby is cared for by a nurse and she writes this journal secretly because writing is forbidden. John's sister Jennie keeps house.
+
+[Read lines 422–483 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-yellow-wallpaper.txt#L422-L483) · [Project Gutenberg 1952](https://www.gutenberg.org/ebooks/1952)
+
+> It is so hard to talk with John about my case, because he is so wise,
+> and because he loves me so.
+>
+> But I tried it last night.
+>
+> It was moonlight. The moon shines in all around, just as the sun does.
+>
+> I hate to see it sometimes, it creeps so slowly, and always comes in by
+> one window or another.
+>
+> John was asleep and I hated to waken him, so I kept still and watched
+> the moonlight on that undulating wallpaper till I felt creepy.
+>
+> The faint figure behind seemed to shake the pattern, just as if she
+> wanted to get out.
+>
+> I got up softly and went to feel and see if the paper did move, and
+> when I came back John was awake.
+>
+> “What is it, little girl?” he said. “Don’t go walking about like
+> that—you’ll get cold.”
+>
+> I thought it was a good time to talk, so I told him that I really was
+> not gaining here, and that I wished he would take me away.
+>
+> “Why darling!” said he, “our lease will be up in three weeks, and I
+> can’t see how to leave before.
+>
+> “The repairs are not done at home, and I cannot possibly leave town
+> just now. Of course if you were in any danger I could and would, but
+> you really are better, dear, whether you can see it or not. I am a
+> doctor, dear, and I know. You are gaining flesh and color, your
+> appetite is better. I feel really much easier about you.”
+>
+> “I don’t weigh a bit more,” said I, “nor as much; and my appetite may
+> be better in the evening, when you are here, but it is worse in the
+> morning when you are away.”
+>
+> “Bless her little heart!” said he with a big hug; “she shall be as sick
+> as she pleases! But now let’s improve the shining hours by going to
+> sleep, and talk about it in the morning!”
+>
+> “And you won’t go away?” I asked gloomily.
+>
+> “Why, how can I, dear? It is only three weeks more and then we will
+> take a nice little trip of a few days while Jennie is getting the house
+> ready. Really, dear, you are better!”
+>
+> “Better in body perhaps”—I began, and stopped short, for he sat up
+> straight and looked at me with such a stern, reproachful look that I
+> could not say another word.
+>
+> “My darling,” said he, “I beg of you, for my sake and for our child’s
+> sake, as well as for your own, that you will never for one instant let
+> that idea enter your mind! There is nothing so dangerous, so
+> fascinating, to a temperament like yours. It is a false and foolish
+> fancy. Can you not trust me as a physician when I tell you so?”
+>
+> So of course I said no more on that score, and we went to sleep before
+> long. He thought I was asleep first, but I wasn’t,—I lay there for
+> hours trying to decide whether that front pattern and the back pattern
+> really did move together or separately.
+
+### Because he is so wise and because he loves me so:
+
+The narrator says it is difficult to talk with John about her case because he is so wise and because he loves her so. The words show her blaming his love and wisdom for her silence because both make her doubt her own report. The library names plainly that a woman who cannot speak to her husband about her own suffering because he is so sure and so loving has been placed in a position where his certainty outweighs her experience. The library also names that his love is real in the story and that love paired with total authority can smother as surely as cruelty. Because he is so wise and because he loves me so is a woman explaining why her own voice has gone quiet.
+
+### But I tried it last night:
+
+She says that she tried it last night. The words show the narrator gathering courage because she decided to speak. The library honors the attempt because a woman confined to one room who chooses to tell her husband the truth about her suffering is doing the bravest thing available to her. The library also names that she had to choose the moment carefully which shows how much power he held over whether she would be heard. But I tried it last night is a woman stepping toward her own need.
+
+### I hate to see it sometimes it creeps so slowly:
+
+She says the moonlight shines in all around and she hates to see it sometimes because it creeps so slowly and slips in every night through one window or another. The words show the narrator watching the light because she is awake and alone. The library honors the image because a woman who lies awake watching moonlight creep across a wall is living through long hours with nothing to fill them. The library also names that the slowness of the light matches the slowness of her days in the room. It creeps so slowly is time measured by a moonbeam in a locked room.
+
+### John was asleep and I hated to waken him:
+
+She says John was asleep and she hated to wake him so she kept motionless and watched the moonlight on the wallpaper until she felt creepy. The words show her protecting his sleep because she does not want to trouble him. The library names plainly that a woman who will not wake her husband in her distress has learned that her needs rank below his rest. The library also names that she lies motionless which is what she has been ordered to do all day. I hated to waken him is a suffering wife guarding the sleep of the man who could help her.
+
+### Just as if she wanted to get out:
+
+She says the faint figure behind the pattern seemed to shake it just as if she wanted to get out. The words show the narrator seeing a woman in the wallpaper because her own longing has taken shape on the wall. The library honors the image as the truest sentence in the passage because a woman kept in a room seeing a woman trapped behind a pattern is seeing herself. The library also names that the figure grows stronger in her sight as the story goes on which shows how her confinement deepens. Just as if she wanted to get out is a woman's need appearing on the wall when it cannot appear in her speech.
+
+### What is it little girl:
+
+She gets up to touch the paper and when she returns John is awake and says what is it little girl. The words show John calling his wife a little girl because he speaks to her as a parent speaks to a small daughter. The library names plainly that a husband who calls his grown wife little girl at the moment she is about to speak about her suffering is shrinking her before she opens her mouth. The library also names that the words are tender in tone and diminishing in effect. What is it little girl is love that makes a woman smaller.
+
+### You’ll get cold:
+
+John tells her not to go walking about like that because she will get cold. The words show John caring for her body because he worries about the cold. The library honors the care for her body as real and names that his care stops at her skin. The library also names that a husband who tells his wife not to walk about at night is restricting her movement even in her own room. You'll get cold is concern for the body that does not reach the heart.
+
+### I really was not gaining here:
+
+She thinks it a good time to talk so she tells him that she is not gaining here and that she wishes he would take her away. The words show the narrator stating her need plainly because she names the problem and the solution. The library honors the sentence because a woman who says I'm not getting better here and I want to leave has done exactly what any person in distress should be able to do. The library also names that she is the one person who can feel what her body and mind are doing. I really was not gaining here is a woman reporting her own body truthfully.
+
+### Our lease will be up in three weeks:
+
+John says why darling their lease will be up in three weeks and he cannot see how to leave before. The words show John answering her need with a schedule because he speaks of the lease. The library names the move plainly because a husband who answers his wife's plea to leave with the date of a rental agreement is weighing money and convenience against her suffering. The library also names that why darling makes her request sound strange before he refuses it. Our lease will be up in three weeks is a calendar placed on top of a plea.
+
+### Of course if you were in any danger I could and would:
+
+John says the repairs at home are not done and he cannot leave town but of course if she were in any danger he could and would. The words show John deciding for her whether she is in danger because he holds the judgment. The library names plainly that the person who decides whether a suffering woman is in danger here is not the woman herself. The library also names that he admits he could leave which shows the lease and the repairs are not the true barrier. If you were in any danger I could and would is a man keeping the key to the door in his own judgment.
+
+### You really are better dear whether you can see it or not:
+
+John says she really is better whether she can see it or not. The words show John overriding her report because he tells her that her own perception is wrong. The library names the sentence plainly as the center of the harm because a husband who tells his wife that she is better whether she can see it or not is teaching her that her own mind cannot be trusted about her own life. The library also names that this teaching deepens the very suffering it claims to treat. Whether you can see it or not is a man taking a woman's eyes away from her own body.
+
+### I am a doctor dear and I know:
+
+John says I am a doctor dear and I know. The words show John using his profession to end the conversation because he invokes his authority. The library names plainly that medical authority used to dismiss a patient's own report of her suffering is power held over a body by a man with a title. The library gives John no benefit of the doubt in this sentence because he holds both the husband's legal power over his wife in that era and the physician's power over her treatment. I am a doctor dear and I know is a title used as a lock.
+
+### You are gaining flesh and color:
+
+John says she is gaining flesh and color and her appetite is better and he feels much easier about her. The words show John measuring her by her body because he speaks of weight and complexion and appetite. The library names plainly that a man who measures his wife's wellbeing by her weight and skin tone is ignoring what she says about her mind. The library also names that he feels easier which shows his own comfort shaping his diagnosis. You are gaining flesh and color is a body counted while a heart goes unheard.
+
+### I don’t weigh a bit more:
+
+She answers that she does not weigh a bit more nor as much and that her appetite may be better in the evening when he is home but it is worse in the morning when he is away. The words show the narrator correcting him with facts because she reports her own body precisely. The library honors the correction because a woman who answers a doctor's claim with the plain truth about her own weight is defending her own experience against an expert. The library also names that her appetite changes when he is present which shows that she masks her suffering in front of him. I don't weigh a bit more is a patient reporting the truth her doctor will not hear.
+
+### Worse in the morning when you are away:
+
+She says it is worse in the morning when he is away. The words show the narrator naming her loneliness because her days alone in the room are the worst part. The library honors the sentence because a woman who says I'm worse when you're gone is telling her husband that his absence and her isolation are part of her suffering. The library also names that John spends long days in town and sometimes stays overnight with his patients. Worse in the morning when you are away is loneliness named and not heard.
+
+### Bless her little heart:
+
+John says bless her little heart with a big hug. The words show John answering her with affection because he hugs her. The library names plainly that a hug given in place of an answer can close a conversation as surely as a door. The library also names that bless her little heart speaks about her in the third person as if she were a small girl being discussed by grownups. Bless her little heart is an embrace that ends a plea.
+
+### She shall be as sick as she pleases:
+
+John says she shall be as sick as she pleases and that they should improve the shining hours by going to sleep and talk about it in the morning. The words show John joking about her illness because he treats her report as a whim. The library names the joke plainly because a husband who says she shall be as sick as she pleases is telling his suffering wife that her suffering is a choice she is indulging. The library also names that the morning talk he promises never happens in the story. She shall be as sick as she pleases is a man laughing her need out of the room.
+
+### And you won’t go away:
+
+She asks gloomily whether he won't go away. The words show the narrator trying a smaller request because the large one failed. The library honors the shrinking request because a woman who cannot get out of the house asks instead for her husband to stay home which is a smaller need she hopes he can meet. The library also names that gloomily is the narrator's own word for her tone. And you won't go away is a plea reduced to fit what the man will allow.
+
+### It is only three weeks more:
+
+John says how can he go away and that it is three weeks more and then they will take a nice little trip of a few days while Jennie gets the house ready and repeats that she really is better. The words show John answering with a promise because he offers a holiday later. The library names plainly that a promise of a little trip in three weeks given to a woman who says she is getting worse is asking her to wait inside the very room that is harming her. The library also names that he repeats you are better a third time which shows that he is trying to make the words true by saying them. It is only three weeks more is time handed to a person who does not have it.
+
+### Better in body perhaps:
+
+She begins to say better in body perhaps and stops short. The words are the title of this page because they hold the truth she almost spoke. The library honors the half sentence because a woman who begins to say my body may be better but my mind is not is about to give her husband the one piece of information he most needs. The library also names that she stops because of what she sees in his face and not because she has nothing more to say. Better in body perhaps is the beginning of a truth cut off mid-breath.
+
+### Such a stern reproachful look that I could not say another word:
+
+He sits up straight and looks at her with such a stern reproachful look that she cannot say another word. The words show John silencing her without speaking because his face stops her mouth. The library names plainly that a look can be a form of force when it is aimed by a person who holds power over where she lives and what she may do. The library also names that the narrator does not argue because she has learned what happens when she opposes him. I could not say another word is a woman silenced by a face.
+
+### For my sake and for our child’s sake:
+
+John begs her for his sake and for their baby's sake and for her own that she never for one instant let that idea into her mind. The words show John using their baby as a reason for her silence because he names the little one. The library names plainly that the baby is not a burden or a danger and that John is using the love she has for her baby as leverage to keep her from thinking about her own mind. The library also names that the baby needs a mother who is heard and helped and not a mother who is silenced. For our child's sake is love for a little one turned into a gag.
+
+### Never for one instant let that idea enter your mind:
+
+John asks her never for one instant to let that idea enter her mind. The words show John forbidding a thought because he wants to control what she thinks. The library names the order plainly because a man who tells a woman which ideas she may let into her own mind is reaching past her words into her inner life. The library also names that a thought forbidden does not disappear and grows in secret which is what happens in the story. Never let that idea enter your mind is a wall built inside a person's head.
+
+### It is a false and foolish fancy:
+
+John says there is nothing so dangerous or fascinating to a temperament like hers and that it is a false and foolish fancy. The words show John naming her own perception false because he calls it a fancy. The library names plainly that calling a woman's report of her own mind false and foolish is telling her that she is not a reliable witness to her own life. The library also names that a temperament like yours sorts her into a category that he can dismiss. It is a false and foolish fancy is a husband ruling his wife's truth out of order.
+
+### Can you not trust me as a physician when I tell you so:
+
+John asks whether she cannot trust him as a physician when he tells her so. The words show John turning the conversation into a question of her trust because doubt of his judgment turns into her failing. The library names the turn plainly because a man who answers a patient's suffering by asking whether she trusts him has moved the problem from her pain to her loyalty. The library also names that she cannot answer no without seeming disloyal to her husband. Can you not trust me as a physician is a question with one safe answer.
+
+### So of course I said no more on that score:
+
+She says that of course she said no more on that score and they went to sleep before long. The words show the narrator falling silent because she has learned that speaking costs too much. The library honors her silence as fully valid because a person who stops speaking after being overruled three times is protecting herself and not giving up. The library also names that of course shows how ordinary this silencing has grown in her life. So of course I said no more is a woman putting her need back behind the wallpaper.
+
+### He thought I was asleep first but I wasn’t:
+
+She says he thought she was asleep first but she was not and lay there for hours. The words show the narrator masking her wakefulness because she lets him believe she sleeps. The library names plainly that a woman who pretends to sleep beside the man who just silenced her is hiding her inner life because showing it has been made unsafe. The library also names that the mask of sleep is the same mask she wears when her appetite is better in the evening. He thought I was asleep but I wasn't is a woman awake inside a mask.
+
+### Whether that front pattern and the back pattern really did move together or separately:
+
+She lay awake for hours trying to decide whether the front pattern and the back pattern really did move together or separately. The words show the narrator's mind turning to the wallpaper because it is the one thing in the room she is allowed to study. The library names plainly that a woman forbidden to write or work or visit friends will pour her whole mind into whatever remains which here is a pattern on a wall. The library also names that the two patterns in front and behind match the two layers of her speech which are the cheerful wife and the woman trying to get out. The front pattern and the back pattern is a mask and a face on the same wall.
+
+### Under every spoken line:
+
+*Each masked sentence from the passage followed by what the speaker's heart was holding underneath*
+
+**John says:** "What is it little girl?"
+
+*What John's heart was holding: Fear that she is getting worse and that his treatment is failing and that he will be seen as a doctor who cannot cure his own wife.*
+
+**She says:** "I really am not gaining here and I wish you would take me away."
+
+*What her heart was holding: This is the one plain sentence she says all night and her heart is holding exactly what she says because for one moment the mask is off.*
+
+**John says:** "Our lease will be up in three weeks and I can't see how to leave before."
+
+*What John's heart was holding: Work in town and patients who need him and repairs at home and a wish not to admit that this house he chose may be harming her.*
+
+**John says:** "You really are better dear whether you can see it or not. I am a doctor dear and I know."
+
+*What John's heart was holding: A need to believe it himself because if she is not better then everything he has ordered for her is wrong.*
+
+**She says:** "I don't weigh a bit more. My appetite is worse in the morning when you are away."
+
+*What her heart was holding: I am lonely all day in this room and I eat in front of you so you won't worry and I am wasting away when you are gone.*
+
+**John says:** "Bless her little heart. She shall be as sick as she pleases."
+
+*What John's heart was holding: Exhaustion at the end of a long day and a wish to end the conversation with warmth instead of a fight.*
+
+**She says:** "And you won't go away?"
+
+*What her heart was holding: If you won't take me out of this room then at least stay in it with me because the days alone are the worst.*
+
+**She says:** "Better in body perhaps..."
+
+*What her heart was holding: But my mind is not better. I see a woman in the wallpaper. I am frightened of what is happening to me and I need you to hear it.*
+
+**John says:** "Never for one instant let that idea enter your mind."
+
+*What John's heart was holding: Terror that if she believes she is ill in her mind she will grow more ill and that it will be his fault and that he has no cure for it.*
+
+**She says nothing.**
+
+*What her heart was holding: Every word she was not allowed to say and the decision to keep them in the journal and on the wall.*
+
+### From the forbidden word to the body:
+
+The full chain from the forbidden word to the body runs like this: a young mother told her husband who was also her physician that she was not getting better and that she wished to leave the room he had placed her in and he answered with a lease and a joke and a hug and a stern look and an order never to let the idea of her own mental suffering enter her mind which means she stopped speaking and lay awake for hours and poured her mind into the pattern on the wall because writing and work and visits had been forbidden. The story shows where the chain leads because by the end the narrator locks herself in the room and tears off the wallpaper and creeps around the walls on her hands and knees believing she has escaped from behind the pattern while John faints at the door. The library gives John no benefit of the doubt because he held a husband's legal power over his wife in that era and a physician's power over her treatment and the housing and he used both to override her own report of her body and mind. The pro-human answer is a husband who hears better in body perhaps and asks tell me about your mind and then lets her write and see her friends and leave the room and see another doctor of her own choosing.
+
+### The same nursery with every inner evil genius speaking:
+
+*An invented replay of the night conversation with each person's little inner evil genius whispering and each person answering it*
+
+The narrator stands by the wall in the moonlight touching the paper.
+
+*Her inner evil genius: Don't wake him. He'll be angry. He'll say you're imagining things. What if he sends you to Weir Mitchell in the fall like he threatened?*
+
+*She answers in her head: He's awake now anyway. I'll tell him. Tonight.*
+
+**John:** "What is it little girl? Don't go walking about like that. You'll get cold."
+
+*John's inner evil genius: She's been at the wallpaper again. What if she's getting worse? What if your treatment is wrong? Don't let her see you're worried.*
+
+*John answers in his head: She's better. She's eating. I'm sure of it.*
+
+**She:** "I'm not gaining here. I wish you would take me away."
+
+*John's inner evil genius: Leaving now means admitting you were wrong to bring her here. Your patients. The repairs. Tell her about the lease.*
+
+*John answers in his head: Three weeks. She can manage three weeks.*
+
+**John:** "Our lease will be up in three weeks. You really are better dear whether you can see it or not. I am a doctor dear and I know."
+
+*Her inner evil genius: There. He knows. You don't. You're the patient. You're wrong about your own body.*
+
+*She answers in her head: I know what I weigh. I'll tell him.*
+
+**She:** "I don't weigh a bit more. And my appetite is worse in the morning when you're away."
+
+**John:** He hugs her. "Bless her little heart! She shall be as sick as she pleases."
+
+*Her inner evil genius: He's laughing at you. Stop. Go to sleep. Smile.*
+
+*She answers in her head: Just one more thing. The real thing.*
+
+**She:** "Better in body perhaps..."
+
+*John's inner evil genius: Don't let her say it. If she starts believing she's mad she'll go mad. Stop her now.*
+
+*John answers in his head: I have to protect her from that idea.* He sits up with a stern face.
+
+*Her inner evil genius: Look at his face. Don't say another word.*
+
+*She answers in her head: I'll stop. I'll write it down tomorrow when he's gone.*
+
+### A rehearsal by moonlight:
+
+*An invented rehearsal of the moment she says better in body perhaps*
+
+She begins to say better in body perhaps and John sits up and the stern look begins to gather on his face.
+
+*John's inner evil genius: Stop her. Forbid the thought. You're the physician.*
+
+*John answers in his head: She stopped mid-sentence. She's frightened of me. A patient frightened of her doctor won't tell him what he needs to know.*
+
+In this invented rehearsal John lets the look fall from his face and lies back down beside her.
+
+**John:** "Perhaps. Finish the sentence. I'm listening."
+
+*Her inner evil genius: It's a trap. He'll use it against you.*
+
+*She answers in her head: He lay back down. His voice is soft.*
+
+**She:** "Better in body perhaps but not in my mind. I see things in the paper. I'm frightened. I want to write and I want to see my cousins Henry and Julia and I want to leave this room."
+
+**John:** "Then tomorrow I'll write to your cousins. And you may write in the mornings. And I'll ask Dr. Brooks in Boston to see you. Not because I think you're mad. Because you know your mind better than I do."
+
+*John's inner evil genius: You've given up your treatment.*
+
+*John answers in his head: My treatment made her frightened to speak to me. That's worse than any fancy.*
+
+The rehearsal ends with a woman falling asleep before her husband for the first time all summer and a journal she can keep openly on the desk in the morning.
+
+### Jennie's kitchen in the morning:
+
+*An invented conversation in the kitchen the next morning between John's sister Jennie and a local woman who brings eggs to the house*
+
+**The evil genius:** The egg woman leaning on the kitchen table. "That young wife upstairs is a nervous one. I've seen her at the window. My sister went the same way after her third. Kept her in bed and kept her quiet is what the doctor said and she was up and about in a year. Best thing is don't let her fuss. Take her pen away if she has one. Do it for the baby."
+
+*The evil genius's inner evil genius: What if your sister never got well? What if she was quiet because she gave up?*
+
+*The evil genius answers in her head: She's alive. That's what counts.*
+
+**The speaker:** Jennie who keeps the house and has seen her sister-in-law write in secret and hide the pages when footsteps approach. "Nervous one is a way of calling a woman's suffering a temperament. Keep her quiet is what the doctor already did and she's getting worse. And take her pen away means taking the last thing she does that is her own."
+
+*The speaker's inner evil genius: John is your brother and a doctor. You keep his house. What if he finds out you've seen her writing and said nothing? You can't overrule a physician. Words are all you have and he won't hear them.*
+
+*The speaker answers in her head: Words are what I'll use. If my brother won't hear me at least she'll hear that someone in this house noticed.*
+
+**The evil genius:** "You're a sensible girl Jennie. You know doctors know best."
+
+**The speaker:** "Thank you for calling me sensible and a sensible woman can see that my sister-in-law eats less every day and stares at that wall for hours and hides her pages when I knock. Here's what I'll do. I'll leave her door open when John goes to town. I'll sit with her in the garden. I'll tell her I've seen the pages and I won't tell anyone. And I'll write to her mother."
+
+*Jennie's inner evil genius: She'll be frightened you saw.*
+
+*Jennie answers in her head: Then I'll tell her I hide letters too.*
+
+**The evil genius:** After a long pause and quieter. "My sister never did get well. Not really. She went quiet for twenty years. She'd sit at the window the same as that young one. Nobody asked her what she saw out there."
+
+**The speaker:** "A sister quiet for twenty years at a window and nobody asking what she saw sounds so lonely and I'm sorry. You notice who sits at windows in every house you visit and you carry eggs up this hill in all weather and those are real gifts. You could sit in the garden with the young wife and me tomorrow because you know what that window looks like from the inside of a family."
+
+### Keeping every need in view:
+
+The passage shows how one night conversation can hold the needs of a whole household. The narrator needed to be believed about her own body and mind and to write and see friends and leave the room and sleep and have her husband home and be treated as a grown woman and the baby needed a mother who was heard and helped and loved and John needed to believe his treatment was working and to keep his practice and to protect his wife from a fear he did not know how to cure and Jennie needed to keep house without turning into her brother's enforcer. When John answered his wife's plea with a lease and a joke and a forbidden thought every one of these needs was crushed into the silence of one room which means loneliness entered through the very care that was meant to heal her. A pro-human household would keep every need on the table by treating her own report as the first piece of medical evidence and by opening the door and the pen and the company that she asked for.
+
+### The flourishing game in the nursery:
+
+A young mother tells her husband she is not getting better and he overrules her which means the passage can be played as a flourishing game where the goal is that the narrator and John and the baby keep food and a safe home and deep conversation. The opponents are the rest cure and the ban on writing and the husband's certainty that her perception is wrong.
+
+**The opening score:** Food and shelter score strong on paper for the narrator in a rented mansion and thin in fact because her appetite is failing. Deep conversation between husband and wife about her mind scores near zero because she has learned to mask.
+
+**The book's first turn:** The opponent's tool is the lease and the repairs. The narrator answers by naming her weight and her mornings alone.
+
+**The book's second turn:** The opponent's tool is the joke she shall be as sick as she pleases. The narrator answers by asking him to stay home which he cannot promise.
+
+**The book's third turn:** The opponent's tool is the stern look and the forbidden idea and the appeal to their baby's sake. The narrator answers with silence and lies awake for hours which means deep conversation drops to zero and the wallpaper takes her mind.
+
+**An invented turn:** In this invented turn John lets the look fall and asks her to finish the sentence. The invented answer is that she says not in my mind and he listens.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as John's fear of being wrong. The invented answer is that he asks another doctor to see her and tells her it is because she knows her mind better than he does.
+
+**A third invented turn:** In this invented turn the opponent tries the ban on writing. The invented answer is that Jennie tells her she has seen the pages and will keep them safe and that she may write in the garden every morning.
+
+**The closing score:** In the story the narrator stays in the room and the pattern takes her mind and on the last day she locks the door and tears the paper and creeps around the walls while John faints in the doorway. The open need in the closing score belongs to every person whose own report of their suffering is overruled by someone with a title and a key.
+
+### Through John's side:
+
+John is a practical physician of high standing who has no patience with faith or superstition and believes in what can be felt and seen and put down in figures. The story shows him loving his wife in his own way by carrying her upstairs and reading to her and calling her his darling and worrying about the cold and also forbidding her work and laughing at her fears and threatening to send her to a famous specialist if she does not improve. The library gives John no benefit of the doubt in his use of power because he held the medical authority and the husband's legal authority and the keys and the purse and he chose to override her own report of her mind again and again. The library names plainly that his love and his fear for her are present in the text and that love paired with total control drove her deeper into the very suffering he wanted to cure. The story shows him fainting at the end in the doorway of the room he chose for her which shows how the man who was so sure was not prepared for what his certainty produced.
+
+### A summer garden with Jo March:
+
+*An invented crossover where Jo March from Little Women visits the narrator in the mansion garden on an afternoon when John is in town*
+
+Jo March is a young writer from another novel in this library who scribbled stories in a garret with ink on her fingers and sold them to newspapers and felt her whole heart in her writing and who learned that her stories were the way she understood herself and the world.
+
+**Jo:** "Jennie says you write. She says you hide the pages in your sleeve when anyone knocks."
+
+*The narrator's inner evil genius: She'll tell John. Deny it. Say you were writing a letter.*
+
+*The narrator answers in her head: She has ink on her fingers. She won't tell.*
+
+**The narrator:** "John says writing will make me worse. He says I mustn't work until I'm well. I write anyway. It tires me because I have to be so sly about it."
+
+**Jo:** "It's the hiding that tires you. Not the writing. When I write in my garret I feel as if I've let something out of a cage. When I can't write I go about like a bear with a sore head."
+
+*Jo's inner evil genius: Don't tell her to defy her husband. It isn't your house. What if she gets in trouble because of you?*
+
+*Jo answers in her head: Marmee said many times that a woman should have something of her own. I'll say what I know.*
+
+**The narrator:** "There's a woman in the wallpaper. Behind the pattern. She wants to get out."
+
+**Jo:** Quietly. "Then write her a door. Write her walking out of the paper into a garden like this one. And show it to someone who won't laugh. Show it to me. I'll write back."
+
+*The narrator's inner evil genius: John will find the letters.*
+
+*The narrator answers out loud:* "Jennie will hide them for me. I think she would."
+
+### The same night on a phone screen:
+
+The nursery has a modern twin in a woman a few months after giving birth whose husband is a doctor and who tells him at two in the morning that she is not feeling better and that she sees and thinks things that frighten her and he says she is eating more and sleeping more and that she is fine and that he knows these things and that she should not search her symptoms online because reading will make her anxious. She may lie awake on her phone reading other mothers' posts about the same thoughts while he sleeps. The library names the screen version plainly because a phone can carry the voices of other mothers who felt the same into a room where one voice is overruling her and can also carry the next step. The nearest better behavior is for the husband to say tell me everything and I'll listen and for her to tell a second person she trusts and to reach a maternal mental health line such as the National Maternal Mental Health Hotline in the United States which takes calls and texts. Before calling she can read the line's own page about when its counselors involve emergency services so she knows what to expect and can say plainly that she wants to talk and is safe right now if that is so. A mother unsure how to tell a confident partner that she is not fine can rehearse with a chatbot several ways to say it so the words are ready.
+
+*An invented text exchange at dawn*
+
+**She texts her sister:** I told him I'm not ok. he said I'm fine and he knows because he's a doctor. I'm not fine. I see things in the pattern on the curtains. can you stop by today without telling him why
+
+*Her inner evil genius: Don't send it. Your sister will think you're crazy. Your husband will be furious you went around him.*
+
+*She answers in her head: My sister held my hand when I gave birth. She'll hold it now.* She presses send.
+
+**Her sister replies:** I'm leaving work at noon. I'll bring lunch and I'll hold the baby so you can sleep. you're not crazy. I believe you. you and I can call someone together.
+
+*Her sister's inner evil genius before she replied: Don't get between a husband and wife.*
+
+*Her sister answers in her head: I'm not between them. I'm beside her.*
+
+### The narrator and her journal:
+
+*An invented conversation between the narrator and the woman she imagines behind the wallpaper in the hours after John falls asleep*
+
+**The woman behind the pattern:** "He thought you were asleep."
+
+*The narrator's inner evil genius: Don't answer her. She isn't real. John will say you're getting worse if you talk to the wall.*
+
+*The narrator answers in her head: Nobody else in this house asks me what I think.*
+
+**The narrator:** "I wanted to say better in body perhaps but not in my mind. I wanted to say I'm frightened."
+
+**The woman behind the pattern:** "I'm frightened too. I creep all day where nobody sees me. I shake the bars at night."
+
+*The woman behind the pattern's inner evil genius: Tell her to tear the paper. Tell her to get you out. Tell her the one way out is through the wall.*
+
+*The woman behind the pattern answers in her head: She needs a door and not a wall to tear.*
+
+**The woman behind the pattern:** "Write it down. Every word you didn't say to him. And tomorrow say one of them to Jennie."
+
+**The narrator:** "Which one?"
+
+**The woman behind the pattern:** "I'm frightened. Start there. It's the truest one."
+
+### The emotional family under the moonlight:
+
+*An invented scene among the narrator's feelings as John sits up with his stern look*
+
+Longing has been standing at the front of her chest all evening holding the words take me away. Fear rises the moment John's face changes and grips her throat so the end of the sentence cannot get out. Shame whispers that she is being a foolish wife and a bad mother for having such thoughts. Loneliness lies down beside her in the bed in the place where John's understanding should be. Anger stirs once at bless her little heart and then lies quiet because anger at John has never been allowed in this house. Love for herself is the smallest feeling in the room and it says the plan is to stop speaking now because his face is not safe and to remember every word she did not say and to write them tomorrow and to tell one true sentence to someone who will listen. Fear says nobody will listen. Love says Jennie hides letters too. Loneliness moves over a little to make room for that thought.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears John say I am a doctor dear and I know might predict that he will refuse her. A reader who hears her say better in body perhaps might predict that she will finally say the whole truth.
+
+**An alternative route:** In a gentler invented branch John lets the stern look fall from his face and lies back down and says finish the sentence and the next day writes to her cousins and lets her write in the mornings and asks another doctor to see her.
+
+**What really happens:** The narrator finds it difficult to talk with John because he is so wise and loves her so but tries it at night when he wakes to find her touching the moonlit wallpaper and he calls her little girl and tells her she will get cold and she says she is not gaining and wishes he would take her away and he speaks of the lease and the repairs and says she is better whether she can see it or not because he is a doctor and knows and she says she does not weigh a bit more and her appetite is worse when he is away and he hugs her and says she shall be as sick as she pleases and she asks him not to go away and he speaks of three weeks and a little trip and she begins to say better in body perhaps and he sits up with a stern look and begs her for their baby's sake never to let that idea into her mind and calls it a false and foolish fancy and asks if she cannot trust him as a physician and she says no more and pretends to sleep and lies awake for hours studying the two patterns on the wall.
+
+**Comparing the energies:** The gentle branch is moonlit and tender and open because a husband who let one stern look fall could have heard the sentence that would have saved her mind. The real route is moonlit and hushed and smothering because a woman reached for the truth of her own suffering in the one quiet hour she had and the man she loved closed her mouth with his love.
+
+### A moonbeam on torn paper:
+
+Long after that summer the colonial mansion stands empty with its lease long ended. I picture a pale moonbeam creeping slowly across a wall of torn yellow paper in an upstairs room and a small journal hidden in the crack behind the nailed-down bed with the words better in body perhaps written and underlined and never finished.
+
+Source: The Yellow Wallpaper by Charlotte Perkins Gilman (1892) from Project Gutenberg ebook 1952 at https://www.gutenberg.org/ebooks/1952 with a local copy in [the source texts folder](../source-texts/the-yellow-wallpaper.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/three-days-to-grieve.md
 
 # Three days to grieve
@@ -136329,6 +138564,654 @@ A careless view holds that wages should be left entirely to employers no matter 
 - National Low Income Housing Coalition on Out of Reach 2025: https://nlihc.org/resource/nlihc-releases-out-reach-2025-high-cost-housing
 - National Low Income Housing Coalition on common jobs that fall short: https://nlihc.org/resource/16-2-out-reach-high-cost-housing
 - National Low Income Housing Coalition press release (July 2025): https://nlihc.org/news/nlihc-releases-out-reach-2025-high-cost-housing
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/washington-square-nothing-whatever.md
+
+# Nothing whatever
+
+**Emotional energy:** Dim and stiff and aching behind closed doors because a quiet young heiress whose suitor has just picked a quarrel and walked out of her parlor sits at the window for half an hour waiting for him to return and then sits at dinner pretending to enjoy her father's story about a poodle so he will not see her pain and tells her prying aunt nothing whatever and perfectly sure while sending her lover two short notes that end you are killing me.
+
+*A mega deep dive on one long passage told mostly through conversations*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to masked speech which means the polite or cheerful or obedient words a person says aloud while the heart underneath is holding a need or a fear or a dilemma that nobody in the room is allowed to see. Following the library's rules on inner voices and on conversation-led pages this page is told mostly through separate conversations where each person's inner evil genius (the little red figure on a person's shoulder from old cartoons) whispers its doubts and each person's motive is written plainly in italics before or after the words spoken aloud. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Catherine's dignity in keeping her grief her own and names plainly the father who used his money to break an engagement and then took pleasure in being right and the man who left her because the money would not follow her.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Henry James's words apart from mine. Another moment from the same novel is read in the Opus 5.5 page whose file name begins with washington-square.
+
+1. [The passage](#the-passage)
+2. [Under every spoken line](#under-every-spoken-line)
+3. [The window at dusk](#the-window-at-dusk)
+4. [The dinner table and the poodle](#the-dinner-table-and-the-poodle)
+5. [The bedroom door the first night](#the-bedroom-door-the-first-night)
+6. [Two notes on the writing desk](#two-notes-on-the-writing-desk)
+7. [Morris's lodgings on Saturday night](#morriss-lodgings-on-saturday-night)
+8. [The doctor's study on Saturday morning](#the-doctors-study-on-saturday-morning)
+9. [The second night and the Sunday walk](#the-second-night-and-the-sunday-walk)
+10. [A rehearsal at the bottom of the steps](#a-rehearsal-at-the-bottom-of-the-steps)
+11. [The steps of Grace Church](#the-steps-of-grace-church)
+12. [A back parlor visit from Marianne Dashwood](#a-back-parlor-visit-from-marianne-dashwood)
+13. [The same window on a phone screen](#the-same-window-on-a-phone-screen)
+14. [What the masks cost](#what-the-masks-cost)
+15. [A white step at dusk](#a-white-step-at-dusk)
+
+---
+
+## The passage:
+
+**Henry James · *Washington Square* · Chapter XXX · The Sloper house on Washington Square in New York**
+
+Catherine Sloper is the plain and gentle and shy daughter of a wealthy and brilliant New York physician named Dr. Austin Sloper who has never hidden his disappointment that she is not clever or beautiful like her dead mother. A charming young man with no money named Morris Townsend courted her and the doctor decided at once that Morris wanted her fortune and told Catherine that if she married him he would leave his own large fortune elsewhere and then took her to Europe for a year hoping she would forget him. She did not forget. Her widowed aunt Lavinia Penniman who lives with them loves romance and has been meeting Morris secretly. When Catherine returned and told Morris that her father would never relent Morris began to cool and on Tuesday he picked a quarrel and told her he had to go away on business and left her parlor.
+
+[Read lines 6133–6331 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/washington-square.txt#L6133-L6331) · [Project Gutenberg 2870](https://www.gutenberg.org/ebooks/2870)
+
+> XXX
+>
+> IT was almost her last outbreak of passive grief; at least, she never
+> indulged in another that the world knew anything about.  But this one was
+> long and terrible; she flung herself on the sofa and gave herself up to
+> her misery.  She hardly knew what had happened; ostensibly she had only
+> had a difference with her lover, as other girls had had before, and the
+> thing was not only not a rupture, but she was under no obligation to
+> regard it even as a menace.  Nevertheless, she felt a wound, even if he
+> had not dealt it; it seemed to her that a mask had suddenly fallen from
+> his face.  He had wished to get away from her; he had been angry and
+> cruel, and said strange things, with strange looks.  She was smothered
+> and stunned; she buried her head in the cushions, sobbing and talking to
+> herself.  But at last she raised herself, with the fear that either her
+> father or Mrs. Penniman would come in; and then she sat there, staring
+> before her, while the room grew darker.  She said to herself that perhaps
+> he would come back to tell her he had not meant what he said; and she
+> listened for his ring at the door, trying to believe that this was
+> probable.  A long time passed, but Morris remained absent; the shadows
+> gathered; the evening settled down on the meagre elegance of the light,
+> clear-coloured room; the fire went out.  When it had grown dark,
+> Catherine went to the window and looked out; she stood there for half an
+> hour, on the mere chance that he would come up the steps.  At last she
+> turned away, for she saw her father come in.  He had seen her at the
+> window looking out, and he stopped a moment at the bottom of the white
+> steps, and gravely, with an air of exaggerated courtesy, lifted his hat
+> to her.  The gesture was so incongruous to the condition she was in, this
+> stately tribute of respect to a poor girl despised and forsaken was so
+> out of place, that the thing gave her a kind of horror, and she hurried
+> away to her room.  It seemed to her that she had given Morris up.
+>
+> She had to show herself half an hour later, and she was sustained at
+> table by the immensity of her desire that her father should not perceive
+> that anything had happened.  This was a great help to her afterwards, and
+> it served her (though never as much as she supposed) from the first.  On
+> this occasion Dr. Sloper was rather talkative.  He told a great many
+> stories about a wonderful poodle that he had seen at the house of an old
+> lady whom he visited professionally.  Catherine not only tried to appear
+> to listen to the anecdotes of the poodle, but she endeavoured to interest
+> herself in them, so as not to think of her scene with Morris.  That
+> perhaps was an hallucination; he was mistaken, she was jealous; people
+> didn’t change like that from one day to another.  Then she knew that she
+> had had doubts before—strange suspicions, that were at once vague and
+> acute—and that he had been different ever since her return from Europe:
+> whereupon she tried again to listen to her father, who told a story so
+> remarkably well.  Afterwards she went straight to her own room; it was
+> beyond her strength to undertake to spend the evening with her aunt.  All
+> the evening, alone, she questioned herself.  Her trouble was terrible;
+> but was it a thing of her imagination, engendered by an extravagant
+> sensibility, or did it represent a clear-cut reality, and had the worst
+> that was possible actually come to pass?  Mrs. Penniman, with a degree of
+> tact that was as unusual as it was commendable, took the line of leaving
+> her alone.  The truth is, that her suspicions having been aroused, she
+> indulged a desire, natural to a timid person, that the explosion should
+> be localised.  So long as the air still vibrated she kept out of the way.
+>
+> She passed and repassed Catherine’s door several times in the course of
+> the evening, as if she expected to hear a plaintive moan behind it.  But
+> the room remained perfectly still; and accordingly, the last thing before
+> retiring to her own couch, she applied for admittance.  Catherine was
+> sitting up, and had a book that she pretended to be reading.  She had no
+> wish to go to bed, for she had no expectation of sleeping.  After Mrs.
+> Penniman had left her she sat up half the night, and she offered her
+> visitor no inducement to remain.  Her aunt came stealing in very gently,
+> and approached her with great solemnity.
+>
+> “I am afraid you are in trouble, my dear.  Can I do anything to help
+> you?”
+>
+> “I am not in any trouble whatever, and do not need any help,” said
+> Catherine, fibbing roundly, and proving thereby that not only our faults,
+> but our most involuntary misfortunes, tend to corrupt our morals.
+>
+> “Has nothing happened to you?”
+>
+> “Nothing whatever.”
+>
+> “Are you very sure, dear?”
+>
+> “Perfectly sure.”
+>
+> “And can I really do nothing for you?”
+>
+> “Nothing, aunt, but kindly leave me alone,” said Catherine.
+>
+> Mrs. Penniman, though she had been afraid of too warm a welcome before,
+> was now disappointed at so cold a one; and in relating afterwards, as she
+> did to many persons, and with considerable variations of detail, the
+> history of the termination of her niece’s engagement, she was usually
+> careful to mention that the young lady, on a certain occasion, had
+> “hustled” her out of the room.  It was characteristic of Mrs. Penniman
+> that she related this fact, not in the least out of malignity to
+> Catherine, whom she very sufficiently pitied, but simply from a natural
+> disposition to embellish any subject that she touched.
+>
+> Catherine, as I have said, sat up half the night, as if she still
+> expected to hear Morris Townsend ring at the door.  On the morrow this
+> expectation was less unreasonable; but it was not gratified by the
+> reappearance of the young man.  Neither had he written; there was not a
+> word of explanation or reassurance.  Fortunately for Catherine she could
+> take refuge from her excitement, which had now become intense, in her
+> determination that her father should see nothing of it.  How well she
+> deceived her father we shall have occasion to learn; but her innocent
+> arts were of little avail before a person of the rare perspicacity of
+> Mrs. Penniman.  This lady easily saw that she was agitated, and if there
+> was any agitation going forward, Mrs. Penniman was not a person to
+> forfeit her natural share in it.  She returned to the charge the next
+> evening, and requested her niece to lean upon her—to unburden her heart.
+> Perhaps she should be able to explain certain things that now seemed
+> dark, and that she knew more about than Catherine supposed.  If Catherine
+> had been frigid the night before, to-day she was haughty.
+>
+> “You are completely mistaken, and I have not the least idea what you
+> mean.  I don’t know what you are trying to fasten on me, and I have never
+> had less need of any one’s explanations in my life.”
+>
+> In this way the girl delivered herself, and from hour to hour kept her
+> aunt at bay.  From hour to hour Mrs. Penniman’s curiosity grew.  She
+> would have given her little finger to know what Morris had said and done,
+> what tone he had taken, what pretext he had found.  She wrote to him,
+> naturally, to request an interview; but she received, as naturally, no
+> answer to her petition.  Morris was not in a writing mood; for Catherine
+> had addressed him two short notes which met with no acknowledgment.
+> These notes were so brief that I may give them entire.  “Won’t you give
+> me some sign that you didn’t mean to be so cruel as you seemed on
+> Tuesday?”—that was the first; the other was a little longer.  “If I was
+> unreasonable or suspicious on Tuesday—if I annoyed you or troubled you in
+> any way—I beg your forgiveness, and I promise never again to be so
+> foolish.  I am punished enough, and I don’t understand.  Dear Morris, you
+> are killing me!”  These notes were despatched on the Friday and Saturday;
+> but Saturday and Sunday passed without bringing the poor girl the
+> satisfaction she desired.  Her punishment accumulated; she continued to
+> bear it, however, with a good deal of superficial fortitude.  On Saturday
+> morning the Doctor, who had been watching in silence, spoke to his sister
+> Lavinia.
+>
+> “The thing has happened—the scoundrel has backed out!”
+>
+> “Never!” cried Mrs. Penniman, who had bethought herself what she should
+> say to Catherine, but was not provided with a line of defence against her
+> brother, so that indignant negation was the only weapon in her hands.
+>
+> “He has begged for a reprieve, then, if you like that better!”
+>
+> “It seems to make you very happy that your daughter’s affections have
+> been trifled with.”
+>
+> “It does,” said the Doctor; ‘“for I had foretold it!  It’s a great
+> pleasure to be in the right.”
+>
+> “Your pleasures make one shudder!” his sister exclaimed.
+>
+> Catherine went rigidly through her usual occupations; that is, up to the
+> point of going with her aunt to church on Sunday morning.  She generally
+> went to afternoon service as well; but on this occasion her courage
+> faltered, and she begged of Mrs. Penniman to go without her.
+>
+> “I am sure you have a secret,” said Mrs. Penniman, with great
+> significance, looking at her rather grimly.
+>
+> “If I have, I shall keep it!” Catherine answered, turning away.
+>
+> Mrs. Penniman started for church; but before she had arrived, she stopped
+> and turned back, and before twenty minutes had elapsed she re-entered the
+> house, looked into the empty parlours, and then went upstairs and knocked
+> at Catherine’s door.  She got no answer; Catherine was not in her room,
+> and Mrs. Penniman presently ascertained that she was not in the house.
+> “She has gone to him, she has fled!” Lavinia cried, clasping her hands
+> with admiration and envy.  But she soon perceived that Catherine had
+> taken nothing with her—all her personal property in her room was
+> intact—and then she jumped at the hypothesis that the girl had gone
+> forth, not in tenderness, but in resentment.  “She has followed him to
+> his own door—she has burst upon him in his own apartment!”  It was in
+> these terms that Mrs. Penniman depicted to herself her niece’s errand,
+> which, viewed in this light, gratified her sense of the picturesque only
+> a shade less strongly than the idea of a clandestine marriage.  To visit
+> one’s lover, with tears and reproaches, at his own residence, was an
+> image so agreeable to Mrs. Penniman’s mind that she felt a sort of
+> æsthetic disappointment at its lacking, in this case, the harmonious
+> accompaniments of darkness and storm.  A quiet Sunday afternoon appeared
+> an inadequate setting for it; and, indeed, Mrs. Penniman was quite out of
+> humour with the conditions of the time, which passed very slowly as she
+> sat in the front parlour in her bonnet and her cashmere shawl, awaiting
+> Catherine’s return.
+>
+> This event at last took place.  She saw her—at the window—mount the
+> steps, and she went to await her in the hall, where she pounced upon her
+> as soon as she had entered the house, and drew her into the parlour,
+> closing the door with solemnity.  Catherine was flushed, and her eye was
+> bright.  Mrs. Penniman hardly knew what to think.
+>
+> “May I venture to ask where you have been?” she demanded.
+>
+> “I have been to take a walk,” said Catherine.  “I thought you had gone to
+> church.”
+>
+> “I did go to church; but the service was shorter than usual.  And pray,
+> where did you walk?”
+
+### Under every spoken line:
+
+*Each masked sentence from the passage followed by what the speaker's heart was holding underneath*
+
+**Catherine at dinner says nothing and listens to the poodle story.**
+
+*What Catherine's heart was holding: Morris looked at me as if he hated me. He wanted to get away. If Father sees one tear he will know he was right and he will be glad.*
+
+**Dr. Sloper lifts his hat to her from the bottom of the steps.**
+
+*What the doctor's heart was holding: She is at the window. The young man has not returned. It has happened as I said it would.*
+
+**Mrs. Penniman says:** "I am afraid you are in trouble my dear. Can I do anything to help you?"
+
+*What Mrs. Penniman's heart was holding: I know what Morris planned because he told me. I want to be the one who comforts her and I want to hear every detail.*
+
+**Catherine says:** "I am not in any trouble whatever and do not need any help."
+
+*What Catherine's heart was holding: I am drowning. And you are the last person I want to tell because you would tell everyone.*
+
+**Catherine says:** "Nothing whatever." "Perfectly sure." "Nothing aunt but kindly leave me alone."
+
+*What Catherine's heart was holding: Every one of these words is a door I am closing because my grief is the one thing in this house that belongs to me alone.*
+
+**Catherine writes to Morris:** "Won't you give me some sign that you didn't mean to be so cruel as you seemed on Tuesday?"
+
+*What Catherine's heart was holding: This is the one place where I can say what I feel. Please answer.*
+
+**Catherine writes to Morris:** "I am punished enough and I don't understand. Dear Morris you are killing me!"
+
+*What Catherine's heart was holding: Exactly what she wrote. The mask is off in the letters and nowhere else.*
+
+**Dr. Sloper says:** "The thing has happened. The scoundrel has backed out!"
+
+*What the doctor's heart was holding: Triumph at being right and something cold underneath it that does not ask how his daughter is.*
+
+**Catherine says:** "If I have I shall keep it!"
+
+*What Catherine's heart was holding: My secret is my last possession in this house. Nobody may take it.*
+
+**Catherine says:** "I have been to take a walk. I thought you had gone to church."
+
+*What Catherine's heart was holding: I walked until I could not think and I do not know where I went.*
+
+### The window at dusk:
+
+*The book's scene after Morris leaves on Tuesday with each person's inner voice made plain*
+
+Catherine lies on the sofa with her face in the cushions until the room grows dark and then she gets up and goes to the window.
+
+*Catherine's inner evil genius: He's gone. He wanted to go. Did you see his face? He's never returning. What if he was waiting for your money all along?*
+
+*Catherine answers in her head: It was a quarrel. Other girls quarrel with their lovers. He'll walk back in and say he didn't mean it.*
+
+She stands at the window for half an hour watching the white steps.
+
+*Catherine's inner evil genius: Stand here all night if you like. He's not going to ring.*
+
+*Catherine answers in her head: Five more minutes. Then I'll go and wash my face.*
+
+Her father turns the corner into the square and sees her at the window and stops at the bottom of the steps.
+
+*Dr. Sloper's inner evil genius: There she is waiting. You told her he'd do this. Let her see that you see.*
+
+*Dr. Sloper answers in his head: I'll be perfectly courteous. Courtesy says everything.*
+
+He lifts his hat to her gravely with an air of exaggerated courtesy.
+
+*Catherine's inner evil genius: He knows. He's mocking you. He's bowing to a fool.*
+
+*Catherine answers in her head: That bow is the most horrible thing I've ever seen. Run. Get upstairs before he's in the hall.*
+
+She hurries to her room and sits on the bed with her hands in her lap.
+
+*Catherine's inner evil genius: You've given him up. Haven't you. Say it.*
+
+*Catherine answers in her head: I haven't decided anything. But it feels as if I have.*
+
+### The dinner table and the poodle:
+
+*The book's dinner scene half an hour later with each person's inner voice made plain*
+
+Catherine walks down to dinner with her face washed and sits in her usual place.
+
+*Catherine's inner evil genius: He'll see your eyes are red. He'll ask. Then he'll smile that smile.*
+
+*Catherine answers in her head: He won't see anything. I won't let him. Listen to whatever he says and look interested.*
+
+**Dr. Sloper:** "I saw the most remarkable poodle today at old Mrs. Ludlow's. It sat up at the table like a gentleman and took its sugar from a spoon."
+
+*Dr. Sloper's inner evil genius: Talk. Be charming. Let her sit there and pretend. You know exactly what happened and she knows you know.*
+
+*Dr. Sloper answers in his head: I'll say nothing about the young man. Not tonight. Let the poodle do the talking.*
+
+**Catherine:** "Did it really?"
+
+*Catherine's inner evil genius: You sound dead. He can hear it.*
+
+*Catherine answers in her head: Ask another question. Interest yourself in the dog. Don't think about Tuesday.*
+
+**Catherine:** "And did it bark at the servants?"
+
+**Dr. Sloper:** "Just at the butler. Mrs. Ludlow says it can tell a Democrat from across the room."
+
+*Catherine's inner evil genius: Perhaps you imagined it all. Perhaps you were jealous. People don't change in a day.*
+
+*Catherine answers in her head: He's been different since Europe. I knew it at the ship. I knew it and I didn't want to know.*
+
+She smiles at the end of the story and her father looks at her for a moment.
+
+*Dr. Sloper's inner evil genius: She's holding up well. Better than you expected. Perhaps she's tougher than you thought.*
+
+*Dr. Sloper answers in his head: Or perhaps she's my daughter after all.*
+
+### The bedroom door the first night:
+
+*The book's scene where Mrs. Penniman offers help with each person's inner voice made plain*
+
+Mrs. Penniman taps at Catherine's door late in the evening and steps in.
+
+*Mrs. Penniman's inner evil genius: You know everything. Morris told you he'd break it off. You told him to do it gently. What if she finds out you knew?*
+
+*Mrs. Penniman answers in her head: I'll be all tenderness. She'll weep on my shoulder and I'll explain everything beautifully.*
+
+**Mrs. Penniman:** "I am afraid you are in trouble my dear. Can I do anything to help you?"
+
+*Catherine's inner evil genius: Tell her. You're bursting. She's the one person who might understand.*
+
+*Catherine answers in her head: She'll tell Mrs. Almond and Marian and half of New York by Thursday. She'll make it a play. No.*
+
+**Catherine:** "I am not in any trouble whatever and do not need any help."
+
+**Mrs. Penniman:** "Has nothing happened to you?"
+
+**Catherine:** "Nothing whatever."
+
+*Mrs. Penniman's inner evil genius: She's lying. Press her. You'll get it out of her.*
+
+*Mrs. Penniman answers in her head: One more try.*
+
+**Mrs. Penniman:** "Are you very sure dear?"
+
+**Catherine:** "Perfectly sure."
+
+**Mrs. Penniman:** "And can I really do nothing for you?"
+
+*Catherine's inner evil genius: Get her out. Push her out the door if you have to.*
+
+*Catherine answers in her head: I won't push her. I'll ask.*
+
+**Catherine:** "Nothing aunt but kindly leave me alone."
+
+Mrs. Penniman leaves disappointed and later tells many people that Catherine hustled her out of the room.
+
+### Two notes on the writing desk:
+
+*An invented scene on Friday and Saturday where Catherine writes the two notes the book quotes with her inner voice made plain*
+
+Catherine sits at her little desk with a sheet of paper and a pen she has dipped three times without writing.
+
+*Catherine's inner evil genius: Don't write. He'll laugh. A girl who writes first after a quarrel has no pride. What if he shows it to someone?*
+
+*Catherine answers in her head: I don't care about pride. I care about him.*
+
+She writes: Won't you give me some sign that you didn't mean to be so cruel as you seemed on Tuesday?
+
+*Catherine's inner evil genius: That's enough. Seal it. Don't beg.*
+
+*Catherine answers in her head: That's all I can bear to say today.*
+
+On Saturday there is no answer and she sits at the desk again.
+
+*Catherine's inner evil genius: He hasn't answered. Write nothing. Let him wonder.*
+
+*Catherine answers in her head: If I was unreasonable I want to say I'm sorry. And I want him to know how much this hurts.*
+
+She writes: If I was unreasonable or suspicious on Tuesday if I annoyed you or troubled you in any way I beg your forgiveness and I promise never again to be so foolish.
+
+*Catherine's inner evil genius: You're apologizing for being hurt. You're promising to be smaller.*
+
+*Catherine answers in her head: I'll promise anything if he'll just answer.*
+
+She writes the last line: I am punished enough and I don't understand. Dear Morris you are killing me!
+
+*Catherine's inner evil genius: That's too much. Cross it out.*
+
+*Catherine answers in her head: It's the one true thing I've said to anyone all week. It stays.*
+
+### Morris's lodgings on Saturday night:
+
+*An invented scene in Morris Townsend's rented rooms where he reads Catherine's second note with his inner voice made plain*
+
+Morris sits by a cold grate with his trunk half packed for New Orleans and the second note in his hand.
+
+*Morris's inner evil genius: Dear Morris you are killing me. Answer her. Go round tomorrow. She's the kindest woman you'll ever meet and she loves you.*
+
+*Morris answers in his head: She'll have ten thousand a year from her mother. Her father will leave the other twenty to the hospitals. Ten thousand isn't enough for the life I want.*
+
+*Morris's inner evil genius: Then tell her that. Tell her plainly that you can't marry a woman without her father's fortune. At least be truthful.*
+
+*Morris answers in his head: If I tell her plainly she'll know what I am. I'd rather she thought it was business. I'd rather she thought it was the quarrel.*
+
+He folds the note and puts it in his breast pocket and then takes it out again and puts it in the trunk.
+
+*Morris's inner evil genius: You'll keep that note for twenty years. You'll read it when you're bald and alone.*
+
+*Morris answers in his head: Perhaps. But I'll read it in a better room than this one.*
+
+### The doctor's study on Saturday morning:
+
+*The book's scene between Dr. Sloper and Mrs. Penniman with each person's inner voice made plain*
+
+Dr. Sloper has watched his daughter for four days in silence and calls his sister into the study.
+
+*Dr. Sloper's inner evil genius: Say it out loud. You've waited a year for this. Enjoy it.*
+
+*Dr. Sloper answers in his head: I'll say it to Lavinia. She deserves to hear it more than anyone since she encouraged him.*
+
+**Dr. Sloper:** "The thing has happened. The scoundrel has backed out!"
+
+*Mrs. Penniman's inner evil genius: Deny it. You can't let him win. You can't admit you knew.*
+
+*Mrs. Penniman answers in her head: I have no defense ready. Just deny it.*
+
+**Mrs. Penniman:** "Never!"
+
+**Dr. Sloper:** "He has begged for a reprieve then if you like that better!"
+
+*Mrs. Penniman's inner evil genius: Turn it on him. He's cruel. Say so.*
+
+*Mrs. Penniman answers in her head: It's true. He is cruel. I'll say the true thing.*
+
+**Mrs. Penniman:** "It seems to make you very happy that your daughter's affections have been trifled with."
+
+*Dr. Sloper's inner evil genius: Admit it. You're pleased. Why pretend?*
+
+*Dr. Sloper answers in his head: I am pleased. I foretold it. Pleasure in being right is the single pleasure I've had from this whole business.*
+
+**Dr. Sloper:** "It does. For I had foretold it! It's a great pleasure to be in the right."
+
+**Mrs. Penniman:** "Your pleasures make one shudder!"
+
+*Dr. Sloper's inner evil genius: She's right. Go upstairs and sit with Catherine. Say I'm sorry it hurts.*
+
+*Dr. Sloper answers in his head: If I go upstairs she'll weep and I'll have to pretend I'm not glad. Better to let her keep her dignity and keep mine.* He opens a medical journal.
+
+### The second night and the Sunday walk:
+
+*The book's scene where Mrs. Penniman tries again with each person's inner voice made plain followed by an invented account of the walk*
+
+**Mrs. Penniman:** "Lean upon me Catherine. Unburden your heart. There are certain things that seem dark now that I know more about than you suppose."
+
+*Catherine's inner evil genius: She knows something. Ask her. Find out what Morris told her.*
+
+*Catherine answers in her head: If she knows something it means Morris talks to her and not to me. I can't bear to hear that.*
+
+**Catherine:** "You are completely mistaken and I have not the least idea what you mean. I don't know what you are trying to fasten on me and I have never had less need of any one's explanations in my life."
+
+On Sunday Catherine goes to morning church and then begs her aunt to go to the afternoon service without her.
+
+**Mrs. Penniman:** "I am sure you have a secret."
+
+**Catherine:** "If I have I shall keep it!"
+
+*An invented account of the walk that follows*
+
+Catherine puts on her bonnet and walks out of the square with no idea where she is going.
+
+*Catherine's inner evil genius: Go to his lodgings. Ring the bell. Make him say it to your face.*
+
+*Catherine answers in her head: If I go there and he's gone I'll know. And if he's there and won't see me I'll know worse.*
+
+She walks up Fifth Avenue past the new brownstones and down to the river and back without seeing any of it.
+
+*Catherine's inner evil genius: People are looking at you. A young lady walking alone on Sunday. They'll talk.*
+
+*Catherine answers in her head: Let them. I've been looked at all my life by people who were disappointed. A few more won't matter.*
+
+When she climbs the white steps again her face is flushed and her eyes are bright.
+
+**Mrs. Penniman:** "May I venture to ask where you have been?"
+
+**Catherine:** "I have been to take a walk. I thought you had gone to church."
+
+**Mrs. Penniman:** "And pray where did you walk?"
+
+**Catherine:** "I don't know!"
+
+*Catherine's inner evil genius: That was the truest thing you've said all week.*
+
+*Catherine answers in her head: It was. I don't know where I walked and I don't know where I'm going.*
+
+### A rehearsal at the bottom of the steps:
+
+*An invented rehearsal of the moment Dr. Sloper sees Catherine at the window on Tuesday evening*
+
+Dr. Sloper stops at the bottom of the white steps and sees his daughter's face behind the glass.
+
+*Dr. Sloper's inner evil genius: Lift your hat. Let her see that you know. Courtesy is the perfect weapon.*
+
+*Dr. Sloper answers in his head: Her face. She looks the way her mother looked the night the little boy died.*
+
+In this invented rehearsal he does not lift his hat. He goes up the steps quickly and into the parlor where she is turning from the window.
+
+**Dr. Sloper:** "Catherine. Sit down with me."
+
+*Catherine's inner evil genius: He's going to say I told you so. Run.*
+
+*Catherine answers in her head: His voice is different. Softer.*
+
+**Dr. Sloper:** "I think something has happened and I think it hurts. You needn't tell me what. I'm not going to say anything clever. I'm going to sit here."
+
+*Dr. Sloper's inner evil genius: You're giving up your victory.*
+
+*Dr. Sloper answers in his head: I'd rather have my daughter.*
+
+**Catherine:** After a long silence. "He wanted to get away from me. I saw it in his face."
+
+**Dr. Sloper:** "Then he is a fool and I am sorry. Not because I was right. Because you loved him and he didn't deserve it."
+
+The rehearsal ends with a father and daughter sitting in the dark parlor together until the fire goes out with no poodle story at dinner and no mask needed at the table.
+
+### The steps of Grace Church:
+
+*An invented conversation on the steps of Grace Church the following Sunday where two women discuss the news and a third answers*
+
+**The evil genius:** A society matron who has heard Mrs. Penniman's version. "Did you hear? The Sloper girl was jilted. Townsend's gone to New Orleans. Lavinia Penniman says Catherine hustled her out of the room. Positively hustled. The girl has no feelings at all. She sat at dinner like a stone. I said years ago she was dull. Pass it on. Everyone ought to know what a cold fish she is."
+
+*The evil genius's inner evil genius: What if she's sitting in that house crying every night? What if you'd hustle someone out too?*
+
+*The evil genius answers in her head: She has thirty thousand a year. She can afford to cry.*
+
+**The speaker:** Catherine's cousin Marian Almond who married young and lives across town. "Jilted is a way of saying a man chose money over her and calling it her failure. Hustled her out means she asked to be left alone. And a cold fish means she kept her grief to herself instead of handing it to the whole of Washington Square."
+
+*The speaker's inner evil genius: Mrs. Penniman is your aunt too. If you contradict her story it'll get back to her and to the doctor. What if Catherine doesn't want anyone defending her either? You won't shout on the church steps. You can't stop her talking.*
+
+*The speaker answers in her head: Words are what I'll use. If the story goes on anyway at least one person on these steps said it was cruel.*
+
+**The evil genius:** "You're a clever young woman Mrs. Townsend. You know the girl was never going to keep a man like that."
+
+**The speaker:** "Thank you for calling me clever and a clever woman can see that my cousin wrote him two notes asking for a sign and he never answered. Here's what I'd do. Don't pass it on. If you see her in church nod to her the way you'd nod to anyone. And if you must talk about someone talk about the man who left a woman waiting at a window."
+
+*Marian's inner evil genius: Catherine will be angry you said anything.*
+
+*Marian answers in her head: I'll tell her what I said and ask if it was all right. She can tell me to stop.*
+
+**The evil genius:** After a long pause and quieter. "My own engagement was broken when I was nineteen. He went to California. I sat at dinner for a year like a stone. My mother told everyone I had no heart."
+
+**The speaker:** "An engagement broken at nineteen and a year of dinners like a stone and a mother telling everyone you had no heart sounds so lonely and I'm sorry. You notice every engagement and marriage in this congregation and you never forget a name and those are real gifts. You could call on Catherine on Tuesday and talk to her about the weather and nothing else because you know exactly how that feels."
+
+### A back parlor visit from Marianne Dashwood:
+
+*An invented crossover where Marianne Dashwood from Sense and Sensibility sits with Catherine Sloper in the back parlor on Washington Square*
+
+Marianne Dashwood is a young woman from another novel in this library who loved a charming man named Willoughby and wrote him notes in London asking why he did not call and received no answer until he cut her at a party and returned her letters because he had chosen to marry a rich woman.
+
+**Marianne:** "Your aunt says you wrote to him. Twice."
+
+*Catherine's inner evil genius: Deny it. Your aunt tells everything.*
+
+*Catherine answers in her head: This girl looks as if she's been crying for a month. She won't laugh.*
+
+**Catherine:** "Twice. He didn't answer."
+
+**Marianne:** "I wrote three times. I asked him why he didn't call. I asked what I'd done. I said I couldn't bear it. He answered with one cold letter that his new bride had probably dictated and he sent back my lock of hair."
+
+*Marianne's inner evil genius: Don't tell her all of it. It's too much. She's shy.*
+
+*Marianne answers in her head: She needs to know the notes weren't foolish.*
+
+**Catherine:** "I said he was killing me. I wrote it."
+
+**Marianne:** "So did I. Nearly the same words. It was the one true thing I said to anyone that month. Everyone else got smiles."
+
+*Catherine's inner evil genius: She's going to tell you to cry openly. You won't.*
+
+*Catherine answers out loud:* "I won't let my father see. I won't give him that."
+
+**Marianne:** "Then don't. My sister kept her grief to herself for four months and it was every bit as real as mine. But tell one person. Not your aunt. Someone who won't make a story of it. I made myself so ill hiding nothing and my sister made herself so tired hiding everything. There's a middle road. It's one person and a closed door."
+
+### The same window on a phone screen:
+
+The window has a modern twin in a young woman whose boyfriend picked a fight on Tuesday and said he needed space for work and then went silent and whose wealthy father who never liked him sends her a single text that reads thoughts are with you which she reads as a smirk. She may sit at a family dinner scrolling nothing while her father tells a story about a dog at a patient's house and reply nothing at all and fine and perfectly fine to an aunt who keeps texting are you ok honey. The library names the screen version plainly because a phone carries every unanswered message as a visible gray check mark and every relative's are you ok as one more mask to put on. The nearest better behavior is for the boyfriend to tell her plainly why he is leaving and for the father to say I'm sorry it hurts and nothing more and for her to tell one friend who keeps secrets. A person unsure how to tell a relative to stop asking without starting a fight can rehearse with a chatbot several ways to say I'll tell you when I'm ready.
+
+*An invented text exchange on Saturday night*
+
+**She texts him:** if I was unreasonable on Tuesday I'm sorry. I don't understand what happened. please just tell me something. this is killing me.
+
+*Her inner evil genius: Unsend it. You have no pride. He'll screenshot it for his friends.*
+
+*She answers in her head: I'd rather have no pride than no answer.* She leaves it sent.
+
+**He replies on Monday:** I'm sorry. I should have told you. your dad's never going to accept me and I can't live on what you'd have without his money. I was a coward about it.
+
+*His inner evil genius before he replied: Say it's work. Say you're busy. Don't admit the money part.*
+
+*He answers in his head: She deserves the real reason even if it makes me look like what her dad said I was.*
+
+### What the masks cost:
+
+Catherine's masks protected her dignity from a father who would have enjoyed her tears and an aunt who would have spread them and the same masks kept her alone in her room with a grief that nobody in the house was allowed to share which means she lost sleep and lost her lover and learned that the safest place for her heart was behind a closed door. The novel shows where that lesson leads because Catherine never marries and refuses two later suitors and when her father on his deathbed demands that she promise never to marry Morris she refuses to promise out of pride and he cuts her inheritance and when Morris returns twenty years later fat and bald and asking to be friends she sends him away and sits down to her needlework for life as it were. The library gives no benefit of the doubt to Dr. Sloper who held the fortune and used it to decide whom his grown daughter could marry and then took open pleasure in her pain and names plainly that Morris chose money over the woman who loved him and hid the choice behind a quarrel. The pro-human answer is a father who loves a plain daughter as she is and a suitor who tells the truth about money and a household where a grieving woman can say it hurts without being mocked or gossiped about.
+
+### A white step at dusk:
+
+Long after that Tuesday the Sloper house on Washington Square has had many tenants. I picture a white marble step at dusk with the ghost of a tall man in a good coat lifting his hat to an empty window and a woman's shadow behind the glass that steps back before he can see her face.
+
+Source: Washington Square by Henry James (1880) chapter 30 from Project Gutenberg ebook 2870 at https://www.gutenberg.org/ebooks/2870 with a local copy in [the source texts folder](../source-texts/washington-square.txt).
 
 
 ---
