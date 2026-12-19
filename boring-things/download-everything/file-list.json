@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-19",
  "file_count": 3866,
- "total_bytes": 478070751,
+ "total_bytes": 478078490,
  "files": [
   {
    "path": ".gitignore",
@@ -136,7 +136,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Latest Reflections on Con-Artist Law and Existence Proofs.md",
    "title": "Latest Reflections: Con-Artist Law, Upward Extraction, and Existence Proofs",
-   "bytes": 15276,
+   "bytes": 22163,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md",
@@ -6067,7 +6067,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 18527182,
+   "bytes": 18528034,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
