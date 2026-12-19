@@ -10,6 +10,14 @@ Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#ru
 
 Rosa replays the same call until she finds out why every possible answer closes her request for supper. The Evil Genius remembers each attempt.
 
+## <a name="inez-index-a"></a>[Can You Read It Without Reading It?](can-you-read-it-without-reading-it.md#inez-index-b)
+
+A housing form breaks family news on a bus. Who gets to choose when help becomes disclosure?
+
+## <a name="pat-index-a"></a>[I Can Explain That Look on Her Face](i-can-explain-that-look-on-her-face.md#pat-index-b)
+
+A vanished smile, three plausible motives and a calendar that loses people who showed up.
+
 ## <a name="fifty-index-a"></a>[What Can You See on Page Fifty?](what-can-you-see-on-page-fifty.md#fifty-index-b)
 
 Depth, originality and precision meet three editors and a volunteer who missed dinner.
