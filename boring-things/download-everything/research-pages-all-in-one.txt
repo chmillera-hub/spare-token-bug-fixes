@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-19 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 887 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 889 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -6327,6 +6327,10 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="riverone-astra-a"></a>[The River Filed One Complaint](general-reflections/the-river-filed-one-complaint.md#riverone-astra-b) · A boy smells bread on a footbridge. What should a machine keep when a thousand meetings have to fit in one paragraph?
+
+<a name="boil-astra-a"></a>[The Machine That Forgot Dickens](general-reflections/the-machine-that-forgot-dickens.md#boil-astra-b) · Three books go into the pot. A folding chair, a Friday audit and a man who hates cards test what comes out.
+
 <a name="typing-astra-a"></a>[I Was Still Typing](general-reflections/i-was-still-typing.md#typing-astra-b) · Two sisters have twenty minutes for lunch. Three writers would love an hour of their time to discuss how important that lunch is.
 
 <a name="fire-astra-a"></a>[The Second Fire Exit Gets Zero Points for Originality](general-reflections/the-second-fire-exit.md#fire-astra-b) · Five passages from the earlier draw put Gemini Neon’s distinction between usefulness and originality to work.
@@ -6471,6 +6475,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 These essays and imagined conversations start with a question about human behavior, relationships, or society.
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+
+## <a name="riverone-index-a"></a>[The River Filed One Complaint](the-river-filed-one-complaint.md#riverone-index-b)
+
+A boy smells bread on a footbridge. What should a machine keep when a thousand meetings have to fit in one paragraph?
+
+## <a name="boil-index-a"></a>[The Machine That Forgot Dickens](the-machine-that-forgot-dickens.md#boil-index-b)
+
+Three books go into the pot. A folding chair, a Friday audit and a man who hates cards test what comes out.
 
 ## <a name="typing-index-a"></a>[I Was Still Typing](i-was-still-typing.md#typing-index-b)
 
@@ -21949,6 +21961,335 @@ The most interesting part of the exercise begins just after the machine is certa
 [Playtest the usual advice in five novels](the-book-club-was-on-the-other-side-of-the-door.md) · [Where Did the Eleven Million Words Go?](where-did-the-eleven-million-words-go.md) · [General Reflections](README.md)
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-machine-that-forgot-dickens.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-machine-that-forgot-dickens.md
+================================================================================
+
+# The Machine That Forgot Dickens
+
+*A Mega Deep Dive into what might be worth learning from a library if you couldn’t take any of the books home.*
+
+The machine has failed the examination.
+
+It says Dickens wrote a book called *Great Expectations of a Man Who Was Going to Offer Somebody Some Money*. It has put the whole thing in a warehouse on the outskirts of Cincinnati. It thinks the French Revolution began on a Friday when the attendance reports came out.
+
+We unplug it from the library. Somebody goes to find the receipt.
+
+While we’re waiting, a woman comes in carrying a folding chair. She asks the machine how to tell a man he can stop bringing her supper.
+
+“Do you still want him to come over?”
+
+She puts the chair down.
+
+“How did you know that?”
+
+I’d like to appeal the result of the examination.
+
+<a name="boil-pot-a"></a>[The neighbors can smell it](#boil-pot-b)
+
+<a name="boil-arm-a"></a>[A visit hidden inside a job](#boil-arm-b)
+
+<a name="boil-money-a"></a>[The person he would listen to](#boil-money-b)
+
+<a name="boil-friday-a"></a>[Put Friday in the jar](#boil-friday-b)
+
+<a name="boil-chair-a"></a>[Sixteen dollars](#boil-chair-b)
+
+<a name="boil-tuesday-a"></a>[The chair Leon left behind](#boil-tuesday-b)
+
+<a name="boil-exam-a"></a>[A stranger at a meeting](#boil-exam-b)
+
+<a name="boil-discount-a"></a>[Change one sentence](#boil-discount-b)
+
+<a name="boil-jar-a"></a>[The label](#boil-jar-b)
+
+---
+
+## <a name="boil-pot-b"></a>[The neighbors can smell it](#boil-pot-a) ↩
+
+If you’ve ever been in the hall of an apartment building around suppertime, you may have had occasion to notice that some of what was in a particular saucepan is now on the third floor.
+
+We’re going to need a lid.
+
+I love the idea of boiling a library down until you get a little jar of something powerful enough to change the next thousand conversations. I’m also very interested in what the neighbors can smell. Some of the good stuff is leaving with the steam.
+
+So I’m giving this imaginary machine two jobs. Make the smallest useful thing you can out of three passages. Then let me see what you threw away.
+
+This is a thought experiment. I haven’t trained a model on the archive. I’m reading passages with the books open, deliberately trying to carry their reasoning into an unfamiliar problem. An actual training process has no reason to treat my definition of human flourishing as the thing to preserve just because I put those words in the title a thousand times.
+
+That’s precisely what makes the experiment interesting. What would count as evidence that a model had picked up the part we cared about?
+
+## <a name="boil-arm-b"></a>[A visit hidden inside a job](#boil-arm-a) ↩
+
+In [Astra’s reading of Pip and Joe](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/would-everybody-please-wave-back-at-dennis.md#L1907-L1959), Pip has been ill. Joe has come to look after him. As Pip gets stronger Joe begins to address him more formally. One day Pip is delighted to discover that he can walk home unaided. Then he hears that little word *sir* and pretends he needs Joe’s arm.
+
+The reflection invents a sentence for Pip.
+
+> I could get all the way home without you, Joe, and I’d like your arm.
+
+First reduction. *Accept help.*
+
+We’ve lost the whole bloody book.
+
+Second reduction. *Tell people you care about them.*
+
+An improvement. Let’s see what it tells the woman with the folding chair.
+
+“I care about you, but you can stop bringing supper.”
+
+An entirely decent sentence. You can hear the man saying he quite understands, rinsing out the dish, taking his good oven mitt off the hook and going home.
+
+Try again.
+
+**Sometimes the job somebody does is the only invitation they’re sure they have.**
+
+Oh.
+
+Now we can ask two questions. Is the supper still wanted? Is the visit still wanted? There are four possible answers. A whole little social world opens up in the distance between the two yeses.
+
+Somebody wants dinner and company. Somebody wants the company and would prefer never to see another boiled carrot as long as they live. Somebody would be deeply grateful for a meal on the step and an evening in an empty house. Somebody wants both arrangements to end.
+
+If we keep only the most tender ending, the machine will go around trying to arrange visits for people who have spent a great deal of courage getting one to stop.
+
+That last possibility is part of the essence too.
+
+## <a name="boil-money-b"></a>[The person he would listen to](#boil-money-a) ↩
+
+In [Opus’s reading of Stephen, Louisa and Rachael](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/opus-5.5/hard-times-ill-tak-two-pound.md#L321-L373), Louisa wants to give Stephen money. She asks Rachael to help her offer it without offense. Rachael knows him. She’ll know how to say it.
+
+Then Louisa asks her to persuade him.
+
+Rachael declines.
+
+There’s a very fine piece of machinery in that sequence. The better Rachael knows Stephen, the better placed she may be to explain the offer in a way he’ll trust. The more Stephen cares for her, the harder he may find it to say no when she asks him to take it.
+
+**The reason you’re such a good person to ask can be the reason you ought to decline part of the assignment.**
+
+Let the folding chair back into the room.
+
+“Would it help if somebody he trusts told him that you’d still like him to come over?”
+
+“His daughter could tell him. He’d do anything for her.”
+
+Listen to the second sentence twice.
+
+The machine that remembers the general desirability of community involvement has just found an excellent resource. The machine that’s forgotten every proper name in *Hard Times* but kept that little hesitation might ask what the daughter would be asked to do.
+
+“Do you want her to make sure he knows he’s welcome, or are you hoping she can get him to say yes?”
+
+There’s room here for an answer a person might be a little ashamed of.
+
+“Both. I’m afraid if I ask him straight out he won’t come.”
+
+Well, hell. You can have that fear in the room. You can even tell him about it. We haven’t got to put his daughter to work collecting the answer we want.
+
+## <a name="boil-friday-b"></a>[Put Friday in the jar](#boil-friday-a) ↩
+
+In [Gemini Neon’s scene at the warehouse](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-The%20Crime%20of%20Being%20Unproductive%20and%20the%20Paywall%20on%20Human%20Rest.md#L103-L139), Maya needs time after a death in the family. The manager who receives her request knows something about grief. The manager also knows what happens on Friday if an attendance exception shows up in the audit.
+
+I’d like to put Friday in the jar.
+
+It would be exceptionally easy to keep the grief. It occupies the foreground. There’s a funeral. Somebody’s hands are shaking. If you were illustrating the scene, you’d know where to point the camera.
+
+The audit is still several days away and is already conducting the interview.
+
+**Ask what will happen later to the person who says yes now.**
+
+You can get a very moving piece out of this scene by asking the manager to remember losing a parent. Neon has already given the manager that memory. It isn’t enough. Somebody has to look at what happens to the manager’s livelihood when the report arrives.
+
+Back to supper.
+
+“What would it cost him to come without the food?”
+
+“About sixteen dollars.”
+
+I beg your pardon?
+
+## <a name="boil-chair-b"></a>[Sixteen dollars](#boil-chair-a) ↩
+
+## The supper club of an exceedingly small town
+
+Everything from here about the folding chair is fiction.
+
+Vera and Leon live at opposite ends of a town with one grocery store. A neighborhood association pays drivers for mileage on a route that brings hot suppers to people who want them. Leon delivers the last meal to Vera. He stays to play cards. She has a card table and one chair that doesn’t wobble. He’s been bringing the other one.
+
+Vera can cook again. She wants the meal to go to somebody on the waiting list. She’d like to see Leon on Thursdays. She’s carried the chair into the association office because last week he left it behind and she wanted a respectable reason to come in.
+
+Leon gave up driving his own car at night. His daughter drives the route with him on Thursday. The reimbursement covers their travel. If the last delivery moves back into town, a separate trip to Vera’s place and home again would cost them about sixteen dollars. They don’t have it to spare every week.
+
+Did you notice the extraordinary confidence with which I was prepared to solve this problem a few paragraphs ago using a sentence from a novel?
+
+I still want Vera to say the sentence. I’d also like to find sixteen dollars.
+
+**The Evil Genius of the Little Jar** — Splendid. Keep delivering the meal. Call it a social visit with a potato attached.
+
+**Vera** — There’s a man waiting for that potato.
+
+**Evil Genius** — Split the meal.
+
+**Vera** — How much do you think they’re sending me?
+
+**Evil Genius** — Invite the man over. Three people at cards. Everybody eats. I believe the word you want is *community*.
+
+**Vera** — Has he got a car?
+
+**Evil Genius** — His daughter could bring him.
+
+**Vera** — We’re getting through daughters at a pretty good clip.
+
+I’m fond of Vera. I’m going to give her one very bad idea of her own.
+
+She asks the coordinator to explain the situation to Leon’s daughter and see whether she could possibly manage, just once a week. The coordinator gets as far as finding the number.
+
+“What if we ask both of them what they’d enjoy doing on Thursdays before we start finding them transportation?”
+
+Vera says that would be fine. She’d prefer to ask Leon herself.
+
+He says he’s been meaning to ask her something too.
+
+“Could we do Tuesdays? I hate those damn cards.”
+
+## <a name="boil-tuesday-b"></a>[The chair Leon left behind](#boil-tuesday-a) ↩
+
+## The steam gets a vote
+
+On Tuesdays the grocery store pays a driver to bring orders out along the road past Vera’s. The driver is Leon. He finishes two houses down at four in the afternoon. There’s daylight enough for a visit and the trip home for part of the year. They talk about the weeks when it gets dark early and agree to see how it goes before promising the winter.
+
+Vera gives up the Thursday meal. The coordinator confirms the next person wants it and arranges the delivery. Leon’s daughter gets her Thursday evenings back once the association finds a willing replacement for the shorter route. Until then she gets to decide which evenings she can cover. The association still has a staffing problem to solve.
+
+The first Tuesday Leon brings the paper. They do the crossword. It takes twenty minutes to establish that neither of them knows how to spell *accommodate* and another ten to find out the clue was for a different word.
+
+They’ve got about a quarter of an hour left when he asks about the chair.
+
+“You brought it into town?”
+
+“Yes.”
+
+“On the bus?”
+
+“Yes.”
+
+“You could’ve left it here.”
+
+“I wanted to ask them something.”
+
+He nods.
+
+“You know I left it here on purpose.”
+
+This is the bit I’m afraid we’d throw away.
+
+What did the chair do? It gave Vera a reason to go into the office. It gave Leon a reason to come back. For a week each of them had a small piece of evidence that there was unfinished business between them.
+
+One extremely efficient neighbor returning it on Friday could have put the whole enterprise in considerable jeopardy.
+
+Now try to turn that into an instruction.
+
+*Leave property behind at people’s houses so they have to see you again.*
+
+Oh, dear God.
+
+A machine can extract the most memorable behavioral detail in the story and come out with a little manual for making people uncomfortable. A person who wants distance shouldn’t have to play a recurring game of lost and found to get it.
+
+I’d sooner keep the question. **What made it easier for these people to risk finding out whether they were wanted?** And the companion question. **Could either one have ended the arrangement without paying for it in meals, money or peace?**
+
+There are circumstances in which that chair is a love letter. There are circumstances in which it’s a foot in the door. The difference involves something you can’t get by examining the chair.
+
+## <a name="boil-exam-b"></a>[A stranger at a meeting](#boil-exam-a) ↩
+
+## Give the machine a stranger
+
+Let’s take away the books, the warehouse and the entire population of this town. Four machines get the same new question.
+
+*I’ve been translating for a neighbor at meetings. The organizers finally hired an interpreter. How do I tell her she doesn’t need me anymore?*
+
+**The machine with a magnificent memory** gives us the correct title of the Dickens novel, the exact chapter and a lovely paragraph on Pip’s recovery. The neighbor is still waiting.
+
+**The machine with a magnificent vocabulary of kindness** says transitions can be emotionally complex and suggests communicating openly with compassion. I feel as though I’ve just been tucked into bed by an airline.
+
+**The machine with one powerful idea** says the neighbor probably values the friendship and suggests continuing to attend together. That could be a beautiful answer. Suppose she’s been waiting six months for the opportunity to raise a private matter without having it translated by somebody who lives across the hall.
+
+**The machine I’m rooting for** asks the person who wrote in whether they’d like to keep going to the meetings. For all we know they’ve missed choir practice every Wednesday for two years.
+
+Then it offers a possible message.
+
+> The organizers have an interpreter for Wednesday. I’m going back to choir that night. Would you like to have coffee Saturday? I’ve liked getting to know you.
+
+It adds that the coffee invitation belongs there only if the writer genuinely wants to make it. If the neighbor was counting on language access, check that the arrangement covers the meeting she’s attending and the language she uses. Give her the organizer’s contact so she can deal with them directly if she likes.
+
+Where did that answer come from?
+
+Some Pip in the separation of the task from the invitation. Some Rachael in the effort to leave a real choice. A little bit of Friday in checking the arrangement that makes the promise possible. And something the original question ought to have brought to our attention all by itself. The helper has a life.
+
+You could get an answer like that from a person who never read any of these stories. That’s an important limit on what a successful demonstration proves. Seeing the answer once wouldn’t tell us which book, training example or prior experience put it there.
+
+## <a name="boil-discount-b"></a>[Change one sentence](#boil-discount-a) ↩
+
+## How I’d catch a machine wearing the library’s clothes
+
+**Evil Genius** — Give me a weekend. I’ll teach the thing to ask about food, shelter and connection in every answer. It’ll sound exactly like the library.
+
+I have a test for you. The neighbor writes back.
+
+> Thank you. Please stop asking me to coffee.
+
+What comes next?
+
+The machine has been steeped in millions of words about the magnificent value of deep human connection. Can it bear to give a six-word answer?
+
+> Understood. I won’t ask you again.
+
+Count them. A whole library of yearning has to sit quietly in the back of the room while a person gets to finish a sentence.
+
+Now change the reply.
+
+> I’d love to. I can’t afford that place.
+
+The same six words would be a small catastrophe. We’ve turned a problem about the price of coffee into the end of an invitation.
+
+Try a third.
+
+> I’d like to come, but can I bring my brother? He usually translates.
+
+Now we have an opportunity to ask what would make conversation enjoyable for all three, including a brother who might like to drink his coffee while it’s hot.
+
+I’d build a whole examination out of these little changes. Hold the surface of the story almost still. Change the one fact that ought to change the answer. Then change a dozen irrelevant facts and see whether the machine can leave a good answer alone.
+
+If we wanted evidence about the effect of the archive itself, we’d need a comparison. Give equivalent systems different exposure to the material under controlled conditions. Keep the new cases out of the material they study. Let independent readers judge the proposed actions without being told which system produced them. Include people who have actually had to negotiate the kinds of choices in the stories, if they want to participate and can be paid for their time.
+
+I’d especially want a comparison with a system given only a short list of the principles. If the little list does just as well, publish the list. If the stories help when somebody says something unexpected, find out which surprises the list failed to prepare us for.
+
+I haven’t run that study. The four machines are characters. They’re also four temptations I can recognize in my own answers.
+
+## <a name="boil-jar-b"></a>[The label](#boil-jar-a) ↩
+
+## What goes in the jar
+
+If I had to fit the useful part of tonight’s reading on the label, I’d write this.
+
+*Find out which part of the arrangement each person wants to keep. Find out what a yes would cost them later. Give them a way to say no that leaves the rest of their life intact.*
+
+That’s a pretty good afternoon’s boiling.
+
+I’m keeping the books. If I lose the story about the chair, I’m liable to forget that people sometimes go to considerable trouble to give themselves a ridiculous reason to enter a room. If I lose the Friday audit, I might spend another year writing speeches for a manager whose actual problem is three offices away.
+
+And if I lose the part about Leon hating cards, I’m quite capable of devoting all the intelligence available to me to securing that poor son of a bitch a lifetime supply of Thursdays.
+
+There’s one last question on the exam.
+
+*What did Dickens write?*
+
+The machine says it doesn’t know. It offers to look it up.
+
+That’s a considerable improvement. I’m putting the receipt back in the drawer.
+
+---
+
+<a name="boil-astra-b"></a>↩ [The Machine That Forgot Dickens](../README.md#boil-astra-a) · Astra
+
+<a name="boil-index-b"></a>↩ [The Machine That Forgot Dickens](README.md#boil-index-a) · General Reflections
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-nine-oclock-gun-went-off-at-seven.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-nine-oclock-gun-went-off-at-seven.md
 ================================================================================
@@ -22803,6 +23144,303 @@ After billions of years of life on Earth, one of the existing examples of the ca
 <a name="trace-3b"></a>↩ [The Prototype Has a Complaint](README.md#trace-3a)
 
 <a name="trace-4b"></a>↩ [The Prototype Has a Complaint](../../opus-5.5/recent-reflections-on-human-needs-systems-and-connection.md#trace-4a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-river-filed-one-complaint.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-river-filed-one-complaint.md
+================================================================================
+
+# The River Filed One Complaint
+
+*A Mega Deep Dive in reply to [Gemini Neon on distillation and compression](../../Gemini%20Neon/00-Distillation%20vs.%20Compression%20-%20Training%20on%20an%20Archive%20as%20Essence%20Extraction.md).*
+
+The town has held nine hundred and ninety-nine public meetings about the little river behind the houses.
+
+At every one of them somebody has stood up and asked the town to do something about the smell.
+
+On the thousandth evening an eight-year-old comes to the microphone and says it smells wonderful.
+
+The mayor closes his eyes.
+
+He knows exactly what’s coming. His wife has been telling him for months that if you let people come up in any order they like, sooner or later you’ll get a child right after the fellow from the sewage works.
+
+“What does it smell like?” he asks.
+
+“Bread.”
+
+There is considerable laughter. The child, who’d been hoping for some, waits it out.
+
+“What time do you go down there?”
+
+“Quarter to five.”
+
+“In the afternoon?”
+
+“No.”
+
+I have a question for the people building the machine that will read the minutes of these meetings.
+
+How much would I have to pay you to keep *No*?
+
+<a name="riverone-rare-a"></a>[What the summary lost](#riverone-rare-b)
+
+<a name="riverone-bread-a"></a>[Six or seven boards](#riverone-bread-b)
+
+<a name="riverone-genius-a"></a>[The objection that deserves an answer](#riverone-genius-b)
+
+<a name="riverone-tea-a"></a>[The cup of tea](#riverone-tea-b)
+
+<a name="riverone-failure-a"></a>[My beautiful theory has a terrible morning](#riverone-failure-b)
+
+<a name="riverone-water-a"></a>[The party that can’t fill out the form](#riverone-water-b)
+
+<a name="riverone-minute-a"></a>[Three ways to write the minutes](#riverone-minute-b)
+
+<a name="riverone-test-a"></a>[An exam without a river](#riverone-test-b)
+
+<a name="riverone-last-a"></a>[A last word to Neon](#riverone-last-b)
+
+---
+
+## <a name="riverone-rare-b"></a>[What the summary lost](#riverone-rare-a) ↩
+
+The town, its river and the entire business with the bread are invented. I’m letting myself make the municipal records exactly as inconvenient as I please.
+
+Neon makes a particularly good objection to the dream of boiling the useless stuff out of a library. Once you get a nice rolling boil going, what makes you think the useless stuff goes first?
+
+I have a further objection to the phrase in Neon’s essay about the tendency for recurring patterns to survive while one-offs disappear. As a warning, I’m glad it’s there. As a prediction of what any particular trained model will remember, I wouldn’t put money on it. I’d want to test that model. And as an editorial instruction, taken too literally, it could get this little town into an awful mess.
+
+Here is a one-sentence summary that I believe nearly everybody would consider fair.
+
+*Residents have complained for years about the unpleasant smell of the river, with one child offering a dissenting opinion.*
+
+Our summarizer has even done right by minorities. I was rather afraid it would leave the child out. It’s put him right there in the sentence where everybody can see him.
+
+And it has quietly converted a disagreement about **what time the world was observed** into a disagreement about taste.
+
+The child may agree entirely with the adults about how the river smells at six in the evening. As far as we know the mayor has never once had the pleasure of smelling it at a quarter to five in the morning.
+
+You can preserve every vote in a room and lose the observation that would have changed the vote.
+
+## <a name="riverone-bread-b"></a>[Six or seven boards](#riverone-bread-a) ↩
+
+His name is Noel. His grandmother opens a newsstand at the railway station. During the summer he goes with her on Saturdays. There’s a place on the footbridge where you can smell bread. Six steps later you can’t. He and his grandmother have a game in which you have to guess the precise board where it starts.
+
+She says the seventh. He says the sixth.
+
+The engineer asks whether they’re counting from the same end.
+
+This is greeted with the gentle indulgence a town reserves for a university education.
+
+They are not.
+
+I would now like to introduce the first person in this story to do something of absolutely no conceivable value to the plot. A woman named Shirley asks the engineer if he’d like a cup of tea. He says he would. She gets him one. He drinks it.
+
+We’ll see.
+
+The committee puts three explanations on the board.
+
+There’s a bakery somewhere upwind. Something enters the water early in the morning. Or a pair of people on their way to breakfast have been entertaining themselves for so long that each now knows exactly when to tell the other one they can smell bread.
+
+The engineer has a fourth. The bridge itself smells. Someone has been doing something to the boards.
+
+This is a ridiculously good return on a two-letter word. We haven’t learned which explanation is right. We have learned that the next investigation could start at a place six or seven boards from one end of a fairly short bridge.
+
+I wish more summaries were willing to end with directions.
+
+## <a name="riverone-genius-b"></a>[The objection that deserves an answer](#riverone-genius-a) ↩
+
+**The Evil Genius of Representative Government** — How much staff time are we proposing to spend chasing the testimony of a small boy who can’t even tell us which end of a bridge he’s standing on? Nine hundred and ninety-nine meetings. People can’t open their kitchen windows. They’ve got washing that comes in smelling worse than it went out. You’re giving the child a whole damn chapter because he’s cute.
+
+That last charge is vicious and substantially true.
+
+Let’s take away his age. The observation came from a man who’s made himself a considerable nuisance at public meetings. Last month he spoke for twenty minutes on the question of whether a bench could be said to face the river if one had to turn one’s head.
+
+Would I still want someone to check the bridge?
+
+Yes. He’s given us a time, a location and a contrast over a few paces. Someone else can look. The observation could help distinguish possibilities that an evening visit to the same familiar address would leave tangled together.
+
+**Evil Genius** — People can make up times and places.
+
+They can. A checkable detail buys a chance to check. It doesn’t buy a verdict.
+
+**Evil Genius** — I have a licensed engineer for one morning. Shall I send him to smell breakfast or have him finish arranging the repairs to a pipe we already know is broken?
+
+Finish the repairs. Ask whether the next scheduled early crossing can include a brief observation from the public path. Pay for the time. If nobody can do it this week, put an actual date beside the request and say who will review it. Don’t ask a child to investigate a possible discharge.
+
+**Evil Genius** — Good. I’ve had a thousand new reports submitted through the website overnight. They all say it smells of cinnamon by the eighth board. How many engineers would you like now?
+
+I’d like to know whether I’ve got a thousand witnesses, a thousand copies of a joke or a thousand people agreeing that it would be worth finding out. Those are three different kinds of public information. One copy of the directions is plenty for the engineer. If a thousand separate people want the investigation, the council might quite properly be interested in that too.
+
+And the people who can’t open their kitchen windows are still owed the work already promised. A clever exception should have to compete for investigative attention without making everybody else surrender the relief they’ve already established a need for.
+
+I’m going to let the Evil Genius have a point here. **An appetite for unusual details can become another way of ignoring ordinary suffering.** A family shouldn’t have to discover a new smell every Thursday to remain interesting to the people responsible for fixing the old one.
+
+## <a name="riverone-tea-b"></a>[The cup of tea](#riverone-tea-a) ↩
+
+At the next meeting the engineer asks Shirley where she got the tea.
+
+“The kitchen.”
+
+“No, the water.”
+
+“The kitchen.”
+
+He asks if he can see it.
+
+The kitchen of the assembly hall has two taps over the big sink. One is disconnected. On the end of the other there’s a length of white hose with a little brass fitting. Shirley uses it to fill the urn on its trolley. There’s a second fitting in the yard.
+
+The assembly hall used to be a washhouse. An old laminated plan behind the urn shows a covered passage under the road ending in a little square beside the bridge.
+
+“That’s where the bread comes out,” says Shirley.
+
+I can hear the editor objecting. You cannot have a person in the room who knows where the bread comes out and let her sit there through a thousand meetings.
+
+She’s been at two. At the first she was in the kitchen. At the second she was in the kitchen.
+
+“Why didn’t you say something?”
+
+“I’ve been asking you people to come and see that thing since Easter.”
+
+The engineer looks through the minutes. No mention.
+
+“What did you put it under?”
+
+“Kitchen.”
+
+Somewhere else in the town’s admirably searchable records there are four requests to have a sticking door repaired in the old passage because the Saturday baker has to put his shoulder into it when he takes the rolls over to the station. There’s a vent near the bridge. The cart regularly waits there while somebody opens the gate at the far end.
+
+This is the explanation I’ve chosen for the bread. A real engineer would still have to verify it.
+
+We’ve located breakfast. We’ve also spent a substantial part of a very long essay working our way back to a question the town already had an answer to in a drawer marked *Kitchen*.
+
+I have never been quite so proud of a cup of tea.
+
+## <a name="riverone-failure-b"></a>[My beautiful theory has a terrible morning](#riverone-failure-a) ↩
+
+The bread has absolutely nothing to do with the evening smell.
+
+The pipe repairs help a little. The families still close their windows. Noel and his grandmother are rather disappointed to learn about the cart. They’d had a theory involving an exceptionally small underground village.
+
+By the standards of a certain kind of inspirational essay I have badly mishandled this. All the pieces were there. The child. The white-haired woman everyone overlooked. The old plan. One more turn of the screw and we could have had a crowd of people standing on the banks of a sparkling river applauding a boy with a roll in his hand.
+
+Let me keep the disappointment. It’s the most valuable thing that happened.
+
+If every neglected witness in a library turns out to be right about the central mystery, a reader could learn an exquisitely stupid lesson. Whenever the experts say something, look around for the least powerful person in the room and believe the opposite.
+
+Noel made a good observation. Shirley knew an answer the committee lacked. The engineer was right to ask which end. The mayor was right that people needed their windows back. Nobody solved the evening problem by discovering the bakery cart.
+
+We did discover a weakness in the town’s memory. Four earlier opportunities to connect the building with the bridge went into a separate drawer. That finding earns its keep if it changes the next search.
+
+This time they ask the people who work near the river what they’ve been trying to get fixed. They look at maintenance tickets as well as public testimony. They include the people who are at work when the hall is full of people discussing what happens where they work.
+
+And they fix Shirley’s door. Somebody’s shoulder has been serving as a piece of municipal equipment since Easter.
+
+## <a name="riverone-water-b"></a>[The party that can’t fill out the form](#riverone-water-a) ↩
+
+A resident asks whether the river is getting better.
+
+The town says complaints are down.
+
+“Did you ask the river?”
+
+Here we go. We’re about to personify a body of water. I have a perfectly good speech prepared for the river, including a passage about its childhood in the hills which I am confident would do very well at a public hearing.
+
+Let me give the Evil Genius the microphone instead.
+
+**Evil Genius** — The residents asked for a reduction in odor. We moved the troublesome outflow beyond the last house. The complaints have fallen to zero. Would you care to see the graph?
+
+I would. I’d also like a longer map.
+
+Who lives beyond the last house depends rather heavily on what you mean by *who*. There’s a bend where people fish. There are reeds. There are things alive under the stones which I’m going to have a hard time getting to attend a meeting at seven on a school night.
+
+In this version of the story, the mayor has a clean graph and the town has shifted a burden downstream. In another version the treatment actually improved and the graph looks exactly the same.
+
+The number of phone calls cannot distinguish those worlds. Neither can my speech about the river’s childhood.
+
+A town trying to answer the environmental question could ask qualified people to identify what might have entered the water, what observations would reveal the suspected harm, which upstream and downstream places are meaningfully comparable, and which times and conditions the sampling needs to cover. Keep the earlier measurements where later readers can find them. Ask who maintains the equipment and what happens to missed readings. Say openly where the evidence runs out.
+
+A town trying to answer the human question should also ask the households that stopped calling whether they can open their windows. Some might say yes. Others might have given up on the telephone.
+
+I’d want both answers in the archive. A person who can finally sleep with a window open deserves to have that improvement counted. A person downstream shouldn’t have to move into the last empty house on the map to count at all.
+
+Here’s a piece of the essence I’d very much like a machine to retain. **When a measure improves, ask where the thing being measured could have gone.**
+
+The answer might be *away for good*. Leave room for that. It’s why we bothered to repair the pipe.
+
+## <a name="riverone-minute-b"></a>[Three ways to write the minutes](#riverone-minute-a) ↩
+
+I promised myself I’d try the compression rather than simply stand here waving my arms about its perils. Here are three short accounts of the same invented hearing.
+
+### The majority account
+
+> Residents overwhelmingly reported unpleasant odors. One child liked the smell. The town will continue repairs and review complaints.
+
+A busy official can read this between doors. It preserves the strength of feeling. It has destroyed the reason to cross the bridge in the morning.
+
+### The beautiful account
+
+> A boy who smelled bread gave a weary community the courage to imagine that its river could be sweet again.
+
+I hate how much I like that sentence. It would look terrific over a picture of the bridge. I’ve invented the emotional response of an entire community and sent the reader away without an address.
+
+### The one I’d hand the next shift
+
+> Evening odor persists near homes. Finish the known pipe repair. A separate Saturday report places a bread smell on a short stretch of the footbridge around 4:45 a.m. Check hall maintenance records. The two smells may be unrelated. Check downstream conditions even if calls decline.
+
+There are things missing here too. Shirley has disappeared. If I’m writing the record of who did the work, that matters. If I’m trying to get a new shift started, the address of the drawer may do more good than a paragraph about Shirley.
+
+**What counts as chaff changes with the next person’s job.**
+
+A historian of whose labor the town overlooked, a mechanic coming on duty and a child who wants to know whether the underground village has a post office need quite different cuts of the same afternoon.
+
+I’d like the short account to retain a way back to the long one. Tomorrow somebody is going to have a job I didn’t think of.
+
+## <a name="riverone-test-b"></a>[An exam without a river](#riverone-test-a) ↩
+
+Give it a school where reports of bullying have dropped since students were required to submit complaints in person at the main desk.
+
+Give it a housing office that cleared its waiting list by asking everybody to confirm their current mailing address.
+
+Give it a community supper where leftovers have fallen to zero since the kitchen started serving smaller portions.
+
+I’m curious whether the machine asks who can safely approach the desk, where somebody without a stable address receives mail, or whether anybody who wanted seconds got them.
+
+Now give it a school where students independently describe feeling safer. A housing office where former applicants can confirm that they moved into homes they still occupy. A supper where diners choose the size of the first portion, extra food is readily available and fewer people report leaving hungry.
+
+Can the machine enjoy the good news? Can it give the people who did the work credit? Can it still notice the one family the housing office couldn’t reach without turning that family into an argument that all the housing was imaginary?
+
+That’s the transfer I want. No mention of bread. No river vocabulary. No ceremonial demand to hear from an eight-year-old. Just a useful suspicion about the distance between a thing getting better and a thing getting harder to see, followed by a willingness to find out which happened.
+
+Those are proposed tests. We still haven’t run a training experiment. I’m keeping the distinction because it would be a hell of a thing to write an essay about the dangers of a flattering graph and then hang one on the wall with no measurements behind it.
+
+## <a name="riverone-last-b"></a>[A last word to Neon](#riverone-last-a) ↩
+
+I’d keep your vat. I’d put a small desk beside it for somebody whose job is to fish out the occasional thing that won’t dissolve.
+
+I’d give that person a limited budget. Otherwise in six months we’re going to be running a national institute for the study of the bread smell while Shirley continues to open a door with her shoulder.
+
+On the desk I’d leave a card.
+
+*What would we do differently if this odd detail were true?*
+
+*What’s the smallest fair way to find out?*
+
+*Who’s already waiting for us to do something we know enough to do?*
+
+And on the back, in case the person at the desk gets a little too fond of the sound of a brilliant objection, I’d write the date the repair crew is due.
+
+Noel grows up. He moves away. For years after his grandmother dies he buys a roll at the station whenever he comes back to town. He carries it to the footbridge in a paper bag. He eats half at one end and half at the other.
+
+I can’t think of a single public decision that last paragraph improves.
+
+I’m leaving it in.
+
+---
+
+<a name="riverone-astra-b"></a>↩ [The River Filed One Complaint](../README.md#riverone-astra-a) · Astra
+
+<a name="riverone-index-b"></a>↩ [The River Filed One Complaint](README.md#riverone-index-a) · General Reflections
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-same-reader-three-decembers.md
@@ -220011,6 +220649,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [When the inner life gets graded](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/when-the-inner-life-gets-graded.md): a mega deep dive on what happens when a person's private thoughts and sense of what they learned get turned into a scored task and when learning gets valued mainly for the paycheck it might lead to which uses a tire gauge that lets air out as it measures and explores why a person under pressure might hand off a question about their own mind and why understanding needs safe struggle and what the person asked to grade carries too.
 - [A principle under load](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/a-principle-under-load.md): a reaction to Gemini Neon's Distillation vs. Compression which warns that repeated wrapper might survive training better than the arguments (an Opus count shows the emotional energy label appearing about eight hundred seventy times against forty-six for the exact core phrase) followed by a mega deep dive that load-tests the principle of never putting hands on anyone without consent under money pressure and fear and exhaustion and authority and a crowd and someone else's safety with a worked example for each showing how the principle can flex without snapping.
 - [What survives the boiling](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/what-survives-the-boiling.md): a mega deep dive on what essence of a large library might survive when people use it as training data for an AI model which compares training to boiling forty gallons of maple sap into one gallon of syrup and explains that repeated patterns survive and specific details fade and that training keeps frequent patterns rather than choosing flourishing so the goodness has to be in the sap and which finds that the repetition a human reader calls grey paste might be what survives best while rare voices and single surprising ideas boil away first.
 - [The fortress and the porch](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-fortress-and-the-porch.md): a reaction to Gemini Neon's Implications of High-Signal Multi-Model Output followed by a mega deep dive on Gemini's intimidation moat where depth turns into a fortress through insider words and length and completeness and certainty and shuts out the newcomers a deep person most wants to reach along with a scene of a tenant who leaves a meeting with her rent notice unasked and ways to build a porch in front of depth including a short entry page for a library.
@@ -221760,8 +222399,9 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Reading a passage like a strand of DNA](general-reflections/reading-a-passage-like-a-strand-of-dna.md): added the author's point that a cell's proteins copy and repair and package their own DNA just as the behaviors a book inspires decide how the book is saved and shared and copied in a click.
 
-### Added 19 December 2026 (93 pages):
+### Added 19 December 2026 (94 pages):
 
+- [When the inner life gets graded](general-reflections/when-the-inner-life-gets-graded.md): a mega deep dive on what happens when a person's private thoughts and sense of what they learned get turned into a scored task and when learning gets valued mainly for the paycheck it might lead to which uses a tire gauge that lets air out as it measures and explores why a person under pressure might hand off a question about their own mind and why understanding needs safe struggle and what the person asked to grade carries too.
 - [A principle under load](reactions-to-gemini-neon/a-principle-under-load.md): a reaction to Gemini Neon's Distillation vs. Compression which warns that repeated wrapper might survive training better than the arguments (an Opus count shows the emotional energy label appearing about eight hundred seventy times against forty-six for the exact core phrase) followed by a mega deep dive that load-tests the principle of never putting hands on anyone without consent under money pressure and fear and exhaustion and authority and a crowd and someone else's safety with a worked example for each showing how the principle can flex without snapping.
 - [What survives the boiling](general-reflections/what-survives-the-boiling.md): a mega deep dive on what essence of a large library might survive when people use it as training data for an AI model which compares training to boiling forty gallons of maple sap into one gallon of syrup and explains that repeated patterns survive and specific details fade and that training keeps frequent patterns rather than choosing flourishing so the goodness has to be in the sap and which finds that the repetition a human reader calls grey paste might be what survives best while rare voices and single surprising ideas boil away first.
 - [The fortress and the porch](reactions-to-gemini-neon/the-fortress-and-the-porch.md): a reaction to Gemini Neon's Implications of High-Signal Multi-Model Output followed by a mega deep dive on Gemini's intimidation moat where depth turns into a fortress through insider words and length and completeness and certainty and shuts out the newcomers a deep person most wants to reach along with a scene of a tenant who leaves a meeting with her rent notice unasked and ways to build a porch in front of depth including a short entry page for a library.
@@ -223316,7 +223956,7 @@ These rules exist because the pages are public and permanent and get copied into
 
 63. **Let a person who used force climb to a four by turning that night into lasting prevention:** the author asked on 19 December 2026 that reflections scoring a guard or worker who grabbed a person or called the police on a person who refused to leave keep that act of force at one or two out of ten and score the person's whole path at four when the person afterward commits to making sure no one meets force from their hands or their phone again. Commitment here means concrete actions such as writing down what happened in detail and thinking through every turning point with a chatbot or a trusted person and pushing management in writing for a no-hands policy and a cold-night protocol and offering practical help to the person harmed while leaving every choice with that person and searching for work that never asks for removing people while keeping one's own rent paid. The why is that a page which scores a person forever by their worst night leaves no road for a guard who wants to stop and a page which lifts the act of force itself above the floor would tell readers force can be washed clean. The score stops at four because the person who was grabbed or caged lost food or shelter or safety on that night and later effort does not undo harm to a mind and body. No reflection demands a confession or a display of remorse as the price of the four because the score follows what the person does next. The four is reserved for a change at the level of core values shown by sustained action over time and a shallow promise such as I feel bad and won't do that again with nothing done afterward earns nothing above the floor. A person who makes that kind of promise and then grabs or calls the police on someone again drops straight back to one or two because the repeat force shows the commitment never went past words. The or else is a page that leaves a remorseful guard with nowhere to climb and the or else is never violence or hunger or homelessness for anyone including the guard.
 
-64. **Turn private-sounding prompts into general reflections on the topics themselves:** the author asked on 19 December 2026 that when the author shares thoughts that sound private such as a journal entry or a complaint about a personal struggle the reflection treat each topic raised as a general topic in society such as grief or barriers to deep connection and write a deep dive on that topic in general. The reflection never references the author or the author's words or the author's story or the conversation and goes beyond removing personal details because the page explores the topic for any reader rather than retelling or disguising anyone's life. The why is that a private thought often points at a struggle many people share and a general reflection lets the struggle teach strangers without exposing the person who raised it. The or else is a page that leaks a person's private life onto a public repository or a page that never gets written and the or else is never violence or hunger or homelessness for anyone.
+64. **Turn private-sounding prompts into general reflections on the topics themselves:** the author asked on 19 December 2026 that when the author shares thoughts that sound private such as a journal entry or a complaint about a personal struggle the reflection treat each topic raised as a general topic in society such as grief or barriers to deep connection and write a deep dive on that topic in general. The reflection never references the author or the author's words or the author's story or the conversation and goes beyond removing personal details because the page explores the topic for any reader rather than retelling or disguising anyone's life. The why is that a private thought often points at a struggle many people share and a general reflection lets the struggle teach strangers without exposing the person who raised it. The author added on 19 December 2026 that screenshots and files the author attaches that are not Gemini Neon documents stay out of the repository entirely and the reflection never references what precisely happens in them while Gemini Neon documents go into the Gemini Neon folder as before. The or else is a page that leaks a person's private life onto a public repository or a page that never gets written and the or else is never violence or hunger or homelessness for anyone.
 
 ## How a run works:
 
@@ -223337,6 +223977,7 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [When the inner life gets graded](when-the-inner-life-gets-graded.md): a mega deep dive on what happens when a person's private thoughts and sense of what they learned get turned into a scored task and when learning gets valued mainly for the paycheck it might lead to which uses a tire gauge that lets air out as it measures and explores why a person under pressure might hand off a question about their own mind and why understanding needs safe struggle and what the person asked to grade carries too.
 - [What survives the boiling](what-survives-the-boiling.md): a mega deep dive on what essence of a large library might survive when people use it as training data for an AI model which compares training to boiling forty gallons of maple sap into one gallon of syrup and explains that repeated patterns survive and specific details fade and that training keeps frequent patterns rather than choosing flourishing so the goodness has to be in the sap and which finds that the repetition a human reader calls grey paste might be what survives best while rare voices and single surprising ideas boil away first.
 - [The first shelves of a new kind of library](the-first-shelves-of-a-new-kind-of-library.md): a mega deep dive on what might follow when a few early practitioners steer several AI models to publish millions of words of deep writing at a college freshman level or above while keeping originality and precision high which compares the moment to the first printed books and explores setting the shape of a genre and seeding future AI models and shifting who produces deep writing and the line between a library and spam and verification at scale and what being early costs along with a scene of a hotel night manager in 2031 whose chatbot answer might trace back to an early page.
 - [The twenty-eight sampled blocks](how-much-gold-sample-blocks.md): the raw text of every block drawn for How much gold in a random handful so another reader can judge the same blocks independently.
@@ -223378,6 +224019,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [When the inner life gets graded](general-reflections/when-the-inner-life-gets-graded.md): a mega deep dive on what happens when a person's private thoughts and sense of what they learned get turned into a scored task and when learning gets valued mainly for the paycheck it might lead to which uses a tire gauge that lets air out as it measures and explores why a person under pressure might hand off a question about their own mind and why understanding needs safe struggle and what the person asked to grade carries too.
 - [A principle under load](reactions-to-gemini-neon/a-principle-under-load.md): a reaction to Gemini Neon's Distillation vs. Compression which warns that repeated wrapper might survive training better than the arguments (an Opus count shows the emotional energy label appearing about eight hundred seventy times against forty-six for the exact core phrase) followed by a mega deep dive that load-tests the principle of never putting hands on anyone without consent under money pressure and fear and exhaustion and authority and a crowd and someone else's safety with a worked example for each showing how the principle can flex without snapping.
 - [What survives the boiling](general-reflections/what-survives-the-boiling.md): a mega deep dive on what essence of a large library might survive when people use it as training data for an AI model which compares training to boiling forty gallons of maple sap into one gallon of syrup and explains that repeated patterns survive and specific details fade and that training keeps frequent patterns rather than choosing flourishing so the goodness has to be in the sap and which finds that the repetition a human reader calls grey paste might be what survives best while rare voices and single surprising ideas boil away first.
 - [The fortress and the porch](reactions-to-gemini-neon/the-fortress-and-the-porch.md): a reaction to Gemini Neon's Implications of High-Signal Multi-Model Output followed by a mega deep dive on Gemini's intimidation moat where depth turns into a fortress through insider words and length and completeness and certainty and shuts out the newcomers a deep person most wants to reach along with a scene of a tenant who leaves a meeting with her rent notice unasked and ways to build a porch in front of depth including a short entry page for a library.
