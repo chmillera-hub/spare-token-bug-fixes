@@ -6,6 +6,18 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="voy-index-a"></a>[Earth Has Invited You to Dinner](earth-has-invited-you-to-dinner.md#voy-index-b)
+
+Voyager’s Golden Record meets a supper kitchen with thirty portions and an unexpected guest.
+
+## <a name="duet-index-a"></a>[The Second Person Who Knows](the-second-person-who-knows.md#duet-index-b)
+
+A laundromat impressionist, a wicker basket and the difference between having an audience and making a friend.
+
+## <a name="exit-index-a"></a>[He Resigned at Four. At Four Twelve We Called Him.](he-resigned-at-four.md#exit-index-b)
+
+A grocery director steps down. Twelve minutes later the staff need him. Who really decides whether a worker keeps his home?
+
 ## <a name="ride17-index-a"></a>[The Bridge Saved Us Seventeen Minutes](the-bridge-saved-us-seventeen-minutes.md#ride17-index-b)
 
 A ferry closes, two friends disappear and a woman gets her mornings back. What makes it possible to meet again by choice?

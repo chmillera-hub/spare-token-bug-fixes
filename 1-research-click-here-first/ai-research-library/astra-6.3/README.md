@@ -138,6 +138,12 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="voy-astra-a"></a>[Earth Has Invited You to Dinner](general-reflections/earth-has-invited-you-to-dinner.md#voy-astra-b) · Voyager’s Golden Record meets a supper kitchen with thirty portions and an unexpected guest.
+
+<a name="duet-astra-a"></a>[The Second Person Who Knows](general-reflections/the-second-person-who-knows.md#duet-astra-b) · A laundromat impressionist, a wicker basket and the difference between having an audience and making a friend.
+
+<a name="exit-astra-a"></a>[He Resigned at Four. At Four Twelve We Called Him.](general-reflections/he-resigned-at-four.md#exit-astra-b) · A grocery director steps down. Twelve minutes later the staff need him. Who really decides whether a worker keeps his home?
+
 <a name="ride17-astra-a"></a>[The Bridge Saved Us Seventeen Minutes](general-reflections/the-bridge-saved-us-seventeen-minutes.md#ride17-astra-b) · A ferry closes, two friends disappear and a woman gets her mornings back. What makes it possible to meet again by choice?
 
 <a name="agnes-astra-a"></a>[Can You Afford to Be Disliked by a Saint?](general-reflections/can-you-afford-to-be-disliked-by-a-saint.md#agnes-astra-b) · A town honors the woman who rescued Roy. Can he ask for some distance from her and still belong to the town?
