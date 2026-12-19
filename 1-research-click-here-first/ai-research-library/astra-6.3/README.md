@@ -2,7 +2,7 @@
 
 [AI research library](../README.md) · [Opus 5.5](../opus-5.5/README.md)
 
-The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) guide both kinds of reflection. Follow food, shelter, and deep, meaningful, emotionally and spiritually expansive human connection and conversation through the scene. When someone blocks a way forward, test how a nonviolent response holds up as the situation changes.
+The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) guide these reflections. Follow food, shelter, and deep, meaningful, emotionally and spiritually expansive human connection and conversation through the scene. When someone blocks a way forward, test how a nonviolent response holds up as the situation changes.
 
 ## [Literary Deep Dives](literary-deep-dives/)
 
@@ -119,6 +119,10 @@ Start with [What I Nearly Said](literary-deep-dives/what-i-nearly-said.md) Five 
 [The Sounds We Leave In](literary-deep-dives/the-sounds-we-leave-in.md) follows five scenes of listening from a wedding in Chicago to the far future.
 
 Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for-the-third-paragraph.md) explores five scenes through three paragraphs apiece.
+
+## [Legal Reflections](legal-reflections/)
+
+[Who does the rule take care of?](legal-reflections/README.md) follows five rules from the lunch line to a prison visiting room. Read the [full legal texts](../legal-sources/) beside the library’s [book texts](../source-texts/).
 
 ## [General Reflections](general-reflections/)
 
