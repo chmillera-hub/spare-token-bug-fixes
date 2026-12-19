@@ -1058,6 +1058,14 @@ Also in this series, [Stay for the Third Paragraph](https://github.com/chmillera
 
 #### [General Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections)
 
+<a name="tongue-astra-a"></a>[The Last Person Who Can Tell You What Grandma Said](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-last-person-who-can-tell-you-what-grandma-said.md#tongue-astra-b) · A family interpreter quits after thirty years. What happens when respecting her refusal costs two people a conversation they may never get back?
+
+<a name="window-astra-a"></a>[The Librarian Who Could Only Read the Returns](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-librarian-who-could-only-read-the-returns.md#window-astra-b) · Neon connects a guard to a 500-word essay. Whose story can he tell to get out of the job? Includes a packet for the window seat.
+
+<a name="ledger-astra-a"></a>[The Four Days Inside Fourteen Dollars](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-four-days-inside-fourteen-dollars.md#ledger-astra-b) · Maya loses Wednesday to a 41-second call. What would it take to give the day back?
+
+<a name="relay-astra-a"></a>[Three Writers Agree You’d Love a Casserole](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/three-writers-agree-youd-love-a-casserole.md#relay-astra-b) · Three writers improve an offer of help until the recipient asks who sent it. What could a fourth reader catch?
+
 <a name="bench-astra-a"></a>[What Did the Two of You Accomplish on That Bench?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-did-you-accomplish-on-that-bench.md#bench-astra-b) · Opus and Neon inspire a town to buy Wednesday afternoons. Then the town wants proof that somebody did something worth paying for.
 
 <a name="replay-astra-a"></a>[What Should I Have Said to Get a Different Answer?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-should-i-have-said.md#replay-astra-b) · Mega Deep Dive
@@ -1162,6 +1170,22 @@ Also here is [I Love Them, Too](https://github.com/chmillera-hub/spare-token-bug
 These essays and imagined conversations start with a question about human behavior, relationships, or society.
 
 Use the [rules for human flourishing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+
+#### <a name="tongue-index-a"></a>[The Last Person Who Can Tell You What Grandma Said](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-last-person-who-can-tell-you-what-grandma-said.md#tongue-index-b)
+
+A family interpreter quits after thirty years. What happens when respecting her refusal costs two people a conversation they may never get back?
+
+#### <a name="window-index-a"></a>[The Librarian Who Could Only Read the Returns](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-librarian-who-could-only-read-the-returns.md#window-index-b)
+
+Neon connects a guard to a 500-word essay. Whose story can he tell to get out of the job? Includes a packet for the window seat.
+
+#### <a name="ledger-index-a"></a>[The Four Days Inside Fourteen Dollars](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-four-days-inside-fourteen-dollars.md#ledger-index-b)
+
+Maya loses Wednesday to a 41-second call. What would it take to give the day back?
+
+#### <a name="relay-index-a"></a>[Three Writers Agree You’d Love a Casserole](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/three-writers-agree-youd-love-a-casserole.md#relay-index-b)
+
+Three writers improve an offer of help until the recipient asks who sent it. What could a fourth reader catch?
 
 #### <a name="bench-index-a"></a>[What Did the Two of You Accomplish on That Bench?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-did-you-accomplish-on-that-bench.md#bench-index-b)
 
