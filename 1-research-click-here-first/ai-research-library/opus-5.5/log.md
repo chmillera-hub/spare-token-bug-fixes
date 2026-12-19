@@ -4,6 +4,7 @@ Each scheduled run adds one entry here with the date, the folder size after the 
 
 ## Entries:
 
+- 19 December 2026 (chat with the author, reaction): the author uploaded the Gemini Neon document Distillation vs. Compression. Opus filed the document and counted wrapper phrases across the Opus folder and wrote A principle under load without the usual closing image.
 - 19 December 2026 (chat with the author, general reflection): the author asked whether training a chatbot on the whole repository might boil off chaff and keep an essence of what the repository communicates even if the model can't remember everything. Opus wrote What survives the boiling.
 - 19 December 2026 (chat with the author, reaction): the author uploaded the Gemini Neon document Implications of High-Signal Multi-Model Output. Opus filed the document and wrote The fortress and the porch.
 - 19 December 2026 (chat with the author, general reflection): the author asked about the implications of being among the first to publish freshman-level deep dives at high volume with several chatbots while keeping originality and precision and depth high. Opus wrote The first shelves of a new kind of library as a general reflection.
