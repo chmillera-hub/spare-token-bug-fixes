@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[How Long Have You Known?](how-long-have-you-known.md) follows a wheelbarrow in *Moby-Dick*, bread hidden in a wardrobe in *Heidi*, the Scarecrow’s first thought in *The Wonderful Wizard of Oz*, a heckled schoolmaster in *Love’s Labour’s Lost* and a proposal in *Around the World in Eighty Days*. In Social awkwardness IX, the inner Evil Geniuses argue with their hosts while the external ones work out how to get a whole room in on the joke.
+
 [I Thought You Liked Doing It](i-thought-you-liked-doing-it.md) follows Watson into Baker Street, Anne Elliot to the piano, Mary Lennox out with a skipping rope, two officers to the wrong side of a wedding and two courtiers down a street carrying absolutely nothing. Social awkwardness VIII pairs each inner Evil Genius with a private answer. Out loud, a man says “Sure, buddy” and spends thirty-one years wondering what the joke was.
 
 [Were You Going to Say Something?](were-you-going-to-say-something.md) brings the private arguments into the open in O. Henry’s *The Romance of a Busy Broker*, *Hard Times*, *Black Beauty*, *Twelfth Night* and *The Railway Children*. In the kitchen two men with frozen peas on their faces work out which of them is supposed to be living over the garage.
