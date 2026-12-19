@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [Were You Going to Say Something?](literary-deep-dives/were-you-going-to-say-something.md) A bride asks her husband what he remembers of last night. A driver is afraid of a laugh. A porter would like to know what the neighbors were told. Hear the inner Evil Genius and the private answer before the words come out.
+Start with [I Thought You Liked Doing It](literary-deep-dives/i-thought-you-liked-doing-it.md) A photographer gets ten seconds to find a place in his own family. Anne Elliot gets half an hour at the piano to think about a man who may have asked whether she dances. Five readings follow the arguments people have in their heads while somebody else is answering for them.
+
+[Were You Going to Say Something?](literary-deep-dives/were-you-going-to-say-something.md) A bride asks her husband what he remembers of last night. A driver is afraid of a laugh. A porter would like to know what the neighbors were told. Hear the inner Evil Genius and the private answer before the words come out.
 
 [I Was Waiting for You to Stop](literary-deep-dives/i-was-waiting-for-you-to-stop.md) Five more conversations with the Evil Geniuses. Catherine tries to get a gentleman to move his arm an inch. A Fawn wants to sing and wants Alice to go away. Pip gets his friend back by pretending he can’t walk.
 

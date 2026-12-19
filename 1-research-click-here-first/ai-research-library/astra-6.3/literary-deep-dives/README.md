@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[I Thought You Liked Doing It](i-thought-you-liked-doing-it.md) follows Watson into Baker Street, Anne Elliot to the piano, Mary Lennox out with a skipping rope, two officers to the wrong side of a wedding and two courtiers down a street carrying absolutely nothing. Social awkwardness VIII pairs each inner Evil Genius with a private answer. Out loud, a man says “Sure, buddy” and spends thirty-one years wondering what the joke was.
+
 [Were You Going to Say Something?](were-you-going-to-say-something.md) brings the private arguments into the open in O. Henry’s *The Romance of a Busy Broker*, *Hard Times*, *Black Beauty*, *Twelfth Night* and *The Railway Children*. In the kitchen two men with frozen peas on their faces work out which of them is supposed to be living over the garage.
 
 [I Was Waiting for You to Stop](i-was-waiting-for-you-to-stop.md) follows an audience laughing at a tragedy in *Three Men in a Boat*, a dance in *Washington Square*, a disputed embrace in *Through the Looking-Glass*, the first free bun in *A Little Princess* and an inconvenient recovery in *Great Expectations*. The little Evil Geniuses rehearse what might go wrong. A hostess, a paper bag salesman and a man who writes letters for a living have plans of their own.
