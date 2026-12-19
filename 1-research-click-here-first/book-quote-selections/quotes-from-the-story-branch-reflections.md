@@ -5945,3 +5945,66 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > caught the one stray wisp of the white hair that was flying wild, deftly twirled it between his fingers, and tucked it back properly behind her ear.
 
+
+## Little Women by Louisa May Alcott · I burned it up:
+
+### Part First Chapter VIII Jo Meets Apollyon · The March family's parlor:
+
+> Amy poked the fire and said nothing.
+
+> “I burned it up.”
+
+> I never can write it again
+
+> “Please forgive me, Jo. I’m very, very sorry.”
+
+> Forgive each other, help each other, and begin again tomorrow.
+
+## The Winter's Tale by William Shakespeare · Too hot too hot:
+
+### Act I Scene 2 · A room of state in the palace of Sicilia:
+
+> Too hot, too hot!
+
+> My heart dances, But not for joy,—not joy.
+
+> Mamillius, Art thou my boy?
+
+> Are you mov’d, my lord?
+
+> I am angling now, Though you perceive me not how I give line.
+
+## Sense and Sensibility by Jane Austen · Four years you have been engaged:
+
+### Chapter XXII · The path between Barton Park and Barton Cottage:
+
+> “We have been engaged these four years.”
+
+> Elinor’s security sunk; but her self-command did not sink with it.
+
+> “Four years you have been engaged,” said she with a firm voice.
+
+> Here she took out her handkerchief; but Elinor did not feel very compassionate.
+
+## Othello by William Shakespeare · The green-ey'd monster:
+
+### Act III Scene 3 · The garden of the castle in Cyprus:
+
+> By heaven, he echoes me,
+
+> O, beware, my lord, of jealousy; It is the green-ey’d monster which doth mock The meat it feeds on.
+
+> For she had eyes, and chose me.
+
+> I’ll see before I doubt; when I doubt, prove;
+
+## Jane Eyre by Charlotte Brontë · She could not charm him:
+
+### Chapter XVIII · The drawing room at Thornfield Hall:
+
+> I could not unlove him now, merely because I found that he had ceased to notice me
+
+> she could not charm him
+
+> It seems to me that she might, by merely sitting quietly at his side, saying little and looking less, get nigher his heart.
+

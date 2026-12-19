@@ -295,6 +295,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - jane-eyre-now-let-me-do-mine.md
 - jane-eyre-other-and-more-vivid-kinds-of-goodness.md
 - jane-eyre-say-nothing-about-it.md
+- jane-eyre-she-could-not-charm-him.md
 - jane-eyre-shut-her-out-from-your-converse.md
 - jane-eyre-solitary-and-hated.md
 - jane-eyre-t-pig-doesnt-want-it.md
@@ -377,6 +378,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - little-women-bread-and-milk.md
 - little-women-elegant-or-die.md
 - little-women-homesick-for-you-even-in-heaven.md
+- little-women-i-burned-it-up.md
 - little-women-im-all-alone.md
 - little-women-it-died-in-my-lap.md
 - little-women-like-looking-at-a-picture.md
@@ -451,6 +453,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - oliver-twist-stop-before-you-spill-my-blood.md
 - one-dollar-and-eighty-seven-cents.md
 - othello-sing-willow-willow-willow.md
+- othello-the-green-eyd-monster.md
 - othello-who-steals-my-purse.md
 - our-mutual-friend-i-cannot-sit-so-near-it.md
 - our-mutual-friend-i-dont-want-to-know-about-it.md
@@ -494,6 +497,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - schedules-that-change-every-week.md
 - sense-and-sensibility-concealing-her-terror.md
 - sense-and-sensibility-cost-him-what-it-might.md
+- sense-and-sensibility-four-years-you-have-been-engaged.md
 - sense-and-sensibility-they-will-live-so-cheap.md
 - shakespeares-sonnets-an-ever-fixed-mark.md
 - shakespeares-sonnets-bare-ruined-choirs.md
@@ -649,6 +653,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-winters-tale-it-is-an-heretic-that-makes-the-fire.md
 - the-winters-tale-o-shes-warm.md
 - the-winters-tale-the-child-bed-privilege-denied.md
+- the-winters-tale-too-hot-too-hot.md
 - the-wish-list-typed-into-a-server-farm.md
 - the-woman-in-white-i-am-your-husband.md
 - the-woman-in-white-will-you-promise.md
@@ -737,8 +742,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (119 pages):
+### Added 18 December 2026 (124 pages):
 
+- [She could not charm him](jane-eyre-she-could-not-charm-him.md): a mega deep dive on Jane Eyre chapter 18 where Jane sits unseen in the drawing room watching Mr. Rochester be courted by Blanche Ingram who scorns her and pushes little Adèle away and Jane insists she is not jealous because her rival cannot reach his heart and sees exactly how his heart could be won by sitting quietly beside him with inner evil genius voices in every conversation.
+- [The green-ey'd monster](othello-the-green-eyd-monster.md): a mega deep dive on Othello act 3 scene 3 where Iago answers his general with echoes and pauses until Othello begs to hear his thoughts and then warns him against jealousy in words that plant it and Othello says she had eyes and chose me before Iago reminds him that Desdemona deceived her father with inner evil genius voices in every conversation.
+- [Four years you have been engaged](sense-and-sensibility-four-years-you-have-been-engaged.md): a mega deep dive on Sense and Sensibility chapter 22 where Lucy Steele confides to Elinor Dashwood on a country path that she has been secretly engaged to Edward Ferrars for four years and hands her his miniature while Elinor keeps her voice steady and her heart breaks with inner evil genius voices in every conversation.
+- [Too hot too hot](the-winters-tale-too-hot-too-hot.md): a mega deep dive on The Winter's Tale act 1 scene 2 where King Leontes watches his wife give her hand to his oldest friend and feels jealousy ignite and asks his little son whether he is really his and tells his wife nothing is wrong and sends her and his friend to the garden so he can watch them with inner evil genius voices in every conversation.
+- [I burned it up](little-women-i-burned-it-up.md): a mega deep dive on Little Women part first chapter 8 where Amy left home from the theater burns Jo's only copy of years of fairy tales and Jo shakes her and boxes her ear and refuses her apology while the family sings out of tune and Marmee whispers forgive each other and begin again tomorrow with inner evil genius voices in every conversation.
 - [Service of love not hire](the-people-of-the-abyss-service-of-love-not-hire.md): a mega deep dive on The People of the Abyss chapter 9 where thirty-four worn men wait three hours outside a Whitechapel workhouse door that will admit twenty-two while smallpox survivors compare scars and a man whose back broke under a box of fish tells how his employer did nothing and a ragged man steps out of line to lift a carter's son into a cart and an old hop picker tucks a wisp of his wife's white hair behind her ear with inner evil genius voices in every conversation.
 - [I wish to be left alone](a-christmas-carol-i-wish-to-be-left-alone.md): a mega deep dive on A Christmas Carol stave one where two gentlemen ask Scrooge for money for meat and coal for the poor and he asks whether there are no prisons and says the poor had better die and decrease the surplus population and then frightens a frost-bitten boy away from his keyhole with a ruler with inner evil genius voices in every conversation.
 - [A warm supper and a bed](uncle-toms-cabin-a-warm-supper-and-a-bed.md): a mega deep dive on Uncle Tom's Cabin chapter 9 where Mrs. Bird confronts her senator husband for voting to forbid helping people fleeing slavery and minutes later Eliza faints in their kitchen with one shoe gone and a bleeding foot while two older servants warm her son's feet and the senator asks whether she might wear his wife's gown with inner evil genius voices in every conversation.
@@ -2142,6 +2152,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [She could not charm him](jane-eyre-she-could-not-charm-him.md): a mega deep dive on Jane Eyre chapter 18 where Jane sits unseen in the drawing room watching Mr. Rochester be courted by Blanche Ingram who scorns her and pushes little Adèle away and Jane insists she is not jealous because her rival cannot reach his heart and sees exactly how his heart could be won by sitting quietly beside him with inner evil genius voices in every conversation.
+- [The green-ey'd monster](othello-the-green-eyd-monster.md): a mega deep dive on Othello act 3 scene 3 where Iago answers his general with echoes and pauses until Othello begs to hear his thoughts and then warns him against jealousy in words that plant it and Othello says she had eyes and chose me before Iago reminds him that Desdemona deceived her father with inner evil genius voices in every conversation.
+- [Four years you have been engaged](sense-and-sensibility-four-years-you-have-been-engaged.md): a mega deep dive on Sense and Sensibility chapter 22 where Lucy Steele confides to Elinor Dashwood on a country path that she has been secretly engaged to Edward Ferrars for four years and hands her his miniature while Elinor keeps her voice steady and her heart breaks with inner evil genius voices in every conversation.
+- [Too hot too hot](the-winters-tale-too-hot-too-hot.md): a mega deep dive on The Winter's Tale act 1 scene 2 where King Leontes watches his wife give her hand to his oldest friend and feels jealousy ignite and asks his little son whether he is really his and tells his wife nothing is wrong and sends her and his friend to the garden so he can watch them with inner evil genius voices in every conversation.
+- [I burned it up](little-women-i-burned-it-up.md): a mega deep dive on Little Women part first chapter 8 where Amy left home from the theater burns Jo's only copy of years of fairy tales and Jo shakes her and boxes her ear and refuses her apology while the family sings out of tune and Marmee whispers forgive each other and begin again tomorrow with inner evil genius voices in every conversation.
 - [Service of love not hire](the-people-of-the-abyss-service-of-love-not-hire.md): a mega deep dive on The People of the Abyss chapter 9 where thirty-four worn men wait three hours outside a Whitechapel workhouse door that will admit twenty-two while smallpox survivors compare scars and a man whose back broke under a box of fish tells how his employer did nothing and a ragged man steps out of line to lift a carter's son into a cart and an old hop picker tucks a wisp of his wife's white hair behind her ear with inner evil genius voices in every conversation.
 - [I wish to be left alone](a-christmas-carol-i-wish-to-be-left-alone.md): a mega deep dive on A Christmas Carol stave one where two gentlemen ask Scrooge for money for meat and coal for the poor and he asks whether there are no prisons and says the poor had better die and decrease the surplus population and then frightens a frost-bitten boy away from his keyhole with a ruler with inner evil genius voices in every conversation.
 - [A warm supper and a bed](uncle-toms-cabin-a-warm-supper-and-a-bed.md): a mega deep dive on Uncle Tom's Cabin chapter 9 where Mrs. Bird confronts her senator husband for voting to forbid helping people fleeing slavery and minutes later Eliza faints in their kitchen with one shoe gone and a bleeding foot while two older servants warm her son's feet and the senator asks whether she might wear his wife's gown with inner evil genius voices in every conversation.
@@ -2860,6 +2875,22 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, forty-first batch on jealousy and envy with every character carrying a little inner evil genius drawn only from books already in the source texts folder: a youngest sister left home from the theater who burns her older sister's only copy of years of stories and a king who watches his wife give his friend her hand and feels his heart dance not for joy and a poor young woman who confides her secret engagement to the woman who loves the same man and an ensign passed over for promotion who plants jealousy in his general with echoes and pauses and a governess who sits unseen in a drawing room watching the man she loves be courted by a woman who scorns her:
+
+- **Jealousy can grow out of a small exclusion:** Amy was left home from the theater and burned the book Jo loved most which means the hurt of being left out can turn into destruction when nobody hears it in time.
+- **Grief can escape through the hands:** Jo shook Amy until her teeth chattered and boxed her ear while crying in grief and anger which means a heart in agony needs words and a door to walk out of before it reaches for a body.
+- **A feeling in the chest is not evidence:** Leontes felt his heart pound when Hermione gave Polixenes her hand and reasoned that a feeling so strong must point at something real which means the strength of a suspicion proves nothing about the person suspected.
+- **A lie that says nothing is wrong closes the one door that could save a family:** Hermione asked Leontes whether he was troubled and he said no in good earnest which means the person who hides a jealous fear from the one he fears for shuts her out of her own defense.
+- **A rival with no fortune may be fighting for her one chance at a home:** Lucy Steele had no money and a secret engagement to a rich woman's son which means her confidence to Elinor wounded and also came from a world where a poor woman's future hung on whom she married.
+- **Self-command is a fully valid way of grieving:** Elinor's security sank but her self-command did not sink with it which means a person who keeps her voice steady while her heart breaks is feeling every bit as much as a person who weeps aloud.
+- **An echo can plant more doubt than an accusation:** Iago answered honest my lord instead of answering the question which means a person who repeats a question shaped like a hint lets the listener invent a horror worse than any charge.
+- **She had eyes and chose me is love's best answer to jealousy:** Othello rested his trust on Desdemona's free choice of him which means the strongest protection against suspicion is remembering that the beloved chose with open eyes.
+- **A warning can deliver the thing it warns against:** Iago said beware my lord of jealousy before Othello had named the feeling which means introducing the word can introduce the poison.
+- **Being unseen in a crowded room is one of the loneliest experiences there is:** Jane passed hours in Rochester's presence and he never turned his eyes toward her which means a person can be lonely sitting a few yards from the one she loves.
+- **The deepest connection needs no weapons:** Jane said Miss Ingram might reach his heart by merely sitting quietly at his side saying little and looking less which means quiet presence and plain answers can win what performance cannot.
+- **A jealousy game is harm too:** Rochester staged a false courtship to provoke Jane's feelings which means a person who tests love by making the beloved suffer is choosing her pain as his evidence.
+- **The single moment that stood out most in this batch:** Othello told Iago that it did not make him jealous to hear his wife was fair and loved company and sang and danced because she had eyes and chose me and that he would see before he doubted which means the wisest words about jealousy in all of Shakespeare were spoken by the man who minutes later let an envious voice decide where he would look for proof.
 
 ## Mega deep dives, fortieth batch on a knock at the door from someone with nowhere else to go and the people on both sides of that door with every character carrying a little inner evil genius drawn only from books already in the source texts folder: a released prisoner with money in his pocket refused food and a bed at every inn in a mountain town and told at the prison gate to get himself arrested and a barefoot crossing sweeper ordered to move on who asks but where and a senator's wife who demands the right to give a warm supper and a bed minutes before a mother with a bleeding foot faints in her kitchen and a rich man who answers a plea for meat and coal by asking whether there are no prisons and a long line of worn men outside a workhouse door that will admit twenty-two:
 
@@ -52650,6 +52681,494 @@ Source: Jane Eyre by Charlotte Brontë (1847) chapter 15 from Project Gutenberg 
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-she-could-not-charm-him.md
+
+# She could not charm him
+
+**Emotional energy:** Candlelit and aching and fiercely awake because a plain young governess sits unnoticed in the corner of a crowded drawing room night after night watching the man she loves be courted by a tall dark beauty who scorns her and tells herself she is not jealous because the beauty cannot truly reach his heart and then torments herself by seeing exactly how his heart could be reached if someone simply sat beside him and answered him without pretense.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to jealousy and envy which means the burning moment when a person watches someone else receive the love or the place or the outing they longed for and the choices that follow. Following the library's rule on inner voices every page holds several separate conversations where each person carries a little inner evil genius (the little red figure on a person's shoulder from old cartoons) that whispers what if doubts and each person answers the doubt out loud or in thought. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Jane's love and her sharp sight as fully human and names plainly the class contempt that made her invisible and Miss Ingram's coldness to a little girl while also naming that Jane's harshest judgments of her rival's whole heart pass through a jealous lens.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charlotte Brontë's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with jane-eyre.
+
+1. [The passage](#the-passage)
+2. [I had learnt to love Mr. Rochester](#i-had-learnt-to-love-mr-rochester)
+3. [I could not unlove him now](#i-could-not-unlove-him-now)
+4. [He had ceased to notice me](#he-had-ceased-to-notice-me)
+5. [Who scorned to touch me with the hem of her robes as she passed](#who-scorned-to-touch-me-with-the-hem-of-her-robes-as-she-passed)
+6. [As from an object too mean to merit observation](#as-from-an-object-too-mean-to-merit-observation)
+7. [A proud security in his intentions respecting her](#a-proud-security-in-his-intentions-respecting-her)
+8. [Nothing to cool or banish love in these circumstances though much to create despair](#nothing-to-cool-or-banish-love-in-these-circumstances-though-much-to-create-despair)
+9. [If a woman in my position could presume to be jealous of a woman in Miss Ingram’s](#if-a-woman-in-my-position-could-presume-to-be-jealous-of-a-woman-in-miss-ingrams)
+10. [But I was not jealous or very rarely](#but-i-was-not-jealous-or-very-rarely)
+11. [Miss Ingram was a mark beneath jealousy](#miss-ingram-was-a-mark-beneath-jealousy)
+12. [Her mind was poor her heart barren by nature](#her-mind-was-poor-her-heart-barren-by-nature)
+13. [She advocated a high tone of sentiment but she did not know the sensations of sympathy and pity](#she-advocated-a-high-tone-of-sentiment-but-she-did-not-know-the-sensations-of-sympathy-and-pity)
+14. [A spiteful antipathy she had conceived against little Adèle](#a-spiteful-antipathy-she-had-conceived-against-little-adèle)
+15. [Exercised over his intended a ceaseless surveillance](#exercised-over-his-intended-a-ceaseless-surveillance)
+16. [That my ever-torturing pain arose](#that-my-ever-torturing-pain-arose)
+17. [For family perhaps political reasons](#for-family-perhaps-political-reasons)
+18. [She could not charm him](#she-could-not-charm-him-1)
+19. [I should have covered my face turned to the wall](#i-should-have-covered-my-face-turned-to-the-wall)
+20. [One vital struggle with two tigers jealousy and despair](#one-vital-struggle-with-two-tigers-jealousy-and-despair)
+21. [Ceaseless excitation and ruthless restraint](#ceaseless-excitation-and-ruthless-restraint)
+22. [When she failed I saw how she might have succeeded](#when-she-failed-i-saw-how-she-might-have-succeeded)
+23. [Without weapons a silent conquest might have been won](#without-weapons-a-silent-conquest-might-have-been-won)
+24. [Why can she not influence him more](#why-can-she-not-influence-him-more)
+25. [By merely sitting quietly at his side saying little and looking less](#by-merely-sitting-quietly-at-his-side-saying-little-and-looking-less)
+26. [It came of itself](#it-came-of-itself)
+27. [Warmed one like a fostering sunbeam](#warmed-one-like-a-fostering-sunbeam)
+28. [How will she manage to please him when they are married](#how-will-she-manage-to-please-him-when-they-are-married)
+29. [His wife might I verily believe be the very happiest woman the sun shines on](#his-wife-might-i-verily-believe-be-the-very-happiest-woman-the-sun-shines-on)
+30. [From the jealous watch to the body](#from-the-jealous-watch-to-the-body)
+31. [The same drawing room with every inner evil genius speaking](#the-same-drawing-room-with-every-inner-evil-genius-speaking)
+32. [A rehearsal by the fire](#a-rehearsal-by-the-fire)
+33. [The servants' hall](#the-servants-hall)
+34. [Keeping every need in view](#keeping-every-need-in-view)
+35. [The flourishing game in the drawing room](#the-flourishing-game-in-the-drawing-room)
+36. [Through Miss Ingram's side](#through-miss-ingrams-side)
+37. [A garden bench with Elinor Dashwood](#a-garden-bench-with-elinor-dashwood)
+38. [The same drawing room on a phone screen](#the-same-drawing-room-on-a-phone-screen)
+39. [Jane and Adèle on the stairs](#jane-and-adèle-on-the-stairs)
+40. [The emotional family in the window seat](#the-emotional-family-in-the-window-seat)
+41. [Prediction and alternative route](#prediction-and-alternative-route)
+42. [A window seat with a drawn curtain](#a-window-seat-with-a-drawn-curtain)
+
+---
+
+## The passage:
+
+**Charlotte Brontë · *Jane Eyre* · Chapter XVIII · The drawing room at Thornfield Hall during a house party**
+
+Jane Eyre grew up an unloved orphan and was educated at a harsh charity school and now works as governess at Thornfield Hall teaching Adèle who is the young French ward of the master Mr. Rochester. Over the winter Jane and Mr. Rochester talked by the fire for long evenings and he seemed to value her mind and she grew to love him though she is poor and plain and his employee. Then Mr. Rochester brought home a party of fine guests including the beautiful and accomplished Miss Blanche Ingram whom everyone expects him to marry. Jane is required to sit in the drawing room each evening with Adèle where the guests ignore or mock governesses as a class. Jane speaks now to the reader directly about what she feels.
+
+[Read lines 8370–8456 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/jane-eyre.txt#L8370-L8456) · [Project Gutenberg 1260](https://www.gutenberg.org/ebooks/1260)
+
+> I have told you, reader, that I had learnt to love Mr. Rochester: I
+> could not unlove him now, merely because I found that he had ceased to
+> notice me—because I might pass hours in his presence, and he would
+> never once turn his eyes in my direction—because I saw all his
+> attentions appropriated by a great lady, who scorned to touch me with
+> the hem of her robes as she passed; who, if ever her dark and imperious
+> eye fell on me by chance, would withdraw it instantly as from an object
+> too mean to merit observation. I could not unlove him, because I felt
+> sure he would soon marry this very lady—because I read daily in her a
+> proud security in his intentions respecting her—because I witnessed
+> hourly in him a style of courtship which, if careless and choosing
+> rather to be sought than to seek, was yet, in its very carelessness,
+> captivating, and in its very pride, irresistible.
+>
+> There was nothing to cool or banish love in these circumstances, though
+> much to create despair. Much too, you will think, reader, to engender
+> jealousy: if a woman, in my position, could presume to be jealous of a
+> woman in Miss Ingram’s. But I was not jealous: or very rarely;—the
+> nature of the pain I suffered could not be explained by that word. Miss
+> Ingram was a mark beneath jealousy: she was too inferior to excite the
+> feeling. Pardon the seeming paradox; I mean what I say. She was very
+> showy, but she was not genuine: she had a fine person, many brilliant
+> attainments; but her mind was poor, her heart barren by nature: nothing
+> bloomed spontaneously on that soil; no unforced natural fruit delighted
+> by its freshness. She was not good; she was not original: she used to
+> repeat sounding phrases from books: she never offered, nor had, an
+> opinion of her own. She advocated a high tone of sentiment; but she did
+> not know the sensations of sympathy and pity; tenderness and truth were
+> not in her. Too often she betrayed this, by the undue vent she gave to
+> a spiteful antipathy she had conceived against little Adèle: pushing
+> her away with some contumelious epithet if she happened to approach
+> her; sometimes ordering her from the room, and always treating her with
+> coldness and acrimony. Other eyes besides mine watched these
+> manifestations of character—watched them closely, keenly, shrewdly.
+> Yes; the future bridegroom, Mr. Rochester himself, exercised over his
+> intended a ceaseless surveillance; and it was from this sagacity—this
+> guardedness of his—this perfect, clear consciousness of his fair one’s
+> defects—this obvious absence of passion in his sentiments towards her,
+> that my ever-torturing pain arose.
+>
+> I saw he was going to marry her, for family, perhaps political reasons,
+> because her rank and connections suited him; I felt he had not given
+> her his love, and that her qualifications were ill adapted to win from
+> him that treasure. This was the point—this was where the nerve was
+> touched and teased—this was where the fever was sustained and fed: _she
+> could not charm him_.
+>
+> If she had managed the victory at once, and he had yielded and
+> sincerely laid his heart at her feet, I should have covered my face,
+> turned to the wall, and (figuratively) have died to them. If Miss
+> Ingram had been a good and noble woman, endowed with force, fervour,
+> kindness, sense, I should have had one vital struggle with two
+> tigers—jealousy and despair: then, my heart torn out and devoured, I
+> should have admired her—acknowledged her excellence, and been quiet for
+> the rest of my days: and the more absolute her superiority, the deeper
+> would have been my admiration—the more truly tranquil my quiescence.
+> But as matters really stood, to watch Miss Ingram’s efforts at
+> fascinating Mr. Rochester, to witness their repeated failure—herself
+> unconscious that they did fail; vainly fancying that each shaft
+> launched hit the mark, and infatuatedly pluming herself on success,
+> when her pride and self-complacency repelled further and further what
+> she wished to allure—to witness _this_, was to be at once under
+> ceaseless excitation and ruthless restraint.
+>
+> Because, when she failed, I saw how she might have succeeded. Arrows
+> that continually glanced off from Mr. Rochester’s breast and fell
+> harmless at his feet, might, I knew, if shot by a surer hand, have
+> quivered keen in his proud heart—have called love into his stern eye,
+> and softness into his sardonic face; or, better still, without weapons
+> a silent conquest might have been won.
+>
+> “Why can she not influence him more, when she is privileged to draw so
+> near to him?” I asked myself. “Surely she cannot truly like him, or not
+> like him with true affection! If she did, she need not coin her smiles
+> so lavishly, flash her glances so unremittingly, manufacture airs so
+> elaborate, graces so multitudinous. It seems to me that she might, by
+> merely sitting quietly at his side, saying little and looking less, get
+> nigher his heart. I have seen in his face a far different expression
+> from that which hardens it now while she is so vivaciously accosting
+> him; but then it came of itself: it was not elicited by meretricious
+> arts and calculated manoeuvres; and one had but to accept it—to answer
+> what he asked without pretension, to address him when needful without
+> grimace—and it increased and grew kinder and more genial, and warmed
+> one like a fostering sunbeam. How will she manage to please him when
+> they are married? I do not think she will manage it; and yet it might
+> be managed; and his wife might, I verily believe, be the very happiest
+> woman the sun shines on.”
+
+### I had learnt to love Mr. Rochester:
+
+Jane reminds the reader that she has learned to love Mr. Rochester. The words name her love plainly because she has already confessed it to the reader. The library honors the plainness because a woman who says I love him to the reader when she cannot say it to anyone in the house is giving her feeling somewhere to live. The library also names that learnt shows the love grew slowly through conversation by the fire. I had learnt to love Mr. Rochester is a love built word by word over a winter.
+
+### I could not unlove him now:
+
+Jane says she cannot unlove him now merely because he has stopped noticing her. The words show Jane's love refusing to switch off because neglect does not cancel it. The library honors the refusal because a person who keeps loving when the beloved turns away is not choosing her feeling but living with it. The library also names that unlove is Jane's own coinage which shows how love cannot be undone by deciding. I could not unlove him now is a heart that does not obey commands.
+
+### He had ceased to notice me:
+
+Jane says she can pass hours in his presence and he never once turns his eyes in her direction. The words show Jane made invisible because the man who talked with her all winter now looks past her. The library names plainly that being unseen by someone who once sought your company is one of the loneliest experiences a person can have. The library also names that the house party's rules about governesses make Jane invisible to everyone in the room. He had ceased to notice me is loneliness sitting in a crowded drawing room.
+
+### Who scorned to touch me with the hem of her robes as she passed:
+
+Jane says all his attentions are taken by a great lady who scorns to touch Jane even with the hem of her dress as she passes. The words show Miss Ingram's contempt because she avoids even accidental contact. The library names the contempt plainly because a woman who will not let her skirt brush a governess is treating another person as untouchable by rank. The library also names that this kind of class contempt was ordinary in the houses of the rich and that it harmed the minds of the people it shut out. Who scorned to touch me with the hem of her robes is rank drawing a line across a drawing room floor.
+
+### As from an object too mean to merit observation:
+
+If Miss Ingram's dark imperious eye ever falls on Jane by chance she withdraws it at once as if from an object too low to be worth looking at. The words show Miss Ingram treating Jane as a thing because she looks away as from an object. The library names plainly that seeing a person as an object is the root of dehumanization because it removes them from the circle of those who deserve care. The library also names that Jane's precise description shows how sharply she feels every glance. As from an object too mean to merit observation is a woman being turned into furniture by a glance.
+
+### A proud security in his intentions respecting her:
+
+Jane says she cannot unlove him because she is sure he will soon marry this lady and because she reads daily in her a proud security in his intentions. The words show Jane watching Miss Ingram's confidence because the rival behaves as if the marriage is settled. The library honors Jane's watching because a person who studies her rival's face for signs is gathering knowledge to brace her heart. The library also names that proud security may be Miss Ingram's own hope rather than certainty. A proud security in his intentions is a rival's confidence read by an anxious heart.
+
+### Nothing to cool or banish love in these circumstances though much to create despair:
+
+Jane says that nothing in these circumstances cools or banishes love though much creates despair. The words show love and despair living together because the situation feeds both. The library honors the honesty because a person who admits that neglect makes her love stronger and her hope weaker is describing a common and painful truth. The library also names that despair here means the loss of hope for a future with him. Nothing to cool or banish love though much to create despair is love and hopelessness sharing one room.
+
+### If a woman in my position could presume to be jealous of a woman in Miss Ingram’s:
+
+Jane says the reader might think the situation would create jealousy if a woman in her position could presume to be jealous of a woman in Miss Ingram's. The words show Jane naming the class gap because she believes a governess is not allowed to be jealous of a lady. The library names plainly that a feeling is not something a person needs permission to have whatever her rank. The library also names that the word presume shows how deeply Jane has absorbed the idea that her feelings must stay below her station. If a woman in my position could presume to be jealous is a heart told by its rank which feelings it may feel.
+
+### But I was not jealous or very rarely:
+
+Jane says she was not jealous or very rarely and that the nature of her pain cannot be explained by that word. The words show Jane denying jealousy because she wants to name her pain more precisely. The library honors the search for the right word because a person who rejects a common label for her feeling is trying to understand herself exactly. The library also names that or very rarely is the truthful crack in the denial. But I was not jealous or very rarely is a heart admitting the word fits sometimes.
+
+### Miss Ingram was a mark beneath jealousy:
+
+Jane says Miss Ingram was beneath jealousy and too inferior to excite the feeling. The words show Jane lifting herself above her rival because she judges Miss Ingram's character as lesser. The library names plainly that calling a rival beneath jealousy can be a way of protecting a wounded heart from feeling small. The library also names that Jane's judgment is sharp and partly fair and partly shaped by her pain. Miss Ingram was a mark beneath jealousy is a proud heart refusing to bow to a rival.
+
+### Her mind was poor her heart barren by nature:
+
+Jane says Miss Ingram was very showy but not genuine and had a fine person and many accomplishments but a poor mind and a heart barren by nature where nothing bloomed freely. The words show Jane judging her rival's whole heart because she has watched her closely. The library names plainly that a person who declares another's heart barren by nature is reaching beyond what anyone can see from outside and that Jane's jealousy sharpens this verdict. The library also honors what Jane did see which is a woman who repeats phrases from books and shows no original opinion. Her heart barren by nature is a verdict passed by a wounded watcher.
+
+### She advocated a high tone of sentiment but she did not know the sensations of sympathy and pity:
+
+Jane says Miss Ingram talked about lofty feelings but did not know sympathy and pity and that tenderness and truth were not in her. The words show Jane naming a gap between talk and feeling because Miss Ingram speaks of sentiment and acts without kindness. The library honors the observation because a person who notices that someone praises feeling while showing none is seeing a real pattern. The library also names that the evidence Jane offers next is how Miss Ingram treats a little girl which is behavior anyone can see. She did not know the sensations of sympathy and pity is a watcher naming a cold heart by its actions.
+
+### A spiteful antipathy she had conceived against little Adèle:
+
+Jane says Miss Ingram too often showed spite toward little Adèle by pushing her away with an insulting name if she drew near and sometimes ordering her from the room and treating her coldly every day. The words show Miss Ingram's cruelty to a little girl because she pushes her away. The library names the cruelty plainly because a grown woman who pushes away a young girl and calls her names is harming a girl who has no mother and no say in the house. The library also names that this is the clearest evidence on the page because it is about behavior and not about Jane's guesses. A spiteful antipathy against little Adèle is a grown woman's coldness landing on a small girl.
+
+### Exercised over his intended a ceaseless surveillance:
+
+Jane says other eyes besides hers watched these signs and that Mr. Rochester himself kept a ceaseless watch over his intended. The words show Jane noticing that Rochester also sees Miss Ingram's faults because he watches her closely. The library names plainly that a man who watches his supposed bride for defects rather than with affection is not courting with love. The library also names that the novel later reveals that Rochester was performing the courtship to provoke Jane's feelings which means his surveillance was part of a game. Exercised over his intended a ceaseless surveillance is a suitor watching like a judge.
+
+### That my ever-torturing pain arose:
+
+Jane says it was from his clear awareness of Miss Ingram's faults and the obvious absence of passion in his feelings for her that her ever-torturing pain arose. The words show the real source of Jane's suffering because he is marrying without love. The library honors the insight because a person who suffers most from seeing the beloved choose a loveless marriage is grieving for him as well as for herself. The library also names that ever-torturing shows a pain that never rests. That my ever-torturing pain arose is grief for a man walking into a cold future.
+
+### For family perhaps political reasons:
+
+Jane says she saw he was going to marry her for family and perhaps political reasons because her rank and connections suited him and that he had not given her his love. The words show Jane naming the business of the marriage because rank and connections decide it. The library names plainly that marriages arranged for rank and connections treat people's lives as alliances and leave the heart out. The library also names that Jane's own poverty and lack of connections are why she is invisible in this calculation. For family perhaps political reasons is a marriage measured in rank instead of love.
+
+### She could not charm him:
+
+Jane says this was the point where the nerve was touched and teased and the fever sustained because she could not charm him. The words are the title of this page because they name the exact source of Jane's torment. The library honors the precision because a person who sees that her rival cannot win the beloved's heart and yet will win his hand is feeling a pain more complicated than jealousy. The library also names that the italics in the novel show Jane leaning on the words as the center of her suffering. She could not charm him is the sentence that keeps Jane's fever burning.
+
+### I should have covered my face turned to the wall:
+
+Jane says that if Miss Ingram had won at once and he had truly laid his heart at her feet Jane would have covered her face and turned to the wall and died to them in a figurative sense. The words show Jane imagining a clean defeat because she could accept loss if it were real love. The library honors the imagining because a person who says she could bear losing the beloved to someone he truly loves is showing that her love wants his happiness. The library also names that turning to the wall is an old picture of grief withdrawing from the world. I should have covered my face turned to the wall is a heart picturing the loss it could bear.
+
+### One vital struggle with two tigers jealousy and despair:
+
+Jane says that if Miss Ingram were good and noble she would have had one great struggle with two tigers jealousy and despair and then with her heart torn out she would have admired her and been quiet the rest of her days. The words show Jane naming jealousy as a tiger because it is fierce and dangerous. The library honors the image because a person who sees jealousy and despair as wild animals she would have to fight is describing how much strength feelings can take. The library also names that Jane imagines admiring a worthy rival which shows a generous heart. Two tigers jealousy and despair is a woman picturing the beasts she would wrestle.
+
+### Ceaseless excitation and ruthless restraint:
+
+Jane says that watching Miss Ingram try and fail to fascinate Mr. Rochester while believing she succeeded was to live at once under ceaseless excitement and ruthless restraint. The words show Jane's body and mind pulled two ways because she is stirred and held back at once. The library honors the description because a person who must sit motionless and silent while her heart races is carrying a heavy burden with no release. The library also names that ruthless restraint is the mask Jane must wear as a governess. Ceaseless excitation and ruthless restraint is a heart pounding behind a calm face.
+
+### When she failed I saw how she might have succeeded:
+
+Jane says that when Miss Ingram failed she saw how she might have succeeded because arrows that glanced off his breast might have struck home if shot by a surer hand. The words show Jane knowing the way to his heart because she has been there. The library honors the knowledge because a person who sees exactly how the beloved could be reached is remembering the real conversations they shared. The library also names that the knowledge is torment because she cannot use it. When she failed I saw how she might have succeeded is a heart that knows the road and cannot walk it.
+
+### Without weapons a silent conquest might have been won:
+
+Jane says that better yet a silent conquest might have been won without weapons at all. The words show Jane imagining love without tricks because she believes his heart could be won simply. The library honors the imagining because a person who believes love can be won without weapons is choosing sincerity over strategy. The library also names that Jane's own way with Rochester was exactly this because she spoke plainly and he valued it. Without weapons a silent conquest is love won by being oneself.
+
+### Why can she not influence him more:
+
+Jane asks herself why Miss Ingram cannot influence him more when she is allowed so near him and says surely she cannot truly like him or she would not need to coin her smiles and flash her glances and manufacture airs. The words show Jane questioning her rival's love because the effort seems false. The library names plainly that judging another person's love by her manner is a guess and that Miss Ingram may simply not know any other way to court. The library also names that Jane's question is her inner evil genius and her inner wisdom speaking at once. Why can she not influence him more is a jealous heart and a sharp mind asking the same question.
+
+### By merely sitting quietly at his side saying little and looking less:
+
+Jane says Miss Ingram might get nearer his heart by merely sitting quietly at his side saying little and looking less. The words show Jane describing what she herself would do because quiet presence is her own gift. The library honors the description because a person who knows that sitting quietly beside someone can reach their heart understands the deepest kind of connection. The library also names that this is the gift Jane cannot offer because her place keeps her in the corner. Sitting quietly at his side saying little and looking less is the gentlest picture of love on the page.
+
+### It came of itself:
+
+Jane says she has seen in his face a far different expression from the stern one he wears with Miss Ingram and that it arose of itself and was not drawn out by arts and maneuvers. The words show Jane remembering his real warmth because she saw it during their talks. The library honors the memory because a person who has seen the beloved's face soften without effort knows what real connection looks like. The library also names that it arose of itself means it was freely given which is the kind of love worth having. It came of itself is warmth that nobody had to trick out of him.
+
+### Warmed one like a fostering sunbeam:
+
+Jane says one had simply to accept the warmth and answer what he asked without pretension and speak to him without grimace and it grew kinder and warmed one like a nurturing sunbeam. The words show Jane describing their past conversations because she remembers being warmed. The library honors the description because a person who remembers being warmed by sincere conversation is remembering deep connection. The library also names that without pretension and without grimace are exactly the qualities a governess who refuses to flatter would bring. Warmed one like a fostering sunbeam is the memory of a winter's evenings by the fire.
+
+### How will she manage to please him when they are married:
+
+Jane asks how Miss Ingram will manage to please him when they are married and says she does not think she will manage it and yet it might be managed. The words show Jane worrying about his future happiness because she fears a cold marriage. The library honors the worry because a person who fears for the happiness of the man she loves even when she cannot have him is loving generously. The library also names that and yet it might be managed shows Jane knowing the secret of his heart. How will she manage to please him is a jealous heart worrying for its beloved.
+
+### His wife might I verily believe be the very happiest woman the sun shines on:
+
+Jane says his wife might truly be the happiest woman the sun shines on. The words end Jane's reverie with a picture of joy because she believes a wife who understood him would be blessed. The library honors the picture because a woman who imagines another woman's happiness with the man she loves is holding love and longing together. The library also names that the reader can feel Jane picturing herself in that place. The very happiest woman the sun shines on is a governess picturing a joy she believes she may never have.
+
+### From the jealous watch to the body:
+
+The full chain from the jealous watch to the body runs like this: a wealthy man brought a party of fine guests to his house and made his governess sit in the corner every evening where the guests scorned her as a class and he pretended to court a beautiful woman of rank while ignoring the governess he loved which means a poor young woman sat night after night watching and holding back every word she wanted to say while a little girl in her care was pushed away and called names by the woman everyone expected to be her new mistress. The novel shows where the chain leads because Rochester later proposes to Jane while hiding that he is already married to a woman named Bertha whom he keeps locked in the attic under the care of a servant and the wedding is stopped at the altar and Jane flees with no money and nearly dies of cold and hunger on the moors. The library gives Rochester no benefit of the doubt for his game of false courtship or for locking away his wife because he held the house and the money and the power over everyone in it. The pro-human answer is a house where a governess sits at the table as a full person and where a man who loves someone tells her plainly instead of staging a jealousy game and where no wife is locked away.
+
+### The same drawing room with every inner evil genius speaking:
+
+*An invented replay of an evening in the drawing room with each person's little inner evil genius whispering and each person answering it*
+
+Jane sits in the window seat half hidden by the curtain with Adèle at her knee while Miss Ingram sings at the piano and Mr. Rochester turns her pages.
+
+*Jane's inner evil genius: Look at him leaning over her music. He's forgotten you. He'll marry her and you'll be sent away. What if every evening by the fire meant nothing to him? What if you were a toy for a dull winter?*
+
+*Jane answers in her head: I can see his face. He's not smiling. That's not the face he wore by the fire. I won't decide what he feels from across a room.*
+
+Miss Ingram finishes and glances toward the window seat.
+
+*Miss Ingram's inner evil genius: The governess is watching him. Governesses are all scheming creatures. What if he's fond of her? Look away. Show her she's nothing.*
+
+*Miss Ingram answers in her head: Mamma says Rochester is the best match in the county and our money is nearly gone. I can't afford to look at a governess.* She looks away.
+
+Adèle runs to the piano.
+
+**Adèle:** "Mademoiselle Ingram may I turn the pages?"
+
+*Miss Ingram's inner evil genius: The French brat. Push her off. Everyone will see you're above little girls.*
+
+*Miss Ingram answers in her head: The little girl is annoying.* She waves her away with a sharp word.
+
+*Adèle's inner evil genius: She hates you. Everyone here hates you. Nobody wants you but Mademoiselle Eyre.*
+
+*Adèle answers in her head: Mademoiselle Eyre is in the window. I'll go back to her.*
+
+*Jane's inner evil genius: Say something. Tell that woman she's cruel. Make a scene.*
+
+*Jane answers in her head: If I speak I'll be dismissed and Adèle will have no one at all. I'll hold her hand and tell her the song was lovely.*
+
+*Rochester's inner evil genius: Keep it up. Lean closer to Blanche. Watch whether Jane looks. If she looks she cares. What if she doesn't look?*
+
+*Rochester answers in his head: She's looking. She's pale. I'm making her suffer.* He leans closer to the piano anyway.
+
+### A rehearsal by the fire:
+
+*An invented rehearsal of the evening before the house party arrived when Rochester and Jane sat by the library fire*
+
+Rochester stares into the flames with his chin on his hand.
+
+*Rochester's inner evil genius: Bring the Ingram party. Court Blanche in front of Jane. If she's jealous you'll know she loves you. What if she doesn't love you? Better to know before you risk anything.*
+
+*Rochester answers in his head: If I want to know whether she loves me I could ask her. And I could tell her the truth about the attic first.*
+
+In this invented rehearsal Rochester turns from the fire.
+
+**Rochester:** "Miss Eyre. I'm going to say something plainly. I've enjoyed these evenings more than anything in ten years. I'm bringing guests next week and people will say I'm going to marry Miss Ingram. I'm not. And there's something about this house I must tell you before I say anything more about these evenings."
+
+*Jane's inner evil genius: He's mocking you. A master doesn't speak to a governess like this.*
+
+*Jane answers in her head: His voice is shaking. He's not mocking.*
+
+**Jane:** "Then tell me sir. I'm listening."
+
+The rehearsal ends with Jane hearing the truth about the woman in the attic by the library fire before any proposal and before any house party and with a little girl named Adèle sitting on the hearthrug while the two adults talk late into the night with no performance between them.
+
+### The servants' hall:
+
+*An invented conversation in the servants' hall that evening where Jane takes her supper and a lady's maid and the old cook are at the table*
+
+**The evil genius:** Lady Ingram's maid. "Your master will marry my young lady before Christmas. You'd best mind your place Miss Eyre. Governesses who look too long at the master end up dismissed without a character. And keep that French girl out of my lady's way. She can't abide her."
+
+*The evil genius's inner evil genius: What if the master doesn't marry her? What if the Ingrams can't pay your wages next year?*
+
+*The evil genius answers in her head: Then I'll need my lady to marry well even more. Scare the governess off.*
+
+**The speaker:** The old cook of Thornfield stirring a pot. "You'd best mind your place is a way of saying a governess isn't allowed a heart. Dismissed without a character means thrown out with no letter so she can never find work again and has nowhere to sleep. And keep that girl out of the way talks about a little girl like a stain on a carpet."
+
+*The speaker's inner evil genius: You're the cook. The lady's maid will report you and Lady Ingram will complain to the master. What if Miss Eyre is dismissed anyway? Words are all you have.*
+
+*The speaker answers in her head: Words are what I'll use. If the maid reports me I've cooked for this house twenty years and the master knows my soup. If Miss Eyre is dismissed she'll have heard one person say she has a place here.*
+
+**The evil genius:** "You're a sensible old woman. You know the master's not for the likes of her."
+
+**The speaker:** "Thank you for calling me sensible and a sensible woman can see that Miss Eyre has been the one person in this house who reads to that little girl every night. Here's what I'd say. Miss Eyre can take her supper with me any night she likes. Little Adèle can help me roll pastry in the mornings when she's sent out of the drawing room. And if anyone threatens to send Miss Eyre off without a character they'll hear from me and from Mrs. Fairfax."
+
+*Jane's inner evil genius: The maid is right. Know your place. Go to your room.*
+
+*Jane answers in her head: The cook just said I have a place. Here. At this table.*
+
+**The evil genius:** After a long pause and quieter. "I was a governess once. In a house in Bath. The son of the house paid me attention and the mistress turned me out with no character. I went into service as a maid because no one would hire me to teach again."
+
+**The speaker:** "A governess turned out for being noticed and no letter and a whole life of teaching closed to you sounds so lonely and I'm sorry. You know exactly what Miss Eyre is risking and you're sharp and quick and those are real gifts. You could tell her what happened to you so she knows the danger without being frightened off."
+
+### Keeping every need in view:
+
+The passage shows how one drawing room can hold the needs of everyone in a great house. Jane needed to be seen and spoken to and to say what she felt and to keep her position and her room and her wages and Adèle needed protection from cruelty and a kind adult near her and Miss Ingram needed her family's failing fortune repaired and freedom from her mother's pressure and Rochester needed to speak plainly and to tell the truth about his past and the woman locked in the attic needed care and freedom and a voice. When Rochester answered his longing with a jealousy game and his secret with a locked door every one of these needs went unmet which means loneliness entered through a performance staged in a room full of people. A pro-human house would keep every need on the table by letting every person sit at the same table and by making it safe to say I love you or I am afraid without staging a show.
+
+### The flourishing game in the drawing room:
+
+A governess watches the man she loves be courted by a woman who scorns her which means the passage can be played as a flourishing game where the goal is that Jane and Adèle and Miss Ingram and Rochester keep food and a safe home and deep conversation. The opponents are the class rules that make Jane invisible and Rochester's game of false courtship and the secret in the attic.
+
+**The opening score:** Food and shelter score steady for Jane and Adèle as employees and dependents of the house and strong for the guests. Deep conversation between Jane and Rochester has fallen from strong to zero since the guests arrived.
+
+**The book's first turn:** The opponent's tool is the invisibility of the governess. Jane answers by speaking to the reader where her feelings can live.
+
+**The book's second turn:** The opponent's tool is Miss Ingram's coldness to Adèle. Jane answers by noticing and keeping Adèle at her side in the window seat.
+
+**The book's third turn:** The opponent's tool is the jealousy Rochester is trying to provoke. Jane answers by refusing to call her pain jealousy and by seeing clearly that Miss Ingram cannot reach his heart which keeps her dignity while deep conversation stays at zero.
+
+**An invented turn:** In this invented turn the old cook invites Jane and Adèle to take their suppers in the kitchen during the house party. The invented answer is that both have a warm table where they are seen every evening.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Lady Ingram's demand that the governess be kept out of sight. The invented answer is that Mrs. Fairfax tells Lady Ingram that Miss Eyre's duties are set by the master.
+
+**A third invented turn:** In this invented turn the opponent tries the secret in the attic. The invented answer is that Jane asks Mrs. Fairfax directly about the strange laughter on the third floor and refuses to accept the explanation about a servant.
+
+**The closing score:** In the book Rochester proposes to Jane in the orchard and the wedding is stopped when his wife's brother reveals his marriage and Jane leaves and later returns to a blinded Rochester after the house burns. The open need in the closing score belongs to every person sitting unseen in a corner tonight watching the one they love look past them.
+
+### Through Miss Ingram's side:
+
+Blanche Ingram was the beautiful and accomplished daughter of a proud family whose fortune had shrunk and whose mother pressed her to marry a rich man. The novel shows her performing grandly at the piano and in charades and treating governesses with open contempt and pushing little Adèle away with insults. The library names plainly that her contempt for Jane and her cruelty to Adèle were harmful behavior that left a governess unseen and a little girl hurt in a house where she had no mother. The library also reads Blanche with the benefit of the doubt on what Jane could not see because a young woman raised to believe her worth depended on marrying money may never have been allowed to learn the plainness Jane prized. The novel shows that when Rochester spread a rumor that his fortune was smaller than people thought her coldness to him appeared at once which suggests she too was trapped in a world that measured people by money.
+
+### A garden bench with Elinor Dashwood:
+
+*An invented crossover where Elinor Dashwood from Sense and Sensibility sits with Jane on a bench in the Thornfield gardens one morning while the guests sleep late*
+
+Elinor Dashwood is a composed young woman from another novel in this library who learned on a country path from her rival that the man she loved had been secretly engaged for four years and who kept the secret and her composure for months while her heart was breaking.
+
+**Elinor:** "You were in the drawing room last night. In the window seat."
+
+**Jane:** "I'm there every night. Nobody sees me."
+
+*Jane's inner evil genius: Don't tell her anything. She's a lady. She'll think you're presumptuous.*
+
+*Jane answers in her head: She sat on this bench with a governess at seven in the morning. She's not like the guests.*
+
+**Elinor:** "I saw you. I saw you watching someone the way I once watched someone. Quietly. With your hands very quiet."
+
+**Jane:** "I'm not jealous. That's not the word for it."
+
+**Elinor:** "No. I wasn't jealous either. Not exactly. I was told the man I loved was promised to someone else and I had to look at his portrait in her hand and hand it back politely."
+
+*Elinor's inner evil genius: Don't tell her it hurt so much. She'll pity you.*
+
+*Elinor answers in her head: She needs to know the stillness costs something.*
+
+**Elinor:** "I kept my face calm for months. My sister thought I didn't feel anything. I felt everything. I just felt it in my room at night."
+
+**Jane:** "What helped?"
+
+**Elinor:** "One person who knew I was hurting even if she didn't know why. And the truth when it finally arrived. Find one person here Jane. And when you can ask him the truth. Not about her. About himself."
+
+*Jane's inner evil genius: Ask the master? A governess?*
+
+*Jane answers out loud:* "A governess can't ask her master whether he loves someone."
+
+**Elinor:** "A governess can ask her master whether he wants her to stay. That question is yours to ask."
+
+### The same drawing room on a phone screen:
+
+The drawing room has a modern twin in a young nanny who lives in her employer's house and has grown close to him over late-night talks in the kitchen and who now sits at the edge of a dinner party serving appetizers while he laughs with a glamorous guest everyone says he will date and who sees the guest's photos of the evening appear online with him tagged and herself cropped out. She may scroll the comments congratulating them while the guest ignores the little ones in her care. The library names the screen version plainly because a phone can make the one person in a room who is invisible watch herself be cropped out of the story in real time. The nearest better behavior is to text one friend outside the house and say I feel invisible tonight and to find a calm moment the next day to ask her employer plainly whether her role in the house is changing. A person unsure how to ask a question that feels above their station can rehearse with a chatbot several ways to ask it.
+
+*An invented text exchange that night*
+
+**She texts her friend:** I'm in the corner refilling drinks. he hasn't looked at me once tonight. she called his little boy a brat when he wasn't listening. I'm cropped out of every photo.
+
+*Her inner evil genius: Don't complain. You're the help. What if your friend thinks you're pathetic for having feelings about your boss?*
+
+*She answers in her head: She's known me ten years. She won't.* She presses send.
+
+**Her friend replies:** you're not the help to me. you're the person that little boy trusts most in that house. tell me about the brat thing. and tomorrow ask him straight if anything about your job is changing. you deserve to know.
+
+*Her friend's inner evil genius before she sent it: Tell her to quit. Tell her he's a jerk.*
+
+*Her friend answers in her head: I don't know that. I'll tell her what I know which is that she matters.*
+
+### Jane and Adèle on the stairs:
+
+*An invented conversation on the back stairs after Miss Ingram sends Adèle out of the drawing room*
+
+**Adèle:** Crying on the step. "Mademoiselle Ingram called me a little puppet and said I must go to bed."
+
+*Jane's inner evil genius: Tell her Miss Ingram is a cold cruel woman. Let Adèle hate her too.*
+
+*Jane answers in her head: Adèle may have to live with Miss Ingram one day. I won't teach her to hate. I'll teach her she's worth loving.*
+
+**Jane:** She sits on the step beside her. "That was an unkind thing to say. You are not a puppet. You are a little girl who sings beautifully and makes me laugh."
+
+**Adèle:** "Will she be my mamma when Monsieur marries her?"
+
+*Jane's inner evil genius: Say yes. Make it real. Face it now.*
+
+*Jane answers in her head: I don't know. I won't tell her what I don't know.*
+
+**Jane:** "I don't know what Monsieur will do. But I know that whatever happens you'll have someone who loves you. Mrs. Fairfax loves you. I love you. Shall we go up and read the story about the fairy and the green leaf?"
+
+*Adèle's inner evil genius: Mademoiselle Eyre will leave too. Everyone leaves.*
+
+*Adèle answers out loud:* "You won't go away?"
+
+**Jane:** She hesitates and then answers truthfully. "I don't want to. And if I ever must I'll tell you first."
+
+### The emotional family in the window seat:
+
+*An invented scene among Jane's feelings during an evening in the drawing room*
+
+Love sits nearest the curtain with its eyes on Mr. Rochester's face and sees the stern expression he wears for Miss Ingram and remembers the soft one by the fire. Despair leans against the window glass and says this is how every evening will be until the wedding. Pride sits very straight and insists that a woman in her position does not presume. Envy sits on the floor staring at Miss Ingram's silk and her ease at the piano and her right to stand beside him. Clarity stands at Jane's shoulder and points out that he never smiles at the beauty the way he once smiled at the governess. Love says the plan is to hold Adèle's hand and keep her close and to tell the reader everything and to keep her dignity in this room and to ask Mr. Rochester plainly one day whether he means for her to stay. Despair says he will never look at her again. Clarity says he looks at the window seat more often than he looks at the piano.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Jane say she cannot unlove him might predict that her love will be tested. A reader who sees Rochester watching Miss Ingram coldly might predict that the courtship is not what it seems.
+
+**An alternative route:** In a gentler invented branch Rochester tells Jane by the library fire before the guests arrive that he will not marry Miss Ingram and that there is a secret in the house he must tell her first.
+
+**What really happens:** Jane tells the reader she has learned to love Mr. Rochester and cannot unlove him though he no longer looks at her and his attentions belong to a great lady who scorns to touch her hem and looks away from her as from an object and shows a proud security in his intentions and Jane says there is nothing to cool love and much to create despair and asks whether a woman in her position could presume to be jealous and says she was not jealous or very rarely because Miss Ingram was beneath it with a poor mind and barren heart and no sympathy and spite toward little Adèle and Rochester watched her coldly and Jane's pain arose from seeing he would marry for rank without love because she could not charm him and Jane says she could have borne a worthy rival but that watching repeated failure kept her in ceaseless excitement and ruthless restraint because she saw how his heart might be won without weapons by sitting quietly beside him and answering without pretense and she imagines his wife as the happiest woman the sun shines on.
+
+**Comparing the energies:** The gentle branch is firelit and plain and safe because a man who spoke the truth by the library fire would have spared a governess a house party of being unseen. The real route is candlelit and aching and fiercely awake because a woman who knew exactly how to warm a man's heart had to sit in a corner and watch another woman fail to do it.
+
+### A window seat with a drawn curtain:
+
+Long after that autumn the drawing room at Thornfield is ash and the window seat is gone. I picture a deep window seat half hidden by a red curtain where a plain young woman sat every evening with a little girl's hand in hers watching a face across the room and knowing exactly what it looked like when it softened.
+
+Source: Jane Eyre by Charlotte Brontë (1847) chapter 18 from Project Gutenberg ebook 1260 at https://www.gutenberg.org/ebooks/1260 with a local copy in [the source texts folder](../source-texts/jane-eyre.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-shut-her-out-from-your-converse.md
 
 # Shut her out from your converse
@@ -69822,6 +70341,542 @@ Source: Little Women by Louisa May Alcott (1868–1869) Part Second chapter 36 f
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/little-women-i-burned-it-up.md
+
+# I burned it up
+
+**Emotional energy:** Hot and crackling and then frozen solid because a twelve-year-old who was left home from the theater pokes the parlor fire and says nothing while her older sister searches the house for the little book of fairy tales she spent years writing and then admits she burned it to make her pay and the older sister shakes her until her teeth chatter and boxes her ear and runs to the garret and the whole household sings out of tune that night while two sisters refuse to look at each other.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to jealousy and envy which means the burning moment when a person watches someone else receive the love or the place or the outing they longed for and the choices that follow. Following the library's rule on inner voices every page holds several separate conversations where each person carries a little inner evil genius (the little red figure on a person's shoulder from old cartoons) that whispers what if doubts and each person answers the doubt out loud or in thought. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Amy's hurt at being left out and Jo's grief at losing years of work as fully human and names plainly the destroyed book and the shaking and the boxed ear without cheering any of it.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Louisa May Alcott's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with little-women.
+
+1. [The passage](#the-passage)
+2. [She assumed an injured air](#she-assumed-an-injured-air)
+3. [Never lifted her eyes from her book or asked a single question](#never-lifted-her-eyes-from-her-book-or-asked-a-single-question)
+4. [Jo decided that Amy had forgiven and forgotten her wrongs](#jo-decided-that-amy-had-forgiven-and-forgotten-her-wrongs)
+5. [A discovery which produced a tempest](#a-discovery-which-produced-a-tempest)
+6. [Has anyone taken my book](#has-anyone-taken-my-book)
+7. [Amy poked the fire and said nothing](#amy-poked-the-fire-and-said-nothing)
+8. [Jo saw her color rise](#jo-saw-her-color-rise)
+9. [That’s a fib](#thats-a-fib)
+10. [Don’t know where it is now and don’t care](#dont-know-where-it-is-now-and-dont-care)
+11. [Jo gave her a slight shake](#jo-gave-her-a-slight-shake)
+12. [You’ll never see your silly old book again](#youll-never-see-your-silly-old-book-again)
+13. [I burned it up](#i-burned-it-up-1)
+14. [My little book I was so fond of and worked over](#my-little-book-i-was-so-fond-of-and-worked-over)
+15. [I told you I’d make you pay for being so cross yesterday](#i-told-you-id-make-you-pay-for-being-so-cross-yesterday)
+16. [She shook Amy till her teeth chattered in her head](#she-shook-amy-till-her-teeth-chattered-in-her-head)
+17. [I never can write it again](#i-never-can-write-it-again)
+18. [With a parting box on her sister’s ear](#with-a-parting-box-on-her-sisters-ear)
+19. [Finished her fight alone](#finished-her-fight-alone)
+20. [The loving work of several years](#the-loving-work-of-several-years)
+21. [It seemed a small loss to others but to Jo it was a dreadful calamity](#it-seemed-a-small-loss-to-others-but-to-jo-it-was-a-dreadful-calamity)
+22. [Amy felt that no one would love her till she had asked pardon](#amy-felt-that-no-one-would-love-her-till-she-had-asked-pardon)
+23. [It took all Amy’s courage to say meekly](#it-took-all-amys-courage-to-say-meekly)
+24. [Please forgive me Jo I’m very very sorry](#please-forgive-me-jo-im-very-very-sorry)
+25. [I never shall forgive you](#i-never-shall-forgive-you)
+26. [Something was wanting and the sweet home peace was disturbed](#something-was-wanting-and-the-sweet-home-peace-was-disturbed)
+27. [Jo stood dumb as a stone and Amy broke down](#jo-stood-dumb-as-a-stone-and-amy-broke-down)
+28. [Forgive each other help each other and begin again tomorrow](#forgive-each-other-help-each-other-and-begin-again-tomorrow)
+29. [Tears were an unmanly weakness](#tears-were-an-unmanly-weakness)
+30. [She really couldn’t quite forgive yet](#she-really-couldnt-quite-forgive-yet)
+31. [From the burned page to the body](#from-the-burned-page-to-the-body)
+32. [The same parlor with every inner evil genius speaking](#the-same-parlor-with-every-inner-evil-genius-speaking)
+33. [A rehearsal on the night of the theater](#a-rehearsal-on-the-night-of-the-theater)
+34. [The parlor stove the night before](#the-parlor-stove-the-night-before)
+35. [Keeping every need in view](#keeping-every-need-in-view)
+36. [The flourishing game in the March parlor](#the-flourishing-game-in-the-march-parlor)
+37. [Through Amy's side](#through-amys-side)
+38. [A garret sofa with Anne Shirley](#a-garret-sofa-with-anne-shirley)
+39. [The same parlor on a phone screen](#the-same-parlor-on-a-phone-screen)
+40. [Jo and Marmee at the bedroom door](#jo-and-marmee-at-the-bedroom-door)
+41. [The emotional family in the garret](#the-emotional-family-in-the-garret)
+42. [Prediction and alternative route](#prediction-and-alternative-route)
+43. [A ribbon around a new notebook](#a-ribbon-around-a-new-notebook)
+
+---
+
+## The passage:
+
+**Louisa May Alcott · *Little Women* · Part First Chapter VIII Jo Meets Apollyon · The March family's parlor in a New England town**
+
+The four March sisters live with their mother Marmee in genteel poverty while their father serves as a chaplain in the Civil War. Jo is fifteen and quick-tempered and writes stories in the garret and dreams of being an author. Amy is twelve and the youngest and longs to be included in everything her older sisters do. When the neighbor boy Laurie invited Jo and Meg to the theater Amy begged to go and Jo refused to take her because she had not been invited and Amy cried and called after her that Jo would be sorry for this. Jo's dearest treasure is a little handwritten book of fairy tales she has worked on for several years and has just copied out fair and destroyed the old draft so there is one copy in the world.
+
+[Read lines 3157–3262 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/little-women.txt#L3157-L3262) · [Project Gutenberg 514](https://www.gutenberg.org/ebooks/514)
+
+> When they got home, they found Amy reading in the parlor. She assumed
+> an injured air as they came in, never lifted her eyes from her book, or
+> asked a single question. Perhaps curiosity might have conquered
+> resentment, if Beth had not been there to inquire and receive a glowing
+> description of the play. On going up to put away her best hat, Jo’s
+> first look was toward the bureau, for in their last quarrel Amy had
+> soothed her feelings by turning Jo’s top drawer upside down on the
+> floor. Everything was in its place, however, and after a hasty glance
+> into her various closets, bags, and boxes, Jo decided that Amy had
+> forgiven and forgotten her wrongs.
+>
+> There Jo was mistaken, for next day she made a discovery which produced
+> a tempest. Meg, Beth, and Amy were sitting together, late in the
+> afternoon, when Jo burst into the room, looking excited and demanding
+> breathlessly, “Has anyone taken my book?”
+>
+> Meg and Beth said, “No.” at once, and looked surprised. Amy poked the
+> fire and said nothing. Jo saw her color rise and was down upon her in a
+> minute.
+>
+> “Amy, you’ve got it!”
+>
+> “No, I haven’t.”
+>
+> “You know where it is, then!”
+>
+> “No, I don’t.”
+>
+> “That’s a fib!” cried Jo, taking her by the shoulders, and looking
+> fierce enough to frighten a much braver child than Amy.
+>
+> “It isn’t. I haven’t got it, don’t know where it is now, and don’t
+> care.”
+>
+> “You know something about it, and you’d better tell at once, or I’ll
+> make you.” And Jo gave her a slight shake.
+>
+> “Scold as much as you like, you’ll never see your silly old book
+> again,” cried Amy, getting excited in her turn.
+>
+> “Why not?”
+>
+> “I burned it up.”
+>
+> “What! My little book I was so fond of, and worked over, and meant to
+> finish before Father got home? Have you really burned it?” said Jo,
+> turning very pale, while her eyes kindled and her hands clutched Amy
+> nervously.
+>
+> “Yes, I did! I told you I’d make you pay for being so cross yesterday,
+> and I have, so...”
+>
+> Amy got no farther, for Jo’s hot temper mastered her, and she shook Amy
+> till her teeth chattered in her head, crying in a passion of grief and
+> anger...
+>
+> “You wicked, wicked girl! I never can write it again, and I’ll never
+> forgive you as long as I live.”
+>
+> Meg flew to rescue Amy, and Beth to pacify Jo, but Jo was quite beside
+> herself, and with a parting box on her sister’s ear, she rushed out of
+> the room up to the old sofa in the garret, and finished her fight
+> alone.
+>
+> The storm cleared up below, for Mrs. March came home, and, having heard
+> the story, soon brought Amy to a sense of the wrong she had done her
+> sister. Jo’s book was the pride of her heart, and was regarded by her
+> family as a literary sprout of great promise. It was only half a dozen
+> little fairy tales, but Jo had worked over them patiently, putting her
+> whole heart into her work, hoping to make something good enough to
+> print. She had just copied them with great care, and had destroyed the
+> old manuscript, so that Amy’s bonfire had consumed the loving work of
+> several years. It seemed a small loss to others, but to Jo it was a
+> dreadful calamity, and she felt that it never could be made up to her.
+> Beth mourned as for a departed kitten, and Meg refused to defend her
+> pet. Mrs. March looked grave and grieved, and Amy felt that no one
+> would love her till she had asked pardon for the act which she now
+> regretted more than any of them.
+>
+> When the tea bell rang, Jo appeared, looking so grim and unapproachable
+> that it took all Amy’s courage to say meekly...
+>
+> “Please forgive me, Jo. I’m very, very sorry.”
+>
+> “I never shall forgive you,” was Jo’s stern answer, and from that
+> moment she ignored Amy entirely.
+>
+> No one spoke of the great trouble, not even Mrs. March, for all had
+> learned by experience that when Jo was in that mood words were wasted,
+> and the wisest course was to wait till some little accident, or her own
+> generous nature, softened Jo’s resentment and healed the breach. It was
+> not a happy evening, for though they sewed as usual, while their mother
+> read aloud from Bremer, Scott, or Edgeworth, something was wanting, and
+> the sweet home peace was disturbed. They felt this most when singing
+> time came, for Beth could only play, Jo stood dumb as a stone, and Amy
+> broke down, so Meg and Mother sang alone. But in spite of their efforts
+> to be as cheery as larks, the flutelike voices did not seem to chord as
+> well as usual, and all felt out of tune.
+>
+> As Jo received her good-night kiss, Mrs. March whispered gently, “My
+> dear, don’t let the sun go down upon your anger. Forgive each other,
+> help each other, and begin again tomorrow.”
+>
+> Jo wanted to lay her head down on that motherly bosom, and cry her
+> grief and anger all away, but tears were an unmanly weakness, and she
+> felt so deeply injured that she really couldn’t quite forgive yet. So
+
+### She assumed an injured air:
+
+When Jo and Meg return from the theater they find Amy reading in the parlor with an injured air. The words show Amy's hurt on display because she wants her sisters to see that she was wronged. The library honors the hurt because a twelve-year-old who was left home while her sisters went to a play with a friend is feeling the sting of exclusion in her whole body. The library also names that an injured air is a way of asking to be noticed without saying the words I felt left out. She assumed an injured air is jealousy dressed up as dignity.
+
+### Never lifted her eyes from her book or asked a single question:
+
+Amy never lifts her eyes from her book or asks a single question about the play. The words show Amy refusing to join the joy because joining would mean admitting she missed it. The library honors the refusal as a protective silence because a person who asks nothing about the party she was left out of is guarding herself from more pain. The library also names that Beth asks for a glowing description in her place which means the story of the outing fills the room Amy is sitting in. Never asked a single question is curiosity held prisoner by hurt.
+
+### Jo decided that Amy had forgiven and forgotten her wrongs:
+
+Jo checks her bureau because in their last quarrel Amy turned Jo's top drawer upside down and finding everything in its place decides that Amy has forgiven and forgotten. The words show Jo misreading the quiet because she expects revenge to look like an overturned drawer. The library names plainly that Jo's check shows a sisterhood where anger has been answered with small acts of damage before. The library also names that Jo never asks Amy how she feels which leaves Amy's hurt unspoken. Jo decided that Amy had forgiven and forgotten is a sister mistaking silence for peace.
+
+### A discovery which produced a tempest:
+
+The narrator says Jo was mistaken and that the next day she made a discovery that produced a tempest. The words prepare the storm because the hidden revenge is about to surface. The library honors the narrator's warning because a reader who knows a storm is on its way can watch each person's choices closely. The library also names that tempest is the right word for a feeling that will knock both sisters off their feet. A discovery which produced a tempest is the calm before a family storm.
+
+### Has anyone taken my book:
+
+Jo bursts into the room excited and breathless and asks whether anyone has taken her book. The words show Jo's panic because the book is the pride of her heart. The library honors the panic because a young writer who cannot find the one copy of years of work feels the floor drop out beneath her. The library also names that Meg and Beth answer no at once which leaves one sister silent. Has anyone taken my book is a writer's fear spoken before she knows the worst.
+
+### Amy poked the fire and said nothing:
+
+Meg and Beth say no and look surprised and Amy pokes the fire and says nothing. The words show Amy's guilt in her hands because she busies herself with the fire where the book burned. The library names the poking plainly because a person who stirs the ashes of what she destroyed is touching the evidence while hiding it. The library also names that saying nothing is the first lie of the scene. Amy poked the fire and said nothing is guilt holding a poker.
+
+### Jo saw her color rise:
+
+Jo sees Amy's color rise and is down upon her in a minute. The words show Amy's body betraying her because her face reddens. The library honors the blush as the body telling the truth because a person whose cheeks burn while she hides something has a conscience that will not stay quiet. The library also names that Jo reads the blush instantly which shows how well sisters know each other's faces. Jo saw her color rise is a guilty heart showing on a young face.
+
+### That’s a fib:
+
+Jo accuses Amy of having the book and Amy denies it and Jo calls it a fib and takes her by the shoulders looking fierce enough to frighten a braver girl. The words show Jo moving from words to hands because she grips Amy's shoulders. The library names plainly that a fifteen-year-old gripping a twelve-year-old's shoulders with a fierce face is using her size to frighten her younger sister. The library also names that Amy's lie is real and that Jo's grip is real and that neither cancels the other. That's a fib is the moment anger reaches for a body.
+
+### Don’t know where it is now and don’t care:
+
+Amy says she has not got the book and does not know where it is now and does not care. The words show Amy hiding behind a technical truth because she does not have it now because it is ash. The library names the trick plainly because a person who says she does not know where something is now when she burned it is lying with careful words. The library also names that and don't care is the voice of a hurt person pretending to feel nothing. Don't know where it is now and don't care is a lie built from the literal truth.
+
+### Jo gave her a slight shake:
+
+Jo says Amy knows something and had better tell or Jo will make her and gives her a slight shake. The words show Jo threatening and shaking her sister because she wants the truth by force. The library names the shake plainly as force used on a younger sister's body and names the threat I'll make you as a threat of more force. The library also names that Jo's fear for her book does not make the shake gentle. Jo gave her a slight shake is the first push of a storm.
+
+### You’ll never see your silly old book again:
+
+Amy cries in her turn that Jo can scold as much as she likes but will never see her silly old book again. The words show Amy calling the book silly because she wants to wound the thing Jo loves most. The library names plainly that calling another person's beloved work silly is a way of making her loss smaller in order to hurt her more. The library also names that Amy's excitement shows her own fear rising as she confesses. You'll never see your silly old book again is jealousy aiming for the heart.
+
+### I burned it up:
+
+Jo asks why not and Amy says she burned it up. The words are the title of this page because they name the act that changes the sisters' relationship. The library names the act plainly because a twelve-year-old who burns her sister's one copy of years of writing has destroyed something that cannot be replaced. The library also names that the act grew from the pain of being left out of the theater which shows how jealousy can turn into destruction. I burned it up is four words that turned years of work into ash.
+
+### My little book I was so fond of and worked over:
+
+Jo asks whether Amy really burned her little book that she was so fond of and worked over and meant to finish before Father returned home and she turns very pale while her eyes kindle and her hands clutch Amy. The words show Jo's grief before her anger because she names what the book meant. The library honors the grief because a writer who says the book was meant to be finished for her absent father is naming the love and hope inside it. The library also names that her pale face and kindling eyes show grief and anger rising at once. My little book I was so fond of is a young writer's heart spoken over ashes.
+
+### I told you I’d make you pay for being so cross yesterday:
+
+Amy says yes she did and that she told Jo she would make her pay for being so cross yesterday. The words show Amy naming her motive plainly because she wanted revenge. The library names the motive plainly because a person who destroys someone's work to make them pay has turned a hurt into a debt to be collected. The library also names that Jo had been cross the day before which means Amy's hurt was real even though her answer was harmful. I told you I'd make you pay is jealousy collecting what it thinks it is owed.
+
+### She shook Amy till her teeth chattered in her head:
+
+Jo's hot temper masters her and she shakes Amy till her teeth chatter in her head crying in grief and anger. The words show Jo's rage taking over her body because she shakes her sister with all her strength. The library names the shaking plainly as harm to Amy's body because a fifteen-year-old shaking a twelve-year-old until her teeth chatter can hurt her neck and head. The library also names that the novel shows Jo crying in grief and anger at once which means the force rose from a heart in agony and the library cheers none of it. She shook Amy till her teeth chattered is grief escaping through the hands.
+
+### I never can write it again:
+
+Jo cries that Amy is wicked and that she can never write it again and will never forgive her as long as she lives. The words show Jo naming the loss as permanent because the stories cannot be recreated. The library honors the grief because a writer who knows that a draft once lost cannot be written the same way twice is mourning something real. The library also names that I'll never forgive you as long as I live is a vow made in the hottest moment which the rest of the chapter will test. I never can write it again is a writer's grief at the edge of a vow.
+
+### With a parting box on her sister’s ear:
+
+Meg flies to rescue Amy and Beth to pacify Jo but Jo is beside herself and with a parting box on her sister's ear rushes out to the old sofa in the garret. The words show Jo striking Amy as she leaves because she hits her ear. The library names the blow plainly as harm to a young person's head because a box on the ear can hurt hearing and balance. The library also honors Meg and Beth for moving at once to protect and calm because sisters who rush between a blow and its target are trying to stop harm. With a parting box on her sister's ear is the last strike of a storm before it leaves the room.
+
+### Finished her fight alone:
+
+Jo runs to the garret and finishes her fight alone. The words show Jo carrying her grief and anger by herself because she has nowhere else to put them. The library honors her going away because a person who leaves the room after striking someone is putting distance between her anger and the person she hurt. The library also names that finishing a fight alone can mean no one helps her understand what happened inside her. Finished her fight alone is a writer weeping on a garret sofa with no one to hear.
+
+### The loving work of several years:
+
+When Marmee returns home and hears the story she soon brings Amy to understand the wrong she has done and the narrator explains that the book was half a dozen little fairy tales that Jo had worked over patiently with her whole heart hoping to make something good enough to print and that Amy's bonfire consumed the loving work of several years. The words name the size of the loss because years of work went into the fire. The library names plainly that a young writer who hoped to print her stories was hoping for a way to earn money for a family in poverty which means the book held a future as well as a past. The library also names that Jo had destroyed the old draft after copying so there was no second copy. The loving work of several years is a whole girlhood of effort turned to ash in minutes.
+
+### It seemed a small loss to others but to Jo it was a dreadful calamity:
+
+The narrator says the loss seemed small to others but to Jo it was a dreadful calamity that she felt could never be made up to her. The words show the gap between how others see a loss and how the person who suffered it feels. The library honors Jo's sense of calamity because the weight of a loss belongs to the person who lost it. The library also names that people who call another person's loss small are often looking at it from outside the heart that held it. A small loss to others but a dreadful calamity to Jo is grief measured by the one who grieves.
+
+### Amy felt that no one would love her till she had asked pardon:
+
+Beth mourns as for a departed kitten and Meg refuses to defend her pet sister and Marmee looks grave and Amy feels that no one will love her until she asks pardon for the act she now regrets more than any of them. The words show Amy's fear of losing her family's love because the whole household turns grave. The library honors Amy's regret because a young person who realizes she has hurt someone deeply feels it in her whole being. The library also names that the fear that no one will love her is the same fear of exclusion that started the trouble. Amy felt that no one would love her is the lonely place jealousy leads back to.
+
+### It took all Amy’s courage to say meekly:
+
+When the tea bell rings Jo appears so grim and unapproachable that it takes all of Amy's courage to say meekly that she is sorry. The words show Amy summoning courage because Jo's face looks like a closed door. The library honors the courage because a young person who apologizes to someone who looks ready to reject her is risking her heart. The library also names that meekly shows Amy making herself small in order to approach. It took all Amy's courage is a little sister walking toward a closed face.
+
+### Please forgive me Jo I’m very very sorry:
+
+Amy says please forgive me Jo I'm very very sorry. The words are a plain apology because Amy names the request and her regret. The library honors the apology because a person who asks forgiveness in plain words is opening a door that she cannot open alone. The library also names that the library does not demand apologies from anyone and honors this one because Amy chose to give it. Please forgive me Jo is a door knocked on from the inside of guilt.
+
+### I never shall forgive you:
+
+Jo answers sternly that she never shall forgive her and from that moment ignores Amy entirely. The words show Jo closing the door because her hurt is too large. The library names the ignoring plainly as a punishment that hurts the mind because a sister who is treated as invisible in her own home feels shut out of the family. The library also names that Jo's refusal grows from real grief and that the library does not require Jo to forgive on any schedule while naming that the silence creates new loneliness for both. I never shall forgive you is a hurt person locking the door from her side.
+
+### Something was wanting and the sweet home peace was disturbed:
+
+Nobody speaks of the trouble and they sew while Marmee reads aloud but something is missing and the sweet home peace is disturbed. The words show the whole household affected because two sisters at war change the air of the room. The library honors the sense of something wanting because a family that feels the gap where two members' warmth should be is feeling the cost of the quarrel together. The library also names that waiting for Jo's mood to soften means no one helps the sisters talk. Something was wanting is a family's warmth with a hole in it.
+
+### Jo stood dumb as a stone and Amy broke down:
+
+At singing time Beth can play but not sing and Jo stands dumb as a stone and Amy breaks down so Meg and Marmee sing alone and the voices do not chord as well as usual. The words show both sisters unable to sing because their feelings stop their voices. The library honors both reactions as fully valid because a sister who freezes and a sister who weeps are each carrying the quarrel in their own way. The library also names that the family's music sounds out of tune which shows how two hearts in conflict change everyone's song. Jo stood dumb as a stone and Amy broke down is a quarrel heard in a hymn.
+
+### Forgive each other help each other and begin again tomorrow:
+
+As Jo receives her good-night kiss Marmee whispers to her not to let the sun go down on her anger and to forgive each other and help each other and begin again tomorrow. The words show Marmee offering a gentle path because she asks for a new start. The library honors the whisper because a mother who asks for forgiveness and help and a fresh start is pointing toward repair without forcing it. The library also names that begin again tomorrow is the kind of plan that gives a hurt person a night to rest. Forgive each other help each other and begin again tomorrow is a mother's plan for two broken-hearted daughters.
+
+### Tears were an unmanly weakness:
+
+Jo wants to lay her head on her mother's bosom and cry her grief and anger away but tears were an unmanly weakness to her and she feels so deeply injured that she cannot forgive yet. The words show Jo holding back tears because she believes crying is weak. The library names plainly that the idea that tears are unmanly is a lie that pushes people of every kind to mask their grief and that Jo's tears would have been a fully valid way to release her pain. The library also names that her longing to cry on her mother's bosom shows how much she needs comfort. Tears were an unmanly weakness is a young woman refusing herself the very comfort that might have healed her.
+
+### She really couldn’t quite forgive yet:
+
+Jo feels so deeply injured that she really cannot quite forgive yet. The words end the passage with honesty because Jo admits she is not ready. The library honors the admission because a person who knows she cannot forgive yet is telling the truth about where her heart is. The library also names that yet holds a door ajar because it means someday. She really couldn't quite forgive yet is the truth of a heart that is not ready and has not given up.
+
+### From the burned page to the body:
+
+The full chain from the burned page to the body runs like this: a twelve-year-old was left home from the theater while her sisters went with a friend and her hurt turned into jealousy and she burned her sister's one copy of years of stories and the older sister answered by gripping her shoulders and shaking her until her teeth chattered and boxing her ear which means a young person's head and neck were struck in anger and the next day the older sister furious yet saw her little sister following her to the frozen river and did not warn her about the thin ice in the middle. The novel shows where the chain leads because Amy falls through the ice and nearly drowns and Laurie and Jo pull her out half frozen and Jo sobs that it was her fault and that her temper might have killed her sister. The library names plainly that neither sister deserved the harm that followed and that the chain began with a small exclusion and grew through silence and force. The pro-human answer is a home where a younger sister who feels left out can say so plainly and be heard and where a writer's work is kept safe and where anger is spoken in words while hands stay at rest.
+
+### The same parlor with every inner evil genius speaking:
+
+*An invented replay of the scene from the night before to the tea bell with each person's little inner evil genius whispering and each person answering it*
+
+The night before Amy kneels by the parlor stove holding Jo's little book while everyone else is at the theater or upstairs.
+
+*Amy's inner evil genius: Burn it. She left you home. She laughed. She said you weren't invited. Make her feel what you feel. What if she never takes you anywhere ever again? Then at least she'll remember you.*
+
+*Amy answers in her head: She'll remember me as the girl who burned her stories.* She hesitates with the book over the stove and the inner voice wins and she drops it in.
+
+The next day Jo bursts into the parlor.
+
+**Jo:** "Has anyone taken my book?"
+
+*Amy's inner evil genius: Say nothing. Poke the fire. If you confess she'll kill you.*
+
+*Amy answers in her head: My face is hot. She'll see.*
+
+**Amy:** "No I haven't."
+
+*Jo's inner evil genius: She's lying. Shake it out of her. What if she hid it somewhere and it's ruined? What if she gave it away?*
+
+*Jo answers in her head: I could ask her what she did with it. I could sit down.* Her hands grip Amy's shoulders instead.
+
+**Jo:** "You know something about it and you'd better tell or I'll make you."
+
+*Amy's inner evil genius: Hurt her back. Tell her it's gone. Tell her it was silly.*
+
+*Amy answers in her head: It's gone anyway. She'll find out.*
+
+**Amy:** "You'll never see your silly old book again. I burned it up."
+
+*Jo's inner evil genius: Shake her. She deserves it. She burned your stories for Father.*
+
+*Jo answers in her head:* There is no answer in time. She shakes Amy and boxes her ear and runs for the garret.
+
+*Meg's inner evil genius as she pulls Amy away: Let Jo have it. Amy's spoiled.*
+
+*Meg answers in her head: Amy's twelve and Jo's hands are bigger. Get between them first and scold after.*
+
+*Beth's inner evil genius as she follows Jo: Leave her alone. She's too angry. She'll shout at you.*
+
+*Beth answers in her head: She won't shout at me. She never does. I'll sit at the bottom of the garret stairs so she knows someone's there.*
+
+At the tea bell Amy waits by Jo's chair.
+
+*Amy's inner evil genius: Don't apologize. She hit you. She shook you till your teeth rattled. Make her say sorry first.*
+
+*Amy answers in her head: She hit me and I burned her book. I'll say sorry for mine and let her decide about hers.*
+
+**Amy:** "Please forgive me Jo. I'm very very sorry."
+
+*Jo's inner evil genius: Never. Never forgive her. Ignore her forever.*
+
+*Jo answers in her head: I can't. Not tonight.*
+
+**Jo:** "I never shall forgive you."
+
+### A rehearsal on the night of the theater:
+
+*An invented rehearsal of the evening when Jo and Meg leave for the theater and Amy stands crying in the hall*
+
+Amy stands on the stairs in her best collar with tears on her face as Jo pulls on her gloves.
+
+*Jo's inner evil genius: Leave her. She wasn't invited. If you take her she'll fuss and Laurie will think you're babysitting. What if she spoils the whole evening?*
+
+*Jo answers in her head: She's crying in her best collar. She dressed up hoping. I was twelve once and nobody took me anywhere either.*
+
+In this invented rehearsal Jo kneels on the step below Amy.
+
+**Jo:** "I can't take you tonight because Laurie bought four tickets for Meg and me and his tutor and himself. But I'll tell you the whole play tomorrow scene by scene. And next Saturday I'll take you to the matinee with my egg money. Just you and me."
+
+*Amy's inner evil genius: She's saying it to stop you crying and nothing more. She'll forget. Burn something of hers to make sure she remembers.*
+
+*Amy answers in her head: She knelt down. She said just you and me.*
+
+**Amy:** "Promise?"
+
+**Jo:** "Cross my heart. And Amy. If you ever feel left out tell me. Don't stew in it."
+
+The rehearsal ends the next afternoon with Amy curled at the foot of Jo's bed while Jo acts out the whole play with a broom for a sword and with the little book of fairy tales safe in the top drawer where Amy helped her tie it with a ribbon.
+
+### The parlor stove the night before:
+
+*An invented conversation by the parlor stove the night of the theater between Amy and Hannah the family's old servant who walks in to bank the fire*
+
+**The evil genius:** A spiteful schoolmate of Amy's who has dropped by to borrow a slate pencil and found Amy alone and crying. "They left you home? That's horrid. You know what I'd do? I'd find whatever Jo loves best and break it. Her stories. She's scribbling in the garret every day. Burn them. Then she'll know what it feels like to lose something."
+
+*The evil genius's inner evil genius: What if Amy actually does it and gets in trouble? What if she tells on you?*
+
+*The evil genius answers in her head: She won't tell. And it'll serve Jo March right for being so stuck up.*
+
+**The speaker:** Hannah setting down the coal scuttle. "Break what she loves best is a way of saying turn your hurt into her hurt. Burn them treats years of a girl's work like kindling. And then she'll know what it feels like means you'd both know it and neither of you would feel any better."
+
+*The speaker's inner evil genius: It's not your place to scold the young ladies. Mrs. March will be home soon. What if Amy does it anyway after you go up? Words are all you've got and you won't take the book from her by force.*
+
+*The speaker answers in her head: Words are what I'll use. If she burns it after I go up she'll at least have heard somebody say it won't help. That might stop her hand halfway.*
+
+**The evil genius:** "You're clever Amy. Clever girls get even."
+
+**The speaker:** "Thank you for saying she's clever and a clever girl can see that getting even leaves two girls crying instead of one. Here's what I'd do. Write down how you feel tonight in your own little book. Give it to your mother when she gets home. Ask her to talk to Jo about taking you next time. And put Jo's stories back in her drawer where they're safe. I'll make you some cocoa while you do it."
+
+*Amy's inner evil genius: Hannah's a servant. She doesn't understand.*
+
+*Amy answers in her head: Hannah's been in this house since before I was born. She understands everything.*
+
+**The evil genius:** After a long pause and quieter. "My big sister went to Boston last year and didn't take me. She never even wrote. I burned her doll's dress in the grate. She never found out it was me. She just stopped speaking to everyone for a week."
+
+**The speaker:** "A big sister who went away without you and never wrote and a doll's dress in the grate and a whole week of silence sounds so lonely and I'm sorry. You notice exactly how much it hurts to be left behind and you speak up for your friends and those are real gifts. You could write to your sister tonight and tell her you missed her."
+
+### Keeping every need in view:
+
+The passage shows how one burned book can hold the needs of a whole family. Amy needed to be included and to feel loved by her older sisters and to learn how to say I feel left out and Jo needed her writing safe and her hope of printing her stories and comfort for her grief and a way to let her anger out without hands and Meg and Beth needed peace in the house and Marmee needed her daughters to forgive each other and the absent father needed the book that was meant for him. When Amy answered her exclusion with fire and Jo answered the fire with force every one of these needs went unmet which means loneliness entered through a cold silence between two sisters in the same parlor. A pro-human home would keep every need on the table by giving every person a safe place for their treasures and a safe way to say I feel left out before jealousy reaches the stove.
+
+### The flourishing game in the March parlor:
+
+A twelve-year-old burns her sister's one copy of years of stories and the older sister shakes and strikes her which means the passage can be played as a flourishing game where the goal is that Jo and Amy and Meg and Beth and Marmee keep food and a safe home and deep conversation. The opponents are the jealousy of being left out and Jo's hot temper and the silence that settles after a quarrel.
+
+**The opening score:** Food and shelter score modest and steady for the whole family. Deep conversation between Jo and Amy scores near zero because the theater refusal left them angry and neither has spoken of it.
+
+**The book's first turn:** The opponent's tool is Amy's silence by the fire. Jo answers by reading her blush and asking directly.
+
+**The book's second turn:** The opponent's tool is Jo's temper. Meg and Beth answer by rushing between the sisters and calming Jo.
+
+**The book's third turn:** The opponent's tool is Jo's vow never to forgive. Marmee answers with her whisper to forgive and help and begin again tomorrow which leaves deep conversation at zero for the night with a door left ajar.
+
+**An invented turn:** In this invented turn Beth sits at the bottom of the garret stairs and says nothing and waits until Jo's crying stops. The invented answer is that Jo calls down and lets Beth climb up and sit with her.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns the next morning as Jo's cold silence at breakfast. The invented answer is that Amy leaves a note on Jo's pillow saying she will help copy any new stories Jo writes in her neatest hand.
+
+**A third invented turn:** In this invented turn the opponent tries the frozen river where the real chapter leads. The invented answer is that Jo calls out keep near the shore loud enough for Amy to hear and Amy skates safely beside her.
+
+**The closing score:** In the book Amy falls through the ice and nearly drowns and Jo saves her with Laurie and sobs to Marmee about her temper and the sisters forgive each other with a long hug. The open need in the closing score belongs to every person who has burned something of someone else's because they felt left out and every person who has struck back in grief.
+
+### Through Amy's side:
+
+Amy March was the youngest of four sisters and longed to be grown up and included and was often told she was too young. The novel shows her begging to go to the theater and being refused because she was not invited and crying on the stairs that Jo would be sorry. The library names plainly that Amy's burning of the book was a harmful act that destroyed years of her sister's work and that the hurt behind it was real because a youngest sister left home again and again feels pushed out of her own family. The library also names that Amy was shaken and struck for what she did and that she apologized plainly and was refused and spent the evening feeling that no one would love her. The novel shows that Amy grows into a generous young woman who learns to say what she feels before it turns to fire.
+
+### A garret sofa with Anne Shirley:
+
+*An invented crossover where Anne Shirley from Anne of Green Gables sits beside Jo on the old sofa in the garret that night*
+
+Anne Shirley is a red-haired orphan from another novel in this library who loved to write stories and who once broke her slate over a boy's head when he called her Carrots and refused to forgive him for five years before she finally thanked him and confessed she had been sorry the whole time.
+
+**Anne:** "I heard what happened. Your stories."
+
+**Jo:** Wiping her face with her sleeve. "Years of them. For Father. She burned them."
+
+*Jo's inner evil genius: Don't cry in front of a stranger. Tears are weak.*
+
+*Jo answers in her head: She has red eyes too. She's been crying about something.*
+
+**Anne:** "I broke a slate on a boy's head once. He called me Carrots. I swore I'd never forgive him."
+
+**Jo:** "Did you?"
+
+*Anne's inner evil genius: Tell her you were right not to. She wants to hear that.*
+
+*Anne answers in her head: She needs to hear what it cost.*
+
+**Anne:** "Not for five years. Five years of lost conversations. I could have had a friend the whole time. When I finally thanked him I realized I'd forgiven him at the pond the day he saved me and I just hadn't let myself know it."
+
+**Jo:** "This isn't a nickname. It's my book."
+
+**Anne:** "I know. It's worse. You don't have to forgive her tonight. But I hit somebody too. I know what that feels like afterward."
+
+*Jo's inner evil genius: She's taking Amy's side.*
+
+*Jo answers out loud:* "I shook her. Her teeth chattered. I boxed her ear."
+
+**Anne:** "Then tomorrow you could say sorry for the ear and the shaking. Even if you can't say anything about the book yet. That's what I wish I'd done with the slate."
+
+### The same parlor on a phone screen:
+
+The parlor has a modern twin in a younger sister who is left home while her older sister goes to a concert with friends and who opens the shared family laptop that night and deletes the folder of short stories her sister has been writing for three years and empties the trash. She may sit in the dark watching her sister's photos from the concert appear online one by one. The library names the screen version plainly because a device can make destroying someone's work as quick as two clicks and can show a person every minute of the outing she was left out of. The nearest better behavior is for every writer to keep a second copy in a place no one else can reach and for a younger sister who feels left out to send one message saying I wish I'd been invited before she touches anything that belongs to someone else. A person unsure how to say they felt excluded can rehearse with a chatbot several ways to say it without blame.
+
+*An invented text exchange the next morning*
+
+**The younger sister texts:** I deleted your stories folder last night. I emptied the trash. I was mad you didn't take me. I'm sorry.
+
+*Her inner evil genius: Don't send it. Pretend the laptop glitched. What if she never speaks to you again?*
+
+*She answers in her head: She'll know. And it's worse if she finds out on her own.* She presses send.
+
+**The older sister replies:** I'm too angry to answer right now. but I backed them up to my email last month so most of it is safe. I'm going to be mad for a while. I wish you'd just told me you wanted to go.
+
+*The older sister's inner evil genius before she sent it: Tell her you hate her. Tell her she ruins everything.*
+
+*The older sister answers in her head: I'll be mad. I don't have to be cruel. I'll tell her what I wish she'd done.*
+
+### Jo and Marmee at the bedroom door:
+
+*An invented conversation at Jo's bedroom door after the good-night kiss*
+
+**Marmee:** Holding the candle. "Jo. Forgive each other. Help each other. Begin again tomorrow."
+
+*Jo's inner evil genius: She's taking Amy's side. Amy burned your stories and Marmee wants you to say sorry.*
+
+*Jo answers in her head: She didn't say I have to. She said tomorrow.*
+
+**Jo:** "She burned them Marmee. For Father."
+
+**Marmee:** "I know. And you shook her until her teeth rattled and boxed her ear."
+
+*Marmee's inner evil genius: Don't mention the ear. She's grieving. You'll make it worse.*
+
+*Marmee answers in her head: She needs to hear it from me tonight so it isn't buried under the book.*
+
+**Jo:** She looks down. "I know."
+
+**Marmee:** "I have a temper too Jo. I've had one my whole life. I've learned to fold my lips and leave the room before my hands move. I'll teach you if you want."
+
+*Jo's inner evil genius: Mother? A temper? She's making it up to make you feel better.*
+
+*Jo answers out loud:* "You have a temper?"
+
+**Marmee:** "I am angry nearly every day of my life. Sit with me in the morning and I'll tell you how I hold it."
+
+### The emotional family in the garret:
+
+*An invented scene among Jo's feelings on the old garret sofa*
+
+Grief lies face down on the sofa holding a fistful of ash from the stove and cannot stop seeing the pages she copied so carefully. Rage stands at the window with clenched fists tingling from Amy's shoulders and says Amy deserved every shake. Shame sits in the corner remembering Amy's teeth chattering and the sound of the box on her ear. Pride stands at the top of the stairs and says a March who forgives too soon is a pushover. Loneliness curls up at the foot of the sofa because nobody followed her up. Love sits beside Grief and says the plan is to cry if she needs to cry and to write one new story tomorrow in a fresh notebook and to tell Amy she is sorry for the shaking even before she can forgive the burning and to ask Marmee how she holds her temper. Rage says Amy will never be sorry enough. Love says Amy already said please and was refused and that two sisters can both be sorry for different things. Grief lifts her face from the sofa and asks for a fresh notebook.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who heard Amy cry you'll be sorry for this as Jo left for the theater might predict revenge. A reader who sees Jo vow never to forgive might predict that the quarrel will lead to worse harm.
+
+**An alternative route:** In a gentler invented branch Jo kneels on the stairs the night of the theater and promises Amy a matinee for just the two of them and the book stays safe in the drawer.
+
+**What really happens:** Amy sits with an injured air and asks no questions about the play and Jo checks her drawer and thinks Amy has forgotten and the next day Jo asks who took her book and Amy pokes the fire and blushes and denies it and Jo grips and shakes her and Amy says she will never see her silly old book again because she burned it up and Jo turns pale and grieves that it was meant for Father and Amy says she made her pay for being cross and Jo shakes her until her teeth chatter and boxes her ear and runs to the garret and Marmee shows Amy her wrong and the narrator explains that the book was the loving work of several years and Amy apologizes at tea and Jo says she never shall forgive her and ignores her and the family sings out of tune and Marmee whispers to forgive and begin again tomorrow and Jo holds back tears she thinks are weak and cannot forgive yet.
+
+**Comparing the energies:** The gentle branch is warm and promising and small because a sister who knelt on the stairs and offered a matinee could have kept a book out of the fire. The real route is hot and crackling and then frozen solid because a little sister's jealousy reached for the stove and an older sister's grief reached for her shoulders and both of them spent the night alone in the same house.
+
+### A ribbon around a new notebook:
+
+Long after that winter evening the parlor stove at the March house burns ordinary coal. I picture a new notebook on Jo's garret desk tied with a ribbon that Amy chose and a line on the first page in Amy's careful hand that says for Jo's new stories and a second copy kept in Marmee's drawer.
+
+Source: Little Women by Louisa May Alcott (1868) part first chapter 8 from Project Gutenberg ebook 514 at https://www.gutenberg.org/ebooks/514 with a local copy in [the source texts folder](../source-texts/little-women.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/little-women-im-all-alone.md
 
 # I'm all alone
@@ -84330,6 +85385,600 @@ Source: William Shakespeare, Othello (about 1604), Act 4, Scene 3, with referenc
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/othello-the-green-eyd-monster.md
+
+# The green-ey'd monster
+
+**Emotional energy:** Close and coiling and slowly tightening because a trusted ensign who has watched another man win the promotion he wanted walks beside his general and answers every question with an echo and a pause until the general begs to hear his thoughts and then the ensign warns him against jealousy in words that plant it and the general declares that his wife had eyes and chose him and that he will see before he doubts while the ensign quietly reminds him that she deceived her own father to marry him.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to jealousy and envy which means the burning moment when a person watches someone else receive the love or the place or the outing they longed for and the choices that follow. Following the library's rule on inner voices every page holds several separate conversations where each person carries a little inner evil genius (the little red figure on a person's shoulder from old cartoons) that whispers what if doubts and each person answers the doubt out loud or in thought. In this play the evil genius walks outside a man's head as well as inside it because Iago speaks aloud the very doubts that an inner voice would whisper. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Othello's love and his first refusal to doubt and names plainly Iago's deliberate plotting and the racism he uses and the killing that his lies will lead to without cheering any of it.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine. Other moments from the same play are read in the Opus 5.5 pages whose file names begin with othello.
+
+1. [The passage](#the-passage)
+2. [Honest my lord](#honest-my-lord)
+3. [By heaven he echoes me](#by-heaven-he-echoes-me)
+4. [As if there were some monster in his thought too hideous to be shown](#as-if-there-were-some-monster-in-his-thought-too-hideous-to-be-shown)
+5. [If thou dost love me show me thy thought](#if-thou-dost-love-me-show-me-thy-thought)
+6. [My lord you know I love you](#my-lord-you-know-i-love-you)
+7. [These stops of thine fright me the more](#these-stops-of-thine-fright-me-the-more)
+8. [Men should be what they seem](#men-should-be-what-they-seem)
+9. [Give thy worst of thoughts the worst of words](#give-thy-worst-of-thoughts-the-worst-of-words)
+10. [Utter my thoughts Why say they are vile and false](#utter-my-thoughts-why-say-they-are-vile-and-false)
+11. [It is my nature’s plague to spy into abuses](#it-is-my-natures-plague-to-spy-into-abuses)
+12. [Good name in man and woman dear my lord is the immediate jewel of their souls](#good-name-in-man-and-woman-dear-my-lord-is-the-immediate-jewel-of-their-souls)
+13. [By heaven I’ll know thy thoughts](#by-heaven-ill-know-thy-thoughts)
+14. [O beware my lord of jealousy](#o-beware-my-lord-of-jealousy)
+15. [It is the green-ey’d monster which doth mock the meat it feeds on](#it-is-the-green-eyd-monster-which-doth-mock-the-meat-it-feeds-on)
+16. [Who dotes yet doubts suspects yet strongly loves](#who-dotes-yet-doubts-suspects-yet-strongly-loves)
+17. [O misery](#o-misery)
+18. [Poor and content is rich and rich enough](#poor-and-content-is-rich-and-rich-enough)
+19. [Think’st thou I’d make a life of jealousy](#thinkst-thou-id-make-a-life-of-jealousy)
+20. [For she had eyes and chose me](#for-she-had-eyes-and-chose-me)
+21. [I’ll see before I doubt when I doubt prove](#ill-see-before-i-doubt-when-i-doubt-prove)
+22. [Away at once with love or jealousy](#away-at-once-with-love-or-jealousy)
+23. [I speak not yet of proof](#i-speak-not-yet-of-proof)
+24. [Look to your wife observe her well with Cassio](#look-to-your-wife-observe-her-well-with-cassio)
+25. [I know our country disposition well](#i-know-our-country-disposition-well)
+26. [She did deceive her father marrying you](#she-did-deceive-her-father-marrying-you)
+27. [She that so young could give out such a seeming](#she-that-so-young-could-give-out-such-a-seeming)
+28. [But I am much to blame](#but-i-am-much-to-blame)
+29. [From the jealous whisper to the body](#from-the-jealous-whisper-to-the-body)
+30. [The same garden with every inner evil genius speaking](#the-same-garden-with-every-inner-evil-genius-speaking)
+31. [A rehearsal at she had eyes and chose me](#a-rehearsal-at-she-had-eyes-and-chose-me)
+32. [The guardroom at the castle gate](#the-guardroom-at-the-castle-gate)
+33. [Keeping every need in view](#keeping-every-need-in-view)
+34. [The flourishing game in the castle garden](#the-flourishing-game-in-the-castle-garden)
+35. [Through Iago's side](#through-iagos-side)
+36. [A palace corridor with Leontes](#a-palace-corridor-with-leontes)
+37. [The same garden on a phone screen](#the-same-garden-on-a-phone-screen)
+38. [Othello and Desdemona with the handkerchief](#othello-and-desdemona-with-the-handkerchief)
+39. [The emotional family on the castle wall](#the-emotional-family-on-the-castle-wall)
+40. [Prediction and alternative route](#prediction-and-alternative-route)
+41. [A handkerchief on the grass](#a-handkerchief-on-the-grass)
+
+---
+
+## The passage:
+
+**William Shakespeare · *Othello* · Act III Scene 3 · The garden of the castle in Cyprus**
+
+Othello is a Black general from North Africa who commands the armies of Venice and who secretly married Desdemona the daughter of a Venetian senator who accused him of bewitching her because he could not believe his daughter would love a Black man. Othello chose Michael Cassio as his lieutenant and passed over his ensign Iago who now hates both men and has decided to destroy Othello by making him believe Desdemona is unfaithful with Cassio. In Cyprus Iago got Cassio drunk and tricked him into a brawl so that Othello dismissed him and then advised Cassio to ask Desdemona to plead for him. Moments ago Cassio left Desdemona's side as Othello approached and Iago said quietly that he did not like that and Desdemona then pleaded warmly for Cassio. Othello has asked Iago whether Cassio is honest.
+
+[Read lines 2699–2880 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/othello.txt#L2699-L2880) · [Project Gutenberg 1531](https://www.gutenberg.org/ebooks/1531)
+
+> IAGO.
+> Honest, my lord?
+>
+> OTHELLO.
+> Honest? ay, honest.
+>
+> IAGO.
+> My lord, for aught I know.
+>
+> OTHELLO.
+> What dost thou think?
+>
+> IAGO.
+> Think, my lord?
+>
+> OTHELLO.
+> Think, my lord? By heaven, he echoes me,
+> As if there were some monster in his thought
+> Too hideous to be shown. Thou dost mean something.
+> I heard thee say even now, thou lik’st not that,
+> When Cassio left my wife. What didst not like?
+> And when I told thee he was of my counsel
+> In my whole course of wooing, thou criedst, “Indeed?”
+> And didst contract and purse thy brow together,
+> As if thou then hadst shut up in thy brain
+> Some horrible conceit: if thou dost love me,
+> Show me thy thought.
+>
+> IAGO.
+> My lord, you know I love you.
+>
+> OTHELLO.
+> I think thou dost;
+> And for I know thou’rt full of love and honesty
+> And weigh’st thy words before thou giv’st them breath,
+> Therefore these stops of thine fright me the more:
+> For such things in a false disloyal knave
+> Are tricks of custom; but in a man that’s just,
+> They’re close dilations, working from the heart,
+> That passion cannot rule.
+>
+> IAGO.
+> For Michael Cassio,
+> I dare be sworn I think that he is honest.
+>
+> OTHELLO.
+> I think so too.
+>
+> IAGO.
+> Men should be what they seem;
+> Or those that be not, would they might seem none!
+>
+> OTHELLO.
+> Certain, men should be what they seem.
+>
+> IAGO.
+> Why then, I think Cassio’s an honest man.
+>
+> OTHELLO.
+> Nay, yet there’s more in this:
+> I prithee, speak to me as to thy thinkings,
+> As thou dost ruminate, and give thy worst of thoughts
+> The worst of words.
+>
+> IAGO.
+> Good my lord, pardon me.
+> Though I am bound to every act of duty,
+> I am not bound to that all slaves are free to.
+> Utter my thoughts? Why, say they are vile and false:
+> As where’s that palace whereinto foul things
+> Sometimes intrude not? Who has a breast so pure
+> But some uncleanly apprehensions
+> Keep leets and law-days, and in session sit
+> With meditations lawful?
+>
+> OTHELLO.
+> Thou dost conspire against thy friend, Iago,
+> If thou but think’st him wrong’d and mak’st his ear
+> A stranger to thy thoughts.
+>
+> IAGO.
+> I do beseech you,
+> Though I perchance am vicious in my guess,
+> As, I confess, it is my nature’s plague
+> To spy into abuses, and of my jealousy
+> Shapes faults that are not,—that your wisdom
+> From one that so imperfectly conceits,
+> Would take no notice; nor build yourself a trouble
+> Out of his scattering and unsure observance.
+> It were not for your quiet nor your good,
+> Nor for my manhood, honesty, or wisdom,
+> To let you know my thoughts.
+>
+> OTHELLO.
+> What dost thou mean?
+>
+> IAGO.
+> Good name in man and woman, dear my lord,
+> Is the immediate jewel of their souls.
+> Who steals my purse steals trash. ’Tis something, nothing;
+> ’Twas mine, ’tis his, and has been slave to thousands.
+> But he that filches from me my good name
+> Robs me of that which not enriches him
+> And makes me poor indeed.
+>
+> OTHELLO.
+> By heaven, I’ll know thy thoughts.
+>
+> IAGO.
+> You cannot, if my heart were in your hand,
+> Nor shall not, whilst ’tis in my custody.
+>
+> OTHELLO.
+> Ha?
+>
+> IAGO.
+> O, beware, my lord, of jealousy;
+> It is the green-ey’d monster which doth mock
+> The meat it feeds on. That cuckold lives in bliss
+> Who, certain of his fate, loves not his wronger;
+> But O, what damned minutes tells he o’er
+> Who dotes, yet doubts, suspects, yet strongly loves!
+>
+> OTHELLO.
+> O misery!
+>
+> IAGO.
+> Poor and content is rich, and rich enough;
+> But riches fineless is as poor as winter
+> To him that ever fears he shall be poor.
+> Good heaven, the souls of all my tribe defend
+> From jealousy!
+>
+> OTHELLO.
+> Why, why is this?
+> Think’st thou I’d make a life of jealousy,
+> To follow still the changes of the moon
+> With fresh suspicions? No. To be once in doubt
+> Is once to be resolv’d: exchange me for a goat
+> When I shall turn the business of my soul
+> To such exsufflicate and blown surmises,
+> Matching thy inference. ’Tis not to make me jealous,
+> To say my wife is fair, feeds well, loves company,
+> Is free of speech, sings, plays, and dances well;
+> Where virtue is, these are more virtuous:
+> Nor from mine own weak merits will I draw
+> The smallest fear or doubt of her revolt,
+> For she had eyes, and chose me. No, Iago,
+> I’ll see before I doubt; when I doubt, prove;
+> And on the proof, there is no more but this:
+> Away at once with love or jealousy!
+>
+> IAGO.
+> I am glad of it, for now I shall have reason
+> To show the love and duty that I bear you
+> With franker spirit: therefore, as I am bound,
+> Receive it from me. I speak not yet of proof.
+> Look to your wife; observe her well with Cassio;
+> Wear your eye thus, not jealous nor secure.
+> I would not have your free and noble nature,
+> Out of self-bounty, be abus’d. Look to’t.
+> I know our country disposition well;
+> In Venice they do let heaven see the pranks
+> They dare not show their husbands. Their best conscience
+> Is not to leave undone, but keep unknown.
+>
+> OTHELLO.
+> Dost thou say so?
+>
+> IAGO.
+> She did deceive her father, marrying you;
+> And when she seem’d to shake and fear your looks,
+> She loved them most.
+>
+> OTHELLO.
+> And so she did.
+>
+> IAGO.
+> Why, go to then.
+> She that so young could give out such a seeming,
+> To seal her father’s eyes up close as oak,
+> He thought ’twas witchcraft. But I am much to blame.
+
+### Honest my lord:
+
+Othello has asked whether Cassio is honest and Iago answers by repeating honest my lord. The words show Iago echoing because an echo suggests doubt without stating it. The library names the trick plainly because a person who repeats a question instead of answering it plants the idea that the answer is too dangerous to say. The library also names that Iago chose this trick on purpose which means the doubt Othello feels next was planted by a man who wanted it to grow. Honest my lord is the first seed dropped into a trusting mind.
+
+### By heaven he echoes me:
+
+Othello says that by heaven Iago echoes him as if there were some monster in his thought too hideous to show. The words show Othello noticing the trick because he hears the echo. The library honors the noticing because a person who sees that his friend is answering with echoes is close to seeing the game. The library also names that Othello reads the echo as a sign of hidden truth rather than hidden malice which is exactly what Iago wanted. By heaven he echoes me is a man hearing the trick and mistaking it for honesty.
+
+### As if there were some monster in his thought too hideous to be shown:
+
+Othello imagines a monster in Iago's mind too hideous to show. The words show Othello's imagination filling the silence because Iago gave him nothing to stand on. The library names plainly that a silence shaped to suggest horror lets the listener invent a horror worse than any accusation. The library also names that the monster is in Iago's thought in the one sense that Iago is planning harm and not in the sense Othello imagines. Some monster in his thought is a man picturing a terrible truth inside a mind that holds a terrible plan.
+
+### If thou dost love me show me thy thought:
+
+Othello recalls that Iago said he did not like it when Cassio left Desdemona and that Iago cried indeed when told Cassio helped in the courtship and frowned as if hiding some horrible idea and says if Iago loves him he should show him his thought. The words show Othello asking his friend for openness because he believes love means sharing thoughts. The library honors the plea because a person who asks a friend to share what troubles him is reaching for the deepest kind of trust. The library also names that Iago uses this love as a lever because the request lets him pretend to be forced to speak. If thou dost love me show me thy thought is trust handed to the person plotting against it.
+
+### My lord you know I love you:
+
+Iago says my lord you know I love you and Othello says he thinks so. The words are a lie because Iago hates Othello. The library names the lie plainly because a person who says I love you while planning to destroy the listener is using the language of connection as a weapon. The library also names that Othello's I think thou dost shows how deeply he trusts the ensign he passed over. My lord you know I love you is the most dangerous sentence in the play.
+
+### These stops of thine fright me the more:
+
+Othello says that because Iago is full of love and honesty and weighs his words his pauses frighten him more because in a false knave they would be tricks but in an honest man they are signs of feeling too strong to control. The words show Othello trusting the pauses because he trusts the man. The library names plainly that Othello's trust is turned against him because Iago's reputation for honesty makes his silences look like restraint. The library also names that this is how manipulation often works because a person known as honest can lie with pauses that others read as care. These stops of thine fright me the more is a trusting man frightened by the very pauses meant to frighten him.
+
+### Men should be what they seem:
+
+Iago says he dares swear Cassio is honest and that men should be what they seem and Othello agrees. The words show Iago saying the opposite of his meaning because he says Cassio is honest while suggesting he is not. The library names the irony plainly because Iago is the man in the play who most fails to be what he seems. The library also names that men should be what they seem is a phrase that turns the listener's attention to appearances where suspicion can grow. Men should be what they seem is a liar talking about honesty.
+
+### Give thy worst of thoughts the worst of words:
+
+Othello says there is more in this and begs Iago to speak as he thinks and to give his worst thoughts the worst words. The words show Othello begging for the poison because he wants to know the worst. The library honors the wish to know because a person who would rather hear the worst than live with suspicion is trying to escape uncertainty. The library also names that Iago has made Othello ask for exactly what Iago wanted to give. Give thy worst of thoughts the worst of words is a man asking his enemy to poison him.
+
+### Utter my thoughts Why say they are vile and false:
+
+Iago asks him to pardon him and says that even slaves are free in their thoughts and asks what if his thoughts are vile and false because everyone has unclean thoughts sometimes. The words show Iago pretending reluctance because he wants Othello to beg louder. The library names the trick plainly because a person who says my thoughts might be false while making sure they are heard is getting the benefit of both suspicion and deniability. The library also names that Iago's reluctance is a performance of the very honesty he lacks. Utter my thoughts say they are vile and false is poison offered with a warning label.
+
+### It is my nature’s plague to spy into abuses:
+
+Iago says that it is his nature's curse to spy into wrongs and that his jealousy often shapes faults that are not there and asks Othello to take no notice of his scattered guesses. The words show Iago admitting he imagines faults because he wants to seem humble. The library names plainly that Iago tells the truth about himself here because he does invent faults but he says it so that Othello will trust him more. The library also names that the confession is a trap because a man who warns you he might be wrong sounds more credible. It is my nature's plague to spy into abuses is a schemer describing himself accurately to hide his scheme.
+
+### Good name in man and woman dear my lord is the immediate jewel of their souls:
+
+Iago says that a good name in man and woman is the jewel of their souls and that a man who steals his purse steals trash but a man who steals his good name makes him poor indeed. The words show Iago praising reputation because he is about to steal Desdemona's and Cassio's. The library names the irony plainly because the man speaking of the theft of good names is the one planning to steal them. The library also names that Iago also means Othello's name which he will ruin by making him a murderer. Good name in man and woman is a thief lecturing on theft.
+
+### By heaven I’ll know thy thoughts:
+
+Othello swears he will know Iago's thoughts and Iago says he cannot know them even if his heart were in his hand. The words show Othello demanding and Iago refusing because the refusal makes the thoughts seem more terrible. The library names the refusal plainly as part of the plan because withholding the accusation keeps it growing in Othello's imagination. The library also names that Othello's oath shows his frustration rising toward rage. By heaven I'll know thy thoughts is a man pounding on a locked door his enemy built.
+
+### O beware my lord of jealousy:
+
+Iago says beware my lord of jealousy. The words show Iago naming the feeling he wants to create because a warning plants the idea. The library names plainly that warning someone against a feeling he has not yet named is a way of introducing that feeling into his mind. The library also names that Othello has not said the word jealousy until now which means Iago supplies the word himself. O beware my lord of jealousy is a warning that delivers the very thing it warns against.
+
+### It is the green-ey’d monster which doth mock the meat it feeds on:
+
+Iago says jealousy is the green-eyed monster that mocks the meat it feeds on. The words are the title of this page because they give jealousy its most famous image. The library honors the image because jealousy does devour the person who feels it and mocks him while it eats. The library also names that Iago describes the monster perfectly because he has fed one inside himself since Cassio was promoted. The green-ey'd monster is jealousy named by the man who keeps one as a pet.
+
+### Who dotes yet doubts suspects yet strongly loves:
+
+Iago says a betrayed husband who knows his fate lives in bliss compared to the man who dotes yet doubts and suspects yet loves strongly and counts damned minutes. The words show Iago describing the torture of uncertainty because he wants Othello to feel it. The library names plainly that Iago is describing the exact state he is creating in Othello. The library also names that loving and doubting at once is one of the most painful experiences a person can have. Who dotes yet doubts suspects yet strongly loves is a map of the torment Iago is drawing in another man's heart.
+
+### O misery:
+
+Othello says O misery. The words show the torment landing because Othello feels the pain Iago described. The library honors the cry as fully expressive because a person who says O misery is naming his suffering plainly. The library also names that the cry shows how quickly Iago's words reached his heart. O misery is a man feeling the hook.
+
+### Poor and content is rich and rich enough:
+
+Iago says that a man who is poor and content is rich enough but that endless riches are as poor as winter to a man who fears he will lose them and prays heaven to defend everyone from jealousy. The words show Iago comparing love to wealth because he suggests that Othello's love makes him rich and afraid. The library names plainly that comparing a wife to riches that can be lost turns her into a possession in her husband's mind. The library also names that Iago's prayer against jealousy is a mockery from the man spreading it. Poor and content is rich and rich enough is a lecture on contentment from the most discontented man in the play.
+
+### Think’st thou I’d make a life of jealousy:
+
+Othello asks whether Iago thinks he would make a life of jealousy following every change of the moon with fresh suspicions and says no because to be once in doubt is to be once resolved. The words show Othello refusing to live in suspicion because he wants certainty. The library honors the refusal because a person who will not spend his life in suspicion is trying to protect his love. The library also names that once resolved can mean deciding without enough evidence which is the danger hidden in his strength. Think'st thou I'd make a life of jealousy is a strong man refusing the poison and promising to settle the question fast.
+
+### For she had eyes and chose me:
+
+Othello says it does not make him jealous to say his wife is fair and loves company and sings and dances because where virtue is these are more virtuous and that he will draw no fear from his own merits because she had eyes and chose him. The words are the most loving defense in the play because Othello trusts that Desdemona saw him and chose him. The library honors the sentence because a man who says she had eyes and chose me is resting his security on his wife's free choice. The library also names that nor from mine own weak merits shows that Othello has carried doubts about himself as a Black man in a city that called his marriage witchcraft. For she had eyes and chose me is love's best answer to jealousy.
+
+### I’ll see before I doubt when I doubt prove:
+
+Othello says he will see before he doubts and when he doubts he will prove and on the proof away with love or jealousy at once. The words show Othello setting a standard of evidence because he wants proof before he acts. The library honors the standard because a person who says I will see before I doubt is protecting his wife from rumor. The library also names that Iago will now manufacture proof which turns Othello's own standard into the trap. I'll see before I doubt is a just rule that a liar will exploit.
+
+### Away at once with love or jealousy:
+
+Othello says that on the proof there is nothing more but away at once with love or jealousy. The words show Othello allowing two outcomes and no more because he cannot live in the middle. The library names plainly that a man who will throw away love entirely on proof has left no room for conversation or forgiveness. The library also names that this all or nothing rule gives Iago a single target to hit. Away at once with love or jealousy is a door with no middle position.
+
+### I speak not yet of proof:
+
+Iago says he is glad because now he can show his love and duty with franker spirit and that he speaks not yet of proof. The words show Iago taking Othello's rule as permission because he says he is not offering proof yet. The library names the move plainly because a person who says I'm not accusing anyone while delivering an accusation is hiding behind the word yet. The library also names that not yet promises proof later which keeps Othello waiting for it. I speak not yet of proof is an accusation that leaves a door open for the evidence yet to be forged.
+
+### Look to your wife observe her well with Cassio:
+
+Iago tells Othello to watch his wife and observe her well with Cassio and to wear his eye neither jealous nor secure. The words show Iago giving an instruction because he wants Othello to turn into a spy in his own home. The library names plainly that a husband told to watch his wife is being turned against the person he loves. The library also names that not jealous nor secure is impossible advice because watching for betrayal is jealousy. Look to your wife observe her well with Cassio is an enemy turning a husband's eyes into weapons against his wife.
+
+### I know our country disposition well:
+
+Iago says he knows the ways of Venetians well and that Venetian women let heaven see the pranks they dare not show their husbands and that their conscience is not to leave the deed undone but to keep it unknown. The words show Iago using Othello's outsider status because he claims insider knowledge of Venetian women. The library names plainly that Iago exploits the racism of Venice because he tells a Black general from North Africa that he cannot understand the women of a city that already questioned his marriage. The library also names that Iago slanders every woman in Venice to make one woman look guilty. I know our country disposition well is a racist trick that tells a man he does not belong.
+
+### She did deceive her father marrying you:
+
+Iago says that Desdemona deceived her father in marrying Othello and that when she seemed to shake and fear his looks she loved them most and Othello says so she did. The words show Iago turning Desdemona's courage into evidence against her because she married Othello in secret. The library names plainly that a woman who chose her own husband against her father's prejudice was exercising her freedom and that Iago reframes that freedom as a talent for deceit. The library also names that Othello's and so she did shows the trick working. She did deceive her father marrying you is a woman's brave choice twisted into a charge.
+
+### She that so young could give out such a seeming:
+
+Iago says that a woman so young who could put on such a show to seal her father's eyes so tightly that he thought it witchcraft could do it again. The words show Iago completing the argument because he suggests that her past deception predicts future deception. The library names plainly that Iago uses the word witchcraft which was Brabantio's racist accusation against Othello and turns it on Desdemona. The library also names that the argument would make every person who ever kept a secret from a parent untrustworthy forever. She that so young could give out such a seeming is a girl's courage turned into a prophecy of betrayal.
+
+### But I am much to blame:
+
+Iago says but I am much to blame. The words show Iago pretending regret because he has just delivered his most damaging argument. The library names the pretense plainly because a person who apologizes immediately after wounding is getting credit for kindness while leaving the wound in place. The library also names that Iago is in truth very much to blame which makes the phrase the one accurate thing he says about himself. But I am much to blame is a confession disguised as courtesy.
+
+### From the jealous whisper to the body:
+
+The full chain from the jealous whisper to the body runs like this: an ensign who was passed over for promotion fed his envy into hatred and chose to destroy his general by planting the idea that the general's wife was unfaithful and used pauses and echoes and warnings and racist insinuations to do it and then stole a handkerchief and planted it on the lieutenant which means the general who swore he would see before he doubted was shown false proof and believed it. The play shows where the chain leads because Othello strikes Desdemona in front of visitors from Venice and later smothers her in her bed while she begs for one more night and Iago kills his own wife Emilia when she reveals the truth and Othello takes his own life when he learns what he has done. The library gives Iago no benefit of the doubt because he planned every step in secret and chose each lie to cause harm and the library cheers none of the killing that followed. The pro-human answer is a garrison where a man who feels envy can say I wanted that promotion and it hurts and where a husband who hears whispers about his wife asks his wife before he asks anyone else.
+
+### The same garden with every inner evil genius speaking:
+
+*An invented replay of the scene in the garden with each man's little inner evil genius whispering and each man answering it*
+
+Cassio slips away from Desdemona as Othello and Iago approach.
+
+*Iago's inner evil genius: Now. He passed you over for that pretty Florentine who never saw a battle. Make him pay. Plant it now while Cassio is walking away. What if Othello sees through you? What if he asks Desdemona?*
+
+*Iago answers in his head: He won't ask her. He trusts me. Honest Iago. I'll use that.*
+
+**Iago:** "Ha. I like not that."
+
+*Othello's inner evil genius: What did he see? What doesn't he like? Why did Cassio hurry off?*
+
+*Othello answers in his head: Cassio is ashamed after the brawl. That's all. He was asking Desdemona to help him.*
+
+**Othello:** Later. "Is he not honest?"
+
+**Iago:** "Honest my lord?"
+
+*Othello's inner evil genius: He's echoing you. He knows something. Make him tell.*
+
+*Othello answers in his head: Iago is the most honest man I know. If he hesitates it's for a reason.* He does not hear a second voice that says Iago might have a reason of his own.
+
+**Othello:** "If thou dost love me show me thy thought."
+
+*Iago's inner evil genius: Not yet. Make him beg. Then warn him about jealousy so he thinks of nothing else.*
+
+*Iago answers in his head: One more pause. Then the monster.*
+
+**Iago:** "O beware my lord of jealousy. It is the green-eyed monster."
+
+*Othello's inner evil genius: Jealousy. He said jealousy. Why would he say that unless there's cause? What if she's tired of you? What if a Venetian girl could never truly love a man like you?*
+
+*Othello answers in his head: She had eyes. She chose me. She chose me in front of the whole Senate when her father said I used witchcraft.*
+
+**Othello:** "She had eyes and chose me. No Iago. I'll see before I doubt."
+
+*Iago's inner evil genius: He wants proof. Give him a reason to look for it. Remind him she lied to her father.*
+
+*Iago answers in his head: Yes. Her father. That will do it.*
+
+**Iago:** "She did deceive her father marrying you."
+
+*Othello's inner evil genius: She did. She lied for months. What if she's lying now?*
+
+*Othello answers in his head: She hid from her father because her father would have locked her away from me. That was courage.* But the voice is louder now.
+
+**Othello:** "And so she did."
+
+### A rehearsal at she had eyes and chose me:
+
+*An invented rehearsal of the moment after Othello says she had eyes and chose me*
+
+Othello stands in the garden with Iago's words ringing in his ears.
+
+*Othello's inner evil genius: He hasn't said anything plain. But he's worried. Watch her. Watch her with Cassio.*
+
+*Othello answers in his head: I said I'd see before I doubt. The person who can let me see is not Iago. It's her.*
+
+In this invented rehearsal Othello turns and walks straight into the castle.
+
+**Othello:** He finds Desdemona with her embroidery. "My love. Iago spoke strangely to me in the garden. He hinted that you and Cassio. I don't know what he meant. I'm ashamed to say it. I want you to hear it from me and tell me the truth."
+
+*Desdemona's inner evil genius: He suspects you. He'll be angry. What if he doesn't believe you?*
+
+*Desdemona answers in her head: He told me himself. He's ashamed. He's asking. That's my husband.*
+
+**Desdemona:** "Cassio asked me to plead for his place because he loves you and misses your trust. That is all he is to me. And Othello why would Iago hint something he won't say plainly?"
+
+**Othello:** He is silent a long moment. "Because he wanted Cassio's place. I didn't see it."
+
+The rehearsal ends with Othello calling Iago and Cassio into one room and asking each of them to speak plainly in front of the others and with Iago having nowhere to hide his whispers and with Desdemona alive and laughing at supper in Cyprus.
+
+### The guardroom at the castle gate:
+
+*An invented conversation in the guardroom that evening where Iago talks with another soldier and an old soldier of Othello's company listens*
+
+**The evil genius:** A young soldier Iago drinks with. "Iago says the general's wife is too friendly with Cassio. Says he's seen things. If it's true somebody should tell the general straight. If she's making a fool of him he ought to know. Do it for his honor."
+
+*The evil genius's inner evil genius: What if Iago is lying? What if you spread it and it's not true?*
+
+*The evil genius answers in his head: Iago's honest. Everybody says so.*
+
+**The speaker:** An old soldier who has served under Othello for twenty years. "Iago says he's seen things is a way of passing on a rumor without seeing anything yourself. Somebody should tell the general straight sends a sword into a marriage on the word of one man. And do it for his honor treats a woman's life as a stain on a man's name."
+
+*The speaker's inner evil genius: Iago outranks you. If he hears you he'll find a way to ruin you. You won't fight him and you can't stop him. Words are all you have. What if they're not enough and the general believes Iago anyway?*
+
+*The speaker answers in his head: Words are what I'll use. I won't raise a hand. If they're not enough the general will have heard one soldier say ask her yourself.*
+
+**The evil genius:** "You're a wise old soldier. Wise soldiers know a woman can't be trusted."
+
+**The speaker:** "Thank you for calling me wise and a wise soldier can see that the general's wife stood in front of the whole Senate and chose him when every man there called it witchcraft. Here's what I'm doing. I'm going to the general tonight and saying I've served you twenty years and I hear Iago is spreading talk about your wife and I've never seen a thing and you should ask her and Cassio together and you should ask Iago why he wanted Cassio's post. And I'm telling you not to repeat a word of it."
+
+*The evil genius's inner evil genius: The old man's jealous of Iago.*
+
+*The evil genius answers in his head: The old man's never once spread gossip in this company.*
+
+**The evil genius:** After a long pause and quieter. "My father believed my mother was unfaithful because a neighbor said so. He threw her out. She died that winter. Years later the neighbor admitted he'd wanted my family's farm. I've thought my whole life it was better to know."
+
+**The speaker:** "A father who believed a neighbor and a mother thrown out to die in the winter and a son told the truth too late sounds so lonely and I'm sorry. You want to protect the general from being fooled and you care about the truth and those are real gifts. You could walk with me to the general and tell him what happened to your mother."
+
+### Keeping every need in view:
+
+The passage shows how a few whispered words in a garden can threaten the needs of everyone in a castle. Othello needed his trust in his wife and the truth about his ensign and a world where his marriage was not treated as witchcraft and Desdemona needed her husband to ask her directly and to be safe in her own bed and Cassio needed his post back and his good name and Emilia needed a husband who did not use her and Iago needed a way to name his envy and his wound before it turned to murder. When Iago answered his envy with secret plotting every one of these needs was put in danger which means loneliness entered through the one voice Othello trusted instead of the voice of his wife. A pro-human garrison would keep every need on the table by making it safe for a man to say I'm envious of the man promoted over me and by making every accusation about a person's faithfulness be spoken to that person's face.
+
+### The flourishing game in the castle garden:
+
+A trusted ensign plants jealousy in his general's mind which means the passage can be played as a flourishing game where the goal is that Othello and Desdemona and Cassio and Emilia keep food and a safe home and deep conversation. The opponents are Iago's envy and his echoes and his warnings and the racism of Venice that he uses as a lever.
+
+**The opening score:** Food and shelter score strong for everyone in the castle. Deep conversation scores strong between Othello and Desdemona and false between Othello and Iago.
+
+**The book's first turn:** The opponent's tool is the echo honest my lord. Othello answers by noticing it and asking Iago to speak plainly.
+
+**The book's second turn:** The opponent's tool is the warning about jealousy. Othello answers that she had eyes and chose him and that he will see before he doubts.
+
+**The book's third turn:** The opponent's tool is the reminder that Desdemona deceived her father. Othello answers and so she did which means deep conversation between husband and wife begins to fall while Iago's false conversation grows.
+
+**An invented turn:** In this invented turn Othello walks to Desdemona that same hour and tells her what Iago hinted. The invented answer is that she explains Cassio's request and asks why Iago would hint and not speak.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the handkerchief planted in Cassio's room. The invented answer is that Cassio brings it straight to Othello saying he found it and does not know how it got there.
+
+**A third invented turn:** In this invented turn the opponent tries the racism of Venice when a visiting envoy sneers at the marriage. The invented answer is that Desdemona takes Othello's hand in front of the envoy and says she chose him and would choose him again.
+
+**The closing score:** In the play Othello believes the false proof and kills Desdemona and learns the truth from Emilia and takes his own life while Iago refuses to explain himself. The open need in the closing score belongs to every person who has heard whispers about someone they love and never thought to ask that person first.
+
+### Through Iago's side:
+
+Iago was Othello's ensign who expected to be made lieutenant and watched the post go to Michael Cassio whom he called a bookish man who had never commanded in battle. The play shows Iago telling the audience openly that he hates Othello and plans to use his trusting nature against him and later suggesting he suspects Othello of an affair with his own wife Emilia without any evidence. The library gives Iago no benefit of the doubt because he chose every lie in secret and planned the destruction of three people and used racism and his wife's trust as tools. The library names plainly that his envy over the promotion was real pain and that the pain did not make any of his choices less harmful. The play shows that when caught he refuses to speak another word which means the man who used words to destroy everyone ends with silence.
+
+### A palace corridor with Leontes:
+
+*An invented crossover where King Leontes from The Winter's Tale walks with Othello along the castle wall at dusk*
+
+Leontes is a king from another play in this library who watched his wife give her hand to his oldest friend and felt jealousy ignite and told no one and had his wife imprisoned and his newborn daughter abandoned and lost his son to grief and spent sixteen years in mourning before learning that his wife had been faithful all along.
+
+**Leontes:** "You have the look of a man listening to a voice."
+
+**Othello:** "My ensign tells me to watch my wife with my lieutenant."
+
+*Othello's inner evil genius: Don't speak of it to a stranger. Kings mock.*
+
+*Othello answers in his head: This king's face is lined like a man who has wept for years.*
+
+**Leontes:** "I had no ensign. I had a voice in my own chest. I watched my wife smile at my friend and my heart danced and not for joy. I told my wife nothing was wrong. I sent them to the garden and watched from the window."
+
+**Othello:** "Was she false?"
+
+**Leontes:** "Never. Not for one hour. I imprisoned her while she was about to give birth. I sent my baby daughter away to die. My son died of the shame of it. Sixteen years I knelt at a grave every morning."
+
+*Leontes's inner evil genius: Don't tell him the end. He'll think every story ends in a miracle.*
+
+*Leontes answers in his head: He should know that most stories don't end with a statue turning warm.*
+
+**Othello:** "What should I do?"
+
+**Leontes:** "Ask her tonight. Before you watch her. Before you look for proof. The voice in your ear will offer you proof and none of it will be her own words. Hers are the words that count."
+
+*Othello's inner evil genius: He's a foreign king. He doesn't know Venetian women.*
+
+*Othello answers out loud:* "Iago says I don't know Venetian women."
+
+**Leontes:** "Then ask the one Venetian woman who married you in front of her father and the Senate. She knows more about her heart than your ensign ever will."
+
+### The same garden on a phone screen:
+
+The garden has a modern twin in a husband who receives a string of messages from a coworker who was passed over for the promotion the husband got and who keeps writing things like probably nothing but your wife and the new hire seemed close at the office party and not saying anything just saying. He may scroll to his wife's social media and start counting comments while she sits across the table asking about his day. The library names the screen version plainly because a phone can carry a rival's insinuations straight into a marriage and can make each one feel like friendly concern. The nearest better behavior is to stop replying to the coworker and ask the coworker in one plain message why he keeps hinting and then to tell his wife exactly what he was told and ask her directly. A person unsure how to raise a whispered suspicion with someone they love can rehearse with a chatbot several ways to say it without accusing.
+
+*An invented text exchange that night*
+
+**He texts the coworker:** you've sent me 6 messages about my wife this week. if you saw something say it plainly. if not stop.
+
+*His inner evil genius: Don't. Maybe he knows something. Just keep watching.*
+
+*He answers in his head: He's been weird since the promotion. I'll make him say it or drop it.* He presses send.
+
+**The coworker replies:** whoa. just looking out for you man. forget it.
+
+*The coworker's inner evil genius before he sent it: Push one more time. Tell him about the parking lot.*
+
+*The coworker answers in his head: There was nothing in the parking lot. He'll ask her. Back off.*
+
+**He texts his wife from the next room:** can you sit with me a minute. somebody's been hinting stuff about you and the new hire and I'd rather hear from you than him.
+
+### Othello and Desdemona with the handkerchief:
+
+*An invented conversation later that afternoon when Desdemona finds Othello with his head in his hands*
+
+**Desdemona:** "Your head aches. Let me bind it with my handkerchief."
+
+*Othello's inner evil genius: Look at her. So gentle. That's how she fooled her father. What if she's fooling you right now?*
+
+*Othello answers in his head: Her hand is cool on my forehead. She is worried about me.*
+
+**Othello:** He pushes the handkerchief away and it falls. "Your napkin is too little. Let it alone."
+
+*Desdemona's inner evil genius: He pushed you away. What did you do? What if he's angry with you for pleading for Cassio?*
+
+*Desdemona answers in her head: Something's wrong. I'll ask him what.*
+
+**Desdemona:** "My lord you're not well. What troubles you? Is it Cassio? Is it me? Tell me and I'll mend it."
+
+*Othello's inner evil genius: Don't tell her. She'll lie. Iago said watch.*
+
+*Othello's answer could be the truth. Iago said something and I can't stop hearing it.* In this invented version he says it.
+
+**Othello:** "Iago said something in the garden. About you and Cassio. I can't stop hearing it."
+
+**Desdemona:** She kneels beside him and holds his face. "Then let me give you something else to hear. I chose you. I chose you in my father's house and in the Senate and on the ship and in this castle. Ask me anything and I'll answer. And then ask Iago why he won't say it to my face."
+
+### The emotional family on the castle wall:
+
+*An invented scene among Othello's feelings after Iago leaves him in the garden*
+
+Love stands with its back against the castle wall holding the memory of Desdemona saying in the Senate that she saw his visage in his mind. Trust sits on the steps clinging to the word honest and repeating Iago's name. Fear crouches below the battlements whispering that no Venetian woman could love a Black man from far away and that the Senate was right to call it witchcraft. Jealousy has just been born and is small and green-eyed and hungry and climbs onto Othello's shoulder. Pride says a general cannot be made a fool before his soldiers. Love says the plan is to walk inside and tell Desdemona what Iago hinted and ask her and believe her words over any whisper and then ask Iago plainly why he wanted Cassio's post. Fear says she will lie. Love says she has never once lied to him and that the man hinting has a reason to want a lie. Jealousy hisses and Trust looks up from the steps and slowly lets go of the word honest.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Iago echo honest my lord might predict that he is planting doubt on purpose. A reader who hears Othello say she had eyes and chose me might hope that love will win and fear that Iago will now forge his proof.
+
+**An alternative route:** In a gentler invented branch Othello walks inside right after saying she had eyes and chose me and tells Desdemona what Iago hinted and asks her.
+
+**What really happens:** Othello asks whether Cassio is honest and Iago echoes honest my lord and Othello hears the echo as a hidden monster and begs Iago to show his thought if he loves him and Iago says he loves him and Othello trusts his pauses as the stops of an honest man and Iago says men should be what they seem and refuses to speak his thoughts because they might be false and says it is his nature to imagine faults and praises a good name and refuses again and warns Othello against jealousy the green-eyed monster and describes the torment of doting and doubting and Othello cries O misery and then refuses a life of jealousy and says she had eyes and chose him and he will see before he doubts and Iago tells him to watch his wife with Cassio and says he knows Venetian women and reminds him that Desdemona deceived her father and that a girl who could fool her father could fool him and then says he is much to blame.
+
+**Comparing the energies:** The gentle branch is brave and quick and saving because a general who walked inside to ask his wife could have turned his ensign's whispers back on the whisperer. The real route is close and coiling and slowly tightening because a man who said the wisest thing about love let an envious voice decide where he would look for proof.
+
+### A handkerchief on the grass:
+
+Long after that afternoon the garden of the castle in Cyprus is overgrown. I picture a small handkerchief embroidered with strawberries lying on the grass where it fell from a wife's hand when her husband pushed it from his aching forehead and the path beside it where he could have turned to her and asked.
+
+Source: Othello by William Shakespeare act 3 scene 3 from Project Gutenberg ebook 1531 at https://www.gutenberg.org/ebooks/1531 with a local copy in [the source texts folder](../source-texts/othello.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/othello-who-steals-my-purse.md
 
 # Who steals my purse steals trash
@@ -94708,6 +96357,587 @@ Here is a possibility drawn from what the novel shows of Mrs. Jennings: she may 
 The drawing-room door closes behind John Dashwood and his assurances about Fanny's health. I picture Marianne pacing the carpet with her cheeks flushed and Mrs. Jennings already counting the spare bedrooms upstairs and Elinor sitting very still by the window looking down into the London street and wondering which lodging house or tavern a quiet young man with a small income and a large promise is sleeping in tonight.
 
 Source: Sense and Sensibility by Jane Austen (1811) chapter 37 from Project Gutenberg ebook 161 at https://www.gutenberg.org/ebooks/161 with a local copy in [the source texts folder](../source-texts/sense-and-sensibility.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/sense-and-sensibility-four-years-you-have-been-engaged.md
+
+# Four years you have been engaged
+
+**Emotional energy:** Autumn-quiet and ladylike and gripping from the inside because two young women walk arm in arm along a country path between a great house and a cottage and one of them confides with a sidelong glance that she has been secretly engaged for four years to the very man the other loves and then hands her his miniature portrait to make sure there can be no mistake while the listener keeps her voice steady and her face composed and feels her whole future sink beneath her feet.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to jealousy and envy which means the burning moment when a person watches someone else receive the love or the place or the outing they longed for and the choices that follow. Following the library's rule on inner voices every page holds several separate conversations where each person carries a little inner evil genius (the little red figure on a person's shoulder from old cartoons) that whispers what if doubts and each person answers the doubt out loud or in thought. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Elinor's self-command and her silent grief as fully valid and reads Lucy as a poor young woman with no fortune who is fighting for the one future she has while naming plainly the pain her confidence causes.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Jane Austen's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with sense-and-sensibility.
+
+1. [The passage](#the-passage)
+2. [Mrs. Ferrars is certainly nothing to me at present](#mrs-ferrars-is-certainly-nothing-to-me-at-present)
+3. [With only one side glance at her companion to observe its effect on her](#with-only-one-side-glance-at-her-companion-to-observe-its-effect-on-her)
+4. [Are you acquainted with Mr. Robert Ferrars](#are-you-acquainted-with-mr-robert-ferrars)
+5. [To his eldest brother](#to-his-eldest-brother)
+6. [She stood firm in incredulity](#she-stood-firm-in-incredulity)
+7. [It was always meant to be a great secret](#it-was-always-meant-to-be-a-great-secret)
+8. [Quite as his own sisters](#quite-as-his-own-sisters)
+9. [With calmness of manner which tolerably well concealed her surprise and solicitude](#with-calmness-of-manner-which-tolerably-well-concealed-her-surprise-and-solicitude)
+10. [We have been engaged these four years](#we-have-been-engaged-these-four-years)
+11. [He was under my uncle’s care](#he-was-under-my-uncles-care)
+12. [I was too young and loved him too well](#i-was-too-young-and-loved-him-too-well)
+13. [Certainly answered Elinor without knowing what she said](#certainly-answered-elinor-without-knowing-what-she-said)
+14. [There must be some mistake of person or name](#there-must-be-some-mistake-of-person-or-name)
+15. [The man on who all my happiness depends](#the-man-on-who-all-my-happiness-depends)
+16. [Elinor’s security sunk but her self-command did not sink with it](#elinors-security-sunk-but-her-self-command-did-not-sink-with-it)
+17. [Four years you have been engaged said she with a firm voice](#four-years-you-have-been-engaged-said-she-with-a-firm-voice)
+18. [Taking a small miniature from her pocket](#taking-a-small-miniature-from-her-pocket)
+19. [She returned it almost instantly acknowledging the likeness](#she-returned-it-almost-instantly-acknowledging-the-likeness)
+20. [I am determined to set for it the very first opportunity](#i-am-determined-to-set-for-it-the-very-first-opportunity)
+21. [You are quite in the right replied Elinor calmly](#you-are-quite-in-the-right-replied-elinor-calmly)
+22. [I shall have no fortune](#i-shall-have-no-fortune)
+23. [Your secret is safe with me](#your-secret-is-safe-with-me)
+24. [Hoping to discover something in her countenance](#hoping-to-discover-something-in-her-countenance)
+25. [I have not a creature whose advice I can ask](#i-have-not-a-creature-whose-advice-i-can-ask)
+26. [We can hardly meet above twice a-year](#we-can-hardly-meet-above-twice-a-year)
+27. [I wonder my heart is not quite broke](#i-wonder-my-heart-is-not-quite-broke)
+28. [Elinor did not feel very compassionate](#elinor-did-not-feel-very-compassionate)
+29. [From the secret to the body](#from-the-secret-to-the-body)
+30. [The same path with every inner evil genius speaking](#the-same-path-with-every-inner-evil-genius-speaking)
+31. [A rehearsal at Norland](#a-rehearsal-at-norland)
+32. [The housekeeper's room at Barton Park](#the-housekeepers-room-at-barton-park)
+33. [Keeping every need in view](#keeping-every-need-in-view)
+34. [The flourishing game on the Barton path](#the-flourishing-game-on-the-barton-path)
+35. [Through Lucy's side](#through-lucys-side)
+36. [A window seat with Anne Elliot](#a-window-seat-with-anne-elliot)
+37. [The same path on a phone screen](#the-same-path-on-a-phone-screen)
+38. [Elinor and Marianne at bedtime](#elinor-and-marianne-at-bedtime)
+39. [The emotional family on the path](#the-emotional-family-on-the-path)
+40. [Prediction and alternative route](#prediction-and-alternative-route)
+41. [A miniature in a pocket](#a-miniature-in-a-pocket)
+
+---
+
+## The passage:
+
+**Jane Austen · *Sense and Sensibility* · Chapter XXII · The path between Barton Park and Barton Cottage in Devonshire**
+
+When their father died the Dashwood sisters and their mother lost their home at Norland because the estate passed to their half-brother John whose wife Fanny persuaded him to give them almost nothing. At Norland the eldest sister Elinor grew to love Fanny's brother Edward Ferrars who was gentle and shy and seemed to love her too though he was often strangely melancholy and Fanny made it clear that Edward's rich mother wanted him to marry a fortune. Now the Dashwoods live in a small cottage in Devonshire rented from their cousin Sir John Middleton and two young cousins of Mrs. Jennings named Anne and Lucy Steele are staying at the great house. Lucy is pretty and clever and poor and has been seeking Elinor's company. As they walk from the park to the cottage Lucy has asked whether Elinor knows Edward's mother Mrs. Ferrars and Elinor has said she does not.
+
+[Read lines 4333–4495 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/sense-and-sensibility.txt#L4333-L4495) · [Project Gutenberg 161](https://www.gutenberg.org/ebooks/161)
+
+> “I dare say you are, and I am sure I do not at all wonder at it. But if
+> I dared tell you all, you would not be so much surprised. Mrs. Ferrars
+> is certainly nothing to me at present—but the time _may_ come—how soon
+> it will come must depend upon herself—when we may be very intimately
+> connected.”
+>
+> She looked down as she said this, amiably bashful, with only one side
+> glance at her companion to observe its effect on her.
+>
+> “Good heavens!” cried Elinor, “what do you mean? Are you acquainted
+> with Mr. Robert Ferrars? Can you be?” And she did not feel much
+> delighted with the idea of such a sister-in-law.
+>
+> “No,” replied Lucy, “not to Mr. _Robert_ Ferrars—I never saw him in my
+> life; but,” fixing her eyes upon Elinor, “to his eldest brother.”
+>
+> What felt Elinor at that moment? Astonishment, that would have been as
+> painful as it was strong, had not an immediate disbelief of the
+> assertion attended it. She turned towards Lucy in silent amazement,
+> unable to divine the reason or object of such a declaration; and though
+> her complexion varied, she stood firm in incredulity, and felt in no
+> danger of an hysterical fit, or a swoon.
+>
+> “You may well be surprised,” continued Lucy; “for to be sure you could
+> have had no idea of it before; for I dare say he never dropped the
+> smallest hint of it to you or any of your family; because it was always
+> meant to be a great secret, and I am sure has been faithfully kept so
+> by me to this hour. Not a soul of all my relations know of it but Anne,
+> and I never should have mentioned it to you, if I had not felt the
+> greatest dependence in the world upon your secrecy; and I really
+> thought my behaviour in asking so many questions about Mrs. Ferrars
+> must seem so odd, that it ought to be explained. And I do not think Mr.
+> Ferrars can be displeased, when he knows I have trusted you, because I
+> know he has the highest opinion in the world of all your family, and
+> looks upon yourself and the other Miss Dashwoods quite as his own
+> sisters.”—She paused.
+>
+> Elinor for a few moments remained silent. Her astonishment at what she
+> heard was at first too great for words; but at length forcing herself
+> to speak, and to speak cautiously, she said, with calmness of manner,
+> which tolerably well concealed her surprise and solicitude—“May I ask
+> if your engagement is of long standing?”
+>
+> “We have been engaged these four years.”
+>
+> “Four years!”
+>
+> “Yes.”
+>
+> Elinor, though greatly shocked, still felt unable to believe it.
+>
+> “I did not know,” said she, “that you were even acquainted till the
+> other day.”
+>
+> “Our acquaintance, however, is of many years date. He was under my
+> uncle’s care, you know, a considerable while.”
+>
+> “Your uncle!”
+>
+> “Yes; Mr. Pratt. Did you never hear him talk of Mr. Pratt?”
+>
+> “I think I have,” replied Elinor, with an exertion of spirits, which
+> increased with her increase of emotion.
+>
+> “He was four years with my uncle, who lives at Longstaple, near
+> Plymouth. It was there our acquaintance begun, for my sister and me was
+> often staying with my uncle, and it was there our engagement was
+> formed, though not till a year after he had quitted as a pupil; but he
+> was almost always with us afterwards. I was very unwilling to enter
+> into it, as you may imagine, without the knowledge and approbation of
+> his mother; but I was too young, and loved him too well, to be so
+> prudent as I ought to have been. Though you do not know him so well as
+> me, Miss Dashwood, you must have seen enough of him to be sensible he
+> is very capable of making a woman sincerely attached to him.”
+>
+> “Certainly,” answered Elinor, without knowing what she said; but after
+> a moment’s reflection, she added, with revived security of Edward’s
+> honour and love, and her companion’s falsehood—“Engaged to Mr. Edward
+> Ferrars!—I confess myself so totally surprised at what you tell me,
+> that really—I beg your pardon; but surely there must be some mistake of
+> person or name. We cannot mean the same Mr. Ferrars.”
+>
+> “We can mean no other,” cried Lucy, smiling. “Mr. Edward Ferrars, the
+> eldest son of Mrs. Ferrars, of Park Street, and brother of your
+> sister-in-law, Mrs. John Dashwood, is the person I mean; you must allow
+> that I am not likely to be deceived as to the name of the man on who
+> all my happiness depends.”
+>
+> “It is strange,” replied Elinor, in a most painful perplexity, “that I
+> should never have heard him even mention your name.”
+>
+> “No; considering our situation, it was not strange. Our first care has
+> been to keep the matter secret. You knew nothing of me, or my family,
+> and, therefore, there could be no _occasion_ for ever mentioning my
+> name to you; and, as he was always particularly afraid of his sister’s
+> suspecting any thing, _that_ was reason enough for his not mentioning
+> it.”
+>
+> She was silent.—Elinor’s security sunk; but her self-command did not
+> sink with it.
+>
+> “Four years you have been engaged,” said she with a firm voice.
+>
+> “Yes; and heaven knows how much longer we may have to wait. Poor
+> Edward! It puts him quite out of heart.” Then taking a small miniature
+> from her pocket, she added, “To prevent the possibility of mistake, be
+> so good as to look at this face. It does not do him justice, to be
+> sure, but yet I think you cannot be deceived as to the person it was
+> drew for.—I have had it above these three years.”
+>
+> She put it into her hands as she spoke; and when Elinor saw the
+> painting, whatever other doubts her fear of a too hasty decision, or
+> her wish of detecting falsehood might suffer to linger in her mind, she
+> could have none of its being Edward’s face. She returned it almost
+> instantly, acknowledging the likeness.
+>
+> “I have never been able,” continued Lucy, “to give him my picture in
+> return, which I am very much vexed at, for he has been always so
+> anxious to get it! But I am determined to set for it the very first
+> opportunity.”
+>
+> “You are quite in the right,” replied Elinor calmly. They then
+> proceeded a few paces in silence. Lucy spoke first.
+>
+> “I am sure,” said she, “I have no doubt in the world of your faithfully
+> keeping this secret, because you must know of what importance it is to
+> us, not to have it reach his mother; for she would never approve of it,
+> I dare say. I shall have no fortune, and I fancy she is an exceeding
+> proud woman.”
+>
+> “I certainly did not seek your confidence,” said Elinor; “but you do me
+> no more than justice in imagining that I may be depended on. Your
+> secret is safe with me; but pardon me if I express some surprise at so
+> unnecessary a communication. You must at least have felt that my being
+> acquainted with it could not add to its safety.”
+>
+> As she said this, she looked earnestly at Lucy, hoping to discover
+> something in her countenance; perhaps the falsehood of the greatest
+> part of what she had been saying; but Lucy’s countenance suffered no
+> change.
+>
+> “I was afraid you would think I was taking a great liberty with you,”
+> said she, “in telling you all this. I have not known you long to be
+> sure, personally at least, but I have known you and all your family by
+> description a great while; and as soon as I saw you, I felt almost as
+> if you was an old acquaintance. Besides in the present case, I really
+> thought some explanation was due to you after my making such particular
+> inquiries about Edward’s mother; and I am so unfortunate, that I have
+> not a creature whose advice I can ask. Anne is the only person that
+> knows of it, and she has no judgment at all; indeed, she does me a
+> great deal more harm than good, for I am in constant fear of her
+> betraying me. She does not know how to hold her tongue, as you must
+> perceive, and I am sure I was in the greatest fright in the world
+> t’other day, when Edward’s name was mentioned by Sir John, lest she
+> should out with it all. You can’t think how much I go through in my
+> mind from it altogether. I only wonder that I am alive after what I
+> have suffered for Edward’s sake these last four years. Every thing in
+> such suspense and uncertainty; and seeing him so seldom—we can hardly
+> meet above twice a-year. I am sure I wonder my heart is not quite
+> broke.”
+>
+> Here she took out her handkerchief; but Elinor did not feel very
+> compassionate.
+
+### Mrs. Ferrars is certainly nothing to me at present:
+
+Lucy says that Mrs. Ferrars is nothing to her at present but that the time may arrive when they will be very intimately connected. The words show Lucy beginning her secret carefully because she hints before she tells. The library honors the hesitation as possibly sincere because a young woman who has kept a secret engagement for four years may truly be afraid to speak it. The library also names that at present and may arrive are words that leave Elinor wondering what is about to be revealed. Mrs. Ferrars is certainly nothing to me at present is a secret knocking before it walks in.
+
+### With only one side glance at her companion to observe its effect on her:
+
+Lucy looks down bashfully as she speaks with one side glance at Elinor to see the effect. The words show Lucy watching Elinor's face because she wants to know how her words land. The library names the glance plainly because a person who studies the face of the listener while revealing news about the man the listener loves may be testing whether the listener is a rival. The library also names that the narrator calls her amiably bashful which shows the performance of shyness and the sharpness of the glance together. One side glance at her companion is a confidante watching a rival's face.
+
+### Are you acquainted with Mr. Robert Ferrars:
+
+Elinor cries good heavens and asks whether Lucy is acquainted with Mr. Robert Ferrars and does not much like the idea of such a sister-in-law. The words show Elinor's mind leaping to the younger brother because she cannot imagine the elder. The library honors the leap because a person who loves someone will reach for any other explanation before the one that breaks her heart. The library also names that Elinor's quick dislike of Lucy as a sister-in-law shows her own feelings already stirring. Are you acquainted with Mr. Robert Ferrars is a heart grabbing at a safer brother.
+
+### To his eldest brother:
+
+Lucy says not to Mr. Robert Ferrars whom she has never seen but fixing her eyes on Elinor to his eldest brother. The words deliver the blow because Lucy names Edward without naming him. The library names the moment plainly because a woman who fixes her eyes on her listener while saying the man she loves is promised to her is delivering news that will change the listener's life. The library also names that fixing her eyes means Lucy is watching for pain. To his eldest brother is a whole future overturned in four words.
+
+### She stood firm in incredulity:
+
+Elinor feels an astonishment that would have been as painful as it was strong if she had not at once disbelieved it and she turns to Lucy in silent amazement with her color changing but stands firm in disbelief and in no danger of fainting. The words show Elinor's body reacting while her mind refuses because her complexion varies but she stays upright. The library honors the firmness because a person who stands steady while her heart is struck is protecting herself with the one shield she has. The library also names that the narrator's joke about not fainting shows that Elinor's way of feeling is quiet and fully valid. She stood firm in incredulity is a heart refusing to believe the blow that just landed.
+
+### It was always meant to be a great secret:
+
+Lucy says Elinor may well be surprised because Edward has surely never hinted at it since it was meant to be a great secret kept faithfully by her and known to no relation but her sister Anne. The words show Lucy explaining the secrecy because she wants Elinor to understand why she never heard of it. The library honors the possible fear in the explanation because a poor young woman whose engagement must be hidden from a rich and proud mother has lived four years in fear of discovery. The library also names that telling Elinor breaks the very secrecy Lucy claims to guard. It was always meant to be a great secret is a secret told to the one person it would hurt most.
+
+### Quite as his own sisters:
+
+Lucy says Edward cannot be displeased that she has told because he has the highest opinion of Elinor's family and looks upon Elinor and her sisters quite as his own sisters. The words show Lucy naming Elinor a sister to Edward because she places Elinor outside romance. The library names the phrase plainly because a woman who tells her listener that the man she loves sees her as a sister is drawing a line that the listener did not ask to have drawn. The library also names that the phrase may be Lucy's sincere belief or may be her claim on Edward's heart and that either way it wounds. Quite as his own sisters is a line drawn around a man's heart.
+
+### With calmness of manner which tolerably well concealed her surprise and solicitude:
+
+Elinor is silent for a few moments and then forces herself to speak cautiously with a calm manner that fairly well hides her surprise and distress and asks whether the engagement is of long standing. The words show Elinor taking command of herself because she chooses a careful question. The library honors the command as fully valid because a person who keeps her voice steady while her heart is breaking is choosing her own way of carrying grief. The library also names that her question asks for facts which gives her time to breathe. With calmness of manner which tolerably well concealed her surprise is a broken heart speaking in a steady voice.
+
+### We have been engaged these four years:
+
+Lucy says they have been engaged four years and Elinor echoes four years and Lucy says yes. The words show the length of the secret because four years covers the whole time Elinor has known Edward. The library honors Elinor's echo because a person who repeats a number is trying to take in a fact too large to swallow. The library also names that four years means Edward was engaged the whole time he sat with Elinor at Norland. We have been engaged these four years is a number that rewrites every memory.
+
+### He was under my uncle’s care:
+
+Elinor says she did not know they were acquainted and Lucy explains that Edward was under her uncle Mr. Pratt's care as a pupil for four years at Longstaple near Plymouth. The words show Lucy giving the history because she wants Elinor to believe her. The library honors the history because a young woman who explains where and how she met the man she loves is grounding her claim in real places. The library also names that Elinor remembers hearing Edward mention Mr. Pratt which means the story fits what she knows. He was under my uncle's care is a past Elinor never knew walking into the present.
+
+### I was too young and loved him too well:
+
+Lucy says she was unwilling to enter the engagement without his mother's approval but was too young and loved him too well to be as prudent as she ought. The words show Lucy describing her love because she wants Elinor to understand why she agreed to a secret engagement. The library honors the possibility that Lucy truly loved Edward because a young woman who agreed to a hidden engagement at a young age with no fortune was taking a great risk for love. The library also names that the phrase can also be read as Lucy staking her claim which means the same words can carry love and rivalry together. I was too young and loved him too well is a love story told to a rival.
+
+### Certainly answered Elinor without knowing what she said:
+
+Lucy says Elinor must have seen enough of Edward to know he can make a woman sincerely attached to him and Elinor answers certainly without knowing what she says. The words show Elinor's mind slipping because she agrees by reflex. The library honors the slip because a person stunned may say words without knowing them while her heart is somewhere else. The library also names that Lucy's question asks Elinor to confirm her own feelings out loud. Certainly answered Elinor without knowing what she said is a heart answering on its own.
+
+### There must be some mistake of person or name:
+
+Elinor recovers some confidence in Edward's honor and love and Lucy's falsehood and says that surely there must be some mistake of person or name. The words show Elinor reaching for one more door of escape because she believes Edward loves her. The library honors the reaching because a person who trusts the man she loves enough to suspect a mistake is defending her love with hope. The library also names that her suspicion of Lucy's falsehood shows that envy and hope can both point a person toward disbelief. Some mistake of person or name is hope asking for one more chance.
+
+### The man on who all my happiness depends:
+
+Lucy smiles and says they mean no other than Mr. Edward Ferrars eldest son of Mrs. Ferrars of Park Street and brother of Elinor's sister-in-law and that she is not likely to be mistaken about the name of the man on whom all her happiness depends. The words close the last door because Lucy names him in full. The library honors Lucy's phrase as possibly true because a poor young woman whose whole future hangs on a secret engagement may truly feel that all her happiness depends on one man. The library also names that the smile while she says it lands on Elinor like a blow. The man on who all my happiness depends is a poor woman's whole hope spoken to her rival.
+
+### Elinor’s security sunk but her self-command did not sink with it:
+
+Lucy explains that they kept the secret so his sister would not suspect and falls silent and Elinor's security sinks but her self-command does not sink with it. The words name Elinor's two layers because her hope fails while her composure holds. The library honors both layers because a person whose hope falls while her steadiness stands is carrying grief and dignity at once. The library also names that self-command is Elinor's chosen way of feeling and that it is as fully human as her sister Marianne's open sorrow. Her security sunk but her self-command did not sink with it is a heart breaking quietly inside a steady woman.
+
+### Four years you have been engaged said she with a firm voice:
+
+Elinor repeats with a firm voice that Lucy has been engaged four years. The words show Elinor steadying herself by saying the fact aloud because naming it lets her stand inside it. The library honors the firm voice because a person who speaks the painful fact plainly is facing it rather than running. The library also names that the repetition shows how heavy the number is to hold. Four years you have been engaged said she with a firm voice is grief standing up straight.
+
+### Taking a small miniature from her pocket:
+
+Lucy says heaven knows how much longer they must wait and that poor Edward is out of heart about it and then takes a small miniature portrait from her pocket and asks Elinor to look at the face to prevent any mistake. The words show Lucy offering proof because she hands Elinor his portrait. The library names the gesture plainly because a woman who places a portrait of the man her listener loves into the listener's hands is making the loss visible and touchable. The library also names that Lucy says she has had it above three years which marks the long secret. Taking a small miniature from her pocket is proof placed in the hand of a broken heart.
+
+### She returned it almost instantly acknowledging the likeness:
+
+Elinor sees the portrait and whatever doubts she had cannot survive because it is Edward's face and she returns it almost instantly and acknowledges the likeness. The words show Elinor handing the portrait back quickly because she cannot bear to hold it. The library honors the quick return because a person who gives back a picture of the man she loves almost at once is protecting herself from looking too long. The library also names that acknowledging the likeness is the moment her disbelief ends. She returned it almost instantly is a heart refusing to stare at what it lost.
+
+### I am determined to set for it the very first opportunity:
+
+Lucy says she has never been able to give Edward her own picture in return which vexes her because he is so anxious for it but that she is determined to sit for it at the first chance. The words show Lucy describing a future exchange of portraits because she pictures the engagement continuing. The library names plainly that a woman who tells her rival that her fiancé longs for her picture is adding one more stone to the wall around him. The library also names that Lucy may simply be speaking of a real wish to give Edward something of herself. I am determined to set for it is a future described to the woman shut out of it.
+
+### You are quite in the right replied Elinor calmly:
+
+Elinor replies calmly that Lucy is quite right and they walk some paces in silence. The words show Elinor agreeing without arguing because she has no strength to fight. The library honors the calm agreement because a person who answers a rival's plans with a simple yes is protecting her own dignity. The library also names that the silence that follows is full of everything Elinor cannot say. You are quite in the right replied Elinor calmly is a heart saying yes while every part of it says no.
+
+### I shall have no fortune:
+
+Lucy says she has no doubt Elinor will keep the secret because it is important that Edward's mother never learn of it since she would never approve and Lucy will have no fortune and Mrs. Ferrars is very proud. The words show Lucy naming her poverty because her lack of money is the reason the engagement is secret. The library names plainly that a young woman with no fortune who loves a rich woman's son faces a mother who could cut him off and leave them both without a home which means Lucy's fear has a real cause in Mrs. Ferrars's power. The library gives no benefit of the doubt to Mrs. Ferrars because she holds the family's fortune and uses it to control whom her sons may love. I shall have no fortune is the plain truth under every secret in this novel.
+
+### Your secret is safe with me:
+
+Elinor says she did not seek Lucy's confidence but that Lucy may depend on her and the secret is safe and adds that she is surprised by so unnecessary a telling since her knowing it cannot make it safer. The words show Elinor keeping her promise while naming the oddness of the confession because she senses a purpose behind it. The library honors the promise because a person who keeps a rival's secret even while it breaks her heart is choosing integrity. The library also names that Elinor's question about why she was told points at the possibility that the telling was a warning. Your secret is safe with me is a broken heart choosing to keep its word.
+
+### Hoping to discover something in her countenance:
+
+Elinor looks earnestly at Lucy hoping to find in her face some sign that most of what she said was false but Lucy's face does not change. The words show Elinor searching for a lie because she hopes the story is untrue. The library honors the searching because a person who looks into a rival's face for a crack is hoping against hope that her love is not lost. The library also names that Lucy's steady face may be the face of a woman telling the truth. Hoping to discover something in her countenance is a heart searching a face for an escape.
+
+### I have not a creature whose advice I can ask:
+
+Lucy says she feared Elinor would think it a liberty and that she has known the family by description for a long time and felt Elinor was an old acquaintance and that she is so unfortunate that she has not a creature whose advice she can ask except her sister Anne who has no judgment and might betray her. The words show Lucy's loneliness because she has no one to confide in. The library honors the loneliness as possibly real because a young woman who has carried a secret engagement for four years with no wise person to talk to may truly be desperate for a confidante. The library also names that choosing the woman who loves her fiancé as her confidante is either a terrible mistake or a careful move and that the pain to Elinor is the same either way. I have not a creature whose advice I can ask is loneliness speaking to the one person it should not.
+
+### We can hardly meet above twice a-year:
+
+Lucy says she wonders that she is alive after what she has suffered for Edward these four years with everything in suspense and seeing him so seldom since they can hardly meet more than twice a year. The words show Lucy's longing because a secret engagement means almost no time together. The library honors the longing because two people who see each other twice a year for four years are living with very little of the connection they promised each other. The library also names that the scarcity of meetings may explain Edward's melancholy at Norland. We can hardly meet above twice a-year is a secret love with almost no time together.
+
+### I wonder my heart is not quite broke:
+
+Lucy says she wonders her heart is not quite broken and takes out her handkerchief. The words show Lucy displaying her sorrow because she wipes her eyes. The library honors the sorrow as possibly real because a young woman who has waited four years in uncertainty may truly feel her heart near breaking. The library also names that Lucy speaks of her broken heart to the woman whose heart she has just broken. I wonder my heart is not quite broke is two broken hearts walking on the same path with one of them alone allowed to say so.
+
+### Elinor did not feel very compassionate:
+
+Lucy takes out her handkerchief but Elinor does not feel very compassionate. The words show Elinor unable to pity her rival because her own grief fills her. The library honors Elinor's lack of compassion as fully valid because a person who has just been told that the man she loves is promised to someone else does not owe that person sympathy in the same hour. The library also names that the narrator's dry tone lets the reader feel Elinor's restraint and her pain together. Elinor did not feel very compassionate is the most truthful sentence on the path.
+
+### From the secret to the body:
+
+The full chain from the secret to the body runs like this: a rich widow controlled her family's fortune and made it known that her sons must marry money which means her eldest son who had promised himself at nineteen to a poor young woman kept the engagement secret for four years and fell into melancholy and let himself grow close to another woman without telling her and the poor young woman lived in fear of being discovered and losing her one hope of a secure home and the woman who loved him learned the truth on a country path from her rival. The novel shows where the chain leads because Elinor carries the secret alone for months while her sister Marianne nearly dies of a fever after her own heartbreak and Edward is disinherited by his mother when the engagement is discovered and is left with almost no income which threatens his ability to house himself and a wife. The library gives no benefit of the doubt to Mrs. Ferrars because she held the fortune and used it to punish her son for loving a poor woman. The pro-human answer is a family where a son can tell his mother whom he loves without fear of being cut off and where a poor young woman's future does not depend on hiding her engagement from a rich woman.
+
+### The same path with every inner evil genius speaking:
+
+*An invented replay of the walk with each woman's little inner evil genius whispering and each answering it*
+
+Lucy walks arm in arm with Elinor and asks about Mrs. Ferrars.
+
+*Lucy's inner evil genius: Tell her. She loves him. You can see it in how she says his name. Tell her now before she gets any closer to him. What if Edward breaks off with you for her? What if you end up with nothing?*
+
+*Lucy answers in her head: I have no fortune. If I lose Edward I lose everything. I'll tell her. I'll be sweet about it.*
+
+**Lucy:** "Mrs. Ferrars is certainly nothing to me at present. But the time may come when we may be very intimately connected."
+
+*Elinor's inner evil genius: She means Robert. She must mean Robert. What if she means Edward? No. She can't. He would have told you.*
+
+*Elinor answers in her head: Ask. Ask calmly and find out.*
+
+**Elinor:** "Are you acquainted with Mr. Robert Ferrars?"
+
+**Lucy:** Fixing her eyes on Elinor. "Not to Mr. Robert Ferrars. To his eldest brother."
+
+*Elinor's inner evil genius: Scream. Run home. Call her a liar. Tell her he loves you. What if it's true? What if every moment at Norland was a lie?*
+
+*Elinor answers in her head: If I scream she'll know. If she's lying I'll find it in her face. If she isn't I need to keep standing. Breathe. Ask a question.*
+
+**Elinor:** "May I ask if your engagement is of long standing?"
+
+**Lucy:** "We have been engaged these four years."
+
+*Lucy's inner evil genius: Look at her. She's white. Good. Show her the picture so she can't doubt it.*
+
+*Lucy answers in her head: She has to believe me or she'll keep hoping. I'll show her.*
+
+**Lucy:** She takes out the miniature. "To prevent the possibility of mistake be so good as to look at this face."
+
+*Elinor's inner evil genius: Don't look. If you look you'll cry. Hand it back without looking.*
+
+*Elinor answers in her head: I have to look. If it's him I need to know.* She looks and hands it back almost at once.
+
+**Elinor:** "It is very like."
+
+*Lucy's inner evil genius: Make her promise. Make her swear she'll keep it secret so she can't tell Edward she knows.*
+
+*Lucy answers in her head: If she promises she can't use it against me.*
+
+**Lucy:** "I'm sure you'll keep this secret."
+
+**Elinor:** "Your secret is safe with me."
+
+*Elinor's inner evil genius: Make her feel small. Ask why she told you. Show her you see through her.*
+
+*Elinor answers in her head: I'll ask. Calmly. She can't take my dignity too.*
+
+**Elinor:** "But pardon me if I express some surprise at so unnecessary a communication."
+
+**Lucy:** She takes out her handkerchief. "I wonder my heart is not quite broke."
+
+*Elinor's inner evil genius: Comfort her. A lady comforts.*
+
+*Elinor answers in her head: I have nothing left to comfort anyone with this afternoon. Not even myself.*
+
+### A rehearsal at Norland:
+
+*An invented rehearsal of an afternoon at Norland months earlier when Edward and Elinor sat together in the library*
+
+Edward sits across from Elinor with a book open on his knee that he has not read for half an hour.
+
+*Edward's inner evil genius: Say nothing. If you tell her about Lucy she'll despise you. If you don't tell her you might keep these afternoons a little longer. What if your mother finds out and cuts you off? What if Lucy hears that you told?*
+
+*Edward answers in his head: Every afternoon I sit here without telling her I'm making a promise I can't keep. She deserves the truth more than I deserve these afternoons.*
+
+In this invented rehearsal Edward closes the book.
+
+**Edward:** "Miss Dashwood. I must tell you something I should have told you the first week. I've been engaged for nearly four years. To Miss Lucy Steele. My uncle's pupil's niece. I was nineteen. My mother doesn't know."
+
+*Elinor's inner evil genius: He's been toying with you. Leave the room.*
+
+*Elinor answers in her head: He's telling me himself. He's white with shame. I'll listen.*
+
+**Elinor:** "Thank you for telling me. I won't pretend it doesn't hurt."
+
+**Edward:** "I've been melancholy because I've let myself care for you when I had no right to. I'll stop visiting so often. And I'll write to my mother this month."
+
+The rehearsal ends with Elinor walking alone in the Norland shrubbery that evening crying freely where no one can see and with no rival's sidelong glance months later on a Devonshire path because the truth arrived from the one person who owed it to her.
+
+### The housekeeper's room at Barton Park:
+
+*An invented conversation in the housekeeper's room at Barton Park the morning of the walk where Lucy sits with her sister Anne*
+
+**The evil genius:** Anne Steele leaning across the table. "You've seen how Miss Dashwood blushes when Edward's name is mentioned. Tell her. Tell her everything. Show her the picture. She'll stop hoping and you'll be safe. And if she cries so much the better. Serves her right for setting her cap at your beau."
+
+*The evil genius's inner evil genius: What if Lucy gets in trouble with Mrs. Ferrars because of you? What if Edward finds out you pushed her?*
+
+*The evil genius answers in her head: Lucy's the clever one every time. Let me be clever for once.*
+
+**The speaker:** The old housekeeper of Barton Park folding linen in the corner. "Tell her everything is a way of saying use your secret like a stone. Show her the picture means put proof of her heartbreak into her own hands. And so much the better if she cries is wishing pain on a girl who has done nothing but be kind to you."
+
+*The speaker's inner evil genius: It's none of your concern. They're guests of Sir John. What if they complain and you're dismissed? You won't stop them by force and you can't. Words are all you have and they might not be enough.*
+
+*The speaker answers in her head: Words are what I'll use. If they aren't enough the girl will have heard one voice say that a secret used as a weapon cuts both hands.*
+
+**The evil genius:** "Lucy's too clever to let another girl walk off with her man."
+
+**The speaker:** "Thank you for saying your sister is clever and a clever young woman can see that frightening Miss Dashwood won't make Mr. Ferrars love her more. Here's what I'd suggest. If Miss Lucy needs advice she could write to Mr. Ferrars and ask him to tell his mother. If she needs to tell Miss Dashwood she could do it gently and without the picture. And if she's lonely with her secret my sitting room is warm in the evenings and I've kept more secrets than anyone in this house."
+
+*Lucy's inner evil genius: The housekeeper's a sentimental old woman. Anne's right.*
+
+*Lucy answers in her head: The housekeeper's right that I'm lonely. Anne's right that I'm afraid. I don't know which one to listen to.* She puts the miniature in her pocket.
+
+**The evil genius:** After a long pause and quieter. "Nobody ever wanted to marry me. I'm older than Lucy and plainer and I talk too much. I suppose I want her to win because I never will."
+
+**The speaker:** "A sister who was never chosen and a tongue that talks too much and a wish to see someone you love win sounds so lonely and I'm sorry. You're loyal to your sister and you say what you think and those are real gifts. You could sit with me tonight and tell me about the beau you wished for."
+
+### Keeping every need in view:
+
+The passage shows how one secret on a country path can hold the needs of three people and their families. Elinor needed the truth about Edward from Edward himself and a way to grieve without being watched and a home for her mother and sisters that did not depend on rich relatives and Lucy needed security and someone wise to confide in and freedom from a rich woman's power and Edward needed the courage to tell his mother and the woman he had grown to love and both young women needed a world where a poor woman's future did not depend on whom she married. When Mrs. Ferrars answered her sons' hearts with the threat of disinheritance every one of these needs was put at risk which means loneliness entered through a secret engagement that left two women walking arm in arm as rivals. A pro-human family would keep every need on the table by letting sons and daughters marry whom they love without the threat of losing their homes.
+
+### The flourishing game on the Barton path:
+
+A poor young woman confides to her listener that she has been secretly engaged for four years to the man the listener loves which means the passage can be played as a flourishing game where the goal is that Elinor and Lucy and Edward keep food and a safe home and deep conversation. The opponents are Mrs. Ferrars's control of the fortune and the secrecy it forces and the jealousy between two women with little power.
+
+**The opening score:** Food and shelter score modest for the Dashwoods in their rented cottage and uncertain for Lucy who has no fortune. Deep conversation between Elinor and Lucy scores falsely warm because one of them holds a secret that will wound the other.
+
+**The book's first turn:** The opponent's tool is Lucy's careful revelation. Elinor answers by standing firm and asking calm questions.
+
+**The book's second turn:** The opponent's tool is the miniature. Elinor answers by looking and handing it back almost at once and acknowledging the likeness.
+
+**The book's third turn:** The opponent's tool is the request for secrecy. Elinor answers by promising and keeping her word which means deep conversation between Elinor and anyone she loves falls to zero because she can tell no one.
+
+**An invented turn:** In this invented turn Elinor writes everything she feels in a private journal that night and burns nothing. The invented answer is that she has one place where her grief can be spoken.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Lucy's next confidence at a card party. The invented answer is that Elinor says gently that she would rather not hear more because it pains her and Lucy is quiet.
+
+**A third invented turn:** In this invented turn the opponent tries Mrs. Ferrars's power when the engagement is discovered. The invented answer is that Colonel Brandon offers Edward a living as a clergyman which gives him a house and an income as he does in the book.
+
+**The closing score:** In the book Lucy marries Edward's brother Robert when Edward is disinherited and Edward is freed and proposes to Elinor and they live on the living Colonel Brandon gives him. The open need in the closing score belongs to every person who has heard on a quiet path that the one they love belongs to someone else and had to keep walking.
+
+### Through Lucy's side:
+
+Lucy Steele was a pretty and clever young woman with no fortune who had promised herself to Edward Ferrars when he was nineteen and she was very young and who spent four years waiting while his rich mother knew nothing. The novel shows her seeking Elinor's company and confiding the engagement with sidelong glances and producing his portrait. The library reads her with the benefit of the doubt because a poor young woman whose whole future depends on a secret engagement is fighting for a home and security in a world where women could not easily earn their own living. The library names plainly that her confidence caused Elinor deep pain and that whatever her motive her words landed as a warning to stay away. The novel shows Lucy later marrying Edward's richer brother when Edward was cut off which shows how fiercely she pursued security and how few roads to it a poor woman had.
+
+### A window seat with Anne Elliot:
+
+*An invented crossover where Anne Elliot from Persuasion sits with Elinor in the window seat at Barton Cottage that evening*
+
+Anne Elliot is a quiet young woman from another novel in this library who refused the man she loved when she was nineteen because her family persuaded her and who years later had to sit in drawing rooms watching him court a lively younger woman while saying nothing of her own heart.
+
+**Anne:** "You're very pale tonight."
+
+**Elinor:** "I walked in the wind."
+
+*Elinor's inner evil genius: Don't tell her. You promised Lucy. And she'll pity you.*
+
+*Elinor answers in her head: I can't tell her the secret. I can tell her how I feel without saying why.*
+
+**Elinor:** "I learned today that something I hoped for is not mine to hope for. I can't say more."
+
+**Anne:** "I sat in a room once and watched the man I loved laugh with a girl who jumped from the steps of a sea wall into his arms. I had to keep my face calm and pour the tea."
+
+*Anne's inner evil genius: Don't say how much it hurt. She's suffering enough.*
+
+*Anne answers in her head: She should know someone else poured the tea and survived.*
+
+**Elinor:** "How did you bear it?"
+
+**Anne:** "I didn't bear it well inside. I bore it quietly outside. And I found one person I could tell. My friend in Bath. You need one person Elinor. Even if you can't tell them the secret you can tell them it hurts."
+
+*Elinor's inner evil genius: If you show it you'll fall apart. Your mother and Marianne need you steady.*
+
+*Elinor answers out loud:* "If I let myself feel it I don't know if I'll stop."
+
+**Anne:** "Then feel it in pieces. A little tonight in this window. A little tomorrow on a walk. You don't have to carry it all in one afternoon."
+
+### The same path on a phone screen:
+
+The path has a modern twin in a young woman who receives a long friendly message from a stranger saying she has been quietly engaged for years to the man the young woman has been seeing and attaching a photo of the two of them with a ring and asking her to keep it secret because his family doesn't know. She may read the message standing in a grocery store aisle with her basket and feel her face go hot while the people around her keep shopping. The library names the screen version plainly because a phone can deliver a rival's confidence anywhere at any moment and can attach the proof in a single picture. The nearest better behavior is to put the phone away and finish breathing before replying and then to ask the man himself in person or in one plain message what is true because the person who owes the truth is the one who hid it. A person unsure what to say can rehearse with a chatbot several ways to ask a painful question without begging.
+
+*An invented text exchange with her sister that evening*
+
+**She texts her sister:** someone just messaged me saying she's been engaged to him for 4 years. there's a picture. I'm in the cereal aisle. I can't cry here.
+
+*Her inner evil genius: Don't tell your sister. She'll say she told you so. What if it's true and you look like a fool?*
+
+*She answers in her head: I need one person. She's my one person.* She presses send.
+
+**Her sister replies:** leave the basket. head to my place. I'll make tea. you don't have to answer her or him tonight. you and I will figure out what to ask him tomorrow.
+
+*Her sister's inner evil genius before she sent it: Tell her you never liked him.*
+
+*Her sister answers in her head: Not tonight. Tonight she needs tea and a couch.*
+
+### Elinor and Marianne at bedtime:
+
+*An invented conversation in the sisters' bedroom that night*
+
+**Marianne:** Brushing her hair. "You've been so quiet since your walk with Miss Steele. Did she bore you to death?"
+
+*Elinor's inner evil genius: Tell her. She'll storm and cry and run to Edward. You'll feel better.*
+
+*Elinor answers in her head: I promised. And Marianne's storm would make it worse for everyone.*
+
+**Elinor:** "She told me something in confidence. I can't share it. But I'll tell you that it made me sad."
+
+*Marianne's inner evil genius: She's hiding something big. Make her tell. Push.*
+
+*Marianne answers in her head: She never tells me anything. But she just told me she's sad. She never says that either.*
+
+**Marianne:** She puts down the brush. "Sad how?"
+
+**Elinor:** "Sad like a door I hoped would open has closed. I'm not ready to say which door."
+
+**Marianne:** "Then I won't ask. But you can cry in front of me Elinor. You tell me every day that I feel too much. You're allowed to feel some of it too."
+
+*Elinor's inner evil genius: If you cry she'll never let you forget it.*
+
+*Elinor answers in her head: She's offering. Just a little.* She lets one tear fall and Marianne holds her hand without a word.
+
+### The emotional family on the path:
+
+*An invented scene among Elinor's feelings as she walks the last stretch to the cottage*
+
+Grief walks a step behind her with its hands over its face remembering every quiet afternoon at Norland. Envy walks at her shoulder staring at Lucy's pocket where the miniature sits and wanting to snatch it and throw it into the hedge. Pride walks ahead with its chin up saying a Dashwood does not cry on a public path. Disbelief keeps stopping in the road saying it cannot be four years. Self-command holds Elinor's arm firmly and keeps her steps even. Love walks quietly beside Grief and says the plan is to keep her promise and to keep her voice steady until she reaches her room and then to let Grief speak there and to find one safe person who can hear how much it hurts even without hearing why. Envy says Lucy does not deserve him. Love says that Lucy has no fortune and is frightened too and that envy will not bring Edward back. Grief lowers its hands and walks a little closer.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Lucy ask strange questions about Mrs. Ferrars might predict that she is connected to the family. A reader who sees Elinor stand firm in disbelief might predict that her composure will hold while her heart breaks.
+
+**An alternative route:** In a gentler invented branch Edward closes his book in the Norland library and tells Elinor himself about the engagement before she has given him her heart.
+
+**What really happens:** Lucy says Mrs. Ferrars is nothing to her yet but may be and glances at Elinor and Elinor guesses Robert and Lucy says his eldest brother and Elinor stands firm in disbelief and Lucy explains the four-year secret and that Edward sees the Dashwood girls as sisters and Elinor asks calmly how long and hears four years and learns of Mr. Pratt and Longstaple and answers certainly without knowing what she says and hopes for a mistake of name and Lucy names Edward in full as the man on whom all her happiness depends and Elinor's security sinks but not her self-command and Lucy produces his miniature and Elinor hands it back at once and Lucy says she has no fortune and asks for secrecy and Elinor promises and asks why she was told and searches her face and Lucy says she has no one to advise her and can see Edward twice a year and wonders her heart is not broken and Elinor does not feel very compassionate.
+
+**Comparing the energies:** The gentle branch is quiet and painful and clean because a man who told the truth himself would have spared a woman from learning it from her rival. The real route is autumn-quiet and ladylike and gripping from the inside because the worst news of Elinor's life arrived with a smile and a portrait on a country path and she kept walking with her voice steady and her heart in pieces.
+
+### A miniature in a pocket:
+
+Long after that afternoon the path between Barton Park and the cottage winds through the same hedges. I picture a small painted portrait of a shy young man resting in a pocket and the hand that held it out and the hand that gave it back almost at once.
+
+Source: Sense and Sensibility by Jane Austen (1811) chapter 22 from Project Gutenberg ebook 161 at https://www.gutenberg.org/ebooks/161 with a local copy in [the source texts folder](../source-texts/sense-and-sensibility.txt).
 
 
 ---
@@ -120892,6 +123122,547 @@ If you've just given birth and you're without rest, without help, or separated f
 *Afterward:* King Leontes chose to drag a woman from childbed into a public trial, and every lord in his court chose to stand by and watch. The owners and managers of Thandiwe's warehouse chose a leave policy that sends a woman back to lifting totes eleven days after surgery, under a points rule that would cost her an apartment and push her baby onto an air mattress in an unsafe basement if she rested. They also chose a supply closet with a mop bucket as the place a mother makes food for her child. Ruth's granola bars and the five folded twenties left outside the closet door show what a coworker with a little spare money and attention can offer, while paid leave from the first day of a job would keep any woman from needing that closet at all.
 
 Source: William Shakespeare, The Winter's Tale (about 1611), Act 3, Scene 2, Project Gutenberg ebook 1539 at https://www.gutenberg.org/ebooks/1539, with a local copy in [the source texts folder](../source-texts/the-winters-tale.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-winters-tale-too-hot-too-hot.md
+
+# Too hot too hot
+
+**Emotional energy:** Sunlit and courtly and then suddenly sick at the heart because a king watches his wife give her hand to his oldest friend after persuading the friend to stay and in the space of one sentence his heart begins to pound and every smile and touch in the room turns poisonous to his eyes while he kneels to wipe his little son's smudged nose and asks the boy whether he is really his and smiles at his wife and friend and sends them to the garden so he can watch them.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to jealousy and envy which means the burning moment when a person watches someone else receive the love or the place or the outing they longed for and the choices that follow. Following the library's rule on inner voices every page holds several separate conversations where each person carries a little inner evil genius (the little red figure on a person's shoulder from old cartoons) that whispers what if doubts and each person answers the doubt out loud or in thought. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the friendship and the marriage and the little boy at the center of the scene and names plainly the harm that a king's jealousy will later do to the bodies of his wife and his friend and his newborn daughter and his son.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine. Other moments from the same play are read in the Opus 5.5 pages whose file names begin with the-winters-tale.
+
+1. [The passage](#the-passage)
+2. [It has an elder sister](#it-has-an-elder-sister)
+3. [Three crabbed months had sour’d themselves to death](#three-crabbed-months-had-sourd-themselves-to-death)
+4. [I am yours for ever](#i-am-yours-for-ever)
+5. [The one for ever earn’d a royal husband](#the-one-for-ever-earnd-a-royal-husband)
+6. [Too hot too hot](#too-hot-too-hot-1)
+7. [To mingle friendship far is mingling bloods](#to-mingle-friendship-far-is-mingling-bloods)
+8. [My heart dances but not for joy not joy](#my-heart-dances-but-not-for-joy-not-joy)
+9. [Paddling palms and pinching fingers](#paddling-palms-and-pinching-fingers)
+10. [Making practis’d smiles as in a looking-glass](#making-practisd-smiles-as-in-a-looking-glass)
+11. [Art thou my boy](#art-thou-my-boy)
+12. [Hast smutch’d thy nose](#hast-smutchd-thy-nose)
+13. [Almost as like as eggs](#almost-as-like-as-eggs)
+14. [Look on me with your welkin eye](#look-on-me-with-your-welkin-eye)
+15. [Affection thy intention stabs the centre](#affection-thy-intention-stabs-the-centre)
+16. [Thou dost make possible things not so held](#thou-dost-make-possible-things-not-so-held)
+17. [To the infection of my brains](#to-the-infection-of-my-brains)
+18. [He something seems unsettled](#he-something-seems-unsettled)
+19. [As if you held a brow of much distraction](#as-if-you-held-a-brow-of-much-distraction)
+20. [No in good earnest](#no-in-good-earnest)
+21. [I did recoil twenty-three years](#i-did-recoil-twenty-three-years)
+22. [My dagger muzzled lest it should bite its master](#my-dagger-muzzled-lest-it-should-bite-its-master)
+23. [Will you take eggs for money](#will-you-take-eggs-for-money)
+24. [He makes a July’s day short as December](#he-makes-a-julys-day-short-as-december)
+25. [Thoughts that would thick my blood](#thoughts-that-would-thick-my-blood)
+26. [We are yours i’ the garden](#we-are-yours-i-the-garden)
+27. [I am angling now](#i-am-angling-now)
+28. [How she holds up the neb the bill to him](#how-she-holds-up-the-neb-the-bill-to-him)
+29. [From the jealous look to the body](#from-the-jealous-look-to-the-body)
+30. [The same room of state with every inner evil genius speaking](#the-same-room-of-state-with-every-inner-evil-genius-speaking)
+31. [A rehearsal of the first heartbeat](#a-rehearsal-of-the-first-heartbeat)
+32. [A word in the garden](#a-word-in-the-garden)
+33. [Keeping every need in view](#keeping-every-need-in-view)
+34. [The flourishing game in the room of state](#the-flourishing-game-in-the-room-of-state)
+35. [Through Hermione's side](#through-hermiones-side)
+36. [A study with Mr. Casaubon](#a-study-with-mr-casaubon)
+37. [The same room on a phone screen](#the-same-room-on-a-phone-screen)
+38. [Hermione and Mamillius that night](#hermione-and-mamillius-that-night)
+39. [The emotional family at the window](#the-emotional-family-at-the-window)
+40. [Prediction and alternative route](#prediction-and-alternative-route)
+41. [A small green velvet coat](#a-small-green-velvet-coat)
+
+---
+
+## The passage:
+
+**William Shakespeare · *The Winter's Tale* · Act I Scene 2 · A room of state in the palace of Sicilia**
+
+Leontes the king of Sicilia and Polixenes the king of Bohemia grew up together as boys and loved each other like brothers. Polixenes has spent nine months visiting Leontes and his queen Hermione who is expecting a baby and he insists that he must go home tomorrow. Leontes begged him to stay and failed and then asked Hermione to try and she persuaded him in a few gracious sentences. Their young son Mamillius stands nearby. Hermione has just teased her husband that this is her second good speech and asked him what her first one was.
+
+[Read lines 334–470 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-winters-tale.txt#L334-L470) · [Project Gutenberg 1539](https://www.gutenberg.org/ebooks/1539)
+
+> What was my first? It has an elder sister,
+> Or I mistake you: O, would her name were Grace!
+> But once before I spoke to the purpose—when?
+> Nay, let me have’t; I long.
+>
+> LEONTES.
+> Why, that was when
+> Three crabbed months had sour’d themselves to death,
+> Ere I could make thee open thy white hand
+> And clap thyself my love; then didst thou utter
+> “I am yours for ever.”
+>
+> HERMIONE.
+> ’Tis Grace indeed.
+> Why, lo you now, I have spoke to th’ purpose twice.
+> The one for ever earn’d a royal husband;
+> Th’ other for some while a friend.
+>
+>  [_Giving her hand to Polixenes._]
+>
+> LEONTES.
+> [_Aside._] Too hot, too hot!
+> To mingle friendship far is mingling bloods.
+> I have _tremor cordis_ on me. My heart dances,
+> But not for joy,—not joy. This entertainment
+> May a free face put on, derive a liberty
+> From heartiness, from bounty, fertile bosom,
+> And well become the agent: ’t may, I grant:
+> But to be paddling palms and pinching fingers,
+> As now they are, and making practis’d smiles
+> As in a looking-glass; and then to sigh, as ’twere
+> The mort o’ th’ deer. O, that is entertainment
+> My bosom likes not, nor my brows. Mamillius,
+> Art thou my boy?
+>
+> MAMILLIUS.
+> Ay, my good lord.
+>
+> LEONTES.
+> I’ fecks!
+> Why, that’s my bawcock. What! hast smutch’d thy nose?
+> They say it is a copy out of mine. Come, captain,
+> We must be neat; not neat, but cleanly, captain:
+> And yet the steer, the heifer, and the calf
+> Are all call’d neat.—Still virginalling
+> Upon his palm?—How now, you wanton calf!
+> Art thou my calf?
+>
+> MAMILLIUS.
+> Yes, if you will, my lord.
+>
+> LEONTES.
+> Thou want’st a rough pash and the shoots that I have
+> To be full like me:—yet they say we are
+> Almost as like as eggs; women say so,
+> That will say anything. But were they false
+> As o’er-dy’d blacks, as wind, as waters, false
+> As dice are to be wish’d by one that fixes
+> No bourn ’twixt his and mine, yet were it true
+> To say this boy were like me. Come, sir page,
+> Look on me with your welkin eye: sweet villain!
+> Most dear’st! my collop! Can thy dam?—may’t be?
+> Affection! thy intention stabs the centre:
+> Thou dost make possible things not so held,
+> Communicat’st with dreams;—how can this be?—
+> With what’s unreal thou coactive art,
+> And fellow’st nothing: then ’tis very credent
+> Thou may’st co-join with something; and thou dost,
+> And that beyond commission, and I find it,
+> And that to the infection of my brains
+> And hardening of my brows.
+>
+> POLIXENES.
+> What means Sicilia?
+>
+> HERMIONE.
+> He something seems unsettled.
+>
+> POLIXENES.
+> How, my lord?
+> What cheer? How is’t with you, best brother?
+>
+> HERMIONE.
+> You look
+> As if you held a brow of much distraction:
+> Are you mov’d, my lord?
+>
+> LEONTES.
+> No, in good earnest.
+> How sometimes nature will betray its folly,
+> Its tenderness, and make itself a pastime
+> To harder bosoms! Looking on the lines
+> Of my boy’s face, methoughts I did recoil
+> Twenty-three years, and saw myself unbreech’d,
+> In my green velvet coat; my dagger muzzled
+> Lest it should bite its master, and so prove,
+> As ornaments oft do, too dangerous.
+> How like, methought, I then was to this kernel,
+> This squash, this gentleman. Mine honest friend,
+> Will you take eggs for money?
+>
+> MAMILLIUS.
+> No, my lord, I’ll fight.
+>
+> LEONTES.
+> You will? Why, happy man be ’s dole! My brother,
+> Are you so fond of your young prince as we
+> Do seem to be of ours?
+>
+> POLIXENES.
+> If at home, sir,
+> He’s all my exercise, my mirth, my matter:
+> Now my sworn friend, and then mine enemy;
+> My parasite, my soldier, statesman, all.
+> He makes a July’s day short as December;
+> And with his varying childness cures in me
+> Thoughts that would thick my blood.
+>
+> LEONTES.
+> So stands this squire
+> Offic’d with me. We two will walk, my lord,
+> And leave you to your graver steps. Hermione,
+> How thou lov’st us show in our brother’s welcome;
+> Let what is dear in Sicily be cheap:
+> Next to thyself and my young rover, he’s
+> Apparent to my heart.
+>
+> HERMIONE.
+> If you would seek us,
+> We are yours i’ the garden. Shall ’s attend you there?
+>
+> LEONTES.
+> To your own bents dispose you: you’ll be found,
+> Be you beneath the sky. [_Aside._] I am angling now,
+> Though you perceive me not how I give line.
+> Go to, go to!
+> How she holds up the neb, the bill to him!
+
+### It has an elder sister:
+
+Hermione says her last good deed was persuading Polixenes to stay and that it has an elder sister which is a first good deed and she begs her husband to tell her what it was. The words show Hermione teasing with warmth because she wants to hear him remember. The library honors the teasing because a wife who asks her husband to recall a tender moment is inviting him to share their history. The library also names that she longs to hear it which shows a woman who loves being reminded of their love. It has an elder sister is a wife asking to be loved out loud.
+
+### Three crabbed months had sour’d themselves to death:
+
+Leontes answers that her first good speech was when three sour months of courtship finally ended and she opened her white hand and promised herself to him. The words show Leontes remembering the long wait for her yes because she made him court her three months. The library honors the memory because a husband who recalls how long he waited and how sweet the answer was is holding the beginning of his marriage close. The library also names that crabbed and soured show how painful waiting can feel. Three crabbed months had sour'd themselves to death is a long hope finally answered.
+
+### I am yours for ever:
+
+Leontes remembers that she said I am yours forever. The words are the promise at the root of their marriage because she gave herself to him. The library honors the promise because two people who speak forever to each other are building their lives on a shared vow. The library also names that the line sits seconds before his jealousy erupts which makes the memory and the suspicion collide. I am yours for ever is a vow remembered on the edge of doubt.
+
+### The one for ever earn’d a royal husband:
+
+Hermione says her two good speeches won her a royal husband forever and a friend for a while and she gives her hand to Polixenes. The words show Hermione naming her husband first and her friend second because she ranks their love clearly. The library honors her clarity because a wife who says her first speech won her husband forever is telling him where her heart lives. The library also names that she gives Polixenes her hand as a gesture of welcome in front of her husband which is open and innocent. The one for ever earn'd a royal husband is a wife stating her love in the same breath that her husband begins to doubt it.
+
+### Too hot too hot:
+
+Leontes says aside too hot too hot. The words are the title of this page because they mark the instant jealousy ignites. The library names the instant plainly because a man who sees his wife's hand in his friend's and feels heat rise in his body is being seized by a feeling that has no evidence behind it. The library also names that aside means he says it to himself and to the audience and not to the people he suspects which means his jealousy grows in secret. Too hot too hot is the first flame of a fire that will burn his whole family.
+
+### To mingle friendship far is mingling bloods:
+
+Leontes says that to mingle friendship too far is to mingle blood. The words show Leontes turning friendship into adultery in his mind because he imagines bodies mixing. The library names the leap plainly because a man who sees a handshake and imagines his wife's body with another is inventing harm that has not happened. The library also names that the leap happens inside one line which shows how quickly jealousy can rewrite what the eyes see. To mingle friendship far is mingling bloods is a handshake turned into a crime in one sentence.
+
+### My heart dances but not for joy not joy:
+
+Leontes says he has a trembling of the heart and that his heart dances but not for joy. The words show Leontes's body in panic because his heart pounds. The library honors the naming of the body because a person who notices his heart racing is noticing the feeling before he understands it. The library also names that if Leontes had told someone my heart is pounding and I don't know why he might have paused before acting. My heart dances but not for joy is jealousy felt in the chest before it reaches the mouth.
+
+### Paddling palms and pinching fingers:
+
+Leontes says he could allow a free and generous welcome but that paddling palms and pinching fingers as they do now and making practiced smiles and sighing like a dying deer is a welcome his heart does not like. The words show Leontes describing ordinary friendly gestures as intimate ones because jealousy colors what he sees. The library names plainly that a man who describes his wife's welcoming hand as paddling palms is narrating a scene that his suspicion wrote. The library also names that the play gives no sign that Hermione and Polixenes are doing anything but being courteous. Paddling palms and pinching fingers is a jealous eye describing innocent hands.
+
+### Making practis’d smiles as in a looking-glass:
+
+Leontes says they make practiced smiles as if in a mirror. The words show Leontes calling their smiles fake because he believes they are hiding something. The library names the accusation plainly because a person who decides that other people's smiles are performances can no longer trust any warmth he sees. The library also names that the looking glass is his own suspicion reflecting back at him. Making practis'd smiles as in a looking-glass is a man seeing his own fear in other people's faces.
+
+### Art thou my boy:
+
+Leontes turns to his son and asks Mamillius whether he is his boy and the boy says yes my good lord. The words show the jealousy reaching the boy because Leontes now doubts his own son. The library names plainly that asking a little boy whether he is really yours puts the weight of a father's suspicion onto a young mind that cannot understand it. The library also honors Mamillius's simple answer because a boy who says yes to his father is trusting him completely. Art thou my boy is a father's jealousy touching the head of his son.
+
+### Hast smutch’d thy nose:
+
+Leontes calls Mamillius his fine fellow and asks whether he has smudged his nose and says they say it is a copy of his own and tells the boy they must be neat. The words show tenderness and suspicion together because Leontes wipes his son's nose while testing his likeness. The library honors the tender gesture because a father who wipes his son's nose is caring for his body. The library also names that the jealous voice uses the same moment to search the boy's face for proof. Hast smutch'd thy nose is a loving hand and a doubting eye on the same little face.
+
+### Almost as like as eggs:
+
+Leontes says that people say the boy and he are almost as alike as eggs but that women will say anything. The words show Leontes dismissing his own reassurance because he decides women lie. The library names plainly that a man who rejects evidence of his son's likeness because it came from women is letting jealousy grow into contempt for half the people around him. The library also names that the boy's likeness is real and that Leontes pushes it away. Almost as like as eggs is a reassurance thrown out by a man who has stopped trusting.
+
+### Look on me with your welkin eye:
+
+Leontes asks his son to look at him with his sky-blue eyes and calls him sweet villain and dearest and his own flesh. The words show Leontes reaching for his son's love because he needs to feel the boy is his. The library honors the reaching because a father who asks his son to look into his eyes is longing for the boy's trust. The library also names that the tender names sweet villain and most dear'st carry both love and suspicion. Look on me with your welkin eye is a father begging his son to prove what no eye can prove.
+
+### Affection thy intention stabs the centre:
+
+Leontes says that strong feeling stabs to the center of a person and makes possible things that are not real and communicates with dreams. The words show Leontes describing how jealousy works because he can feel it creating visions. The library honors the insight because a man who can see that his feeling makes unreal things seem possible is close to understanding his own error. The library also names that he then decides the feeling must be pointing at something real which turns the insight upside down. Affection thy intention stabs the centre is a man describing the poison while drinking it.
+
+### Thou dost make possible things not so held:
+
+Leontes says that feeling makes possible things that are not believed and joins itself with nothing and therefore can join with something. The words show Leontes reasoning his way into certainty because he argues that if a feeling can work with dreams it can work with real things. The library names the argument plainly as a trap because a person who decides that his suspicion must be true because he feels it so strongly has stopped asking for evidence. The library also names that this is how many people arrive at harmful certainty about someone they love. Thou dost make possible things not so held is jealousy using logic to convict an innocent woman.
+
+### To the infection of my brains:
+
+Leontes says the feeling goes beyond permission to the infection of his brains and the hardening of his brows which means the horns of a cuckold. The words show Leontes feeling his mind poisoned because he calls it infection. The library honors the word infection because a person who names his own thinking as sick is close to seeing that the sickness is inside him. The library also names that hardening of my brows is the old joke that a betrayed husband grows horns which shows how shame and mockery shape jealousy. To the infection of my brains is a man diagnosing himself and choosing the wrong cure.
+
+### He something seems unsettled:
+
+Polixenes asks what Sicilia means and Hermione says he seems unsettled and Polixenes asks his best brother how he is. The words show both of them noticing that Leontes has changed because his face shows distress. The library honors their concern because a wife and a friend who notice a man's sudden trouble and ask about it are caring for him. The library also names that the people he suspects are the ones asking how he is which shows their innocence. He something seems unsettled is love noticing a storm on a face.
+
+### As if you held a brow of much distraction:
+
+Hermione says he looks as if he holds a brow of much distraction and asks whether he is moved. The words show Hermione asking directly because she wants to know what is wrong. The library honors the question because a wife who asks her husband are you troubled is opening the door for him to speak. The library also names that if Leontes had answered truthfully the whole tragedy might have been prevented. Are you mov'd my lord is a door held open that he will refuse to walk through.
+
+### No in good earnest:
+
+Leontes says no in good earnest and claims that looking at his son made him remember being a boy. The words show Leontes lying because he hides the jealousy behind a story. The library names the lie plainly because a man who tells his worried wife nothing is wrong while he suspects her is shutting her out of the one conversation that could save them. The library also names that the lie keeps her from defending herself because she does not know she is accused. No in good earnest is a man closing the door his wife opened.
+
+### I did recoil twenty-three years:
+
+Leontes says that looking at his son's face he seemed to go back twenty-three years and saw himself as a little boy in a green velvet coat. The words show a tender memory used as a cover because Leontes really did look at his son. The library honors the memory because a father who sees himself in his son is feeling the bond between generations. The library also names that the memory is real and that he uses it to hide his suspicion which turns a tender feeling into a mask. I did recoil twenty-three years is a true memory worn as a disguise.
+
+### My dagger muzzled lest it should bite its master:
+
+Leontes remembers his little boy's dagger kept muzzled so it would not bite its master because ornaments can be too dangerous. The words show Leontes remembering how weapons were kept safe from boys. The library honors the memory because a boy's dagger kept sheathed is a picture of adults protecting a little boy from harm. The library also names that Leontes is about to unmuzzle his own suspicion against the people he loves which makes the image a warning. My dagger muzzled lest it should bite its master is a picture of safety from a man about to throw it away.
+
+### Will you take eggs for money:
+
+Leontes asks his son whether he will take eggs for money which means whether he will let himself be cheated and Mamillius says no my lord I'll fight. The words show father and son playing a game about not being fooled. The library honors the boy's spirit because a little boy who says he will stand up for himself is learning courage. The library also names plainly that Leontes is teaching his son a lesson about being cheated while he himself is fooling himself. No my lord I'll fight is a boy's brave answer to a father who is losing his reason.
+
+### He makes a July’s day short as December:
+
+Leontes asks Polixenes whether he loves his young prince as much as they seem to love theirs and Polixenes says his son is all his joy and makes a July day short as December and cures thoughts that would thicken his blood. The words show Polixenes speaking of fatherly love because his son is his delight. The library honors the speech because a father who says his son cures dark thoughts is naming how deep love heals the mind. The library also names that Polixenes's words about curing thoughts that thicken the blood describe exactly what Leontes needs. He makes a July's day short as December is a father's love offered as medicine to a man who cannot hear it.
+
+### Thoughts that would thick my blood:
+
+Polixenes says his son's varying childishness cures in him thoughts that would thicken his blood. The words show Polixenes naming the dark thoughts every person can have because he admits they visit him too. The library honors the admission because a person who says that love for a little one cures his darker thoughts is showing a way out of the very sickness in the room. The library also names that Leontes hears it and does not take the cure. Thoughts that would thick my blood is a friend naming the poison and the antidote in one line.
+
+### We are yours i’ the garden:
+
+Leontes says he and Mamillius will walk and tells Hermione to show her love for him in how she welcomes their brother and Hermione answers that if he seeks them they are his in the garden. The words show Hermione's innocence because she tells him exactly where they will be. The library honors her openness because a wife who tells her husband that she and his friend are his in the garden is hiding nothing. The library also names that Leontes's instruction to welcome Polixenes is a test he has secretly set for her. We are yours i' the garden is innocence telling a jealous man exactly where to find it.
+
+### I am angling now:
+
+Leontes says aside that he is angling now though they do not see how he gives line. The words show Leontes setting a trap because he sends them away to watch them. The library names the trap plainly because a husband who sends his wife and friend away together in order to spy on them is manufacturing the evidence he wants to see. The library also names that angling means fishing which turns the people he loves into prey. I am angling now is jealousy baiting a hook with the people it loves.
+
+### How she holds up the neb the bill to him:
+
+Leontes watches and says how she holds up her face her mouth to him. The words show Leontes reading a kiss into a lifted face because he expects to see one. The library names plainly that a man who sees his wife's lifted face as a kiss offered to another is seeing what his jealousy has prepared him to see. The library also names that neb and bill are words for a bird's beak which turns his wife into an animal in his eyes. How she holds up the neb the bill to him is a jealous man watching his wife and seeing a stranger.
+
+### From the jealous look to the body:
+
+The full chain from the jealous look to the body runs like this: a king watched his wife give her hand to his oldest friend and felt a heat in his chest and invented an affair in his mind and refused to tell his wife what troubled him and soon ordered his trusted lord to poison his friend which means his friend had to flee for his life and then the king had his queen arrested while she was about to give birth and locked her in a prison where she gave birth and ordered the newborn daughter carried away and left on a distant shore to die and put his wife on trial. The play shows where the chain leads because the little prince Mamillius falls ill from grief at his mother's disgrace and dies and the lord who carried the baby away is killed on the shore and the queen is reported dead and the king spends sixteen years in grief. The library gives the king no benefit of the doubt because he held the power to imprison and to order deaths and used it on the evidence of nothing but his own heartbeat. The pro-human answer is a palace where a king who feels jealousy can say my heart is pounding and I don't know why to someone he trusts and where no person's jealousy can order another person's body caged or a baby abandoned.
+
+### The same room of state with every inner evil genius speaking:
+
+*An invented replay of the scene with each person's little inner evil genius whispering and each person answering it*
+
+Hermione laughs and gives her hand to Polixenes.
+
+*Leontes's inner evil genius: Look at that. She persuaded him in two sentences after you begged him for an hour. Why does he listen to her? What if they've been talking behind your back for nine months? What if the baby isn't yours?*
+
+*Leontes does not answer the voice. He hears it as his own clear sight.*
+
+**Leontes:** Aside. "Too hot. Too hot."
+
+*Hermione's inner evil genius: Your husband looks strange. What if you've overstepped? What if he's angry that you persuaded his friend when he couldn't?*
+
+*Hermione answers in her head: He asked me to persuade him. I did what he asked. If something is wrong I'll ask him.*
+
+**Hermione:** "You look as if you held a brow of much distraction. Are you moved my lord?"
+
+*Leontes's inner evil genius: Don't tell her. She'll lie. Watch her. Catch her.*
+
+*Leontes's answer would be the truth if he let himself give it. I'm afraid. I felt a sting when you took his hand.* He says something else.
+
+**Leontes:** "No in good earnest. I was looking at the boy and remembering myself at his age."
+
+*Polixenes's inner evil genius: He's in a strange mood. Leave tomorrow as you planned. What if you've worn out your welcome?*
+
+*Polixenes answers in his head: He's my oldest friend. If something's wrong I'll ask him on the walk tonight.*
+
+**Polixenes:** "How is't with you best brother?"
+
+*Mamillius's inner evil genius: Father's face is funny. What if he's cross with you? What if you did something?*
+
+*Mamillius answers in his head: He wiped my nose. He called me his captain. He's not cross with me.*
+
+**Mamillius:** "No my lord. I'll fight."
+
+*Leontes's inner evil genius: Send them to the garden. Watch from the window. You'll see the truth.*
+
+*Leontes hears a second voice for a moment underneath it. Ask her. Ask him. Ask anyone.* He sends them to the garden.
+
+### A rehearsal of the first heartbeat:
+
+*An invented rehearsal of the instant after Hermione gives her hand to Polixenes*
+
+Leontes feels his heart pound and the heat rise in his face.
+
+*Leontes's inner evil genius: They're betraying you. Act now.*
+
+*Leontes answers in his head: My heart is racing. I don't know why. I've known Polixenes since he and I were boys. I've known Hermione three months of courting and years of marriage. My heart is not evidence.*
+
+In this invented rehearsal Leontes takes Hermione's other hand and speaks quietly.
+
+**Leontes:** "Hermione. Something just went through me when you gave him your hand. I don't know what it is. I don't like it. Will you walk with me alone for a minute?"
+
+*Hermione's inner evil genius: He's accusing you. In front of his friend.*
+
+*Hermione answers in her head: He's telling me he's frightened. That's not an accusation. That's a door.*
+
+**Hermione:** "Of course. Tell me what you felt."
+
+They walk to the window while Polixenes plays with Mamillius.
+
+**Leontes:** "I begged him for an hour and he wouldn't stay. You spoke twice and he agreed. I felt small. And then I felt something worse."
+
+**Hermione:** "I spoke because you asked me to. He stayed for you. And I am yours forever. I said it three months after you started asking and I meant it."
+
+The rehearsal ends with Leontes laughing at himself with tears in his eyes and walking into the garden with his arm around his wife and his oldest friend and with a baby daughter born weeks later in a warm room with her father holding her first.
+
+### A word in the garden:
+
+*An invented conversation in the palace garden where Leontes watches from a window and a courtier and an old gardener stand below*
+
+**The evil genius:** A courtier who has noticed the king watching from the window. "Look at the king's face. He's seen something. And the queen does favor the Bohemian. Nine months he's stayed. If the king asks me I'll tell him what I think. A wise king can't afford to ignore signs. Protect the crown."
+
+*The evil genius's inner evil genius: What if you're wrong and the queen is innocent and you've helped destroy her? What if the king turns on you next?*
+
+*The evil genius answers in his head: If I'm the one who confirms his suspicion he'll trust me above everyone.*
+
+**The speaker:** An old gardener trimming the roses. "If the king asks me I'll tell him what I think is a way of handing a jealous man a torch. A wise king can't afford to ignore signs treats a handshake as a sign. And protect the crown means put a pregnant woman and a guest in danger to make yourself useful."
+
+*The speaker's inner evil genius: You're a gardener. The king won't hear you and the courtier will have you dismissed. What if your words are too small to stop whatever lies ahead? You won't raise a hand against a courtier and you couldn't stop a king if you tried.*
+
+*The speaker answers in his head: Words are what I have and I'll use nothing else. If they're too small I'll have said them anyway. Maybe the courtier will remember them when the king asks.*
+
+**The evil genius:** "You're a shrewd old man. Shrewd men see what's in front of them."
+
+**The speaker:** "Thank you for calling me shrewd and a shrewd man can see that what's in front of me is a woman showing her husband's friend the roses. Here's what I'd do. If the king asks you tell him exactly what you saw and nothing more. Tell him the queen walked and talked and laughed in the open garden. And then tell him to ask her himself because she's the one who knows her heart."
+
+*The courtier's inner evil genius: He's right but it won't get you promoted.*
+
+*The courtier answers in his head: I'll think about it.* He walks away undecided.
+
+**The evil genius:** Later turning back. "My father served the old king. He was accused of stealing from the treasury by a man who wanted his post. Nobody ever asked my father his side. They just believed the accuser. He died in disgrace. I swore I'd be the one people believed."
+
+**The speaker:** "A father accused by a rival and never asked his side and a son swearing to be believed sounds so lonely and I'm sorry. You notice every change in a face and you speak with confidence and those are real gifts. You could use them to be the one person in this court who says to the king ask her yourself."
+
+### Keeping every need in view:
+
+The passage shows how one jealous look can threaten the needs of a whole family and two kingdoms. Leontes needed to say what he felt and to be reassured and to trust his own wife and friend and Hermione needed to know what troubled her husband and to be safe while she carried their baby and Polixenes needed his friendship honored and a safe journey home and Mamillius needed parents who loved each other and a father who did not doubt him and the baby not yet born needed a safe birth and a home. When Leontes answered his heartbeat with secret suspicion instead of a plain question every one of these needs was put in danger which means loneliness entered through a lie that said nothing is wrong. A pro-human court would keep every need on the table by making it safe for a king to say I'm afraid and by making sure no one's jealousy can order a cage or a death.
+
+### The flourishing game in the room of state:
+
+A king watches his wife give his friend her hand and feels jealousy ignite which means the passage can be played as a flourishing game where the goal is that Leontes and Hermione and Polixenes and Mamillius and the unborn baby keep food and a safe home and deep conversation. The opponents are the heat in Leontes's chest and his secret reasoning and his refusal to answer his wife's question.
+
+**The opening score:** Food and shelter score strong for everyone in the palace. Deep conversation scores warm between Hermione and Polixenes and between Leontes and his son and begins to fall between Leontes and his wife.
+
+**The book's first turn:** The opponent's tool is Leontes's sudden suspicion. Hermione answers by noticing his distraction and asking whether he is moved.
+
+**The book's second turn:** The opponent's tool is Leontes's lie that nothing is wrong. Polixenes answers by asking his best brother how he is.
+
+**The book's third turn:** The opponent's tool is the trap Leontes sets by sending them to the garden. Hermione answers by telling him exactly where they will be which shows her innocence but leaves deep conversation between husband and wife falling toward zero.
+
+**An invented turn:** In this invented turn Polixenes walks with Leontes that night and asks him plainly what troubled him. The invented answer is that Leontes breaks down and says it and Polixenes swears on their boyhood that it is not true.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the courtier's whisper the next morning. The invented answer is that the courtier repeats the gardener's words and tells the king to ask the queen.
+
+**A third invented turn:** In this invented turn the opponent tries Leontes's fear about the baby. The invented answer is that Hermione places his hand on her belly and tells him the baby kicked when he laughed at dinner.
+
+**The closing score:** In the play Leontes orders his friend poisoned and his queen imprisoned and his newborn daughter abandoned and his son dies of grief and sixteen years later his daughter returns and the statue of his wife turns warm. The open need in the closing score belongs to every person who feels a sudden heat of jealousy and has no one safe to tell before it turns into harm.
+
+### Through Hermione's side:
+
+Hermione was the queen of Sicilia who loved her husband and teased him warmly and persuaded his friend to stay because her husband asked her to and who was expecting their second baby. The play shows her noticing her husband's sudden distraction and asking him directly whether he was troubled and telling him exactly where she would be in the garden. The library honors her openness because a wife who hides nothing and asks her husband what is wrong is doing everything a person can do to keep a marriage close. The library names plainly that her husband's jealousy later had her arrested and imprisoned while she was about to give birth and that she gave birth in prison and had her baby taken away and stood trial in front of the court weak from childbirth. The play shows that she defended herself with dignity and asked to be judged by the oracle and that her innocence was proven too late to save her son.
+
+### A study with Mr. Casaubon:
+
+*An invented crossover where Mr. Casaubon from Middlemarch sits with Leontes in a quiet study of the palace that evening*
+
+Mr. Casaubon is an aging scholar from another novel in this library who married a young wife named Dorothea and grew jealous of her friendship with his young cousin Will and wrote a secret addition to his will that would take away her inheritance if she ever married Will after his death.
+
+**Mr. Casaubon:** "You watched them from the window."
+
+**Leontes:** "She gave him her hand. He stayed for her and not for me."
+
+*Leontes's inner evil genius: Don't tell this stranger. He'll laugh.*
+
+*Leontes answers in his head: He's not laughing. He looks like he knows.*
+
+**Mr. Casaubon:** "My wife was kind to my young cousin. She talked with him about art and ideas I could not share with her. I said nothing to her. I wrote it into my will instead. A codicil. If she married him after my death she would lose everything."
+
+*Mr. Casaubon's inner evil genius: Don't confess it. He'll think you a petty old man.*
+
+*Mr. Casaubon answers in his head: I am a petty old man in that matter. He should know what it costs.*
+
+**Leontes:** "Was she unfaithful?"
+
+**Mr. Casaubon:** "Never. Not once. She sat with me through my illness and read to me and tried to help with my work. The codicil made the whole town whisper about her after I died. It pushed her toward the very man I feared."
+
+**Leontes:** "Then what should I do?"
+
+*Leontes's inner evil genius: Nothing he says matters. You saw what you saw.*
+
+*Leontes answers out loud:* "What did you see that wasn't there?"
+
+**Mr. Casaubon:** "Everything. I saw a conspiracy in every smile because I was afraid I was not enough. Ask her. Tonight. Before you write anything down or order anything done. I never asked and I died with my jealousy and left it behind to hurt her."
+
+### The same room on a phone screen:
+
+The room has a modern twin in a husband who sees on his phone that his wife has liked and commented on an old friend's photos several times in one evening and who feels his heart begin to pound and scrolls back through months of her comments counting each one. He may screenshot them and save them in a hidden folder while she sits beside him on the couch asking whether he is all right. The library names the screen version plainly because a phone can hand a jealous mind an endless stream of tiny signs to read and can make secret evidence gathering feel like caution. The nearest better behavior is to put the phone face down and say I just felt a sting of jealousy and I don't know why because a feeling spoken aloud can be answered while a folder of screenshots grows in silence. A person unsure how to say they feel jealous can rehearse with a chatbot several ways to say it without accusing.
+
+*An invented text exchange from the next room*
+
+**He texts his brother:** I'm sitting here counting her comments on Mark's photos. 11 tonight. my heart is pounding. I don't even know what I think is happening.
+
+*His inner evil genius: Don't tell your brother. He'll think you're crazy. Just keep watching.*
+
+*He answers in his head: I need someone to say something before I say something stupid to her.* He presses send.
+
+**His brother replies:** put the phone down. go back in there and tell her exactly what you just told me. heart pounding and all. she'll probably laugh and show you what they're talking about.
+
+*His brother's inner evil genius before he sent it: Tell him to check her phone. That's what you'd do.*
+
+*His brother answers in his head: That's what I did once and it cost me two years. Tell him to talk.*
+
+### Hermione and Mamillius that night:
+
+*An invented conversation in Hermione's chamber that night as she sits with her son before bed*
+
+**Mamillius:** Leaning on his mother's knee. "Father asked if I was his boy."
+
+*Hermione's inner evil genius: Why would he ask that? What if he's angry with you? What if he thinks something terrible?*
+
+*Hermione answers in her head: I don't know why. I'll find out. Tonight I'll answer my son.*
+
+**Hermione:** "And what did you say?"
+
+**Mamillius:** "I said yes my good lord. And he wiped my nose. And then he looked at me like he was looking for something."
+
+*Mamillius's inner evil genius: Maybe you're not his. Maybe you did something wrong.*
+
+*Mamillius answers out loud:* "Am I his boy?"
+
+**Hermione:** She holds his face in her hands. "You are his boy and mine. You have his nose and his laugh and the way he frowns when he reads. Tomorrow I'm going to ask your father what was troubling him. Grown people sometimes get frightened and don't know how to say it."
+
+*Hermione's inner evil genius: He might not tell you. He might be cold.*
+
+*Hermione answers in her head: Then I'll ask again. And I'll ask Polixenes if he noticed anything on their walk.*
+
+**Mamillius:** "Will you tell me a story? A sad one. Sad ones are best for winter."
+
+**Hermione:** "A happy one tonight. About two little boys who grew up as brothers in a garden."
+
+### The emotional family at the window:
+
+*An invented scene among Leontes's feelings as he watches from the window*
+
+Jealousy stands with its face pressed to the glass and its hands burning and narrates every gesture in the garden as a betrayal. Fear crouches below the sill whispering that he is not enough and never was and that she said yes after three sour months and no sooner. Pride stands behind him saying a king must never be made a fool. Grief has not arrived yet but waits in the corridor because it knows what lies ahead. Love sits on the floor beside Mamillius's little velvet coat that the boy left on a chair and says the plan is to walk down to the garden and take Hermione's hand and say my heart pounded when you touched his hand and I'm frightened and ask her to tell him the truth and to believe her. Jealousy says she will lie. Love says she has never once lied to him in all their years and that the heat in his chest has no eyes. Fear lifts its head from under the sill and whispers ask her.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Leontes say too hot too hot might predict that his jealousy will grow. A reader who hears him tell Hermione nothing is wrong might predict that he will act in secret.
+
+**An alternative route:** In a gentler invented branch Leontes takes Hermione's hand at the first heartbeat and tells her he felt a sting and asks to walk with her alone.
+
+**What really happens:** Hermione asks her husband to remember her first good speech and he recalls three sour months of courting before she said I am yours forever and she says her two speeches won a husband forever and a friend for a while and gives Polixenes her hand and Leontes says aside too hot too hot and feels his heart dance not for joy and describes their courtesy as paddling palms and practiced smiles and asks his son whether he is his boy and wipes his nose and searches his face and reasons that his feeling must be pointing at something real and feels his brain infected and Hermione and Polixenes ask whether he is troubled and he says no and covers it with a memory of himself as a boy with a muzzled dagger and asks his son whether he will be cheated and the boy says he will fight and Polixenes speaks of his son curing dark thoughts and Leontes sends his wife and friend to the garden and watches them like a fisherman and sees her lift her face to his friend.
+
+**Comparing the energies:** The gentle branch is warm and frightened and brief because a king who said I felt a sting could have turned his fear into a walk with his wife. The real route is sunlit and courtly and then suddenly sick at the heart because a man who felt jealousy rise chose to hide it and watch and in that hidden watching began the destruction of everyone he loved.
+
+### A small green velvet coat:
+
+Long after that afternoon the room of state in Sicilia stands quiet. I picture a little green velvet coat lying on a chair where a boy left it and a toy dagger with its muzzle on beside it in the room where his father first felt the heat and chose not to say so.
+
+Source: The Winter's Tale by William Shakespeare act 1 scene 2 from Project Gutenberg ebook 1539 at https://www.gutenberg.org/ebooks/1539 with a local copy in [the source texts folder](../source-texts/the-winters-tale.txt).
 
 
 ---

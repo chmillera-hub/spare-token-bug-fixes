@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-18",
- "file_count": 3716,
- "total_bytes": 468817908,
+ "file_count": 3721,
+ "total_bytes": 469358110,
  "files": [
   {
    "path": ".gitignore",
@@ -928,7 +928,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 641445,
+   "bytes": 643538,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -2170,7 +2170,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 423797,
+   "bytes": 427733,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
@@ -3412,7 +3412,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 339426,
+   "bytes": 341519,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -3543,6 +3543,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-say-nothing-about-it.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-say-nothing-about-it.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-she-could-not-charm-him.md",
+   "title": "She could not charm him",
+   "bytes": 51374,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-she-could-not-charm-him.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-she-could-not-charm-him.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-shut-her-out-from-your-converse.md",
@@ -4283,6 +4292,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/little-women-homesick-for-you-even-in-heaven.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/little-women-i-burned-it-up.md",
+   "title": "I burned it up",
+   "bytes": 49142,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/little-women-i-burned-it-up.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/little-women-i-burned-it-up.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/little-women-im-all-alone.md",
    "title": "I'm all alone",
    "bytes": 46880,
@@ -4366,7 +4384,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 227598,
+   "bytes": 228923,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -4951,7 +4969,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 15801499,
+   "bytes": 16080357,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -4965,6 +4983,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/othello-sing-willow-willow-willow.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/othello-sing-willow-willow-willow.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/othello-the-green-eyd-monster.md",
+   "title": "The green-ey'd monster",
+   "bytes": 48996,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/othello-the-green-eyd-monster.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/othello-the-green-eyd-monster.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/othello-who-steals-my-purse.md",
@@ -5352,6 +5379,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/sense-and-sensibility-cost-him-what-it-might.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/sense-and-sensibility-cost-him-what-it-might.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/sense-and-sensibility-four-years-you-have-been-engaged.md",
+   "title": "Four years you have been engaged",
+   "bytes": 54100,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/sense-and-sensibility-four-years-you-have-been-engaged.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/sense-and-sensibility-four-years-you-have-been-engaged.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/sense-and-sensibility-they-will-live-so-cheap.md",
@@ -6747,6 +6783,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-winters-tale-the-child-bed-privilege-denied.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-winters-tale-the-child-bed-privilege-denied.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-winters-tale-too-hot-too-hot.md",
+   "title": "Too hot too hot",
+   "bytes": 46485,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-winters-tale-too-hot-too-hot.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-winters-tale-too-hot-too-hot.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-wish-list-typed-into-a-server-farm.md",
@@ -8749,7 +8794,7 @@
   {
    "path": "1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",
    "title": "Quotes from the story branch reflections",
-   "bytes": 249739,
+   "bytes": 251539,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",
