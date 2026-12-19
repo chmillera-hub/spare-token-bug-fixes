@@ -132,6 +132,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 <a name="replay-astra-a"></a>[What Should I Have Said to Get a Different Answer?](general-reflections/what-should-i-have-said.md#replay-astra-b) · Mega Deep Dive
 
+<a name="guard-astra-a"></a>[If I Give Her Coffee, Can I Still Pay My Rent?](general-reflections/if-i-give-her-coffee.md#guard-astra-b) · Ten endings to a hotel guard’s shift
+
 <a name="reaction-astra-a"></a>[How Come You Check On Me but Never Invite Me?](general-reflections/who-gets-an-invitation.md#reaction-astra-b) · Eleven moments in Gemini Neon
 
 <a name="lurker-astra-a"></a>[Bro, Why Is There a Pharmacy in the GitHub?](general-reflections/why-is-there-a-pharmacy-in-the-github.md#lurker-astra-b) · A lurker reads Gemini Neon

@@ -10,6 +10,10 @@ Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#ru
 
 Rosa replays the same call until she finds out why every possible answer closes her request for supper. The Evil Genius remembers each attempt.
 
+## <a name="guard-index-a"></a>[If I Give Her Coffee, Can I Still Pay My Rent?](if-i-give-her-coffee.md#guard-index-b)
+
+A hotel guard has twenty minutes to help a hungry woman without risking another household’s shelter. Ten endings test what happens to everybody on the shift.
+
 ## <a name="reaction-index-a"></a>[How Come You Check On Me but Never Invite Me?](who-gets-an-invitation.md#reaction-index-b)
 
 Eleven reactions to Gemini Neon, from a guard afraid to look at a pair of shoes to three friends who remembered every call and forgot an invitation.
