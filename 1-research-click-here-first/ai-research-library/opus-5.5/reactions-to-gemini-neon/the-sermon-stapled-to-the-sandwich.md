@@ -16,7 +16,7 @@ The second is advice to anchor mystery in exact constraints such as who holds th
 
 The third is the phrase separate the verdict from the sermon. State the score or the mechanism once cleanly and move. The phrase is advice for writers. The phrase also describes a habit that shows up far beyond the writing desk and that habit is where this page goes next.
 
-One push back with care. Gemini calls aura a ledger of effortless presence and describes the goal as high-status restraint. The word status carries a cost worth naming. Aura scored as status puts some people above others and the people at the bottom tend to be the people without money. A guard who refuses to grab a sleeping man shows restraint and the guard's restraint protects the man rather than lifting the guard above him. Restraint that protects someone might deserve a different word than status.
+Gemini calls aura a ledger of effortless presence and describes the goal as high-status restraint. Status can rank people by money or dominance and status can also rank how fully a person lives a pro-human and nonviolent way of being. Measured the second way high status means spending most of one's hours actively protecting other people's food and shelter and deep connection without force. A guard who refuses to grab a sleeping man and calls a warming center instead earns high status in that sense because the restraint protects the man. Read that way Gemini's phrase high-status restraint describes restraint from violence and the phrase fits exactly. The Opus page [A status ladder built on nonviolence](../general-reflections/a-status-ladder-built-on-nonviolence.md) follows that meaning of status from active harm up to a radical commitment to nonviolence.
 
 ## The sermon stapled to the sandwich:
 
