@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 3
 
-This part joins 1299 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-19 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1301 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-19 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -21,6 +21,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-comment-reflections/words-not-eyebrows.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-Mega Deep Dive on Money as the God of Death.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-Mega Deep Dive on Paycheck-Driven Dehumanization and Coercive Job Roles.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/00-The Paper-Money Smile Switch and the Instant Bucket of Discard.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/Latest Reflections on Con-Artist Law and Existence Proofs.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/Mega Deep Dive on the Money Excuse Problem.md
@@ -42,6 +43,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-have-yesterday-back-to-you-by-march.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-love-them-too.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-need-this-job-i-need-somewhere-to-go.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-here-when-you-didnt-like-me.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-talking-to-you.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-you-find-the-same-lesson-twice.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-book-club-was-on-the-other-side-of-the-door.md
@@ -3123,6 +3125,172 @@ Here is the gauntlet, answered plainly, nonviolently, and without letting money 
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/00-The Paper-Money Smile Switch and the Instant Bucket of Discard.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-The%20Paper-Money%20Smile%20Switch%20and%20the%20Instant%20Bucket%20of%20Discard.md
+
+# 00-The Paper-Money Smile Switch and the Instant Bucket of Discard
+
+How the presence or absence of paper money acts as an instant empathy switch—turning doctors, therapists, landlords, and food providers from warm, smiling helpers into cold gatekeepers who barely bat an eye while pushing a suffering human being out the door—with a persistent money-first Evil Genius chiming in at every turn and being answered non-violently.
+
+---
+
+## Quick Jump Summary (Tap Any Section to Jump)
+
+* [1. The Smile Switch: Two People Standing Side by Side](#smile-switch)
+* [2. The Instant Bucket of Discard (Barely Batting an Eye)](#discard-bucket)
+* [3. Four Arenas of the Smile Switch (With 1-to-10 Anchors & Live Evil Genius Interruptions)](#four-arenas)
+  * [**1 / 10** — Arena A: The Therapist's Office (Paywalled Compassion)](#arena-therapy)
+  * [**1.5 / 10** — Arena B: The Doctor's Clinic vs. The Bare-Minimum ER](#arena-doctor)
+  * [**1 / 10** — Arena C: The Food Counter (Warmth for Cash, Scowl for Hunger)](#arena-food)
+  * [**1 / 10** — Arena D: The Shelter Threshold ("Leave Before I Call the Cops")](#arena-shelter)
+* [4. Inside the Head: The Front Desk at 2:15 P.M.](#inner-voices)
+* [5. The Evil Genius Gauntlet: Final Rapid-Fire Objections Answered](#evil-genius-gauntlet)
+* [6. Behavioral Pathways: Breaking the Smile Switch](#pathways)
+
+---
+
+<a id="smile-switch"></a>
+
+## 1. The Smile Switch: Two People Standing Side by Side
+
+To see the true violence of money as a god of death, you do not need to look at a textbook. You only need to watch **two human beings standing right next to each other** at a counter, a clinic reception desk, or a leasing office.
+
+Both people have the exact same human biology. Both feel hunger, cold, physical pain, and existential loneliness. Both have nervous systems wired for safety and kindness.
+
+* **Person A** reaches into their pocket, hands over paper money (or taps a card backed by money), and watches a miracle happen: the therapist smiles and opens the door; the doctor listens warmly and orders tests; the server hands over a hot meal with *"Have a wonderful day!"*; the landlord hands over keys.
+* **Person B**—standing three feet away with the exact same pain—says, *"I don't have enough money."* Instantly, the facial muscles lock. The smile vanishes. The warmth evaporates in half a second. The tone drops to ice: *"I'm sorry, we can't help you here. You need to leave before I call security."*
+
+Nothing about Person B's humanity changed. What changed was the presence of a nonhuman token. **Money does not just buy vacations and objects—it rents other people's willingness to treat you like a human being.**
+
+---
+
+<a id="discard-bucket"></a>
+
+## 2. The Instant Bucket of Discard (Barely Batting an Eye)
+
+The most chilling part of this switch is how **effortless** it is. Most doctors, therapists, landlords, and managers do not weep when they turn away a person who cannot pay. They barely even bat an eye.
+
+Running low on money instantaneously drops a human being into an invisible mental category: **The Bucket of Discard**—the unspoken zone of *"I don't give a shit about you anymore; go somewhere else."*
+
+* **The Bare-Minimum Exception (The ER):** Society likes to pat itself on the back by saying, *"Well, the emergency room has to treat you!"* Yet emergency-room law only requires stabilizing you enough that you don't die on their floor *right this second*. It does not give you ongoing cancer care, dental care, physical therapy, weekly mental-health support, or a warm bed to recover in. It is the absolute floor of biological maintenance—just enough to push you back outside without a corpse in the lobby.
+* **Everywhere Else:** Beyond that razor-thin ER floor, the door slams shut. Specialists turn you away. Therapists turn you away. Pharmacies hold your insulin behind glass. Landlords lock the door. And the people turning you away go straight back to smiling at the next paying customer in line.
+
+---
+
+<a id="four-arenas"></a>
+
+## 3. Four Arenas of the Smile Switch (With 1-to-10 Anchors & Live Evil Genius Interruptions)
+
+<a id="arena-therapy"></a>
+
+### Arena A: The Therapist's Office (Paywalled Compassion) — Current Reality: **1 / 10**
+
+* **What a 1 / 10 Looks Like (The Floor):** A person in deep despair or trauma calls ten therapists. The moment they say they have no insurance or cannot pay $175 an hour, the warmth shuts off. They are handed a dead phone number for an overwhelmed county hotline and forgotten, while the next caller with a credit card gets a warm welcome and a weekly hour of deep listening.
+* **What a 10 / 10 Looks Like (The Ceiling):** Emotional care, counseling, and deep human listening are 100% free at the point of use—funded publicly as a basic community utility like libraries and fire departments—so no therapist ever has to turn away a hurting person over a fee, and therapists themselves are stably paid, rested, and supported without billing insurance codes.
+* **What Is Actually Happening & Why It Scores 1 / 10:** Mental-health care—literally the profession of human empathy—is one of the most heavily paywalled services in the country. When someone's despair is met with *"sorry, we don't take your plan"* without a second thought, it teaches the hurting person that even compassion is only for people with paper money.
+
+**Evil Genius Chimes In:** *"Hold on! You can't force therapists to help people for free! They have student loans, rent, and their own mental health to protect—are you saying we should enslave therapists so everyone gets free counseling?!"*
+
+**Pro-Human, Non-Violent Answer:** Nobody is forcing a single therapist to work for free or against their will. Right now, *the current system* is what burns therapists out—drowning them in insurance denials, crushing student debt, and forcing them to turn away crying human beings just to pay their own rent. When we fund mental-health care publicly, wipe out training debt for care workers, and guarantee therapists a stable living, safe caseloads, and real paid rest, **the therapist is actually freed**—they get to care for their own family *and* welcome hurting people without ever having to ask for a credit card at the door.
+
+---
+
+<a id="arena-doctor"></a>
+
+### Arena B: The Doctor's Clinic vs. The Bare-Minimum ER — Current Reality: **1.5 / 10**
+
+* **What a 1 / 10 Looks Like (The Floor):** Preventive doctors, dentists, and specialists refuse to see anyone without cash or approved insurance. Small, treatable illnesses fester into agonizing emergencies until the person drags themselves to an ER, gets bare-minimum stabilization, and is handed a $12,000 bill on the way out.
+* **What a 10 / 10 Looks Like (The Ceiling):** Every clinic, dentist, and specialist door is open to every human body regardless of bank balance. Doctors and nurses are freed from billing paperwork and insurance gatekeeping so their smile and care belong to every patient equally.
+* **What Is Actually Happening & Why It Scores 1.5 / 10:** It gets a half-point above 1/10 solely because federal EMTALA law prevents ERs from letting someone bleed out on the sidewalk. Everywhere else in healthcare, the smile switch rules completely.
+
+**Evil Genius Chimes In:** *"Wait a second! You want everyone to just walk in and get free medical care whenever they want? That's not sustainable! The system will go broke and collapse in six months!"*
+
+**Pro-Human, Non-Violent Answer:** What is actually unsustainable is the current system, which spends more per person than any other wealthy nation on earth while funneling hundreds of billions into insurance-company middlemen, executive bonuses, and billing departments whose entire job is saying "no." Nearly every other developed country already provides universal, point-of-care-free healthcare for *less* money than the U.S. spends right now. Treating a minor infection at a free clinic costs $40; waiting until someone collapses in an ER costs $15,000. Universal care isn't just kinder—it is the only model that actually makes sense for patients, doctors, and nurses alike.
+
+---
+
+<a id="arena-food"></a>
+
+### Arena C: The Food Counter (Warmth for Cash, Scowl for Hunger) — Current Reality: **1 / 10**
+
+* **What a 1 / 10 Looks Like (The Floor):** A paying customer gets a hot meal and a friendly chat; a hungry neighbor standing right beside them without cash gets a sharp scowl, a barked *"no loitering,"* and a threat to call the police—even while trays of unsold food are scheduled for the dumpster at closing time.
+* **What a 10 / 10 Looks Like (The Ceiling):** Every neighborhood has community kitchens, pay-what-you-can cafes, and public food commons where anyone can sit down and eat hot, nourishing food with the exact same smile and dignity as everyone else, while cooks and farmers are stably supported.
+* **What Is Actually Happening & Why It Scores 1 / 10:** Hunger in public spaces is routinely treated as a crime or a nuisance rather than a biological need. The paper money in your hand decides whether you are a "valued guest" or a "trespasser."
+
+**Evil Genius Chimes In:** *"Oh, come on! If you let anyone eat for free, what stops everyone from just taking advantage of it while the restaurant owner loses their shirt?!"*
+
+**Pro-Human, Non-Violent Answer:** Nobody is asking a struggling mom-and-pop diner to absorb the cost of feeding the whole city out of their own pocket. We are saying that a society throwing away 30–40% of its food supply can fund neighborhood community kitchens, school meals for all, and public meal vouchers—so the local cook gets paid fairly, the farmer gets paid fairly, *and* no hungry human being is ever scowled at or threatened with police over a plate of food.
+
+---
+
+<a id="arena-shelter"></a>
+
+### Arena D: The Shelter Threshold ("Leave Before I Call the Cops") — Current Reality: **1 / 10**
+
+* **What a 1 / 10 Looks Like (The Floor):** Hotels, apartment buildings, and warm lobbies welcome anyone who can swipe a card, while threatening anyone without money with armed police if they try to stay out of the freezing rain.
+* **What a 10 / 10 Looks Like (The Ceiling):** Safe, dignified housing and 24/7 warm community spaces are guaranteed as a human baseline, so no person is ever threatened with police for seeking warmth and rest.
+* **What Is Actually Happening & Why It Scores 1 / 10:** The moment your money runs out, every roof in the city turns hostile.
+
+**Evil Genius Chimes In:** *"You can't just force landlords and hotel owners to house people for free! Property costs money to build and maintain!"*
+
+**Pro-Human, Non-Violent Answer:** Again, nobody is forcing a small homeowner to go broke. We are pointing out that cities already spend tens of thousands of dollars per unhoused person every year on police sweeps, jail cells, and emergency-room visits. Redirecting that money into public social housing, community land trusts, and landlord risk-mitigation funds pays for building maintenance *and* guarantees every human being a safe roof—protecting both the person needing shelter and the people who build and maintain it.
+
+---
+
+<a id="inner-voices"></a>
+
+## 4. Inside the Head: The Front Desk at 2:15 P.M.
+
+Watch how fast the switch flips inside a single ordinary afternoon:
+
+**Scene: A private medical & counseling clinic. Two people are at the front desk.**
+
+**Person B (quietly):** "Hi, I'm having a really hard week—my chest feels tight and I haven't slept in three days. My Medicaid got cut off last month and I only have twelve dollars. Is there any way someone can talk with me?"
+
+*Receptionist's inner autopilot: No insurance, no cash. Don't get pulled in. If I ask the doctor, they'll say we're booked with paying patients. Just give the standard line and move the line along.*
+
+**Receptionist (flat, eyes on screen):** "We require a $160 self-pay deposit upfront before we can schedule you. You'll need to go to the county ER if it's an emergency. Next, please."
+
+*Person B steps back, feeling the floor drop out: Three seconds. That's all it took to stop being a person.*
+
+**Person A steps up and taps a platinum card:** "Hi, I'm here for my 2:30 check-in."
+
+**Receptionist (instantly beaming):** "Welcome back, Sarah! So good to see you! Grab some sparkling water in the lounge—Dr. Patel will be right out!"
+
+That three-second transition—from cold dismissal to sparkling water and a warm smile—is the entire religion of money in miniature.
+
+---
+
+<a id="evil-genius-gauntlet"></a>
+
+## 5. The Evil Genius Gauntlet: Final Rapid-Fire Objections Answered
+
+### Excuse 1: *"If you let people without money into clinics or cafes, the paying customers will leave!"*
+* **The Evil Genius (Business Consultant):** "Let's be honest—paying clients don't want to sit next to broke or visibly struggling people. If we don't keep a strict boundary, we lose our revenue!"
+* **The Pro-Human Answer:** You are describing segregation by bank balance and calling it "customer experience." When food, housing, and healthcare are universally guaranteed, nobody is forced to beg at a cafe door or collapse in a clinic lobby in the first place. Excluding suffering people doesn't solve suffering—it just protects the comfort of the wealthy by pushing everyone else into the cold.
+
+### Excuse 2: *"It's not personal—we just have to draw a line somewhere!"*
+* **The Evil Genius (Administrator):** "I'm a nice person! I don't hate poor people—I just have to follow the billing policy. Don't make me feel guilty for doing my job!"
+* **The Pro-Human Answer:** Calling a policy "not personal" does not change the fact that it is doing personal, physical harm to a living human being. Feeling a sting of discomfort when you turn away a hurting person isn't a bug—it's your conscience trying to wake you up. Don't numb it; use it to fight the billing system that puts you in that position.
+
+### Excuse 3: *"Wait times will explode if everyone can see a doctor or therapist for free!"*
+* **The Evil Genius (Health-Insurance Lobbyist):** "If care is free, people will flood the clinics for every tiny sniffle and nobody will ever get seen!"
+* **The Pro-Human Answer:** Right now, millions of people have an *infinite* wait time—they never get seen at all because they can't pay the deposit. When we invest the hundreds of billions currently wasted on insurance billing into training more nurses, doctors, peer counselors, and community health workers—and remove crushing tuition debt so more compassionate people can enter those fields—everyone gets seen faster, and care workers aren't crushed by 14-hour shifts.
+
+---
+
+<a id="pathways"></a>
+
+## 6. Behavioral Pathways: Breaking the Smile Switch
+
+1. **Refuse to Flip Your Own Face:** Whether you work a counter, a clinic desk, or pass someone on the street, make a personal rule: **my warmth, my eye contact, and my respect are never for sale.** Never give a scowl to a human being simply because they lack paper money.
+2. **Name the Absurdity Out Loud:** When you witness the smile switch in public—someone being warmly welcomed with cash right after a struggling person is snapped at—refuse to pretend it's normal. Step in, offer to buy the meal, share a kind word, or calmly challenge the hostility.
+3. **Protect the Helpers Too:** Always pair the demand for free, universal care with the demand for **fair pay, debt-free training, and healthy workloads for therapists, doctors, cooks, and housing workers**—so the Evil Genius can never pit the helper's survival against the suffering person's survival.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md
@@ -3943,6 +4111,8 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) guide these reflections. Follow food, shelter, and deep, meaningful, emotionally and spiritually expansive human connection and conversation through the scene. When someone blocks a way forward, test how a nonviolent response holds up as the situation changes.
 
+**Publication practice.** Publish completed nonpersonal reflections and Deep Dives here as soon as they are ready. Keep ordinary conversations, personal information and private subjects out of the public library.
+
 ## [Literary Deep Dives](literary-deep-dives/)
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
@@ -4067,6 +4237,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="booth-astra-a"></a>[I Was Here When You Didn’t Like Me](general-reflections/i-was-here-when-you-didnt-like-me.md#booth-astra-b) · Mega Deep Dive
+
 <a name="mammon-astra-a"></a>[How Much Money Do We Have to Give It Before It Lets Us Live?](general-reflections/how-much-money-before-it-lets-us-live.md#mammon-astra-b) · Mega Deep Dive
 
 <a name="wage-astra-a"></a>[I Need This Job. I Need Somewhere to Go.](general-reflections/i-need-this-job-i-need-somewhere-to-go.md#wage-astra-b) · Mega Deep Dive
@@ -4143,6 +4315,10 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 These essays and imagined conversations start with a question about human behavior, relationships, or society.
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+
+## <a name="booth-index-a"></a>[I Was Here When You Didn’t Like Me](i-was-here-when-you-didnt-like-me.md#booth-index-b)
+
+A woman finds twenty dollars. Eleven minutes after threatening to make her leave, the same man offers her the warmest seat in the diner.
 
 ## <a name="mammon-index-a"></a>[How Much Money Do We Have to Give It Before It Lets Us Live?](how-much-money-before-it-lets-us-live.md#mammon-index-b)
 
@@ -6490,6 +6666,8 @@ The little girl needs the tape back.
 
 He gives it to her.
 
+Next in the series · <a name="booth-next-a"></a>[The woman who found twenty dollars](i-was-here-when-you-didnt-like-me.md#booth-next-b)
+
 ---
 
 <a name="mammon-index-b"></a>↩ [How Much Money Do We Have to Give It Before It Lets Us Live?](README.md#mammon-index-a)
@@ -8565,6 +8743,529 @@ The next Mega Deep Dive returns to <a name="mammon-companion-a"></a>[the emergen
 <a name="wage-index-b"></a>↩ [I Need This Job. I Need Somewhere to Go.](README.md#wage-index-a)
 
 <a name="wage-astra-b"></a>↩ [I Need This Job. I Need Somewhere to Go.](../README.md#wage-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-here-when-you-didnt-like-me.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-here-when-you-didnt-like-me.md
+
+# I Was Here When You Didn’t Like Me
+
+*A Mega Deep Dive into money as a god of death, told over the eleven minutes it takes a woman to find a twenty-dollar bill.*
+
+At 11:43 a woman asks the man behind the counter whether she can sit in the diner until her bus comes. She explains that she has no money. She’s been walking since early morning and she could use somewhere warm.
+
+“Customers only.”
+
+“Could I buy something when I get paid Friday?”
+
+“You have to go. Please don’t make me call somebody.”
+
+At 11:54 she comes back. There was a folded twenty in the little pocket inside her coat where she keeps the spare key to her sister’s house.
+
+“Can I get the soup and the half sandwich?”
+
+“Absolutely. Sit anywhere you like, sweetheart. You want the booth by the radiator? It’s freezing out there.”
+
+She looks at him for a long time.
+
+“What?”
+
+**“You knew it was cold?”**
+
+<a name="booth-next-b"></a>↩ [The woman who found twenty dollars](how-much-money-before-it-lets-us-live.md#booth-next-a) · Back to the preceding reflection.
+
+## The readings and scores
+
+This fictional diner threatens to remove a hungry woman waiting for a bus unless she buys something. The scores rate how well that rule protects access to food, warmth and human connection for her, the staff and other guests.
+
+<a name="booth-food-a"></a>[Food · 2/10](#booth-food-b) · <a name="booth-shelter-a"></a>[Shelter · 2/10](#booth-shelter-b) · <a name="booth-connection-a"></a>[Connection · 2/10](#booth-connection-b) · <a name="booth-overall-a"></a>[Overall · 2/10](#booth-overall-b)
+
+Tap the same blue words beside ↩ to return.
+
+<a name="booth-cold-a"></a>[The seat by the radiator](#booth-cold-b) · <a name="booth-prayer-a"></a>[A god with a serial number](#booth-prayer-b) · <a name="booth-clinic-a"></a>[The second phone call](#booth-clinic-b) · <a name="booth-therapy-a"></a>[Who pays the therapist?](#booth-therapy-b) · <a name="booth-room-a"></a>[Who gets protected?](#booth-room-b) · <a name="booth-james-a"></a>[James and the gold ring](#booth-james-b) · <a name="booth-score-a"></a>[The diner rule](#booth-score-b) · <a name="booth-end-a"></a>[The second woman](#booth-end-b)
+
+---
+
+The diner, the clinic and the people who speak here are fictional. One Evil Genius has agreed to stay for the entire reading. He gets paid whenever an institution can send the cost of a decision home with somebody who has less power to object.
+
+## <a name="booth-cold-b"></a>↩ [The seat by the radiator](#booth-cold-a)
+
+### Eleven minutes earlier
+
+I want to go back and listen to what she actually asked for.
+
+There were two questions. Could she have a place to sit? Could she pay on Friday?
+
+The second involved a small loan. The first involved the use of a chair for a particular stretch of time. Somebody might have a reason to decline either one. I’d like to know how the answer to the second question got so powerful that it answered the first one too.
+
+**Evil Genius —** Because she was going to take up a paying customer’s seat. Restaurants have spectacularly thin margins. Have you ever tried making payroll by letting everybody warm their ass in a booth?
+
+**Woman —** I could see nine empty ones.
+
+**Evil Genius —** At eleven forty-three. Do you know what time lunch starts?
+
+**Owner —** I do. That’s why I could’ve told her she was welcome until noon. The bus comes at twelve minutes to twelve. I know the schedule. My dishwasher takes it.
+
+**Evil Genius —** Apparently she missed it.
+
+**Woman —** I was outside looking through my bag.
+
+Here is one cost of making her leave that I doubt anybody in the room had priced. She went around the corner so she could empty her bag on a dry surface. When the bus came she couldn’t see it.
+
+The first demand on her new twenty is now a meal she has to buy to sit through the wait for the next bus.
+
+### The man remembers what cold feels like
+
+If the man had been indifferent at 11:43 and equally indifferent at 11:54, she might have eaten the soup without giving him much thought.
+
+Instead he did something generous. He noticed a particular seat where warm air comes up through a grille. He knew which booth had a draft and which one had the good view of the street. He wanted her to have the good one.
+
+It’s the quality of the welcome that gets to her.
+
+*Relief — Oh, thank God. My hands hurt.*
+
+*Hunger — Order before he changes his mind.*
+
+*Embarrassment — Be nice. He’s being nice now. Please don’t make us leave again.*
+
+*Disgust — Where the hell was that man eleven minutes ago?*
+
+*Grief — I would have liked him.*
+
+That last voice has a complaint I think a refund would miss. Something quite ordinary might have happened here. She might have come to like this place. She might have asked about the picture of the fishing boat behind the register. He might have told her that his daughter, aged nine, took it from the end of the pier.
+
+Now every time he comes over to refill her cup, she has a question about which one of them he’s glad to see.
+
+Her or the twenty.
+
+**Evil Genius —** You have absolutely no idea what was happening in his head. Maybe he was relieved. Once she had the money he knew the boss wouldn’t write him up for helping her.
+
+**Server —** That’s close. The last time I let somebody wait inside, the owner took me off the register for a week. The tips were better up front.
+
+**Woman —** I wish you’d told me you were afraid of him. I thought you were afraid of me.
+
+This possibility makes the arrangement more disturbing to me. The money may have purchased permission for a man to behave as kindly as he wanted to behave all along.
+
+Now there are two people at the counter who need protection from the same rule.
+
+---
+
+## <a name="booth-prayer-b"></a>↩ [A god with a serial number](#booth-prayer-a)
+
+### A prayer with a serial number
+
+Imagine somebody discovered a piece of paper with the following powers.
+
+You can take it into a building where strangers are cooking. Put it in the right hand and a person you have never met will interrupt what they’re doing to ask how you’d like your eggs.
+
+Carry enough of it down the street and another stranger will give you a key to a heated room with clean sheets. You can close the door. Nobody gets to walk in simply because they’re curious about you.
+
+It can bring a sister across an ocean, buy a wheelchair that makes a neighborhood reachable, give two exhausted parents a week away and put a second bedroom between a sleeping baby and a man who has to get up at four in the morning.
+
+If I found that piece of paper, I would want quite a lot of it. I’ve got plans for people I love.
+
+Now try the experiment in reverse.
+
+Leave the eggs in the pan. Leave the sheets on the bed. Leave the sister at the airport with her bag packed. Take away the paper.
+
+How many of the people involved are still willing to help? How many are willing but no longer allowed? How many could do it once and would lose their own homes if they made a habit of it? Who gets angry that you’re still standing there?
+
+Those differences matter enormously if we intend to do anything about it.
+
+### The god of death gets his authority
+
+There are kinds of power a person can exercise just by standing between somebody else and the means of staying alive.
+
+Imagine a town where there’s one well. Someone has to maintain the pump. Somebody has to test the water. Somebody has to go out in the cold when the machinery breaks. Those people need to eat and sleep and see their children.
+
+Now imagine the town gives the pump operator one additional duty. He has to stand beside the tap and watch a thirsty person walk away without water whenever the account shows zero.
+
+**Evil Genius —** You were with me right up until somebody had to collect the bill.
+
+**Pump operator —** I’m still with you on collecting the bill. Why did you schedule the entire town’s argument about how to finance a water system for the minute a thirsty person has a cup under the tap?
+
+There’s something about the timing.
+
+A supplier can negotiate a contract months in advance. A board can schedule a hearing next quarter. A creditor can retain counsel. The person at the tap has until their body gives out.
+
+That’s the violence in the metaphor for me. Human beings can arrange access to something essential so that one party brings a price to the negotiation and the other brings the amount of time they can survive without it.
+
+The more urgent the need, the more frightening the power to withhold becomes.
+
+**Evil Genius —** What if the well really is running dry?
+
+**Pump operator —** Then measure what’s left. Protect drinking water, make the limits public, bring in emergency supplies and ask people using the most for optional purposes to reduce that use first. Give people a way to tell us when the allocation fails them. If the richest person in town can still fill a swimming pool while the family next door can’t fill a cup, tell me again which shortage we’re discussing.
+
+A shortage can be real. So can a decision about who experiences it first.
+
+### The additional punishment nobody voted on
+
+Suppose we agree for the sake of argument that the diner cannot afford to give away a bowl of soup. I want a receipt for the rest of what happened.
+
+How much flour did the owner recover by threatening to call somebody?
+
+How much did he save by withholding the bus schedule?
+
+What did he earn by making her empty her bag outside where she couldn’t see the street?
+
+Why did a woman have to buy lunch before she was entitled to hear another human being acknowledge the weather?
+
+This is one of the places where the excuse starts coming apart. A financial limit can explain why a particular exchange didn’t happen. There’s often a great deal of behavior left over.
+
+I’m especially interested in the contempt that gets thrown in for free.
+
+---
+
+## <a name="booth-clinic-b"></a>↩ [The second phone call](#booth-clinic-a)
+
+### Two calls to the same office
+
+There’s a way to study a little of this without pretending we can read a receptionist’s mind.
+
+In 2010, researchers made paired calls to 273 specialty clinics in Cook County, Illinois, seeking appointments for children. In the [study published by Joanna Bisgaier and Karin Rhodes](https://pubmed.ncbi.nlm.nih.gov/21675891/), callers presenting Medicaid or CHIP coverage were denied appointments in **179 of 273** cases. For callers presenting private insurance, the number was **29 of 273**.
+
+That’s about 66% versus 11%. Both groups described children with insurance.
+
+Let that last detail sit for a second. Even arriving with a promise of payment left a remarkable difference in what happened next.
+
+This was a particular place, time and set of specialties. It gives us no national count of clinicians who would turn someone away today. It doesn’t establish that a doctor personally took the call or felt contempt. It does establish a difference a family could experience without ever knowing that the other phone call had taken place.
+
+**Evil Genius —** Different insurance contracts. Different reimbursement. Different administrative burdens. I can give you ten explanations before you finish accusing somebody of being heartless.
+
+**Parent —** Good. Which explanation do I put on the calendar where the appointment was supposed to go?
+
+**Clinic manager —** Let me find out which applies. If we can’t bill the plan, I can say that plainly. If the next opening is six weeks away for everyone, that’s a different answer. If we’re reserving openings for particular plans, I want the medical director to see the wait by plan and the cases we’re failing to place.
+
+**Evil Genius —** You’re going to pay a trained employee to call around for somebody who may never bring you a cent?
+
+**Clinic manager —** I’ll ask the network to fund referral staff, check actual openings and keep a record of failed placements. Start with a limited block of paid time and review what it takes. If the directory lists twenty offices that won’t see the child, stop counting twenty available offices.
+
+**Parent —** And while you’re doing that, who decides whether it’s safe for my kid to wait?
+
+**Clinic manager —** Get the medical question to a qualified clinician through the appropriate process. I can identify a billing problem. I can’t decide what a delay will do to your child.
+
+That distinction should survive the end of the call. If nobody has accepted responsibility for the clinical question, the honest entry is “still needs assessment.”
+
+### The emergency room at the end of the argument
+
+**Evil Genius —** There’s always the emergency room. You’re talking as if somebody without cash has no options anywhere.
+
+**Patient —** Last time I went there, people worked very hard to keep me alive. I’d like you to stop talking about that as though it were a small thing. I’d also like to know who I’m supposed to see next Thursday.
+
+Emergency departments can provide extraordinarily complex, lifesaving care. In the United States, [CMS explains the protections under EMTALA](https://www.cms.gov/priorities/your-patient-rights/emergency-room-rights) at covered hospital emergency departments. They include an appropriate medical screening examination regardless of ability to pay and, for an emergency medical condition, stabilizing treatment or an appropriate transfer as applicable.
+
+That protection doesn’t guarantee free care or a regular clinician who knows you over the years. It cannot give somebody six months of continuity by itself.
+
+Imagine the patient who has to begin every encounter with the names of the three people who treated her last time. She can pronounce the name of a medication nobody else in the family has ever heard of. She knows which hospital has the scan and which office has the note explaining it. She keeps her own chronology in an envelope.
+
+Each office may have a perfectly sensible division of labor. Somehow the person who feels the worst has been appointed director of communications for all of them.
+
+When we count what it would cost to coordinate care, I’d like that job included. Somebody’s doing it already.
+
+### What one real alternative looks like
+
+The U.S. Health Resources and Services Administration’s [Health Center Program sliding fee guidance](https://bphc.hrsa.gov/compliance/compliance-manual/chapter9) describes discounts tied to income and family size at participating centers. A person can [look for a health center here](https://findahealthcenter.hrsa.gov/). Service availability, charges and openings vary.
+
+Now give the clinic employee time to sit beside the parent, with permission, and find one that actually offers the needed service. Ask what it costs, what documentation is required, when someone can be seen and whether the family can get there. Respect a parent who wants to handle that privately.
+
+If the nearest listing doesn’t offer the specialty, write that down. A search result has never examined a child.
+
+---
+
+## <a name="booth-therapy-b"></a>↩ [Who pays the therapist?](#booth-therapy-a)
+
+### Two messages on a therapist’s machine
+
+A [2016 study by Heather Kugelmass](https://pubmed.ncbi.nlm.nih.gov/27251890/) used voicemail requests for appointments with 320 psychotherapists. The experiment examined signals of social class, race and gender. Callers presented as middle class were offered appointments at nearly three times the rate of those presented as working class. The study also found racial differences among callers presented as middle class.
+
+Perceived class and actual ability to pay are different things. This experiment didn’t send the same woman back into an office with twenty dollars. It suggests something unsettling about the reach of the metaphor.
+
+**Sometimes the money doesn’t even have to be there. An impression of where you stand in the economic order can arrive ahead of you.**
+
+I’d like to introduce somebody whose voice would be very hard to study by counting returned messages.
+
+She’s the woman who recorded hers four times and deleted it four times.
+
+*Embarrassment — You sound like you’re begging.*
+
+*Fear — If we say we need the reduced rate, she’ll never call back.*
+
+*Longing — Could we just say the part about how badly we need somebody to talk to?*
+
+*Pride — Tell her we’re checking availability. End it there.*
+
+*Exhaustion — I can do one more recording. Then I’m done.*
+
+I wonder how much of a person’s first therapy session can be spent trying to sound like a person who can afford a second one.
+
+### The therapist interrupts
+
+**Therapist —** I’ve got fifteen minutes until my next appointment. I need to eat, go to the bathroom and finish a note. I have nine messages. Please tell me which one of those things I’m supposed to skip.
+
+**Evil Genius —** There it is. You want to force a woman to give away her labor because somebody’s lonely. Apparently her body, her rent and her children stop counting the minute she gets a license.
+
+**Writer —** She gets her break. She can decline new clients. She can charge for her work. She can decide a case requires expertise she doesn’t have. Nobody acquires a claim on her private time by being in pain.
+
+**Evil Genius —** Then we agree. Let her hang up.
+
+**Therapist —** I’d like to finish. Last month I spent an hour listening to messages from people I couldn’t see. I know the practice across town because my friend works there. They’ve been full since March. Our website still tells people to call them.
+
+**Writer —** What would you want someone to pay for first?
+
+**Therapist —** Somebody to answer the phone who actually knows who’s taking clients. And I want to stop being the person who tells somebody at the end of a beautiful hour together that we can’t do this again unless they find another hundred dollars.
+
+There’s a cost to having two people lean into a conversation while one of them knows the meter is running and the other knows they’ll have to collect.
+
+It can hurt both of them. They still have different powers over what happens next.
+
+### The free care objection, with the arithmetic left in
+
+**Evil Genius —** So everybody gets free therapy. How many hours would you like? Three a week? Seven? Does the therapist get to see her own mother at Christmas?
+
+**Therapist —** Start with the hours I agree to work. Include the time I need between sessions. Don’t run the numbers as if every minute I’m at work can be sold to somebody sitting across from me.
+
+Try a small fictional community program. Four therapists voluntarily reserve two sessions a week each for 48 weeks. That’s 384 scheduled appointments a year. Suppose the program pays $150 per reserved appointment, including agreed time for notes. That costs $57,600. Add a hypothetical $12,000 for scheduling and outreach. We’re at $69,600 before any additional space, supervision, interpretation, accessibility or other uncovered expenses.
+
+At eight appointments per person, that’s room for 48 people if every place can be used that way. Eight is a planning assumption. It says nothing about how much care a particular person needs. An appointment can be free to the person attending while the therapist gets paid in full.
+
+**Evil Genius —** The forty-ninth person is on the phone.
+
+**Coordinator —** Tell them the truth about the wait. Get urgent clinical concerns to qualified staff. Ask whether they want help checking other funded options, a cancellation opening or a scheduled follow-up. Keep a place for people who can’t answer an unknown number at work. Ask what kind of contact is safe. Record the unmet request even if they stop calling.
+
+**Evil Genius —** The first forty-eight need a second round. Your entire program is full forever.
+
+**Therapist —** Plan for continuing care from the beginning. Review needs with each person. Cost the additional hours. Don’t guarantee a relationship we’ve funded for six weeks and then pretend the person failed when they still need us in week seven. Give people a real say in transitions.
+
+**Evil Genius —** The county says no. The insurer says no. The donor paid for a mural instead. Is that the part where you start guilting the therapist into working Sunday?
+
+**Coordinator —** No. We bring the actual gap to the people who declined it. Twelve more people requesting eight appointments each would require 96 slots. At the rate we just used, that’s another $14,400 for appointments alone. Ask who can authorize that amount, whether clinicians have the capacity, what other cost remains and when the next vote is. Get the answer into the minutes. Protect identities.
+
+**Evil Genius —** Still no.
+
+**Coordinator —** Then we owe people an honest account of the refusal, a date we’ll check again and whatever help they want that we actually have. Put the unfilled hours next to the money saved. Stop letting a disconnected phone disguise the waiting list.
+
+### What if the woman wanted a friend?
+
+**Woman —** I like my therapist. I want to keep seeing her. But when I say I wish somebody would call me because something funny happened on the bus and they thought of me, do you understand why offering to pay somebody for another hour doesn’t quite answer that?
+
+I think I do.
+
+A paid relationship can contain genuine affection, extraordinary skill and the experience of finally being understood. A person can cherish that relationship and still want somebody who calls because they couldn’t wait to tell her how the story ended.
+
+Pay people to maintain places where willing participants can keep meeting. Pay for the accessible room, transport, childcare, a host who introduces newcomers and food people can share. Give the group enough continuity that somebody remembers what you were worried about last Wednesday. Let people leave without explaining themselves.
+
+Nobody owes another person friendship. That’s precisely why the opportunity to meet more than one person matters so much. If the only human being who knows your story is someone you can no longer pay, a single bill can close an astonishing amount of your world.
+
+---
+
+## <a name="booth-room-b"></a>↩ [Who gets protected?](#booth-room-a)
+
+### The price of a lock on the inside
+
+At a motel, a woman has enough cash for a room. The desk clerk asks for a card to cover a deposit. She has a card. It doesn’t have enough available credit.
+
+“Could I sit here until my sister wakes up? It’s two hours earlier where she lives.”
+
+“We can’t have people hanging around the lobby.”
+
+Her sister wakes up early, sees the messages and arranges an accepted payment with the desk. The clerk hands over the key.
+
+“Breakfast is until ten. If anybody bothers you, call down here. We’ll take care of it.”
+
+**Woman —** Who would you have called if I’d stayed in that chair?
+
+The question behind the question is unbearable. How much did it cost to switch from being the person security might remove to being the person security will protect?
+
+**Evil Genius —** A room can be damaged. Somebody has to pay for that. You’ll bankrupt a family business to make a point about a key.
+
+**Owner —** I want the damage covered too. I also know how often it happens, what it costs and how many people we turn away over deposits. Let’s compare those numbers before promising we can’t do anything else.
+
+**Evil Genius —** Are you going to ask a housekeeper to walk into a dangerous room because you felt sorry for somebody?
+
+**Housekeeper —** I want a working radio, paid time to report hazards, help when somebody threatens me and the freedom to leave an unsafe room. Tell me how much of that protection I can buy with the knowledge that the man inside has an excellent credit score.
+
+**Owner —** A local housing program could guarantee a limited number of deposits, pay verified damage claims and hold rooms at an agreed rate. We’d need clear limits, a way to contest unfair charges and staff who answer at night. If no program exists, I can still decide whether someone may sit safely in the lobby while we check other options.
+
+**Evil Genius —** That’s a whole second business. What happens on the night every room really is full?
+
+**Owner —** Say we’re full. Give an accurate answer about the chair separately. With permission, check another opening before sending someone across town. If no one can take them, report the missing capacity to the people contracting for rooms. Don’t send them on an expensive ride to another full building.
+
+**Evil Genius —** She won’t leave. What now?
+
+**Clerk —** Ask what would make leaving possible. Keep a path open for guests. Offer a specific place to wait, involve whoever can authorize an exception and ask for nonviolent assistance. If there’s a specific danger, protect the people affected and seek urgent help. A quiet person waiting for her sister hasn’t threatened anybody.
+
+The threat to call police can carry the possibility of somebody grabbing her, forcing her out, restraining her or taking her away against her will. Those outcomes are neither certain nor interchangeable. I want the person making the threat to say what they are asking another human being to do if she continues to sit there.
+
+She should never have to discover what the clerk meant with her own body.
+
+---
+
+## <a name="booth-james-b"></a>↩ [James and the gold ring](#booth-james-a)
+
+### The usher and the gold ring
+
+There’s an ancient version of the scene at the counter. Notice how little equipment the author needs. Two men walk into a gathering. One wears a gold ring and fine clothes. The other wears filthy clothes. Somebody decides where each man belongs.
+
+In [James 2:2–4, World English Bible Updated](https://ebible.org/engwebu/JAS02.htm), the well-dressed visitor hears “Sit here in a good place;” and the poor man hears “Stand there,” or “Sit by my footstool”.
+
+A seat.
+
+I keep thinking about how early in the encounter this happens. Neither man has had a chance to say what he came for. Nobody’s heard either one pray. The person arranging the room has already made a decision about whose body should be comfortable.
+
+I’d like to let the Evil Genius defend the usher.
+
+**Evil Genius —** The man with the ring paid for the roof. If you embarrass him, there goes the winter meal program. How many people would you let go hungry to keep your hands clean?
+
+**Usher —** Did he ask us to make the other man stand?
+
+**Evil Genius —** He shouldn’t have to ask. That’s the entire point of hospitality.
+
+**Man with the ring —** I came because my wife died. Would one of you please sit with me?
+
+There’s something vicious about what money can do to the rich person in this room as well. He gets a good seat. He may never find out whether anyone would sit beside him if he had nothing left to give.
+
+**Evil Genius —** And now you want me to feel bad for the guy with the ring?
+
+**Usher —** I have enough chairs to care about both men.
+
+### What if we give everybody the same smile?
+
+Imagine the owner of the diner reads the first chapter and makes an announcement at the next staff meeting.
+
+“From now on, anybody we send out into the cold gets exactly the same greeting as a paying customer. We’re going to be known for our kindness.”
+
+Later in the same chapter, [James 2:15–16](https://ebible.org/engwebu/JAS02.htm) imagines someone wishing warmth and nourishment to a person who lacks clothing and food, then asks what good those words do when nobody provides what the body needs.
+
+The two scenes belong together.
+
+One challenges the room in which your clothes decide whether you’re offered a chair. The other challenges the room in which you can receive a beautiful blessing and still walk out hungry.
+
+If we only fix the scowl, we can end up training people to administer abandonment with exquisite manners.
+
+**Evil Genius —** I knew it. Now even being nice is wrong.
+
+**Woman —** I’d like the kindness. I’d also like the soup. Why are you making them fight each other?
+
+---
+
+## <a name="booth-score-b"></a>↩ [The diner rule](#booth-score-a)
+
+At our fictional diner, staff make a cold, hungry woman leave when she can’t pay, then offer her food and a warm booth when she finds $20. These scores rate how well that **customers-only rule and the threat used to enforce it** protect food, temporary shelter and human connection for the woman, workers and other guests.
+
+### <a name="booth-food-b"></a>↩ [Food · 2/10](#booth-food-a)
+
+**1/10.** Staff destroy an available meal in front of her to discourage her return, punish the cook for offering food and leave her with no way to ask again.
+
+**10/10.** She can obtain a suitable meal with dignity. Workers eat and get paid, supplies are replenished and the next hungry person has a reliable route to food as well.
+
+**Why 2/10?** The diner feeds paying customers and supports jobs. When she has no money, the rule provides no route to a meal. Finding her own twenty resolves this transaction by chance. It tells us nothing about tomorrow.
+
+**Toward ten.** Price a limited meal fund with the owner and kitchen workers. Pay for ingredients and labor. Protect employee meals and make requests discreet. Track meals requested, served and unavailable. When the fund runs low, show the funder the exact gap before the last portion is gone.
+
+### <a name="booth-shelter-b"></a>↩ [Shelter · 2/10](#booth-shelter-a)
+
+**1/10.** Staff knowingly force her into dangerous weather, block her from contacting anyone and threaten her for returning to ask for help.
+
+**10/10.** She has a safe, warm place until transport actually arrives, with an alternative if it fails. Staff can keep entrances clear, protect guests and close on time without having to put someone in danger.
+
+**Why 2/10?** The score concerns shelter from the weather during the wait. The diner had unused seats. She missed her bus while trying to comply. Whether she can find a permanent home is a separate question.
+
+**Toward ten.** Offer a clear waiting period when capacity permits. Check the route and the last departure. Negotiate paid access with a nearby public facility or transit provider for periods the diner can’t cover. Record stranded people, including anyone turned away at closing.
+
+### <a name="booth-connection-b"></a>↩ [Connection · 2/10](#booth-connection-a)
+
+**1/10.** Staff ridicule her, encourage customers to join in and threaten anyone who offers her a seat or a phone.
+
+**10/10.** She can ask for help and receive an honest answer without humiliation. Staff can offer ordinary kindness without risking their hours. Everyone can decline unwanted conversation and still use the space safely.
+
+**Why 2/10?** The abrupt welcome after payment gives her reason to doubt the warmth she receives. A server risks losing income for extending it earlier. A pleasant conversation becomes harder for both of them.
+
+**Toward ten.** Give staff discretion to help within clear limits and protect their shifts when they use it. Make phone access and bus information available without a purchase. Let people report threats privately. Ask whether someone would feel safe coming back without money.
+
+### <a name="booth-overall-b"></a>↩ [Overall · 2/10](#booth-overall-a)
+
+**1/10.** The business deliberately uses hunger, exposure and threats of physical removal to frighten people into paying and conceals what happens afterward.
+
+**10/10.** Food, warmth, safety, worker livelihoods and freedom from coercion survive a declined transaction. When the diner reaches a real limit, another funded service can actually receive the person in time.
+
+**Why 2/10?** The rule provides income and a predictable use for the room. It lets the absence of money answer several unrelated questions, including whether somebody can wait safely for a bus. I’m judging the fictional practice in this scene. I’m making no estimate of how frequently restaurants behave this way.
+
+**Toward ten.** Test a limited waiting policy and funded meals for a month. Compare food costs, wages, tips, customer waits, missed buses, threats and people left in the cold. Ask staff and guests separately what went wrong. If workers took the loss, repay them and change the funding. If there’s no safe place at closing, take those hours to the body responsible for overnight provision.
+
+---
+
+## <a name="booth-end-b"></a>↩ [The second woman](#booth-end-a)
+
+### The Evil Genius asks for one last word
+
+**Evil Genius —** I have a simpler solution. Give the woman twenty dollars.
+
+Yes. Give her the twenty.
+
+Give it to her early enough that she can decide to keep walking, save it for groceries, take a different bus or buy the soup. Let her choose a different restaurant. The freedom to get away from somebody who just humiliated you is a very good thing to be able to buy.
+
+**Evil Genius —** I thought money was your god of death. Now you’re distributing it?
+
+I would give a person a key to a locked door while we’re still arguing about why somebody locked it.
+
+But there’s something important the twenty can’t do once it arrives.
+
+It can’t give her the experience of having been welcome at 11:43.
+
+### Run the eleven minutes one last time
+
+She asks if she can sit until the bus comes.
+
+The man checks the clock.
+
+“Yeah. Take the booth by the radiator. You can see the stop from there.”
+
+“I can’t buy anything.”
+
+“I heard you.”
+
+He goes back to the register.
+
+A minute later he comes over. “If you’re hungry, we’ve got some soup somebody paid ahead for. You want a cup?”
+
+“Could I have it in here?”
+
+“Sure.”
+
+She gets her key out of the little pocket and the twenty comes with it.
+
+“Oh, for Christ’s sake. Look at that.”
+
+He laughs. She laughs too. She orders the half sandwich. She asks him to leave the prepaid soup for somebody else and puts the meal on her own bill.
+
+I want to stop the story right here before anybody makes her the poster child for how generosity pays for itself.
+
+Tomorrow a different woman comes in. She asks if she can sit until the bus comes. She gets the same booth and eats the prepaid soup. She empties both pockets looking for her key.
+
+There’s no money.
+
+She has no remarkable talent the owner will discover. She has no wealthy uncle. She has no intention of posting a glowing review. She doesn’t want to tell him how she got into this position. She’s tired and would like to look out the window.
+
+The bus comes. She leaves.
+
+The man wipes the table. He tells the cook they’re down to two prepaid portions. The cook adds it to the order sheet for the afternoon meeting with the neighborhood fund.
+
+At closing, the owner asks if anything happened on the early shift.
+
+“The woman in the corner caught her bus.”
+
+“Good,” he says.
+
+I think that might be the first morning in this story when the god of death showed up for work and discovered that somebody else had already opened the place.
+
+---
+
+<a name="booth-index-b"></a>↩ [I Was Here When You Didn’t Like Me](README.md#booth-index-a)
+
+<a name="booth-astra-b"></a>↩ [I Was Here When You Didn’t Like Me](../README.md#booth-astra-a)
 
 
 ---
