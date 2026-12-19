@@ -46,7 +46,7 @@ Through the little window where the orders came up I could see the back of a hea
 
 **Reading on a phone** · Tap a bold number in the book to jump to its inner voices. Tap ↑ beside the quoted words to return. The small ↘ links take you to the longer conversations. Numbers run through all five readings.
 
-The indented passages come from the linked Project Gutenberg texts. The numbered lines beside ↑ repeat words from those texts. The private thoughts, imagined conversations and visits to the lunchroom are inventions. An **inner Evil Genius** offers a tempting interpretation or move. An **external Evil Genius** tries one on somebody else. Anybody can take the part, including somebody who loves you.
+The indented passages come from the linked Project Gutenberg texts. Each ↑ number sits beside the full original paragraph, between two imagined thoughts. The private thoughts, imagined conversations and visits to the lunchroom are inventions. An **inner Evil Genius** offers a tempting interpretation or move. An **external Evil Genius** tries one on somebody else. Anybody can take the part, including somebody who loves you.
 
 ---
 
@@ -142,7 +142,7 @@ The indented passages come from the linked Project Gutenberg texts. The numbered
 
 <a name="l1"></a>*Huck’s inner Evil Genius: Stay up here. They’re crying for you up here.*
 
-[**↑ 1**](#p1) a ruin of drooping rags  ·  [↘](#more1-0)
+[**↑ 1**](#p1) There was a rustle in the gallery, which nobody noticed; a moment later the church door creaked; the minister raised his streaming eyes above his handkerchief, and stood transfixed! First one and then another pair of eyes followed the minister’s, and then almost with one impulse the congregation rose and stared while the three dead boys came marching up the aisle, Tom in the lead, Joe next, and Huck, a ruin of drooping rags, sneaking sheepishly in the rear! They had been hid in the unused gallery listening to their own funeral sermon!  ·  [↘](#more1-0)
 
 *Huck answers inwardly: I want to see who gets up when they see me.*
 
@@ -150,7 +150,7 @@ The indented passages come from the linked Project Gutenberg texts. The numbered
 
 <a name="l2"></a>*Huck’s inner Evil Genius: Look busy. Find something on the floor you can pretend you dropped.*
 
-[**↑ 2**](#p2) He wavered  ·  [↘](#more1-0)
+[**↑ 2**](#p2) Aunt Polly, Mary, and the Harpers threw themselves upon their restored ones, smothered them with kisses and poured out thanksgivings, while poor Huck stood abashed and uncomfortable, not knowing exactly what to do or where to hide from so many unwelcoming eyes. He wavered, and started to slink away, but Tom seized him and said:  ·  [↘](#more1-0)
 
 *Huck answers inwardly: I did leave room on this side in case somebody came.*
 
@@ -158,7 +158,7 @@ The indented passages come from the linked Project Gutenberg texts. The numbered
 
 <a name="l3"></a>*Tom’s inner Evil Genius: Say it loud enough to shame every last one of them.*
 
-[**↑ 3**](#p3) Somebody’s got to be glad to see Huck.  ·  [↘](#more1-0)
+[**↑ 3**](#p3) “Aunt Polly, it ain’t fair. Somebody’s got to be glad to see Huck.”  ·  [↘](#more1-0)
 
 *Tom answers inwardly: I’m standing right here. Why’d I say somebody?*
 
@@ -166,7 +166,7 @@ The indented passages come from the linked Project Gutenberg texts. The numbered
 
 <a name="l4"></a>*Huck’s inner Evil Genius: If you pull away they’ll all know why nobody wanted you.*
 
-[**↑ 4**](#p4) more uncomfortable than he was before  ·  [↘](#more1-0)
+[**↑ 4**](#p4) “And so they shall. I’m glad to see him, poor motherless thing!” And the loving attentions Aunt Polly lavished upon him were the one thing capable of making him more uncomfortable than he was before.  ·  [↘](#more1-0)
 
 *Huck answers inwardly: I’d like her to be glad about me from about as far off as that hat.*
 
@@ -174,7 +174,7 @@ The indented passages come from the linked Project Gutenberg texts. The numbered
 
 <a name="l5"></a>*Minister’s inner Evil Genius: Keep them singing till the last of the ugly business blows over.*
 
-[**↑ 5**](#p5) put your hearts in it!
+[**↑ 5**](#p5) Suddenly the minister shouted at the top of his voice: “Praise God from whom all blessings flow—_sing_!—and put your hearts in it!”
 
 *Minister answers inwardly: I can hear my voice again. A minute ago I couldn’t finish a sentence.*
 
@@ -182,7 +182,7 @@ The indented passages come from the linked Project Gutenberg texts. The numbered
 
 <a name="l6"></a>*Tom’s inner Evil Genius: Take a good look. See if Ben’s singing.*
 
-[**↑ 6**](#p6) the envying juveniles about him
+[**↑ 6**](#p6) And they did. Old Hundred swelled up with a triumphant burst, and while it shook the rafters Tom Sawyer the Pirate looked around upon the envying juveniles about him and confessed in his heart that this was the proudest moment of his life.
 
 *Tom answers inwardly: I wish I could get a look at us coming in.*
 
@@ -190,7 +190,7 @@ The indented passages come from the linked Project Gutenberg texts. The numbered
 
 <a name="l7"></a>*Tom’s inner Evil Genius: Make it sound like the whole thing happened to you.*
 
-[**↑ 7**](#p7) I couldn’t somehow bear to spoil it.  ·  [↘](#more1-2)
+[**↑ 7**](#p7) “Why, you see, when you got to talking about the funeral, I just got all full of the idea of our coming and hiding in the church, and I couldn’t somehow bear to spoil it. So I just put the bark back in my pocket and kept mum.”  ·  [↘](#more1-2)
 
 *Tom answers inwardly: There was a minute when I had the bark in my hand and I could hear her perfectly.*
 
@@ -206,7 +206,7 @@ The indented passages come from the linked Project Gutenberg texts. The numbered
 
 <a name="l9"></a>*Tom’s inner Evil Genius: A kiss ought to get you out of having to show her the bark.*
 
-[**↑ 9**](#p9) I wish, now, you’d waked up when I kissed you
+[**↑ 9**](#p9) “The bark I had wrote on to tell you we’d gone pirating. I wish, now, you’d waked up when I kissed you—I do, honest.”
 
 *Tom answers inwardly: If she’d opened her eyes I’d have had to stay. I wanted her to open them.*
 
@@ -214,7 +214,7 @@ The indented passages come from the linked Project Gutenberg texts. The numbered
 
 <a name="l10"></a>*Polly’s inner Evil Genius: Set your mouth again. He knows that look.*
 
-[**↑ 10**](#p10) a sudden tenderness dawned in her eyes
+[**↑ 10**](#p10) The hard lines in his aunt’s face relaxed and a sudden tenderness dawned in her eyes.
 
 *Polly answers inwardly: He’s been watching my face the whole time he’s been trying to talk.*
 
@@ -246,7 +246,7 @@ The indented passages come from the linked Project Gutenberg texts. The numbered
 
 <a name="l14"></a>*Tom’s inner Evil Genius: She didn’t believe you the first time. Raise your right hand.*
 
-[**↑ 14**](#p14) auntie—certain sure
+[**↑ 14**](#p14) “Why, yes, I did, auntie—certain sure.”
 
 *Tom answers inwardly: I haven’t called her auntie since I got back. Listen to how that sounds.*
 
@@ -262,7 +262,7 @@ The indented passages come from the linked Project Gutenberg texts. The numbered
 
 <a name="l16"></a>*Tom’s inner Evil Genius: Leave that out. She’ll know you heard and went away anyhow.*
 
-[**↑ 16**](#p16) you laid there moaning  ·  [↘](#more1-2)
+[**↑ 16**](#p16) “Because I loved you so, and you laid there moaning and I was so sorry.”  ·  [↘](#more1-2)
 
 *Tom answers inwardly: That’s how I knew she was awake some of the time. I was listening for her to stop.*
 
@@ -270,7 +270,7 @@ The indented passages come from the linked Project Gutenberg texts. The numbered
 
 <a name="l17"></a>*Polly’s inner Evil Genius: You’ve heard that sound before. You paid for a broken window the last time.*
 
-[**↑ 17**](#p17) The words sounded like truth.
+[**↑ 17**](#p17) The words sounded like truth. The old lady could not hide a tremor in her voice when she said:
 
 *Polly answers inwardly: If my voice shakes he’ll hear what a great deal this means to me.*
 
@@ -278,7 +278,7 @@ The indented passages come from the linked Project Gutenberg texts. The numbered
 
 <a name="l18"></a>*Polly’s inner Evil Genius: Get him out of the house before you go soft on the whole business.*
 
-[**↑ 18**](#p18) Kiss me again, Tom!
+[**↑ 18**](#p18) “Kiss me again, Tom!—and be off with you to school, now, and don’t bother me any more.”
 
 *Polly answers inwardly: I want one I’ll be awake for.*
 
@@ -286,7 +286,7 @@ The indented passages come from the linked Project Gutenberg texts. The numbered
 
 <a name="l19"></a>*Polly’s inner Evil Genius: You know which pocket. Get it over with.*
 
-[**↑ 19**](#p19) the ruin of a jacket
+[**↑ 19**](#p19) The moment he was gone, she ran to a closet and got out the ruin of a jacket which Tom had gone pirating in. Then she stopped, with it in her hand, and said to herself:
 
 *Polly answers inwardly: It’s a terrible thing to be afraid to put your hand in a little boy’s coat.*
 
@@ -294,7 +294,7 @@ The indented passages come from the linked Project Gutenberg texts. The numbered
 
 <a name="l20"></a>*Polly’s inner Evil Genius: Keep the coat shut. You can have the kiss as long as you leave it shut.*
 
-[**↑ 20**](#p20) a blessed, blessed lie
+[**↑ 20**](#p20) “No, I don’t dare. Poor boy, I reckon he’s lied about it—but it’s a blessed, blessed lie, there’s such a comfort come from it. I hope the Lord—I _know_ the Lord will forgive him, because it was such good-heartedness in him to tell it. But I don’t want to find out it’s a lie. I won’t look.”
 
 *Polly answers inwardly: I’ve already had the second one.*
 
@@ -302,7 +302,7 @@ The indented passages come from the linked Project Gutenberg texts. The numbered
 
 <a name="l21"></a>*Polly’s inner Evil Genius: If it’s there you’ll have to reckon with how near he came to telling you and how he chose to let you suffer.*
 
-[**↑ 21**](#p21) Twice she put out her hand  ·  [↘](#more1-2)
+[**↑ 21**](#p21) She put the jacket away, and stood by musing a minute. Twice she put out her hand to take the garment again, and twice she refrained. Once more she ventured, and this time she fortified herself with the thought: “It’s a good lie—it’s a good lie—I won’t let it grieve me.” So she sought the jacket pocket. A moment later she was reading Tom’s piece of bark through flowing tears and saying: “I could forgive the boy, now, if he’d committed a million sins!”  ·  [↘](#more1-2)
 
 *Polly answers inwardly: There’s his writing. Let me see what he wanted me to know that night.*
 
@@ -641,7 +641,7 @@ There was a little pop. Leonard’s thumb was on the stop key.
 
 <a name="l22"></a>*Mole’s inner Evil Genius: You’ve hardly thought of the place. You’ve got a nerve asking to be missed.*
 
-[**↑ 22**](#p22) the home had been happy with him, too  ·  [↘](#more2-0)
+[**↑ 22**](#p22) Home! That was what they meant, those caressing appeals, those soft touches wafted through the air, those invisible little hands pulling and tugging, all one way! Why, it must be quite close by him at that moment, his old home that he had hurriedly forsaken and never sought again, that day when he first found the river! And now it was sending out its scouts and its messengers to capture him and bring him in. Since his escape on that bright morning he had hardly given it a thought, so absorbed had he been in his new life, in all its pleasures, its surprises, its fresh and captivating experiences. Now, with a rush of old memories, how clearly it stood up before him, in the darkness! Shabby indeed, and small and poorly furnished, and yet his, the home he had made for himself, the home he had been so happy to get back to after his day’s work. And the home had been happy with him, too, evidently, and was missing him, and wanted him back, and was telling him so, through his nose, sorrowfully, reproachfully, but with no bitterness or anger; only with plaintive reminder that it was there, and wanted him.  ·  [↘](#more2-0)
 
 *Mole answers inwardly: I knew the smell before I knew the name. Perhaps it knew me too.*
 
@@ -649,7 +649,7 @@ There was a little pop. Leonard’s thumb was on the stop key.
 
 <a name="l23"></a>*Mole’s inner Evil Genius: Run. Rat will find you if he wants to.*
 
-[**↑ 23**](#p23) I want you, quick!
+[**↑ 23**](#p23) The call was clear, the summons was plain. He must obey it instantly, and go. “Ratty!” he called, full of joyful excitement, “hold on! Come back! I want you, quick!”
 
 *Mole answers inwardly: I want him there when I open it.*
 
@@ -657,7 +657,7 @@ There was a little pop. Leonard’s thumb was on the stop key.
 
 <a name="l24"></a>*Rat’s inner Evil Genius: Keep your feet going and he’ll catch the idea.*
 
-[**↑ 24**](#p24) still plodding along
+[**↑ 24**](#p24) “Oh, _come_ along, Mole, do!” replied the Rat cheerfully, still plodding along.
 
 *Rat answers inwardly: I can hear him calling. I can’t make out what he’s found.*
 
@@ -665,7 +665,7 @@ There was a little pop. Leonard’s thumb was on the stop key.
 
 <a name="l25"></a>*Mole’s inner Evil Genius: You sound ridiculous shouting the same thing twice.*
 
-[**↑ 25**](#p25) It’s my home, my old home!  ·  [↘](#more2-0)
+[**↑ 25**](#p25) “_Please_ stop, Ratty!” pleaded the poor Mole, in anguish of heart. “You don’t understand! It’s my home, my old home! I’ve just come across the smell of it, and it’s close by here, really quite close. And I _must_ go to it, I must, I must! Oh, come back, Ratty! Please, please come back!”  ·  [↘](#more2-0)
 
 *Mole answers inwardly: The first time I said home he might have thought I meant where we’re going.*
 
@@ -673,7 +673,7 @@ There was a little pop. Leonard’s thumb was on the stop key.
 
 <a name="l26"></a>*Rat’s inner Evil Genius: A nose like yours and you’d let him talk you out of snow?*
 
-[**↑ 26**](#p26) he too could smell something  ·  [↘](#more2-0)
+[**↑ 26**](#p26) The Rat was by this time very far ahead, too far to hear clearly what the Mole was calling, too far to catch the sharp note of painful appeal in his voice. And he was much taken up with the weather, for he too could smell something—something suspiciously like approaching snow.  ·  [↘](#more2-0)
 
 *Rat answers inwardly: If we can smell different things, I wonder what’s coming to him on that wind.*
 
@@ -681,7 +681,7 @@ There was a little pop. Leonard’s thumb was on the stop key.
 
 <a name="l27"></a>*Rat’s inner Evil Genius: Make him responsible for getting you home. He’ll come.*
 
-[**↑ 27**](#p27) I want your nose, Mole  ·  [↘](#more2-0)
+[**↑ 27**](#p27) “Mole, we mustn’t stop now, really!” he called back. “We’ll come for it to-morrow, whatever it is you’ve found. But I daren’t stop now—it’s late, and the snow’s coming on again, and I’m not sure of the way! And I want your nose, Mole, so come on quick, there’s a good fellow!” And the Rat pressed forward on his way without waiting for an answer.  ·  [↘](#more2-0)
 
 *Rat answers inwardly: I’ve just asked for the use of the very thing he’s been trying to tell me about.*
 
@@ -689,7 +689,7 @@ There was a little pop. Leonard’s thumb was on the stop key.
 
 <a name="l28"></a>*Mole’s inner Evil Genius: Now he’ll have to guess. See how well he likes it.*
 
-[**↑ 28**](#p28) preventing further speech
+[**↑ 28**](#p28) Recollection brought fresh waves of sorrow, and sobs again took full charge of him, preventing further speech.
 
 *Mole answers inwardly: I got the part about turning back out. Did he hear it?*
 
@@ -697,7 +697,7 @@ There was a little pop. Leonard’s thumb was on the stop key.
 
 <a name="l29"></a>*Rat’s inner Evil Genius: Say it again. He’ll have to tell you what a good fellow you are.*
 
-[**↑ 29**](#p29) a plain pig!  ·  [↘](#more2-1)
+[**↑ 29**](#p29) The Rat stared straight in front of him, saying nothing, only patting Mole gently on the shoulder. After a time he muttered gloomily, “I see it all now! What a _pig_ I have been! A pig—that’s me! Just a pig—a plain pig!”  ·  [↘](#more2-1)
 
 *Rat answers inwardly: He’s got enough to get out between sobs without having to put me right.*
 
@@ -705,7 +705,7 @@ There was a little pop. Leonard’s thumb was on the stop key.
 
 <a name="l30"></a>*Rat’s inner Evil Genius: Tell him how far you’re going on his account.*
 
-[**↑ 30**](#p30) over the toilsome way they had come  ·  [↘](#more2-1)
+[**↑ 30**](#p30) He waited till Mole’s sobs became gradually less stormy and more rhythmical; he waited till at last sniffs were frequent and sobs only intermittent. Then he rose from his seat, and, remarking carelessly, “Well, now we’d really better be getting on, old chap!” set off up the road again, over the toilsome way they had come.  ·  [↘](#more2-1)
 
 *Rat answers inwardly: I’ll let him see which way my feet are pointed.*
 
@@ -713,7 +713,7 @@ There was a little pop. Leonard’s thumb was on the stop key.
 
 <a name="l31"></a>*Mole’s inner Evil Genius: He’s leaving. Get up before he gets out of earshot again.*
 
-[**↑ 31**](#p31) “Wherever are you (hic) going to (hic), Ratty?”
+[**↑ 31**](#p31) “Wherever are you (hic) going to (hic), Ratty?” cried the tearful Mole, looking up in alarm.
 
 *Mole answers inwardly: He’s going the wrong way for the river.*
 
@@ -721,7 +721,7 @@ There was a little pop. Leonard’s thumb was on the stop key.
 
 <a name="l32"></a>*Rat’s inner Evil Genius: You can make this up to him if you find it first.*
 
-[**↑ 32**](#p32) we shall want your nose  ·  [↘](#more2-1)
+[**↑ 32**](#p32) “We’re going to find that home of yours, old fellow,” replied the Rat pleasantly; “so you had better come along, for it will take some finding, and we shall want your nose.”  ·  [↘](#more2-1)
 
 *Rat answers inwardly: He gets to show me the way.*
 
@@ -729,7 +729,7 @@ There was a little pop. Leonard’s thumb was on the stop key.
 
 <a name="l33"></a>*Mole’s inner Evil Genius: He saw it. Every inch of it. Take him straight back outside.*
 
-[**↑ 33**](#p33) one glance round his old home  ·  [↘](#more2-2)
+[**↑ 33**](#p33) Mole’s face-beamed at the sight of all these objects so dear to him, and he hurried Rat through the door, lit a lamp in the hall, and took one glance round his old home. He saw the dust lying thick on everything, saw the cheerless, deserted look of the long-neglected house, and its narrow, meagre dimensions, its worn and shabby contents—and collapsed again on a hall-chair, his nose to his paws. “O Ratty!” he cried dismally, “why ever did I do it? Why did I bring you to this poor, cold little place, on a night like this, when you might have been at River Bank by this time, toasting your toes before a blazing fire, with all your own nice things about you!”  ·  [↘](#more2-2)
 
 *Mole answers inwardly: I’ve lit one lamp and already I’m seeing the place with somebody else’s eyes.*
 
@@ -737,7 +737,7 @@ There was a little pop. Leonard’s thumb was on the stop key.
 
 <a name="l34"></a>*Rat’s inner Evil Genius: Compliment everything in sight till he has to smile.*
 
-[**↑ 34**](#p34) Your own idea, those little sleeping-bunks in the wall?  ·  [↘](#more2-2)
+[**↑ 34**](#p34) The Rat paid no heed to his doleful self-reproaches. He was running here and there, opening doors, inspecting rooms and cupboards, and lighting lamps and candles and sticking them, up everywhere. “What a capital little house this is!” he called out cheerily. “So compact! So well planned! Everything here and everything in its place! We’ll make a jolly night of it. The first thing we want is a good fire; I’ll see to that—I always know where to find things. So this is the parlour? Splendid! Your own idea, those little sleeping-bunks in the wall? Capital! Now, I’ll fetch the wood and the coals, and you get a duster, Mole—you’ll find one in the drawer of the kitchen table—and try and smarten things up a bit. Bustle about, old chap!”  ·  [↘](#more2-2)
 
 *Rat answers inwardly: I really would like to know how he got them in there.*
 
@@ -745,7 +745,7 @@ There was a little pop. Leonard’s thumb was on the stop key.
 
 <a name="l35"></a>*Mole’s inner Evil Genius: You’ve gone and warmed him up just enough for him to notice how hungry he is.*
 
-[**↑ 35**](#p35) not a crumb!
+[**↑ 35**](#p35) Encouraged by his inspiriting companion, the Mole roused himself and dusted and polished with energy and heartiness, while the Rat, running to and fro with armfuls of fuel, soon had a cheerful blaze roaring up the chimney. He hailed the Mole to come and warm himself; but Mole promptly had another fit of the blues, dropping down on a couch in dark despair and burying his face in his duster. “Rat,” he moaned, “how about your supper, you poor, cold, hungry, weary animal? I’ve nothing to give you—nothing—not a crumb!”
 
 *Mole answers inwardly: I’d pictured him sitting here so often. How did I leave out what I’d give him?*
 
@@ -753,7 +753,7 @@ There was a little pop. Leonard’s thumb was on the stop key.
 
 <a name="l36"></a>*Rat’s inner Evil Genius: You’ve committed yourself to fish. Keep talking till you find some.*
 
-[**↑ 36**](#p36) a sardine-opener on the kitchen dresser  ·  [↘](#more2-2)
+[**↑ 36**](#p36) “What a fellow you are for giving in!” said the Rat reproachfully. “Why, only just now I saw a sardine-opener on the kitchen dresser, quite distinctly; and everybody knows that means there are sardines about somewhere in the neighbourhood. Rouse yourself! pull yourself together, and come with me and forage.”  ·  [↘](#more2-2)
 
 *Rat answers inwardly: If we go looking together he can show me where he keeps things.*
 
@@ -761,7 +761,7 @@ There was a little pop. Leonard’s thumb was on the stop key.
 
 <a name="l37"></a>*Mole’s inner Evil Genius: Hide it. Save it for a night when you’re here on your own.*
 
-[**↑ 37**](#p37) a German sausage encased in silver paper  ·  [↘](#more2-2)
+[**↑ 37**](#p37) They went and foraged accordingly, hunting through every cupboard and turning out every drawer. The result was not so very depressing after all, though of course it might have been better; a tin of sardines—a box of captain’s biscuits, nearly full—and a German sausage encased in silver paper.  ·  [↘](#more2-2)
 
 *Mole answers inwardly: I’d forgotten how nice it looks in the silver. I’ll let him open it.*
 
@@ -769,7 +769,7 @@ There was a little pop. Leonard’s thumb was on the stop key.
 
 <a name="l38"></a>*Rat’s inner Evil Genius: Tell him who eats worse. That ought to finish the argument.*
 
-[**↑ 38**](#p38) as he arranged the table
+[**↑ 38**](#p38) “There’s a banquet for you!” observed the Rat, as he arranged the table. “I know some animals who would give their ears to be sitting down to supper with us to-night!”
 
 *Rat answers inwardly: If I put the chairs on this side we can both see the fire.*
 
@@ -1087,7 +1087,7 @@ I’d taken the bed, the lamp, the milk crate full of sheet music. The piano had
 
 <a name="l39"></a>*Matthew’s inner Evil Genius: You know what Marilla would say. Have a laugh and let it go.*
 
-[**↑ 39**](#p39) This, Matthew felt, would be no great help.  ·  [↘](#more3-0)
+[**↑ 39**](#p39) Matthew was haunted by this question long after the girls had gone, arm in arm, down the long, hard-frozen lane and Anne had betaken herself to her books. He could not refer it to Marilla, who, he felt, would be quite sure to sniff scornfully and remark that the only difference she saw between Anne and the other girls was that they sometimes kept their tongues quiet while Anne never did. This, Matthew felt, would be no great help.  ·  [↘](#more3-0)
 
 *Matthew answers inwardly: It’s a pretty fair imitation. It hasn’t told me a thing about Anne.*
 
@@ -1095,7 +1095,7 @@ I’d taken the bed, the lamp, the milk crate full of sheet music. The piano had
 
 <a name="l40"></a>*Matthew’s inner Evil Genius: Two hours to see what any child could see. Keep it to yourself.*
 
-[**↑ 40**](#p40) After two hours of smoking and hard reflection  ·  [↘](#more3-0)
+[**↑ 40**](#p40) He had recourse to his pipe that evening to help him study it out, much to Marilla’s disgust. After two hours of smoking and hard reflection Matthew arrived at a solution of his problem. Anne was not dressed like the other girls!  ·  [↘](#more3-0)
 
 *Matthew answers inwardly: Good thing I had the evening.*
 
@@ -1103,7 +1103,7 @@ I’d taken the bed, the lamp, the milk crate full of sheet music. The piano had
 
 <a name="l41"></a>*Matthew’s inner Evil Genius: Think of all the good dresses she’s got. You could count them for her.*
 
-[**↑ 41**](#p41) Anne’s sleeves did not look at all like the sleeves the other girls wore  ·  [↘](#more3-0)
+[**↑ 41**](#p41) The more Matthew thought about the matter the more he was convinced that Anne never had been dressed like the other girls--never since she had come to Green Gables. Marilla kept her clothed in plain, dark dresses, all made after the same unvarying pattern. If Matthew knew there was such a thing as fashion in dress it was as much as he did; but he was quite sure that Anne’s sleeves did not look at all like the sleeves the other girls wore. He recalled the cluster of little girls he had seen around her that evening--all gay in waists of red and blue and pink and white--and he wondered why Marilla always kept her so plainly and soberly gowned.  ·  [↘](#more3-0)
 
 *Matthew answers inwardly: I can see Diana’s arm just where it went round Anne’s shoulders. There’s the two sleeves together.*
 
@@ -1111,7 +1111,7 @@ I’d taken the bed, the lamp, the milk crate full of sheet music. The piano had
 
 <a name="l42"></a>*Lucilla’s inner Evil Genius: Keep him moving. He’ll take half the evening choosing nails.*
 
-[**↑ 42**](#p42) tapping the counter with both hands
+[**↑ 42**](#p42) “What can I do for you this evening, Mr. Cuthbert?” Miss Lucilla Harris inquired, briskly and ingratiatingly, tapping the counter with both hands.
 
 *Lucilla answers inwardly: He was halfway through a smile when he saw me. Where’d it go?*
 
@@ -1119,7 +1119,7 @@ I’d taken the bed, the lamp, the milk crate full of sheet music. The piano had
 
 <a name="l43"></a>*Matthew’s inner Evil Genius: Name something you’ve bought before. Anything.*
 
-[**↑ 43**](#p43) any garden rakes?  ·  [↘](#more3-1)
+[**↑ 43**](#p43) “Have you any--any--any--well now, say any garden rakes?” stammered Matthew.  ·  [↘](#more3-1)
 
 *Matthew answers inwardly: Good Lord. There’s a foot of frost in the ground.*
 
@@ -1127,7 +1127,7 @@ I’d taken the bed, the lamp, the milk crate full of sheet music. The piano had
 
 <a name="l44"></a>*Lucilla’s inner Evil Genius: There’s a story for the supper table.*
 
-[**↑ 44**](#p44) in the middle of December
+[**↑ 44**](#p44) Miss Harris looked somewhat surprised, as well she might, to hear a man inquiring for garden rakes in the middle of December.
 
 *Lucilla answers inwardly: He might know something about the price of rakes in April that I don’t.*
 
@@ -1135,7 +1135,7 @@ I’d taken the bed, the lamp, the milk crate full of sheet music. The piano had
 
 <a name="l45"></a>*Matthew’s inner Evil Genius: Go while she’s upstairs. You can say you remembered an appointment.*
 
-[**↑ 45**](#p45) During her absence Matthew collected his scattered senses for another effort.
+[**↑ 45**](#p45) “I believe we have one or two left over,” she said, “but they’re upstairs in the lumber room. I’ll go and see.” During her absence Matthew collected his scattered senses for another effort.
 
 *Matthew answers inwardly: She’s climbing those stairs for me. I can stay here and practice one word.*
 
@@ -1143,7 +1143,7 @@ I’d taken the bed, the lamp, the milk crate full of sheet music. The piano had
 
 <a name="l46"></a>*Matthew’s inner Evil Genius: Make it sound as though she brought it up.*
 
-[**↑ 46**](#p46) since you suggest it  ·  [↘](#more3-1)
+[**↑ 46**](#p46) When Miss Harris returned with the rake and cheerfully inquired: “Anything else tonight, Mr. Cuthbert?” Matthew took his courage in both hands and replied: “Well now, since you suggest it, I might as well--take--that is--look at--buy some--some hayseed.”  ·  [↘](#more3-1)
 
 *Matthew answers inwardly: She asked me exactly the question I wanted and here I am buying seed.*
 
@@ -1151,7 +1151,7 @@ I’d taken the bed, the lamp, the milk crate full of sheet music. The piano had
 
 <a name="l47"></a>*Lucilla’s inner Evil Genius: You’ve heard enough. Everybody was right about him.*
 
-[**↑ 47**](#p47) She now concluded that he was entirely crazy.
+[**↑ 47**](#p47) Miss Harris had heard Matthew Cuthbert called odd. She now concluded that he was entirely crazy.
 
 *Lucilla answers inwardly: I do wish I knew what he was going to say before he said hayseed.*
 
@@ -1159,7 +1159,7 @@ I’d taken the bed, the lamp, the milk crate full of sheet music. The piano had
 
 <a name="l48"></a>*Matthew’s inner Evil Genius: Even the things you don’t want you can’t get.*
 
-[**↑ 48**](#p48) We only keep hayseed in the spring  ·  [↘](#more3-1)
+[**↑ 48**](#p48) “We only keep hayseed in the spring,” she explained loftily. “We’ve none on hand just now.”  ·  [↘](#more3-1)
 
 *Matthew answers inwardly: I’m relieved enough to put that rake over my shoulder and walk straight home.*
 
@@ -1167,7 +1167,7 @@ I’d taken the bed, the lamp, the milk crate full of sheet music. The piano had
 
 <a name="l49"></a>*Matthew’s inner Evil Genius: If you say any more she’ll know how long you’ve spent looking at girls’ dresses.*
 
-[**↑ 49**](#p49) I’d like them made in the new way.  ·  [↘](#more3-2)
+[**↑ 49**](#p49) “Well now, I’m much obliged,” said Matthew, “and--and--I dunno--but I’d like--I think they make the sleeves different nowadays to what they used to be. If it wouldn’t be asking too much I--I’d like them made in the new way.”  ·  [↘](#more3-2)
 
 *Matthew answers inwardly: I want her to know which part matters. The rest I can leave to her.*
 
@@ -1175,7 +1175,7 @@ I’d taken the bed, the lamp, the milk crate full of sheet music. The piano had
 
 <a name="l50"></a>*Rachel’s inner Evil Genius: Make him say it himself. You’ll never have a better chance to see him blush.*
 
-[**↑ 50**](#p50) Puffs? Of course.  ·  [↘](#more3-2)
+[**↑ 50**](#p50) “Puffs? Of course. You needn’t worry a speck more about it, Matthew. I’ll make it up in the very latest fashion,” said Mrs. Lynde. To herself she added when Matthew had gone:  ·  [↘](#more3-2)
 
 *Rachel answers inwardly: There. His shoulders went down when I said it.*
 
@@ -1183,7 +1183,7 @@ I’d taken the bed, the lamp, the milk crate full of sheet music. The piano had
 
 <a name="l51"></a>*Marilla’s inner Evil Genius: Mind the tea. He’s watching to see if you approve.*
 
-[**↑ 51**](#p51) feigned to be contemptuously filling the teapot
+[**↑ 51**](#p51) Matthew had sheepishly unfolded the dress from its paper swathings and held it out with a deprecatory glance at Marilla, who feigned to be contemptuously filling the teapot, but nevertheless watched the scene out of the corner of her eye with a rather interested air.
 
 *Marilla answers inwardly: If I turn too far I’ll miss her face.*
 
@@ -1191,7 +1191,7 @@ I’d taken the bed, the lamp, the milk crate full of sheet music. The piano had
 
 <a name="l52"></a>*Anne’s inner Evil Genius: Start thanking him. He’s standing there waiting.*
 
-[**↑ 52**](#p52) Long elbow cuffs  ·  [↘](#more3-3)
+[**↑ 52**](#p52) Anne took the dress and looked at it in reverent silence. Oh, how pretty it was--a lovely soft brown gloria with all the gloss of silk; a skirt with dainty frills and shirrings; a waist elaborately pintucked in the most fashionable way, with a little ruffle of filmy lace at the neck. But the sleeves--they were the crowning glory! Long elbow cuffs, and above them two beautiful puffs divided by rows of shirring and bows of brown-silk ribbon.  ·  [↘](#more3-3)
 
 *Anne answers inwardly: There’s another row of shirring. I want a minute to see every bit of what he gave me.*
 
@@ -1199,7 +1199,7 @@ I’d taken the bed, the lamp, the milk crate full of sheet music. The piano had
 
 <a name="l53"></a>*Matthew’s inner Evil Genius: You’ve got it wrong. Ask if it can be taken back.*
 
-[**↑ 53**](#p53) don’t you like it?
+[**↑ 53**](#p53) “That’s a Christmas present for you, Anne,” said Matthew shyly. “Why--why--Anne, don’t you like it? Well now--well now.”
 
 *Matthew answers inwardly: I thought I’d know the minute she opened it.*
 
@@ -1215,7 +1215,7 @@ I’d taken the bed, the lamp, the milk crate full of sheet music. The piano had
 
 <a name="l55"></a>*Anne’s inner Evil Genius: Tell him it’s too good for you. That’s what people say.*
 
-[**↑ 55**](#p55) Look at those sleeves!
+[**↑ 55**](#p55) “Like it! Oh, Matthew!” Anne laid the dress over a chair and clasped her hands. “Matthew, it’s perfectly exquisite. Oh, I can never thank you enough. Look at those sleeves! Oh, it seems to me this must be a happy dream.”
 
 *Anne answers inwardly: I’d like him to look at the very thing I’m looking at while I’m looking at it.*
 
@@ -1223,7 +1223,7 @@ I’d taken the bed, the lamp, the milk crate full of sheet music. The piano had
 
 <a name="l56"></a>*Marilla’s inner Evil Genius: Get the breakfast into them before she starts in again.*
 
-[**↑ 56**](#p56) It’s brown, to match the dress.  ·  [↘](#more3-3)
+[**↑ 56**](#p56) “Well, well, let us have breakfast,” interrupted Marilla. “I must say, Anne, I don’t think you needed the dress; but since Matthew has got it for you, see that you take good care of it. There’s a hair ribbon Mrs. Lynde left for you. It’s brown, to match the dress. Come now, sit in.”  ·  [↘](#more3-3)
 
 *Marilla answers inwardly: She’ll want to see whether the browns go together in daylight.*
 
@@ -1231,7 +1231,7 @@ I’d taken the bed, the lamp, the milk crate full of sheet music. The piano had
 
 <a name="l57"></a>*Anne’s inner Evil Genius: Leave out how long you’ve wanted them. It’ll sound like a complaint.*
 
-[**↑ 57**](#p57) if they went out before I had a dress with them  ·  [↘](#more3-3)
+[**↑ 57**](#p57) “I don’t see how I’m going to eat breakfast,” said Anne rapturously. “Breakfast seems so commonplace at such an exciting moment. I’d rather feast my eyes on that dress. I’m so glad that puffed sleeves are still fashionable. It did seem to me that I’d never get over it if they went out before I had a dress with them. I’d never have felt quite satisfied, you see. It was lovely of Mrs. Lynde to give me the ribbon too. I feel that I ought to be a very good girl indeed. It’s at times like this I’m sorry I’m not a model little girl; and I always resolve that I will be in future. But somehow it’s hard to carry out your resolutions when irresistible temptations come. Still, I really will make an extra effort after this.”  ·  [↘](#more3-3)
 
 *Anne answers inwardly: I thought I might get them someday and have to explain to everybody how lovely they used to be.*
 
@@ -1508,7 +1508,7 @@ Under the lid in pencil I’d written out the beginnings of a dozen songs in key
 
 <a name="l58"></a>*Anne’s inner Evil Genius: Let him have his fifty quotations. You’ll sound ungracious questioning the whole library.*
 
-[**↑ 58**](#p58) the pen has been in their hands  ·  [↘](#more4-0)
+[**↑ 58**](#p58) “Perhaps I shall. Yes, yes, if you please, no reference to examples in books. Men have had every advantage of us in telling their own story. Education has been theirs in so much higher a degree; the pen has been in their hands. I will not allow books to prove anything.”  ·  [↘](#more4-0)
 
 *Anne answers inwardly: I’d like to know which of the women in those stories ever got to read the proofs.*
 
@@ -1524,7 +1524,7 @@ Under the lid in pencil I’d written out the beginnings of a dozen songs in key
 
 <a name="l60"></a>*Anne’s inner Evil Genius: He’s practically invited you to tell him. You could leave out the names.*
 
-[**↑ 60**](#p60) without betraying a confidence  ·  [↘](#more4-0)
+[**↑ 60**](#p60) “We never shall. We never can expect to prove any thing upon such a point. It is a difference of opinion which does not admit of proof. We each begin, probably, with a little bias towards our own sex; and upon that bias build every circumstance in favour of it which has occurred within our own circle; many of which circumstances (perhaps those very cases which strike us the most) may be precisely such as cannot be brought forward without betraying a confidence, or in some respect saying what should not be said.”  ·  [↘](#more4-0)
 
 *Anne answers inwardly: He knows too many of the names already.*
 
@@ -1532,7 +1532,7 @@ Under the lid in pencil I’d written out the beginnings of a dozen songs in key
 
 <a name="l61"></a>*Harville’s inner Evil Genius: Give her the year at sea. Anybody can understand a year.*
 
-[**↑ 61**](#p61) all the while hoping for them twelve hours sooner  ·  [↘](#more4-0)
+[**↑ 61**](#p61) “Ah!” cried Captain Harville, in a tone of strong feeling, “if I could but make you comprehend what a man suffers when he takes a last look at his wife and children, and watches the boat that he has sent them off in, as long as it is in sight, and then turns away and says, ‘God knows whether we ever meet again!’ And then, if I could convey to you the glow of his soul when he does see them again; when, coming back after a twelvemonth’s absence, perhaps, and obliged to put into another port, he calculates how soon it be possible to get them there, pretending to deceive himself, and saying, ‘They cannot be here till such a day,’ but all the while hoping for them twelve hours sooner, and seeing them arrive at last, as if Heaven had given them wings, by many hours sooner still! If I could explain to you all this, and all that a man can bear and do, and glories to do, for the sake of these treasures of his existence! I speak, you know, only of such men as have hearts!” pressing his own with emotion.  ·  [↘](#more4-0)
 
 *Harville answers inwardly: It’s those last twelve hours I want her to know about.*
 
@@ -1540,7 +1540,7 @@ Under the lid in pencil I’d written out the beginnings of a dozen songs in key
 
 <a name="l62"></a>*Anne’s inner Evil Genius: Stop at existence. It’s safer to talk about the dead.*
 
-[**↑ 62**](#p62) when existence or when hope is gone
+[**↑ 62**](#p62) “Oh!” cried Anne eagerly, “I hope I do justice to all that is felt by you, and by those who resemble you. God forbid that I should undervalue the warm and faithful feelings of any of my fellow-creatures! I should deserve utter contempt if I dared to suppose that true attachment and constancy were known only by woman. No, I believe you capable of everything great and good in your married lives. I believe you equal to every important exertion, and to every domestic forbearance, so long as—if I may be allowed the expression—so long as you have an object. I mean while the woman you love lives, and lives for you. All the privilege I claim for my own sex (it is not a very enviable one; you need not covet it), is that of loving longest, when existence or when hope is gone.”
 
 *Anne answers inwardly: There are people walking about in perfect health whom one has given up ever seeing come through the door.*
 
@@ -1548,7 +1548,7 @@ Under the lid in pencil I’d written out the beginnings of a dozen songs in key
 
 <a name="l63"></a>*Anne’s inner Evil Genius: Fill the silence before somebody hears what you just said.*
 
-[**↑ 63**](#p63) She could not immediately have uttered another sentence
+[**↑ 63**](#p63) She could not immediately have uttered another sentence; her heart was too full, her breath too much oppressed.
 
 *Anne answers inwardly: I’ll have to leave it there. He can answer whichever part he likes.*
 
@@ -1556,7 +1556,7 @@ Under the lid in pencil I’d written out the beginnings of a dozen songs in key
 
 <a name="l64"></a>*Harville’s inner Evil Genius: You’ve said his name. You might as well finish.*
 
-[**↑ 64**](#p64) when I think of Benwick, my tongue is tied  ·  [↘](#more4-0)
+[**↑ 64**](#p64) “You are a good soul,” cried Captain Harville, putting his hand on her arm, quite affectionately. “There is no quarrelling with you. And when I think of Benwick, my tongue is tied.”  ·  [↘](#more4-0)
 
 *Harville answers inwardly: She knows enough now to understand why I asked.*
 
@@ -1564,7 +1564,7 @@ Under the lid in pencil I’d written out the beginnings of a dozen songs in key
 
 <a name="l65"></a>*Anne’s inner Evil Genius: Look around. Someone must have seen him leave it.*
 
-[**↑ 65**](#p65) succeeding to the very spot where he had leaned and written  ·  [↘](#more4-1)
+[**↑ 65**](#p65) The revolution which one instant had made in Anne, was almost beyond expression. The letter, with a direction hardly legible, to “Miss A. E.—,” was evidently the one which he had been folding so hastily. While supposed to be writing only to Captain Benwick, he had been also addressing her! On the contents of that letter depended all which this world could do for her. Anything was possible, anything might be defied rather than suspense. Mrs Musgrove had little arrangements of her own at her own table; to their protection she must trust, and sinking into the chair which he had occupied, succeeding to the very spot where he had leaned and written, her eyes devoured the following words:  ·  [↘](#more4-1)
 
 *Anne answers inwardly: From this chair I can see just where I stood. How much could he hear?*
 
@@ -1572,7 +1572,7 @@ Under the lid in pencil I’d written out the beginnings of a dozen songs in key
 
 <a name="l66"></a>*Wentworth’s inner Evil Genius: Make her answer for all ten days. You’ve made yourself perfectly plain.*
 
-[**↑ 66**](#p66) Have you not seen this?  ·  [↘](#more4-1)
+[**↑ 66**](#p66) “I can listen no longer in silence. I must speak to you by such means as are within my reach. You pierce my soul. I am half agony, half hope. Tell me not that I am too late, that such precious feelings are gone for ever. I offer myself to you again with a heart even more your own than when you almost broke it, eight years and a half ago. Dare not say that man forgets sooner than woman, that his love has an earlier death. I have loved none but you. Unjust I may have been, weak and resentful I have been, but never inconstant. You alone have brought me to Bath. For you alone, I think and plan. Have you not seen this? Can you fail to have understood my wishes? I had not waited even these ten days, could I have read your feelings, as I think you must have penetrated mine. I can hardly write. I am every instant hearing something which overpowers me. You sink your voice, but I can distinguish the tones of that voice when they would be lost on others. Too good, too excellent creature! You do us justice, indeed. You do believe that there is true attachment and constancy among men. Believe it to be most fervent, most undeviating, in  ·  [↘](#more4-1)
 
 *Wentworth answers inwardly: I’m asking how she could have missed something I’ve only just managed to put into words.*
 
@@ -1588,7 +1588,7 @@ Under the lid in pencil I’d written out the beginnings of a dozen songs in key
 
 <a name="l68"></a>*Anne’s inner Evil Genius: You’ve got one look to undo eight years. Try to remember what your face did the last time.*
 
-[**↑ 68**](#p68) A word, a look, will be enough  ·  [↘](#more4-2)
+[**↑ 68**](#p68) “I must go, uncertain of my fate; but I shall return hither, or follow your party, as soon as possible. A word, a look, will be enough to decide whether I enter your father’s house this evening or never.”  ·  [↘](#more4-2)
 
 *Anne answers inwardly: I’d like him near enough to hear a whole sentence.*
 
@@ -1925,7 +1925,7 @@ The tape went on turning. There was time to hear the chair squeak twice.
 
 <a name="l69"></a>*Rabbit’s inner Evil Genius: You’ve got nothing to complain of. Keep out of it.*
 
-[**↑ 69**](#p69) wherever he was thrown he came down soft  ·  [↘](#more5-0)
+[**↑ 69**](#p69) There was a person called Nana who ruled the nursery. Sometimes she took no notice of the playthings lying about, and sometimes, for no reason whatever, she went swooping about like a great wind and hustled them away in cupboards. She called this "tidying up," and the playthings all hated it, especially the tin ones. The Rabbit didn't mind it so much, for wherever he was thrown he came down soft.  ·  [↘](#more5-0)
 
 *Rabbit answers inwardly: I can hear the tin ones knocking together after the cupboard’s shut.*
 
@@ -1933,7 +1933,7 @@ The tape went on turning. There was time to hear the chair squeak twice.
 
 <a name="l70"></a>*Nana’s inner Evil Genius: If you start looking you’ll be here till morning.*
 
-[**↑ 70**](#p70) it was too much trouble to hunt for china dogs at bedtime  ·  [↘](#more5-0)
+[**↑ 70**](#p70) One evening, when the Boy was going to bed, he couldn't find the china dog that always slept with him. Nana was in a hurry, and it was too much trouble to hunt for china dogs at bedtime, so she simply looked about her, and seeing that the toy cupboard door stood open, she made a swoop.  ·  [↘](#more5-0)
 
 *Nana answers inwardly: I can see something soft from where I stand. Let’s see if he’ll have it.*
 
@@ -1941,7 +1941,7 @@ The tape went on turning. There was time to hear the chair squeak twice.
 
 <a name="l71"></a>*Rabbit’s inner Evil Genius: She’d have picked anything within reach.*
 
-[**↑ 71**](#p71) He'll do to sleep with you!  ·  [↘](#more5-0)
+[**↑ 71**](#p71) "Here," she said, "take your old Bunny! He'll do to sleep with you!" And she dragged the Rabbit out by one ear, and put him into the Boy's arms.  ·  [↘](#more5-0)
 
 *Rabbit answers inwardly: I’ve never had a night where somebody wanted me there till morning.*
 
@@ -1949,7 +1949,7 @@ The tape went on turning. There was time to hear the chair squeak twice.
 
 <a name="l72"></a>*Rabbit’s inner Evil Genius: You’ve heard what he’s promised to do in the morning. There’s no use looking out.*
 
-[**↑ 72**](#p72) the gardener was too busy just then  ·  [↘](#more5-1)
+[**↑ 72**](#p72) And so the little Rabbit was put into a sack with the old picture-books and a lot of rubbish, and carried out to the end of the garden behind the fowl-house. That was a fine place to make a bonfire, only the gardener was too busy just then to attend to it. He had the potatoes to dig and the green peas to gather, but next morning he promised to come quite early and burn the whole lot.  ·  [↘](#more5-1)
 
 *Rabbit answers inwardly: I’ve got all the time it takes a man to dig his potatoes and gather his peas.*
 
@@ -1957,7 +1957,7 @@ The tape went on turning. There was time to hear the chair squeak twice.
 
 <a name="l73"></a>*New bunny’s inner Evil Genius: You’ve been here a whole evening and he’s hardly looked at you.*
 
-[**↑ 73**](#p73) the Boy was too excited to care very much about it  ·  [↘](#more5-1)
+[**↑ 73**](#p73) That night the Boy slept in a different bedroom, and he had a new bunny to sleep with him. It was a splendid bunny, all white plush with real glass eyes, but the Boy was too excited to care very much about it. For to-morrow he was going to the seaside, and that in itself was such a wonderful thing that he could think of nothing else.  ·  [↘](#more5-1)
 
 *New bunny answers inwardly: It’s the sea he keeps talking about. I wonder if I’m going too.*
 
@@ -1965,7 +1965,7 @@ The tape went on turning. There was time to hear the chair squeak twice.
 
 <a name="l74"></a>*Rabbit’s inner Evil Genius: There’s what you got for letting yourself be loved.*
 
-[**↑ 74**](#p74) his coat had worn so thin and threadbare from hugging  ·  [↘](#more5-1)
+[**↑ 74**](#p74) And while the Boy was asleep, dreaming of the seaside, the little Rabbit lay among the old picture-books in the corner behind the fowl-house, and he felt very lonely. The sack had been left untied, and so by wriggling a bit he was able to get his head through the opening and look out. He was shivering a little, for he had always been used to sleeping in a proper bed, and by this time his coat had worn so thin and threadbare from hugging that it was no longer any protection to him. Near by he could see the thicket of raspberry canes, growing tall and close like a tropical jungle, in whose shadow he had played with the Boy on bygone mornings. He thought of those long sunlit hours in the garden-how happy they were-and a great sadness came over him. He seemed to see them all pass before him, each more beautiful than the other, the fairy huts in the flower-bed, the quiet evenings in the wood when he lay in the bracken and the little ants ran over his paws; the wonderful day when he first knew that he was Real. He thought of the Skin Horse, so wise and gentle, and all that he had told him. Of what use was it to be loved and lose one's beauty and become Real if it all ended like this? And a tear, a real tear, trickled down his little shabby velvet nose and fell to the ground.  ·  [↘](#more5-1)
 
 *Rabbit answers inwardly: I can tell you where his arm went by the place I’m coldest.*
 
@@ -1973,7 +1973,7 @@ The tape went on turning. There was time to hear the chair squeak twice.
 
 <a name="l75"></a>*Rabbit’s inner Evil Genius: You remember what happened the last time two of them looked you over.*
 
-[**↑ 75**](#p75) they all stopped dancing
+[**↑ 75**](#p75) It was light now, for the moon had risen. All the forest was beautiful, and the fronds of the bracken shone like frosted silver. In the open glade between the tree-trunks the wild rabbits danced with their shadows on the velvet grass, but when they saw the Fairy they all stopped dancing and stood round in a ring to stare at her.
 
 *Rabbit answers inwardly: I’d been watching their shadows. I wonder if I’ve got one beside hers.*
 
@@ -1981,7 +1981,7 @@ The tape went on turning. There was time to hear the chair squeak twice.
 
 <a name="l76"></a>*Fairy’s inner Evil Genius: Get them to promise in front of everybody. Then you can leave.*
 
-[**↑ 76**](#p76) teach him all he needs to know in Rabbit-land
+[**↑ 76**](#p76) "I've brought you a new playfellow," the Fairy said. "You must be very kind to him and teach him all he needs to know in Rabbit-land, for he is going to live with you for ever and ever!"
 
 *Fairy answers inwardly: I’ve told them what he needs. I haven’t asked which of them likes teaching.*
 
@@ -1989,7 +1989,7 @@ The tape went on turning. There was time to hear the chair squeak twice.
 
 <a name="l77"></a>*Rabbit’s inner Evil Genius: Keep hold of her. She’s the only one who knows how you got here.*
 
-[**↑ 77**](#p77) put him down on the grass
+[**↑ 77**](#p77) And she kissed the little Rabbit again and put him down on the grass.
 
 *Rabbit answers inwardly: I can feel each blade separately.*
 
@@ -1997,7 +1997,7 @@ The tape went on turning. There was time to hear the chair squeak twice.
 
 <a name="l78"></a>*Fairy’s inner Evil Genius: If you sound certain enough he’ll go.*
 
-[**↑ 78**](#p78) Run and play, little Rabbit!
+[**↑ 78**](#p78) "Run and play, little Rabbit!" she said.
 
 *Fairy answers inwardly: I remember what I gave him. Does he know he’s got it?*
 
@@ -2005,7 +2005,7 @@ The tape went on turning. There was time to hear the chair squeak twice.
 
 <a name="l79"></a>*Rabbit’s inner Evil Genius: Sit perfectly still and they may never find out about your legs.*
 
-[**↑ 79**](#p79) he lifted his hind toe to scratch it  ·  [↘](#more5-2)
+[**↑ 79**](#p79) But the little Rabbit sat quite still for a moment and never moved. For when he saw all the wild rabbits dancing around him he suddenly remembered about his hind legs, and he didn't want them to see that he was made all in one piece. He did not know that when the Fairy kissed him that last time she had changed him altogether. And he might have sat there a long time, too shy to move, if just then something hadn't tickled his nose, and before he thought what he was doing he lifted his hind toe to scratch it.  ·  [↘](#more5-2)
 
 *Rabbit answers inwardly: Wait a minute. What did I just scratch my nose with?*
 
@@ -2013,7 +2013,7 @@ The tape went on turning. There was time to hear the chair squeak twice.
 
 <a name="l80"></a>*Rabbit’s inner Evil Genius: You forgot her the instant you could get along without her.*
 
-[**↑ 80**](#p80) when at last he did stop to look for the Fairy she had gone
+[**↑ 80**](#p80) And he found that he actually had hind legs! Instead of dingy velveteen he had brown fur, soft and shiny, his ears twitched by themselves, and his whiskers were so long that they brushed the grass. He gave one leap and the joy of using those hind legs was so great that he went springing about the turf on them, jumping sideways and whirling round as the others did, and he grew so excited that when at last he did stop to look for the Fairy she had gone.
 
 *Rabbit answers inwardly: I was going to show her the sideways one. I wish she’d seen that.*
 
@@ -2021,7 +2021,7 @@ The tape went on turning. There was time to hear the chair squeak twice.
 
 <a name="l81"></a>*Rabbit’s inner Evil Genius: If you’re at home here you ought to be through thinking about that bedroom.*
 
-[**↑ 81**](#p81) at home with the other rabbits
+[**↑ 81**](#p81) He was a Real Rabbit at last, at home with the other rabbits.
 
 *Rabbit answers inwardly: I wonder which of them would like to hear about the ships on the wall.*
 
@@ -2029,7 +2029,7 @@ The tape went on turning. There was time to hear the chair squeak twice.
 
 <a name="l82"></a>*Brown rabbit’s inner Evil Genius: He’ll want to go the rest of the way alone. Slip back before he asks.*
 
-[**↑ 82**](#p82) two rabbits crept out from the bracken  ·  [↘](#more5-2)
+[**↑ 82**](#p82) Autumn passed and Winter, and in the Spring, when the days grew warm and sunny, the Boy went out to play in the wood behind the house. And while he was playing, two rabbits crept out from the bracken and peeped at him. One of them was brown all over, but the other had strange markings under his fur, as though long ago he had been spotted, and the spots still showed through. And about his little soft nose and his round black eyes there was something familiar, so that the Boy thought to himself:  ·  [↘](#more5-2)
 
 *Brown rabbit answers inwardly: He keeps looking round for me. I’ll come up level with him.*
 
@@ -2037,7 +2037,7 @@ The tape went on turning. There was time to hear the chair squeak twice.
 
 <a name="l83"></a>*Boy’s inner Evil Genius: Call out. If he turns you’ll know.*
 
-[**↑ 83**](#p83) my old Bunny that was lost  ·  [↘](#more5-2)
+[**↑ 83**](#p83) "Why, he looks just like my old Bunny that was lost when I had scarlet fever!"  ·  [↘](#more5-2)
 
 *Boy answers inwardly: There’s a little place by his nose I used to rub with my thumb.*
 
@@ -2045,7 +2045,7 @@ The tape went on turning. There was time to hear the chair squeak twice.
 
 <a name="l84"></a>*Rabbit’s inner Evil Genius: Stay until he knows you. Otherwise what was the use of coming?*
 
-[**↑ 84**](#p84) come back to look at the child  ·  [↘](#more5-2)
+[**↑ 84**](#p84) But he never knew that it really was his own Bunny, come back to look at the child who had first helped him to be Real.  ·  [↘](#more5-2)
 
 *Rabbit answers inwardly: I wanted to see how big he’d got. Look where his knees come to now.*
 
