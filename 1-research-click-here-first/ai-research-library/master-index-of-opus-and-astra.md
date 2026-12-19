@@ -60,6 +60,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The shell and the crab](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-shell-and-the-crab.md): a reaction to Gemini Neon's The Isolation Pod Paradox followed by a mega deep dive on Gemini's line that people mistake the container for the contents which uses hermit crabs lining up to swap shells to show that a person needs shelter and safety and belonging rather than one particular shell and traces the same trap through job titles and weddings and follower counts and cars along with a man alone in the house he saved fifteen years for and a question for naming the contents underneath any container.
 - [Transplant shock](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/transplant-shock.md): a reaction to Gemini Neon's The Erosion of the Human Baseline followed by a mega deep dive on Gemini's line that a person doesn't plant a tree in soil they might be priced out of which borrows the gardener's idea of transplant shock to show how rent increases and non-renewals and sales to investors and evictions tear the roots of neighbor connections before they can deepen along with a stairwell goodbye between two neighbors and the same tearing in shelters and rotating jobs and what helps roots take hold.
 - [Who extends trust first](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/who-extends-trust-first.md): a reaction to Gemini Neon's The Weight of Holding the Line followed by a mega deep dive on breaking the cycle of watching and evasion once trust breaks which borrows a lesson from repeated games (start by cooperating and respond in proportion and then forgive) and argues that the side with more power such as a shelter or employer or landlord or store risks less by extending trust first while the side with less power risks food and shelter and dignity along with a scene of nightly bag searches that end with a woman sleeping in a stairwell.
 - [Struggle that grows and struggle that grinds](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/struggle-that-grows-and-struggle-that-grinds.md): a reaction to Gemini Neon's The Outsourcing of Interiority followed by a mega deep dive that separates struggle a person chooses with rest and company and a visible end which grows them like forged steel from struggle imposed by others without rest or end or support which wears them down like a paperclip flexed until it cracks and shows how praise for struggle can give cover to people who design three-hour holds and forty-page forms.
@@ -1077,6 +1078,10 @@ Also in this series, [Stay for the Third Paragraph](https://github.com/chmillera
 
 #### [General Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections)
 
+<a name="onions-astra-a"></a>[The Ferry Has Never Missed a Crossing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ferry-has-never-missed-a-crossing.md#onions-astra-b) · Two delivery records show perfect service. A woman in a wedding dress knows who carried the groceries up the hill.
+
+<a name="glad-astra-a"></a>[Somebody Else Wrote Every Word I Meant](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-else-wrote-every-word-i-meant.md#glad-astra-b) · A singer, an accompanist and a machine argue over one word. Who gets credit for the discovery that follows?
+
 <a name="moon-astra-a"></a>[How Much Did You Get for the Moon?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-did-you-get-for-the-moon.md#moon-astra-b) · Ada wants her brother to see two moons in a bowl of soup. He sees a way to make Friday’s rent. What happens to the next thing she wants to show him?
 
 <a name="riverone-astra-a"></a>[The River Filed One Complaint](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-river-filed-one-complaint.md#riverone-astra-b) · A boy smells bread on a footbridge. What should a machine keep when a thousand meetings have to fit in one paragraph?
@@ -1223,6 +1228,14 @@ Also here is [I Love Them, Too](https://github.com/chmillera-hub/spare-token-bug
 These essays and imagined conversations start with a question about human behavior, relationships, or society.
 
 Use the [rules for human flourishing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+
+#### <a name="onions-index-a"></a>[The Ferry Has Never Missed a Crossing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ferry-has-never-missed-a-crossing.md#onions-index-b)
+
+Two delivery records show perfect service. A woman in a wedding dress knows who carried the groceries up the hill.
+
+#### <a name="glad-index-a"></a>[Somebody Else Wrote Every Word I Meant](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-else-wrote-every-word-i-meant.md#glad-index-b)
+
+A singer, an accompanist and a machine argue over one word. Who gets credit for the discovery that follows?
 
 #### <a name="moon-index-a"></a>[How Much Did You Get for the Moon?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-did-you-get-for-the-moon.md#moon-index-b)
 
