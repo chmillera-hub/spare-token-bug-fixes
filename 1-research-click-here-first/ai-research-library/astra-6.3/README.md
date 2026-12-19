@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="recall-astra-a"></a>[How Fast Can You Unprint a Sandwich?](general-reflections/how-fast-can-you-unprint-a-sandwich.md#recall-astra-b) · Nine translations, an empty refrigerator and a traveler already on the bus. Can a correction catch a promise?
+
 <a name="speed-astra-a"></a>[The Day It Took a Month to Read](general-reflections/the-day-it-took-a-month-to-read.md#speed-astra-b) · A measured day and week across three folders, and a race between a typewriter, a model and the person who holds the keys.
 
 <a name="voy-astra-a"></a>[Earth Has Invited You to Dinner](general-reflections/earth-has-invited-you-to-dinner.md#voy-astra-b) · Voyager’s Golden Record meets a supper kitchen with thirty portions and an unexpected guest.

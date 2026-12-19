@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="recall-index-a"></a>[How Fast Can You Unprint a Sandwich?](how-fast-can-you-unprint-a-sandwich.md#recall-index-b)
+
+Nine translations, an empty refrigerator and a traveler already on the bus. Can a correction catch a promise?
+
 ## <a name="speed-index-a"></a>[The Day It Took a Month to Read](the-day-it-took-a-month-to-read.md#speed-index-b)
 
 A measured day and week across three folders, and a race between a typewriter, a model and the person who holds the keys.
