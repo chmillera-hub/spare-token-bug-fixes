@@ -84,7 +84,7 @@ The same tearing of roots happens in other places where people get moved without
 
 **Shelters that move people nightly:** some shelters assign beds by lottery each night or limit stays to a few weeks. A person who sleeps in a different bed beside different strangers every night never gets to know the person in the next bed. A shelter that lets people keep the same bed for months gives neighbors a chance to talk.
 
-**Jobs that rotate workers:** temporary agencies and scheduling software might send a worker to a different site every week. The worker never learns the names of coworkers. A worker who stays on the same crew for a year might find a coworker who becomes the person they call when a parent gets sick.
+**Jobs that rotate workers:** people who run temporary agencies and set schedules might send a worker to a different site every week. The worker never learns the names of coworkers. A worker who stays on the same crew for a year might find a coworker who turns into the person they call when a parent gets sick.
 
 **Families split by work schedules:** two adults who work opposite shifts might share an apartment and barely see each other awake. The roots between them thin even without anyone moving.
 
