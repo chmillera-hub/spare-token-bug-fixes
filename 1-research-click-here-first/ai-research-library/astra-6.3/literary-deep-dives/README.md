@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[Who Came Down With You?](who-came-down-with-you.md) follows a vanishing crew in *Dracula*, an uninvited reader in *The Woman in White*, a knock in *Macbeth*, a lost matchbox in *The Time Machine* and a boy left in open water in *Moby-Dick*. At two in the morning a hotel clerk sees her sister twice.
+
 [Is It All Right If I Bring Somebody?](is-it-all-right-if-i-bring-somebody.md) follows an envelope of stamps in *The Railway Children*, two last handshakes in *A Christmas Carol*, a question nobody else will ask in *David Copperfield*, a parcel of books in *The Tempest* and twenty arms under a cart in *Les Misérables*. In the second collection about restoring faith in humanity, a man in a yellow raincoat offers two sisters a ride. They turn him down. What he does next stays in the family for decades.
 
 [Who Taught You to Do That?](who-taught-you-to-do-that.md) follows a steward in *Timon of Athens*, a schoolgirl in *Jane Eyre*, a baker in *A Little Princess*, two rivals in *Middlemarch* and a visitor the weaver is relieved to see leave in *Silas Marner*. A man in Michigan asks about a horse. Thirty-one years later a woman with a list of telephone numbers gets to decide whether to ask a second question.
