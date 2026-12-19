@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[Were You Going to Say Something?](were-you-going-to-say-something.md) brings the private arguments into the open in O. Henry’s *The Romance of a Busy Broker*, *Hard Times*, *Black Beauty*, *Twelfth Night* and *The Railway Children*. In the kitchen two men with frozen peas on their faces work out which of them is supposed to be living over the garage.
+
 [I Was Waiting for You to Stop](i-was-waiting-for-you-to-stop.md) follows an audience laughing at a tragedy in *Three Men in a Boat*, a dance in *Washington Square*, a disputed embrace in *Through the Looking-Glass*, the first free bun in *A Little Princess* and an inconvenient recovery in *Great Expectations*. The little Evil Geniuses rehearse what might go wrong. A hostess, a paper bag salesman and a man who writes letters for a living have plans of their own.
 
 [Is That What I Said Out Loud?](is-that-what-i-said-out-loud.md) gives the private voices speaking parts in *Little Women*, *Anne of Green Gables*, *Emma*, *Romeo and Juliet* and *Les Misérables*. In the room over a tailor’s shop Ellis experiments with the timing of a laugh, Miss Bates improves on a joke at her expense and a bishop needs a minute to pray that he hasn’t got it wrong. He hasn’t got a minute.
