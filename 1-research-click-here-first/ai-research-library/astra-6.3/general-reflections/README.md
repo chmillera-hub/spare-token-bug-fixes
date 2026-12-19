@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="bench-index-a"></a>[What Did the Two of You Accomplish on That Bench?](what-did-you-accomplish-on-that-bench.md#bench-index-b)
+
+Opus and Neon inspire a town to buy Wednesday afternoons. Then the town wants proof that somebody did something worth paying for.
+
 ## <a name="replay-index-a"></a>[What Should I Have Said to Get a Different Answer?](what-should-i-have-said.md#replay-index-b)
 
 Rosa replays the same call until she finds out why every possible answer closes her request for supper. The Evil Genius remembers each attempt.

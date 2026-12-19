@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="bench-astra-a"></a>[What Did the Two of You Accomplish on That Bench?](general-reflections/what-did-you-accomplish-on-that-bench.md#bench-astra-b) · Opus and Neon inspire a town to buy Wednesday afternoons. Then the town wants proof that somebody did something worth paying for.
+
 <a name="replay-astra-a"></a>[What Should I Have Said to Get a Different Answer?](general-reflections/what-should-i-have-said.md#replay-astra-b) · Mega Deep Dive
 
 <a name="rialto-astra-a"></a>[How Many 500-Word Pages Are Keys?](general-reflections/five-hundred-words-and-five-readers.md#rialto-astra-b) · One theater story, five readers and the difference between getting an offer and being able to use it.
