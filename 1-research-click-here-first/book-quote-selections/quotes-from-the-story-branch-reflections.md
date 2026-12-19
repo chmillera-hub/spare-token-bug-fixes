@@ -6504,3 +6504,64 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > “Oh! I am playing,” returned the child.
 
+
+## North and South by Elizabeth Gaskell · It was such a pleasure to think of you as a friend:
+
+### Chapter III · The garden of the parsonage at Helstone:
+
+> “I was startled. I did not know that you cared for me in that way.
+
+> “Ah! if you had but never got this fancy into your head! It was such a pleasure to think of you as a friend.”
+
+> I am sure I could never think of you as anything else.
+
+> A struggling barrister to think of matrimony!
+
+## Uncle Tom's Cabin by Harriet Beecher Stowe · My soul ain't yours:
+
+### Chapter XXXIII · The weighing room on Legree's plantation:
+
+> “I beg Mas’r’s pardon,” said Tom; “hopes Mas’r won’t set me at that.
+
+> but this yer thing I can’t feel it right to do;
+
+> Mas’r, if you mean to kill me, kill me; but, as to my raising my hand agin any one here, I never shall,
+
+> “No! no! no! my soul an’t yours, Mas’r! You haven’t bought it,
+
+## Jane Eyre by Charlotte Brontë · I scorn your idea of love:
+
+### Chapter XXXIV · A glen on the moors near Moor House:
+
+> “I repeat I freely consent to go with you as your fellow-missionary, but not as your wife;
+
+> “A part of me you must become,” he answered steadily;
+
+> “I scorn your idea of love,” I could not help saying,
+
+> “Forgive me the words, St. John;
+
+## Daniel Deronda by George Eliot · Pray don't make love to me:
+
+### Chapter VII · The drawing room at Offendene:
+
+> “Southampton! That’s a stupid place to go to, isn’t it?”
+
+> “Pray don’t make love to me! I hate it!”
+
+> “About making love? Yes. But I don’t dislike you for anything else.”
+
+> “Oh, mamma, what can become of my life? there is nothing worth living for!”
+
+## Hard Times by Charles Dickens · There is no hope:
+
+### Book the Third Chapter II · Harthouse's hotel room in Coketown:
+
+> You may be sure, sir, you will never see her again as long as you live.
+
+> ‘There is not the least hope.
+
+> ‘I have only the commission of my love for her, and her love for me.
+
+> ‘I will trust to you, sir,’ returned Sissy, ‘and you will trust to me.’
+

@@ -131,6 +131,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - cymbeline-here-is-money-for-my-meat.md
 - daniel-deronda-do-you-command-me-to-go.md
 - daniel-deronda-i-am-your-mother.md
+- daniel-deronda-pray-dont-make-love-to-me.md
 - daniel-deronda-quite-happy-mamma.md
 - david-copperfield-a-lone-lorn-creetur.md
 - david-copperfield-be-gentle-with-me.md
@@ -272,6 +273,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - hard-times-the-garden-that-should-have-bloomed.md
 - hard-times-the-life-of-solitude-among-a-familiar-crowd.md
 - hard-times-the-person-i-most-like-to-feed.md
+- hard-times-there-is-no-hope.md
 - hard-times-turtle-soup-and-venison-with-a-gold-spoon.md
 - hard-times-unless-i-knew-who-had-got-the-money.md
 - hard-times-what-does-it-matter.md
@@ -303,6 +305,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - jane-eyre-how-dare-i.md
 - jane-eyre-i-care-for-myself.md
 - jane-eyre-i-like-to-have-you-near-me.md
+- jane-eyre-i-scorn-your-idea-of-love.md
 - jane-eyre-love-me-then-or-hate-me-as-you-will.md
 - jane-eyre-no-lightning-struck-tree.md
 - jane-eyre-now-let-me-do-mine.md
@@ -463,6 +466,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - north-and-south-i-wish-thered-been-a-wheel.md
 - north-and-south-if-neighbours-doesnt-see-after-neighbours.md
 - north-and-south-is-this-mr-hales.md
+- north-and-south-it-was-such-a-pleasure-to-think-of-you-as-a-friend.md
 - north-and-south-make-them-learn-their-place.md
 - north-and-south-mr-thornton-i-believe.md
 - north-and-south-theres-hot-pot-for-dinner.md
@@ -729,6 +733,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - uncle-toms-cabin-a-warm-supper-and-a-bed.md
 - uncle-toms-cabin-hunter-and-catcher-for-other-folks.md
 - uncle-toms-cabin-i-spect-i-growd.md
+- uncle-toms-cabin-my-soul-aint-yours.md
 - uncle-toms-cabin-on-equal-terms-at-any-white-mans-table.md
 - uncle-toms-cabin-the-letters-that-spell-the-word.md
 - wages-that-cant-reach-rent.md
@@ -782,8 +787,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (164 pages):
+### Added 18 December 2026 (169 pages):
 
+- [There is no hope](hard-times-there-is-no-hope.md): a mega deep dive told through masked lines and inner voices on Hard Times book 3 chapter 2 where Sissy Jupe goes alone to James Harthouse's hotel and tells him he will never see Louisa again and that there is no hope and asks him to leave Coketown that night and he can find no weapon against her steadiness.
+- [Pray don't make love to me](daniel-deronda-pray-dont-make-love-to-me.md): a mega deep dive told through masked lines and inner voices on Daniel Deronda chapter 7 where Rex tells his cousin Gwendolen all his happiness depends on her loving him and she slips away from his hand and says pray don't make love to me I hate it and then sobs to her mother that there is nothing worth living for.
+- [I scorn your idea of love](jane-eyre-i-scorn-your-idea-of-love.md): a mega deep dive told through masked lines and inner voices on Jane Eyre chapter 34 where Jane offers to go to India as St. John's fellow-worker but not his wife and he insists that love would follow marriage and she says I scorn your idea of love and he tells her that refusing him is refusing God.
+- [My soul ain't yours](uncle-toms-cabin-my-soul-aint-yours.md): a mega deep dive told through masked lines and inner voices on Uncle Tom's Cabin chapter 33 where Legree orders Tom to whip a sick woman and Tom begs pardon and refuses and is beaten and says he will never raise his hand against anyone here and answers my soul ain't yours.
+- [It was such a pleasure to think of you as a friend](north-and-south-it-was-such-a-pleasure-to-think-of-you-as-a-friend.md): a mega deep dive told through masked lines and inner voices on North and South chapter 3 where Henry Lennox catches Margaret's hand in the Helstone garden and asks her to listen kindly to a man who loves her and she says she has always thought of him as a friend and he retreats into cool mockery of his own folly.
 - [Here this is for you](les-miserables-here-this-is-for-you.md): a mega deep dive told through masked lines and inner voices on Les Misérables volume 2 book 3 chapter 8 where Jean Valjean walks out into the Christmas Eve night and returns with the great doll from the toy booth and sets it before Cosette and she hides under the table and then asks truly sir is the lady mine.
 - [Take away your property](middlemarch-take-away-your-property.md): a mega deep dive told through masked lines and inner voices on Middlemarch chapter 1 where Celia finally asks to divide their mother's jewels and Dorothea gives her nearly all of them from a height that stings and then falls in love with an emerald and says she cannot tell to what level she may sink.
 - [Menny hapy returns](a-little-princess-menny-hapy-returns.md): a mega deep dive told through masked lines and inner voices on A Little Princess chapters 6 and 7 where Becky gives Sara a red flannel pincushion with a card rescued from the dustbin and Sara asks Miss Minchin to let Becky stay at the party because she is a little girl too.
@@ -2234,6 +2244,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [There is no hope](hard-times-there-is-no-hope.md): a mega deep dive told through masked lines and inner voices on Hard Times book 3 chapter 2 where Sissy Jupe goes alone to James Harthouse's hotel and tells him he will never see Louisa again and that there is no hope and asks him to leave Coketown that night and he can find no weapon against her steadiness.
+- [Pray don't make love to me](daniel-deronda-pray-dont-make-love-to-me.md): a mega deep dive told through masked lines and inner voices on Daniel Deronda chapter 7 where Rex tells his cousin Gwendolen all his happiness depends on her loving him and she slips away from his hand and says pray don't make love to me I hate it and then sobs to her mother that there is nothing worth living for.
+- [I scorn your idea of love](jane-eyre-i-scorn-your-idea-of-love.md): a mega deep dive told through masked lines and inner voices on Jane Eyre chapter 34 where Jane offers to go to India as St. John's fellow-worker but not his wife and he insists that love would follow marriage and she says I scorn your idea of love and he tells her that refusing him is refusing God.
+- [My soul ain't yours](uncle-toms-cabin-my-soul-aint-yours.md): a mega deep dive told through masked lines and inner voices on Uncle Tom's Cabin chapter 33 where Legree orders Tom to whip a sick woman and Tom begs pardon and refuses and is beaten and says he will never raise his hand against anyone here and answers my soul ain't yours.
+- [It was such a pleasure to think of you as a friend](north-and-south-it-was-such-a-pleasure-to-think-of-you-as-a-friend.md): a mega deep dive told through masked lines and inner voices on North and South chapter 3 where Henry Lennox catches Margaret's hand in the Helstone garden and asks her to listen kindly to a man who loves her and she says she has always thought of him as a friend and he retreats into cool mockery of his own folly.
 - [Here this is for you](les-miserables-here-this-is-for-you.md): a mega deep dive told through masked lines and inner voices on Les Misérables volume 2 book 3 chapter 8 where Jean Valjean walks out into the Christmas Eve night and returns with the great doll from the toy booth and sets it before Cosette and she hides under the table and then asks truly sir is the lady mine.
 - [Take away your property](middlemarch-take-away-your-property.md): a mega deep dive told through masked lines and inner voices on Middlemarch chapter 1 where Celia finally asks to divide their mother's jewels and Dorothea gives her nearly all of them from a height that stings and then falls in love with an emerald and says she cannot tell to what level she may sink.
 - [Menny hapy returns](a-little-princess-menny-hapy-returns.md): a mega deep dive told through masked lines and inner voices on A Little Princess chapters 6 and 7 where Becky gives Sara a red flannel pincushion with a card rescued from the dustbin and Sara asks Miss Minchin to let Becky stay at the party because she is a little girl too.
@@ -2997,6 +3012,19 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, fiftieth batch on saying no told through masked lines and the inner voices around them drawn from books already in the source texts folder: a young woman refusing a friend who holds her hand in a garden and an enslaved man refusing to whip a sick woman and a young woman refusing a cousin who calls her refusal a refusal of God and a proud young woman refusing love she cannot explain and a quiet girl refusing a powerful man on her friend's behalf:
+
+- **The body often says no before the voice does:** Margaret was pulling her hand out of Henry's grasp the whole time he spoke which means a person's no can be visible long before she finds the words for it and deserves to be heard from the first pull.
+- **A refusal can start masked and end unmasked:** Tom began with I beg Mas'r's pardon and can't do it no way possible and ended with never and my soul ain't yours which means a gentle person under pressure may soften a refusal at first and then strip every softening away when the pressure becomes violence.
+- **Refusing to hurt someone else is a refusal too:** Tom refused to raise his hand against anyone on the plantation even under the whip which means saying no to cruelty ordered by a powerful person is one of the bravest kinds of no a person can give.
+- **Some people use God to overrule a no:** St. John told Jane that refusing him meant refusing God which means a sincere believer can turn faith into pressure that works like a cage on another person's heart.
+- **Apologizing for the words is different from taking back the no:** Jane asked forgiveness for saying she scorned him and kept her refusal whole which means a person can mend the sharpness of a refusal without surrendering the refusal itself.
+- **A no can be right and still open a hole:** Gwendolen refused Rex fiercely and then sobbed to her mother that there was nothing worth living for which means a refusal can frighten the one who gives it and her despair deserves presence and gentle questions.
+- **A person can carry a no on someone else's behalf:** Sissy went alone to Harthouse's hotel and told him there was no hope because Louisa could not which means love for a friend can give a person with no power the steadiness to stand in front of a person with plenty.
+- **Plain repetition can outlast cleverness:** Harthouse tried jokes and pleas and arguments about his career and Sissy repeated I am quite sure which means steady truth said again and again can leave a clever person with no weapon at all.
+- **Cool mockery is often a wound wearing armor:** Henry Lennox called himself a struggling barrister foolish to think of matrimony which means a person who has just heard no may mock himself so nobody sees how much it hurt.
+- **The single moment that stood out most in this batch:** Tom with blood and tears running down his face stretching himself up when Legree asks whether he isn't owned body and soul and answering no no no my soul ain't yours and that moment holds the whole batch because it shows that the deepest no a person can say is the refusal to let another person own the part of them that decides what is right which means no amount of force can buy a person's conscience.
 
 ## Mega deep dives, forty-ninth batch on gifts told through masked lines and the inner voices around them drawn from books already in the source texts folder: a shy old farmer holding out a dress with puffed sleeves and a cottage mother's twopenny skipping rope and a scullery maid's flannel pincushion and an older sister giving away their mother's jewels from a height and a silent stranger carrying a great doll into a cruel inn on Christmas Eve:
 
@@ -27007,6 +27035,443 @@ Deronda masked a lifetime of longing as I used to wish I could be a comfort to y
 Long after that evening the Hotel Italia in Genoa fills with other guests. I picture a tall woman in black lace standing at the far end of a large room with her arms folded and her chin lifted while a young man in evening dress walks the whole length of the carpet toward her with his hand already rising to take hers.
 
 Source: Daniel Deronda by George Eliot (1876) chapter 51 from Project Gutenberg ebook 7469 at https://www.gutenberg.org/ebooks/7469 with a local copy in [the source texts folder](../source-texts/daniel-deronda.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/daniel-deronda-pray-dont-make-love-to-me.md
+
+# Pray don't make love to me
+
+**Emotional energy:** Black-silk and frosty and suddenly shattering because a proud young woman who enjoyed her cousin's admiration as long as he never spoke of it stands at the hearth with her back half turned while he trembles through his news that he is going away and when he tries to take her hand and says all the happiness of his life depends on her loving him she slips away to the far end of the hearth and says pray don't make love to me I hate it and he goes pale and leaves and the door bangs and a moment later her mother finds her sobbing on the couch that there is nothing worth living for.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to saying no which means the moment one person refuses what another person wants from them and both of them choose careful words while their inner voices weigh what the refusal will cost. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with her own inner evil genius (the little red figure on a person's shoulder from old cartoons) until she decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Gwendolen's right to refuse touch and love she does not want and Rex's tender courage in speaking and treats Gwendolen's sobbing despair afterward with full seriousness as the cry of a person who has no idea what to do with her own heart.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell George Eliot's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with daniel-deronda.
+
+1. [The passage](#the-passage)
+2. [An awful majesty](#an-awful-majesty)
+3. [I hope you are not much hurt Rex](#i-hope-you-are-not-much-hurt-rex)
+4. [That's a stupid place to go to](#thats-a-stupid-place-to-go-to)
+5. [Every one is of consequence](#every-one-is-of-consequence)
+6. [All the happiness of my life](#all-the-happiness-of-my-life)
+7. [Pray don't make love to me](#pray-dont-make-love-to-me-1)
+8. [Will it be so for ever](#will-it-be-so-for-ever)
+9. [Oh mamma what can become of my life](#oh-mamma-what-can-become-of-my-life)
+10. [Rex in the rectory garden](#rex-in-the-rectory-garden)
+11. [A rehearsal at the hearth](#a-rehearsal-at-the-hearth)
+12. [The rectory kitchen](#the-rectory-kitchen)
+13. [A garden terrace with Margaret Hale](#a-garden-terrace-with-margaret-hale)
+14. [The same hearth on a phone screen](#the-same-hearth-on-a-phone-screen)
+15. [What the refusal cost](#what-the-refusal-cost)
+16. [A black silk dress at the fire](#a-black-silk-dress-at-the-fire)
+
+---
+
+## The passage:
+
+**George Eliot · *Daniel Deronda* · Chapter VII · The drawing room at Offendene in the morning**
+
+Gwendolen Harleth is a beautiful clever proud young woman of about twenty who has just moved with her widowed mother Mrs. Davilow and her four younger half-sisters to a rented house called Offendene near the village of Pennicote. Her uncle Mr. Gascoigne is the rector there. His son Rex is a sweet-tempered young man of about twenty home on vacation from his studies who has fallen deeply in love with his cousin. Gwendolen has enjoyed his company and his admiration and has acted in charades with him. Yesterday the two of them rode out with the hunt and Rex's horse fell and Rex dislocated his shoulder while Gwendolen galloped on to the finish. Rex has learned that his father plans to send him away to Southampton and has walked over early this morning to speak to her before he goes.
+
+[Read lines 3036–3123 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/daniel-deronda.txt#L3036-L3123) · [Project Gutenberg 7469](https://www.gutenberg.org/ebooks/7469)
+
+> However it might be, Rex saw an awful majesty about her as she entered
+> and put out her hand to him, without the least approach to a smile in
+> eyes or mouth. The fun which had moved her in the evening had quite
+> evaporated from the image of his accident, and the whole affair seemed
+> stupid to her. But she said with perfect propriety, “I hope you are not
+> much hurt, Rex; I deserve that you should reproach me for your
+> accident.”
+>
+> “Not at all,” said Rex, feeling the soul within him spreading itself
+> like an attack of illness. “There is hardly any thing the matter with
+> me. I am so glad you had the pleasure: I would willingly pay for it by
+> a tumble, only I was sorry to break the horse’s knees.”
+>
+> Gwendolen walked to the hearth and stood looking at the fire in the
+> most inconvenient way for conversation, so that he could only get a
+> side view of her face.
+>
+> “My father wants me to go to Southampton for the rest of the vacation,”
+> said Rex, his baritone trembling a little.
+>
+> “Southampton! That’s a stupid place to go to, isn’t it?” said
+> Gwendolen, chilly.
+>
+> “It would be to me, because you would not be there.” Silence.
+>
+> “Should you mind about me going away, Gwendolen?”
+>
+> “Of course. Every one is of consequence in this dreary country,” said
+> Gwendolen, curtly. The perception that poor Rex wanted to be tender
+> made her curl up and harden like a sea-anemone at the touch of a finger.
+>
+> “Are you angry with me, Gwendolen? Why do you treat me in this way all
+> at once?” said Rex, flushing, and with more spirit in his voice, as if
+> he too were capable of being angry.
+>
+> Gwendolen looked round at him and smiled. “Treat you? Nonsense! I am
+> only rather cross. Why did you come so very early? You must expect to
+> find tempers in dishabille.”
+>
+> “Be as cross with me as you like—only don’t treat me with
+> indifference,” said Rex, imploringly. “All the happiness of my life
+> depends on your loving me—if only a little—better than any one else.”
+>
+> He tried to take her hand, but she hastily eluded his grasp and moved
+> to the other end of the hearth, facing him.
+>
+> “Pray don’t make love to me! I hate it!” she looked at him fiercely.
+>
+> Rex turned pale and was silent, but could not take his eyes off her,
+> and the impetus was not yet exhausted that made hers dart death at him.
+> Gwendolen herself could not have foreseen that she should feel in this
+> way. It was all a sudden, new experience to her. The day before she had
+> been quite aware that her cousin was in love with her; she did not mind
+> how much, so that he said nothing about it; and if any one had asked
+> her why she objected to love-making speeches, she would have said,
+> laughingly, “Oh I am tired of them all in the books.” But now the life
+> of passion had begun negatively in her. She felt passionately averse to
+> this volunteered love.
+>
+> To Rex at twenty the joy of life seemed at an end more absolutely than
+> it can do to a man at forty. But before they had ceased to look at each
+> other, he did speak again.
+>
+> “Is that last word you have to say to me, Gwendolen? Will it always be
+> so?”
+>
+> She could not help seeing his wretchedness and feeling a little regret
+> for the old Rex who had not offended her. Decisively, but yet with some
+> return of kindness, she said,
+>
+> “About making love? Yes. But I don’t dislike you for anything else.”
+>
+> There was just a perceptible pause before he said a low “good-bye,” and
+> passed out of the room. Almost immediately after, she heard the heavy
+> hall door bang behind him.
+>
+> Mrs. Davilow, too, had heard Rex’s hasty departure, and presently came
+> into the drawing-room, where she found Gwendolen seated on the low
+> couch, her face buried, and her hair falling over her figure like a
+> garment. She was sobbing bitterly. “My child, my child, what is it?”
+> cried the mother, who had never before seen her darling struck down in
+> this way, and felt something of the alarmed anguish that women, feel at
+> the sight of overpowering sorrow in a strong man; for this child had
+> been her ruler. Sitting down by her with circling arms, she pressed her
+> cheek against Gwendolen’s head, and then tried to draw it upward.
+> Gwendolen gave way, and letting her head rest against her mother, cried
+> out sobbingly, “Oh, mamma, what can become of my life? there is nothing
+> worth living for!”
+
+### An awful majesty:
+
+*The book's entrance with each person's inner voices made plain*
+
+Gwendolen enters in black silk with her hair streaming back from a black band. She puts out her hand without the faintest smile.
+
+*Rex's inner evil genius: She's never looked like this. Queenly. Cold. She knows why you're here. Turn back.*
+
+*Rex answers in his head: I've rehearsed this all night. Say it.*
+
+*Gwendolen's inner evil genius: He's going to talk of love. Yesterday he said something. He'll spoil everything. Be cold so he won't dare.*
+
+*Gwendolen answers in her head: Say something proper about his shoulder. Nothing more.*
+
+### I hope you are not much hurt Rex:
+
+*The book's proper greeting with each person's inner voices around the spoken lines*
+
+**Gwendolen:** With perfect propriety. "I hope you are not much hurt Rex. I deserve that you should reproach me for your accident."
+
+*Rex decodes in his head: Deserve to be reproached. She's taking the blame. That's kind. But her eyes aren't kind.*
+
+*Gwendolen worries afterward: Did that sound warm enough? I don't feel warm.*
+
+*Rex's inner evil genius: Make light of it. She mustn't think you're a weakling.*
+
+*Rex answers in his head: Make light. And tell her I was glad she had her gallop.*
+
+**Rex:** "Not at all. There is hardly any thing the matter with me. I am so glad you had the pleasure. I would willingly pay for it by a tumble. Only I was sorry to break the horse's knees."
+
+*Gwendolen decodes in her head: Willingly pay. He'd break himself for my pleasure. That's the kind of talk I dread.*
+
+*Rex worries afterward: Did I sound foolish? I meant every word.*
+
+Gwendolen walks to the hearth and stands looking into the fire so that he can see nothing but the side of her face.
+
+*Rex decodes her back: She's turning away. She's making it a struggle to speak.*
+
+### That's a stupid place to go to:
+
+*The book's chill with each person's inner voices around the spoken lines*
+
+*Rex's inner evil genius: Tell her you're leaving. Watch whether she cares.*
+
+*Rex answers in his head: Southampton. Say it.*
+
+**Rex:** His baritone trembling a little. "My father wants me to go to Southampton for the rest of the vacation."
+
+*Gwendolen's inner evil genius: Say you'll miss him. That will open the door.*
+
+*Gwendolen answers in her head: Talk about the town. Not him.*
+
+**Gwendolen:** Chilly. "Southampton! That's a stupid place to go to isn't it?"
+
+*Rex decodes in his head: Stupid place. She's speaking of the town as if I'm not the one leaving.*
+
+**Rex:** "It would be to me because you would not be there."
+
+Silence.
+
+*Gwendolen decodes in her head: Because you would not be there. It's here. I feel myself curling up like a sea-anemone touched by a finger.*
+
+*Rex worries afterward: The silence. Did that say too much?*
+
+### Every one is of consequence:
+
+*The book's curt answer with each person's inner voices around the spoken lines*
+
+**Rex:** "Should you mind about me going away Gwendolen?"
+
+*Gwendolen's inner evil genius: Say no. Hurt him so he stops.*
+
+*Gwendolen answers in her head: Say something that's true and gives him nothing.*
+
+**Gwendolen:** Curtly. "Of course. Every one is of consequence in this dreary country."
+
+*Rex decodes in his head: Every one. Not me. She'd mind anyone going because there are so few people. I'm one of the few.*
+
+*Gwendolen worries afterward: That was unkind. He looks hurt.*
+
+**Rex:** Flushing with more spirit. "Are you angry with me Gwendolen? Why do you treat me in this way all at once?"
+
+*Gwendolen decodes in her head: All at once. He's right. Yesterday I laughed with him.*
+
+**Gwendolen:** Turning and smiling. "Treat you? Nonsense! I am rather cross. Why did you arrive so very early? You must expect to find tempers in dishabille."
+
+*Rex decodes in his head: Cross. Tempers in dishabille. She's smiling. Maybe it's just the morning.*
+
+*Gwendolen worries afterward: The smile was a mask. Will he see through it?*
+
+### All the happiness of my life:
+
+*The book's declaration with each person's inner voices around the spoken lines*
+
+*Rex's inner evil genius: Now. Before she turns away again. Everything. Take her hand.*
+
+*Rex answers in his head: Everything.*
+
+**Rex:** Imploringly. "Be as cross with me as you like. Only don't treat me with indifference. All the happiness of my life depends on your loving me. If only a little. Better than any one else."
+
+He tries to take her hand. She eludes his grasp and moves to the other end of the hearth facing him.
+
+*Gwendolen decodes his reaching hand: He wants to hold me. I can't bear it. I don't know why I can't bear it.*
+
+*Rex worries afterward: She moved away from my hand.*
+
+### Pray don't make love to me:
+
+*The book's refusal with each person's inner voices around the spoken lines*
+
+*Gwendolen's inner evil genius: Laugh it off. Say you're tired of love speeches in books. Stay charming.*
+
+*Gwendolen answers in her head: No charm. Say what I feel. I hate it.*
+
+**Gwendolen:** Looking at him fiercely. "Pray don't make love to me! I hate it!"
+
+*Rex decodes in his head: Hate it. Not hate me. Hate it. Hate love itself. Mine and anyone's.*
+
+*Gwendolen worries afterward: Fiercely. I looked at him as if I could kill him. Why? He said nothing worse than that he loved me.*
+
+Rex turns pale and is silent but cannot take his eyes off her. She feels a passionate aversion to love offered without her asking for it. It is a new and sudden experience to her.
+
+The library names this plainly because Gwendolen has every right to refuse love and touch she does not want which means her no stands whatever its reasons and also because her fierce aversion is a mystery even to herself which means a person can know her no without yet understanding where it lives in her.
+
+### Will it be so for ever:
+
+*The book's last question with each person's inner voices around the spoken lines*
+
+*Rex's inner evil genius: Leave. Don't humiliate yourself further.*
+
+*Rex answers in his head: One more question. I have to know if there's a door.*
+
+**Rex:** "Is that the last word you have to say to me Gwendolen? Will it be so for ever?"
+
+*Gwendolen decodes in her head: For ever. He's asking for a someday. I can't give him one.*
+
+*Rex worries afterward: Too much. I'm begging.*
+
+*Gwendolen's inner evil genius: Say yes for ever. Finish it cleanly.*
+
+*Gwendolen answers in her head: Finish it. But give him something. I miss the old Rex already.*
+
+**Gwendolen:** Decisively but with some return of kindness. "About making love? Yes. But I don't dislike you for anything else."
+
+*Rex decodes in his head: Don't dislike you. That's all I get. She doesn't dislike me.*
+
+*Gwendolen worries afterward: Was that kind or cruel? I meant it kindly.*
+
+There is a perceptible pause before he says a low goodbye and passes out of the room. Almost immediately she hears the heavy hall door bang behind him.
+
+### Oh mamma what can become of my life:
+
+*The book's collapse with each person's inner voices around the spoken lines*
+
+Mrs. Davilow finds Gwendolen on the low couch with her face buried and her hair falling over her like a garment. She is sobbing bitterly.
+
+*Mrs. Davilow's inner evil genius: She's never cried. She rules this house. Something terrible has happened.*
+
+*Mrs. Davilow answers in her head: Hold her.*
+
+**Mrs. Davilow:** "My child my child what is it?"
+
+*Gwendolen's inner evil genius: Say nothing. Mamma will think it's about Rex.*
+
+*Gwendolen answers in her head: It isn't about Rex. It's about everything. Say it.*
+
+**Gwendolen:** Sobbing and letting her head rest against her mother. "Oh mamma what can become of my life? There is nothing worth living for!"
+
+*Mrs. Davilow decodes in her head: Nothing worth living for. My darling who has wanted everything. She's never said a thing like this.*
+
+*Gwendolen worries afterward: I've frightened mamma.*
+
+The library names this plainly because a young woman who has just refused love sobs that there is nothing worth living for which means a refusal can open a hole of despair in the one who refuses and her cry deserves to be met with presence and gentle questions and not with dismissal as a mood. If a person reading this feels that same despair in their own life the feeling is worth saying aloud to someone who can listen and a crisis line can be one such listener as long as the person reads the line's page first to learn what it does.
+
+### Rex in the rectory garden:
+
+*An invented scene at the rectory that afternoon where Rex's sister Anna finds him with each person's inner voices around the spoken lines*
+
+Rex sits on the garden bench with his arm in a sling staring at nothing. His younger sister Anna sits down beside him.
+
+*Anna's inner evil genius: Say Gwendolen is heartless. Say she never deserved him.*
+
+*Anna answers in her head: Don't attack her. Sit with him.*
+
+**Anna:** "You went to Offendene."
+
+*Rex's inner evil genius: Say nothing. Be a man.*
+
+*Rex answers in his head: Anna won't laugh. Tell her.*
+
+**Rex:** "She said she hates it. Love. Not me. Love."
+
+*Anna decodes in her head: Not me. Love. He's holding onto that difference like a rope.*
+
+**Anna:** "I'll go to Southampton with you if papa allows. Or I'll write every day."
+
+*Rex decodes in his head: Every day. Somebody wants to be near me.*
+
+### A rehearsal at the hearth:
+
+*An invented rehearsal of the moment Rex tries to take her hand*
+
+Rex says all the happiness of my life depends on your loving me.
+
+*Rex's inner evil genius: Take her hand. She'll feel it.*
+
+*Rex answers in his head: She's moved to the fire with her back to me. Her body is saying no already. Ask first.*
+
+In this invented rehearsal he keeps his hands at his sides.
+
+**Rex:** "May I tell you something? You can say no and I'll talk about the hunt."
+
+*Gwendolen decodes in her head: May I. He's asking. I can stop it before it starts.*
+
+**Gwendolen:** "No Rex. Please. I don't want to hear it. Not from anyone. I don't know why. Tell me about the hunt."
+
+*Rex decodes in his head: Not from anyone. It's not me. She doesn't know why either.*
+
+*Gwendolen worries afterward: Is he angry?*
+
+The rehearsal ends with two cousins sitting on either side of the fire talking about a fallen horse while one heart breaks quietly and the other is spared a fierce word that would have frightened her as much as him.
+
+### The rectory kitchen:
+
+*An invented conversation in the rectory kitchen where a maid gossips and the cook answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** A housemaid. "Master Rex walked back from Offendene white as chalk and the door banging! Miss Harleth's turned him down. She's a heartless flirt. Led him on with charades and gallops and then threw him over. Let's tell the Offendene servants what the rectory thinks of their young madam."
+
+*The evil genius's inner evil genius: What if she never meant to lead him? What if a girl can enjoy a friend and not want a husband?*
+
+*The evil genius answers in her head: Girls who ride like that mean something.*
+
+*The speaker's inner evil genius: You're the cook. Master Rex is the rector's son. Defending Miss Harleth looks disloyal.*
+
+*The speaker answers in her head: Words are what I'll use.*
+
+**The speaker:** The rectory cook. "Heartless flirt is a way of saying a young woman enjoyed her cousin's company and didn't want to marry him. Led him on means she laughed with him at charades. And tell the Offendene servants means sending a quarrel between two households over a no that was hers to give."
+
+*The evil genius decodes in her head: Hers to give. I hadn't thought of it as hers.*
+
+*The speaker worries afterward: Did I sound like I don't care about Master Rex? I do.*
+
+**The evil genius:** "You're a sensible woman. You know a girl shouldn't play with a lad's feelings."
+
+**The speaker:** "Thank you for calling me sensible and a sensible woman can see that Master Rex will mend and that Miss Harleth may be crying too behind that door. Here's what I'd do. Say nothing to Offendene. And bring Master Rex his favorite seed cake with his tea because a young man who just heard no needs something sweet he doesn't have to ask for."
+
+*The evil genius decodes in her head: Crying too. I never thought she could cry.*
+
+**The evil genius:** After a long pause and quieter. "A lad at home said I led him on because I danced with him twice. He told everyone. I suppose I've been saying it about girls ever since."
+
+**The speaker:** "A lad telling everyone you led him on because you danced sounds so lonely and I'm sorry. You've the steadiest hand with a sauce in this kitchen and you sing to the hens and those are real gifts. You could cut the seed cake for Master Rex yourself because you know a no can be fair and hurt all the same."
+
+### A garden terrace with Margaret Hale:
+
+*An invented crossover where Margaret Hale from North and South meets Gwendolen Harleth in a dream*
+
+Margaret Hale is a young woman from another novel in this library who refused a proposal from a friend who held her hand while she tried to pull it away.
+
+*Gwendolen's inner evil genius: Another proper girl. Say nothing.*
+
+*Gwendolen answers in her head: She looks as if she's pulled her hand away from someone.*
+
+**Gwendolen:** "I told my cousin I hate being made love to. Then I cried for an hour. I don't understand myself."
+
+*Margaret decodes in her head: Doesn't understand herself. She said no and then grieved.*
+
+**Margaret:** "I said no to a friend and felt relief and contempt and grief all at once. I think a no can be right and leave a hole all the same. You don't have to understand it today."
+
+*Gwendolen decodes in her head: Don't have to understand it today.*
+
+*Margaret worries afterward: I hope that didn't sound like a lesson.*
+
+### The same hearth on a phone screen:
+
+The hearth has a modern twin in a young woman whose cousin's college friend has had a crush on her all summer and who texts her that all his happiness depends on her and she replies please don't I hate this and then cries for an hour without knowing why.
+
+*An invented text exchange that night with her mother*
+
+*Her inner evil genius: Don't text mom. She'll make it a big deal.*
+
+*She answers in her head: I said nothing is worth living for out loud today. Tell mom I'm okay and I'm not.*
+
+**She texts her mother:** sorry for this morning. I'm not okay but I'm safe. I don't know why I said that. can you and I talk tonight?
+
+*Her mother decodes in her head: Not okay but safe. She wants to talk. Thank God.*
+
+*She worries afterward: Will mom panic?*
+
+*Her mother's inner evil genius: Call her right now. Drive over.*
+
+*Her mother answers in her head: She asked for tonight. Say yes and be there.*
+
+**Her mother replies:** yes. I'll make tea. you don't have to know why yet. I love you.
+
+*She decodes in her head: Don't have to know why yet.*
+
+### What the refusal cost:
+
+Gwendolen masked her dread of love as cold propriety and a stupid place and every one is of consequence until Rex reached for her hand and then she unmasked it as pray don't make love to me I hate it while Rex masked his whole heart as willingly pay for it by a tumble which means a refusal that was entirely hers to give broke two hearts at once and showed Gwendolen a fear inside herself she could not name. The novel shows where the refusal leads because Rex is sent away and slowly recovers while Gwendolen meets the cold wealthy Henleigh Grandcourt and marries him to save her mother from poverty and discovers that her husband enjoys controlling her and she turns for guidance to Daniel Deronda. The library names plainly that a person may refuse love and touch for any reason or for no reason she can explain which means Gwendolen's no deserved respect even from the people who loved Rex. The pro-human answer is a hearth where a young man asks may I tell you something and a young woman says please don't and is believed.
+
+### A black silk dress at the fire:
+
+Long after that morning Offendene is let to other tenants. I picture a tall young woman in black silk standing at the far end of a hearth with her arms tense at her sides and her eyes blazing while across the fire a young man with his arm in a sling stands pale and motionless with one hand half raised toward the place where her hand had been.
+
+Source: Daniel Deronda by George Eliot (1876) chapter 7 from Project Gutenberg ebook 7469 at https://www.gutenberg.org/ebooks/7469 with a local copy in [the source texts folder](../source-texts/daniel-deronda.txt).
 
 
 ---
@@ -53477,6 +53942,596 @@ Source: Hard Times by Charles Dickens (1854) book 2 chapter 1 from Project Guten
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/hard-times-there-is-no-hope.md
+
+# There is no hope
+
+**Emotional energy:** Candlelit and astonished and quietly unbending because a bored worldly gentleman who has spent a night and a day waiting for a married woman to run away with him is told that a young lady wishes to see him and finds a plain quiet girl he has never met who tells him with confiding eyes that he will never see that woman again as long as he lives and when he smiles and clings to hope she answers there is no hope and then asks him to leave the town tonight and never return and he can find no weapon against her.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to saying no which means the moment one person refuses what another person wants from them and both of them choose careful words while their inner voices weigh what the refusal will cost. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with her own inner evil genius (the little red figure on a person's shoulder from old cartoons) until she decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Sissy's courage in carrying Louisa's no to a powerful man by herself and gives Harthouse the humanizing reading of a man so practiced at boredom that he never noticed the harm he was doing and names plainly the harm his pursuit did to a lonely married woman.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with hard-times.
+
+1. [The passage](#the-passage)
+2. [I speak to Mr. Harthouse](#i-speak-to-mr-harthouse)
+3. [What your honour as a gentleman binds you to](#what-your-honour-as-a-gentleman-binds-you-to)
+4. [I left her within an hour](#i-left-her-within-an-hour)
+5. [You will never see her again](#you-will-never-see-her-again)
+6. [The drowning man catches at the straw](#the-drowning-man-catches-at-the-straw)
+7. [There is not the least hope](#there-is-not-the-least-hope)
+8. [The commission of my love for her](#the-commission-of-my-love-for-her)
+9. [I am not a moral sort of fellow](#i-am-not-a-moral-sort-of-fellow)
+10. [Leave here immediately and finally](#leave-here-immediately-and-finally)
+11. [So immensely absurd](#so-immensely-absurd)
+12. [I will trust to you sir](#i-will-trust-to-you-sir)
+13. [The Gradgrind house at dawn](#the-gradgrind-house-at-dawn)
+14. [A rehearsal in the hotel room](#a-rehearsal-in-the-hotel-room)
+15. [The hotel kitchen](#the-hotel-kitchen)
+16. [A garden terrace with Jane Eyre](#a-garden-terrace-with-jane-eyre)
+17. [The same hotel on a phone screen](#the-same-hotel-on-a-phone-screen)
+18. [What the refusal cost](#what-the-refusal-cost)
+19. [A plain girl by candlelight](#a-plain-girl-by-candlelight)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Hard Times* · Book the Third Chapter II · James Harthouse's hotel room in Coketown at night**
+
+Louisa Gradgrind was raised by her father Thomas Gradgrind in a strict system of facts with no room for fancy or feeling and she married Josiah Bounderby a boastful banker thirty years older than her without loving him because her father arranged it and because the marriage helped her younger brother Tom. James Harthouse is a charming idle gentleman from London who has traveled to the smoky mill town of Coketown to help a political party and who has spent months slowly courting Louisa because he was bored. Last night in a storm he asked her to run away with him and she fled to her father's house and collapsed and told her father that his system of facts had left her with nothing in her heart. Sissy Jupe is the daughter of a circus clown who abandoned her as a little girl. Mr. Gradgrind took her in and she has grown into a warm and steady young woman who lives in his house and loves the family. Sissy sat with Louisa all night.
+
+[Read lines 9004–9211 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/hard-times.txt#L9004-L9211) · [Project Gutenberg 786](https://www.gutenberg.org/ebooks/786)
+
+> A young woman whom he had never seen stood there.  Plainly dressed, very
+> quiet, very pretty.  As he conducted her into the room and placed a chair
+> for her, he observed, by the light of the candles, that she was even
+> prettier than he had at first believed.  Her face was innocent and
+> youthful, and its expression remarkably pleasant.  She was not afraid of
+> him, or in any way disconcerted; she seemed to have her mind entirely
+> preoccupied with the occasion of her visit, and to have substituted that
+> consideration for herself.
+>
+> ‘I speak to Mr. Harthouse?’ she said, when they were alone.
+>
+> ‘To Mr. Harthouse.’  He added in his mind, ‘And you speak to him with the
+> most confiding eyes I ever saw, and the most earnest voice (though so
+> quiet) I ever heard.’
+>
+> ‘If I do not understand—and I do not, sir’—said Sissy, ‘what your honour
+> as a gentleman binds you to, in other matters:’ the blood really rose in
+> his face as she began in these words: ‘I am sure I may rely upon it to
+> keep my visit secret, and to keep secret what I am going to say.  I will
+> rely upon it, if you will tell me I may so far trust—’
+>
+> ‘You may, I assure you.’
+>
+> ‘I am young, as you see; I am alone, as you see.  In coming to you, sir,
+> I have no advice or encouragement beyond my own hope.’  He thought, ‘But
+> that is very strong,’ as he followed the momentary upward glance of her
+> eyes.  He thought besides, ‘This is a very odd beginning.  I don’t see
+> where we are going.’
+>
+> ‘I think,’ said Sissy, ‘you have already guessed whom I left just now!’
+>
+> ‘I have been in the greatest concern and uneasiness during the last
+> four-and-twenty hours (which have appeared as many years),’ he returned,
+> ‘on a lady’s account.  The hopes I have been encouraged to form that you
+> come from that lady, do not deceive me, I trust.’
+>
+> ‘I left her within an hour.’
+>
+> ‘At—!’
+>
+> ‘At her father’s.’
+>
+> Mr. Harthouse’s face lengthened in spite of his coolness, and his
+> perplexity increased.  ‘Then I certainly,’ he thought, ‘do _not_ see
+> where we are going.’
+>
+> ‘She hurried there last night.  She arrived there in great agitation, and
+> was insensible all through the night.  I live at her father’s, and was
+> with her.  You may be sure, sir, you will never see her again as long as
+> you live.’
+>
+> Mr. Harthouse drew a long breath; and, if ever man found himself in the
+> position of not knowing what to say, made the discovery beyond all
+> question that he was so circumstanced.  The child-like ingenuousness with
+> which his visitor spoke, her modest fearlessness, her truthfulness which
+> put all artifice aside, her entire forgetfulness of herself in her
+> earnest quiet holding to the object with which she had come; all this,
+> together with her reliance on his easily given promise—which in itself
+> shamed him—presented something in which he was so inexperienced, and
+> against which he knew any of his usual weapons would fall so powerless;
+> that not a word could he rally to his relief.
+>
+> At last he said:
+>
+> ‘So startling an announcement, so confidently made, and by such lips, is
+> really disconcerting in the last degree.  May I be permitted to inquire,
+> if you are charged to convey that information to me in those hopeless
+> words, by the lady of whom we speak?’
+>
+> ‘I have no charge from her.’
+>
+> ‘The drowning man catches at the straw.  With no disrespect for your
+> judgment, and with no doubt of your sincerity, excuse my saying that I
+> cling to the belief that there is yet hope that I am not condemned to
+> perpetual exile from that lady’s presence.’
+>
+> ‘There is not the least hope.  The first object of my coming here, sir,
+> is to assure you that you must believe that there is no more hope of your
+> ever speaking with her again, than there would be if she had died when
+> she came home last night.’
+>
+> ‘Must believe?  But if I can’t—or if I should, by infirmity of nature, be
+> obstinate—and won’t—’
+>
+> ‘It is still true.  There is no hope.’
+>
+> James Harthouse looked at her with an incredulous smile upon his lips;
+> but her mind looked over and beyond him, and the smile was quite thrown
+> away.
+>
+> He bit his lip, and took a little time for consideration.
+>
+> ‘Well!  If it should unhappily appear,’ he said, ‘after due pains and
+> duty on my part, that I am brought to a position so desolate as this
+> banishment, I shall not become the lady’s persecutor.  But you said you
+> had no commission from her?’
+>
+> ‘I have only the commission of my love for her, and her love for me.  I
+> have no other trust, than that I have been with her since she came home,
+> and that she has given me her confidence.  I have no further trust, than
+> that I know something of her character and her marriage.  O Mr.
+> Harthouse, I think you had that trust too!’
+>
+> He was touched in the cavity where his heart should have been—in that
+> nest of addled eggs, where the birds of heaven would have lived if they
+> had not been whistled away—by the fervour of this reproach.
+>
+> ‘I am not a moral sort of fellow,’ he said, ‘and I never make any
+> pretensions to the character of a moral sort of fellow.  I am as immoral
+> as need be.  At the same time, in bringing any distress upon the lady who
+> is the subject of the present conversation, or in unfortunately
+> compromising her in any way, or in committing myself by any expression of
+> sentiments towards her, not perfectly reconcilable with—in fact with—the
+> domestic hearth; or in taking any advantage of her father’s being a
+> machine, or of her brother’s being a whelp, or of her husband’s being a
+> bear; I beg to be allowed to assure you that I have had no particularly
+> evil intentions, but have glided on from one step to another with a
+> smoothness so perfectly diabolical, that I had not the slightest idea the
+> catalogue was half so long until I began to turn it over.  Whereas I
+> find,’ said Mr. James Harthouse, in conclusion, ‘that it is really in
+> several volumes.’
+>
+> Though he said all this in his frivolous way, the way seemed, for that
+> once, a conscious polishing of but an ugly surface.  He was silent for a
+> moment; and then proceeded with a more self-possessed air, though with
+> traces of vexation and disappointment that would not be polished out.
+>
+> ‘After what has been just now represented to me, in a manner I find it
+> impossible to doubt—I know of hardly any other source from which I could
+> have accepted it so readily—I feel bound to say to you, in whom the
+> confidence you have mentioned has been reposed, that I cannot refuse to
+> contemplate the possibility (however unexpected) of my seeing the lady no
+> more.  I am solely to blame for the thing having come to this—and—and, I
+> cannot say,’ he added, rather hard up for a general peroration, ‘that I
+> have any sanguine expectation of ever becoming a moral sort of fellow, or
+> that I have any belief in any moral sort of fellow whatever.’
+>
+> Sissy’s face sufficiently showed that her appeal to him was not finished.
+>
+> ‘You spoke,’ he resumed, as she raised her eyes to him again, ‘of your
+> first object.  I may assume that there is a second to be mentioned?’
+>
+> ‘Yes.’
+>
+> ‘Will you oblige me by confiding it?’
+>
+> ‘Mr. Harthouse,’ returned Sissy, with a blending of gentleness and
+> steadiness that quite defeated him, and with a simple confidence in his
+> being bound to do what she required, that held him at a singular
+> disadvantage, ‘the only reparation that remains with you, is to leave
+> here immediately and finally.  I am quite sure that you can mitigate in
+> no other way the wrong and harm you have done.  I am quite sure that it
+> is the only compensation you have left it in your power to make.  I do
+> not say that it is much, or that it is enough; but it is something, and
+> it is necessary.  Therefore, though without any other authority than I
+> have given you, and even without the knowledge of any other person than
+> yourself and myself, I ask you to depart from this place to-night, under
+> an obligation never to return to it.’
+>
+> If she had asserted any influence over him beyond her plain faith in the
+> truth and right of what she said; if she had concealed the least doubt or
+> irresolution, or had harboured for the best purpose any reserve or
+> pretence; if she had shown, or felt, the lightest trace of any
+> sensitiveness to his ridicule or his astonishment, or any remonstrance he
+> might offer; he would have carried it against her at this point.  But he
+> could as easily have changed a clear sky by looking at it in surprise, as
+> affect her.
+>
+> ‘But do you know,’ he asked, quite at a loss, ‘the extent of what you
+> ask?  You probably are not aware that I am here on a public kind of
+> business, preposterous enough in itself, but which I have gone in for,
+> and sworn by, and am supposed to be devoted to in quite a desperate
+> manner?  You probably are not aware of that, but I assure you it’s the
+> fact.’
+>
+> It had no effect on Sissy, fact or no fact.
+>
+> ‘Besides which,’ said Mr. Harthouse, taking a turn or two across the
+> room, dubiously, ‘it’s so alarmingly absurd.  It would make a man so
+> ridiculous, after going in for these fellows, to back out in such an
+> incomprehensible way.’
+>
+> ‘I am quite sure,’ repeated Sissy, ‘that it is the only reparation in
+> your power, sir.  I am quite sure, or I would not have come here.’
+>
+> He glanced at her face, and walked about again.  ‘Upon my soul, I don’t
+> know what to say.  So immensely absurd!’
+>
+> It fell to his lot, now, to stipulate for secrecy.
+>
+> ‘If I were to do such a very ridiculous thing,’ he said, stopping again
+> presently, and leaning against the chimney-piece, ‘it could only be in
+> the most inviolable confidence.’
+>
+> ‘I will trust to you, sir,’ returned Sissy, ‘and you will trust to me.’
+>
+> His leaning against the chimney-piece reminded him of the night with the
+> whelp.  It was the self-same chimney-piece, and somehow he felt as if
+> _he_ were the whelp to-night.  He could make no way at all.
+>
+> ‘I suppose a man never was placed in a more ridiculous position,’ he
+> said, after looking down, and looking up, and laughing, and frowning, and
+> walking off, and walking back again.  ‘But I see no way out of it.  What
+> will be, will be.  _This_ will be, I suppose.  I must take off myself, I
+> imagine—in short, I engage to do it.’
+>
+> Sissy rose.  She was not surprised by the result, but she was happy in
+> it, and her face beamed brightly.
+
+### I speak to Mr. Harthouse:
+
+*The book's arrival with each person's inner voices around the spoken lines*
+
+A young woman Harthouse has never seen stands in the hotel gallery. Plainly dressed. Very quiet. Very pretty. She is not afraid of him.
+
+*Sissy's inner evil genius: He's a gentleman. Rich. Clever. He'll laugh at a circus girl. Turn around and go home.*
+
+*Sissy answers in her head: Louisa can't speak to him and nobody else will. Ask his name first so there's no mistake.*
+
+**Sissy:** "I speak to Mr. Harthouse?"
+
+**Harthouse:** "To Mr. Harthouse."
+
+*Harthouse's inner voice: And you speak to him with the most confiding eyes I ever saw and the most earnest voice though so quiet I ever heard.*
+
+*Sissy worries afterward: Did I sound like a servant? I want to sound like a friend of Louisa's.*
+
+### What your honour as a gentleman binds you to:
+
+*The book's request for secrecy with each person's inner voices around the spoken lines*
+
+*Sissy's inner evil genius: Don't mention honour. A man like this has none. He'll mock it.*
+
+*Sissy answers in her head: Ask for his promise. Trust him with it. People keep promises they're trusted with.*
+
+**Sissy:** "If I do not understand and I do not sir what your honour as a gentleman binds you to in other matters. I am sure I may rely upon it to keep my visit secret and to keep secret what I am going to say."
+
+*Harthouse decodes in his head: Your honour in other matters. She knows what I've been doing. The blood is rising in my face.*
+
+**Harthouse:** "You may I assure you."
+
+*Sissy worries afterward: He agreed so easily. Does he mean it?*
+
+**Sissy:** "I am young as you see. I am alone as you see. In coming to you sir I have no advice or encouragement beyond my own hope."
+
+*Harthouse decodes in his head: Her own hope. That is very strong. I don't see where this is going.*
+
+### I left her within an hour:
+
+*The book's news with each person's inner voices around the spoken lines*
+
+*Harthouse's inner evil genius: She's from Louisa. A messenger. An assignation. Smile.*
+
+*Harthouse answers in his head: Ask carefully.*
+
+**Harthouse:** "I have been in the greatest concern and uneasiness during the last four-and-twenty hours on a lady's account. The hopes I have been encouraged to form that you are from that lady do not deceive me I trust."
+
+**Sissy:** "I left her within an hour."
+
+**Harthouse:** "At...!"
+
+**Sissy:** "At her father's."
+
+*Harthouse decodes in his head: Her father's. Not running to me. Running away from me. I do not see where this is going.*
+
+*Sissy worries afterward: Have I said too much? Louisa's secret is in my hands.*
+
+### You will never see her again:
+
+*The book's verdict with each person's inner voices around the spoken lines*
+
+*Sissy's inner evil genius: Soften it. Say she's unwell. Say maybe later.*
+
+*Sissy answers in her head: If I soften it he'll wait at the gate. Say it whole.*
+
+**Sissy:** "She hurried there last night. She arrived in great agitation and was insensible all through the night. I live at her father's and was with her. You may be sure sir you will never see her again as long as you live."
+
+*Harthouse decodes in his head: Never. As long as I live. Said as simply as a schoolgirl reads a lesson. No artifice anywhere. And I have no weapon against it.*
+
+*Sissy worries afterward: Insensible all night. Have I told him too much about her suffering?*
+
+Harthouse draws a long breath and for the first time in his life does not know what to say.
+
+### The drowning man catches at the straw:
+
+*The book's clinging with each person's inner voices around the spoken lines*
+
+*Harthouse's inner evil genius: Find a gap. Ask whether Louisa sent her. If not the message is worthless.*
+
+*Harthouse answers in his head: Ask. Lightly.*
+
+**Harthouse:** "May I be permitted to inquire if you are charged to convey that information to me in those hopeless words by the lady of whom we speak?"
+
+**Sissy:** "I have no charge from her."
+
+*Harthouse decodes in his head: No charge. Then it's her opinion. Then there's hope.*
+
+**Harthouse:** "The drowning man catches at the straw. With no doubt of your sincerity excuse my saying that I cling to the belief that there is yet hope that I am not condemned to perpetual exile from that lady's presence."
+
+*Sissy decodes in her head: Cling. Perpetual exile. He's making himself the victim. He wants a door left open.*
+
+*Harthouse worries afterward: Did that sound pathetic? It is pathetic.*
+
+### There is not the least hope:
+
+*The book's refusal with each person's inner voices around the spoken lines*
+
+*Sissy's inner evil genius: He's smiling. He's a gentleman. Give him a little. Say maybe in a year.*
+
+*Sissy answers in her head: A maybe would bring him to the Gradgrind door. Louisa can't bear that.*
+
+**Sissy:** "There is not the least hope. The first object of my coming here sir is to assure you that you must believe that there is no more hope of your ever speaking with her again than there would be if she had died when she reached home last night."
+
+*Harthouse decodes in his head: As if she had died. She's telling me to grieve the thing as finished.*
+
+**Harthouse:** "Must believe? But if I can't. Or if I should by infirmity of nature be obstinate. And won't."
+
+**Sissy:** "It is still true. There is no hope."
+
+*Harthouse decodes in his head: True anyway. My smile slides off her as if her mind looks past me.*
+
+*Sissy worries afterward: He's smiling. Is he laughing at me?*
+
+### The commission of my love for her:
+
+*The book's reproach with each person's inner voices around the spoken lines*
+
+**Harthouse:** "I shall not become the lady's persecutor. But you said you had no commission from her?"
+
+*Sissy's inner evil genius: Admit you have no right to be here. Apologize. Leave.*
+
+*Sissy answers in her head: I have one right. Name it.*
+
+**Sissy:** "I have the commission of my love for her and her love for me. I have no further trust than that I know something of her character and her marriage. O Mr. Harthouse I think you had that trust too!"
+
+*Harthouse decodes in his head: I had that trust too. She knew of the marriage. She trusted me with her loneliness. And I used it.*
+
+*Sissy worries afterward: Was that too sharp? I meant it as grief.*
+
+He is touched in the hollow place where his heart should have been.
+
+### I am not a moral sort of fellow:
+
+*The book's confession with each person's inner voices around the spoken lines*
+
+*Harthouse's inner evil genius: Joke. Frivolous. Make it a performance. Never be caught caring.*
+
+*Harthouse answers in his head: Joke. But tell the truth inside the joke.*
+
+**Harthouse:** "I am not a moral sort of fellow. I am as immoral as need be. At the same time I beg to be allowed to assure you that I have had no particularly evil intentions but have glided on from one step to another with a smoothness so perfectly diabolical that I had not the slightest idea the catalogue was half so long until I began to turn it over. Whereas I find that it is really in several volumes."
+
+*Sissy decodes in her head: Several volumes. He's ashamed. He's telling me in jokes because he doesn't know another way.*
+
+*Harthouse worries afterward: Did she hear the confession under the polish?*
+
+The library names this plainly because Harthouse spent months pursuing a married woman he knew was lonely and unloved at home because he was bored which means a man who never meant particular harm can glide step by step into wrecking a person's peace and calling it amusement.
+
+### Leave here immediately and finally:
+
+*The book's second request with each person's inner voices around the spoken lines*
+
+**Harthouse:** "You spoke of your first object. I may assume that there is a second to be mentioned?"
+
+**Sissy:** "Yes."
+
+*Sissy's inner evil genius: Don't ask. He'll never agree. Who are you to send a gentleman out of a town?*
+
+*Sissy answers in her head: It's what Louisa needs. Ask plainly.*
+
+**Sissy:** With gentleness and steadiness. "Mr. Harthouse the only reparation that remains with you is to leave here immediately and finally. I am quite sure that you can mitigate in no other way the wrong and harm you have done. I do not say that it is much or that it is enough. But it is something and it is necessary. I ask you to depart from this place to-night under an obligation never to return to it."
+
+*Harthouse decodes in his head: To-night. Never return. If she'd shown one doubt or one flicker at my ridicule I'd have beaten her. She shows none.*
+
+*Sissy worries afterward: Have I asked too much?*
+
+### So immensely absurd:
+
+*The book's struggle with each person's inner voices around the spoken lines*
+
+*Harthouse's inner evil genius: Argue. The party. Your career. Your vow to the fact fellows. You'll look ridiculous.*
+
+*Harthouse answers in his head: Argue. It's the last card.*
+
+**Harthouse:** "But do you know the extent of what you ask? You probably are not aware that I am here on a public kind of business. And it's so alarmingly absurd. It would make a man so ridiculous after going in for these fellows to back out in such an incomprehensible way."
+
+**Sissy:** "I am quite sure that it is the only reparation in your power sir. I am quite sure or I would not have come here."
+
+*Harthouse decodes in his head: Quite sure. Twice. She doesn't argue. She repeats. Like a clear sky.*
+
+*Sissy worries afterward: Is repeating myself enough?*
+
+**Harthouse:** "Upon my soul I don't know what to say. So immensely absurd!"
+
+### I will trust to you sir:
+
+*The book's agreement with each person's inner voices around the spoken lines*
+
+*Harthouse's inner evil genius: If you go demand secrecy. Nobody must know a girl sent you packing.*
+
+*Harthouse answers in his head: Ask for secrecy. It's all I have left.*
+
+**Harthouse:** Leaning against the chimney-piece. "If I were to do such a very ridiculous thing it could only be in the most inviolable confidence."
+
+**Sissy:** "I will trust to you sir and you will trust to me."
+
+*Harthouse decodes in his head: Trust to each other. She's offering me a bargain of equals. A circus girl and me.*
+
+He leans against the same chimney-piece where he once twisted Tom Gradgrind round his finger and feels as if he himself is the whelp tonight.
+
+**Harthouse:** "I suppose a man never was placed in a more ridiculous position. But I see no way out of it. What will be will be. This will be I suppose. I must take off myself I imagine. In short I engage to do it."
+
+*Sissy decodes in her head: Engage to do it. He's going.*
+
+Sissy rises and her face beams brightly.
+
+*Harthouse worries afterward: She's glad. Not triumphant. Glad for Louisa.*
+
+### The Gradgrind house at dawn:
+
+*An invented scene the next morning in Louisa's room at Stone Lodge with each person's inner voices around the spoken lines*
+
+Louisa lies pale in the bed of her girlhood. Sissy sits beside her with a cup of tea.
+
+*Sissy's inner evil genius: Tell her everything. How brave you were. Make her grateful.*
+
+*Sissy answers in her head: Tell her the part she needs. That he's gone.*
+
+**Sissy:** "He left Coketown on the night train. He won't return."
+
+*Louisa's inner evil genius: Ask how. Ask whether she pleaded. Ask whether he spoke of you.*
+
+*Louisa answers in her head: She went for me. Alone. That's what matters.*
+
+**Louisa:** "You went to him? By yourself?"
+
+*Sissy decodes in her head: By yourself. She's frightened for me. She cares what happens to me.*
+
+**Sissy:** "I went for you. I'd go again."
+
+*Louisa decodes in her head: For you. Nobody has ever gone anywhere for me.*
+
+### A rehearsal in the hotel room:
+
+*An invented rehearsal of the moment Harthouse says he clings to hope*
+
+Sissy says there is no hope and Harthouse smiles.
+
+*Harthouse's inner evil genius: Smile. Cling. Make her repeat it.*
+
+*Harthouse answers in his head: She's told me plainly. Louisa fled from me in a storm. That's an answer too.*
+
+In this invented rehearsal he stops smiling.
+
+**Harthouse:** "Then I'll go. Tell her I'm sorry. Tell her I was wrong to call boredom love."
+
+*Sissy decodes in her head: Wrong to call boredom love. He sees it.*
+
+*Harthouse worries afterward: Is it too late for sorry to mean anything?*
+
+**Sissy:** "I'll tell her. Thank you."
+
+The rehearsal ends with a gentleman packing his bag without a joke and a girl walking home through the dark Coketown streets carrying an apology for her friend.
+
+### The hotel kitchen:
+
+*An invented conversation in the hotel kitchen where the waiter who fetched Harthouse gossips and the hotel cook answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** The waiter. "A girl called on the London gentleman after dark! Plain as a sparrow. And then he paid his bill and left on the night train like a thief. Some scandal. Probably she's his fancy piece. Tell Mr. Bounderby's servants. They'll pay for news."
+
+*The evil genius's inner evil genius: What if she's just a messenger? What if you ruin a girl's name for a shilling?*
+
+*The evil genius answers in his head: Girls don't go to gentlemen's rooms at night for nothing.*
+
+*The speaker's inner evil genius: You're the cook. You know nothing about it. Who are you to talk?*
+
+*The speaker answers in her head: Words are what I'll use.*
+
+**The speaker:** The hotel cook. "Plain as a sparrow is a way of saying a young woman dressed modestly and walked in with her head up. Fancy piece means you've decided her character from a candle in the hallway. And tell Bounderby's servants means selling a girl's good name for a shilling."
+
+*The evil genius decodes in his head: Head up. She did walk in with her head up.*
+
+*The speaker worries afterward: Did I make it sound like I know her? I don't. I know girls who walk like that.*
+
+**The evil genius:** "You're a shrewd woman. You know what gentlemen get up to."
+
+**The speaker:** "Thank you for calling me shrewd and a shrewd woman can see that the gentleman left looking ashamed and the girl left looking glad which means she sent him away and didn't follow him. Here's what I'd do. Say nothing to Bounderby's people. And give that shilling to the old woman who sells matches by the bridge because she's cold tonight."
+
+*The evil genius decodes in his head: Sent him away. A girl sent a gentleman away.*
+
+**The evil genius:** After a long pause and quieter. "My sister went to a gentleman's room once for a place in service. People said things. She never got a place after. I suppose I say things too so they don't say them about me."
+
+**The speaker:** "A sister who lost every chance of service because of what people said sounds so lonely and I'm sorry. You remember every guest's name in this hotel and you carry the heavy trays without a word and those are real gifts. You could tell people the truth about the girl tonight because you know what false talk did to your sister."
+
+### A garden terrace with Jane Eyre:
+
+*An invented crossover where Jane Eyre from Jane Eyre meets Sissy Jupe in a dream*
+
+Jane Eyre is a young woman from another novel in this library who was told by a stern clergyman that refusing him meant refusing God and who said no anyway.
+
+*Sissy's inner evil genius: A governess. She'll think a circus girl had no business in a gentleman's room.*
+
+*Sissy answers in her head: She has the face of someone who's stood her ground against a strong man.*
+
+**Sissy:** "I told a gentleman he must leave and never return. He kept smiling. I kept saying there was no hope."
+
+**Jane:** "A man told me if I refused him I refused God. I said no three times. The second time is the one that costs the most because the first time they don't believe you."
+
+*Sissy decodes in her head: They don't believe you the first time. That's why I said it again.*
+
+*Jane worries afterward: I hope I didn't make her feel she needed to be fiercer than she was. Her steadiness was enough.*
+
+### The same hotel on a phone screen:
+
+The hotel has a modern twin in a young woman whose foster sister fled her cold marriage after a charming bored acquaintance tried to persuade her to leave with him and who goes alone to his hotel and tells him her foster sister will never see him again and asks him to leave town.
+
+*An invented text exchange that night after the meeting*
+
+*The man's inner evil genius: Text her foster sister directly. One last try.*
+
+*He answers in his head: I gave my word. Keep it.*
+
+**He texts the young woman:** I'm at the train station. I won't contact her. tell her I'm sorry. I didn't know the list was that long.
+
+*She decodes in her head: Didn't know the list was that long. He's ashamed. He kept his word.*
+
+*He worries afterward: Will she believe I meant it?*
+
+*Her inner evil genius: Don't reply. He doesn't deserve a reply.*
+
+*She answers in her head: He kept his promise. Say so once.*
+
+**She replies:** thank you for keeping your word. I'll tell her.
+
+*He decodes in his head: Keeping your word. I didn't know I had one left.*
+
+### What the refusal cost:
+
+Harthouse masked his longing and then his shame as jokes about drowning men and immoral fellows and several volumes while Sissy masked nothing and repeated there is no hope and I am quite sure which means a quiet young woman with no power except her love for her friend refused a powerful man on her friend's behalf and he could find no weapon to use against her steadiness. The novel shows where the refusal leads because Harthouse leaves Coketown that night and writes to his brother that he is off to see camels in Egypt and Louisa stays in her father's house and slowly heals with Sissy's care and Mr. Gradgrind finally sees what his system of bare facts did to his daughter and changes his ways. The library names plainly that Harthouse's months of idle pursuit of a lonely married woman left her collapsed and insensible through a stormy night which means the harm of glided steps is real harm to a real mind and body. The pro-human answer is a hotel room where a man hears a plain no and says then I'll go and tell her I'm sorry.
+
+### A plain girl by candlelight:
+
+Long after that night the hotel in Coketown has new guests. I picture a slim young woman in a plain dress sitting very upright on a chair by a single candle with her hands folded and her eyes looking past a fashionable gentleman who leans against the chimney-piece with his clever mouth for once without any words.
+
+Source: Hard Times by Charles Dickens (1854) book 3 chapter 2 from Project Gutenberg ebook 786 at https://www.gutenberg.org/ebooks/786 with a local copy in [the source texts folder](../source-texts/hard-times.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/hard-times-turtle-soup-and-venison-with-a-gold-spoon.md
 
 # Turtle soup and venison with a gold spoon
@@ -58009,6 +59064,423 @@ Helen's request, "I like to have you near me," may be the most basic thing a dyi
 ## Source:
 
 - Charlotte Brontë, Jane Eyre (1847), chapter 9, Project Gutenberg ebook 1260: https://www.gutenberg.org/ebooks/1260, mirrored in full at [source-texts/jane-eyre.txt](../source-texts/jane-eyre.txt)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/jane-eyre-i-scorn-your-idea-of-love.md
+
+# I scorn your idea of love
+
+**Emotional energy:** Wind-scoured and granite-cold and suddenly blazing because a young woman sitting on a bank of heather beside a stern beautiful clergyman who has told her God made her to be a missionary's wife offers to go with him to India as his fellow worker but not as his wife and he answers steadily that a part of him she must become and when he says love would follow marriage she rises and stands against a rock and says I scorn your idea of love and he looks at her with compressed lips and tells her that refusing him means refusing God.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to saying no which means the moment one person refuses what another person wants from them and both of them choose careful words while their inner voices weigh what the refusal will cost. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with her own inner evil genius (the little red figure on a person's shoulder from old cartoons) until she decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Jane's insistence on keeping her own heart and St. John's real devotion and gives him the caring reading of a man who has crushed his own feelings so long that he cannot imagine anyone keeping theirs and names plainly his use of God's name to pressure a woman into marriage and the contempt for the people of India in his phrase savage tribes.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charlotte Brontë's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with jane-eyre.
+
+1. [The passage](#the-passage)
+2. [This is a solemn matter](#this-is-a-solemn-matter)
+3. [Shall I](#shall-i)
+4. [Not as your wife](#not-as-your-wife)
+5. [A part of me you must become](#a-part-of-me-you-must-become)
+6. [You have a woman's heart](#you-have-a-womans-heart)
+7. [I scorn your idea of love](#i-scorn-your-idea-of-love-1)
+8. [Forgive me the words](#forgive-me-the-words)
+9. [It is not me you deny but God](#it-is-not-me-you-deny-but-god)
+10. [Diana in the parlor](#diana-in-the-parlor)
+11. [A rehearsal in the glen](#a-rehearsal-in-the-glen)
+12. [The Morton schoolroom](#the-morton-schoolroom)
+13. [A garden terrace with Margaret Hale](#a-garden-terrace-with-margaret-hale)
+14. [The same glen on a phone screen](#the-same-glen-on-a-phone-screen)
+15. [What the refusal cost](#what-the-refusal-cost)
+16. [A woman against a rock](#a-woman-against-a-rock)
+
+---
+
+## The passage:
+
+**Charlotte Brontë · *Jane Eyre* · Chapter XXXIV · A glen on the moors near Moor House**
+
+Jane Eyre is a nineteen-year-old woman who fled Thornfield Hall after learning on her wedding day that the man she loved Mr. Rochester already had a living wife. Penniless and without food or shelter she was taken in by a clergyman named St. John Rivers and his sisters Diana and Mary who turned out to be her cousins. She has since inherited a fortune and shared it equally with them. St. John is handsome and cold and burningly devout and plans to sail to India as a missionary. He has made Jane learn Hindustani with him and has now asked her to marry him and sail to India as a missionary's wife because he says she was formed for labor and not for love. Jane has already told him she will go with him as his fellow worker but not as his wife. St. John has brought her out to a glen among the moors to press his case.
+
+[Read lines 18783–18886 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/jane-eyre.txt#L18783-L18886) · [Project Gutenberg 1260](https://www.gutenberg.org/ebooks/1260)
+
+> “Do not let us forget that this is a solemn matter,” he said ere long;
+> “one of which we may neither think nor talk lightly without sin. I
+> trust, Jane, you are in earnest when you say you will serve your heart
+> to God: it is all I want. Once wrench your heart from man, and fix it
+> on your Maker, the advancement of that Maker’s spiritual kingdom on
+> earth will be your chief delight and endeavour; you will be ready to do
+> at once whatever furthers that end. You will see what impetus would be
+> given to your efforts and mine by our physical and mental union in
+> marriage: the only union that gives a character of permanent conformity
+> to the destinies and designs of human beings; and, passing over all
+> minor caprices—all trivial difficulties and delicacies of feeling—all
+> scruple about the degree, kind, strength or tenderness of mere personal
+> inclination—you will hasten to enter into that union at once.”
+>
+> “Shall I?” I said briefly; and I looked at his features, beautiful in
+> their harmony, but strangely formidable in their still severity; at his
+> brow, commanding but not open; at his eyes, bright and deep and
+> searching, but never soft; at his tall imposing figure; and fancied
+> myself in idea _his wife_. Oh! it would never do! As his curate, his
+> comrade, all would be right: I would cross oceans with him in that
+> capacity; toil under Eastern suns, in Asian deserts with him in that
+> office; admire and emulate his courage and devotion and vigour;
+> accommodate quietly to his masterhood; smile undisturbed at his
+> ineradicable ambition; discriminate the Christian from the man:
+> profoundly esteem the one, and freely forgive the other. I should
+> suffer often, no doubt, attached to him only in this capacity: my body
+> would be under rather a stringent yoke, but my heart and mind would be
+> free. I should still have my unblighted self to turn to: my natural
+> unenslaved feelings with which to communicate in moments of loneliness.
+> There would be recesses in my mind which would be only mine, to which
+> he never came, and sentiments growing there fresh and sheltered which
+> his austerity could never blight, nor his measured warrior-march
+> trample down: but as his wife—at his side always, and always
+> restrained, and always checked—forced to keep the fire of my nature
+> continually low, to compel it to burn inwardly and never utter a cry,
+> though the imprisoned flame consumed vital after vital—_this_ would be
+> unendurable.
+>
+> “St. John!” I exclaimed, when I had got so far in my meditation.
+>
+> “Well?” he answered icily.
+>
+> “I repeat I freely consent to go with you as your fellow-missionary,
+> but not as your wife; I cannot marry you and become part of you.”
+>
+> “A part of me you must become,” he answered steadily; “otherwise the
+> whole bargain is void. How can I, a man not yet thirty, take out with
+> me to India a girl of nineteen, unless she be married to me? How can we
+> be for ever together—sometimes in solitudes, sometimes amidst savage
+> tribes—and unwed?”
+>
+> “Very well,” I said shortly; “under the circumstances, quite as well as
+> if I were either your real sister, or a man and a clergyman like
+> yourself.”
+>
+> “It is known that you are not my sister; I cannot introduce you as
+> such: to attempt it would be to fasten injurious suspicions on us both.
+> And for the rest, though you have a man’s vigorous brain, you have a
+> woman’s heart and—it would not do.”
+>
+> “It would do,” I affirmed with some disdain, “perfectly well. I have a
+> woman’s heart, but not where you are concerned; for you I have only a
+> comrade’s constancy; a fellow-soldier’s frankness, fidelity,
+> fraternity, if you like; a neophyte’s respect and submission to his
+> hierophant: nothing more—don’t fear.”
+>
+> “It is what I want,” he said, speaking to himself; “it is just what I
+> want. And there are obstacles in the way: they must be hewn down. Jane,
+> you would not repent marrying me—be certain of that; we _must_ be
+> married. I repeat it: there is no other way; and undoubtedly enough of
+> love would follow upon marriage to render the union right even in your
+> eyes.”
+>
+> “I scorn your idea of love,” I could not help saying, as I rose up and
+> stood before him, leaning my back against the rock. “I scorn the
+> counterfeit sentiment you offer: yes, St. John, and I scorn you when
+> you offer it.”
+>
+> He looked at me fixedly, compressing his well-cut lips while he did so.
+> Whether he was incensed or surprised, or what, it was not easy to tell:
+> he could command his countenance thoroughly.
+>
+> “I scarcely expected to hear that expression from you,” he said: “I
+> think I have done and uttered nothing to deserve scorn.”
+>
+> I was touched by his gentle tone, and overawed by his high, calm mien.
+>
+> “Forgive me the words, St. John; but it is your own fault that I have
+> been roused to speak so unguardedly. You have introduced a topic on
+> which our natures are at variance—a topic we should never discuss: the
+> very name of love is an apple of discord between us. If the reality
+> were required, what should we do? How should we feel? My dear cousin,
+> abandon your scheme of marriage—forget it.”
+>
+> “No,” said he; “it is a long-cherished scheme, and the only one which
+> can secure my great end: but I shall urge you no further at present.
+> To-morrow, I leave home for Cambridge: I have many friends there to
+> whom I should wish to say farewell. I shall be absent a fortnight—take
+> that space of time to consider my offer: and do not forget that if you
+> reject it, it is not me you deny, but God. Through my means, He opens
+> to you a noble career; as my wife only can you enter upon it. Refuse to
+> be my wife, and you limit yourself for ever to a track of selfish ease
+> and barren obscurity. Tremble lest in that case you should be numbered
+> with those who have denied the faith, and are worse than infidels!”
+
+### This is a solemn matter:
+
+*The book's lecture with each person's inner voices around the spoken lines*
+
+St. John's eye is fixed on Jane with stern surprise because she has answered him with something close to sarcasm.
+
+*St. John's inner evil genius: She mocked you. A woman mocking a servant of God. Remind her what's at stake. Make her tremble.*
+
+*St. John answers in his head: Speak of God. Of the work. She'll see reason.*
+
+**St. John:** "Do not let us forget that this is a solemn matter. I trust Jane you are in earnest when you say you will serve your heart to God. It is all I want. You will see what impetus would be given to your efforts and mine by our physical and mental union in marriage. Passing over all minor caprices. All trivial difficulties and delicacies of feeling. You will hasten to enter into that union at once."
+
+*Jane decodes in her head: Trivial difficulties and delicacies of feeling. He means love. He means my heart. He calls them trivial.*
+
+*St. John worries afterward: Nothing he shows. He thinks the argument is complete.*
+
+### Shall I:
+
+*The book's short answer with Jane's inner voices made plain*
+
+*Jane's inner evil genius: Say yes. He's beautiful. He's good. He's offering you purpose and India and God. What else do you have?*
+
+*Jane answers in her head: Look at him first. Picture it. Picture being his wife.*
+
+**Jane:** Briefly. "Shall I?"
+
+*St. John decodes in his head: Shall I. A question. She's yielding. Or she's mocking again.*
+
+She looks at his features. Beautiful in their harmony and strangely formidable in their severity. His brow commanding but not open. His eyes bright and deep and searching but never soft.
+
+*Jane's inner voice: As his curate I'd cross oceans with him. Toil under Eastern suns. Admire him. Forgive him. My heart and mind would be free. As his wife. At his side every hour. Checked. Restrained. Forced to keep the fire of my nature low and burn inside and never cry out. That would be unendurable.*
+
+### Not as your wife:
+
+*The book's refusal with each person's inner voices around the spoken lines*
+
+*Jane's inner evil genius: Say it gently. He'll be hurt. Leave room.*
+
+*Jane answers in her head: Say it plainly. The same thing I said before. He needs to hear it twice.*
+
+**Jane:** "St. John!"
+
+**St. John:** Icily. "Well?"
+
+*Jane decodes in her head: Well. Icy. He's waiting for surrender.*
+
+**Jane:** "I repeat I freely consent to go with you as your fellow-missionary but not as your wife. I cannot marry you and become part of you."
+
+*St. John decodes in his head: Not as your wife. Part of you. She thinks marriage would swallow her.*
+
+*Jane worries afterward: Was that clear enough? Will he hear it this time?*
+
+### A part of me you must become:
+
+*The book's insistence with each person's inner voices around the spoken lines*
+
+*St. John's inner evil genius: Logic. Give her the practical case. A girl of nineteen can't sail to India with a man unmarried. She has no answer to that.*
+
+*St. John answers in his head: The practical case. Steadily.*
+
+**St. John:** Steadily. "A part of me you must become. Otherwise the whole bargain is void. How can I a man not yet thirty take out with me to India a girl of nineteen unless she be married to me? How can we be for ever together sometimes in solitudes sometimes amidst savage tribes and unwed?"
+
+*Jane decodes in her head: Bargain. He calls it a bargain. And he's using propriety as a chain.*
+
+The library names this plainly because St. John calls the people he intends to convert savage tribes which means a man who is about to give his life to India speaks of its people with contempt and treats them as an obstacle and a danger instead of as human beings with their own faiths and lives.
+
+*St. John worries afterward: Nothing. The logic is sound.*
+
+**Jane:** Shortly. "Very well. Under the circumstances quite as well as if I were either your real sister or a man and a clergyman like yourself."
+
+*St. John decodes in his head: A man like yourself. She'd rather be a man to me than a wife.*
+
+### You have a woman's heart:
+
+*The book's exchange about the heart with each person's inner voices around the spoken lines*
+
+**St. John:** "It is known that you are not my sister. I cannot introduce you as such. And for the rest though you have a man's vigorous brain you have a woman's heart and it would not do."
+
+*Jane's inner evil genius: Agree. You do have a woman's heart. Let it give in.*
+
+*Jane answers in her head: I have a woman's heart. But it isn't his. Tell him so.*
+
+**Jane:** With some disdain. "It would do perfectly well. I have a woman's heart but not where you are concerned. For you I have a comrade's constancy. A fellow-soldier's frankness and fidelity. A neophyte's respect and submission to his hierophant. Nothing more. Don't fear."
+
+*St. John decodes in his head: Nothing more. Don't fear. She thinks I fear her love. I'd welcome its absence.*
+
+*Jane worries afterward: Don't fear. Was that mocking? I meant it partly to wound.*
+
+**St. John:** To himself. "It is what I want. It is just what I want. And there are obstacles in the way. They must be hewn down. Jane you would not repent marrying me. Be certain of that. We must be married. Undoubtedly enough of love would follow upon marriage to render the union right even in your eyes."
+
+*Jane decodes in her head: Enough of love would follow. As if love were a crop he could order planted. As if my heart were an obstacle to hew down.*
+
+### I scorn your idea of love:
+
+*The book's eruption with each person's inner voices around the spoken lines*
+
+*Jane's inner evil genius: Stay seated. Stay polite. He's a clergyman. He's your cousin. He gave you shelter when you had no food.*
+
+*Jane answers in her head: He's telling me love can be manufactured. I won't let that lie stand.*
+
+She rises and stands before him with her back against the rock.
+
+**Jane:** "I scorn your idea of love. I scorn the counterfeit sentiment you offer. Yes St. John and I scorn you when you offer it."
+
+*St. John decodes in his head: Scorn. From the woman I chose for God's work. Counterfeit. She sees no love in me at all.*
+
+*Jane worries afterward: I said I scorn you. Too far. He's my cousin. He was kind to me.*
+
+He looks at her fixedly compressing his well-cut lips. Whether he is angry or surprised she cannot tell.
+
+**St. John:** "I scarcely expected to hear that expression from you. I think I have done and uttered nothing to deserve scorn."
+
+*Jane decodes in her head: Nothing to deserve scorn. His gentle tone. He's hurt and he won't show it.*
+
+### Forgive me the words:
+
+*The book's apology with each person's inner voices around the spoken lines*
+
+*Jane's inner evil genius: Take it all back. Apologize for everything. Say you'll think about it.*
+
+*Jane answers in her head: Apologize for the words. Not for the no.*
+
+**Jane:** "Forgive me the words St. John. But it is your own fault that I have been roused to speak so unguardedly. You have introduced a topic on which our natures are at variance. The very name of love is an apple of discord between us. My dear cousin abandon your scheme of marriage. Forget it."
+
+*St. John decodes in his head: Abandon it. She apologizes and refuses in the same breath.*
+
+*Jane worries afterward: Did he hear that the apology was real? And that the no was real too?*
+
+### It is not me you deny but God:
+
+*The book's final pressure with each person's inner voices around the spoken lines*
+
+*St. John's inner evil genius: Use the greatest weight. God. Tell her refusal is apostasy. She'll break under that.*
+
+*St. John answers in his head: I believe it. Say it.*
+
+**St. John:** "No. It is a long-cherished scheme and the one way which can secure my great end. But I shall urge you no further at present. To-morrow I leave home for Cambridge. I shall be absent a fortnight. Take that space of time to consider my offer. And do not forget that if you reject it it is not me you deny but God. Refuse to be my wife and you limit yourself for ever to a track of selfish ease and barren obscurity. Tremble lest in that case you should be numbered with those who have denied the faith and are worse than infidels!"
+
+*Jane decodes in her head: Not me but God. He's put God between my no and himself. If I refuse him I refuse heaven.*
+
+*St. John worries afterward: Nothing. He looks to river and looks to hill.*
+
+The library names this plainly because St. John tells Jane that refusing to marry him is denying God and threatens her with being numbered among those worse than unbelievers which means a man who sincerely believes he serves God is using the fear of damnation to pressure a woman into giving her body and her life to a marriage she has refused twice.
+
+### Diana in the parlor:
+
+*An invented scene that evening at Moor House where Jane's cousin Diana finds her by the fire with each person's inner voices around the spoken lines*
+
+*Diana's inner evil genius: Tell her St. John is right. He's a good man. A missionary's wife is a noble life.*
+
+*Diana answers in her head: Her face is white. Ask her what happened.*
+
+**Diana:** "Jane. You look as if you've been out in a storm. St. John?"
+
+*Jane's inner evil genius: Say nothing. Diana loves her brother.*
+
+*Jane answers in her head: Diana is my cousin too. Tell her.*
+
+**Jane:** "He wants me to marry him. He says if I refuse I refuse God."
+
+*Diana decodes in her head: Refuse God. My brother would say that. He'd sacrifice anyone to his mission. Even himself.*
+
+**Diana:** "You'd be grown old in four months in that heat with him. Don't go as his wife Jane. He would kill you with work and coldness and never notice."
+
+*Jane decodes in her head: Never notice. Diana sees it too.*
+
+### A rehearsal in the glen:
+
+*An invented rehearsal of the moment St. John says enough of love would follow upon marriage*
+
+Jane tells St. John she has a woman's heart but not for him.
+
+*St. John's inner evil genius: Obstacles must be hewn down. Love will follow.*
+
+*St. John answers in his head: She's told me plainly three times. A woman's no is not an obstacle. It's an answer.*
+
+In this invented rehearsal St. John is silent for a long moment.
+
+**St. John:** "Then I'll not ask again. If you'll sail as my fellow-worker I'll find a way. And if you won't sail at all I'll go alone."
+
+*Jane decodes in her head: I'll not ask again. He heard it.*
+
+*St. John worries afterward: Have I failed God? Or have I respected the person God made?*
+
+**Jane:** "Thank you St. John. I don't think I'll go. But I'll pray for you every day you're gone."
+
+The rehearsal ends with two cousins walking home across the heather in the evening light without a word of hell between them and a woman's no received as an answer.
+
+### The Morton schoolroom:
+
+*An invented conversation in the village school where Jane once taught where a farmer's wife gossips and the school's sewing mistress answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** A farmer's wife. "They say Miss Eyre won't have Mr. Rivers! The finest young clergyman in the county and going to the heathen. She thinks she's too grand now she's inherited money. Proud. Ungodly. Tell the vicar's wife."
+
+*The evil genius's inner evil genius: What if she doesn't love him? What if a woman can turn down a good man?*
+
+*The evil genius answers in her head: Women don't turn down clergymen.*
+
+*The speaker's inner evil genius: You're the sewing mistress. You've no standing. They'll laugh.*
+
+*The speaker answers in her head: Words are what I'll use.*
+
+**The speaker:** The sewing mistress. "Won't have him is a way of saying a woman said no to a marriage without love. Too grand means she won't give her whole life away to please the parish. And ungodly means calling a woman damned for keeping her own heart."
+
+*The evil genius decodes in her head: Keeping her own heart. I didn't keep mine.*
+
+*The speaker worries afterward: Did I say too much against Mr. Rivers? He's a good man in his way.*
+
+**The evil genius:** "You're a fair-minded woman. You know a girl should be grateful."
+
+**The speaker:** "Thank you for calling me fair-minded and a fair-minded woman can see that Miss Eyre gave three quarters of her fortune to her cousins when she didn't have to give a penny. Here's what I'd do. Say nothing to the vicar's wife. And send her a pat of your good butter because a woman who says no to a strong man has a lonely week ahead."
+
+*The evil genius decodes in her head: Gave away three quarters. I'd heard she was proud.*
+
+**The evil genius:** After a long pause and quieter. "I married because my father said God wanted it. Twenty-two years. I suppose I'd like her to have to do it too."
+
+**The speaker:** "Marrying because your father said God wanted it sounds so lonely and I'm sorry. You keep the best dairy in Morton and your daughters sing in the choir like larks and those are real gifts. You could walk up to Moor House with the butter yourself because you know what that kind of no would've cost you."
+
+### A garden terrace with Margaret Hale:
+
+*An invented crossover where Margaret Hale from North and South meets Jane Eyre in a dream*
+
+Margaret Hale is a young woman from another novel in this library who refused a proposal from a clever lawyer she had thought of as a friend and felt contempt rise in her afterward and was ashamed of it.
+
+*Jane's inner evil genius: A lady. She won't understand scorn.*
+
+*Jane answers in her head: She has the look of someone who's said no to a man she liked.*
+
+**Margaret:** "I refused a friend. He mocked himself afterward. I felt contempt and I'm ashamed."
+
+**Jane:** "I told a man I scorned him. Then I asked forgiveness for the words. The no was right. The words were mine to mend."
+
+*Margaret decodes in her head: The words to mend. The no stands.*
+
+*Jane worries afterward: I hope I don't sound as if I'm proud of having said scorn.*
+
+### The same glen on a phone screen:
+
+The glen has a modern twin in a young woman whose devout cousin is going overseas on a mission and who has asked her to marry him so she can go too and who tells her that refusing him is refusing God's plan for her life.
+
+*An invented text exchange after he leaves for two weeks*
+
+*Her inner evil genius: Tell him you'll pray about it. Keep the peace.*
+
+*She answers in her head: He'll take that as a yes in waiting. Say it plainly in writing.*
+
+**She texts him:** I've thought about it. my answer is no to marriage. I'll support your mission from here. please don't tell me that saying no is saying no to God. that's between me and God.
+
+*He decodes in his head: Between me and God. She's taken God back from me.*
+
+*She worries afterward: Was that too sharp?*
+
+*His inner evil genius: Tell her she'll regret it.*
+
+*He answers in his head: She's said it three times now. Hear it.*
+
+**He replies:** I hear you. I'm sorry I said that about God. I'll write from the field.
+
+*She decodes in her head: I hear you. Finally.*
+
+### What the refusal cost:
+
+St. John masked his need to control as God's will and marriage as a bargain and love as a crop that would follow while Jane masked her terror of being swallowed as shall I and then dropped every mask and said I scorn your idea of love which means a refusal that took courage on a bank of heather nearly cost Jane her whole self. The novel shows where the refusal leads because when St. John returns he presses again with such solemn force that Jane almost yields and in that moment she hears Rochester's voice crying Jane Jane Jane across the moors and she goes back to Thornfield and finds it burned and Rochester blind and maimed and freed from his marriage by his wife's death and she marries him by her own free choice while St. John sails to India alone and dies there. The library names plainly that a man who threatens a woman with damnation for refusing him is putting the fear of hell between her and her own heart which means religious pressure can work as a cage even with no hand ever raised. The pro-human answer is a glen where a man hears a woman's no three times and says then I'll not ask again.
+
+### A woman against a rock:
+
+Long after that afternoon the glen near Moor House is full of the sound of water. I picture a small young woman in a plain dark dress standing with her back pressed against a gray rock and her chin lifted while a tall pale clergyman sits on the heather before her with his lips pressed together and his eyes turned away to the river and the hill.
+
+Source: Jane Eyre by Charlotte Brontë (1847) chapter 34 from Project Gutenberg ebook 1260 at https://www.gutenberg.org/ebooks/1260 with a local copy in [the source texts folder](../source-texts/jane-eyre.txt).
 
 
 ---
@@ -95813,6 +97285,478 @@ Frederick masked his longing as is this Mr. Hale's and Mr. Hale masked his overw
 Long after that night the Hale house in Milton stands empty of the family. I picture a young woman walking into a dim study with a heavy tray held out in both arms and a tall sunburned young man springing up from a chair so quickly that the cups rattle as he reaches out to take the weight from her hands.
 
 Source: North and South by Elizabeth Gaskell (1855) chapter 31 from Project Gutenberg ebook 4276 at https://www.gutenberg.org/ebooks/4276 with a local copy in [the source texts folder](../source-texts/north-and-south.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-it-was-such-a-pleasure-to-think-of-you-as-a-friend.md
+
+# It was such a pleasure to think of you as a friend
+
+**Emotional energy:** Golden and bee-humming and suddenly cornered because a young woman walking along a sunny garden wall with a clever London lawyer she thinks of as her friend feels him catch her hand and ask her to listen kindly to a man who loves her almost in spite of himself and she pulls her hand away and says I have always thought of you as a friend and he hardens into cool mockery of his own folly while her father sits on a garden bench peeling a pear in one long silver strip.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to saying no which means the moment one person refuses what another person wants from them and both of them choose careful words while their inner voices weigh what the refusal will cost. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with her own inner evil genius (the little red figure on a person's shoulder from old cartoons) until she decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Margaret's plain kind refusal and Henry Lennox's real feeling under his cool manner and names plainly that a man holding a woman's hand while she tries to pull it free is pressing on a boundary she has already drawn.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Elizabeth Gaskell's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with north-and-south.
+
+1. [The passage](#the-passage)
+2. [What a perfect life you seem to live here](#what-a-perfect-life-you-seem-to-live-here)
+3. [I could almost wish Margaret](#i-could-almost-wish-margaret)
+4. [Getting sudden possession of her hand](#getting-sudden-possession-of-her-hand)
+5. [I have always thought of you as a friend](#i-have-always-thought-of-you-as-a-friend)
+6. [Do you love any one else](#do-you-love-any-one-else)
+7. [It was such a pleasure to think of you as a friend](#it-was-such-a-pleasure-to-think-of-you-as-a-friend-1)
+8. [There is no hurry](#there-is-no-hurry)
+9. [A struggling barrister to think of matrimony](#a-struggling-barrister-to-think-of-matrimony)
+10. [Mr. Hale and the pear](#mr-hale-and-the-pear)
+11. [The railway carriage back to London](#the-railway-carriage-back-to-london)
+12. [A rehearsal on the terrace walk](#a-rehearsal-on-the-terrace-walk)
+13. [The parsonage kitchen](#the-parsonage-kitchen)
+14. [A stone staircase with Jane Eyre](#a-stone-staircase-with-jane-eyre)
+15. [The same garden on a phone screen](#the-same-garden-on-a-phone-screen)
+16. [What the refusal cost](#what-the-refusal-cost)
+17. [A pear in silver paper](#a-pear-in-silver-paper)
+
+---
+
+## The passage:
+
+**Elizabeth Gaskell · *North and South* · Chapter III · The garden of the parsonage at Helstone**
+
+Margaret Hale is an eighteen-year-old woman who spent most of her girlhood in London living with her rich aunt Mrs. Shaw and her cousin Edith and who has just returned home to her father's quiet country parsonage in the village of Helstone in the south of England. Henry Lennox is a clever ambitious young lawyer and the brother of the army captain Edith has just married. He and Margaret talked often in London and she enjoyed his company as a friend. He has traveled down to Helstone unexpectedly to visit. Margaret's father Mr. Hale is the village vicar and is carrying a secret worry that he will soon reveal. Margaret has been showing Henry the garden and picking pears.
+
+[Read lines 1009–1130 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/north-and-south.txt#L1009-L1130) · [Project Gutenberg 4276](https://www.gutenberg.org/ebooks/4276)
+
+> “What a perfect life you seem to live here! I have always felt rather
+> contemptuously towards the poets before, with their wishes, ‘Mine be a
+> cot beside a hill,’ and that sort of thing; but now I am afraid that the
+> truth is, I have been nothing better than a Cockney. Just now I feel as
+> if twenty years’ hard study of law would be amply rewarded by one year
+> of such an exquisite serene life as this—such skies!” looking up—“such
+> crimson and amber foliage, so perfectly motionless as that!” pointing to
+> some of the great forest trees which shut in the garden as if it were a
+> nest.
+>
+> “You must please to remember that our skies are not always as deep a
+> blue as they are now. We have rain, and our leaves do fall, and get
+> sodden: though I think Helstone is about as perfect a place as any in
+> the world. Recollect how you rather scorned my description of it one
+> evening in Harley Street: ‘a village in a tale.’”
+>
+> “Scorned, Margaret! That is rather a hard word.”
+>
+> “Perhaps it is. Only I know I should have liked to have talked to you of
+> what I was very full at the time, and you—what must I call it
+> then?—spoke disrespectfully of Helstone as a mere village in a tale.”
+>
+> “I will never do so again,” said he, warmly. They turned the corner of
+> the walk.
+>
+> “I could almost wish, Margaret——” he stopped and hesitated. It was so
+> unusual for the fluent lawyer to hesitate that Margaret looked up at
+> him, in a little state of questioning wonder; but in an instant—from
+> what about him she could not tell—she wished herself back with her
+> mother—her father—anywhere away from him, for she was sure he was
+> going to say something to which she should not know what to reply. In
+> another moment the strong pride that was in her came to conquer her
+> sudden agitation, which she hoped he had not perceived. Of course she
+> could answer, and answer the right thing; and it was poor and despicable
+> of her to shrink from hearing any speech, as if she had not power to put
+> an end to it with her high maidenly dignity.
+>
+> “Margaret,” said he, taking her by surprise, and getting sudden
+> possession of her hand, so that she was forced to stand still and
+> listen, despising herself for the fluttering at her heart all the time;
+> “Margaret, I wish you did not like Helstone so much—did not seem so
+> perfectly calm and happy here. I have been hoping for these three months
+> past to find you regretting London—and London friends, a little—enough
+> to make you listen more kindly” (for she was quietly, but firmly,
+> striving to extricate her hand from his grasp) “to one who has not much
+> to offer, it is true—nothing but prospects in the future—but who does
+> love you, Margaret, almost in spite of himself. Margaret, have I
+> startled you too much? Speak!” For he saw her lips quivering almost as
+> if she were going to cry. She made a strong effort to be calm; she would
+> not speak till she had succeeded in mastering her voice, and then she
+> said:
+>
+> “I was startled. I did not know that you cared for me in that way. I
+> have always thought of you as a friend; and, please, I would rather go
+> on thinking of you so. I don’t like to be spoken to as you have been
+> doing. I cannot answer you as you want me to do, and yet I should feel
+> so sorry if I vexed you.”
+>
+> “Margaret,” said he, looking into her eyes, which met his with their
+> open, straight look, expressive of the utmost good faith and reluctance
+> to give pain, “Do you”—he was going to say—“love any one else?” But it
+> seemed as if this question would be an insult to the pure serenity of
+> those eyes. “Forgive me! I have been too abrupt. I am punished. Only let
+> me hope. Give me the poor comfort of telling me you have never seen any
+> one whom you could——” Again a pause. He could not end his sentence.
+> Margaret reproached herself acutely as the cause of his distress.
+>
+> “Ah! if you had but never got this fancy into your head! It was such a
+> pleasure to think of you as a friend.”
+>
+> “But I may hope, may I not, Margaret, that some time you will think of
+> me as a lover? Not yet, I see—there is no hurry—but some time——”
+>
+> She was silent for a minute or two, trying to discover the truth as it
+> was in her own heart, before replying, then she said:
+>
+> “I have never thought of—you, but as a friend. I like to think of you
+> so; but I am sure I could never think of you as anything else. Pray let
+> us both forget that all this” (“disagreeable,” she was going to say, but
+> stopped short) “conversation has taken place.”
+>
+> He paused before he replied. Then, in his habitual coldness of tone, he
+> answered:
+>
+> “Of course, as your feelings are so decided, and as this conversation
+> has been so evidently unpleasant to you, it had better not be
+> remembered. That is all very fine in theory, that plan of forgetting
+> whatever is painful, but it will be somewhat difficult for me, at least,
+> to carry it into execution.”
+>
+> “You are vexed,” said she, sadly; “yet how can I help it?”
+>
+> She looked so truly grieved as she said this, that he struggled for a
+> moment with his real disappointment, and then answered more cheerfully,
+> but still with a little hardness in his tone:
+>
+> “You should make allowances for the mortification, not only of a lover,
+> Margaret, but of a man not given to romance in general—prudent,
+> worldly, as some people call me—who has been carried out of his usual
+> habits by the force of a passion—well, we will say no more of that; but
+> in the one outlet which he has formed for the deeper and better feelings
+> of his nature, he meets with rejection and repulse. I shall have to
+> console myself with scorning my own folly. A struggling barrister to
+> think of matrimony!”
+>
+> Margaret could not answer this. The whole tone of it annoyed her. It
+> seemed to touch on and call out all the points of difference which had
+> often repelled her in him; while yet he was the pleasantest man, the
+> most sympathising friend, the person of all others who understood her
+> best in Harley Street. She felt a tinge of contempt mingle itself with
+> her pain at having refused him. Her beautiful lip curled in a slight
+> disdain. It was well that, having made the round of the garden, they
+> came suddenly upon Mr. Hale, whose whereabouts had been quite forgotten
+> by them. He had not yet finished the pear, which he had delicately
+> peeled in one long strip of silver-paper thinness, and which he was
+> enjoying in a deliberate manner. It was like the story of the eastern
+> king, who dipped his head into a basin of water, at the magician’s
+> command, and ere he instantly took it out went through the experience of
+> a lifetime. Margaret felt stunned, and unable to recover her
+> self-possession enough to join in the trivial conversation that ensued
+> between her father and Mr. Lennox. She was grave, and little disposed to
+> speak; full of wonder when Mr. Lennox would go, and allow her to relax
+
+### What a perfect life you seem to live here:
+
+*The book's opening compliment with each person's inner voices around the spoken lines*
+
+Margaret and Henry walk along the little terrace under the south wall where the bees hum in their hives.
+
+*Henry's inner evil genius: Praise the place. Make her feel you love what she loves. Then ask.*
+
+*Henry answers in his head: Praise it sincerely. It is beautiful.*
+
+**Henry:** "What a perfect life you seem to live here! Just now I feel as if twenty years' study of law would be amply rewarded by one year of such an exquisite serene life as this. Such skies!"
+
+*Margaret decodes in her head: Perfect life. He's being romantic about Helstone. In London he laughed at it as a village in a tale.*
+
+*Henry worries afterward: Did that sound like a lawyer's flattery? I meant it.*
+
+*Margaret's inner evil genius: Remind him he scorned it. Score a point.*
+
+*Margaret answers in her head: Remind him gently. And say the rain falls here too.*
+
+**Margaret:** "You must please to remember that the skies here are not every day as deep a blue as they are now. Recollect how you rather scorned my description of it one evening in Harley Street. A village in a tale."
+
+*Henry decodes in his head: Scorned. She remembers. She's been carrying that.*
+
+**Henry:** "Scorned Margaret! That is rather a strong word."
+
+**Margaret:** "Perhaps it is. Only I know I should have liked to have talked to you of what I was very full at the time and you spoke disrespectfully of Helstone as a mere village in a tale."
+
+*Henry decodes in his head: Full at the time. She wanted to share something with me and I mocked it. And she minded.*
+
+**Henry:** Warmly. "I will never do so again."
+
+*Margaret worries afterward: Have I made him feel scolded? I meant it lightly.*
+
+### I could almost wish Margaret:
+
+*The book's hesitation with each person's inner voices around the spoken lines*
+
+*Henry's inner evil genius: Now. She's softened. Ask now.*
+
+*Henry answers in his head: I don't know how to begin. Lawyers don't hesitate. I'm hesitating.*
+
+**Henry:** "I could almost wish Margaret..."
+
+He stops and hesitates.
+
+*Margaret decodes in her head: He's hesitating. He never hesitates. He's going to say something I won't know how to answer. I want to be back with mamma. Anywhere.*
+
+*Margaret's inner evil genius: Run. Make an excuse. Call to papa.*
+
+*Margaret answers in her head: No. I can answer anything. It's despicable to shrink from hearing a speech. Stay.*
+
+*Henry worries afterward: She looked up at me with such wonder. Does she know?*
+
+### Getting sudden possession of her hand:
+
+*The book's proposal with each person's inner voices around the spoken lines*
+
+*Henry's inner evil genius: Take her hand so she has to stop walking and listen.*
+
+*Henry answers in his head: Take her hand. She'll feel how much I mean it.*
+
+He takes possession of her hand suddenly so she has to stop walking.
+
+*Margaret decodes his grip: He's holding me in place. I'm forced to listen.*
+
+**Henry:** "Margaret I wish you did not like Helstone so much. Did not seem so perfectly calm and happy here. I have been hoping for these three months past to find you regretting London and London friends a little. Enough to make you listen more kindly to one who has not much to offer it is true. Nothing but prospects in the future. But who does love you Margaret almost in spite of himself."
+
+*Margaret decodes in her head: Almost in spite of himself. He loves me and resents it. He's telling me loving me is beneath his judgment.*
+
+*Henry worries afterward: In spite of himself. Why did I say that? It sounded proud.*
+
+She is quietly but firmly trying to pull her hand from his grasp the whole time he speaks.
+
+The library names this plainly because Henry keeps hold of Margaret's hand while she tries to pull it free which means a man who means no harm can press all the same on a woman's boundary with his body while he asks her to listen kindly with her heart.
+
+**Henry:** "Margaret have I startled you too much? Speak!"
+
+*Margaret decodes in her head: Speak. Demanded. My lips are trembling. I won't cry. I won't speak till my voice is steady.*
+
+### I have always thought of you as a friend:
+
+*The book's refusal with each person's inner voices around the spoken lines*
+
+*Margaret's inner evil genius: Be cold. Freeze him. He held your hand against your will.*
+
+*Margaret answers in her head: Be plain. Be kind. He's my friend. Or he was.*
+
+**Margaret:** "I was startled. I did not know that you cared for me in that way. I have always thought of you as a friend. And please I would rather go on thinking of you so. I don't like to be spoken to as you have been doing. I cannot answer you as you want me to do and yet I should feel so sorry if I vexed you."
+
+*Henry decodes in his head: A friend. I don't like to be spoken to so. Sorry if I vexed you. Kind and absolute. There's no door in it.*
+
+*Margaret worries afterward: Was that too much? I don't like to be spoken to as you have been doing. Was that cruel?*
+
+### Do you love any one else:
+
+*The book's unasked question with each person's inner voices around the spoken lines*
+
+*Henry's inner evil genius: Ask her. Is there someone else? Some country curate. Some officer.*
+
+*Henry answers in his head: Look at her eyes. Open. Straight. Asking that would insult them.*
+
+**Henry:** "Forgive me! I have been too abrupt. I am punished. Only let me hope. Give me the poor comfort of telling me you have never seen any one whom you could..."
+
+He can't end his sentence.
+
+*Margaret decodes in her head: Whom you could. Love. He can't say it. He's in pain. I've caused this.*
+
+*Henry worries afterward: I am punished. Did that sound like I'm blaming her?*
+
+### It was such a pleasure to think of you as a friend:
+
+*The book's lament with each person's inner voices around the spoken lines*
+
+*Margaret's inner evil genius: Say you're sorry. Say maybe. Give him something so he'll stop looking like that.*
+
+*Margaret answers in her head: A maybe would be a lie. Tell him what I've lost.*
+
+**Margaret:** "Ah! If you had but never got this fancy into your head! It was such a pleasure to think of you as a friend."
+
+*Henry decodes in his head: Fancy. She calls my love a fancy. And she grieves the friendship. She liked me. Just not this way.*
+
+*Margaret worries afterward: Fancy. That made it sound small. It isn't small to him.*
+
+### There is no hurry:
+
+*The book's plea with each person's inner voices around the spoken lines*
+
+*Henry's inner evil genius: Don't take no. Ask for later. Women change their minds.*
+
+*Henry answers in his head: Ask for some time. That's not pressing.*
+
+**Henry:** "But I may hope may I not Margaret that some time you will think of me as a lover? Not yet I see. There is no hurry. But some time..."
+
+*Margaret decodes in her head: Some time. He's asking me to leave a door open. If I do he'll wait at it.*
+
+*Margaret's inner evil genius: Leave it open. It's kinder.*
+
+*Margaret answers in her head: It's not kinder. Look inside. Find the truth first.*
+
+She is silent for a minute or two trying to find the truth as it is in her own heart.
+
+**Margaret:** "I have never thought of you but as a friend. I like to think of you so. But I am sure I could never think of you as anything else. Pray let us both forget that all this conversation has taken place."
+
+*Henry decodes in his head: Never. Sure. She looked inside before she answered. That's the cruelest kindness of all because it's true.*
+
+*Margaret worries afterward: I almost said disagreeable. I stopped. Did he hear the word anyway?*
+
+### A struggling barrister to think of matrimony:
+
+*The book's retreat into coolness with each person's inner voices around the spoken lines*
+
+*Henry's inner evil genius: Cool. Sharp. Show her you're not wounded. Mock yourself before she can pity you.*
+
+*Henry answers in his head: Coldness. My habitual coldness. It's armor.*
+
+**Henry:** In his habitual cold tone. "Of course as your feelings are so decided and as this conversation has been so evidently unpleasant to you it had better not be remembered. That is all very fine in theory that plan of forgetting whatever is painful but it will be somewhat difficult for me at least to carry it into execution."
+
+*Margaret decodes in her head: Difficult for me. He's wounded. And he's making me feel it.*
+
+**Margaret:** Sadly. "You are vexed. Yet how can I help it?"
+
+*Henry decodes in his head: How can I help it. She can't. She's right.*
+
+**Henry:** "You should make allowances for the mortification not only of a lover Margaret but of a man not given to romance in general. Prudent. Worldly. I shall have to console myself with scorning my own folly. A struggling barrister to think of matrimony!"
+
+*Margaret decodes in her head: Scorning his folly. Worldly. All the things in him that pushed me away. He's showing me them now. And I feel contempt mixed with the pain.*
+
+*Henry worries afterward: Did that sound bitter? It was.*
+
+### Mr. Hale and the pear:
+
+*The book's return to the bench with each person's inner voices made plain*
+
+They round the garden and find Mr. Hale on the bench enjoying his pear peeled in one long strip of silver-paper thinness.
+
+*Margaret's inner evil genius: Papa noticed nothing. A lifetime happened in fifteen minutes and he's peeling a pear.*
+
+*Margaret answers in her head: Let him have his pear. He looks so peaceful.*
+
+*Henry's inner evil genius: Leave now. Get away.*
+
+*Henry answers in his head: A few minutes of light talk. My vanity owes that. My self-respect owes that.*
+
+Henry chats lightly with Mr. Hale. Margaret is grave and silent and wonders when he will go.
+
+### The railway carriage back to London:
+
+*An invented scene on Henry's train back to London that evening with his inner voices made plain*
+
+*Henry's inner evil genius: She'll marry some country squire. She'll regret this. You'll be a judge one day and she'll wish she'd said yes.*
+
+*Henry answers in his head: She said I don't like to be spoken to as you have been doing. I took her hand. She pulled. I didn't let go.*
+
+*Henry's inner evil genius: You meant no harm.*
+
+*Henry answers in his head: I meant no harm and I did a small harm. Write to her. Apologize for the hand. Not for the love.*
+
+### A rehearsal on the terrace walk:
+
+*An invented rehearsal of the moment Henry takes her hand*
+
+Henry says I could almost wish Margaret and hesitates.
+
+*Henry's inner evil genius: Take her hand so she has to listen.*
+
+*Henry answers in his head: If she has to stop walking to listen she isn't choosing to listen. Ask first.*
+
+In this invented rehearsal he does not reach for her hand.
+
+**Henry:** "Margaret. There's something I'd like to say that isn't about Helstone. May I say it? You can tell me no and I'll talk about the pears."
+
+*Margaret decodes in her head: May I. He's asking. I can say no.*
+
+*Henry worries afterward: Did that sound like I'm trapping her with a question?*
+
+**Margaret:** "I think I know what it is. And I think the pears would be better. I'm sorry. You're a dear friend."
+
+*Henry decodes in his head: Better the pears. She saw it ahead and saved herself and me.*
+
+The rehearsal ends with two friends walking on along the sunny wall talking about pears while the bees hum and nobody has to pull a hand free.
+
+### The parsonage kitchen:
+
+*An invented conversation in the parsonage kitchen where the young housemaid Charlotte gossips and the old servant Dixon answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** Charlotte the housemaid who saw them from the window. "The London gentleman had hold of Miss Margaret's hand by the south wall! And she pulled away and walked off like a queen. Turned down a lawyer! She'll end an old maid in a parsonage. Proud as the devil. Let's tell the village."
+
+*The evil genius's inner evil genius: What if she just doesn't love him? What if a girl's allowed to say no?*
+
+*The evil genius answers in her head: Girls with no money don't say no to lawyers.*
+
+*The speaker's inner evil genius: You're the mistress's maid. You think nobody's good enough for any Beresford. They'll say you're just as proud.*
+
+*The speaker answers in her head: Words are what I'll use.*
+
+**The speaker:** Dixon. "Had hold of her hand is a way of saying a man wouldn't let go when she pulled. Walked off like a queen means she kept her head when he didn't. And tell the village means making a young lady's private no into a parish joke."
+
+*The evil genius decodes in her head: Wouldn't let go when she pulled. I saw her pull. I didn't think about that part.*
+
+*The speaker worries afterward: Did I say too much about the gentleman? He's family by marriage.*
+
+**The evil genius:** "You're a proper woman. You know a girl needs a husband."
+
+**The speaker:** "Thank you for calling me proper and a proper woman can see that Miss Margaret told him plainly and kindly so he wouldn't wait on false hope. Here's what I'd do. Say nothing in the village. And take her up a cup of tea after he's gone because a no like that costs the one who says it too."
+
+*The evil genius decodes in her head: Costs the one who says it. I never thought of that.*
+
+**The evil genius:** After a long pause and quieter. "A boy in the village asked me to walk out last spring and I said yes because I was afraid to say no. Now he thinks he and I are promised. I suppose I'm jealous she could say it."
+
+**The speaker:** "Saying yes because you were afraid to say no sounds so lonely and I'm sorry. You make the lightest pastry in this parish and you've a laugh that fills a room and those are real gifts. You could tell that boy the truth on Sunday and I'll walk with you to the stile so you're not alone when you say it."
+
+### A stone staircase with Jane Eyre:
+
+*An invented crossover where Jane Eyre from Jane Eyre meets Margaret Hale in a dream*
+
+Jane Eyre is a young woman from another novel in this library who was asked to marry her cousin St. John Rivers who told her that refusing him was refusing God and who said no anyway.
+
+*Margaret's inner evil genius: A governess. What would she know?*
+
+*Margaret answers in her head: She has the face of a woman who's said a firm no herself.*
+
+**Margaret:** "A friend asked me to marry him. I said no. I felt contempt for him afterward and I'm ashamed of it."
+
+*Jane decodes in her head: Ashamed of the contempt. Not of the no.*
+
+**Jane:** "A man told me that if I refused him I refused God. I told him I scorned his idea of love. Then I asked his forgiveness for the words. Not for the no. Never for the no."
+
+*Margaret decodes in her head: Never for the no. The no was right. The contempt can be forgiven.*
+
+*Jane worries afterward: I hope I didn't make her proud of her contempt.*
+
+### The same garden on a phone screen:
+
+The garden has a modern twin in a young woman who has just moved back to her parents' small town from the city and whose clever friend from the city visits and while walking in the garden grabs her hand and tells her he's in love with her almost against his better judgment and she pulls away and says she has never thought of him as anything but a friend.
+
+*An invented text exchange that night*
+
+*His inner evil genius: Text something cool. Show her you're fine.*
+
+*He answers in his head: I held her hand when she was pulling. Say that.*
+
+**He texts her:** I'm sorry I grabbed your hand today. that wasn't okay. you were clear and kind. I hope you and I can be friends again eventually.
+
+*She decodes in her head: Grabbed. He noticed. He's not making me pay for the no.*
+
+*He worries afterward: Is eventually too pushy?*
+
+*Her inner evil genius: Don't answer. Distance.*
+
+*She answers in her head: He apologized for the right thing. Answer.*
+
+**She replies:** thank you for saying that. eventually is fine. not yet.
+
+*He decodes in his head: Not yet. Clear. I can live with not yet.*
+
+### What the refusal cost:
+
+Henry masked love as praise of the skies and then masked his wound as cool mockery of a struggling barrister's folly while Margaret masked nothing and said a plain kind no but felt contempt rise in her and could not mask her relief when he went which means a friendship that both of them valued was broken in fifteen minutes by a question one of them should have asked more gently. The novel shows where the refusal leads because that same evening Mr. Hale tells Margaret he is leaving the church for reasons of conscience and the family moves north to the mill town of Milton where Margaret meets the mill owner John Thornton whom she will also refuse and later love and Henry Lennox reappears years later as a helpful friend. The library names plainly that a man holding a woman's hand while she pulls it away is pressing on her boundary even when his words are gentle which means the body can say no before the voice does and deserves to be heard first. The pro-human answer is a terrace walk where a man asks may I say it and a woman says the pears would be better.
+
+### A pear in silver paper:
+
+Long after that afternoon the parsonage at Helstone has a new vicar. I picture an old clergyman on a garden bench in the September sun peeling a ripe pear in one long unbroken silver ribbon while behind him at the end of the terrace walk a young woman draws her hand slowly out of a gentleman's grasp under the hum of bees.
+
+Source: North and South by Elizabeth Gaskell (1855) chapter 3 from Project Gutenberg ebook 4276 at https://www.gutenberg.org/ebooks/4276 with a local copy in [the source texts folder](../source-texts/north-and-south.txt).
 
 
 ---
@@ -152439,6 +154383,401 @@ The quote at the center of this section is the answer the enslaved girl Topsy gi
 **The emotional energies side by side:** the real path runs through a girl who believes nobody made her, an adult who can't bear her touch and a dying child whose hand on her shoulder finally lets her weep. The alternative path runs through one question about the old woman who cared for her and an adult who doesn't flinch. Topsy's need is the same in both paths. The difference is whether the grown woman responsible for her had to watch a dying child show her what love looked like, or offered it herself from the first day.
 
 Source: Uncle Tom's Cabin, by Harriet Beecher Stowe (1852), chapters 20 and 25, quoted from the [plain-text copy in the source texts folder](../source-texts/uncle-toms-cabin.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/uncle-toms-cabin-my-soul-aint-yours.md
+
+# My soul ain't yours
+
+**Emotional energy:** Lamp-lit and terrible and unbreakable because an enslaved man who has worked without complaint is ordered by the man who claims to own him to whip a sick worn-out woman whose cotton basket he secretly filled and he answers in a soft respectful voice that he begs pardon but he can't do it and when he is struck across the face again and again he says he will work night and day but he will never raise his hand against anyone here and when he is kicked and asked whether he isn't owned body and soul he stretches up with blood and tears on his face and says no my soul ain't yours.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to saying no which means the moment one person refuses what another person wants from them and both of them choose careful words while their inner voices weigh what the refusal will cost. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Tom's refusal to hurt another person even under torture and Lucy's and Cassy's humanity and names plainly that Legree holds human beings as property and beats a man for refusing to beat a woman and that the novel's own narrator uses racist language to describe the two enslaved drivers.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Harriet Beecher Stowe's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with uncle-toms-cabin.
+
+1. [The passage](#the-passage)
+2. [Now come here you Tom](#now-come-here-you-tom)
+3. [I beg Mas'r's pardon](#i-beg-masrs-pardon)
+4. [There now will you tell me you can't do it](#there-now-will-you-tell-me-you-cant-do-it)
+5. [What have any of you cussed cattle to do with thinking](#what-have-any-of-you-cussed-cattle-to-do-with-thinking)
+6. [If you mean to kill me kill me](#if-you-mean-to-kill-me-kill-me)
+7. [Ain't you mine now body and soul](#aint-you-mine-now-body-and-soul)
+8. [No no no my soul ain't yours Mas'r](#no-no-no-my-soul-aint-yours-masr)
+9. [Give this dog such a breakin' in](#give-this-dog-such-a-breakin-in)
+10. [Cassy at the shed door](#cassy-at-the-shed-door)
+11. [A rehearsal at the weighing room](#a-rehearsal-at-the-weighing-room)
+12. [The quarters that night](#the-quarters-that-night)
+13. [A raft on the river with Jim](#a-raft-on-the-river-with-jim)
+14. [The same order on a phone screen](#the-same-order-on-a-phone-screen)
+15. [What the refusal cost](#what-the-refusal-cost)
+16. [A cowhide on the floor](#a-cowhide-on-the-floor)
+
+---
+
+## The passage:
+
+**Harriet Beecher Stowe · *Uncle Tom's Cabin* · Chapter XXXIII · The weighing room on Simon Legree's cotton plantation on the Red River in Louisiana at night**
+
+Tom is a gentle and deeply Christian enslaved man who was sold away from his wife and little ones in Kentucky and later bought at a slave auction by Simon Legree who runs a remote cotton plantation in Louisiana through terror. Legree has bought Tom meaning to make him a driver which means a man forced to whip the other enslaved workers to keep them picking. Sambo and Quimbo are two enslaved men Legree has trained for years to be his brutal drivers. Lucy is an enslaved woman who is sick and weak and whose cotton basket Tom and an enslaved woman named Cassy secretly filled from their own picking so she would not be punished. Cassy is a proud and bitter woman Legree holds and has abused for years. At the evening weighing Legree pretended Lucy's full basket was short so that he could punish her and test Tom.
+
+[Read lines 16916–16991 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/uncle-toms-cabin.txt#L16916-L16991) · [Project Gutenberg 203](https://www.gutenberg.org/ebooks/203)
+
+> “And now,” said Legree, “come here, you Tom. You see, I telled ye I
+> didn’t buy ye jest for the common work; I mean to promote ye, and make
+> a driver of ye; and tonight ye may jest as well begin to get yer hand
+> in. Now, ye jest take this yer gal and flog her; ye’ve seen enough on’t
+> to know how.”
+>
+> “I beg Mas’r’s pardon,” said Tom; “hopes Mas’r won’t set me at that.
+> It’s what I an’t used to,—never did,—and can’t do, no way possible.”
+>
+> “Ye’ll larn a pretty smart chance of things ye never did know, before
+> I’ve done with ye!” said Legree, taking up a cowhide, and striking Tom
+> a heavy blow cross the cheek, and following up the infliction by a
+> shower of blows.
+>
+> “There!” he said, as he stopped to rest; “now, will ye tell me ye can’t
+> do it?”
+>
+> “Yes, Mas’r,” said Tom, putting up his hand, to wipe the blood, that
+> trickled down his face. “I’m willin’ to work, night and day, and work
+> while there’s life and breath in me; but this yer thing I can’t feel it
+> right to do;—and, Mas’r, I _never_ shall do it,—_never_!”
+>
+> Tom had a remarkably smooth, soft voice, and a habitually respectful
+> manner, that had given Legree an idea that he would be cowardly, and
+> easily subdued. When he spoke these last words, a thrill of amazement
+> went through every one; the poor woman clasped her hands, and said, “O
+> Lord!” and every one involuntarily looked at each other and drew in
+> their breath, as if to prepare for the storm that was about to burst.
+>
+> Legree looked stupefied and confounded; but at last burst forth,—“What!
+> ye blasted black beast! tell _me_ ye don’t think it _right_ to do what
+> I tell ye! What have any of you cussed cattle to do with thinking
+> what’s right? I’ll put a stop to it! Why, what do ye think ye are? May
+> be ye think ye’r a gentleman master, Tom, to be a telling your master
+> what’s right, and what ain’t! So you pretend it’s wrong to flog the
+> gal!”
+>
+> “I think so, Mas’r,” said Tom; “the poor crittur’s sick and feeble; ’t
+> would be downright cruel, and it’s what I never will do, nor begin to.
+> Mas’r, if you mean to kill me, kill me; but, as to my raising my hand
+> agin any one here, I never shall,—I’ll die first!”
+>
+> Tom spoke in a mild voice, but with a decision that could not be
+> mistaken. Legree shook with anger; his greenish eyes glared fiercely,
+> and his very whiskers seemed to curl with passion; but, like some
+> ferocious beast, that plays with its victim before he devours it, he
+> kept back his strong impulse to proceed to immediate violence, and
+> broke out into bitter raillery.
+>
+> “Well, here’s a pious dog, at last, let down among us sinners!—a saint,
+> a gentleman, and no less, to talk to us sinners about our sins!
+> Powerful holy critter, he must be! Here, you rascal, you make believe
+> to be so pious,—didn’t you never hear, out of yer Bible, ‘Servants,
+> obey yer masters’? An’t I yer master? Didn’t I pay down twelve hundred
+> dollars, cash, for all there is inside yer old cussed black shell? An’t
+> yer mine, now, body and soul?” he said, giving Tom a violent kick with
+> his heavy boot; “tell me!”
+>
+> In the very depth of physical suffering, bowed by brutal oppression,
+> this question shot a gleam of joy and triumph through Tom’s soul. He
+> suddenly stretched himself up, and, looking earnestly to heaven, while
+> the tears and blood that flowed down his face mingled, he exclaimed,
+>
+> “No! no! no! my soul an’t yours, Mas’r! You haven’t bought it,—ye can’t
+> buy it! It’s been bought and paid for, by one that is able to keep
+> it;—no matter, no matter, you can’t harm me!”
+>
+> “I can’t!” said Legree, with a sneer; “we’ll see,—we’ll see! Here,
+> Sambo, Quimbo, give this dog such a breakin’ in as he won’t get over,
+> this month!”
+>
+> The two gigantic negroes that now laid hold of Tom, with fiendish
+> exultation in their faces, might have formed no unapt personification
+> of powers of darkness. The poor woman screamed with apprehension, and
+> all rose, as by a general impulse, while they dragged him unresisting
+> from the place.
+
+### Now come here you Tom:
+
+*The book's order with each person's inner voices around the spoken lines*
+
+*Legree's inner evil genius: Break him tonight. Make him whip the sick one. Once he's whipped a woman he's yours forever because he'll hate himself and hate is easy to drive.*
+
+*Legree answers in his head: Make it sound like a promotion. Then the lash.*
+
+**Legree:** "And now come here you Tom. You see I told you I didn't buy you just for the common work. I mean to promote you and make a driver of you. And tonight you may just as well begin to get your hand in. Now take this gal and flog her. You've seen enough of it to know how."
+
+*Tom decodes in his head: Promote. He means turn me into what Sambo is. And make me start with Lucy who can barely stand.*
+
+*Legree worries afterward: Nothing. Legree is sure.*
+
+The library names this plainly because Legree orders one enslaved man to whip a sick woman whose full basket he falsely called short which means a man who claims to own other human beings is using a lie and the threat of a lash to force a gentle man to hurt someone weaker.
+
+### I beg Mas'r's pardon:
+
+*The book's first masked refusal with each person's inner voices around the spoken lines*
+
+*Tom's inner evil genius: Do it once. Lightly. He'll kill you otherwise and then who'll help Lucy? You've got a wife in Kentucky. Little ones. Live for them.*
+
+*Tom answers in his head: If I lift a whip to Lucy I lose the one thing he can't take. Say no. Say it softly.*
+
+**Tom:** "I beg Mas'r's pardon. Hope Mas'r won't set me at that. It's what I ain't used to. Never did. And can't do no way possible."
+
+*Legree decodes in his head: Can't. He means won't. Dressed up in pardon.*
+
+*Tom worries afterward: Did he hear that it was a no? I said it so soft.*
+
+*Lucy decodes in her head: He said no. For me.*
+
+### There now will you tell me you can't do it:
+
+*The book's beating with each person's inner voices around the spoken lines*
+
+Legree takes up a cowhide whip and strikes Tom a heavy blow across the cheek and follows it with a shower of blows.
+
+The library names this plainly because Legree strikes Tom across the face again and again with a cowhide whip which means a man who claims ownership of another man's body tears his skin open for the crime of refusing to hurt a woman.
+
+*Legree's inner evil genius: Now ask again. Blood changes minds.*
+
+*Legree answers in his head: Ask.*
+
+**Legree:** Stopping to rest. "There! Now will you tell me you can't do it?"
+
+*Tom's inner evil genius: Say yes Mas'r I'll do it. The blood is in your eyes. The next blows will be worse.*
+
+*Tom answers in his head: Say I'll work. Say everything I'll give. And say the one thing I won't.*
+
+**Tom:** Putting up his hand to wipe the blood trickling down his face. "Yes Mas'r. I'm willing to work night and day and work while there's life and breath in me. But this thing I can't feel it right to do. And Mas'r I never shall do it. Never!"
+
+*Legree decodes in his head: Never. In that soft voice. He thought this one would be easy.*
+
+*Tom worries afterward: Have I made it worse for Lucy? Will he give the whip to Sambo now?*
+
+A thrill of amazement goes through everyone. The poor woman clasps her hands and says O Lord.
+
+*Cassy decodes in her head: Never. Ten years on this place and I've never heard a man say never to him.*
+
+### What have any of you cussed cattle to do with thinking:
+
+*The book's rage with each person's inner voices around the spoken lines*
+
+*Legree's inner evil genius: He thinks. A slave who thinks is a danger to the whole place. Crush the thinking.*
+
+*Legree answers in his head: Mock it.*
+
+**Legree:** "What! Ye blasted black beast! Tell me you don't think it right to do what I tell you! What have any of you cussed cattle to do with thinking what's right? So you pretend it's wrong to flog the gal!"
+
+*Tom decodes in his head: Cattle. He has to call every person here cattle because cattle can't say no. If I can say no he has to admit I'm a man.*
+
+The library names this plainly because Legree calls Tom a black beast and calls all the enslaved people cattle which means he uses racist slurs to deny that the people he holds have minds so that their refusal to do wrong can be treated as an animal's stubbornness.
+
+*Legree worries afterward: Nothing that he shows.*
+
+### If you mean to kill me kill me:
+
+*The book's second refusal with each person's inner voices around the spoken lines*
+
+*Tom's inner evil genius: Beg. Get on your knees. You don't have to be a martyr.*
+
+*Tom answers in his head: I'm not trying to be a martyr. I'm trying not to hurt her. Say why. Plainly.*
+
+**Tom:** In a mild voice with a decision that can't be mistaken. "I think so Mas'r. The poor critter's sick and feeble. It would be downright cruel and it's what I never will do nor begin to. Mas'r if you mean to kill me kill me. But as to my raising my hand against any one here I never shall. I'll die first!"
+
+*Legree decodes in his head: Any one here. Not just Lucy. He's refusing to be a driver at all. Ever.*
+
+*Lucy decodes in her head: Sick and feeble. He sees me. He's dying for me and he's never had a long talk with me.*
+
+*Tom worries afterward: Did I sound proud? Lord keep me from pride.*
+
+### Ain't you mine now body and soul:
+
+*The book's question with each person's inner voices around the spoken lines*
+
+*Legree's inner evil genius: Use his Bible. Servants obey your masters. Turn his God on him.*
+
+*Legree answers in his head: Quote it. Then kick him.*
+
+**Legree:** "Here's a pious dog at last let down among sinners! Didn't you never hear out of your Bible servants obey your masters? Ain't I your master? Didn't I pay down twelve hundred dollars cash for all there is inside your old cussed black shell? Ain't you mine now body and soul?"
+
+He gives Tom a violent kick with his heavy boot.
+
+**Legree:** "Tell me!"
+
+*Tom decodes in his head: Body and soul. He paid for my body. He thinks he paid for my soul. That's the one thing he got wrong.*
+
+*Legree worries afterward: Nothing. He waits for the man to break.*
+
+### No no no my soul ain't yours Mas'r:
+
+*The book's triumph with each person's inner voices around the spoken lines*
+
+In the depth of suffering this question sends a gleam of joy and triumph through Tom's soul.
+
+*Tom's inner evil genius: Say yes. Agree. It'll stop the boot.*
+
+*Tom answers in his head: He asked the one question I can answer with joy.*
+
+He stretches himself up and looks to heaven while tears and blood mingle on his face.
+
+**Tom:** "No! no! no! My soul ain't yours Mas'r! You haven't bought it. You can't buy it! It's been bought and paid for by one that is able to keep it. No matter no matter you can't harm me!"
+
+*Legree decodes in his head: Can't harm me. With blood running down his face. He means something I can't reach.*
+
+*Cassy decodes in her head: Bought and paid for by one that can keep it. I lost my faith on this place. He's holding his.*
+
+*Tom worries afterward: Lord. Let it be faith and not pride.*
+
+### Give this dog such a breakin' in:
+
+*The book's command with each person's inner voices around the spoken lines*
+
+**Legree:** With a sneer. "I can't! We'll see. We'll see! Here Sambo Quimbo give this dog such a breaking in as he won't get over this month!"
+
+*Sambo's inner evil genius: Do it with your full arm. Make Mas'r see you're better than the new one. Or it'll be you under the whip.*
+
+*Sambo answers in his head: Do what Mas'r says. That's the one way to stay alive here.*
+
+*Quimbo's inner evil genius: Don't look at the man's face.*
+
+*Quimbo answers in his head: Don't look.*
+
+The two drivers lay hold of Tom and drag him away unresisting. The poor woman screams.
+
+The library names this plainly because the narrator describes Sambo and Quimbo with racist language as gigantic dark figures of fiendish darkness which means the novel itself paints two enslaved men whom Legree broke and trained through years of terror as demons instead of as men forced into cruelty to survive. Later in the novel these two men weep over Tom's dying body and ask him to tell them about the God who could make a man forgive them.
+
+### Cassy at the shed door:
+
+*An invented scene based on the book's next chapter where Cassy finds Tom in the gin-house that night with each person's inner voices around the spoken lines*
+
+Tom lies bleeding on the floor of an old shed among broken machinery. Cassy kneels beside him with a cup of water.
+
+*Cassy's inner evil genius: Tell him he's a fool. Tell him God never visits this place. You've seen it for years.*
+
+*Cassy answers in her head: Give him the water first.*
+
+**Cassy:** "Drink. You said never. He'll kill you for it."
+
+*Tom decodes in his head: He'll kill you for it. She's warning me. And she's here.*
+
+*Cassy worries afterward: Is that a cruel thing to say to a man in this much pain?*
+
+**Tom:** "Thank you missis. I'd rather he kill me than make me a whip."
+
+*Cassy decodes in her head: Rather die than be a whip. I let this place make me something I hate. He wouldn't let it.*
+
+### A rehearsal at the weighing room:
+
+*An invented rehearsal of the moment Legree weighs Lucy's basket*
+
+Legree weighs Lucy's basket and sees it is full.
+
+*Legree's inner evil genius: Call it short. Test the new man.*
+
+*Legree answers in his head: It's full. The woman can barely stand. A man who claims to own people has to answer all the same to what he sees.*
+
+In this invented rehearsal Legree writes the true weight on the slate.
+
+**Legree:** "Full weight. Go lie down Lucy."
+
+*Lucy decodes in her head: Full weight. Lie down. Is it a trick?*
+
+*Tom decodes in his head: He wrote it true. The weight was true.*
+
+*Legree worries afterward: They'll think I've gone soft.*
+
+The rehearsal ends with a sick woman walking out of the weighing room to her cabin without a lash and a gentle man never having to choose between his skin and his soul which means the truest version of this scene is the one where no person is held as property and nobody holds a whip at all.
+
+### The quarters that night:
+
+*An invented conversation in the slave quarters where an enslaved man frightened of punishment gossips and Cassy answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** A frightened enslaved man named in no book. "The new man Tom's a fool. Saying never to Mas'r! Now Mas'r'll take it out on every one in the quarters. He'll cut the rations. Tell Mas'r Tom's been praying with Lucy at night and plotting. Maybe he'll go easy on the rest."
+
+*The evil genius's inner evil genius: What if Tom just did what you wished you had the nerve to do? What if telling on him gets him killed?*
+
+*The evil genius answers in his head: Better him than me.*
+
+*The speaker's inner evil genius: Mas'r listens to you because of what you are to him. They'll say you're on his side. Words won't stop fear.*
+
+*The speaker answers in her head: Words are what I'll use.*
+
+**The speaker:** Cassy. "Fool is a way of saying a man refused to whip a sick woman. Take it out on every one means you're afraid and you've got good reason to be afraid because Legree hurts people. And tell Mas'r he's plotting means handing a man to Legree for something he didn't do."
+
+*The evil genius decodes in his head: Good reason to be afraid. She's not calling me a coward.*
+
+*The speaker worries afterward: Did I sound like I'm defending Legree's right to punish? I'm not.*
+
+**The evil genius:** "You're a tough woman Cassy. You know how this place works."
+
+**The speaker:** "Thank you for calling me someone who knows how this place works and a person who knows can see that Tom gave Lucy cotton out of his own basket today with blisters on his own hands. Here's what I'd do. Say nothing to Legree. And help me carry water to the gin-house tonight because Tom's lying there with his face cut open."
+
+*The evil genius decodes in his head: Cotton from his own basket. I saw him do it.*
+
+**The evil genius:** After a long pause and quieter. "My wife was sold off to Natchez two years ago. I didn't say anything when they took her. I suppose I hate a man who can say never when I couldn't."
+
+**The speaker:** "A wife sold to Natchez while you stood by sounds so lonely and I'm sorry. You can fix any broken plow on this place and you tell stories to the little ones when they can't sleep and those are real gifts. You could carry the water bucket with me tonight because you know what it is to lose something and say nothing."
+
+### A raft on the river with Jim:
+
+*An invented crossover where Jim from Adventures of Huckleberry Finn meets Tom in a dream on the river*
+
+Jim is a man from another novel in this library who escaped enslavement on a raft down the Mississippi River hoping to reach freedom and buy his wife and little ones out of slavery.
+
+*Tom's inner evil genius: Another man running. Running is a sin. Tell him to go back.*
+
+*Tom answers in his head: He has the face of a man who loves his family. Listen.*
+
+**Jim:** "I ran because they were going to sell me down the river away from my wife. What'd you do?"
+
+**Tom:** "I didn't run. I stayed and said I wouldn't whip a woman. They beat me for it."
+
+*Jim decodes in his head: Wouldn't whip a woman. Took the beating instead.*
+
+*Tom worries afterward: Does he think I'm judging him for running? I'm not.*
+
+**Jim:** "Your no and my running are the same thing. You and I both told them these bodies aren't theirs to use."
+
+*Tom decodes in his head: The same thing. Saying no. Running. Both are no.*
+
+### The same order on a phone screen:
+
+The order has a modern twin in a warehouse shift lead who is told by his manager to write up a sick coworker for missing her picking quota so she can be fired which would mean losing her apartment and he refuses to sign the write-up even though the manager tells him his own job is on the line.
+
+*An invented text exchange that night*
+
+*His inner evil genius: Text the coworker nothing. If they see you warned her you're done.*
+
+*He answers in his head: She should know what's ahead so she can protect herself.*
+
+**He texts the coworker:** they wanted me to write you up for quota. I said no. I'd do it again. get a doctor's note tomorrow and file it with HR before your shift.
+
+*She decodes in her head: Said no. For me. And told me what to do so I don't lose the apartment.*
+
+*He worries afterward: Is it enough? What if they fire her and me both?*
+
+*Her inner evil genius: Tell him not to risk it for you.*
+
+*She answers in her head: Thank him. And look out for him too.*
+
+**She replies:** thank you. I'll get the note. if they go after your job I'll be a witness for you.
+
+*He decodes in his head: A witness. She's not leaving me alone in it either.*
+
+### What the refusal cost:
+
+Tom masked his refusal at first as I beg Mas'r's pardon and can't do it no way possible and then unmasked it as never and if you mean to kill me kill me and finally as my soul ain't yours while Legree masked his need to break Tom's will as a promotion which means the refusal of one gentle man stripped away the disguise of the whole system in a single evening. The novel shows where the refusal leads because Tom is beaten nearly to death that night and nursed by Cassy and later when Cassy and a young woman named Emmeline escape Tom refuses to tell Legree where they are hiding and Legree has him beaten until he is dying and Tom forgives Legree and forgives Sambo and Quimbo who weep and ask about his God and the son of his first owner arrives too late to buy him free. The library names plainly that Legree and every person who bought and sold human beings used armed force and torture to make people work which means slavery was enforced on human skin and the novel shows its cruelty by following one refusal to its end. The pro-human answer is a weighing room where the true weight is written on the slate and no person owns another and nobody is ordered to hold a whip.
+
+### A cowhide on the floor:
+
+Long after that night the cotton fields along the Red River are quiet. I picture a lamp swinging over a rough weighing room and a tall man with blood running down his face stretched up to his full height and looking past the beams of the roof while a whip lies dropped in the dust at his feet unlifted.
+
+Source: Uncle Tom's Cabin by Harriet Beecher Stowe (1852) chapter 33 from Project Gutenberg ebook 203 at https://www.gutenberg.org/ebooks/203 with a local copy in [the source texts folder](../source-texts/uncle-toms-cabin.txt).
 
 
 ---
