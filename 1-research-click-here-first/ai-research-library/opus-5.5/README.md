@@ -20,8 +20,9 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Reading a passage like a strand of DNA](general-reflections/reading-a-passage-like-a-strand-of-dna.md): added the author's point that a cell's proteins copy and repair and package their own DNA just as the behaviors a book inspires decide how the book is saved and shared and copied in a click.
 
-### Added 19 December 2026 (25 pages):
+### Added 19 December 2026 (26 pages):
 
+- [There is no money](general-reflections/there-is-no-money.md): a commentary on how often the money excuse is used to withhold food and shelter and human connection and how the excuse turns a moral choice into arithmetic and hides who chose and makes the person in need fade behind a budget line along with words a person can say when told there is no money and words a person can say when the budget really is out of reach.
 - [Con artist logic in the law](legal-reflections/con-artist-logic-in-the-law.md): an overview reflection on how a street con works step by step and how the same steps show up in rules that move money and security from people with little to people with much with a Wisconsin example of license suspensions for unpaid fines.
 - [Civil asset forfeiture](legal-reflections/civil-asset-forfeiture.md): a legal reflection scoring federal civil forfeiture at 2 out of 10 because officers can take cash and cars from people never charged and the seizing agency can receive part of the money.
 - [The Thirteenth Amendment punishment clause](legal-reflections/thirteenth-amendment-punishment-clause.md): a legal reflection scoring the exception that permits forced labor after a conviction at 2 out of 10 because people in prison work for pay counted in cents.

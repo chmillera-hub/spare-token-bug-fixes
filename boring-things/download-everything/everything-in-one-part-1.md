@@ -200712,8 +200712,9 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Reading a passage like a strand of DNA](general-reflections/reading-a-passage-like-a-strand-of-dna.md): added the author's point that a cell's proteins copy and repair and package their own DNA just as the behaviors a book inspires decide how the book is saved and shared and copied in a click.
 
-### Added 19 December 2026 (25 pages):
+### Added 19 December 2026 (26 pages):
 
+- [There is no money](general-reflections/there-is-no-money.md): a commentary on how often the money excuse is used to withhold food and shelter and human connection and how the excuse turns a moral choice into arithmetic and hides who chose and makes the person in need fade behind a budget line along with words a person can say when told there is no money and words a person can say when the budget really is out of reach.
 - [Con artist logic in the law](legal-reflections/con-artist-logic-in-the-law.md): an overview reflection on how a street con works step by step and how the same steps show up in rules that move money and security from people with little to people with much with a Wisconsin example of license suspensions for unpaid fines.
 - [Civil asset forfeiture](legal-reflections/civil-asset-forfeiture.md): a legal reflection scoring federal civil forfeiture at 2 out of 10 because officers can take cash and cars from people never charged and the seizing agency can receive part of the money.
 - [The Thirteenth Amendment punishment clause](legal-reflections/thirteenth-amendment-punishment-clause.md): a legal reflection scoring the exception that permits forced labor after a conviction at 2 out of 10 because people in prison work for pay counted in cents.
@@ -202215,6 +202216,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [There is no money](there-is-no-money.md): a commentary on how often the money excuse is used to withhold food and shelter and human connection and how the excuse turns a moral choice into arithmetic and hides who chose and makes the person in need fade behind a budget line along with words a person can say when told there is no money and words a person can say when the budget really is out of reach.
 - [A living person is the proof](a-living-person-is-the-proof.md): a reflection on the idea that copying human minds and behavior is a checking problem and not an invention problem because every living person proves the solution exists and on flight and tree cutting as proofs that let people reach the same goal by a different road.
 - [Reading a passage like a strand of DNA](reading-a-passage-like-a-strand-of-dna.md): a reflection comparing a mega deep dive to a cell reading its genes: the book as genome and the passage as an unwound stretch of chromosome and each numbered paragraph as a gene with an address and the inner voices as the switches that decide what gets said and the behavioral nugget as a folded protein a person can use.
 - [A page that remembers for the reader](a-page-that-remembers-for-the-reader.md): a reflection on why numbered paragraphs and arrow links beside every book line help a reader who can hold a paragraph in mind for a few seconds and how a heavy unmet need for connection may crowd the small workbench of a mind.
@@ -202238,6 +202240,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [There is no money](general-reflections/there-is-no-money.md): a commentary on how often the money excuse is used to withhold food and shelter and human connection and how the excuse turns a moral choice into arithmetic and hides who chose and makes the person in need fade behind a budget line along with words a person can say when told there is no money and words a person can say when the budget really is out of reach.
 - [Con artist logic in the law](legal-reflections/con-artist-logic-in-the-law.md): an overview reflection on how a street con works step by step and how the same steps show up in rules that move money and security from people with little to people with much with a Wisconsin example of license suspensions for unpaid fines.
 - [Civil asset forfeiture](legal-reflections/civil-asset-forfeiture.md): a legal reflection scoring federal civil forfeiture at 2 out of 10 because officers can take cash and cars from people never charged and the seizing agency can receive part of the money.
 - [The Thirteenth Amendment punishment clause](legal-reflections/thirteenth-amendment-punishment-clause.md): a legal reflection scoring the exception that permits forced labor after a conviction at 2 out of 10 because people in prison work for pay counted in cents.
