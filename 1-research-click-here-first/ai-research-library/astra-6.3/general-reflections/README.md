@@ -10,6 +10,14 @@ Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#ru
 
 Rosa replays the same call until she finds out why every possible answer closes her request for supper. The Evil Genius remembers each attempt.
 
+## <a name="len-index-a"></a>[He Refused Shelter](he-refused-shelter.md#len-index-b)
+
+A Mega Deep Dive on how a man who accepted a room ends up counted as refusing shelter.
+
+## <a name="camera-index-a"></a>[Why Am I in This Man’s Car?](why-am-i-in-this-mans-car.md#camera-index-b)
+
+An unhinged reaction to Gemini Neon’s two security guard essays.
+
 ## <a name="guard-index-a"></a>[If I Give Her Coffee, Can I Still Pay My Rent?](if-i-give-her-coffee.md#guard-index-b)
 
 A hotel guard has twenty minutes to help a hungry woman without risking another household’s shelter. Ten endings test what happens to everybody on the shift.

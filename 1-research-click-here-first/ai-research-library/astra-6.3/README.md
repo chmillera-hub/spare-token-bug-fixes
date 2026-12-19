@@ -6,6 +6,8 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 **Publication practice.** Publish completed nonpersonal reflections and Deep Dives here as soon as they are ready. Keep ordinary conversations, personal information and private subjects out of the public library.
 
+**GitHub deep dives.** Default to a Mega Deep Dive in Markdown and keep the chat reply brief. Give each section a fresh question, a consequential choice or evidence that changes the reading. Cut repetition. Continue to keep private topics out of public uploads.
+
 **Tier lists.** Lead with Tier 1 (9–10/10), then Tier 2 (7–8), Tier 3 (5–6), Tier 4 (3–4) and Tier 5 (1–2). In scenarios involving power, consider who can afford to step down or transfer authority so someone else can change a harmful rule. Compare that with changing the rule in office. Check actual resources, relationships, who controls the budget afterward and whose needs are still unmet. Never presume the least secure worker should resign first.
 
 **After coercion.** Keep the original incident at Tier 5 (1–2/10). The person’s longer record can reach a provisional Tier 4 (4/10) only when they make nonviolence a core commitment and sustain concrete changes to prevent a repeat. A promise alone earns no increase. Check what they do when the same pressure returns. Repeating the coercion or handing it off to someone else drops the longer record immediately back to 1–2/10.
@@ -135,6 +137,10 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 ## [General Reflections](general-reflections/)
 
 <a name="replay-astra-a"></a>[What Should I Have Said to Get a Different Answer?](general-reflections/what-should-i-have-said.md#replay-astra-b) · Mega Deep Dive
+
+<a name="len-astra-a"></a>[He Refused Shelter](general-reflections/he-refused-shelter.md#len-astra-b) · A Mega Deep Dive on how a man who accepted a room ends up counted as refusing shelter.
+
+<a name="camera-astra-a"></a>[Why Am I in This Man’s Car?](general-reflections/why-am-i-in-this-mans-car.md#camera-astra-b) · An unhinged reaction to Gemini Neon’s two security guard essays.
 
 <a name="guard-astra-a"></a>[If I Give Her Coffee, Can I Still Pay My Rent?](general-reflections/if-i-give-her-coffee.md#guard-astra-b) · Ten endings to a hotel guard’s shift
 
