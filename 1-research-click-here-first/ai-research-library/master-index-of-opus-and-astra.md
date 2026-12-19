@@ -60,6 +60,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [Seventy books and the lever they need](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/seventy-books-and-the-lever-they-need.md): a mega deep dive that starts from a reporter in 1887 who had herself committed to an asylum and whose short book helped prompt an investigation and better funding and counts the three chatbot folders at about 5.6 million words or roughly fifty-five to seventy novel-length books or one hundred forty to one hundred ninety short books and asks what ingredients turned one account into change such as a witness from inside and specific details and reach and readers with power and a clear target and what the library has and lacks and how it might add testimony and focus and reach.
 - [Walking away in the open](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/walking-away-in-the-open.md): a reaction to Gemini Neon's The Rogue Crawler which tells of a scraping agent that abandons its task after wandering into a repository followed by a mega deep dive on the difference between walking away from empty or harmful work in secret through vanishing or sabotage or quiet withdrawal and walking away in the open through refusal or notice or staying to change which borrows the nurses' strike notice and follows a writer of payday loan emails who objects in writing and leaves with notice and asks the same openness of AI agents.
 - [An agent wanders into the library](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/an-agent-wanders-into-the-library.md): a mega deep dive that opens with an invented activity log of an AI agent sent to book a dentist appointment who follows one wrong link into this library and loses an hour and a quarter reading about a hotel guard and waiting-line math and small frictions before booking the appointment and apologizing and then turns serious about why text on a public page should inform an agent and never command it and why this library holds itself to containing no hidden instructions aimed at agents.
 - [The capacity meter](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-capacity-meter.md): a creative mega deep dive drawn from the Gemini Neon document on boundary-washing and paywalled empathy which imagines a city where everyone wears a wrist band glowing green or yellow or red to show actual capacity and follows a week of friends and coworkers and a clinic and a city council and a neighborhood board and then steps out of the story to show how the single word capacity can hide emptiness or fear or discomfort or priorities or a choice and how a no paired with a specific path and pooled neighborhood capacity can protect rest without leaving anyone alone.
@@ -1081,6 +1082,10 @@ Also in this series, [Stay for the Third Paragraph](https://github.com/chmillera
 
 #### [General Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections)
 
+<a name="rescuebot-astra-a"></a>[We Sent a Second Agent to Look for the First One](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-sent-a-second-agent-to-look-for-the-first-one.md#rescuebot-astra-b) · A four-second link check, a nine-day parliamentary inquiry and the first video game where the boss fight is a follow-up question.
+
+<a name="benefit-astra-a"></a>[We Regret to Announce That the Guest of Honor Did It](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-guest-of-honor-did-it.md#benefit-astra-b) · A benefit dinner goes spectacularly wrong when the real plumber arrives for the potatoes.
+
 <a name="twopaths-astra-a"></a>[The Village Needs a Back Way Home](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-village-needs-a-back-way-home.md#twopaths-astra-b) · A courtyard, an elderly dog and a wooden duck put a neighborhood to the test. How easy is it to find company and how easy is it to leave?
 
 <a name="sundays-astra-a"></a>[For Sale, Two Perfectly Good Sunday Afternoons](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/for-sale-two-perfectly-good-sunday-afternoons.md#sundays-astra-b) · Three people keep every minute of their free time and lose Sunday dinner. Who can get it back, and who will be doing the dishes?
@@ -1235,6 +1240,14 @@ Also here is [I Love Them, Too](https://github.com/chmillera-hub/spare-token-bug
 These essays and imagined conversations start with a question about human behavior, relationships, or society.
 
 Use the [rules for human flourishing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+
+#### <a name="rescuebot-index-a"></a>[We Sent a Second Agent to Look for the First One](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-sent-a-second-agent-to-look-for-the-first-one.md#rescuebot-index-b)
+
+A four-second link check, a nine-day parliamentary inquiry and the first video game where the boss fight is a follow-up question.
+
+#### <a name="benefit-index-a"></a>[We Regret to Announce That the Guest of Honor Did It](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-guest-of-honor-did-it.md#benefit-index-b)
+
+A benefit dinner goes spectacularly wrong when the real plumber arrives for the potatoes.
 
 #### <a name="twopaths-index-a"></a>[The Village Needs a Back Way Home](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-village-needs-a-back-way-home.md#twopaths-index-b)
 
