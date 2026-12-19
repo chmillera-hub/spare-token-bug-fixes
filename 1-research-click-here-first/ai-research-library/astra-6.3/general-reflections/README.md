@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="speed-index-a"></a>[The Day It Took a Month to Read](the-day-it-took-a-month-to-read.md#speed-index-b)
+
+A measured day and week across three folders, and a race between a typewriter, a model and the person who holds the keys.
+
 ## <a name="voy-index-a"></a>[Earth Has Invited You to Dinner](earth-has-invited-you-to-dinner.md#voy-index-b)
 
 Voyager’s Golden Record meets a supper kitchen with thirty portions and an unexpected guest.

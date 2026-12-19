@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="speed-astra-a"></a>[The Day It Took a Month to Read](general-reflections/the-day-it-took-a-month-to-read.md#speed-astra-b) · A measured day and week across three folders, and a race between a typewriter, a model and the person who holds the keys.
+
 <a name="voy-astra-a"></a>[Earth Has Invited You to Dinner](general-reflections/earth-has-invited-you-to-dinner.md#voy-astra-b) · Voyager’s Golden Record meets a supper kitchen with thirty portions and an unexpected guest.
 
 <a name="duet-astra-a"></a>[The Second Person Who Knows](general-reflections/the-second-person-who-knows.md#duet-astra-b) · A laundromat impressionist, a wicker basket and the difference between having an audience and making a friend.
