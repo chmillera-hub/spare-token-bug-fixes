@@ -161068,8 +161068,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (154 pages):
+### Added 18 December 2026 (159 pages):
 
+- [I am your mother](daniel-deronda-i-am-your-mother.md): a mega deep dive told through masked lines and inner voices on Daniel Deronda chapter 51 where Deronda meets the mother he never knew in a hotel room in Genoa and she calls him a beautiful creature and then tells him he can have no love for her and he answers that he has thought of her more than of any other being in the world.
+- [One glassy kiss](little-dorrit-one-glassy-kiss.md): a mega deep dive told through masked lines and inner voices on Little Dorrit book 1 chapter 3 where Arthur Clennam returns after twenty years in China to his mother's dark room and receives one glassy kiss and four stiff fingers and she asks whether it snows in September and ends the reunion with Affery it is nine o'clock.
+- [Is this Mr. Hale's](north-and-south-is-this-mr-hales.md): a mega deep dive told through masked lines and inner voices on North and South chapter 31 where Frederick risks hanging to return home in secret and asks at his own door is this Mr. Hale's and Margaret knows his voice and their father cannot bear the joy.
+- [I don't drink now](the-mayor-of-casterbridge-i-dont-drink-now.md): a mega deep dive told through masked lines and inner voices on The Mayor of Casterbridge chapter 11 where Henchard meets the wife he sold eighteen years before in the ruined Roman Ring and his first words are I don't drink now and he plans to court her again as a stranger while she keeps a secret about her daughter.
+- [Altered beyond his knowledge](persuasion-altered-beyond-his-knowledge.md): a mega deep dive told through masked lines and inner voices on Persuasion chapter 7 where Anne meets Captain Wentworth after eight years with a bow and a curtsey across a breakfast room and then hears from her sister that he said she was so altered he should not have known her again.
 - [You yourself shall keep the key of it](hamlet-you-yourself-shall-keep-the-key-of-it.md): a mega deep dive told through masked lines and inner voices on Hamlet act 1 scene 3 where Laertes says farewell to Ophelia with a warning about Hamlet and their father buries the parting under precepts and Ophelia gives her brother the key to her memory.
 - [Wear it when ye get among the swells](little-lord-fauntleroy-wear-it-when-ye-get-among-the-swells.md): a mega deep dive told through masked lines and inner voices on Little Lord Fauntleroy chapter 4 where Cedric says goodbye to Dick the bootblack and Mr. Hobbs the grocer and Dick runs onto the steamer with a red silk handkerchief.
 - [Please remember me](middlemarch-please-remember-me.md): a mega deep dive told through masked lines and inner voices on Middlemarch chapter 62 where Will says goodbye to Dorothea and tells her what he loves is forbidden to him and she thinks he means another woman until his irritation at please remember me tells her the truth.
@@ -162510,6 +162515,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [I am your mother](daniel-deronda-i-am-your-mother.md): a mega deep dive told through masked lines and inner voices on Daniel Deronda chapter 51 where Deronda meets the mother he never knew in a hotel room in Genoa and she calls him a beautiful creature and then tells him he can have no love for her and he answers that he has thought of her more than of any other being in the world.
+- [One glassy kiss](little-dorrit-one-glassy-kiss.md): a mega deep dive told through masked lines and inner voices on Little Dorrit book 1 chapter 3 where Arthur Clennam returns after twenty years in China to his mother's dark room and receives one glassy kiss and four stiff fingers and she asks whether it snows in September and ends the reunion with Affery it is nine o'clock.
+- [Is this Mr. Hale's](north-and-south-is-this-mr-hales.md): a mega deep dive told through masked lines and inner voices on North and South chapter 31 where Frederick risks hanging to return home in secret and asks at his own door is this Mr. Hale's and Margaret knows his voice and their father cannot bear the joy.
+- [I don't drink now](the-mayor-of-casterbridge-i-dont-drink-now.md): a mega deep dive told through masked lines and inner voices on The Mayor of Casterbridge chapter 11 where Henchard meets the wife he sold eighteen years before in the ruined Roman Ring and his first words are I don't drink now and he plans to court her again as a stranger while she keeps a secret about her daughter.
+- [Altered beyond his knowledge](persuasion-altered-beyond-his-knowledge.md): a mega deep dive told through masked lines and inner voices on Persuasion chapter 7 where Anne meets Captain Wentworth after eight years with a bow and a curtsey across a breakfast room and then hears from her sister that he said she was so altered he should not have known her again.
 - [You yourself shall keep the key of it](hamlet-you-yourself-shall-keep-the-key-of-it.md): a mega deep dive told through masked lines and inner voices on Hamlet act 1 scene 3 where Laertes says farewell to Ophelia with a warning about Hamlet and their father buries the parting under precepts and Ophelia gives her brother the key to her memory.
 - [Wear it when ye get among the swells](little-lord-fauntleroy-wear-it-when-ye-get-among-the-swells.md): a mega deep dive told through masked lines and inner voices on Little Lord Fauntleroy chapter 4 where Cedric says goodbye to Dick the bootblack and Mr. Hobbs the grocer and Dick runs onto the steamer with a red silk handkerchief.
 - [Please remember me](middlemarch-please-remember-me.md): a mega deep dive told through masked lines and inner voices on Middlemarch chapter 62 where Will says goodbye to Dorothea and tells her what he loves is forbidden to him and she thinks he means another woman until his irritation at please remember me tells her the truth.
@@ -187895,6 +187905,67 @@ Quotes from public domain books that the AI research library revisited with a se
 > This above all: to thine own self be true;
 
 > ’Tis in my memory lock’d, And you yourself shall keep the key of it.
+
+
+## Persuasion by Jane Austen · Altered beyond his knowledge:
+
+### Chapter VII · The drawing room of Uppercross Cottage:
+
+> Her eye half met Captain Wentworth’s, a bow, a curtsey passed
+
+> “It is over! it is over!” she repeated to herself again and again, in nervous gratitude. “The worst is over!”
+
+> ‘You were so altered he should not have known you again.’
+
+> Her power with him was gone for ever.
+
+## The Mayor of Casterbridge by Thomas Hardy · I don't drink now:
+
+### Chapter XI · The Ring at Casterbridge at dusk:
+
+> “I don’t drink,” he said in a low, halting, apologetic voice.
+
+> I haven’t since that night.
+
+> “Tut-tut! How could you be so simple?”
+
+> “I am quite in your hands, Michael,” she said meekly.
+
+## North and South by Elizabeth Gaskell · Is this Mr. Hale's:
+
+### Chapter XXXI · The Hale house in Milton at nightfall:
+
+> “Is this Mr. Hale’s?” said he, in a clear, full, delicate voice.
+
+> “My mother! is she alive!”
+
+> I cannot bear it,—I am too weak. And his mother is dying!
+
+> She was proud of serving Frederick.
+
+## Little Dorrit by Charles Dickens · One glassy kiss:
+
+### Book One Chapter III · The Clennam house on a Sunday night:
+
+> ‘How weak am I,’ said Arthur Clennam, when he was gone, ‘that I could shed tears at this reception!
+
+> She gave him one glassy kiss, and four stiff fingers muffled in worsted.
+
+> ‘Does it snow?’
+
+> ‘Affery, it is nine o’clock.’
+
+## Daniel Deronda by George Eliot · I am your mother:
+
+### Chapter LI · The Princess's rooms at the Hotel Italia in Genoa:
+
+> “You are a beautiful creature!”
+
+> “I am your mother. But you can have no love for me.”
+
+> “I have thought of you more than of any other being in the world,”
+
+> I did not want affection. I had been stifled with it.
 
 ================================================================================
 FILE: 1-research-click-here-first/book-quote-selections/violent-quote-reflections-so-far.md

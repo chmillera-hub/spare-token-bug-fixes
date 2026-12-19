@@ -6382,3 +6382,64 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > ’Tis in my memory lock’d, And you yourself shall keep the key of it.
 
+
+## Persuasion by Jane Austen · Altered beyond his knowledge:
+
+### Chapter VII · The drawing room of Uppercross Cottage:
+
+> Her eye half met Captain Wentworth’s, a bow, a curtsey passed
+
+> “It is over! it is over!” she repeated to herself again and again, in nervous gratitude. “The worst is over!”
+
+> ‘You were so altered he should not have known you again.’
+
+> Her power with him was gone for ever.
+
+## The Mayor of Casterbridge by Thomas Hardy · I don't drink now:
+
+### Chapter XI · The Ring at Casterbridge at dusk:
+
+> “I don’t drink,” he said in a low, halting, apologetic voice.
+
+> I haven’t since that night.
+
+> “Tut-tut! How could you be so simple?”
+
+> “I am quite in your hands, Michael,” she said meekly.
+
+## North and South by Elizabeth Gaskell · Is this Mr. Hale's:
+
+### Chapter XXXI · The Hale house in Milton at nightfall:
+
+> “Is this Mr. Hale’s?” said he, in a clear, full, delicate voice.
+
+> “My mother! is she alive!”
+
+> I cannot bear it,—I am too weak. And his mother is dying!
+
+> She was proud of serving Frederick.
+
+## Little Dorrit by Charles Dickens · One glassy kiss:
+
+### Book One Chapter III · The Clennam house on a Sunday night:
+
+> ‘How weak am I,’ said Arthur Clennam, when he was gone, ‘that I could shed tears at this reception!
+
+> She gave him one glassy kiss, and four stiff fingers muffled in worsted.
+
+> ‘Does it snow?’
+
+> ‘Affery, it is nine o’clock.’
+
+## Daniel Deronda by George Eliot · I am your mother:
+
+### Chapter LI · The Princess's rooms at the Hotel Italia in Genoa:
+
+> “You are a beautiful creature!”
+
+> “I am your mother. But you can have no love for me.”
+
+> “I have thought of you more than of any other being in the world,”
+
+> I did not want affection. I had been stifled with it.
+

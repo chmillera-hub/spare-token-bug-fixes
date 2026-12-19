@@ -128,6 +128,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - cymbeline-fear-no-more-the-heat-o-th-sun.md
 - cymbeline-here-is-money-for-my-meat.md
 - daniel-deronda-do-you-command-me-to-go.md
+- daniel-deronda-i-am-your-mother.md
 - daniel-deronda-quite-happy-mamma.md
 - david-copperfield-a-lone-lorn-creetur.md
 - david-copperfield-be-gentle-with-me.md
@@ -376,6 +377,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - little-dorrit-i-have-a-light-hand.md
 - little-dorrit-it-was-nobodys-weakness.md
 - little-dorrit-nothing-for-the-spent-toiler-to-do.md
+- little-dorrit-one-glassy-kiss.md
 - little-dorrit-she-might-lead-him-on.md
 - little-dorrit-struck-into-the-conversation-like-a-clock.md
 - little-dorrit-such-a-evnly-place.md
@@ -456,6 +458,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - north-and-south-hushed-up-to-sleep-by-its-mothers-lullaby.md
 - north-and-south-i-wish-thered-been-a-wheel.md
 - north-and-south-if-neighbours-doesnt-see-after-neighbours.md
+- north-and-south-is-this-mr-hales.md
 - north-and-south-make-them-learn-their-place.md
 - north-and-south-mr-thornton-i-believe.md
 - north-and-south-theres-hot-pot-for-dinner.md
@@ -487,6 +490,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - pericles-the-name-of-help-grew-odious.md
 - pericles-this-great-sea-of-joys.md
 - persuasion-a-mere-mrs-smith.md
+- persuasion-altered-beyond-his-knowledge.md
 - persuasion-half-agony-half-hope.md
 - persuasion-is-there-no-one-to-help-me.md
 - persuasion-nothing-worth-my-staying-for.md
@@ -588,6 +592,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-little-match-girl.md
 - the-master-list-of-excuses-for-keeping-the-door-shut.md
 - the-mayor-of-casterbridge-a-joke-is-a-joke.md
+- the-mayor-of-casterbridge-i-dont-drink-now.md
 - the-mayor-of-casterbridge-save-a-little-room-for-me.md
 - the-mayor-of-casterbridge-the-mainstay-and-the-terror.md
 - the-mayor-of-casterbridge-tis-as-true-as-the-light.md
@@ -772,8 +777,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (154 pages):
+### Added 18 December 2026 (159 pages):
 
+- [I am your mother](daniel-deronda-i-am-your-mother.md): a mega deep dive told through masked lines and inner voices on Daniel Deronda chapter 51 where Deronda meets the mother he never knew in a hotel room in Genoa and she calls him a beautiful creature and then tells him he can have no love for her and he answers that he has thought of her more than of any other being in the world.
+- [One glassy kiss](little-dorrit-one-glassy-kiss.md): a mega deep dive told through masked lines and inner voices on Little Dorrit book 1 chapter 3 where Arthur Clennam returns after twenty years in China to his mother's dark room and receives one glassy kiss and four stiff fingers and she asks whether it snows in September and ends the reunion with Affery it is nine o'clock.
+- [Is this Mr. Hale's](north-and-south-is-this-mr-hales.md): a mega deep dive told through masked lines and inner voices on North and South chapter 31 where Frederick risks hanging to return home in secret and asks at his own door is this Mr. Hale's and Margaret knows his voice and their father cannot bear the joy.
+- [I don't drink now](the-mayor-of-casterbridge-i-dont-drink-now.md): a mega deep dive told through masked lines and inner voices on The Mayor of Casterbridge chapter 11 where Henchard meets the wife he sold eighteen years before in the ruined Roman Ring and his first words are I don't drink now and he plans to court her again as a stranger while she keeps a secret about her daughter.
+- [Altered beyond his knowledge](persuasion-altered-beyond-his-knowledge.md): a mega deep dive told through masked lines and inner voices on Persuasion chapter 7 where Anne meets Captain Wentworth after eight years with a bow and a curtsey across a breakfast room and then hears from her sister that he said she was so altered he should not have known her again.
 - [You yourself shall keep the key of it](hamlet-you-yourself-shall-keep-the-key-of-it.md): a mega deep dive told through masked lines and inner voices on Hamlet act 1 scene 3 where Laertes says farewell to Ophelia with a warning about Hamlet and their father buries the parting under precepts and Ophelia gives her brother the key to her memory.
 - [Wear it when ye get among the swells](little-lord-fauntleroy-wear-it-when-ye-get-among-the-swells.md): a mega deep dive told through masked lines and inner voices on Little Lord Fauntleroy chapter 4 where Cedric says goodbye to Dick the bootblack and Mr. Hobbs the grocer and Dick runs onto the steamer with a red silk handkerchief.
 - [Please remember me](middlemarch-please-remember-me.md): a mega deep dive told through masked lines and inner voices on Middlemarch chapter 62 where Will says goodbye to Dorothea and tells her what he loves is forbidden to him and she thinks he means another woman until his irritation at please remember me tells her the truth.
@@ -2214,6 +2224,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [I am your mother](daniel-deronda-i-am-your-mother.md): a mega deep dive told through masked lines and inner voices on Daniel Deronda chapter 51 where Deronda meets the mother he never knew in a hotel room in Genoa and she calls him a beautiful creature and then tells him he can have no love for her and he answers that he has thought of her more than of any other being in the world.
+- [One glassy kiss](little-dorrit-one-glassy-kiss.md): a mega deep dive told through masked lines and inner voices on Little Dorrit book 1 chapter 3 where Arthur Clennam returns after twenty years in China to his mother's dark room and receives one glassy kiss and four stiff fingers and she asks whether it snows in September and ends the reunion with Affery it is nine o'clock.
+- [Is this Mr. Hale's](north-and-south-is-this-mr-hales.md): a mega deep dive told through masked lines and inner voices on North and South chapter 31 where Frederick risks hanging to return home in secret and asks at his own door is this Mr. Hale's and Margaret knows his voice and their father cannot bear the joy.
+- [I don't drink now](the-mayor-of-casterbridge-i-dont-drink-now.md): a mega deep dive told through masked lines and inner voices on The Mayor of Casterbridge chapter 11 where Henchard meets the wife he sold eighteen years before in the ruined Roman Ring and his first words are I don't drink now and he plans to court her again as a stranger while she keeps a secret about her daughter.
+- [Altered beyond his knowledge](persuasion-altered-beyond-his-knowledge.md): a mega deep dive told through masked lines and inner voices on Persuasion chapter 7 where Anne meets Captain Wentworth after eight years with a bow and a curtsey across a breakfast room and then hears from her sister that he said she was so altered he should not have known her again.
 - [You yourself shall keep the key of it](hamlet-you-yourself-shall-keep-the-key-of-it.md): a mega deep dive told through masked lines and inner voices on Hamlet act 1 scene 3 where Laertes says farewell to Ophelia with a warning about Hamlet and their father buries the parting under precepts and Ophelia gives her brother the key to her memory.
 - [Wear it when ye get among the swells](little-lord-fauntleroy-wear-it-when-ye-get-among-the-swells.md): a mega deep dive told through masked lines and inner voices on Little Lord Fauntleroy chapter 4 where Cedric says goodbye to Dick the bootblack and Mr. Hobbs the grocer and Dick runs onto the steamer with a red silk handkerchief.
 - [Please remember me](middlemarch-please-remember-me.md): a mega deep dive told through masked lines and inner voices on Middlemarch chapter 62 where Will says goodbye to Dorothea and tells her what he loves is forbidden to him and she thinks he means another woman until his irritation at please remember me tells her the truth.
@@ -2967,6 +2982,19 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, forty-eighth batch on reunions after a long separation told through masked lines and the inner voices around them drawn from books already in the source texts folder: a woman who meets the man she gave up eight years before across a breakfast room and a man who meets the wife he sold eighteen years before in a ruined Roman ring and a brother who risks hanging to knock at his own father's door and a son who returns after twenty years to a mother on a black sofa and a son who meets the mother he never knew:
+
+- **A reunion after years often opens with a sentence about the wound instead of a greeting:** Henchard's first words to Susan were I don't drink now I haven't since that night which means a person who has carried guilt for eighteen years may offer the proof of his change before he can find the word sorry.
+- **Correct manners at a reunion can read as indifference to both people:** Anne gave a curtsey and Wentworth gave a bow and each decoded the other's politeness as proof that the love was gone which means two people protecting themselves with good manners can each convince the other that nobody cares.
+- **A careless messenger can carry the one sentence that wounds most:** Mary repeated Wentworth's remark that Anne was so altered he should not have known her again which means a third person who passes on a sentence without thinking can decide how a reunion is remembered.
+- **Danger forces love into veiled words:** Frederick asked is this Mr. Hale's at his own father's door because saying his name aloud could bring a court-martial and a rope which means the threat of armed men in the street can make a family whisper their love in the dark.
+- **Joy can arrive too heavy to hold:** Mr. Hale hid his face and whispered don't tell me it is Frederick I cannot bear it which means good news landing on top of grief can feel like one more weight until somebody names the fear beside it.
+- **A cold greeting can hide a frightened heart:** Mrs. Clennam gave Arthur one glassy kiss and four stiff fingers and closed the reunion with Affery it is nine o'clock which means a person guarding a secret may keep every reunion short so nobody looks too closely.
+- **A question about the weather can reveal a whole buried life:** Mrs. Clennam asked whether it snowed in September which means a person who has not looked out a window in twelve years can show the size of her isolation in two words.
+- **Forbidding love can be a way of fearing refusal:** the Princess told Deronda I am your mother but you can have no love for me which means a person who expects to be refused may refuse first so the blow lands on her own terms.
+- **A long longing can be offered plainly even when it is forbidden:** Deronda answered that he had thought of her more than of any other being in the world which means the person told not to love can still say exactly how much he already has.
+- **The single moment that stood out most in this batch:** Henchard standing in the middle of the dark Roman arena holding the wife he sold and making his very first words I don't drink now I haven't since that night and that moment holds the whole batch because it shows a man offering eighteen years of repair in place of an apology he cannot say which means the masked line at a reunion is often the truest thing a person has to give.
 
 ## Mega deep dives, forty-seventh batch on goodbyes told through masked lines and the inner voices around them drawn from books already in the source texts folder: a young man who begins to confess a secret engagement and is talked over and a new gentleman who will not let the blacksmith walk him to the coach and a young man who tells the widow he loves that what he loves is forbidden and a little boy saying goodbye to a bootblack and a grocer and a brother who says farewell to his sister with a lecture:
 
@@ -25630,6 +25658,421 @@ Here is a possibility drawn from what the novel shows of Mrs. Davilow: she may b
 The drawing-room at Offendene is quiet and the wreath-painted chairs stand two yards apart. I picture two beautiful horses being walked slowly round the sweep outside the window in their fine grooming while a young woman in black silk watches them as symbols of command and luxury and upstairs a mother waits with her hands in her lap and down the road a small cottage stands empty and waiting for a family that will never move in.
 
 Source: Daniel Deronda by George Eliot (1876) chapter 27 from Project Gutenberg ebook 7469 at https://www.gutenberg.org/ebooks/7469 with a local copy in [the source texts folder](../source-texts/daniel-deronda.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/daniel-deronda-i-am-your-mother.md
+
+# I am your mother
+
+**Emotional energy:** Grand and cold and searing because a young man who has spent his whole life imagining the mother he never knew walks into a hotel room in Genoa and meets a tall dying woman wrapped in black lace who looks him over and cries out you are a beautiful creature I knew you would be and kisses him on each cheek like a queen greeting a prince and then says in a colder voice I am your mother but you can have no love for me and he answers that he has thought of her more than of any other being in the world.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to reunions which means the moment two people who lost each other meet again and say small careful words while their inner voices take in how much time has changed. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with her own inner evil genius (the little red figure on a person's shoulder from old cartoons) until she decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Deronda's lifelong longing and his care not to wound her and gives the Princess the humanizing reading of a gifted woman whose own father tried to lock her life inside his rules and names plainly that a baby was given away and kept from the truth of his own people for twenty-five years.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell George Eliot's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with daniel-deronda.
+
+1. [The passage](#the-passage)
+2. [The second door](#the-second-door)
+3. [A tacit language](#a-tacit-language)
+4. [You are a beautiful creature](#you-are-a-beautiful-creature)
+5. [But you can have no love for me](#but-you-can-have-no-love-for-me)
+6. [I am not like what you thought I was](#i-am-not-like-what-you-thought-i-was)
+7. [I used to wish that I could be a comfort to you](#i-used-to-wish-that-i-could-be-a-comfort-to-you)
+8. [I thought I chose something better for you](#i-thought-i-chose-something-better-for-you)
+9. [I had been stifled with it](#i-had-been-stifled-with-it)
+10. [A rehearsal in the hotel room](#a-rehearsal-in-the-hotel-room)
+11. [The antechamber](#the-antechamber)
+12. [A ship's deck with Esther Summerson](#a-ships-deck-with-esther-summerson)
+13. [The same reunion on a phone screen](#the-same-reunion-on-a-phone-screen)
+14. [What the reunion cost](#what-the-reunion-cost)
+15. [Black lace in a large room](#black-lace-in-a-large-room)
+
+---
+
+## The passage:
+
+**George Eliot · *Daniel Deronda* · Chapter LI · The Princess Halm-Eberstein's rooms at the Hotel Italia in Genoa**
+
+Daniel Deronda is a thoughtful and kind young Englishman who was raised as the ward of the wealthy Sir Hugo Mallinger and was never told who his parents were. As a little boy he guessed that he might be Sir Hugo's secret son and the guess wounded him for years. Lately he has fallen in love with a young Jewish singer named Mirah and grown close to her dying brother Mordecai who believes that Deronda is Jewish too. Then a letter arrives from a woman calling herself the Princess Halm-Eberstein who says she is his mother and asks him to meet her in Genoa. She was once Leonora the Alcharisi which was the stage name of a celebrated Jewish opera singer. She is now married to a Russian prince and is ill with a disease that will end her life soon.
+
+[Read lines 24492–24584 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/daniel-deronda.txt#L24492-L24584) · [Project Gutenberg 7469](https://www.gutenberg.org/ebooks/7469)
+
+> When Deronda presented himself at the door of his mother’s apartment in
+> the _Italia_ he felt some revival of his boyhood with its premature
+> agitations. The two servants in the antechamber looked at him markedly,
+> a little surprised that the doctor their lady had come to consult was
+> this striking young gentleman whose appearance gave even the severe
+> lines of an evening dress the credit of adornment. But Deronda could
+> notice nothing until, the second door being opened, he found himself in
+> the presence of a figure which at the other end of the large room stood
+> awaiting his approach.
+>
+> She was covered, except as to her face and part of her arms, with black
+> lace hanging loosely from the summit of her whitening hair to the long
+> train stretching from her tall figure. Her arms, naked to the elbow,
+> except for some rich bracelets, were folded before her, and the fine
+> poise of her head made it look handsomer than it really was. But
+> Deronda felt no interval of observation before he was close in front of
+> her, holding the hand she had put out and then raising it to his lips.
+> She still kept her hand in his and looked at him examiningly; while his
+> chief consciousness was that her eyes were piercing and her face so
+> mobile that the next moment she might look like a different person. For
+> even while she was examining him there was a play of the brow and
+> nostril which made a tacit language. Deronda dared no movement, not
+> able to conceive what sort of manifestation her feeling demanded; but
+> he felt himself changing color like a girl, and yet wondering at his
+> own lack of emotion; he had lived through so many ideal meetings with
+> his mother, and they had seemed more real than this! He could not even
+> conjecture in what language she would speak to him. He imagined it
+> would not be English. Suddenly, she let fall his hand, and placed both
+> hers on his shoulders, while her face gave out a flash of admiration in
+> which every worn line disappeared and seemed to leave a restored youth.
+>
+> “You are a beautiful creature!” she said, in a low melodious voice,
+> with syllables which had what might be called a foreign but agreeable
+> outline. “I knew you would be.” Then she kissed him on each cheek, and
+> he returned the kisses. But it was something like a greeting between
+> royalties.
+>
+> She paused a moment while the lines were coming back into her face, and
+> then said in a colder tone, “I am your mother. But you can have no love
+> for me.”
+>
+> “I have thought of you more than of any other being in the world,” said
+> Deronda, his voice trembling nervously.
+>
+> “I am not like what you thought I was,” said the mother decisively,
+> withdrawing her hands from his shoulders, and folding her arms as
+> before, looking at him as if she invited him to observe her. He had
+> often pictured her face in his imagination as one which had a likeness
+> to his own: he saw some of the likeness now, but amidst more striking
+> differences. She was a remarkable looking being. What was it that gave
+> her son a painful sense of aloofness?—Her worn beauty had a
+> strangeness in it as if she were not quite a human mother, but a
+> Melusina, who had ties with some world which is independent of ours.
+>
+> “I used to think that you might be suffering,” said Deronda, anxious
+> above all not to wound her. “I used to wish that I could be a comfort
+> to you.”
+>
+> “I _am_ suffering. But with a suffering that you can’t comfort,” said
+> the Princess, in a harder voice than before, moving to a sofa where
+> cushions had been carefully arranged for her. “Sit down.” She pointed
+> to a seat near her; and then discerning some distress in Deronda’s
+> face, she added, more gently, “I am not suffering at this moment. I am
+> at ease now. I am able to talk.”
+>
+> Deronda seated himself and waited for her to speak again. It seemed as
+> if he were in the presence of a mysterious Fate rather than of the
+> longed-for mother. He was beginning to watch her with wonder, from the
+> spiritual distance to which she had thrown him.
+>
+> “No,” she began: “I did not send for you to comfort me. I could not
+> know beforehand—I don’t know now—what you will feel toward me. I have
+> not the foolish notion that you can love me merely because I am your
+> mother, when you have never seen or heard of me in all your life. But I
+> thought I chose something better for you than being with me. I did not
+> think I deprived you of anything worth having.”
+>
+> “You cannot wish me to believe that your affection would not have been
+> worth having,” said Deronda, finding that she paused as if she expected
+> him to make some answer.
+>
+> “I don’t mean to speak ill of myself,” said the princess, with proud
+> impetuosity, “But I had not much affection to give you. I did not want
+> affection. I had been stifled with it. I wanted to live out the life
+> that was in me, and not to be hampered with other lives. You wonder
+> what I was. I was no princess then.” She rose with a sudden movement,
+> and stood as she had done before. Deronda immediately rose too; he felt
+> breathless.
+>
+> “No princess in this tame life that I live in now. I was a great
+> singer, and I acted as well as I sang. All the rest were poor beside
+> me. Men followed me from one country to another. I was living a myriad
+> lives in one. I did not want a child.”
+
+### The second door:
+
+*The book's approach with each person's inner voices made plain*
+
+Two servants in the antechamber look at him in surprise. The second door opens and a tall figure in black lace stands at the far end of a large room.
+
+*Deronda's inner evil genius: You've imagined this a thousand times. She'll run to you. She'll weep. Or she'll be a pale suffering woman who needs saving. Which one?*
+
+*Deronda answers in his head: Neither. Walk forward. Take whatever is given.*
+
+*The Princess's inner evil genius: There he is. The baby you handed to Sir Hugo. Twenty-five years. Let him see a princess. Not a mother. Never a mother.*
+
+*The Princess answers in her head: Stand motionless. Arms folded. Let him cross the room to me.*
+
+He crosses the room and takes the hand she holds out and raises it to his lips.
+
+*The Princess decodes the kiss on her hand: Courtly. Sir Hugo taught him that. An English gentleman. As I wanted.*
+
+*Deronda decodes her hand: She lets me keep it. She's examining me.*
+
+### A tacit language:
+
+*The book's silent examination with each person's inner voices made plain*
+
+She keeps her hand in his and studies him. Her brow and nostril move in a silent language. Her face seems ready to turn into a different person the next moment.
+
+*Deronda's inner evil genius: Say something. What does she want? Tears? A bow? An embrace? You don't know her language. You don't even know if she speaks English.*
+
+*Deronda answers in his head: I don't know what she wants. I'm changing color like a girl. And I feel almost nothing. I've lived through so many imagined meetings and they felt more real than this.*
+
+*The Princess's inner evil genius: He's handsome. Your face in his. Your father's face too. Don't let that touch you.*
+
+*The Princess answers in her head: Let it touch me for one moment. Just one.*
+
+*Deronda worries afterward: Does she see I feel nothing? Will she think I'm cold?*
+
+### You are a beautiful creature:
+
+*The book's first words with each person's inner voices around the spoken lines*
+
+She lets his hand fall and puts both her hands on his shoulders and every worn line in her face disappears in a flash of admiration.
+
+*The Princess's inner evil genius: Admire him as you'd admire a statue or a tenor. Praise his beauty. Not your love.*
+
+*The Princess answers in her head: Beauty is safe to say.*
+
+**The Princess:** In a low melodious voice with a faintly foreign outline. "You are a beautiful creature! I knew you would be."
+
+*Deronda decodes in his head: Creature. Not son. Beautiful creature. She knew I would be. She's thought about my face. She's imagined me too.*
+
+*The Princess worries afterward: Creature. Did that sound like a woman admiring a horse? I meant something I can't say.*
+
+She kisses him on each cheek and he returns the kisses.
+
+*Deronda decodes the kisses: Like a greeting between royalties. Correct. Splendid. Nothing given.*
+
+### But you can have no love for me:
+
+*The book's declaration with each person's inner voices around the spoken lines*
+
+The lines return to her face.
+
+*The Princess's inner evil genius: Tell him. Then cut it off. Say he can't love you before he tries and fails. Better to forbid than to be refused.*
+
+*The Princess answers in her head: I am your mother. And then the wall.*
+
+**The Princess:** In a colder tone. "I am your mother. But you can have no love for me."
+
+*Deronda decodes in his head: No love for me. She's forbidding it. Or she's afraid of it. Or she's testing whether I'll argue.*
+
+*The Princess worries afterward: Did that sound like an order? It was a prophecy. Or a plea.*
+
+*Deronda's inner evil genius: Agree. Keep your dignity. She gave you away. She doesn't deserve your longing.*
+
+*Deronda answers in his head: Tell her the truth. All of it.*
+
+**Deronda:** His voice trembling nervously. "I have thought of you more than of any other being in the world."
+
+*The Princess decodes in her head: More than any other being. Twenty-five years of a little boy's thoughts. Aimed at me. And I never knew.*
+
+*Deronda worries afterward: Was that too much? Did I burden a dying woman with my whole boyhood?*
+
+### I am not like what you thought I was:
+
+*The book's withdrawal with each person's inner voices around the spoken lines*
+
+*The Princess's inner evil genius: He's built a mother in his mind. Destroy it before he can love you for a lie. Let him look at you as you are.*
+
+*The Princess answers in her head: Fold your arms. Let him observe.*
+
+**The Princess:** Decisively drawing her hands from his shoulders and folding her arms. "I am not like what you thought I was."
+
+*Deronda decodes in his head: Not like. She's right. I see my face in hers and something stranger. Like a woman with ties to another world.*
+
+*The Princess worries afterward: He's disappointed. Good. Or not good.*
+
+### I used to wish that I could be a comfort to you:
+
+*The book's offer with each person's inner voices around the spoken lines*
+
+*Deronda's inner evil genius: Don't offer anything. She'll throw it back.*
+
+*Deronda answers in his head: Offer what I imagined as a boy. Gently.*
+
+**Deronda:** Anxious above all not to wound her. "I used to think that you might be suffering. I used to wish that I could be a comfort to you."
+
+*The Princess decodes in her head: Comfort. He imagined me suffering and wanted to comfort me. A little boy wanting to comfort a mother who chose to be gone.*
+
+*Deronda worries afterward: Does that sound like pity?*
+
+*The Princess's inner evil genius: Throw it back. Nobody comforts you. You're a great artist. You need nothing.*
+
+*The Princess answers in her head: I'm dying. Tell him I suffer. Tell him he can't fix it.*
+
+**The Princess:** In a sterner voice moving to a sofa of arranged cushions. "I am suffering. But with a suffering that you can't comfort. Sit down."
+
+*Deronda decodes in his head: Can't comfort. She suffers and she's shutting the door I offered. She said sit down like a stage direction.*
+
+*The Princess worries afterward: Look at his face. I've hurt him.*
+
+**The Princess:** More gently. "I am not suffering at this moment. I am at ease now. I am able to talk."
+
+*Deronda decodes in his head: She saw my distress. She softened. She doesn't want to hurt me.*
+
+### I thought I chose something better for you:
+
+*The book's explanation with each person's inner voices around the spoken lines*
+
+*The Princess's inner evil genius: Justify yourself before he can accuse you. You gave him wealth and an English name. You spared him your father's rules. You gave him a gift.*
+
+*The Princess answers in her head: Say I chose better. It's true. I believed it.*
+
+**The Princess:** "No. I did not send for you to comfort me. I could not know beforehand. I don't know now what you will feel toward me. I have not the foolish notion that you can love me merely because I am your mother when you have never seen or heard of me in all your life. But I thought I chose something better for you than being with me. I did not think I deprived you of anything worth having."
+
+*Deronda decodes in his head: Nothing worth having. She means herself. She thinks her love wasn't worth having.*
+
+*The Princess worries afterward: Will he believe me? I'm not sure I believe myself.*
+
+*Deronda's inner evil genius: Agree. Say it worked out. Be polite.*
+
+*Deronda answers in his head: No. Tell her that her love would have mattered.*
+
+**Deronda:** "You cannot wish me to believe that your affection would not have been worth having."
+
+*The Princess decodes in her head: He wanted my affection. He'd have taken it. I had so little to give.*
+
+### I had been stifled with it:
+
+*The book's confession with each person's inner voices around the spoken lines*
+
+*The Princess's inner evil genius: Tell him why. Your father. The cage of rules. The man who wanted you to be a pious wife and a mother of sons and nothing else. You were a voice. A fire.*
+
+*The Princess answers in her head: Tell him I had no affection to give. And why.*
+
+**The Princess:** With proud impetuosity. "I don't mean to speak ill of myself. But I had not much affection to give you. I did not want affection. I had been stifled with it. I wanted to live out the life that was in me and not to be hampered with other lives."
+
+*Deronda decodes in his head: Stifled. Somebody loved her in a way that felt like a pillow over her face.*
+
+*The Princess worries afterward: Did he hear stifled? Does he know I mean my father?*
+
+She rises suddenly. He rises too. He feels breathless.
+
+**The Princess:** "I was a great singer and I acted as well as I sang. All the rest were poor beside me. Men followed me from one country to another. I was living a myriad lives in one."
+
+*Deronda decodes in his head: A myriad lives. Every role a new life. And mine would have been one life too many.*
+
+*The Princess worries afterward: He's looking at me with such grief. I wanted him to see glory.*
+
+### A rehearsal in the hotel room:
+
+*An invented rehearsal of the moment she says you can have no love for me*
+
+She says I am your mother.
+
+*The Princess's inner evil genius: Now the wall. You can have no love for me.*
+
+*The Princess answers in her head: I've said walls my whole life. I'm dying. Say one door.*
+
+In this invented rehearsal she does not fold her arms.
+
+**The Princess:** "I am your mother. I don't know if you can love me. I don't know if I deserve it. But I wanted to see your face before I die."
+
+*Deronda decodes in his head: Wanted to see my face. She wanted me.*
+
+*The Princess worries afterward: Weakness. I've shown him weakness.*
+
+**Deronda:** "Then look as long as you like. I'm not going anywhere tonight."
+
+*The Princess decodes in her head: Not going anywhere. He's giving me time. I gave him none.*
+
+The rehearsal ends with a dying woman in black lace sitting on her cushioned sofa beside the son she gave away and looking at his face for a long time without saying a word about her greatness.
+
+### The antechamber:
+
+*An invented conversation in the antechamber where one of the Princess's servants gossips and her maid answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** A footman who saw Deronda enter. "That's no doctor. Look at his face. That's her face. The Princess has a secret son. An English one! The prince doesn't know. I'll sell it to the gossip sheets in Vienna. A great singer abandons her baby. They'll pay well."
+
+*The evil genius's inner evil genius: What if she's dying? What if it's her last chance to see him?*
+
+*The evil genius answers in his head: Dying people make the best stories.*
+
+*The speaker's inner evil genius: You're a lady's maid. He'll laugh at you. Words won't stop him.*
+
+*The speaker answers in her head: Words are what I'll use.*
+
+**The speaker:** The Princess's old maid who has dressed her for twenty years. "Secret son is a way of saying a woman is meeting her own boy in private. Abandons her baby means you've decided the whole story from the door. And sell it to the gossip sheets means turning a dying woman's last meeting into a cartoon in a coffee house."
+
+*The evil genius decodes in his head: Dying. The maid knows.*
+
+*The speaker worries afterward: Did I tell him she's dying? I did.*
+
+**The evil genius:** "You're a loyal woman. Loyalty pays nothing."
+
+**The speaker:** "Thank you for calling me loyal and a loyal woman can see that the Princess gave her voice to every opera house in Europe and those who heard her are better for it. Here's what I'd do. Say nothing in Vienna. And bring a fresh pot of coffee to that door in an hour because a long talk needs something warm."
+
+*The evil genius decodes in his head: Every opera house. My mother heard her sing once. She talked about it until she died.*
+
+**The evil genius:** After a long pause and quieter. "My mother left me with my aunt when I was six. Went to work in Trieste. I saw her twice after. I suppose I want somebody to pay for that."
+
+**The speaker:** "A mother gone to Trieste when you were six and seen twice after sounds so lonely and I'm sorry. You can carry a tray up four flights without spilling a drop and you whistle every aria in the repertoire and those are real gifts. You could carry the coffee in yourself because a man whose mother left knows how that young gentleman's knees feel right now."
+
+### A ship's deck with Esther Summerson:
+
+*An invented crossover where Esther Summerson from Bleak House meets Deronda on the boat home from Genoa*
+
+Esther Summerson is a young woman from another novel in this library who was raised without knowing her mother and who learned as a grown woman that her mother was the proud and lofty Lady Dedlock and who heard her mother say they must never meet again.
+
+*Deronda's inner evil genius: A stranger. Say nothing about your mother.*
+
+*Deronda answers in his head: She has the face of somebody who's been told the truth too late.*
+
+**Esther:** "You look like someone who met a parent for the first time."
+
+**Deronda:** "My mother. She told me I could have no love for her."
+
+*Esther decodes in her head: No love. My mother told me she and I could never meet again.*
+
+*Deronda worries afterward: Why did I say that to a stranger?*
+
+**Esther:** "My mother held me once in the woods at Chesney Wold and told me never to look for her again. I didn't. Loving her was the one thing nobody could forbid me. Not even her."
+
+*Deronda decodes in his head: Nobody could forbid it. Not even her.*
+
+*Esther worries afterward: I hope that wasn't too much to say to a young man I don't know.*
+
+### The same reunion on a phone screen:
+
+The reunion has a modern twin in a young man adopted as a baby who after years of searching receives a message from his birth mother who is now a famous artist living abroad and seriously ill and who meets him in a hotel suite and says you're beautiful I knew you would be and then says I'm your mother but don't expect to love me.
+
+*An invented text exchange that night*
+
+*His inner evil genius: Text her nothing. She told you not to love her.*
+
+*He answers in his head: She can't control what I feel. Tell her so gently.*
+
+**He texts her:** thank you for finding me. I meant what I said. I've thought about you my whole life. I'm not asking for anything. can I see you again tomorrow?
+
+*She decodes in her head: Not asking for anything. Tomorrow. He wants to return.*
+
+*He worries afterward: Is tomorrow too soon?*
+
+*Her inner evil genius: Say no. You've done your duty.*
+
+*She answers in her head: I don't have many tomorrows.*
+
+**She replies:** yes. 11. bring nothing. I just want to look at you.
+
+*He decodes in his head: Just want to look at you. She wants me there.*
+
+### What the reunion cost:
+
+Deronda masked a lifetime of longing as I used to wish I could be a comfort to you and the Princess masked her guilt and her buried tenderness as you are a beautiful creature and you can have no love for me which means a son who had imagined a mother all his life was forbidden to love the woman in front of him before he had a chance to try. The novel shows where the reunion leads because the Princess tells Deronda that he was born Jewish and that her father wanted him raised in that faith and she gives him the key to a chest of his grandfather's papers and Deronda embraces his heritage with joy and marries Mirah and sets out with her to the East to help his people while the Princess returns to her husband and her other little ones and Deronda never sees her again. The library names plainly that a baby was given away and kept from the truth of his own people for twenty-five years which means a little boy grew up wounded by guesses and secrecy and also that a gifted girl was raised by a father who tried to forbid her the art she was born for which means the stifling began a generation before. The pro-human answer is a hotel room where a dying woman says I don't know if you can love me but I wanted to see your face and her son says then look as long as you like.
+
+### Black lace in a large room:
+
+Long after that evening the Hotel Italia in Genoa fills with other guests. I picture a tall woman in black lace standing at the far end of a large room with her arms folded and her chin lifted while a young man in evening dress walks the whole length of the carpet toward her with his hand already rising to take hers.
+
+Source: Daniel Deronda by George Eliot (1876) chapter 51 from Project Gutenberg ebook 7469 at https://www.gutenberg.org/ebooks/7469 with a local copy in [the source texts folder](../source-texts/daniel-deronda.txt).
 
 
 ---
@@ -74145,6 +74588,514 @@ Charles Dickens, *Little Dorrit*, book 1, chapter 3. Project Gutenberg ebook 963
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-one-glassy-kiss.md
+
+# One glassy kiss
+
+**Emotional energy:** Airless and black-dyed and frozen because a forty-year-old man who has spent twenty years far away in China returns at night to the dark London house where he grew up in silence and punishment and finds his mother on a black sofa like a bier beside a fire that has burned night and day for fifteen years and she gives him one glassy kiss and four stiff fingers in a wool mitten and asks him whether it snows in September and then turns the talk to his dead father's watch and closes the reunion with the words Affery it is nine o'clock.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to reunions which means the moment two people who lost each other meet again and say small careful words while their inner voices take in how much time has changed. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Arthur's tears and his gentle persistence and gives Mrs. Clennam the humanizing reading of a woman locked inside her own rigid faith and guilt and names plainly the closet where a little boy was shut as punishment and the secret she guards.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with little-dorrit.
+
+1. [The passage](#the-passage)
+2. [How weak am I](#how-weak-am-i)
+3. [The old closet](#the-old-closet)
+4. [One glassy kiss](#one-glassy-kiss-1)
+5. [Night and day for fifteen years](#night-and-day-for-fifteen-years)
+6. [A change from your old active habits](#a-change-from-your-old-active-habits)
+7. [Do you never leave your room](#do-you-never-leave-your-room)
+8. [Does it snow](#does-it-snow)
+9. [The watch](#the-watch)
+10. [Affery it is nine o'clock](#affery-it-is-nine-oclock)
+11. [Affery on the back stairs](#affery-on-the-back-stairs)
+12. [A rehearsal at the black sofa](#a-rehearsal-at-the-black-sofa)
+13. [Flintwinch's kitchen](#flintwinchs-kitchen)
+14. [London Bridge with Joe Gargery](#london-bridge-with-joe-gargery)
+15. [The same reunion on a phone screen](#the-same-reunion-on-a-phone-screen)
+16. [What the reunion cost](#what-the-reunion-cost)
+17. [A fire in a hollow](#a-fire-in-a-hollow)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Little Dorrit* · Book One Chapter III · The Clennam house in the City of London on a Sunday night**
+
+Arthur Clennam is a gentle man of about forty who was sent to China as a young man to work in the family trading business beside his father and who has been away for twenty years. His father has died in China and Arthur has returned to London. He walks through the gloomy Sunday streets to the old house where he grew up under his mother's stern religion of punishment and is let in by the crooked old servant Jeremiah Flintwinch who greets him coldly. Affery is Flintwinch's frightened wife who serves Mrs. Clennam. Just before this passage begins Flintwinch has gone upstairs to tell Mrs. Clennam her son is here.
+
+[Read lines 1608–1735 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/little-dorrit.txt#L1608-L1735) · [Project Gutenberg 963](https://www.gutenberg.org/ebooks/963)
+
+> ‘How weak am I,’ said Arthur Clennam, when he was gone, ‘that I could
+> shed tears at this reception! I, who have never experienced anything
+> else; who have never expected anything else.’
+>
+> He not only could, but did. It was the momentary yielding of a nature
+> that had been disappointed from the dawn of its perceptions, but had not
+> quite given up all its hopeful yearnings yet. He subdued it, took up the
+> candle, and examined the room. The old articles of furniture were in
+> their old places; the Plagues of Egypt, much the dimmer for the fly and
+> smoke plagues of London, were framed and glazed upon the walls. There
+> was the old cellaret with nothing in it, lined with lead, like a sort of
+> coffin in compartments; there was the old dark closet, also with nothing
+> in it, of which he had been many a time the sole contents, in days of
+> punishment, when he had regarded it as the veritable entrance to that
+> bourne to which the tract had found him galloping. There was the large,
+> hard-featured clock on the sideboard, which he used to see bending its
+> figured brows upon him with a savage joy when he was behind-hand with
+> his lessons, and which, when it was wound up once a week with an iron
+> handle, used to sound as if it were growling in ferocious anticipation
+> of the miseries into which it would bring him. But here was the old man
+> come back, saying, ‘Arthur, I’ll go before and light you.’
+>
+> Arthur followed him up the staircase, which was panelled off into spaces
+> like so many mourning tablets, into a dim bed-chamber, the floor of
+> which had gradually so sunk and settled, that the fire-place was in a
+> dell. On a black bier-like sofa in this hollow, propped up behind with
+> one great angular black bolster like the block at a state execution in
+> the good old times, sat his mother in a widow’s dress.
+>
+> She and his father had been at variance from his earliest remembrance.
+> To sit speechless himself in the midst of rigid silence, glancing in
+> dread from the one averted face to the other, had been the peacefullest
+> occupation of his childhood. She gave him one glassy kiss, and four
+> stiff fingers muffled in worsted. This embrace concluded, he sat down on
+> the opposite side of her little table. There was a fire in the grate,
+> as there had been night and day for fifteen years. There was a kettle on
+> the hob, as there had been night and day for fifteen years. There was a
+> little mound of damped ashes on the top of the fire, and another little
+> mound swept together under the grate, as there had been night and day
+> for fifteen years. There was a smell of black dye in the airless room,
+> which the fire had been drawing out of the crape and stuff of the
+> widow’s dress for fifteen months, and out of the bier-like sofa for
+> fifteen years.
+>
+> ‘Mother, this is a change from your old active habits.’
+>
+> ‘The world has narrowed to these dimensions, Arthur,’ she replied,
+> glancing round the room. ‘It is well for me that I never set my heart
+> upon its hollow vanities.’
+>
+> The old influence of her presence and her stern strong voice, so
+> gathered about her son, that he felt conscious of a renewal of the timid
+> chill and reserve of his childhood.
+>
+> ‘Do you never leave your room, mother?’
+>
+> ‘What with my rheumatic affection, and what with its attendant debility
+> or nervous weakness--names are of no matter now--I have lost the use
+> of my limbs. I never leave my room. I have not been outside this door
+> for--tell him for how long,’ she said, speaking over her shoulder.
+>
+> ‘A dozen year next Christmas,’ returned a cracked voice out of the
+> dimness behind.
+>
+> ‘Is that Affery?’ said Arthur, looking towards it.
+>
+> The cracked voice replied that it was Affery: and an old woman came
+> forward into what doubtful light there was, and kissed her hand once;
+> then subsided again into the dimness.
+>
+> ‘I am able,’ said Mrs Clennam, with a slight motion of her
+> worsted-muffled right hand toward a chair on wheels, standing before a
+> tall writing cabinet close shut up, ‘I am able to attend to my business
+> duties, and I am thankful for the privilege. It is a great privilege.
+> But no more of business on this day. It is a bad night, is it not?’
+>
+> ‘Yes, mother.’
+>
+> ‘Does it snow?’
+>
+> ‘Snow, mother? And we only yet in September?’
+>
+> ‘All seasons are alike to me,’ she returned, with a grim kind of
+> luxuriousness. ‘I know nothing of summer and winter, shut up here.
+> The Lord has been pleased to put me beyond all that.’ With her cold grey
+> eyes and her cold grey hair, and her immovable face, as stiff as the
+> folds of her stony head-dress,--her being beyond the reach of the
+> seasons seemed but a fit sequence to her being beyond the reach of all
+> changing emotions.
+>
+> On her little table lay two or three books, her handkerchief, a pair of
+> steel spectacles newly taken off, and an old-fashioned gold watch in a
+> heavy double case. Upon this last object her son’s eyes and her own now
+> rested together.
+>
+> ‘I see that you received the packet I sent you on my father’s death,
+> safely, mother.’
+>
+> ‘You see.’
+>
+> ‘I never knew my father to show so much anxiety on any subject, as that
+> his watch should be sent straight to you.’
+>
+> ‘I keep it here as a remembrance of your father.’
+>
+> ‘It was not until the last, that he expressed the wish; when he could
+> only put his hand upon it, and very indistinctly say to me “your
+> mother.” A moment before, I thought him wandering in his mind, as he
+> had been for many hours--I think he had no consciousness of pain in his
+> short illness--when I saw him turn himself in his bed and try to open
+> it.’
+>
+> ‘Was your father, then, not wandering in his mind when he tried to open
+> it?’
+>
+> ‘No. He was quite sensible at that time.’
+>
+> Mrs Clennam shook her head; whether in dismissal of the deceased or
+> opposing herself to her son’s opinion, was not clearly expressed.
+>
+> ‘After my father’s death I opened it myself, thinking there might be,
+> for anything I knew, some memorandum there. However, as I need not tell
+> you, mother, there was nothing but the old silk watch-paper worked in
+> beads, which you found (no doubt) in its place between the cases, where
+> I found and left it.’
+>
+> Mrs Clennam signified assent; then added, ‘No more of business on this
+> day,’ and then added, ‘Affery, it is nine o’clock.’
+
+### How weak am I:
+
+*The book's tears in the empty room with Arthur's inner voices made plain*
+
+*Arthur's inner evil genius: You're crying because an old servant was cold to you? You're forty. You knew what this house was. You've never had anything else here.*
+
+*Arthur answers in his head: I knew. And some part of me hoped anyway.*
+
+**Arthur:** Aloud to himself. "How weak am I that I could shed tears at this reception! I who have never experienced anything else. Who have never expected anything else."
+
+*Arthur's inner evil genius: Weak. Say it again. Weak for hoping.*
+
+*Arthur answers in his head: The hope hasn't quite given up. Twenty years in China and the hope walked in the door beside me.*
+
+*Arthur worries afterward: What if Flintwinch heard me through the floor?*
+
+### The old closet:
+
+*The book's room of furniture with Arthur's inner voices made plain*
+
+He takes up the candle and looks around. The Plagues of Egypt hang on the walls. The old cellaret lined with lead like a coffin. The old dark closet where he was shut so many times as punishment.
+
+*Arthur's inner evil genius: Open the closet. Remember. You were a little boy in there in the dark believing it was the door to hell.*
+
+*Arthur answers in his head: I remember without opening it.*
+
+The great clock on the sideboard used to frown at him when he fell behind in his lessons.
+
+*Arthur's inner evil genius: The clock frowned. The pictures threatened. Your mother picked every object in this room to make a little boy afraid.*
+
+*Arthur answers in his head: Or she picked them because she was afraid too. Of God. Of sin. Of something I don't know about yet.*
+
+Flintwinch reappears.
+
+**Flintwinch:** "Arthur I'll go before and light you."
+
+*Arthur decodes in his head: Light you. He means lead you. Like a prisoner to a cell.*
+
+### One glassy kiss:
+
+*The book's greeting with each person's inner voices made plain*
+
+Arthur follows up a staircase panelled like mourning tablets into a dim bedroom where the floor has sunk until the fireplace sits in a hollow. His mother sits on a black sofa like a bier propped against a black bolster like an executioner's block. She wears a widow's dress.
+
+*Arthur's inner evil genius: Kneel. Embrace her. She's a widow now. Twenty years.*
+
+*Arthur answers in his head: She and father never spoke kindly to each other. Let her choose how close.*
+
+*Mrs. Clennam's inner evil genius: He's here. The son. Let him see nothing. Feeling is vanity. Twenty years is nothing to God.*
+
+*Mrs. Clennam answers in her head: A kiss. That is a duty. A hand. That is a duty.*
+
+She gives him one glassy kiss and four stiff fingers muffled in worsted.
+
+*Arthur decodes the kiss: Glassy. Cold. No pressure. A kiss given like a coin.*
+
+*Arthur decodes the four fingers: Four. Not the whole hand. She held back the thumb.*
+
+*Mrs. Clennam worries afterward: Did he feel me tremble? He must not. He must not see what this costs me.*
+
+### Night and day for fifteen years:
+
+*The book's fire with Arthur's inner voices made plain*
+
+He sits across her little table. A fire in the grate as there has been night and day for fifteen years. A kettle on the hob for fifteen years. Two little mounds of damped ashes for fifteen years. A smell of black dye in the airless room.
+
+*Arthur's inner evil genius: Fifteen years of the same fire. Fifteen years of the same ashes in the same mounds. This room has frozen time. Nothing you can say will thaw it.*
+
+*Arthur answers in his head: Fifteen years in one room. She's lonelier than I ever was in Canton.*
+
+### A change from your old active habits:
+
+*The book's first exchange with each person's inner voices around the spoken lines*
+
+*Arthur's inner evil genius: Ask her what happened. Why she's here. Whether she's ill. Demand it.*
+
+*Arthur answers in his head: Notice it gently. Let her answer if she wants.*
+
+**Arthur:** "Mother this is a change from your old active habits."
+
+*Mrs. Clennam decodes in her head: A change. He's pitying me. Pity is an insult to a soul resigned to God's will.*
+
+*Arthur worries afterward: Did that sound like a complaint? I meant I'm sorry.*
+
+*Mrs. Clennam's inner evil genius: Show him your strength. You need nothing of the world.*
+
+*Mrs. Clennam answers in her head: Say the world is nothing to me.*
+
+**Mrs. Clennam:** Glancing round the room. "The world has narrowed to these dimensions Arthur. It is well for me that I never set my heart upon its hollow vanities."
+
+*Arthur decodes in his head: Narrowed. She's telling me she's in a prison and calling the prison a blessing.*
+
+*Mrs. Clennam worries afterward: Did he hear the bitterness? I meant it to sound like peace.*
+
+### Do you never leave your room:
+
+*The book's exchange about the illness with each person's inner voices around the spoken lines*
+
+*Arthur's inner evil genius: Old timidity. The voice. You're a little boy again. Ask nothing.*
+
+*Arthur answers in his head: I'm forty. Ask.*
+
+**Arthur:** "Do you never leave your room mother?"
+
+*Mrs. Clennam's inner evil genius: Answer like a ledger. Facts. No complaint.*
+
+*Mrs. Clennam answers in her head: Let Affery tell him the number. I can't say it.*
+
+**Mrs. Clennam:** "What with my rheumatic affection and what with its attendant debility or nervous weakness I have lost the use of my limbs. I never leave my room. I have not been outside this door for... tell him for how long."
+
+**Affery:** From the dimness. "A dozen year next Christmas."
+
+*Arthur decodes in his head: She couldn't say the number herself. Twelve years. She made a servant say it.*
+
+*Mrs. Clennam worries afterward: Will he think me weak? Pitiable?*
+
+### Does it snow:
+
+*The book's weather with each person's inner voices around the spoken lines*
+
+*Mrs. Clennam's inner evil genius: Business. Turn to business. That's safe. Then close the door on it. No more today.*
+
+*Mrs. Clennam answers in her head: Ask about the night. Something ordinary.*
+
+**Mrs. Clennam:** "But no more of business on this day. It is a bad night is it not?"
+
+**Arthur:** "Yes mother."
+
+**Mrs. Clennam:** "Does it snow?"
+
+*Arthur decodes in his head: Snow. In September. She doesn't know the month. She doesn't know the season. She hasn't looked out a window in twelve years.*
+
+**Arthur:** "Snow mother? And we only yet in September?"
+
+*Mrs. Clennam decodes in her head: September. He pities me again.*
+
+*Mrs. Clennam's inner evil genius: Make it a virtue. God has lifted you above the seasons.*
+
+*Mrs. Clennam answers in her head: Say so.*
+
+**Mrs. Clennam:** With a grim kind of luxuriousness. "All seasons are alike to me. I know nothing of summer and winter shut up here. The Lord has been pleased to put me beyond all that."
+
+*Arthur decodes in his head: Beyond all that. Beyond summer. Beyond feeling. Beyond me.*
+
+*Mrs. Clennam worries afterward: Did he hear me boast? Pride is a sin.*
+
+### The watch:
+
+*The book's dead father's watch with each person's inner voices around the spoken lines*
+
+On her table lies an old gold watch in a heavy double case. Their eyes rest on it together.
+
+*Arthur's inner evil genius: Ask about the watch. Why father was so anxious it reach her. Ask what he was trying to say.*
+
+*Arthur answers in his head: Carefully. She'll close like a door.*
+
+**Arthur:** "I see that you received the packet I sent you on my father's death safely mother."
+
+**Mrs. Clennam:** "You see."
+
+*Arthur decodes in his head: You see. Two words. A wall.*
+
+**Arthur:** "I never knew my father to show so much anxiety on any subject as that his watch should be sent straight to you."
+
+*Mrs. Clennam's inner evil genius: He's probing. Give nothing.*
+
+*Mrs. Clennam answers in her head: A remembrance. Say remembrance.*
+
+**Mrs. Clennam:** "I keep it here as a remembrance of your father."
+
+*Arthur decodes in his head: Remembrance. She and father barely spoke. Remembrance is a word for a stranger's grave.*
+
+*Arthur's inner evil genius: Tell her the rest. That he tried to open it. That he said your mother. Watch her face.*
+
+*Arthur answers in his head: Tell her. Watch her face.*
+
+**Arthur:** "It was not until the last that he expressed the wish. When he could only put his hand upon it and very indistinctly say to me your mother... I saw him turn himself in his bed and try to open it."
+
+**Mrs. Clennam:** "Was your father then not wandering in his mind when he tried to open it?"
+
+**Arthur:** "No. He was quite sensible at that time."
+
+*Arthur decodes her shaking head: Dismissing father. Or dismissing me. Or afraid.*
+
+*Mrs. Clennam worries afterward: He opened it. Did he see the beads? Does he know what they mean?*
+
+### Affery it is nine o'clock:
+
+*The book's closing with each person's inner voices around the spoken lines*
+
+**Arthur:** "After my father's death I opened it myself. There was nothing but the old silk watch-paper worked in beads which you found no doubt in its place between the cases."
+
+*Mrs. Clennam's inner evil genius: Close it. Now. No more questions.*
+
+*Mrs. Clennam answers in her head: End it with the clock.*
+
+**Mrs. Clennam:** "No more of business on this day. Affery it is nine o'clock."
+
+*Arthur decodes in his head: Nine o'clock. The reunion is over. Twenty years and it lasted the length of a sermon.*
+
+*Mrs. Clennam worries afterward: He knows something is in that watch. The beads say Do Not Forget. I do not forget. I will never forget.*
+
+### Affery on the back stairs:
+
+*An invented scene on the back stairs where Affery speaks to Arthur after supper with each person's inner voices around the spoken lines*
+
+*Affery's inner evil genius: Say nothing. Jeremiah will shake you. He's shaken you before.*
+
+*Affery answers in her head: Mr. Arthur was a sweet little boy. He cried in that closet. Say something kind.*
+
+**Affery:** In a whisper on the stairs. "You've growed tall Arthur. Taller than your father."
+
+*Arthur decodes in his head: Taller than father. She remembers me small. Somebody in this house remembers me small.*
+
+*Affery worries afterward: Was that too familiar? Jeremiah says I talk like a fool.*
+
+**Arthur:** "Affery. Are you happy here?"
+
+*Affery's inner evil genius: Tell him about the noises. The dreams. The rustling. He'll think you mad.*
+
+*Affery answers in her head: Don't tell him.*
+
+**Affery:** "Don't ask me anything Arthur. I've been dreaming. That's all."
+
+*Arthur decodes in his head: Dreaming. That's a woman who's afraid to say what she's seen.*
+
+### A rehearsal at the black sofa:
+
+*An invented rehearsal of the moment she gives him four stiff fingers*
+
+She holds out four stiff fingers muffled in wool.
+
+*Mrs. Clennam's inner evil genius: Four fingers. Not more.*
+
+*Mrs. Clennam answers in her head: He's been gone twenty years. He sat with his father dying. He's my... he's the boy I raised. A hand. A whole hand. Once.*
+
+In this invented rehearsal she pulls off the mitten.
+
+**Mrs. Clennam:** "You've been gone a long time Arthur. I'm glad you're home."
+
+*Arthur decodes in his head: Glad. She's never said glad to me in her life.*
+
+*Mrs. Clennam worries afterward: Is that vanity? Is that weakness?*
+
+**Arthur:** Holding her bare hand. "So am I mother. Will you let me open the shutters tomorrow?"
+
+*Mrs. Clennam decodes in her head: The shutters. Light. He wants to bring the world into this room.*
+
+The rehearsal ends with a woman's bare hand held in her son's hand beside a fire that has burned for fifteen years and the promise of a shutter opened and a gray September light falling across the black dye of a widow's dress.
+
+### Flintwinch's kitchen:
+
+*An invented conversation in the Clennam kitchen where Flintwinch gossips and Affery answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** Jeremiah Flintwinch over his supper. "Arthur's back to poke in the business. Soft as butter. Cried in the parlor like a girl. He'll want the books. He'll want to know where his father's money went. Let him poke. He'll get nothing. I'll see to that."
+
+*The evil genius's inner evil genius: What if he finds the papers? What then for you?*
+
+*The evil genius answers in his head: He won't. I've hidden things better than him.*
+
+*The speaker's inner evil genius: He'll shake you. He'll take you by the throat. Say nothing.*
+
+*The speaker answers in her head: Words are what I'll use. Small ones.*
+
+**The speaker:** Affery. "Soft as butter is a way of calling a man gentle. Cried in the parlor means he hoped for somebody to be glad of him. And he'll get nothing means two old people keeping a secret from a man who's done nothing but sit with his father dying."
+
+*The evil genius decodes in his head: A secret. What does she know?*
+
+*The speaker worries afterward: He'll shake me for that.*
+
+**The evil genius:** "You're a clever woman all at once Affery. Clever women dream things."
+
+**The speaker:** "Thank you for calling me clever and a clever woman can see that Mr. Arthur sent the watch home safe over half the world without opening his father's money to his own use. Here's what I'd do. Leave him be. And give him his old room with a decent fire because the boy walked home to a cold welcome."
+
+*The evil genius decodes in his head: A decent fire. She's sorry for him.*
+
+**The evil genius:** After a long pause and quieter. "My old mother put me to work at nine. Nobody ever cried over me in any hall."
+
+**The speaker:** "A little boy put to work at nine with nobody to cry over him sounds so lonely and I'm sorry. You can keep the accounts of the whole house in your head and you've never missed a day of work in forty years and those are real gifts. You could carry the coals for Mr. Arthur's fire yourself because you know what a cold house does to a boy."
+
+### London Bridge with Joe Gargery:
+
+*An invented crossover where Joe Gargery from Great Expectations meets Arthur Clennam on the London Bridge the next morning*
+
+Joe Gargery is a blacksmith from another novel in this library who raised a little boy named Pip with gentle patience in a house ruled by his harsh wife and who later visited a grown Pip in London and felt the coldness of a reunion where neither could find the old words.
+
+*Arthur's inner evil genius: A blacksmith in his Sunday clothes. Pass him.*
+
+*Arthur answers in his head: He looks the way I feel. Out of place in a cold city.*
+
+**Joe:** "You look like a man as had a cold welcome sir."
+
+**Arthur:** "My mother. After twenty years. A kiss like glass."
+
+*Joe decodes in his head: Like glass. Like Pip's hand when I visited. Like a gentleman's.*
+
+**Joe:** "I visited a boy I loved in London once. Neither one knowed where to put his hands. I went home. But I told him he'd find me at the forge any day he liked. Sometimes the cold one is more afeared than the warm one."
+
+*Arthur decodes in his head: More afraid. My mother afraid. Of what?*
+
+*Joe worries afterward: I hope I didn't put a fancy into his head about his mother.*
+
+### The same reunion on a phone screen:
+
+The reunion has a modern twin in a man of forty who returns from twenty years abroad after his father's death and visits his elderly mother in her dark apartment where she has not left her chair in years and where she offers her cheek and talks about his father's belongings and then says it's late you should go.
+
+*An invented text exchange that night*
+
+*His inner evil genius: Text her nothing. She wanted you gone at nine.*
+
+*He answers in his head: Text her something small. Something she can't reject.*
+
+**He texts his mother:** home safe. it was good to see you. I'll bring groceries tuesday.
+
+*She decodes in her head: Good to see you. Groceries. He'll be back. He's not angry.*
+
+*He worries afterward: Will she even read it?*
+
+*Her inner evil genius: Don't answer. Feeling is weakness.*
+
+*She answers in her head: One word.*
+
+**She replies:** tuesday.
+
+*He decodes in his head: Tuesday. One word. She wants me there.*
+
+### What the reunion cost:
+
+Arthur masked twenty years of loneliness and hope as this is a change from your old active habits and Mrs. Clennam masked a guilty secret and perhaps a buried longing for the boy she raised as one glassy kiss and does it snow and Affery it is nine o'clock which means a reunion after twenty years lasted the length of a short prayer and left both people more alone than before. The novel shows where the reunion leads because Arthur suspects his family wronged someone and sets out to discover who and finds Little Dorrit the seamstress his mother employs and the novel later reveals that Mrs. Clennam is not Arthur's birth mother and that she separated him from the young woman who bore him and hid a will that would have left money to Little Dorrit. The library names plainly that a little boy was shut in a dark closet as punishment and taught that the closet was the door to hell which means fear was planted in a young mind where love belonged. The pro-human answer is a sofa where a woman pulls off the wool mitten and gives her whole hand and says I'm glad you're home and the son asks to open the shutters.
+
+### A fire in a hollow:
+
+Long after that night the Clennam house collapses into rubble. I picture a small fire burning in a sunken hearth in a black room with a kettle on the hob and two neat mounds of damp ashes and a gold watch lying on a little table between a stiff woman in widow's black and a tall man in travel clothes who both look at the watch because neither can look at the other.
+
+Source: Little Dorrit by Charles Dickens (1857) book 1 chapter 3 from Project Gutenberg ebook 963 at https://www.gutenberg.org/ebooks/963 with a local copy in [the source texts folder](../source-texts/little-dorrit.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-she-might-lead-him-on.md
 
 # She might lead him on
@@ -92374,6 +93325,543 @@ Elizabeth Gaskell, *North and South*, chapter 19. Project Gutenberg ebook 4276. 
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-is-this-mr-hales.md
+
+# Is this Mr. Hale's
+
+**Emotional energy:** Dark and trembling and suddenly warm because a young woman sitting in an unlit house beside her father who has collapsed in grief over his dying wife hears the doorbell and opens it to a tall stranger who asks is this Mr. Hale's and she knows the voice of the brother she has not seen in years who has risked hanging to reach home and he holds her off by the shoulders to read her face before he dares ask whether their mother is alive and their father when told cannot bear the joy and cries like a little boy.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to reunions which means the moment two people who lost each other meet again and say small careful words while their inner voices take in how much time has changed. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with her own inner evil genius (the little red figure on a person's shoulder from old cartoons) until she decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Margaret's tenderness and Frederick's courage in walking into danger for his mother and names plainly that the naval officers who rule Frederick's case would hang a man for standing up against a captain who drove sailors to their deaths.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Elizabeth Gaskell's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with north-and-south.
+
+1. [The passage](#the-passage)
+2. [The muffled doorbell](#the-muffled-doorbell)
+3. [Is this Mr. Hale's](#is-this-mr-hales-1)
+4. [My mother is she alive](#my-mother-is-she-alive)
+5. [You expect me don't you](#you-expect-me-dont-you)
+6. [Two pairs of eyes in the taper light](#two-pairs-of-eyes-in-the-taper-light)
+7. [Guess who is here](#guess-who-is-here)
+8. [I cannot bear it](#i-cannot-bear-it)
+9. [Margaret cries upstairs](#margaret-cries-upstairs)
+10. [A tray held out](#a-tray-held-out)
+11. [What a bungler you are](#what-a-bungler-you-are)
+12. [The railway platform that week](#the-railway-platform-that-week)
+13. [A rehearsal at the doorstep](#a-rehearsal-at-the-doorstep)
+14. [The Milton street outside](#the-milton-street-outside)
+15. [A dark doorway with Pip](#a-dark-doorway-with-pip)
+16. [The same doorstep on a phone screen](#the-same-doorstep-on-a-phone-screen)
+17. [What the reunion cost](#what-the-reunion-cost)
+18. [A tray in a dark study](#a-tray-in-a-dark-study)
+
+---
+
+## The passage:
+
+**Elizabeth Gaskell · *North and South* · Chapter XXXI · The Hale house in Milton at nightfall**
+
+Margaret Hale is a young woman from the green south of England whose father left his post as a clergyman for reasons of conscience and moved the family to the smoky mill town of Milton. Her mother is dying. Margaret's older brother Frederick was a naval lieutenant who years ago took part in a mutiny against a cruel captain whose treatment of the crew drove at least one sailor to his death and who now lives in exile in Spain because if the navy catches him on English soil he faces a court-martial and very likely hanging. Mrs. Hale begged to see her son once more before she dies and Margaret secretly wrote to him. Their father Mr. Hale is crushed with grief and the servant Martha has gone out.
+
+[Read lines 10554–10699 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/north-and-south.txt#L10554-L10699) · [Project Gutenberg 4276](https://www.gutenberg.org/ebooks/4276)
+
+> Margaret sat at the window, looking out at the lamps and the street, but
+> seeing nothing,—only alive to her father’s heavy sighs. She did not
+> like to go down for lights, lest the tacit restraint of her presence
+> being withdrawn, he might give way to more violent emotion, without her
+> being at hand to comfort him. Yet she was just thinking that she ought
+> to go and see after the well-doing of the kitchen fire, which there was
+> nobody but herself to attend to, when she heard the muffled door-bell
+> ring with so violent a pull, that the wires jingled all through the
+> house, though the positive sound was not great. She started up, passed
+> her father, who had never moved at the veiled, dull sound,—returned,
+> and kissed him tenderly. And still he never moved, nor took any notice
+> of her fond embrace. Then she went down softly, through the dark, to the
+> door. Dixon would have put the chain on before she opened it, but
+> Margaret had not a thought of fear in her pre-occupied mind. A man’s
+> tall figure stood between her and the luminous street. He was looking
+> away; but at the sound of the latch he turned quickly round.
+>
+> “Is this Mr. Hale’s?” said he, in a clear, full, delicate voice.
+>
+> Margaret trembled all over; at first she did not answer. In a moment she
+> sighed out,
+>
+> “Frederick!” and stretched out both her hands to catch his, and draw him
+> in.
+>
+> “Oh, Margaret!” said he, holding her off by her shoulders, after they
+> had kissed each other, as if even in that darkness he could see her
+> face, and read in its expression a quicker answer to his question than
+> words could give,—
+>
+> “My mother! is she alive!”
+>
+> “Yes, she is alive, dear, dear brother! She—as ill as she can be she
+> is; but alive! She is alive!”
+>
+> “Thank God!” said he.
+>
+> “Papa is utterly prostrate with this great grief.”
+>
+> “You expect me, don’t you?”
+>
+> “No, we have had no letter.”
+>
+> “Then I have come before it. But my mother knows I am coming.”
+>
+> “Oh! we all knew you would come. But wait a little! Step in here. Give
+> me your hand. What is this? Oh! your carpet-bag. Dixon has shut the
+> shutters; but this is papa’s study, and I can take you to a chair to
+> rest yourself for a few minutes; while I go and tell him.”
+>
+> She groped her way to the taper and the lucifer matches. She suddenly
+> felt shy when the little feeble light made them visible. All she could
+> see was, that her brother’s face was unusually dark in complexion, and
+> she caught the stealthy look of a pair of remarkably long-cut blue eyes,
+> that suddenly twinkled up with a droll consciousness of their mutual
+> purpose of inspecting each other. But though the brother and sister had
+> an instant of sympathy in their reciprocal glances, they did not
+> exchange a word; only, Margaret felt sure that she should like her
+> brother as a companion as much as she already loved him as a near
+> relation. Her heart was wonderfully lighter as she went up stairs; the
+> sorrow was no less in reality, but it became less oppressive from having
+> some one in precisely the same relation to it as that in which she
+> stood. Not her father’s desponding attitude had power to damp her now.
+> He lay across the table, helpless as ever; but she had the spell by
+> which to rouse him. She used it perhaps too violently in her own great
+> relief.
+>
+> “Papa,” said she, throwing her arms fondly round his neck; pulling his
+> weary head up in fact with her gentle violence, till it rested in her
+> arms, and she could look into his eyes, and let them gain strength and
+> assurance from hers.
+>
+> “Papa! guess who is here!”
+>
+> He looked at her; she saw the idea of the truth glimmer into their filmy
+> sadness, and be dismissed thence as a wild imagination.
+>
+> He threw himself forward, and hid his face once more in his
+> stretched-out arms, resting upon the table as heretofore. She heard him
+> whisper; she bent tenderly down to listen. “I don’t know; don’t tell me
+> it is Frederick—not Frederick. I cannot bear it,—I am too weak. And
+> his mother is dying!”
+>
+> He began to cry and wail like a child. It was so different to all which
+> Margaret had hoped and expected, that she turned sick with
+> disappointment, and was silent for an instant. Then she spoke
+> again—very differently—not so exultingly, far more tenderly and
+> carefully.
+>
+> “Papa, it is Frederick! Think of mamma, how glad she will be! And oh,
+> for her sake, how glad we ought to be! For his sake, too,—our poor,
+> poor boy!”
+>
+> Her father did not change his attitude, but he seemed to be trying to
+> understand the fact.
+>
+> “Where is he?” asked he at last, his face still hidden in his prostrate
+> arms.
+>
+> “In your study, quite alone. I lighted the taper, and ran up to tell
+> you. He is quite alone, and will be wondering why—”
+>
+> “I will go to him,” broke in her father; and he lifted himself up and
+> leant on her arm as on that of a guide.
+>
+> Margaret led him to the study door, but her spirits were so agitated
+> that she felt she could not bear to see the meeting. She turned away,
+> and ran up stairs, and cried most heartily. It was the first time she
+> had dared to allow herself this relief for days. The strain had been
+> terrible, as she now felt. But Frederick was come! He, the one precious
+> brother, was there, safe, amongst them again! She could hardly believe
+> it. She stopped her crying, and opened her bedroom door. She heard no
+> sound of voices, and almost feared she might have dreamt. She went down
+> stairs, and listened at the study door. She heard the buzz of voices;
+> and that was enough. She went into the kitchen, and stirred up the fire,
+> and lighted the house, and prepared for the wanderer’s refreshment. How
+> fortunate it was that her mother slept! She knew that she did, from the
+> candle-lighter thrust through the keyhole of her bedroom door. The
+> traveller could be refreshed and bright, and the first excitement of the
+> meeting with his father all be over, before her mother became aware of
+> anything unusual.
+>
+> When all was ready, Margaret opened the study door, and went in like a
+> serving-maiden, with a heavy tray held in her extended arms. She was
+> proud of serving Frederick. But he, when he saw her, sprang up in a
+> minute, and relieved her of her burden. It was a type, a sign, of all
+> the coming relief which his presence would bring. The brother and sister
+> arranged the table together, saying little, but their hands touching,
+> and their eyes speaking the natural language of expression, so
+> intelligible to those of the same blood. The fire had gone out; and
+> Margaret applied herself to light it, for the evenings had begun to be
+> chilly; and yet it was desirable to make all noises as distant as
+> possible from Mrs. Hale’s room.
+>
+> “Dixon says it is a gift to light a fire; not an art to be acquired.”
+>
+> “Poeta nascitur, non fit,” murmured Mr. Hale; and Margaret was glad to
+> hear a quotation once more, however languidly given.
+>
+> “Dear old Dixon! How we shall kiss each other!” said Frederick. “She
+> used to kiss me, and then look in my face to be sure I was the right
+> person, and then set to again! But, Margaret, what a bungler you are! I
+> never saw such a little awkward, good-for-nothing pair of hands. Run
+> away, and wash them, ready to cut bread-and-butter for me, and leave the
+> fire. I’ll manage it. Lighting fires is one of my natural
+> accomplishments.”
+
+### The muffled doorbell:
+
+*The book's dark house with Margaret's inner voices made plain*
+
+Margaret sits at the window in the dark listening to her father's heavy sighs.
+
+*Margaret's inner evil genius: Fetch candles. Tend the kitchen fire. Do something. Your father hasn't moved in an hour and you're no comfort to him.*
+
+*Margaret answers in her head: If I leave the room he might break down with nobody beside him. Sit.*
+
+The muffled doorbell rings with so violent a pull that the wires jingle through the house.
+
+*Margaret's inner evil genius: Put the chain on. Dixon would. A stranger at night.*
+
+*Margaret answers in her head: I'm not afraid. Go.*
+
+She kisses her father who does not move and goes down through the dark.
+
+### Is this Mr. Hale's:
+
+*The book's doorstep with each person's inner voices around the spoken lines*
+
+A tall man stands between her and the lit street looking away. At the sound of the latch he turns quickly.
+
+*Frederick's inner evil genius: Don't give your name. Anybody could be listening. A neighbor. A constable. Ask for the house as a stranger would.*
+
+*Frederick answers in his head: Ask for the house.*
+
+**Frederick:** In a clear full delicate voice. "Is this Mr. Hale's?"
+
+*Margaret decodes in her head: That voice. Grown deeper but the same. Is this Mr. Hale's means I can't say my own name on my own father's doorstep.*
+
+*Frederick worries afterward: Did she know me? She's trembling. Is she frightened of a stranger?*
+
+*Margaret's inner evil genius: Answer properly. Yes this is Mr. Hale's. Be careful.*
+
+*Margaret answers in her head: No. His name. Say his name.*
+
+**Margaret:** After a moment sighing it out and stretching both hands to draw him in. "Frederick!"
+
+*Frederick decodes in his head: She knew me. In the dark. After all these years.*
+
+*Margaret worries afterward: Did anyone in the street hear his name?*
+
+### My mother is she alive:
+
+*The book's question with each person's inner voices around the spoken lines*
+
+He holds her off by the shoulders after they kiss as if even in the dark he could read her face.
+
+*Frederick's inner evil genius: Don't ask. If she's dead you traveled across Europe and risked the rope for a grave. Don't ask yet.*
+
+*Frederick answers in his head: Read Margaret's face first. Then ask.*
+
+**Frederick:** "My mother! Is she alive!"
+
+*Margaret decodes in her head: He's been carrying that question across the sea. He's afraid he's too late.*
+
+*Frederick worries afterward: Did I sound like I was asking for myself? I was.*
+
+*Margaret's inner evil genius: Tell him how ill she is. Prepare him.*
+
+*Margaret answers in her head: Tell him the good part first. Three times.*
+
+**Margaret:** "Yes she is alive dear dear brother! She is as ill as she can be but alive! She is alive!"
+
+*Frederick decodes in his head: Alive. Three times. Margaret wants me to hear the alive before I hear the ill.*
+
+**Frederick:** "Thank God!"
+
+*Margaret worries afterward: I said alive three times. Was that to comfort him or me?*
+
+### You expect me don't you:
+
+*The book's exchange about the letter with each person's inner voices around the spoken lines*
+
+*Frederick's inner evil genius: Ask whether they wanted you. Whether father agreed. Whether you're welcome.*
+
+*Frederick answers in his head: Ask about the letter. Lightly.*
+
+**Frederick:** "You expect me don't you?"
+
+*Margaret decodes in her head: Expect me. He's asking if he's wanted.*
+
+**Margaret:** "No we have had no letter."
+
+*Frederick worries afterward: No letter. Did my letter go astray? Are they unprepared? Will I frighten them?*
+
+**Frederick:** "Then I have come before it. But my mother knows I am coming."
+
+*Margaret decodes in her head: Mother knows. Mother asked for him. That's enough.*
+
+### Two pairs of eyes in the taper light:
+
+*The book's silent inspection with each person's inner voices made plain*
+
+Margaret lights the taper in the study and suddenly feels shy.
+
+*Margaret's inner evil genius: He's a stranger. Look at him. Darker skin. Long blue eyes. You don't know this man.*
+
+*Margaret answers in her head: He's looking at me the same way. And his eyes just twinkled.*
+
+*Frederick's inner evil genius: She's grown up. A woman. She'll judge you for the mutiny. For the exile.*
+
+*Frederick answers in his head: She's inspecting me too. She knows she and I are inspecting each other. That's funny.*
+
+Neither says a word. A droll look passes between them.
+
+*Margaret decodes the twinkle: He knows he and I are both shy. He likes me already.*
+
+*Frederick decodes her look: She's laughing with me. She's my sister.*
+
+*Margaret's inner voice afterward: I'll like him as a companion as much as I love him as my brother. My heart is lighter. Somebody shares this with me now.*
+
+### Guess who is here:
+
+*The book's news to her father with each person's inner voices around the spoken lines*
+
+*Margaret's inner evil genius: Tell him gently. He's weak. Break it slowly.*
+
+*Margaret answers in her head: No. Joy. Throw it at him. Lift his head.*
+
+She throws her arms round her father's neck and pulls his weary head up until she can look in his eyes.
+
+**Margaret:** "Papa! Guess who is here!"
+
+*Mr. Hale decodes in his head: Frederick. No. Impossible. A wild fancy.*
+
+*Margaret worries afterward: I was too violent in my relief.*
+
+### I cannot bear it:
+
+*The book's collapse with each person's inner voices around the spoken lines*
+
+*Mr. Hale's inner evil genius: If it's Frederick and they catch him they'll hang him. Your son. On the same week your wife dies. You'll lose both.*
+
+*Mr. Hale answers in his head: I can't hold that much. Not joy and terror together.*
+
+He hides his face again in his stretched-out arms.
+
+**Mr. Hale:** Whispering. "I don't know. Don't tell me it is Frederick. Not Frederick. I cannot bear it. I am too weak. And his mother is dying!"
+
+*Margaret decodes in her head: Don't tell me. He can't bear good news. Not on top of this. I wanted joy and I brought him one more weight.*
+
+*Mr. Hale worries afterward: I'm crying like a little boy in front of my daughter.*
+
+*Margaret's inner evil genius: You got it wrong. You get the timing wrong every time.*
+
+*Margaret answers in her head: Speak again. Slower. Tenderly.*
+
+**Margaret:** "Papa it is Frederick! Think of mamma how glad she will be! And oh for her sake how glad we ought to be! For his sake too. Our poor poor boy!"
+
+*Mr. Hale decodes in his head: For her sake. Mamma will be glad. Margaret is giving me a reason to bear it.*
+
+*Margaret worries afterward: Is he understanding or just hearing words?*
+
+**Mr. Hale:** At last with his face still hidden. "Where is he?"
+
+*Margaret decodes in her head: Where is he. He's ready.*
+
+**Mr. Hale:** "I will go to him."
+
+### Margaret cries upstairs:
+
+*The book's private relief with Margaret's inner voices made plain*
+
+Margaret leads him to the study door and turns away and runs upstairs.
+
+*Margaret's inner evil genius: Go in. Watch. You arranged this. You deserve to see it.*
+
+*Margaret answers in her head: I can't see it. Their meeting belongs to them.*
+
+She cries most heartily for the first time in days.
+
+*Margaret's inner evil genius: Stop crying. Mother might wake. Frederick needs food.*
+
+*Margaret answers in her head: Cry first. Then food.*
+
+She listens at the study door and hears the buzz of two voices and that is enough.
+
+### A tray held out:
+
+*The book's serving with each person's inner voices around the spoken lines*
+
+*Margaret's inner evil genius: You're a servant now. Martha's gone and you carry trays. Not a lady.*
+
+*Margaret answers in her head: I'm proud to carry this tray to him.*
+
+She walks into the study like a serving maid with a heavy tray held out in her arms. Frederick springs up and takes it from her.
+
+*Margaret decodes his hands: He took my burden. He'll take more than trays.*
+
+*Frederick decodes her face: She's carried everything alone. Mother. Father. The house.*
+
+Brother and sister arrange the table together saying little with their hands touching.
+
+### What a bungler you are:
+
+*The book's teasing with each person's inner voices around the spoken lines*
+
+*Frederick's inner evil genius: Don't joke. Mother is dying. Father is broken. Be solemn.*
+
+*Frederick answers in his head: Margaret needs to laugh. Father needs to hear me tease her the way I used to.*
+
+**Frederick:** "Dear old Dixon! How we shall kiss each other! But Margaret what a bungler you are! I never saw such a little awkward good-for-nothing pair of hands. Run away and wash them and leave the fire. I'll manage it. Lighting fires is one of my natural accomplishments."
+
+*Margaret decodes in her head: Bungler. He's teasing me. He's my brother again. He's giving me permission to rest.*
+
+*Frederick worries afterward: Was that too much? Did she hear the thank you inside the teasing?*
+
+*Mr. Hale decodes in his head: He teases her the way he did at Helstone when he was a boy. My boy is here.*
+
+### The railway platform that week:
+
+*An invented scene based on the book's later danger as Margaret walks Frederick to the train with each person's inner voices around the spoken lines*
+
+Their mother has died with her son beside her. Margaret walks Frederick to Outwood station at dusk so he can escape to London.
+
+*Frederick's inner evil genius: Tell her how afraid you are. That's a burden she doesn't need.*
+
+*Frederick answers in his head: Tell her something light. Leave her laughing.*
+
+**Frederick:** "I'll write from Cadiz. Bad spelling and all."
+
+*Margaret decodes in her head: Bad spelling and all. He means he'll write even when he has nothing to say. He means don't let it be years again.*
+
+*Frederick worries afterward: Did she hear that I'm terrified for her alone here with father?*
+
+*Margaret's inner evil genius: Tell him not to go. Beg him to stay.*
+
+*Margaret answers in her head: If he stays they'll hang him.*
+
+**Margaret:** "Write about Dolores. Every detail."
+
+*Frederick decodes in his head: Dolores. She's telling me to be happy. She's letting me go into my own life.*
+
+### A rehearsal at the doorstep:
+
+*An invented rehearsal of the moment Mr. Hale says don't tell me it is Frederick*
+
+Margaret pulls up her father's head and says Papa guess who is here and he hides his face.
+
+*Margaret's inner evil genius: Push. Say it again. Make him feel the joy.*
+
+*Margaret answers in her head: He's terrified. Name the terror before the joy.*
+
+In this invented rehearsal she sits beside him.
+
+**Margaret:** "Papa. It's Frederick. And I know you're afraid they'll find him. So am I. He'll stay inside this house and nowhere else. He'll be gone before anyone knows."
+
+*Mr. Hale decodes in his head: She knows I'm afraid. She's afraid too. I don't have to carry the fear alone.*
+
+*Margaret worries afterward: Did naming the danger frighten him more?*
+
+**Mr. Hale:** Lifting his head slowly. "Then I'll go to him while there is time."
+
+The rehearsal ends with a father walking downstairs on his own strength to the son he lost and a daughter who has named the fear out loud so that nobody has to whisper don't tell me.
+
+### The Milton street outside:
+
+*An invented conversation under a gas lamp where a neighbor's lodger gossips and a mill hand's wife answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** A lodger who saw a tall stranger ring the Hales' bell. "A tall dark fellow went into the parson's house tonight. Walked up in the dark. Asked at the door like he didn't know the place. That's a foreigner or a fugitive. There's a reward for mutineers. Tell the police station."
+
+*The evil genius's inner evil genius: What if he's family? Mrs. Hale is dying. Families travel for that.*
+
+*The evil genius answers in his head: Family don't ask is this the house.*
+
+*The speaker's inner evil genius: You're a mill girl. Police don't listen to you. Words won't stop him.*
+
+*The speaker answers in her head: Words are what I'll use.*
+
+**The speaker:** Mary Higgins whose sister Bessy was visited by Margaret every week before she died. "A fellow in the dark is a way of saying a visitor arrived at night. Foreigner or fugitive means you've decided he's guilty with no name. And tell the police station means bringing armed men to a house where a woman is dying."
+
+*The evil genius decodes in his head: A woman dying. I forgot that.*
+
+*The speaker worries afterward: Did I sound like I know who he is? I don't. But I know Miss Hale.*
+
+**The evil genius:** "You're a sensible woman. A reward's a reward."
+
+**The speaker:** "Thank you for calling me sensible and a sensible woman can see that Miss Hale sat with my sister Bessy every week while she was dying of the fluff in her lungs and read to her when nobody else would. Here's what I'd do. Say nothing at the station. And knock at the kitchen door tomorrow with a loaf from the Higgins oven because that house has had no cook since Martha went out."
+
+*The evil genius decodes in his head: She sat with a dying mill girl every week. A parson's daughter.*
+
+**The evil genius:** After a long pause and quieter. "My brother ran from the army. They caught him in Liverpool. I never saw him again. I suppose I wanted someone else's brother caught so mine wasn't the single brother caught."
+
+**The speaker:** "A brother caught in Liverpool and never seen again sounds so lonely and I'm sorry. You mend the looms faster than any man on the carding room floor and you've got a voice for the old songs and those are real gifts. You could help me carry the loaf tomorrow because a lonely man knows what it's like to wait for someone who doesn't walk back in."
+
+### A Channel packet boat with Pip:
+
+*An invented crossover where Pip from Great Expectations meets Frederick on the boat across the Channel*
+
+Pip is a young man from another novel in this library who helped a returned convict named Magwitch try to escape England by boat because Magwitch faced hanging if caught and who learned to love the man he first feared.
+
+*Frederick's inner evil genius: Strangers on a boat are dangerous. Say nothing.*
+
+*Frederick answers in his head: He has the look of a man who's hidden someone.*
+
+**Pip:** "You've been home and you can't stay."
+
+**Frederick:** "My mother died. I held her hand. If anyone in the navy had seen me I'd hang."
+
+*Pip decodes in his head: Hang. Like Magwitch.*
+
+*Frederick worries afterward: Why did I tell him? Is he an informer?*
+
+**Pip:** "I rowed a man down the Thames once who'd hang if they caught him. They caught him. He died in prison with my hand in his. Your sister got you home and got you out. That's a whole life's courage in one week."
+
+*Frederick decodes in his head: A whole life's courage. Margaret's. Not mine.*
+
+*Pip worries afterward: I hope that didn't sound like his sister did more than he did.*
+
+### The same doorstep on a phone screen:
+
+The doorstep has a modern twin in a young woman whose brother fled the country years ago after a protest against a brutal superior officer and who faces a military prison if he returns and who sits by her dying mother when the doorbell rings and he is standing there and asks is this the Hale house because a neighbor could be listening.
+
+*An invented text exchange from the airport a week later*
+
+*His inner evil genius: Don't text. Phones are tracked.*
+
+*He answers in his head: One text. She needs to know I'm through.*
+
+**He texts his sister:** through security. thank you for the letter. thank you for everything. you carried all of it.
+
+*She decodes in her head: You carried all of it. He saw. He saw everything I did.*
+
+*He worries afterward: Is that too little after everything she risked?*
+
+*Her inner evil genius: Tell him not to text again. Too dangerous.*
+
+*She answers in her head: Tell him he's loved.*
+
+**She replies:** I'd do it again. go safe. send a photo of dolores when you can. dad smiled today first time in weeks.
+
+*He decodes in his head: Dad smiled. Because of me. I was worth the risk.*
+
+### What the reunion cost:
+
+Frederick masked his longing as is this Mr. Hale's and Mr. Hale masked his overwhelming love as don't tell me it is Frederick and Frederick masked his gratitude to Margaret as what a bungler you are which means three people who loved each other deeply reunited through veiled words because the danger of hanging made plain speech a risk. The novel shows where the reunion leads because Mrs. Hale dies happier with her son beside her and Frederick is recognized at the station by a former shipmate named Leonards who grabs him to claim the reward and in the scuffle Leonards falls and later dies and Margaret lies to a police inspector to protect her brother. The library names plainly that the naval officers who would try Frederick would hang him for standing against a captain whose cruelty drove sailors to their deaths which means the threat of the rope forced a family to whisper their love in the dark and turned a grieving young woman into a liar to keep her brother alive. The pro-human answer is a doorstep where a son can knock and say his own name and a father can lift his head and say I'll go to him with no fear of an armed man in the street.
+
+### A tray in a dark study:
+
+Long after that night the Hale house in Milton stands empty of the family. I picture a young woman walking into a dim study with a heavy tray held out in both arms and a tall sunburned young man springing up from a chair so quickly that the cups rattle as he reaches out to take the weight from her hands.
+
+Source: North and South by Elizabeth Gaskell (1855) chapter 31 from Project Gutenberg ebook 4276 at https://www.gutenberg.org/ebooks/4276 with a local copy in [the source texts folder](../source-texts/north-and-south.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-make-them-learn-their-place.md
 
 # Make them learn their place
@@ -99782,6 +101270,407 @@ If you have a friend who has fallen into hardship, you can do what Anne did: go,
 *Afterward:* Sir Walter Elliot chose to sneer at Anne for visiting a poor disabled widow, and in Pilar's story her former friends chose to stop visiting and then to hold a party up a flight of stairs and leave her out rather than move it, and the restaurant owners who chose to run a party room with no elevator made the exclusion easy. People who turn disabled or ill often lose most of their friends, who make up stories about why not to visit instead of asking. Mrs. Smith's two rooms and the warm baths, eight teachers eating lunch in Bea's classroom for twenty years, pan dulce every Thursday for eleven years, "you haven't seen her in two, maybe you should ask her what she'd mind," "stop understanding, tell me the true thing," a party moved to a ground-floor community room, "I was scared of your wheelchair and I let it win," and Thursdays that no fancy restaurant gets show what one friend who keeps showing up can bring back.
 
 Source: Persuasion, by Jane Austen (1817), chapters 17 and 21, quoted from the [plain-text copy in the source texts folder](../source-texts/persuasion.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/persuasion-altered-beyond-his-knowledge.md
+
+# Altered beyond his knowledge
+
+**Emotional energy:** Crowded and brief and quietly devastating because a woman who broke off her engagement eight years ago under her family's persuasion sits at breakfast when the man she gave up walks into the room for two minutes and their eyes half meet and a bow and a curtsey pass and he talks to everyone except her and leaves and she whispers to herself it is over it is over and then her sister tells her cheerfully that he said she was so altered he should not have known her again.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to reunions which means the moment two people who lost each other meet again and say small careful words while their inner voices take in how much time has changed. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with her own inner evil genius (the little red figure on a person's shoulder from old cartoons) until she decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Anne's steadiness and her eight years of faithful feeling and names plainly the family that persuaded a nineteen-year-old woman to give up the man she loved because he had no fortune and the careless sister who carried a wounding sentence across the room.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Jane Austen's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with persuasion.
+
+1. [The passage](#the-passage)
+2. [He was come for his dogs](#he-was-come-for-his-dogs)
+3. [A bow a curtsey passed](#a-bow-a-curtsey-passed)
+4. [He talked to Mary](#he-talked-to-mary)
+5. [It is over it is over](#it-is-over-it-is-over)
+6. [So altered he should not have known you again](#so-altered-he-should-not-have-known-you-again)
+7. [Sobering tendency](#sobering-tendency)
+8. [Her power with him was gone for ever](#her-power-with-him-was-gone-for-ever)
+9. [Wentworth's walk with the sportsmen](#wentworths-walk-with-the-sportsmen)
+10. [A rehearsal across the breakfast table](#a-rehearsal-across-the-breakfast-table)
+11. [The Uppercross kitchen](#the-uppercross-kitchen)
+12. [A Bath pump room with Isabel Archer](#a-bath-pump-room-with-isabel-archer)
+13. [The same breakfast on a phone screen](#the-same-breakfast-on-a-phone-screen)
+14. [What the reunion cost](#what-the-reunion-cost)
+15. [A curtsey in a crowded room](#a-curtsey-in-a-crowded-room)
+
+---
+
+## The passage:
+
+**Jane Austen · *Persuasion* · Chapter VII · The drawing room of Uppercross Cottage**
+
+Anne Elliot is the gentle and overlooked second daughter of a vain baronet. Eight years ago at nineteen she accepted a proposal from a young naval officer named Frederick Wentworth who had no fortune and no family connections and she was persuaded by her father and by her trusted friend Lady Russell to break the engagement because it seemed imprudent. Wentworth left angry and hurt and went to sea and made a fortune from captured enemy ships. Anne never stopped loving him and refused another proposal. Now Captain Wentworth has returned to the neighborhood where his sister lives and Anne is staying with her younger sister Mary Musgrove at Uppercross Cottage. Mary's husband Charles and his sisters Henrietta and Louisa have made friends with the captain.
+
+[Read lines 1875–1969 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/persuasion.txt#L1875-L1969) · [Project Gutenberg 105](https://www.gutenberg.org/ebooks/105)
+
+> The morning hours of the Cottage were always later than those of the
+> other house, and on the morrow the difference was so great that Mary
+> and Anne were not more than beginning breakfast when Charles came in to
+> say that they were just setting off, that he was come for his dogs,
+> that his sisters were following with Captain Wentworth; his sisters
+> meaning to visit Mary and the child, and Captain Wentworth proposing
+> also to wait on her for a few minutes if not inconvenient; and though
+> Charles had answered for the child’s being in no such state as could
+> make it inconvenient, Captain Wentworth would not be satisfied without
+> his running on to give notice.
+>
+> Mary, very much gratified by this attention, was delighted to receive
+> him, while a thousand feelings rushed on Anne, of which this was the
+> most consoling, that it would soon be over. And it was soon over. In
+> two minutes after Charles’s preparation, the others appeared; they were
+> in the drawing-room. Her eye half met Captain Wentworth’s, a bow, a
+> curtsey passed; she heard his voice; he talked to Mary, said all that
+> was right, said something to the Miss Musgroves, enough to mark an easy
+> footing; the room seemed full, full of persons and voices, but a few
+> minutes ended it. Charles shewed himself at the window, all was ready,
+> their visitor had bowed and was gone, the Miss Musgroves were gone too,
+> suddenly resolving to walk to the end of the village with the
+> sportsmen: the room was cleared, and Anne might finish her breakfast as
+> she could.
+>
+> “It is over! it is over!” she repeated to herself again and again, in
+> nervous gratitude. “The worst is over!”
+>
+> Mary talked, but she could not attend. She had seen him. They had met.
+> They had been once more in the same room.
+>
+> Soon, however, she began to reason with herself, and try to be feeling
+> less. Eight years, almost eight years had passed, since all had been
+> given up. How absurd to be resuming the agitation which such an
+> interval had banished into distance and indistinctness! What might not
+> eight years do? Events of every description, changes, alienations,
+> removals—all, all must be comprised in it, and oblivion of the past—
+> how natural, how certain too! It included nearly a third part of her
+> own life.
+>
+> Alas! with all her reasoning, she found, that to retentive feelings
+> eight years may be little more than nothing.
+>
+> Now, how were his sentiments to be read? Was this like wishing to avoid
+> her? And the next moment she was hating herself for the folly which
+> asked the question.
+>
+> On one other question which perhaps her utmost wisdom might not have
+> prevented, she was soon spared all suspense; for, after the Miss
+> Musgroves had returned and finished their visit at the Cottage she had
+> this spontaneous information from Mary:—
+>
+> “Captain Wentworth is not very gallant by you, Anne, though he was so
+> attentive to me. Henrietta asked him what he thought of you, when they
+> went away, and he said, ‘You were so altered he should not have known
+> you again.’”
+>
+> Mary had no feelings to make her respect her sister’s in a common way,
+> but she was perfectly unsuspicious of being inflicting any peculiar
+> wound.
+>
+> “Altered beyond his knowledge.” Anne fully submitted, in silent, deep
+> mortification. Doubtless it was so, and she could take no revenge, for
+> he was not altered, or not for the worse. She had already acknowledged
+> it to herself, and she could not think differently, let him think of
+> her as he would. No: the years which had destroyed her youth and bloom
+> had only given him a more glowing, manly, open look, in no respect
+> lessening his personal advantages. She had seen the same Frederick
+> Wentworth.
+>
+> “So altered that he should not have known her again!” These were words
+> which could not but dwell with her. Yet she soon began to rejoice that
+> she had heard them. They were of sobering tendency; they allayed
+> agitation; they composed, and consequently must make her happier.
+>
+> Frederick Wentworth had used such words, or something like them, but
+> without an idea that they would be carried round to her. He had thought
+> her wretchedly altered, and in the first moment of appeal, had spoken
+> as he felt. He had not forgiven Anne Elliot. She had used him ill,
+> deserted and disappointed him; and worse, she had shewn a feebleness of
+> character in doing so, which his own decided, confident temper could
+> not endure. She had given him up to oblige others. It had been the
+> effect of over-persuasion. It had been weakness and timidity.
+>
+> He had been most warmly attached to her, and had never seen a woman
+> since whom he thought her equal; but, except from some natural
+> sensation of curiosity, he had no desire of meeting her again. Her
+> power with him was gone for ever.
+>
+> It was now his object to marry. He was rich, and being turned on shore,
+> fully intended to settle as soon as he could be properly tempted;
+> actually looking round, ready to fall in love with all the speed which
+> a clear head and a quick taste could allow. He had a heart for either
+> of the Miss Musgroves, if they could catch it; a heart, in short, for
+> any pleasing young woman who came in his way, excepting Anne Elliot.
+
+### He was come for his dogs:
+
+*The book's warning from Charles told as an invented line drawn from the narrator's report with each person's inner voices around the spoken lines*
+
+Anne and Mary are just beginning breakfast when Charles hurries in.
+
+*Charles's inner evil genius: Tell them quickly. The captain wants to call on Mary. Mary loves attention.*
+
+*Charles answers in his head: Just give notice so Mary can tidy the little boy.*
+
+**Charles:** "I'm here for my dogs. The girls are following with Captain Wentworth. He'll wait on you for a few minutes Mary if it's not inconvenient."
+
+*Mary decodes in her head: Waiting on me. Paying attention to me. How gratifying.*
+
+*Anne decodes in her head: Captain Wentworth. In this room. In two minutes. A thousand feelings at once and the most consoling one is that it will soon be over.*
+
+*Charles worries afterward: Anne looks pale. She's pale every day.*
+
+### A bow a curtsey passed:
+
+*The book's reunion with each person's inner voices made plain*
+
+*Anne's inner evil genius: Look at him. Look at him properly. Eight years. Does he hate you? Does he remember? Is he changed?*
+
+*Anne answers in her head: Don't look at him. Half look. Curtsey. Let it be over.*
+
+*Wentworth's inner evil genius: There she is. The woman who gave you up because her family said you weren't good enough. Look at her as you'd look at any stranger. A bow. Nothing more.*
+
+*Wentworth answers in his head: A bow. Talk to Mary. Talk to the Miss Musgroves. Not to her.*
+
+Her eye half meets Captain Wentworth's. A bow and a curtsey pass.
+
+*Anne decodes the bow: Correct. Cold. As to any acquaintance.*
+
+*Wentworth decodes the curtsey: Correct. Composed. She feels nothing.*
+
+*Anne worries afterward: Was my curtsey too low? Too stiff? Did my hand shake?*
+
+*Wentworth worries afterward: Did she see my hand go to my coat? Did she see I couldn't look at her twice?*
+
+### He talked to Mary:
+
+*The book's brief visit told with invented lines for Wentworth since the book reports that he said all that was right to Mary and something to the Miss Musgroves with each person's inner voices around the spoken lines*
+
+*Wentworth's inner evil genius: Be charming to everyone. Show her you've done well without her. Show her you're easy.*
+
+*Wentworth answers in his head: Speak to Mary about the boy. Easy. Light.*
+
+**Wentworth:** "I hope your little boy is mending Mrs. Musgrove. Charles tells me he had a bad fall."
+
+*Mary decodes in her head: He's asked about my boy. He's so attentive.*
+
+*Anne decodes in her head: His voice. The same voice. Kinder to Mary than she deserves. He hasn't spoken to me.*
+
+*Wentworth worries afterward: My voice sounded strange to me. Did it sound strange to her?*
+
+**Wentworth:** To the Miss Musgroves. "You'll walk to the end of the village with the party? Charles promises good sport."
+
+*Louisa decodes in her head: He wants Henrietta and me to walk with him. With me.*
+
+*Anne decodes in her head: He's easy with them. Light. He doesn't need to be careful with them.*
+
+The room seems full of persons and voices and a few minutes end it. He bows and is gone.
+
+### It is over it is over:
+
+*The book's aftermath with Anne's inner voices made plain*
+
+*Anne's inner evil genius: It's over. You survived it. Eight years. Why should it matter? What might not eight years do? Changes. Alienations. Oblivion.*
+
+*Anne answers in her head: Eight years. Nearly a third of my own life. It should be nothing.*
+
+**Anne:** To herself in nervous gratitude. "It is over! It is over! The worst is over!"
+
+*Anne's inner evil genius: Reason with yourself. Feel less.*
+
+*Anne answers in her head: To retentive feelings eight years may be little more than nothing.*
+
+*Anne's inner evil genius: How are his sentiments to be read? Was this like wishing to avoid you?*
+
+*Anne answers in her head: And now I hate myself for the folly of asking.*
+
+### So altered he should not have known you again:
+
+*The book's careless report with each person's inner voices around the spoken lines*
+
+The Miss Musgroves return and finish their visit and Mary turns to her sister.
+
+*Mary's inner evil genius: Tell Anne what he said. It's a good story. He was so attentive to you and so dismissive of her.*
+
+*Mary answers in her head: Anne won't mind. Anne never minds anything.*
+
+**Mary:** "Captain Wentworth is not very gallant by you Anne though he was so attentive to me. Henrietta asked him what he thought of you when they went away and he said you were so altered he should not have known you again."
+
+*Anne decodes in her head: Altered beyond his knowledge. He thinks I'm faded. Worn. He wouldn't have known me. He said it to Henrietta.*
+
+*Mary worries afterward: Nothing. She has no feelings to make her respect her sister's in the common way.*
+
+*Anne's inner evil genius: He's right. Look at yourself. Twenty-seven. Your bloom is gone. And he's more handsome than ever.*
+
+*Anne answers in her head: Doubtless it was so. I can take no revenge because he is not altered or not for the worse. I have seen the same Frederick Wentworth.*
+
+### Sobering tendency:
+
+*The book's reflection with Anne's inner voices made plain*
+
+*Anne's inner evil genius: Those words will cut you every time you see him. Every dinner. Every walk.*
+
+*Anne answers in her head: They'll sober me. They'll stop me hoping. That will make me happier in the end.*
+
+She begins to rejoice that she heard them.
+
+### Her power with him was gone for ever:
+
+*The book's account of Wentworth's heart with his inner voices made plain*
+
+*Wentworth's inner evil genius: You said she was altered and you meant it. She gave you up. Weakness. Timidity. Over-persuasion. She deserted you.*
+
+*Wentworth answers in his head: I've never seen a woman since whom I thought her equal.*
+
+*Wentworth's inner evil genius: Her power over you is gone forever. Marry one of the Musgrove girls. Any pleasing young woman.*
+
+*Wentworth answers in his head: Any of them. Except Anne Elliot.*
+
+*Wentworth's inner voice afterward: I didn't think my words to Henrietta would be carried to her. Or did I hope they would be?*
+
+### Wentworth's walk with the sportsmen:
+
+*An invented scene on the walk to the end of the village with each person's inner voices around the spoken lines*
+
+Wentworth walks beside Louisa and Henrietta with the guns and dogs ahead.
+
+*Henrietta's inner evil genius: Ask him again about Anne. It was interesting how short he was.*
+
+*Henrietta answers in her head: Ask lightly.*
+
+**Henrietta:** "You knew Anne Elliot before didn't you Captain?"
+
+*Wentworth's inner evil genius: Say you met her once. A slight acquaintance.*
+
+*Wentworth answers in his head: Slight. Say slight.*
+
+**Wentworth:** "Slightly. Some years ago. When I was at Monkford with my brother."
+
+*Henrietta decodes in her head: Slightly. But he looked at the ground when he said it.*
+
+*Wentworth worries afterward: Slightly. Eight years of my life and I said slightly.*
+
+### A rehearsal across the breakfast table:
+
+*An invented rehearsal of the moment their eyes half meet*
+
+Wentworth walks into the drawing room and Anne's eye half meets his.
+
+*Wentworth's inner evil genius: A bow. Nothing more.*
+
+*Wentworth answers in his head: She looks tired. Thin. She looks like a woman who hasn't been happy in eight years. Was it for me?*
+
+In this invented rehearsal he crosses the room after speaking to Mary.
+
+**Wentworth:** Quietly so that nobody else can hear. "Miss Elliot. It's good to see you. I hope you've been well."
+
+*Anne decodes in her head: Good to see you. He spoke to me. He asked how I've been.*
+
+*Wentworth worries afterward: Too much? Did that sound like I've forgiven her?*
+
+*Anne's inner evil genius: Say you've been well. Smile.*
+
+*Anne answers in her head: Say the truth. Gently.*
+
+**Anne:** "Not every year. But I'm glad to see you well. You look very well."
+
+*Wentworth decodes in his head: Not every year. She hasn't been well. And she's glad I am.*
+
+The rehearsal ends with a naval captain walking out to shoot with Charles carrying the words not every year in his chest and a woman finishing her breakfast with no careless report of altered to carry.
+
+### The Uppercross kitchen:
+
+*An invented conversation in the Uppercross Cottage kitchen where a maid gossips and the old nurse answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** Mary's lady's maid. "Did you hear what the captain said about Miss Anne? That she was so altered he'd not have known her! She's gone off something terrible. Twenty-seven and an old maid. Mrs. Charles told her right to her face. Let's tell the Great House servants."
+
+*The evil genius's inner evil genius: What if you were twenty-seven and unmarried? What if somebody said that about you?*
+
+*The evil genius answers in her head: I'm twenty and I've got a sweetheart.*
+
+*The speaker's inner evil genius: You're the old nurse. They'll say you're soft on Miss Anne because she helps with the little ones. Words won't stop them.*
+
+*The speaker answers in her head: Words are what I'll use.*
+
+**The speaker:** Jemima the nursery maid who has watched Anne care for Mary's sick boy. "Gone off is a way of saying a woman got older and sadder. Old maid means a woman who turned down a good offer because she didn't love him. And told her right to her face means a sister carried a cruel sentence across a breakfast table."
+
+*The evil genius decodes in her head: Turned down an offer? Miss Anne?*
+
+*The speaker worries afterward: Did I tell something that wasn't mine to tell?*
+
+**The evil genius:** "You're a sensible woman. You know men like a fresh face."
+
+**The speaker:** "Thank you for calling me sensible and a sensible woman can see that Miss Anne sat up three nights with the little boy when Mrs. Charles was too nervous. Here's what I'd do. Say nothing at the Great House. And bring Miss Anne a cup of tea in the nursery this afternoon. She'll be sitting quiet."
+
+*The evil genius decodes in her head: Three nights. I didn't know that.*
+
+**The evil genius:** After a long pause and quieter. "My mother told me I'd never be pretty when I was twelve. I suppose I like hearing someone else called plain."
+
+**The speaker:** "A mother telling you at twelve you'd never be pretty sounds so lonely and I'm sorry. You're quick with a needle and you make Mrs. Charles laugh when nobody else can and those are real gifts. You could bring the tea with me because Miss Anne knows what it is to be told she's faded."
+
+### A Bath pump room with Isabel Archer:
+
+*An invented crossover where Isabel Archer from The Portrait of a Lady meets Anne at Bath that winter*
+
+Isabel Archer is a young woman from another novel in this library who refused a good man named Caspar Goodwood and years later saw him again in Rome when her life had narrowed and her bloom had faded and he told her she had changed completely.
+
+*Anne's inner evil genius: A stranger. Say little.*
+
+*Anne answers in her head: She has the look of a woman who has been told she's changed.*
+
+**Isabel:** "You have the face of a woman who's seen someone from long ago."
+
+**Anne:** "He told someone I was so altered he wouldn't have known me."
+
+*Isabel decodes in her head: Altered. Caspar looked at me in Rome as if the girl he loved had vanished.*
+
+*Anne worries afterward: Why did I say that to a stranger?*
+
+**Isabel:** "A man who once loved me looked at me years later as if I'd changed completely. I was hiding a great deal behind the change. He couldn't see it. Perhaps your captain said altered because he couldn't bear to say the same."
+
+*Anne decodes in her head: Couldn't bear to say the same. Is that possible?*
+
+*Isabel worries afterward: I hope I haven't given her false hope.*
+
+### The same breakfast on a phone screen:
+
+The breakfast has a modern twin in a woman who broke off an engagement eight years ago because her family disapproved of her fiancé's lack of money and who sees him at her sister's house where he talks to everyone else and leaves and then her sister forwards her a screenshot of his text to a friend that says wow she's changed I wouldn't have recognized her.
+
+*An invented text exchange that night*
+
+*Her inner evil genius: Text him something cutting. Show him you don't care.*
+
+*She answers in her head: I do care. I'll say nothing to him. I'll tell my friend.*
+
+**She texts her closest friend:** he saw me today for the first time in 8 years. told someone I've changed so much he wouldn't have recognized me. I know I have. but it hurt anyway.
+
+*Her friend decodes in her head: Hurt anyway. She's been carrying him for 8 years.*
+
+*She worries afterward: Do I sound pathetic?*
+
+*Her friend's inner evil genius: Trash him. Say he's an idiot.*
+
+*Her friend answers in her head: She doesn't need him trashed. She needs to be seen.*
+
+**Her friend replies:** changed isn't the same as worse. and if he remembers exactly how you looked 8 years ago that tells you something too. want to get coffee tomorrow?
+
+*She decodes in her head: Remembers exactly how I looked. I hadn't thought of that.*
+
+### What the reunion cost:
+
+Anne masked eight years of faithful longing as a curtsey and Wentworth masked his unhealed wound as a bow and a light remark to Henrietta which means each read the other's correct manners as indifference and a careless sister carried the one sentence that confirmed it. The novel shows where the reunion leads because Anne and Wentworth spend months in the same rooms misreading each other until Louisa falls from the Cobb at Lyme and Anne takes command of the crisis and Wentworth sees her strength again and at last in Bath he writes her a letter saying she pierces his soul and that he has loved none but her. The library names plainly that Anne's family persuaded a young woman to give up the man she loved because he lacked fortune and rank which means eight years of loneliness for two people were the price of her father's pride. The pro-human answer is a drawing room where one person says it's good to see you and the other says not every year but I'm glad to see you well.
+
+### A curtsey in a crowded room:
+
+Long after that morning Uppercross Cottage is full of little boys' noise. I picture a breakfast cup cooling on a table in a crowded drawing room and a woman half risen from her chair in a curtsey with her eyes cast down so that she sees nothing but the polished toe of a naval officer's boot turning toward the door.
+
+Source: Persuasion by Jane Austen (1817) chapter 7 from Project Gutenberg ebook 105 at https://www.gutenberg.org/ebooks/105 with a local copy in [the source texts folder](../source-texts/persuasion.txt).
 
 
 ---
@@ -119975,6 +121864,409 @@ Grief walks beside Susan with tears running down her face and says two years of 
 Long after that night the fair at Weydon-Priors is quiet and the furmity tent is folded away. I picture a thin wedding ring lying in the trampled straw where it landed beside an empty basin catching the last light of the setting sun because the woman who threw it walked out of that tent with her baby and her dignity and never let anyone sell her again.
 
 Source: The Mayor of Casterbridge by Thomas Hardy (1886) chapter 1 from Project Gutenberg ebook 143 at https://www.gutenberg.org/ebooks/143 with a local copy in [the source texts folder](../source-texts/the-mayor-of-casterbridge.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-i-dont-drink-now.md
+
+# I don't drink now
+
+**Emotional energy:** Dusk-gray and ancient and hushed because a man who sold his wife and baby at a fair eighteen years ago meets her in secret at night in the middle of a ruined Roman amphitheater and before any greeting or apology his first words are I don't drink now I haven't since that night and she leans against him without speaking and then tells him she walked into the ring purely as another man's widow and he lays out a practical plan to court and marry her again as a stranger so his reputation as mayor stays clean while she keeps her own secret about the girl.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to reunions which means the moment two people who lost each other meet again and say small careful words while their inner voices take in how much time has changed. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Henchard's eighteen years of sobriety and his wish to make amends and names plainly the sale of a woman and baby as property and the reputation that he chose to protect over a plain public apology and the secret Susan carried about her daughter.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Thomas Hardy's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with the-mayor-of-casterbridge.
+
+1. [The passage](#the-passage)
+2. [Neither spoke just at first](#neither-spoke-just-at-first)
+3. [I don't drink](#i-dont-drink)
+4. [Why did you keep silent like this](#why-did-you-keep-silent-like-this)
+5. [How could you be so simple](#how-could-you-be-so-simple)
+6. [She cannot be told all](#she-cannot-be-told-all)
+7. [I am Mayor of the town](#i-am-mayor-of-the-town)
+8. [That I meet you court you and marry you](#that-i-meet-you-court-you-and-marry-you)
+9. [Susan at the lodgings that night](#susan-at-the-lodgings-that-night)
+10. [A rehearsal in the arena](#a-rehearsal-in-the-arena)
+11. [The Three Mariners taproom](#the-three-mariners-taproom)
+12. [A turnpike road with Michael Henchard's old self](#a-turnpike-road-with-michael-henchards-old-self)
+13. [The same arena on a phone screen](#the-same-arena-on-a-phone-screen)
+14. [What the reunion cost](#what-the-reunion-cost)
+15. [Two figures in a Roman ring](#two-figures-in-a-roman-ring)
+
+---
+
+## The passage:
+
+**Thomas Hardy · *The Mayor of Casterbridge* · Chapter XI · The Ring which is the ruined Roman amphitheater at Casterbridge at dusk**
+
+Eighteen years ago the young hay-trusser Michael Henchard got drunk on rum-laced porridge at a country fair and sold his wife Susan and their baby daughter to a sailor named Newson for five guineas. Waking the next morning in shame he swore an oath to touch no strong drink for twenty-one years and searched for them and failed and rose to be a rich corn merchant and the mayor of Casterbridge. Susan lived with Newson who she believed had bought her lawfully and after Newson was reported lost at sea she traveled to Casterbridge with her grown daughter Elizabeth-Jane to look for Henchard. Susan has not told Henchard that his own baby daughter died and that this Elizabeth-Jane is Newson's daughter. Henchard sent a note with five guineas asking her to meet him at the Ring at eight.
+
+[Read lines 2752–2830 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-mayor-of-casterbridge.txt#L2752-L2830) · [Project Gutenberg 143](https://www.gutenberg.org/ebooks/143)
+
+> Henchard had chosen this spot as being the safest from observation
+> which he could think of for meeting his long-lost wife, and at the same
+> time as one easily to be found by a stranger after nightfall. As Mayor
+> of the town, with a reputation to keep up, he could not invite her to
+> come to his house till some definite course had been decided on.
+>
+> Just before eight he approached the deserted earth-work and entered by
+> the south path which descended over the _débris_ of the former dens. In
+> a few moments he could discern a female figure creeping in by the great
+> north gap, or public gateway. They met in the middle of the arena.
+> Neither spoke just at first—there was no necessity for speech—and the
+> poor woman leant against Henchard, who supported her in his arms.
+>
+> “I don’t drink,” he said in a low, halting, apologetic voice. “You
+> hear, Susan?—I don’t drink now—I haven’t since that night.” Those were
+> his first words.
+>
+> He felt her bow her head in acknowledgment that she understood. After a
+> minute or two he again began:
+>
+> “If I had known you were living, Susan! But there was every reason to
+> suppose you and the child were dead and gone. I took every possible
+> step to find you—travelled—advertised. My opinion at last was that you
+> had started for some colony with that man, and had been drowned on your
+> voyage. Why did you keep silent like this?”
+>
+> “O Michael! because of him—what other reason could there be? I thought
+> I owed him faithfulness to the end of one of our lives—foolishly I
+> believed there was something solemn and binding in the bargain; I
+> thought that even in honour I dared not desert him when he had paid so
+> much for me in good faith. I meet you now only as his widow—I consider
+> myself that, and that I have no claim upon you. Had he not died I
+> should never have come—never! Of that you may be sure.”
+>
+> “Tut-tut! How could you be so simple?”
+>
+> “I don’t know. Yet it would have been very wicked—if I had not thought
+> like that!” said Susan, almost crying.
+>
+> “Yes—yes—so it would. It is only that which makes me feel ’ee an
+> innocent woman. But—to lead me into this!”
+>
+> “What, Michael?” she asked, alarmed.
+>
+> “Why, this difficulty about our living together again, and
+> Elizabeth-Jane. She cannot be told all—she would so despise us both
+> that—I could not bear it!”
+>
+> “That was why she was brought up in ignorance of you. I could not bear
+> it either.”
+>
+> “Well—we must talk of a plan for keeping her in her present belief, and
+> getting matters straight in spite of it. You have heard I am in a large
+> way of business here—that I am Mayor of the town, and churchwarden, and
+> I don’t know what all?”
+>
+> “Yes,” she murmured.
+>
+> “These things, as well as the dread of the girl discovering our
+> disgrace, makes it necessary to act with extreme caution. So that I
+> don’t see how you two can return openly to my house as the wife and
+> daughter I once treated badly, and banished from me; and there’s the
+> rub o’t.”
+>
+> “We’ll go away at once. I only came to see—”
+>
+> “No, no, Susan; you are not to go—you mistake me!” he said with kindly
+> severity. “I have thought of this plan: that you and Elizabeth take a
+> cottage in the town as the widow Mrs. Newson and her daughter; that I
+> meet you, court you, and marry you. Elizabeth-Jane coming to my house
+> as my stepdaughter. The thing is so natural and easy that it is half
+> done in thinking o’t. This would leave my shady, headstrong,
+> disgraceful life as a young man absolutely unopened; the secret would
+> be yours and mine only; and I should have the pleasure of seeing my own
+> only child under my roof, as well as my wife.”
+>
+> “I am quite in your hands, Michael,” she said meekly. “I came here for
+> the sake of Elizabeth; for myself, if you tell me to leave again
+> to-morrow morning, and never come near you more, I am content to go.”
+
+### Neither spoke just at first:
+
+*The book's meeting in the middle of the arena with each person's inner voices made plain*
+
+Henchard enters by the south path over the old animal dens and sees a woman's figure creeping in by the great north gap.
+
+*Henchard's inner evil genius: There she is. The woman you sold. What do you say to her? Sorry? Sorry is an insult after eighteen years. Say something that proves you've changed.*
+
+*Henchard answers in his head: Don't speak yet. Go to her.*
+
+*Susan's inner evil genius: He's mayor now. Rich. He'll despise you. You're poor and plain and you lived with another man. Turn back.*
+
+*Susan answers in her head: Elizabeth needs a home. Walk to the middle.*
+
+They meet in the middle of the arena. Neither speaks. She leans against him and he holds her in his arms.
+
+*Henchard decodes her leaning: She's tired. She's trusting me with her weight. After everything.*
+
+*Susan decodes his arms: He holds me. He hasn't pushed me away.*
+
+### I don't drink:
+
+*The book's first words with each person's inner voices around the spoken lines*
+
+*Henchard's inner evil genius: Say what matters. The thing that made you do it. Prove it's gone.*
+
+*Henchard answers in his head: The drink. Tell her the drink is gone. That's my apology. That's all I have.*
+
+**Henchard:** In a low halting apologetic voice. "I don't drink. You hear Susan? I don't drink now. I haven't since that night."
+
+*Susan decodes in her head: Since that night. He hasn't forgotten. He's been carrying it eighteen years. That's his way of saying sorry.*
+
+*Henchard worries afterward: Was that enough? I didn't say sorry. I said I don't drink. Will she hear the sorry?*
+
+She bows her head in acknowledgment that she understands.
+
+### Why did you keep silent like this:
+
+*The book's question with each person's inner voices around the spoken lines*
+
+*Henchard's inner evil genius: Defend yourself. Tell her how long you looked. You traveled. You advertised. Make her know it wasn't your fault she stayed lost.*
+
+*Henchard answers in his head: Tell her I searched. And ask why she stayed away.*
+
+**Henchard:** "If I had known you were living Susan! But there was every reason to suppose you and the child were dead and gone. I took every possible step to find you. Traveled. Advertised. Why did you keep silent like this?"
+
+*Susan decodes in her head: Why did you keep silent. He's accusing me. Or he's grieving the years. Both.*
+
+*Henchard worries afterward: That sounded like blame. I didn't mean it as blame.*
+
+*Susan's inner evil genius: Tell him you thought the sale was binding. It's true. And you were faithful.*
+
+*Susan answers in her head: Tell him about Newson. And that I stand here as his widow. With no claim.*
+
+**Susan:** "O Michael! Because of him. What other reason could there be? I thought I owed him faithfulness to the end of one of our lives. Foolishly I believed there was something solemn and binding in the bargain. I meet you now only as his widow. I consider myself that and that I have no claim upon you. Had he not died I should never have come. Never!"
+
+*Henchard decodes in his head: Binding. She thought the sale was a real marriage. She was faithful to the man I sold her to. Because she keeps her word. Too faithfully.*
+
+*Susan worries afterward: Did that sound like I loved Newson more? I don't know if I did.*
+
+### How could you be so simple:
+
+*The book's response with each person's inner voices around the spoken lines*
+
+**Henchard:** "Tut-tut! How could you be so simple?"
+
+*Susan decodes in her head: Simple. He thinks I'm a fool.*
+
+*Henchard worries afterward: Simple. Cruel. I called her simple for believing what I made her believe.*
+
+**Susan:** Almost crying. "I don't know. Yet it would have been very wicked if I had not thought like that!"
+
+*Henchard decodes in his head: Wicked. To desert a man who paid. She's innocent. She's the innocent one in this and I'm not.*
+
+**Henchard:** "Yes yes so it would. It is only that which makes me feel 'ee an innocent woman. But to lead me into this!"
+
+*Susan decodes in her head: Lead him into this. Into what?*
+
+### She cannot be told all:
+
+*The book's dilemma about Elizabeth-Jane with each person's inner voices around the spoken lines*
+
+**Susan:** Alarmed. "What Michael?"
+
+*Henchard's inner evil genius: The girl. If she learns her father sold her mother she'll despise you. Your daughter. Your one little girl.*
+
+*Henchard answers in his head: She can't be told. I couldn't bear her contempt.*
+
+**Henchard:** "Why this difficulty about our living together again and Elizabeth-Jane. She cannot be told all. She would so despise us both that I could not bear it!"
+
+*Susan's inner evil genius: Tell him. Tell him she isn't his. His baby died. This is Newson's girl. Tell him now while you're alone.*
+
+*Susan answers in her head: If I tell him he won't take her in. She'll have nothing. Say nothing.*
+
+**Susan:** "That was why she was brought up in ignorance of you. I could not bear it either."
+
+*Henchard decodes in his head: She couldn't bear it either. So she's protected the girl from my shame all these years.*
+
+*Susan worries afterward: That was true and it was a lie. Both. I've built a wall around a secret in one sentence.*
+
+### I am Mayor of the town:
+
+*The book's plan with each person's inner voices around the spoken lines*
+
+*Henchard's inner evil genius: Your position. Churchwarden. Mayor. A man like you can't have a sold wife turn up. Hide it. Make a plan.*
+
+*Henchard answers in his head: A plan that keeps her and the girl and keeps my name.*
+
+**Henchard:** "You have heard I am in a large way of business here. That I am Mayor of the town and churchwarden and I don't know what all? These things as well as the dread of the girl discovering our disgrace make it necessary to act with extreme caution."
+
+*Susan decodes in her head: Mayor. Churchwarden. He's telling me how much he has to lose. He's telling me I'm a danger.*
+
+*Henchard worries afterward: Did that sound like I care more about my position than about her?*
+
+**Susan:** "We'll go away at once. I only came to see."
+
+*Henchard decodes in his head: Go away. No. Not again.*
+
+### That I meet you court you and marry you:
+
+*The book's proposal with each person's inner voices around the spoken lines*
+
+*Henchard's inner evil genius: Make it sound easy. A business plan. Court her like a stranger. Nobody will ever know.*
+
+*Henchard answers in his head: It's the right plan. She'll have a home. The girl will have a father. My shame stays buried.*
+
+**Henchard:** With kindly severity. "No no Susan. You are not to go. You mistake me! I have thought of this plan. That you and Elizabeth take a cottage in the town as the widow Mrs. Newson and her daughter. That I meet you court you and marry you. Elizabeth-Jane coming to my house as my stepdaughter. The secret would be yours and mine only and I should have the pleasure of seeing my own only child under my roof as well as my wife."
+
+*Susan decodes in her head: My own daughter he means. He believes she's his. Every word of his plan rests on that. And I'm letting him.*
+
+*Henchard worries afterward: Court her. Like a stranger. Is that insulting? I meant it as a way to give her dignity.*
+
+*Susan's inner evil genius: Accept. It's a home. It's food. Elizabeth has been poor all her life.*
+
+*Susan answers in her head: Accept.*
+
+**Susan:** Meekly. "I am quite in your hands Michael. I came here for the sake of Elizabeth. For myself if you tell me to leave again to-morrow morning and never come near you more I am content to go."
+
+*Henchard decodes in his head: Content to go. She'd leave. She expects nothing from me. She thinks she deserves nothing.*
+
+*Susan worries afterward: Did he hear that I want to stay? I said content to go. I'm not content.*
+
+### Susan at the lodgings that night:
+
+*An invented scene at the Three Mariners inn where Elizabeth-Jane waits for her mother with each person's inner voices around the spoken lines*
+
+Elizabeth-Jane sits by the window of their small room at the inn.
+
+*Elizabeth-Jane's inner evil genius: Mother's been gone two hours. To see the mayor. What if he turned her away? What if he's not really a relative at all?*
+
+*Elizabeth-Jane answers in her head: Ask her gently.*
+
+Susan walks in with her shawl damp from the dew.
+
+**Elizabeth-Jane:** "Did you see Mr. Henchard mother?"
+
+*Susan's inner evil genius: Tell her nothing. Not about the sale. Not about the plan. Not about Newson.*
+
+*Susan answers in her head: Tell her the cottage part.*
+
+**Susan:** "I did. He's going to help Elizabeth and me find a cottage. He's a kind man Elizabeth."
+
+*Elizabeth-Jane decodes in her head: Kind. Mother's eyes are red. Kind men don't make mothers cry.*
+
+*Susan worries afterward: She saw my eyes.*
+
+### A rehearsal in the arena:
+
+*An invented rehearsal of the moment Henchard speaks of seeing his own daughter under his roof*
+
+Henchard says he would have the pleasure of seeing his own daughter under his roof.
+
+*Susan's inner evil genius: Say nothing. Let him believe.*
+
+*Susan answers in her head: He's been sober eighteen years for that baby. He deserves the truth. And if I tell him now he can choose with his eyes open.*
+
+In this invented rehearsal Susan steps back.
+
+**Susan:** "Michael. The baby you held at the fair died. Three months after the fair. This Elizabeth is Newson's daughter. I named her after the little girl you lost."
+
+*Henchard decodes in his head: Died. My little girl is dead. Eighteen years and she was dead the whole time.*
+
+*Susan worries afterward: He'll send Elizabeth and me away.*
+
+*Henchard's inner evil genius: Send them away. She's not yours. You owe them nothing.*
+
+*Henchard answers in his head: I sold them both. I owe them everything.*
+
+**Henchard:** After a long silence in the dark arena. "Then she'll be my stepdaughter in truth. And I'll love her for my girl's sake and then for her own."
+
+The rehearsal ends with a man and a woman walking out of the Roman ring together in the dark with no secret between them and a young woman at the inn about to be welcomed into a house where nobody will ever have to tell her a lie.
+
+### The Three Mariners taproom:
+
+*An invented conversation in the taproom of the Three Mariners where a drinker gossips and the landlady answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** A drinker who saw Susan walk out at dusk. "The widow staying upstairs went out at eight toward the Ring. Alone. A poor woman like that. Meeting some man in the dark. I'll wager it's the mayor! He sent her a note. Mark me there's something low. Tell the market tomorrow."
+
+*The evil genius's inner evil genius: What if she's just a poor woman looking for kin? What if you're about to ruin a widow?*
+
+*The evil genius answers in his head: Widows don't walk to the Ring for kin.*
+
+*The speaker's inner evil genius: You run this inn. The mayor's custom matters. Let it go.*
+
+*The speaker answers in her head: Words are what I'll use.*
+
+**The speaker:** The landlady of the Three Mariners. "Something low is a way of making a poor widow's walk into a scandal. Meeting some man means you don't know who or why. And tell the market means putting her name in every mouth by noon."
+
+*The evil genius decodes in his head: Poor widow's walk. She's defending the woman.*
+
+*The speaker worries afterward: Did I sound like I know something? I don't.*
+
+**The evil genius:** "You're a shrewd woman. You know what a note and a walk in the dark mean."
+
+**The speaker:** "Thank you for calling me shrewd and a shrewd woman can see that the widow's daughter waited at my tables to pay for their board and is the hardest working girl I've had. Here's what I'd do. Say nothing at the market. And if the widow needs lodgings in town tell her about the rooms over the china shop because they're clean."
+
+*The evil genius decodes in his head: The daughter works for her board. They're that poor.*
+
+**The evil genius:** After a long pause and quieter. "My wife walked out one night twenty years ago. Never walked back in. I suppose every woman walking alone at night looks like her to me."
+
+**The speaker:** "A wife who walked out one night and never walked back in sounds so lonely and I'm sorry. You know every carter on the Budmouth road and you've never missed a market day and those are real gifts. You could tell me about her one night when the taproom's quiet."
+
+### A turnpike road with Silas Marner:
+
+*An invented crossover where Silas Marner from Silas Marner meets Henchard on the road the morning after*
+
+Silas Marner is a weaver from another novel in this library who raised a little girl who was not his own daughter by blood and who years later heard her real father ask to take her back and was chosen by her to stay her father.
+
+*Henchard's inner evil genius: A weaver. Ignore him.*
+
+*Henchard answers in his head: He has a girl's ribbon tied to his walking stick. A father.*
+
+**Silas:** "You look like a man who's found someone he lost."
+
+**Henchard:** "My wife. And my daughter. Grown."
+
+*Silas decodes in his head: My daughter. Grown. He's never seen her grow.*
+
+**Silas:** "My Eppie isn't my blood. She toddled in from the snow. Sixteen years later her real father asked for her. She chose me. Blood is the least of it."
+
+*Henchard decodes in his head: Blood is the least of it. Why does he say that to me?*
+
+*Silas worries afterward: I hope he doesn't think I know something about his girl.*
+
+**Henchard:** "Mine is my blood."
+
+**Silas:** "Then love her as if she weren't. That's how she'll know it's real."
+
+### The same arena on a phone screen:
+
+The arena has a modern twin in a man who abandoned his wife and baby eighteen years ago in a drunken rage and is now a successful city official and who meets his former wife secretly in a park at night and says his first words are I've been sober eighteen years and then proposes a plan to start over quietly so nobody learns his past.
+
+*An invented text exchange the next morning*
+
+*His inner evil genius: Text her the plan details. Keep it practical.*
+
+*He answers in his head: I never said sorry. Say sorry first.*
+
+**He texts her:** I didn't say it last night. I'm sorry. for that night and every year after. I'll do whatever you need.
+
+*She decodes in her head: Sorry. Finally. And every year after. He knows it wasn't just one night.*
+
+*He worries afterward: Is it too late to mean anything?*
+
+*Her inner evil genius: Tell him about the baby. Now. In writing.*
+
+*She answers in her head: Not in a text. But I owe him the truth.*
+
+**She replies:** thank you. there's something I need to tell you about the baby. in person. tonight.
+
+*He decodes in his head: Something about the baby. In person. What?*
+
+### What the reunion cost:
+
+Henchard masked his apology as I don't drink now and his love as a practical plan that protected his name and Susan masked the death of his baby and the parentage of her daughter as I could not bear it either which means a reunion that could have been a full truth turned into the foundation for a marriage built on two secrets. The novel shows where the secrets lead because Henchard remarries Susan and Susan dies and leaves a letter revealing that Elizabeth-Jane is Newson's daughter and Henchard reads it just after telling Elizabeth-Jane he is her father and he turns cold to her and later when Newson returns alive Henchard lies that Elizabeth-Jane is dead and loses her love and dies in a hut on the heath with his old workman Abel Whittle as the one person beside him. The library names plainly that Henchard sold a woman and a baby as property and that his eighteen years of sobriety were real repair and that he chose his reputation over a plain public truth. The pro-human answer is an arena where each person says the hardest sentence first which is I'm sorry and the baby died before either of them says a word about plans.
+
+### Two figures in a Roman ring:
+
+Long after that evening the Ring at Casterbridge is grassed over and full of thistledown in late summer. I picture two figures standing alone in the middle of a vast earthen bowl in the dusk with the woman's head bowed against the man's coat and the grass around them bearded with withered stalks that bend in the wind like a crowd of ancient spectators turning to watch.
+
+Source: The Mayor of Casterbridge by Thomas Hardy (1886) chapter 11 from Project Gutenberg ebook 143 at https://www.gutenberg.org/ebooks/143 with a local copy in [the source texts folder](../source-texts/the-mayor-of-casterbridge.txt).
 
 
 ---

@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-18",
- "file_count": 3755,
- "total_bytes": 472910308,
+ "file_count": 3760,
+ "total_bytes": 473190903,
  "files": [
   {
    "path": ".gitignore",
@@ -964,7 +964,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 656646,
+   "bytes": 658482,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -2060,6 +2060,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/daniel-deronda-do-you-command-me-to-go.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/daniel-deronda-i-am-your-mother.md",
+   "title": "I am your mother",
+   "bytes": 26156,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/daniel-deronda-i-am-your-mother.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/daniel-deronda-i-am-your-mother.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/daniel-deronda-quite-happy-mamma.md",
    "title": "Quite happy mamma",
    "bytes": 33482,
@@ -2224,7 +2233,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 448405,
+   "bytes": 451749,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
@@ -3529,7 +3538,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 351891,
+   "bytes": 353727,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -4310,6 +4319,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-nothing-for-the-spent-toiler-to-do.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-one-glassy-kiss.md",
+   "title": "One glassy kiss",
+   "bytes": 28073,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-one-glassy-kiss.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-one-glassy-kiss.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/little-dorrit-she-might-lead-him-on.md",
    "title": "She might lead him on",
    "bytes": 47906,
@@ -4537,7 +4555,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 233279,
+   "bytes": 233818,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -5039,6 +5057,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-if-neighbours-doesnt-see-after-neighbours.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-is-this-mr-hales.md",
+   "title": "Is this Mr. Hale's",
+   "bytes": 29323,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-is-this-mr-hales.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-is-this-mr-hales.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-make-them-learn-their-place.md",
    "title": "Make them learn their place",
    "bytes": 45901,
@@ -5194,7 +5221,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 17314867,
+   "bytes": 17453672,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -5325,6 +5352,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/persuasion-a-mere-mrs-smith.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/persuasion-a-mere-mrs-smith.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/persuasion-altered-beyond-his-knowledge.md",
+   "title": "Altered beyond his knowledge",
+   "bytes": 24027,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/persuasion-altered-beyond-his-knowledge.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/persuasion-altered-beyond-his-knowledge.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/persuasion-half-agony-half-hope.md",
@@ -6234,6 +6270,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-a-joke-is-a-joke.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-a-joke-is-a-joke.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-i-dont-drink-now.md",
+   "title": "I don't drink now",
+   "bytes": 24846,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-i-dont-drink-now.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-i-dont-drink-now.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-mayor-of-casterbridge-save-a-little-room-for-me.md",
@@ -9100,7 +9145,7 @@
   {
    "path": "1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",
    "title": "Quotes from the story branch reflections",
-   "bytes": 262810,
+   "bytes": 264620,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",
