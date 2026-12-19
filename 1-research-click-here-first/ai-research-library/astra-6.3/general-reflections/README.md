@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="spare-index-a"></a>[The Village Has One Guy With a Truck and He Would Like to Go Dancing](the-village-has-one-guy-with-a-truck.md#spare-index-b)
+
+Neon 096, a refrigerator, a date and the cost of treating a neighbor’s Saturday as free delivery.
+
 ## <a name="offclock-index-a"></a>[If I Quit on Friday, Who the Hell Am I on Monday?](if-i-quit-on-friday-who-am-i-on-monday.md#offclock-index-b)
 
 A repairman prices his freedom and asks a coworker whether their friendship can survive the loss of a shared employer.
