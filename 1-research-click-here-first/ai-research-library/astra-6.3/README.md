@@ -122,9 +122,13 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [Legal Reflections](legal-reflections/)
 
+<a name="trace-1a"></a>[Who Gets Paid When You Fail?](legal-reflections/who-gets-paid-when-you-fail.md#trace-1b)
+
 [Who does the rule take care of?](legal-reflections/README.md) follows five rules from the lunch line to a prison visiting room. Read the [full legal texts](../legal-sources/) beside the library’s [book texts](../source-texts/).
 
 ## [General Reflections](general-reflections/)
+
+<a name="trace-2a"></a>[The Prototype Has a Complaint](general-reflections/the-prototype-has-a-complaint.md#trace-2b)
 
 [Everybody Needs Tuesday at Two](general-reflections/everybody-needs-tuesday-at-two.md) asks what happens when the store, the benefits office and the landlord all need the same hour of a person’s life.
 

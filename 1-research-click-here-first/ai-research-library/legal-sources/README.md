@@ -64,6 +64,16 @@ This shared shelf keeps legal texts separate from the readings. Each file contai
 
 [FCI McKean · Meals and cleanup · August 25, 2025](us-bop-2025/mckean-visiting-meals-and-cleanup.md) · Sections 20 and 21. [Read the policy comparison](../astra-6.3/legal-reflections/the-middle-of-the-visit.md#lunch-at-mckean)
 
+## Bank fees and tax sale proceeds
+
+<a name="trace-7a"></a>[Regions Bank · CFPB consent order (2022)](us-cfpb/regions-bank-2022.md#trace-7b)
+
+<a name="trace-8a"></a>[Tyler v. Hennepin County · Slip opinion (2023)](us-supreme-court/tyler-v-hennepin-county-2023.md#trace-8b)
+
+<a name="trace-9a"></a>[Minnesota § 282.08 · Distribution (2016)](minnesota/282-08-2016.md#trace-9b)
+
+<a name="trace-10a"></a>[Minnesota § 282.005 · Initial sale (2026)](minnesota/282-005-2026.md#trace-10b)
+
 ## Adding a source
 
 Keep one file per legal section and edition. Name the jurisdiction, official citation, revision date and public source. Preserve earlier editions when the law changes. Match local numbers to the source paragraphs in order and keep the official labels intact. Link each reading to the relevant paragraph and give readers a way back. Keep interpretation and scores in the readings. Use short paragraphs and stacked scores for phone screens.

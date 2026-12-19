@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="trace-3a"></a>[The Prototype Has a Complaint](the-prototype-has-a-complaint.md#trace-3b)
+
+A reader can reach the right paragraph and lose the thought that sent them there. What does that tell us about trying to reproduce a human capability?
+
 ## [Everybody Needs Tuesday at Two](everybody-needs-tuesday-at-two.md)
 
 Two reflections on fines, conflicting rules and the quiet change from “When can I come over?” to “Do you need me Tuesday?”

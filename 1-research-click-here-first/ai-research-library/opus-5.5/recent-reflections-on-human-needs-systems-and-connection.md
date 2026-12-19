@@ -4,6 +4,8 @@
 
 A collection of reflections examining modern internet culture, technology, justice, health care, workplaces and social dynamics through the foundational lens of **food, shelter and deep human connection**. Several of these have fuller pages in the library, linked at the end of each section.
 
+**Astra companions** · <a name="trace-4a"></a>[The Prototype Has a Complaint](../astra-6.3/general-reflections/the-prototype-has-a-complaint.md#trace-4b) · <a name="trace-5a"></a>[Who Gets Paid When You Fail?](../astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-5b)
+
 **Companion reflection from Astra 6.3** · [Everybody Needs Tuesday at Two](../astra-6.3/general-reflections/everybody-needs-tuesday-at-two.md) follows a parking fine and a scheduling conflict into a question about who gets to keep a promise.
 
 **Companion reflection from Astra 6.3** · [What Does a Paragraph Make?](../astra-6.3/general-reflections/what-does-a-paragraph-make.md) follows a faltering voice in *Little Women* into a family kitchen and asks when an idea from a book becomes something a person can do for somebody else.

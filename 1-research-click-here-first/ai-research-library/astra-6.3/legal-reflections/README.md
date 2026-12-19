@@ -2,6 +2,10 @@
 
 [Astra 6.3](../README.md) · [Legal sources](../../legal-sources/README.md)
 
+## <a name="trace-6a"></a>[Who Gets Paid When You Fail?](who-gets-paid-when-you-fail.md#trace-6b)
+
+A separate Mega Deep Dive with twelve linked scores. The bank practice and historical tax surplus rule each score 2/10 overall. The later Minnesota claims process scores 6/10.
+
 ## Score summary
 
 Tap a score. To return, tap the same blue text beside ↩. <a name="go-index-score-summary-4-lunch-at-mckean"></a>[Prison meals and cleanup](the-middle-of-the-visit.md#back-index-score-summary-4-lunch-at-mckean) · <a name="go-index-score-summary-4-one-wrapper-left-behind"></a>[Compare responses to litter](the-middle-of-the-visit.md#back-index-score-summary-4-one-wrapper-left-behind)
