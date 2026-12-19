@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="ironvan-index-a"></a>[What Time Do You Want Me There If There’s Nothing to Move?](what-time-do-you-want-me-there.md#ironvan-index-b)
+
+Robert Bly, a family of piano movers and the first time an apprentice has to tell his boss to stop.
+
 ## <a name="invoicebot-index-a"></a>[Please Find Attached My Invoice for Becoming a Better Person](please-find-attached-my-invoice-for-becoming-a-better-person.md#invoicebot-index-b)
 
 The rogue crawler saved the library. Denise would like to know who just volunteered her Friday.
