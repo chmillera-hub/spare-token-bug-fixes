@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## [Everybody Needs Tuesday at Two](everybody-needs-tuesday-at-two.md)
+
+Two reflections on fines, conflicting rules and the quiet change from “When can I come over?” to “Do you need me Tuesday?”
+
 ## [What Does a Paragraph Make?](what-does-a-paragraph-make.md)
 
 If a book is a chromosome, where would you look for the protein? A reader goes back one paragraph and discovers whose time he was about to give away.
