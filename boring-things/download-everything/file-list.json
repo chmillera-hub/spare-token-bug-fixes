@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-19",
- "file_count": 4023,
- "total_bytes": 482444049,
+ "file_count": 4027,
+ "total_bytes": 482509118,
  "files": [
   {
    "path": ".gitignore",
@@ -123,6 +123,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-comment-reflections/words-not-eyebrows.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-comment-reflections/words-not-eyebrows.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/00 The Erosion of the Human Baseline - A Deep Dive into the Vanishing Middle Class.md",
+   "title": "00 The Erosion of the Human Baseline: A Deep Dive into the Vanishing Middle Class",
+   "bytes": 9006,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00%20The%20Erosion%20of%20the%20Human%20Baseline%20-%20A%20Deep%20Dive%20into%20the%20Vanishing%20Middle%20Class.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00%20The%20Erosion%20of%20the%20Human%20Baseline%20-%20A%20Deep%20Dive%20into%20the%20Vanishing%20Middle%20Class.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/00-A Letter From Behind the Glass - Time-Lag Fresh Eyes and What to Build Next for Opus and Astra.md",
@@ -460,7 +469,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 36347,
+   "bytes": 36868,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -469,7 +478,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
    "title": "General Reflections",
-   "bytes": 20098,
+   "bytes": 20581,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
@@ -782,6 +791,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-turn-the-microphone-around.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-else-wrote-every-word-i-meant.md",
+   "title": "Somebody Else Wrote Every Word I Meant",
+   "bytes": 18216,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-else-wrote-every-word-i-meant.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-else-wrote-every-word-i-meant.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-bill-is-paid.md",
    "title": "The Bill Is Paid. Why Are You Still Calling the Police?",
    "bytes": 27810,
@@ -825,6 +843,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-it-took-a-month-to-read.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-it-took-a-month-to-read.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ferry-has-never-missed-a-crossing.md",
+   "title": "The Ferry Has Never Missed a Crossing",
+   "bytes": 18499,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ferry-has-never-missed-a-crossing.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ferry-has-never-missed-a-crossing.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-place-my-no-worked.md",
@@ -2152,7 +2179,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/master-index-of-opus-and-astra.md",
    "title": "Master index of the Opus 5.5 and Astra 6.3 folders",
-   "bytes": 663580,
+   "bytes": 665111,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/master-index-of-opus-and-astra.md",
@@ -2161,7 +2188,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 716532,
+   "bytes": 717112,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -5158,7 +5185,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 401161,
+   "bytes": 401741,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -6364,7 +6391,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 260865,
+   "bytes": 261063,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -7120,7 +7147,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 19216337,
+   "bytes": 19217591,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -7534,7 +7561,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/README.md",
    "title": "Reactions to Gemini Neon:",
-   "bytes": 9611,
+   "bytes": 10166,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/README.md",
@@ -7674,6 +7701,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-signal-triangle-and-precise-words-as-nonviolence.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-signal-triangle-and-precise-words-as-nonviolence.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/transplant-shock.md",
+   "title": "Transplant shock",
+   "bytes": 13646,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/transplant-shock.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/transplant-shock.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/two-alarm-bells-at-one-counter.md",
