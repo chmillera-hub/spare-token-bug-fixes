@@ -1,17 +1,22 @@
 # The middle of the visit
 
-[All five readings](README.md) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
+[All scores](README.md#score-summary) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
-**Food · 5/10**  
+**[4/10](#score-overall) · Prison visits**  
+[Food 5](#score-food) · [Shelter 5](#score-shelter) · [Connection 4](#score-connection)
+
+## Why these scores
+
+<a name="score-food"></a>**Food · 5/10** · [↑ All scores](README.md#the-middle-of-the-visit-scores)  
 The rule offers no direct food provision. Travel can strain a visitor’s budget.
 
-**Safe shelter · 5/10**  
+<a name="score-shelter"></a>**Safe shelter · 5/10** · [↑ All scores](README.md#the-middle-of-the-visit-scores)  
 Housing effects are indirect and uncertain.
 
-**Deep human connection · 4/10**  
+<a name="score-connection"></a>**Deep human connection · 4/10** · [↑ All scores](README.md#the-middle-of-the-visit-scores)  
 A visiting floor protects time, but distance, cost and restrictions can leave it unusable.
 
-**Overall · 4/10**  
+<a name="score-overall"></a>**Overall · 4/10** · [↑ All scores](README.md#the-middle-of-the-visit-scores)  
 The central aim here is maintaining relationships. That gives the connection score particular weight. This judgment concerns visitation under confinement.
 
 ## In the rule

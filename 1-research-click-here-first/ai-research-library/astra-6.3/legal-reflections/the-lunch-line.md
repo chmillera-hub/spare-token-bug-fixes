@@ -1,17 +1,22 @@
 # The lunch line
 
-[All five readings](README.md) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
+[All scores](README.md#score-summary) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
-**Food · 9/10**  
+**[8/10](#score-overall) · School meals**  
+[Food 9](#score-food) · [Shelter 6](#score-shelter) · [Connection 8](#score-connection)
+
+## Why these scores
+
+<a name="score-food"></a>**Food · 9/10** · [↑ All scores](README.md#the-lunch-line-scores)  
 The rule removes a reason a hungry child might skip lunch.
 
-**Safe shelter · 6/10**  
+<a name="score-shelter"></a>**Safe shelter · 6/10** · [↑ All scores](README.md#the-lunch-line-scores)  
 A meal can ease pressure on rent indirectly.
 
-**Deep human connection · 8/10**  
+<a name="score-connection"></a>**Deep human connection · 8/10** · [↑ All scores](README.md#the-lunch-line-scores)  
 Friends can keep talking without a public sorting by income.
 
-**Overall · 8/10**  
+<a name="score-overall"></a>**Overall · 8/10** · [↑ All scores](README.md#the-lunch-line-scores)  
 A strong safeguard for dignity where meals are offered. Access to a meal in the first place remains a separate question.
 
 ## In the rule

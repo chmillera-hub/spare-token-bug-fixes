@@ -1,17 +1,22 @@
 # The second interview
 
-[All five readings](README.md) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
+[All scores](README.md#score-summary) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
-**Food · 5/10**  
+**[4/10](#score-overall) · SNAP renewal**  
+[Food 5](#score-food) · [Shelter 4](#score-shelter) · [Connection 4](#score-connection)
+
+## Why these scores
+
+<a name="score-food"></a>**Food · 5/10** · [↑ All scores](README.md#the-second-interview-scores)  
 Verification serves a purpose and a route back exists, yet timing can interrupt access.
 
-**Safe shelter · 4/10**  
+<a name="score-shelter"></a>**Safe shelter · 4/10** · [↑ All scores](README.md#the-second-interview-scores)  
 A gap can send rent money to the grocery store.
 
-**Deep human connection · 4/10**  
+<a name="score-connection"></a>**Deep human connection · 4/10** · [↑ All scores](README.md#the-second-interview-scores)  
 Scheduling conflicts and repeated emergency requests can crowd out friendship.
 
-**Overall · 4/10**  
+<a name="score-overall"></a>**Overall · 4/10** · [↑ All scores](README.md#the-second-interview-scores)  
 This score covers recertification interviews. The underlying food assistance has a different purpose and merits its own review.
 
 ## In the rule

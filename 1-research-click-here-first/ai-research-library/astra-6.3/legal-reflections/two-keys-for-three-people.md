@@ -1,17 +1,22 @@
 # Two keys for three people
 
-[All five readings](README.md) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
+[All scores](README.md#score-summary) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
-**Food · 6/10**  
+**[8/10](#score-overall) · Family shelters**  
+[Food 6](#score-food) · [Shelter 9](#score-shelter) · [Connection 9](#score-connection)
+
+## Why these scores
+
+<a name="score-food"></a>**Food · 6/10** · [↑ All scores](README.md#two-keys-for-three-people-scores)  
 Keeping a household together can preserve shared meals.
 
-**Safe shelter · 9/10**  
+<a name="score-shelter"></a>**Safe shelter · 9/10** · [↑ All scores](README.md#two-keys-for-three-people-scores)  
 A specific ground for turning away a family is removed.
 
-**Deep human connection · 9/10**  
+<a name="score-connection"></a>**Deep human connection · 9/10** · [↑ All scores](README.md#two-keys-for-three-people-scores)  
 A teenager can stay with family without having to offer to disappear.
 
-**Overall · 8/10**  
+<a name="score-overall"></a>**Overall · 8/10** · [↑ All scores](README.md#two-keys-for-three-people-scores)  
 The protection is substantial within its scope. Capacity and individual safety still matter.
 
 ## In the rule

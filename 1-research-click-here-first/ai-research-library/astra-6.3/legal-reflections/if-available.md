@@ -1,17 +1,22 @@
 # If available
 
-[All five readings](README.md) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
+[All scores](README.md#score-summary) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
-**Food · 6/10**  
+**[6/10](#score-overall) · Public housing repairs**  
+[Food 6](#score-food) · [Shelter 7](#score-shelter) · [Connection 6](#score-connection)
+
+## Why these scores
+
+<a name="score-food"></a>**Food · 6/10** · [↑ All scores](README.md#if-available-scores)  
 Repairs can restore a working kitchen. Interim meals are unresolved.
 
-**Safe shelter · 7/10**  
+<a name="score-shelter"></a>**Safe shelter · 7/10** · [↑ All scores](README.md#if-available-scores)  
 The landlord has duties, but another unit may be unavailable.
 
-**Deep human connection · 6/10**  
+<a name="score-connection"></a>**Deep human connection · 6/10** · [↑ All scores](README.md#if-available-scores)  
 Repairs can preserve community ties. Relocation can interrupt care.
 
-**Overall · 6/10**  
+<a name="score-overall"></a>**Overall · 6/10** · [↑ All scores](README.md#if-available-scores)  
 The protection depends heavily on local repair capacity and the availability of safe alternatives.
 
 ## In the rule
