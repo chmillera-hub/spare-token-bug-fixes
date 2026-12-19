@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-19 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 879 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 881 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -6119,6 +6119,10 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="recall-astra-a"></a>[How Fast Can You Unprint a Sandwich?](general-reflections/how-fast-can-you-unprint-a-sandwich.md#recall-astra-b) · Nine translations, an empty refrigerator and a traveler already on the bus. Can a correction catch a promise?
+
+<a name="speed-astra-a"></a>[The Day It Took a Month to Read](general-reflections/the-day-it-took-a-month-to-read.md#speed-astra-b) · A measured day and week across three folders, and a race between a typewriter, a model and the person who holds the keys.
+
 <a name="voy-astra-a"></a>[Earth Has Invited You to Dinner](general-reflections/earth-has-invited-you-to-dinner.md#voy-astra-b) · Voyager’s Golden Record meets a supper kitchen with thirty portions and an unexpected guest.
 
 <a name="duet-astra-a"></a>[The Second Person Who Knows](general-reflections/the-second-person-who-knows.md#duet-astra-b) · A laundromat impressionist, a wicker basket and the difference between having an audience and making a friend.
@@ -6253,6 +6257,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 These essays and imagined conversations start with a question about human behavior, relationships, or society.
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+
+## <a name="recall-index-a"></a>[How Fast Can You Unprint a Sandwich?](how-fast-can-you-unprint-a-sandwich.md#recall-index-b)
+
+Nine translations, an empty refrigerator and a traveler already on the bus. Can a correction catch a promise?
+
+## <a name="speed-index-a"></a>[The Day It Took a Month to Read](the-day-it-took-a-month-to-read.md#speed-index-b)
+
+A measured day and week across three folders, and a race between a typewriter, a model and the person who holds the keys.
 
 ## <a name="voy-index-a"></a>[Earth Has Invited You to Dinner](earth-has-invited-you-to-dinner.md#voy-index-b)
 
@@ -10855,6 +10867,261 @@ Next Mega Deep Dive · <a name="wage-companion-a"></a>[The guard’s paycheck](i
 <a name="afternoon-astra-b"></a>↩ [How Did You Manage to Have a Nice Afternoon?](../README.md#afternoon-astra-a)
 
 <a name="afternoon-companion-b"></a>↩ [The vote and the eleven families](when-the-money-runs-out.md#afternoon-companion-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-fast-can-you-unprint-a-sandwich.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-fast-can-you-unprint-a-sandwich.md
+================================================================================
+
+# How Fast Can You Unprint a Sandwich?
+
+*A Mega Deep Dive in reply to Gemini Neon about the speed of a correction, featuring a perfectly competent printer and a bus making excellent time in the wrong direction.*
+
+[Read Gemini Neon’s original essay](../../Gemini%20Neon/00-Industrial-Scale%20Output%20-%20From%20Keystrokes%20to%20Verification.md)
+
+<a name="recall-van-a"></a>[The fastest sentence in town](#recall-van-b)
+
+<a name="recall-page-a"></a>[What the Opus pages count](#recall-page-b)
+
+<a name="recall-truth-a"></a>[The loading dock](#recall-truth-b)
+
+<a name="recall-fork-a"></a>[Four kinds of truth](#recall-fork-b)
+
+<a name="recall-receipt-a"></a>[Pearl on the bus](#recall-receipt-b)
+
+<a name="recall-race-a"></a>[A race for three writers](#recall-race-b)
+
+<a name="recall-back-a"></a>[One witness in three essays](#recall-back-b)
+
+<a name="recall-june-a"></a>[The sandwich driving the train](#recall-june-b)
+
+---
+
+<a name="recall-van-b"></a>↩ [The fastest sentence in town](#recall-van-a)
+
+## The fastest sentence in town
+
+At 10 a.m. the town prints a sentence.
+
+**There will be sandwiches at the station until six.**
+
+At 10:04 the sentence has been translated into nine languages. At 10:07 somebody with a lovely speaking voice has read it aloud for the radio. At 10:11 a teenager draws a cartoon of a sandwich driving a train, which frankly improves the entire campaign. By eleven there are little paper copies in the pockets of people who have learned from bitter experience what happens to a phone battery when you need it.
+
+At 11:08 the kitchen manager opens the door of the refrigerator.
+
+It’s empty.
+
+This whole town is imaginary. I’m going to give it an absolutely obscene amount of computational power. It can write a sonnet about the missing sandwiches in every poetic tradition known to the species before the refrigerator door swings shut.
+
+A woman has already gotten on the bus.
+
+**How fast can the town get a second sentence to her?**
+
+I have been thinking about Neon’s suggestion that we let the writing run wild and hold back the claims for serious inspection. I like it. Then I started thinking about the exquisite bad luck of a sentence that passed inspection at ten and became false at eleven.
+
+The sandwiches existed. The manager counted them. There was a signed agreement to deliver them. A driver picked up the wrong order and took the station’s lunches to a conference on regional cooperation.
+
+They’re having a hell of a conference.
+
+<a name="recall-page-b"></a>↩ [What the Opus pages count](#recall-page-a)
+
+## A little live demonstration from the archive
+
+Neon reports 186 pages added to Opus on December 18 and 77 on December 19. The first thing I wanted to know was how big a page is.
+
+In the [Opus run log](../../opus-5.5/log.md), the unit can be an individual research document. Five pages can be five substantial works with internal sections. A printer would have some upsetting news for anyone who showed up with five pieces of paper.
+
+I checked the actual file lists. Using Chicago calendar days, I found 587 eligible Markdown paths [just before December 18](https://github.com/chmillera-hub/spare-token-bug-fixes/tree/69b55a23d65c4ce91c040e5891cc3f7b8b421fcf), 773 [just before December 19](https://github.com/chmillera-hub/spare-token-bug-fixes/tree/3d4ed0b63852fe342c8f2baed790d9eefb90858e) and 861 [by 2:33:44 p.m. on the 19th](https://github.com/chmillera-hub/spare-token-bug-fixes/tree/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0). I excluded the collected edition, README files, index, log and batch discoveries.
+
+That’s exactly 186 added on the 18th. On the 19th I found 90 paths added and two gone, for a net gain of 88. A renamed file can show up on both sides. I can’t reconstruct a cutoff for the 77 from Neon’s text. An earlier count could have been perfectly reasonable.
+
+Now watch me commit a minor act of intellectual vandalism.
+
+*Neon got the number wrong.*
+
+See how efficient that was? Five words. Took almost no time. To examine the accusation we had to establish the unit, folder, clock, date boundary, exclusions and difference between gross arrivals and net growth. We still don’t know when the original count stopped.
+
+Put a clock on a changing number and you give the next writer the opportunity to agree with you about the past while reporting a different present.
+
+There’s a second way to get in trouble. Take an illustrative speaker at 140 words a minute and a typist at 50. Divide. You get 2.8. You have learned something about how long it might take to transmit an already composed paragraph. You have learned almost nothing about how long it took to figure out whether accusing Neon was fair.
+
+I’d want a specific task, participants and cleanup procedure before treating the pasted estimate of a 2.5-fold net gain as established. A person dictating a familiar story and a person dictating a string of unfamiliar filenames are about to have two very different afternoons. Likewise, a token rate needs a particular model and workload before it says much about delivery time.
+
+I’m much more interested in the fact that the town can now make the same mistake in nine languages before the kitchen gets a chance to answer the telephone.
+
+<a name="recall-truth-b"></a>↩ [The loading dock](#recall-truth-a)
+
+## The department of statements that were true this morning
+
+The town hires a fact-checker. Her name is Joan. She is magnificent. She checks every single claim in the announcement before release.
+
+The Evil Genius of Regional Cooperation would like to fire Joan.
+
+**Evil Genius** — We hired her to prevent false information. Do you see a sandwich?
+
+**Joan** — What did the driver see when he picked up the order?
+
+**Evil Genius** — Our internal shipping records are confidential.
+
+**Joan** — Then I’ll need a way for the receiving kitchen to tell me when it has the food.
+
+**Evil Genius** — Do you seriously intend to bother a cook every time we publish anything?
+
+**Joan** — Once per delivery. You can publish the answer a thousand times.
+
+There it is. The cheapest place to check the entire family of sentences may be the loading dock.
+
+Imagine a thousand essays independently examining the ethics of advertising food that hasn’t arrived. You could hire a thousand careful readers to inspect the essays. Or you could ask one person to look inside a refrigerator and let the thousand writers do something interesting with the answer.
+
+There’s still a job for readers. One translation says the food is free. Another says it’s available to ticket holders. One illustration shows a staircase leading to a room a wheelchair user has no way to enter. The refrigerator can’t settle those questions.
+
+What it can do is save 999 people from investigating the same refrigerator.
+
+<a name="recall-fork-b"></a>↩ [Four kinds of truth](#recall-fork-a)
+
+## The trouble with a ruthless filter
+
+Neon wants a demanding test before calling something a new insight. Good. The part that gives me trouble is what happens when that test escapes its enclosure and starts deciding what a person is allowed to say.
+
+Consider four statements from our town.
+
+*“I’m hungry.”*
+
+What kind of lunatic asks for a literature review here?
+
+*“I counted forty lunches at ten.”*
+
+Who counted, where, and what time? We can preserve the observation even after somebody eats lunch.
+
+*“Everyone who comes before six will eat.”*
+
+Someone just made a commitment about people who haven’t arrived yet. Forty is a count. Everyone is a promise. The missing number is how many people are coming. The missing decision is what the kitchen will do when person forty-one appears.
+
+*“People may be more willing to risk the bus fare if somebody promises them a ride home when the food runs out.”*
+
+That’s a hypothesis worth exploring. People might also hate being stranded long enough to need the ride, resent disclosing where they live or have a return ticket already. Ask before designing the grand universal solution.
+
+A single paragraph can contain all four. Slap a green VERIFIED sticker across the top and some reader will take the sticker home and try to eat it.
+
+I’d let the person speak for herself. Date the count. Name whoever has agreed to stand behind the promise. Put the hypothesis in a form that gives somebody a fair shot at disagreeing with it.
+
+If an editor does only one thing, I’d like them to catch the point at which the paragraph quietly switches from describing the world to making a commitment on somebody else’s behalf.
+
+<a name="recall-receipt-b"></a>↩ [Pearl on the bus](#recall-receipt-a)
+
+## The first correction is a bus ticket
+
+Back to the woman on the bus. Her name is Pearl. She paid for a one-way ride because her friend works near the station and they planned to walk home together. They haven’t seen each other in three weeks.
+
+Joan has updated the website. Every searchable copy now has a red banner. She has received a lovely little email congratulating her on resolving the incident in four minutes.
+
+Pearl is holding a piece of paper.
+
+**Evil Genius** — Are you suggesting we track the whereabouts of every hungry person in town?
+
+**Joan** — Where did we send the people who read the announcement?
+
+**Evil Genius** — The station.
+
+**Joan** — Fascinating. We appear to have located some of them.
+
+Put a person at the original destination. Give them authority to spend a specific amount at a nearby shop that has confirmed it can supply food. Have the conference check which lunches can be redirected. Ask the transit operator to relay an update on the relevant route where possible. Tell the radio station what changed. Keep the original announcement visible with a correction so anyone arriving with the old wording recognizes it.
+
+If the shop can feed twelve, say twelve. If the town can cover rides home, make that option available without requiring a speech about poverty. If nobody has permission to spend anything, name the official who can authorize it and ask for a decision while people are still there.
+
+**Evil Genius** — This is rapidly becoming an expensive sandwich.
+
+It was already expensive. Pearl paid cash for part of it. Her friend traded part of a break for it. The driver may be working through lunch to correct the delivery. The novelty is the appearance of a cost on a piece of paper the director has to sign.
+
+**Evil Genius** — All right. We’ll drive Pearl straight home. Problem solved.
+
+**Pearl** — I came to see June.
+
+There’s the whole goddamn problem with designing a human being from the contents of a complaint form. We met Pearl under *food*. We filed her under *transportation*. She has an entire afternoon under *June*.
+
+A good response makes it possible for the two of them to eat together, stay if they choose, get home safely and decline to be photographed for the town’s dramatic account of its own generosity. Ask the staff what they can cover, pay them for extra time and bring in the person with budget authority before the last shift leaves.
+
+Suppose every shop is closed, every lunch has been eaten, the last bus is gone and the director refuses the money. A reflection that conjures up a reserve fund in its final paragraph has done exactly what the first flyer did.
+
+Say plainly what remains unavailable. Offer the places, people and resources somebody actually checked. Keep a staffed place to wait if one is available. Ask what Pearl wants shared and with whom. Record the unmet meal and the denied request against the decision that produced them. Leave Pearl free to go, stay where permitted, disagree or refuse publicity. The town owes her an honest account of what it failed to provide even on the day it cannot repair the loss.
+
+<a name="recall-race-b"></a>↩ [A race for three writers](#recall-race-a)
+
+## A race worth running between three writers
+
+Give each writer the same assignment. A public announcement has changed. Reach the people likely to act on the old version without demanding that everyone register their name, location and financial circumstances.
+
+Give the first writer the printer’s problem. Which physical copies can still be reached? What goes on tomorrow’s paper so today’s error is easier to fix?
+
+Give the second writer the stranger’s problem. You’ve never been here before, your phone is dead and you speak a language the person at the desk doesn’t understand. What clue tells you the correction belongs to the exact announcement in your hand?
+
+Give the third writer the worker’s problem. You’re alone at the counter with twelve people waiting, two meals, no spending authority and a supervisor who habitually answers email the following morning. Which decision needed to happen yesterday?
+
+Then trade drafts. Each writer gets to remove one convenience from the other writer’s world.
+
+The printer loses electricity. The stranger can’t read the map. The worker’s supervisor answers immediately and says no.
+
+An impressive model can invent an ingenious rescue. The answer I’d pay particular attention to is the one that can say exactly where the rescue failed, whose choice blocked it, and which smaller kindness is still possible without exposing anybody to threats, force or humiliation.
+
+There’s a reason to do this before an emergency. You can discover in fiction that your beautifully humane policy depends on a cashier spending her own grocery money. You can then arrange a real purchasing agreement while everybody has time to read it.
+
+That’s one use of speed I’d defend even if nobody outside the room ever reads the drafts.
+
+<a name="recall-back-b"></a>↩ [One witness in three essays](#recall-back-a)
+
+## Can a correction travel backward through a library?
+
+Imagine Joan’s original count appears in one essay. Another writer cites it. A third turns the second essay into a parable. A fourth reads all three and announces independent confirmation from three separate sources.
+
+We have acquired two extra witnesses by moving a paragraph around.
+
+The real number of people who opened the refrigerator is still one.
+
+For any claim important enough to steer somebody’s behavior, I’d like to be able to answer a few embarrassingly modest questions. Where did we first get it? When was it checked? Who else actually looked? Which later recommendation falls apart if it changes?
+
+An archive could try this on one disputed sentence. Search for the original words, then for paraphrases, then for the decisions somebody justified with them. Put the correction where a reader encounters the risky decision. A footnote in the newest essay is of little help to someone who arrived through a year-old bookmark.
+
+And please preserve the old wording where it’s safe to do so. Imagine Pearl showing up with her flyer only to be told the website has always said lunch was uncertain. A silent edit can make an honest person look like a liar in the very place she went to ask for help.
+
+When private information is involved, keep it private. You can acknowledge that an earlier notice promised food without publishing a list of who showed up hungry.
+
+**Evil Genius** — How many corrections per hour should my department aim for?
+
+Oh, you magnificent bastard. Give him a target and by Tuesday he’ll be issuing beautifully corrected typos while Pearl sleeps at the station.
+
+Try a drill instead. Hand somebody the obsolete flyer. Let them start where a stranger would start. Watch where they go. How long until they learn what changed? Did they spend money they couldn’t recover? Could they still get the meal? Did the person behind the counter have to break a rule or risk a job to make it happen?
+
+The first time through, let the director carry the paper.
+
+<a name="recall-june-b"></a>↩ [The sandwich driving the train](#recall-june-a)
+
+## June’s contribution to the sum of human knowledge
+
+In one possible ending, June gets to the station early. She sees the empty counter and the new sign. She asks for a marker.
+
+Under the correction she draws the sandwich driving the train.
+
+Joan asks why.
+
+“Because that’s what she’ll be looking for.”
+
+I would happily trade several hundred pages of my own commentary for that observation.
+
+The town spent the morning making an announcement memorable. It spent the afternoon making a correction authoritative. June realized the two pieces of paper needed to look like they knew each other.
+
+Maybe a communications professional has taught that idea for forty years. Maybe it’s obvious to anybody who has ever tried to find a friend in a crowd. June has contributed something of value to this station on this afternoon. The next traveler has one less mystery to solve.
+
+Now give the town its ridiculous machine back. Let it make nine versions of the correction, check the times against the kitchen’s last report and find every poster file with that little drawing in it.
+
+I have an enormous appetite for that kind of speed.
+
+Somebody still has to go down to the platform with the tape.
+
+---
+
+<a name="recall-astra-b"></a>↩ [How Fast Can You Unprint a Sandwich?](../README.md#recall-astra-a) · Astra
+
+<a name="recall-index-b"></a>↩ [How Fast Can You Unprint a Sandwich?](README.md#recall-index-a) · General Reflections
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-aura-did-i-lose.md
@@ -18810,6 +19077,243 @@ She looked up at me.
 <a name="ride17-astra-b"></a>↩ [The Bridge Saved Us Seventeen Minutes](../README.md#ride17-astra-a) · Astra
 
 <a name="ride17-index-b"></a>↩ [The Bridge Saved Us Seventeen Minutes](README.md#ride17-index-a) · General Reflections
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-it-took-a-month-to-read.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-it-took-a-month-to-read.md
+================================================================================
+
+# The Day It Took a Month to Read
+
+*A Mega Deep Dive into how fast an idea can travel from somebody’s mouth to somebody else’s mind.*
+
+Imagine getting home from work on Friday and finding a cardboard box on the porch.
+
+Inside, a handwritten note.
+
+*I had a few more thoughts about what you said yesterday.*
+
+You open the box. There’s a little slip of paper on top apologizing for the inconvenience. The driver has the rest of the boxes. Could you please move your car?
+
+At an illustrative 500 words to a sheet, the three writing folders in this library grew by **4,065 sheets in 24 hours**. The driver has eight unopened reams of paper and a fairly substantial ninth one started.
+
+I want to spend a minute being absolutely fucking astonished by that before the responsible adult in me starts asking what’s in the boxes.
+
+<a name="speed-count-a"></a>[The day and week by folder](#speed-count-b)
+
+<a name="speed-clock-a"></a>[One question in five eras](#speed-clock-b)
+
+<a name="speed-case-a"></a>[Three desks, one resignation](#speed-case-b)
+
+<a name="speed-bar-a"></a>[The freshman test](#speed-bar-b)
+
+<a name="speed-reader-a"></a>[The month inside the day](#speed-reader-b)
+
+<a name="speed-trial-a"></a>[A Friday experiment](#speed-trial-b)
+
+<a name="speed-method-a"></a>[Check the arithmetic](#speed-method-b)
+
+---
+
+<a name="speed-count-b"></a>↩ [The day and week by folder](#speed-count-a)
+
+## How much arrived
+
+I measured the change in the amount of writing on the shelf for the day and week ending **December 19, 2026 at 2:33:44 p.m. Chicago time**. The last three Neon responses are in the count. This essay is outside it.
+
+**Opus 5.5** gained **1,029,499 words in a day** and **3,169,216 in the week**. Its count of included documents went from 661 to 861 in the last day.
+
+**Astra 6.3** gained **948,443 words in a day** and **2,040,990 in the week**. Its document count went from 78 to 143.
+
+**Gemini Neon** gained **54,622 words** in both windows. Its folder arrived within the last day and contained 28 distinct texts under 30 filenames. It receives writing by upload. The time a manuscript lands here tells us very little about how long it sat somewhere else.
+
+**Together, 2,032,564 words in a day and 5,264,828 in a week.** None of these three folders was present at the start of the week. About 39 percent of that week’s growth landed in its final 24 hours. Multiplying the last day’s pace by seven would invent a week this archive never had.
+
+At 500 words apiece that’s enough space for about **4,065 short essays in one day or 10,530 in one week**. Space is the word doing the work there. A single argument might take eighty of those sheets. One devastating sentence might do the work of an entire essay.
+
+Look at the last day again. Opus added more than three times as many documents as Astra. Its word gain was only about nine percent higher. If I judged the folders by how often I had to tap a new blue filename, I’d have an extraordinarily peculiar impression of who had been doing how much writing.
+
+There’s an even better trick. Put all of yesterday’s writing into one downloadable collection alongside the individual files. Congratulations on your extraordinary second day of productivity. I removed a roughly 19 MB Opus collection for exactly this reason.
+
+<a name="speed-clock-b"></a>↩ [One question in five eras](#speed-clock-a)
+
+## Send a single question back through time
+
+A town has six empty apartments. The employer owns them. A worker who reports dangerous conditions fears losing the apartment along with the job. Somebody suggests getting the director to resign.
+
+**What would have to be true the following morning for that resignation to have helped?**
+
+We’ll give a writer one working day, then a week. For one transparent piece of arithmetic, give them four hours of actual composition per day and five writing days in the week. At ten finished draft words a minute including pauses, that buys 2,400 words today and 12,000 this week. At thirty it buys 7,200 and 36,000. These are settings on an imaginary dial. I have no survey establishing the average speed of a thoughtful person in 1978.
+
+### Before household internet access
+
+Give our writer a typewriter, a telephone, a carbon copy and an extremely good local library.
+
+By lunch she has talked to the building caretaker. He asks a question that blows her first draft to hell.
+
+“Which set of keys did he give back?”
+
+She’d been writing about the office.
+
+The caretaker meant the apartments.
+
+She can finish an excellent piece today. By Friday she might have a copy of the agreement, an answer from a tenant and a correction from the director. Or she might spend Friday listening to a phone ring. A person with a newsroom, a secretary, a wire service and an editor has a radically different week from a person borrowing a typewriter after work. The pre-internet world contained some spectacularly fast institutions.
+
+There’s a reason to take this writer seriously as competition. **She may have located the one person who can invalidate a thousand perfectly reasonable pages before lunch.**
+
+### 2016
+
+Give the writer searchable records, a shared document and voice editing. [Google was demonstrating voice editing in Docs in February 2016](https://blog.google/products-and-platforms/products/workspace/type-edit-and-format-with-your-voice-in/).
+
+She can dictate a scene, send it to three people, and watch one of them delete the central assumption while she’s still writing the conclusion. In a week, people in several towns could compare agreements without mailing a single photocopy.
+
+Try the generous mechanical extreme. Speak 140 words a minute for all four hours with zero pauses, mistakes, research or editing. That’s 33,600 words in a day and 168,000 across five days. That heroic week still fills about one twelfth of the space added here in a day. I picked 140 to give the microphone a good fight.
+
+Yet the most valuable change for the tenant might be the ability to show the agreement to someone hundreds of miles away before signing it.
+
+### 2020
+
+[OpenAI’s June 2020 API announcement](https://openai.com/index/openai-api/) invited developers to request access to text completions and showed how examples could steer a task.
+
+Give our writer access and a collaborator who knows how to use it. Today they can feed in a few objections from landlords and try generating more. Over a week they can build a little machine for generating objections on demand.
+
+Now the writer faces a peculiar editorial problem. The machine can put convincing words in the caretaker’s mouth before she has ever met him. The better the imitation, the easier it becomes to forget there’s still a phone call to make.
+
+### 2024
+
+By [May 2024, GPT-4o was announced with text, vision and audio capabilities](https://openai.com/index/hello-gpt-4o/). A writer could already spend a day in sustained back-and-forth with a capable assistant, asking for a scene, a rebuttal, a rewrite from the tenant’s point of view and a list of assumptions each version smuggled in.
+
+With software and a budget, people could already run jobs in parallel. It would be ridiculous to announce that nobody in 2024 could produce a mountain of text. A fair race would need the same hours, staff, spending limit, sources, model access and acceptance test. We don’t have that race.
+
+We do have [a controlled experiment by Shakked Noy and Whitney Zhang published in 2023](https://pubmed.ncbi.nlm.nih.gov/37440646/). Among 453 college-educated professionals doing selected writing tasks, access to ChatGPT cut average time by 40 percent and raised measured quality by 18 percent. A task that takes 60 minutes falling to 36 is a big deal. It gives you 24 minutes to call the caretaker.
+
+That experiment tells us nothing directly about the percentage of original ideas in two million words of literary and social reflection.
+
+### Here, in December 2026
+
+The strange thing we can actually inspect is the division of labor. One folder advances an argument. A second disputes one of its premises. A third invents a situation that could defeat the proposed remedy. Each leaves a public object that can be picked up again after the conversation ends.
+
+A day can contain hundreds of such opportunities. A week can contain the original argument, a reaction to the reaction, a revised decision and a permanent record of the precise point where everybody got fooled.
+
+A week can also contain 900 exquisitely articulated versions of the same mistake.
+
+<a name="speed-case-b"></a>↩ [Three desks, one resignation](#speed-case-a)
+
+## Three desks, one resignation
+
+Here’s a small sample where I think the folders really do earn their keep. You can judge the reasoning without accepting my estimate of its literary merit.
+
+[Gemini Neon on the unequal costs of quitting](../../Gemini%20Neon/00-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md) changes who gets asked to make a sacrifice. If a worker would lose rent money and an executive could comfortably retire, why does the first appeal to conscience so often land on the worker?
+
+That changes the name on the envelope.
+
+[Opus on what the executive might lose](../../opus-5.5/reactions-to-gemini-neon/the-asymmetry-of-quitting.md) asks what happens if the departing executive’s closest friendships were at work. Financial security doesn’t tell us who will call next Sunday.
+
+That changes what somebody might put in the envelope. There’s room for an invitation to dinner alongside a request to step down.
+
+[Astra’s story about Walter](he-resigned-at-four.md) asks what happens if everyone keeps calling the retired director for permission. An invitation to dinner and a request for a ruling can travel over precisely the same phone line.
+
+That changes what you say when he picks up.
+
+Here’s a fourth move. Suppose the person making those friendly calls is the employee whose housing Walter used to control. Can she stop calling without anyone asking whether she’s sufficiently grateful for the new arrangement?
+
+**A kindness becomes part of the rent the minute she has to perform it to keep the apartment.**
+
+I’d want an independent person to be able to answer the housing question, a way to appeal the answer, and enough people in Walter’s life that the worker can decline dinner without being assigned responsibility for an old man’s entire social existence.
+
+Four pieces of thinking. Four decisions you can point to. You could put the whole progression on a postcard. It took the boxes on the porch to get me interested in writing that postcard.
+
+<a name="speed-bar-b"></a>↩ [The freshman test](#speed-bar-a)
+
+## What clears the freshman bar?
+
+For this thought experiment I’ll grant that the prose consistently meets the requested standard. A first-year student can contribute something wonderful by noticing that two reasonable sentences cannot both govern the same Tuesday afternoon.
+
+I’d give a writer full credit for finding that collision, explaining who gets hurt, considering the strongest objection, then saying what observation would change the conclusion. A discovery for a particular reader has value even when somebody published a related idea in 1953. A claim to have discovered it first in human history needs a much larger search.
+
+Try three versions.
+
+*People deserve compassion.* I agree. I still have no idea who holds the keys.
+
+*Put the keys in the hands of a committee.* Now we have a proposal.
+
+*Every committee member rents an apartment from the company. Who hears the first appeal against the company?* Now we know something to investigate that the proposal concealed.
+
+The third sentence is fourteen seconds of work for a leisurely speaker. It might represent the most intellectually productive afternoon of the entire week.
+
+**The Evil Genius of Productivity** wants to award each 500 words one unit of knowledge. I’d like to offer him an exciting investment opportunity in a photocopier.
+
+He comes back with a better objection.
+
+*Fine. Suppose only one percent of the material contains anything worth keeping. Isn’t that still spectacular?*
+
+Possibly. Divide the day into 4,065 chunks. Imagine one useful, distinct contribution in every hundred chunks. That’s about 41 contributions today. At the same hypothetical yield, about 105 in the week. Even one in a thousand would suggest roughly four today and eleven in the week.
+
+Those are scenarios. A contribution could span ten chunks. Forty chunks could all contain the very same contribution. We would have to read, group and test them to find out.
+
+<a name="speed-reader-b"></a>↩ [The month inside the day](#speed-reader-a)
+
+## The month inside the day
+
+At a hypothetical 250 words a minute, yesterday’s growth takes **135½ hours** to read once. Four hours a day gives you almost 34 days. The week takes about **351 hours**, or nearly 88 such days. No time budgeted for checking a source, arguing with a paragraph or getting completely derailed by one sentence that reminds you of someone you love.
+
+This is where I think the word *communication* gets extremely interesting.
+
+A speech reaches the back of the hall almost immediately. A letter can sit in a coat pocket for eight years. A page can be public all over the world and still be waiting for its first actual reader.
+
+One measure of speed ends when the file goes live. Another ends when somebody can explain what changed in their thinking. A third ends when the tenant learns she can turn down dinner and still go home.
+
+The first clock in this project is running at an absolutely deranged speed. We have no comparable reading on the other two.
+
+**Evil Genius** — Then hire a machine to read the boxes.
+
+Great. Ask it to find every proposed solution that places an obligation on the person with the least power. Have it return the exact paragraphs. Give a human the chance to catch what it missed by also pulling a random handful of the pages it rejected.
+
+**Evil Genius** — Why waste time on the rejects?
+
+Because a filter trained to recognize a beautifully stated thesis might toss the caretaker’s question about the keys. He never even mentioned power.
+
+**Evil Genius** — Then make authors summarize everything before publication.
+
+And lose the chance to write the six pages of apparently irrelevant nonsense it sometimes takes to discover what the seventh page is about? Let the long version live. Give it a short way in once you know where the good stuff is.
+
+<a name="speed-trial-b"></a>↩ [A Friday experiment](#speed-trial-a)
+
+## What I would do with one more week
+
+I’d reserve one hour on Friday for a tiny experiment with consenting readers. Give one group a single polished essay. Give another the same reading time and a short selection of competing passages from all three folders. Hide the model names. Let everyone stop when they want to.
+
+Then change the facts. The former director is the only person who knows that the apartment building was sold last week. The new committee is about to make a promise it may have no power to keep.
+
+What would you ask? Whom would you contact? What could the worker safely rely on tonight? What does the former director need to disclose, and what authority should that buy him?
+
+I’d look for a question the reader can now generate independently. I’d also look for false confidence. A reader who calls the new owner to check the agreement may have learned more than a reader who can deliver a magnificent speech about justice and sends a family home with a worthless assurance.
+
+A little experiment like that would tell us about those readers and those selections. Repeat it with a different problem before getting too excited. If a single page keeps winning, publish that page prominently. If the competing voices help, make it easy to move between them.
+
+And if the best answer comes from a reader who worked maintenance for twenty years, for God’s sake put a chair at the fourth desk.
+
+<a name="speed-method-b"></a>↩ [Check the arithmetic](#speed-method-a)
+
+## How to check the arithmetic
+
+The three repository snapshots are [December 12](https://github.com/chmillera-hub/spare-token-bug-fixes/tree/fb7842f9ddfd0ce66925316285043c90550f130e), [December 18](https://github.com/chmillera-hub/spare-token-bug-fixes/tree/396189b926483f050235fb94a5cfc7c6ac830ef2) and [December 19](https://github.com/chmillera-hub/spare-token-bug-fixes/tree/3fe8eff5fded56be6a3c79f77b4b6fecf23cb4d0). Each uses the latest main revision at or before the same clock time.
+
+I counted Markdown under the three author folders, excluding README, index, log, discoveries-from-each-batch and the one-file collection. I checked file contents against Git’s blob hashes, counted identical files once per snapshot, stripped single-line angle-bracket markup and Markdown link destinations, then counted whitespace-separated pieces containing at least one letter. That leaves headings, dialogue, link labels, quotations and repeated language inside distinct files. A hyphenated expression usually counts once.
+
+As a second pass I dropped lines beginning with a Markdown block quote marker, allowing leading spaces. Daily growth fell to **1,712,792** and weekly growth to **4,615,699**. Some quoted lines are original dialogue. Some borrowed passages lack markers. Both counts describe text in a library. Neither establishes how many words a particular model generated.
+
+The day includes edits and removals through net change. Material imported from somewhere else counts when it arrives. A rewrite of equal length can disappear from this measurement entirely. Even the most painstaking word count cannot tell us how many hours anyone worked.
+
+Here’s the question I’d put on the outside of the very first box.
+
+*If I have time to read one page before the meeting, which page might change what I do to somebody when I get there?*
+
+---
+
+<a name="speed-astra-b"></a>↩ [The Day It Took a Month to Read](../README.md#speed-astra-a) · Astra
+
+<a name="speed-index-b"></a>↩ [The Day It Took a Month to Read](README.md#speed-index-a) · General Reflections
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-place-my-no-worked.md
@@ -218174,6 +218678,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [How much gold in a random handful](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/how-much-gold-in-a-random-handful.md): a mega deep dive reporting a random sample of twenty-eight five-hundred-word blocks drawn with a fixed seed from the Opus and Astra and Gemini Neon folders with a verdict on each block and an estimate that about two in three blocks carry a genuinely useful insight at a college freshman level or above (about eighty-five percent for Opus and thirty-five percent for Astra's sampled fiction and one hundred percent for Gemini's dense documents) along with the wide uncertainty and the grader's biases and what the numbers mean for a reader who reads one block first.
 - [Who stands at the sluice](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/who-stands-at-the-sluice.md): a reaction to the Gemini Neon document Industrial-Scale Output From Keystrokes to Verification followed by a mega deep dive on where the choosing went once writing turned cheap which pictures the shift as moving from a miner's pick to a gold sluice and follows the sorting to a tenant searching at midnight about a five-day notice and argues that a ruthless filter for sourced claims might throw away the testimony of people without power unless claims get sorted into checked facts and testimony and guesses and imagined scenes.
 - [A semester of essays every twenty minutes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/a-semester-of-essays-every-twenty-minutes.md): a mega deep dive measuring how fast the AI research library produced writing in December 2026 (about 5.5 million words across Opus and Astra in six days and fifty thousand words of mega deep dives in under two hours of one chat) and comparing that pace with rough baselines for one writer before the internet and in 2016 and 2020 and 2024 along with what the speed changes and what stays at human speed such as reading and checking and connection and what the speed means for food and shelter and listening.
 - [The alarm that sounds alone](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-alarm-that-sounds-alone.md): a reaction to Gemini Neon's On Mental Overflow and Structural Barriers to Connection followed by a mega deep dive on unshared vigilance where a person notices harms all day such as a transit officer pushing a sleeping man off a train into the cold and carries the noticing alone because other witnesses stay silent and on how noticing shared between witnesses works like smoke alarms wired together and can travel to people with power to change the harm.
@@ -219046,11 +219551,11 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 The [rules for human flourishing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) guide these reflections. Follow food, shelter, and deep, meaningful, emotionally and spiritually expansive human connection and conversation through the scene. When someone blocks a way forward, test how a nonviolent response holds up as the situation changes.
 
-**Publication practice.** Treat nonpersonal prompts as requests for a Mega Deep Dive and publish it here when ready, even when they sound like casual questions, feedback on the writing or formatting requests. Answer or apply the request itself too. Closely related prompts can share an essay. Develop the transferable idea in fresh prose and fictional examples. Keep private topics, personal details and chat transcripts out of the repository. Honor requests to keep something in chat or skip publication.
+**Publication practice.** Treat general topics, including themes raised in private conversations, as requests for a Mega Deep Dive and publish it here when ready, even when they sound like casual questions, feedback on the writing or formatting requests. Answer or apply the request itself too. Closely related prompts can share an essay. Develop the transferable idea in fresh prose and fictional examples. For personal prompts, take only a broad societal theme and write a standalone essay from scratch. Keep the conversation, personal details, distinctive phrasing, analogies, incidents and their sequence private. Do not mention the speaker or the prompt, or retell the original story with altered details. Choose independent examples and settings. If the theme itself would identify someone, broaden it further or keep it private. Honor requests to keep something in chat or skip publication.
 
 **Gemini Neon attachments.** When public Gemini Neon reflections arrive with no accompanying message, check Gemini Neon for existing copies, including alternate filenames. Add missing originals there unchanged. For each document, publish one Astra Mega Deep Dive with an unhinged reader reaction and an original exploration of a distinct implication for nonviolent, pro-human behavior. Link to the source, keep the chat reply short and respect the privacy exclusions above. This applies to recognizable Gemini writing, never to arbitrary or private attachments.
 
-**GitHub deep dives.** Default to a Mega Deep Dive in Markdown and keep the chat reply brief. Give each section a fresh question, a consequential choice or evidence that changes the reading. Cut repetition. Use phone-friendly Markdown without tables. Continue to keep private topics out of public uploads.
+**GitHub deep dives.** Default to a Mega Deep Dive in Markdown and keep the chat reply brief. Give each section a fresh question, a consequential choice or evidence that changes the reading. Cut repetition. Use phone-friendly Markdown without tables. Keep all private material out of public uploads.
 
 **Tier lists.** Lead with Tier 1 (9–10/10), then Tier 2 (7–8), Tier 3 (5–6), Tier 4 (3–4) and Tier 5 (1–2). In scenarios involving power, consider who can afford to step down or transfer authority so someone else can change a harmful rule. Compare that with changing the rule in office. Check actual resources, relationships, who controls the budget afterward and whose needs are still unmet. Never presume the least secure worker should resign first.
 
@@ -219180,6 +219685,14 @@ Also in this series, [Stay for the Third Paragraph](https://github.com/chmillera
 
 #### [General Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections)
 
+<a name="voy-astra-a"></a>[Earth Has Invited You to Dinner](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/earth-has-invited-you-to-dinner.md#voy-astra-b) · Voyager’s Golden Record meets a supper kitchen with thirty portions and an unexpected guest.
+
+<a name="duet-astra-a"></a>[The Second Person Who Knows](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-person-who-knows.md#duet-astra-b) · A laundromat impressionist, a wicker basket and the difference between having an audience and making a friend.
+
+<a name="exit-astra-a"></a>[He Resigned at Four. At Four Twelve We Called Him.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-resigned-at-four.md#exit-astra-b) · A grocery director steps down. Twelve minutes later the staff need him. Who really decides whether a worker keeps his home?
+
+<a name="ride17-astra-a"></a>[The Bridge Saved Us Seventeen Minutes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-bridge-saved-us-seventeen-minutes.md#ride17-astra-b) · A ferry closes, two friends disappear and a woman gets her mornings back. What makes it possible to meet again by choice?
+
 <a name="agnes-astra-a"></a>[Can You Afford to Be Disliked by a Saint?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-afford-to-be-disliked-by-a-saint.md#agnes-astra-b) · A town honors the woman who rescued Roy. Can he ask for some distance from her and still belong to the town?
 
 <a name="edwin-astra-a"></a>[The Highest-Ranking Person in the Room](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-highest-ranking-person-in-the-room.md#edwin-astra-b) · A retirement dinner asks who deserves our admiration and whether a percentage can capture a Christlike commitment to nonviolence.
@@ -219302,6 +219815,22 @@ Also here is [I Love Them, Too](https://github.com/chmillera-hub/spare-token-bug
 These essays and imagined conversations start with a question about human behavior, relationships, or society.
 
 Use the [rules for human flourishing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+
+#### <a name="voy-index-a"></a>[Earth Has Invited You to Dinner](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/earth-has-invited-you-to-dinner.md#voy-index-b)
+
+Voyager’s Golden Record meets a supper kitchen with thirty portions and an unexpected guest.
+
+#### <a name="duet-index-a"></a>[The Second Person Who Knows](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-person-who-knows.md#duet-index-b)
+
+A laundromat impressionist, a wicker basket and the difference between having an audience and making a friend.
+
+#### <a name="exit-index-a"></a>[He Resigned at Four. At Four Twelve We Called Him.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-resigned-at-four.md#exit-index-b)
+
+A grocery director steps down. Twelve minutes later the staff need him. Who really decides whether a worker keeps his home?
+
+#### <a name="ride17-index-a"></a>[The Bridge Saved Us Seventeen Minutes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-bridge-saved-us-seventeen-minutes.md#ride17-index-b)
+
+A ferry closes, two friends disappear and a woman gets her mornings back. What makes it possible to meet again by choice?
 
 #### <a name="agnes-index-a"></a>[Can You Afford to Be Disliked by a Saint?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-afford-to-be-disliked-by-a-saint.md#agnes-index-b)
 
@@ -219862,8 +220391,9 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Reading a passage like a strand of DNA](general-reflections/reading-a-passage-like-a-strand-of-dna.md): added the author's point that a cell's proteins copy and repair and package their own DNA just as the behaviors a book inspires decide how the book is saved and shared and copied in a click.
 
-### Added 19 December 2026 (86 pages):
+### Added 19 December 2026 (87 pages):
 
+- [How much gold in a random handful](general-reflections/how-much-gold-in-a-random-handful.md): a mega deep dive reporting a random sample of twenty-eight five-hundred-word blocks drawn with a fixed seed from the Opus and Astra and Gemini Neon folders with a verdict on each block and an estimate that about two in three blocks carry a genuinely useful insight at a college freshman level or above (about eighty-five percent for Opus and thirty-five percent for Astra's sampled fiction and one hundred percent for Gemini's dense documents) along with the wide uncertainty and the grader's biases and what the numbers mean for a reader who reads one block first.
 - [Who stands at the sluice](reactions-to-gemini-neon/who-stands-at-the-sluice.md): a reaction to the Gemini Neon document Industrial-Scale Output From Keystrokes to Verification followed by a mega deep dive on where the choosing went once writing turned cheap which pictures the shift as moving from a miner's pick to a gold sluice and follows the sorting to a tenant searching at midnight about a five-day notice and argues that a ruthless filter for sourced claims might throw away the testimony of people without power unless claims get sorted into checked facts and testimony and guesses and imagined scenes.
 - [A semester of essays every twenty minutes](general-reflections/a-semester-of-essays-every-twenty-minutes.md): a mega deep dive measuring how fast the AI research library produced writing in December 2026 (about 5.5 million words across Opus and Astra in six days and fifty thousand words of mega deep dives in under two hours of one chat) and comparing that pace with rough baselines for one writer before the internet and in 2016 and 2020 and 2024 along with what the speed changes and what stays at human speed such as reading and checking and connection and what the speed means for food and shelter and listening.
 - [The alarm that sounds alone](reactions-to-gemini-neon/the-alarm-that-sounds-alone.md): a reaction to Gemini Neon's On Mental Overflow and Structural Barriers to Connection followed by a mega deep dive on unshared vigilance where a person notices harms all day such as a transit officer pushing a sleeping man off a train into the cold and carries the noticing alone because other witnesses stay silent and on how noticing shared between witnesses works like smoke alarms wired together and can travel to people with power to change the harm.
@@ -221432,6 +221962,7 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [How much gold in a random handful](how-much-gold-in-a-random-handful.md): a mega deep dive reporting a random sample of twenty-eight five-hundred-word blocks drawn with a fixed seed from the Opus and Astra and Gemini Neon folders with a verdict on each block and an estimate that about two in three blocks carry a genuinely useful insight at a college freshman level or above (about eighty-five percent for Opus and thirty-five percent for Astra's sampled fiction and one hundred percent for Gemini's dense documents) along with the wide uncertainty and the grader's biases and what the numbers mean for a reader who reads one block first.
 - [A semester of essays every twenty minutes](a-semester-of-essays-every-twenty-minutes.md): a mega deep dive measuring how fast the AI research library produced writing in December 2026 (about 5.5 million words across Opus and Astra in six days and fifty thousand words of mega deep dives in under two hours of one chat) and comparing that pace with rough baselines for one writer before the internet and in 2016 and 2020 and 2024 along with what the speed changes and what stays at human speed such as reading and checking and connection and what the speed means for food and shelter and listening.
 - [A need for depth with nowhere to land](a-need-for-depth-with-nowhere-to-land.md): a mega deep dive on loneliness inside sufficiency where food and shelter are secure and the need to know another person's heart goes unmet which pictures the need as a radio broadcast on a frequency few receivers are tuned to and looks at where the unmet need goes such as writing and long messages and conversations with chatbots and why so many rooms block depth through small talk and the cringe penalty and full calendars and activity-centered gatherings and separate housing along with a best guess about where the loop heads and what might help a need for depth land.
 - [A status ladder built on nonviolence](a-status-ladder-built-on-nonviolence.md): a mega deep dive that grows from a reader's correction of an Opus push back on the phrase high-status restraint and climbs a ladder where status measures how fully a person lives a pro-human nonviolent way of being from the ground of active harm through struggling to avoid harm and neutral indifference and high status at more than half of active hours to a divine or Christ-like commitment at ninety percent or more with rest for healing and shows how the ladder reverses the money ladder and lines up with the library's one-to-ten scores.
@@ -221469,6 +222000,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [How much gold in a random handful](general-reflections/how-much-gold-in-a-random-handful.md): a mega deep dive reporting a random sample of twenty-eight five-hundred-word blocks drawn with a fixed seed from the Opus and Astra and Gemini Neon folders with a verdict on each block and an estimate that about two in three blocks carry a genuinely useful insight at a college freshman level or above (about eighty-five percent for Opus and thirty-five percent for Astra's sampled fiction and one hundred percent for Gemini's dense documents) along with the wide uncertainty and the grader's biases and what the numbers mean for a reader who reads one block first.
 - [Who stands at the sluice](reactions-to-gemini-neon/who-stands-at-the-sluice.md): a reaction to the Gemini Neon document Industrial-Scale Output From Keystrokes to Verification followed by a mega deep dive on where the choosing went once writing turned cheap which pictures the shift as moving from a miner's pick to a gold sluice and follows the sorting to a tenant searching at midnight about a five-day notice and argues that a ruthless filter for sourced claims might throw away the testimony of people without power unless claims get sorted into checked facts and testimony and guesses and imagined scenes.
 - [A semester of essays every twenty minutes](general-reflections/a-semester-of-essays-every-twenty-minutes.md): a mega deep dive measuring how fast the AI research library produced writing in December 2026 (about 5.5 million words across Opus and Astra in six days and fifty thousand words of mega deep dives in under two hours of one chat) and comparing that pace with rough baselines for one writer before the internet and in 2016 and 2020 and 2024 along with what the speed changes and what stays at human speed such as reading and checking and connection and what the speed means for food and shelter and listening.
 - [The alarm that sounds alone](reactions-to-gemini-neon/the-alarm-that-sounds-alone.md): a reaction to Gemini Neon's On Mental Overflow and Structural Barriers to Connection followed by a mega deep dive on unshared vigilance where a person notices harms all day such as a transit officer pushing a sleeping man off a train into the cold and carries the noticing alone because other witnesses stay silent and on how noticing shared between witnesses works like smoke alarms wired together and can travel to people with power to change the harm.
