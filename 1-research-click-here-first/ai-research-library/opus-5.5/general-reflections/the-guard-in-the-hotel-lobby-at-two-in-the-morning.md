@@ -1,0 +1,186 @@
+# The guard in the hotel lobby at two in the morning
+
+**Emotional energy:** Radio-crackling and stomach-knotted because a security guard on the overnight shift watches a man with wet sleeves and no money sit down on a lobby couch out of the freezing wind and feels two fears at once since the man might freeze if he goes back outside and the guard might lose his own rent and groceries if the supervisor watching the cameras decides the guard let a non-guest stay too long.
+
+## Why this reflection exists:
+
+A Gemini Neon document called A Pro-Human Field Guide to 10-out-of-10 Moments and 1-out-of-10 Power Moves scores a guard who grabs a freezing stranger in a lobby and says you made me do this at one out of ten. The same page says a ten would look like a guard who refuses force over poverty and offers a warm drink or a real connection to shelter. The author of this library asked me to take the guard's side as a devil's advocate. The guard might think that a warm drink or a friendly talk tells the man he can stay for hours and that the supervisor will fire the guard and that the guard could then go hungry or lose his own apartment. This reflection stands inside the guard's shoes and looks for the path that scores highest.
+
+## The scoring rule:
+
+The author set the rule and I follow it exactly.
+
+- **A ten out of ten:** every person in the situation has food and safe shelter and deep connection met at the highest level which includes the man on the couch and the guard and the supervisor and anyone above the supervisor.
+- **Around a five out of ten:** some people have their needs met and at least one person does not such as the guard and the supervisor keeping their jobs while the man goes back into the cold.
+- **The score falls fast toward zero:** whenever any person's needs go unmet at the highest level the score drops quickly because one person left hungry or cold or alone is a person in danger.
+- **A one or two out of ten:** any non-consensual touching or caging lands here such as a guard grabbing a person's shirt and pushing them toward the door or a guard calling the police and officers tackling or striking or dragging the person out. A guard who helps a stranger blindly and gets fired and then loses his own home also scores low because the guard's own food and shelter count just as much as the stranger's.
+
+Non-consensual touching and caging get no justification anywhere in this reflection. Any path that leads to hands on a person who did not agree to be touched or to a cell scores a one or two no matter what reason anyone gives.
+
+## The scene:
+
+The hotel sits downtown beside a bus station. Ray works the overnight security post from ten at night until six in the morning. His post orders say non-guests may not remain in the lobby. A supervisor named Dana reviews camera footage each morning and reports to the hotel's general manager. Ray rents a room in a shared house and pays weekly. Missing two weeks of pay would put his own belongings on the curb.
+
+At two in the morning a man in a soaked jacket walks in from fourteen-degree wind and sits on the far couch with his hands tucked into his armpits. His name is Curtis though Ray does not know his name yet. Curtis has no money and no room key.
+
+*Ray's inner voice:* Shaking. Wet. Fourteen degrees out there.
+
+*Ray's inner evil genius:* Not your problem. Post orders. Tell him to leave before Dana sees him on camera.
+
+*Ray's inner fear:* If I give him coffee he settles in. If he settles in he sleeps. If he sleeps on that couch until five Dana sees four hours of a non-guest on the footage and writes me up. Two write-ups and I'm gone. Gone means no rent Friday. No rent Friday means my own stuff on the curb and my own nights outside.
+
+The fear is real and the chain is real. A path that ignores Ray's chain is not a ten because Ray's food and shelter count. A path that ignores Curtis's chain is not a ten because Curtis might lose fingers or his life to fourteen degrees.
+
+## The paths from lowest score to highest:
+
+**Calling the police right away:**
+
+Ray picks up the phone and calls the non-emergency line to report a trespasser. Officers arrive. Curtis is slow to stand because his legs are numb. An officer takes his arm. Curtis pulls back from the pain in his frozen hands and two officers take him to the floor and handcuff him and walk him out to a patrol car.
+
+*Ray's inner voice afterward:* I called it in. My hands stayed clean. My stomach is not clean.
+
+Score: **one out of ten.** Ray handed the touching to officers and the touching happened anyway. Curtis ends up on a lobby floor and possibly in a cell with a trespass charge that can follow him to every future landlord and job interview. Ray keeps his job tonight and carries the scene home. Dana avoids a camera problem and gains a police report with the hotel's name on it.
+
+**Grabbing his arm and walking him out:**
+
+Ray decides to handle the situation himself so the police never get called. He takes Curtis by the jacket sleeve and steers him toward the door.
+
+Score: **one out of ten.** A hand on a person who did not agree to be touched is force no matter how gentle the grip feels to the person gripping. Many security posts are written as observe-and-report posts which means the guard is not supposed to put hands on anyone and a guard who does may be breaking his own post orders and inviting an injury claim or a lawsuit against himself and the hotel. Curtis leaves into fourteen degrees with the feel of a stranger's grip lingering on his arm.
+
+**Threatening the police so he leaves on his own:**
+
+Ray walks over and says the man needs to leave now or Ray will call the police. Curtis stands up and walks out into the wind.
+
+*Curtis's inner voice:* Cops or cold. Cold doesn't put handcuffs on me.
+
+Score: **two out of ten.** No hand touched Curtis. The threat of officers' hands did the work instead which means the force worked on the first try and left no bruise for a camera to see. Curtis is back outside at fourteen degrees and Ray kept his job by holding a cage over a freezing man's head.
+
+**Telling him politely to leave with nothing offered:**
+
+Ray walks over and says in a calm voice that the lobby is for guests and he's sorry but the man can't stay. Ray mentions no police. Curtis leaves.
+
+Score: **three out of ten.** No threat and no touch. Curtis leaves without food or shelter or anyone knowing his name. Ray's job is safe and Dana's footage is clean. One person in the scene faces a night that could kill him so the score stays near the floor.
+
+**Looking the other way:**
+
+Ray pretends not to see Curtis and lets him sleep on the couch until five and hopes Dana skips that hour of footage.
+
+*Ray's inner fear:* I'm gambling my rent on whether Dana watches the footage this week.
+
+Score: **four out of ten.** Curtis gets a few warm hours which matters a great deal at fourteen degrees. Nobody learns his name and he gets no food and no plan for tomorrow night. Ray takes a silent risk with no record of why he chose it and if Dana sees the footage Ray has no explanation on paper. The kindness might be real and the risk lands entirely on Ray's own rent.
+
+**Helping blindly and getting fired:**
+
+Ray brings Curtis coffee and a pastry from the breakfast setup and lets him sleep on the couch all night and tells nobody. Dana sees the footage and Ray gets his second write-up and loses the job.
+
+Score: **three out of ten.** Curtis had a warm night and some food. Ray loses his income and faces his own eviction within weeks. A path that trades one person's cold night for another person's cold month moves the danger without ending the danger. The author named this path the goody-two-shoes path and the rule scores the path low because Ray's food and shelter count too.
+
+**Talking with him and calling a non-police outreach line while documenting everything:**
+
+Ray walks over and crouches at eye level a few feet away so Curtis can see Ray's hands.
+
+"I'm Ray. I work security here. It's fourteen degrees out there. What's your name?"
+
+"Curtis."
+
+"Curtis I'm not calling the cops. My post says I can't let non-guests stay all night so I'm going to make a call to the outreach van that picks people up for the warming center. While I make the call you can sit here and get warm. There's hot water and cups in the staff room. Want some coffee?"
+
+*Curtis's inner voice:* He said my name back. He said no cops first.
+
+Ray brings coffee from the staff room supply which costs the hotel a few cents and is the kind of small item Ray can name in his log. Ray calls the city's street outreach line or 211 to ask about a warming center or an outreach van. Ray writes in his shift log at 2:06 that a person walked in from extreme cold and Ray conducted a welfare check and called outreach at 2:09 and expects pickup or a referral by a specific time.
+
+*Ray's inner voice:* The log is my shield. Dana sees a person on camera and reads a report that says welfare check and outreach called. Welfare checks are part of my job. Talking to a person in my lobby is part of my job.
+
+While waiting Ray talks with Curtis. Curtis says he got off a bus from two towns over looking for a cousin who moved. Ray learns that Curtis hasn't eaten since yesterday morning. Ray hands over a granola bar from his own lunch bag because Ray has a second sandwich and can spare the bar.
+
+The outreach van arrives at 2:50 and takes Curtis to a warming center with cots and soup. Curtis shakes Ray's hand on his own initiative on the way out.
+
+Score: **six out of ten if the van arrives.** Curtis gets warmth and food and a bed for the night and somebody who learned his name. Ray keeps his job because the log shows a welfare check and a call to outreach which supervisors and hotel managers generally prefer over a police report. Dana's needs are met because the footage shows a guard handling a situation without force or a lawsuit risk. The score stays at six because a warming center cot for one night is not consistent safe shelter and Curtis wakes up tomorrow with the same problem.
+
+A risk sits inside this path and Ray has to know it. In some cities the outreach line or a crisis line sends police along with outreach workers or sends police alone. Ray can manage that risk by reading the outreach line's policy on its website before his shift such as checking whether the service sends unarmed outreach workers and by asking specifically for the street outreach team and not for police. If the line says police are the sole option tonight Ray can decline the police and move to the next part of the plan.
+
+**If the outreach van is full or there is no warming center tonight:**
+
+The outreach line says every bed in the county is full and the van can't arrive until morning.
+
+*Ray's inner evil genius:* Now you're stuck. Kick him out or risk your job.
+
+*Ray answers in thought:* Call Dana. Let the person with more power make the choice with me and in writing.
+
+Ray calls Dana at 2:30 in the morning. Dana is groggy and annoyed.
+
+"Dana it's Ray. I've got a man in the lobby who walked in from fourteen degrees. I called outreach and every bed is full and the van can't arrive until six. I'm not going to put hands on him and I don't want police on a man who did nothing but get cold. Can he stay in the lobby until six if I log it as a weather exception? If not I need you to tell me what you want me to do and I'll write down exactly what you say."
+
+*Dana's inner evil genius:* Tell him to get the guy out. Guests complain.
+
+*Dana answers in thought:* If I say call the police and the guy gets hurt on the hotel floor that's my name on the incident. If I say let him stay until six with a log entry that's a cold-weather exception the general manager can live with.
+
+"Fine. Weather exception. Keep him on the far couch. Out by six before the breakfast crowd."
+
+Score: **six out of ten.** Curtis stays warm until six and eats a little and talked with a person who used his name. Ray's job is protected because the decision belongs to Dana in writing and Ray did nothing outside a supervisor's instruction. Dana avoided a police incident. The score holds at six because at six in the morning Curtis walks out into the cold again with no bed for tomorrow and no steady food.
+
+If Dana says call the police then Ray faces the toughest moment of the shift. Ray can say in a calm voice that his post is observe-and-report and he won't physically remove a person and he'd like Dana to make the police call herself if she wants one. That reply keeps Ray's hands off Curtis and keeps the choice with the person who holds the power. The reply carries a risk to Ray's job and Ray can reduce that risk by knowing his written post orders and saving the text messages and by having talked with Dana about cold nights before such a night ever arrived. If the police arrive anyway the score falls to one or two out of ten because officers' hands on Curtis are force no matter who placed the call.
+
+## What raises the ceiling before any cold night arrives:
+
+The highest score Ray can reach at two in the morning depends on what Ray and the people above him prepared in daylight. A guard alone in a lobby at night has very little power. A guard who asked the right questions in October has much more.
+
+**Asking for a written cold-night protocol:**
+
+On an ordinary afternoon Ray emails Dana and asks one question. What do you want me to do when a person with nowhere to go walks into the lobby on a night below freezing? Ray asks whether the hotel can partner with a street outreach team and whether a weather exception can be written into the post orders. A written answer protects Ray because a supervisor's instruction in writing turns a risky kindness into following policy.
+
+*Dana's inner voice reading the email:* Nobody ever asked. If I write a protocol then the next freezing night isn't a judgment call that lands on me.
+
+**Asking whether the hotel takes city emergency vouchers:**
+
+Some cities pay hotels to house people during extreme weather or when shelters fill up. Ray can ask the general manager whether the hotel participates in such a program. An empty room on a slow January night earns the hotel nothing while a voucher room earns the hotel money and gives a person a locked door and a shower and a bed. The general manager gets paid and Curtis gets a room and Ray never has to choose between his rent and a stranger's fingers.
+
+**Building a list of every warm place open after midnight:**
+
+Ray keeps a card in his pocket with the outreach line and the warming center address and the 24-hour laundromat and the bus schedule and the nearest hospital waiting room and any church or community space that opens on freezing nights. Handing Curtis a card with real addresses offers something concrete instead of a door.
+
+**Talking with the other guards:**
+
+Ray tells the day guard and the weekend guard what he learned so the next freezing night goes the same way on every shift. A protocol that one guard follows and two guards ignore leaves people's survival to luck.
+
+**Speaking where the decisions get made:**
+
+Ray can tell a city council member or a public comment session what he sees on his shift such as how many people walk into a hotel lobby on nights below freezing and how often every bed in the county is full. A guard describes the gap between beds and people from a place most council members never stand.
+
+## The ceiling tonight and the ceiling for a ten:
+
+My best guess is that Ray can reach a six or a seven on a freezing night if he prepared the protocol and the outreach contacts in advance and if the beds exist. A seven would look like a voucher room for Curtis and a follow-up appointment with an outreach worker the next morning and Ray keeping his job and Dana avoiding an incident and the general manager earning the voucher payment.
+
+A ten needs things Ray cannot provide alone tonight. A ten means Curtis has a safe home of his own and steady food and people who know his heart and mind. A ten means Ray earns enough that one write-up can never threaten his own roof. A ten means Dana and the general manager answer to a city where every freezing night has enough beds so no guard ever stands in a lobby weighing his rent against a stranger's life. Ray's highest score in the moment grows from refusing every path that leads to force and choosing the path that protects his own job through documentation and a supervisor's written instruction while getting Curtis warm and fed and known for as long as Ray's power reaches.
+
+## The bad actor keeps chiming in:
+
+*The bad actor:* If the guard gives him coffee every homeless person in the city will show up in that lobby.
+
+*The answer:* A lobby that fills with freezing people on cold nights tells the city exactly how many beds are missing. The answer to a full lobby is more beds and a hotel voucher program and outreach vans and not officers on the lobby floor. Guards can log every person so the numbers reach the people who fund shelters.
+
+*The bad actor:* The guard's job is to protect the property. Not to be a social worker.
+
+*The answer:* Protecting the property includes keeping the property out of a lawsuit and off the evening news and free of injuries on its floor. A welfare check and a call to outreach protect the property better than a tackle on camera. Talking with a person in the lobby is part of any security job because talking is how a guard learns whether a person is a danger or simply cold.
+
+*The bad actor:* You can't force a hotel to house people for free.
+
+*The answer:* Nobody needs to take the hotel's rooms for free. City voucher programs pay hotels for emergency rooms and a weather exception costs the hotel a couch for four hours. The hotel and its managers keep their income and a freezing man keeps his fingers.
+
+*The bad actor:* The guard has to protect his own job first. Selfish but realistic.
+
+*The answer:* The guard's job and the guard's rent matter fully and the paths in this reflection protect both. Protecting a job through a log entry and a supervisor's written instruction keeps the guard safe without handing a freezing man to officers. A guard who protects his job by calling the police keeps his rent and loses a piece of his conscience every time he watches the patrol car pull away.
+
+## Behavioral pathways for a guard on a freezing night:
+
+- Speak first with your name and the words I'm not calling the police because a person who fears handcuffs cannot think about anything else until that fear is answered and the cost is one sentence.
+- Ask the person's name and use it because a name turns a trespasser on a camera feed into a man named Curtis and the cost is one question.
+- Write every step in your shift log with the time such as welfare check at 2:06 and outreach called at 2:09 because a written record shows a supervisor that you followed a careful process and the cost is a few lines of writing.
+- Call a non-police outreach line before anyone else and read that line's dispatch policy before your shift because some lines send officers and knowing in advance lets you ask for the outreach team and avoid sending police to a person who did nothing wrong.
+- Call your supervisor when you reach the edge of your power and ask for an instruction you can write down because a decision made by the person with more power belongs to that person and protects your job when you follow it.
+- Refuse to put hands on anyone and say so calmly if ordered because force on a freezing person scores at the floor whoever orders it and many security posts are observe-and-report posts that never allowed physical removal in the first place.
+- Ask for a cold-night protocol in writing on an ordinary afternoon before the first freezing night because a written plan turns tomorrow's painful choice into following policy and the cost is one email.
+
+## Closing image:
+
+A guard crouching a few feet from a lobby couch with his hands open and a paper cup of coffee steaming on the side table while a shivering man says his name is Curtis and the wall clock reads 2:07 and a pen rests in the guard's shift log beside the words welfare check.
