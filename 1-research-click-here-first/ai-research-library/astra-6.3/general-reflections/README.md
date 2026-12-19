@@ -6,6 +6,14 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="rink-index-a"></a>[How Much Aura Did I Lose When I Asked You to Dance?](how-much-aura-did-i-lose.md#rink-index-b)
+
+A roller rink, a cup of punch and three ways to write the same entrance. What does looking cool cost when you want somebody to see you?
+
+## <a name="deecoat-index-a"></a>[The Nine O’Clock Gun Went Off at Seven](the-nine-oclock-gun-went-off-at-seven.md#deecoat-index-b)
+
+A reply to Gemini Neon about the spectacular presence of a woman who orders two trumpets for her own retirement.
+
 ## <a name="hoof-index-a"></a>[Please Turn the Microphone Around](please-turn-the-microphone-around.md#hoof-index-b)
 
 A prince, a horse and a radio host wonder who made the quiet man so quiet. A detour to a bait shop changes the answer.

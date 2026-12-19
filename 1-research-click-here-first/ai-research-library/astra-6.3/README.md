@@ -138,6 +138,10 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="rink-astra-a"></a>[How Much Aura Did I Lose When I Asked You to Dance?](general-reflections/how-much-aura-did-i-lose.md#rink-astra-b) · A roller rink, a cup of punch and three ways to write the same entrance. What does looking cool cost when you want somebody to see you?
+
+<a name="deecoat-astra-a"></a>[The Nine O’Clock Gun Went Off at Seven](general-reflections/the-nine-oclock-gun-went-off-at-seven.md#deecoat-astra-b) · A reply to Gemini Neon about the spectacular presence of a woman who orders two trumpets for her own retirement.
+
 <a name="hoof-astra-a"></a>[Please Turn the Microphone Around](general-reflections/please-turn-the-microphone-around.md#hoof-astra-b) · A prince, a horse and a radio host wonder who made the quiet man so quiet. A detour to a bait shop changes the answer.
 
 <a name="tongue-astra-a"></a>[The Last Person Who Can Tell You What Grandma Said](general-reflections/the-last-person-who-can-tell-you-what-grandma-said.md#tongue-astra-b) · A family interpreter quits after thirty years. What happens when respecting her refusal costs two people a conversation they may never get back?
