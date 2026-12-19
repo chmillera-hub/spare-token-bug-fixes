@@ -161068,8 +161068,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (149 pages):
+### Added 18 December 2026 (154 pages):
 
+- [You yourself shall keep the key of it](hamlet-you-yourself-shall-keep-the-key-of-it.md): a mega deep dive told through masked lines and inner voices on Hamlet act 1 scene 3 where Laertes says farewell to Ophelia with a warning about Hamlet and their father buries the parting under precepts and Ophelia gives her brother the key to her memory.
+- [Wear it when ye get among the swells](little-lord-fauntleroy-wear-it-when-ye-get-among-the-swells.md): a mega deep dive told through masked lines and inner voices on Little Lord Fauntleroy chapter 4 where Cedric says goodbye to Dick the bootblack and Mr. Hobbs the grocer and Dick runs onto the steamer with a red silk handkerchief.
+- [Please remember me](middlemarch-please-remember-me.md): a mega deep dive told through masked lines and inner voices on Middlemarch chapter 62 where Will says goodbye to Dorothea and tells her what he loves is forbidden to him and she thinks he means another woman until his irritation at please remember me tells her the truth.
+- [Well I suppose I must be off](great-expectations-well-i-suppose-i-must-be-off.md): a mega deep dive told through masked lines and inner voices on Great Expectations chapter 19 where Pip refuses to let Joe walk him to the coach and leaves with a brisk well I suppose I must be off and breaks down sobbing at the finger-post.
+- [I think you can hardly be quite without suspicion](emma-i-think-you-can-hardly-be-quite-without-suspicion.md): a mega deep dive told through masked lines and inner voices on Emma volume 2 chapter 12 where Frank Churchill begins to confess his secret engagement at his goodbye and Emma talks over him because she thinks he is about to propose.
 - [She is tolerable](pride-and-prejudice-she-is-tolerable.md): a mega deep dive told through masked lines and inner voices on Pride and Prejudice chapter 3 where Darcy refuses to dance at the Meryton assembly and calls Elizabeth tolerable within her hearing and she turns the slight into a funny story.
 - [Walk in](wuthering-heights-walk-in.md): a mega deep dive told through masked lines and inner voices on Wuthering Heights chapter 1 where the new tenant Lockwood visits Heathcliff and hears walk in through clenched teeth and decides he likes him and is attacked by the dogs and invites himself back.
 - [Mr. Thornton I believe](north-and-south-mr-thornton-i-believe.md): a mega deep dive told through masked lines and inner voices on North and South chapter 7 where tired Margaret Hale meets the mill owner Thornton in a hotel room and each misreads the other's tiredness and shyness as pride.
@@ -162505,6 +162510,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [You yourself shall keep the key of it](hamlet-you-yourself-shall-keep-the-key-of-it.md): a mega deep dive told through masked lines and inner voices on Hamlet act 1 scene 3 where Laertes says farewell to Ophelia with a warning about Hamlet and their father buries the parting under precepts and Ophelia gives her brother the key to her memory.
+- [Wear it when ye get among the swells](little-lord-fauntleroy-wear-it-when-ye-get-among-the-swells.md): a mega deep dive told through masked lines and inner voices on Little Lord Fauntleroy chapter 4 where Cedric says goodbye to Dick the bootblack and Mr. Hobbs the grocer and Dick runs onto the steamer with a red silk handkerchief.
+- [Please remember me](middlemarch-please-remember-me.md): a mega deep dive told through masked lines and inner voices on Middlemarch chapter 62 where Will says goodbye to Dorothea and tells her what he loves is forbidden to him and she thinks he means another woman until his irritation at please remember me tells her the truth.
+- [Well I suppose I must be off](great-expectations-well-i-suppose-i-must-be-off.md): a mega deep dive told through masked lines and inner voices on Great Expectations chapter 19 where Pip refuses to let Joe walk him to the coach and leaves with a brisk well I suppose I must be off and breaks down sobbing at the finger-post.
+- [I think you can hardly be quite without suspicion](emma-i-think-you-can-hardly-be-quite-without-suspicion.md): a mega deep dive told through masked lines and inner voices on Emma volume 2 chapter 12 where Frank Churchill begins to confess his secret engagement at his goodbye and Emma talks over him because she thinks he is about to propose.
 - [She is tolerable](pride-and-prejudice-she-is-tolerable.md): a mega deep dive told through masked lines and inner voices on Pride and Prejudice chapter 3 where Darcy refuses to dance at the Meryton assembly and calls Elizabeth tolerable within her hearing and she turns the slight into a funny story.
 - [Walk in](wuthering-heights-walk-in.md): a mega deep dive told through masked lines and inner voices on Wuthering Heights chapter 1 where the new tenant Lockwood visits Heathcliff and hears walk in through clenched teeth and decides he likes him and is attacked by the dogs and invites himself back.
 - [Mr. Thornton I believe](north-and-south-mr-thornton-i-believe.md): a mega deep dive told through masked lines and inner voices on North and South chapter 7 where tired Margaret Hale meets the mill owner Thornton in a hotel room and each misreads the other's tiredness and shyness as pride.
@@ -187824,6 +187834,67 @@ Quotes from public domain books that the AI research library revisited with a se
 > “She is tolerable: but not handsome enough to tempt _me_;
 
 > She told the story, however, with great spirit among her friends;
+
+
+## Emma by Jane Austen · I think you can hardly be quite without suspicion:
+
+### Volume II Chapter XII · The drawing room at Hartfield:
+
+> “Of all horrid things, leave-taking is the worst.”
+
+> I think you can hardly be quite without suspicion
+
+> “You are quite in the right; it was most natural to pay your visit, then”
+
+> A very friendly shake of the hand, a very earnest “Good-bye,” closed the speech
+
+## Great Expectations by Charles Dickens · Well I suppose I must be off:
+
+### Chapter XIX · The forge and the village road:
+
+> “Well! I suppose I must be off!”
+
+> dear old Joe waved his strong right arm above his head, crying huskily “Hooroar!”
+
+> “Good-bye, O my dear, dear friend!”
+
+> If I had cried before, I should have had Joe with me then.
+
+## Middlemarch by George Eliot · Please remember me:
+
+### Chapter LXII · The library at Lowick Manor:
+
+> “I am sure no safeguard was ever needed against you.”
+
+> “You have acted in every way rightly,”
+
+> “I have never done you injustice. Please remember me,”
+
+> “As if I were not in danger of forgetting everything else.”
+
+## Little Lord Fauntleroy by Frances Hodgson Burnett · Wear it when ye get among the swells:
+
+### Chapter IV · A New York street and a steamer:
+
+> “I wish ye wasn't goin' away,” he said in a husky voice.
+
+> When this you see, remember me.
+
+> “We liked this little house, Dearest, didn't we?”
+
+> “Good-bye!” he panted. “Wear it when ye get among the swells.”
+
+## Hamlet by William Shakespeare · You yourself shall keep the key of it:
+
+### Act I Scene III · A room in Polonius's house:
+
+> Do you doubt that?
+
+> Be wary then, best safety lies in fear.
+
+> This above all: to thine own self be true;
+
+> ’Tis in my memory lock’d, And you yourself shall keep the key of it.
 
 ================================================================================
 FILE: 1-research-click-here-first/book-quote-selections/violent-quote-reflections-so-far.md

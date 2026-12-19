@@ -6321,3 +6321,64 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > She told the story, however, with great spirit among her friends;
 
+
+## Emma by Jane Austen · I think you can hardly be quite without suspicion:
+
+### Volume II Chapter XII · The drawing room at Hartfield:
+
+> “Of all horrid things, leave-taking is the worst.”
+
+> I think you can hardly be quite without suspicion
+
+> “You are quite in the right; it was most natural to pay your visit, then”
+
+> A very friendly shake of the hand, a very earnest “Good-bye,” closed the speech
+
+## Great Expectations by Charles Dickens · Well I suppose I must be off:
+
+### Chapter XIX · The forge and the village road:
+
+> “Well! I suppose I must be off!”
+
+> dear old Joe waved his strong right arm above his head, crying huskily “Hooroar!”
+
+> “Good-bye, O my dear, dear friend!”
+
+> If I had cried before, I should have had Joe with me then.
+
+## Middlemarch by George Eliot · Please remember me:
+
+### Chapter LXII · The library at Lowick Manor:
+
+> “I am sure no safeguard was ever needed against you.”
+
+> “You have acted in every way rightly,”
+
+> “I have never done you injustice. Please remember me,”
+
+> “As if I were not in danger of forgetting everything else.”
+
+## Little Lord Fauntleroy by Frances Hodgson Burnett · Wear it when ye get among the swells:
+
+### Chapter IV · A New York street and a steamer:
+
+> “I wish ye wasn't goin' away,” he said in a husky voice.
+
+> When this you see, remember me.
+
+> “We liked this little house, Dearest, didn't we?”
+
+> “Good-bye!” he panted. “Wear it when ye get among the swells.”
+
+## Hamlet by William Shakespeare · You yourself shall keep the key of it:
+
+### Act I Scene III · A room in Polonius's house:
+
+> Do you doubt that?
+
+> Be wary then, best safety lies in fear.
+
+> This above all: to thine own self be true;
+
+> ’Tis in my memory lock’d, And you yourself shall keep the key of it.
+

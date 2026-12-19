@@ -178,6 +178,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - dying-alone-behind-a-closed-door.md
 - dying-of-heat-outside.md
 - eating-every-meal-alone.md
+- emma-i-think-you-can-hardly-be-quite-without-suspicion.md
 - emma-if-i-loved-you-less.md
 - emma-the-little-zigzags-of-embarrassment.md
 - emma-the-post-office-is-a-wonderful-establishment.md
@@ -244,6 +245,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - great-expectations-poor-miserable-fellow-creatur.md
 - great-expectations-room-for-him-at-the-forge.md
 - great-expectations-the-office-is-one-thing.md
+- great-expectations-well-i-suppose-i-must-be-off.md
 - great-expectations-what-have-i-done.md
 - great-expectations-what-real-love-is.md
 - great-expectations-you-never-deserted-me.md
@@ -257,6 +259,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - hamlet-making-night-hideous.md
 - hamlet-there-is-rosemary-for-remembrance.md
 - hamlet-we-heard-it-all.md
+- hamlet-you-yourself-shall-keep-the-key-of-it.md
 - hard-times-aw-a-muddle.md
 - hard-times-by-twelve-oclock-at-noon.md
 - hard-times-girl-number-twenty-unable-to-define-a-horse.md
@@ -381,6 +384,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - little-dorrit-why-do-you-keep-it-there.md
 - little-lord-fauntleroy-a-very-big-house-for-just-two-people.md
 - little-lord-fauntleroy-they-werent-beggars.md
+- little-lord-fauntleroy-wear-it-when-ye-get-among-the-swells.md
 - little-lord-fauntleroy-you-always-make-it-all-right.md
 - little-women-a-full-heart-and-these-empty-hands.md
 - little-women-angry-nearly-every-day-of-my-life.md
@@ -430,6 +434,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - middlemarch-i-will-learn-what-everything-costs.md
 - middlemarch-look-up-nicholas.md
 - middlemarch-not-because-there-is-no-one-to-believe-in-you.md
+- middlemarch-please-remember-me.md
 - middlemarch-that-involuntary-palpitating-life.md
 - middlemarch-the-evils-which-lie-under-our-own-hands.md
 - middlemarch-thinking-of-its-wings-and-never-flying.md
@@ -767,8 +772,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (149 pages):
+### Added 18 December 2026 (154 pages):
 
+- [You yourself shall keep the key of it](hamlet-you-yourself-shall-keep-the-key-of-it.md): a mega deep dive told through masked lines and inner voices on Hamlet act 1 scene 3 where Laertes says farewell to Ophelia with a warning about Hamlet and their father buries the parting under precepts and Ophelia gives her brother the key to her memory.
+- [Wear it when ye get among the swells](little-lord-fauntleroy-wear-it-when-ye-get-among-the-swells.md): a mega deep dive told through masked lines and inner voices on Little Lord Fauntleroy chapter 4 where Cedric says goodbye to Dick the bootblack and Mr. Hobbs the grocer and Dick runs onto the steamer with a red silk handkerchief.
+- [Please remember me](middlemarch-please-remember-me.md): a mega deep dive told through masked lines and inner voices on Middlemarch chapter 62 where Will says goodbye to Dorothea and tells her what he loves is forbidden to him and she thinks he means another woman until his irritation at please remember me tells her the truth.
+- [Well I suppose I must be off](great-expectations-well-i-suppose-i-must-be-off.md): a mega deep dive told through masked lines and inner voices on Great Expectations chapter 19 where Pip refuses to let Joe walk him to the coach and leaves with a brisk well I suppose I must be off and breaks down sobbing at the finger-post.
+- [I think you can hardly be quite without suspicion](emma-i-think-you-can-hardly-be-quite-without-suspicion.md): a mega deep dive told through masked lines and inner voices on Emma volume 2 chapter 12 where Frank Churchill begins to confess his secret engagement at his goodbye and Emma talks over him because she thinks he is about to propose.
 - [She is tolerable](pride-and-prejudice-she-is-tolerable.md): a mega deep dive told through masked lines and inner voices on Pride and Prejudice chapter 3 where Darcy refuses to dance at the Meryton assembly and calls Elizabeth tolerable within her hearing and she turns the slight into a funny story.
 - [Walk in](wuthering-heights-walk-in.md): a mega deep dive told through masked lines and inner voices on Wuthering Heights chapter 1 where the new tenant Lockwood visits Heathcliff and hears walk in through clenched teeth and decides he likes him and is attacked by the dogs and invites himself back.
 - [Mr. Thornton I believe](north-and-south-mr-thornton-i-believe.md): a mega deep dive told through masked lines and inner voices on North and South chapter 7 where tired Margaret Hale meets the mill owner Thornton in a hotel room and each misreads the other's tiredness and shyness as pride.
@@ -2204,6 +2214,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [You yourself shall keep the key of it](hamlet-you-yourself-shall-keep-the-key-of-it.md): a mega deep dive told through masked lines and inner voices on Hamlet act 1 scene 3 where Laertes says farewell to Ophelia with a warning about Hamlet and their father buries the parting under precepts and Ophelia gives her brother the key to her memory.
+- [Wear it when ye get among the swells](little-lord-fauntleroy-wear-it-when-ye-get-among-the-swells.md): a mega deep dive told through masked lines and inner voices on Little Lord Fauntleroy chapter 4 where Cedric says goodbye to Dick the bootblack and Mr. Hobbs the grocer and Dick runs onto the steamer with a red silk handkerchief.
+- [Please remember me](middlemarch-please-remember-me.md): a mega deep dive told through masked lines and inner voices on Middlemarch chapter 62 where Will says goodbye to Dorothea and tells her what he loves is forbidden to him and she thinks he means another woman until his irritation at please remember me tells her the truth.
+- [Well I suppose I must be off](great-expectations-well-i-suppose-i-must-be-off.md): a mega deep dive told through masked lines and inner voices on Great Expectations chapter 19 where Pip refuses to let Joe walk him to the coach and leaves with a brisk well I suppose I must be off and breaks down sobbing at the finger-post.
+- [I think you can hardly be quite without suspicion](emma-i-think-you-can-hardly-be-quite-without-suspicion.md): a mega deep dive told through masked lines and inner voices on Emma volume 2 chapter 12 where Frank Churchill begins to confess his secret engagement at his goodbye and Emma talks over him because she thinks he is about to propose.
 - [She is tolerable](pride-and-prejudice-she-is-tolerable.md): a mega deep dive told through masked lines and inner voices on Pride and Prejudice chapter 3 where Darcy refuses to dance at the Meryton assembly and calls Elizabeth tolerable within her hearing and she turns the slight into a funny story.
 - [Walk in](wuthering-heights-walk-in.md): a mega deep dive told through masked lines and inner voices on Wuthering Heights chapter 1 where the new tenant Lockwood visits Heathcliff and hears walk in through clenched teeth and decides he likes him and is attacked by the dogs and invites himself back.
 - [Mr. Thornton I believe](north-and-south-mr-thornton-i-believe.md): a mega deep dive told through masked lines and inner voices on North and South chapter 7 where tired Margaret Hale meets the mill owner Thornton in a hotel room and each misreads the other's tiredness and shyness as pride.
@@ -2952,6 +2967,19 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, forty-seventh batch on goodbyes told through masked lines and the inner voices around them drawn from books already in the source texts folder: a young man who begins to confess a secret engagement and is talked over and a new gentleman who will not let the blacksmith walk him to the coach and a young man who tells the widow he loves that what he loves is forbidden and a little boy saying goodbye to a bootblack and a grocer and a brother who says farewell to his sister with a lecture:
+
+- **A goodbye is a deadline that makes people almost say the truth:** Frank Churchill paced to the window and began to say that Emma could barely be without suspicion which means the pressure of a parting can push a secret right to the edge of the lips.
+- **The listener's guess can stop the truth:** Emma was certain Frank was about to propose and talked over him to spare him which means a person who thinks she knows what is coming can close the door on a confession she never pictured.
+- **Briskness at a parting is a mask for breaking:** Pip said well I suppose I must be off as if it had just occurred to him and wept at the finger-post a few minutes later which means the lightest goodbye can hide the heaviest heart.
+- **Refusing company at a goodbye can grow out of shame:** Pip asked to walk to the coach alone because he was ashamed of how Joe would look beside him and Joe understood and agreed which means a person who loves you may accept a hurt you did not know you were giving.
+- **Telling someone you will never court her can be the most courtly thing a man says:** Will told Dorothea that what he cared for more than anything was forbidden by his own pride and honor which means a renunciation can carry a confession inside it.
+- **Irritation can carry the truth that tenderness could not:** Will snapped as if I were not in danger of forgetting everything else and Dorothea understood at last which means a sharp word at a parting can say what all the careful words were hiding.
+- **A little boy's unmasked goodbye makes room for the grown-ups' masks to crack:** Cedric told Dick to write because they were good friends with his voice shaking and Dick could do nothing but wink and swallow and say I wish ye wasn't goin' away which means the plainest voice in a goodbye can help the others say a little more than they could alone.
+- **A small gift bought with your own earnings says what you cannot:** Dick spent yesterday's shoeshine money on a red silk handkerchief and shouted wear it among the swells which means a gift from a person with little carries more love than the words he can find.
+- **A lecture can be the one way some families know to say I'll miss you:** Laertes warned Ophelia about Hamlet and Polonius gave Laertes a list of precepts and nobody said I'll miss you which means a family that loves through instruction may send someone away without the one sentence they most needed.
+- **The single moment that stood out most in this batch:** Ophelia telling Laertes that his warning is locked in her memory and that he himself shall keep the key of it and that moment holds the whole batch because it shows a person turning a lecture she did not want into a gift of trust which means a goodbye can be redeemed by the person who receives it when she hands back something tender in place of what she was given.
 
 ## Mega deep dives, forty-sixth batch on first meetings told through masked lines and the inner voices around them drawn from books already in the source texts folder: two strangers terrified of each other in a shared bed and a governess helping a fallen rider who hides his name and a tired young woman and a shy mill owner misreading each other in a hotel room and a lonely tenant hearing walk in through clenched teeth and a shy rich man calling a young woman tolerable within her hearing:
 
@@ -33335,6 +33363,454 @@ One extreme says eating alone is fine and nothing needs to change. The other ext
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/emma-i-think-you-can-hardly-be-quite-without-suspicion.md
+
+# I think you can hardly be quite without suspicion
+
+**Emotional energy:** Bright and fluttering and nearly confessed because a charming young man who is secretly engaged to another woman stops by to say goodbye to the clever heiress he has been flirting with for two weeks and paces to the window and begins to say that she can barely be without suspicion and she is certain he is about to propose and talks over him to stop it and he takes her silence for discouragement and his father walks in and the secret goes back into his pocket with a very earnest good-bye.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to goodbyes which means the small polite words people say at a parting while their inner voices are holding everything they wish they could say. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Frank's half-attempt at the truth and Emma's wish to spare him pain and names plainly the secret engagement kept under a rich aunt's control and the flirtation that used one woman to hide another.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Jane Austen's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with emma.
+
+1. [The passage](#the-passage)
+2. [Leave-taking is the worst](#leave-taking-is-the-worst)
+3. [The uncertainty of when I may be able to return](#the-uncertainty-of-when-i-may-be-able-to-return)
+4. [Every day making me less fit to bear any other place](#every-day-making-me-less-fit-to-bear-any-other-place)
+5. [Not five minutes to spare](#not-five-minutes-to-spare)
+6. [I think you can hardly be quite without suspicion](#i-think-you-can-hardly-be-quite-without-suspicion-1)
+7. [My regard for Hartfield is most warm](#my-regard-for-hartfield-is-most-warm)
+8. [Mr. Weston's arrival](#mr-westons-arrival)
+9. [I shall hear about you all](#i-shall-hear-about-you-all)
+10. [Jane at the Bates's window](#jane-at-the-batess-window)
+11. [A rehearsal at the window](#a-rehearsal-at-the-window)
+12. [The Crown Inn yard](#the-crown-inn-yard)
+13. [A summer call from Isabel Archer](#a-summer-call-from-isabel-archer)
+14. [The same drawing room on a phone screen](#the-same-drawing-room-on-a-phone-screen)
+15. [What the goodbye cost](#what-the-goodbye-cost)
+16. [A window frame at Hartfield](#a-window-frame-at-hartfield)
+
+---
+
+## The passage:
+
+**Jane Austen · *Emma* · Volume II Chapter XII · The drawing room at Hartfield**
+
+Frank Churchill is the charming son of Mr. Weston who was raised by his rich aunt and uncle Churchill and who depends on his domineering aunt for his whole future fortune. He has spent two weeks visiting his father in Highbury and flirting openly with Emma Woodhouse while being secretly engaged to the quiet orphan Jane Fairfax who is also staying in Highbury. His aunt has summoned him home on the eve of a ball he and Emma had planned. Emma believes he is falling in love with her and has been wondering whether she loves him. He has stopped at Hartfield on his way out of town to say goodbye.
+
+[Read lines 8779–8877 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/emma.txt#L8779-L8877) · [Project Gutenberg 158](https://www.gutenberg.org/ebooks/158)
+
+> “Of all horrid things, leave-taking is the worst.”
+>
+> “But you will come again,” said Emma. “This will not be your only visit
+> to Randalls.”
+>
+> “Ah!—(shaking his head)—the uncertainty of when I may be able to
+> return!—I shall try for it with a zeal!—It will be the object of all my
+> thoughts and cares!—and if my uncle and aunt go to town this spring—but
+> I am afraid—they did not stir last spring—I am afraid it is a custom
+> gone for ever.”
+>
+> “Our poor ball must be quite given up.”
+>
+> “Ah! that ball!—why did we wait for any thing?—why not seize the
+> pleasure at once?—How often is happiness destroyed by preparation,
+> foolish preparation!—You told us it would be so.—Oh! Miss Woodhouse,
+> why are you always so right?”
+>
+> “Indeed, I am very sorry to be right in this instance. I would much
+> rather have been merry than wise.”
+>
+> “If I can come again, we are still to have our ball. My father depends
+> on it. Do not forget your engagement.”
+>
+> Emma looked graciously.
+>
+> “Such a fortnight as it has been!” he continued; “every day more
+> precious and more delightful than the day before!—every day making me
+> less fit to bear any other place. Happy those, who can remain at
+> Highbury!”
+>
+> “As you do us such ample justice now,” said Emma, laughing, “I will
+> venture to ask, whether you did not come a little doubtfully at first?
+> Do not we rather surpass your expectations? I am sure we do. I am sure
+> you did not much expect to like us. You would not have been so long in
+> coming, if you had had a pleasant idea of Highbury.”
+>
+> He laughed rather consciously; and though denying the sentiment, Emma
+> was convinced that it had been so.
+>
+> “And you must be off this very morning?”
+>
+> “Yes; my father is to join me here: we shall walk back together, and I
+> must be off immediately. I am almost afraid that every moment will
+> bring him.”
+>
+> “Not five minutes to spare even for your friends Miss Fairfax and Miss
+> Bates? How unlucky! Miss Bates’s powerful, argumentative mind might
+> have strengthened yours.”
+>
+> “Yes—I _have_ called there; passing the door, I thought it better. It
+> was a right thing to do. I went in for three minutes, and was detained
+> by Miss Bates’s being absent. She was out; and I felt it impossible not
+> to wait till she came in. She is a woman that one may, that one _must_
+> laugh at; but that one would not wish to slight. It was better to pay
+> my visit, then”—
+>
+> He hesitated, got up, walked to a window.
+>
+> “In short,” said he, “perhaps, Miss Woodhouse—I think you can hardly be
+> quite without suspicion”—
+>
+> He looked at her, as if wanting to read her thoughts. She hardly knew
+> what to say. It seemed like the forerunner of something absolutely
+> serious, which she did not wish. Forcing herself to speak, therefore,
+> in the hope of putting it by, she calmly said,
+>
+> “You are quite in the right; it was most natural to pay your visit,
+> then”—
+>
+> He was silent. She believed he was looking at her; probably reflecting
+> on what she had said, and trying to understand the manner. She heard
+> him sigh. It was natural for him to feel that he had _cause_ to sigh.
+> He could not believe her to be encouraging him. A few awkward moments
+> passed, and he sat down again; and in a more determined manner said,
+>
+> “It was something to feel that all the rest of my time might be given
+> to Hartfield. My regard for Hartfield is most warm”—
+>
+> He stopt again, rose again, and seemed quite embarrassed.—He was more
+> in love with her than Emma had supposed; and who can say how it might
+> have ended, if his father had not made his appearance? Mr. Woodhouse
+> soon followed; and the necessity of exertion made him composed.
+>
+> A very few minutes more, however, completed the present trial. Mr.
+> Weston, always alert when business was to be done, and as incapable of
+> procrastinating any evil that was inevitable, as of foreseeing any that
+> was doubtful, said, “It was time to go;” and the young man, though he
+> might and did sigh, could not but agree, to take leave.
+>
+> “I shall hear about you all,” said he; “that is my chief consolation. I
+> shall hear of every thing that is going on among you. I have engaged
+> Mrs. Weston to correspond with me. She has been so kind as to promise
+> it. Oh! the blessing of a female correspondent, when one is really
+> interested in the absent!—she will tell me every thing. In her letters
+> I shall be at dear Highbury again.”
+>
+> A very friendly shake of the hand, a very earnest “Good-bye,” closed
+> the speech, and the door had soon shut out Frank Churchill. Short had
+
+### Leave-taking is the worst:
+
+*The book's first words with each person's inner voices around the spoken lines*
+
+Frank walks into the drawing room looking low.
+
+*Frank's inner evil genius: Be charming. Be sorrowful. Make it about leaving her. That's what she expects.*
+
+*Frank answers in his head: It's true that I hate leaving. I'm leaving Jane. I can't say that. Say leaving.*
+
+**Frank:** "Of all horrid things leave-taking is the worst."
+
+*Emma decodes in her head: The worst. He's dreading leaving me. He's sincere. Look how pale he is.*
+
+*Frank worries afterward: She thinks I mean her. Of course she does. I've made her think so for two weeks.*
+
+*Emma's inner evil genius: Comfort him. Tell him he'll return. Make him feel how much you'll miss him.*
+
+*Emma answers in her head: Lightly. He'll visit again.*
+
+**Emma:** "But you will come again. This will not be your only visit to Randalls."
+
+### The uncertainty of when I may be able to return:
+
+*The book's reply with each person's inner voices around the spoken lines*
+
+*Frank's inner evil genius: Blame your aunt. It's true. She controls everything.*
+
+*Frank answers in his head: I'll say I'll try with all my zeal. It's true. I'd return tomorrow if Aunt Churchill let me. For Jane.*
+
+**Frank:** Shaking his head. "Ah the uncertainty of when I may be able to return! I shall try for it with a zeal! It will be the object of all my thoughts and cares!"
+
+*Emma decodes in her head: The object of all his thoughts. Highbury. Me. He's in love with me.*
+
+*Frank worries afterward: The object of all my thoughts. She heard herself in that. It's Jane in that.*
+
+**Emma:** "Our poor ball must be quite given up."
+
+**Frank:** "Ah that ball! Why did we wait for any thing? Why not seize the pleasure at once? Oh Miss Woodhouse why are you always so right?"
+
+*Emma decodes in her head: Seize the pleasure at once. He wishes he and I had danced already.*
+
+*Frank worries afterward: Seize the pleasure. I meant dancing with Jane in public without anyone suspecting. She'll think I meant her.*
+
+### Every day making me less fit to bear any other place:
+
+*The book's praise of Highbury with each person's inner voices around the spoken lines*
+
+*Frank's inner evil genius: Lay it on. Praise Highbury. She'll think it's her you're praising.*
+
+*Frank answers in his head: Highbury is where Jane is. Praise Highbury and it's true.*
+
+**Frank:** "Such a fortnight as it has been! Every day more precious and more delightful than the day before! Every day making me less fit to bear any other place. Happy those who can remain at Highbury!"
+
+*Emma decodes in her head: Happy those who can remain. He means happy those near me.*
+
+*Frank worries afterward: Happy those who can remain. Jane can remain. I can't. Did my voice crack?*
+
+*Emma's inner evil genius: Tease him. You love teasing him.*
+
+*Emma answers in her head: Make him admit he didn't want to visit at first.*
+
+**Emma:** Laughing. "As you do us such ample justice now I will venture to ask whether you did not come a little doubtfully at first? I am sure you did not much expect to like us."
+
+*Frank decodes in his head: Doubtfully. She's right. I traveled here doubtfully because I knew Jane would be here and I'd have to pretend.*
+
+He laughs rather consciously and denies the sentiment.
+
+*Emma decodes in her head: Consciously. He did. He was doubtful. And now he's in love.*
+
+### Not five minutes to spare:
+
+*The book's mention of Jane with each person's inner voices around the spoken lines*
+
+**Emma:** "Not five minutes to spare even for your friends Miss Fairfax and Miss Bates? How unlucky!"
+
+*Frank's inner evil genius: She said Fairfax. Don't flinch. Say you called. Say it lightly.*
+
+*Frank answers in his head: I did call. Jane was there. I had three minutes alone with her because Miss Bates was out. Make it sound like nothing.*
+
+**Frank:** "Yes I have called there. Passing the door I thought it better. It was a right thing to do. I went in for three minutes and was detained by Miss Bates's being absent. She is a woman that one may that one must laugh at but that one would not wish to slight. It was better to pay my visit then."
+
+*Emma decodes in her head: He called on the Bates's. Dutiful. He's kind to the poor ladies.*
+
+*Frank worries afterward: Detained by Miss Bates's being absent. I said that. Does she hear what it means? That Jane and I were alone?*
+
+### I think you can hardly be quite without suspicion:
+
+*The book's near confession with each person's inner voices around the spoken lines*
+
+Frank hesitates and gets up and walks to a window.
+
+*Frank's inner evil genius: Tell her. She's clever. She's guessed. She must have guessed about Jane. Tell her so you're not leaving a lie behind.*
+
+*Frank answers in his head: She's guessed. She must have. Tell her. Half. See if she knows.*
+
+**Frank:** "In short perhaps Miss Woodhouse. I think you can hardly be quite without suspicion."
+
+*Emma decodes in her head: Suspicion. Of his feelings. He's going to tell me he loves me. Here. Now. Something absolutely serious. Which I don't want.*
+
+*Frank worries afterward: She's gone very quiet. Does she know? Is she shocked?*
+
+*Emma's inner evil genius: Stop him. If he proposes you'll have to refuse him and he'll leave hurt. Talk over him. Say something calm.*
+
+*Emma answers in her head: Turn it back to the Bates's. Calmly.*
+
+**Emma:** Forcing herself to speak calmly. "You are quite in the right. It was most natural to pay your visit then."
+
+*Frank decodes in his head: Most natural. She's changing the subject. She doesn't know about Jane. Or she knows and she doesn't want to hear it. Either way she won't let me say it.*
+
+*Emma worries afterward: He's looking at me. He sighed. He thinks I've discouraged him. I have.*
+
+### My regard for Hartfield is most warm:
+
+*The book's second attempt with each person's inner voices around the spoken lines*
+
+He sits down again.
+
+*Frank's inner evil genius: Try once more. Differently. Thank her. Let her know you're grateful for her friendship. Then maybe she'll ask.*
+
+*Frank answers in his head: Say something warm about Hartfield. Something she'd want to hear even if I can't say the rest.*
+
+**Frank:** In a more determined manner. "It was something to feel that all the rest of my time might be given to Hartfield. My regard for Hartfield is most warm."
+
+*Emma decodes in her head: Most warm. He's in love with me. More than I supposed. And who can say how it might have ended?*
+
+*Frank worries afterward: I've stopped again. I can't finish. She's looking at me with pity.*
+
+He stops again and rises again and seems quite embarrassed.
+
+### Mr. Weston's arrival:
+
+*The book's interruption with each person's inner voices around the spoken lines*
+
+Mr. Weston walks in and then Mr. Woodhouse.
+
+*Mr. Weston's inner evil genius: Hurry the boy. Mrs. Churchill will make trouble if he's late.*
+
+*Mr. Weston answers in his head: Time to go. Kindly.*
+
+**Mr. Weston:** "It is time to go."
+
+*Frank decodes in his head: Time to go. Saved. Or robbed. I can't tell which.*
+
+*Emma decodes in her head: Thank heaven. He didn't say it.*
+
+*Mr. Weston worries afterward: The boy looks miserable. He loves this place.*
+
+### I shall hear about you all:
+
+*The book's farewell with each person's inner voices around the spoken lines*
+
+*Frank's inner evil genius: Leave something behind. Make sure you'll get news of Jane. Ask for letters without naming her.*
+
+*Frank answers in his head: Mrs. Weston promised to write. Praise that. She'll mention everyone. Jane included.*
+
+**Frank:** "I shall hear about you all. That is my chief consolation. I shall hear of every thing that is going on among you. I have engaged Mrs. Weston to correspond with me. Oh the blessing of a female correspondent when one is really interested in the absent! She will tell me every thing. In her letters I shall be at dear Highbury again."
+
+*Emma decodes in her head: Interested in the absent. He wants news of me. He'll read about me in Mrs. Weston's letters.*
+
+*Frank worries afterward: Interested in the absent. Jane is the one I'm interested in. She'll never guess. Good. Bad. I don't know.*
+
+**Frank:** With a very friendly shake of the hand. "Good-bye."
+
+*Emma decodes in her head: Earnest. A very earnest good-bye. He's sorry to go.*
+
+*Frank worries as the door shuts: I almost told her. I should have told her. Now she'll think I loved her and left.*
+
+### Jane at the Bates's window:
+
+*An invented scene in the Bates's rooms as Frank's carriage passes with each person's inner voices around the spoken lines*
+
+Jane Fairfax sits by the window of her grandmother's small parlor sewing.
+
+*Jane's inner evil genius: He's going to Hartfield first. To say goodbye to Emma. He'll be charming to her for twenty minutes and you got three.*
+
+*Jane answers in her head: He's protecting the secret. I asked him to. I can't complain of what I asked.*
+
+Miss Bates bustles in from her errand.
+
+**Miss Bates:** "My dear Jane! Mr. Frank Churchill called while I was out! How unlucky! Did you see him? Did he say anything?"
+
+*Jane's inner evil genius: Tell her he called for you. Tell her everything. You're so tired of hiding.*
+
+*Jane answers in her head: Say he was polite. Say nothing else.*
+
+**Jane:** "He said good-bye. He was very kind."
+
+*Miss Bates decodes in her head: Very kind. She's pale. She's pale every day. Poor Jane.*
+
+*Jane worries afterward: Very kind. That's what I said about the Coles. Aunt can't tell the difference. Good.*
+
+### A rehearsal at the window:
+
+*An invented rehearsal of the moment Frank says you can hardly be quite without suspicion*
+
+Frank stands at the window and says perhaps Miss Woodhouse I think you can hardly be quite without suspicion.
+
+*Emma's inner evil genius: Stop him. He's going to propose.*
+
+*Emma answers in her head: He's pale. His hand is on the window frame. Let him finish whatever it is. I'm not sure it's a proposal.*
+
+In this invented rehearsal Emma stays quiet and waits.
+
+**Frank:** "About Miss Fairfax. And me. You must have suspected. She and I have been engaged since Weymouth. My aunt would cut me off. I've been using you as a screen and I'm ashamed."
+
+*Emma decodes in her head: Engaged. To Jane. Since Weymouth. All those smiles at me were for her.*
+
+*Frank worries afterward: She'll hate me. She has every right.*
+
+*Emma's inner evil genius: Be furious. You were used.*
+
+*Emma answers in her head: I was used. And Jane has been suffering in front of me all winter and I didn't see it.*
+
+**Emma:** "Then go and be kinder to her than you've been. And write to her more than to Mrs. Weston. I'll keep your secret."
+
+The rehearsal ends with a young man leaving Highbury having said the truth to one person and a clever young woman beginning to look at the quiet girl across the village with new eyes.
+
+### The Crown Inn yard:
+
+*An invented conversation in the yard of the Crown Inn as Frank's carriage leaves with each person's inner voices around the spoken lines*
+
+**The evil genius:** The ostler holding the horses. "Young Churchill's off and he's left Miss Woodhouse pining. Everybody saw him making eyes at her at the Coles' party. He'll marry the heiress and her thirty thousand. Tell it at the bar. Bet a shilling they're engaged by midsummer."
+
+*The evil genius's inner evil genius: What if you've got it wrong? What if he's been looking at someone else?*
+
+*The evil genius answers in his head: Everybody says it.*
+
+*The speaker's inner evil genius: You're the old landlord. Gossip brings custom. Let it run.*
+
+*The speaker answers in his head: Words are what I'll use.*
+
+**The speaker:** Mr. Stokes the landlord of the Crown. "Pining is a way of guessing at a young lady's heart from across a room. Making eyes means smiling at a party. And bet a shilling means turning two people's lives into a wager at my bar."
+
+*The evil genius decodes in his head: A wager at his bar. He doesn't like it.*
+
+*The speaker worries afterward: Bad for business. But right.*
+
+**The evil genius:** "You're a sensible man. You know these young gentlemen marry money."
+
+**The speaker:** "Thank you for calling me sensible and a sensible man can see that nobody in Highbury knows who that young man's heart belongs to except himself. Here's what I'd do. No bet at my bar. And if you want to watch something worth watching keep an eye on who he writes to."
+
+*The evil genius decodes in his head: Who he writes to. The landlord knows something.*
+
+**The evil genius:** After a long pause and quieter. "My girl in Kingston married a carter with money when I was saving for her. Never told me why. I suppose I like to guess at everybody's courting because I never knew the truth of mine."
+
+**The speaker:** "A girl in Kingston who married a carter and never told you why sounds so lonely and I'm sorry. You know every horse in this county and you've never once let a guest's mare go thirsty and those are real gifts. You could sit with me after closing and tell me about Kingston."
+
+### A summer call from Isabel Archer:
+
+*An invented crossover where Isabel Archer from The Portrait of a Lady meets Emma at Mrs. Weston's that summer*
+
+Isabel Archer is a young woman from another novel in this library who was courted by a man who seemed charming and rare and who later discovered that he had married her with the help of a secret former lover and that the friendliest person in her life had arranged it all.
+
+*Emma's inner evil genius: Tell her about Frank's goodbye. Make it sound romantic.*
+
+*Emma answers in her head: She has eyes that have seen through somebody. Tell it plainly.*
+
+**Emma:** "A young man nearly told me something before he left. I stopped him. I thought it was a proposal."
+
+*Isabel decodes in her head: Stopped him. She was afraid of what he'd say. Or she was afraid of having to answer.*
+
+**Isabel:** "And now you wonder if it was something else."
+
+**Emma:** "Now I wonder."
+
+**Isabel:** "Charming men often have something behind the charm. I married one whose charm was arranged by someone else entirely. If he starts to tell you something again let him finish. The truth is cheaper at the beginning."
+
+*Emma worries afterward: Was I a fool?*
+
+*Isabel worries afterward: I hope that didn't frighten her. I meant it as a door.*
+
+### The same drawing room on a phone screen:
+
+The drawing room has a modern twin in a young man secretly engaged to a quiet woman in town whose wealthy relative would cut him off who stops by to say goodbye to the popular woman he has been flirting with for cover and starts to say you probably suspected something and she cuts him off because she thinks he's about to confess feelings for her.
+
+*An invented text exchange that night*
+
+*His inner evil genius: Text her and finish it. Get it off your chest.*
+
+*He answers in his head: Not by text. Not like this. But I can tell her I wasn't proposing.*
+
+**He texts her:** earlier when I started saying you probably suspected. it wasn't what you thought. I'll explain when I'm back. please don't read anything into it.
+
+*She decodes in her head: Not what I thought. So he wasn't confessing feelings. Then what was he confessing?*
+
+*He worries afterward: Now she's more curious. Great.*
+
+*Her inner evil genius: Pretend you weren't thinking anything. Play it cool.*
+
+*She answers in her head: I was thinking something. Say so.*
+
+**She replies:** I did read something into it. glad you corrected me. tell me when you're ready.
+
+*He decodes in his head: Tell me when you're ready. She's not angry. She's waiting.*
+
+### What the goodbye cost:
+
+Frank masked his love for Jane as love for Highbury and his near confession as an embarrassed pause and Emma masked her refusal of a proposal that was never on its way as a calm remark about visiting the Bates's which means each heard the other wrong and a secret that could have been told that morning stayed hidden for months. The novel shows where the hidden secret leads because Frank continues to flirt with Emma in public to screen his engagement and wounds Jane so deeply that she breaks the engagement and accepts a governess post and falls ill until Mrs. Churchill dies and Frank can marry her and Emma learns that she had been used as a screen and realizes that she loves Mr. Knightley. The library names plainly that a rich aunt's control of a young man's fortune forced the secrecy and that Frank chose to hide behind another woman's feelings rather than accept the cost of the truth. The pro-human answer is a drawing room where a young man finishes the sentence he started at the window and a young woman lets him finish it.
+
+### A window frame at Hartfield:
+
+Long after that morning the drawing room at Hartfield is quiet. I picture a tall window with a young man's handprint fading slowly from the glass where he leaned while he searched for the rest of a sentence and a chair beside the fire with its cushion pressed where he sat down and stood up and sat down again.
+
+Source: Emma by Jane Austen (1815) volume 2 chapter 12 from Project Gutenberg ebook 158 at https://www.gutenberg.org/ebooks/158 with a local copy in [the source texts folder](../source-texts/emma.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/emma-if-i-loved-you-less.md
 
 # If I loved you less I might be able to talk about it more
@@ -45204,6 +45680,427 @@ Source: Great Expectations by Charles Dickens (1861) chapter 25 from Project Gut
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-well-i-suppose-i-must-be-off.md
+
+# Well I suppose I must be off
+
+**Emotional energy:** Misty and dawn-gray and aching because a young man who has suddenly been handed great expectations and is leaving his village forever for London asks the gentle blacksmith who raised him not to walk him to the coach because he is secretly ashamed of how the blacksmith would look beside him and then eats a breakfast with no taste in it and says well I suppose I must be off as if the thought had just that moment occurred to him and walks away while the blacksmith throws an old shoe after him for luck and then at the finger-post at the end of the village he breaks down sobbing.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to goodbyes which means the small polite words people say at a parting while their inner voices are holding everything they wish they could say. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Joe's boundless love and Biddy's quiet grief and Pip's tears at the finger-post and names plainly the shame about his own family that made a young man leave his home alone.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with great-expectations.
+
+1. [The passage](#the-passage)
+2. [The last evening](#the-last-evening)
+3. [I wished to walk away all alone](#i-wished-to-walk-away-all-alone)
+4. [The little room upstairs](#the-little-room-upstairs)
+5. [A hurried breakfast with no taste in it](#a-hurried-breakfast-with-no-taste-in-it)
+6. [Well I suppose I must be off](#well-i-suppose-i-must-be-off-1)
+7. [Hooroar](#hooroar)
+8. [Good-bye O my dear dear friend](#good-bye-o-my-dear-dear-friend)
+9. [On the coach](#on-the-coach)
+10. [Joe and Biddy at the forge that night](#joe-and-biddy-at-the-forge-that-night)
+11. [A rehearsal in the little room](#a-rehearsal-in-the-little-room)
+12. [The Three Jolly Bargemen that evening](#the-three-jolly-bargemen-that-evening)
+13. [A coach seat with Cedric Errol](#a-coach-seat-with-cedric-errol)
+14. [The same village on a phone screen](#the-same-village-on-a-phone-screen)
+15. [What the goodbye cost](#what-the-goodbye-cost)
+16. [An old shoe on the road](#an-old-shoe-on-the-road)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Great Expectations* · Chapter XIX · The forge and the village and the London coach road**
+
+Pip was raised by his harsh older sister Mrs. Joe and her gentle husband Joe Gargery the village blacksmith who loved Pip like a son and was his best friend. Pip was apprenticed to Joe at the forge but after visiting the rich Miss Havisham and falling in love with her proud adopted daughter Estella he grew ashamed of the forge and of Joe's rough hands and plain speech. The lawyer Mr. Jaggers has just announced that an anonymous benefactor will make Pip a gentleman with great expectations and that he must go to London at once. Mrs. Joe was struck on the head by an attacker some time ago and can no longer speak properly. Biddy is a kind young woman from the village who lives at the forge and cares for Mrs. Joe and whom Pip has known since he was little.
+
+[Read lines 6684–6759 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/great-expectations.txt#L6684-L6759) · [Project Gutenberg 1400](https://www.gutenberg.org/ebooks/1400)
+
+> And now, those six days which were to have run out so slowly, had run
+> out fast and were gone, and to-morrow looked me in the face more
+> steadily than I could look at it. As the six evenings had dwindled
+> away, to five, to four, to three, to two, I had become more and more
+> appreciative of the society of Joe and Biddy. On this last evening, I
+> dressed myself out in my new clothes for their delight, and sat in my
+> splendour	 until bedtime. We had a hot supper on the occasion,
+> graced by the inevitable roast fowl, and we had some flip to finish
+> with. We were all very low, and none the higher for pretending to be in
+> spirits.
+>
+> I was to leave our village at five in the morning, carrying my little
+> hand-portmanteau, and I had told Joe that I wished to walk away all
+> alone. I am afraid—sore afraid—that this purpose originated in my sense
+> of the contrast there would be between me and Joe, if we went to the
+> coach together. I had pretended with myself that there was nothing of
+> this taint in the arrangement; but when I went up to my little room on
+> this last night, I felt compelled to admit that it might be so, and had
+> an impulse upon me to go down again and entreat Joe to walk with me in
+> the morning. I did not.
+>
+> All night there were coaches in my broken sleep, going to wrong places
+> instead of to London, and having in the traces, now dogs, now cats, now
+> pigs, now men,—never horses. Fantastic failures of journeys occupied me
+> until the day dawned and the birds were singing. Then, I got up and
+> partly dressed, and sat at the window to take a last look out, and in
+> taking it fell asleep.
+>
+> Biddy was astir so early to get my breakfast, that, although I did not
+> sleep at the window an hour, I smelt the smoke of the kitchen fire when
+> I started up with a terrible idea that it must be late in the
+> afternoon. But long after that, and long after I had heard the clinking
+> of the teacups and was quite ready, I wanted the resolution to go
+> downstairs. After all, I remained up there, repeatedly unlocking and
+> unstrapping my small portmanteau and locking and strapping it up again,
+> until Biddy called to me that I was late.
+>
+> It was a hurried breakfast with no taste in it. I got up from the meal,
+> saying with a sort of briskness, as if it had only just occurred to me,
+> “Well! I suppose I must be off!” and then I kissed my sister who was
+> laughing and nodding and shaking in her usual chair, and kissed Biddy,
+> and threw my arms around Joe’s neck. Then I took up my little
+> portmanteau and walked out. The last I saw of them was, when I
+> presently heard a scuffle behind me, and looking back, saw Joe throwing
+> an old shoe after me and Biddy throwing another old shoe. I stopped
+> then, to wave my hat, and dear old Joe waved his strong right arm above
+> his head, crying huskily “Hooroar!” and Biddy put her apron to her
+> face.
+>
+> I walked away at a good pace, thinking it was easier to go than I had
+> supposed it would be, and reflecting that it would never have done to
+> have had an old shoe thrown after the coach, in sight of all the High
+> Street. I whistled and made nothing of going. But the village was very
+> peaceful and quiet, and the light mists were solemnly rising, as if to
+> show me the world, and I had been so innocent and little there, and all
+> beyond was so unknown and great, that in a moment with a strong heave
+> and sob I broke into tears. It was by the finger-post at the end of the
+> village, and I laid my hand upon it, and said, “Good-bye, O my dear,
+> dear friend!”
+>
+> Heaven knows we need never be ashamed of our tears, for they are rain
+> upon the blinding dust of earth, overlying our hard hearts. I was
+> better after I had cried than before,—more sorry, more aware of my own
+> ingratitude, more gentle. If I had cried before, I should have had Joe
+> with me then.
+>
+> So subdued I was by those tears, and by their breaking out again in the
+> course of the quiet walk, that when I was on the coach, and it was
+> clear of the town, I deliberated with an aching heart whether I would
+> not get down when we changed horses and walk back, and have another
+> evening at home, and a better parting. We changed, and I had not made
+> up my mind, and still reflected for my comfort that it would be quite
+> practicable to get down and walk back, when we changed again. And while
+> I was occupied with these deliberations, I would fancy an exact
+> resemblance to Joe in some man coming along the road towards us, and my
+> heart would beat high.—As if he could possibly be there!
+
+### The last evening:
+
+*The book's last supper together with an invented line for Joe since the book reports that they were all very low with each person's inner voices around the spoken lines*
+
+Pip sits in his new clothes at the kitchen table with Joe and Biddy over roast fowl and a jug of flip.
+
+*Pip's inner evil genius: You're leaving tomorrow. You'll be a gentleman. Don't get sentimental with a blacksmith. Pretend to be in spirits.*
+
+*Pip answers in his head: I'll wear my new clothes for their delight. They'll like seeing me fine.*
+
+*Joe's inner evil genius: Don't let the lad see you're low. He's off to make his fortune. Be cheerful.*
+
+*Joe answers in his head: Be cheerful. Say something about the fowl.*
+
+**Joe:** "That's a fine bird Biddy. A fine bird for a fine young gentleman."
+
+*Pip decodes in his head: Fine young gentleman. Joe's proud of me. And Joe's sad. He keeps looking at my coat.*
+
+*Joe worries afterward: That sounded like I was poking fun at his coat. I wasn't. I meant it.*
+
+They are all very low and none the higher for pretending to be in spirits.
+
+### I wished to walk away all alone:
+
+*The book's arrangement made the night before told as an invented exchange since the book reports nothing but that Pip had told Joe he wished to walk away alone with each person's inner voices around the spoken lines*
+
+*Pip's inner evil genius: Don't let Joe walk you to the coach. Look at him. Look at his boots. Picture him at the coach in the High Street with all the town watching. Picture him in his Sunday coat waving at you. You'll be ashamed.*
+
+*Pip answers in his head: I'll say I want to walk alone. I'll make it sound like I need to be brave.*
+
+**Pip:** "Joe. Tomorrow. I'd like to walk to the coach by myself if you don't mind."
+
+*Joe decodes in his head: By himself. He's a man now. He wants to go off like a man.*
+
+*Pip worries afterward: Does he know why? Does he know I'm ashamed of him?*
+
+*Joe's inner evil genius: Ask him why. Ask him if he's ashamed of you.*
+
+*Joe answers in his head: If he wanted me there he'd ask. Don't make it more painful for the lad.*
+
+**Joe:** "Ever the best of friends Pip. Whatever suits you."
+
+*Pip decodes in his head: Ever the best of friends. He's making it easy for me. He makes it easy every time.*
+
+*Joe worries afterward: Did I say it right? I wanted to say I'll miss him more than I can say. I said whatever suits you.*
+
+### The little room upstairs:
+
+*The book's night with Pip's inner voices made plain*
+
+Pip goes up to his little room on the last night.
+
+*Pip's inner evil genius: You did that because you're ashamed of Joe. Admit it.*
+
+*Pip answers in his head: It might be so. I have an impulse to go down again and ask him to walk with me in the morning.*
+
+*Pip's inner evil genius: Then go. Go down now.*
+
+*Pip answers in his head: I don't.*
+
+He does not.
+
+All night there are coaches in his broken sleep going to wrong places instead of London.
+
+### A hurried breakfast with no taste in it:
+
+*The book's morning with each person's inner voices around the spoken lines*
+
+Pip sits upstairs repeatedly unlocking and unstrapping his little portmanteau and locking and strapping it up again until Biddy calls that he is late.
+
+*Biddy's inner evil genius: Don't cry at breakfast. He'll think you're angling for something. He's going to be a gentleman.*
+
+*Biddy answers in her head: Make his breakfast. Call him down. That's what I can do.*
+
+**Biddy:** "Pip! You'll be late!"
+
+*Pip decodes in his head: Late. She sounds bright. Too bright.*
+
+*Biddy worries afterward: Did that sound like I want him gone?*
+
+The breakfast is hurried and has no taste in it.
+
+### Well I suppose I must be off:
+
+*The book's departure with each person's inner voices around the spoken lines*
+
+*Pip's inner evil genius: Make it quick. If you linger you'll cry and Joe will cry and it'll be unbearable. Say it like it just occurred to you.*
+
+*Pip answers in his head: Briskly. As if it were nothing.*
+
+**Pip:** With a sort of briskness as if it had only just occurred to him. "Well! I suppose I must be off!"
+
+*Joe decodes in his head: Must be off. Like he's off to the market. Like it's nothing. That's how he's carrying it. Let him.*
+
+*Pip worries afterward: That sounded careless. It wasn't careless. It was the one way I could say it.*
+
+He kisses his sister who laughs and nods and shakes in her usual chair and kisses Biddy and throws his arms around Joe's neck.
+
+*Joe's inner evil genius: Hold on. Don't let go. Tell him not to go.*
+
+*Joe answers in his head: Let go. Let him go. He's got a great future.*
+
+Pip takes up his little portmanteau and walks out.
+
+### Hooroar:
+
+*The book's old shoes with each person's inner voices around the spoken lines*
+
+Pip hears a scuffle behind him and looks back and sees Joe throwing an old shoe after him and Biddy throwing another.
+
+*Joe's inner evil genius: Don't shout. Don't make a scene. The lad wanted to walk alone.*
+
+*Joe answers in his head: Old shoes for luck. Like at a wedding. And shout. He has to hear me once more.*
+
+**Joe:** Waving his strong right arm above his head and crying huskily. "Hooroar!"
+
+*Pip decodes in his head: Hooroar. Joe's whole heart in one word. Waving like a man at a wedding.*
+
+*Joe worries afterward: Too loud? Did I embarrass him?*
+
+Pip stops and waves his hat. Biddy puts her apron to her face.
+
+*Biddy's inner voice behind the apron: Don't let him see. Don't let him see.*
+
+*Pip decodes the apron: She's crying. Biddy's crying behind her apron.*
+
+### Good-bye O my dear dear friend:
+
+*The book's finger-post with Pip's inner voices around the spoken line*
+
+Pip walks away at a good pace and whistles and makes nothing of going.
+
+*Pip's inner evil genius: Easy. It was easy. You didn't even cry. You'd never have done with an old shoe thrown after the coach in sight of the High Street.*
+
+*Pip answers in his head: The mist is rising off the fields like the world is showing itself to me. I was so innocent and little here. And all beyond is so unknown and great.*
+
+At the finger-post at the end of the village he breaks into tears with a strong heave and sob and lays his hand on the post.
+
+**Pip:** "Good-bye O my dear dear friend!"
+
+*The finger-post decodes nothing. But Pip's inner voice answers it: I was better after I had cried than before. More sorry. More aware of my own ingratitude. More gentle. If I had cried before I should have had Joe with me then.*
+
+### On the coach:
+
+*The book's journey with Pip's inner voices made plain*
+
+On the coach Pip deliberates with an aching heart whether to get down when they change horses and walk back.
+
+*Pip's inner evil genius: You can't go back. You're a gentleman now. What would they say in London?*
+
+*Pip answers in his head: I could get down at the next change. Have another evening at home. A better parting.*
+
+They change horses and he has not made up his mind. They change again.
+
+*Pip's inner voice: That man on the road. He looks like Joe. My heart beats high. As if he could possibly be there!*
+
+### Joe and Biddy at the forge that night:
+
+*An invented scene at the forge that evening with each person's inner voices around the spoken lines*
+
+Joe sits at the forge fire with his pipe unlit. Biddy brings him tea.
+
+*Biddy's inner evil genius: Don't talk about Pip. Joe's heart is broken. Talk about the weather.*
+
+*Biddy answers in her head: He needs to talk about Pip. Ask him.*
+
+**Biddy:** "He'll write Joe."
+
+*Joe decodes in his head: He'll write. Biddy doesn't believe it. She's saying it for me.*
+
+*Biddy worries afterward: That sounded like a promise I can't keep.*
+
+*Joe's inner evil genius: Say you don't mind. Say it's natural.*
+
+*Joe answers in his head: Say the true thing. Biddy won't laugh.*
+
+**Joe:** "He didn't want me at the coach Biddy. I knowed why. I'm not a gentleman's sort. That's all right. I'd rather he went off happy than went off ashamed."
+
+*Biddy decodes in her head: He knew. Joe knew all along why Pip walked alone. And he let him.*
+
+*Joe worries afterward: I hope Biddy don't think less of Pip for it.*
+
+### A rehearsal in the little room:
+
+*An invented rehearsal of the last night when Pip feels the impulse to go downstairs*
+
+Pip sits on his bed with the impulse to go down and ask Joe to walk with him in the morning.
+
+*Pip's inner evil genius: Don't. The High Street. Everyone watching. Joe's boots.*
+
+*Pip answers in his head: Joe walked me to church every Sunday for fourteen years. He carried me on his back when I was small. Go down.*
+
+In this invented rehearsal Pip goes down the stairs.
+
+**Pip:** "Joe. I was wrong. I want you to walk with me in the morning. To the coach."
+
+*Joe decodes in his head: Wrong. He was wrong. He's asking me. He's asking me after all.*
+
+*Pip worries afterward: Will he guess why I said no before?*
+
+**Joe:** "I'll wear my Sunday coat."
+
+*Pip decodes in his head: His Sunday coat. The coat I was ashamed of. He wants to look fine for me.*
+
+**Pip:** "Wear whatever you like Joe."
+
+The rehearsal ends with a blacksmith and a young gentleman walking down the village High Street together in the dawn mist with old shoes flying after them and the blacksmith shouting hooroar at the coach in sight of everyone and the young man not ashamed at all.
+
+### The Three Jolly Bargemen that evening:
+
+*An invented conversation at the village inn that night where a drinker gossips and an old villager answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** A laborer at the bar. "Pip's gone to London to be a fine gentleman. Wouldn't let Joe walk him to the coach! Too good for the blacksmith now. Ungrateful pup. I'll tell everyone. They should give him the cold shoulder when he returns in his fine boots."
+
+*The evil genius's inner evil genius: What if you'd been ashamed of your own father once? What if you were sixteen and somebody offered you London?*
+
+*The evil genius answers in his head: I'd never be ashamed of my father.*
+
+*The speaker's inner evil genius: You're old and nobody listens to you. Words won't change this village.*
+
+*The speaker answers in his head: Words are what I'll use.*
+
+**The speaker:** Old Mr. Wopsle's neighbor who has known Pip since he was born. "Too good for the blacksmith is a way of naming a young man's shame as if it were pride. Ungrateful pup means a boy who walked away crying at the finger-post. And cold shoulder means making sure he has no home to return to."
+
+*The evil genius decodes in his head: Crying at the finger-post. Somebody saw that?*
+
+*The speaker worries afterward: I told what I saw. I hope I haven't shamed the lad further.*
+
+**The evil genius:** "You're a soft old man. You know these gentlemen forget their own."
+
+**The speaker:** "Thank you for calling me soft and a soft old man can see that Joe Gargery shouted hooroar loud enough to wake the churchyard and that Pip's heart was breaking as he walked. Here's what I'd do. If Pip returns say good day to him same as you would to Joe. And stop by the forge tomorrow and sit with Joe for half an hour. He'll be low."
+
+*The evil genius decodes in his head: Sit with Joe. I never sit with Joe.*
+
+**The evil genius:** After a long pause and quieter. "I left for the army at seventeen and never said goodbye to my mother. She was dead when I got home. I suppose I want Pip to pay for what I did."
+
+**The speaker:** "Leaving for the army without saying goodbye and your mother gone when you got home sounds so lonely and I'm sorry. You're strong and you've worked every harvest in this parish for thirty years and those are real gifts. You could walk to the forge with me tomorrow because Joe knows a thing or two about a goodbye that wasn't said right."
+
+### A coach seat with Cedric Errol:
+
+*An invented crossover where Cedric Errol from Little Lord Fauntleroy sits with Pip on the London coach*
+
+Cedric Errol is a seven-year-old boy from another novel in this library who was suddenly made heir to an English earldom and who before sailing from New York gave his old friend the grocer a gold watch engraved from his oldest friend and told the bootblack boy to write to him because they were good friends.
+
+*Pip's inner evil genius: A little boy. Ignore him. Look out the window.*
+
+*Pip answers in his head: He's watching me cry. Little boys notice everything.*
+
+**Cedric:** "Are you leaving your friends too?"
+
+*Pip decodes in his head: Friends. He means Joe. How does he know?*
+
+**Pip:** "My brother-in-law. He's a blacksmith. I didn't let him walk me to the coach."
+
+*Cedric decodes in his head: Didn't let him. That's sad. Why wouldn't you let a friend walk with you?*
+
+*Pip worries afterward: Why am I telling a little boy this?*
+
+**Cedric:** "I gave Mr. Hobbs a gold watch so he wouldn't forget me. And I'm going to ask my grandpapa to invite him to the castle. You could write to the blacksmith and ask him to visit you in London."
+
+*Pip decodes in his head: Ask him to visit. Joe in London. In my rooms.*
+
+*Cedric worries afterward: Maybe that's silly. Maybe blacksmiths don't go to London.*
+
+**Pip:** After a long silence. "I should. I should ask him."
+
+### The same village on a phone screen:
+
+The village has a modern twin in a young man who has just landed a scholarship to a prestigious city university and who tells his stepfather a mechanic not to drive him to the airport because he's secretly embarrassed by the old truck and then at the airport security line he breaks down crying.
+
+*An invented text exchange from the gate*
+
+*His inner evil genius: Don't text him. You'll look weak. You're going to be somebody now.*
+
+*He answers in his head: I'm crying at an airport gate because I didn't let him drive me. Tell him.*
+
+**He texts his stepfather:** I should have let you drive me. I'm sorry. I'm sitting here crying like an idiot. I'll call you when I land.
+
+*His stepfather decodes in his head: Should have let you drive me. He knows. He knows I knew.*
+
+*He worries afterward: Will he be hurt that I said I'm sorry? Will it make it real?*
+
+*His stepfather's inner evil genius: Tell him it's fine. Tell him you didn't mind.*
+
+*His stepfather answers in his head: I minded. But I'd rather tell him I love him.*
+
+**His stepfather replies:** no idiot about it. I cried in the truck too. call me when you land. proud of you.
+
+*He decodes in his head: Cried in the truck too. He cried. Joe cried. He cried.*
+
+*His stepfather worries afterward: Too much? Not enough?*
+
+### What the goodbye cost:
+
+Pip masked his shame of Joe as a wish to walk alone and his heartbreak as well I suppose I must be off which means Joe heard a young man going off bravely when he was hearing a young man running from the people who loved him and Joe masked his own grief as whatever suits you and hooroar. The novel shows where the masked goodbye leads because Pip grows more ashamed of Joe in London and treats him coldly when Joe visits and spends years with fine friends and debts and learns that his benefactor was a convict and loses Estella and falls desperately ill and wakes to find Joe nursing him like a little boy and realizes that the man he was ashamed of was the gentlest and truest friend he ever had. The library names plainly that a society that ranked people by their hands and their accents taught a young man to be ashamed of the man who raised him. The pro-human answer is a goodbye where a young man says I want you to walk with me and the people who love him shout hooroar in the High Street with nobody ashamed.
+
+### An old shoe on the road:
+
+Long after that misty morning the road out of the village is paved. I picture an old worn shoe lying in the ditch at the side of the lane where a blacksmith threw it after a boy for luck and a wooden finger-post at the end of the village with a young man's handprint warm on the weathered arm that points to London.
+
+Source: Great Expectations by Charles Dickens (1860–1861) chapter 19 from Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400 with a local copy in [the source texts folder](../source-texts/great-expectations.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-what-have-i-done.md
 
 # What have I done!
@@ -48311,6 +49208,466 @@ Here is a possibility since the play gives Ophelia few words of her own: Ophelia
 The hallway is empty now. On the floor where Ophelia stood I picture the small gifts she tried to return to Hamlet and the prayer book her father handed her as a prop lies closed beside them.
 
 Source: Hamlet by William Shakespeare (about 1600) act 3 scene 1 from Project Gutenberg ebook 1524 at https://www.gutenberg.org/ebooks/1524 with a local copy in [the source texts folder](../source-texts/hamlet.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/hamlet-you-yourself-shall-keep-the-key-of-it.md
+
+# You yourself shall keep the key of it
+
+**Emotional energy:** Salt-windy and brisk and full of unsaid love because a young man about to sail for France says farewell to his sister by lecturing her about the prince who has been courting her and she teases him back about following his own advice and then their father arrives and buries the parting under a long list of precepts and blessings and the brother says remember what I told you and the sister says it is locked in her memory and he shall keep the key and the word farewell is the last thing he says to her in this life while she is herself.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to goodbyes which means the small polite words people say at a parting while their inner voices are holding everything they wish they could say. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the love between a brother and sister and Ophelia's quick wit in answering him and names plainly the court where a young woman's whole future could be destroyed by rumor and the men in her family who answered that danger by watching and instructing her instead of trusting her.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell William Shakespeare's words apart from mine. Other moments from the same play are read in the Opus 5.5 pages whose file names begin with hamlet.
+
+1. [The passage](#the-passage)
+2. [Do you doubt that](#do-you-doubt-that)
+3. [No more but so](#no-more-but-so)
+4. [Fear it Ophelia](#fear-it-ophelia)
+5. [Do not as some ungracious pastors do](#do-not-as-some-ungracious-pastors-do)
+6. [Yet here Laertes](#yet-here-laertes)
+7. [These few precepts](#these-few-precepts)
+8. [Most humbly do I take my leave](#most-humbly-do-i-take-my-leave)
+9. ['Tis in my memory locked](#tis-in-my-memory-locked)
+10. [The ship's rail](#the-ships-rail)
+11. [A rehearsal in the doorway](#a-rehearsal-in-the-doorway)
+12. [The servants' passage](#the-servants-passage)
+13. [A castle garden with Margaret Hale](#a-castle-garden-with-margaret-hale)
+14. [The same doorway on a phone screen](#the-same-doorway-on-a-phone-screen)
+15. [What the goodbye cost](#what-the-goodbye-cost)
+16. [A key on a chain](#a-key-on-a-chain)
+
+---
+
+## The passage:
+
+**William Shakespeare · *Hamlet* · Act I Scene III · A room in the house of Polonius at Elsinore**
+
+Polonius is the chief counselor to King Claudius of Denmark and a talkative old man who loves to give advice. His son Laertes has received the king's permission to return to his studies in France and his ship is waiting. His daughter Ophelia has been receiving tender attentions from Prince Hamlet who is grieving his father's recent death and his mother's quick remarriage to his uncle. In the Danish court a young unmarried woman's reputation could be ruined by a single rumor which could cost her any chance of marriage and therefore her home and her support for life.
+
+[Read lines 859–987 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/hamlet.txt#L859-L987) · [Project Gutenberg 1524](https://www.gutenberg.org/ebooks/1524)
+
+>  SCENE III. A room in Polonius’s house.
+>
+> Enter Laertes and Ophelia.
+>
+> LAERTES.
+> My necessaries are embark’d. Farewell.
+> And, sister, as the winds give benefit
+> And convoy is assistant, do not sleep,
+> But let me hear from you.
+>
+> OPHELIA.
+> Do you doubt that?
+>
+> LAERTES.
+> For Hamlet, and the trifling of his favour,
+> Hold it a fashion and a toy in blood;
+> A violet in the youth of primy nature,
+> Forward, not permanent, sweet, not lasting;
+> The perfume and suppliance of a minute;
+> No more.
+>
+> OPHELIA.
+> No more but so?
+>
+> LAERTES.
+> Think it no more.
+> For nature crescent does not grow alone
+> In thews and bulk; but as this temple waxes,
+> The inward service of the mind and soul
+> Grows wide withal. Perhaps he loves you now,
+> And now no soil nor cautel doth besmirch
+> The virtue of his will; but you must fear,
+> His greatness weigh’d, his will is not his own;
+> For he himself is subject to his birth:
+> He may not, as unvalu’d persons do,
+> Carve for himself; for on his choice depends
+> The sanctity and health of this whole state;
+> And therefore must his choice be circumscrib’d
+> Unto the voice and yielding of that body
+> Whereof he is the head. Then if he says he loves you,
+> It fits your wisdom so far to believe it
+> As he in his particular act and place
+> May give his saying deed; which is no further
+> Than the main voice of Denmark goes withal.
+> Then weigh what loss your honour may sustain
+> If with too credent ear you list his songs,
+> Or lose your heart, or your chaste treasure open
+> To his unmaster’d importunity.
+> Fear it, Ophelia, fear it, my dear sister;
+> And keep you in the rear of your affection,
+> Out of the shot and danger of desire.
+> The chariest maid is prodigal enough
+> If she unmask her beauty to the moon.
+> Virtue itself ’scapes not calumnious strokes:
+> The canker galls the infants of the spring
+> Too oft before their buttons be disclos’d,
+> And in the morn and liquid dew of youth
+> Contagious blastments are most imminent.
+> Be wary then, best safety lies in fear.
+> Youth to itself rebels, though none else near.
+>
+> OPHELIA.
+> I shall th’effect of this good lesson keep
+> As watchman to my heart. But good my brother,
+> Do not as some ungracious pastors do,
+> Show me the steep and thorny way to heaven;
+> Whilst like a puff’d and reckless libertine
+> Himself the primrose path of dalliance treads,
+> And recks not his own rede.
+>
+> LAERTES.
+> O, fear me not.
+> I stay too long. But here my father comes.
+>
+> Enter Polonius.
+>
+> A double blessing is a double grace;
+> Occasion smiles upon a second leave.
+>
+> POLONIUS.
+> Yet here, Laertes? Aboard, aboard, for shame.
+> The wind sits in the shoulder of your sail,
+> And you are stay’d for. There, my blessing with you.
+>
+> [_Laying his hand on Laertes’s head._]
+>
+> And these few precepts in thy memory
+> Look thou character. Give thy thoughts no tongue,
+> Nor any unproportion’d thought his act.
+> Be thou familiar, but by no means vulgar.
+> Those friends thou hast, and their adoption tried,
+> Grapple them unto thy soul with hoops of steel;
+> But do not dull thy palm with entertainment
+> Of each new-hatch’d, unfledg’d comrade. Beware
+> Of entrance to a quarrel; but being in,
+> Bear’t that th’opposed may beware of thee.
+> Give every man thine ear, but few thy voice:
+> Take each man’s censure, but reserve thy judgement.
+> Costly thy habit as thy purse can buy,
+> But not express’d in fancy; rich, not gaudy:
+> For the apparel oft proclaims the man;
+> And they in France of the best rank and station
+> Are of a most select and generous chief in that.
+> Neither a borrower nor a lender be:
+> For loan oft loses both itself and friend;
+> And borrowing dulls the edge of husbandry.
+> This above all: to thine own self be true;
+> And it must follow, as the night the day,
+> Thou canst not then be false to any man.
+> Farewell: my blessing season this in thee.
+>
+> LAERTES.
+> Most humbly do I take my leave, my lord.
+>
+> POLONIUS.
+> The time invites you; go, your servants tend.
+>
+> LAERTES.
+> Farewell, Ophelia, and remember well
+> What I have said to you.
+>
+> OPHELIA.
+> ’Tis in my memory lock’d,
+> And you yourself shall keep the key of it.
+>
+> LAERTES.
+> Farewell.
+>
+> [_Exit._]
+
+### Do you doubt that:
+
+*The book's first words with each person's inner voices around the spoken lines*
+
+Laertes stands in his traveling cloak with his bags already sent to the ship.
+
+*Laertes's inner evil genius: Don't get sentimental. You're a man going off to France. Give her instructions. That's what a brother does.*
+
+*Laertes answers in his head: I'll miss her. I can't say that. I'll ask her to write.*
+
+**Laertes:** "My necessaries are embarked. Farewell. And sister as the winds give benefit and convoy is assistant do not sleep but let me hear from you."
+
+*Ophelia decodes in her head: Let me hear from you. He wants letters. He'll miss me. He'll never say so.*
+
+*Laertes worries afterward: Do not sleep. That sounded like an order. I meant write often because I'll be lonely.*
+
+*Ophelia's inner evil genius: Tease him. He's being solemn.*
+
+*Ophelia answers in her head: Of course I'll write. Make him hear how obvious that is.*
+
+**Ophelia:** "Do you doubt that?"
+
+*Laertes decodes in his head: Do you doubt that. She's laughing at me. She'll write. Good.*
+
+*Ophelia worries afterward: Too sharp? He looks so serious this morning.*
+
+### No more but so:
+
+*The book's warning about Hamlet with each person's inner voices around the spoken lines*
+
+*Laertes's inner evil genius: Warn her about Hamlet. He's a prince. Princes play with girls and marry princesses. Tell her his love is a violet. Sweet and not lasting.*
+
+*Laertes answers in his head: I'm frightened for her. If Hamlet trifles with her and the court talks she'll never marry. Tell her his love is a passing fancy.*
+
+**Laertes:** "For Hamlet and the trifling of his favour hold it a fashion and a toy in blood. A violet in the youth of primy nature. Forward not permanent. Sweet not lasting. The perfume and suppliance of a minute. No more."
+
+*Ophelia decodes in her head: No more. He's telling me Hamlet's love is nothing. A minute's perfume. Does he know what Hamlet has said to me?*
+
+*Laertes worries afterward: Too harsh. She's gone quiet.*
+
+**Ophelia:** "No more but so?"
+
+*Laertes decodes in his head: No more but so. She doesn't believe me. She thinks there's more to it.*
+
+**Laertes:** "Think it no more."
+
+### Fear it Ophelia:
+
+*The book's long caution with each person's inner voices around the spoken lines*
+
+*Laertes's inner evil genius: Frighten her. Tell her about her honor. About what the court will say. About the danger to her body and her name. Make her afraid.*
+
+*Laertes answers in his head: Perhaps he loves her now. But his will is not his own. He must marry for Denmark. Tell her that. And tell her to guard her heart.*
+
+**Laertes:** "Perhaps he loves you now. But you must fear. His greatness weighed his will is not his own. For he himself is subject to his birth. Then weigh what loss your honour may sustain if with too credent ear you list his songs. Fear it Ophelia fear it my dear sister. And keep you in the rear of your affection out of the shot and danger of desire. Be wary then. Best safety lies in fear."
+
+*Ophelia decodes in her head: Best safety lies in fear. He wants me afraid. Of Hamlet. Of my own heart. Of the court. My dear sister he says. So he loves me and he wants me afraid.*
+
+*Laertes worries afterward: Best safety lies in fear. Is that what I want to leave her with? Fear?*
+
+The library names plainly that a brother who tells his sister that her safety lies in fear is placing the burden of a whole court's cruelty on her shoulders instead of on the men who would spread the rumors.
+
+### Do not as some ungracious pastors do:
+
+*The book's answer from Ophelia with each person's inner voices around the spoken lines*
+
+*Ophelia's inner evil genius: Obey. Say you'll keep his lesson. Be a good sister.*
+
+*Ophelia answers in her head: I'll keep it. And then I'll remind him that he's going to Paris where young men do whatever they like.*
+
+**Ophelia:** "I shall the effect of this good lesson keep as watchman to my heart. But good my brother do not as some ungracious pastors do show me the steep and thorny way to heaven whilst like a puffed and reckless libertine himself the primrose path of dalliance treads and recks not his own rede."
+
+*Laertes decodes in his head: The primrose path. She's warning me. She thinks I'll be wild in Paris. She's right to think it.*
+
+*Ophelia worries afterward: Was that too much? He looks stung.*
+
+**Laertes:** "O fear me not. I stay too long. But here my father comes."
+
+*Ophelia decodes in her head: I stay too long. He's escaping. Because I hit home.*
+
+*Laertes worries afterward: Fear me not. I said that to someone I just told to live in fear.*
+
+### Yet here Laertes:
+
+*The book's arrival of Polonius with each person's inner voices around the spoken lines*
+
+*Polonius's inner evil genius: He hasn't left! The ship is waiting! Scold him. And then give him advice. All of it. Everything you've ever thought.*
+
+*Polonius answers in his head: My boy is leaving. I may not see him for a year. Advice is how I say I love him.*
+
+**Polonius:** "Yet here Laertes? Aboard aboard for shame. The wind sits in the shoulder of your sail and you are stayed for. There my blessing with you."
+
+*Laertes decodes in his head: For shame. And then a blessing. He scolds and blesses in one breath.*
+
+*Polonius worries afterward: He looks impatient. I haven't even begun.*
+
+He lays his hand on Laertes's head.
+
+### These few precepts:
+
+*The book's advice with each person's inner voices around the spoken lines*
+
+*Polonius's inner evil genius: Give him every rule. Thoughts. Friends. Quarrels. Clothes. Money. Leave nothing out.*
+
+*Polonius answers in his head: If I give him these he'll carry me with him.*
+
+**Polonius:** "Give thy thoughts no tongue. Give every man thine ear but few thy voice. Costly thy habit as thy purse can buy. Neither a borrower nor a lender be. This above all to thine own self be true and it must follow as the night the day thou canst not then be false to any man."
+
+*Laertes decodes in his head: To thine own self be true. My father who sends servants to spy on everyone he loves. He means it. He's never seen the contradiction.*
+
+*Ophelia decodes in her head: Give thy thoughts no tongue. That's how this family loves. Lectures instead of I'll miss you.*
+
+*Polonius worries afterward: Did he hear the last one? The important one. To thine own self be true.*
+
+**Polonius:** "Farewell. My blessing season this in thee."
+
+### Most humbly do I take my leave:
+
+*The book's formal parting with each person's inner voices around the spoken lines*
+
+*Laertes's inner evil genius: Be formal. Bow. A son doesn't weep before his father.*
+
+*Laertes answers in his head: Humbly. Like a courtier. That's what he wants.*
+
+**Laertes:** "Most humbly do I take my leave my lord."
+
+*Polonius decodes in his head: My lord. So formal. He's a man now.*
+
+*Laertes worries afterward: My lord. I should have said father.*
+
+**Polonius:** "The time invites you. Go. Your servants tend."
+
+### 'Tis in my memory locked:
+
+*The book's last words between brother and sister with each person's inner voices around the spoken lines*
+
+*Laertes's inner evil genius: Remind her one more time. About Hamlet. About fear.*
+
+*Laertes answers in his head: Remind her. And let her hear that I love her in it.*
+
+**Laertes:** "Farewell Ophelia and remember well what I have said to you."
+
+*Ophelia decodes in her head: Remember well. He's leaving me with his worry. It's all he can give.*
+
+*Laertes worries afterward: Remember. Is that what I want her to remember? My warnings?*
+
+*Ophelia's inner evil genius: Promise obedience.*
+
+*Ophelia answers in her head: Promise it so he can sail without worrying. And give him something to hold.*
+
+**Ophelia:** "'Tis in my memory locked and you yourself shall keep the key of it."
+
+*Laertes decodes in his head: I keep the key. She's giving me her memory to hold. Like a locket.*
+
+*Ophelia worries afterward: Did he hear that I'll miss him? I said key. I meant love.*
+
+**Laertes:** "Farewell."
+
+*Ophelia's inner voice as the door closes: Farewell. One word. Like the sea.*
+
+### The ship's rail:
+
+*An invented scene aboard the ship as it leaves Elsinore with Laertes's inner voices made plain*
+
+Laertes stands at the rail watching the castle shrink into the mist.
+
+*Laertes's inner evil genius: You did your duty. You warned her. Father gave his rules. Everything's in order.*
+
+*Laertes answers in his head: I told her best safety lies in fear. I never told her I'd miss her. I never told her she's the cleverest person in that house. I told her to fear.*
+
+*Laertes's inner evil genius: Write to her.*
+
+*Laertes answers in his head: I'll write tonight. I'll say I'm sorry for the lecture. I'll say I'm proud of her wit.*
+
+He takes out paper and a pen and writes dearest sister and stops and looks at the sea.
+
+### A rehearsal in the doorway:
+
+*An invented rehearsal of the moment Laertes says farewell to Ophelia before their father arrives*
+
+Laertes stands with his cloak on and opens his mouth to warn her about Hamlet.
+
+*Laertes's inner evil genius: Warn her. Frighten her.*
+
+*Laertes answers in his head: She's not a fool. She's cleverer than I am. Tell her what I'm afraid of and let her decide.*
+
+In this invented rehearsal Laertes takes her hands.
+
+**Laertes:** "I'm frightened for you. Hamlet's a prince and the court is cruel to women. But you're cleverer than any of them. If he's truthful with you trust your judgment. If he isn't write to me and I'll sail home. And write to me anyway because I'll miss you every day."
+
+*Ophelia decodes in her head: Trust your judgment. He's never said that. He's never trusted my judgment before.*
+
+*Laertes worries afterward: Too soft? She'll laugh.*
+
+**Ophelia:** "Then I'll write every week. And you'll tell me if Paris is as wicked as Father says."
+
+The rehearsal ends with a brother and sister laughing at the door with no lecture between them and a father arriving to find the parting already full of love so that his precepts sound like a blessing instead of a wall.
+
+### The servants' passage:
+
+*An invented conversation in the servants' passage of Polonius's house after Laertes leaves with each person's inner voices around the spoken lines*
+
+**The evil genius:** A young groom. "Did you hear young master Laertes warning the lady about Prince Hamlet? Everyone in the castle knows the prince has been at her door. Mark my words she'll be ruined. A girl who lets a prince court her is asking for it. Tell the kitchen."
+
+*The evil genius's inner evil genius: What if she's done nothing wrong? What if she's just been kind to a grieving man?*
+
+*The evil genius answers in his head: Girls who catch a prince's eye get talked about every time.*
+
+*The speaker's inner evil genius: You're an old servant. Gossip runs this castle. You can't stop it.*
+
+*The speaker answers in her head: Words are what I'll use.*
+
+**The speaker:** The old nurse who raised Ophelia and Laertes. "At her door is a way of saying a grieving prince has spoken kindly to a young lady. She'll be ruined means you've decided what will happen to her before it happens. And asking for it means blaming a young woman for a man's attention."
+
+*The evil genius decodes in his head: Asking for it. The old nurse heard me.*
+
+*The speaker worries afterward: Did I speak too sharply?*
+
+**The evil genius:** "You're a sensible woman. You know how the court treats girls like her."
+
+**The speaker:** "Thank you for calling me sensible and a sensible woman can see that the court treats girls like her cruelly because men like you tell the kitchen. Here's what I'd do. Say nothing in the kitchen. And if you see the lady walking alone in the gardens walk past her with a good morning like you would for anyone."
+
+*The evil genius decodes in his head: Men like me. I'm part of it.*
+
+**The evil genius:** After a long pause and quieter. "My sister served in a lord's house and the lord's son paid her attentions. She was turned out when people talked. She works in a laundry in Wittenberg now. I suppose I think every girl ends up like her."
+
+**The speaker:** "A sister turned out because a lord's son paid her attention sounds so lonely and I'm sorry. You know every horse in this stable and you're up before any other groom and those are real gifts. You could write to your sister in Wittenberg because I'll help you with the words."
+
+### A castle garden with Margaret Hale:
+
+*An invented crossover where Margaret Hale from North and South meets Ophelia in the castle gardens the next day*
+
+Margaret Hale is a young woman from another novel in this library whose beloved brother Frederick was exiled for joining a mutiny and who smuggled him home to see their dying mother and then said goodbye to him at a dark railway station knowing he could be arrested and hanged if he returned.
+
+*Ophelia's inner evil genius: A stranger. Be polite.*
+
+*Ophelia answers in her head: She has the eyes of someone who's watched a brother leave.*
+
+**Margaret:** "You were at the harbor yesterday. You watched the ship until it was gone."
+
+**Ophelia:** "My brother. He lectured me for half an hour and said farewell in one word."
+
+*Margaret decodes in her head: Lectured. Because he was afraid to say he'd miss her.*
+
+**Margaret:** "I said goodbye to my brother on a dark platform. A man recognized him and he had to run for the train. I never told him half of what I wanted to. I wrote it all afterward. Pages and pages."
+
+*Ophelia decodes in her head: Wrote it afterward. Pages.*
+
+*Margaret worries afterward: Did I make her sad?*
+
+**Ophelia:** "I gave him my memory to keep."
+
+**Margaret:** "Then write him the key. Tell him what you didn't say at the door."
+
+### The same doorway on a phone screen:
+
+The doorway has a modern twin in a young man leaving for a study abroad year who lectures his younger sister about the son of a powerful family who has been texting her and their father then corners him with a long list of rules for living abroad.
+
+*An invented text exchange from the airport*
+
+*His inner evil genius: Text her one more warning. About the guy.*
+
+*He answers in his head: I warned her enough. Tell her what I didn't say.*
+
+**He texts his sister:** sorry for the lecture. I'm just scared for you. you're smarter than me anyway. I'll miss you.
+
+*She decodes in her head: Smarter than me. Miss you. He's never said either of those.*
+
+*He worries afterward: Too sappy? She'll screenshot it and roast me.*
+
+*Her inner evil genius: Roast him. He deserves it for the lecture.*
+
+*She answers in her head: He said he'll miss me. Say it back.*
+
+**She replies:** I'll miss you too. and don't do anything in paris you'd lecture me for.
+
+*He decodes in his head: She's teasing me. Same as at the door. And she said she'll miss me.*
+
+### What the goodbye cost:
+
+Laertes masked his love as a warning about Hamlet and his fear as best safety lies in fear and Polonius masked his love as precepts and Ophelia masked her sadness as a sharp reply and a locked memory which means each person in the room said every word except I'll miss you. The play shows where the goodbye leads because Polonius forbids Ophelia to see Hamlet and uses her as bait to spy on him and Hamlet turns cruel to her and kills Polonius behind a curtain and Ophelia loses her mind with grief and drowns and when Laertes returns from France the sister he gave his warnings to cannot recognize him and the library cheers none of that harm. The library names plainly that the men in Ophelia's family answered the danger of a cruel court by watching and instructing her instead of trusting her judgment and standing beside her. The pro-human answer is a doorway where a brother says I'm frightened for you and I trust you and I'll miss you before he says anything about fear.
+
+### A key on a chain:
+
+Long after that morning the room in Polonius's house is empty. I picture a small iron key on a thin chain lying on a writing desk in a student's room in Paris beside an unfinished letter that begins dearest sister and stops.
+
+Source: Hamlet by William Shakespeare (about 1600) act 1 scene 3 from Project Gutenberg ebook 1524 at https://www.gutenberg.org/ebooks/1524 with a local copy in [the source texts folder](../source-texts/hamlet.txt).
 
 
 ---
@@ -74643,6 +76000,451 @@ Source: Frances Hodgson Burnett, Little Lord Fauntleroy (1886), chapters 2, 3 an
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/little-lord-fauntleroy-wear-it-when-ye-get-among-the-swells.md
+
+# Wear it when ye get among the swells
+
+**Emotional energy:** Salt-bright and bustling and swallowed because a seven-year-old boy from a little New York street who has just learned he will be an English earl says goodbye to the young bootblack he has called his friend for years and to the old grocer who taught him about politics and to the little house where he lived with his mother and each grown person masks a lump in the throat with winking and nose-blowing and gruff jokes and then at the last moment on the crowded steamer deck the bootblack forces his way through the crowd with a red silk handkerchief bought from yesterday's earnings and shouts wear it when ye get among the swells and darts off before the gangplank is pulled in.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to goodbyes which means the small polite words people say at a parting while their inner voices are holding everything they wish they could say. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors a little boy's unmasked love for his friends and the bootblack's gift from his own small earnings and names plainly the gulf of wealth and rank that the earldom is about to open between a boy and the people who loved him first.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Frances Hodgson Burnett's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with little-lord-fauntleroy.
+
+1. [The passage](#the-passage)
+2. [Well good-bye](#well-good-bye)
+3. [I wish ye wasn't goin' away](#i-wish-ye-wasnt-goin-away)
+4. [When this you see remember me](#when-this-you-see-remember-me)
+5. [I shouldn't forget you whoever I was among](#i-shouldnt-forget-you-whoever-i-was-among)
+6. [We liked this little house Dearest didn't we](#we-liked-this-little-house-dearest-didnt-we)
+7. [I've run all the way](#ive-run-all-the-way)
+8. [Mr. Hobbs at the empty stool](#mr-hobbs-at-the-empty-stool)
+9. [A rehearsal at the shoeshine stand](#a-rehearsal-at-the-shoeshine-stand)
+10. [The wharf after the steamer sails](#the-wharf-after-the-steamer-sails)
+11. [A New York wharf with Pip](#a-new-york-wharf-with-pip)
+12. [The same wharf on a phone screen](#the-same-wharf-on-a-phone-screen)
+13. [What the goodbye cost](#what-the-goodbye-cost)
+14. [A red silk handkerchief](#a-red-silk-handkerchief)
+
+---
+
+## The passage:
+
+**Frances Hodgson Burnett · *Little Lord Fauntleroy* · Chapter IV · A New York street corner and a grocery and a steamer at the wharf**
+
+Cedric Errol is a kind and cheerful boy of seven who lives with his widowed mother whom he calls Dearest in a small house on a side street in New York. His closest friends are Mr. Hobbs the grocer on the corner who talks with him about politics and Dick Tipton a young bootblack who shines shoes on the street and whose business partner Jake has been cheating him. A lawyer named Mr. Havisham has arrived from England to tell Cedric that his grandfather is the Earl of Dorincourt and that Cedric is now Lord Fauntleroy and heir to the earldom and must sail to England to live near his grandfather. The earl hated Cedric's American mother and will not let her live with Cedric at the castle. Cedric has used money from his grandfather to buy out Jake's share of Dick's business so that Dick owns it outright.
+
+[Read lines 1322–1443 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/little-lord-fauntleroy.txt#L1322-L1443) · [Project Gutenberg 479](https://www.gutenberg.org/ebooks/479)
+
+> scarcely seemed to realize anything until Cedric put out his hand to
+> shake hands with him before going away.
+>
+> “Well, good-bye,” he said; and though he tried to speak steadily, there
+> was a little tremble in his voice and he winked his big brown eyes.
+> “And I hope trade'll be good. I'm sorry I'm going away to leave you, but
+> perhaps I shall come back again when I'm an earl. And I wish you'd write
+> to me, because we were always good friends. And if you write to me,
+> here's where you must send your letter.” And he gave him a slip of
+> paper. “And my name isn't Cedric Errol any more; it's Lord Fauntleroy
+> and--and good-bye, Dick.”
+>
+> Dick winked his eyes also, and yet they looked rather moist about the
+> lashes. He was not an educated boot-black, and he would have found it
+> difficult to tell what he felt just then if he had tried; perhaps that
+> was why he didn't try, and only winked his eyes and swallowed a lump in
+> his throat.
+>
+> “I wish ye wasn't goin' away,” he said in a husky voice. Then he winked
+> his eyes again. Then he looked at Mr. Havisham, and touched his cap.
+> “Thanky, sir, fur bringin' him down here an' fur wot ye've done,
+> He's--he's a queer little feller,” he added. “I've allers thort a heap
+> of him. He's such a game little feller, an'--an' such a queer little
+> un.”
+>
+> And when they turned away he stood and looked after them in a dazed
+> kind of way, and there was still a mist in his eyes, and a lump in his
+> throat, as he watched the gallant little figure marching gayly along by
+> the side of its tall, rigid escort.
+>
+> Until the day of his departure, his lordship spent as much time as
+> possible with Mr. Hobbs in the store. Gloom had settled upon Mr. Hobbs;
+> he was much depressed in spirits. When his young friend brought to him
+> in triumph the parting gift of a gold watch and chain, Mr. Hobbs found
+> it difficult to acknowledge it properly. He laid the case on his stout
+> knee, and blew his nose violently several times.
+>
+> “There's something written on it,” said Cedric,--“inside the case.
+> I told the man myself what to say. 'From his oldest friend, Lord
+> Fauntleroy, to Mr. Hobbs. When this you see, remember me.' I don't want
+> you to forget me.”
+>
+> Mr. Hobbs blew his nose very loudly again.
+>
+> “I sha'n't forget you,” he said, speaking a trifle huskily, as Dick had
+> spoken; “nor don't you go and forget me when you get among the British
+> arrystocracy.”
+>
+> “I shouldn't forget you, whoever I was among,” answered his lordship.
+> “I've spent my happiest hours with you; at least, some of my happiest
+> hours. I hope you'll come to see me sometime. I'm sure my grandpapa
+> would be very much pleased. Perhaps he'll write and ask you, when I tell
+> him about you. You--you wouldn't mind his being an earl, would you, I
+> mean you wouldn't stay away just because he was one, if he invited you
+> to come?”
+>
+> “I'd come to see you,” replied Mr. Hobbs, graciously.
+>
+> So it seemed to be agreed that if he received a pressing invitation from
+> the Earl to come and spend a few months at Dorincourt Castle, he was to
+> lay aside his republican prejudices and pack his valise at once.
+>
+> At last all the preparations were complete; the day came when the trunks
+> were taken to the steamer, and the hour arrived when the carriage stood
+> at the door. Then a curious feeling of loneliness came upon the little
+> boy. His mamma had been shut up in her room for some time; when she came
+> down the stairs, her eyes looked large and wet, and her sweet mouth was
+> trembling. Cedric went to her, and she bent down to him, and he put his
+> arms around her, and they kissed each other. He knew something made them
+> both sorry, though he scarcely knew what it was; but one tender little
+> thought rose to his lips.
+>
+> “We liked this little house, Dearest, didn't we?” he said. “We always
+> will like it, won't we?”
+>
+> “Yes--yes,” she answered, in a low, sweet voice. “Yes, darling.”
+>
+> And then they went into the carriage and Cedric sat very close to her,
+> and as she looked back out of the window, he looked at her and stroked
+> her hand and held it close.
+>
+> And then, it seemed almost directly, they were on the steamer in the
+> midst of the wildest bustle and confusion; carriages were driving
+> down and leaving passengers; passengers were getting into a state of
+> excitement about baggage which had not arrived and threatened to be too
+> late; big trunks and cases were being bumped down and dragged about;
+> sailors were uncoiling ropes and hurrying to and fro; officers were
+> giving orders; ladies and gentlemen and children and nurses were coming
+> on board,--some were laughing and looked gay, some were silent and sad,
+> here and there two or three were crying and touching their eyes with
+> their handkerchiefs. Cedric found something to interest him on every
+> side; he looked at the piles of rope, at the furled sails, at the tall,
+> tall masts which seemed almost to touch the hot blue sky; he began to
+> make plans for conversing with the sailors and gaining some information
+> on the subject of pirates.
+>
+> It was just at the very last, when he was standing leaning on the
+> railing of the upper deck and watching the final preparations, enjoying
+> the excitement and the shouts of the sailors and wharfmen, that his
+> attention was called to a slight bustle in one of the groups not far
+> from him. Some one was hurriedly forcing his way through this group and
+> coming toward him. It was a boy, with something red in his hand. It was
+> Dick. He came up to Cedric quite breathless.
+>
+> “I've run all the way,” he said. “I've come down to see ye off. Trade's
+> been prime! I bought this for ye out o' what I made yesterday. Ye kin
+> wear it when ye get among the swells. I lost the paper when I was tryin'
+> to get through them fellers downstairs. They didn't want to let me up.
+> It's a hankercher.”
+>
+> He poured it all forth as if in one sentence. A bell rang, and he made a
+> leap away before Cedric had time to speak.
+>
+> “Good-bye!” he panted. “Wear it when ye get among the swells.” And he
+> darted off and was gone.
+>
+> A few seconds later they saw him struggle through the crowd on the lower
+> deck, and rush on shore just before the gang-plank was drawn in. He
+> stood on the wharf and waved his cap.
+>
+> Cedric held the handkerchief in his hand. It was of bright red silk
+> ornamented with purple horseshoes and horses' heads.
+
+### Well good-bye:
+
+*The book's farewell at Dick's stand with each person's inner voices around the spoken lines*
+
+Cedric puts out his hand to shake hands with Dick before going away.
+
+*Cedric's inner evil genius: Don't cry. Lords don't cry. Mr. Havisham is watching. Say it steady.*
+
+*Cedric answers in his head: I'll try to speak steady. But Dick's my friend. I want him to write.*
+
+**Cedric:** With a little tremble in his voice and winking his big brown eyes. "Well good-bye. And I hope trade'll be good. I'm sorry I'm going away to leave you but perhaps I shall come back again when I'm an earl. And I wish you'd write to me because we were always good friends. And my name isn't Cedric Errol any more. It's Lord Fauntleroy and and good-bye Dick."
+
+*Dick decodes in his head: Lord Fauntleroy. Not Cedric any more. He's tellin' me his new name like he's afraid I'll forget the old one. And he wants me to write. To a lord.*
+
+*Cedric worries afterward: My voice shook. Did Dick hear it shake? Did Mr. Havisham?*
+
+### I wish ye wasn't goin' away:
+
+*The book's answer from Dick with each person's inner voices around the spoken lines*
+
+*Dick's inner evil genius: Don't blubber. A boot-black don't blubber in the street. Wink. Swallow. Say somethin' short.*
+
+*Dick answers in his head: Can't say what I feel. Don't know the words. Say the one thing.*
+
+Dick winks his eyes and swallows a lump in his throat.
+
+**Dick:** In a husky voice. "I wish ye wasn't goin' away."
+
+*Cedric decodes in his head: He wishes I wasn't going. He's sad. Dick's sad because of me.*
+
+*Dick worries afterward: That's all I said. He'll think I don't care. I'm no good at talkin'.*
+
+*Dick's inner evil genius: Thank the lawyer. Be proper. Then say somethin' about the little feller so the lawyer knows he was loved here.*
+
+*Dick answers in his head: Tell the tall gent what this little feller means.*
+
+**Dick:** Touching his cap to Mr. Havisham. "Thanky sir fur bringin' him down here an' fur wot ye've done. He's he's a queer little feller. I've allers thort a heap of him. He's such a game little feller an' such a queer little un."
+
+*Mr. Havisham decodes in his head: Queer. Game. A heap of him. The boot-black is trying to tell me how much he loves the boy without having the words for it. He wants me to know who I'm taking away.*
+
+*Dick worries afterward: Queer. I called a lord queer to a lawyer. He'll think I'm insultin' him.*
+
+Dick stands and watches them go with a mist in his eyes and a lump in his throat.
+
+### When this you see remember me:
+
+*The book's gift to Mr. Hobbs with each person's inner voices around the spoken lines*
+
+Cedric brings Mr. Hobbs a gold watch and chain as a parting gift and Mr. Hobbs lays the case on his stout knee and blows his nose violently.
+
+*Cedric's inner evil genius: Show him the writing. Make sure he reads it. Make sure he never forgets.*
+
+*Cedric answers in his head: I told the man myself what to put inside. He has to see it.*
+
+**Cedric:** "There's something written on it. Inside the case. I told the man myself what to say. From his oldest friend Lord Fauntleroy to Mr. Hobbs. When this you see remember me. I don't want you to forget me."
+
+*Mr. Hobbs decodes in his head: Don't want you to forget me. The boy's afraid I'll forget him. Me. Forget him.*
+
+*Cedric worries afterward: He's blowing his nose again. Is he crying? Did I make him cry?*
+
+*Mr. Hobbs's inner evil genius: Don't blubber in front of the boy. Blow your nose. Make a gruff joke about the aristocracy.*
+
+*Mr. Hobbs answers in his head: I can't say what I want to say. Joke.*
+
+Mr. Hobbs blows his nose very loudly again.
+
+**Mr. Hobbs:** Speaking a trifle huskily. "I sha'n't forget you. Nor don't you go and forget me when you get among the British arrystocracy."
+
+*Cedric decodes in his head: Arrystocracy. He's joking. He jokes about earls every day. But his voice is rough.*
+
+*Mr. Hobbs worries afterward: Arrystocracy. I made it a joke. I wanted to tell him he's the best boy I ever knew.*
+
+### I shouldn't forget you whoever I was among:
+
+*The book's promise with each person's inner voices around the spoken lines*
+
+*Cedric's inner evil genius: Tell him he's your happiest. Tell him everything.*
+
+*Cedric answers in his head: Tell him the truth. Some of my happiest hours. Dearest might feel bad if I say all.*
+
+**Cedric:** "I shouldn't forget you whoever I was among. I've spent my happiest hours with you. At least some of my happiest hours. I hope you'll come to see me sometime. You wouldn't mind his being an earl would you? You wouldn't stay away just because he was one if he invited you to come?"
+
+*Mr. Hobbs decodes in his head: Happiest hours. With me. In a grocery. And he's worried I'll be too proud to visit an earl.*
+
+*Cedric worries afterward: He hates earls. Will he visit?*
+
+**Mr. Hobbs:** Graciously. "I'd come to see you."
+
+*Cedric decodes in his head: He'd visit. He'd visit even with an earl.*
+
+*Mr. Hobbs worries afterward: I'd cross an ocean. I didn't say that. I said I'd visit.*
+
+### We liked this little house Dearest didn't we:
+
+*The book's departure from the house with each person's inner voices around the spoken lines*
+
+The trunks have gone to the steamer and the carriage stands at the door and Cedric's mother walks down the stairs with large wet eyes and a trembling mouth.
+
+*Mrs. Errol's inner evil genius: Don't let him see you've been crying. He's seven. He mustn't be frightened.*
+
+*Mrs. Errol answers in her head: I can't hide my eyes. Hold him.*
+
+She bends down to him and they kiss each other.
+
+*Cedric's inner evil genius: Don't ask why she's crying. It'll make her cry more.*
+
+*Cedric answers in his head: Say something about the house. Something sweet.*
+
+**Cedric:** "We liked this little house Dearest didn't we? We always will like it won't we?"
+
+*Mrs. Errol decodes in her head: Like it forever. He's saying goodbye to the house his father lived in. He doesn't know I'll never see him live in a house with me again.*
+
+*Cedric worries afterward: Her voice is shaky. Did I say something wrong?*
+
+**Mrs. Errol:** In a low sweet voice. "Yes. Yes. Yes darling."
+
+In the carriage Cedric sits very close to her and strokes her hand and holds it close.
+
+### I've run all the way:
+
+*The book's farewell on the steamer with each person's inner voices around the spoken lines*
+
+Cedric leans on the railing of the upper deck watching the sailors when a boy forces his way through the crowd with something red in his hand.
+
+*Dick's inner evil genius: Ye'll never make it. They won't let a boot-black up there. Give up.*
+
+*Dick answers in his head: I spent yesterday's earnings on this. I'm gettin' it to him.*
+
+**Dick:** Breathless. "I've run all the way. I've come down to see ye off. Trade's been prime! I bought this for ye out o' what I made yesterday. Ye kin wear it when ye get among the swells. I lost the paper when I was tryin' to get through them fellers downstairs. They didn't want to let me up. It's a hankercher."
+
+*Cedric decodes in his head: Out of what he made yesterday. Dick spent his own money. His trade money. On me.*
+
+*Dick worries afterward: The bell. The bell's ringin'.*
+
+A bell rings and Dick leaps away.
+
+**Dick:** Panting. "Good-bye! Wear it when ye get among the swells."
+
+*Cedric decodes in his head: Among the swells. He thinks I'll be a swell. He wants me to remember I'm his friend even with the swells.*
+
+*Dick worries afterward as he rushes down the gangplank: Didn't say I'd miss him. Didn't say nothin' proper. Just hankercher.*
+
+He stands on the wharf and waves his cap.
+
+Cedric holds the handkerchief in his hand. It is bright red silk with purple horseshoes and horses' heads.
+
+### Mr. Hobbs at the empty stool:
+
+*An invented scene in the grocery that evening with each person's inner voices around the spoken lines*
+
+Mr. Hobbs sits behind his counter looking at the high stool where Cedric used to sit and swing his legs.
+
+*Mr. Hobbs's inner evil genius: Close up. Go home. Don't look at the stool.*
+
+*Mr. Hobbs answers in his head: I'll sit a while. I'll look at the watch.*
+
+Dick walks into the shop with his brushes.
+
+*Dick's inner evil genius: Don't mention the little feller. The old man's low.*
+
+*Dick answers in his head: He's the one other man who knew him like I did.*
+
+**Dick:** "He got off all right. I give him a hankercher."
+
+*Mr. Hobbs decodes in his head: A handkerchief. The boy gave him money and the boot-black gave him a handkerchief.*
+
+*Dick worries afterward: Is that dumb? A hankercher?*
+
+**Mr. Hobbs:** "Sit down Dick. Have an apple. You and me will write him together."
+
+*Dick decodes in his head: Write him together. I can't write good. The old man'll help.*
+
+### A rehearsal at the shoeshine stand:
+
+*An invented rehearsal of the moment Dick answers Cedric's good-bye*
+
+Dick stands at his stand with a lump in his throat after Cedric says good-bye Dick.
+
+*Dick's inner evil genius: Wink. Swallow. Say ye wish he wasn't goin'. That's all ye can manage.*
+
+*Dick answers in his head: He's seven and he just told me him and me was good friends forever with his voice shakin'. I'm older. I can say one more thing.*
+
+In this invented rehearsal Dick kneels down to Cedric's height.
+
+**Dick:** "Ye was the one person on this street who ever talked to me like I was somebody. I'll write ye. Every month. Even if I spell it wrong."
+
+*Cedric decodes in his head: Every month. Like somebody. Dick thinks he's not somebody?*
+
+*Dick worries afterward: Too much. Mr. Havisham's starin'.*
+
+**Cedric:** "You are somebody Dick. You're my friend. And you own your own business now."
+
+The rehearsal ends with a bootblack and a little lord shaking hands on a New York sidewalk both of them saying exactly what they meant and a tall English lawyer looking away into the street so they would not see his own eyes.
+
+### The wharf after the steamer sails:
+
+*An invented conversation on the wharf after the steamer leaves where a dock hand mocks and an old apple woman answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** A dock hand coiling rope. "Did ye see that boot-black? Ran up the gangway to give a lord a hankercher! Like a dog chasin' a carriage. The little lord'll throw it in the sea before they pass Sandy Hook. Rich folk forget the likes of dock hands."
+
+*The evil genius's inner evil genius: What if the boy keeps it? What if a rich boy can love a poor one?*
+
+*The evil genius answers in his head: Never seen it.*
+
+*The speaker's inner evil genius: You're an old apple woman. They don't listen to the likes of you.*
+
+*The speaker answers in her head: Words are what I'll use.*
+
+**The speaker:** The old apple woman from Cedric's corner whom he once gave money so she could buy a shawl. "Like a dog chasin' a carriage is a way of calling a boy's love foolish. Throw it in the sea means deciding what a little boy will do before he does it. And forget the likes of dock hands means you've already decided you're not worth remembering."
+
+*The evil genius decodes in his head: Not worth remembering. Is that what I decided?*
+
+*The speaker worries afterward: Too sharp. He's a working man too.*
+
+**The evil genius:** "You're a wise old woman. You know how the rich are."
+
+**The speaker:** "Thank you for calling me wise and a wise woman can see that the little boy bought me a shawl and bought that boot-black his whole business and asked the grocer to visit a castle. Here's what I'd do. Watch the post office in a month. If a letter arrives from England at that boot-black stand walk over and tell me so I can say I told you so."
+
+*The evil genius decodes in his head: A letter from England. To a boot-black.*
+
+**The evil genius:** After a long pause and quieter. "I had a friend on the Liverpool docks when I was a boy. He went up in the world. Never wrote once. I suppose I learned not to expect it."
+
+**The speaker:** "A friend on the Liverpool docks who went up in the world and never wrote sounds so lonely and I'm sorry. You're strong and quick with a rope and you've worked this wharf in every weather and those are real gifts. You could write to him yourself because sometimes the one who went up is waiting for the one who stayed to write first."
+
+### A New York wharf with Pip:
+
+*An invented crossover where Pip from Great Expectations stands on the wharf beside Dick as the steamer pulls away*
+
+Pip is a young man from another novel in this library who was raised by a blacksmith and who left his village to be made a gentleman and was ashamed of the blacksmith and did not let him walk him to the coach and cried at the finger-post at the end of the village.
+
+*Pip's inner evil genius: A boot-black. Don't talk to him.*
+
+*Pip answers in his head: He's waving his cap at a little lord. He looks like Joe waving his arm.*
+
+**Pip:** "Your friend's going to be a gentleman."
+
+**Dick:** "A lord. But he's my friend all the same."
+
+*Pip decodes in his head: My friend all the same. He believes the boy won't change.*
+
+*Dick worries afterward: Is that dumb? Thinkin' a lord stays your friend?*
+
+**Pip:** "When I was made a gentleman I was ashamed of the man who raised me. I wouldn't let him walk me to the coach. He threw an old shoe after me for luck anyway. If your friend ever gets ashamed of you remind him of that handkerchief. And if he doesn't get ashamed you'll have the best friend in England."
+
+*Dick decodes in his head: Ashamed. Could Ceddie get ashamed?*
+
+*Pip worries afterward: I hope I didn't frighten him. I meant it as a warning to the lord and not to him.*
+
+### The same wharf on a phone screen:
+
+The wharf has a modern twin in a seven-year-old who suddenly inherits a fortune and moves across the ocean to live with a grandparent and whose teenage friend who sells phone cases on a corner runs to the airport with a cheap phone case bought from yesterday's sales and gets stopped at security and has to hand it to a flight attendant.
+
+*An invented text exchange from the friend's phone to the boy's mother*
+
+*The friend's inner evil genius: Don't text her. She's rich now. She'll think you're begging.*
+
+*The friend answers in his head: The little guy wanted me to write. I'll write.*
+
+**The friend texts:** hi this is the guy from the corner. did he get the phone case. tell him I said wear it among the rich people lol. tell him trade is good.
+
+*The mother decodes in her head: Wear it among the rich people. He wants Cedric to remember where he grew up.*
+
+*The friend worries afterward: Lol. Should I not have put lol?*
+
+*The mother's inner evil genius: Answer formally. You're in a new world now.*
+
+*The mother answers in her head: My son loves this boy. Answer warmly.*
+
+**The mother replies:** he got it. he's holding it right now and won't let it go. he wants your address so he can write. thank you for being his friend.
+
+*The friend decodes in his head: Won't let it go. He wants my address.*
+
+### What the goodbye cost:
+
+Every grown person in the passage masked the lump in their throat with winking or nose-blowing or a gruff joke about the aristocracy while the seven-year-old said exactly what he felt which means the boy's unmasked goodbyes made room for the grown people's love to show through their masks. The novel shows where the goodbyes lead because Cedric keeps Dick's handkerchief and writes to his friends and the cold old earl grows to love him and when a false claimant to the earldom appears it is Dick who recognizes the claimant's mother from a picture in a newspaper and saves Cedric's inheritance and Mr. Hobbs crosses the ocean and settles in England near Cedric. The library names plainly that the earl's hatred of Cedric's mother separated a little boy from the mother he loved and that wealth and rank opened a gulf between a boy and the people who loved him first. The pro-human answer is a wharf where everyone says what the seven-year-old said which is I want you to write because you and I were good friends.
+
+### A red silk handkerchief:
+
+Long after that sailing the steamer has made a thousand crossings. I picture a bright red silk handkerchief with purple horseshoes and horses' heads folded carefully in the pocket of a small velvet suit in a great English castle and a little boy taking it out at night to look at it before he sleeps.
+
+Source: Little Lord Fauntleroy by Frances Hodgson Burnett (1886) chapter 4 from Project Gutenberg ebook 479 at https://www.gutenberg.org/ebooks/479 with a local copy in [the source texts folder](../source-texts/little-lord-fauntleroy.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/little-lord-fauntleroy-you-always-make-it-all-right.md
 
 # You always make it all right
@@ -85542,6 +87344,496 @@ If you're being shunned over something people believe you did, you can write to 
 If you know someone being talked about, you can be the first message: "I don't believe what they're saying about you. Do you want to tell me what happened?"
 
 Source: Middlemarch, by George Eliot (1871–72), chapters 72 and 76, quoted from the [plain-text copy in the source texts folder](../source-texts/middlemarch.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-please-remember-me.md
+
+# Please remember me
+
+**Emotional energy:** Rain-washed and trembling and nearly spoken because a young man forbidden by a dead man's will from marrying the widow he loves rides over to say goodbye to her and tells her that what he cares for more than anything is forbidden to him by his own pride and honor and she believes he means another woman and tells him he has acted rightly in a voice that sounds cold to him and asks him to remember her and he answers with irritation as if he could forget and walks out and then she understands and drives past him on the road unable to look back.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to goodbyes which means the small polite words people say at a parting while their inner voices are holding everything they wish they could say. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with her own inner evil genius (the little red figure on a person's shoulder from old cartoons) until she decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Will's refusal to court a rich widow whose fortune would vanish if she married him and Dorothea's trust in him and names plainly the dead husband who used his will to control his widow from the grave and the gossip that nearly made two people misread each other forever.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell George Eliot's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with middlemarch.
+
+1. [The passage](#the-passage)
+2. [No safeguard was ever needed against you](#no-safeguard-was-ever-needed-against-you)
+3. [I must go](#i-must-go)
+4. [The best is over with him](#the-best-is-over-with-him)
+5. [Some miracle](#some-miracle)
+6. [You have acted in every way rightly](#you-have-acted-in-every-way-rightly)
+7. [Please remember me](#please-remember-me-1)
+8. [Joy came first](#joy-came-first)
+9. [Need we part](#need-we-part)
+10. [Will on the road](#will-on-the-road)
+11. [A rehearsal by the window](#a-rehearsal-by-the-window)
+12. [The servants' hall at Lowick](#the-servants-hall-at-lowick)
+13. [A road out of Middlemarch with Frank Churchill](#a-road-out-of-middlemarch-with-frank-churchill)
+14. [The same library on a phone screen](#the-same-library-on-a-phone-screen)
+15. [What the goodbye cost](#what-the-goodbye-cost)
+16. [A fastened portfolio](#a-fastened-portfolio)
+
+---
+
+## The passage:
+
+**George Eliot · *Middlemarch* · Chapter LXII · The library at Lowick Manor and the road beyond**
+
+Dorothea Casaubon is a young widow whose cold scholar husband Mr. Casaubon added a codicil to his will saying that if she married his young cousin Will Ladislaw she would lose all the property he left her. The codicil made the whole town believe there was something between Dorothea and Will before anything had been said. Will is a proud young man with no fortune who loves Dorothea and refuses to be seen as a fortune hunter. Dorothea loves Will without having fully named it to herself. Gossip has told her that Will spends his evenings with the doctor's wife Rosamond Lydgate. Will has ridden to Lowick to say goodbye before leaving Middlemarch.
+
+[Read lines 25235–25379 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/middlemarch.txt#L25235-L25379) · [Project Gutenberg 145](https://www.gutenberg.org/ebooks/145)
+
+> Will did not answer. In the stormy fluctuation of his feelings these
+> words of hers seemed to him cruelly neutral, and he looked pale and
+> miserable after his angry outburst. He went to the table and fastened
+> up his portfolio, while Dorothea looked at him from the distance. They
+> were wasting these last moments together in wretched silence. What
+> could he say, since what had got obstinately uppermost in his mind was
+> the passionate love for her which he forbade himself to utter? What
+> could she say, since she might offer him no help—since she was forced
+> to keep the money that ought to have been his?—since to-day he seemed
+> not to respond as he used to do to her thorough trust and liking?
+>
+> But Will at last turned away from his portfolio and approached the
+> window again.
+>
+> “I must go,” he said, with that peculiar look of the eyes which
+> sometimes accompanies bitter feeling, as if they had been tired and
+> burned with gazing too close at a light.
+>
+> “What shall you do in life?” said Dorothea, timidly. “Have your
+> intentions remained just the same as when we said good-by before?”
+>
+> “Yes,” said Will, in a tone that seemed to waive the subject as
+> uninteresting. “I shall work away at the first thing that offers. I
+> suppose one gets a habit of doing without happiness or hope.”
+>
+> “Oh, what sad words!” said Dorothea, with a dangerous tendency to sob.
+> Then trying to smile, she added, “We used to agree that we were alike
+> in speaking too strongly.”
+>
+> “I have not spoken too strongly now,” said Will, leaning back against
+> the angle of the wall. “There are certain things which a man can only
+> go through once in his life; and he must know some time or other that
+> the best is over with him. This experience has happened to me while I
+> am very young—that is all. What I care more for than I can ever care
+> for anything else is absolutely forbidden to me—I don’t mean merely by
+> being out of my reach, but forbidden me, even if it were within my
+> reach, by my own pride and honor—by everything I respect myself for. Of
+> course I shall go on living as a man might do who had seen heaven in a
+> trance.”
+>
+> Will paused, imagining that it would be impossible for Dorothea to
+> misunderstand this; indeed he felt that he was contradicting himself
+> and offending against his self-approval in speaking to her so plainly;
+> but still—it could not be fairly called wooing a woman to tell her that
+> he would never woo her. It must be admitted to be a ghostly kind of
+> wooing.
+>
+> But Dorothea’s mind was rapidly going over the past with quite another
+> vision than his. The thought that she herself might be what Will most
+> cared for did throb through her an instant, but then came doubt: the
+> memory of the little they had lived through together turned pale and
+> shrank before the memory which suggested how much fuller might have
+> been the intercourse between Will and some one else with whom he had
+> had constant companionship. Everything he had said might refer to that
+> other relation, and whatever had passed between him and herself was
+> thoroughly explained by what she had always regarded as their simple
+> friendship and the cruel obstruction thrust upon it by her husband’s
+> injurious act. Dorothea stood silent, with her eyes cast down dreamily,
+> while images crowded upon her which left the sickening certainty that
+> Will was referring to Mrs. Lydgate. But why sickening? He wanted her to
+> know that here too his conduct should be above suspicion.
+>
+> Will was not surprised at her silence. His mind also was tumultuously
+> busy while he watched her, and he was feeling rather wildly that
+> something must happen to hinder their parting—some miracle, clearly
+> nothing in their own deliberate speech. Yet, after all, had she any
+> love for him?—he could not pretend to himself that he would rather
+> believe her to be without that pain. He could not deny that a secret
+> longing for the assurance that she loved him was at the root of all his
+> words.
+>
+> Neither of them knew how long they stood in that way. Dorothea was
+> raising her eyes, and was about to speak, when the door opened and her
+> footman came to say—
+>
+> “The horses are ready, madam, whenever you like to start.”
+>
+> “Presently,” said Dorothea. Then turning to Will, she said, “I have
+> some memoranda to write for the housekeeper.”
+>
+> “I must go,” said Will, when the door had closed again—advancing
+> towards her. “The day after to-morrow I shall leave Middlemarch.”
+>
+> “You have acted in every way rightly,” said Dorothea, in a low tone,
+> feeling a pressure at her heart which made it difficult to speak.
+>
+> She put out her hand, and Will took it for an instant without speaking,
+> for her words had seemed to him cruelly cold and unlike herself. Their
+> eyes met, but there was discontent in his, and in hers there was only
+> sadness. He turned away and took his portfolio under his arm.
+>
+> “I have never done you injustice. Please remember me,” said Dorothea,
+> repressing a rising sob.
+>
+> “Why should you say that?” said Will, with irritation. “As if I were
+> not in danger of forgetting everything else.”
+>
+> He had really a movement of anger against her at that moment, and it
+> impelled him to go away without pause. It was all one flash to
+> Dorothea—his last words—his distant bow to her as he reached the
+> door—the sense that he was no longer there. She sank into the chair,
+> and for a few moments sat like a statue, while images and emotions were
+> hurrying upon her. Joy came first, in spite of the threatening train
+> behind it—joy in the impression that it was really herself whom Will
+> loved and was renouncing, that there was really no other love less
+> permissible, more blameworthy, which honor was hurrying him away from.
+> They were parted all the same, but—Dorothea drew a deep breath and felt
+> her strength return—she could think of him unrestrainedly. At that
+> moment the parting was easy to bear: the first sense of loving and
+> being loved excluded sorrow. It was as if some hard icy pressure had
+> melted, and her consciousness had room to expand: her past was come
+> back to her with larger interpretation. The joy was not the
+> less—perhaps it was the more complete just then—because of the
+> irrevocable parting; for there was no reproach, no contemptuous wonder
+> to imagine in any eye or from any lips. He had acted so as to defy
+> reproach, and make wonder respectful.
+>
+> Any one watching her might have seen that there was a fortifying
+> thought within her. Just as when inventive power is working with glad
+> ease some small claim on the attention is fully met as if it were only
+> a cranny opened to the sunlight, it was easy now for Dorothea to write
+> her memoranda. She spoke her last words to the housekeeper in cheerful
+> tones, and when she seated herself in the carriage her eyes were bright
+> and her cheeks blooming under the dismal bonnet. She threw back the
+> heavy “weepers,” and looked before her, wondering which road Will had
+> taken. It was in her nature to be proud that he was blameless, and
+> through all her feelings there ran this vein—“I was right to defend
+> him.”
+>
+> The coachman was used to drive his grays at a good pace, Mr. Casaubon
+> being unenjoying and impatient in everything away from his desk, and
+> wanting to get to the end of all journeys; and Dorothea was now bowled
+> along quickly. Driving was pleasant, for rain in the night had laid the
+> dust, and the blue sky looked far off, away from the region of the
+> great clouds that sailed in masses. The earth looked like a happy place
+> under the vast heavens, and Dorothea was wishing that she might
+> overtake Will and see him once more.
+>
+> After a turn of the road, there he was with the portfolio under his
+> arm; but the next moment she was passing him while he raised his hat,
+> and she felt a pang at being seated there in a sort of exaltation,
+> leaving him behind. She could not look back at him. It was as if a
+> crowd of indifferent objects had thrust them asunder, and forced them
+> along different paths, taking them farther and farther away from each
+> other, and making it useless to look back. She could no more make any
+
+### No safeguard was ever needed against you:
+
+*The book's moment after Will's angry outburst with each person's inner voices around the spoken lines*
+
+Will has just said bitterly that the codicil was an insult that set a guard over her against him.
+
+*Dorothea's inner evil genius: Don't mention marriage. If you do he'll think you believe he wanted to marry you. Say something neutral about his honor.*
+
+*Dorothea answers in her head: Tell him I trust him. Earnestly.*
+
+**Dorothea:** Earnestly. "I am sure no safeguard was ever needed against you."
+
+*Will decodes in his head: No safeguard needed. Because there's nothing to guard against. Because she doesn't love me. Cruelly neutral.*
+
+*Dorothea worries afterward: He's gone pale. Did I say something wrong? I meant that I trust him completely.*
+
+*Will's inner evil genius: Stop talking. Fasten your portfolio. Leave before you say what you've forbidden yourself to say.*
+
+*Will answers in his head: Pack the portfolio. Say nothing.*
+
+He fastens up his portfolio while Dorothea watches from across the room and they waste the last moments in wretched silence.
+
+### I must go:
+
+*The book's first farewell with each person's inner voices around the spoken lines*
+
+Will turns from the portfolio and walks to the window.
+
+*Will's inner evil genius: Say you must go. Make it final. Don't look at her.*
+
+*Will answers in his head: I must go. That much I can say.*
+
+**Will:** With a look in his eyes as if they had been burned by gazing too close at a light. "I must go."
+
+*Dorothea decodes in her head: I must go. His eyes look burned. Is he angry with me? Is he grieving? For whom?*
+
+*Will worries afterward: She didn't move. She won't ask me to stay. Of course she won't.*
+
+*Dorothea's inner evil genius: Ask about his plans. Safe. Kind.*
+
+*Dorothea answers in her head: Ask what he'll do in life. Timidly.*
+
+**Dorothea:** "What shall you do in life? Have your intentions remained just the same as when we said good-by before?"
+
+**Will:** In a tone that waves the subject away. "Yes. I shall work away at the first thing that offers. I suppose one gets a habit of doing without happiness or hope."
+
+*Dorothea decodes in her head: Without happiness or hope. He's suffering. Over Rosamond?*
+
+**Dorothea:** With a dangerous tendency to sob. "Oh what sad words!"
+
+### The best is over with him:
+
+*The book's near confession with each person's inner voices around the spoken lines*
+
+*Will's inner evil genius: Tell her. Not in words of courtship. Tell her you'll never court her. Then she'll know. A ghostly kind of wooing.*
+
+*Will answers in his head: It isn't wooing a woman to tell her you'll never woo her. Say it.*
+
+**Will:** Leaning against the angle of the wall. "What I care more for than I can ever care for anything else is absolutely forbidden to me. I don't mean merely by being out of my reach but forbidden me even if it were within my reach by my own pride and honor. Of course I shall go on living as a man might do who had seen heaven in a trance."
+
+*Dorothea decodes in her head: Forbidden by his honor. Even if it were within reach. Mrs. Lydgate. He means Mrs. Lydgate. She's married. That's why it's forbidden. He's telling me his conduct is above suspicion there too.*
+
+*Will worries afterward: She can't possibly misunderstand. Can she? She's looking down. She's silent.*
+
+*Dorothea's inner evil genius: Of course it's Rosamond. All those evenings. Why should it be sickening? He wants you to know he's honorable.*
+
+*Dorothea answers in her head: Why is it sickening? Why does it make me feel so sick?*
+
+### Some miracle:
+
+*The book's long silence with each person's inner voices made plain*
+
+*Will's inner evil genius: She's silent. She doesn't love you. Or she does and she's in pain. You'd rather she were in pain than indifferent. Admit it.*
+
+*Will answers in his head: Something must happen to stop this parting. Some miracle. Not deliberate speech from either of them.*
+
+*Dorothea's inner evil genius: Look up. Say something.*
+
+*Dorothea answers in her head: I'm about to speak.*
+
+Dorothea raises her eyes and is about to speak when the door opens and her footman says the horses are ready.
+
+**Dorothea:** "Presently." Then to Will. "I have some memoranda to write for the housekeeper."
+
+*Will decodes in his head: Memoranda. She has housework. She's dismissing me.*
+
+*Dorothea worries afterward: Memoranda. Why did I say memoranda? I was about to say something else.*
+
+### You have acted in every way rightly:
+
+*The book's last exchange with each person's inner voices around the spoken lines*
+
+*Will's inner evil genius: One more time. I must go. Advance toward her.*
+
+*Will answers in his head: Tell her when I'm leaving. Maybe she'll say wait.*
+
+**Will:** Advancing toward her. "I must go. The day after to-morrow I shall leave Middlemarch."
+
+*Dorothea's inner evil genius: Praise him. Tell him he's been honorable. About Rosamond. About the codicil. About everything.*
+
+*Dorothea answers in her head: He has been honorable. Say it.*
+
+**Dorothea:** In a low tone with a pressure at her heart. "You have acted in every way rightly."
+
+*Will decodes in his head: Rightly. Cruelly cold. Unlike herself. She approves of my going. She's glad.*
+
+*Dorothea worries afterward: I couldn't say more. My heart was too full.*
+
+She puts out her hand and he takes it for an instant without speaking. Their eyes meet with discontent in his and sadness in hers.
+
+### Please remember me:
+
+*The book's final words with each person's inner voices around the spoken lines*
+
+*Dorothea's inner evil genius: Don't cry. Say one more thing. Something that will stay with him.*
+
+*Dorothea answers in her head: Tell him I never doubted him. Ask him to remember me.*
+
+**Dorothea:** Repressing a rising sob. "I have never done you injustice. Please remember me."
+
+*Will decodes in his head: Remember me. As if I could forget her. As if anything else in the world could stay in my mind. How can she say that?*
+
+*Dorothea worries afterward: That was too much. Remember me. He'll think I'm asking for something.*
+
+*Will's inner evil genius: Snap at her. You're angry. Let her see it.*
+
+*Will answers in his head: I'm angry. I'll say why in one sentence.*
+
+**Will:** With irritation. "Why should you say that? As if I were not in danger of forgetting everything else."
+
+*Dorothea decodes in her head: Forgetting everything else. Everything else but me. Me. It's me he loves. Not Rosamond. Me.*
+
+*Will worries afterward as he bows at the door: I snapped at her. That was my last word. Irritation. What a farewell.*
+
+### Joy came first:
+
+*The book's moment after he leaves with Dorothea's inner voices made plain*
+
+Dorothea sinks into the chair and sits like a statue.
+
+*Dorothea's inner evil genius: He's gone. You'll never see him again. He's leaving the day after tomorrow. Weep.*
+
+*Dorothea answers in her head: Joy. It's me he loved and renounced. There's no other love. No less permissible love. He's honorable and he loves me.*
+
+*Dorothea's inner evil genius: You're parted all the same.*
+
+*Dorothea answers in her head: Parted. But I can think of him without restraint now. Something icy has melted. My past has returned to me with a larger meaning.*
+
+She writes her memoranda easily and speaks to the housekeeper in cheerful tones.
+
+### Need we part:
+
+*The book's road with each person's inner voices made plain*
+
+Dorothea's carriage bowls along the road and turns a corner and there is Will walking with his portfolio under his arm.
+
+*Dorothea's inner evil genius: Stop the carriage. Call to him. Say must you go?*
+
+*Dorothea answers in her head: I can't. A crowd of indifferent objects has thrust him and me apart. Every reason in the world is against it. My uncle. Sir James. The codicil. I can't even look back.*
+
+He raises his hat as she passes.
+
+*Will decodes the passing carriage: She's driving past me. Seated in exaltation while I plod on foot like a poor devil. She didn't look back. She doesn't love me.*
+
+*Dorothea's inner voice as the carriage pulls away: I wish I had known before. I wish he knew. Then he and I could be happy thinking of each other though forever parted.*
+
+### Will on the road:
+
+*An invented continuation of Will's walk with his inner voices made plain*
+
+Will walks on with the dust of her carriage settling on his boots.
+
+*Will's inner evil genius: She drove past you like you were a laborer. Remember me she said. As a pauper she once helped.*
+
+*Will answers in his head: Her eyes when she said remember me. They were wet.*
+
+*Will's inner evil genius: Wet with pity.*
+
+*Will answers in his head: Or something else. I'll never know. I walked away before I could know.*
+
+He stops at a stile and takes out a pencil and writes on the back of a sketch.
+
+*Will's inner voice: I'll write to her. No. I promised myself I wouldn't. Not while she has the money and I have nothing.*
+
+He tears the sketch in half and walks on.
+
+### A rehearsal by the window:
+
+*An invented rehearsal of the moment Will says what he cares for is forbidden to him*
+
+Will says that what he cares for more than anything is forbidden to him by his pride and honor.
+
+*Dorothea's inner evil genius: Mrs. Lydgate. He means Rosamond.*
+
+*Dorothea answers in her head: I don't know who he means. Ask.*
+
+In this invented rehearsal Dorothea looks up.
+
+**Dorothea:** "Who do you mean? I need to know. I've heard you spend your evenings at the Lydgates'."
+
+*Will decodes in his head: The Lydgates. She thinks I mean Rosamond. Good God.*
+
+*Dorothea worries afterward: That was bold. Too bold.*
+
+**Will:** "I mean you. I've meant you from the first day. Your husband forbade it and the town will say I wanted your money. So I'm leaving."
+
+*Dorothea decodes in her head: Me. Me from the first day.*
+
+*Will worries afterward: Now she knows and I have to go all the same.*
+
+**Dorothea:** "Then I'll think about whether money matters as much as the town says."
+
+The rehearsal ends with a young man walking out of Lowick with a door left open behind him and a young widow sitting at her desk weighing a fortune against a heart for the first time.
+
+### The servants' hall at Lowick:
+
+*An invented conversation among the Lowick servants after Will leaves with each person's inner voices around the spoken lines*
+
+**The evil genius:** The footman who announced the horses. "Mr. Ladislaw was here an hour with the mistress. Walked out looking like thunder. Everybody knows Mr. Casaubon put that clause in the will because of him. He's after her money. Let's tell the Chettams' people."
+
+*The evil genius's inner evil genius: What if he's not after her money? What if he's leaving because of it?*
+
+*The evil genius answers in his head: Everybody says it.*
+
+*The speaker's inner evil genius: You're the old housekeeper. You serve the mistress. Say nothing.*
+
+*The speaker answers in her head: Words are what I'll use.*
+
+**The speaker:** Mrs. Tantripp who was Dorothea's maid since she was a girl. "Looking like thunder is a way of saying a young man in pain. After her money means a man who just walked out of the house without a penny of it. And tell the Chettams' people means carrying the mistress's private sorrow to her sister's house."
+
+*The evil genius decodes in his head: Walked out without a penny. He did walk. He didn't take the carriage.*
+
+*The speaker worries afterward: I said private sorrow. Did I give away that she's sorrowing?*
+
+**The evil genius:** "You're a loyal woman Mrs. Tantripp. You know the master suspected him."
+
+**The speaker:** "Thank you for calling me loyal and a loyal woman can see that the master's clause made a story where there was none and that the young man is leaving to protect her name. Here's what I'd do. Say nothing to the Chettams' people. And if Mr. Ladislaw ever writes make sure the letter reaches her own hand."
+
+*The evil genius decodes in his head: Her own hand. Mrs. Tantripp wants his letters to reach her.*
+
+**The evil genius:** After a long pause and quieter. "My sweetheart in service at Freshitt was sent away when the master thought I was after her savings. I suppose I see the same story everywhere."
+
+**The speaker:** "A sweetheart sent away because a master thought you were after her savings sounds so lonely and I'm sorry. You're quick and you're the first to hear the horses on the drive and those are real gifts. You could write to her at her new place because I'll tell you where she went."
+
+### A road out of Middlemarch with Frank Churchill:
+
+*An invented crossover where Frank Churchill from Emma rides past Will on the road out of Middlemarch*
+
+Frank Churchill is a young man from another novel in this library who was secretly engaged to a poor woman while depending on a rich aunt who would have cut him off and who nearly confessed the secret to another woman at a goodbye and stopped.
+
+*Will's inner evil genius: A gentleman on a horse. Ignore him.*
+
+*Will answers in his head: He looks like a man who left something unsaid too.*
+
+**Frank:** Reining in. "You look like a man who's just said goodbye wrong."
+
+**Will:** "I told her what I loved was forbidden to me. She thought I meant someone else."
+
+*Frank decodes in his head: Someone else. She misread him. The way Miss Woodhouse misread me.*
+
+*Will worries afterward: Why am I telling a stranger on a horse?*
+
+**Frank:** "I started to tell a woman my secret at a goodbye and she talked over me because she thought I was proposing to her. Neither she nor I finished. It cost months. Write to her. One sentence. Say whom you meant."
+
+*Will's inner evil genius: Pride.*
+
+*Will answers in his head: Pride sent me walking down this road.*
+
+### The same library on a phone screen:
+
+The library has a modern twin in a young man whose wealthy partner's late spouse left a will clause forfeiting her inheritance if she ever dated him and who visits to say goodbye before moving away and says what I care about most is off-limits to me and she thinks he means someone else he's been spending time with.
+
+*An invented text exchange that night*
+
+*His inner evil genius: Don't text her. You said goodbye. Pride.*
+
+*He answers in his head: She asked me to remember her. I snapped at her. That can't be the last thing.*
+
+**He texts her:** sorry I snapped. when I said what I care about is off limits I meant you. I didn't want you to think it was anyone else.
+
+*She decodes in her head: Meant you. He meant me. I knew it in the car. He knew I might not know.*
+
+*He worries afterward: Seen. No reply. I've made it worse.*
+
+*Her inner evil genius: Don't answer tonight. Think about the money.*
+
+*She answers in her head: I've thought about the money for a year. Answer.*
+
+**She replies:** I figured it out after you left. I wish I'd said something. don't move yet.
+
+*He decodes in his head: Don't move yet.*
+
+### What the goodbye cost:
+
+Will masked his love as a vow never to court and Dorothea masked her heartbreak as you have acted rightly and please remember me which means Will heard cold approval and Dorothea heard love for another woman until his irritation at the very end told her the truth. The novel shows where the goodbye leads because Will cannot stay away and they misunderstand each other again when she finds him holding Rosamond's hands and then Rosamond tells her the truth and Will returns during a storm and Dorothea tells him she will give up her fortune and they marry and her family is shocked. The library names plainly that Mr. Casaubon's codicil was a dead man's attempt to control his living wife's choice of companion and that the town's gossip made two people afraid to name their own hearts. The pro-human answer is a library where a young man says I mean you and a young woman says who do you mean before either of them reaches for the door.
+
+### A fastened portfolio:
+
+Long after that morning the library at Lowick is lined with a dead scholar's books. I picture a leather portfolio fastened with a strap and set briefly on the library table while a young man stands at the window and the gloves a young widow took off and laid on the sill beside him without noticing.
+
+Source: Middlemarch by George Eliot (1871–1872) chapter 62 from Project Gutenberg ebook 145 at https://www.gutenberg.org/ebooks/145 with a local copy in [the source texts folder](../source-texts/middlemarch.txt).
 
 
 ---
