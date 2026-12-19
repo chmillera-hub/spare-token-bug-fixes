@@ -94,6 +94,10 @@ This shared shelf keeps legal texts separate from the readings. Each file contai
 
 <a name="trace-10a"></a>[Minnesota § 282.005 · Initial sale (2026)](minnesota/282-005-2026.md#trace-10b)
 
+## Communications in Minnesota state facilities
+
+<a name="fund-law-out"></a>[Minnesota § 241.252 · Free communication (2026)](minnesota/241-252-2026.md#fund-law-in)
+
 ## Adding a source
 
 Keep one file per legal section and edition. Name the jurisdiction, official citation, revision date and public source. Preserve earlier editions when the law changes. Match local numbers to the source paragraphs in order and keep the official labels intact. Link each reading to the relevant paragraph and give readers a way back. Keep interpretation and scores in the readings. Use short paragraphs and stacked scores for phone screens.

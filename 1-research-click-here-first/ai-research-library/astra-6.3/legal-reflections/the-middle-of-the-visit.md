@@ -170,6 +170,8 @@ The officer has duties that remain even if visitors leave every table spotless. 
 
 <a name="back-visits-opening-4-what-could-go-wrong"></a>↩ [Objections and evidence](#go-visits-opening-4-what-could-go-wrong) · <a name="back-visits-food-4-what-could-go-wrong"></a>↩ [Food objections](#go-visits-food-4-what-could-go-wrong) · <a name="back-visits-shelter-4-what-could-go-wrong"></a>↩ [Shelter objections](#go-visits-shelter-4-what-could-go-wrong) · <a name="back-visits-connection-4-what-could-go-wrong"></a>↩ [Connection objections](#go-visits-connection-4-what-could-go-wrong) · <a name="back-visits-overall-4-what-could-go-wrong"></a>↩ [Overall objections](#go-visits-overall-4-what-could-go-wrong)
 
+**“They can always call.”** Can they? Check the price on both ends, a working phone, a time both people can use and whether either person wants that call. A family shouldn’t have to buy back a missed visit. See <a name="fund-visit-out"></a>[When a call costs money](who-gets-paid-when-you-fail.md#fund-visit-in) for a state comparison and a way to challenge a funding refusal. The federal visit scores here stay separate.
+
 **What if a visitor is being pressured, or a particular visit creates a real danger?**
 
 Imagine a daughter accepts every invitation because she fears what will happen to her mother if she declines. A dashboard rewarding completed visits could turn coercion into a success story.

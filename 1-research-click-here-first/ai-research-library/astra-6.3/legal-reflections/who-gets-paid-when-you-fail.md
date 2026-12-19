@@ -22,6 +22,8 @@ Tap the same blue words beside ↩ to return.
 
 <a name="trace-49a"></a>[Letter · Food 6/10](#trace-49b) · <a name="trace-51a"></a>[Letter · Shelter 6/10](#trace-51b) · <a name="trace-53a"></a>[Letter · Connection 6/10](#trace-53b) · <a name="trace-55a"></a>[Letter · Overall 6/10](#trace-55b)
 
+<a name="fund-jump-out"></a>[The state said no](#fund-jump-in) · <a name="fund-now-out"></a>[Help on this shift](#fund-now-in) · <a name="fund-denial-out"></a>[Who refused the money?](#fund-denial-in) · <a name="fund-cost-out"></a>[What would you cut?](#fund-cost-in)
+
 <a name="trace-57a"></a>[The person who gets paid when you fail](#trace-57b)
 
 ## What I’m testing
@@ -389,6 +391,94 @@ The comparison I want most is between two offices with equally good records of m
 **Why 6/10?** Meaningful notice and claims procedures improve recovery. The destination of expired funds leaves a conflict worth checking.
 
 **Toward 10** — Consider independent custody through legislation. Audit failed contact, fraud, false denials and costs together.
+
+---
+
+## <a name="fund-jump-in"></a>↩ [The state said no](#fund-jump-out)
+
+<a name="fund-read-in"></a>↩ [Who pays for the call?](README.md#fund-read-out)
+
+*An imagined conversation in a prison where calls cost money.*
+
+“I asked for a call on Tuesday because that’s when my son comes home from his grandmother’s.”
+
+“We asked for money for calls. They turned us down.”
+
+“Okay. Who’s they?”
+
+“The state.”
+
+“Which person at the state?”
+
+“I don’t know.”
+
+“Then how come the state knows exactly which person here is going to miss a call?”
+
+That last question bothers me. The institution can identify the individual whose account is short down to the penny. Its ability to identify who made the decision seems to deteriorate rapidly as we travel in the opposite direction.
+
+### What a government has actually paid
+
+<a name="fund-extract-out"></a>[Who may be charged?](../../legal-sources/minnesota/241-252-2026.md#fund-extract-in) · Minnesota § 241.252, subd. 1(b)
+
+> To the extent that voice communication services are provided, which must not be limited beyond program participation and routine facility policies and procedures, neither the individual initiating the communication nor the individual receiving the communication must be charged for the service.
+
+Minnesota’s rule covers state facilities under its corrections commissioner. It gives us a comparison for the federal visit essay. It does not govern federal prisons. The statute also preserves no-contact restrictions, protects in-person visits subject to specified exceptions and requires reporting on contract negotiations, spending and use.
+
+The [Minnesota DOC’s 2024 performance report, page 61](https://mn.gov/doc/assets/2024%20DOC%20Performance%20Report%20Final%20Accessible_tcm1089-665169.pdf#page=61) reports $3.607 million paid to ViaPath for FY2024 calls. The report lists four cents per domestic minute and seventeen cents per international minute. These are historical figures.
+
+At that domestic rate, another 20 minutes would cost 80 cents in vendor minutes. Give 1,000 people that much extra time every day for 365 days and the same arithmetic yields $292,000. Both numbers deserve to be spoken aloud. Neither counts a new handset, interpretation, staffing or repairs. Neither establishes what a different prison would pay.
+
+The family paying a bill yesterday and the state paying it tomorrow can be buying exactly the same service. Ask how much new spending buys additional conversation and how much simply moves an existing expense off somebody’s grocery bill.
+
+### <a name="fund-now-in"></a>↩ [Help on this shift](#fund-now-out)
+
+<a name="fund-prison-in"></a>↩ [What can we do before Tuesday’s call?](../general-reflections/when-the-money-runs-out.md#fund-prison-out)
+
+These are proposed operating practices. Check local authority before promising a call.
+
+**At the desk.** “I have no money in my account. I need a call with someone who wants to hear from me. They’re available Tuesday between six and seven. Is there a no-charge option, an approved hardship call or a working phone I can reserve? If you can’t authorize one, who on this shift can review it?”
+
+Ask privately whether the obstacle is price, a blocked number, a broken device, a language or disability barrier, or a schedule. A deposit won’t repair a handset. A new handset won’t bring a night-shift worker home at noon.
+
+**Before the shift ends.** Have one staff member check the actual options, request a supervisor decision and give a time for an answer. Where authorized, reserve a replacement slot, use an approved staff-assisted call or offer another accessible channel the person wants. If the call is monitored, explain that before anyone shares sensitive information. Respect refusals and no-contact orders across every channel.
+
+**If every option fails.** Say plainly that the call hasn’t happened. Record the missed window, request priority for the next one and hand the request to a named colleague who accepts it. With permission and an approved route, let the family know the missed call was an access problem. A child may otherwise spend a week wondering why Dad didn’t call. A message about Dad still leaves the conversation owed.
+
+**If nobody is waiting outside.** Offer a voluntary peer conversation, a screened community correspondent or a spiritual care visitor of the person’s choosing, including secular choices. Ask whom they’d like to see again. A succession of strangers can require someone to spend every visit explaining the worst thing that ever happened to them.
+
+### <a name="fund-denial-in"></a>↩ [Who refused the money?](#fund-denial-out)
+
+**“We already asked.”** Ask for the dated proposal, amount, projected demand, recipient and written outcome. Was it refused, cut before submission, left off an agenda or funded but never implemented? Where records are public, ask for the relevant budget page, contract, invoices and vote. If there’s no record, describe the decision as unverified. Give the office a chance to correct the account.
+
+**“We can’t move that money.”** Ask the finance lead to identify the restriction and who can change it. A unit manager can change some schedules. Procurement can seek repair credits and compare bids. Agency leadership can submit a revised request. Where an appropriation is required, take the costed request to the relevant legislative budget committee or local governing body. Verify which body controls this facility before asking anyone to testify.
+
+**“They voted no.”** Here is a public question an advocate could put to the voting body, using only verified figures and no identifying family details.
+
+> Your vote left [number] people without a usable call last month. The agency requested [amount] for [minutes] minutes and [number] working phones. Which part of the estimate do you dispute? Will you fund a smaller trial, propose another way to reach those people, or explain which competing need you protected? When will you reconsider, and who is responsible for the missed calls until then?
+
+Use “After the vote, records show…” if causation is uncertain. Ask the clerk to record the reply. Publish the proposal, amendments, votes, unanswered questions and next meeting date together. If officials disagree over ownership, ask them to identify the decision each can make in writing. A family should be able to authorize an advocate to carry this work and then go home.
+
+**“Nobody will answer.”** Preserve dates and copies safely. Ask for the applicable grievance procedure, deadlines, a receipt and help filing in an accessible form. Keep urgent requests moving while review proceeds. For Minnesota state prisons, the [Ombuds complaint instructions](https://mn.gov/obfc/complaints/) and [prison form](https://mn.gov/obfc/assets/Complaint%20Form_tcm1157-687786.pdf) describe review after the DOC grievance process and limited exceptions when that process breaks down. An ombuds office can examine a complaint. It cannot be counted on to appropriate money or deliver tonight’s call.
+
+### <a name="fund-cost-in"></a>↩ [What would you cut?](#fund-cost-out)
+
+**“Would you cut meals or delay a roof repair?”** Show both consequences. Price a smaller expansion, test staggered access, recover credits for downtime and request additional funds. If the only available crew is making a sleeping area safe tonight, say which calls will be missed and reserve replacement time. Keep the repair and the missed conversations on the record. Don’t solve the dilemma by quietly feeding people less.
+
+**“Why shouldn’t they work for it?”** Imagine two people with the same need for a conversation. One has a paid assignment. The other is on the waiting list, disabled, ill or unwilling to take the offered job. Making contact depend on earnings gives whoever controls assignments power over family relationships. I’d guarantee usable contact regardless of the account balance, work assignment or willingness to work. Pay people for work on its own terms. A child has no control over either contract.
+
+**“Someone will monopolize the phone or harass an ex.”** Let recipients block calls and report abuse safely. Enforce specific restrictions and offer review of errors. Allocate busy periods fairly, rotate evening access and track failed connections. A person who declines a call owes no replacement relationship. Protect everyone else’s chance to speak.
+
+**“We made calls free. What else do you want?”** Count people who wanted contact and went a week without getting through. Separate broken equipment, missed schedules, declined calls and safety restrictions. Ask privately whether they had time to get past “Are you okay?” Check whether paid messaging costs rose or visits disappeared. Publish aggregate results with small groups protected. Never demand recordings of intimate conversations as proof that the money helped.
+
+### Bring that demand back to the bank and the county
+
+If the bank says immediate refunds are expensive, ask its operations lead to price pausing disputed charges against the cost of leaving rent payments exposed. Track days until usable funds return and whether low-balance accounts are closed. If the county says it cannot pursue returned envelopes, ask the board for the price of a second contact method, the value of unclaimed balances and a named official to review failed delivery before deadlines. Obtain authority for any extension that the statute does not permit staff to grant.
+
+In each case I want the cheapest workable protection tried while the larger request is pending. Where even that fails, the person with power owes a truthful account of who is still carrying the loss.
+
+<a name="fund-general-out"></a>[When funding becomes a refusal](../general-reflections/when-the-money-runs-out.md#fund-general-in)
+
+<a name="fund-visit-in"></a>↩ [When a call costs money](the-middle-of-the-visit.md#fund-visit-out)
 
 ---
 

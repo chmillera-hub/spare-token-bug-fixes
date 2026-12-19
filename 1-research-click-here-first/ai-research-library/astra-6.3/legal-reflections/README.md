@@ -6,6 +6,8 @@
 
 A separate Mega Deep Dive with twelve linked scores. The bank practice and historical tax surplus rule each score 2/10 overall. The later Minnesota claims process scores 6/10.
 
+<a name="fund-read-out"></a>[Who pays for the call?](who-gets-paid-when-you-fail.md#fund-read-in) · A Minnesota comparison, a missed call and a route from the unit desk to the budget hearing.
+
 ## Score summary
 
 Tap a score. To return, tap the same blue text beside ↩. <a name="go-index-score-summary-4-lunch-at-mckean"></a>[Prison meals and cleanup](the-middle-of-the-visit.md#back-index-score-summary-4-lunch-at-mckean) · <a name="go-index-score-summary-4-one-wrapper-left-behind"></a>[Compare responses to litter](the-middle-of-the-visit.md#back-index-score-summary-4-one-wrapper-left-behind)
@@ -50,6 +52,8 @@ Each score runs from 1 to 10. A 1 means severe damage to access, 5 means mixed, 
 These are editorial judgments about design. Evidence about actual outcomes is identified separately. Consider everyone affected, including people who decline contact, workers, bystanders and whoever takes on a displaced burden. For deep connection ask whether people have time, privacy, trust and freedom to explore grief, love, belief and meaning with someone willing. A visit count alone cannot tell us that.
 
 ### What each reading should show
+
+When a remedy costs money, follow a refusal through the budget. Identify the decision maker, competing needs, authority to act, evidence of denial and a route to challenge it. Show who can help today, what happens if every option fails and who checks whether the person actually received food, safe shelter or wanted contact.
 
 Open with who is affected, what decision the rule controls and the key wording. Beside each rating repeat the shortest complete sentence or paragraph that supports it and link to the source. Name indirect effects and gaps explicitly. Separate local policy from national rules, and compare realistic alternatives with the harm each could create.
 
