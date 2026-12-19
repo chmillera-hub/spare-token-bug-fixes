@@ -10,6 +10,14 @@ Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#ru
 
 Rosa replays the same call until she finds out why every possible answer closes her request for supper. The Evil Genius remembers each attempt.
 
+## <a name="fifty-index-a"></a>[What Can You See on Page Fifty?](what-can-you-see-on-page-fifty.md#fifty-index-b)
+
+Depth, originality and precision meet three editors and a volunteer who missed dinner.
+
+## <a name="six-index-a"></a>[I Asked You to Move Six Words](i-asked-you-to-move-six-words.md#six-index-b)
+
+What phone readers carry between swipes and how a formatting request becomes a public essay.
+
 ## <a name="len-index-a"></a>[He Refused Shelter](he-refused-shelter.md#len-index-b)
 
 A Mega Deep Dive on how a man who accepted a room ends up counted as refusing shelter.

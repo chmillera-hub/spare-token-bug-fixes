@@ -4,9 +4,9 @@
 
 The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) guide these reflections. Follow food, shelter, and deep, meaningful, emotionally and spiritually expansive human connection and conversation through the scene. When someone blocks a way forward, test how a nonviolent response holds up as the situation changes.
 
-**Publication practice.** Publish completed nonpersonal reflections and Deep Dives here as soon as they are ready. Keep ordinary conversations, personal information and private subjects out of the public library.
+**Publication practice.** Treat nonpersonal prompts as requests for a Mega Deep Dive and publish it here when ready, even when they sound like casual questions, feedback on the writing or formatting requests. Answer or apply the request itself too. Closely related prompts can share an essay. Develop the transferable idea in fresh prose and fictional examples. Keep private topics, personal details and chat transcripts out of the repository. Honor requests to keep something in chat or skip publication.
 
-**GitHub deep dives.** Default to a Mega Deep Dive in Markdown and keep the chat reply brief. Give each section a fresh question, a consequential choice or evidence that changes the reading. Cut repetition. Continue to keep private topics out of public uploads.
+**GitHub deep dives.** Default to a Mega Deep Dive in Markdown and keep the chat reply brief. Give each section a fresh question, a consequential choice or evidence that changes the reading. Cut repetition. Use phone-friendly Markdown without tables. Continue to keep private topics out of public uploads.
 
 **Tier lists.** Lead with Tier 1 (9–10/10), then Tier 2 (7–8), Tier 3 (5–6), Tier 4 (3–4) and Tier 5 (1–2). In scenarios involving power, consider who can afford to step down or transfer authority so someone else can change a harmful rule. Compare that with changing the rule in office. Check actual resources, relationships, who controls the budget afterward and whose needs are still unmet. Never presume the least secure worker should resign first.
 
@@ -137,6 +137,10 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 ## [General Reflections](general-reflections/)
 
 <a name="replay-astra-a"></a>[What Should I Have Said to Get a Different Answer?](general-reflections/what-should-i-have-said.md#replay-astra-b) · Mega Deep Dive
+
+<a name="fifty-astra-a"></a>[What Can You See on Page Fifty?](general-reflections/what-can-you-see-on-page-fifty.md#fifty-astra-b) · Depth, originality and precision meet three editors and a volunteer who missed dinner.
+
+<a name="six-astra-a"></a>[I Asked You to Move Six Words](general-reflections/i-asked-you-to-move-six-words.md#six-astra-b) · What phone readers carry between swipes and how a formatting request becomes a public essay.
 
 <a name="len-astra-a"></a>[He Refused Shelter](general-reflections/he-refused-shelter.md#len-astra-b) · A Mega Deep Dive on how a man who accepted a room ends up counted as refusing shelter.
 
