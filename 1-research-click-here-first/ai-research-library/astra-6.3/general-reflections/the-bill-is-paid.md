@@ -508,6 +508,8 @@ He remembers the first half of the instructions.
 
 Together they get the edges right.
 
+Next in the series · <a name="name-next-a"></a>[Yesterday You Knew My Name](yesterday-you-knew-my-name.md#name-next-b)
+
 ---
 
 <a name="paid-index-b"></a>↩ [The Bill Is Paid. Why Are You Still Calling the Police?](README.md#paid-index-a)

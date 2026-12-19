@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="name-index-a"></a>[Yesterday You Knew My Name](yesterday-you-knew-my-name.md#name-index-b)
+
+At a fictional dance hall, a guard grabs a performer’s arm during a fee dispute after she asks him not to touch her. The scores rate the effects of that response on food security, safe space and human connection for participants and workers.
+
 ## <a name="paid-index-a"></a>[The Bill Is Paid. Why Are You Still Calling the Police?](the-bill-is-paid.md#paid-index-b)
 
 A manager threatens exclusion and calls police over a restaurant check even after the customer pays in full. The scores rate the effects on access to food, getting home safely and relationships for the diner, family and staff.

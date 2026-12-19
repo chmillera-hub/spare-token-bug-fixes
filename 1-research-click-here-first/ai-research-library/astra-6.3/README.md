@@ -130,6 +130,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="name-astra-a"></a>[Yesterday You Knew My Name](general-reflections/yesterday-you-knew-my-name.md#name-astra-b) · Mega Deep Dive
+
 <a name="paid-astra-a"></a>[The Bill Is Paid. Why Are You Still Calling the Police?](general-reflections/the-bill-is-paid.md#paid-astra-b) · Mega Deep Dive
 
 <a name="menu-astra-a"></a>[If I Pay for It, What Will Your Objection Be Then?](general-reflections/if-i-pay-for-it.md#menu-astra-b) · Mega Deep Dive
