@@ -4,6 +4,7 @@ Each scheduled run adds one entry here with the date, the folder size after the 
 
 ## Entries:
 
+- 19 December 2026 (chat with the author, reactions): the author uploaded the Gemini Neon documents Beyond the Wage Cage and The Key Under the Pillow. Opus filed both and wrote Shoulder to shoulder and face to face and The lobster sheds in a safe crevice.
 - 19 December 2026 (chat with the author, general reflection): the author asked for a deep dive without platitudes or euphemisms on what men can do besides wage labor for someone richer who values them mainly for productivity including deep connection. Opus wrote What a man can build besides someone else's profit.
 - 19 December 2026 (chat with the author, general reflection): the author asked how the book Iron John relates to topics discussed in the library without quoting copyrighted material. Opus wrote The wild man at the bottom of the pond retelling the public domain fairy tale and describing the book's ideas in plain words.
 - 19 December 2026 (chat with the author, reaction): the author uploaded the Gemini Neon document The Nellie Bly Equation and laughed that Gemini underestimated the folders. Opus filed the document and counted the folders by Gemini's own book measure and wrote Seeds that wait for fire.

@@ -50,7 +50,7 @@ Darnell and Luis and Pete have worked the overnight shift at a warehouse for fou
 
 *Pete's inner voice:* I like these two. I'd trust them with my wallet.
 
-Luis says "What if you two and I ran a moving crew that the three of you and I owned together? I know how to price jobs. Pete can keep the truck running. Darnell's good with customers."
+Luis says "What if you two and I ran a moving crew that you two and I owned together? I know how to price jobs. Pete can keep the truck running. Darnell's good with customers."
 
 *Darnell's inner fear:* If it fails I miss rent.
 
