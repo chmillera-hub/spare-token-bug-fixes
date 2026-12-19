@@ -1,5 +1,7 @@
 # The Part Where I Was Glad
 
+[Inner voices · The first cheer](#inside-the-conversation)
+
 *Five literary deep dives on violence, pain and what we can do for one another*
 
 A man is getting beaten. The person telling us about it is delighted. I’d like to stay with him long enough to find out what, exactly, went right for him in the first second of that beating. I think we might need the answer if we want his help stopping it.
@@ -959,3 +961,23 @@ I don’t know. I stopped writing while she had the floor.
 ---
 
 [Back to the five readings](#the-part-where-i-was-glad) · [All Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**The first cheer** · An imagined exchange
+
+A man in the crowd has cheered the first blow. His companion hears him draw breath again.
+
+*The spectator’s inner Evil Genius: They’ll remember who started it. Keep cheering till there are too many voices to tell.*
+
+*The spectator answers inwardly: For a second I thought he’d have to feel what he did to me. I wanted that second.*
+
+**The spectator:** “I thought he’d hit him once.”
+
+*His companion’s inner Evil Genius: Make him admit he liked it. He’s always claiming he’d never hurt anybody.*
+
+*His companion answers inwardly: If I make him defend the first one he’ll still be doing it at the tenth.*
+
+**His companion:** “Help me get somebody between them. We can fight about the first one later.”

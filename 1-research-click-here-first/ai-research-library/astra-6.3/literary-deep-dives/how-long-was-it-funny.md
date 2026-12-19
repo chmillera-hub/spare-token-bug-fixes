@@ -1,5 +1,7 @@
 # How Long Was It Funny?
 
+[Inner voices · First mention of Lorraine](#inside-the-conversation)
+
 *Five Mega Deep Dives into casual indifference and mockery in the face of starvation, homelessness and existential isolation*
 
 The money changed hands on the first mention of Lorraine.
@@ -2415,3 +2417,23 @@ The door opened. The big fellow stood there loosening his tie. Ed put up a hand 
 “Here,” he said. “Listen to how glad she was it was you.”
 
 [Back to the five readings](#how-long-was-it-funny) · [Literary Deep Dives](README.md) · [General Reflections](../general-reflections/)
+
+---
+
+## Inside the conversation
+
+**First mention of Lorraine** · An imagined exchange
+
+In the radio booth a dollar goes down beside a microphone that’s still live.
+
+*The host’s inner Evil Genius: Cough over the sound. What if Ed hears somebody settling up on his wife’s name?*
+
+*The host answers inwardly: If he heard it he’s had to phone back into a room he knows is laughing.*
+
+**The host:** “Ed, can I call you when we’re off?”
+
+*Ed’s inner Evil Genius: They finally got sick of you. Give them the score and hang up.*
+
+*Ed answers inwardly: I know what a dollar sounds like on that desk. I want to hear what he sounds like without an audience.*
+
+**Ed:** “Will you still have to be funny?”

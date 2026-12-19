@@ -1,5 +1,7 @@
 # Somebody Open the Door
 
+[Inner voices · Before anybody is up](#inside-the-conversation)
+
 *Five literary deep dives*
 
 In one of these rooms a man has painted nearly everything he can reach. In another a woman has spent nineteen years trying to get up the nerve to take one picture off the wall. I’d like to put the two of them in touch, though I’d ask him to leave the brush at home.
@@ -574,3 +576,29 @@ I have a second ending for the manuscript. The interval is much shorter. The cla
 ---
 
 [Back to the five readings](#somebody-open-the-door) · [All Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**Before anybody is up** · An imagined exchange
+
+Valancy hears movement in the hall before dawn on her twenty-ninth birthday.
+
+*Valancy’s inner Evil Genius: Pretend you’re asleep. If she remembers the date she’ll say something cheerful about thirty.*
+
+*Valancy answers inwardly: I’d like somebody to remember before I have to be grateful about it.*
+
+**Valancy:** “Mother, is it still raining?”
+
+*Her mother’s inner Evil Genius: She’s been awake again. Don’t encourage these morning conferences or you’ll never get downstairs.*
+
+*Her mother answers inwardly: I stood outside her room hoping she’d call. I could admit that much.*
+
+**Her mother:** “Yes. Would you like your tea up here for a change?”
+
+*Valancy’s inner Evil Genius: There. Take the tray and say thank you.*
+
+*Valancy answers inwardly: I don’t want to have a birthday with a tray.*
+
+**Valancy:** “Would you bring your cup too?”

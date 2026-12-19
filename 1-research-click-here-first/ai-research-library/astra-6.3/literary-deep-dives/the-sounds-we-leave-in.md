@@ -1,5 +1,7 @@
 # The Sounds We Leave In
 
+[Inner voices · The violin at dinner](#inside-the-conversation)
+
 *Five literary deep dives on listening*
 
 A cellist is trying to get through a crowd. A pianist would give a great deal to disappear. A horse hears something the cows have heard a hundred times. A boy goes looking for an apple and hears a familiar compliment. At the far end of time, a man would like to hear a sheep.
@@ -674,3 +676,23 @@ One thing bothers me about my recording. I’ve got two singers in it and a chai
 I’m keeping the microphone on for another minute. There’s a man coming through with a cello. If everybody could just stay where they are for a second, I think he’s found room to play.
 
 [Back to contents](#the-sounds-we-leave-in) · [All Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**The violin at dinner** · An imagined exchange
+
+Tamoszius reaches the wedding couple. Ona has been looking at the money changing hands.
+
+*Ona’s inner Evil Genius: Ask him to stop. Every minute somebody else comes in expecting to eat.*
+
+*Ona answers inwardly: Tomorrow I’ll know what it cost. Tonight I want to hear one tune without adding through it.*
+
+**Ona:** “Will you play the beginning over? I missed it.”
+
+*Tamoszius’s inner Evil Genius: The lady at the back paid to hear hers next. What if she walks out?*
+
+*Tamoszius answers inwardly: I can take the long way to the back. A tune can turn a corner twice.*
+
+**Tamoszius:** “Listen when I get to the door. It sounds like two of us there.”

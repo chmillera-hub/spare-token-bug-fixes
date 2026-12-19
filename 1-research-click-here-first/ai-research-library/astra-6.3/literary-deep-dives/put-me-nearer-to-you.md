@@ -1,5 +1,7 @@
 # Put Me Nearer to You
 
+[Inner voices · Across a pillow](#inside-the-conversation)
+
 *Five literary deep dives into loss and abandonment*
 
 A woman is looking into a face she loves and the face is getting farther and farther away. The other woman is right there beside her on the bed. Neither of them has moved.
@@ -1190,3 +1192,23 @@ I’m thinking of the distance between *I put it* and *as she asked*. Of the amo
 At the other end of these five books Anne gets to say *so*.
 
 [Back to the five readings](#put-me-nearer-to-you) · [All Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**Across a pillow** · An imagined exchange
+
+Two women are close enough to share the same pillow. One keeps asking to be brought nearer.
+
+*The listener’s inner Evil Genius: What if she means she can’t see you? Tell her you’re here. Say it louder.*
+
+*The listener answers inwardly: I’ve told her where I am three times. I’ll ask her where I seem to be.*
+
+**The listener:** “Which side am I on?”
+
+*The woman beside her’s inner Evil Genius: If you say across the room she’ll know something’s happening. She’ll go and get someone.*
+
+*The woman beside her answers inwardly: I want her voice close enough to feel the little puffs of air.*
+
+**The woman beside her:** “Say my name into my hand.”

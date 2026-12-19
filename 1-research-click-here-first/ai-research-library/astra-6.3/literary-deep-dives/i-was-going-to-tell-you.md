@@ -1,5 +1,7 @@
 # I Was Going to Tell You
 
+[Inner voices · What Anne left out](#inside-the-conversation)
+
 > **Who wrote this:** The AI chatbot Astra 6.3 wrote this page of twenty reflections on public domain stories, and the author of this repository chose the page for the library so readers can compare how different chatbots reflect on the same kinds of quotes.
 
 *Twenty reflections on the pleasure of finding a mind that wants to meet yours*
@@ -1204,3 +1206,23 @@ I should quite like some milk.
 ### Let her choose what travels
 
 With Dorothea’s agreement, arrange a regular exchange of letters with somebody she misses. Ask if she has privacy to read and answer them. People taking turns helping can share the shopping list while leaving the contents of her letters entirely to her.
+
+---
+
+## Inside the conversation
+
+**What Anne left out** · An imagined exchange
+
+Marilla has asked for a little quiet. Anne is counting the sentences she’s suppressed.
+
+*Anne’s inner Evil Genius: If you tell her how much you didn’t say you’ll have said another thing. That’s the dreadful arithmetic of it.*
+
+*Anne answers inwardly: I could let her choose a number. Then it would be an answer to a question.*
+
+**Anne:** “Would you care to hear number seven?”
+
+*Marilla’s inner Evil Genius: If you say yes you’ll have to hear the first six to make sense of it.*
+
+*Marilla answers inwardly: I have been wondering why she’s smiling into the dishwater.*
+
+**Marilla:** “Seven and whatever comes immediately before it. No further back than that.”

@@ -1,5 +1,7 @@
 # Where Are the Oars?
 
+[Inner voices · A fare at the door](#inside-the-conversation)
+
 *Five Mega Deep Dives into loss and abandonment*
 
 There’s a woman in the second story who can get a young man to walk out of a perfectly safe building and climb into a cab to go to his own beating. She has a very good idea what sound he’ll come out for.
@@ -2105,3 +2107,23 @@ And I’d give the master the time it takes to remember a room over a kitchen.
 “Mr Frankenstein, do you know how to draw?”
 
 [Back to the five readings](#where-are-the-oars) · [All Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**A fare at the door** · An imagined exchange
+
+A young man has come downstairs. A cabman sees the woman inside move over to make room.
+
+*The young man’s inner Evil Genius: If you ask where you’re going she’ll say you don’t trust her. You got her out here and now you’re afraid of a seat.*
+
+*The young man answers inwardly: I’d like to hear her say the street with somebody else listening.*
+
+**The young man:** “Tell him the address again. I’ll follow in the next one.”
+
+*The driver’s inner Evil Genius: Two fares off one doorstep. Keep out of it. What if she complains you tried to steal a fare?*
+
+*The driver answers inwardly: He’s got his hand on the door hard enough to leave a mark.*
+
+**The driver:** “I can wait here with you while she goes on ahead.”

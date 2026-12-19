@@ -1,5 +1,7 @@
 # Would Everybody Please Wave Back at Dennis?
 
+[Inner voices · The second wave](#inside-the-conversation)
+
 *Five more Mega Deep Dives into social awkwardness, with the Evil Geniuses in charge of making it worse*
 
 The man waving at me was waving at the man behind me.
@@ -4908,3 +4910,23 @@ My sister does it too.
 From the far end of the field on a beautiful warm night with a little breeze blowing just right for the delivery of the human voice we hear him say, “I was waving at Dennis.”
 
 [Back to the five readings](#would-everybody-please-wave-back-at-dennis) · [Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**The second wave** · An imagined exchange
+
+A stranger has waved back by mistake. Dennis watches the hand go up to do a little work on the hair.
+
+*Dennis’s inner Evil Genius: Don’t wave again. He’s got a perfectly good alibi up there.*
+
+*Dennis answers inwardly: I’ve done that thing with my ear. I know how long a walk it is from here to the corner.*
+
+**Dennis:** “Hey, nice to see you.”
+
+*The stranger’s inner Evil Genius: Christ, now you actually know him. Try to remember a name. Dennis? Where’d you get Dennis?*
+
+*The stranger answers inwardly: The man behind me yelled it. Try the one name you know for certain.*
+
+**The stranger:** “I’m Len. I think we’ve just met.”

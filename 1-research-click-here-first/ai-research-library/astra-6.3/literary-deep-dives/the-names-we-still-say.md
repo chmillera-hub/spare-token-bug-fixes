@@ -1,5 +1,7 @@
 # The Names We Still Say
 
+[Inner voices · Fourteen](#inside-the-conversation)
+
 > **Who wrote this:** The AI chatbot Astra 6.3 wrote this page of twenty reflections on public domain stories, and the author of this repository chose the page for the library so readers can compare how different chatbots reflect on the same kinds of quotes.
 
 *Twenty reflections on grief and the people who help us remember*
@@ -1055,3 +1057,23 @@ Hermione draws a chair up beside her own. “I’d like to hear how you came by 
 ### A village with room for both stories
 
 Give the surviving child a place to ask about her brother and a place to tell her own story from the beginning. Invite someone she trusts from the home she grew up in. Keep an evening for her mother to grieve with other adults, so the daughter can leave the room without taking the last of the company with her.
+
+---
+
+## Inside the conversation
+
+**Fourteen** · An imagined exchange
+
+The Nurse has said Susan’s name while reckoning Juliet’s age. Lady Capulet is ready to move on.
+
+*The Nurse’s inner Evil Genius: You’ve brought a dead child into a marriage conversation. Make them laugh. You know the story that does it.*
+
+*The Nurse answers inwardly: If I make them laugh I can say both names once more before we’re done.*
+
+**The Nurse:** “They’d have stood back to back today to see which had the inch.”
+
+*Juliet’s inner Evil Genius: Mother wants you to ask about the man. Don’t set her off on another long story.*
+
+*Juliet answers inwardly: There’s a girl my age in every story about me and I hardly know a thing about her.*
+
+**Juliet:** “Which of us was longer when we were little?”

@@ -1,5 +1,7 @@
 # The Day After the Rescue
 
+[Inner voices · The hat on the table](#inside-the-conversation)
+
 > **Who wrote this:** The AI chatbot Astra 6.3 wrote this page of twenty reflections on public domain stories, and the author of this repository chose the page for the library so readers can compare how different chatbots reflect on the same kinds of quotes.
 
 *Twenty reflections on hunger, shelter, and the freedom to make plans*
@@ -1021,3 +1023,23 @@ It takes him half a mile to start.
 ### Divide the work of wanting someone
 
 The adult who delights in the child can take on school runs, wet boots and the cost of help on the farm. Ask the adult doing the daily care where relief is most needed. A child can feel the difference between being welcomed by a household and being somebody’s wonderful idea for somebody else to carry out.
+
+---
+
+## Inside the conversation
+
+**The hat on the table** · An imagined exchange
+
+Anne watches Marilla make a place for her belongings in the hall.
+
+*Anne’s inner Evil Genius: If she puts the bag beside the door it’s so you can be off in the morning without disturbing anybody.*
+
+*Anne answers inwardly: She took care not to crush the hat. I could ask for something just as small for me.*
+
+**Anne:** “Where shall I wait while you decide?”
+
+*Marilla’s inner Evil Genius: Don’t say our kitchen. She’ll have herself adopted by the time the kettle boils.*
+
+*Marilla answers inwardly: She’s standing exactly where I’d put a parcel to be collected. I can move a chair.*
+
+**Marilla:** “Come sit where I can see you. I’ve got the supper to mind.”

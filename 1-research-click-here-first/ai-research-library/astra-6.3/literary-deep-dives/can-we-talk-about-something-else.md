@@ -1,5 +1,7 @@
 # Can We Talk About Something Else?
 
+[Inner voices · The photograph before the good one](#inside-the-conversation)
+
 *Five Mega Deep Dives into love, intimacy and the next thing you say after somebody says no*
 
 At ten past nine on a Saturday night, a woman sent her boyfriend a photograph of her mother’s left ear.
@@ -2464,3 +2466,23 @@ He looked at the little clock on the stove. He was supposed to be out of the hou
 “Tell me what you did when you found out.”
 
 [Back to the five readings](#can-we-talk-about-something-else) · [You Can Send It a Hundred Times 🥺](../general-reflections/you-can-send-it-a-hundred-times.md) · [Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**The photograph before the good one** · An imagined exchange
+
+Ben has enlarged the first photograph of the ear. Della can see that he’s typing.
+
+*Ben’s inner Evil Genius: Ask if she’s all right. Who stays up putting a human ear together at this hour?*
+
+*Ben answers inwardly: She sent me the first piece before she knew if she could find the rest. She wanted me there for the hunt.*
+
+**Ben:** “What color am I looking for?”
+
+*Della’s inner Evil Genius: He wants instructions so he can do his bit and get to sleep. Say you found it.*
+
+*Della answers inwardly: I’d like to show him what I find and still have the table to myself.*
+
+**Della:** “I’ve got that piece. Look at the earring. Do you recognize her now?”

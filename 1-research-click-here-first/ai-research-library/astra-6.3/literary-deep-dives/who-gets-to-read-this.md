@@ -1,5 +1,7 @@
 # Who Gets to Read This?
 
+[Inner voices · A seventh copy](#inside-the-conversation)
+
 *Five literary deep dives*
 
 Gabriel Betteredge is on his seventh copy of *Robinson Crusoe*. Judy Abbott is embarrassed that she’s never read it. Put them at the same breakfast table and I’d give it about ninety seconds before one of them had to decide how much of the truth it was safe to tell the other.
@@ -700,3 +702,23 @@ There’s a piece of that Sunday he never did get all to himself.
 ---
 
 [Back to the five readings](#who-gets-to-read-this) · [All Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**A seventh copy** · An imagined exchange
+
+Judy Abbott takes a much-read book from Gabriel Betteredge. It opens of its own accord.
+
+*Judy’s inner Evil Genius: Tell him you read it as a child. There’s a ship. You can talk for ages about a ship.*
+
+*Judy answers inwardly: What if he knows a part so good he’d sit here and read it to somebody who’d never heard it?*
+
+**Judy:** “If this was your first copy, where would you start?”
+
+*Betteredge’s inner Evil Genius: She’s laughing at you. Seven copies of the same book and a girl half your age has a shelf full of others.*
+
+*Betteredge answers inwardly: She’s keeping her thumb in my place. There’s manners for you.*
+
+**Betteredge:** “I’d begin before the wreck. You ought to have a little time to hope he’ll stay home.”

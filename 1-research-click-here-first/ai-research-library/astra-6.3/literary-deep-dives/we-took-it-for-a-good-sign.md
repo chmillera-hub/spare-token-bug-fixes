@@ -1,5 +1,7 @@
 # We Took It for a Good Sign
 
+[Inner voices · A boy gives no orders](#inside-the-conversation)
+
 *Five literary deep dives into violence and the things that look like good news*
 
 A boy who has been making an extraordinary nuisance of himself gives no orders. A company wins its case. A bewildering murder begins to make sense. A woman seems to have accepted her husband’s explanation. A child under fire is still singing.
@@ -1041,3 +1043,23 @@ I don’t suppose he knows he’s just become one of the few people in the world
 I want somebody to get there with a second loaf. I want the elder boy to have the enormous pleasure of feeding the little one in that magnificent language and then eating as much as he can hold. It would be a shame if in order to keep the sound of his brother’s voice in the world he had to go hungry every time.
 
 [Back to the five readings](#we-took-it-for-a-good-sign) · [All Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**A boy gives no orders** · An imagined exchange
+
+A visitor is halfway through congratulating the family on the quiet.
+
+*The visitor’s inner Evil Genius: You told them he’d settle down. Here’s your chance to be right about one thing.*
+
+*The visitor answers inwardly: He’s let his food go cold without a single complaint. Yesterday he’d have sent the plate back twice.*
+
+**The visitor:** “What was the last thing he asked for?”
+
+*The sister’s inner Evil Genius: If you say your name they’ll say you ought to have gone. You were in the yard for five minutes.*
+
+*The sister answers inwardly: It was a good deal longer. I wanted the end of my game.*
+
+**The sister:** “Me. Can I go in without everybody coming to see if he talks?”

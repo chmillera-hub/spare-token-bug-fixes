@@ -1,5 +1,7 @@
 # Quick, Come Look
 
+[Inner voices · The bird’s nest](#inside-the-conversation)
+
 *Twenty reflections on shared wonder, private joy, and the wish for a witness*
 
 The first impulse on seeing something astonishing is often to turn your head and miss a little of it looking for somebody else. These essays follow that turn, from a sunset in the Alps to a kitchen where an omelet has come out of the pan in one piece.
@@ -991,3 +993,23 @@ I’ll get used to this too.
 ### A ritual that survives weather
 
 Choose something both enjoy and a modest fallback. Keep the supper date on gray evenings. If a child moves away, agree on a way to exchange accounts of the sky and help pay for the journey back.
+
+---
+
+## Inside the conversation
+
+**The bird’s nest** · An imagined exchange
+
+Heidi is trying to get Peter to stand. Another curl comes off his stick.
+
+*Heidi’s inner Evil Genius: He knows you’ll shout louder. He’s going to sit there till the whole mountain goes dark.*
+
+*Heidi answers inwardly: I want him to see the place I’m looking at. I can go down to where his eyes are.*
+
+**Heidi:** “Move your elbow. Can you see the red from here?”
+
+*Peter’s inner Evil Genius: You saw it yesterday. She’ll make you say it’s wonderful and wait to see if you mean it.*
+
+*Peter answers inwardly: I didn’t see her see it yesterday.*
+
+**Peter:** “You’ve got a piece of it in your hair. Stay there.”

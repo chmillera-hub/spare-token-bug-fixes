@@ -1,5 +1,7 @@
 # Who’s Going to Stay Awake?
 
+[Inner voices · Thirty-five years before breakfast](#inside-the-conversation)
+
 *Five Mega Deep Dives into the terror of falling asleep in somebody else’s care*
 
 My husband was twenty-eight when I kissed him good night and sixty-three when he came to wake me.
@@ -3254,3 +3256,23 @@ I could feel the little laugh go all the way through him.
 * * *
 
 [Back to the five readings](#whos-going-to-stay-awake) · [Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**Thirty-five years before breakfast** · An imagined exchange
+
+He’s sixty-three. The woman who kissed him good night is looking at his hand.
+
+*The husband’s inner Evil Genius: She’s counting the spots. Get it under the blanket before she sees the shake.*
+
+*The husband answers inwardly: I want her to recognize one thing about me before I tell her how long it’s been.*
+
+**The husband:** “Do you remember how to get this finger straight?”
+
+*His wife’s inner Evil Genius: What if he’s spent half his life letting somebody else do it?*
+
+*His wife answers inwardly: Then somebody did it. I’m glad. I think I’m glad.*
+
+**His wife:** “Give it here. You still have to pull the other one first.”

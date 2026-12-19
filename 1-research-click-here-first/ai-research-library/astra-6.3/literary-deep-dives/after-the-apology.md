@@ -1,5 +1,7 @@
 # After the Apology
 
+[Inner voices · Good notices for an apology](#inside-the-conversation)
+
 *Twenty reflections on remorse, forgiveness, and the work of making amends*
 
 I’ve been wondering how far an apology has to travel. Sometimes it can get across a table in a few words. Sometimes it has to follow a rumor through every house in town. Sometimes it gets all the way to the right door, and the person inside has good reasons to leave it closed.
@@ -1016,3 +1018,23 @@ She gave us an answer. Let’s get home before dark.
 ### A road with other destinations
 
 Write about the refusal privately. Let a friend introduce you to someone else who wants to meet, if you’re ready. Leave Anne free to keep walking. What makes her stopping him so moving is that the road was open in both directions.
+
+---
+
+## Inside the conversation
+
+**Good notices for an apology** · An imagined exchange
+
+Anne has flowers and an urgent need to hear Marilla’s review.
+
+*Anne’s inner Evil Genius: If she says you enjoyed it too much the whole afternoon will have to be done again. Look sorry.*
+
+*Anne answers inwardly: I am sorry. I’m also very good at it. One ought to be allowed two accomplishments.*
+
+**Anne:** “Did you like the part where I nearly couldn’t go on?”
+
+*Marilla’s inner Evil Genius: Say yes and the child will insult half the district for the pleasure of making it up.*
+
+*Marilla answers inwardly: I’d have liked somebody to show me how to begin when I was her age.*
+
+**Marilla:** “I liked the part where you let her answer.”

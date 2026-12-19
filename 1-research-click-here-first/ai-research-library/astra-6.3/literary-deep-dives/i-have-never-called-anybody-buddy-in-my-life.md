@@ -1,5 +1,7 @@
 # I Have Never Called Anybody Buddy in My Life
 
+[Inner voices · Between pictures three and four](#inside-the-conversation)
+
 *Five Mega Deep Dives into social awkwardness, with a story in four photographs*
 
 In the first picture we’re laughing because neither of us can find the little round stool. In the second he’s found it and I’m sitting on his left knee. I know what’s happening in the third picture because I have the other end of his shirt in my fist and I can remember quite distinctly the feeling of having a button come off in there.
@@ -4568,3 +4570,29 @@ He’s been doing that too.
 He’s got the envelope from the first night right there in his wallet. There’s a quarter in it. On the outside in very small print at the bottom, just under the date, are the words *On purpose?*
 
 [Back to the five readings](#i-have-never-called-anybody-buddy-in-my-life) · [Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**Between pictures three and four** · An imagined exchange
+
+The photographer has another exposure. Two people on one stool have just heard the word buddy.
+
+*The woman on his knee’s inner Evil Genius: What if he thought you meant sure, buddy, and I’m the Queen of England? He’s going to take his arm away.*
+
+*The woman on his knee answers inwardly: I’ve still got his button in my hand. He’ll have to come back for that much.*
+
+**The woman on his knee:** “Did that sound sarcastic?”
+
+*The man on the stool’s inner Evil Genius: No, it sounded like you’re the nicest fellow I know and I’d sooner kiss a bus. Don’t make her say it twice.*
+
+*The man on the stool answers inwardly: She hasn’t moved an inch. I could ask her what she meant.*
+
+**The man on the stool:** “Which word was I supposed to listen to?”
+
+*The woman on his knee’s inner Evil Genius: Say sure again and you’ll put buddy on it. You know you will.*
+
+*The woman on his knee answers inwardly: I’ve got four other words.*
+
+**The woman on his knee:** “Please kiss me now.”

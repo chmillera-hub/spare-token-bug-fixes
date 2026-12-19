@@ -1,5 +1,7 @@
 # Tell Them How We Met
 
+[Inner voices · Eleven minutes in the cooler](#inside-the-conversation)
+
 *Five Mega Deep Dives into love, intimacy and the people we tell*
 
 Eleven minutes before I was due to give a seven-minute speech at my wife’s retirement party, she found me in the walk-in cooler practicing on a case of tomatoes.
@@ -2580,3 +2582,23 @@ She saw me looking over her shoulder toward the young man on the table. He had t
 “Come sit down,” she said. “You don’t have to talk so loud anymore.”
 
 [Back to the five readings](#tell-them-how-we-met) · [Literary Deep Dives](README.md) · [On love and intimacy](../../../writing-rules/writing-rules.md#deep-dives-on-love-and-intimacy)
+
+---
+
+## Inside the conversation
+
+**Eleven minutes in the cooler** · An imagined exchange
+
+A retirement speech is down to five cards. The tomatoes have heard all seven.
+
+*The husband’s inner Evil Genius: She’s ashamed of how you met. Ask her in here where nobody can hear her say yes.*
+
+*The husband answers inwardly: If I cut the first two cards I get to start with the day she got promoted. I’ve never told her what I saw.*
+
+**The husband:** “Can I do the one about the elevator?”
+
+*His wife’s inner Evil Genius: You were crying in the elevator. He’s about to tell the entire company.*
+
+*His wife answers inwardly: He was crying too. That’s the part I’d like them to hear.*
+
+**His wife:** “Only if you tell them who had to get out on the wrong floor to pull himself together.”

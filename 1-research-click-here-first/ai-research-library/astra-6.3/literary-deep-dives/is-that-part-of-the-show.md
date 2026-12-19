@@ -1,5 +1,7 @@
 # Is That Part of the Show?
 
+[Inner voices · The bride with wet hair](#inside-the-conversation)
+
 *Five Mega Deep Dives into fear, danger and the few seconds you get to decide what to do about it*
 
 My father had a small business on the pier in which, for the price of a ticket, you could go into a room with six dead brides and one live one and try to pick out the live one.
@@ -2690,3 +2692,23 @@ Somebody’d put the tall one’s hand back on.
 I could tell because when I put the flowers between her hands, one thumb lay a good three inches from the other, right out on the wrong side of the roses. And there was the finest little bit of yellow rubber caught between the wood and the cuff.
 
 [Back to the five readings](#is-that-part-of-the-show) · [Literary Deep Dives](README.md) · [General Reflections](../general-reflections/)
+
+---
+
+## Inside the conversation
+
+**The bride with wet hair** · An imagined exchange
+
+A visitor on the pier finds a drop of water on the floor in front of one of the seven brides.
+
+*The visitor’s inner Evil Genius: You’ve found the live one. Point before your brother gets the prize.*
+
+*The visitor answers inwardly: What if she’s holding her breath because I’m standing six inches from her nose?*
+
+**The visitor:** “I think we ought to give this one a little air.”
+
+*The swimmer’s inner Evil Genius: Don’t laugh. You’ll cost them a prize and yourself a job.*
+
+*The swimmer answers inwardly: If I breathe out through my nose he might move.*
+
+**The swimmer:** “Would you mind standing on the wet patch? The boss is coming.”

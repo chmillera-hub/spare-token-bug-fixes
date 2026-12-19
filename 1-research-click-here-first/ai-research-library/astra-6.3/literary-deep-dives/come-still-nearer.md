@@ -1,5 +1,7 @@
 # Come Still Nearer
 
+[Inner voices · Kind faces in daylight](#inside-the-conversation)
+
 *Twenty emotionally devastating passages and the people inside them*
 
 A child can tell he’s close to heaven by the kindness of the faces in his dreams. A father loses the only other person who knows how a certain story goes. A little rabbit has plans for tomorrow. I wanted to give these people and their small, particular hopes a little longer than the plot allows.
@@ -1087,3 +1089,23 @@ Marius guides the hand the last inch and waits.
 ### A request small enough to answer
 
 Ask where the person wants you, whether touch would help and whose voice they’re listening for. Help the people who want to come get a ride or relief from work while there’s still time. Sometimes the most consequential thing a neighbor can say is “I’ll take your shift. Go now.”
+
+---
+
+## Inside the conversation
+
+**Kind faces in daylight** · An imagined exchange
+
+Oliver has one foot pointed down the road. Dick is telling him about the faces he sees when he sleeps.
+
+*Oliver’s inner Evil Genius: If you let him finish he’ll say goodbye as if it’s the last one. Tell him again he’s getting well.*
+
+*Oliver answers inwardly: He’s had to hear the doctor through a door. I could let him hear me from here.*
+
+**Oliver:** “Is there anybody you know among them?”
+
+*Dick’s inner Evil Genius: Say yes. He’ll feel better if he thinks somebody’s expecting you.*
+
+*Dick answers inwardly: I know one face I’d like to see while I’m awake.*
+
+**Dick:** “Come a little nearer. There. I can see you now.”

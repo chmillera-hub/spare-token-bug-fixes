@@ -1,5 +1,7 @@
 # I Was Hoping You’d Ask
 
+[Inner voices · The missing invitations](#inside-the-conversation)
+
 *Five Mega Deep Dives on hopeful longing, with a short story about the woman on television who kept asking people out to eat*
 
 For my fiftieth birthday my brother made me a movie of myself asking people if they wanted to go get something to eat.
@@ -3077,3 +3079,23 @@ The other was that it was taken from the sidewalk.
 * * *
 
 [Back to the five readings](#i-was-hoping-youd-ask) · [Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**The missing invitations** · An imagined exchange
+
+A brother stops the birthday movie on the seventeenth invitation to go get something to eat.
+
+*The birthday guest’s inner Evil Genius: You look hungry in every frame. What if that’s all anybody sees when they see you coming?*
+
+*The birthday guest answers inwardly: I can live with that face. I want to see who came along.*
+
+**The birthday guest:** “Did you save the answers?”
+
+*The brother’s inner Evil Genius: Oh hell. You cut before every single no. Now she’ll know how many there were.*
+
+*The brother answers inwardly: She was there for all of them. I was the one who couldn’t sit through them.*
+
+**The brother:** “I saved the walk to the car after the one where you asked me.”

@@ -1,5 +1,7 @@
 # They Told Me You Weren’t Coming
 
+[Inner voices · Refund for a delayed train](#inside-the-conversation)
+
 *Five Mega Deep Dives on hopeful longing and the people who get to explain your absence for you*
 
 When the railroad went broke, the judge made it give us back all the time we’d spent waiting for trains.
@@ -3817,3 +3819,29 @@ He waited with the cap in his teeth.
 * * *
 
 [Back to the five readings](#they-told-me-you-werent-coming) · [Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**Refund for a delayed train** · An imagined exchange
+
+A clerk has counted out forty minutes to two commuters who spent them talking.
+
+*The clerk’s inner Evil Genius: Give them twenty apiece. If you hand them forty each somebody’s going to want the railway to explain how time works.*
+
+*The clerk answers inwardly: Both of them were late for work. I’ll risk it.*
+
+**The clerk:** “Sign here for forty minutes each.”
+
+*The first commuter’s inner Evil Genius: You’ve got your time back. Don’t spend it asking somebody to loiter in a station.*
+
+*The first commuter answers inwardly: There was a part about his son I wanted to hear. I could afford ten minutes of that.*
+
+**The first commuter:** “When are you using yours?”
+
+*The second commuter’s inner Evil Genius: He knows the punch line. Spare him the family history.*
+
+*The second commuter answers inwardly: He doesn’t know the boy came home.*
+
+**The second commuter:** “I was hoping we could take them together.”

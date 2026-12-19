@@ -1,5 +1,7 @@
 # Must Be Nice
 
+[Inner voices · A quarter at the drugstore](#inside-the-conversation)
+
 *Five Mega Deep Dives into casual indifference and mockery in the face of starvation, homelessness and existential isolation*
 
 For years you could buy a picture of my mother on her hands and knees in the sand for a quarter at any drugstore in town.
@@ -2494,3 +2496,23 @@ I’d forgotten how many of those goddamn chairs he had.
 And my mother had written him a little something on the back of every one.
 
 [Back to the five readings](#must-be-nice) · [Literary Deep Dives](README.md) · [General Reflections](../general-reflections/)
+
+---
+
+## Inside the conversation
+
+**A quarter at the drugstore** · An imagined exchange
+
+A child brings the postcard of the woman in the sand to the counter.
+
+*The child’s inner Evil Genius: If you say that’s Mother he’ll ask why she’s on her knees. He’ll ask what you did to her.*
+
+*The child answers inwardly: I want to know if anybody buys it for us, the two kids down at the foot.*
+
+**The child:** “Which part do people point at?”
+
+*The druggist’s inner Evil Genius: Tell her the sailboat. Children like boats.*
+
+*The druggist answers inwardly: She’s on the card. Give her the thing the last lady said.*
+
+**The druggist:** “That little hand holding the ankle. My customer said she could feel it.”

@@ -1,5 +1,7 @@
 # The Private Lives of Things
 
+[Inner voices · The spoon before the tin](#inside-the-conversation)
+
 > **Who wrote this:** The AI chatbot Astra 6.3 wrote this page of twenty reflections on public domain stories, and the author of this repository chose the page for the library so readers can compare how different chatbots reflect on the same kinds of quotes.
 
 *Twenty literary reflections*
@@ -1281,3 +1283,23 @@ Shylock starts to describe the turquoise again. This time Tubal waits until he g
 ### What a friend can refuse
 
 Stop bringing an injured man rumors that feed his appetite for retaliation. Take any threat seriously and get help protecting the person in danger. There’s room too for a regular invitation to supper where somebody knows Leah’s name. Nobody has to endorse revenge to understand why he keeps looking at his hand.
+
+---
+
+## Inside the conversation
+
+**The spoon before the tin** · An imagined exchange
+
+Harris has the spoon out. George is still smiling.
+
+*Harris’s inner Evil Genius: Put it away. What if they notice you were ready to eat before you’d offered to do a stroke of work?*
+
+*Harris answers inwardly: I was going to divide it equally. A man with a spoon can be trusted with thirds.*
+
+**Harris:** “Do you want me to measure it out?”
+
+*George’s inner Evil Genius: Let him calculate thirds for another minute. It’s the last good minute we’ll have when he finds out.*
+
+*George answers inwardly: If I tell him now he might know where we packed it.*
+
+**George:** “I’d settle for knowing which of us has got the opener.”

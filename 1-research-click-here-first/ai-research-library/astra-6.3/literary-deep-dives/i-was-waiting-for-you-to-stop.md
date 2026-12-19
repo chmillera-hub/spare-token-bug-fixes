@@ -1,5 +1,7 @@
 # I Was Waiting for You to Stop
 
+[Inner voices · The chair after the music](#inside-the-conversation)
+
 *Social awkwardness VI · Five conversations with interference from inside and outside the skull*
 
 At the end of the first evening a gentleman very kindly waited in the hall with me until everybody else had gone home.
@@ -3932,3 +3934,29 @@ He looked down at the water.
 He moved over half an inch.
 
 [Back to the five readings](#i-was-waiting-for-you-to-stop) · [Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**The chair after the music** · An imagined exchange
+
+The Professor finishes. Miss Webb catches the hostess turning her chair round for the next act.
+
+*Miss Webb’s inner Evil Genius: If you stand up now everyone will think you’re going to sing. What if they clap?*
+
+*Miss Webb answers inwardly: Good. He’ll look up. I’ve been trying to get him to look at me.*
+
+**Miss Webb:** “Professor, I laughed without understanding a word.”
+
+*Boschen’s inner Evil Genius: Make her translate the bit they liked best. Give her a little of the room all to herself.*
+
+*Boschen answers inwardly: I know what it costs to have the room all to yourself.*
+
+**Boschen:** “Would you mind telling me where you thought I was being funny?”
+
+*Miss Webb’s inner Evil Genius: He wants a list. Oh God, you’ll have to sit through it again.*
+
+*Miss Webb answers inwardly: I can show him the first place without making him play.*
+
+**Miss Webb:** “When that man looked at me to see if I’d got it.”

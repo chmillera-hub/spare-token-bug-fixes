@@ -1,5 +1,7 @@
 # He Brought His Own Fork
 
+[Inner voices · Ray leaves the fork at home](#inside-the-conversation)
+
 *Five Mega Deep Dives into casual cruelty, hunger, homelessness and the people nobody wants to listen to*
 
 For fourteen years at the picnic my uncle Ray could get a laugh by sticking a fork in the pocket of his shirt.
@@ -2287,3 +2289,23 @@ I told Walt about the first Thursday.
 “No,” he said. “What did the cook have?”
 
 [Back to the five readings](#he-brought-his-own-fork) · [Literary Deep Dives](README.md) · [General Reflections](../general-reflections/)
+
+---
+
+## Inside the conversation
+
+**Ray leaves the fork at home** · An imagined exchange
+
+The second pan comes out. An empty pocket has never drawn such a crowd.
+
+*Ray’s inner Evil Genius: They brought their kids over to watch you. Get a fork. Nobody needs to know how sick you are of it.*
+
+*Ray answers inwardly: I’d like a plate before the potatoes go cold for once.*
+
+**Ray:** “Could I have the brown bit in the corner?”
+
+*The server’s inner Evil Genius: He’s setting you up. The minute you hand it over he’ll bring the fork out and you’ll be the only one who jumped.*
+
+*The server answers inwardly: He used to save that corner for me when I was a little girl.*
+
+**The server:** “I’ve got two corners put by. Are we eating together this year?”

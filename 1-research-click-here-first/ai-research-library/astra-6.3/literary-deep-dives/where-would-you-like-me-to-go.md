@@ -1,5 +1,7 @@
 # Where Would You Like Me to Go?
 
+[Inner voices · The vote in the parking lot](#inside-the-conversation)
+
 *Five Mega Deep Dives into casual indifference and mockery in the face of starvation, homelessness and existential isolation*
 
 On the second Wednesday in March, by a vote of nineteen to four, the members of a small church on the south side of town decided to let Dennis sleep in somebody else’s parking lot.
@@ -2503,3 +2505,23 @@ He put his glasses back on.
 “Could we leave me in here a minute?”
 
 [Back to the five readings](#where-would-you-like-me-to-go) · [Literary Deep Dives](README.md) · [General Reflections](../general-reflections/)
+
+---
+
+## Inside the conversation
+
+**The vote in the parking lot** · An imagined exchange
+
+The secretary still has the minutes in her hand when Dennis asks which way he ought to go.
+
+*The secretary’s inner Evil Genius: Say the vote was close. He doesn’t need nineteen people in the car with him tonight.*
+
+*The secretary answers inwardly: He can see the tally through the paper. I’m the one who doesn’t want him to see which side I was on.*
+
+**The secretary:** “I voted against letting you stay. I thought we had another lot arranged.”
+
+*Dennis’s inner Evil Genius: Make her stand here till she names all nineteen.*
+
+*Dennis answers inwardly: At midnight I’d trade all nineteen names for one address with a bathroom.*
+
+**Dennis:** “Who told you that? Let’s call him while he’s awake.”

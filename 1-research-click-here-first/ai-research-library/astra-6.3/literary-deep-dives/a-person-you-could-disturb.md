@@ -1,5 +1,7 @@
 # A Person You Could Disturb
 
+[Inner voices · One in the morning](#inside-the-conversation)
+
 *Five Mega Deep Dives into loss and abandonment*
 
 “Did I wake you?”
@@ -2665,3 +2667,23 @@ I wish I’d thought to have Tim ask the old man what one of those visits was li
 *After a little while she can hear her doing the footsteps.*
 
 [Back to the five readings](#a-person-you-could-disturb) · [All Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**One in the morning** · An imagined exchange
+
+There’s a warm rectangle on the sheet where the phone was.
+
+*The caller’s inner Evil Genius: He said you didn’t wake him. You can hear the pillow moving. Let him go.*
+
+*The caller answers inwardly: I can get through the next ten minutes if I know when I can call back.*
+
+**The caller:** “Did I catch you at a bad time?”
+
+*The sleeper’s inner Evil Genius: Say no again. What if this is the night the answer matters?*
+
+*The sleeper answers inwardly: What if I fall asleep while she’s saying it? I want my feet on the floor.*
+
+**The sleeper:** “I lied. Give me a minute to get the light on. Talk while I do it.”

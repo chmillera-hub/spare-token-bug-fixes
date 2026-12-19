@@ -1,5 +1,7 @@
 # Close Enough to Ask
 
+[Inner voices · Hands full of violets](#inside-the-conversation)
+
 > **Who wrote this:** The AI chatbot Astra 6.3 wrote this page of twenty reflections on public domain stories, and the author of this repository chose the page for the library so readers can compare how different chatbots reflect on the same kinds of quotes.
 
 *Twenty reflections on touch, trust, and the freedom to change your mind*
@@ -1038,3 +1040,23 @@ For the first time the committee realizes that it has two people to consult.
 ### Make the welcome accessible
 
 Agree on a greeting both children can perceive and enjoy. Let them change it. Adults can learn enough of a child’s way of communicating to offer an invitation directly and wait for the reply. One small freedom worth protecting is the right to arrive at a party and go straight to the rabbits.
+
+---
+
+## Inside the conversation
+
+**Hands full of violets** · An imagined exchange
+
+In the garden a teacher moves closer. Imagine the impulses in words, with the outward exchange made by touch.
+
+*The teacher’s inner Evil Genius: She brought them all this way. What if you draw back and she thinks you don’t like them?*
+
+*The teacher answers inwardly: I can put my face down to the flowers. She can feel me take the stems.*
+
+**The teacher:** “[She lowers her face to the violets.]”
+
+*The child’s inner Evil Genius: What if I have to give up the flowers to get my cheek free?*
+
+*The child answers inwardly: I wanted her to have every one of them. I still do.*
+
+**The child:** “[She turns her cheek away and presses the last stem into the open hand.]”

@@ -1,5 +1,7 @@
 # Whose Hour Is It?
 
+[Inner voices · One place short of a revolution](#inside-the-conversation)
+
 *Twenty reflections on work, play, and the people who get to set the clock*
 
 An employer wants a little of Christmas back. A mountain of work vanishes every morning before anyone notices who did it. A man cuts two days off a journey and loses his wife in the calculation. These are stories about what we’re spending when we spend somebody else’s time.
@@ -1031,3 +1033,23 @@ Gentlemen, I had plans for it.
 ### A journey of her own
 
 Make sure the person who came home with you has money she can spend independently, private correspondence and somewhere else she could stay. Ask whom she misses. A letter going out of that quiet room might restore a whole part of her world the traveler never saw.
+
+---
+
+## Inside the conversation
+
+**One place short of a revolution** · An imagined exchange
+
+Alice recognizes a particular smear of jam on a cup coming round the table.
+
+*Alice’s inner Evil Genius: Ask about the washing and they’ll put you to it. Keep moving.*
+
+*Alice answers inwardly: I’ll be drinking out of my own cup again in a minute. I might just sit here and let it catch me.*
+
+**Alice:** “What would happen if one of us stayed put?”
+
+*The Hatter’s inner Evil Genius: She’s counted. Someone always counts. Tell her something rude about her hair.*
+
+*The Hatter answers inwardly: I’d rather like to sit beside the same person for two cups.*
+
+**The Hatter:** “Which one of us were you thinking of?”

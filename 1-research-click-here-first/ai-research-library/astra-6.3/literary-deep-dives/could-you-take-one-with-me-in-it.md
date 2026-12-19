@@ -1,5 +1,7 @@
 # Could You Take One With Me In It?
 
+[Inner voices · Paul hands back the phone](#inside-the-conversation)
+
 *Social awkwardness IV · The Evil Geniuses put everybody at ease*
 
 At the wedding I asked a man I’d known pretty well for about fourteen years if he’d mind taking a picture of the six of us.
@@ -4707,3 +4709,29 @@ I got two fingers in the crook of his elbow and pulled him over.
 “Stay,” I said. “I can get us both.”
 
 [Back to the five readings](#could-you-take-one-with-me-in-it) · [Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**Paul hands back the phone** · An imagined exchange
+
+Five friends are climbing down off the wall. Paul has a beautiful photograph of himself alone.
+
+*Paul’s inner Evil Genius: They’re all moving. Don’t make six people climb a wall to prove you know them.*
+
+*Paul answers inwardly: I got five people facing the sun with their eyes open. I can get one man to stand still.*
+
+**Paul:** “Could you stay where you are a second?”
+
+*The photographer’s inner Evil Genius: He wants you out of the light. You’ve done it wrong twice now.*
+
+*The photographer answers inwardly: I’ll stay. If I’ve cut off his feet he can show me.*
+
+**The photographer:** “Here?”
+
+*Paul’s inner Evil Genius: If you put your arm round him he’ll understand what you wanted the first time.*
+
+*Paul answers inwardly: That would save me a lot of explaining.*
+
+**Paul:** “Come a little closer. I’ve got short arms.”

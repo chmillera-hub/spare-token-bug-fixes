@@ -1,5 +1,7 @@
 # What I Wanted of Yours
 
+[Inner voices · Two men from a sonnet](#inside-the-conversation)
+
 *Twenty reflections on envy and the lives we imagine other people have*
 
 If you could take one thing out of somebody else’s life and bring it home, what would you choose? A pair of sleeves, a sister who gets the joke, a house you once turned down? We’ll spend the first eight lines of a Shakespeare sonnet shopping for a better life and come back at the end to see what we missed.
@@ -1042,3 +1044,23 @@ He’ll read the line in the wrong accent on purpose. Nobody else does that.
 ### Making room for chance
 
 Two friends could agree to send each other scraps whenever they come upon something splendidly awful, with no debt of reply. If one has been disappearing into long silences, add a plain invitation with a time and a place close to home. Even on a bad evening he may still have the third rhyme.
+
+---
+
+## Inside the conversation
+
+**Two men from a sonnet** · An imagined exchange
+
+The man envied for his art meets the man envied for his scope outside a locked studio.
+
+*The artist’s inner Evil Genius: He could have any room in town. Don’t let him see the notice about the rent.*
+
+*The artist answers inwardly: He’s standing on the pavement in the rain with a roll of drawings. Perhaps he needs a room too.*
+
+**The artist:** “Are you waiting for somebody?”
+
+*The traveler’s inner Evil Genius: Show him the commissions. He needn’t know they’ve sent the drawings back.*
+
+*The traveler answers inwardly: I came three hundred miles to ask where he learned to make a hand look tired.*
+
+**The traveler:** “Would you look at one thumb for me?”

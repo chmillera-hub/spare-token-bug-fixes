@@ -1,5 +1,7 @@
 # Have You Got Me?
 
+[Inner voices · Outside the studio window](#inside-the-conversation)
+
 *Five Mega Deep Dives into the terror of having somebody else’s life in your hands*
 
 For about thirty years the most popular picture in the window of my father’s studio was the one he took of a woman dropping a baby out of a burning building.
@@ -2912,3 +2914,23 @@ It was the first time in about thirty years you could see clear through the plac
 * * *
 
 [Back to the five readings](#have-you-got-me) · [Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**Outside the studio window** · An imagined exchange
+
+A woman stops beside a child looking at the photograph of a baby falling from a burning building.
+
+*The child’s inner Evil Genius: She’ll think you like watching the baby fall. You’ve been here three times today.*
+
+*The child answers inwardly: I want to see the person at the bottom. There ought to be hands.*
+
+**The child:** “Can you see any more from where you are?”
+
+*The woman’s inner Evil Genius: Just say the baby was fine. Children believe you when you say fine.*
+
+*The woman answers inwardly: I’ve stood on this very spot trying to buy myself the same ending.*
+
+**The woman:** “No. Would you come in with me and ask the photographer?”

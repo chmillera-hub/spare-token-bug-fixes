@@ -1,5 +1,7 @@
 # Come All the Way Back and Get Me
 
+[Inner voices · You could have come](#inside-the-conversation)
+
 *Five Mega Deep Dives into loss and abandonment*
 
 “You could’ve come.”
@@ -2721,3 +2723,23 @@ Somebody who knows what it’s like to lose Buck.
 ---
 
 [Back to the five readings](#come-all-the-way-back-and-get-me) · [All Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**You could have come** · An imagined exchange
+
+The three boys are still wet. A fourth is in his good shoes.
+
+*The fourth boy’s inner Evil Genius: They knew you’d hear about it. Make them think you had somewhere better to be.*
+
+*The fourth boy answers inwardly: I’d have gone in those shoes. I want them to know how little asking it would have taken.*
+
+**The fourth boy:** “Which one of you came round to get me?”
+
+*The nearest boy’s inner Evil Genius: Say all of us. He can’t prove we didn’t knock.*
+
+*The nearest boy answers inwardly: We stood at the gate daring each other to ask his dad. He ought to know somebody was scared besides him.*
+
+**The nearest boy:** “We got as far as your dog. Could you come out to the gate tomorrow?”

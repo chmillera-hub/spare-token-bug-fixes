@@ -1,5 +1,7 @@
 # A Minute with You Alone
 
+[Inner voices · Eighteen summers](#inside-the-conversation)
+
 *Five Mega Deep Dives into love, intimacy and who else gets to hear your side of the story*
 
 “If you get a minute to yourself this afternoon,” said Hal to his wife, “I’d love to come along.”
@@ -3330,3 +3332,23 @@ He was telling me about it years later, the summer we had to take the big tree d
 “Yeah,” he said. “So would I.”
 
 [Back to the five readings](#a-minute-with-you-alone) · [All Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**Eighteen summers** · An imagined exchange
+
+Hal’s wife wipes beer on his sleeve. He’s still grinning when she says she wants to go alone.
+
+*Hal’s inner Evil Genius: There goes the laugh. Give her another line so she can leave you smiling.*
+
+*Hal answers inwardly: She got the joke the first year. I’ve just enjoyed having a reason to ask her every summer.*
+
+**Hal:** “What time do you want me to start missing you?”
+
+*His wife’s inner Evil Genius: If you give him an hour he’ll be standing there at fifty-nine minutes with a towel.*
+
+*His wife answers inwardly: It would be awfully nice to see him coming down with a towel.*
+
+**His wife:** “When the shade gets to the end of the dock.”

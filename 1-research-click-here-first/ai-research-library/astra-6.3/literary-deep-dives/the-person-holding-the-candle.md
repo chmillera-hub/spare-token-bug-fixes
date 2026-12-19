@@ -1,5 +1,7 @@
 # The Person Holding the Candle
 
+[Inner voices · The light below](#inside-the-conversation)
+
 *Five literary deep dives into violence, complicity and the things a witness can still do*
 
 There’s a candle I’d like to carry from a ship off the coast of Scotland into a house in London.
@@ -1004,3 +1006,23 @@ There’s the person holding the candle again. We’ve given him a little job. E
 ---
 
 [Back to the five readings](#the-person-holding-the-candle) · [All Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**The light below** · An imagined exchange
+
+A boy holds a key. The man asking for a light has left out what he means to see.
+
+*The boy’s inner Evil Genius: Keep the candle. What if they use your light to find him?*
+
+*The boy answers inwardly: What if I leave him in the dark with them? I want another pair of eyes down here.*
+
+**The boy:** “Call the man on watch. I’ll wait for him.”
+
+*The man’s inner Evil Genius: Tell him he’ll be next. One look over his shoulder and he’ll give you both hands.*
+
+*The man answers inwardly: If he cries out the whole ship will be up. I need him to think he’s doing a kindness.*
+
+**The man:** “You can hold it yourself. Look how he’s trembling.”

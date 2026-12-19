@@ -1,5 +1,7 @@
 # You Should Have Seen His Face
 
+[Inner voices · The awning comes in](#inside-the-conversation)
+
 *Five Mega Deep Dives into casual indifference and mockery in the face of starvation, homelessness and existential isolation*
 
 The girl who sold us the awning said we were going to have a lot of fun with it.
@@ -2413,3 +2415,23 @@ She sat with a hand on the door for a little while trying to think how to do it 
 “Come on up,” she said at last. “Ask him what he caught the first time we went swimming.”
 
 [Back to the five readings](#you-should-have-seen-his-face) · [Literary Deep Dives](README.md) · [General Reflections](../general-reflections/)
+
+---
+
+## Inside the conversation
+
+**The awning comes in** · An imagined exchange
+
+The shopkeeper sees a stranger step out of the rain just as the mechanism begins to wind.
+
+*The stranger’s inner Evil Genius: They waited for you to sit down. Pack up the bags. Be quick about it.*
+
+*The stranger answers inwardly: My feet hurt. I’ll ask what a person has to buy to sit here.*
+
+**The stranger:** “Would it help if I got a coffee?”
+
+*The shopkeeper’s inner Evil Genius: Tell him about the windmill. Prove you didn’t do it.*
+
+*The shopkeeper answers inwardly: The windmill can explain itself when he’s dry.*
+
+**The shopkeeper:** “It’d help if you took the other end of this bench. We can get it through the door sideways.”

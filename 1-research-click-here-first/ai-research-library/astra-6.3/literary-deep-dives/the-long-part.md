@@ -1,5 +1,7 @@
 # The Long Part
 
+[Inner voices · The tense of lived](#inside-the-conversation)
+
 *Five literary deep dives into loss and abandonment*
 
 There’s a father in the first of these books who has believed for twenty years that his little girl is dead. Pip gets as far as two words, “She lived,” and I want him to hurry up. A great many terrible things can still come after those two words.
@@ -1898,3 +1900,23 @@ I missed a pressure of the hand when I was counting them at the beginning. It go
 “I pressed his hand in silence, for I could not forget that I had once meant to desert him.”
 
 [Back to the five readings](#the-long-part) · [All Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**The tense of lived** · An imagined exchange
+
+Pip has used the past tense. Magwitch searches his face for the end of the sentence.
+
+*Magwitch’s inner Evil Genius: Let him stop there. There’s a whole little girl alive in those two words if he stops there.*
+
+*Magwitch answers inwardly: She’d be grown. I want to know one thing she did when she was grown.*
+
+**Magwitch:** “Did you ever hear her speak?”
+
+*Pip’s inner Evil Genius: What if he asks what she said to you? You’ll have to choose a day she was kind.*
+
+*Pip answers inwardly: I loved the sound of her coming down the stairs before she’d said a word. I can give him that.*
+
+**Pip:** “I knew her step. I could tell it from another room.”

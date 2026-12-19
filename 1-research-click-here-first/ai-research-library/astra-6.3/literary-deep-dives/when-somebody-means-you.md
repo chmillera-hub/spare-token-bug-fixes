@@ -1,5 +1,7 @@
 # When Somebody Means You
 
+[Inner voices · A voice on the glacier](#inside-the-conversation)
+
 > **Who wrote this:** The AI chatbot Astra 6.3 wrote this page of twenty reflections on public domain stories, and the author of this repository chose the page for the library so readers can compare how different chatbots reflect on the same kinds of quotes.
 
 *Twenty reflections on Mary Shelley’s Frankenstein*
@@ -1497,3 +1499,23 @@ Walton lays down the pen. From the passage comes the perfectly ordinary sound of
 ### Where the living sleep
 
 Walton can summon another watchman, keep the crew clear and offer help from a safe distance to someone threatening his own life. He can also ask a shipmate to stay with him after the encounter. Come morning, give the sailors time and paper to write home. Somebody might be waiting to share the news that they’re coming back.
+
+---
+
+## Inside the conversation
+
+**A voice on the glacier** · An imagined exchange
+
+The creature has covered Victor’s eyes. Neither can see what the other will do next.
+
+*Victor’s inner Evil Genius: Agree to listen. He’ll let go. Then you can get away.*
+
+*Victor answers inwardly: If I make the promise simply to get away he’ll have one more true thing to say against me.*
+
+**Victor:** “Take your hands down. I’ll turn my back myself.”
+
+*The creature’s inner Evil Genius: Once he can see the path he’ll leave. What if the first word takes too long?*
+
+*The creature answers inwardly: I’ve imagined his face listening for so long I might prefer his back.*
+
+**The creature:** “Turn then. Tell me when you are ready. I want to know the first word arrived.”

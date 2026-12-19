@@ -1,5 +1,7 @@
 # I Thought the Other Boat Would Stop
 
+[Inner voices · The second boat](#inside-the-conversation)
+
 *Five literary deep dives into the people left behind*
 
 Put me in a boat a little way behind the first one. Give me a good view of the boy in the water and a reasonable chance of reaching him. I think I know what I’d do.
@@ -1189,3 +1191,23 @@ I couldn’t get that woman across the yard.
 I keep thinking how long the space between two houses must feel to a person who’s just said yes, please come over, and heard the reasons why the other woman can’t. If we can’t get her across tonight I want to hear that window go up again. I want the woman who went to look in on her sleeping boys to come back to the window of the woman whose boy is dead, even if for a long time neither of them can think of a single thing to say.
 
 [Back to the five readings](#i-thought-the-other-boat-would-stop) · [All Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**The second boat** · An imagined exchange
+
+Two crews are watching the same boy in the water. A rower has stopped to look over his shoulder.
+
+*The rower’s inner Evil Genius: They’re closer. What if you turn and spoil their approach and everybody sees?*
+
+*The rower answers inwardly: I’ve got my oars still and I can’t see one face in that boat looking down.*
+
+**The rower:** “Have they seen him?”
+
+*The cox’s inner Evil Genius: You just said they had. You’ll have to shout the correction across both boats.*
+
+*The cox answers inwardly: Let them tell me I’m blind when he’s out.*
+
+**The cox:** “I was wrong. I saw them looking at us. Who’s got eyes on the boy?”

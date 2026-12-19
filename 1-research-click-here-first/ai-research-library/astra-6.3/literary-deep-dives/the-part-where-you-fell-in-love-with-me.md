@@ -1,5 +1,7 @@
 # The Part Where You Fell in Love with Me
 
+[Inner voices · The view from behind](#inside-the-conversation)
+
 *Five Mega Deep Dives into romance and the considerable pleasure of being known*
 
 “Tell me again.”
@@ -2813,3 +2815,29 @@ Imagine being one of those five children. The moment you knew what was in the le
 “I’d got you to come halfway round the stall.”
 
 [Back to the five readings](#the-part-where-you-fell-in-love-with-me) · [All Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**The view from behind** · An imagined exchange
+
+One of them is showing the other exactly where to stand to see how it happened.
+
+*The storyteller’s inner Evil Genius: You’ve built it up for years. What if you point and there’s just a coat on a hook?*
+
+*The storyteller answers inwardly: That was all there was then. It was the way she lifted the other sleeve for me.*
+
+**The storyteller:** “Stand with your back to me. Now pretend you’re cold.”
+
+*The listener’s inner Evil Genius: He’s about to tell you it was the dress. You gave it away that winter.*
+
+*The listener answers inwardly: I want the unimportant little thing I did before I knew he was looking.*
+
+**The listener:** “Tell me when to turn around.”
+
+*The storyteller’s inner Evil Genius: If she turns you’ll forget what you wanted to tell her.*
+
+*The storyteller answers inwardly: That was pretty much how it went the first time.*
+
+**The storyteller:** “You never did. That’s why I could look so long.”

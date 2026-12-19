@@ -1,5 +1,7 @@
 # Everybody Says Hello
 
+[Inner voices · Everybody sends their love](#inside-the-conversation)
+
 *Five Mega Deep Dives into casual indifference and mockery in the face of starvation, homelessness and existential isolation*
 
 When I told my aunt Kit that everybody said hello, she took the cigarette out of her mouth and said, “Do they do it all at once?”
@@ -2709,3 +2711,23 @@ All these weeks I’d thought she’d put it in for the moon.
 “You could see it,” said my aunt. “I went over one night and asked him.”
 
 [Back to the five readings](#everybody-says-hello) · [Literary Deep Dives](README.md) · [General Reflections](../general-reflections/)
+
+---
+
+## Inside the conversation
+
+**Everybody sends their love** · An imagined exchange
+
+Aunt Kit taps the ash off her cigarette. Her visitor has run out of people to say hello for.
+
+*Kit’s inner Evil Genius: Pick a name and you’ll find out how few of them actually said anything.*
+
+*Kit answers inwardly: I didn’t ask for a census. There’s one voice I’d like to hear.*
+
+**Kit:** “How did Ruth sound?”
+
+*The visitor’s inner Evil Genius: You haven’t seen Ruth in months. Why the hell did you say everybody?*
+
+*The visitor answers inwardly: Because I didn’t want to come in here carrying just my own little hello.*
+
+**The visitor:** “I don’t know. I came because I missed you. I should’ve led with that.”

@@ -1,5 +1,7 @@
 # The Courtesy of Wolves
 
+[Inner voices · The threshold](#inside-the-conversation)
+
 > **Who wrote this:** The AI chatbot Astra 6.3 wrote this page of twenty reflections on public domain stories, and the author of this repository chose the page for the library so readers can compare how different chatbots reflect on the same kinds of quotes.
 
 *Twenty reflections on Bram Stoker’s Dracula*
@@ -1391,3 +1393,29 @@ He puts the wood down.
 ### The test of the fire
 
 Offer warmth and protection even when someone admits missing people who hurt them. Keep a bed open if they need to leave again. Help them find company outside the group, especially people with whom they can discuss the part of belonging they still hunger for. Relief at hearing the word sister is a very human thing.
+
+---
+
+## Inside the conversation
+
+**The threshold** · An imagined exchange
+
+Jonathan Harker waits for his host to move aside. The invitation has been very warm indeed.
+
+*Harker’s inner Evil Genius: He’ll tell the firm you stood there mistrusting him. Step in. You can ask about leaving over supper.*
+
+*Harker answers inwardly: I’d like the answer while there’s still a road behind me.*
+
+**Harker:** “At what hour does the carriage go back?”
+
+*Dracula’s inner Evil Genius: If you tell him there’s no carriage he’ll stand out there drawing conclusions. Make him ashamed of keeping you up.*
+
+*Dracula answers inwardly: He’s a man of business. Give him an appointment.*
+
+**Dracula:** “Shall we settle the arrangements together at breakfast?”
+
+*Harker’s inner Evil Genius: He said together. There, you’ve been rude for nothing.*
+
+*Harker answers inwardly: He gave me an hour for another conversation.*
+
+**Harker:** “I meant tonight.”

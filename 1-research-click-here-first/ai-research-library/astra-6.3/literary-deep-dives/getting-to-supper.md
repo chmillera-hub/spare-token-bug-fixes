@@ -1,5 +1,7 @@
 # Getting to Supper
 
+[Inner voices · The souvenir](#inside-the-conversation)
+
 *Five literary deep dives*
 
 At one end of this collection three men have a tin and no opener. At the other end a water rat has an opener and goes looking for a tin. In between, a boy has to get past a joke to eat his supper, a reader tries to get a woman a slice of bread on the strength of twenty-seven chapters, and a group of mill workers have to decide how often they’d like to eat with the boss.
@@ -726,3 +728,23 @@ At the foot of the note, in a smaller hand, there’s a postscript.
 *If you see a gentleman walking up and down the towpath with a packet of sandwiches, please bring him too. He may need asking twice.*
 
 [Back to contents](#getting-to-supper) · [All Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**The souvenir** · An imagined exchange
+
+A dented tin sits on the bank. George catches J. turning it to find the most impressive wound.
+
+*George’s inner Evil Genius: If he takes that home every guest will get the story. You’ll be the idiot with the wrong tool forever.*
+
+*George answers inwardly: He was there too. I’d like to see him tell it without his part.*
+
+**George:** “What are you going to say you did?”
+
+*J.’s inner Evil Genius: I supervised. No, that’s worse. What if he remembers who wanted the pineapple?*
+
+*J. answers inwardly: There’s enough disgrace to go round. Offer him first pick.*
+
+**J.:** “Which of us would you like to be when I tell it?”

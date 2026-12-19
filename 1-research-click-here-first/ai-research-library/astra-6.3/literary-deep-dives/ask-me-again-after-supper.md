@@ -1,5 +1,7 @@
 # Ask Me Again After Supper
 
+[Inner voices · The potato](#inside-the-conversation)
+
 *Five Mega Deep Dives into love, intimacy and what happens to dinner when somebody says no*
 
 “You can ask me now if you like.”
@@ -3268,3 +3270,23 @@ There was one with glasses on.
 She’d been looking forward to lying there with him and letting him find it.
 
 [Back to the five readings](#ask-me-again-after-supper) · [All Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**The potato** · An imagined exchange
+
+The fork goes in again. Across the table somebody draws breath for the sixth time.
+
+*The diner’s inner Evil Genius: Swallow. You asked to wait till after supper. You’re making a hostage of a potato.*
+
+*The diner answers inwardly: I’m trying to get to the part where I can say yes without being relieved just to have it over.*
+
+**The diner:** “Can we try it with you asking and me sleeping on it?”
+
+*The other diner’s inner Evil Genius: There’s your no. Pick up the plates and let everybody save face.*
+
+*The other diner answers inwardly: What if I’m the one who needs a night? I can barely remember how I meant to ask.*
+
+**The other diner:** “Could you leave the plates? I need something to look down at.”

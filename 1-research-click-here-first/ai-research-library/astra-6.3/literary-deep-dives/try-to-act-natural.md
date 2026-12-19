@@ -1,5 +1,7 @@
 # Try to Act Natural
 
+[Inner voices · A late arrival at the funeral lunch](#inside-the-conversation)
+
 *Five Mega Deep Dives into the terror of being found out by the look on your face*
 
 When my father came home from his funeral I was the only one at the table who remembered to stand up.
@@ -3019,3 +3021,29 @@ I’d been waiting all afternoon for the time I could put my head down someplace
 * * *
 
 [Back to the five readings](#try-to-act-natural) · [Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**A late arrival at the funeral lunch** · An imagined exchange
+
+Dolly has a paid guest halfway out of his chair when her father asks her to get everybody out.
+
+*Dolly’s inner Evil Genius: If you dismiss them he’ll see them collecting their money. What if he thinks you had to pay everybody who loved him?*
+
+*Dolly answers inwardly: I paid them to get up. I would have paid twice as much for somebody to tell me what to do after that.*
+
+**Dolly:** “Dad, how many of these people do you want to stay?”
+
+*Her father’s inner Evil Genius: Say all of them. Look what she’s gone to for you.*
+
+*Her father answers inwardly: I want one person who doesn’t know what I’m going to do next.*
+
+**Her father:** “Which one of you dropped the coffee?”
+
+*The extra’s inner Evil Genius: That was a whole afternoon’s wages if they charge you for the rug.*
+
+*The extra answers inwardly: He’s the only one here with less idea of what happens now than I have.*
+
+**The extra:** “Me. I thought you were dead.”

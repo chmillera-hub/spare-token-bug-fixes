@@ -1,5 +1,7 @@
 # Is That What I Said Out Loud?
 
+[Inner voices · Perfectly](#inside-the-conversation)
+
 *Social awkwardness V · Five conversations with the little Evil Geniuses*
 
 “I had a perfectly wonderful time.”
@@ -7744,3 +7746,23 @@ I couldn’t hear a word.
 It cost me something to go home.
 
 [Back to the five conversations](#is-that-what-i-said-out-loud) · [Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**Perfectly** · An imagined exchange
+
+Two coats have arrived on one hanger. Neither guest has taken one.
+
+*The first guest’s inner Evil Genius: Perfectly wonderful. Who the hell says perfectly unless they’re about to write a thank-you note and leave town?*
+
+*The first guest answers inwardly: I’ll give him the part I actually liked. Even if it was the only part he hated.*
+
+**The first guest:** “Especially the twenty minutes we spent looking for your car.”
+
+*The second guest’s inner Evil Genius: Tell her you knew where it was. Go ahead. Turn a nice walk into a confession.*
+
+*The second guest answers inwardly: I want another walk. This time let her know how far it is.*
+
+**The second guest:** “It’s right outside. Could we go round the block first?”

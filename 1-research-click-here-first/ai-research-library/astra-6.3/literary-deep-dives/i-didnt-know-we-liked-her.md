@@ -1,5 +1,7 @@
 # I Didn’t Know We Liked Her
 
+[Inner voices · Rita in the alley](#inside-the-conversation)
+
 *Five Mega Deep Dives into casual indifference and mockery in the face of starvation, homelessness and existential isolation*
 
 The first time my daughter saw me kiss Rita on the cheek she came right out and said it.
@@ -2462,3 +2464,29 @@ And that’s how I found out that under the piano, in the dark, when the whole s
 “Rita, for God’s sake, keep talking.”
 
 [Back to the five readings](#i-didnt-know-we-liked-her) · [Literary Deep Dives](README.md) · [General Reflections](../general-reflections/)
+
+---
+
+## Inside the conversation
+
+**Rita in the alley** · An imagined exchange
+
+A daughter has just discovered her mother and Rita are on kissing terms.
+
+*The daughter’s inner Evil Genius: You repeated every rotten thing you heard because you thought it made her feel better. What if she told Rita?*
+
+*The daughter answers inwardly: I want to know which secrets are still mine.*
+
+**The daughter:** “Did you tell her what I called her?”
+
+*Her mother’s inner Evil Genius: Say no. You only said it to explain why you were sorry.*
+
+*Her mother answers inwardly: If I tell her no she’ll have to find out when Rita uses the nickname.*
+
+**Her mother:** “Yes. I let her think you’d thought it up yourself.”
+
+*Rita’s inner Evil Genius: Keep walking. They’ll have the family version agreed upon before you turn round.*
+
+*Rita answers inwardly: I’d like the kid to know I recognized her mother’s work.*
+
+**Rita:** “Your mother called me that in seventh grade.”

@@ -1,5 +1,7 @@
 # He Was Just Going to Say
 
+[Inner voices · A second opening](#inside-the-conversation)
+
 *Five Mega Deep Dives into social awkwardness. One Evil Genius on a busman’s holiday.*
 
 My father used to earn a very good living being the second person to open his mouth.
@@ -3627,3 +3629,29 @@ We get all the way up to his apartment and he goes over and turns the lamp on an
 From downstairs, through a perfectly good floor, I hear my father say, “Oh, shit.”
 
 [Back to the five readings](#he-was-just-going-to-say) · [Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**A second opening** · An imagined exchange
+
+A telephone has interrupted the guest. The man paid to get him another turn puts his cup down.
+
+*The rescuer’s inner Evil Genius: Wait one more second and the hostess will be halfway through her story. They’ll wonder what they’re paying you for.*
+
+*The rescuer answers inwardly: I can give him the floor. I can’t give him something to put on it.*
+
+**The rescuer:** “You were just going to say?”
+
+*The guest’s inner Evil Genius: Every head at the table. All for your opinion of a salad.*
+
+*The guest answers inwardly: I was going to tell him there’s a little green thing on his tooth. I still would like him to know.*
+
+**The guest:** “Could I borrow you for a minute?”
+
+*The rescuer’s inner Evil Genius: You’ve made it worse. Smile and go quietly.*
+
+*The rescuer answers inwardly: Why’s he pointing at his mouth? Oh. Oh no.*
+
+**The rescuer:** “How long?”

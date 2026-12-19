@@ -1,5 +1,7 @@
 # Is There Anybody Else Here?
 
+[Inner voices · After the last check](#inside-the-conversation)
+
 *Five Mega Deep Dives into the fear of finding someone, the fear of being found and the terrible possibility that they’ve stopped looking*
 
 At six minutes past two on the morning of the seventeenth, the last of the forty-one men came up out of the St. Agnes mine.
@@ -3042,3 +3044,23 @@ I’d been turning the knife around and around on the table. He reached over and
 * * *
 
 [Back to the five readings](#is-there-anybody-else-here) · [Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**After the last check** · An imagined exchange
+
+Outside the mine the cheering has started. Inside the little building a woman closes the window on it.
+
+*The caller’s inner Evil Genius: Forty-one out. Everybody’s happy. What if you’re the idiot who makes them count again?*
+
+*The caller answers inwardly: Then they’ll be mad at me for five minutes. I’ve been standing by this phone for six hours.*
+
+**The caller:** “Are you counting the man who went down to look for them?”
+
+*The clerk’s inner Evil Genius: If you ask that over the loudspeaker every head will come round. The women just got their husbands back.*
+
+*The clerk answers inwardly: I can ask the man handing out the checks. I can walk ten feet with this cord.*
+
+**The clerk:** “Stay on. You’re going to hear me put the phone down. I’m coming back.”

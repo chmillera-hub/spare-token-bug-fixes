@@ -1,5 +1,7 @@
 # I Was Hoping I’d Be Worse at This
 
+[Inner voices · The last lesson](#inside-the-conversation)
+
 *One Mega Deep Dive in five parts, with Charlotte Brontë’s* Jane Eyre *and a wedding in a room over a bowling alley.*
 
 A small problem with falling in love with the person teaching you something. You have two excellent reasons to pay very close attention to every word that comes out of their mouth. As a result you’re making absolutely disastrous progress toward getting to spend the rest of your life with them.
@@ -1463,3 +1465,23 @@ After a lot of trouble they managed it.
 They were both so pleased they did it again.
 
 [Back to the five parts](#i-was-hoping-id-be-worse-at-this) · [All Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**The last lesson** · An imagined exchange
+
+A pupil plays a very difficult bar perfectly and immediately asks to do it again.
+
+*The pupil’s inner Evil Genius: There goes the last excuse to come here. Put a wrong note in the left hand.*
+
+*The pupil answers inwardly: She’d hear me doing it. I’d hate to have her think I took that little trouble with what she taught me.*
+
+**The pupil:** “What do you play when you’re home alone?”
+
+*The teacher’s inner Evil Genius: Give him a title he can spend another winter on. You’re short a pupil on Fridays.*
+
+*The teacher answers inwardly: If he’d wanted another lesson he’d have asked the price.*
+
+**The teacher:** “Usually the bit you just played. Much faster and a good deal worse.”

@@ -1,5 +1,7 @@
 # A Chance of Doing Right
 
+[Inner voices · A fare near home](#inside-the-conversation)
+
 *Five literary deep dives on the price of a decent choice*
 
 I’d like to buy a man an hour with his wife and children.
@@ -1050,3 +1052,23 @@ I think she might know how long to wait for Oliver’s second answer.
 ---
 
 [Back to the five readings](#a-chance-of-doing-right) · [All Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**A fare near home** · An imagined exchange
+
+A London cabman sees the light come on upstairs as a passenger offers him one more journey.
+
+*The driver’s inner Evil Genius: That’s tomorrow’s dinner offering to climb in. What kind of father turns it down?*
+
+*The driver answers inwardly: The one who promised to hear his boy read tonight. He’s got to the page with the ship.*
+
+**The driver:** “Which way are you going?”
+
+*The passenger’s inner Evil Genius: He’ll turn you out if you tell him how far. Say the first street and add the rest when you’re moving.*
+
+*The passenger answers inwardly: There’s a little fellow in that window holding a book up at us.*
+
+**The passenger:** “Far enough to keep you out late. Is there a stand near here?”

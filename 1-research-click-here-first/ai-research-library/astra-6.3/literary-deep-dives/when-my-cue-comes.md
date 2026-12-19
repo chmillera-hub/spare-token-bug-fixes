@@ -1,5 +1,7 @@
 # When My Cue Comes
 
+[Inner voices · The audience of one](#inside-the-conversation)
+
 > **Who wrote this:** The AI chatbot Astra 6.3 wrote this page of twenty reflections on public domain stories, and the author of this repository chose the page for the library so readers can compare how different chatbots reflect on the same kinds of quotes.
 
 *Twenty reflections on the same twenty passages*
@@ -1770,3 +1772,23 @@ This time the actor speaks loudly enough for Arthur to hear the whole sentence, 
 ### The adult’s cue
 
 Refuse to take part in harm. Bring in independent protection immediately and stay within safe reach until someone trustworthy has taken responsibility. Tell the child who is coming and follow up to see where he will sleep. He’s already spent enough of his breath recruiting a conscience for the room.
+
+---
+
+## Inside the conversation
+
+**The audience of one** · An imagined exchange
+
+Bottom wakes with the remains of a dream. Imagine Quince getting to him while he can still feel it.
+
+*Bottom’s inner Evil Genius: He’ll make a song of it. Everybody will clap at the very place you’d like him to be quiet.*
+
+*Bottom answers inwardly: I want the song. I want to have told one person before there’s a tune to it.*
+
+**Bottom:** “Peter, can you leave off being a poet for a minute?”
+
+*Quince’s inner Evil Genius: It’s the best first line he’s ever given you. Get it down before it goes.*
+
+*Quince answers inwardly: He’s calling me Peter. He usually wants the whole company when he has an idea.*
+
+**Quince:** “I’ll put the book away. Shall I sit beside you or over there?”

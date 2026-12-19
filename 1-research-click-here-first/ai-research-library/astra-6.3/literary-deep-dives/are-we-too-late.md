@@ -1,5 +1,7 @@
 # Are We Too Late?
 
+[Inner voices · Three minutes next year](#inside-the-conversation)
+
 *Five Mega Deep Dives into the things people do with the last few minutes they have to change what happens next*
 
 At the county fair, for two dollars, you could call your house a year from today.
@@ -3367,3 +3369,29 @@ There was a sound of somebody sitting up in the back seat.
 * * *
 
 [Back to the five readings](#are-we-too-late) · [Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**Three minutes next year** · An imagined exchange
+
+Ann is at the curtain of the booth. The man with the peaches has the receiver in his hand.
+
+*Ann’s inner Evil Genius: What if his wife answers and you hear exactly the noise you wanted to hear in your kitchen?*
+
+*Ann answers inwardly: I could stand it if somebody in Bellwether was still making breakfast.*
+
+**Ann:** “Could you hold it a little way off your ear?”
+
+*The caller’s inner Evil Genius: What if it’s bad news? She’ll know before the children do.*
+
+*The caller answers inwardly: I’d rather have somebody here who’ll know why I put the bag down.*
+
+**The caller:** “Take the peaches. If I drop them my wife will kill me.”
+
+*Ann’s inner Evil Genius: Don’t let him hear you laugh.*
+
+*Ann answers inwardly: He just spoke about her like he’s sure she’ll be there.*
+
+**Ann:** “Ask her if she wants any.”

@@ -1,5 +1,7 @@
 # Give Me Your Hands
 
+[Inner voices · A place in the branches](#inside-the-conversation)
+
 > **Who wrote this:** The AI chatbot Astra 6.3 wrote this page of twenty reflections on public domain stories, and the author of this repository chose the page for the library so readers can compare how different chatbots reflect on the same kinds of quotes.
 
 *Twenty literary reflections*
@@ -1278,3 +1280,23 @@ They have forty minutes till the bus.
 ### The hands that get you home
 
 Make late transport part of planning a night out. If the driver’s exhausted, find a safe ride and cover the fare, then help retrieve the car tomorrow. A theater could arrange a shared ride fund or schedule a matinee around shift changes. Leave a little time for the child’s version. It might take the whole journey.
+
+---
+
+## Inside the conversation
+
+**A place in the branches** · An imagined exchange
+
+Matthew hears what Anne had planned to do if nobody came for her.
+
+*Matthew’s inner Evil Genius: Agree it would be lovely in the tree. She’s worked so hard to make it sound lovely.*
+
+*Matthew answers inwardly: She had to work at it because I was late.*
+
+**Matthew:** “Would you have been cold up there?”
+
+*Anne’s inner Evil Genius: He thinks you’re a baby who’d cry in a tree. Tell him about the blossoms again.*
+
+*Anne answers inwardly: I don’t have to sleep in it now. I can tell him the bad part.*
+
+**Anne:** “I think I’d have been coldest when the last person went by.”

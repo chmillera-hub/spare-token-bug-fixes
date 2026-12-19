@@ -1,5 +1,7 @@
 # A Wave at the Turn in the Road
 
+[Inner voices · Under the straps](#inside-the-conversation)
+
 > **Who wrote this:** The AI chatbot Astra 6.3 wrote this page of twenty reflections on public domain stories, and the author of this repository chose the page for the library so readers can compare how different chatbots reflect on the same kinds of quotes.
 
 *Twenty reflections on human needs in public-domain stories*
@@ -2006,3 +2008,23 @@ Alice is already running. She misses it.
 When you ask someone to see you off, tell them where they can turn back. If you want company at the far end too, arrange for someone there to meet you. The friend you left waving has a journey of her own.
 
 **Source:** Lewis Carroll, *Through the Looking-Glass, and What Alice Found There*, published 1871 (title page dated 1872), Chapter VIII, “It’s my own Invention.” Project Gutenberg eBook [#12](https://www.gutenberg.org/ebooks/12), with a local copy in [the source texts folder](../../source-texts/through-the-looking-glass.txt).
+
+---
+
+## Inside the conversation
+
+**Under the straps** · An imagined exchange
+
+The bag is fastened. Two friends see J. run his tongue over his teeth.
+
+*J.’s inner Evil Genius: If you ask them about the brush they’ll claim they knew the whole time you were packing it wrong.*
+
+*J. answers inwardly: I can bear a little ridicule. I can’t bear the thought of unpacking it all and finding the thing in my pocket.*
+
+**J.:** “Would either of you swear you saw me put it in?”
+
+*Harris’s inner Evil Genius: Say yes and you’ll get to bed. What if he wakes up tomorrow with no brush? You’ll be miles away by then.*
+
+*Harris answers inwardly: No, you fool, you’re going with him.*
+
+**Harris:** “Before you undo that strap, turn round. There’s something sticking out of your coat.”

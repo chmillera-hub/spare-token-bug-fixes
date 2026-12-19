@@ -1,5 +1,7 @@
 # Fit to Be Seen
 
+[Inner voices · The bottom of the dress](#inside-the-conversation)
+
 *Five literary deep dives*
 
 How far can you get by looking at somebody’s clothes? Three miles across wet fields, halfway through a palace door, up the front stairs of a house in London. Then you come to a prison yard where a family is leaving in its best clothes, and it helps enormously if you’ve been counting.
@@ -676,3 +678,23 @@ There was some difficulty at the kitchen door. Two girls had tried to come throu
 For the rest of the evening Matthew tried to decide whether she’d smiled.
 
 [Back to contents](#fit-to-be-seen) · [All Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**The bottom of the dress** · An imagined exchange
+
+Elizabeth arrives at Netherfield. A maid looks down at the mud and then at the stairs to Jane’s room.
+
+*Elizabeth’s inner Evil Genius: They’ll keep you here till every spot is off. Say something splendid about country walks.*
+
+*Elizabeth answers inwardly: She’s going to have to carry the brush and the water. Ask her where it’s easiest.*
+
+**Elizabeth:** “Can I leave the worst of it here?”
+
+*The maid’s inner Evil Genius: If you take her round the back she’ll think you’ve mistaken her for somebody who works here.*
+
+*The maid answers inwardly: If I take her up the front there are two ladies waiting to inspect the damage.*
+
+**The maid:** “I’ve a way up that comes out right beside your sister. Mind the buckets.”

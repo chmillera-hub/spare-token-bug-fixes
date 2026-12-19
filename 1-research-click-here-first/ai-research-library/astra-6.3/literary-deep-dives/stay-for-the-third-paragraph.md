@@ -1,5 +1,7 @@
 # Stay for the Third Paragraph
 
+[Inner voices · An extra place at breakfast](#inside-the-conversation)
+
 *Five literary deep dives*
 
 I wanted to know how much trouble I could get into by stopping at a beautiful sentence. Quite a lot, it turns out. I’d have let a man get away with an extremely good confession. I’d have mistaken a wonderful fortnight at a desk for a sustainable way of life. And I’d have walked right out of a cellar before finding out what the landlord charged for the mud.
@@ -768,3 +770,23 @@ She sat down on the bed. After a little she lifted her feet up too, and Tantripp
 “Tell me about the drain,” she said.
 
 [Back to contents](#stay-for-the-third-paragraph) · [All Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**An extra place at breakfast** · An imagined exchange
+
+Pip looks toward the door. Joe follows his eyes.
+
+*Pip’s inner Evil Genius: What if Drummle comes in? You know the face he’ll make. Get Joe seated before anyone sees him standing there with his hat.*
+
+*Pip answers inwardly: I haven’t seen the fellow in days and I’ve just given him the best seat at breakfast.*
+
+**Pip:** “Joe, would you sit here by me?”
+
+*Joe’s inner Evil Genius: He’s putting you where the door won’t catch you. You’re in the way again.*
+
+*Joe answers inwardly: When he was little he liked to sit this close to pinch the crust off mine.*
+
+**Joe:** “Which end of the loaf do you favor these days, Pip?”

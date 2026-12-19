@@ -1,5 +1,7 @@
 # How Many People Did I Just Break Up With?
 
+[Inner voices · A quarter to five](#inside-the-conversation)
+
 *Five Mega Deep Dives into love, friendship and the rest of the village*
 
 I was doing pretty well the night June and I decided to split up until she asked me if I was still going to pick up her mother at five.
@@ -3445,3 +3447,23 @@ This morning when I went to pick up June’s mother she came up to the driver’
 “No,” she said. “I’d like to hear a little about how you’re doing.”
 
 [Back to the five readings](#how-many-people-did-i-just-break-up-with) · [All Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**A quarter to five** · An imagined exchange
+
+June’s mother is at the curb. The car is fifteen minutes early too.
+
+*The driver’s inner Evil Genius: She’ll think you’re here to plead your case. Don’t get out to open the door.*
+
+*The driver answers inwardly: I’ve opened that door a thousand times. The handle sticks. She’ll think I’m punishing her.*
+
+**The driver:** “Push from your side, would you?”
+
+*June’s mother’s inner Evil Genius: Ask what happened. She’ll be furious with you if you get back without a report.*
+
+*June’s mother answers inwardly: I’m the only one of the three of us who hasn’t said what I want to keep.*
+
+**June’s mother:** “Do I get Thursdays? You can tell me at the end of the ride.”

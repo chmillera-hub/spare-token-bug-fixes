@@ -1,5 +1,7 @@
 # Two Inches from the Edge
 
+[Inner voices · The last stair](#inside-the-conversation)
+
 *Five literary deep dives on what people can do when somebody else holds most of the power*
 
 There’s a boy on a staircase in the dark. It would help immensely to know whether his uncle means to kill him. Unfortunately, the quickest way to settle the question is to keep climbing.
@@ -921,3 +923,23 @@ I’d like somebody to tell Edmond it rained in Marseille. And I’d like her to
 ---
 
 [Back to the five readings](#two-inches-from-the-edge) · [All Literary Deep Dives](README.md)
+
+---
+
+## Inside the conversation
+
+**The last stair** · An imagined exchange
+
+David stops climbing in the dark. His uncle is within calling distance.
+
+*David’s inner Evil Genius: Shout and he’ll know you suspect him. What if there’s a perfectly good landing and you spend ten years hearing about it?*
+
+*David answers inwardly: I’ll risk ten years of the joke. Let him describe the landing.*
+
+**David:** “Which hand do I put out for the door?”
+
+*Ebenezer’s inner Evil Genius: Say left. Quick. Every instant he stands there he’s learning something.*
+
+*Ebenezer answers inwardly: He may have got farther than I thought. I need him to say where he is first.*
+
+**Ebenezer:** “How many steps have ye come?”
