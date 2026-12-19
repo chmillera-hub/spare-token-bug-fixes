@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-19",
- "file_count": 3809,
- "total_bytes": 476947647,
+ "file_count": 3843,
+ "total_bytes": 477574472,
  "files": [
   {
    "path": ".gitignore",
@@ -125,9 +125,18 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-comment-reflections/words-not-eyebrows.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Recent Literary and Systems Reflections.md",
+   "title": "Recent Reflections: Literary Deep Dives, Prose Energy, and Human-Centered Systems",
+   "bytes": 21825,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Recent%20Literary%20and%20Systems%20Reflections.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Recent%20Literary%20and%20Systems%20Reflections.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/README.md",
    "title": "AI research library",
-   "bytes": 1601,
+   "bytes": 1996,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/README.md",
@@ -136,7 +145,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 23497,
+   "bytes": 23971,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -145,7 +154,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
    "title": "General Reflections",
-   "bytes": 9187,
+   "bytes": 9391,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
@@ -195,6 +204,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/eleven-words-coming-back.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/eleven-words-coming-back.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/everybody-needs-tuesday-at-two.md",
+   "title": "Everybody Needs Tuesday at Two",
+   "bytes": 12254,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/everybody-needs-tuesday-at-two.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/everybody-needs-tuesday-at-two.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-thursday-go.md",
@@ -420,6 +438,60 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-can-send-it-a-hundred-times.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-can-send-it-a-hundred-times.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/README.md",
+   "title": "Who does the rule take care of?",
+   "bytes": 4160,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/if-available.md",
+   "title": "If available",
+   "bytes": 5093,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/if-available.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/if-available.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-lunch-line.md",
+   "title": "The lunch line",
+   "bytes": 5083,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-lunch-line.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-lunch-line.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-middle-of-the-visit.md",
+   "title": "The middle of the visit",
+   "bytes": 6696,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-middle-of-the-visit.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-middle-of-the-visit.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-second-interview.md",
+   "title": "The second interview",
+   "bytes": 5410,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-second-interview.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-second-interview.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/two-keys-for-three-people.md",
+   "title": "Two keys for three people",
+   "bytes": 3671,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/two-keys-for-three-people.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/two-keys-for-three-people.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/README.md",
@@ -1070,9 +1142,162 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/you-should-have-seen-his-face.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/README.md",
+   "title": "Legal sources",
+   "bytes": 4781,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/github-site-policy-2026/github-appeal-and-reinstatement.md",
+   "title": "GitHub Appeal and Reinstatement policy",
+   "bytes": 6068,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/github-site-policy-2026/github-appeal-and-reinstatement.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/github-site-policy-2026/github-appeal-and-reinstatement.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/github-site-policy-2026/github-bullying-and-harassment.md",
+   "title": "GitHub Bullying and Harassment policy",
+   "bytes": 2828,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/github-site-policy-2026/github-bullying-and-harassment.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/github-site-policy-2026/github-bullying-and-harassment.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/24-cfr-576.102.md",
+   "title": "24 CFR § 576.102 · Emergency shelter component.",
+   "bytes": 15273,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/24-cfr-576.102.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/24-cfr-576.102.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/24-cfr-966.4.md",
+   "title": "24 CFR § 966.4 · Lease requirements.",
+   "bytes": 36986,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/24-cfr-966.4.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/24-cfr-966.4.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.40.md",
+   "title": "28 CFR § 540.40 · Purpose and scope.",
+   "bytes": 1156,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.40.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.40.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.43.md",
+   "title": "28 CFR § 540.43 · Frequency of visits and number of visitors.",
+   "bytes": 1267,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.43.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.43.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.51.md",
+   "title": "28 CFR § 540.51 · Procedures.",
+   "bytes": 7066,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.51.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/28-cfr-540.51.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/7-cfr-245.8.md",
+   "title": "7 CFR § 245.8 · Nondiscrimination practices for children eligible to receive free and reduced price meals and free milk.",
+   "bytes": 2448,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/7-cfr-245.8.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/7-cfr-245.8.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/7-cfr-273.14.md",
+   "title": "7 CFR § 273.14 · Recertification.",
+   "bytes": 13380,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/7-cfr-273.14.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-cfr-2025/7-cfr-273.14.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/18-usc-3621.md",
+   "title": "18 U.S.C. § 3621 · Imprisonment of a convicted person",
+   "bytes": 19921,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/18-usc-3621.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/18-usc-3621.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/23-usc-159.md",
+   "title": "23 U.S.C. § 159 · Revocation or suspension of drivers licenses of individuals convicted of drug offenses",
+   "bytes": 6386,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/23-usc-159.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/23-usc-159.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/42-usc-1395dd.md",
+   "title": "42 U.S.C. § 1395dd · Examination and treatment for emergency medical conditions and women in labor (EMTALA)",
+   "bytes": 19280,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/42-usc-1395dd.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/42-usc-1395dd.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/42-usc-1437d.md",
+   "title": "42 U.S.C. § 1437d · Contract provisions and requirements for public housing",
+   "bytes": 67925,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/42-usc-1437d.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/42-usc-1437d.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/42-usc-3604.md",
+   "title": "42 U.S.C. § 3604 · Discrimination in the sale or rental of housing (Fair Housing Act)",
+   "bytes": 9301,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/42-usc-3604.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/42-usc-3604.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/7-usc-2015.md",
+   "title": "7 U.S.C. § 2015 · Conditions of participation in SNAP",
+   "bytes": 77280,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/7-usc-2015.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-code-2026/7-usc-2015.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/legal-sources/us-supreme-court/grants-pass-v-johnson-2024.md",
+   "title": "City of Grants Pass v. Johnson · 603 U.S. 520 (2024) · Supreme Court opinion",
+   "bytes": 170254,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/legal-sources/us-supreme-court/grants-pass-v-johnson-2024.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/us-supreme-court/grants-pass-v-johnson-2024.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 675086,
+   "bytes": 679276,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -3799,7 +4024,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 367981,
+   "bytes": 370630,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -4364,6 +4589,87 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/king-richard-iii-wheres-thy-conscience-now.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/README.md",
+   "title": "Legal reflections by Opus 5.5",
+   "bytes": 6494,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/README.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/drug-conviction-license-suspension.md",
+   "title": "The drug conviction license suspension mandate",
+   "bytes": 12183,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/drug-conviction-license-suspension.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/drug-conviction-license-suspension.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/emergency-room-screening-emtala.md",
+   "title": "The emergency room screening law (EMTALA)",
+   "bytes": 9624,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/emergency-room-screening-emtala.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/emergency-room-screening-emtala.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/fair-housing-discrimination-ban.md",
+   "title": "The Fair Housing Act ban on discrimination",
+   "bytes": 8331,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/fair-housing-discrimination-ban.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/fair-housing-discrimination-ban.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/federal-prison-placement-near-home.md",
+   "title": "Federal prison placement near home",
+   "bytes": 10144,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/federal-prison-placement-near-home.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/federal-prison-placement-near-home.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/github-harassment-and-appeals-policy.md",
+   "title": "The GitHub harassment and appeals policies",
+   "bytes": 10218,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/github-harassment-and-appeals-policy.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/github-harassment-and-appeals-policy.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/grants-pass-camping-ordinance.md",
+   "title": "The Grants Pass camping ordinances",
+   "bytes": 12030,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/grants-pass-camping-ordinance.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/grants-pass-camping-ordinance.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/public-housing-one-strike-lease.md",
+   "title": "The public housing one-strike lease clause",
+   "bytes": 10211,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/public-housing-one-strike-lease.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/public-housing-one-strike-lease.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/snap-three-month-time-limit.md",
+   "title": "The SNAP three-month time limit",
+   "bytes": 12342,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/snap-three-month-time-limit.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/legal-reflections/snap-three-month-time-limit.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-a-smile-and-a-dinner.md",
    "title": "A smile and a dinner",
    "bytes": 50470,
@@ -4843,7 +5149,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 239405,
+   "bytes": 240344,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -5554,7 +5860,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 18515055,
+   "bytes": 18515416,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -5950,7 +6256,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/recent-reflections-on-human-needs-systems-and-connection.md",
    "title": "Recent reflections: human needs, systems and connection",
-   "bytes": 18110,
+   "bytes": 18354,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/recent-reflections-on-human-needs-systems-and-connection.md",

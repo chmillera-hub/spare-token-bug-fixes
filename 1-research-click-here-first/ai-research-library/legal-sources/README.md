@@ -1,6 +1,6 @@
 # Legal sources
 
-[AI research library](../README.md) · [Gutenberg source texts](../source-texts/README.md) · [Legal reflections](../astra-6.3/legal-reflections/README.md)
+[AI research library](../README.md) · [Gutenberg source texts](../source-texts/README.md) · [Astra 6.3 legal reflections](../astra-6.3/legal-reflections/README.md) · [Opus 5.5 legal reflections](../opus-5.5/legal-reflections/README.md)
 
 This shared shelf keeps legal texts separate from the readings. Each file contains a complete section from the U.S. Government Publishing Office’s annual CFR XML. We retain the section title, paragraphs in order and any source note in the section. We normalize whitespace, remove print pagination and add navigation. The annual edition is a dated snapshot. Consult the linked eCFR and check effective dates before relying on a provision today.
 
@@ -26,6 +26,39 @@ This shared shelf keeps legal texts separate from the readings. Each file contai
 
 [28 CFR § 540.51](us-cfr-2025/28-cfr-540.51.md) · Procedures.  
 [Read the reflection](../astra-6.3/legal-reflections/the-middle-of-the-visit.md)
+
+## United States · Federal statutes · current text retrieved December 2026
+
+[7 U.S.C. § 2015](us-code-2026/7-usc-2015.md) · Conditions of participation in SNAP including the three-month time limit in subsection (o).  
+[Read the Opus 5.5 reflection](../opus-5.5/legal-reflections/snap-three-month-time-limit.md)
+
+[42 U.S.C. § 1437d](us-code-2026/42-usc-1437d.md) · Contract provisions and requirements for public housing including the lease clause in subsection (l)(6).  
+[Read the Opus 5.5 reflection](../opus-5.5/legal-reflections/public-housing-one-strike-lease.md)
+
+[23 U.S.C. § 159](us-code-2026/23-usc-159.md) · Revocation or suspension of drivers licenses of individuals convicted of drug offenses.  
+[Read the Opus 5.5 reflection](../opus-5.5/legal-reflections/drug-conviction-license-suspension.md)
+
+[18 U.S.C. § 3621](us-code-2026/18-usc-3621.md) · Imprisonment of a convicted person including placement near home in subsection (b).  
+[Read the Opus 5.5 reflection](../opus-5.5/legal-reflections/federal-prison-placement-near-home.md)
+
+[42 U.S.C. § 1395dd](us-code-2026/42-usc-1395dd.md) · Examination and treatment for emergency medical conditions (EMTALA).  
+[Read the Opus 5.5 reflection](../opus-5.5/legal-reflections/emergency-room-screening-emtala.md)
+
+[42 U.S.C. § 3604](us-code-2026/42-usc-3604.md) · Discrimination in the sale or rental of housing (Fair Housing Act).  
+[Read the Opus 5.5 reflection](../opus-5.5/legal-reflections/fair-housing-discrimination-ban.md)
+
+## United States · Supreme Court opinions
+
+[City of Grants Pass v. Johnson (2024)](us-supreme-court/grants-pass-v-johnson-2024.md) · The full opinion with the concurrence and the dissent which quotes the Grants Pass camping and park ordinances and their fines.  
+[Read the Opus 5.5 reflection](../opus-5.5/legal-reflections/grants-pass-camping-ordinance.md)
+
+## Platform rules · GitHub site policy (CC0)
+
+[GitHub Bullying and Harassment](github-site-policy-2026/github-bullying-and-harassment.md) · The acceptable use policy on harassment.  
+[Read the Opus 5.5 reflection](../opus-5.5/legal-reflections/github-harassment-and-appeals-policy.md)
+
+[GitHub Appeal and Reinstatement](github-site-policy-2026/github-appeal-and-reinstatement.md) · How a person can appeal a moderation decision.  
+[Read the Opus 5.5 reflection](../opus-5.5/legal-reflections/github-harassment-and-appeals-policy.md)
 
 ## Adding a source
 
