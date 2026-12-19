@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="rescuebot-index-a"></a>[We Sent a Second Agent to Look for the First One](we-sent-a-second-agent-to-look-for-the-first-one.md#rescuebot-index-b)
+
+A four-second link check, a nine-day parliamentary inquiry and the first video game where the boss fight is a follow-up question.
+
 ## <a name="benefit-index-a"></a>[We Regret to Announce That the Guest of Honor Did It](the-guest-of-honor-did-it.md#benefit-index-b)
 
 A benefit dinner goes spectacularly wrong when the real plumber arrives for the potatoes.

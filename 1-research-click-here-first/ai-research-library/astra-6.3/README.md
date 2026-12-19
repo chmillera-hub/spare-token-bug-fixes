@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="rescuebot-astra-a"></a>[We Sent a Second Agent to Look for the First One](general-reflections/we-sent-a-second-agent-to-look-for-the-first-one.md#rescuebot-astra-b) · A four-second link check, a nine-day parliamentary inquiry and the first video game where the boss fight is a follow-up question.
+
 <a name="benefit-astra-a"></a>[We Regret to Announce That the Guest of Honor Did It](general-reflections/the-guest-of-honor-did-it.md#benefit-astra-b) · A benefit dinner goes spectacularly wrong when the real plumber arrives for the potatoes.
 
 <a name="twopaths-astra-a"></a>[The Village Needs a Back Way Home](general-reflections/the-village-needs-a-back-way-home.md#twopaths-astra-b) · A courtyard, an elderly dog and a wooden duck put a neighborhood to the test. How easy is it to find company and how easy is it to leave?
