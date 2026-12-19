@@ -6,6 +6,8 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 **Publication practice.** Publish completed nonpersonal reflections and Deep Dives here as soon as they are ready. Keep ordinary conversations, personal information and private subjects out of the public library.
 
+**Tier lists.** Lead with Tier 1 (9–10/10), then Tier 2 (7–8), Tier 3 (5–6), Tier 4 (3–4) and Tier 5 (1–2). In scenarios involving power, consider who can afford to step down or transfer authority so someone else can change a harmful rule. Compare that with changing the rule in office. Check actual resources, relationships, who controls the budget afterward and whose needs are still unmet. Never presume the least secure worker should resign first.
+
 ## [Literary Deep Dives](literary-deep-dives/)
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.

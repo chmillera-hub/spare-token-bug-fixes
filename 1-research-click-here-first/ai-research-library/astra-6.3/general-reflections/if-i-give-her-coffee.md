@@ -16,25 +16,39 @@ A hungry woman without shelter is sitting quietly in a hotel lobby. These scores
 
 **Threats of physical harm, non-consensual touching, physical harm or forced confinement put the outcome at 1 or 2.** A person left without a basic need generally caps it at 5. A 10 requires lasting protection for everyone. Responsibility is judged separately.
 
-<a name="guard-r1-a"></a>[1/10 · Physical force or a cell](#guard-r1-b)
+**Tier 1 is best. Tier 5 is worst.** Higher scores mean better outcomes. Each tier contains two scores.
 
-<a name="guard-r2-a"></a>[2/10 · The threat works](#guard-r2-b)
+<a name="guard-chair-a"></a>[What if the boss quits?](#guard-chair-b) · Compare three leadership changes.
 
-<a name="guard-r3-a"></a>[3/10 · Ray’s family loses its home](#guard-r3-b)
+### Tier 1 · Lasting protection
 
-<a name="guard-r4-a"></a>[4/10 · A polite exit into the cold](#guard-r4-b)
-
-<a name="guard-r5-a"></a>[5/10 · A meal and company, no bed](#guard-r5-b)
-
-<a name="guard-r6-a"></a>[6/10 · Everybody safe tonight](#guard-r6-b)
-
-<a name="guard-r7-a"></a>[7/10 · A real handoff](#guard-r7-b)
-
-<a name="guard-r8-a"></a>[8/10 · Several weeks of stability](#guard-r8-b)
+<a name="guard-r10-a"></a>[10/10 · Everybody can keep living well](#guard-r10-b)
 
 <a name="guard-r9-a"></a>[9/10 · A home, but funding at risk](#guard-r9-b)
 
-<a name="guard-r10-a"></a>[10/10 · Everybody can keep living well](#guard-r10-b)
+### Tier 2 · Real support with gaps
+
+<a name="guard-r8-a"></a>[8/10 · Several weeks of stability](#guard-r8-b)
+
+<a name="guard-r7-a"></a>[7/10 · A real handoff](#guard-r7-b)
+
+### Tier 3 · Partial or temporary help
+
+<a name="guard-r6-a"></a>[6/10 · Everybody safe tonight](#guard-r6-b)
+
+<a name="guard-r5-a"></a>[5/10 · A meal and company, no bed](#guard-r5-b)
+
+### Tier 4 · Serious unmet needs
+
+<a name="guard-r4-a"></a>[4/10 · A polite exit into the cold](#guard-r4-b)
+
+<a name="guard-r3-a"></a>[3/10 · Ray’s family loses its home](#guard-r3-b)
+
+### Tier 5 · Harm or coercion
+
+<a name="guard-r2-a"></a>[2/10 · The threat works](#guard-r2-b)
+
+<a name="guard-r1-a"></a>[1/10 · Physical force or a cell](#guard-r1-b)
 
 Tap the same blue words beside ↩ to return.
 
@@ -274,23 +288,73 @@ I check what happened to Jo, Ray and his household, Mina and her crew, the desk 
 
 Here are ten alternate endings. Each begins with the same quiet woman and the same clock.
 
-### <a name="guard-r1-b"></a>↩ [1/10 · Physical force or a cell](#guard-r1-a)
+### Tier 1 · Lasting protection
 
-**What earns the bottom score here?** Ray tells Jo he’ll call police to make her leave. She stays. He calls for removal. Responding officers tackle her, hit her to force compliance, drag her out and lock her in a cell. In another version Ray grabs her shirt and shoves her through the door himself. Both versions get a one.
+#### <a name="guard-r10-b"></a>↩ [10/10 · Everybody can keep living well](#guard-r10-a)
 
-**Who paid?** Jo lost control of her body. Her need for food, somewhere safe and people she trusts remains. The employee’s retained wages do not purchase a single point back. A meal inside a cell cannot turn forced confinement into a housing success.
+**What would actually deserve a ten?** Jo has consistent food, a safe home she can keep and deep relationships in which she can both receive and give care. She can disagree with the people helping her without losing access to essentials. She has a way back into support if circumstances change.
 
-**What could interrupt it?** Before the call, state the actual conduct and ask for an unarmed, nonviolent response appropriate to the need. Refuse physical removal. If force has begun, seek an end to it and urgent help for injuries without adding danger. Record who did what. Nobody gets to say “she made us do it.”
+Ray, Mina, Luis, the other guards, clerks, kitchen workers, drivers and community partners have dependable livelihoods, safe homes, meals, rest and real time for relationships. Nobody needs to exchange their bodily autonomy, private life or grocery money for a job. Other guests are safe. Nobody else was displaced into the same deprivation off the books.
 
-### <a name="guard-r2-b"></a>↩ [2/10 · The threat works](#guard-r2-a)
+The arrangement has survived actual strain. People can report a failure and get it repaired. The people most affected have a say in changing it. No threats, forced touching, physical harm or caging were used to obtain the outcome.
 
-**What does a threat cost if nobody touches her?** Ray says, “Walk out now or I’ll have officers put you in handcuffs.” Jo walks into the rain. The report says she left voluntarily. No one touches her.
+**I cannot certify this from a lobby camera at 10:30.** It’s the standard I’d use to decide what to build. I’d leave some questions open rather than demand private proof that everybody is loved.
 
-**Who paid?** Her movement was obtained by frightening her. She gives up the chance to call her brother because she’s afraid of what happens if she stays another minute. The guard’s job is intact. The supervisor gets an incident with no recorded force. Jo has no safe destination.
+#### <a name="guard-r9-b"></a>↩ [9/10 · A home, but funding at risk](#guard-r9-a)
 
-**What could interrupt it?** Tell her what the manager decided without threatening her body. Ask what would make a voluntary move possible. If you already made the threat, retract it plainly, correct the record and stop trying to extract agreement.
+**What if the solution still works months later?** Jo has a stable home, dependable food and people she chooses to spend time with. She can decline company without risking the housing. Staff can take breaks and attend to their own relationships. Supervisor coverage and ordinary operating costs are funded. Other guests retain safety and privacy.
 
-### <a name="guard-r3-b"></a>↩ [3/10 · Ray’s family loses its home](#guard-r3-a)
+**Why hold back a point?** The local partner’s grant ends soon. Nobody has yet agreed who pays after that. The night staff know how much of the arrangement depends on one coordinator answering late calls.
+
+**What earns the last point?** Put continuing funding, paid backup and relief coverage in place. Confirm that the arrangement still works when that coordinator is on vacation. Ask people who couldn’t get in what happened to them.
+
+### Tier 2 · Real support with gaps
+
+#### <a name="guard-r8-b"></a>↩ [8/10 · Several weeks of stability](#guard-r8-a)
+
+**What if the plan survives the weekend?** Jo has several weeks of safe accommodation she accepts, regular meals, access to an ongoing community she chooses and help pursuing longer-term housing. Ray can use the same approved process next shift. Mina has backup coverage. The kitchen is reimbursed. Nobody needs a private favor to get home.
+
+**What’s missing?** Jo’s housing after the funded period is uncertain. The program has yet to survive a surge in demand or a change of manager.
+
+**What earns another point?** Confirm a sustainable home, test the backup on a full night, give workers a way to challenge retaliation and check whether other households lost access to make this arrangement work.
+
+#### <a name="guard-r7-b"></a>↩ [7/10 · A real handoff](#guard-r7-a)
+
+**What if the next person has already accepted the work?** Jo chooses a short stay with a few days of food, a working phone, safe transport and a confirmed next appointment. Someone she wants to hear from knows how to reach her. A paid coordinator accepts the handoff. Ray and Mina get written confirmation that they acted within policy. The person who covered the desk is paid.
+
+**What’s missing?** The next step is real. The week after it is uncertain. Jo may lose contact again when her phone service runs out.
+
+**What earns another point?** Protect a reliable contact method she wants, arrange a backup and secure enough time to pursue a durable housing option without another scramble.
+
+### Tier 3 · Partial or temporary help
+
+#### <a name="guard-r6-b"></a>↩ [6/10 · Everybody safe tonight](#guard-r6-a)
+
+**What changes when all three needs are met for tonight?** A room is confirmed, dinner and breakfast are available, transport is covered and Jo has the conversation she wanted. The staff are paid and relieved on time. The room ends at ten tomorrow morning. Nobody knows whether the arrangement can be repeated.
+
+**Who remains exposed?** Jo has to begin again after breakfast. The staff had enough authority this once. The next shift may have none.
+
+**What earns another point?** Before the ride leaves, offer a real next-day contact and a fallback with someone authorized to act. Confirm what happens if the first option fails.
+
+#### <a name="guard-r5-b"></a>↩ [5/10 · A meal and company, no bed](#guard-r5-a)
+
+**How much credit does excellent guard behavior earn if there’s still no bed?** Ray secures permission for food and a longer wait. Jo eats, speaks with her brother and chooses an overnight staffed warming space. She can sit there safely but cannot lie down or sleep securely. No bed comes through. Ray and Mina keep their shifts and breaks. Other guests remain safe.
+
+**Who paid?** Jo is still without adequate shelter. Nobody threatened her. A person heard what mattered to her and helped. Five reflects a substantial unresolved need.
+
+**What could interrupt it?** Get a named person to pursue a bed and ask when Jo wants an update. Fund overnight capacity. I’d defend the guard’s decisions to his employer. I wouldn’t tell Jo she got a ten.
+
+### Tier 4 · Serious unmet needs
+
+#### <a name="guard-r4-b"></a>↩ [4/10 · A polite exit into the cold](#guard-r4-a)
+
+**What if everyone is polite and the employer is satisfied?** Ray explains the time limit, hands Jo a printed list and leaves her alone. She chooses to leave. He has time and authority to check the list but doesn’t. The first number is disconnected. The second place stopped serving dinner an hour ago. She spends the night awake in a station.
+
+**Who paid?** Jo did all the work of discovering that the help was unavailable. The staff’s meals, shifts and safety remained secure. Her rest and nourishment didn’t.
+
+**What could interrupt it?** With permission, check the first destination before she spends her last fare. Count the unsuccessful referral. Ask whose job it is to correct the sheet.
+
+#### <a name="guard-r3-b"></a>↩ [3/10 · Ray’s family loses its home](#guard-r3-a)
 
 **What if Ray rescues Jo by putting his own household in immediate danger?** Ray abandons his post without coverage, spends the rent money on several nights for Jo and brings her meals. She gets a safe placement afterward. Ray loses his job. His household misses meals and loses its room. Mina’s other guard works through the night without relief. Assume no physical injury or threat in this version.
 
@@ -300,63 +364,97 @@ Here are ten alternate endings. Each begins with the same quiet woman and the sa
 
 Change one fact. Ray took every sensible precaution and was fired solely for refusing to grab Jo. If his family suffers the same deprivation, the outcome still scores low. The blame changes dramatically. The employer has punished restraint. Don’t advise him to commit violence the next time to improve the number. Protect his income and change the terms of the job.
 
-### <a name="guard-r4-b"></a>↩ [4/10 · A polite exit into the cold](#guard-r4-a)
+### Tier 5 · Harm or coercion
 
-**What if everyone is polite and the employer is satisfied?** Ray explains the time limit, hands Jo a printed list and leaves her alone. She chooses to leave. He has time and authority to check the list but doesn’t. The first number is disconnected. The second place stopped serving dinner an hour ago. She spends the night awake in a station.
+#### <a name="guard-r2-b"></a>↩ [2/10 · The threat works](#guard-r2-a)
 
-**Who paid?** Jo did all the work of discovering that the help was unavailable. The staff’s meals, shifts and safety remained secure. Her rest and nourishment didn’t.
+**What does a threat cost if nobody touches her?** Ray says, “Walk out now or I’ll have officers put you in handcuffs.” Jo walks into the rain. The report says she left voluntarily. No one touches her.
 
-**What could interrupt it?** With permission, check the first destination before she spends her last fare. Count the unsuccessful referral. Ask whose job it is to correct the sheet.
+**Who paid?** Her movement was obtained by frightening her. She gives up the chance to call her brother because she’s afraid of what happens if she stays another minute. The guard’s job is intact. The supervisor gets an incident with no recorded force. Jo has no safe destination.
 
-### <a name="guard-r5-b"></a>↩ [5/10 · A meal and company, no bed](#guard-r5-a)
+**What could interrupt it?** Tell her what the manager decided without threatening her body. Ask what would make a voluntary move possible. If you already made the threat, retract it plainly, correct the record and stop trying to extract agreement.
 
-**How much credit does excellent guard behavior earn if there’s still no bed?** Ray secures permission for food and a longer wait. Jo eats, speaks with her brother and chooses an overnight staffed warming space. She can sit there safely but cannot lie down or sleep securely. No bed comes through. Ray and Mina keep their shifts and breaks. Other guests remain safe.
+#### <a name="guard-r1-b"></a>↩ [1/10 · Physical force or a cell](#guard-r1-a)
 
-**Who paid?** Jo is still without adequate shelter. Nobody threatened her. A person heard what mattered to her and helped. Five reflects a substantial unresolved need.
+**What earns the bottom score here?** Ray tells Jo he’ll call police to make her leave. She stays. He calls for removal. Responding officers tackle her, hit her to force compliance, drag her out and lock her in a cell. In another version Ray grabs her shirt and shoves her through the door himself. Both versions get a one.
 
-**What could interrupt it?** Get a named person to pursue a bed and ask when Jo wants an update. Fund overnight capacity. I’d defend the guard’s decisions to his employer. I wouldn’t tell Jo she got a ten.
+**Who paid?** Jo lost control of her body. Her need for food, somewhere safe and people she trusts remains. The employee’s retained wages do not purchase a single point back. A meal inside a cell cannot turn forced confinement into a housing success.
 
-### <a name="guard-r6-b"></a>↩ [6/10 · Everybody safe tonight](#guard-r6-a)
+**What could interrupt it?** Before the call, state the actual conduct and ask for an unarmed, nonviolent response appropriate to the need. Refuse physical removal. If force has begun, seek an end to it and urgent help for injuries without adding danger. Record who did what. Nobody gets to say “she made us do it.”
 
-**What changes when all three needs are met for tonight?** A room is confirmed, dinner and breakfast are available, transport is covered and Jo has the conversation she wanted. The staff are paid and relieved on time. The room ends at ten tomorrow morning. Nobody knows whether the arrangement can be repeated.
+---
 
-**Who remains exposed?** Jo has to begin again after breakfast. The staff had enough authority this once. The next shift may have none.
+## <a name="guard-chair-b"></a>↩ [What if the boss quits?](#guard-chair-a)
 
-**What earns another point?** Before the ride leaves, offer a real next-day contact and a fallback with someone authorized to act. Confirm what happens if the first option fails.
+### The resignation nobody asked for
 
-### <a name="guard-r7-b"></a>↩ [7/10 · A real handoff](#guard-r7-a)
+In every rehearsal of this scene we’ve asked Ray what he’s prepared to lose for his principles. We’ve asked whether Mina can stand up to the client. We’ve even discussed what the cook might be willing to give away.
 
-**What if the next person has already accepted the work?** Jo chooses a short stay with a few days of food, a working phone, safe transport and a confirmed next appointment. Someone she wants to hear from knows how to reach her. A paid coordinator accepts the handoff. Ray and Mina get written confirmation that they acted within policy. The person who covered the desk is paid.
+I’d like to go upstairs and ask the same question of the man who signed the contract.
 
-**What’s missing?** The next step is real. The week after it is uncertain. Jo may lose contact again when her phone service runs out.
+In this version the hotel group has a managing director named Martin. He has several million dollars in accessible savings, a paid-off home and close friends outside the business. He can leave Friday without putting anyone in his household at risk of hunger or losing their home. We know that because we wrote those facts into this version. A title alone wouldn’t tell us any of it.
 
-**What earns another point?** Protect a reliable contact method she wants, arrange a backup and secure enough time to pursue a durable housing option without another scramble.
+Martin has repeatedly blocked a proposal that would let duty managers authorize warm waiting space, meals and funded transport. He insists that an incident stays on the guard’s record until the visitor is off the property.
 
-### <a name="guard-r8-b"></a>↩ [8/10 · Several weeks of stability](#guard-r8-a)
+The board has enough votes to approve the proposal if he withdraws his opposition. His deputy is willing to take the job, provided she gets authority over the budget and the contract.
 
-**What if the plan survives the weekend?** Jo has several weeks of safe accommodation she accepts, regular meals, access to an ongoing community she chooses and help pursuing longer-term housing. Ray can use the same approved process next shift. Mina has backup coverage. The kitchen is reimbursed. Nobody needs a private favor to get home.
+**Martin —** I’ve told every employee in this company that if they can’t carry out a policy in good conscience, they should find another place to work.
 
-**What’s missing?** Jo’s housing after the funded period is uncertain. The program has yet to survive a surge in demand or a change of manager.
+**Ray —** How long would it take you to find another place to work?
 
-**What earns another point?** Confirm a sustainable home, test the backup on a full night, give workers a way to challenge retaliation and check whether other households lost access to make this arrangement work.
+**Martin —** I suppose I could take a year off.
 
-### <a name="guard-r9-b"></a>↩ [9/10 · A home, but funding at risk](#guard-r9-a)
+**Ray —** I could take until Wednesday.
 
-**What if the solution still works months later?** Jo has a stable home, dependable food and people she chooses to spend time with. She can decline company without risking the housing. Staff can take breaks and attend to their own relationships. Supervisor coverage and ordinary operating costs are funded. Other guests retain safety and privacy.
+I’d like someone to sit with the difference between those two answers before asking Ray to demonstrate any more courage.
 
-**Why hold back a point?** The local partner’s grant ends soon. Nobody has yet agreed who pays after that. The night staff know how much of the arrangement depends on one coordinator answering late calls.
+### The Evil Genius gets a seat on the board
 
-**What earns the last point?** Put continuing funding, paid backup and relief coverage in place. Confirm that the arrangement still works when that coordinator is on vacation. Ask people who couldn’t get in what happened to them.
+**Evil Genius —** You’ve got a man willing to change. Why on earth make him quit? He could sign the policy himself.
 
-### <a name="guard-r10-b"></a>↩ [10/10 · Everybody can keep living well](#guard-r10-a)
+**Deputy —** He could. Martin, will you suspend the penalty tonight, restore the shifts people lost and put the money behind the new policy?
 
-**What would actually deserve a ten?** Jo has consistent food, a safe home she can keep and deep relationships in which she can both receive and give care. She can disagree with the people helping her without losing access to essentials. She has a way back into support if circumstances change.
+**Martin —** I’ll authorize an exception for the woman downstairs.
 
-Ray, Mina, Luis, the other guards, clerks, kitchen workers, drivers and community partners have dependable livelihoods, safe homes, meals, rest and real time for relationships. Nobody needs to exchange their bodily autonomy, private life or grocery money for a job. Other guests are safe. Nobody else was displaced into the same deprivation off the books.
+**Deputy —** What happens tomorrow when you’re on a plane and nobody can reach you?
 
-The arrangement has survived actual strain. People can report a failure and get it repaired. The people most affected have a say in changing it. No threats, forced touching, physical harm or caging were used to obtain the outcome.
+**Martin —** I’d need to retain final approval.
 
-**I cannot certify this from a lobby camera at 10:30.** It’s the standard I’d use to decide what to build. I’d leave some questions open rather than demand private proof that everybody is loved.
+**Evil Genius —** Surely you can let him keep a little control. He built the place.
+
+**Ray —** It’s 10:19. Who gets to answer me at 10:20?
+
+There’s the test. Martin could stay, change the rule and give the people on duty real authority. If he won’t, the board can ask him to step aside. He can also volunteer to leave. A voluntary resignation, a transfer of decision-making power or a peaceful leadership change through the governing body can all be worth pursuing. Nobody needs to threaten his body, attack his family or make him destitute.
+
+**Martin —** My wife died four years ago. I know you’ve counted my money. Have you counted how many people I’ll speak to on Monday if I stop coming here?
+
+That question deserves an answer. A well-funded retirement can still cost somebody a daily sense of purpose. Ask him what relationships he wants to keep, who would welcome continued contact and what work he’d like to do without controlling the night shift. His deputy doesn’t owe him companionship. Neither does Ray. It’s possible to take his loneliness seriously without giving him veto power over Jo’s shelter.
+
+### Three ways the same resignation can go
+
+These scores rate what the leadership change delivers for Jo, the employees and their households, the departing director, the successor and other guests. They use the same food, shelter, connection and nonviolence standard as the lobby scenes.
+
+**Tier 3 · 5/10 — The resignation makes the news.** Martin leaves comfortably. His replacement inherits the same penalty and no spending authority. Jo gets supper and a place to sit, then spends another night without a bed. Ray is still afraid of losing hours. Removing the person was possible. Removing the condition that kept everybody afraid is unfinished work.
+
+**Tier 1 · 9/10 — The resignation transfers power.** Before leaving, Martin removes the penalty within his authority. The board approves the new contract, funds the work and appoints a willing successor who can authorize exceptions. Jo has a stable home, reliable food and people she wants to see. Workers recover lost pay and can use the new procedure without retaliation. Martin’s essentials and relationships are secure. The remaining concern is a short funding commitment that hasn’t survived renewal yet.
+
+**Tier 1 · 10/10 — The change holds after everyone goes home.** A year later the night team can still arrange food, safe transport and accommodation without waiting for a particular executive. The budget has survived renewal. The replacement can take a vacation. The departing director has a life he values. Jo and the people doing the work have dependable food, safe homes and meaningful relationships. Other guests remain protected. Nobody was threatened, grabbed, hurt or confined to make the transition work.
+
+**Evil Genius —** What if Martin quits as managing director and keeps the power to reverse every decision as owner?
+
+**Deputy —** Then show me who controls the money, who can fire me and who can put the penalty back. We’ve changed the name on the office. We may still have the same boss.
+
+### What I’d ask for before the announcement
+
+First, an authorized decision for the person downstairs. Jo needs somewhere safe tonight even if the board takes six months to choose a successor.
+
+Second, written authority for the night team, paid coverage and a named backup. Review penalties already issued. Ask workers privately about lost hours and repair the damage. Give the incoming leader the power and resources to do the job before asking her to take responsibility for it.
+
+Third, test the change on a night when the usual manager is away and the first shelter is full. Ask the person who needed a room where they actually slept, if they want to tell you. Check payroll for the people who stayed late.
+
+I’d give Martin full credit for getting out of the way if that’s the most useful thing he can do. I’d give him the same credit for giving up the veto and doing the work if that protects everyone better.
+
+The question I wish we’d asked at the beginning of the shift is **whose refusal to give something up is making everybody else’s sacrifice look inevitable?**
 
 ---
 
