@@ -6745,3 +6745,64 @@ Quotes from public domain books that the AI research library revisited with a se
 > Peter was not quite like other boys; but he was afraid at last.
 
 > It was saying, “To die will be an awfully big adventure.”
+
+## Pride and Prejudice by Jane Austen · You are joking Lizzy:
+
+### Chapter LIX · The sisters' bedroom at Longbourn:
+
+> “You are joking, Lizzy. This cannot be! Engaged to Mr. Darcy!
+
+> My sole dependence was on you;
+
+> Oh, Lizzy! do anything rather than marry without affection.
+
+> I believe I must date it from my first seeing his beautiful grounds at Pemberley.
+
+## North and South by Elizabeth Gaskell · I told a lie:
+
+### Chapter XLVI · A small inn at Helstone:
+
+> “Nothing,” said she, rising up quickly,
+
+> “I told a lie!” and her face became scarlet.
+
+> Mr. Bell’s whole manner changed. “Tell me all about it, child,” said he.
+
+> Mr. Thornton has never respected me since.
+
+## The Woman in White by Wilkie Collins · A change in me:
+
+### The First Epoch · Marian Halcombe's diary · Limmeridge House:
+
+> I speak from my own thoughts, not from hers.
+
+> There is a change in me, Sir Percival
+
+> My fault towards you has begun and ended in my own thoughts.
+
+> to make it the dearest object of my life to KEEP the engagement.
+
+## The Picture of Dorian Gray by Oscar Wilde · It was a confession:
+
+### Chapter IX · Dorian Gray's library:
+
+> we have each of us a secret.
+
+> I worshipped you. I grew jealous of every one to whom you spoke.
+
+> It was not intended as a compliment. It was a confession.
+
+> Perhaps one should never put one’s worship into words.
+
+## Daniel Deronda by George Eliot · I saw my wish outside me:
+
+### Chapter LVI · A hotel room in Genoa:
+
+> “I have been a cruel woman! What can _I_ do but cry for help?
+
+> “I make you very unhappy.”
+
+> I did, I did kill him in my thoughts.
+
+> I only know that I saw my wish outside me.
+

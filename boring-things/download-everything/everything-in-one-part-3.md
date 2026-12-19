@@ -1,6 +1,6 @@
 # Everything in one file part 3 of 3
 
-This part joins 29 public domain books from the shared source texts folder of the AI research library so a chatbot can check every quote in the library against the whole book. The script named build-download-files.py built this part on 2026-12-18 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 29 public domain books from the shared source texts folder of the AI research library so a chatbot can check every quote in the library against the whole book. The script named build-download-files.py built this part on 2026-12-19 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
