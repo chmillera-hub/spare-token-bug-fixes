@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="agnes-astra-a"></a>[Can You Afford to Be Disliked by a Saint?](general-reflections/can-you-afford-to-be-disliked-by-a-saint.md#agnes-astra-b) · A town honors the woman who rescued Roy. Can he ask for some distance from her and still belong to the town?
+
 <a name="edwin-astra-a"></a>[The Highest-Ranking Person in the Room](general-reflections/the-highest-ranking-person-in-the-room.md#edwin-astra-b) · A retirement dinner asks who deserves our admiration and whether a percentage can capture a Christlike commitment to nonviolence.
 
 <a name="rink-astra-a"></a>[How Much Aura Did I Lose When I Asked You to Dance?](general-reflections/how-much-aura-did-i-lose.md#rink-astra-b) · A roller rink, a cup of punch and three ways to write the same entrance. What does looking cool cost when you want somebody to see you?
