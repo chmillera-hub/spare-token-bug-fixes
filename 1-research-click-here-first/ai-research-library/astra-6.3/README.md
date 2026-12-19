@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="booth-astra-a"></a>[The First Time You Tell the Old Man He’s Wrong](general-reflections/the-first-time-you-tell-the-old-man-hes-wrong.md#booth-astra-b) · Neon 097 and a radio host who gets to find out whether he meant what he taught his apprentice.
+
 <a name="spare-astra-a"></a>[The Village Has One Guy With a Truck and He Would Like to Go Dancing](general-reflections/the-village-has-one-guy-with-a-truck.md#spare-astra-b) · Neon 096, a refrigerator, a date and the cost of treating a neighbor’s Saturday as free delivery.
 
 <a name="offclock-astra-a"></a>[If I Quit on Friday, Who the Hell Am I on Monday?](general-reflections/if-i-quit-on-friday-who-am-i-on-monday.md#offclock-astra-b) · A repairman prices his freedom and asks a coworker whether their friendship can survive the loss of a shared employer.
