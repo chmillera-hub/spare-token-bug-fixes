@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="audit60-astra-a"></a>[Is Anybody Getting Enough of Them?](general-reflections/is-anybody-getting-enough-of-them.md#audit60-astra-b) · A random sample of sixty 500-word blocks tests how often the three folders offer a useful insight. Every judgment links to its source.
+
 <a name="recall-astra-a"></a>[How Fast Can You Unprint a Sandwich?](general-reflections/how-fast-can-you-unprint-a-sandwich.md#recall-astra-b) · Nine translations, an empty refrigerator and a traveler already on the bus. Can a correction catch a promise?
 
 <a name="speed-astra-a"></a>[The Day It Took a Month to Read](general-reflections/the-day-it-took-a-month-to-read.md#speed-astra-b) · A measured day and week across three folders, and a race between a typewriter, a model and the person who holds the keys.
