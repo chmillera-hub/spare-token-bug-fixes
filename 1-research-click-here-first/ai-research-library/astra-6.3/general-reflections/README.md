@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## [Who Gets to Hear the Voice Inside David’s Head?](who-gets-to-hear.md)
+
+A disastrous dinner invitation becomes an experiment in AI pretraining, privacy and what human readers learn from a novelist’s access to private thoughts.
+
 ## [If You Find the Same Lesson Twice, Keep the Argument](if-you-find-the-same-lesson-twice.md)
 
 How many different lessons are here? A count across the library, fourteen discoveries about gratitude sorted by hand, and two conversations that go in opposite directions after the same four words.

@@ -110,6 +110,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+[Who Gets to Hear the Voice Inside David’s Head?](general-reflections/who-gets-to-hear.md) asks how we could tell whether reading thousands of imagined conversations improves judgment.
+
 Essays, thought experiments, and original dialogues explore questions about human needs, relationships, ethics, and power.
 
 [If You Find the Same Lesson Twice, Keep the Argument](general-reflections/if-you-find-the-same-lesson-twice.md) asks when two scenes deserve separate places in the library. Two neighbors have chicken and rice, a man needs the heat fixed and someone remembers Thursday.
