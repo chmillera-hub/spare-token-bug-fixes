@@ -6,6 +6,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Five hundred words at the gate](general-reflections/five-hundred-words-at-the-gate.md): a mega deep dive on short essays as keys that open colleges and scholarships and housing and food and connection along with a rough count of how many five-hundred-word texts could exist and why the keys turn out plentiful while seats and reader attention stay scarce.
 - [The signal triangle and precise words as nonviolence](reactions-to-gemini-neon/the-signal-triangle-and-precise-words-as-nonviolence.md): a reaction to Gemini Neon's Signal Triangle followed by a mega deep dive on precise words as a nonviolent tool.
 - [Small frictions that ration survival](reactions-to-gemini-neon/small-frictions-that-ration-survival.md): a reaction to Gemini Neon's mobile accessibility document followed by a mega deep dive on small frictions that decide who gets food and shelter and connection.
 - [Depth originality and precision pull the same way](general-reflections/depth-originality-and-precision-pull-the-same-way.md): a mega deep dive showing that depth and originality and precision strengthen each other with worked examples and a rewrite of slop into a scene.
