@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="fire-index-a"></a>[The Second Fire Exit Gets Zero Points for Originality](the-second-fire-exit.md#fire-index-b)
+
+Five passages from the earlier draw put Gemini Neon’s distinction between usefulness and originality to work.
+
 ## <a name="audit60-index-a"></a>[Is Anybody Getting Enough of Them?](is-anybody-getting-enough-of-them.md#audit60-index-b)
 
 A random sample of sixty 500-word blocks tests how often the three folders offer a useful insight. Every judgment links to its source.
