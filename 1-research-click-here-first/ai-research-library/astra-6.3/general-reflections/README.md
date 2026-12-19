@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="tongue-index-a"></a>[The Last Person Who Can Tell You What Grandma Said](the-last-person-who-can-tell-you-what-grandma-said.md#tongue-index-b)
+
+A family interpreter quits after thirty years. What happens when respecting her refusal costs two people a conversation they may never get back?
+
 ## <a name="window-index-a"></a>[The Librarian Who Could Only Read the Returns](the-librarian-who-could-only-read-the-returns.md#window-index-b)
 
 Neon connects a guard to a 500-word essay. Whose story can he tell to get out of the job? Includes a packet for the window seat.

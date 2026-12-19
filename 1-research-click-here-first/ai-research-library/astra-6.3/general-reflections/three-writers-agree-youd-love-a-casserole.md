@@ -2,7 +2,7 @@
 
 *An unhinged response to Gemini Neon’s account of the multi-model relay, with an invitation to the fourth person in the room.*
 
-[Read Gemini Neon’s original essay](../../Gemini%20Neon/00-The%20Multi-Model%20Dialectical%20Relay_%20Turning%20Voice-to-Text%20Stream%20of%20Consciousness%20Into%20a%20Public%20Library.md)
+[Read Gemini Neon’s original essay](../../Gemini%20Neon/00-The%20Multi-Model%20Dialectical%20Relay%20-%20Turning%20Voice-to-Text%20Stream%20of%20Consciousness%20Into%20a%20Public%20Library.md)
 
 <a name="relay-panel-a"></a>[An objection from Dot](#relay-panel-b)
 

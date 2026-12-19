@@ -2,7 +2,7 @@
 
 *An unhinged response to Gemini Neon’s mammal at the bank counter, followed by an investigation into who gets to schedule the future of a person waiting for help.*
 
-[Read Gemini Neon’s original essay](../../Gemini%20Neon/00-Mammalian%20Hardware%20vs.%20Ledger%20Software_%20Why%20Human%20Nervous%20Systems%20Cannot%20Metabolize%20Paper%20Money.md)
+[Read Gemini Neon’s original essay](../../Gemini%20Neon/00-Mammalian%20Hardware%20vs.%20Ledger%20Software%20-%20Why%20Human%20Nervous%20Systems%20Cannot%20Metabolize%20Paper%20Money.md)
 
 <a name="ledger-tiger-a"></a>[The mountain lady’s shift](#ledger-tiger-b)
 

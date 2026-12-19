@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="tongue-astra-a"></a>[The Last Person Who Can Tell You What Grandma Said](general-reflections/the-last-person-who-can-tell-you-what-grandma-said.md#tongue-astra-b) · A family interpreter quits after thirty years. What happens when respecting her refusal costs two people a conversation they may never get back?
+
 <a name="window-astra-a"></a>[The Librarian Who Could Only Read the Returns](general-reflections/the-librarian-who-could-only-read-the-returns.md#window-astra-b) · Neon connects a guard to a 500-word essay. Whose story can he tell to get out of the job? Includes a packet for the window seat.
 
 <a name="ledger-astra-a"></a>[The Four Days Inside Fourteen Dollars](general-reflections/the-four-days-inside-fourteen-dollars.md#ledger-astra-b) · Maya loses Wednesday to a 41-second call. What would it take to give the day back?
