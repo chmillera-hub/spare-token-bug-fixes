@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [I Left Your Key Where It Was](literary-deep-dives/i-left-your-key-where-it-was.md) At four in the morning Danny calls his sister from a pay phone. The yellow line down the middle of the road runs straight into a lake where their house used to be. Five readings about the people we come back for and the years we missed.
+Start with [What Did You Tell Them?](literary-deep-dives/what-did-you-tell-them.md) Kit’s sister tells a church full of people that Kit saved her life. Kit hands her wife the car keys. Five readings about the price of being believed.
+
+[I Left Your Key Where It Was](literary-deep-dives/i-left-your-key-where-it-was.md) At four in the morning Danny calls his sister from a pay phone. The yellow line down the middle of the road runs straight into a lake where their house used to be. Five readings about the people we come back for and the years we missed.
 
 [How Long Have You Known?](literary-deep-dives/how-long-have-you-known.md) For eleven months Ruth has called the woman she swims with Maureen. Now her friend needs a ride to the hospital and has to tell Ruth whose name is stitched into the suit. Five readings on the awful interval between spotting a mistake and deciding whether to say something.
 

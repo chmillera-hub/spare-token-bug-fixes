@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[What Did You Tell Them?](what-did-you-tell-them.md) follows Anne Shirley’s confession in *Anne of Green Gables*, Pip’s four dogs in *Great Expectations*, a second denial in *North and South*, Emilia’s refusal to go home in *Othello* and a father’s account of his daughter’s working day in *Les Misérables*. Try three conversations without the inner voices before you hear what the external Evil Geniuses have been up to.
+
 [I Left Your Key Where It Was](i-left-your-key-where-it-was.md) follows Jane to Ferndean in *Jane Eyre*, two fathers to the same chair in *Silas Marner*, Buck to the water in *The Call of the Wild*, Cordelia to a bedside in *King Lear* and Peter to a nursery with a bed missing in *Peter and Wendy*. The inner Evil Geniuses have had years to rehearse the reunion. One of the external ones has arranged to broadcast it live.
 
 [How Long Have You Known?](how-long-have-you-known.md) follows a wheelbarrow in *Moby-Dick*, bread hidden in a wardrobe in *Heidi*, the Scarecrow’s first thought in *The Wonderful Wizard of Oz*, a heckled schoolmaster in *Love’s Labour’s Lost* and a proposal in *Around the World in Eighty Days*. In Social awkwardness IX, the inner Evil Geniuses argue with their hosts while the external ones work out how to get a whole room in on the joke.
