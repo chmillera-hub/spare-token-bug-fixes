@@ -514,6 +514,10 @@ Before he goes home he asks the day worker to come over. He asks the woman which
 
 For the last four minutes of his shift, the hospital pays him to spare somebody the labor of telling a painful story twice.
 
+Next · <a name="mammon-next-a"></a>[From the guard’s paycheck to the god of death](how-much-money-before-it-lets-us-live.md#mammon-next-b)
+
+The next Mega Deep Dive returns to <a name="mammon-companion-a"></a>[the emergency room door](how-much-money-before-it-lets-us-live.md#mammon-companion-b) and asks how a family’s need for money becomes a means of buying obedience.
+
 ---
 
 <a name="wage-index-b"></a>↩ [I Need This Job. I Need Somewhere to Go.](README.md#wage-index-a)

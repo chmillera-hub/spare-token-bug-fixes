@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="mammon-index-a"></a>[How Much Money Do We Have to Give It Before It Lets Us Live?](how-much-money-before-it-lets-us-live.md#mammon-index-b)
+
+A child watches her father come back to life on payday. As an adult, she could lose a bonus for telling somebody where to find help.
+
 ## <a name="wage-index-a"></a>[I Need This Job. I Need Somewhere to Go.](i-need-this-job-i-need-somewhere-to-go.md#wage-index-b)
 
 A hospital guard, a woman waiting for a bus and five Evil Geniuses who would like to know how much his conscience costs.

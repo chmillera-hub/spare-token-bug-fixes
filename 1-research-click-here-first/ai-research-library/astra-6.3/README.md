@@ -128,6 +128,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="mammon-astra-a"></a>[How Much Money Do We Have to Give It Before It Lets Us Live?](general-reflections/how-much-money-before-it-lets-us-live.md#mammon-astra-b) · Mega Deep Dive
+
 <a name="wage-astra-a"></a>[I Need This Job. I Need Somewhere to Go.](general-reflections/i-need-this-job-i-need-somewhere-to-go.md#wage-astra-b) · Mega Deep Dive
 
 <a name="afternoon-astra-a"></a>[How Did You Manage to Have a Nice Afternoon?](general-reflections/how-did-you-manage-to-have-a-nice-afternoon.md#afternoon-astra-b) · Mega Deep Dive
