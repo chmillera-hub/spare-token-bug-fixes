@@ -6,6 +6,8 @@ This collection is for close readings of public-domain works from Project Gutenb
 
 ## Collections of five extended readings
 
+[Who Taught You to Do That?](who-taught-you-to-do-that.md) follows a steward in *Timon of Athens*, a schoolgirl in *Jane Eyre*, a baker in *A Little Princess*, two rivals in *Middlemarch* and a visitor the weaver is relieved to see leave in *Silas Marner*. A man in Michigan asks about a horse. Thirty-one years later a woman with a list of telephone numbers gets to decide whether to ask a second question.
+
 [Who Said You Could Give That Away?](who-said-you-could-give-that-away.md) follows a Christmas breakfast in *Little Women*, the Swallow’s last chance to leave in *The Happy Prince*, a family’s rescue in *Black Beauty*, a wedding ring in *The Merchant of Venice* and a hundred knights in *King Lear*. Who pays for somebody else’s generosity? At a garage sale Bea meets the woman who received her brother’s kidney. She’s wearing Bea’s coat.
 
 [What Did You Tell Them?](what-did-you-tell-them.md) follows Anne Shirley’s confession in *Anne of Green Gables*, Pip’s four dogs in *Great Expectations*, a second denial in *North and South*, Emilia’s refusal to go home in *Othello* and a father’s account of his daughter’s working day in *Les Misérables*. Try three conversations without the inner voices before you hear what the external Evil Geniuses have been up to.

@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [Who Said You Could Give That Away?](literary-deep-dives/who-said-you-could-give-that-away.md) Five readings on the morning after somebody does a beautiful thing. A woman recognizes her coat on the stranger who received her brother’s kidney.
+Start with [Who Taught You to Do That?](literary-deep-dives/who-taught-you-to-do-that.md) Five readings on the people who restore a little of somebody’s faith in humanity without finding out. A radio operator wants to sign off. First he asks how a story ends.
+
+[Who Said You Could Give That Away?](literary-deep-dives/who-said-you-could-give-that-away.md) Five readings on the morning after somebody does a beautiful thing. A woman recognizes her coat on the stranger who received her brother’s kidney.
 
 [What Did You Tell Them?](literary-deep-dives/what-did-you-tell-them.md) Kit’s sister tells a church full of people that Kit saved her life. Kit hands her wife the car keys. Five readings about the price of being believed.
 
