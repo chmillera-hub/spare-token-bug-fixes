@@ -8,7 +8,9 @@ The [rules for human flourishing](../../writing-rules/writing-rules.md#rules-for
 
 Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
 
-Start with [Who Taught You to Do That?](literary-deep-dives/who-taught-you-to-do-that.md) Five readings on the people who restore a little of somebody’s faith in humanity without finding out. A radio operator wants to sign off. First he asks how a story ends.
+Start with [Is It All Right If I Bring Somebody?](literary-deep-dives/is-it-all-right-if-i-bring-somebody.md) Five more readings on the people who restore our faith in one another without finding out. A man recognizes the stranger his wife has brought home from the laundromat by the way he turns on the kitchen light.
+
+[Who Taught You to Do That?](literary-deep-dives/who-taught-you-to-do-that.md) Five readings on the people who restore a little of somebody’s faith in humanity without finding out. A radio operator wants to sign off. First he asks how a story ends.
 
 [Who Said You Could Give That Away?](literary-deep-dives/who-said-you-could-give-that-away.md) Five readings on the morning after somebody does a beautiful thing. A woman recognizes her coat on the stranger who received her brother’s kidney.
 
