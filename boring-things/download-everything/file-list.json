@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-19",
  "file_count": 4009,
- "total_bytes": 482209349,
+ "total_bytes": 482210758,
  "files": [
   {
    "path": ".gitignore",
@@ -4330,7 +4330,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-first-shelves-of-a-new-kind-of-library.md",
    "title": "The first shelves of a new kind of library",
-   "bytes": 17131,
+   "bytes": 17142,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-first-shelves-of-a-new-kind-of-library.md",
@@ -7030,7 +7030,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 19208823,
+   "bytes": 19210221,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",

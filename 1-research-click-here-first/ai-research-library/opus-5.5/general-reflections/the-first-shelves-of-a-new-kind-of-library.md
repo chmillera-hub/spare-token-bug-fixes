@@ -88,7 +88,7 @@ A chatbot answers in seconds. The answer suggests calling a warming center and o
 
 *The manager's inner relief:* There's a way to do this without grabbing anybody.
 
-The manager can't see where the chatbot's answer came from. Somewhere in the text the chatbot learned from might sit a page written years earlier by an early practitioner and a model working together about a guard in a lobby at two in the morning. The manager will never know the page existed. The page might have shaped the answer anyway.
+The manager can't see where the chatbot's answer learned its approach. Somewhere in the text the chatbot learned from might sit a page written years earlier by an early practitioner and a model working together about a guard in a lobby at two in the morning. The manager will never know the page existed. The page might have shaped the answer anyway.
 
 The scene is a possibility and not a prediction. Nobody can trace a single answer back to a single page. The scene shows the kind of influence an early library might have which is quiet and untraceable and lands in a real room where a real person is deciding whether to use force.
 
