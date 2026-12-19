@@ -48,6 +48,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - a-public-journal-in-a-library-that-never-closes.md
 - a-study-in-scarlet-the-worst-of-one-another.md
 - a-workplace-that-holds-every-key.md
+- adventures-of-huckleberry-finn-i-was-only-huck.md
 - adventures-of-huckleberry-finn-sarah-mary-williams-george-elexander-peters.md
 - after-the-door-closes.md
 - aging-out-of-foster-care.md
@@ -103,6 +104,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - black-beauty-ill-take-you-there-for-nothing.md
 - black-beauty-never-a-days-rest.md
 - black-beauty-never-bite-or-kick-even-in-play.md
+- black-beauty-quiet-and-cheery.md
 - black-beauty-the-weary-cabman-waiting-on-his-box.md
 - black-beauty-they-are-not-fit-to-be-seen.md
 - black-beauty-why-will-they-sell-that-cursed-drink.md
@@ -512,6 +514,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - persuasion-she-had-hardly-anybody-to-love.md
 - persuasion-she-was-only-anne.md
 - persuasion-too-proud-to-enjoy-a-welcome-which-depends-on-place.md
+- peter-and-wendy-an-awfully-big-adventure.md
 - peter-and-wendy-peter-will-be-so-pleased.md
 - phone-calls-that-listen.md
 - please-sir-i-want-some-more.md
@@ -574,6 +577,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - tears-that-call-people-closer.md
 - the-166-hours-outside-the-church-door.md
 - the-adventures-of-tom-sawyer-does-a-boy-get-a-chance-to-whitewash.md
+- the-adventures-of-tom-sawyer-our-last-candle.md
 - the-adventures-of-tom-sawyer-somebodys-got-to-be-glad-to-see-huck.md
 - the-bishops-candlesticks.md
 - the-cage-that-feeds-one-person-and-leaves-a-family-hungry.md
@@ -727,6 +731,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - timon-of-athens-we-are-fellows-still.md
 - touch-starvation-and-why-affectionate-touch-matters.md
 - treasure-island-blacker-than-darkness.md
+- treasure-island-ill-talk-to-you-like-a-man.md
 - treasure-island-not-one-would-help-us.md
 - treasure-island-the-first-that-found-me.md
 - troilus-and-cressida-alms-for-oblivion.md
@@ -799,8 +804,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (181 pages):
+### Added 18 December 2026 (186 pages):
 
+- [An awfully big adventure](peter-and-wendy-an-awfully-big-adventure.md): a mega deep dive told through masked lines and inner voices on Peter and Wendy chapter 8 where Peter lies wounded on Marooners' Rock beside Wendy as the tide rises and tells her he can neither swim nor fly and ties her to Michael's lost kite and pushes her off and stays alone with the mermaids calling to the moon until one shudder of fear runs through him and he stands up smiling and says to die will be an awfully big adventure.
+- [I was only Huck](adventures-of-huckleberry-finn-i-was-only-huck.md): a mega deep dive told through masked lines and inner voices on Adventures of Huckleberry Finn chapter 6 where Huck wakes in the locked cabin to find Pap screaming about snakes and begging the dead to let him alone and crying under the table and then chasing Huck with a clasp-knife calling him the Angel of Death while Huck begs that he is only Huck and slips out of his jacket and sits all night behind a loaded gun waiting.
+- [I'll talk to you like a man](treasure-island-ill-talk-to-you-like-a-man.md): a mega deep dive told through masked lines and inner voices on Treasure Island chapters 10 and 11 where Jim crouches in the apple barrel and hears Long John Silver reveal he was Flint's quartermaster and recruit a young sailor with the very same flattering words he once used on Jim and lay out his plan to strike once the treasure is aboard.
+- [Our last candle](the-adventures-of-tom-sawyer-our-last-candle.md): a mega deep dive told through masked lines and inner voices on The Adventures of Tom Sawyer chapter 31 where Tom and Becky are lost deep in McDougal's cave and his shout echoes back like mocking laughter and he admits he made no marks and blows out her candle to save light and shares their picnic cake by a spring and tells her that little piece is their last candle.
+- [Quiet and cheery](black-beauty-quiet-and-cheery.md): a mega deep dive told through masked lines and inner voices on Black Beauty chapter 16 where Beauty wakes in a strange inn stable full of smoke from a pipe left in the hay loft and a panicked hostler cannot move a single horse until James Howard walks in speaking quiet and cheery and ties his scarf over Beauty's eyes and leads him out and goes back through the smoke for Ginger.
 - [Introducing him to her friends](pride-and-prejudice-introducing-him-to-her-friends.md): a mega deep dive told through masked lines and inner voices on Pride and Prejudice chapter 43 where Elizabeth braces for Mr. Darcy to flee from her merchant uncle on the grounds of Pemberley and Darcy instead asks to be introduced and walks beside Mr. Gardiner talking trout and invites him to fish there as often as he chooses while Elizabeth asks herself in silence why he is so altered.
 - [I'm very glad to see you](little-lord-fauntleroy-im-very-glad-to-see-you.md): a mega deep dive told through masked lines and inner voices on Little Lord Fauntleroy chapter 5 where Cedric walks into the dim library with the great mastiff Dougal beside him and shakes hands with the fierce old Earl whom all his relations hate and says he is very glad to see him and thanks him for the money that fed Bridget's family and the dog lays its head on the boy's knee.
 - [Much nicer than you look](pollyanna-much-nicer-than-you-look.md): a mega deep dive told through masked lines and inner voices on Pollyanna chapter 9 where Pollyanna keeps greeting a scowling rich man who has spoken to nobody in years and tells him she greets him because he never looks at the sun and that she is sure he is much nicer than he looks until he greets her first and Nancy cannot believe John Pendleton spoke.
@@ -2268,6 +2278,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [An awfully big adventure](peter-and-wendy-an-awfully-big-adventure.md): a mega deep dive told through masked lines and inner voices on Peter and Wendy chapter 8 where Peter lies wounded on Marooners' Rock beside Wendy as the tide rises and tells her he can neither swim nor fly and ties her to Michael's lost kite and pushes her off and stays alone with the mermaids calling to the moon until one shudder of fear runs through him and he stands up smiling and says to die will be an awfully big adventure.
+- [I was only Huck](adventures-of-huckleberry-finn-i-was-only-huck.md): a mega deep dive told through masked lines and inner voices on Adventures of Huckleberry Finn chapter 6 where Huck wakes in the locked cabin to find Pap screaming about snakes and begging the dead to let him alone and crying under the table and then chasing Huck with a clasp-knife calling him the Angel of Death while Huck begs that he is only Huck and slips out of his jacket and sits all night behind a loaded gun waiting.
+- [I'll talk to you like a man](treasure-island-ill-talk-to-you-like-a-man.md): a mega deep dive told through masked lines and inner voices on Treasure Island chapters 10 and 11 where Jim crouches in the apple barrel and hears Long John Silver reveal he was Flint's quartermaster and recruit a young sailor with the very same flattering words he once used on Jim and lay out his plan to strike once the treasure is aboard.
+- [Our last candle](the-adventures-of-tom-sawyer-our-last-candle.md): a mega deep dive told through masked lines and inner voices on The Adventures of Tom Sawyer chapter 31 where Tom and Becky are lost deep in McDougal's cave and his shout echoes back like mocking laughter and he admits he made no marks and blows out her candle to save light and shares their picnic cake by a spring and tells her that little piece is their last candle.
+- [Quiet and cheery](black-beauty-quiet-and-cheery.md): a mega deep dive told through masked lines and inner voices on Black Beauty chapter 16 where Beauty wakes in a strange inn stable full of smoke from a pipe left in the hay loft and a panicked hostler cannot move a single horse until James Howard walks in speaking quiet and cheery and ties his scarf over Beauty's eyes and leads him out and goes back through the smoke for Ginger.
 - [Introducing him to her friends](pride-and-prejudice-introducing-him-to-her-friends.md): a mega deep dive told through masked lines and inner voices on Pride and Prejudice chapter 43 where Elizabeth braces for Mr. Darcy to flee from her merchant uncle on the grounds of Pemberley and Darcy instead asks to be introduced and walks beside Mr. Gardiner talking trout and invites him to fish there as often as he chooses while Elizabeth asks herself in silence why he is so altered.
 - [I'm very glad to see you](little-lord-fauntleroy-im-very-glad-to-see-you.md): a mega deep dive told through masked lines and inner voices on Little Lord Fauntleroy chapter 5 where Cedric walks into the dim library with the great mastiff Dougal beside him and shakes hands with the fierce old Earl whom all his relations hate and says he is very glad to see him and thanks him for the money that fed Bridget's family and the dog lays its head on the boy's knee.
 - [Much nicer than you look](pollyanna-much-nicer-than-you-look.md): a mega deep dive told through masked lines and inner voices on Pollyanna chapter 9 where Pollyanna keeps greeting a scowling rich man who has spoken to nobody in years and tells him she greets him because he never looks at the sun and that she is sure he is much nicer than he looks until he greets her first and Nancy cannot believe John Pendleton spoke.
@@ -3048,6 +3063,19 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, fifty-third batch on scary scenes told through masked lines and the inner voices around them drawn from books already in the source texts folder: a horse waking in a burning stable and a boy and a girl lost in a cave with their last candle and a ship's boy in an apple barrel hearing his friend plan murder and a boy chased by his father with a knife and a wounded boy alone on a rock as the tide rises:
+
+- **A rescuer's panic can freeze the frightened:** the first hostler was so frightened himself that he frightened the horses and not one would follow him which means a person who arrives in terror can make a terrified creature plant its feet harder and the freezing is a survival plan and not stubbornness.
+- **A familiar calm voice can carry a frightened creature through fire:** James spoke quiet and cheery as he did every morning and tied his scarf over Beauty's eyes which means the steadiest gift in a crisis can be an everyday voice and one trusted hand that shrinks the terror down to something a body can follow.
+- **A creature that reaches safety can call the next one out:** Beauty's whinny from the yard gave Ginger the courage to leave the burning stable which means a person who has made it through can help someone still inside simply by calling from where they stand.
+- **One small word can reveal a dying hope:** Tom said they might hear us and Becky heard the might as a chillier horror than the echo which means frightened listeners catch the small words that carry the truth a speaker meant to hide.
+- **Asking whether someone can bear the truth gives them a little control:** Tom asked Becky can you bear it if I tell you something before telling her the last candle which means a person carrying terrible news can let the listener brace and choose to hear it.
+- **Flattery repeated word for word is a script and not a gift:** Jim heard Silver tell a young sailor you're as smart as paint and I'll talk to you like a man in the very same words Silver once used on Jim which means a recruiter can offer a young person the respect they long for as a leash toward harm and recognizing the script is how a person breaks free.
+- **The deepest terror can be not being recognized:** Huck told his father he was only Huck and his father laughed and kept chasing him with a knife which means naming yourself to someone who should know you and seeing no recognition can be more frightening than the blade.
+- **Two people can be in torment in one room and only one holds the knife:** Pap begged the dead to let a poor devil alone and cried under the table and then chased his son calling him the Angel of Death which means a person can be both suffering and dangerous and the library can feel for his agony while naming the knife plainly.
+- **A famous brave line can cover the loneliest moment:** Peter felt one shudder of fear alone on the shrinking rock and then stood up smiling and said to die will be an awfully big adventure which means bravado about death can be a boy's way of never asking anyone to stay with him.
+- **The single moment that stood out most in this batch:** Huck in the cabin begging his father that he was only Huck while his father laughed a screechy laugh and chased him with the clasp-knife and that moment holds the whole batch because the most frightening danger in every scene was a person or a place that should have been safe turning into the threat while the frightened one tried to be known.
 
 ## Mega deep dives, fifty-second batch on faith in people restored told through masked lines and the inner voices around them drawn from books already in the source texts folder: a ruined lord cursing all mankind outside a cave and a rich young wife climbing into a fired weaver's room and a girl greeting a scowling man on a gravel road and a boy shaking hands with a grandfather everyone hates and a proud gentleman asking to meet a merchant on his own riverbank:
 
@@ -11218,6 +11246,447 @@ If you're pressured to sign a silence agreement, you can ask for time to talk wi
 ## Source:
 
 This page is a reflection, written from conversation with the library's owner about a public account of a workplace conflict at a small podcast studio. Names, dates, places and amounts have been left out.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/adventures-of-huckleberry-finn-i-was-only-huck.md
+
+# I was only Huck
+
+**Emotional energy:** Shrieking and pitch dark and heartbreaking because a boy locked in a log cabin in the woods by his drunken father wakes to screams and watches his father thrash at snakes no one else can see and crawl under the table begging the dead to leave him alone and then the father stands up wild-eyed and chases the boy around the cabin with a clasp-knife calling him the Angel of Death while the boy begs and says he is just Huck and slips out of his own jacket to escape and then sits behind a loaded gun through the endless night waiting for his father to wake.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to scary scenes which means moments of danger where a person is frightened for their life while the inner voices argue over whether to run or freeze or trust the hand held out to them. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a speaker argues with an inner evil genius (the little red figure on a person's shoulder from old cartoons) until deciding what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Huck's terror and honors his father's terror too and names plainly that a father beat and locked up his son and chased him with a knife and that a judge handed the boy back to that father and that the boy aiming a gun at his sleeping father is a desperate act the library does not hold up as a path.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Mark Twain's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with adventures-of-huckleberry-finn.
+
+1. [The passage](#the-passage)
+2. [Two drunks and one delirium tremens](#two-drunks-and-one-delirium-tremens)
+3. [Steal the key or saw myself out](#steal-the-key-or-saw-myself-out)
+4. [Yelling about snakes](#yelling-about-snakes)
+5. [Take him off](#take-him-off)
+6. [There was devils a-hold of him](#there-was-devils-a-hold-of-him)
+7. [That's the dead](#thats-the-dead)
+8. [Let a poor devil alone](#let-a-poor-devil-alone)
+9. [He went to crying](#he-went-to-crying)
+10. [Calling me the Angel of Death](#calling-me-the-angel-of-death)
+11. [I was only Huck](#i-was-only-huck-1)
+12. [I slid out of the jacket](#i-slid-out-of-the-jacket)
+13. [Rest a minute and then kill me](#rest-a-minute-and-then-kill-me)
+14. [How slow and still the time did drag along](#how-slow-and-still-the-time-did-drag-along)
+15. [From the fear to the body](#from-the-fear-to-the-body)
+16. [Keeping every need in view](#keeping-every-need-in-view)
+17. [The cabin at dawn](#the-cabin-at-dawn)
+18. [A rehearsal in the courtroom](#a-rehearsal-in-the-courtroom)
+19. [The ferry landing](#the-ferry-landing)
+20. [A runaway from Dover in the cabin](#a-runaway-from-dover-in-the-cabin)
+21. [The same night on a phone screen](#the-same-night-on-a-phone-screen)
+22. [What the night cost](#what-the-night-cost)
+23. [A jacket on the cabin floor](#a-jacket-on-the-cabin-floor)
+
+---
+
+## The passage:
+
+**Mark Twain · *Adventures of Huckleberry Finn* · Chapter VI · A locked log cabin in the woods on the Illinois shore of the Mississippi**
+
+Huckleberry Finn is a boy of about thirteen who narrates his own story in the plain talk of a Missouri river town. His mother is dead and his father whom everyone calls Pap is the town drunk. After Huck and Tom Sawyer found a robbers' treasure Huck was taken in by a kind widow who tried to teach him manners and religion and Judge Thatcher kept Huck's share of the money safe for him. Pap returned to town after a long absence and demanded the money. A new judge in town refused to take the boy from his father. Pap then grabbed Huck and rowed him across the river to an old log cabin in the woods where he keeps him locked in when he goes to town and beats him often. Huck has found an old saw blade and has been secretly sawing a hole through a log at the back of the cabin.
+
+[Read lines 1396–1452 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/adventures-of-huckleberry-finn.txt#L1396-L1452) · [Project Gutenberg 76](https://www.gutenberg.org/ebooks/76)
+
+>
+> After supper pap took the jug, and said he had enough whisky there for
+> two drunks and one delirium tremens. That was always his word. I judged
+> he would be blind drunk in about an hour, and then I would steal the
+> key, or saw myself out, one or t’other. He drank and drank, and tumbled
+> down on his blankets by-and-by; but luck didn’t run my way. He didn’t
+> go sound asleep, but was uneasy. He groaned and moaned and thrashed
+> around this way and that for a long time. At last I got so sleepy I
+> couldn’t keep my eyes open all I could do, and so before I knowed what
+> I was about I was sound asleep, and the candle burning.
+>
+> I don’t know how long I was asleep, but all of a sudden there was an
+> awful scream and I was up. There was pap looking wild, and skipping
+> around every which way and yelling about snakes. He said they was
+> crawling up his legs; and then he would give a jump and scream, and say
+> one had bit him on the cheek—but I couldn’t see no snakes. He started
+> and run round and round the cabin, hollering “Take him off! take him
+> off! he’s biting me on the neck!” I never see a man look so wild in the
+> eyes. Pretty soon he was all fagged out, and fell down panting; then he
+> rolled over and over wonderful fast, kicking things every which way,
+> and striking and grabbing at the air with his hands, and screaming and
+> saying there was devils a-hold of him. He wore out by-and-by, and laid
+> still a while, moaning. Then he laid stiller, and didn’t make a sound.
+> I could hear the owls and the wolves away off in the woods, and it
+> seemed terrible still. He was laying over by the corner. By-and-by he
+> raised up part way and listened, with his head to one side. He says,
+> very low:
+>
+> “Tramp—tramp—tramp; that’s the dead; tramp—tramp—tramp; they’re coming
+> after me; but I won’t go. Oh, they’re here! don’t touch me—don’t! hands
+> off—they’re cold; let go. Oh, let a poor devil alone!”
+>
+> Then he went down on all fours and crawled off, begging them to let him
+> alone, and he rolled himself up in his blanket and wallowed in under
+> the old pine table, still a-begging; and then he went to crying. I
+> could hear him through the blanket.
+>
+> By-and-by he rolled out and jumped up on his feet looking wild, and he
+> see me and went for me. He chased me round and round the place with a
+> clasp-knife, calling me the Angel of Death, and saying he would kill
+> me, and then I couldn’t come for him no more. I begged, and told him I
+> was only Huck; but he laughed _such_ a screechy laugh, and roared and
+> cussed, and kept on chasing me up. Once when I turned short and dodged
+> under his arm he made a grab and got me by the jacket between my
+> shoulders, and I thought I was gone; but I slid out of the jacket quick
+> as lightning, and saved myself. Pretty soon he was all tired out, and
+> dropped down with his back against the door, and said he would rest a
+> minute and then kill me. He put his knife under him, and said he would
+> sleep and get strong, and then he would see who was who.
+>
+> So he dozed off pretty soon. By-and-by I got the old split-bottom chair
+> and clumb up as easy as I could, not to make any noise, and got down
+> the gun. I slipped the ramrod down it to make sure it was loaded, then
+> I laid it across the turnip barrel, pointing towards pap, and set down
+> behind it to wait for him to stir. And how slow and still the time did
+> drag along.
+>
+
+### Two drunks and one delirium tremens:
+
+*The book's jug with each person's inner voices around the spoken line*
+
+After supper Pap takes the jug.
+
+*Pap's inner evil genius: Drink it all. The whole jug. Nobody tells you what to do. Not the widow. Not the judge. Not the boy.*
+
+*Pap answers in his head: Say the old joke. Make it a joke.*
+
+**Pap:** "Enough whisky here for two drunks and one delirium tremens."
+
+*Huck decodes the words: His old saying. That means a long drunk. Blind in an hour. Then the key. Then the saw.*
+
+*Pap worries afterward: Nothing. Pap worries about nothing until the jug is empty.*
+
+The library names this plainly because Pap jokes about drinking himself into delirium which means a man in the grip of an addiction can make light of the very thing that is destroying him and the joke is a mask over a body and mind that have been poisoned for years.
+
+### Steal the key or saw myself out:
+
+*The book's plan with Huck's inner voices made plain*
+
+*Huck's inner evil genius: He'll be blind drunk soon. Take the key off him. Or saw the last bit and run before he wakes.*
+
+*Huck answers in his head: Wait for him to sleep sound. Then go.*
+
+Pap drinks and drinks and tumbles onto his blankets but he does not sleep soundly. He groans and moans and thrashes for a long time. Huck tries to stay awake and falls asleep with the candle burning.
+
+The library names this plainly because Huck has been planning his escape from his own father for weeks which means a boy locked in a cabin and beaten has had to turn himself into his own rescuer since the adults with the power to protect him left him where he was.
+
+### Yelling about snakes:
+
+*The book's waking with each person's inner voices made plain*
+
+An awful scream wakes Huck. Pap is skipping around the cabin looking wild and yelling about snakes crawling up his legs. He jumps and screams that one bit him on the cheek.
+
+*Huck's inner evil genius: Snakes. Where? You can't see them. Maybe they're real. Maybe they're on you.*
+
+*Huck answers in his head: There's no snakes. I don't see no snakes. It's in his head.*
+
+*Pap's inner voice: They're everywhere. On my legs. On my face. Get them off.*
+
+The library names this plainly because Pap sees snakes no one else can see which means a body being pulled off alcohol after years of heavy drinking can fill a man's eyes with horrors that are utterly real to him and the terror he feels is as real as any danger in the room.
+
+### Take him off:
+
+*The book's pleading with each person's inner voices around the spoken lines*
+
+*Pap's inner evil genius: Scream. Nobody will help. Scream louder.*
+
+*Pap answers in his head: Somebody take it off me.*
+
+**Pap:** Running round and round the cabin. "Take him off! Take him off! He's biting me on the neck!"
+
+*Huck decodes the scream: Take him off. He's asking for help. He's asking me. There's nothing there to take off.*
+
+*Huck's inner voice: I never saw a man look so wild in the eyes.*
+
+The library names this plainly because Pap screams take him off into a cabin where his own son is the one other person which means a man drowning in terror can call out for help to the very boy he has been beating and the boy has no way to give help against a snake that is not there.
+
+### There was devils a-hold of him:
+
+*The book's thrashing with each person's inner voices made plain*
+
+Pap falls down panting and then rolls over and over kicking things and striking and grabbing at the air and screaming that there are devils holding him.
+
+*Huck's inner evil genius: He's fighting devils. What if he grabs you thinking you're one?*
+
+*Huck answers in his head: Stay back. Stay in the corner. Watch his hands.*
+
+The library names this plainly because Pap feels devils holding him which means a father whose own violence has terrified his son for years is now trapped in his own terror and the cabin holds two frightened people with no one to help either of them.
+
+### That's the dead:
+
+*The book's quiet with each person's inner voices around the spoken lines*
+
+Pap wears out and lies quiet and moans and then lies quieter. The owls and the wolves call far off in the woods. The cabin seems terribly quiet. Pap raises himself partway and listens with his head on one side.
+
+*Pap's inner evil genius: Listen. Footsteps. They're here for you at last. Every man you cheated. Every night you spent drunk. Your wife.*
+
+*Pap answers in his head: I won't go.*
+
+**Pap:** Very low. "Tramp tramp tramp. That's the dead. Tramp tramp tramp. They're coming after me but I won't go."
+
+*Huck decodes the whisper: The dead. He hears the dead marching. My mother's dead. Does he hear her?*
+
+*Pap worries afterward: If I go with them where do I go?*
+
+The library names this plainly because Pap hears the dead marching to take him which means a man who has spent a lifetime running from his own grief and guilt may hear them at last as footsteps in the dark and the library leaves room for the possibility that Pap's dead wife walks somewhere in that march.
+
+### Let a poor devil alone:
+
+*The book's begging with each person's inner voices around the spoken lines*
+
+**Pap:** "Oh they're here! Don't touch me. Don't! Hands off. They're cold. Let go. Oh let a poor devil alone!"
+
+*Huck decodes the words: Let a poor devil alone. He's calling himself a poor devil. He's begging.*
+
+*Huck's inner evil genius: Good. Let him beg. He never let you go when you begged.*
+
+*Huck answers in his head: I don't feel good. I just feel scared.*
+
+The library names this plainly because the man who locks his son in and beats him now begs invisible hands to leave him alone which means Pap's cruelty and his terror sit inside one man and the library can call out every blow he gave Huck while also seeing a poor devil crying under a table.
+
+### He went to crying:
+
+*The book's table with Huck's inner voices made plain*
+
+Pap crawls on all fours begging and rolls himself in his blanket and wallows under the old pine table and begins to cry. Huck can hear him crying through the blanket.
+
+*Huck's inner evil genius: Go to him. He's your pap. He's crying.*
+
+*Huck's other inner evil genius: Stay back. He'll grab you.*
+
+*Huck answers in his head: I don't know what to do. Nobody ever showed me what to do with Pap crying.*
+
+The library names this plainly because Huck hears his father crying under a table and has no idea what to do which means a boy raised without any adult who showed him tenderness is left alone in the dark with a crying father he cannot safely comfort.
+
+### Calling me the Angel of Death:
+
+*The book's knife with each person's inner voices around the spoken lines*
+
+Pap rolls out and jumps to his feet looking wild. He sees Huck.
+
+*Pap's inner evil genius: That's him. The Angel of Death. Here for you. Kill him first. Kill him and he can't take you.*
+
+*Pap answers in his head: Kill it. Kill the angel.*
+
+He goes for Huck and chases him around the cabin with a clasp-knife calling him the Angel of Death and saying he will kill him so the angel can't take him.
+
+*Huck decodes the words: The Angel of Death. He doesn't see me. He sees death. He's trying to kill death and death looks like me.*
+
+The library names this plainly because Pap chases his own son with a knife meaning to kill him which means alcohol and terror turned a father into a deadly danger to the boy and the library names that danger plainly while also naming that Pap believed he was fighting for his own life against death itself.
+
+### I was only Huck:
+
+*The book's begging with each person's inner voices around the spoken lines*
+
+*Huck's inner evil genius: Run. Don't talk. Talking won't reach him.*
+
+*Huck answers in his head: Tell him. Tell him it's me. He has to know it's me.*
+
+**Huck:** Begging. In an invented line drawn from the book's report. "Pap it's me! It's just Huck! I ain't no angel! It's Huck!"
+
+*Pap decodes the voice: Huck? The angel says it's Huck. The angel is lying. The angel lies every time.*
+
+Pap laughs a screechy laugh and roars and curses and keeps chasing him.
+
+*Huck worries afterward: He didn't know me. He didn't know his own boy's voice.*
+
+The library names this plainly because Huck tells his father who he is and his father laughs and chases him which means the most terrifying moment for a frightened person can be naming himself to someone who should know him and not being recognized.
+
+### I slid out of the jacket:
+
+*The book's escape with Huck's inner voices made plain*
+
+Once when Huck turns short and dodges under Pap's arm Pap grabs him by the jacket between the shoulders.
+
+*Huck's inner evil genius: You're gone. He's got you.*
+
+*Huck answers in his head: The jacket. Slide out of the jacket.*
+
+He slides out of the jacket as quick as lightning and saves himself.
+
+The library names this plainly because Huck escapes by leaving his jacket in his father's hand which means a person caught by someone dangerous can sometimes survive by letting go of what was grabbed and the jacket left behind is a small picture of everything Huck will soon leave behind to stay alive.
+
+### Rest a minute and then kill me:
+
+*The book's door with each person's inner voices around the spoken lines*
+
+Pap tires and drops down with his back against the door.
+
+*Pap's inner evil genius: Rest. Get strong. Then finish it.*
+
+*Pap answers in his head: Sleep. Then see who is who.*
+
+**Pap:** In an invented line drawn from the book's report. "I'll rest a minute and then I'll kill you. I'll sleep and get strong and then I'll see who's who."
+
+He puts the knife under him.
+
+*Huck decodes the words: Rest a minute and then kill me. He means it. He's sitting against the one door. The knife's under him.*
+
+*Pap worries afterward: Nothing. Pap's eyes close.*
+
+The library names this plainly because Pap sits against the cabin's one door with a knife under him promising to kill his son after a rest which means the boy is trapped in a single room with a man who has just tried to kill him and nobody on earth knows where either of them is.
+
+### How slow and still the time did drag along:
+
+*The book's gun with Huck's inner voices made plain*
+
+Pap dozes. Huck climbs on an old split-bottom chair as quietly as he can and takes down the gun. He slips the ramrod down to make sure it is loaded. He lays it across the turnip barrel pointing toward Pap and sits down behind it to wait for him to stir.
+
+*Huck's inner evil genius: If he moves shoot. He said he'd kill you. Shoot.*
+
+*Huck answers in his head: Wait. Just wait. Maybe he'll wake up Pap again. Maybe he won't move.*
+
+*Huck's inner voice: How slow the time drags. How quiet.*
+
+The library names this plainly because a boy of thirteen sits all night behind a loaded gun aimed at his own father which means the adults who left Huck in that cabin forced a boy into a choice no person should ever face and the library holds up the waiting and not the trigger because Huck waited and his father woke the next morning with no memory of the knife.
+
+### From the fear to the body:
+
+The fear in this cabin lives in a scream that yanks Huck out of sleep and in legs that run in circles around a single room and in shoulders that feel a hand grab the jacket between them and in a long night of sitting motionless behind a gun while every creak of the floor might be Pap waking. Pap's fear lives in skin that feels snakes and devils and cold hands of the dead. The library reads both bodies as bodies in torment and keeps the difference plain: one of them held the knife.
+
+### Keeping every need in view:
+
+Food is supper eaten in a cabin where Huck is locked in. Shelter is a log cabin that works like a prison and a single door blocked by a sleeping man with a knife. Connection is the deepest wound because Huck's one living parent cannot recognize him and calls him death. The library keeps Pap's needs in view too because a man with a body ruined by drink and a mind full of the dead needed medical care and a sober friend and someone to sit with him through withdrawal and the town gave him a jug and a judge's blessing instead.
+
+### The cabin at dawn:
+
+*An invented scene at dawn where Pap wakes and Huck watches with each person's inner voices around the spoken lines*
+
+*Pap's inner evil genius: The boy has the gun. He's going to shoot you. Grab it.*
+
+*Pap answers in his head: My head. Everything aches. Why is the gun out?*
+
+**Pap:** In an invented line. "What you doing with the gun?"
+
+*Huck's inner evil genius: Tell him. Tell him he tried to kill you.*
+
+*Huck answers in his head: He'll beat me for lying. Say somebody tried to get in.*
+
+**Huck:** "Somebody tried to get in Pap. I was laying for him."
+
+*Pap decodes the words: Somebody tried to get in. Good boy.*
+
+*Huck worries afterward: He doesn't remember. He'll never remember. Nobody else knows.*
+
+### A rehearsal in the courtroom:
+
+*An invented rehearsal of the day the new judge decided Huck would stay with his father*
+
+The new judge sits at his bench. Pap stands in borrowed clothes. Huck sits beside the widow.
+
+*The judge's inner evil genius: A father's right is sacred. Don't step between a man and his son.*
+
+*The judge answers in his head: Ask the boy. He's the one who'll live with it.*
+
+In this invented rehearsal the judge says something different.
+
+**The judge:** "Huckleberry. Step up here by me. Tell me what happens when your father drinks."
+
+*Huck decodes the question: When he drinks. He wants to know. Nobody asked before.*
+
+**Huck:** "He hides me with a hickory. And sometimes he sees snakes."
+
+*The judge worries afterward: I nearly sent this boy home with him.*
+
+**The judge:** "Then you'll stay with the widow. And your father will get a bed at the county infirmary and a doctor to see him through the drying out if he'll take it."
+
+The rehearsal ends with a boy walking out of a small courthouse holding a widow's hand while across the square a doctor speaks quietly to a shaking man on a bench.
+
+### The ferry landing:
+
+*An invented conversation at the ferry landing where a townsman jokes about Pap and a speaker answers over three turns with each person's inner voices around the spoken lines*
+
+**The evil genius:** A loafer on the landing. "Old Finn's across the river drinking himself to death with that boy of his. Good riddance. Somebody ought to tar and feather him and ride him out on a rail and let the river have whatever's left."
+
+*The evil genius's inner evil genius: What if they ask about your own jug? You've been drunk since Tuesday.*
+
+*The evil genius answers in his head: Laugh. Everybody laughs at Finn.*
+
+*The speaker's inner evil genius: You're the ferryman. They'll stop riding your ferry.*
+
+*The speaker answers in his head: Talk plain.*
+
+**The speaker:** "Tar and feather him and let the river have what's left means burning and drowning a man while his boy is locked in a cabin with him. The boy's the one that river would get first."
+
+*The evil genius decodes in his head: The boy. Change ground.*
+
+**The evil genius:** Second tactic. "Then leave them both. The judge said a boy belongs with his pa."
+
+**The speaker:** "The judge was wrong. I've seen the bruises on that boy at the landing. I'll row over at noon with the widow and Judge Thatcher and ask the boy himself where he wants to be and bring a doctor for Finn."
+
+**The evil genius:** Third tactic and quieter. "Finn'll shoot you."
+
+**The speaker:** "Then the widow and the judge and I will walk over in daylight when he's sober and stand in the clearing and each call out a name. A man who sees snakes at night is a scared man at noon."
+
+*The speaker worries afterward: Am I a fool to go?*
+
+**The evil genius:** After a long pause. "My pa saw snakes too. He chased my ma out in the snow. I hid in the woodpile. Nobody ever showed up."
+
+**The speaker:** "A boy hiding in a woodpile while nobody showed up sounds so frightening and so alone and I'm sorry. Ride over with me at noon. You know what that boy is living through better than anybody here."
+
+### A runaway from Dover in the cabin:
+
+*An invented crossover where David Copperfield from David Copperfield meets Huck in a dream*
+
+David Copperfield is a boy from another novel in this library whose stepfather beat him with a cane until David bit his hand and who was sent away to work in a London warehouse at ten and finally ran away on foot all the way to his aunt's cottage in Dover with his shoes falling apart.
+
+*Huck's inner evil genius: A rich boy. He'll think you're trash.*
+
+*Huck answers in his head: His shoes are worn through. He walked a long way.*
+
+**David:** "My stepfather beat me and locked me in my room. I walked a hundred miles to someone who would keep me."
+
+**Huck:** "I ain't got nobody to walk to. The widow tried. The judge give me back."
+
+*David decodes the words: The judge gave him back. Nobody to walk to.*
+
+**David:** "I didn't know my aunt would keep me until I knocked. You might not know who would keep you until you knock either."
+
+*David worries afterward: Is that true? I hope it's true for him.*
+
+### The same night on a phone screen:
+
+The night has a modern twin in a girl of fifteen whose father has been drinking for days and stopped suddenly and is now shouting at things on the walls and waving a kitchen knife while she locks herself in the bathroom with her phone.
+
+*An invented text exchange*
+
+*Her inner evil genius: Don't text anyone. They'll take Dad away. It's your fault for hiding the bottles.*
+
+*She answers in her head: He doesn't know me. Text Aunt Rosa.*
+
+**She texts:** dad is seeing things and has a knife. I'm locked in the bathroom. he doesn't know who I am.
+
+*Her aunt decodes the text: A knife. She's locked in. Distance first. Then help for both of them.*
+
+**Her aunt texts back:** stay locked in. climb out the window to Mrs. Okafor's porch if you can. I'm calling 911 for an ambulance for him and driving over. stopping drinking suddenly can make a person see things and it's a medical emergency for him too. you did nothing wrong.
+
+*She worries afterward: Will they hurt him? Will they take him?*
+
+**Her aunt texts:** I'll stay on the phone with the dispatcher and tell them he's sick and scared and needs a hospital. I'll be with you in twenty minutes.
+
+### What the night cost:
+
+Pap masked his addiction as an old joke about two drunks and one delirium tremens and Huck masked his plan to escape behind sleep and masked the knife the next morning as somebody tried to get in. Pap's terror was utterly unmasked because a man screaming at snakes and begging the dead and crying under a table hides nothing. The book shows where the night leads because a few days later Huck finishes sawing through the log and kills a wild pig and spreads its blood so the town will think he was murdered and escapes downriver to an island where he meets Jim who has run away from slavery and the two of them float the Mississippi on a raft. The flourishing game in this cabin runs like this: Huck has food and a roof just as a prisoner and his father is both his captor and a man in agony and the judge and the town are the opponents who left him there and the first pro-human move Huck can make is slipping out of the jacket and the second is waiting instead of firing and the third is the escape that leads him to the deepest friendship of his life. The library names plainly that a court gave a boy back to a father who beat him which means the people with power over Huck's life chose a father's rights over a boy's safety. The pro-human answer is a boy who waits through the night without firing and a town that rows across the river at noon to bring the boy out and a doctor in for the father.
+
+### A jacket on the cabin floor:
+
+Long after that night the cabin in the woods has fallen in. I picture a dirt floor in gray dawn light with a small torn jacket lying in a heap by the door and an old gun laid across a turnip barrel and an empty jug on its side under a pine table and through a gap in the logs at the back the first glint of the river.
+
+Source: Adventures of Huckleberry Finn by Mark Twain (1884) chapter 6 from Project Gutenberg ebook 76 at https://www.gutenberg.org/ebooks/76 with a local copy in [the source texts folder](../source-texts/adventures-of-huckleberry-finn.txt).
 
 
 ---
@@ -20883,6 +21352,475 @@ The gentle advice at the top of this page, a mother telling her foal to "never b
 **Prediction and alternative route:** A reader who heard Ginger had thrown her trainer might predict she would be sold off as dangerous or beaten worse, and instead the old master walked out with oats at sunset. An alternative route could have Mr. Ryder do the breaking-in himself from the first day, coaxing the halter on with oats and patience, so Ginger never learns that hands mean pain and never needs teeth to protect herself. What really happened is that his kindness helped her heal and she was trained gently afterward, but the early harm stayed with her, and later owners who tightened her reins and drove her too fast wore out her body until, as Beauty later learns, she was worked to the end of her strength.
 
 Source: Black Beauty, by Anna Sewell (1877), chapters 1 and 7, quoted from the [plain-text copy in the source texts folder](../source-texts/black-beauty.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/black-beauty-quiet-and-cheery.md
+
+# Quiet and cheery
+
+**Emotional energy:** Choking and frantic and then steadied because a black horse wakes in a strange stable full of smoke while flames crackle through an open trapdoor and a panicked stranger yanks at every halter and every horse plants its feet until a young groom he knows walks in speaking quiet and cheery and ties a scarf over his eyes and leads him out into the starlight while the horses nobody could reach burn behind him.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to scary scenes which means moments of danger where a person or creature is frightened for their life while the inner voices argue over whether to run or freeze or trust the hand held out to them. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a speaker argues with an inner evil genius (the little red figure on a person's shoulder from old cartoons) until deciding what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. In this book the narrator is a horse so the horses get inner voices too. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors every frozen horse as a creature doing the safest thing it knew and names plainly that horses died screaming in a fire that began with a careless pipe.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Anna Sewell's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with black-beauty.
+
+1. [The passage](#the-passage)
+2. [A young man with a pipe in his mouth](#a-young-man-with-a-pipe-in-his-mouth)
+3. [The air seemed all thick and choking](#the-air-seemed-all-thick-and-choking)
+4. [Something in the sound so strange](#something-in-the-sound-so-strange)
+5. [So frightened himself that he frightened me](#so-frightened-himself-that-he-frightened-me)
+6. [Nobody we knew to trust in](#nobody-we-knew-to-trust-in)
+7. [Quiet and cheery](#quiet-and-cheery-1)
+8. [Tied it lightly over my eyes](#tied-it-lightly-over-my-eyes)
+9. [A shrill whinny](#a-shrill-whinny)
+10. [James Howard Are you there](#james-howard-are-you-there)
+11. [My brave lad](#my-brave-lad)
+12. [The shrieks of those poor horses](#the-shrieks-of-those-poor-horses)
+13. [From the fear to the body](#from-the-fear-to-the-body)
+14. [Keeping every need in view](#keeping-every-need-in-view)
+15. [The hay loft in the morning](#the-hay-loft-in-the-morning)
+16. [A rehearsal with a lantern](#a-rehearsal-with-a-lantern)
+17. [The tap room of the inn](#the-tap-room-of-the-inn)
+18. [A sled dog in the inn yard](#a-sled-dog-in-the-inn-yard)
+19. [The same night on a phone screen](#the-same-night-on-a-phone-screen)
+20. [What the fire cost](#what-the-fire-cost)
+21. [A scarf on a stable door](#a-scarf-on-a-stable-door)
+
+---
+
+## The passage:
+
+**Anna Sewell · *Black Beauty* · Chapter 16 · An inn stable in a market town in England**
+
+Black Beauty is a black horse who tells his own life story. He was raised gently and now belongs to a kind master named Squire Gordon at an estate called Birtwick Park. His stable mate Ginger is a chestnut mare who was handled roughly when she was young and learned to bite and kick and who is slowly learning to trust. The head groom John Manly never allows a pipe in the stable. James Howard is the young under-groom who is about to leave Birtwick for a new place and is driving the master and mistress on a journey for the first time on his own. On the first night of the journey they stop at a large inn in a market town and the inn's hostlers put Beauty and Ginger in a long stable among strange horses.
+
+[Read lines 1726–1830 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/black-beauty.txt#L1726-L1830) · [Project Gutenberg 271](https://www.gutenberg.org/ebooks/271)
+
+> Later on in the evening a traveler's horse was brought in by the second
+> hostler, and while he was cleaning him a young man with a pipe in his
+> mouth lounged into the stable to gossip.
+>
+> “I say, Towler,” said the hostler, “just run up the ladder into the loft
+> and put some hay down into this horse's rack, will you? only lay down
+> your pipe.”
+>
+> “All right,” said the other, and went up through the trapdoor; and I
+> heard him step across the floor overhead and put down the hay. James
+> came in to look at us the last thing, and then the door was locked.
+>
+> I cannot say how long I had slept, nor what time in the night it was,
+> but I woke up very uncomfortable, though I hardly knew why. I got up;
+> the air seemed all thick and choking. I heard Ginger coughing and one
+> of the other horses seemed very restless; it was quite dark, and I could
+> see nothing, but the stable seemed full of smoke, and I hardly knew how
+> to breathe.
+>
+> The trapdoor had been left open, and I thought that was the place it
+> came through. I listened, and heard a soft rushing sort of noise and a
+> low crackling and snapping. I did not know what it was, but there was
+> something in the sound so strange that it made me tremble all over. The
+> other horses were all awake; some were pulling at their halters, others
+> stamping.
+>
+> At last I heard steps outside, and the hostler who had put up the
+> traveler's horse burst into the stable with a lantern, and began to
+> untie the horses, and try to lead them out; but he seemed in such a
+> hurry and so frightened himself that he frightened me still more. The
+> first horse would not go with him; he tried the second and third, and
+> they too would not stir. He came to me next and tried to drag me out of
+> the stall by force; of course that was no use. He tried us all by turns
+> and then left the stable.
+>
+> No doubt we were very foolish, but danger seemed to be all round, and
+> there was nobody we knew to trust in, and all was strange and uncertain.
+> The fresh air that had come in through the open door made it easier to
+> breathe, but the rushing sound overhead grew louder, and as I looked
+> upward through the bars of my empty rack I saw a red light flickering
+> on the wall. Then I heard a cry of “Fire!” outside, and the old hostler
+> quietly and quickly came in; he got one horse out, and went to another,
+> but the flames were playing round the trapdoor, and the roaring overhead
+> was dreadful.
+>
+> The next thing I heard was James' voice, quiet and cheery, as it always
+> was.
+>
+> “Come, my beauties, it is time for us to be off, so wake up and come
+> along.” I stood nearest the door, so he came to me first, patting me as
+> he came in.
+>
+> “Come, Beauty, on with your bridle, my boy, we'll soon be out of this
+> smother.” It was on in no time; then he took the scarf off his neck, and
+> tied it lightly over my eyes, and patting and coaxing he led me out
+> of the stable. Safe in the yard, he slipped the scarf off my eyes, and
+> shouted, “Here somebody! take this horse while I go back for the other.”
+>
+> A tall, broad man stepped forward and took me, and James darted back
+> into the stable. I set up a shrill whinny as I saw him go. Ginger told
+> me afterward that whinny was the best thing I could have done for her,
+> for had she not heard me outside she would never have had courage to
+> come out.
+>
+> There was much confusion in the yard; the horses being got out of other
+> stables, and the carriages and gigs being pulled out of houses and
+> sheds, lest the flames should spread further. On the other side the yard
+> windows were thrown up, and people were shouting all sorts of things;
+> but I kept my eye fixed on the stable door, where the smoke poured out
+> thicker than ever, and I could see flashes of red light; presently I
+> heard above all the stir and din a loud, clear voice, which I knew was
+> master's:
+>
+> “James Howard! James Howard! Are you there?” There was no answer, but I
+> heard a crash of something falling in the stable, and the next moment
+> I gave a loud, joyful neigh, for I saw James coming through the smoke
+> leading Ginger with him; she was coughing violently, and he was not able
+> to speak.
+>
+> “My brave lad!” said master, laying his hand on his shoulder, “are you
+> hurt?”
+>
+> James shook his head, for he could not yet speak.
+>
+> “Ay,” said the big man who held me; “he is a brave lad, and no mistake.”
+>
+> “And now,” said master, “when you have got your breath, James, we'll get
+> out of this place as quickly as we can,” and we were moving toward the
+> entry, when from the market-place there came a sound of galloping feet
+> and loud rumbling wheels.
+>
+> “'Tis the fire-engine! the fire-engine!” shouted two or three voices,
+> “stand back, make way!” and clattering and thundering over the stones
+> two horses dashed into the yard with a heavy engine behind them. The
+> firemen leaped to the ground; there was no need to ask where the fire
+> was--it was rolling up in a great blaze from the roof.
+>
+> We got out as fast as we could into the broad quiet market-place; the
+> stars were shining, and except the noise behind us, all was still.
+> Master led the way to a large hotel on the other side, and as soon as
+> the hostler came, he said, “James, I must now hasten to your mistress;
+> I trust the horses entirely to you, order whatever you think is needed,”
+>  and with that he was gone. The master did not run, but I never saw
+> mortal man walk so fast as he did that night.
+>
+
+### A young man with a pipe in his mouth:
+
+*The book's evening with each person's inner voices around the spoken lines*
+
+A young man named Dick Towler lounges into the stable with a pipe in his mouth to gossip with the second hostler.
+
+*The hostler's inner evil genius: Ask him to fetch the hay. Saves you a climb. The pipe's his business.*
+
+*The hostler answers in his head: Tell him to put the pipe down. That's enough.*
+
+**The hostler:** "I say Towler just run up the ladder into the loft and put some hay down into this horse's rack will you? Only lay down your pipe."
+
+*Towler's inner evil genius: Lay it down? It's barely lit. Nobody's watching. It's a stone floor.*
+
+*Towler answers in his head: It's a stone floor. Keep it in my teeth. Quick trip.*
+
+**Towler:** "All right."
+
+*The hostler decodes the answer: All right. He'll lay it down.*
+
+*Towler worries afterward: Did I leave it up there? No. It's in my pocket. Is it?*
+
+The library names this plainly because the hostler named the pipe and Towler said all right and carried it into a loft full of hay anyway which means a fire that killed horses began with a casual all right that hid a choice nobody checked.
+
+### The air seemed all thick and choking:
+
+*The book's waking with the horses' inner voices made plain*
+
+Beauty wakes in the dark feeling very uncomfortable. The air is thick and choking. Ginger is coughing and another horse is restless.
+
+*Beauty's inner evil genius: Something's wrong and you can't see it. You're tied. You can't run. You'll choke right here in a stranger's stall.*
+
+*Beauty answers in his head: Breathe slowly. Listen. Find where the smell starts.*
+
+*Ginger's inner voice: Smoke. Men bring trouble. Pull. Pull at the halter.*
+
+The library names this plainly because the horses wake tied in their stalls in a dark stable filling with smoke which means a creature in danger who cannot move away from the danger feels terror double over on itself because the body that wants to run is held fast.
+
+### Something in the sound so strange:
+
+*The book's crackling with Beauty's inner voices made plain*
+
+The trapdoor overhead was left open. Beauty hears a soft rushing noise and a low crackling and snapping.
+
+*Beauty's inner evil genius: You don't know what that is. That makes it worse. The worst things are the ones you can't name.*
+
+*Beauty answers in his head: I don't know what it is. My whole body knows to tremble anyway.*
+
+He trembles all over. The other horses pull at their halters and stamp.
+
+The library names this plainly because Beauty trembles at a sound he cannot name which means fear can arrive in the body before the mind has any word for the danger and the trembling is the body's own plain report.
+
+### So frightened himself that he frightened me:
+
+*The book's first rescuer with each creature's inner voices around the spoken lines*
+
+A hostler bursts into the stable with a lantern and starts untying horses and dragging at them.
+
+*The hostler's inner evil genius: Get them out. Pull harder. If you lose the horses you lose your place and your room over the yard.*
+
+*The hostler answers in his head: Pull. Pull. Why won't they move?*
+
+**The hostler:** In an invented line drawn from the book's report. "Move! Move you brute! Get out!"
+
+*Beauty decodes the voice: Shouting. Yanking. He's afraid. If he's afraid the danger must be everywhere. Don't follow a frightened stranger into more danger.*
+
+He tries to drag Beauty out of the stall by force. Beauty does not move. The hostler tries every horse in turn and then leaves.
+
+*The hostler worries afterward: I left them. I left them all. What will the landlord say? What will I see when I sleep?*
+
+The library names this plainly because the hostler was so frightened that his fear frightened the horses which means a rescuer who arrives in panic can make a terrified creature freeze harder and the hostler deserves understanding for his fear and the horses deserve understanding for their refusal.
+
+### Nobody we knew to trust in:
+
+*The book's reasoning with Beauty's inner voices made plain*
+
+*Beauty's inner evil genius: Stay. The stall is the one place that's yours. Out there is fire and strangers.*
+
+*Beauty answers in his head: Danger is all round. Nobody here is anybody I know. All is strange and uncertain. Who do I follow?*
+
+The fresh air from the open door makes breathing easier but the roar overhead grows louder. Through the bars of his empty rack Beauty sees a red light flickering on the wall. Someone outside shouts Fire. The old hostler slips in quietly and leads one horse out and goes for another but flames are playing round the trapdoor.
+
+The library names this plainly because Beauty says there was nobody they knew to trust in which means a creature in danger may refuse help from strangers because trust is built over time and a fire does not wait for trust to grow.
+
+### Quiet and cheery:
+
+*The book's familiar voice with each creature's inner voices around the spoken lines*
+
+Then Beauty hears James's voice quiet and cheery as it is every day.
+
+*James's inner evil genius: The roof is burning. Run in shouting. Grab the first one. There's no time for soft voices.*
+
+*James answers in his head: They'll freeze if I shout. Talk like it's morning. Talk like it's a morning drive.*
+
+**James:** "Come my beauties it is time for us to be off so wake up and come along."
+
+*Beauty decodes the voice: James. The voice from every morning. Quiet. Cheery. If James is calm then this is something James can handle.*
+
+*James worries afterward: Did they hear me over the roar? Did Ginger hear?*
+
+The library names this plainly because James chooses a calm everyday voice in a burning stable which means the steadiest gift a rescuer can offer a frightened creature is a familiar voice that does not carry the rescuer's own terror.
+
+### Tied it lightly over my eyes:
+
+*The book's scarf with each creature's inner voices around the spoken lines*
+
+**James:** Patting Beauty as he reaches him. "Come Beauty on with your bridle my boy. We'll soon be out of this smother."
+
+*James's inner evil genius: He won't walk toward the fire. Blindfold him or drag him.*
+
+*James answers in his head: Blindfold him gently. If he can't see the flames he'll follow my hand.*
+
+He ties the scarf from his own neck lightly over Beauty's eyes and pats and coaxes him out of the stable.
+
+*Beauty decodes the scarf: Dark. Soft. Smells of James. I can't see the red light. I can feel his hand.*
+
+*James worries afterward: Is the knot too tight? Can he breathe?*
+
+Safe in the yard James slips the scarf off.
+
+The library names this plainly because James covers Beauty's eyes so the horse can walk past the flames by trusting a hand instead of fighting a sight which means sometimes care in a crisis means shrinking the terror down to one hand and one voice.
+
+### A shrill whinny:
+
+*The book's call with each creature's inner voices around the sound*
+
+**James:** "Here somebody! Take this horse while I go back for the other."
+
+A tall broad man takes Beauty. James darts back into the stable.
+
+*Beauty's inner evil genius: Let him go. You're out. You're safe. Stand quiet.*
+
+*Beauty answers in his head: Ginger's in there. Call her. Call so she knows where the safe place is.*
+
+Beauty sets up a shrill whinny.
+
+*Ginger decodes the whinny: Beauty. Outside. Alive. Outside is alive.*
+
+Ginger tells Beauty afterward that his whinny gave her the courage to walk out.
+
+The library names this plainly because Beauty's whinny from the safe yard told Ginger that outside meant life which means a creature who has reached safety can help the one left in danger simply by calling from where it stands.
+
+### James Howard Are you there:
+
+*The book's master with each person's inner voices around the spoken line*
+
+The yard is full of confusion and shouting and carriages being pulled clear. Smoke pours out thicker than ever.
+
+*The master's inner evil genius: The boy went back in. He's dead. You sent him on this journey.*
+
+*The master answers in his head: Call his name. Call it loud.*
+
+**The master:** "James Howard! James Howard! Are you there?"
+
+There is no answer. Something crashes inside. Then James walks out through the smoke leading Ginger. She is coughing violently and he cannot speak.
+
+*The master worries afterward: I nearly lost him. He's leaving Birtwick for his new place next month and I nearly lost him tonight.*
+
+### My brave lad:
+
+*The book's thanks with each person's inner voices around the spoken lines*
+
+*The master's inner evil genius: Scold him for the risk. He could have died for a horse.*
+
+*The master answers in his head: Thank him. Touch him. Ask if he's hurt.*
+
+**The master:** Laying his hand on James's shoulder. "My brave lad! Are you hurt?"
+
+James shakes his head because he cannot yet speak.
+
+**The big man holding Beauty:** "Ay he is a brave lad and no mistake."
+
+*James decodes the hand on his shoulder: The master. Proud. Not angry.*
+
+*The master worries afterward: Should I have told him never to do it again? No. He'd do it again. So would I.*
+
+### The shrieks of those poor horses:
+
+*The book's aftermath with the horses' inner voices made plain*
+
+The fire engine thunders into the yard. James leads Beauty and Ginger across the quiet market-place under the stars to another hotel. Before they reach their new stalls they hear the shrieks of the horses left burning in the stable.
+
+*Beauty's inner evil genius: You could have helped them. You whinnied for Ginger and not for them.*
+
+*Beauty answers in his head: I didn't know them. I couldn't reach them. It's terrible. It's terrible.*
+
+*Ginger's inner voice: That could have been me. That was nearly me.*
+
+The library names this plainly because horses burned to death screaming in a stable fire that began with a pipe in a hay loft which means carelessness by one person ended living creatures' lives in agony and the horses who froze in their stalls were not foolish but frightened and alone.
+
+### From the fear to the body:
+
+The fear in this stable lives in throats that choke on smoke and in legs that tremble and plant themselves and in heads that yank against halters. Beauty's body trembles before his mind knows the word fire. Ginger coughs so badly she can barely walk. James cannot speak after the smoke. The library reads every frozen hoof as a body doing what it was built to do when danger is everywhere and no trusted guide is near which means freezing is a survival plan and not a failure.
+
+### Keeping every need in view:
+
+Shelter was the first need lost because the stable was the horses' place of rest and in minutes it turned into a trap. Connection was what saved Beauty and Ginger because a voice and a hand they knew got them out while the strange horses had nobody they knew. Food and water and rest waited across the square at the hotel where James ordered whatever the horses needed. The library also keeps James in view because a young groom ran twice into a burning building and the next morning he looked very happy which means being trusted and thanked fed something in him too.
+
+### The hay loft in the morning:
+
+*An invented scene the next morning where the hostler finds Dick Towler in the ruined yard with each person's inner voices around the spoken lines*
+
+**The hostler:** "Did you take the pipe up?"
+
+*Towler's inner evil genius: Deny it. They'll turn you off. You'll never work in a stable again. You'll be on the road.*
+
+*Towler answers in his head: Horses died. I heard them. Say it.*
+
+**Towler:** "I think I did. I don't remember putting it down."
+
+*The hostler decodes in his head: I think I did. He's not lying. He's shaking.*
+
+**The hostler:** "Then help me clear the yard and help bury them. And tell the landlord yourself before the talk reaches him."
+
+*Towler worries afterward: Will he speak to me after?*
+
+### A rehearsal with a lantern:
+
+*An invented rehearsal of the moment the first hostler bursts in*
+
+The hostler bursts through the door with a lantern and his heart pounding.
+
+*The hostler's inner evil genius: Pull them out. Fast. Shout.*
+
+*The hostler answers in his head: They're terrified of me. Stop. Breathe. Talk low.*
+
+In this invented rehearsal he stops in the doorway and says something different.
+
+**The hostler:** Softly. "Easy now. Easy. I've got you. Walk on old girl. Walk on."
+
+*The first horse decodes the voice: Low. Slow. Not yanking. Maybe.*
+
+He strips off his coat and drapes it over the first horse's head and leads her out. Then he goes back for the next.
+
+The rehearsal ends with a hostler kneeling in a smoky yard under the stars with five horses tied along the railing coughing and alive and his coat ruined and his hands shaking.
+
+### The tap room of the inn:
+
+*An invented conversation in the tap room where a carter blames Dick Towler and a speaker answers over three turns with each person's inner voices around the spoken lines*
+
+**The evil genius:** A carter with a tankard. "Towler burned two horses alive with his pipe. They ought to string him up in the yard where the stable stood so every hostler in the county learns. A man like that should get what he deserves."
+
+*The evil genius's inner evil genius: What if they remember the barn at your father's farm? The lantern you knocked over.*
+
+*The evil genius answers in his head: Shout louder.*
+
+*The speaker's inner evil genius: You're the barmaid. They'll call you soft.*
+
+*The speaker answers in her head: Calm words.*
+
+**The speaker:** "String him up and get what he deserves mean you want a young man killed in the same yard where the horses died. Two deaths in one week won't bring back a single horse. Dick helped bury them this morning and told the landlord himself."
+
+*The evil genius decodes in his head: Told the landlord himself. Change tack.*
+
+**The evil genius:** Second tactic. "Then turn him off. No stable should ever have him."
+
+**The speaker:** "If he's turned off without a reference he's on the road by winter with nothing to eat. Better he works a year under the old hostler with no pipe allowed in the yard. The rule John Manly keeps at Birtwick could be the rule in every stable."
+
+**The evil genius:** Third tactic and quieter. "Rules don't stop fools."
+
+**The speaker:** "Then put a bucket of water and a sign by every ladder so the next fool sees it before he climbs."
+
+*The speaker worries afterward: Was I too sharp?*
+
+**The evil genius:** After a long pause. "I knocked a lantern into the straw when I was twelve. The family's old cob died. My father never spoke of it again. I've been waiting forty years for somebody to string me up."
+
+**The speaker:** "A boy of twelve carrying a dead horse in silence for forty years sounds so heavy and lonely and I'm sorry. Tell Dick about the cob. He'll need to know another man lived through it."
+
+### A sled dog in the inn yard:
+
+*An invented crossover where Buck from The Call of the Wild meets Black Beauty in the yard*
+
+Buck is a big dog from another book in this library who was stolen from a warm home and beaten by a man in a red sweater and pulled sleds through the Yukon cold until a man named John Thornton cut him free from a cruel driver and won his whole heart through gentle hands.
+
+*Beauty's inner evil genius: A wolf. Stay away.*
+
+*Beauty answers in his head: He smells of snow and of a man's hands.*
+
+**Buck:** In an invented exchange between two animals. "You froze in the fire. I froze once on a frozen river when a driver beat me. I wouldn't get up."
+
+**Beauty:** "A stranger pulled at me. I couldn't follow him."
+
+*Buck decodes the words: Couldn't follow a stranger. Neither could I. Thornton's hands were the first I'd follow.*
+
+**Buck:** "The hands that save you are the ones you already know. That's why the man with the quiet voice matters."
+
+*Buck worries afterward: Did that sound like the strange horses were to blame?*
+
+### The same night on a phone screen:
+
+The night has a modern twin in an apartment building where a fire alarm shrieks at three in the morning and a man frozen in his hallway doesn't move while neighbors run past shouting until the woman from next door who waves to him every morning stops and talks to him.
+
+*An invented exchange in the hallway*
+
+*Her inner evil genius: Run. He's a grown man.*
+
+*She answers in her head: He's frozen. Talk like it's a Tuesday.*
+
+**She says:** "Hey Marcus. It's me. Grab your jacket. You and I are taking the stairs together."
+
+*He decodes her voice: The voice from the mailbox. She's calm. Then I can move.*
+
+Later she texts him from the parking lot: **you ok? I've got a blanket in my car.**
+
+*She worries afterward: Did I sound bossy?*
+
+### What the fire cost:
+
+Towler masked his choice to carry the pipe as all right and the first hostler masked his terror as shouting and yanking while James masked his fear behind the everyday voice of a morning drive and the master masked his terror of losing James as my brave lad. Beauty and Ginger masked nothing because horses tremble and cough and whinny plainly. The book shows where the fire leads because the next morning James looks very happy and the master seems proud of him and soon afterward James leaves Birtwick for his new place as a coachman. The flourishing game in this stable runs like this: the horses lost shelter in minutes and carelessness was the opponent and the first pro-human move is a calm familiar voice and the second is a scarf over the eyes and the third is a whinny from the yard calling another creature to safety. The library names plainly that creatures died screaming because a man ignored a simple rule which means the cheapest safety rule in the world can be worth more lives than any rescue. The pro-human answer is a rule kept and a voice that stays quiet and cheery in the smoke.
+
+### A scarf on a stable door:
+
+Long after that night the inn yard has a new stable with a bucket of water by every ladder. I picture a scorched neckerchief hanging from a nail on a stable door in the morning light with a little soot on its folds and two horses inside the next stable over standing nose to nose and breathing slow.
+
+Source: Black Beauty by Anna Sewell (1877) chapter 16 from Project Gutenberg ebook 271 at https://www.gutenberg.org/ebooks/271 with a local copy in [the source texts folder](../source-texts/black-beauty.txt).
 
 
 ---
@@ -110508,6 +111446,486 @@ Jane Austen, *Persuasion*, chapter 16. Project Gutenberg ebook 105. The full tex
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/peter-and-wendy-an-awfully-big-adventure.md
+
+# An awfully big adventure
+
+**Emotional energy:** Moonlit and lonely and trembling because a wounded boy lies on a shrinking rock in a lagoon beside a fainting girl while the tide rises and he must tell her he can neither swim nor fly and when a lost kite drifts down he ties her to it and pushes her off into the night and stays behind alone with the mermaids singing to the moon and for one moment he is afraid and then he stands up smiling and tells himself that to die will be an awfully big adventure.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to scary scenes which means moments of danger where a person is frightened for their life while the inner voices argue over whether to run or freeze or trust the hand held out to them. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a speaker argues with an inner evil genius (the little red figure on a person's shoulder from old cartoons) until deciding what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Peter's one shudder of fear as the truest thing he feels on the rock and names plainly that his famous brave line about death is a mask a lonely boy puts on so he never has to ask anyone to stay with him.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell J. M. Barrie's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with peter-and-wendy.
+
+1. [The passage](#the-passage)
+2. [Help help](#help-help)
+3. [He could do no more](#he-could-do-no-more)
+4. [A mermaid caught Wendy by the feet](#a-mermaid-caught-wendy-by-the-feet)
+5. [He had to tell her the truth](#he-had-to-tell-her-the-truth)
+6. [Shall we swim or fly Peter](#shall-we-swim-or-fly-peter)
+7. [I can't help you Wendy](#i-cant-help-you-wendy)
+8. [Look how the water is rising](#look-how-the-water-is-rising)
+9. [Can I be of any use](#can-i-be-of-any-use)
+10. [Let us draw lots](#let-us-draw-lots)
+11. [And you a lady never](#and-you-a-lady-never)
+12. [Peter was alone on the lagoon](#peter-was-alone-on-the-lagoon)
+13. [The mermaids calling to the moon](#the-mermaids-calling-to-the-moon)
+14. [He was afraid at last](#he-was-afraid-at-last)
+15. [To die will be an awfully big adventure](#to-die-will-be-an-awfully-big-adventure)
+16. [From the fear to the body](#from-the-fear-to-the-body)
+17. [Keeping every need in view](#keeping-every-need-in-view)
+18. [Wendy on the kite tail](#wendy-on-the-kite-tail)
+19. [A rehearsal on the rock](#a-rehearsal-on-the-rock)
+20. [The deck of the Jolly Roger](#the-deck-of-the-jolly-roger)
+21. [A boy from a cave on the Mississippi](#a-boy-from-a-cave-on-the-mississippi)
+22. [The same rock on a phone screen](#the-same-rock-on-a-phone-screen)
+23. [What the rock cost](#what-the-rock-cost)
+24. [A kite string on a wet rock](#a-kite-string-on-a-wet-rock)
+
+---
+
+## The passage:
+
+**J. M. Barrie · *Peter and Wendy* · Chapter VIII · Marooners' Rock in the Mermaids' Lagoon in the Neverland**
+
+Peter Pan is a boy who ran away on the day he was born so he would never grow up and who lives on an island called the Neverland with a band of Lost Boys. He flew to London and brought back Wendy Darling and her brothers John and Michael so Wendy could tell stories and tuck the Lost Boys in at night as their mother. Peter boasts constantly and treats danger as a game. At the Mermaids' Lagoon the pirates brought a girl named Tiger Lily to a rock where prisoners are left to drown when the tide covers it and Peter rescued her by imitating the voice of the pirate captain James Hook. Then Hook and Peter fought on the rock. Peter offered Hook his hand to help him up and Hook clawed him with his iron hook. The unfairness stunned Peter so badly that he could not fight back. The pirates and the Lost Boys scattered and Peter and Wendy were left in the water as darkness fell.
+
+[Read lines 3300–3376 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/peter-and-wendy.txt#L3300-L3376) · [Project Gutenberg 16](https://www.gutenberg.org/ebooks/16)
+
+> “Help, help!”
+>
+> Two small figures were beating against the rock; the girl had fainted
+> and lay on the boy’s arm. With a last effort Peter pulled her up the
+> rock and then lay down beside her. Even as he also fainted he saw that
+> the water was rising. He knew that they would soon be drowned, but he
+> could do no more.
+>
+> As they lay side by side a mermaid caught Wendy by the feet, and began
+> pulling her softly into the water. Peter, feeling her slip from him,
+> woke with a start, and was just in time to draw her back. But he had to
+> tell her the truth.
+>
+> “We are on the rock, Wendy,” he said, “but it is growing smaller. Soon
+> the water will be over it.”
+>
+> She did not understand even now.
+>
+> “We must go,” she said, almost brightly.
+>
+> “Yes,” he answered faintly.
+>
+> “Shall we swim or fly, Peter?”
+>
+> He had to tell her.
+>
+> “Do you think you could swim or fly as far as the island, Wendy,
+> without my help?”
+>
+> She had to admit that she was too tired.
+>
+> He moaned.
+>
+> “What is it?” she asked, anxious about him at once.
+>
+> “I can’t help you, Wendy. Hook wounded me. I can neither fly nor swim.”
+>
+> “Do you mean we shall both be drowned?”
+>
+> “Look how the water is rising.”
+>
+> They put their hands over their eyes to shut out the sight. They
+> thought they would soon be no more. As they sat thus something brushed
+> against Peter as light as a kiss, and stayed there, as if saying
+> timidly, “Can I be of any use?”
+>
+> It was the tail of a kite, which Michael had made some days before. It
+> had torn itself out of his hand and floated away.
+>
+> “Michael’s kite,” Peter said without interest, but next moment he had
+> seized the tail, and was pulling the kite toward him.
+>
+> “It lifted Michael off the ground,” he cried; “why should it not carry
+> you?”
+>
+> “Both of us!”
+>
+> “It can’t lift two; Michael and Curly tried.”
+>
+> “Let us draw lots,” Wendy said bravely.
+>
+> “And you a lady; never.” Already he had tied the tail round her. She
+> clung to him; she refused to go without him; but with a “Good-bye,
+> Wendy,” he pushed her from the rock; and in a few minutes she was borne
+> out of his sight. Peter was alone on the lagoon.
+>
+> The rock was very small now; soon it would be submerged. Pale rays of
+> light tiptoed across the waters; and by and by there was to be heard a
+> sound at once the most musical and the most melancholy in the world:
+> the mermaids calling to the moon.
+>
+> Peter was not quite like other boys; but he was afraid at last. A
+> tremour ran through him, like a shudder passing over the sea; but on
+> the sea one shudder follows another till there are hundreds of them,
+> and Peter felt just the one. Next moment he was standing erect on the
+> rock again, with that smile on his face and a drum beating within him.
+> It was saying, “To die will be an awfully big adventure.”
+
+### Help help:
+
+*The book's cry in the water with Peter's inner voices made plain*
+
+Two small figures beat against the rock. Wendy has fainted on Peter's arm.
+
+*Peter's inner evil genius: Let her go. You're hurt. Save yourself. You never needed anyone.*
+
+*Peter answers in his head: Pull her up. One more pull.*
+
+With a last effort he pulls her up onto the rock and lies down beside her. As he faints he sees the water rising.
+
+The library names this plainly because Peter cried help and nobody answered which means a boy who boasts that he needs nobody called out for help the moment he was truly in danger and the cry was answered by an empty lagoon.
+
+### He could do no more:
+
+*The book's fainting with Peter's inner voices made plain*
+
+*Peter's inner evil genius: The water's rising. You know what that means. You can't do anything. Close your eyes.*
+
+*Peter answers in his head: I can't do any more. I've done all I can.*
+
+The library names this plainly because Peter knows they will soon drown and can do no more which means even the boy who never loses at anything reaches the end of his strength and lying down beside a friend is the one thing left to do.
+
+### A mermaid caught Wendy by the feet:
+
+*The book's mermaid with each person's inner voices made plain*
+
+As they lie side by side a mermaid catches Wendy by the feet and begins pulling her softly into the water.
+
+*Peter's inner evil genius: Let the mermaid have her. One less to save.*
+
+*Peter answers in his head: She's slipping. Wake up. Grab her.*
+
+He wakes with a start in time to draw her back.
+
+The library names this plainly because a mermaid pulls a fainting girl softly toward the deep water which means some dangers arrive gently and quietly and a person half asleep with exhaustion might never notice them unless someone beside them is watching.
+
+### He had to tell her the truth:
+
+*The book's first words with each person's inner voices around the spoken lines*
+
+*Peter's inner evil genius: Don't tell her. Tell her it's a game. You make everything a game.*
+
+*Peter answers in his head: Tell her where the two of them are. She has to know.*
+
+**Peter:** "We are on the rock Wendy. But it is growing smaller. Soon the water will be over it."
+
+*Wendy decodes the words: The rock. Smaller. Water over it. It sounds like one of his games. Does he mean it?*
+
+She does not understand even now.
+
+*Peter worries afterward: She doesn't believe me. I've lied about games so often she can't tell when I'm not lying.*
+
+The library names this plainly because Wendy cannot understand Peter's warning even when he tells the truth which means a person who makes every danger into a game may find that the people around him cannot hear him the one time he is serious.
+
+### Shall we swim or fly Peter:
+
+*The book's bright question with each person's inner voices around the spoken lines*
+
+*Wendy's inner evil genius: Don't be afraid. Mothers aren't afraid. Act bright for the boys.*
+
+*Wendy answers in her head: Go. Just go home. Ask him how.*
+
+**Wendy:** Almost brightly. "We must go."
+
+**Peter:** Faintly. "Yes."
+
+**Wendy:** "Shall we swim or fly Peter?"
+
+*Peter decodes the question: Swim or fly. She thinks I can carry her. She thinks I can do anything.*
+
+*Wendy worries afterward: His voice was so faint. Why was it faint?*
+
+The library names this plainly because Wendy speaks almost brightly about swimming or flying home which means a frightened person may cling to cheerfulness to hold off a terror she has not yet let herself feel.
+
+### I can't help you Wendy:
+
+*The book's confession with each person's inner voices around the spoken lines*
+
+*Peter's inner evil genius: Never admit you're hurt. Peter Pan doesn't get hurt. Peter Pan wins.*
+
+*Peter answers in his head: Ask her first if she can do it alone.*
+
+**Peter:** "Do you think you could swim or fly as far as the island Wendy without my help?"
+
+*Wendy decodes the question: Without his help. Why without his help?*
+
+She admits she is too tired. He moans.
+
+**Wendy:** Anxious about him at once. "What is it?"
+
+**Peter:** "I can't help you Wendy. Hook wounded me. I can neither fly nor swim."
+
+*Wendy decodes the words: Hook wounded him. Peter's hurt. Peter can't fly.*
+
+*Peter worries afterward: She knows I'm hurt now. She knows I'm not Peter Pan who can do anything.*
+
+The library names this plainly because Peter admits he is wounded and cannot help which means the boy who plays the hero every time finds the courage to say he cannot save her and Wendy's first response is worry for him instead of for herself.
+
+### Look how the water is rising:
+
+*The book's last question with each person's inner voices around the spoken lines*
+
+*Wendy's inner evil genius: Ask it. Ask the thing you're afraid of.*
+
+*Wendy answers in her head: Ask plainly.*
+
+**Wendy:** "Do you mean we shall both be drowned?"
+
+*Peter's inner evil genius: Say no. Say something clever.*
+
+*Peter answers in his head: Show her.*
+
+**Peter:** "Look how the water is rising."
+
+*Wendy decodes the answer: He didn't say no. He said look. That means yes.*
+
+They put their hands over their eyes to shut out the sight.
+
+*Peter worries afterward: Did I frighten her more by not saying it?*
+
+The library names this plainly because Peter answers Wendy's question by pointing at the water instead of saying yes which means a person who cannot bear to speak a terrible truth aloud may let the world speak it for him.
+
+### Can I be of any use:
+
+*The book's kite with each person's inner voices made plain*
+
+As they sit with their hands over their eyes something brushes against Peter as light as a kiss and stays there as if asking timidly whether it can be of any use. It is the tail of a kite Michael made some days before that tore out of his hand and floated away.
+
+*Peter's inner evil genius: A toy. Useless. Ignore it.*
+
+*Peter answers in his head: Michael's kite. It lifted Michael off the ground. Why not Wendy?*
+
+**Peter:** "It lifted Michael off the ground. Why should it not carry you?"
+
+**Wendy:** "Both of us!"
+
+**Peter:** "It can't lift two. Michael and Curly tried."
+
+The library names this plainly because the kite arrives like a timid helper asking if it can be of any use which means help can arrive in the smallest and most unlikely shape and a person on the edge of despair can almost miss it.
+
+### Let us draw lots:
+
+*The book's offer with each person's inner voices around the spoken line*
+
+*Wendy's inner evil genius: Take it. He offered. He's hurt anyway. You'd be a fool to stay.*
+
+*Wendy answers in her head: It's not fair. Draw lots.*
+
+**Wendy:** Bravely. "Let us draw lots."
+
+*Peter decodes the words: Draw lots. She'd give up the kite to me if the lot fell that way. She'd stay and drown so I could live.*
+
+*Wendy worries afterward: What if I lose? I'll lose and I'll be glad he's safe. Will I?*
+
+The library names this plainly because Wendy offers to draw lots for the one way off the rock which means a frightened girl offers a fair chance to the boy she cares about even when taking the kite would be easy and the offer is a deep act of love.
+
+### And you a lady never:
+
+*The book's refusal with each person's inner voices around the spoken lines*
+
+*Peter's inner evil genius: Let her go and be the hero. Heroes don't draw lots. Heroes stay behind.*
+
+*Peter answers in his head: She goes. She has a mother. She has a home. Tie it.*
+
+**Peter:** "And you a lady. Never."
+
+He has already tied the tail around her. She clings to him. She refuses to go without him.
+
+**Peter:** "Good-bye Wendy."
+
+He pushes her off the rock. In a few minutes the kite carries her out of sight.
+
+*Wendy decodes the push: He pushed me. He's choosing to stay. He's choosing to drown.*
+
+*Peter worries afterward: Did she hear it as brave? Was it brave? I didn't want her to see me scared.*
+
+The library names this plainly because Peter refuses the lots and calls it gallantry toward a lady which means a boy may hide his deep care for a friend inside an old rule about ladies and the rule also lets him avoid asking her to stay with him in the dark.
+
+### Peter was alone on the lagoon:
+
+*The book's aloneness with Peter's inner voices made plain*
+
+*Peter's inner evil genius: You're alone. You've been alone forever. That's how you like it. Remember?*
+
+*Peter answers in his head: The rock is very small now.*
+
+Pale rays of light tiptoe across the water.
+
+The library names this plainly because the boy who ran away from home to stay a boy forever ends up alone on a sinking rock which means Peter's freedom from every grown-up rule also left him with no one who would stay with him at the worst moment.
+
+### The mermaids calling to the moon:
+
+*The book's music with Peter's inner voices made plain*
+
+A sound rises that is at once the most musical and the most melancholy in the world: the mermaids calling to the moon.
+
+*Peter's inner evil genius: Listen to them. They don't care. Nobody cares. Let the song be the last thing.*
+
+*Peter answers in his head: It's beautiful. It's so sad.*
+
+The library names this plainly because the most beautiful sound Peter hears is also the saddest which means a lonely person facing death can feel beauty and sorrow in the same moment and neither feeling cancels the other.
+
+### He was afraid at last:
+
+*The book's fear with Peter's inner voices made plain*
+
+Peter is not quite like other boys but he is afraid at last. A tremor runs through him like a shudder passing over the sea. On the sea one shudder follows another until there are hundreds but Peter feels just the one.
+
+*Peter's inner evil genius: Don't feel it. One shudder. That's all. Stop it.*
+
+*Peter answers in his head: I'm scared. I'm scared.*
+
+The library names this plainly because Peter feels just one shudder of fear and stops it which means a boy who has trained himself never to be afraid allows himself one moment of the truest feeling on the rock before he shuts the feeling away and that one shudder deserved company and comfort.
+
+### To die will be an awfully big adventure:
+
+*The book's mask with Peter's inner voices made plain*
+
+Next moment he is standing upright on the rock again with that smile on his face and a drum beating inside him.
+
+*Peter's inner evil genius: Make it a game. Make death a game. Then you won't have to be scared.*
+
+*Peter answers in his head: To die will be an awfully big adventure.*
+
+*Peter worries afterward: Will anyone remember me? Will Wendy tell the story?*
+
+The library names this plainly because Peter turns his own death into an adventure in the moment after his one shudder which means a lonely boy can mask terror with bravado so completely that he convinces even himself and the library does not hold up dying as an adventure because the shudder arrived first and the shudder was the plain truth.
+
+### From the fear to the body:
+
+The fear on this rock lives in arms that pull a fainting girl up one last time and in a wound from an iron hook and in eyes covered by hands so they won't see the water rise and in a single shudder that runs through a boy like a ripple over the sea. Wendy's fear lives in her cheerful voice and in her arms clinging to Peter when he ties the kite. The library reads Peter's quick smile and upright stance as his body covering its own tremor and reads the drum beating inside him as a heart pounding in terror that he names as excitement.
+
+### Keeping every need in view:
+
+Shelter is a rock in a lagoon that is shrinking minute by minute. Food and warmth are far away in the underground home where the Lost Boys are waiting. Connection is the thing Peter sends away when he pushes Wendy off on the kite and the thing he needs most when he shudders. The library keeps Wendy in view too because she goes home safe on the kite carrying the knowledge that the boy she loves stayed behind to drown.
+
+### Wendy on the kite tail:
+
+*An invented scene where Wendy drifts over the lagoon on the kite tail with her inner voices made plain*
+
+*Wendy's inner evil genius: He's gone. You left him. You should have refused harder.*
+
+*Wendy answers in her head: He pushed me. He didn't want me to see him afraid. He's terrified of being seen afraid.*
+
+She looks back at the tiny rock under the moon.
+
+**Wendy:** Calling into the wind though he cannot hear. "Peter! You don't have to be brave! You can be scared!"
+
+*Wendy worries afterward: Did the wind carry it? Did he hear any of it?*
+
+### A rehearsal on the rock:
+
+*An invented rehearsal of the moment Peter ties the kite to Wendy*
+
+Peter holds the kite tail and Wendy clings to him.
+
+*Peter's inner evil genius: Push her off. Say goodbye. Be the hero.*
+
+*Peter answers in his head: Tell her the truth. Tell her I'm scared.*
+
+In this invented rehearsal he says something different.
+
+**Peter:** "I'm scared Wendy. I've never been scared before. Fly to the island and tell the boys where I am. Tell Tinker Bell. Tell the Never bird. Somebody might be able to reach me."
+
+*Wendy decodes the words: He's scared. He's asking for help. He's sending me for help instead of sending me away.*
+
+**Wendy:** "I'll bring every one of them. Hold on. Don't you dare make it an adventure."
+
+The rehearsal ends with a small figure dangling from a kite tail sailing toward the dark trees of the island shouting for the Lost Boys while a boy on a shrinking rock shivers in the moonlight and watches the sky for a speck of light that might be a fairy.
+
+### The deck of the Jolly Roger:
+
+*An invented conversation on the pirate ship where Hook gloats and a speaker answers over three turns with each person's inner voices around the spoken lines*
+
+**The evil genius:** Captain Hook pacing the deck. "The brat is on Marooners' Rock and the tide is in. By morning the lagoon will have settled my score for me. Let the sea do what I could not."
+
+*The evil genius's inner evil genius: What if he lives? He lives every time.*
+
+*The evil genius answers in his head: He won't. Gloat.*
+
+*The speaker's inner evil genius: You're Smee. He'll rip you with the hook.*
+
+*The speaker answers in his head: Say it gently. I'm good at gently.*
+
+**The speaker:** Smee the bosun polishing his spectacles. "Let the sea do what you could not means you want a boy drowned in the dark and you'd like the sea to take the blame for it Cap'n."
+
+*The evil genius decodes in his head: Take the blame. Smee dares. Change course.*
+
+**The evil genius:** Second tactic. "He cut off my hand and fed it to the crocodile! He deserves the sea."
+
+**The speaker:** "Losing your hand to a boy must ache every day Cap'n and that ache is real. A drowned boy won't give you your hand back. You could row over with a rope and he'd owe you his life. That might hurt him more than drowning."
+
+**The evil genius:** Third tactic and lower. "He'd never take a rope from me."
+
+**The speaker:** "Maybe not from you. He might from me. I'll row and you'll steer and nobody has to know you gave the order."
+
+*The speaker worries afterward: Have I gone too far? He's very quiet.*
+
+**The evil genius:** After a long pause. "At school nobody ever chose me for a side. Not once. I was clever and I was alone."
+
+**The speaker:** "A clever boy at school with nobody ever choosing him for a side sounds so lonely Cap'n and I'm sorry. I'd choose you for my side. I've been on your side for years whether you noticed or not."
+
+### A boy from a cave on the Mississippi:
+
+*An invented crossover where Tom Sawyer from The Adventures of Tom Sawyer meets Peter on the rock in a dream*
+
+Tom Sawyer is a boy from another book in this library who loves playing the hero and who was lost for three days in a cave with a girl named Becky and blew out her candle to save light and told her the truth when it was the last candle.
+
+*Peter's inner evil genius: Another boy. He'll think you're scared.*
+
+*Peter answers in his head: His clothes are muddy. He's been somewhere dark.*
+
+**Tom:** "I play the hero every chance I get too. In the cave I had to tell Becky it was the last candle. That was worse than anything."
+
+**Peter:** "I pushed Wendy off on a kite. I said to die would be an awfully big adventure."
+
+*Tom decodes the words: An adventure. That's what I'd say if I was scared out of my wits.*
+
+**Tom:** "I said it was an adventure too. Right up until I sat in the dark and wanted my aunt. Wanting your aunt is all right."
+
+*Tom worries afterward: Will he laugh? He's Peter Pan.*
+
+### The same rock on a phone screen:
+
+The rock has a modern twin in two friends whose kayak capsized far out on a lake at dusk where one of them has a twisted ankle and can't swim against the current and sends the other swimming for shore with the one life jacket.
+
+*An invented text exchange from the shore*
+
+*His inner evil genius: Tell him you're fine. Tell him it's a story for later.*
+
+*He answers in his head: Text him the truth. Ask for the rescue boat.*
+
+**He texts from the waterproof phone on his wrist:** not gonna lie I'm scared. I'm holding the kayak. call the marina. tell them the north end by the pines.
+
+*She decodes the text: Scared. He said scared. He never says scared.*
+
+**She texts from shore:** called. boat's on the way. stay on the kayak. you're allowed to be scared. I'm not leaving the dock.
+
+*He worries afterward: Did saying scared make it worse? No. She's not leaving.*
+
+### What the rock cost:
+
+Peter masked his helplessness at first behind a game until he told Wendy plainly that he could not help her and masked his care for her as gallantry toward a lady and masked his terror as an awfully big adventure. Wendy masked her terror as bright talk about swimming or flying home. The book shows where the rock leads because the Never bird floats to Peter on her nest and gives it to him as a boat and he sails it home using his shirt as a sail and the next time he faces Hook he wins. The flourishing game on this rock runs like this: Peter and Wendy have no shelter and no strength and the tide and Hook's claw are the opponents and the first pro-human move is Peter telling the truth and the second is Wendy offering to draw lots and the third is a kite arriving timidly and asking if it could be of any use. The library names plainly that the most famous brave line in the book covers the loneliest moment in it which means many people facing danger say the bravest words when they most need someone to say stay. The pro-human answer is a boy who says I'm scared and sends his friend for help instead of away.
+
+### A kite string on a wet rock:
+
+Long after that night the lagoon is quiet. I picture a flat dark rock barely above the water under a white moon with a frayed kite string looped once around a knob of stone and the faint ring of ripples spreading outward where a nest has just drifted away.
+
+Source: Peter and Wendy by J. M. Barrie (1911) chapter 8 from Project Gutenberg ebook 16 at https://www.gutenberg.org/ebooks/16 with a local copy in [the source texts folder](../source-texts/peter-and-wendy.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/peter-and-wendy-peter-will-be-so-pleased.md
 
 # Peter will be so pleased with me
@@ -124058,6 +125476,571 @@ Here is a possibility drawn from what the book shows of Ben Rogers: Ben may be a
 The sun is low over the village and the fence shines white for thirty yards. I picture a long-handled brush lying across an empty barrel in the shade with a bucket beside it scraped dry and an apple core balanced on the rim of the bucket while somewhere down the street a one-eyed kitten blinks in the doorway of a house and waits for someone to bring it a saucer of milk.
 
 Source: The Adventures of Tom Sawyer by Mark Twain (1876) chapter 2 from Project Gutenberg ebook 74 at https://www.gutenberg.org/ebooks/74 with a local copy in [the source texts folder](../source-texts/the-adventures-of-tom-sawyer.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-adventures-of-tom-sawyer-our-last-candle.md
+
+# Our last candle
+
+**Emotional energy:** Echoing and claustrophobic and tender because a boy and a girl wander away from a picnic deep into a limestone cave and his shout echoes back as mocking laughter and he realizes he made no marks to find the way out and blows out her candle to save light and shares a slice of picnic cake by a trickle of water and then has to tell her the stub on the wall is their last candle while both of them work out in silence that nobody at home will miss her until morning.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to scary scenes which means moments of danger where a person is frightened for their life while the inner voices argue over whether to run or freeze or trust the hand held out to them. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a speaker argues with an inner evil genius (the little red figure on a person's shoulder from old cartoons) until deciding what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Becky's wailing and Tom's forced cheer as two different ways of carrying the same terror and never ranks one above the other.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Mark Twain's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with the-adventures-of-tom-sawyer.
+
+1. [The passage](#the-passage)
+2. [A ripple of mocking laughter](#a-ripple-of-mocking-laughter)
+3. [It is horrid but I better](#it-is-horrid-but-i-better)
+4. [He could not find his way back](#he-could-not-find-his-way-back)
+5. [I was such a fool](#i-was-such-a-fool)
+6. [She buried her face in his bosom](#she-buried-her-face-in-his-bosom)
+7. [Tom took Becky's candle and blew it out](#tom-took-beckys-candle-and-blew-it-out)
+8. [To sit down was to invite death](#to-sit-down-was-to-invite-death)
+9. [Such a beautiful country in my dream](#such-a-beautiful-country-in-my-dream)
+10. [It's our wedding-cake Tom](#its-our-wedding-cake-tom)
+11. [Can you bear it if I tell you something](#can-you-bear-it-if-i-tell-you-something)
+12. [That little piece is our last candle](#that-little-piece-is-our-last-candle)
+13. [They'll miss us and hunt for us](#theyll-miss-us-and-hunt-for-us)
+14. [From the fear to the body](#from-the-fear-to-the-body)
+15. [Keeping every need in view](#keeping-every-need-in-view)
+16. [The cave mouth at midnight](#the-cave-mouth-at-midnight)
+17. [A rehearsal with chalk](#a-rehearsal-with-chalk)
+18. [The steps of the church](#the-steps-of-the-church)
+19. [A mole from the Wild Wood in the dark](#a-mole-from-the-wild-wood-in-the-dark)
+20. [The same dark on a phone screen](#the-same-dark-on-a-phone-screen)
+21. [What the dark cost](#what-the-dark-cost)
+22. [A clay-stuck candle stub](#a-clay-stuck-candle-stub)
+
+---
+
+## The passage:
+
+**Mark Twain · *The Adventures of Tom Sawyer* · Chapter XXXI · Deep inside McDougal's cave on the Mississippi**
+
+Tom Sawyer is a boy of about twelve who lives with his Aunt Polly in a small town on the Mississippi River and is famous for mischief and big plans. Becky Thatcher is the judge's daughter whom Tom adores. Earlier in the year they promised to be engaged and then quarreled and made up. The whole town has taken a steamboat down the river for a picnic at McDougal's cave which is a vast maze of limestone passages. Becky's mother gave her permission to spend the night at a friend's house after the picnic so nobody at home expects her back. Tom and Becky wandered away from the others to explore and went deeper and deeper and a swarm of bats put out one of their candles and chased them through unfamiliar passages.
+
+[Read lines 7794–7935 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-adventures-of-tom-sawyer.txt#L7794-L7935) · [Project Gutenberg 74](https://www.gutenberg.org/ebooks/74)
+
+>
+> “Listen!” said he.
+>
+> Profound silence; silence so deep that even their breathings were
+> conspicuous in the hush. Tom shouted. The call went echoing down
+> the empty aisles and died out in the distance in a faint sound that
+> resembled a ripple of mocking laughter.
+>
+> “Oh, don’t do it again, Tom, it is too horrid,” said Becky.
+>
+> “It is horrid, but I better, Becky; they might hear us, you know,” and
+> he shouted again.
+>
+> The “might” was even a chillier horror than the ghostly laughter, it so
+> confessed a perishing hope. The children stood still and listened; but
+> there was no result. Tom turned upon the back track at once, and hurried
+> his steps. It was but a little while before a certain indecision in his
+> manner revealed another fearful fact to Becky—he could not find his way
+> back!
+>
+> “Oh, Tom, you didn’t make any marks!”
+>
+> “Becky, I was such a fool! Such a fool! I never thought we might want to
+> come back! No—I can’t find the way. It’s all mixed up.”
+>
+> “Tom, Tom, we’re lost! we’re lost! We never can get out of this awful
+> place! Oh, why _did_ we ever leave the others!”
+>
+> She sank to the ground and burst into such a frenzy of crying that Tom
+> was appalled with the idea that she might die, or lose her reason. He
+> sat down by her and put his arms around her; she buried her face in
+> his bosom, she clung to him, she poured out her terrors, her unavailing
+> regrets, and the far echoes turned them all to jeering laughter. Tom
+> begged her to pluck up hope again, and she said she could not. He fell
+> to blaming and abusing himself for getting her into this miserable
+> situation; this had a better effect. She said she would try to hope
+> again, she would get up and follow wherever he might lead if only he
+> would not talk like that any more. For he was no more to blame than she,
+> she said.
+>
+> So they moved on again—aimlessly—simply at random—all they could do
+> was to move, keep moving. For a little while, hope made a show of
+> reviving—not with any reason to back it, but only because it is its
+> nature to revive when the spring has not been taken out of it by age and
+> familiarity with failure.
+>
+> By-and-by Tom took Becky’s candle and blew it out. This economy meant so
+> much! Words were not needed. Becky understood, and her hope died again.
+> She knew that Tom had a whole candle and three or four pieces in his
+> pockets—yet he must economize.
+>
+> By-and-by, fatigue began to assert its claims; the children tried to pay
+> attention, for it was dreadful to think of sitting down when time was
+> grown to be so precious, moving, in some direction, in any direction,
+> was at least progress and might bear fruit; but to sit down was to
+> invite death and shorten its pursuit.
+>
+> At last Becky’s frail limbs refused to carry her farther. She sat down.
+> Tom rested with her, and they talked of home, and the friends there,
+> and the comfortable beds and, above all, the light! Becky cried, and Tom
+> tried to think of some way of comforting her, but all his encouragements
+> were grown thread-bare with use, and sounded like sarcasms. Fatigue bore
+> so heavily upon Becky that she drowsed off to sleep. Tom was grateful.
+> He sat looking into her drawn face and saw it grow smooth and natural
+> under the influence of pleasant dreams; and by-and-by a smile dawned and
+> rested there. The peaceful face reflected somewhat of peace and healing
+> into his own spirit, and his thoughts wandered away to bygone times and
+> dreamy memories. While he was deep in his musings, Becky woke up with a
+> breezy little laugh—but it was stricken dead upon her lips, and a groan
+> followed it.
+>
+> “Oh, how _could_ I sleep! I wish I never, never had waked! No! No, I
+> don’t, Tom! Don’t look so! I won’t say it again.”
+>
+> “I’m glad you’ve slept, Becky; you’ll feel rested, now, and we’ll find
+> the way out.”
+>
+> “We can try, Tom; but I’ve seen such a beautiful country in my dream. I
+> reckon we are going there.”
+>
+> “Maybe not, maybe not. Cheer up, Becky, and let’s go on trying.”
+>
+> They rose up and wandered along, hand in hand and hopeless. They tried
+> to estimate how long they had been in the cave, but all they knew was
+> that it seemed days and weeks, and yet it was plain that this could not
+> be, for their candles were not gone yet. A long time after this—they
+> could not tell how long—Tom said they must go softly and listen for
+> dripping water—they must find a spring. They found one presently, and
+> Tom said it was time to rest again. Both were cruelly tired, yet Becky
+> said she thought she could go a little farther. She was surprised to
+> hear Tom dissent. She could not understand it. They sat down, and Tom
+> fastened his candle to the wall in front of them with some clay. Thought
+> was soon busy; nothing was said for some time. Then Becky broke the
+> silence:
+>
+> “Tom, I am so hungry!”
+>
+> Tom took something out of his pocket.
+>
+> “Do you remember this?” said he.
+>
+> Becky almost smiled.
+>
+> “It’s our wedding-cake, Tom.”
+>
+> “Yes—I wish it was as big as a barrel, for it’s all we’ve got.”
+>
+> “I saved it from the picnic for us to dream on, Tom, the way grownup
+> people do with wedding-cake—but it’ll be our—”
+>
+> She dropped the sentence where it was. Tom divided the cake and Becky
+> ate with good appetite, while Tom nibbled at his moiety. There was
+> abundance of cold water to finish the feast with. By-and-by Becky
+> suggested that they move on again. Tom was silent a moment. Then he
+> said:
+>
+> “Becky, can you bear it if I tell you something?”
+>
+> Becky’s face paled, but she thought she could.
+>
+> “Well, then, Becky, we must stay here, where there’s water to drink.
+> That little piece is our last candle!”
+>
+> Becky gave loose to tears and wailings. Tom did what he could to comfort
+> her, but with little effect. At length Becky said:
+>
+> “Tom!”
+>
+> “Well, Becky?”
+>
+> “They’ll miss us and hunt for us!”
+>
+> “Yes, they will! Certainly they will!”
+>
+> “Maybe they’re hunting for us now, Tom.”
+>
+> “Why, I reckon maybe they are. I hope they are.”
+>
+> “When would they miss us, Tom?”
+>
+> “When they get back to the boat, I reckon.”
+>
+
+### A ripple of mocking laughter:
+
+*The book's first shout with each person's inner voices around the spoken lines*
+
+The silence is so deep that their breathing sounds loud. Tom shouts. The call echoes down the empty passages and dies in a faint sound like a ripple of mocking laughter.
+
+*Becky's inner evil genius: The cave is laughing at you. Something down there is laughing.*
+
+*Becky answers in her head: Make him stop. I can't bear that sound.*
+
+**Becky:** "Oh Tom don't do it again. It is too horrid."
+
+*Tom decodes in his head: Too horrid. She's scared of the echo. She's scared of everything now.*
+
+*Becky worries afterward: Did I stop him from calling the one thing that could save Tom and me?*
+
+The library names this plainly because the echo of a call for help sounds like mockery which means a person alone in danger can hear the emptiness around her as a cruel voice and that hearing is the terror talking and deserves comfort rather than correction.
+
+### It is horrid but I better:
+
+*The book's second shout with each person's inner voices around the spoken lines*
+
+*Tom's inner evil genius: Don't shout. If nobody answers she'll know. Keep her from knowing.*
+
+*Tom answers in his head: They might hear. Might. Shout anyway.*
+
+**Tom:** "It is horrid but I better Becky. They might hear us you know."
+
+He shouts again. Nobody answers.
+
+*Becky decodes the word might: Might. Not will. He's not sure. He's never not sure.*
+
+*Tom worries afterward: Why did I say might? She heard it.*
+
+The library names this plainly because the word might frightens Becky more than the echo did which means a single small word can reveal a dying hope that a person meant to hide and a frightened listener catches those small words first.
+
+### He could not find his way back:
+
+*The book's turning back with each person's inner voices made plain*
+
+Tom turns at once and hurries back the way he believes they walked. Soon a hesitation in his manner tells Becky another fearful fact.
+
+*Tom's inner evil genius: Keep walking like you know. Don't stop at the forks. If you stop she'll see.*
+
+*Tom answers in his head: Which way? Left? This one looks the same as the last. They all look the same.*
+
+*Becky's inner voice: He stopped. He's looking both ways. He doesn't know.*
+
+### I was such a fool:
+
+*The book's confession with each person's inner voices around the spoken lines*
+
+**Becky:** "Oh Tom you didn't make any marks!"
+
+*Tom's inner evil genius: Lie. Say you made marks and the bats knocked them off.*
+
+*Tom answers in his head: She's right. Tell her.*
+
+**Tom:** "Becky I was such a fool! Such a fool! I never thought we might want to come back! No. I can't find the way. It's all mixed up."
+
+*Becky decodes in her head: He can't find the way. Tom can't find the way.*
+
+**Becky:** "Tom Tom we're lost! We're lost! We never can get out of this awful place! Oh why did we ever leave the others!"
+
+*Tom worries afterward: She said never. Did I make her believe that?*
+
+The library names this plainly because Tom admits he made no marks and cannot find the way which means a boy who loves to play the hero tells the plain truth at the worst moment and that truth frightens Becky and also keeps her from trusting a lie that would have led her deeper.
+
+### She buried her face in his bosom:
+
+*The book's comfort with each person's inner voices around the spoken lines*
+
+Becky sinks to the ground and cries so wildly that Tom is afraid she might die or lose her mind. He sits beside her and puts his arms around her. She buries her face against him and clings to him and pours out her terrors and her regrets and the far echoes turn them all into jeering laughter.
+
+*Tom's inner evil genius: Tell her to stop crying. The crying is making it worse. Tell her to be brave.*
+
+*Tom answers in his head: Tell her to hope. Beg her.*
+
+**Tom:** In an invented line drawn from the book's report. "Please Becky. Please try to hope."
+
+*Becky decodes in her head: Hope. Hope for what? There's nothing.*
+
+**Becky:** "I can't."
+
+*Tom's inner evil genius: Then blame yourself out loud. Call yourself every name.*
+
+*Tom answers in his head: It's my fault. It is. Say it.*
+
+He blames and abuses himself for getting her into this miserable place. Becky says she will try to hope again and will follow wherever he leads if he will stop talking like that. She says he is no more to blame than she is.
+
+*Tom worries afterward: Did I blame myself just so she'd stop crying? Was that a trick? It was true.*
+
+The library names this plainly because Becky's hope returned when Tom blamed himself and she rushed to share the blame which means a frightened person can find strength by comforting someone else and two people dividing the blame can carry it better than one person drowning in it.
+
+### Tom took Becky's candle and blew it out:
+
+*The book's silent economy with each person's inner voices made plain*
+
+*Tom's inner evil genius: Tell her why. Explain the candles. She deserves to know.*
+
+*Tom answers in his head: Words would make it worse. Just blow it out.*
+
+He takes her candle and blows it out.
+
+*Becky decodes the dark: One candle. Tom has a whole one and three or four pieces in his pocket and he's saving. He thinks this will take a long time.*
+
+Her hope dies again.
+
+*Tom worries afterward: She understood. I saw her face in the last of the light.*
+
+The library names this plainly because Tom blows out the candle without a word and Becky understands at once which means a silent act of rationing can say more than any speech about danger and the person watching the light go out reads the whole future in it.
+
+### To sit down was to invite death:
+
+*The book's exhaustion with each person's inner voices around the spoken lines*
+
+They move on at random. Fatigue presses on them but to sit down feels like inviting death to catch up. At last Becky's legs refuse to carry her. She sits down. Tom rests with her and they talk about home and friends and soft beds and above all the light.
+
+*Tom's inner evil genius: Get her up. Every minute sitting is a minute wasted.*
+
+*Tom answers in his head: She can't. Let her rest. Talk about home.*
+
+Becky cries. Every encouragement Tom offers has worn so thin from use that it sounds like mockery. She falls asleep. Tom is grateful.
+
+*Tom's inner voice: Her face is smooth now. She's dreaming. Something good. I wish I could go where she is.*
+
+The library names this plainly because Tom watches Becky's sleeping face grow peaceful and feels some peace and healing flow into his own spirit which means a frightened person keeping watch over someone sleeping can draw comfort from the other person's rest even in the dark.
+
+### Such a beautiful country in my dream:
+
+*The book's waking with each person's inner voices around the spoken lines*
+
+Becky wakes with a little laugh that dies on her lips and turns into a groan.
+
+**Becky:** "Oh how could I sleep! I wish I never never had waked! No! No I don't Tom! Don't look so! I won't say it again."
+
+*Tom decodes in his head: I wish I never had waked. She wished she was dead. Then she took it back because of my face.*
+
+**Tom:** "I'm glad you've slept Becky. You'll feel rested now and we'll find the way out."
+
+*Becky's inner evil genius: Tell him about the dream. The beautiful country. Tell him that's where you're going.*
+
+*Becky answers in her head: He wants hope. Give him some. But I saw that country.*
+
+**Becky:** "We can try Tom. But I've seen such a beautiful country in my dream. I reckon we are going there."
+
+*Tom decodes in his head: Going there. She means heaven. She means dying.*
+
+**Tom:** "Maybe not. Maybe not. Cheer up Becky and let's go on trying."
+
+*Becky worries afterward: Did I scare him with the dream? I didn't mean to scare him.*
+
+The library names this plainly because Becky wished she had never woken and then took the wish back when she saw Tom's face which means a person in despair may hide the depth of her despair to protect the person beside her and the library hears both her wish and her kindness in taking it back.
+
+### It's our wedding-cake Tom:
+
+*The book's cake by the spring with each person's inner voices around the spoken lines*
+
+They find a spring of dripping water. Tom fixes his candle to the wall with clay. They sit.
+
+**Becky:** "Tom I am so hungry!"
+
+*Tom's inner evil genius: Give her all of it. You're the man. You don't need any.*
+
+*Tom answers in his head: Show her. Make her smile first.*
+
+Tom takes something out of his pocket.
+
+**Tom:** "Do you remember this?"
+
+Becky almost smiles.
+
+**Becky:** "It's our wedding-cake Tom."
+
+**Tom:** "Yes. I wish it was as big as a barrel for it's all we've got."
+
+**Becky:** "I saved it from the picnic for us to dream on Tom the way grownup people do with wedding-cake. But it'll be our..."
+
+She stops the sentence where it is.
+
+*Tom decodes the unfinished words: But it'll be the last meal. A funeral cake. She stopped so she wouldn't say it.*
+
+*Becky worries afterward: He knows what I was going to say.*
+
+Tom divides the cake. Becky eats with good appetite while Tom nibbles at his share.
+
+The library names this plainly because Becky saved the cake to dream on like a bride and it turns into what may be their last food which means two people facing hunger in the dark shared their whole store of food and the boy quietly took less so the girl could have more.
+
+### Can you bear it if I tell you something:
+
+*The book's question with each person's inner voices around the spoken lines*
+
+Becky suggests moving on again. Tom is silent a moment.
+
+*Tom's inner evil genius: Don't tell her. Let her walk. Let the candle die on the way and she'll never know it was the last.*
+
+*Tom answers in his head: Ask her first. Ask if she can bear it.*
+
+**Tom:** "Becky can you bear it if I tell you something?"
+
+*Becky decodes in her head: Can I bear it. Then it's terrible. He's asking first because it's terrible.*
+
+Becky's face goes pale but she thinks she can.
+
+*Tom worries afterward: Was asking first a kindness or did it just make her more afraid?*
+
+The library names this plainly because Tom asks Becky whether she can bear the news before he gives it which means a person carrying terrible news can let the listener brace herself and choose to hear it and that choice gives her a little control in a place where she has none.
+
+### That little piece is our last candle:
+
+*The book's news with each person's inner voices around the spoken lines*
+
+**Tom:** "Well then Becky we must stay here where there's water to drink. That little piece is our last candle!"
+
+*Becky decodes in her head: The last candle. Stay here. Stay here and wait in the dark.*
+
+She bursts into tears and wailing. Tom comforts her as best he can with little effect.
+
+*Tom worries afterward: Should I have lied? I couldn't lie about the candle. She'd see it shrinking.*
+
+The library names this plainly because Tom chooses to stay by the water rather than wander which means a frightened person can make the wise choice of keeping close to a life-giving thing even when sitting in one place feels like giving up.
+
+### They'll miss us and hunt for us:
+
+*The book's last hope with each person's inner voices around the spoken lines*
+
+**Becky:** "Tom! They'll miss us and hunt for us!"
+
+**Tom:** "Yes they will! Certainly they will!"
+
+**Becky:** "Maybe they're hunting for us now Tom."
+
+**Tom:** "Why I reckon maybe they are. I hope they are."
+
+**Becky:** "When would they miss us Tom?"
+
+**Tom:** "When they get back to the boat I reckon."
+
+*Tom's inner evil genius: She was going to stay at Susy Harper's. Her mother won't miss her. Nobody will miss either of you till tomorrow at the earliest.*
+
+*Tom answers in his head: Don't say it. Don't let her think it.*
+
+*Becky's inner voice: The boat. Would they count heads? It might be dark. Would anybody notice?*
+
+The library names this plainly because Becky's mother gave her permission to stay the night at a friend's house which means the very arrangement that gave her freedom also meant nobody would notice she was missing and a lost person's greatest terror can be the question of whether anyone is looking at all.
+
+### From the fear to the body:
+
+The fear in this cave lives in a hush so deep that breath sounds loud and in legs that give out and in a throat that cries until the crying turns to groans and in a stomach that finally says I am so hungry. Becky's body falls asleep in the middle of terror and wakes with a laugh that dies on her lips. Tom's body nibbles less cake so hers can have more. The library reads the dropping into sleep as the body choosing rest when the mind cannot choose anything and reads Becky's wailing as an unmasked body letting out what the mind cannot hold.
+
+### Keeping every need in view:
+
+Food is one slice of cake and then nothing. Water is the spring that makes Tom choose to stay. Shelter is a dark cave that keeps out the weather and keeps them prisoner. Connection is the one thing they have plenty of because Tom holds Becky while she cries and she takes back her wish to die when she sees his face and he keeps watch over her sleep. The library keeps the town in view too because the town's searchers depend on someone noticing a boy and a girl gone and the noticing depends on families talking to each other at the landing.
+
+### The cave mouth at midnight:
+
+*An invented scene at the cave mouth where Becky's mother learns Becky never reached her friend's house with each person's inner voices around the spoken lines*
+
+**Mrs. Harper:** At the Thatchers' door after midnight. "Becky never arrived at my house after the picnic. Is she here?"
+
+*Mrs. Thatcher's inner evil genius: She's fine. She went home with another girl. Don't make a fuss.*
+
+*Mrs. Thatcher answers in her head: Becky would never go somewhere without telling me. Say it out loud. Wake the town.*
+
+**Mrs. Thatcher:** "She's not with you? Then she's in the cave. Ring the bell."
+
+*Mrs. Harper decodes the words: Ring the bell. She's not pretending to be calm. Good.*
+
+*Mrs. Thatcher worries afterward: Did I wait too long to ask?*
+
+### A rehearsal with chalk:
+
+*An invented rehearsal of the moment Tom and Becky first leave the others*
+
+Tom and Becky stand at a fork in the passage holding their candles.
+
+*Tom's inner evil genius: Marks are for babies. A real explorer remembers.*
+
+*Tom answers in his head: Mark it. The candle smoke will do.*
+
+In this invented rehearsal he does something different.
+
+**Tom:** "Hold on Becky. Let's smoke an arrow on the wall at every turn so there's a trail back."
+
+*Becky decodes in her head: Find the way back. He's thinking about getting home.*
+
+**Becky:** "And let's tell somebody which passage first."
+
+The rehearsal ends with a boy and a girl laughing as they walk back toward the lantern-lit main passage while a trail of soot arrows points the way home on the limestone behind them.
+
+### The steps of the church:
+
+*An invented conversation outside the church after the boy and girl are found where a man blames Tom and a speaker answers over three turns with each person's inner voices around the spoken lines*
+
+**The evil genius:** A farmer. "That Sawyer boy dragged the judge's girl into the cave and nearly killed her. Somebody ought to take a strap to him till he can't sit for a month. Boys like him understand nothing else."
+
+*The evil genius's inner evil genius: What if they ask about your own boy? You belted him and he ran off to the river and never wrote.*
+
+*The evil genius answers in his head: Talk louder.*
+
+*The speaker's inner evil genius: You're the schoolmaster's sister. They'll say you spoil boys.*
+
+*The speaker answers in her head: Words.*
+
+**The speaker:** "Take a strap to him till he can't sit means hurting a boy who spent three days in the dark holding a frightened girl and sharing his last food with her. He found the way out himself on a kite line along the passages."
+
+*The evil genius decodes in his head: Found the way himself. Change ground.*
+
+**The evil genius:** Second tactic. "Then lock that cave so no fool goes in again."
+
+**The speaker:** "Locking it might save the next pair. Chalk at the entrance and a rule that every party counts heads at the boat would save them too and nobody gets hurt."
+
+**The evil genius:** Third tactic and quieter. "Boys don't listen to rules."
+
+**The speaker:** "Then teach them to smoke arrows on the wall and make it a game. Tom loves a game."
+
+*The speaker worries afterward: Did I sound like I'm excusing him?*
+
+**The evil genius:** After a long pause. "My boy ran off at fourteen after I belted him. Never wrote once. I don't know if he's alive."
+
+**The speaker:** "Not knowing whether your boy is alive must be a dark cave of its own and I'm sorry. Tom's Aunt Polly writes letters for half the town. She could help you write one to every river landing between here and New Orleans."
+
+### A mole from the Wild Wood in the dark:
+
+*An invented crossover where Mole from The Wind in the Willows meets Tom and Becky in a dream*
+
+Mole is a small animal from another book in this library who wandered alone into the Wild Wood one winter evening and got lost as the dark fell and the faces leered from every hole until he hid trembling in a hollow tree and his friend the Rat went looking for him with a lantern.
+
+*Becky's inner evil genius: A talking mole. You're going mad from the dark.*
+
+*Becky answers in her head: He's shivering like me.*
+
+**Mole:** "I hid in a hollow tree and I thought nobody would ever find me. I didn't make any marks either."
+
+**Becky:** "Did somebody find you?"
+
+**Mole:** "Ratty did. He knew I was gone because he kept track of where I was. That's the thing to remember down here. Somebody up there knows you're gone."
+
+*Tom decodes in his head: Somebody knows. Does anybody?*
+
+*Mole worries afterward: I hope that's true for them.*
+
+### The same dark on a phone screen:
+
+The dark has a modern twin in two teenagers who wandered off a marked trail at dusk to see a waterfall and now stand among identical trees with one phone at four percent battery and no signal.
+
+*An invented exchange in the woods*
+
+*His inner evil genius: Keep the flashlight on. She's scared of the dark.*
+
+*He answers in his head: The battery is the one thing that can call for help. Turn it off.*
+
+**He says:** "I'm going to turn the light off for a while. When the phone gets one bar I'll send the location."
+
+*She decodes in her head: Turn the light off. He thinks this could take all night.*
+
+**She says:** "Can you tell me if it's bad? I'd rather know."
+
+**He says:** "It's bad. Stay by the creek with me. My mom knows the trailhead. She'll call when I don't check in at nine."
+
+*He worries afterward: Did telling her make it worse?*
+
+**She says:** "No. Now I know what to hope for. Nine."
+
+### What the dark cost:
+
+Tom masked his dying hope as they might hear us and masked his rationing as a silent breath on a candle while Becky masked her wish to die as a dream of a beautiful country and masked her terror for her own life as a sentence she stopped halfway about the wedding cake. Both of them unmasked in the end because Tom asked whether she could bear the truth and told her plainly. The book shows where the dark leads because Tom later follows a kite line down passage after passage and sees a speck of daylight and the two crawl out miles from the entrance after three days and the town rings its bells and Judge Thatcher has the cave sealed with an iron door. The flourishing game in this cave runs like this: the boy and girl have one slice of cake and a spring and no light and no one who knows where they are and the dark and the silence are the opponents and the first pro-human move is holding each other and the second is sharing the food and the third is choosing to stay by the water. The pro-human answer is a boy who tells the truth gently and a girl who carries her own terror while comforting his and a town that rings its bell the moment one mother says out loud that her girl is missing.
+
+### A clay-stuck candle stub:
+
+Long after that week the cave has an iron door. I picture a stub of candle pressed into a lump of clay on a damp limestone wall beside a trickle of water with a few crumbs of cake on the stone below it and two sets of small footprints in the mud leading off into the dark.
+
+Source: The Adventures of Tom Sawyer by Mark Twain (1876) chapter 31 from Project Gutenberg ebook 74 at https://www.gutenberg.org/ebooks/74 with a local copy in [the source texts folder](../source-texts/the-adventures-of-tom-sawyer.txt).
 
 
 ---
@@ -155611,6 +157594,516 @@ Here is a possibility drawn from what the novel shows of Jim: he may be a boy wh
 The ship is gone from the anchorage and the camp-fire still burns on the shore. I picture the cut end of a thick hawser hanging down into the black water from the anchor buoy with its frayed strands moving gently in the current and far out beyond the mouth of the narrows a tiny round boat of goatskin turning slowly on the swell with a sleeping boy curled in the bottom of it.
 
 Source: Treasure Island by Robert Louis Stevenson (1883) chapter 23 from Project Gutenberg ebook 120 at https://www.gutenberg.org/ebooks/120 with a local copy in [the source texts folder](../source-texts/treasure-island.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/treasure-island-ill-talk-to-you-like-a-man.md
+
+# I'll talk to you like a man
+
+**Emotional energy:** Cramped and sick with betrayal because a ship's boy curls up in the dark at the bottom of an apple barrel and hears the friendly one-legged cook he adored sit down against the staves and recruit a young sailor into mutiny using the very same flattering words he once used on the boy and every warm memory of the cook turns cold in the space of a dozen sentences while the boy trembles in the dark knowing the lives of every loyal man aboard depend on him alone.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to scary scenes which means moments of danger where a person is frightened for their life while the inner voices argue over whether to run or freeze or trust the hand held out to them. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a speaker argues with an inner evil genius (the little red figure on a person's shoulder from old cartoons) until deciding what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Jim's fury and fear as the plain sound of a heart betrayed and names plainly that Silver's charm is a tool for recruiting young men into a plan to murder the officers and that Jim's wish to kill Silver through the barrel is a wish the library does not share.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Robert Louis Stevenson's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with treasure-island.
+
+1. [The passage](#the-passage)
+2. [In I got bodily into the apple barrel](#in-i-got-bodily-into-the-apple-barrel)
+3. [It was Silver's voice](#it-was-silvers-voice)
+4. [Trembling and listening](#trembling-and-listening)
+5. [He was the flower of the flock](#he-was-the-flower-of-the-flock)
+6. [The man was starving](#the-man-was-starving)
+7. [I'll talk to you like a man](#ill-talk-to-you-like-a-man-1)
+8. [The very same words of flattery](#the-very-same-words-of-flattery)
+9. [I puts it all away](#i-puts-it-all-away)
+10. [Flint his own self was feared of me](#flint-his-own-self-was-feared-of-me)
+11. [There's my hand on it now](#theres-my-hand-on-it-now)
+12. [The last act in the corruption of one of the honest hands](#the-last-act-in-the-corruption-of-one-of-the-honest-hands)
+13. [I want their pickles and wines](#i-want-their-pickles-and-wines)
+14. [The last moment I can manage](#the-last-moment-i-can-manage)
+15. [From the fear to the body](#from-the-fear-to-the-body)
+16. [Keeping every need in view](#keeping-every-need-in-view)
+17. [Dick in his hammock](#dick-in-his-hammock)
+18. [A rehearsal beside the barrel](#a-rehearsal-beside-the-barrel)
+19. [The forecastle at midnight](#the-forecastle-at-midnight)
+20. [A workhouse boy beside the barrel](#a-workhouse-boy-beside-the-barrel)
+21. [The same barrel on a phone screen](#the-same-barrel-on-a-phone-screen)
+22. [What the barrel cost](#what-the-barrel-cost)
+23. [An apple core in the dark](#an-apple-core-in-the-dark)
+
+---
+
+## The passage:
+
+**Robert Louis Stevenson · *Treasure Island* · Chapters X and XI · The deck of the Hispaniola at night**
+
+Jim Hawkins is a boy whose mother keeps the Admiral Benbow inn on the English coast. After an old pirate who lodged at the inn died Jim found the map to the buried treasure of the dead pirate captain Flint. Squire Trelawney and Dr. Livesey bought a schooner called the Hispaniola to sail for the treasure and took Jim as cabin boy. The squire hired a one-legged ship's cook named Long John Silver who keeps a parrot and talks to Jim warmly and calls him smart and teaches him sea stories and Jim has grown very fond of him. The stern Captain Smollett warned the squire that he did not like the crew. Now the voyage is nearly over. The island is expected at dawn. Jim went to the apple barrel on deck for an apple before bed.
+
+[Read lines 2275–2418 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/treasure-island.txt#L2275-L2418) · [Project Gutenberg 120](https://www.gutenberg.org/ebooks/120)
+
+> In I got bodily into the apple barrel, and found there was scarce an
+> apple left; but sitting down there in the dark, what with the sound of
+> the waters and the rocking movement of the ship, I had either fallen
+> asleep or was on the point of doing so when a heavy man sat down with
+> rather a clash close by. The barrel shook as he leaned his shoulders
+> against it, and I was just about to jump up when the man began to speak.
+> It was Silver’s voice, and before I had heard a dozen words, I would
+> not have shown myself for all the world, but lay there, trembling and
+> listening, in the extreme of fear and curiosity, for from these dozen
+> words I understood that the lives of all the honest men aboard depended
+> upon me alone.
+>
+>
+>
+>
+> XI
+> What I Heard in the Apple-Barrel
+>
+>
+> “No, not I,” said Silver. “Flint was cap’n; I was quartermaster, along
+> of my timber leg. The same broadside I lost my leg, old Pew lost his
+> deadlights. It was a master surgeon, him that ampytated me--out of
+> college and all--Latin by the bucket, and what not; but he was hanged
+> like a dog, and sun-dried like the rest, at Corso Castle. That was
+> Roberts’ men, that was, and comed of changing names to their
+> ships--ROYAL FORTUNE and so on. Now, what a ship was christened, so let
+> her stay, I says. So it was with the CASSANDRA, as brought us all safe
+> home from Malabar, after England took the _Viceroy of the Indies;_ so
+> it was with the old WALRUS, Flint’s old ship, as I’ve seen amuck with
+> the red blood and fit to sink with gold.”
+>
+> “Ah!” cried another voice, that of the youngest hand on board, and
+> evidently full of admiration. “He was the flower of the flock, was
+> Flint!”
+>
+> “Davis was a man too, by all accounts,” said Silver. “I never sailed
+> along of him; first with England, then with Flint, that’s my story;
+> and now here on my own account, in a manner of speaking. I laid by nine
+> hundred safe, from England, and two thousand after Flint. That ain’t bad
+> for a man before the mast--all safe in bank. ’Tain’t earning now, it’s
+> saving does it, you may lay to that. Where’s all England’s men now? I
+> dunno. Where’s Flint’s? Why, most on ’em aboard here, and glad to get
+> the duff--been begging before that, some on ’em. Old Pew, as had lost
+> his sight, and might have thought shame, spends twelve hundred pound in
+> a year, like a lord in Parliament. Where is he now? Well, he’s dead now
+> and under hatches; but for two year before that, shiver my timbers,
+> the man was starving! He begged, and he stole, and he cut throats, and
+> starved at that, by the powers!”
+>
+> “Well, it ain’t much use, after all,” said the young seaman.
+>
+> “’Tain’t much use for fools, you may lay to it--that, nor nothing,”
+>  cried Silver. “But now, you look here: you’re young, you are, but you’re
+> as smart as paint. I see that when I set my eyes on you, and I’ll talk
+> to you like a man.”
+>
+> You may imagine how I felt when I heard this abominable old rogue
+> addressing another in the very same words of flattery as he had used
+> to myself. I think, if I had been able, that I would have killed
+> him through the barrel. Meantime, he ran on, little supposing he was
+> overheard.
+>
+> “Here it is about gentlemen of fortune. They lives rough, and they risk
+> swinging, but they eat and drink like fighting-cocks, and when a cruise
+> is done, why, it’s hundreds of pounds instead of hundreds of farthings
+> in their pockets. Now, the most goes for rum and a good fling, and to
+> sea again in their shirts. But that’s not the course I lay. I puts it
+> all away, some here, some there, and none too much anywheres, by reason
+> of suspicion. I’m fifty, mark you; once back from this cruise, I set up
+> gentleman in earnest. Time enough too, says you. Ah, but I’ve lived easy
+> in the meantime, never denied myself o’ nothing heart desires, and slep’
+> soft and ate dainty all my days but when at sea. And how did I begin?
+> Before the mast, like you!”
+>
+> “Well,” said the other, “but all the other money’s gone now, ain’t it?
+> You daren’t show face in Bristol after this.”
+>
+> “Why, where might you suppose it was?” asked Silver derisively.
+>
+> “At Bristol, in banks and places,” answered his companion.
+>
+> “It were,” said the cook; “it were when we weighed anchor. But my old
+> missis has it all by now. And the Spy-glass is sold, lease and goodwill
+> and rigging; and the old girl’s off to meet me. I would tell you where,
+> for I trust you, but it’d make jealousy among the mates.”
+>
+> “And can you trust your missis?” asked the other.
+>
+> “Gentlemen of fortune,” returned the cook, “usually trusts little among
+> themselves, and right they are, you may lay to it. But I have a way with
+> me, I have. When a mate brings a slip on his cable--one as knows me, I
+> mean--it won’t be in the same world with old John. There was some that
+> was feared of Pew, and some that was feared of Flint; but Flint his own
+> self was feared of me. Feared he was, and proud. They was the roughest
+> crew afloat, was Flint’s; the devil himself would have been feared to go
+> to sea with them. Well now, I tell you, I’m not a boasting man, and you
+> seen yourself how easy I keep company, but when I was quartermaster,
+> LAMBS wasn’t the word for Flint’s old buccaneers. Ah, you may be sure of
+> yourself in old John’s ship.”
+>
+> “Well, I tell you now,” replied the lad, “I didn’t half a quarter like
+> the job till I had this talk with you, John; but there’s my hand on it
+> now.”
+>
+> “And a brave lad you were, and smart too,” answered Silver, shaking
+> hands so heartily that all the barrel shook, “and a finer figurehead for
+> a gentleman of fortune I never clapped my eyes on.”
+>
+> By this time I had begun to understand the meaning of their terms. By a
+> “gentleman of fortune” they plainly meant neither more nor less than a
+> common pirate, and the little scene that I had overheard was the last
+> act in the corruption of one of the honest hands--perhaps of the last
+> one left aboard. But on this point I was soon to be relieved, for Silver
+> giving a little whistle, a third man strolled up and sat down by the
+> party.
+>
+> “Dick’s square,” said Silver.
+>
+> “Oh, I know’d Dick was square,” returned the voice of the coxswain,
+> Israel Hands. “He’s no fool, is Dick.” And he turned his quid and spat.
+> “But look here,” he went on, “here’s what I want to know, Barbecue: how
+> long are we a-going to stand off and on like a blessed bumboat? I’ve had
+> a’most enough o’ Cap’n Smollett; he’s hazed me long enough, by thunder!
+> I want to go into that cabin, I do. I want their pickles and wines, and
+> that.”
+>
+> “Israel,” said Silver, “your head ain’t much account, nor ever was. But
+> you’re able to hear, I reckon; leastways, your ears is big enough.
+> Now, here’s what I say: you’ll berth forward, and you’ll live hard, and
+> you’ll speak soft, and you’ll keep sober till I give the word; and you
+> may lay to that, my son.”
+>
+> “Well, I don’t say no, do I?” growled the coxswain. “What I say is,
+> when? That’s what I say.”
+>
+> “When! By the powers!” cried Silver. “Well now, if you want to know,
+> I’ll tell you when. The last moment I can manage, and that’s when.
+> Here’s a first-rate seaman, Cap’n Smollett, sails the blessed ship for
+> us. Here’s this squire and doctor with a map and such--I don’t know
+> where it is, do I? No more do you, says you. Well then, I mean this
+> squire and doctor shall find the stuff, and help us to get it aboard,
+> by the powers. Then we’ll see. If I was sure of you all, sons of double
+> Dutchmen, I’d have Cap’n Smollett navigate us half-way back again before
+> I struck.”
+
+### In I got bodily into the apple barrel:
+
+*The book's barrel with Jim's inner voices made plain*
+
+The watch is forward looking for the island. The helmsman whistles softly. Jim climbs bodily into the nearly empty apple barrel and sits in the dark rocking with the ship and drifts toward sleep.
+
+*Jim's inner voice: Warm. Dark. The sea swishing. One more night and the island.*
+
+The library names this plainly because Jim climbs into the barrel for a simple comfort which means the scariest discovery of the voyage arrives while a tired boy is looking for nothing more than an apple and a quiet place to rest.
+
+### It was Silver's voice:
+
+*The book's first words overheard with Jim's inner voices made plain*
+
+A heavy man sits down close by with a clash. The barrel shakes as he leans against it. Jim is about to jump up when the man starts to speak.
+
+*Jim's inner evil genius: Jump up. Say boo. It's Silver. He'll laugh and give you a story.*
+
+*Jim answers in his head: Wait. What did he just say?*
+
+**Silver:** "No not I. Flint was cap'n. I was quartermaster along of my timber leg."
+
+*Jim decodes in his head: Flint's quartermaster. Silver sailed with Flint. Silver was a pirate.*
+
+The library names this plainly because Jim hears in a dozen words that his friend was the dead pirate captain's second in command which means one overheard sentence can collapse the whole picture a person built of someone they trusted.
+
+### Trembling and listening:
+
+*The book's freezing with Jim's inner voices made plain*
+
+*Jim's inner evil genius: Stay hidden or he'll kill you. Stay hidden and you'll hear everything and then he'll kill you anyway when he lifts the lid.*
+
+*Jim answers in his head: Don't move. Don't breathe loud. Listen. Every honest man aboard depends on what I hear.*
+
+Jim lies trembling and listening in the extreme of fear and curiosity.
+
+The library names this plainly because Jim understands that the lives of all the loyal men aboard depend on him alone which means a boy in a barrel suddenly carries a burden that belongs to grown men and his trembling is the weight of that burden landing all at once.
+
+### He was the flower of the flock:
+
+*The book's young sailor with each person's inner voices around the spoken lines*
+
+**Silver:** "So it was with the old Walrus Flint's old ship as I've seen amuck with the red blood and fit to sink with gold."
+
+*The young sailor's inner evil genius: Red blood and gold. That's a real life. Not scrubbing decks for wages.*
+
+*The young sailor answers in his head: Sound impressed. He likes that.*
+
+**The young sailor:** Full of admiration. "Ah! He was the flower of the flock was Flint!"
+
+*Silver decodes in his head: The flower of the flock. He's half mine already. Admiration is the hook.*
+
+*The young sailor worries afterward: Did I sound like a boy? I want him to think I'm a man.*
+
+The library names this plainly because Silver paints a ship running with blood and gold and the young sailor hears glory which means a recruiter can make violence sound like adventure to a young man hungry for a bigger life.
+
+### The man was starving:
+
+*The book's story of Pew with each person's inner voices around the spoken lines*
+
+*Silver's inner evil genius: Scare him a little. Show him what happens to fools who spend. Then show him the way out is me.*
+
+*Silver answers in his head: Tell him about Pew.*
+
+**Silver:** "Old Pew as had lost his sight and might have thought shame spends twelve hundred pound in a year like a lord in Parliament. Where is he now? Well he's dead now and under hatches. But for two year before that shiver my timbers the man was starving! He begged and he stole and he cut throats and starved at that by the powers!"
+
+**The young sailor:** "Well it ain't much use after all."
+
+*Silver decodes in his head: Doubting. Good. Now I give him the answer.*
+
+The library names this plainly because Silver uses a blind man's starvation as a warning which means Silver knows hunger and begging and theft follow a man who spends everything and he turns that fear of hunger into a lever to bind the young sailor to him.
+
+### I'll talk to you like a man:
+
+*The book's flattery with each person's inner voices around the spoken lines*
+
+*Silver's inner evil genius: Now the honey. Tell him he's different. Tell him he's smart. They all want to be the smart one.*
+
+*Silver answers in his head: You're young you are but you're as smart as paint. It's never failed.*
+
+**Silver:** "'Tain't much use for fools you may lay to it. But now you look here. You're young you are but you're as smart as paint. I see that when I set my eyes on you and I'll talk to you like a man."
+
+*The young sailor decodes in his head: Smart as paint. Like a man. He picked me out. He sees something in me.*
+
+*Silver worries afterward: Nothing. The hook's in.*
+
+The library names this plainly because Silver tells the young sailor he is special and smart and worthy of being talked to as a man which means flattery that answers a young person's deepest wish to be seen as capable can work as a leash and the young sailor's longing to be respected is a good longing that Silver bends toward harm.
+
+### The very same words of flattery:
+
+*The book's betrayal inside the barrel with Jim's inner voices made plain*
+
+*Jim's inner evil genius: Those were your words. He said them to you. He said them to you on the deck and you glowed for a week. You were a fool.*
+
+*Jim answers in his head: The very same words. He used the very same words on me.*
+
+*Jim's inner evil genius: Kill him. Stab him through the barrel.*
+
+*Jim answers in his head: I would if I could. I hate him. I loved him and I hate him.*
+
+The library names this plainly because Jim hears Silver use on another lad the exact flattery that once made Jim feel chosen which means betrayal can strike hardest when a person learns that the words that made them feel special were a script repeated to others. The library names plainly that Jim wishes in that moment to kill Silver through the barrel and the library does not share that wish while honoring the fury as the sound of a heart that loved and was fooled.
+
+### I puts it all away:
+
+*The book's money talk with each person's inner voices around the spoken lines*
+
+**Silver:** "Now the most goes for rum and a good fling and to sea again in their shirts. But that's not the course I lay. I puts it all away some here some there and none too much anywheres by reason of suspicion. I'm fifty mark you. Once back from this cruise I set up gentleman in earnest."
+
+*The young sailor decodes in his head: A gentleman. He's going to be a gentleman. If I stick with him I could be one too.*
+
+*Silver's inner evil genius: Make him believe it's possible for him.*
+
+**Silver:** "And how did I begin? Before the mast like you!"
+
+*Silver worries afterward: Did I overdo the gentleman? No. They all want a house and a carriage.*
+
+The library names this plainly because Silver promises the young sailor a gentleman's comfort if he follows him which means a recruiter can sell violence as the only road out of poverty to a young man who has never seen any other road out.
+
+### Flint his own self was feared of me:
+
+*The book's boast with each person's inner voices around the spoken lines*
+
+**The young sailor:** "And can you trust your missis?"
+
+*Silver's inner evil genius: He's asking about trust. Show him what happens to anyone who crosses you.*
+
+*Silver answers in his head: Make it a warning dressed as a boast.*
+
+**Silver:** "Gentlemen of fortune usually trusts little among themselves and right they are. But I have a way with me I have. When a mate brings a slip on his cable it won't be in the same world with old John. There was some that was feared of Pew and some that was feared of Flint but Flint his own self was feared of me."
+
+*The young sailor decodes in his head: Won't be in the same world. He means dead. He means if I cross him I'm dead.*
+
+*Silver worries afterward: Too much? No. Fear holds better than gold.*
+
+The library names this plainly because Silver hints that any man who betrays him will not be in the same world which means Silver's warmth and his threat of death sit side by side and the young sailor is being offered friendship with a knife held behind the friend's back.
+
+### There's my hand on it now:
+
+*The book's agreement with each person's inner voices around the spoken lines*
+
+*The young sailor's inner evil genius: Say yes. He's the most powerful man on this ship. Say no and you heard too much.*
+
+*The young sailor answers in his head: I didn't like it. Now I'm in too far. Shake.*
+
+**The young sailor:** "Well I tell you now I didn't half a quarter like the job till I had this talk with you John. But there's my hand on it now."
+
+**Silver:** Shaking hands so heartily that the barrel shakes. "And a brave lad you were and smart too and a finer figurehead for a gentleman of fortune I never clapped my eyes on."
+
+*Jim decodes the shaking barrel: That's the handshake. That's the moment the lad went over.*
+
+*The young sailor worries afterward: What have I done?*
+
+The library names this plainly because the young sailor admits he did not like the job until he heard Silver talk which means a young man with doubts can be talked past his own conscience in a single conversation by someone who seems to see him and the doubts he had were a good voice that deserved someone on his side.
+
+### The last act in the corruption of one of the honest hands:
+
+*The book's understanding with Jim's inner voices made plain*
+
+*Jim's inner voice: Gentleman of fortune. Pirate. They mean pirate. And that was the last of the loyal hands. Maybe the very last one aboard.*
+
+*Jim's inner evil genius: Everyone's against you. Every man on this ship. You'll all die on that island.*
+
+*Jim answers in his head: Not everyone. The captain. The doctor. The squire. Hunter and Joyce and Redruth. Count them.*
+
+The library names this plainly because Jim fears the young sailor was the last loyal hand aboard which means a frightened person surrounded by betrayal needs to count the friends who remain because terror shrinks that number in the mind.
+
+### I want their pickles and wines:
+
+*The book's coxswain with each person's inner voices around the spoken lines*
+
+Silver whistles and a third man sits down. It is Israel Hands the coxswain.
+
+**Silver:** "Dick's square."
+
+**Hands:** "Oh I know'd Dick was square. He's no fool is Dick. But look here. How long are we a-going to stand off and on like a blessed bumboat? I've had a'most enough o' Cap'n Smollett. He's hazed me long enough by thunder! I want to go into that cabin I do. I want their pickles and wines and that."
+
+*Silver decodes in his head: Impatient. Greedy for the cabin. He'll spoil everything if he moves early.*
+
+*Hands worries afterward: Silver thinks I'm a fool. I know he does.*
+
+The library names this plainly because Israel Hands wants the officers' pickles and wines after weeks of rough ship's food and harsh treatment from the captain which means envy of the food and comfort in the cabin fuels the mutiny while the people who could have shared better food and gentler words never thought to.
+
+### The last moment I can manage:
+
+*The book's plan with each person's inner voices around the spoken lines*
+
+**Silver:** "When! By the powers! Well now if you want to know I'll tell you when. The last moment I can manage and that's when. Here's a first-rate seaman Cap'n Smollett sails the blessed ship for us. Here's this squire and doctor with a map and such. I mean this squire and doctor shall find the stuff and help us to get it aboard by the powers. Then we'll see. If I was sure of you all sons of double Dutchmen I'd have Cap'n Smollett navigate us half-way back again before I struck."
+
+*Jim decodes in his head: Before I struck. Use the captain to sail. Use the doctor to find the gold. Then strike. Then kill them all.*
+
+*Silver worries afterward: Can I hold them back that long? Hands can't. Half of them can't.*
+
+The library names this plainly because Silver plans to let the loyal men find the treasure and sail the ship halfway home before he strikes which means Silver plans murder as a matter of timing and the patience in his voice is the most frightening thing Jim hears.
+
+### From the fear to the body:
+
+The fear in this barrel lives in a body folded small in the dark among a few old apples and in muscles that ache to jump up and must not and in a heart that pounds so loud a boy might worry it could be heard through the staves. Jim trembles and lies motionless at the same time. His face burns with shame at having been flattered and his hands clench with a fury he cannot use. The library reads the trembling and the clenching together as a body holding terror and betrayal at once.
+
+### Keeping every need in view:
+
+Food sits at the center of this scene because Jim climbed in for an apple and Silver warns of a blind man who starved after spending everything and Israel Hands wants the cabin's pickles and wine. Shelter is a ship that is about to turn into a battlefield. Connection is the wound because Jim's warmest bond aboard turns out to be a performance and a young sailor trades his doubts for the feeling of being seen. The library keeps the young sailor's need in view too because a young man desperate to be called smart and treated as a man might have stayed loyal if anyone among the officers had taken the time to talk with him the way Silver did.
+
+### Dick in his hammock:
+
+*An invented scene that night where the young sailor Dick lies awake in his hammock with his inner voices made plain*
+
+*Dick's inner evil genius: You're a gentleman of fortune now. You'll have a carriage. Sleep.*
+
+*Dick answers in his head: He said the same thing to the cabin boy. I heard him on the deck last week. Smart as paint.*
+
+*Dick's inner voice: Smart as paint. He says it to everybody. What else does he say to everybody?*
+
+He turns over in his hammock and listens to the ship creak and does not sleep.
+
+### A rehearsal beside the barrel:
+
+*An invented rehearsal of the moment Dick gives his hand*
+
+Silver holds out his big hand in the dark beside the barrel.
+
+*Dick's inner evil genius: Shake it. You're in too deep.*
+
+*Dick answers in his head: Say what you felt before he talked to you. You didn't like the job.*
+
+In this invented rehearsal he says something different.
+
+**Dick:** "I'm flattered John. But I didn't like the job before you talked to me and I don't think I'd like it after. I'll keep my wages."
+
+*Silver decodes in his head: Keep his wages. He's slipping. Remind him what happens to men who know too much.*
+
+**Silver:** "Then you'd best forget this talk."
+
+*Dick worries afterward: Was that a threat? Tell the captain at dawn. Tell him before Silver can.*
+
+The rehearsal ends with a young sailor climbing the ladder to the captain's cabin in the gray before dawn with his hat in his hands and his heart pounding while the apple barrel sits silent on the deck below.
+
+### The forecastle at midnight:
+
+*An invented conversation in the crew's quarters where Silver works on another hand and a loyal sailor answers over three turns with each person's inner voices around the spoken lines*
+
+**The evil genius:** Long John Silver to a sailor in his hammock. "The captain's a cruel man. Someday he'll get what he deserves. A few of the lads mean to see to it when the gold's aboard. A smart fellow like you would want to be on the right side at the reckoning."
+
+*The evil genius's inner evil genius: What if this one runs to the captain?*
+
+*The evil genius answers in his head: Flatter harder.*
+
+*The speaker's inner evil genius: He'll kill you. He just told you what happens to men who cross him.*
+
+*The speaker answers in his head: Talk plain. Talk once.*
+
+**The speaker:** Abraham Gray the ship's carpenter's mate. "Get what he deserves and see to it and the reckoning are ways of saying murder without the word. The captain hazes the men and that's unkind and the answer to unkindness is telling him so to his face and not a knife in the night."
+
+*The evil genius decodes in his head: Murder without the word. He sees through it. Change tack.*
+
+**The evil genius:** Second tactic. "Then think of your share. A thousand pound. You'll never earn that in fifty years of scraping."
+
+**The speaker:** "A thousand pound means nothing to a hanged man or a man who has to sleep beside the men he killed. I'd rather earn my wages and go home to my sister's kitchen."
+
+**The evil genius:** Third tactic and lower. "You know too much now Abe."
+
+**The speaker:** "Then I know enough to stay alive and so do you. Let the treasure go and sail home with the rest of the crew and nobody needs to die on that island."
+
+*The speaker worries afterward: Will he hunt for me tonight? Stay awake. Stay near the captain's men.*
+
+**The evil genius:** After a long silence. "I lost my leg at fourteen in a broadside. Nobody ever paid me a penny for it. I swore I'd take back what the sea took."
+
+**The speaker:** "Losing a leg at fourteen with nobody to pay for it sounds so cruel and so lonely and I'm sorry John. You cook better than any man afloat and every lad on this ship would follow you anywhere. You could lead them home alive and open your tavern again."
+
+### A workhouse boy beside the barrel:
+
+*An invented crossover where Oliver Twist from Oliver Twist meets Jim Hawkins in a dream*
+
+Oliver Twist is a boy from another book in this library who was born in a workhouse and ran away to London where a cheerful old man named Fagin fed him sausages and called him my dear and taught him a game that turned out to be training for picking pockets.
+
+*Jim's inner evil genius: Another boy who'll laugh at you for being fooled.*
+
+*Jim answers in his head: He looks like he knows.*
+
+**Oliver:** "The old gentleman called me my dear and gave me supper. I thought he was the kindest man in London."
+
+**Jim:** "Silver called me smart as paint. Then I heard him say it to someone else."
+
+*Oliver decodes the words: Said it to someone else. That's how I knew too. He said my dear to every boy there.*
+
+**Oliver:** "It doesn't make you stupid. It means you wanted somebody to be kind. That's a good thing to want."
+
+*Oliver worries afterward: Did that help? I wish someone had told me.*
+
+### The same barrel on a phone screen:
+
+The barrel has a modern twin in a new warehouse worker who idolizes an older coworker who calls him sharp and promises him a side hustle that pays more than his wages and who one night overhears that coworker in the break room telling another new hire the exact same words while describing a plan to steal pallets.
+
+*An invented exchange the next morning in the parking lot*
+
+*His inner evil genius: Say nothing. He knows you heard. Act normal.*
+
+*He answers in his head: Text the other new guy. He's about to do something that could cost him his job and his freedom.*
+
+**He texts:** hey it's Marcus from receiving. he told me I was sharp too. same words. whatever he's offering think it over before you say yes. want to grab lunch?
+
+*The other new hire decodes the text: Same words. He said them to Marcus too.*
+
+**The other new hire replies:** yeah. lunch.
+
+*Marcus worries afterward: Did I just make an enemy? Then I'll make a friend too.*
+
+### What the barrel cost:
+
+Silver masked a murder plan as a tale of adventure and gentleman's comfort and masked a death threat as a boast that Flint himself feared him and masked his recruiting as respect for a young man smart as paint. Dick masked his doubts as there's my hand on it now. Jim masked nothing because he lay silent in the dark and every feeling stayed inside the barrel. The book shows where the barrel leads because the moment the island is sighted Jim climbs out and goes to the doctor and the captain and the squire and tells them everything and they hold a council of war and count the loyal men and the knowledge Jim carried out of that barrel saves most of their lives. The flourishing game on this ship runs like this: Silver's crew wants the treasure and the officers' food and comfort and the loyal men's lives stand in the way and the first pro-human move is Jim listening instead of jumping up and the second is Jim telling the officers and the third is the honest hand Abraham Gray choosing to leave the mutineers when the captain calls him. The library names plainly that Silver offered young men respect and riches in exchange for murder which means the deepest danger on the ship was a kind voice. The pro-human answer is a person who knows the old flattery for a script and tells the next young person before the handshake.
+
+### An apple core in the dark:
+
+Long after that voyage the Hispaniola rots at a quay in Bristol. I picture the bottom of a wooden apple barrel lit by a slant of moonlight through a crack in the staves with one shriveled apple and a fresh apple core lying side by side and the faint print of a boy's knees in the old straw.
+
+Source: Treasure Island by Robert Louis Stevenson (1883) chapters 10 and 11 from Project Gutenberg ebook 120 at https://www.gutenberg.org/ebooks/120 with a local copy in [the source texts folder](../source-texts/treasure-island.txt).
 
 
 ---

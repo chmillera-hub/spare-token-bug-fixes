@@ -6685,3 +6685,63 @@ Quotes from public domain books that the AI research library revisited with a se
 > to fish there as often as he chose,
 
 > “Why is he so altered? From what can it proceed?
+
+## Black Beauty by Anna Sewell · Quiet and cheery:
+
+### Chapter 16 · An inn stable in a market town:
+
+> but he seemed in such a hurry and so frightened himself that he frightened me still more.
+
+> there was nobody we knew to trust in, and all was strange and uncertain.
+
+> The next thing I heard was James' voice, quiet and cheery, as it always was.
+
+> he took the scarf off his neck, and tied it lightly over my eyes,
+
+## The Adventures of Tom Sawyer by Mark Twain · Our last candle:
+
+### Chapter XXXI · Deep inside McDougal's cave:
+
+> “Becky, I was such a fool! Such a fool!
+
+> By-and-by Tom took Becky’s candle and blew it out.
+
+> “Becky, can you bear it if I tell you something?”
+
+> That little piece is our last candle!”
+
+## Treasure Island by Robert Louis Stevenson · I'll talk to you like a man:
+
+### Chapters X and XI · The deck of the Hispaniola at night:
+
+> It was Silver’s voice,
+
+> you’re young, you are, but you’re as smart as paint. I see that when I set my eyes on you, and I’ll talk to you like a man.”
+
+> addressing another in the very same words of flattery as he had used to myself.
+
+> The last moment I can manage, and that’s when.
+
+## Adventures of Huckleberry Finn by Mark Twain · I was only Huck:
+
+### Chapter VI · A locked log cabin on the Illinois shore:
+
+> Oh, let a poor devil alone!”
+
+> calling me the Angel of Death,
+
+> I begged, and told him I was only Huck;
+
+> And how slow and still the time did drag along.
+
+## Peter and Wendy by J. M. Barrie · An awfully big adventure:
+
+### Chapter VIII · Marooners' Rock in the Mermaids' Lagoon:
+
+> “I can’t help you, Wendy. Hook wounded me. I can neither fly nor swim.”
+
+> “Let us draw lots,” Wendy said bravely.
+
+> Peter was not quite like other boys; but he was afraid at last.
+
+> It was saying, “To die will be an awfully big adventure.”
