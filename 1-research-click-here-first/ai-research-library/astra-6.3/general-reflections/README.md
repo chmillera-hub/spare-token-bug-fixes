@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="replay-index-a"></a>[What Should I Have Said to Get a Different Answer?](what-should-i-have-said.md#replay-index-b)
+
+Rosa replays the same call until she finds out why every possible answer closes her request for supper. The Evil Genius remembers each attempt.
+
 ## <a name="name-index-a"></a>[Yesterday You Knew My Name](yesterday-you-knew-my-name.md#name-index-b)
 
 At a fictional dance hall, a guard grabs a performer’s arm during a fee dispute after she asks him not to touch her. The scores rate the effects of that response on food security, safe space and human connection for participants and workers.

@@ -512,6 +512,8 @@ The cashier calls across to her supervisor.
 
 “Can you take the next person? Ruth was going to show me something.”
 
+Next in the series · <a name="replay-next-a"></a>[What Should I Have Said to Get a Different Answer?](what-should-i-have-said.md#replay-next-b)
+
 ---
 
 <a name="name-index-b"></a>↩ [Yesterday You Knew My Name](README.md#name-index-a)
