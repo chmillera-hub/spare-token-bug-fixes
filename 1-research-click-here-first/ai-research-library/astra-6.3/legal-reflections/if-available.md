@@ -10,7 +10,9 @@ Where does a public housing tenant sleep if a leak makes the apartment dangerous
 
 <a name="go-repairs-opening-5-if-available-scores"></a>[Repairs · scores](README.md#back-repairs-opening-5-if-available-scores) · <a name="go-repairs-opening-5-how-to-read-the-scores"></a>[Repairs · guide](README.md#back-repairs-opening-5-how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
-<a name="quick-scores"></a>**<a name="jump-overall"></a>[Overall 6/10](#from-top-overall) · Public housing repairs**  
+<a name="quick-scores"></a><a name="jump-overall"></a>When a dangerous condition in public housing cannot be fixed in a reasonable time, the housing authority must offer suitable alternative housing if available. The scores rate whether tenants can sleep safely, eat and stay close to caregivers while they wait for repairs.
+
+**[Overall 6/10](#from-top-overall) · Public housing repairs**  
 <a name="jump-food"></a>[Food 6](#from-top-food) · <a name="jump-shelter"></a>[Shelter 7](#from-top-shelter) · <a name="jump-connection"></a>[Connection 6](#from-top-connection)
 
 <a name="go-repairs-opening-3-what-could-go-wrong"></a>[Objections and evidence](#back-repairs-opening-3-what-could-go-wrong) · <a name="go-repairs-opening-3-in-the-rule"></a>[Regulation](#back-repairs-opening-3-in-the-rule) · <a name="go-repairs-opening-3-in-an-imagined-life"></a>[Imagined scene](#back-repairs-opening-3-in-an-imagined-life)
@@ -23,9 +25,9 @@ To come back, tap the same blue words beside ↩.
 
 The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-food"></a>**Food · 6/10** · <a name="from-top-food"></a>↩ [Food 6](#jump-food) · <a name="index-food"></a>↩ [Repairs · Food 6](README.md#at-3-food)
+<a name="score-food"></a><a name="from-top-food"></a><a name="index-food"></a>Indirect effect. If the unsafe room is the kitchen, who covers dinner while the repair is pending?
 
-Indirect effect. If the unsafe room is the kitchen, who covers dinner while the repair is pending?
+**Food · 6/10** · ↩ [Food 6](#jump-food) · ↩ [Repairs · Food 6](README.md#at-3-food)
 
 > <a name="go-repairs-food-9-p71"></a>↑ [71 · Food](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-food-9-p71) (2) The PHA shall be responsible for repair of the unit within a reasonable time: Provided, That if the damage was caused by the tenant, tenant's household or guests, the reasonable cost of the repairs shall be charged to the tenant;
 
@@ -43,9 +45,9 @@ Indirect effect. If the unsafe room is the kitchen, who covers dinner while the 
 
 ---
 
-<a name="score-shelter"></a>**Safe shelter · 7/10** · <a name="from-top-shelter"></a>↩ [Shelter 7](#jump-shelter) · <a name="index-shelter"></a>↩ [Repairs · Shelter 7](README.md#at-3-shelter)
+<a name="score-shelter"></a><a name="from-top-shelter"></a><a name="index-shelter"></a>What happens tonight when repairs will take days and there is no other apartment available?
 
-What happens tonight when repairs will take days and there is no other apartment available?
+**Safe shelter · 7/10** · ↩ [Shelter 7](#jump-shelter) · ↩ [Repairs · Shelter 7](README.md#at-3-shelter)
 
 > <a name="go-repairs-shelter-9-p72"></a>↑ [72 · Shelter](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-shelter-9-p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
 
@@ -63,9 +65,9 @@ What happens tonight when repairs will take days and there is no other apartment
 
 ---
 
-<a name="score-connection"></a>**Deep human connection · 6/10** · <a name="from-top-connection"></a>↩ [Connection 6](#jump-connection) · <a name="index-connection"></a>↩ [Repairs · Connection 6](README.md#at-3-connection)
+<a name="score-connection"></a><a name="from-top-connection"></a><a name="index-connection"></a>Indirect effect. Will a replacement unit put a caregiver or trusted neighbor out of reach?
 
-Indirect effect. Will a replacement unit put a caregiver or trusted neighbor out of reach?
+**Deep human connection · 6/10** · ↩ [Connection 6](#jump-connection) · ↩ [Repairs · Connection 6](README.md#at-3-connection)
 
 > <a name="go-repairs-connection-9-p72"></a>↑ [72 · Connection](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-connection-9-p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
 
@@ -85,9 +87,9 @@ Indirect effect. Will a replacement unit put a caregiver or trusted neighbor out
 
 <a name="back-index-five-readings-3-score-overall"></a>↩ [Repairs review 6/10](README.md#go-index-five-readings-3-score-overall)
 
-<a name="score-overall"></a>**Overall · 6/10** · <a name="from-top-overall"></a>↩ [Overall 6/10](#jump-overall) · <a name="index-overall"></a>↩ [Repairs · 6/10](README.md#at-3-overall)
+<a name="score-overall"></a><a name="from-top-overall"></a><a name="index-overall"></a>Does an offer of housing or a reduction in rent solve the immediate problem of where to live?
 
-Does an offer of housing or a reduction in rent solve the immediate problem of where to live?
+**Overall · 6/10** · ↩ [Overall 6/10](#jump-overall) · ↩ [Repairs · 6/10](README.md#at-3-overall)
 
 > <a name="go-repairs-overall-9-p72"></a>↑ [72 · Overall](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-overall-9-p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
 

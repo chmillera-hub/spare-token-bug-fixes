@@ -14,7 +14,9 @@ The scores assess **28 CFR §§ 540.40, 540.43 and 540.51** on visiting time, su
 
 <a name="back-visits-one-wrapper-left-behind-4-quick-scores"></a>↩ [Prison visit scores](#go-visits-one-wrapper-left-behind-4-quick-scores)
 
-<a name="quick-scores"></a>**<a name="jump-overall"></a>[Overall 4/10](#from-top-overall) · Prison visits**  
+<a name="quick-scores"></a><a name="jump-overall"></a>Federal prison rules govern visiting hours, exceptions for long trips and physical contact during visits. The scores rate whether families can afford food and rent after paying for the trip and whether they get meaningful time together.
+
+**[Overall 4/10](#from-top-overall) · Prison visits**  
 <a name="jump-food"></a>[Food 5](#from-top-food) · <a name="jump-shelter"></a>[Shelter 5](#from-top-shelter) · <a name="jump-connection"></a>[Connection 4](#from-top-connection)
 
 <a name="go-visits-opening-4-one-wrapper-left-behind"></a>[Compare cleanup policies](#back-visits-opening-4-one-wrapper-left-behind) · <a name="go-visits-opening-4-what-could-go-wrong"></a>[Objections and evidence](#back-visits-opening-4-what-could-go-wrong) · <a name="go-visits-opening-4-in-the-rule"></a>[Regulation](#back-visits-opening-4-in-the-rule) · <a name="go-visits-opening-4-in-an-imagined-life"></a>[Imagined scene](#back-visits-opening-4-in-an-imagined-life)
@@ -27,9 +29,9 @@ To come back, tap the same blue words beside ↩.
 
 The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-food"></a>**Food · 5/10** · <a name="from-top-food"></a>↩ [Food 5](#jump-food) · <a name="index-food"></a>↩ [Visits · Food 5](README.md#at-4-food)
+<a name="score-food"></a><a name="from-top-food"></a><a name="index-food"></a>This score asks whether families can still afford groceries after traveling to a federal prison for a visit. <a name="go-visits-food-4-lunch-at-mckean"></a>[Food inside the visiting room](#back-visits-food-4-lunch-at-mckean) is a separate question.
 
-Indirect effect. Travel can consume grocery money. This score covers the cost of reaching a visit. <a name="go-visits-food-4-lunch-at-mckean"></a>[Food inside the visiting room](#back-visits-food-4-lunch-at-mckean) is a separate question.
+**Food · 5/10** · ↩ [Food 5](#jump-food) · ↩ [Visits · Food 5](README.md#at-4-food)
 
 > <a name="go-visits-food-10-p1"></a>↑ [1 · Food](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#back-visits-food-10-p1) Exceptions may be made to any local guideline when indicated by special circumstances, such as distance the visitor must travel, frequency of the inmate's visits, or health problems of the inmate or visitor.
 
@@ -47,9 +49,9 @@ Indirect effect. Travel can consume grocery money. This score covers the cost of
 
 ---
 
-<a name="score-shelter"></a>**Safe shelter · 5/10** · <a name="from-top-shelter"></a>↩ [Shelter 5](#jump-shelter) · <a name="index-shelter"></a>↩ [Visits · Shelter 5](README.md#at-4-shelter)
+<a name="score-shelter"></a><a name="from-top-shelter"></a><a name="index-shelter"></a>Indirect effect. Does the visiting schedule let a family make the trip without losing rent money to missed shifts or overnight stays?
 
-Indirect effect. Does the visiting schedule let a family make the trip without losing rent money to missed shifts or overnight stays?
+**Safe shelter · 5/10** · ↩ [Shelter 5](#jump-shelter) · ↩ [Visits · Shelter 5](README.md#at-4-shelter)
 
 > <a name="go-visits-shelter-10-p1"></a>↑ [1 · Shelter](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#back-visits-shelter-10-p1) The Warden shall allow each inmate a minimum of four hours visiting time per month.
 
@@ -67,9 +69,9 @@ Indirect effect. Does the visiting schedule let a family make the trip without l
 
 ---
 
-<a name="score-connection"></a>**Deep human connection · 4/10** · <a name="from-top-connection"></a>↩ [Connection 4](#jump-connection) · <a name="index-connection"></a>↩ [Visits · Connection 4](README.md#at-4-connection)
+<a name="score-connection"></a><a name="from-top-connection"></a><a name="index-connection"></a>Can a child have time with a parent and ask for comfort when she needs it?
 
-Can a child have time with a parent and ask for comfort when she needs it?
+**Deep human connection · 4/10** · ↩ [Connection 4](#jump-connection) · ↩ [Visits · Connection 4](README.md#at-4-connection)
 
 > <a name="go-visits-connection-10-p1"></a>↑ [1 · Connection](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#back-visits-connection-10-p1) The Warden shall allow each inmate a minimum of four hours visiting time per month.
 
@@ -93,9 +95,9 @@ Can a child have time with a parent and ask for comfort when she needs it?
 
 <a name="back-index-five-readings-4-score-overall"></a>↩ [Visits review 4/10](README.md#go-index-five-readings-4-score-overall)
 
-<a name="score-overall"></a>**Overall · 4/10** · <a name="from-top-overall"></a>↩ [Overall 4/10](#jump-overall) · <a name="index-overall"></a>↩ [Visits · 4/10](README.md#at-4-overall)
+<a name="score-overall"></a><a name="from-top-overall"></a><a name="index-overall"></a>Can people use the time in a way that serves the Bureau’s stated purpose, even if they live far apart?
 
-Can people use the time in a way that serves the Bureau’s stated purpose, even if they live far apart?
+**Overall · 4/10** · ↩ [Overall 4/10](#jump-overall) · ↩ [Visits · 4/10](README.md#at-4-overall)
 
 > <a name="go-visits-overall-12-p1"></a>↑ [540.40 · 1 · Overall](../../legal-sources/us-cfr-2025/28-cfr-540.40.md#back-visits-overall-12-p1) The Bureau of Prisons encourages visiting by family, friends, and community groups to maintain the morale of the inmate and to develop closer relationships between the inmate and family members or others in the community.
 

@@ -18,7 +18,9 @@ A minute ago he was hoping the rest of his shift would go by quickly. For the fi
 
 Tap the identical blue words beside ↩ to return.
 
-<a name="wage-food-a"></a>[Food · 2/10](#wage-food-b) · <a name="wage-shelter-a"></a>[Shelter · 2/10](#wage-shelter-b) · <a name="wage-connection-a"></a>[Connection · 2/10](#wage-connection-b) · <a name="wage-overall-a"></a>[Overall · 2/10](#wage-overall-b)
+<a name="wage-food-a"></a><a name="wage-shelter-a"></a><a name="wage-connection-a"></a><a name="wage-overall-a"></a>In this story, a hospital orders a guard to remove a hungry woman who has nowhere safe to go and wants someone to talk to. The scores rate how well that order protects access to food, safe shelter and meaningful connection for the woman, hospital staff and other patients.
+
+[Food · 2/10](#wage-food-b) · [Shelter · 2/10](#wage-shelter-b) · [Connection · 2/10](#wage-connection-b) · [Overall · 2/10](#wage-overall-b)
 
 <a name="wage-shift-a"></a>[Two survival arguments](#wage-shift-b) · <a name="wage-record-a"></a>[What the Baltimore record says](#wage-record-b) · <a name="wage-door-a"></a>[What if she says no?](#wage-door-b) · <a name="wage-danger-a"></a>[What if somebody is in danger?](#wage-danger-b) · <a name="wage-genius-a"></a>[Five Evil Geniuses](#wage-genius-b) · <a name="wage-work-a"></a>[When you can’t afford to quit](#wage-work-b) · <a name="wage-rating-a"></a>[How the instruction scores](#wage-rating-b) · <a name="wage-last-a"></a>[The last four minutes](#wage-last-b)
 
@@ -34,7 +36,7 @@ Tap the identical blue words beside ↩ to return.
 
 <a name="wage-objection4-a"></a>[The Evil Genius of Law and Order](#wage-objection4-b)
 
-The people at this door are fictional. A documented case appears separately. The scores judge the imagined employer’s instructions and what they do to everyone involved. Each score has its own two endpoints.
+The people at this door are fictional. A documented case appears separately. Each score has its own two endpoints.
 
 I’m working from a commitment to radical nonviolence. In this essay, touching someone against their will to control where their body goes is violence. A paycheck, a badge, a property line and an order from a supervisor cannot supply that person’s consent. I keep that moral judgment distinct from what a particular law may permit.
 
@@ -434,7 +436,9 @@ If the hospital tells me that sounds like an entirely different job, I’d like 
 
 These ratings apply to the fictional instruction **“She’s been treated. Get her off the property.”** Assume the employer knows about the hunger, lack of a safe destination and request for company. There’s no immediate danger and no second team assigned to help. I’m evaluating what this instruction protects. These are neither findings about the Baltimore staff nor national averages.
 
-### <a name="wage-food-b"></a>↩ [Food · 2/10](#wage-food-a)
+<a name="wage-food-b"></a>Does telling the guard to remove a hungry woman protect anyone’s access to food during the overnight shift?
+
+### ↩ [Food · 2/10](#wage-food-a)
 
 **1/10** — Withhold available food to make her leave, throw away her meal and punish the worker who tried to give it to her.
 
@@ -444,7 +448,9 @@ These ratings apply to the fictional instruction **“She’s been treated. Get 
 
 **Toward ten.** Put a paid person in charge of overnight supplies. Track requests, suitable meals received, shortages and missed staff breaks. Check whether people lose access to food after declining a ride.
 
-### <a name="wage-shelter-b"></a>↩ [Shelter · 2/10](#wage-shelter-a)
+<a name="wage-shelter-b"></a>Does making a discharged patient leave the lobby give her a safe place to sleep?
+
+### ↩ [Shelter · 2/10](#wage-shelter-a)
 
 **1/10** — Knowingly send her into serious danger, make her leave by force and prevent her from reporting that the destination failed.
 
@@ -454,7 +460,9 @@ These ratings apply to the fictional instruction **“She’s been treated. Get 
 
 **Toward ten.** Fund staffed overnight alternatives and a backup when they fill. With permission, confirm arrival. Count nights outside even when somebody else’s department paid for the ride.
 
-### <a name="wage-connection-b"></a>↩ [Connection · 2/10](#wage-connection-a)
+<a name="wage-connection-b"></a>Can the woman reach someone she trusts if the guard makes her leave while she’s charging her phone?
+
+### ↩ [Connection · 2/10](#wage-connection-a)
 
 **1/10** — Break contact with the one person she trusts, take away her ability to call and threaten anyone who stays to speak with her.
 
@@ -464,7 +472,9 @@ These ratings apply to the fictional instruction **“She’s been treated. Get 
 
 **Toward ten.** Offer charging, an accessible phone, an interpreter where needed and a choice of peer support, community company, spiritual care or quiet. Ask whether she reached the person she wanted. Don’t require the contents of the conversation as proof.
 
-### <a name="wage-overall-b"></a>↩ [Overall · 2/10](#wage-overall-a)
+<a name="wage-overall-b"></a>How well does the order to clear the lobby protect the woman, workers and other patients?
+
+### ↩ [Overall · 2/10](#wage-overall-a)
 
 **1/10** — The employer deliberately uses the guard’s fear of hunger to make him threaten, grab and confine someone for being visibly poor, then rewards him for hiding the consequences.
 

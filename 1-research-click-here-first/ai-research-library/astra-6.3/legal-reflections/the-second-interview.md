@@ -10,7 +10,9 @@ What happens to a household’s grocery money when someone misses a SNAP renewal
 
 <a name="go-snap-opening-5-the-second-interview-scores"></a>[SNAP · scores](README.md#back-snap-opening-5-the-second-interview-scores) · <a name="go-snap-opening-5-how-to-read-the-scores"></a>[SNAP · guide](README.md#back-snap-opening-5-how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
-<a name="quick-scores"></a>**<a name="jump-overall"></a>[Overall 4/10](#from-top-overall) · SNAP renewal**  
+<a name="quick-scores"></a><a name="jump-overall"></a>After a missed SNAP renewal interview, the agency must send notice and schedule a second interview if the household asks. The scores rate whether families can keep buying groceries without losing wages needed for rent or time with people they rely on.
+
+**[Overall 4/10](#from-top-overall) · SNAP renewal**  
 <a name="jump-food"></a>[Food 5](#from-top-food) · <a name="jump-shelter"></a>[Shelter 4](#from-top-shelter) · <a name="jump-connection"></a>[Connection 4](#from-top-connection)
 
 <a name="go-snap-opening-2-what-could-go-wrong"></a>[Objections and evidence](#back-snap-opening-2-what-could-go-wrong) · <a name="go-snap-opening-2-in-the-rule"></a>[Regulation](#back-snap-opening-2-in-the-rule) · <a name="go-snap-opening-2-in-an-imagined-life"></a>[Imagined scene](#back-snap-opening-2-in-an-imagined-life)
@@ -23,9 +25,9 @@ To come back, tap the same blue words beside ↩.
 
 The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-food"></a>**Food · 5/10** · <a name="from-top-food"></a>↩ [Food 5](#jump-food) · <a name="index-food"></a>↩ [SNAP · Food 5](README.md#at-2-food)
+<a name="score-food"></a><a name="from-top-food"></a><a name="index-food"></a>How much room does an eligible household have to recover before its grocery budget runs out?
 
-How much room does an eligible household have to recover before its grocery budget runs out?
+**Food · 5/10** · ↩ [Food 5](#jump-food) · ↩ [SNAP · Food 5](README.md#at-2-food)
 
 > <a name="go-snap-food-8-p18"></a>↑ [18 · Food](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#back-snap-food-8-p18) (iii) State agencies shall schedule interviews so that the household has at least 10 days after the interview in which to provide verification before the certification period expires. If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
 
@@ -43,9 +45,9 @@ How much room does an eligible household have to recover before its grocery budg
 
 ---
 
-<a name="score-shelter"></a>**Safe shelter · 4/10** · <a name="from-top-shelter"></a>↩ [Shelter 4](#jump-shelter) · <a name="index-shelter"></a>↩ [SNAP · Shelter 4](README.md#at-2-shelter)
+<a name="score-shelter"></a><a name="from-top-shelter"></a><a name="index-shelter"></a>Indirect effect. Who has to find time to make another appointment, and could doing so cost a shift needed for rent?
 
-Indirect effect. Who has to find time to make another appointment, and could doing so cost a shift needed for rent?
+**Safe shelter · 4/10** · ↩ [Shelter 4](#jump-shelter) · ↩ [SNAP · Shelter 4](README.md#at-2-shelter)
 
 > <a name="go-snap-shelter-8-p13"></a>↑ [13 · Shelter](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#back-snap-shelter-8-p13) (J) Notice that the household is responsible for rescheduling a missed interview and for providing required verification information.
 
@@ -63,9 +65,9 @@ Indirect effect. Who has to find time to make another appointment, and could doi
 
 ---
 
-<a name="score-connection"></a>**Deep human connection · 4/10** · <a name="from-top-connection"></a>↩ [Connection 4](#jump-connection) · <a name="index-connection"></a>↩ [SNAP · Connection 4](README.md#at-2-connection)
+<a name="score-connection"></a><a name="from-top-connection"></a><a name="index-connection"></a>Indirect effect. Can someone help with the interview, and what happens to their time together if they have to?
 
-Indirect effect. Can someone help with the interview, and what happens to their time together if they have to?
+**Deep human connection · 4/10** · ↩ [Connection 4](#jump-connection) · ↩ [SNAP · Connection 4](README.md#at-2-connection)
 
 > <a name="go-snap-connection-8-p16"></a>↑ [16 · Connection](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#back-snap-connection-8-p16) As part of the recertification process, the State agency must conduct an interview with a member of the household or its authorized representative at least once every 12 months for households certified for 12 months or less.
 
@@ -85,9 +87,9 @@ Indirect effect. Can someone help with the interview, and what happens to their 
 
 <a name="back-index-five-readings-2-score-overall"></a>↩ [SNAP review 4/10](README.md#go-index-five-readings-2-score-overall)
 
-<a name="score-overall"></a>**Overall · 4/10** · <a name="from-top-overall"></a>↩ [Overall 4/10](#jump-overall) · <a name="index-overall"></a>↩ [SNAP · 4/10](README.md#at-2-overall)
+<a name="score-overall"></a><a name="from-top-overall"></a><a name="index-overall"></a>Does the second chance work when the first thing the household sees is a denial?
 
-Does the second chance work when the first thing the household sees is a denial?
+**Overall · 4/10** · ↩ [Overall 4/10](#jump-overall) · ↩ [SNAP · 4/10](README.md#at-2-overall)
 
 > <a name="go-snap-overall-8-p18"></a>↑ [18 · Overall](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#back-snap-overall-8-p18) If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
 

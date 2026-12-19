@@ -16,15 +16,23 @@ I want to know how he got from that chair to that door.
 
 ## Scores and readings
 
-These are editorial judgments on four different responses to financial pressure. The overall score grades the habit of closing a case because the money ran out. Tap the same blue words beside ↩ to come back.
+Each score rates a different decision. Tap the same blue words beside ↩ to come back.
 
-<a name="afternoon-meal-a"></a>[Food · 2/10](#afternoon-meal-b)
+<a name="afternoon-meal-a"></a>A school took back lunches in front of classmates over unpaid balances. This score rates how well that practice protects a child’s ability to eat with dignity.
 
-<a name="afternoon-home-a"></a>[Shelter · 4/10](#afternoon-home-b)
+[Food · 2/10](#afternoon-meal-b)
 
-<a name="afternoon-conversation-a"></a>[Connection · 7/10](#afternoon-conversation-b)
+<a name="afternoon-home-a"></a>This score rates how well the usual services offered to families in emergency shelters helped them stay housed, compared with priority access to long-term rent assistance.
 
-<a name="afternoon-answer-a"></a>[Overall · 2/10](#afternoon-answer-b)
+[Shelter · 4/10](#afternoon-home-b)
+
+<a name="afternoon-conversation-a"></a>Minnesota began paying for calls from state prisons. This score rates how well removing the charge helps incarcerated people and their loved ones have meaningful conversations.
+
+[Connection · 7/10](#afternoon-conversation-b)
+
+<a name="afternoon-answer-a"></a>This score rates the practice of closing a case when funding runs out, even if the person still needs a meal, somewhere safe to sleep or someone to talk to.
+
+[Overall · 2/10](#afternoon-answer-b)
 
 <a name="afternoon-door-a"></a>[From the chair to the door](#afternoon-door-b) · <a name="afternoon-food-a"></a>[The tray and the truck](#afternoon-food-b) · <a name="afternoon-house-a"></a>[When housing costs more](#afternoon-house-b) · <a name="afternoon-call-a"></a>[The story about the laundromat](#afternoon-call-b) · <a name="afternoon-money-a"></a>[Money cannot be embarrassed](#afternoon-money-b) · <a name="afternoon-friday-a"></a>[What happens on Friday?](#afternoon-friday-b)
 
@@ -152,7 +160,9 @@ Ask the logistics lead which delivery is in danger, when an order must be placed
 
 If supplies still run short, explain the allocation criteria in languages people use, protect those at greatest risk, give people a way to correct omissions and report the shortfall again after distribution. Never make a family perform its hunger for a camera to get back on a list.
 
-**<a name="afternoon-meal-b"></a>↩ [Food · 2/10](#afternoon-meal-a)** for using public meal withdrawal to enforce a balance. This score concerns the tray, separate from the aid warning.
+<a name="afternoon-meal-b"></a>A school took back lunches in front of classmates over unpaid balances. This score rates how well that practice protects a child’s ability to eat with dignity.
+
+**↩ [Food · 2/10](#afternoon-meal-a)** This score concerns the tray, separate from the aid warning.
 
 **1/10** would repeatedly remove all food, use hunger to compel payment and block correction even after a mistake is shown.
 
@@ -216,7 +226,9 @@ This is the question I’d most want answered before claiming a local victory. A
 
 When money exists but units don’t, put the housing authority and whoever controls repairs or recruitment at the same meeting. When habitable units exist but assistance is exhausted, publish the number waiting and the cost of serving the next group. Ask the funding body to vote on a specific expansion. While it deliberates, give people reliable access to temporary accommodation, a place to keep possessions and a way to stay together where safely possible. Report the nights that remain uncovered.
 
-**<a name="afternoon-home-b"></a>↩ [Shelter · 4/10](#afternoon-home-a)** for relying on usual care in this comparison when considering the stronger offer. This is a judgment about the protection available to the group, not a claim that every provider could have issued a voucher.
+<a name="afternoon-home-b"></a>This score rates how well the usual services offered to families in emergency shelters helped them stay housed, compared with priority access to long-term rent assistance.
+
+**↩ [Shelter · 4/10](#afternoon-home-a)** This is a judgment about the protection available to the group, not a claim that every provider could have issued a voucher.
 
 **1/10** would discharge families to known danger, count them as housed and penalize them for coming back.
 
@@ -296,7 +308,9 @@ And what about the person who could call anywhere in the world for free and has 
 
 Offer recurring opportunities to meet people who also want to be there. A reading group where the same six people can return. A screened correspondence program with a way to report pressure. A spiritual community or a secular conversation partner. Ask whether anyone came back for the next conversation. Pay for coordination and accessibility. Don’t hand an unpaid volunteer a list of forty people and call the loneliness problem solved.
 
-**<a name="afternoon-conversation-b"></a>↩ [Connection · 7/10](#afternoon-conversation-a)** for the Minnesota move to publicly funded voice calls, judged within the limited problem of phone access. The opening scene imagines a paid system. The score evaluates the change.
+<a name="afternoon-conversation-b"></a>Minnesota began paying for calls from state prisons. This score rates how well removing the charge helps incarcerated people and their loved ones have meaningful conversations.
+
+**↩ [Connection · 7/10](#afternoon-conversation-a)** The opening scene imagines a paid system. The score evaluates the change.
 
 **1/10** would make every conversation depend on labor or someone else’s money, eliminate alternatives and make it dangerous to report a failed connection.
 
@@ -364,7 +378,9 @@ An institution can turn the person best positioned to tell it what went wrong in
 
 I’d give the man a way to record the consequence without making a fresh application. Offer help now. Ask permission before sharing his account. Let him correct the summary. Protect him from having to tell the story publicly to obtain service. If he says he never wants to speak to the office again, respect it.
 
-**<a name="afternoon-answer-b"></a>↩ [Overall · 2/10](#afternoon-answer-a)** for treating an exhausted budget as sufficient reason to close an unresolved human need. This is a judgment on that behavior across the imagined scenes. The real programs above did different things. Averaging their scores would answer no useful question.
+<a name="afternoon-answer-b"></a>This score rates the practice of closing a case when funding runs out, even if the person still needs a meal, somewhere safe to sleep or someone to talk to.
+
+**↩ [Overall · 2/10](#afternoon-answer-a)** This is a judgment on that behavior across the imagined scenes. The real programs above did different things. Averaging their scores would answer no useful question.
 
 **1/10** would knowingly create deprivation to force compliance, suppress the evidence and punish those who returned.
 

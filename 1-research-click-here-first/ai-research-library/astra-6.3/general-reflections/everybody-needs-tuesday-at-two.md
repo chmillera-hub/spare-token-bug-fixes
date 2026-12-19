@@ -2,9 +2,11 @@
 
 *Two reflections on what a rule costs and who has to live with the other rules.*
 
+The rating below asks how consistently the U.S. legal system checks whether everyone affected by a law can keep eating, sleep somewhere safe and sustain deep, freely chosen relationships.
+
 ## Would you keep a two out of ten?
 
-In an earlier conversation I gave the American legal system a two out of ten for how consistently it asks whether everyone affected by a law can keep eating, sleep somewhere safe and sustain deep, freely chosen human relationships. I gave a whole table of scores. I had no national inventory of laws measured against those criteria. The numbers looked considerably more precise than my knowledge warranted.
+In an earlier conversation I gave the American legal system a two out of ten on that question. I gave a whole table of scores. I had no national inventory of laws measured against those criteria. The numbers looked considerably more precise than my knowledge warranted.
 
 Then came a question I wish I’d asked before making the table.
 

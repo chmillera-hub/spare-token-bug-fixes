@@ -12,15 +12,21 @@ Tap the same blue words beside ↩ to return.
 
 **<a name="trace-18a"></a>[The bank · One shortfall, six fees](#trace-18b)**
 
-<a name="trace-19a"></a>[Bank · Food 2/10](#trace-19b) · <a name="trace-21a"></a>[Bank · Shelter 3/10](#trace-21b) · <a name="trace-23a"></a>[Bank · Connection 4/10](#trace-23b) · <a name="trace-25a"></a>[Bank · Overall 2/10](#trace-25b)
+<a name="trace-19a"></a><a name="trace-21a"></a><a name="trace-23a"></a><a name="trace-25a"></a>The bank charged overdraft fees on purchases it had approved when customers had enough money. The scores rate how well that practice protects customers’ grocery money, rent and trust within their households.
+
+[Bank · Food 2/10](#trace-19b) · [Bank · Shelter 3/10](#trace-21b) · [Bank · Connection 4/10](#trace-23b) · [Bank · Overall 2/10](#trace-25b)
 
 **<a name="trace-32a"></a>[The county · A debt with an unusually generous tip](#trace-32b)**
 
-<a name="trace-33a"></a>[County · Food 3/10](#trace-33b) · <a name="trace-35a"></a>[County · Shelter 2/10](#trace-35b) · <a name="trace-37a"></a>[County · Connection 3/10](#trace-37b) · <a name="trace-39a"></a>[County · Overall 2/10](#trace-39b)
+<a name="trace-33a"></a><a name="trace-35a"></a><a name="trace-37a"></a><a name="trace-39a"></a>Under Minnesota’s former tax sale rules, the county kept $25,000 beyond what a homeowner owed. The scores rate what keeping that surplus meant for a household’s ability to buy food, pay for housing and stay close to loved ones.
+
+[County · Food 3/10](#trace-33b) · [County · Shelter 2/10](#trace-35b) · [County · Connection 3/10](#trace-37b) · [County · Overall 2/10](#trace-39b)
 
 **<a name="trace-48a"></a>[The letter · When a right has an expiration date](#trace-48b)**
 
-<a name="trace-49a"></a>[Letter · Food 6/10](#trace-49b) · <a name="trace-51a"></a>[Letter · Shelter 6/10](#trace-51b) · <a name="trace-53a"></a>[Letter · Connection 6/10](#trace-53b) · <a name="trace-55a"></a>[Letter · Overall 6/10](#trace-55b)
+<a name="trace-49a"></a><a name="trace-51a"></a><a name="trace-53a"></a><a name="trace-55a"></a>Minnesota gives eligible claimants six months from the first mailing to claim surplus tax sale proceeds. The scores rate whether people who have lost a home can recover that money in time to eat, secure housing and stay connected to support.
+
+[Letter · Food 6/10](#trace-49b) · [Letter · Shelter 6/10](#trace-51b) · [Letter · Connection 6/10](#trace-53b) · [Letter · Overall 6/10](#trace-55b)
 
 <a name="fund-jump-out"></a>[The state said no](#fund-jump-in) · <a name="fund-now-out"></a>[Help on this shift](#fund-now-in) · <a name="fund-denial-out"></a>[Who refused the money?](#fund-denial-in) · <a name="fund-cost-out"></a>[What would you cut?](#fund-cost-in)
 
@@ -106,7 +112,9 @@ Ask the bank to price the extra cost of processing five settlements instead of o
 
 I would look for migration of the charge into account minimums, monthly fees, forced closures and less access to low-cost banking. Count people who leave. A fee report can improve dramatically when the poorest customers disappear from the denominator.
 
-### <a name="trace-19b"></a>↩ [Bank · Food 2/10](#trace-19a)
+<a name="trace-19b"></a>Can a customer still afford groceries when each previously approved purchase triggers another fee?
+
+### ↩ [Bank · Food 2/10](#trace-19a)
 
 > During the Relevant Period, Respondent would charge an overdraft fee at settlement even if the consumer had enough money in their account when they made the purchase (i.e., Authorized-Positive Overdraft Fees).
 
@@ -120,7 +128,9 @@ I would look for migration of the charge into account minimums, monthly fees, fo
 
 **Toward 10** — Preserve the original authorization and block these charges. Check for new fees falling on the same accounts.
 
-### <a name="trace-21b"></a>↩ [Bank · Shelter 3/10](#trace-21a)
+<a name="trace-21b"></a>Can a household rely on its balance to pay rent when fees appear after the bank approved the purchases?
+
+### ↩ [Bank · Shelter 3/10](#trace-21a)
 
 > On day three, the five debit-card purchases settle, and all five of them also incur overdraft fees for a total of $180 in fees—specifically Authorized-Positive Overdraft Fees—even though the consumer had sufficient funds when they made the debit-card purchases and did not know or control when the debit-card purchases would settle.
 
@@ -134,7 +144,9 @@ I would look for migration of the charge into account minimums, monthly fees, fo
 
 **Toward 10** — Reverse linked charges together and give customers a rapid route to document outside fees.
 
-### <a name="trace-23b"></a>↩ [Bank · Connection 4/10](#trace-23a)
+<a name="trace-23b"></a>Can family members explain the unexpected fees to each other without losing trust or control of their accounts?
+
+### ↩ [Bank · Connection 4/10](#trace-23a)
 
 > Many of Respondent’s consumers did not understand, nor could they reasonably avoid, these fees because they resulted from counter-intuitive, complex processes that are outside the control of the consumer.
 
@@ -148,7 +160,9 @@ I would look for migration of the charge into account minimums, monthly fees, fo
 
 **Toward 10** — Give a plain transaction timeline and confidential help. Check whether resolution requires unpaid family labor.
 
-### <a name="trace-25b"></a>↩ [Bank · Overall 2/10](#trace-25a)
+<a name="trace-25b"></a>How well does charging fees on previously approved purchases protect customers across all three needs?
+
+### ↩ [Bank · Overall 2/10](#trace-25a)
 
 > By July 2019, Respondent’s senior executives decided to cease charging Authorized-Positive Overdraft Fees, but delayed implementation of this decision until the Bank made changes to its posting order, which at the time, were expected to generate new overdraft fees that would fully offset the expected revenue loss from eliminating Authorized-Positive Overdraft Fees.
 
@@ -226,7 +240,9 @@ Budget for the transition before pretending the problem has vanished. Publish co
 
 And offer an accounting immediately, in language a person can show a skeptical relative without turning over every other detail of their finances. The most valuable line on it may be the one that says how much the former owner actually received.
 
-### <a name="trace-33b"></a>↩ [County · Food 3/10](#trace-33a)
+<a name="trace-33b"></a>What money for food might a former owner lose when the county keeps the surplus from a tax sale?
+
+### ↩ [County · Food 3/10](#trace-33a)
 
 > The County kept the remaining $25,000 for its own use.
 
@@ -240,7 +256,9 @@ And offer an accounting immediately, in language a person can show a skeptical r
 
 **Toward 10** — Give a prompt accounting and offer emergency assistance independent of disputed funds.
 
-### <a name="trace-35b"></a>↩ [County · Shelter 2/10](#trace-35a)
+<a name="trace-35b"></a>How much money does the former owner have left for another home when the county keeps the surplus?
+
+### ↩ [County · Shelter 2/10](#trace-35a)
 
 > The former owner has no opportunity to recover this surplus.
 
@@ -254,7 +272,9 @@ And offer an accounting immediately, in language a person can show a skeptical r
 
 **Toward 10** — Offer independent advice before sale and track where displaced occupants actually sleep.
 
-### <a name="trace-37b"></a>↩ [County · Connection 3/10](#trace-37a)
+<a name="trace-37b"></a>Could losing the surplus from a tax sale make it harder to visit family or stay near a support network?
+
+### ↩ [County · Connection 3/10](#trace-37a)
 
 > But as Tyler aged, she and her family decided that she would be safer in a senior community, so they moved her to one in 2010.
 
@@ -268,7 +288,9 @@ And offer an accounting immediately, in language a person can show a skeptical r
 
 **Toward 10** — Offer independent help and an optional second contact. Ask whether relocation stranded anyone far from support.
 
-### <a name="trace-39b"></a>↩ [County · Overall 2/10](#trace-39a)
+<a name="trace-39b"></a>How well does keeping proceeds beyond the tax debt protect the former owner while funding public services?
+
+### ↩ [County · Overall 2/10](#trace-39a)
 
 > If the property is sold, any proceeds in excess of the tax debt and the costs of the sale remain with the County, to be split between it, the town, and the school district. §282.08.
 
@@ -336,7 +358,9 @@ For a larger change, lawmakers could separate the closing of a county’s books 
 
 The comparison I want most is between two offices with equally good records of mailing notices. How often did the money reach the right people when the first envelope came back?
 
-### <a name="trace-49b"></a>↩ [Letter · Food 6/10](#trace-49a)
+<a name="trace-49b"></a>Can people buy food while Minnesota makes them wait for the tax sale claim period to end?
+
+### ↩ [Letter · Food 6/10](#trace-49a)
 
 > A county must not pay any claimant until after the period of time in which to file a claim has expired.
 
@@ -350,7 +374,9 @@ The comparison I want most is between two offices with equally good records of m
 
 **Toward 10** — Offer timely food support and track high-cost advances during the wait.
 
-### <a name="trace-51b"></a>↩ [Letter · Shelter 6/10](#trace-51a)
+<a name="trace-51b"></a>Can a displaced owner secure housing if the deadline to recover surplus proceeds starts before the letter reaches them?
+
+### ↩ [Letter · Shelter 6/10](#trace-51a)
 
 > Interested parties are entitled to make a claim for surplus proceeds under this subdivision if they file a claim within six months from the date the notice is first mailed to the interested parties.
 
@@ -364,7 +390,9 @@ The comparison I want most is between two offices with equally good records of m
 
 **Toward 10** — Track returned mail and seek authority to reopen failed-notice cases. Compare recovery by address stability.
 
-### <a name="trace-53b"></a>↩ [Letter · Connection 6/10](#trace-53a)
+<a name="trace-53b"></a>Can a former owner receive the claim notice without having to rely on an unsafe or estranged relative?
+
+### ↩ [Letter · Connection 6/10](#trace-53a)
 
 > (2) if an interested party of record has not filed a claim, a second notice must be sent by first class mail to all interested parties between 90 and 120 days after the sale;
 
@@ -378,7 +406,9 @@ The comparison I want most is between two offices with equally good records of m
 
 **Toward 10** — Offer confidential outreach alongside required notices. Ask whether someone else controls access to the claim.
 
-### <a name="trace-55b"></a>↩ [Letter · Overall 6/10](#trace-55a)
+<a name="trace-55b"></a>How well does Minnesota’s claim process protect people whose surplus money goes back to the county if they miss the deadline?
+
+### ↩ [Letter · Overall 6/10](#trace-55a)
 
 > Once interested parties are no longer eligible to receive payment of any surplus, the proceeds must be returned to the county's forfeited tax sale fund.
 

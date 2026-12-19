@@ -566,6 +566,8 @@ There’s no agreement about a third night. The physician has taken on the busin
 
 *An experiment outside the novel. These are invented game mechanics. Jane has told us nothing about trying to set off a rescue by depriving herself. Her thoughts in the room include getting away and dying. I want to try a question about the people who built the room.*
 
+In this imagined game, the three numbers show how well one villager’s needs are being met. Higher numbers mean more reliable access to meals, a safe home and meaningful company.
+
 Give a villager 78 for food, 72 for safe shelter and 6 for deep, meaningful, emotionally and spiritually expansive human connection and conversation. The game declares an emergency when all three are below 50 or any one reaches zero.
 
 She’s standing outside a supper club. Inside are people she’d love to know. She’d have to go in alone. The thought of asking whether she can sit down and watching six faces exchange a very quick look is enough to send her home.

@@ -10,7 +10,9 @@ Can a school make children who receive free or reduced-price meals stand in a di
 
 <a name="go-meals-opening-5-the-lunch-line-scores"></a>[Meals · scores](README.md#back-meals-opening-5-the-lunch-line-scores) · <a name="go-meals-opening-5-how-to-read-the-scores"></a>[Meals · guide](README.md#back-meals-opening-5-how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
-<a name="quick-scores"></a>**<a name="jump-overall"></a>[Overall 8/10](#from-top-overall) · School meals**  
+<a name="quick-scores"></a><a name="jump-overall"></a>Federal school meal rules let children receiving free or reduced-price meals eat with classmates without revealing who pays. The scores rate how well those rules protect children’s access to food and friendships, and whether dependable meals can leave their families more money for rent.
+
+**[Overall 8/10](#from-top-overall) · School meals**  
 <a name="jump-food"></a>[Food 9](#from-top-food) · <a name="jump-shelter"></a>[Shelter 6](#from-top-shelter) · <a name="jump-connection"></a>[Connection 8](#from-top-connection)
 
 <a name="go-meals-opening-0-what-could-go-wrong"></a>[Objections and evidence](#back-meals-opening-0-what-could-go-wrong) · <a name="go-meals-opening-0-in-the-rule"></a>[Regulation](#back-meals-opening-0-in-the-rule) · <a name="go-meals-opening-0-in-an-imagined-life"></a>[Imagined scene](#back-meals-opening-0-in-an-imagined-life)
@@ -23,9 +25,9 @@ To come back, tap the same blue words beside ↩.
 
 The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-food"></a>**Food · 9/10** · <a name="from-top-food"></a>↩ [Food 9](#jump-food) · <a name="index-food"></a>↩ [Meals · Food 9](README.md#at-0-food)
+<a name="score-food"></a><a name="from-top-food"></a><a name="index-food"></a>Can an eligible pupil get the same lunch without working for it?
 
-Can an eligible pupil get the same lunch without working for it?
+**Food · 9/10** · ↩ [Food 9](#jump-food) · ↩ [Meals · Food 9](README.md#at-0-food)
 
 > <a name="go-meals-food-6-p4"></a>↑ [4 · Food](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#back-meals-food-6-p4) (c) The children shall not be required to work for their meals or milk;
 
@@ -47,9 +49,9 @@ Can an eligible pupil get the same lunch without working for it?
 
 ---
 
-<a name="score-shelter"></a>**Safe shelter · 6/10** · <a name="from-top-shelter"></a>↩ [Shelter 6](#jump-shelter) · <a name="index-shelter"></a>↩ [Meals · Shelter 6](README.md#at-0-shelter)
+<a name="score-shelter"></a><a name="from-top-shelter"></a><a name="index-shelter"></a>Indirect effect. The rule concerns meals. The question is whether reliable lunches leave more money for rent.
 
-Indirect effect. The rule concerns meals. The question is whether reliable lunches leave more money for rent.
+**Safe shelter · 6/10** · ↩ [Shelter 6](#jump-shelter) · ↩ [Meals · Shelter 6](README.md#at-0-shelter)
 
 > <a name="go-meals-shelter-6-p4"></a>↑ [4 · Shelter](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#back-meals-shelter-6-p4) (c) The children shall not be required to work for their meals or milk;
 
@@ -67,9 +69,9 @@ Indirect effect. The rule concerns meals. The question is whether reliable lunch
 
 ---
 
-<a name="score-connection"></a>**Deep human connection · 8/10** · <a name="from-top-connection"></a>↩ [Connection 8](#jump-connection) · <a name="index-connection"></a>↩ [Meals · Connection 8](README.md#at-0-connection)
+<a name="score-connection"></a><a name="from-top-connection"></a><a name="index-connection"></a>Can friends stay together through the line without a public signal about who pays?
 
-Can friends stay together through the line without a public signal about who pays?
+**Deep human connection · 8/10** · ↩ [Connection 8](#jump-connection) · ↩ [Meals · Connection 8](README.md#at-0-connection)
 
 > <a name="go-meals-connection-6-p3"></a>↑ [3 · Connection](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#back-meals-connection-6-p3) (b) There shall be no overt identification of any of the children by the use of special tokens or tickets or by any other means;
 
@@ -93,9 +95,9 @@ Can friends stay together through the line without a public signal about who pay
 
 <a name="back-index-five-readings-0-score-overall"></a>↩ [Meals review 8/10](README.md#go-index-five-readings-0-score-overall)
 
-<a name="score-overall"></a>**Overall · 8/10** · <a name="from-top-overall"></a>↩ [Overall 8/10](#jump-overall) · <a name="index-overall"></a>↩ [Meals · 8/10](README.md#at-0-overall)
+<a name="score-overall"></a><a name="from-top-overall"></a><a name="index-overall"></a>How much dignity and choice does this protect across the entire lunch period?
 
-How much dignity and choice does this protect across the entire lunch period?
+**Overall · 8/10** · ↩ [Overall 8/10](#jump-overall) · ↩ [Meals · 8/10](README.md#at-0-overall)
 
 > <a name="go-meals-overall-6-p3"></a>↑ [3 · Overall](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#back-meals-overall-6-p3) (b) There shall be no overt identification of any of the children by the use of special tokens or tickets or by any other means;
 

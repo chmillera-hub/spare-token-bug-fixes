@@ -10,7 +10,9 @@ Can a shelter take a mother and her young daughter but turn the family away beca
 
 <a name="go-shelters-opening-5-two-keys-for-three-people-scores"></a>[Shelters · scores](README.md#back-shelters-opening-5-two-keys-for-three-people-scores) · <a name="go-shelters-opening-5-how-to-read-the-scores"></a>[Shelters · guide](README.md#back-shelters-opening-5-how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
-<a name="quick-scores"></a>**<a name="jump-overall"></a>[Overall 8/10](#from-top-overall) · Family shelters**  
+<a name="quick-scores"></a><a name="jump-overall"></a>Covered family shelters cannot deny a family admission because of the age of a child under 18. The scores rate how well that protection helps families find a safe bed, share meals and stay together.
+
+**[Overall 8/10](#from-top-overall) · Family shelters**  
 <a name="jump-food"></a>[Food 6](#from-top-food) · <a name="jump-shelter"></a>[Shelter 9](#from-top-shelter) · <a name="jump-connection"></a>[Connection 9](#from-top-connection)
 
 <a name="go-shelters-opening-1-what-could-go-wrong"></a>[Objections and evidence](#back-shelters-opening-1-what-could-go-wrong) · <a name="go-shelters-opening-1-in-the-rule"></a>[Regulation](#back-shelters-opening-1-in-the-rule) · <a name="go-shelters-opening-1-in-an-imagined-life"></a>[Imagined scene](#back-shelters-opening-1-in-an-imagined-life)
@@ -23,9 +25,9 @@ To come back, tap the same blue words beside ↩.
 
 The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-food"></a>**Food · 6/10** · <a name="from-top-food"></a>↩ [Food 6](#jump-food) · <a name="index-food"></a>↩ [Shelters · Food 6](README.md#at-1-food)
+<a name="score-food"></a><a name="from-top-food"></a><a name="index-food"></a>Indirect effect. Does keeping a household together make it easier to share supper? The clause deals with admission.
 
-Indirect effect. Does keeping a household together make it easier to share supper? The clause deals with admission.
+**Food · 6/10** · ↩ [Food 6](#jump-food) · ↩ [Shelters · Food 6](README.md#at-1-food)
 
 > <a name="go-shelters-food-7-p39"></a>↑ [39 · Food](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#back-shelters-food-7-p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
 
@@ -43,9 +45,9 @@ Indirect effect. Does keeping a household together make it easier to share suppe
 
 ---
 
-<a name="score-shelter"></a>**Safe shelter · 9/10** · <a name="from-top-shelter"></a>↩ [Shelter 9](#jump-shelter) · <a name="index-shelter"></a>↩ [Shelters · Shelter 9](README.md#at-1-shelter)
+<a name="score-shelter"></a><a name="from-top-shelter"></a><a name="index-shelter"></a>Can a shelter use a teenager’s age to exclude the family, and what if every bed is occupied?
 
-Can a shelter use a teenager’s age to exclude the family, and what if every bed is occupied?
+**Safe shelter · 9/10** · ↩ [Shelter 9](#jump-shelter) · ↩ [Shelters · Shelter 9](README.md#at-1-shelter)
 
 > <a name="go-shelters-shelter-7-p39"></a>↑ [39 · Shelter](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#back-shelters-shelter-7-p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
 
@@ -63,9 +65,9 @@ Can a shelter use a teenager’s age to exclude the family, and what if every be
 
 ---
 
-<a name="score-connection"></a>**Deep human connection · 9/10** · <a name="from-top-connection"></a>↩ [Connection 9](#jump-connection) · <a name="index-connection"></a>↩ [Shelters · Connection 9](README.md#at-1-connection)
+<a name="score-connection"></a><a name="from-top-connection"></a><a name="index-connection"></a>Can siblings stay together without one of them feeling obliged to disappear?
 
-Can siblings stay together without one of them feeling obliged to disappear?
+**Deep human connection · 9/10** · ↩ [Connection 9](#jump-connection) · ↩ [Shelters · Connection 9](README.md#at-1-connection)
 
 > <a name="go-shelters-connection-7-p39"></a>↑ [39 · Connection](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#back-shelters-connection-7-p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
 
@@ -85,9 +87,9 @@ Can siblings stay together without one of them feeling obliged to disappear?
 
 <a name="back-index-five-readings-1-score-overall"></a>↩ [Shelters review 8/10](README.md#go-index-five-readings-1-score-overall)
 
-<a name="score-overall"></a>**Overall · 8/10** · <a name="from-top-overall"></a>↩ [Overall 8/10](#jump-overall) · <a name="index-overall"></a>↩ [Shelters · 8/10](README.md#at-1-overall)
+<a name="score-overall"></a><a name="from-top-overall"></a><a name="index-overall"></a>How far does protection against one reason for exclusion go toward a safe night for the whole family?
 
-How far does protection against one reason for exclusion go toward a safe night for the whole family?
+**Overall · 8/10** · ↩ [Overall 8/10](#jump-overall) · ↩ [Shelters · 8/10](README.md#at-1-overall)
 
 > <a name="go-shelters-overall-7-p39"></a>↑ [39 · Overall](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#back-shelters-overall-7-p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
 
