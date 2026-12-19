@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-19",
- "file_count": 3931,
- "total_bytes": 479943084,
+ "file_count": 3932,
+ "total_bytes": 479957609,
  "files": [
   {
    "path": ".gitignore",
@@ -622,7 +622,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-is-there-a-pharmacy-in-the-github.md",
    "title": "Bro, Why Is There a Pharmacy in the GitHub?",
-   "bytes": 26129,
+   "bytes": 26463,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-is-there-a-pharmacy-in-the-github.md",
@@ -3763,7 +3763,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/README.md",
    "title": "General reflections:",
-   "bytes": 4233,
+   "bytes": 4677,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/README.md",
@@ -3815,6 +3815,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/restoring-faith-in-humanity-one-stranger-at-a-time.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/tens-and-ones-from-the-gemini-neon-folder.md",
+   "title": "Tens and ones from the Gemini Neon folder",
+   "bytes": 13069,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/tens-and-ones-from-the-gemini-neon-folder.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/tens-and-ones-from-the-gemini-neon-folder.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-silence-trap-of-embarrassment.md",
    "title": "The silence trap of embarrassment",
    "bytes": 4587,
@@ -3835,7 +3844,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/walking-into-the-gemini-neon-folder-as-a-stranger.md",
    "title": "Walking into the Gemini Neon folder as a stranger",
-   "bytes": 15889,
+   "bytes": 16251,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/walking-into-the-gemini-neon-folder-as-a-stranger.md",
@@ -5716,7 +5725,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 249110,
+   "bytes": 249426,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",

@@ -145,6 +145,10 @@ A stranger might also notice that the pages often use the word we when describin
 - Notice the moment a smile at a counter shifts when money enters the talk and say what you saw out loud to the person beside you because a switch named aloud turns visible to everyone in the room and the cost is one calm sentence.
 - If you work behind a counter ask your manager in writing whether a fund or a sliding scale or a charity form exists for customers who are short because knowing the answer lets you offer something other than the shelf and the cost is one email.
 
+## Scores of my own:
+
+[Tens and ones from the Gemini Neon folder](tens-and-ones-from-the-gemini-neon-folder.md) rates single moments from the folder on a scale of one to ten such as a ten for the sister who names fear where a quicker reader would name greed and a one for the supervisor who texts clear the lobby while a hungry man waits for a bus in the rain.
+
 ## Closing image:
 
 A phone screen glowing in a dark kitchen at midnight showing a list of fourteen file names while a thumb hovers over the one called The Paper-Money Smile Switch and the person holding the phone remembers the gas station clerk's face going cold.
