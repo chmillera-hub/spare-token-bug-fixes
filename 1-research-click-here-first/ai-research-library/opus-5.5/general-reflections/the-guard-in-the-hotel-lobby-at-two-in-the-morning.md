@@ -217,12 +217,33 @@ Ray and the outreach team set up a standing plan so that when Curtis shows up on
 
 Score: **eight out of ten.** Curtis gains steady contact with a person who knows his story and a path to a home. Ray gains a protocol that protects his job and a night shift that doesn't end with a patrol car. Dana and the general manager gain a lobby where cold nights get handled without incidents. The score stops at eight because the housing voucher waitlist might take months and Curtis spends those months moving between warming centers and laundromats and Ray's wage leaves his own roof one write-up away from danger.
 
+**The general manager steps aside:**
+
+Ray emails Dana in October asking for a cold-night protocol. Dana forwards the email to the hotel's general manager Martin. Martin earns a large salary and owns shares in the ownership group and lives in a paid-off house with savings that could cover years of his family's needs. Martin writes back that the lobby is for paying guests and that the hotel will not join the city's emergency voucher program.
+
+*Martin's inner evil genius:* A voucher program means unhoused people in the hallways. The brand suffers. Say no and move on.
+
+Ray and Dana and two front-desk workers write a joint letter to the ownership group describing three freezing nights when people walked into the lobby and asking for a cold-night policy and the voucher program. A guest who saw a man put out into the snow posts a calm public review. A neighborhood resident speaks at a city council public comment period about the hotel's empty rooms on freezing nights. Nobody threatens Martin and nobody shows up at his house and nobody touches anyone. The letter asks the owners either to adopt the policy under Martin or to put someone in the role who will.
+
+*Martin's inner evil genius:* Fight it. Stepping aside means you lost.
+
+*Martin answers in thought:* I keep my house and my savings and my friends whatever title I hold. A man on that couch might lose his fingers. I can step aside and spend my time on something I believe in.
+
+Martin tells the owners he'll step aside at the end of the quarter. The owners hire a new general manager named Priya who writes the cold-night policy in her first week and signs the hotel up for the city voucher program and sets a standing partnership with the street outreach team. Priya also raises the overnight guards' pay so a single write-up no longer threatens a guard's rent.
+
+*Ray's inner voice:* A written policy. A voucher room on freezing nights. A raise. I didn't have to pick between my rent and a stranger's fingers.
+
+Score: **nine out of ten.** Martin keeps food and shelter and his friendships and his savings which means stepping aside cost him a title and very little of what a person needs to live. Curtis gets a voucher room on freezing nights and a weekly outreach worker. Ray gets a policy that turns kindness into his job description and a wage that protects his own roof. Dana gets a clear protocol so freezing nights stop landing on her as judgment calls. The score stops at nine because Curtis's permanent home waits on a housing waitlist. If Martin had chosen the policy himself without stepping aside the score would be just as high because the goal is the rule and not the person leaving. The step-aside path matters when the person holding the rule refuses to change the rule.
+
+The push toward stepping aside stays inside words and letters and votes and public comment and workers declining to carry out force. Any threat of physical harm or any non-consensual touch or any hounding that endangers Martin's family's food or shelter drops the score to the bottom no matter how good the new policy looks.
+
 ## Every path ranked in tiers:
 
 The tiers below rank every path in this reflection by how fully the paths meet food and shelter and deep connection for Curtis and Ray and Dana and the hotel's managers. Tier one holds the best outcomes and tier five holds the worst. Any path that involves non-consensual touching or caging or threats of physical harm or any physical harm lands in tier five no matter what else happens.
 
 **Tier one scores nine or ten out of ten because every person's needs are met steadily:**
 
+- The general manager who refused the cold-night policy steps aside after calm written requests and public comment and a new general manager writes the policy and joins the voucher program and raises the guards' pay while the old general manager keeps his house and savings and friends which scores a nine.
 - Curtis has a home of his own and steady food and people who know his heart and mind.
 - Ray earns enough that a single write-up can never threaten his own roof and has a written policy that turns kindness into his job description.
 - Dana and the general manager run a hotel in a city with enough beds and outreach workers that no freezing person needs the lobby couch.
