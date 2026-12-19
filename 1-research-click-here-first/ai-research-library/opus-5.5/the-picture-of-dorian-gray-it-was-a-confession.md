@@ -9,22 +9,8 @@ This page follows the method the Astra 6.3 chatbot uses in its five-reading coll
 Every scene and conversation that I invented is labeled as invented so a reader can tell Oscar Wilde's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with the-picture-of-dorian-gray.
 
 1. [The passage](#the-passage)
-2. [We have each of us a secret](#we-have-each-of-us-a-secret)
-3. [You would certainly laugh at me](#you-would-certainly-laugh-at-me)
-4. [Have you noticed in the picture something curious](#have-you-noticed-in-the-picture-something-curious)
-5. [I worshipped you](#i-worshipped-you)
-6. [Every flake and film of colour](#every-flake-and-film-of-colour)
-7. [You are made to be worshipped](#you-are-made-to-be-worshipped)
-8. [The peril was over](#the-peril-was-over)
-9. [That is not even a compliment](#that-is-not-even-a-compliment)
-10. [Perhaps one should never put one's worship into words](#perhaps-one-should-never-put-ones-worship-into-words)
-11. [Basil walking home](#basil-walking-home)
-12. [A rehearsal in the library](#a-rehearsal-in-the-library)
-13. [The servants' hall](#the-servants-hall)
-14. [A garden path with Basil and Jane Eyre](#a-garden-path-with-basil-and-jane-eyre)
-15. [The same library on a phone screen](#the-same-library-on-a-phone-screen)
-16. [What the confession cost](#what-the-confession-cost)
-17. [A screen in a darkening room](#a-screen-in-a-darkening-room)
+2. [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+3. [After the scene](#after-the-scene)
 
 ---
 
@@ -36,12 +22,12 @@ Basil Hallward is a gifted and gentle painter who met the beautiful young Dorian
 
 [Read lines 4335–4487 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-picture-of-dorian-gray.txt#L4335-L4487) · [Project Gutenberg 174](https://www.gutenberg.org/ebooks/174)
 
-> “Basil,” he said, coming over quite close and looking him straight in
+> <a name="p1"></a>**[1](#u0)** “Basil,” he said, coming over quite close and looking him straight in
 > the face, “we have each of us a secret. Let me know yours, and I shall
 > tell you mine. What was your reason for refusing to exhibit my
 > picture?”
 >
-> The painter shuddered in spite of himself. “Dorian, if I told you, you
+> <a name="p2"></a>**[2](#u1)** The painter shuddered in spite of himself. “Dorian, if I told you, you
 > might like me less than you do, and you would certainly laugh at me. I
 > could not bear your doing either of those two things. If you wish me
 > never to look at your picture again, I am content. I have always you to
@@ -49,20 +35,20 @@ Basil Hallward is a gifted and gentle painter who met the beautiful young Dorian
 > the world, I am satisfied. Your friendship is dearer to me than any
 > fame or reputation.”
 >
-> “No, Basil, you must tell me,” insisted Dorian Gray. “I think I have a
+> <a name="p3"></a>**[3](#u1)** “No, Basil, you must tell me,” insisted Dorian Gray. “I think I have a
 > right to know.” His feeling of terror had passed away, and curiosity
 > had taken its place. He was determined to find out Basil Hallward’s
 > mystery.
 >
-> “Let us sit down, Dorian,” said the painter, looking troubled. “Let us
+> <a name="p4"></a>**[4](#u2)** “Let us sit down, Dorian,” said the painter, looking troubled. “Let us
 > sit down. And just answer me one question. Have you noticed in the
 > picture something curious?—something that probably at first did not
 > strike you, but that revealed itself to you suddenly?”
 >
-> “Basil!” cried the lad, clutching the arms of his chair with trembling
+> <a name="p5"></a>**[5](#u2)** “Basil!” cried the lad, clutching the arms of his chair with trembling
 > hands and gazing at him with wild startled eyes.
 >
-> “I see you did. Don’t speak. Wait till you hear what I have to say.
+> <a name="p6"></a>**[6](#u3)** “I see you did. Don’t speak. Wait till you hear what I have to say.
 > Dorian, from the moment I met you, your personality had the most
 > extraordinary influence over me. I was dominated, soul, brain, and
 > power, by you. You became to me the visible incarnation of that unseen
@@ -111,7 +97,7 @@ Basil Hallward is a gifted and gentle painter who met the beautiful young Dorian
 > Dorian, for what I have told you. As I said to Harry, once, you are
 > made to be worshipped.”
 >
-> Dorian Gray drew a long breath. The colour came back to his cheeks, and
+> <a name="p7"></a>**[7](#u6)** Dorian Gray drew a long breath. The colour came back to his cheeks, and
 > a smile played about his lips. The peril was over. He was safe for the
 > time. Yet he could not help feeling infinite pity for the painter who
 > had just made this strange confession to him, and wondered if he
@@ -121,67 +107,67 @@ Basil Hallward is a gifted and gentle painter who met the beautiful young Dorian
 > some one who would fill him with a strange idolatry? Was that one of
 > the things that life had in store?
 >
-> “It is extraordinary to me, Dorian,” said Hallward, “that you should
+> <a name="p8"></a>**8** “It is extraordinary to me, Dorian,” said Hallward, “that you should
 > have seen this in the portrait. Did you really see it?”
 >
-> “I saw something in it,” he answered, “something that seemed to me very
+> <a name="p9"></a>**9** “I saw something in it,” he answered, “something that seemed to me very
 > curious.”
 >
-> “Well, you don’t mind my looking at the thing now?”
+> <a name="p10"></a>**[10](#u7)** “Well, you don’t mind my looking at the thing now?”
 >
-> Dorian shook his head. “You must not ask me that, Basil. I could not
+> <a name="p11"></a>**[11](#u7)** Dorian shook his head. “You must not ask me that, Basil. I could not
 > possibly let you stand in front of that picture.”
 >
-> “You will some day, surely?”
+> <a name="p12"></a>**[12](#u7)** “You will some day, surely?”
 >
-> “Never.”
+> <a name="p13"></a>**[13](#u7)** “Never.”
 >
-> “Well, perhaps you are right. And now good-bye, Dorian. You have been
+> <a name="p14"></a>**[14](#u7)** “Well, perhaps you are right. And now good-bye, Dorian. You have been
 > the one person in my life who has really influenced my art. Whatever I
 > have done that is good, I owe to you. Ah! you don’t know what it cost
 > me to tell you all that I have told you.”
 >
-> “My dear Basil,” said Dorian, “what have you told me? Simply that you
+> <a name="p15"></a>**[15](#u7)** “My dear Basil,” said Dorian, “what have you told me? Simply that you
 > felt that you admired me too much. That is not even a compliment.”
 >
-> “It was not intended as a compliment. It was a confession. Now that I
+> <a name="p16"></a>**[16](#u8)** “It was not intended as a compliment. It was a confession. Now that I
 > have made it, something seems to have gone out of me. Perhaps one
 > should never put one’s worship into words.”
 >
-> “It was a very disappointing confession.”
+> <a name="p17"></a>**[17](#u8)** “It was a very disappointing confession.”
 >
-> “Why, what did you expect, Dorian? You didn’t see anything else in the
+> <a name="p18"></a>**[18](#u8)** “Why, what did you expect, Dorian? You didn’t see anything else in the
 > picture, did you? There was nothing else to see?”
 >
-> “No; there was nothing else to see. Why do you ask? But you mustn’t
+> <a name="p19"></a>**[19](#u8)** “No; there was nothing else to see. Why do you ask? But you mustn’t
 > talk about worship. It is foolish. You and I are friends, Basil, and we
 > must always remain so.”
 >
-> “You have got Harry,” said the painter sadly.
+> <a name="p20"></a>**20** “You have got Harry,” said the painter sadly.
 >
-> “Oh, Harry!” cried the lad, with a ripple of laughter. “Harry spends
+> <a name="p21"></a>**21** “Oh, Harry!” cried the lad, with a ripple of laughter. “Harry spends
 > his days in saying what is incredible and his evenings in doing what is
 > improbable. Just the sort of life I would like to lead. But still I
 > don’t think I would go to Harry if I were in trouble. I would sooner go
 > to you, Basil.”
 >
-> “You will sit to me again?”
+> <a name="p22"></a>**22** “You will sit to me again?”
 >
-> “Impossible!”
+> <a name="p23"></a>**23** “Impossible!”
 >
-> “You spoil my life as an artist by refusing, Dorian. No man comes
+> <a name="p24"></a>**24** “You spoil my life as an artist by refusing, Dorian. No man comes
 > across two ideal things. Few come across one.”
 >
-> “I can’t explain it to you, Basil, but I must never sit to you again.
+> <a name="p25"></a>**25** “I can’t explain it to you, Basil, but I must never sit to you again.
 > There is something fatal about a portrait. It has a life of its own. I
 > will come and have tea with you. That will be just as pleasant.”
 >
-> “Pleasanter for you, I am afraid,” murmured Hallward regretfully. “And
+> <a name="p26"></a>**26** “Pleasanter for you, I am afraid,” murmured Hallward regretfully. “And
 > now good-bye. I am sorry you won’t let me look at the picture once
 > again. But that can’t be helped. I quite understand what you feel about
 > it.”
 >
-> As he left the room, Dorian Gray smiled to himself. Poor Basil! How
+> <a name="p27"></a>**27** As he left the room, Dorian Gray smiled to himself. Poor Basil! How
 > little he knew of the true reason! And how strange it was that, instead
 > of having been forced to reveal his own secret, he had succeeded,
 > almost by chance, in wresting a secret from his friend! How much that
@@ -190,9 +176,11 @@ Basil Hallward is a gifted and gentle painter who met the beautiful young Dorian
 > reticences—he understood them all now, and he felt sorry. There seemed
 > to him to be something tragic in a friendship so coloured by romance.
 
-### We have each of us a secret:
+## The scene paragraph by paragraph:
 
-*The book's bargain with each person's inner voices around the spoken lines*
+Each part below starts with the number of the passage paragraph it unpacks and the first words of that paragraph. Tap the number with the arrow to jump up and read the paragraph in the original text. Tap a number in the passage to jump down to the part that unpacks it.
+
+<a name="u0"></a>**[↑ Paragraph 1](#p1)** which begins *“Basil,” he said, coming over quite close and looking...*
 
 *Dorian's inner evil genius: Turn it on him. Harry said Basil has a secret about the picture. Make him tell his so he forgets yours.*
 
@@ -204,9 +192,7 @@ Basil Hallward is a gifted and gentle painter who met the beautiful young Dorian
 
 *Dorian worries afterward: I said I'd tell him mine. I won't. Will he hold me to it?*
 
-### You would certainly laugh at me:
-
-*The book's hesitation with each person's inner voices around the spoken lines*
+<a name="u1"></a>**[↑ Paragraphs 2 and 3](#p2)** which begins *The painter shuddered in spite of himself. “Dorian, if...*
 
 *Basil's inner evil genius: Don't tell him. He'll laugh. Or worse he'll pity you. He'll stop sitting for you. He'll stop calling.*
 
@@ -222,9 +208,7 @@ Basil Hallward is a gifted and gentle painter who met the beautiful young Dorian
 
 *Basil decodes in his head: A right to know. He's never insisted on anything with me. His face is strange.*
 
-### Have you noticed in the picture something curious:
-
-*The book's question with each person's inner voices around the spoken lines*
+<a name="u2"></a>**[↑ Paragraphs 4 and 5](#p4)** which begins *“Let us sit down, Dorian,” said the painter, looking...*
 
 *Basil's inner evil genius: Ask if he saw it. If he saw it you won't have to say it.*
 
@@ -240,9 +224,7 @@ Basil Hallward is a gifted and gentle painter who met the beautiful young Dorian
 
 *Dorian worries afterward: My face. My hands. He's read them.*
 
-### I worshipped you:
-
-*The book's confession with each person's inner voices around the spoken lines*
+<a name="u3"></a>**[↑ Paragraph 6](#p6)** which begins *“I see you did. Don’t speak. Wait till you...*
 
 *Basil's inner evil genius: Make it about art. Ideals. Beauty. Greek myths. Anything but your heart.*
 
@@ -256,9 +238,7 @@ Basil Hallward is a gifted and gentle painter who met the beautiful young Dorian
 
 The library names this plainly because Basil wraps his love in the words worship and idolatry and art which means a man in a time when the law could send him to prison with heavy labor for loving another man had to dress his deepest confession in the costume of painting and Greek myth so that it could be spoken at all.
 
-### Every flake and film of colour:
-
-*The book's painting with each person's inner voices around the spoken lines*
+<a name="u4"></a>**[↑ Paragraph 6](#p6)** which begins *“I see you did. Don’t speak. Wait till you...*
 
 *Basil's inner evil genius: Now explain. The portrait. Why you hid it.*
 
@@ -270,9 +250,7 @@ The library names this plainly because Basil wraps his love in the words worship
 
 *Basil worries afterward: He's breathing again. Is that relief? Or disgust?*
 
-### You are made to be worshipped:
-
-*The book's close with each person's inner voices around the spoken lines*
+<a name="u5"></a>**[↑ Paragraph 6](#p6)** which begins *“I see you did. Don’t speak. Wait till you...*
 
 *Basil's inner evil genius: Apologize. Take it back. Say Harry laughed at you. Make it a joke.*
 
@@ -284,9 +262,7 @@ The library names this plainly because Basil wraps his love in the words worship
 
 *Basil worries afterward: Made to be worshipped. That's a cage too. I've put him in a frame with words.*
 
-### The peril was over:
-
-*The book's relief with Dorian's inner voices made plain*
+<a name="u6"></a>**[↑ Paragraph 7](#p7)** which begins *Dorian Gray drew a long breath. The colour came...*
 
 Dorian draws a long breath. The colour comes back to his cheeks. A smile plays about his lips.
 
@@ -298,9 +274,7 @@ Dorian draws a long breath. The colour comes back to his cheeks. A smile plays a
 
 *Dorian answers in his head: Harry is too clever to be really fond of. Maybe I am too.*
 
-### That is not even a compliment:
-
-*The book's dismissal with each person's inner voices around the spoken lines*
+<a name="u7"></a>**[↑ Paragraphs 10 to 15](#p10)** which begins *“Well, you don’t mind my looking at the thing...*
 
 *Basil's inner evil genius: Ask to see the portrait. Now. He owes you.*
 
@@ -328,9 +302,7 @@ Dorian draws a long breath. The colour comes back to his cheeks. A smile plays a
 
 *Dorian worries afterward: Was that cruel? It was meant to be light.*
 
-### Perhaps one should never put one's worship into words:
-
-*The book's last exchange with each person's inner voices around the spoken lines*
+<a name="u8"></a>**[↑ Paragraphs 16 to 19](#p16)** which begins *“It was not intended as a compliment. It was...*
 
 *Basil's inner evil genius: Agree. Say it was nothing. Save your dignity.*
 
@@ -358,7 +330,11 @@ Dorian draws a long breath. The colour comes back to his cheeks. A smile plays a
 
 The library names this plainly because Dorian hears the deepest confession of Basil's life and calls it disappointing and lies about the portrait in the same breath which means a person hiding a dark secret can use another person's tender confession as cover and shrink it so nobody looks closer at his own.
 
-### Basil walking home:
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**Basil walking home:**
 
 *An invented scene as Basil walks home through the London fog that evening with his inner voices made plain*
 
@@ -370,7 +346,7 @@ The library names this plainly because Dorian hears the deepest confession of Ba
 
 *Basil answers in his head: Then I'll be there when he's ready to tell me. If he ever is.*
 
-### A rehearsal in the library:
+**A rehearsal in the library:**
 
 *An invented rehearsal of the moment Dorian says that is not even a compliment*
 
@@ -392,7 +368,7 @@ In this invented rehearsal Dorian sits down again.
 
 The rehearsal ends with two men sitting across from each other in a darkening library with a screen standing between them and a painting while each holds the other's secret a little more gently than before.
 
-### The servants' hall:
+**The servants' hall:**
 
 *An invented conversation in Dorian's servants' hall where the footman gossips and the old housekeeper Mrs. Leaf answers with each person's inner voices around the spoken lines*
 
@@ -422,7 +398,7 @@ The rehearsal ends with two men sitting across from each other in a darkening li
 
 **The speaker:** "A boy's letters burned by your father sounds so lonely and I'm sorry. You press a coat better than any valet in Mayfair and you whistle the old French songs so sweetly and those are real gifts. You could open the door to Mr. Hallward yourself next time because you know what it is to hide what you love."
 
-### A garden path with Basil and Jane Eyre:
+**A garden path with Basil and Jane Eyre:**
 
 *An invented crossover where Jane Eyre from Jane Eyre meets Basil Hallward in a dream*
 
@@ -444,7 +420,7 @@ Jane Eyre is a young woman from another novel in this library who told the man s
 
 *Jane worries afterward: I hope he doesn't think I'm making his pain small.*
 
-### The same library on a phone screen:
+**The same library on a phone screen:**
 
 The library has a modern twin in a painter who has loved his young friend and model for years and whose friend presses him to explain why he won't put the portrait in a show and who finally texts him everything and gets back a single line saying lol that's it?
 
@@ -468,11 +444,11 @@ The library has a modern twin in a painter who has loved his young friend and mo
 
 *The painter decodes in his head: Glad you told me. Coffee. Something else he's freaking out about.*
 
-### What the confession cost:
+## What the confession cost:
 
 Basil masked his love as worship and idolatry and art and Dorian masked his own terror about the changing portrait as a bargain of secrets and then as a teasing dismissal which means one man's deepest confession was received by a listener who used it to hide his own. The novel shows where the confession leads because Dorian locks the portrait in an attic and grows more cruel and corrupt over eighteen years while his face stays young and when Basil at last asks to see his soul Dorian shows him the ruined portrait and then in a sudden rage murders the man who loved him. The library names plainly that the laws of Wilde's time could send a man to prison for loving another man which means Basil's confession carried a real risk of arrest and ruin and that risk is why he wrapped his love in words like worship. The pro-human answer is a library where the listener says I'm not laughing I'm glad you told me and I'm frightened of something too.
 
-### A screen in a darkening room:
+## A screen in a darkening room:
 
 Long after that afternoon the house in Mayfair stands quiet. I picture a gentle bearded painter sitting forward in a leather chair with his hands clasped and his eyes on the floor after the longest speech of his life while a beautiful young man across from him breathes out slowly and in the corner behind them a tall screen covers a canvas that neither of them will look at.
 

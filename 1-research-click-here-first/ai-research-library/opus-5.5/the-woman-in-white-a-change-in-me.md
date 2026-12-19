@@ -9,22 +9,8 @@ This page follows the method the Astra 6.3 chatbot uses in its five-reading coll
 Every scene and conversation that I invented is labeled as invented so a reader can tell Wilkie Collins's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with the-woman-in-white.
 
 1. [The passage](#the-passage)
-2. [I speak from my own thoughts](#i-speak-from-my-own-thoughts)
-3. [I decline to accept it](#i-decline-to-accept-it)
-4. [My father's influence and advice](#my-fathers-influence-and-advice)
-5. [The breaking must be entirely your act](#the-breaking-must-be-entirely-your-act)
-6. [A change in me](#a-change-in-me-1)
-7. [Will you pardon me and spare me](#will-you-pardon-me-and-spare-me)
-8. [Have you nothing to say](#have-you-nothing-to-say)
-9. [My fault has begun and ended in my own thoughts](#my-fault-has-begun-and-ended-in-my-own-thoughts)
-10. [To keep the engagement](#to-keep-the-engagement)
-11. [Marian's diary that night](#marians-diary-that-night)
-12. [A rehearsal across the table](#a-rehearsal-across-the-table)
-13. [The servants' hall at Limmeridge](#the-servants-hall-at-limmeridge)
-14. [A Helstone inn with Margaret Hale](#a-helstone-inn-with-margaret-hale)
-15. [The same sitting room on a phone screen](#the-same-sitting-room-on-a-phone-screen)
-16. [What the confession cost](#what-the-confession-cost)
-17. [A foot beating under a table](#a-foot-beating-under-a-table)
+2. [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+3. [After the scene](#after-the-scene)
 
 ---
 
@@ -36,30 +22,30 @@ Laura Fairlie is a gentle young heiress who lives at Limmeridge House in Cumberl
 
 [Read lines 6707–6880 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-woman-in-white.txt#L6707-L6880) · [Project Gutenberg 583](https://www.gutenberg.org/ebooks/583)
 
-> “I wish to speak to you, Sir Percival,” she said, “on a subject that
+> <a name="p1"></a>**[1](#u0)** “I wish to speak to you, Sir Percival,” she said, “on a subject that
 > is very important to us both. My sister is here, because her presence
 > helps me and gives me confidence. She has not suggested one word of
 > what I am going to say—I speak from my own thoughts, not from hers.
 > I am sure you will be kind enough to understand that before I go any
 > farther?”
 >
-> Sir Percival bowed. She had proceeded thus far, with perfect outward
+> <a name="p2"></a>**2** Sir Percival bowed. She had proceeded thus far, with perfect outward
 > tranquillity and perfect propriety of manner. She looked at him, and
 > he looked at her. They seemed, at the outset, at least, resolved to
 > understand one another plainly.
 >
-> “I have heard from Marian,” she went on, “that I have only to claim my
+> <a name="p3"></a>**[3](#u1)** “I have heard from Marian,” she went on, “that I have only to claim my
 > release from our engagement to obtain that release from you. It was
 > forbearing and generous on your part, Sir Percival, to send me such a
 > message. It is only doing you justice to say that I am grateful for the
 > offer, and I hope and believe that it is only doing myself justice to
 > tell you that I decline to accept it.”
 >
-> His attentive face relaxed a little. But I saw one of his feet, softly,
+> <a name="p4"></a>**4** His attentive face relaxed a little. But I saw one of his feet, softly,
 > quietly, incessantly beating on the carpet under the table, and I felt
 > that he was secretly as anxious as ever.
 >
-> “I have not forgotten,” she said, “that you asked my father’s
+> <a name="p5"></a>**[5](#u2)** “I have not forgotten,” she said, “that you asked my father’s
 > permission before you honoured me with a proposal of marriage. Perhaps
 > you have not forgotten either what I said when I consented to our
 > engagement? I ventured to tell you that my father’s influence and
@@ -71,15 +57,15 @@ Laura Fairlie is a gentle young heiress who lives at Limmeridge House in Cumberl
 > believed, that he knew what was best, and that his hopes and wishes
 > ought to be my hopes and wishes too.”
 >
-> Her voice trembled for the first time. Her restless fingers stole their
+> <a name="p6"></a>**[6](#u2)** Her voice trembled for the first time. Her restless fingers stole their
 > way into my lap, and held fast by one of my hands. There was another
 > moment of silence, and then Sir Percival spoke.
 >
-> “May I ask,” he said, “if I have ever proved myself unworthy of the
+> <a name="p7"></a>**[7](#u2)** “May I ask,” he said, “if I have ever proved myself unworthy of the
 > trust which it has been hitherto my greatest honour and greatest
 > happiness to possess?”
 >
-> “I have found nothing in your conduct to blame,” she answered. “You
+> <a name="p8"></a>**[8](#u3)** “I have found nothing in your conduct to blame,” she answered. “You
 > have always treated me with the same delicacy and the same forbearance.
 > You have deserved my trust, and, what is of far more importance in my
 > estimation, you have deserved my father’s trust, out of which mine
@@ -92,42 +78,42 @@ Laura Fairlie is a gentle young heiress who lives at Limmeridge House in Cumberl
 > engagement must be entirely your wish and your act, Sir Percival—not
 > mine.”
 >
-> The uneasy beating of his foot suddenly stopped, and he leaned forward
+> <a name="p9"></a>**[9](#u3)** The uneasy beating of his foot suddenly stopped, and he leaned forward
 > eagerly across the table.
 >
-> “My act?” he said. “What reason can there be on my side for
+> <a name="p10"></a>**[10](#u3)** “My act?” he said. “What reason can there be on my side for
 > withdrawing?”
 >
-> I heard her breath quickening—I felt her hand growing cold. In spite
+> <a name="p11"></a>**11** I heard her breath quickening—I felt her hand growing cold. In spite
 > of what she had said to me when we were alone, I began to be afraid of
 > her. I was wrong.
 >
-> “A reason that it is very hard to tell you,” she answered. “There is a
+> <a name="p12"></a>**[12](#u4)** “A reason that it is very hard to tell you,” she answered. “There is a
 > change in me, Sir Percival—a change which is serious enough to justify
 > you, to yourself and to me, in breaking off our engagement.”
 >
-> His face turned so pale again that even his lips lost their colour.
+> <a name="p13"></a>**[13](#u4)** His face turned so pale again that even his lips lost their colour.
 > He raised the arm which lay on the table, turned a little away in his
 > chair, and supported his head on his hand, so that his profile only was
 > presented to us.
 >
-> “What change?” he asked. The tone in which he put the question jarred
+> <a name="p14"></a>**14** “What change?” he asked. The tone in which he put the question jarred
 > on me—there was something painfully suppressed in it.
 >
-> She sighed heavily, and leaned towards me a little, so as to rest her
+> <a name="p15"></a>**15** She sighed heavily, and leaned towards me a little, so as to rest her
 > shoulder against mine. I felt her trembling, and tried to spare her by
 > speaking myself. She stopped me by a warning pressure of her hand, and
 > then addressed Sir Percival one more, but this time without looking at
 > him.
 >
-> “I have heard,” she said, “and I believe it, that the fondest and
+> <a name="p16"></a>**[16](#u5)** “I have heard,” she said, “and I believe it, that the fondest and
 > truest of all affections is the affection which a woman ought to bear
 > to her husband. When our engagement began that affection was mine to
 > give, if I could, and yours to win, if you could. Will you pardon me,
 > and spare me, Sir Percival, if I acknowledge that it is not so any
 > longer?”
 >
-> A few tears gathered in her eyes, and dropped over her cheeks slowly as
+> <a name="p17"></a>**[17](#u5)** A few tears gathered in her eyes, and dropped over her cheeks slowly as
 > she paused and waited for his answer. He did not utter a word. At the
 > beginning of her reply he had moved the hand on which his head rested,
 > so that it hid his face. I saw nothing but the upper part of his figure
@@ -138,34 +124,34 @@ Laura Fairlie is a gentle young heiress who lives at Limmeridge House in Cumberl
 > nothing, to tell the secret of his thoughts at that moment—the moment
 > which was the crisis of his life and the crisis of hers.
 >
-> I was determined to make him declare himself, for Laura’s sake.
+> <a name="p18"></a>**18** I was determined to make him declare himself, for Laura’s sake.
 >
-> “Sir Percival!” I interposed sharply, “have you nothing to say when
+> <a name="p19"></a>**[19](#u6)** “Sir Percival!” I interposed sharply, “have you nothing to say when
 > my sister has said so much? More, in my opinion,” I added, my unlucky
 > temper getting the better of me, “than any man alive, in your position,
 > has a right to hear from her.”
 >
-> That last rash sentence opened a way for him by which to escape me if
+> <a name="p20"></a>**[20](#u6)** That last rash sentence opened a way for him by which to escape me if
 > he chose, and he instantly took advantage of it.
 >
-> “Pardon me, Miss Halcombe,” he said, still keeping his hand over his
+> <a name="p21"></a>**[21](#u6)** “Pardon me, Miss Halcombe,” he said, still keeping his hand over his
 > face, “pardon me if I remind you that I have claimed no such right.”
 >
-> The few plain words which would have brought him back to the point from
+> <a name="p22"></a>**22** The few plain words which would have brought him back to the point from
 > which he had wandered were just on my lips, when Laura checked me by
 > speaking again.
 >
-> “I hope I have not made my painful acknowledgment in vain,” she
+> <a name="p23"></a>**23** “I hope I have not made my painful acknowledgment in vain,” she
 > continued. “I hope it has secured me your entire confidence in what I
 > have still to say?”
 >
-> “Pray be assured of it.” He made that brief reply warmly, dropping
+> <a name="p24"></a>**24** “Pray be assured of it.” He made that brief reply warmly, dropping
 > his hand on the table while he spoke, and turning towards us again.
 > Whatever outward change had passed over him was gone now. His face was
 > eager and expectant—it expressed nothing but the most intense anxiety
 > to hear her next words.
 >
-> “I wish you to understand that I have not spoken from any selfish
+> <a name="p25"></a>**[25](#u7)** “I wish you to understand that I have not spoken from any selfish
 > motive,” she said. “If you leave me, Sir Percival, after what you
 > have just heard, you do not leave me to marry another man, you only
 > allow me to remain a single woman for the rest of my life. My fault
@@ -183,21 +169,21 @@ Laura Fairlie is a gentle young heiress who lives at Limmeridge House in Cumberl
 > hear, at any sacrifice of my own feelings. I trust to his generosity to
 > pardon me, and to his honour to keep my secret.”
 >
-> “Both those trusts are sacred to me,” he said, “and both shall be
+> <a name="p26"></a>**[26](#u7)** “Both those trusts are sacred to me,” he said, “and both shall be
 > sacredly kept.”
 >
-> After answering in those terms he paused, and looked at her as if he
+> <a name="p27"></a>**27** After answering in those terms he paused, and looked at her as if he
 > was waiting to hear more.
 >
-> “I have said all I wish to say,” she added quietly—“I have said more
+> <a name="p28"></a>**[28](#u8)** “I have said all I wish to say,” she added quietly—“I have said more
 > than enough to justify you in withdrawing from your engagement.”
 >
-> “You have said more than enough,” he answered, “to make it the dearest
+> <a name="p29"></a>**[29](#u8)** “You have said more than enough,” he answered, “to make it the dearest
 > object of my life to KEEP the engagement.” With those words he rose
 > from his chair, and advanced a few steps towards the place where she
 > was sitting.
 >
-> She started violently, and a faint cry of surprise escaped her. Every
+> <a name="p30"></a>**[30](#u8)** She started violently, and a faint cry of surprise escaped her. Every
 > word she had spoken had innocently betrayed her purity and truth to a
 > man who thoroughly understood the priceless value of a pure and true
 > woman. Her own noble conduct had been the hidden enemy, throughout, of
@@ -207,13 +193,15 @@ Laura Fairlie is a gentle young heiress who lives at Limmeridge House in Cumberl
 > word from Sir Percival that would give me the opportunity of putting
 > him in the wrong.
 >
-> “You have left it to ME, Miss Fairlie, to resign you,” he continued. “I
+> <a name="p31"></a>**[31](#u8)** “You have left it to ME, Miss Fairlie, to resign you,” he continued. “I
 > am not heartless enough to resign a woman who has just shown herself to
 > be the noblest of her sex.”
 
-### I speak from my own thoughts:
+## The scene paragraph by paragraph:
 
-*The book's opening with each person's inner voices around the spoken lines*
+Each part below starts with the number of the passage paragraph it unpacks and the first words of that paragraph. Tap the number with the arrow to jump up and read the paragraph in the original text. Tap a number in the passage to jump down to the part that unpacks it.
+
+<a name="u0"></a>**[↑ Paragraph 1](#p1)** which begins *“I wish to speak to you, Sir Percival,” she...*
 
 Sir Percival sits across the table. His dry cough troubles him. He is paler than either of them.
 
@@ -227,9 +215,7 @@ Sir Percival sits across the table. His dry cough troubles him. He is paler than
 
 *Laura worries afterward: Did I sound too formal? Too cold?*
 
-### I decline to accept it:
-
-*The book's surprise with each person's inner voices around the spoken lines*
+<a name="u1"></a>**[↑ Paragraph 3](#p3)** which begins *“I have heard from Marian,” she went on, “that...*
 
 *Laura's inner evil genius: Take the release. He offered it. Walk out free.*
 
@@ -245,9 +231,7 @@ His face relaxes. But under the table one foot beats softly and quietly and endl
 
 *Marian decodes the foot: He's anxious as ever. His face lies. His foot doesn't.*
 
-### My father's influence and advice:
-
-*The book's reason with each person's inner voices around the spoken lines*
+<a name="u2"></a>**[↑ Paragraphs 5 to 7](#p5)** which begins *“I have not forgotten,” she said, “that you asked...*
 
 *Laura's inner evil genius: Don't mention papa. You'll cry.*
 
@@ -267,9 +251,7 @@ Her voice trembles for the first time. Her fingers steal into Marian's lap and h
 
 *Laura decodes in her head: Unworthy. He wants me to say he's blameless. He is. As far as I know.*
 
-### The breaking must be entirely your act:
-
-*The book's plea with each person's inner voices around the spoken lines*
+<a name="u3"></a>**[↑ Paragraphs 8 to 10](#p8)** which begins *“I have found nothing in your conduct to blame,”...*
 
 *Laura's inner evil genius: Say he's been perfect. Then ask him to leave anyway. He'll think you're mad.*
 
@@ -285,9 +267,7 @@ The foot stops. He leans forward eagerly.
 
 *Laura worries afterward: Now I have to tell him why.*
 
-### A change in me:
-
-*The book's confession with each person's inner voices around the spoken lines*
+<a name="u4"></a>**[↑ Paragraphs 12 and 13](#p12)** which begins *“A reason that it is very hard to tell...*
 
 *Laura's inner evil genius: Make something up. Say you're ill. Say you're afraid of marriage. Anything but the truth.*
 
@@ -305,9 +285,7 @@ His face turns so pale even his lips lose their color. He turns a little away an
 
 *Marian decodes his voice: Suppressed. Something is being held down. Anger. Or fear.*
 
-### Will you pardon me and spare me:
-
-*The book's deepest confession with each person's inner voices around the spoken lines*
+<a name="u5"></a>**[↑ Paragraphs 16 and 17](#p16)** which begins *“I have heard,” she said, “and I believe it,...*
 
 Laura sighs heavily and leans her shoulder against Marian. Marian tries to speak for her. Laura stops her with a warning press of the hand.
 
@@ -325,9 +303,7 @@ A few tears drop slowly down her cheeks. He does not move. His hand hides his fa
 
 *Marian decodes the fingers: Anger or grief. I can't tell which.*
 
-### Have you nothing to say:
-
-*The book's outburst with each person's inner voices around the spoken lines*
+<a name="u6"></a>**[↑ Paragraphs 19 to 21](#p19)** which begins *“Sir Percival!” I interposed sharply, “have you nothing to...*
 
 *Marian's inner evil genius: Make him speak. Shame him for his silence.*
 
@@ -343,9 +319,7 @@ A few tears drop slowly down her cheeks. He does not move. His hand hides his fa
 
 *Marian decodes in her head: No such right. He's slipped out of the question.*
 
-### My fault has begun and ended in my own thoughts:
-
-*The book's reassurance with each person's inner voices around the spoken lines*
+<a name="u7"></a>**[↑ Paragraphs 25 and 26](#p25)** which begins *“I wish you to understand that I have not...*
 
 *Laura's inner evil genius: Stop. You've said enough.*
 
@@ -361,9 +335,7 @@ A few tears drop slowly down her cheeks. He does not move. His hand hides his fa
 
 *Laura worries afterward: Have I said enough? Too much?*
 
-### To keep the engagement:
-
-*The book's trap with each person's inner voices around the spoken lines*
+<a name="u8"></a>**[↑ Paragraphs 28 to 31](#p28)** which begins *“I have said all I wish to say,” she...*
 
 **Laura:** Quietly. "I have said all I wish to say. I have said more than enough to justify you in withdrawing from your engagement."
 
@@ -387,7 +359,11 @@ She starts violently. A faint cry escapes her.
 
 The library names this plainly because Sir Percival hears a young woman tell him she does not love him and asks to be released and he chooses to hold her to the promise because her honesty makes her a safer prize which means a man with power over her future turned her truthfulness into a lock and later the novel shows him marrying her for her money and imprisoning her.
 
-### Marian's diary that night:
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**Marian's diary that night:**
 
 *An invented diary entry that night in Marian's room with her inner voices made plain*
 
@@ -399,7 +375,7 @@ The library names this plainly because Sir Percival hears a young woman tell him
 
 *Marian answers in her head: Write what he did. The foot. The hand over his face. Keep the engagement. Let the facts speak.*
 
-### A rehearsal across the table:
+**A rehearsal across the table:**
 
 *An invented rehearsal of the moment Sir Percival rises*
 
@@ -419,7 +395,7 @@ In this invented rehearsal he stays in his chair.
 
 The rehearsal ends with a young woman in a sitting room at Limmeridge crying into her sister's shoulder from relief while a baronet walks out to his carriage with his debts unpaid and his conscience a little lighter.
 
-### The servants' hall at Limmeridge:
+**The servants' hall at Limmeridge:**
 
 *An invented conversation in the servants' hall where a footman gossips and Laura's maid answers with each person's inner voices around the spoken lines*
 
@@ -449,7 +425,7 @@ The rehearsal ends with a young woman in a sitting room at Limmeridge crying int
 
 **The speaker:** "A girl you loved marrying for land sounds so lonely and I'm sorry. You polish the silver till it sings and you carry old Mr. Fairlie's chair without a complaint and those are real gifts. You could carry the hot water bottle up yourself because you know what it is to love someone who's promised elsewhere."
 
-### A Helstone inn with Margaret Hale:
+**A Helstone inn with Margaret Hale:**
 
 *An invented crossover where Margaret Hale from North and South meets Laura Fairlie in a dream*
 
@@ -469,7 +445,7 @@ Margaret Hale is a young woman from another novel in this library who lied to pr
 
 *Margaret worries afterward: I hope that doesn't make her hate the truth.*
 
-### The same sitting room on a phone screen:
+**The same sitting room on a phone screen:**
 
 The sitting room has a modern twin in a young heiress whose late father arranged her engagement to an older wealthy man and who falls in love with someone else and texts her fiancé asking to meet and tells him plainly that her feelings have changed and asks him to end it and he answers that her honesty makes him want to marry her more.
 
@@ -493,11 +469,11 @@ The sitting room has a modern twin in a young heiress whose late father arranged
 
 *She decodes in her head: That's on him. Every option. I don't have to.*
 
-### What the confession cost:
+## What the confession cost:
 
 Laura masked nothing and confessed a change of heart with every courtesy so that the man could release her with honor while Sir Percival masked his greed as silence and then as admiration for the noblest of her sex which means a woman's truthfulness was turned into a lock on her own future by the man who heard it. The novel shows where the confession leads because Laura marries Sir Percival out of duty to her father's wish and he takes control of her money and treats her with cruelty and with his friend Count Fosco he locks her in an asylum under another woman's name until Marian and Walter Hartright rescue her and expose his frauds and Sir Percival dies in a fire while trying to destroy the evidence. The library names plainly that a man with power over a young woman's money and future used her truthful confession as a reason to keep her which means the people with power in this story turned every good quality in Laura into a tool against her. The pro-human answer is a table where the man hears the truth and says then I release you.
 
-### A foot beating under a table:
+## A foot beating under a table:
 
 Long after that morning the sitting room at Limmeridge is empty. I picture two sisters sitting side by side on a sofa with their hands clasped together in the younger one's lap while across the table a pale man hides his face in his hand and under the tablecloth his foot taps softly and endlessly on the carpet.
 

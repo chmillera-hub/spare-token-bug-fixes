@@ -9,22 +9,8 @@ This page follows the method the Astra 6.3 chatbot uses in its five-reading coll
 Every scene and conversation that I invented is labeled as invented so a reader can tell George Eliot's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with daniel-deronda.
 
 1. [The passage](#the-passage)
-2. [I have been a cruel woman](#i-have-been-a-cruel-woman)
-3. [He turned his back toward her](#he-turned-his-back-toward-her)
-4. [I know it but I shall all the less forsake you](#i-know-it-but-i-shall-all-the-less-forsake-you)
-5. [I make you very unhappy](#i-make-you-very-unhappy)
-6. [Shall I go away](#shall-i-go-away)
-7. [Like a galley slave](#like-a-galley-slave)
-8. [I did kill him in my thoughts](#i-did-kill-him-in-my-thoughts)
-9. [God help me](#god-help-me)
-10. [I saw my wish outside me](#i-saw-my-wish-outside-me-1)
-11. [Deronda's answer](#derondas-answer)
-12. [A rehearsal in the hotel room](#a-rehearsal-in-the-hotel-room)
-13. [The hotel corridor](#the-hotel-corridor)
-14. [A sitting room with Laura Fairlie](#a-sitting-room-with-laura-fairlie)
-15. [The same room on a phone screen](#the-same-room-on-a-phone-screen)
-16. [What the confession cost](#what-the-confession-cost)
-17. [A wet dress over a chair](#a-wet-dress-over-a-chair)
+2. [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+3. [After the scene](#after-the-scene)
 
 ---
 
@@ -36,14 +22,14 @@ Gwendolen Harleth is a proud clever young woman who married the rich and coldly 
 
 [Read lines 27293–27409 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/daniel-deronda.txt#L27293-L27409) · [Project Gutenberg 7469](https://www.gutenberg.org/ebooks/7469)
 
-> Suddenly loosing Deronda’s hand, she started up, stretching her arms to
+> <a name="p1"></a>**[1](#u0)** Suddenly loosing Deronda’s hand, she started up, stretching her arms to
 > their full length upward, and said with a sort of moan,
 >
-> “I have been a cruel woman! What can _I_ do but cry for help? _I_ am
+> <a name="p2"></a>**[2](#u0)** “I have been a cruel woman! What can _I_ do but cry for help? _I_ am
 > sinking. Die—die—you are forsaken—go down, go down into darkness.
 > Forsaken—no pity—_I_ shall be forsaken.”
 >
-> She sank in her chair again and broke into sobs. Even Deronda had no
+> <a name="p3"></a>**[3](#u1)** She sank in her chair again and broke into sobs. Even Deronda had no
 > place in her consciousness at that moment. He was completely unmanned.
 > Instead of finding, as he had imagined, that his late experience had
 > dulled his susceptibility to fresh emotion, it seemed that the lot of
@@ -59,7 +45,7 @@ Gwendolen Harleth is a proud clever young woman who married the rich and coldly 
 > in secret. At last he felt impelled to turn his back toward her and
 > walk to a distance.
 >
-> But presently there was stillness. Her mind had opened to the sense
+> <a name="p4"></a>**[4](#u2)** But presently there was stillness. Her mind had opened to the sense
 > that he had gone away from her. When Deronda turned round to approach
 > her again, he saw her face bent toward him, her eyes dilated, her lips
 > parted. She was an image of timid forlorn beseeching—too timid to
@@ -71,19 +57,19 @@ Gwendolen Harleth is a proud clever young woman who married the rich and coldly 
 > side again in the same attitude—without turning his face toward her
 > and without again taking her hand.
 >
-> Once more Gwendolen was pierced, as she had been by his face of sorrow
+> <a name="p5"></a>**[5](#u3)** Once more Gwendolen was pierced, as she had been by his face of sorrow
 > at the Abbey, with a compunction less egoistic than that which urged
 > her to confess, and she said, in a tone of loving regret,
 >
-> “I make you very unhappy.”
+> <a name="p6"></a>**[6](#u3)** “I make you very unhappy.”
 >
-> Deronda gave an indistinct “Oh,” just shrinking together and changing
+> <a name="p7"></a>**[7](#u3)** Deronda gave an indistinct “Oh,” just shrinking together and changing
 > his attitude a little. Then he had gathered resolution enough to say
 > clearly, “There is no question of being happy or unhappy. What I most
 > desire at this moment is what will most help you. Tell me all you feel
 > it a relief to tell.”
 >
-> Devoted as these words were, they widened his spiritual distance from
+> <a name="p8"></a>**8** Devoted as these words were, they widened his spiritual distance from
 > her, and she felt it more difficult to speak: she had a vague need of
 > getting nearer to that compassion which seemed to be regarding her from
 > a halo of superiority, and the need turned into an impulse to humble
@@ -92,10 +78,10 @@ Gwendolen Harleth is a proud clever young woman who married the rich and coldly 
 > impulse, and she was kept silent and motionless by the pressure of
 > opposing needs. Her stillness made Deronda at last say,
 >
-> “Perhaps you are too weary. Shall I go away, and come again whenever
+> <a name="p9"></a>**[9](#u4)** “Perhaps you are too weary. Shall I go away, and come again whenever
 > you wish it?”
 >
-> “No, no,” said Gwendolen—the dread of his leaving her bringing back
+> <a name="p10"></a>**[10](#u5)** “No, no,” said Gwendolen—the dread of his leaving her bringing back
 > her power of speech. She went on with her low-toned eagerness, “I want
 > to tell you what it was that came over me in that boat. I was full of
 > rage at being obliged to go—full of rage—and I could do nothing but
@@ -117,10 +103,10 @@ Gwendolen Harleth is a proud clever young woman who married the rich and coldly 
 > of my sight and leave me alone. I knew no way of killing him there, but
 > I did, I did kill him in my thoughts.”
 >
-> She sank into silence for a minute, submerged by the weight of memory
+> <a name="p11"></a>**11** She sank into silence for a minute, submerged by the weight of memory
 > which no words could represent.
 >
-> “But yet, all the while I felt that I was getting more wicked. And what
+> <a name="p12"></a>**[12](#u7)** “But yet, all the while I felt that I was getting more wicked. And what
 > had been with me so much, came to me just then—what you once
 > said—about dreading to increase my wrong-doing and my remorse—I
 > should hope for nothing then. It was all like a writing of fire within
@@ -134,9 +120,9 @@ Gwendolen Harleth is a proud clever young woman who married the rich and coldly 
 > turning the sail—there was a gust—he was struck—I know nothing—I
 > only know that I saw my wish outside me.”
 >
-> She began to speak more hurriedly, and in more of a whisper.
+> <a name="p13"></a>**[13](#u8)** She began to speak more hurriedly, and in more of a whisper.
 >
-> “I saw him sink, and my heart gave a leap as if it were going out of
+> <a name="p14"></a>**[14](#u8)** “I saw him sink, and my heart gave a leap as if it were going out of
 > me. I think I did not move. I kept my hands tight. It was long enough
 > for me to be glad, and yet to think it was no use—he would come up
 > again. And he _was_ come—farther off—the boat had moved. It was all
@@ -154,9 +140,11 @@ Gwendolen Harleth is a proud clever young woman who married the rich and coldly 
 > happened. That was what I did. You know it all. It can never be
 > altered.”
 
-### I have been a cruel woman:
+## The scene paragraph by paragraph:
 
-*The book's outburst with each person's inner voices around the spoken lines*
+Each part below starts with the number of the passage paragraph it unpacks and the first words of that paragraph. Tap the number with the arrow to jump up and read the paragraph in the original text. Tap a number in the passage to jump down to the part that unpacks it.
+
+<a name="u0"></a>**[↑ Paragraphs 1 and 2](#p1)** which begins *Suddenly loosing Deronda’s hand, she started up, stretching her...*
 
 Gwendolen lets go of Deronda's hand and starts up stretching her arms high above her.
 
@@ -174,9 +162,7 @@ She sinks back in her chair and breaks into sobs.
 
 The library names this plainly because Gwendolen tells herself to die and go down into darkness while she confesses which means a person carrying unbearable guilt can turn the words of punishment on herself and that cry deserves to be answered with presence and not with judgment. If a person reading this feels that same pull toward darkness in their own life the feeling is worth saying aloud to someone who can listen and a crisis line can be one such listener as long as the person reads the line's page first to learn what it does.
 
-### He turned his back toward her:
-
-*The book's distance with each person's inner voices made plain*
+<a name="u1"></a>**[↑ Paragraph 3](#p3)** which begins *She sank in her chair again and broke into...*
 
 *Deronda's inner evil genius: Leave. This is too much. You can't hold this. You've had your own grief this week. Your mother.*
 
@@ -188,9 +174,7 @@ He rises and turns his back and walks to a distance.
 
 *Deronda worries afterward: She'll think I'm abandoning her.*
 
-### I know it but I shall all the less forsake you:
-
-*The book's return with each person's inner voices made plain*
+<a name="u2"></a>**[↑ Paragraph 4](#p4)** which begins *But presently there was stillness. Her mind had opened...*
 
 Stillness falls. When Deronda turns round he sees her face turned toward him with her eyes wide and her lips parted. Too timid to ask aloud.
 
@@ -206,9 +190,7 @@ He sits beside her again without turning toward her and without taking her hand.
 
 *Deronda worries afterward: Is sitting enough? Will she know I'm staying?*
 
-### I make you very unhappy:
-
-*The book's tenderness with each person's inner voices around the spoken lines*
+<a name="u3"></a>**[↑ Paragraphs 5 to 7](#p5)** which begins *Once more Gwendolen was pierced, as she had been...*
 
 *Gwendolen's inner evil genius: Think about yourself. Your guilt. Your fear.*
 
@@ -228,9 +210,7 @@ He sits beside her again without turning toward her and without taking her hand.
 
 *Deronda worries afterward: Did that sound cold? I meant it with everything I have.*
 
-### Shall I go away:
-
-*The book's offer with each person's inner voices around the spoken lines*
+<a name="u4"></a>**[↑ Paragraph 9](#p9)** which begins *“Perhaps you are too weary. Shall I go away,...*
 
 She is silent and motionless.
 
@@ -244,9 +224,7 @@ She is silent and motionless.
 
 **Gwendolen:** "No no."
 
-### Like a galley slave:
-
-*The book's account of the boat with each person's inner voices around the spoken lines*
+<a name="u5"></a>**[↑ Paragraph 10](#p10)** which begins *“No, no,” said Gwendolen—the dread of his leaving her...*
 
 *Gwendolen's inner evil genius: Skip the boat. Skip the thoughts. Say it was an accident.*
 
@@ -260,9 +238,7 @@ She is silent and motionless.
 
 The library names this plainly because Grandcourt forced Gwendolen into the boat and gave her orders and kept her isolated from everyone who might help her which means a husband with power over her body and her money and her days made her marriage into a prison and her rage was the rage of a person trapped.
 
-### I did kill him in my thoughts:
-
-*The book's darkest confession with each person's inner voices around the spoken lines*
+<a name="u6"></a>**[↑ Paragraph 10](#p10)** which begins *“No, no,” said Gwendolen—the dread of his leaving her...*
 
 *Gwendolen's inner evil genius: Don't say it. He'll hate you. Nobody could forgive a thought like that.*
 
@@ -274,9 +250,7 @@ The library names this plainly because Grandcourt forced Gwendolen into the boat
 
 *Gwendolen worries afterward: There. It's said. He'll go now.*
 
-### God help me:
-
-*The book's struggle with each person's inner voices around the spoken lines*
+<a name="u7"></a>**[↑ Paragraph 12](#p12)** which begins *“But yet, all the while I felt that I...*
 
 *Gwendolen's inner evil genius: Tell him you're wicked through and through.*
 
@@ -288,9 +262,7 @@ The library names this plainly because Grandcourt forced Gwendolen into the boat
 
 *Gwendolen worries afterward: Does he believe I tried?*
 
-### I saw my wish outside me:
-
-*The book's moment with each person's inner voices around the spoken lines*
+<a name="u8"></a>**[↑ Paragraphs 12 to 14](#p12)** which begins *“But yet, all the while I felt that I...*
 
 *Gwendolen's inner evil genius: Say you froze. Say you didn't know what to do.*
 
@@ -304,7 +276,11 @@ The library names this plainly because Grandcourt forced Gwendolen into the boat
 
 The library names this plainly because Gwendolen confesses that for a moment her heart wished her husband to die while he cried for help which means a person can be shaken to the core by a wish that rose in her under years of fear and that a wish and a hesitation are not the same as a hand that pushes and her honesty about the darkest moment is the beginning of her healing.
 
-### Deronda's answer:
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**Deronda's answer:**
 
 *An invented scene based on the book's next lines where Deronda answers her with each person's inner voices around the spoken lines*
 
@@ -318,7 +294,7 @@ The library names this plainly because Gwendolen confesses that for a moment her
 
 *Deronda worries afterward: Is it enough? Will it hold her through the night?*
 
-### A rehearsal in the hotel room:
+**A rehearsal in the hotel room:**
 
 *An invented rehearsal of the moment Deronda turns his back and walks away*
 
@@ -338,7 +314,7 @@ In this invented rehearsal he stays in his chair with his eyes lowered.
 
 The rehearsal ends with a young widow sobbing in a hotel chair while a young man sits beside her with his eyes on the floor and his presence unbroken so that she never has to wonder whether he has gone.
 
-### The hotel corridor:
+**The hotel corridor:**
 
 *An invented conversation in the hotel corridor where a waiter gossips and the chambermaid answers with each person's inner voices around the spoken lines*
 
@@ -368,7 +344,7 @@ The rehearsal ends with a young widow sobbing in a hotel chair while a young man
 
 **The speaker:** "A mother glad when the man who beat her died sounds so lonely and I'm sorry. You carry six plates up the stairs without a tremble and you sing to the old cook when her knees hurt and those are real gifts. You could carry the broth up yourself because you know a woman's gladness and a woman's wickedness are not the same thing."
 
-### A sitting room with Laura Fairlie:
+**A sitting room with Laura Fairlie:**
 
 *An invented crossover where Laura Fairlie from The Woman in White meets Gwendolen in a dream*
 
@@ -386,7 +362,7 @@ Laura Fairlie is a young woman from another novel in this library who confessed 
 
 *Laura worries afterward: I hope that didn't sound like I'm glad he died.*
 
-### The same room on a phone screen:
+**The same room on a phone screen:**
 
 The room has a modern twin in a young woman whose controlling husband drowned in a boating accident while she froze for a moment before reaching for the rope and who texts her one trusted friend at three in the morning.
 
@@ -410,11 +386,11 @@ The room has a modern twin in a young woman whose controlling husband drowned in
 
 *She decodes in her head: Both are true. He's on his way.*
 
-### What the confession cost:
+## What the confession cost:
 
 Gwendolen had masked her terror of her husband for months as cold obedience and then confessed everything including the wish she most feared in a secret whisper while Deronda masked his overwhelming pity as distance and the words there is no question of being happy or unhappy which means the truth of a dark moment had to pass between two people who were each afraid of what it would do to the other. The novel shows where the confession leads because Deronda stays with Gwendolen through the inquiry and tells her that her remorse is the beginning of a better life and then he tells her he is going to marry Mirah and go to the East and she is devastated and yet writes to him on his wedding day that it shall be better with her because she has known him. The library names plainly that Grandcourt kept his wife in fear and isolation and forced her into the boat which means the dark wish she confessed grew in a cage that he built. The pro-human answer is a hotel room where the listener stays where she can see him and says I'm here take as long as you need.
 
-### A wet dress over a chair:
+## A wet dress over a chair:
 
 Long after that day the hotel in Genoa looks out on a calm blue bay. I picture a young woman in a white wrapper sitting very upright in an armchair with her hands clenched in her lap and her face wet while a young man sits beside her looking at the floor and across the room a sea-stained dress hangs drying over the back of a chair.
 

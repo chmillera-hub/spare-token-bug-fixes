@@ -2267,6 +2267,7 @@ These rules exist because the pages are public and permanent and get copied into
 56. **Give every character a little inner evil genius whose doubts deepen the dialogue:** from the thirty-ninth batch of mega deep dives onward most reflection sections on each page are written as conversations and each page holds at least three to five separate conversations so that a page grows toward the length of the longest recent Astra 6.3 readings which run near ten thousand words each. Inside each conversation every person can carry a little inner evil genius which is the second-guessing voice (pictured if the writer likes as the little red figure on a person's shoulder from old cartoons) that whispers what if they laugh or what if I say it wrong or what if he leaves or what if I'm scared or what if I don't like what I hear because these doubts live inside nearly every real conversation and a reader who watches a character hear the doubt and answer it learns how to answer the same voice in his own head. The inner evil genius speaks in italics inside the conversation and is labeled as that person's inner evil genius and the person answers it in thought or in speech with a concrete reason or plan so that the doubt is heard and never mocked. A Christ-like character who answers violence with words alone also has an inner evil genius because he cannot predict the future and he refuses to stop violence with violence which leaves him with words alone and if he does not find the right words violence might still happen so his doubts are about whether his words will be enough and his answer is to keep speaking with love and to name a concrete plan such as calling 911 when a person's body is in danger or bringing other people close. The why is that a character with no doubts reads like a statue and a reader cannot learn from a statue how to speak through fear since the fear is the part every reader shares. The or else is a page whose people never doubt which leaves a reader alone with his own doubts the next time he tries to speak and the or else is never violence or hunger or homelessness for anyone because skipping this rule costs a thinner page and nothing more.
 57. **Let conversations carry the page and keep commentary short:** from the forty-third batch of mega deep dives onward the author asked for fewer paragraphs of commentary and more deep conversations between characters where each person's motive or inner monologue is written plainly in italics right before or right after the words the person says aloud. So a page now holds a short passage introduction and then a section called under every spoken line where each masked sentence from the passage is followed by what the speaker's heart was holding and then six to nine separate conversations (a replay of the book's own scene with every inner voice and invented scenes before and after it and a rehearsal of a gentler route and a conversation between an evil genius and a speaker and a crossover with a character from another library book and a text exchange on a phone screen) with a few plain sentences of setting between lines and a one-paragraph account of what the scene cost the people in it down to their bodies. The why is that the author learns most by watching the gap between what a person says and what that person's heart is holding and long phrase-by-phrase commentary buries that gap under explanation. The or else is a page the author skims past without finding the conversations he came for and the or else is never violence or hunger or homelessness for anyone because skipping this rule costs a less useful page and nothing more.
 58. **Use the masked line between two inner voices as the main technique:** from the forty-fourth batch of mega deep dives onward and until the author says otherwise almost every section of a page runs in four beats which are the speaker arguing with his own inner evil genius until he decides what to say and then a short masked line spoken aloud (such as oh yeah I'm cool) and then the listener's inner voice trying to decode what the masked line meant and then the speaker's inner voice worrying afterward whether the listener understood or misunderstood. The inner voices are full and specific and the spoken lines are short and ordinary because the contrast between them is the subject and the listener may guess wrong so that the reader watches a misreading form in real time. The why is that the author asked for this technique by name because watching a conflicted inner debate end in a two-word reply and then watching another mind puzzle over those two words shows how masked speech works between people. The or else is a page that explains feelings in commentary and loses the comedy and ache of the gap between thought and speech and the or else is never violence or hunger or homelessness for anyone because skipping this rule costs a less useful page and nothing more.
+59. **Number the passage paragraphs and point every part back to them:** from the fifty-fourth batch of mega deep dives onward the author asked for pages that are easy to follow on a phone because he found it hard to tell which paragraph of the original text a section was unpacking and the big headings between sections broke up the flow of the scene. So every paragraph of the passage at the top carries a bold number and each part of the walk through the scene starts with a small arrow label such as ↑ Paragraph 6 together with the first words of that paragraph instead of a big heading. Tapping the arrow label jumps up to that paragraph in the original text so the reader can read the paragraphs around it and tapping a number in the passage jumps down to the part that unpacks it. The parts of the walk through the scene follow the passage in order under one heading called The scene paragraph by paragraph so they read as one continuous scene. Every invented scene (the rehearsal and the conversation with the evil genius and the crossover and the phone screen) is gathered under one heading called After the scene with small bold labels so it never interrupts the book's own scene. The tool that does this is reformat.py in the author's working notes and it can be run on older pages too.
 
 ## How a run works:
 
@@ -28131,22 +28132,8 @@ This page follows the method the Astra 6.3 chatbot uses in its five-reading coll
 Every scene and conversation that I invented is labeled as invented so a reader can tell George Eliot's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with daniel-deronda.
 
 1. [The passage](#the-passage)
-2. [I have been a cruel woman](#i-have-been-a-cruel-woman)
-3. [He turned his back toward her](#he-turned-his-back-toward-her)
-4. [I know it but I shall all the less forsake you](#i-know-it-but-i-shall-all-the-less-forsake-you)
-5. [I make you very unhappy](#i-make-you-very-unhappy)
-6. [Shall I go away](#shall-i-go-away)
-7. [Like a galley slave](#like-a-galley-slave)
-8. [I did kill him in my thoughts](#i-did-kill-him-in-my-thoughts)
-9. [God help me](#god-help-me)
-10. [I saw my wish outside me](#i-saw-my-wish-outside-me-1)
-11. [Deronda's answer](#derondas-answer)
-12. [A rehearsal in the hotel room](#a-rehearsal-in-the-hotel-room)
-13. [The hotel corridor](#the-hotel-corridor)
-14. [A sitting room with Laura Fairlie](#a-sitting-room-with-laura-fairlie)
-15. [The same room on a phone screen](#the-same-room-on-a-phone-screen)
-16. [What the confession cost](#what-the-confession-cost)
-17. [A wet dress over a chair](#a-wet-dress-over-a-chair)
+2. [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+3. [After the scene](#after-the-scene)
 
 ---
 
@@ -28158,14 +28145,14 @@ Gwendolen Harleth is a proud clever young woman who married the rich and coldly 
 
 [Read lines 27293–27409 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/daniel-deronda.txt#L27293-L27409) · [Project Gutenberg 7469](https://www.gutenberg.org/ebooks/7469)
 
-> Suddenly loosing Deronda’s hand, she started up, stretching her arms to
+> <a name="p1"></a>**[1](#u0)** Suddenly loosing Deronda’s hand, she started up, stretching her arms to
 > their full length upward, and said with a sort of moan,
 >
-> “I have been a cruel woman! What can _I_ do but cry for help? _I_ am
+> <a name="p2"></a>**[2](#u0)** “I have been a cruel woman! What can _I_ do but cry for help? _I_ am
 > sinking. Die—die—you are forsaken—go down, go down into darkness.
 > Forsaken—no pity—_I_ shall be forsaken.”
 >
-> She sank in her chair again and broke into sobs. Even Deronda had no
+> <a name="p3"></a>**[3](#u1)** She sank in her chair again and broke into sobs. Even Deronda had no
 > place in her consciousness at that moment. He was completely unmanned.
 > Instead of finding, as he had imagined, that his late experience had
 > dulled his susceptibility to fresh emotion, it seemed that the lot of
@@ -28181,7 +28168,7 @@ Gwendolen Harleth is a proud clever young woman who married the rich and coldly 
 > in secret. At last he felt impelled to turn his back toward her and
 > walk to a distance.
 >
-> But presently there was stillness. Her mind had opened to the sense
+> <a name="p4"></a>**[4](#u2)** But presently there was stillness. Her mind had opened to the sense
 > that he had gone away from her. When Deronda turned round to approach
 > her again, he saw her face bent toward him, her eyes dilated, her lips
 > parted. She was an image of timid forlorn beseeching—too timid to
@@ -28193,19 +28180,19 @@ Gwendolen Harleth is a proud clever young woman who married the rich and coldly 
 > side again in the same attitude—without turning his face toward her
 > and without again taking her hand.
 >
-> Once more Gwendolen was pierced, as she had been by his face of sorrow
+> <a name="p5"></a>**[5](#u3)** Once more Gwendolen was pierced, as she had been by his face of sorrow
 > at the Abbey, with a compunction less egoistic than that which urged
 > her to confess, and she said, in a tone of loving regret,
 >
-> “I make you very unhappy.”
+> <a name="p6"></a>**[6](#u3)** “I make you very unhappy.”
 >
-> Deronda gave an indistinct “Oh,” just shrinking together and changing
+> <a name="p7"></a>**[7](#u3)** Deronda gave an indistinct “Oh,” just shrinking together and changing
 > his attitude a little. Then he had gathered resolution enough to say
 > clearly, “There is no question of being happy or unhappy. What I most
 > desire at this moment is what will most help you. Tell me all you feel
 > it a relief to tell.”
 >
-> Devoted as these words were, they widened his spiritual distance from
+> <a name="p8"></a>**8** Devoted as these words were, they widened his spiritual distance from
 > her, and she felt it more difficult to speak: she had a vague need of
 > getting nearer to that compassion which seemed to be regarding her from
 > a halo of superiority, and the need turned into an impulse to humble
@@ -28214,10 +28201,10 @@ Gwendolen Harleth is a proud clever young woman who married the rich and coldly 
 > impulse, and she was kept silent and motionless by the pressure of
 > opposing needs. Her stillness made Deronda at last say,
 >
-> “Perhaps you are too weary. Shall I go away, and come again whenever
+> <a name="p9"></a>**[9](#u4)** “Perhaps you are too weary. Shall I go away, and come again whenever
 > you wish it?”
 >
-> “No, no,” said Gwendolen—the dread of his leaving her bringing back
+> <a name="p10"></a>**[10](#u5)** “No, no,” said Gwendolen—the dread of his leaving her bringing back
 > her power of speech. She went on with her low-toned eagerness, “I want
 > to tell you what it was that came over me in that boat. I was full of
 > rage at being obliged to go—full of rage—and I could do nothing but
@@ -28239,10 +28226,10 @@ Gwendolen Harleth is a proud clever young woman who married the rich and coldly 
 > of my sight and leave me alone. I knew no way of killing him there, but
 > I did, I did kill him in my thoughts.”
 >
-> She sank into silence for a minute, submerged by the weight of memory
+> <a name="p11"></a>**11** She sank into silence for a minute, submerged by the weight of memory
 > which no words could represent.
 >
-> “But yet, all the while I felt that I was getting more wicked. And what
+> <a name="p12"></a>**[12](#u7)** “But yet, all the while I felt that I was getting more wicked. And what
 > had been with me so much, came to me just then—what you once
 > said—about dreading to increase my wrong-doing and my remorse—I
 > should hope for nothing then. It was all like a writing of fire within
@@ -28256,9 +28243,9 @@ Gwendolen Harleth is a proud clever young woman who married the rich and coldly 
 > turning the sail—there was a gust—he was struck—I know nothing—I
 > only know that I saw my wish outside me.”
 >
-> She began to speak more hurriedly, and in more of a whisper.
+> <a name="p13"></a>**[13](#u8)** She began to speak more hurriedly, and in more of a whisper.
 >
-> “I saw him sink, and my heart gave a leap as if it were going out of
+> <a name="p14"></a>**[14](#u8)** “I saw him sink, and my heart gave a leap as if it were going out of
 > me. I think I did not move. I kept my hands tight. It was long enough
 > for me to be glad, and yet to think it was no use—he would come up
 > again. And he _was_ come—farther off—the boat had moved. It was all
@@ -28276,9 +28263,11 @@ Gwendolen Harleth is a proud clever young woman who married the rich and coldly 
 > happened. That was what I did. You know it all. It can never be
 > altered.”
 
-### I have been a cruel woman:
+## The scene paragraph by paragraph:
 
-*The book's outburst with each person's inner voices around the spoken lines*
+Each part below starts with the number of the passage paragraph it unpacks and the first words of that paragraph. Tap the number with the arrow to jump up and read the paragraph in the original text. Tap a number in the passage to jump down to the part that unpacks it.
+
+<a name="u0"></a>**[↑ Paragraphs 1 and 2](#p1)** which begins *Suddenly loosing Deronda’s hand, she started up, stretching her...*
 
 Gwendolen lets go of Deronda's hand and starts up stretching her arms high above her.
 
@@ -28296,9 +28285,7 @@ She sinks back in her chair and breaks into sobs.
 
 The library names this plainly because Gwendolen tells herself to die and go down into darkness while she confesses which means a person carrying unbearable guilt can turn the words of punishment on herself and that cry deserves to be answered with presence and not with judgment. If a person reading this feels that same pull toward darkness in their own life the feeling is worth saying aloud to someone who can listen and a crisis line can be one such listener as long as the person reads the line's page first to learn what it does.
 
-### He turned his back toward her:
-
-*The book's distance with each person's inner voices made plain*
+<a name="u1"></a>**[↑ Paragraph 3](#p3)** which begins *She sank in her chair again and broke into...*
 
 *Deronda's inner evil genius: Leave. This is too much. You can't hold this. You've had your own grief this week. Your mother.*
 
@@ -28310,9 +28297,7 @@ He rises and turns his back and walks to a distance.
 
 *Deronda worries afterward: She'll think I'm abandoning her.*
 
-### I know it but I shall all the less forsake you:
-
-*The book's return with each person's inner voices made plain*
+<a name="u2"></a>**[↑ Paragraph 4](#p4)** which begins *But presently there was stillness. Her mind had opened...*
 
 Stillness falls. When Deronda turns round he sees her face turned toward him with her eyes wide and her lips parted. Too timid to ask aloud.
 
@@ -28328,9 +28313,7 @@ He sits beside her again without turning toward her and without taking her hand.
 
 *Deronda worries afterward: Is sitting enough? Will she know I'm staying?*
 
-### I make you very unhappy:
-
-*The book's tenderness with each person's inner voices around the spoken lines*
+<a name="u3"></a>**[↑ Paragraphs 5 to 7](#p5)** which begins *Once more Gwendolen was pierced, as she had been...*
 
 *Gwendolen's inner evil genius: Think about yourself. Your guilt. Your fear.*
 
@@ -28350,9 +28333,7 @@ He sits beside her again without turning toward her and without taking her hand.
 
 *Deronda worries afterward: Did that sound cold? I meant it with everything I have.*
 
-### Shall I go away:
-
-*The book's offer with each person's inner voices around the spoken lines*
+<a name="u4"></a>**[↑ Paragraph 9](#p9)** which begins *“Perhaps you are too weary. Shall I go away,...*
 
 She is silent and motionless.
 
@@ -28366,9 +28347,7 @@ She is silent and motionless.
 
 **Gwendolen:** "No no."
 
-### Like a galley slave:
-
-*The book's account of the boat with each person's inner voices around the spoken lines*
+<a name="u5"></a>**[↑ Paragraph 10](#p10)** which begins *“No, no,” said Gwendolen—the dread of his leaving her...*
 
 *Gwendolen's inner evil genius: Skip the boat. Skip the thoughts. Say it was an accident.*
 
@@ -28382,9 +28361,7 @@ She is silent and motionless.
 
 The library names this plainly because Grandcourt forced Gwendolen into the boat and gave her orders and kept her isolated from everyone who might help her which means a husband with power over her body and her money and her days made her marriage into a prison and her rage was the rage of a person trapped.
 
-### I did kill him in my thoughts:
-
-*The book's darkest confession with each person's inner voices around the spoken lines*
+<a name="u6"></a>**[↑ Paragraph 10](#p10)** which begins *“No, no,” said Gwendolen—the dread of his leaving her...*
 
 *Gwendolen's inner evil genius: Don't say it. He'll hate you. Nobody could forgive a thought like that.*
 
@@ -28396,9 +28373,7 @@ The library names this plainly because Grandcourt forced Gwendolen into the boat
 
 *Gwendolen worries afterward: There. It's said. He'll go now.*
 
-### God help me:
-
-*The book's struggle with each person's inner voices around the spoken lines*
+<a name="u7"></a>**[↑ Paragraph 12](#p12)** which begins *“But yet, all the while I felt that I...*
 
 *Gwendolen's inner evil genius: Tell him you're wicked through and through.*
 
@@ -28410,9 +28385,7 @@ The library names this plainly because Grandcourt forced Gwendolen into the boat
 
 *Gwendolen worries afterward: Does he believe I tried?*
 
-### I saw my wish outside me:
-
-*The book's moment with each person's inner voices around the spoken lines*
+<a name="u8"></a>**[↑ Paragraphs 12 to 14](#p12)** which begins *“But yet, all the while I felt that I...*
 
 *Gwendolen's inner evil genius: Say you froze. Say you didn't know what to do.*
 
@@ -28426,7 +28399,11 @@ The library names this plainly because Grandcourt forced Gwendolen into the boat
 
 The library names this plainly because Gwendolen confesses that for a moment her heart wished her husband to die while he cried for help which means a person can be shaken to the core by a wish that rose in her under years of fear and that a wish and a hesitation are not the same as a hand that pushes and her honesty about the darkest moment is the beginning of her healing.
 
-### Deronda's answer:
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**Deronda's answer:**
 
 *An invented scene based on the book's next lines where Deronda answers her with each person's inner voices around the spoken lines*
 
@@ -28440,7 +28417,7 @@ The library names this plainly because Gwendolen confesses that for a moment her
 
 *Deronda worries afterward: Is it enough? Will it hold her through the night?*
 
-### A rehearsal in the hotel room:
+**A rehearsal in the hotel room:**
 
 *An invented rehearsal of the moment Deronda turns his back and walks away*
 
@@ -28460,7 +28437,7 @@ In this invented rehearsal he stays in his chair with his eyes lowered.
 
 The rehearsal ends with a young widow sobbing in a hotel chair while a young man sits beside her with his eyes on the floor and his presence unbroken so that she never has to wonder whether he has gone.
 
-### The hotel corridor:
+**The hotel corridor:**
 
 *An invented conversation in the hotel corridor where a waiter gossips and the chambermaid answers with each person's inner voices around the spoken lines*
 
@@ -28490,7 +28467,7 @@ The rehearsal ends with a young widow sobbing in a hotel chair while a young man
 
 **The speaker:** "A mother glad when the man who beat her died sounds so lonely and I'm sorry. You carry six plates up the stairs without a tremble and you sing to the old cook when her knees hurt and those are real gifts. You could carry the broth up yourself because you know a woman's gladness and a woman's wickedness are not the same thing."
 
-### A sitting room with Laura Fairlie:
+**A sitting room with Laura Fairlie:**
 
 *An invented crossover where Laura Fairlie from The Woman in White meets Gwendolen in a dream*
 
@@ -28508,7 +28485,7 @@ Laura Fairlie is a young woman from another novel in this library who confessed 
 
 *Laura worries afterward: I hope that didn't sound like I'm glad he died.*
 
-### The same room on a phone screen:
+**The same room on a phone screen:**
 
 The room has a modern twin in a young woman whose controlling husband drowned in a boating accident while she froze for a moment before reaching for the rope and who texts her one trusted friend at three in the morning.
 
@@ -28532,11 +28509,11 @@ The room has a modern twin in a young woman whose controlling husband drowned in
 
 *She decodes in her head: Both are true. He's on his way.*
 
-### What the confession cost:
+## What the confession cost:
 
 Gwendolen had masked her terror of her husband for months as cold obedience and then confessed everything including the wish she most feared in a secret whisper while Deronda masked his overwhelming pity as distance and the words there is no question of being happy or unhappy which means the truth of a dark moment had to pass between two people who were each afraid of what it would do to the other. The novel shows where the confession leads because Deronda stays with Gwendolen through the inquiry and tells her that her remorse is the beginning of a better life and then he tells her he is going to marry Mirah and go to the East and she is devastated and yet writes to him on his wedding day that it shall be better with her because she has known him. The library names plainly that Grandcourt kept his wife in fear and isolation and forced her into the boat which means the dark wish she confessed grew in a cage that he built. The pro-human answer is a hotel room where the listener stays where she can see him and says I'm here take as long as you need.
 
-### A wet dress over a chair:
+## A wet dress over a chair:
 
 Long after that day the hotel in Genoa looks out on a calm blue bay. I picture a young woman in a white wrapper sitting very upright in an armchair with her hands clenched in her lap and her face wet while a young man sits beside her looking at the floor and across the room a sea-stained dress hangs drying over the back of a chair.
 
@@ -100555,25 +100532,8 @@ This page follows the method the Astra 6.3 chatbot uses in its five-reading coll
 Every scene and conversation that I invented is labeled as invented so a reader can tell Elizabeth Gaskell's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with north-and-south.
 
 1. [The passage](#the-passage)
-2. [Nothing](#nothing)
-3. [She played with her teaspoon](#she-played-with-her-teaspoon)
-4. [You remember what we were saying about Frederick](#you-remember-what-we-were-saying-about-frederick)
-5. [I told a lie](#i-told-a-lie-1)
-6. [The father of lies](#the-father-of-lies)
-7. [Please let me tell you](#please-let-me-tell-you)
-8. [Tell me all about it child](#tell-me-all-about-it-child)
-9. [Somehow that fall killed him](#somehow-that-fall-killed-him)
-10. [Now comes the bad part](#now-comes-the-bad-part)
-11. [I say it was right](#i-say-it-was-right)
-12. [Mr. Thornton has never respected me since](#mr-thornton-has-never-respected-me-since)
-13. [But it was my brother](#but-it-was-my-brother)
-14. [Mr. Bell at his window that night](#mr-bell-at-his-window-that-night)
-15. [A rehearsal at the tea table](#a-rehearsal-at-the-tea-table)
-16. [The inn kitchen](#the-inn-kitchen)
-17. [A Longbourn bedroom with Elizabeth Bennet](#a-longbourn-bedroom-with-elizabeth-bennet)
-18. [The same evening on a phone screen](#the-same-evening-on-a-phone-screen)
-19. [What the confession cost](#what-the-confession-cost)
-20. [A teaspoon turning](#a-teaspoon-turning)
+2. [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+3. [After the scene](#after-the-scene)
 
 ---
 
@@ -100585,14 +100545,14 @@ Margaret Hale is a young woman whose family moved from the southern village of H
 
 [Read lines 17276–17444 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/north-and-south.txt#L17276-L17444) · [Project Gutenberg 4276](https://www.gutenberg.org/ebooks/4276)
 
-> “Nothing,” said she, rising up quickly, and speaking as cheerfully as
+> <a name="p1"></a>**[1](#u0)** “Nothing,” said she, rising up quickly, and speaking as cheerfully as
 > she could at a moment’s notice.
 >
-> “Nothing indeed! A bleak back-ground of trees, some white linen hung out
+> <a name="p2"></a>**2** “Nothing indeed! A bleak back-ground of trees, some white linen hung out
 > on the sweet-briar hedge, and a great waft of damp air. Shut the window,
 > and come in and make tea.”
 >
-> Margaret was silent for some time. She played with her teaspoon, and did
+> <a name="p3"></a>**[3](#u1)** Margaret was silent for some time. She played with her teaspoon, and did
 > not attend particularly to what Mr. Bell said. He contradicted her, and
 > she took the same sort of smiling notice of his opinion as if he had
 > agreed with her. Then she sighed, and putting down her spoon, she began,
@@ -100601,24 +100561,24 @@ Margaret Hale is a young woman whose family moved from the southern village of H
 > that they wish to introduce—“Mr. Bell, you remember what we were saying
 > about Frederick last night, don’t you?”
 >
-> “Last night. Where was I? Oh, I remember! Why, it seems a week ago. Yes,
+> <a name="p4"></a>**[4](#u2)** “Last night. Where was I? Oh, I remember! Why, it seems a week ago. Yes,
 > to be sure, I recollect we talked about him, poor fellow.”
 >
-> “Yes—and do you remember that Mr. Lennox spoke about his having been in
+> <a name="p5"></a>**[5](#u2)** “Yes—and do you remember that Mr. Lennox spoke about his having been in
 > England about the time of dear mamma’s death?” asked Margaret, her voice
 > now lower than usual.
 >
-> “I recollect. I hadn’t heard of it before.”
+> <a name="p6"></a>**[6](#u2)** “I recollect. I hadn’t heard of it before.”
 >
-> “And I thought—I always thought that papa had told you about it.”
+> <a name="p7"></a>**[7](#u2)** “And I thought—I always thought that papa had told you about it.”
 >
-> “No! he never did. But what about it, Margaret?”
+> <a name="p8"></a>**[8](#u2)** “No! he never did. But what about it, Margaret?”
 >
-> “I want to tell you of something I did that was very wrong, about that
+> <a name="p9"></a>**[9](#u3)** “I want to tell you of something I did that was very wrong, about that
 > time,” said Margaret, suddenly looking up at him with her clear honest
 > eyes. “I told a lie!” and her face became scarlet.
 >
-> “True, that was bad I own; not but what I have told a pretty round
+> <a name="p10"></a>**[10](#u4)** “True, that was bad I own; not but what I have told a pretty round
 > number in my life, not all in downright words, as I suppose you did, but
 > in actions, or in some shabby circumlocutory way, leading people either
 > to disbelieve the truth, or believe a falsehood. You know who is the
@@ -100631,17 +100591,17 @@ Margaret Hale is a young woman whose family moved from the southern village of H
 > won’t do it again, and it’s long ago now, and in short I want you to be
 > very cheerful, and not very sad, this evening.”
 >
-> Margaret wiped her eyes, and tried to talk about something else, but
+> <a name="p11"></a>**11** Margaret wiped her eyes, and tried to talk about something else, but
 > suddenly she burst out afresh.
 >
-> “Please, Mr. Bell, let me tell you about it—you could perhaps help me a
+> <a name="p12"></a>**[12](#u5)** “Please, Mr. Bell, let me tell you about it—you could perhaps help me a
 > little; no, not help me, but if you knew the truth, perhaps you could
 > put me to rights—that is not it, after all,” said she, in despair at
 > not being able to express herself more exactly as she wished.
 >
-> Mr. Bell’s whole manner changed. “Tell me all about it, child,” said he.
+> <a name="p13"></a>**[13](#u6)** Mr. Bell’s whole manner changed. “Tell me all about it, child,” said he.
 >
-> “It’s a long story; but when Fred came, mamma was very ill, and I was
+> <a name="p14"></a>**[14](#u7)** “It’s a long story; but when Fred came, mamma was very ill, and I was
 > undone with anxiety, and afraid, too, that I might have drawn him into
 > danger; and we had an alarm just after her death, for Dixon met some one
 > in Milton—a man called Leonards—who had known Fred, and who seemed to
@@ -100661,24 +100621,24 @@ Margaret Hale is a young woman whose family moved from the southern village of H
 > but in an instant the dazzle went off, and I saw it was Mr. Thornton,
 > and we bowed”——
 >
-> “And he saw Frederick of course,” said Mr. Bell, helping her on with her
+> <a name="p15"></a>**[15](#u7)** “And he saw Frederick of course,” said Mr. Bell, helping her on with her
 > story, as he thought.
 >
-> “Yes; and then at the station a man came up—tipsy and reeling—and he
+> <a name="p16"></a>**[16](#u7)** “Yes; and then at the station a man came up—tipsy and reeling—and he
 > tried to collar Fred, and over-balanced himself as Fred wrenched himself
 > away, and fell over the hedge of the platform; not far, not deep; not
 > above three feet; but oh! Mr. Bell, somehow that fall killed him!”
 >
-> “How awkward. It was this Leonards, I suppose. And how did Fred get
+> <a name="p17"></a>**17** “How awkward. It was this Leonards, I suppose. And how did Fred get
 > off?”
 >
-> “Oh! he went off immediately after the fall, which we never thought
+> <a name="p18"></a>**18** “Oh! he went off immediately after the fall, which we never thought
 > could have done the poor fellow any harm, it seemed so slight an
 > injury.”
 >
-> “Then he did not die directly?”
+> <a name="p19"></a>**19** “Then he did not die directly?”
 >
-> “No! not for two or three days. And then—oh, Mr. Bell! now comes the
+> <a name="p20"></a>**[20](#u8)** “No! not for two or three days. And then—oh, Mr. Bell! now comes the
 > bad part,” said she, nervously twining her fingers together. “A police
 > inspector came and taxed me with having been a companion of the young
 > man, whose push or blow had occasioned Leonards’ death; that was a false
@@ -100690,32 +100650,32 @@ Margaret Hale is a young woman whose family moved from the southern village of H
 > knew nothing about it. I had no conscience or thought but to save
 > Frederick.”
 >
-> “I say it was right. I should have done the same. You forgot yourself in
+> <a name="p21"></a>**[21](#u9)** “I say it was right. I should have done the same. You forgot yourself in
 > thought for another. I hope I should have done the same.”
 >
-> “No, you would not. It was wrong, disobedient, faithless. At that very
+> <a name="p22"></a>**[22](#u9)** “No, you would not. It was wrong, disobedient, faithless. At that very
 > time Fred was safely out of England, and in my blindness I forgot that
 > there was another witness who could testify to my being there.”
 >
-> “Who?”
+> <a name="p23"></a>**23** “Who?”
 >
-> “Mr. Thornton. You know he had seen me close to the station; we had
+> <a name="p24"></a>**[24](#u10)** “Mr. Thornton. You know he had seen me close to the station; we had
 > bowed to each other.”
 >
-> “Well! he would know nothing of this riot, about the drunken fellow’s
+> <a name="p25"></a>**[25](#u10)** “Well! he would know nothing of this riot, about the drunken fellow’s
 > death. I suppose the injury never came to anything.”
 >
-> “No! the proceedings they had begun to talk about on the inquest were
+> <a name="p26"></a>**[26](#u10)** “No! the proceedings they had begun to talk about on the inquest were
 > stopped. Mr. Thornton did know all about it. He was a magistrate, and he
 > found out that it was not the fall that had caused the death. But not
 > before he knew what I had said. Oh, Mr. Bell!” She suddenly covered her
 > face with her hands, as if wishing to hide herself from the presence of
 > the recollection.
 >
-> “Did you have any explanation with him? Did you ever tell him the
+> <a name="p27"></a>**[27](#u10)** “Did you have any explanation with him? Did you ever tell him the
 > strong, instinctive motive?”
 >
-> “The instinctive want of faith, and clutching at a sin to keep myself
+> <a name="p28"></a>**[28](#u10)** “The instinctive want of faith, and clutching at a sin to keep myself
 > from sinking,” said she bitterly. “No! How could I? He knew nothing of
 > Frederick. To put myself to rights in his good opinion, was I to tell
 > him the secrets of our family, involving, as they seemed to do, the
@@ -100724,38 +100684,40 @@ Margaret Hale is a young woman whose family moved from the southern village of H
 > never told, even you. No! I could bear the shame—I thought I could at
 > least. I did bear it. Mr. Thornton has never respected me since.”
 >
-> “He respects you, I am sure,” said Mr. Bell. “To be sure it accounts a
+> <a name="p29"></a>**29** “He respects you, I am sure,” said Mr. Bell. “To be sure it accounts a
 > little for——. But he always speaks of you with regard and esteem,
 > though now I understand certain reservations in his manner.”
 >
-> Margaret did not speak; did not attend to what Mr. Bell had to say; lost
+> <a name="p30"></a>**30** Margaret did not speak; did not attend to what Mr. Bell had to say; lost
 > all sense of it. By-and-by she said:
 >
-> “Will you tell me what you refer to about ‘reservations’ in his manner
+> <a name="p31"></a>**31** “Will you tell me what you refer to about ‘reservations’ in his manner
 > of speaking to me?”
 >
-> “Oh! simply he has annoyed me by not joining in my praises of you. Like
+> <a name="p32"></a>**[32](#u11)** “Oh! simply he has annoyed me by not joining in my praises of you. Like
 > an old fool, I thought that every one would have the same opinion as I
 > had; and he evidently could not agree with me. I was puzzled at the
 > time. But he must be perplexed, if the affair has never been in the
 > least explained. There was first your walking out with a young man in
 > the dark——”
 >
-> “But it was my brother!” said Margaret, surprised.
+> <a name="p33"></a>**[33](#u11)** “But it was my brother!” said Margaret, surprised.
 >
-> “True. But how was he to know that?”
+> <a name="p34"></a>**[34](#u11)** “True. But how was he to know that?”
 >
-> “I don’t know. I never thought anything of that kind,” said Margaret,
+> <a name="p35"></a>**[35](#u11)** “I don’t know. I never thought anything of that kind,” said Margaret,
 > reddening, and looking hurt and offended.
 >
-> “And perhaps he never would, but for the lie,—which, under the
+> <a name="p36"></a>**[36](#u11)** “And perhaps he never would, but for the lie,—which, under the
 > circumstances, I maintain, was necessary.”
 >
-> “It was not. I know it now. I bitterly repent it.”
+> <a name="p37"></a>**[37](#u11)** “It was not. I know it now. I bitterly repent it.”
 
-### Nothing:
+## The scene paragraph by paragraph:
 
-*The book's first mask with each person's inner voices around the spoken lines*
+Each part below starts with the number of the passage paragraph it unpacks and the first words of that paragraph. Tap the number with the arrow to jump up and read the paragraph in the original text. Tap a number in the passage to jump down to the part that unpacks it.
+
+<a name="u0"></a>**[↑ Paragraph 1](#p1)** which begins *“Nothing,” said she, rising up quickly, and speaking as...*
 
 Mr. Bell wakes from a nap and finds Margaret sitting at the window with her hands clasped on her knees staring out.
 
@@ -100771,9 +100733,7 @@ Mr. Bell wakes from a nap and finds Margaret sitting at the window with her hand
 
 *Margaret worries afterward: Did he see my face?*
 
-### She played with her teaspoon:
-
-*The book's silence with each person's inner voices made plain*
+<a name="u1"></a>**[↑ Paragraph 3](#p3)** which begins *Margaret was silent for some time. She played with...*
 
 Margaret makes tea and plays with her teaspoon. Mr. Bell contradicts her and she smiles as if he had agreed.
 
@@ -100785,9 +100745,7 @@ Margaret makes tea and plays with her teaspoon. Mr. Bell contradicts her and she
 
 *Mr. Bell answers in his head: She's somewhere far away. Let her return on her own.*
 
-### You remember what we were saying about Frederick:
-
-*The book's careful approach with each person's inner voices around the spoken lines*
+<a name="u2"></a>**[↑ Paragraphs 3 to 8](#p3)** which begins *Margaret was silent for some time. She played with...*
 
 *Margaret's inner evil genius: Start sideways. Ask about something he already knows.*
 
@@ -100807,9 +100765,7 @@ Margaret makes tea and plays with her teaspoon. Mr. Bell contradicts her and she
 
 *Margaret worries afterward: If papa didn't tell him there was a reason. Am I betraying papa?*
 
-### I told a lie:
-
-*The book's confession with each person's inner voices around the spoken lines*
+<a name="u3"></a>**[↑ Paragraph 9](#p9)** which begins *“I want to tell you of something I did...*
 
 *Margaret's inner evil genius: Soften it. Say you made a mistake. Say you were confused.*
 
@@ -100823,9 +100779,7 @@ Her face turns scarlet.
 
 *Margaret worries afterward: The word is out. I can't take it back.*
 
-### The father of lies:
-
-*The book's joking reply with each person's inner voices around the spoken lines*
+<a name="u4"></a>**[↑ Paragraph 10](#p10)** which begins *“True, that was bad I own; not but what...*
 
 *Mr. Bell's inner evil genius: Laugh it off. Everyone lies. Make her see it's small. Then she'll cheer up.*
 
@@ -100839,9 +100793,7 @@ Her face turns scarlet.
 
 The library names this plainly because Mr. Bell meets a confession with jokes and asks Margaret to be cheerful and stop talking of it which means a loving listener can shut a door on a person's pain by trying to make the pain small before he knows what it is.
 
-### Please let me tell you:
-
-*The book's second attempt with each person's inner voices around the spoken lines*
+<a name="u5"></a>**[↑ Paragraph 12](#p12)** which begins *“Please, Mr. Bell, let me tell you about it—you...*
 
 Margaret wipes her eyes and tries to talk of something else.
 
@@ -100857,9 +100809,7 @@ She bursts out afresh.
 
 *Margaret worries afterward: I can't find the words for what I want. I want someone to know.*
 
-### Tell me all about it child:
-
-*The book's change with each person's inner voices around the spoken lines*
+<a name="u6"></a>**[↑ Paragraph 13](#p13)** which begins *Mr. Bell’s whole manner changed. “Tell me all about...*
 
 *Mr. Bell's inner evil genius: Joke again. Cheer her.*
 
@@ -100873,9 +100823,7 @@ His whole manner changes.
 
 *Mr. Bell worries afterward: Have I waited too long? Will she trust me now?*
 
-### Somehow that fall killed him:
-
-*The book's story with each person's inner voices around the spoken lines*
+<a name="u7"></a>**[↑ Paragraphs 14 to 16](#p14)** which begins *“It’s a long story; but when Fred came, mamma...*
 
 *Margaret's inner evil genius: Tell it short. Skip the field. Skip Mr. Thornton.*
 
@@ -100887,9 +100835,7 @@ His whole manner changes.
 
 *Margaret worries afterward: Does he think Fred killed him?*
 
-### Now comes the bad part:
-
-*The book's lie with each person's inner voices around the spoken lines*
+<a name="u8"></a>**[↑ Paragraph 20](#p20)** which begins *“No! not for two or three days. And then—oh,...*
 
 *Margaret's inner evil genius: Stop here. Let him believe the bad part was the death.*
 
@@ -100903,9 +100849,7 @@ His whole manner changes.
 
 The library names this plainly because Margaret lied to an armed officer of the law because the naval authorities would have hanged or shot her brother for joining a mutiny against a captain who drove sailors to their deaths which means the threat of death for her brother pressed a frightened young woman into a lie she has punished herself for ever since.
 
-### I say it was right:
-
-*The book's verdict with each person's inner voices around the spoken lines*
+<a name="u9"></a>**[↑ Paragraphs 21 and 22](#p21)** which begins *“I say it was right. I should have done...*
 
 *Mr. Bell's inner evil genius: Absolve her. Tell her it was nothing.*
 
@@ -100923,9 +100867,7 @@ The library names this plainly because Margaret lied to an armed officer of the 
 
 *Margaret worries afterward: Now he'll ask who.*
 
-### Mr. Thornton has never respected me since:
-
-*The book's real wound with each person's inner voices around the spoken lines*
+<a name="u10"></a>**[↑ Paragraphs 24 to 28](#p24)** which begins *“Mr. Thornton. You know he had seen me close...*
 
 **Mr. Bell:** "Who?"
 
@@ -100947,9 +100889,7 @@ She covers her face with her hands.
 
 *Margaret worries afterward: Did I say too much about him?*
 
-### But it was my brother:
-
-*The book's last surprise with each person's inner voices around the spoken lines*
+<a name="u11"></a>**[↑ Paragraphs 32 to 37](#p32)** which begins *“Oh! simply he has annoyed me by not joining...*
 
 *Mr. Bell's inner evil genius: Tell her plainly what Thornton must have thought. A young woman walking with a man in the dark.*
 
@@ -100973,7 +100913,11 @@ She covers her face with her hands.
 
 *Mr. Bell decodes in his head: Bitterly repent. She won't take my pardon. She wants Thornton's.*
 
-### Mr. Bell at his window that night:
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**Mr. Bell at his window that night:**
 
 *An invented scene that night in Mr. Bell's room at the inn with his inner voices made plain*
 
@@ -100985,7 +100929,7 @@ She covers her face with her hands.
 
 *Mr. Bell answers in his head: Write it down tomorrow. In case.*
 
-### A rehearsal at the tea table:
+**A rehearsal at the tea table:**
 
 *An invented rehearsal of the moment Mr. Bell asks Margaret to stop talking of it*
 
@@ -101005,7 +100949,7 @@ In this invented rehearsal he puts down his cup.
 
 The rehearsal ends with an old scholar sitting forward in a stiff inn chair with his tea gone cold and his eyes on a young woman's face while she tells him everything from the red sunset in the field to the inspector at the door.
 
-### The inn kitchen:
+**The inn kitchen:**
 
 *An invented conversation in the inn kitchen where the flushed hay-field girl gossips and the landlady answers with each person's inner voices around the spoken lines*
 
@@ -101035,7 +100979,7 @@ The rehearsal ends with an old scholar sitting forward in a stiff inn chair with
 
 **The speaker:** "A lie to save your brother that you've never been allowed to say aloud sounds so lonely and I'm sorry. You stack the hay quicker than the men and you've a laugh that carries across three fields and those are real gifts. You could tell me about it tonight after the parlour's quiet because a girl who lied for her brother knows what Miss Hale is carrying."
 
-### A Longbourn bedroom with Elizabeth Bennet:
+**A Longbourn bedroom with Elizabeth Bennet:**
 
 *An invented crossover where Elizabeth Bennet from Pride and Prejudice meets Margaret Hale in a dream*
 
@@ -101057,7 +101001,7 @@ Elizabeth Bennet is a young woman from another novel in this library who misjudg
 
 *Elizabeth worries afterward: I hope I didn't push her toward a secret that isn't hers to tell.*
 
-### The same evening on a phone screen:
+**The same evening on a phone screen:**
 
 The evening has a modern twin in a young woman who lied to a police officer to protect her brother who faced military prison and who learns that the man she cares about saw her with her brother and knows she lied and who finally texts her late father's oldest friend.
 
@@ -101081,11 +101025,11 @@ The evening has a modern twin in a young woman who lied to a police officer to p
 
 *She decodes in her head: Every word before he says anything.*
 
-### What the confession cost:
+## What the confession cost:
 
 Margaret masked her burden as nothing and played with her teaspoon and then began sideways with Frederick and Mr. Lennox before she could say I told a lie while Mr. Bell masked his love for her as jokes about the father of lies until her second plea changed him which means a confession needed two tries because the first listener tried to make the pain small before he heard it. The novel shows where the confession leads because Mr. Bell plans to tell Thornton the truth but dies soon after leaving Margaret his fortune and Thornton learns about Frederick months later from Nicholas Higgins and when Thornton's mill fails Margaret offers him her money as a business loan and the two of them at last confess their love. The library names plainly that the threat of death for a man who mutinied against a cruel captain pushed his sister into lying to an officer which means the cruelty of the punishment spread outward into the conscience of someone who did nothing but love her brother. The pro-human answer is a tea table where an old friend says tell me all of it I'm not going anywhere.
 
-### A teaspoon turning:
+## A teaspoon turning:
 
 Long after that evening the inn at Helstone has other guests. I picture a young woman in mourning black sitting at a small tea table by a window full of dusk turning a silver teaspoon slowly in her cup while an old gentleman across from her sets down his own cup and leans forward with his hands on his knees.
 
@@ -118504,23 +118448,8 @@ This page follows the method the Astra 6.3 chatbot uses in its five-reading coll
 Every scene and conversation that I invented is labeled as invented so a reader can tell Jane Austen's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with pride-and-prejudice.
 
 1. [The passage](#the-passage)
-2. [The unacknowledged were silent](#the-unacknowledged-were-silent)
-3. [At night she opened her heart to Jane](#at-night-she-opened-her-heart-to-jane)
-4. [My sole dependence was on you](#my-sole-dependence-was-on-you)
-5. [I know how much you dislike him](#i-know-how-much-you-dislike-him)
-6. [A good memory is unpardonable](#a-good-memory-is-unpardonable)
-7. [Are you quite certain](#are-you-quite-certain)
-8. [Do anything rather than marry without affection](#do-anything-rather-than-marry-without-affection)
-9. [I love him better than I do Bingley](#i-love-him-better-than-i-do-bingley)
-10. [My beautiful grounds at Pemberley](#my-beautiful-grounds-at-pemberley)
-11. [You have been very sly](#you-have-been-very-sly)
-12. [Darcy in the carriage home](#darcy-in-the-carriage-home)
-13. [A rehearsal by the candle](#a-rehearsal-by-the-candle)
-14. [The Longbourn kitchen](#the-longbourn-kitchen)
-15. [A drawing room with Margaret Hale](#a-drawing-room-with-margaret-hale)
-16. [The same bedroom on a phone screen](#the-same-bedroom-on-a-phone-screen)
-17. [What the confession cost](#what-the-confession-cost)
-18. [One candle between two sisters](#one-candle-between-two-sisters)
+2. [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+3. [After the scene](#after-the-scene)
 
 ---
 
@@ -118532,10 +118461,10 @@ Elizabeth Bennet is the clever and spirited second of five daughters in a family
 
 [Read lines 13940–14023 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/pride-and-prejudice.txt#L13940-L14023) · [Project Gutenberg 1342](https://www.gutenberg.org/ebooks/1342)
 
-> knowledge. She coloured as she spoke; but neither that, nor anything
+> <a name="p1"></a>**1** knowledge. She coloured as she spoke; but neither that, nor anything
 > else, awakened a suspicion of the truth.
 >
-> The evening passed quietly, unmarked by anything extraordinary. The
+> <a name="p2"></a>**[2](#u0)** The evening passed quietly, unmarked by anything extraordinary. The
 > acknowledged lovers talked and laughed; the unacknowledged were silent.
 > Darcy was not of a disposition in which happiness overflows in mirth;
 > and Elizabeth, agitated and confused, rather _knew_ that she was happy
@@ -118545,65 +118474,65 @@ Elizabeth Bennet is the clever and spirited second of five daughters in a family
 > liked him but Jane; and even feared that with the others it was a
 > _dislike_ which not all his fortune and consequence might do away.
 >
-> At night she opened her heart to Jane. Though suspicion was very far
+> <a name="p3"></a>**3** At night she opened her heart to Jane. Though suspicion was very far
 > from Miss Bennet’s general habits, she was absolutely incredulous here.
 >
-> “You are joking, Lizzy. This cannot be! Engaged to Mr. Darcy! No, no,
+> <a name="p4"></a>**[4](#u1)** “You are joking, Lizzy. This cannot be! Engaged to Mr. Darcy! No, no,
 > you shall not deceive me: I know it to be impossible.”
 >
-> “This is a wretched beginning, indeed! My sole dependence was on you;
+> <a name="p5"></a>**[5](#u2)** “This is a wretched beginning, indeed! My sole dependence was on you;
 > and I am sure nobody else will believe me, if you do not. Yet, indeed, I
 > am in earnest. I speak nothing but the truth. He still loves me, and we
 > are engaged.”
 >
-> Jane looked at her doubtingly. “Oh, Lizzy! it cannot be. I know how much
+> <a name="p6"></a>**[6](#u3)** Jane looked at her doubtingly. “Oh, Lizzy! it cannot be. I know how much
 > you dislike him.”
 >
-> “You know nothing of the matter. _That_ is all to be forgot. Perhaps I
+> <a name="p7"></a>**[7](#u4)** “You know nothing of the matter. _That_ is all to be forgot. Perhaps I
 > did not always love him so well as I do now; but in such cases as these
 > a good memory is unpardonable. This is the last time I shall ever
 > remember it myself.”
 >
-> Miss Bennet still looked all amazement. Elizabeth again, and more
+> <a name="p8"></a>**8** Miss Bennet still looked all amazement. Elizabeth again, and more
 > seriously, assured her of its truth.
 >
-> “Good heaven! can it be really so? Yet now I must believe you,” cried
+> <a name="p9"></a>**[9](#u5)** “Good heaven! can it be really so? Yet now I must believe you,” cried
 > Jane. “My dear, dear Lizzy, I would, I do congratulate you; but are you
 > certain--forgive the question--are you quite certain that you can be
 > happy with him?”
 >
-> “There can be no doubt of that. It is settled between us already that we
+> <a name="p10"></a>**[10](#u6)** “There can be no doubt of that. It is settled between us already that we
 > are to be the happiest couple in the world. But are you pleased, Jane?
 > Shall you like to have such a brother?”
 >
-> “Very, very much. Nothing could give either Bingley or myself more
+> <a name="p11"></a>**[11](#u6)** “Very, very much. Nothing could give either Bingley or myself more
 > delight. But we considered it, we talked of it as impossible. And do you
 > really love him quite well enough? Oh, Lizzy! do anything rather than
 > marry without affection. Are you quite sure that you feel what you ought
 > to do?”
 >
-> “Oh, yes! You will only think I feel _more_ than I ought to do when I
+> <a name="p12"></a>**[12](#u7)** “Oh, yes! You will only think I feel _more_ than I ought to do when I
 > tell you all.”
 >
-> “What do you mean?”
+> <a name="p13"></a>**[13](#u7)** “What do you mean?”
 >
-> “Why, I must confess that I love him better than I do Bingley. I am
+> <a name="p14"></a>**[14](#u7)** “Why, I must confess that I love him better than I do Bingley. I am
 > afraid you will be angry.”
 >
-> “My dearest sister, now be, _be_ serious. I want to talk very seriously.
+> <a name="p15"></a>**[15](#u8)** “My dearest sister, now be, _be_ serious. I want to talk very seriously.
 > Let me know everything that I am to know without delay. Will you tell me
 > how long you have loved him?”
 >
-> “It has been coming on so gradually, that I hardly know when it began;
+> <a name="p16"></a>**[16](#u8)** “It has been coming on so gradually, that I hardly know when it began;
 > but I believe I must date it from my first seeing his beautiful grounds
 > at Pemberley.”
 >
-> Another entreaty that she would be serious, however, produced the
+> <a name="p17"></a>**17** Another entreaty that she would be serious, however, produced the
 > desired effect; and she soon satisfied Jane by her solemn assurances of
 > attachment. When convinced on that article, Miss Bennet had nothing
 > further to wish.
 >
-> “Now I am quite happy,” said she, “for you will be as happy as myself. I
+> <a name="p18"></a>**[18](#u9)** “Now I am quite happy,” said she, “for you will be as happy as myself. I
 > always had a value for him. Were it for nothing but his love of you, I
 > must always have esteemed him; but now, as Bingley’s friend and your
 > husband, there can be only Bingley and yourself more dear to me. But,
@@ -118611,15 +118540,17 @@ Elizabeth Bennet is the clever and spirited second of five daughters in a family
 > tell me of what passed at Pemberley and Lambton! I owe all that I know
 > of it to another, not to you.”
 >
-> Elizabeth told her the motives of her secrecy. She had been unwilling to
+> <a name="p19"></a>**19** Elizabeth told her the motives of her secrecy. She had been unwilling to
 > mention Bingley; and the unsettled state of her own feelings had made
 > her equally avoid the name of his friend: but now she would no longer
 > conceal from her his share in Lydia’s marriage. All was acknowledged,
 > and half the night spent in conversation.
 
-### The unacknowledged were silent:
+## The scene paragraph by paragraph:
 
-*The book's quiet evening with each person's inner voices made plain*
+Each part below starts with the number of the passage paragraph it unpacks and the first words of that paragraph. Tap the number with the arrow to jump up and read the paragraph in the original text. Tap a number in the passage to jump down to the part that unpacks it.
+
+<a name="u0"></a>**[↑ Paragraph 2](#p2)** which begins *The evening passed quietly, unmarked by anything extraordinary. The...*
 
 The evening passes quietly. Jane and Bingley talk and laugh. Darcy and Elizabeth sit silent.
 
@@ -118631,9 +118562,7 @@ The evening passes quietly. Jane and Bingley talk and laugh. Darcy and Elizabeth
 
 *Darcy answers in his head: She smiled once at me across the room. Wait.*
 
-### At night she opened her heart to Jane:
-
-*The book's beginning with each person's inner voices around the spoken lines*
+<a name="u1"></a>**[↑ Paragraph 4](#p4)** which begins *“You are joking, Lizzy. This cannot be! Engaged to...*
 
 The two sisters sit on the edge of their bed by one candle.
 
@@ -118653,9 +118582,7 @@ The two sisters sit on the edge of their bed by one candle.
 
 *Jane worries afterward: Have I hurt her? She looks stricken.*
 
-### My sole dependence was on you:
-
-*The book's plea with each person's inner voices around the spoken lines*
+<a name="u2"></a>**[↑ Paragraph 5](#p5)** which begins *“This is a wretched beginning, indeed! My sole dependence...*
 
 *Elizabeth's inner evil genius: Laugh. Agree it's a joke. Try again tomorrow.*
 
@@ -118667,9 +118594,7 @@ The two sisters sit on the edge of their bed by one candle.
 
 *Elizabeth worries afterward: He loves me yet. Did that sound proud? I meant I can barely believe it myself.*
 
-### I know how much you dislike him:
-
-*The book's doubt with each person's inner voices around the spoken lines*
+<a name="u3"></a>**[↑ Paragraph 6](#p6)** which begins *Jane looked at her doubtingly. “Oh, Lizzy! it cannot...*
 
 *Jane's inner evil genius: Remind her. She told you he was proud and cruel. She told you about Wickham. Remind her what she said.*
 
@@ -118681,9 +118606,7 @@ The two sisters sit on the edge of their bed by one candle.
 
 *Jane worries afterward: Did that sound like an accusation? I meant to protect her.*
 
-### A good memory is unpardonable:
-
-*The book's laughing correction with each person's inner voices around the spoken lines*
+<a name="u4"></a>**[↑ Paragraph 7](#p7)** which begins *“You know nothing of the matter. _That_ is all...*
 
 *Elizabeth's inner evil genius: Explain everything. The letter. Pemberley. Lydia. Prove it with facts.*
 
@@ -118695,9 +118618,7 @@ The two sisters sit on the edge of their bed by one candle.
 
 *Elizabeth worries afterward: You know nothing of the matter. That sounded sharp. And it's true because I told her nothing.*
 
-### Are you quite certain:
-
-*The book's question with each person's inner voices around the spoken lines*
+<a name="u5"></a>**[↑ Paragraph 9](#p9)** which begins *“Good heaven! can it be really so? Yet now...*
 
 Elizabeth assures her again more seriously.
 
@@ -118711,9 +118632,7 @@ Elizabeth assures her again more seriously.
 
 *Jane worries afterward: Have I insulted her?*
 
-### Do anything rather than marry without affection:
-
-*The book's warning with each person's inner voices around the spoken lines*
+<a name="u6"></a>**[↑ Paragraphs 10 and 11](#p10)** which begins *“There can be no doubt of that. It is...*
 
 *Elizabeth's inner evil genius: Answer with facts. The settled happiness. The couple.*
 
@@ -118727,9 +118646,7 @@ Elizabeth assures her again more seriously.
 
 *Jane worries afterward: Did I sound as if I don't trust her heart?*
 
-### I love him better than I do Bingley:
-
-*The book's confession with each person's inner voices around the spoken lines*
+<a name="u7"></a>**[↑ Paragraphs 12 to 14](#p12)** which begins *“Oh, yes! You will only think I feel _more_...*
 
 *Elizabeth's inner evil genius: Tease her. Say something outrageous. It'll make her laugh and believe.*
 
@@ -118745,9 +118662,7 @@ Elizabeth assures her again more seriously.
 
 *Elizabeth worries afterward: Will she hear the love under the joke?*
 
-### My beautiful grounds at Pemberley:
-
-*The book's last joke with each person's inner voices around the spoken lines*
+<a name="u8"></a>**[↑ Paragraphs 15 and 16](#p15)** which begins *“My dearest sister, now be, _be_ serious. I want...*
 
 *Jane's inner evil genius: She's joking again. Make her stop.*
 
@@ -118767,9 +118682,7 @@ Elizabeth assures her again more seriously.
 
 Another entreaty to be serious and Elizabeth at last gives Jane her solemn assurances.
 
-### You have been very sly:
-
-*The book's gentle reproach with each person's inner voices around the spoken lines*
+<a name="u9"></a>**[↑ Paragraph 18](#p18)** which begins *“Now I am quite happy,” said she, “for you...*
 
 *Jane's inner evil genius: Tell her how hurt you are that she hid it.*
 
@@ -118783,7 +118696,11 @@ Another entreaty to be serious and Elizabeth at last gives Jane her solemn assur
 
 Elizabeth tells her the reasons for her secrecy. She would not mention Bingley while Jane was unhappy. She was unsure of her own feelings. And now she tells Jane what Darcy did for Lydia. Half the night passes in talk.
 
-### Darcy in the carriage home:
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**Darcy in the carriage home:**
 
 *An invented scene as Darcy rides back to Netherfield that night with his inner voices made plain*
 
@@ -118795,7 +118712,7 @@ Elizabeth tells her the reasons for her secrecy. She would not mention Bingley w
 
 *Darcy answers in his head: I asked her to keep it from the world. Not from Jane.*
 
-### A rehearsal by the candle:
+**A rehearsal by the candle:**
 
 *An invented rehearsal of the moment Elizabeth says you know nothing of the matter*
 
@@ -118817,7 +118734,7 @@ In this invented rehearsal Elizabeth takes Jane's hand.
 
 The rehearsal ends with two sisters in nightgowns sitting cross-legged on one bed with the candle burning down between them while the elder hears the whole story from its first proud word.
 
-### The Longbourn kitchen:
+**The Longbourn kitchen:**
 
 *An invented conversation in the Longbourn kitchen the next morning where the maid gossips and the housekeeper Mrs. Hill answers with each person's inner voices around the spoken lines*
 
@@ -118847,7 +118764,7 @@ The rehearsal ends with two sisters in nightgowns sitting cross-legged on one be
 
 **The speaker:** "A sister married for a cottage sounds so lonely and I'm sorry. You've the lightest hand with a pastry in Hertfordshire and you never forget a crumb of what anybody likes for breakfast and those are real gifts. You could write your sister this week because a woman who married for a roof may need somebody to ask her how she is."
 
-### A drawing room with Margaret Hale:
+**A drawing room with Margaret Hale:**
 
 *An invented crossover where Margaret Hale from North and South meets Elizabeth Bennet in a dream*
 
@@ -118871,7 +118788,7 @@ Margaret Hale is a young woman from another novel in this library who misjudged 
 
 *Elizabeth worries afterward: I hope I haven't made her sad.*
 
-### The same bedroom on a phone screen:
+**The same bedroom on a phone screen:**
 
 The bedroom has a modern twin in a young woman who has hidden from her closest sister that she has fallen for a man the whole family thinks she can't stand and who finally texts her sister late at night that they are engaged.
 
@@ -118897,11 +118814,11 @@ The bedroom has a modern twin in a young woman who has hidden from her closest s
 
 **She replies:** I love him more than you love bingley. call me?
 
-### What the confession cost:
+## What the confession cost:
 
 Elizabeth had masked her changing heart for months behind silence and her old angry words and then masked her confession in jokes about Bingley and Pemberley while Jane masked her fear that her sister was marrying for money as forgive the question which means two loving sisters needed half a night of teasing before the truth could sit plainly between them. The novel shows where the confession leads because the next day Elizabeth tells her father who is grave and worried until she explains what Darcy did for Lydia and then he gives his blessing and the two eldest Bennet sisters marry Darcy and Bingley. The library names plainly that the Bennet daughters faced losing their home when their father died because the estate could pass to a male cousin which means every choice of a husband in that house carried the weight of food and shelter and that weight is why Jane's question about love was so brave. The pro-human answer is a candlelit bed where a sister says I'm sorry I hid the rest and the other says then you and I have till dawn.
 
-### One candle between two sisters:
+## One candle between two sisters:
 
 Long after that night the bedroom at Longbourn belongs to younger sisters. I picture two young women in white nightgowns sitting close on the edge of a narrow bed with a single candle burning low on the washstand and the elder holding the younger's face in both hands as if to read the truth there while the younger laughs and cries at the same time.
 
@@ -137262,22 +137179,8 @@ This page follows the method the Astra 6.3 chatbot uses in its five-reading coll
 Every scene and conversation that I invented is labeled as invented so a reader can tell Oscar Wilde's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with the-picture-of-dorian-gray.
 
 1. [The passage](#the-passage)
-2. [We have each of us a secret](#we-have-each-of-us-a-secret)
-3. [You would certainly laugh at me](#you-would-certainly-laugh-at-me)
-4. [Have you noticed in the picture something curious](#have-you-noticed-in-the-picture-something-curious)
-5. [I worshipped you](#i-worshipped-you)
-6. [Every flake and film of colour](#every-flake-and-film-of-colour)
-7. [You are made to be worshipped](#you-are-made-to-be-worshipped)
-8. [The peril was over](#the-peril-was-over)
-9. [That is not even a compliment](#that-is-not-even-a-compliment)
-10. [Perhaps one should never put one's worship into words](#perhaps-one-should-never-put-ones-worship-into-words)
-11. [Basil walking home](#basil-walking-home)
-12. [A rehearsal in the library](#a-rehearsal-in-the-library)
-13. [The servants' hall](#the-servants-hall)
-14. [A garden path with Basil and Jane Eyre](#a-garden-path-with-basil-and-jane-eyre)
-15. [The same library on a phone screen](#the-same-library-on-a-phone-screen)
-16. [What the confession cost](#what-the-confession-cost)
-17. [A screen in a darkening room](#a-screen-in-a-darkening-room)
+2. [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+3. [After the scene](#after-the-scene)
 
 ---
 
@@ -137289,12 +137192,12 @@ Basil Hallward is a gifted and gentle painter who met the beautiful young Dorian
 
 [Read lines 4335–4487 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-picture-of-dorian-gray.txt#L4335-L4487) · [Project Gutenberg 174](https://www.gutenberg.org/ebooks/174)
 
-> “Basil,” he said, coming over quite close and looking him straight in
+> <a name="p1"></a>**[1](#u0)** “Basil,” he said, coming over quite close and looking him straight in
 > the face, “we have each of us a secret. Let me know yours, and I shall
 > tell you mine. What was your reason for refusing to exhibit my
 > picture?”
 >
-> The painter shuddered in spite of himself. “Dorian, if I told you, you
+> <a name="p2"></a>**[2](#u1)** The painter shuddered in spite of himself. “Dorian, if I told you, you
 > might like me less than you do, and you would certainly laugh at me. I
 > could not bear your doing either of those two things. If you wish me
 > never to look at your picture again, I am content. I have always you to
@@ -137302,20 +137205,20 @@ Basil Hallward is a gifted and gentle painter who met the beautiful young Dorian
 > the world, I am satisfied. Your friendship is dearer to me than any
 > fame or reputation.”
 >
-> “No, Basil, you must tell me,” insisted Dorian Gray. “I think I have a
+> <a name="p3"></a>**[3](#u1)** “No, Basil, you must tell me,” insisted Dorian Gray. “I think I have a
 > right to know.” His feeling of terror had passed away, and curiosity
 > had taken its place. He was determined to find out Basil Hallward’s
 > mystery.
 >
-> “Let us sit down, Dorian,” said the painter, looking troubled. “Let us
+> <a name="p4"></a>**[4](#u2)** “Let us sit down, Dorian,” said the painter, looking troubled. “Let us
 > sit down. And just answer me one question. Have you noticed in the
 > picture something curious?—something that probably at first did not
 > strike you, but that revealed itself to you suddenly?”
 >
-> “Basil!” cried the lad, clutching the arms of his chair with trembling
+> <a name="p5"></a>**[5](#u2)** “Basil!” cried the lad, clutching the arms of his chair with trembling
 > hands and gazing at him with wild startled eyes.
 >
-> “I see you did. Don’t speak. Wait till you hear what I have to say.
+> <a name="p6"></a>**[6](#u3)** “I see you did. Don’t speak. Wait till you hear what I have to say.
 > Dorian, from the moment I met you, your personality had the most
 > extraordinary influence over me. I was dominated, soul, brain, and
 > power, by you. You became to me the visible incarnation of that unseen
@@ -137364,7 +137267,7 @@ Basil Hallward is a gifted and gentle painter who met the beautiful young Dorian
 > Dorian, for what I have told you. As I said to Harry, once, you are
 > made to be worshipped.”
 >
-> Dorian Gray drew a long breath. The colour came back to his cheeks, and
+> <a name="p7"></a>**[7](#u6)** Dorian Gray drew a long breath. The colour came back to his cheeks, and
 > a smile played about his lips. The peril was over. He was safe for the
 > time. Yet he could not help feeling infinite pity for the painter who
 > had just made this strange confession to him, and wondered if he
@@ -137374,67 +137277,67 @@ Basil Hallward is a gifted and gentle painter who met the beautiful young Dorian
 > some one who would fill him with a strange idolatry? Was that one of
 > the things that life had in store?
 >
-> “It is extraordinary to me, Dorian,” said Hallward, “that you should
+> <a name="p8"></a>**8** “It is extraordinary to me, Dorian,” said Hallward, “that you should
 > have seen this in the portrait. Did you really see it?”
 >
-> “I saw something in it,” he answered, “something that seemed to me very
+> <a name="p9"></a>**9** “I saw something in it,” he answered, “something that seemed to me very
 > curious.”
 >
-> “Well, you don’t mind my looking at the thing now?”
+> <a name="p10"></a>**[10](#u7)** “Well, you don’t mind my looking at the thing now?”
 >
-> Dorian shook his head. “You must not ask me that, Basil. I could not
+> <a name="p11"></a>**[11](#u7)** Dorian shook his head. “You must not ask me that, Basil. I could not
 > possibly let you stand in front of that picture.”
 >
-> “You will some day, surely?”
+> <a name="p12"></a>**[12](#u7)** “You will some day, surely?”
 >
-> “Never.”
+> <a name="p13"></a>**[13](#u7)** “Never.”
 >
-> “Well, perhaps you are right. And now good-bye, Dorian. You have been
+> <a name="p14"></a>**[14](#u7)** “Well, perhaps you are right. And now good-bye, Dorian. You have been
 > the one person in my life who has really influenced my art. Whatever I
 > have done that is good, I owe to you. Ah! you don’t know what it cost
 > me to tell you all that I have told you.”
 >
-> “My dear Basil,” said Dorian, “what have you told me? Simply that you
+> <a name="p15"></a>**[15](#u7)** “My dear Basil,” said Dorian, “what have you told me? Simply that you
 > felt that you admired me too much. That is not even a compliment.”
 >
-> “It was not intended as a compliment. It was a confession. Now that I
+> <a name="p16"></a>**[16](#u8)** “It was not intended as a compliment. It was a confession. Now that I
 > have made it, something seems to have gone out of me. Perhaps one
 > should never put one’s worship into words.”
 >
-> “It was a very disappointing confession.”
+> <a name="p17"></a>**[17](#u8)** “It was a very disappointing confession.”
 >
-> “Why, what did you expect, Dorian? You didn’t see anything else in the
+> <a name="p18"></a>**[18](#u8)** “Why, what did you expect, Dorian? You didn’t see anything else in the
 > picture, did you? There was nothing else to see?”
 >
-> “No; there was nothing else to see. Why do you ask? But you mustn’t
+> <a name="p19"></a>**[19](#u8)** “No; there was nothing else to see. Why do you ask? But you mustn’t
 > talk about worship. It is foolish. You and I are friends, Basil, and we
 > must always remain so.”
 >
-> “You have got Harry,” said the painter sadly.
+> <a name="p20"></a>**20** “You have got Harry,” said the painter sadly.
 >
-> “Oh, Harry!” cried the lad, with a ripple of laughter. “Harry spends
+> <a name="p21"></a>**21** “Oh, Harry!” cried the lad, with a ripple of laughter. “Harry spends
 > his days in saying what is incredible and his evenings in doing what is
 > improbable. Just the sort of life I would like to lead. But still I
 > don’t think I would go to Harry if I were in trouble. I would sooner go
 > to you, Basil.”
 >
-> “You will sit to me again?”
+> <a name="p22"></a>**22** “You will sit to me again?”
 >
-> “Impossible!”
+> <a name="p23"></a>**23** “Impossible!”
 >
-> “You spoil my life as an artist by refusing, Dorian. No man comes
+> <a name="p24"></a>**24** “You spoil my life as an artist by refusing, Dorian. No man comes
 > across two ideal things. Few come across one.”
 >
-> “I can’t explain it to you, Basil, but I must never sit to you again.
+> <a name="p25"></a>**25** “I can’t explain it to you, Basil, but I must never sit to you again.
 > There is something fatal about a portrait. It has a life of its own. I
 > will come and have tea with you. That will be just as pleasant.”
 >
-> “Pleasanter for you, I am afraid,” murmured Hallward regretfully. “And
+> <a name="p26"></a>**26** “Pleasanter for you, I am afraid,” murmured Hallward regretfully. “And
 > now good-bye. I am sorry you won’t let me look at the picture once
 > again. But that can’t be helped. I quite understand what you feel about
 > it.”
 >
-> As he left the room, Dorian Gray smiled to himself. Poor Basil! How
+> <a name="p27"></a>**27** As he left the room, Dorian Gray smiled to himself. Poor Basil! How
 > little he knew of the true reason! And how strange it was that, instead
 > of having been forced to reveal his own secret, he had succeeded,
 > almost by chance, in wresting a secret from his friend! How much that
@@ -137443,9 +137346,11 @@ Basil Hallward is a gifted and gentle painter who met the beautiful young Dorian
 > reticences—he understood them all now, and he felt sorry. There seemed
 > to him to be something tragic in a friendship so coloured by romance.
 
-### We have each of us a secret:
+## The scene paragraph by paragraph:
 
-*The book's bargain with each person's inner voices around the spoken lines*
+Each part below starts with the number of the passage paragraph it unpacks and the first words of that paragraph. Tap the number with the arrow to jump up and read the paragraph in the original text. Tap a number in the passage to jump down to the part that unpacks it.
+
+<a name="u0"></a>**[↑ Paragraph 1](#p1)** which begins *“Basil,” he said, coming over quite close and looking...*
 
 *Dorian's inner evil genius: Turn it on him. Harry said Basil has a secret about the picture. Make him tell his so he forgets yours.*
 
@@ -137457,9 +137362,7 @@ Basil Hallward is a gifted and gentle painter who met the beautiful young Dorian
 
 *Dorian worries afterward: I said I'd tell him mine. I won't. Will he hold me to it?*
 
-### You would certainly laugh at me:
-
-*The book's hesitation with each person's inner voices around the spoken lines*
+<a name="u1"></a>**[↑ Paragraphs 2 and 3](#p2)** which begins *The painter shuddered in spite of himself. “Dorian, if...*
 
 *Basil's inner evil genius: Don't tell him. He'll laugh. Or worse he'll pity you. He'll stop sitting for you. He'll stop calling.*
 
@@ -137475,9 +137378,7 @@ Basil Hallward is a gifted and gentle painter who met the beautiful young Dorian
 
 *Basil decodes in his head: A right to know. He's never insisted on anything with me. His face is strange.*
 
-### Have you noticed in the picture something curious:
-
-*The book's question with each person's inner voices around the spoken lines*
+<a name="u2"></a>**[↑ Paragraphs 4 and 5](#p4)** which begins *“Let us sit down, Dorian,” said the painter, looking...*
 
 *Basil's inner evil genius: Ask if he saw it. If he saw it you won't have to say it.*
 
@@ -137493,9 +137394,7 @@ Basil Hallward is a gifted and gentle painter who met the beautiful young Dorian
 
 *Dorian worries afterward: My face. My hands. He's read them.*
 
-### I worshipped you:
-
-*The book's confession with each person's inner voices around the spoken lines*
+<a name="u3"></a>**[↑ Paragraph 6](#p6)** which begins *“I see you did. Don’t speak. Wait till you...*
 
 *Basil's inner evil genius: Make it about art. Ideals. Beauty. Greek myths. Anything but your heart.*
 
@@ -137509,9 +137408,7 @@ Basil Hallward is a gifted and gentle painter who met the beautiful young Dorian
 
 The library names this plainly because Basil wraps his love in the words worship and idolatry and art which means a man in a time when the law could send him to prison with heavy labor for loving another man had to dress his deepest confession in the costume of painting and Greek myth so that it could be spoken at all.
 
-### Every flake and film of colour:
-
-*The book's painting with each person's inner voices around the spoken lines*
+<a name="u4"></a>**[↑ Paragraph 6](#p6)** which begins *“I see you did. Don’t speak. Wait till you...*
 
 *Basil's inner evil genius: Now explain. The portrait. Why you hid it.*
 
@@ -137523,9 +137420,7 @@ The library names this plainly because Basil wraps his love in the words worship
 
 *Basil worries afterward: He's breathing again. Is that relief? Or disgust?*
 
-### You are made to be worshipped:
-
-*The book's close with each person's inner voices around the spoken lines*
+<a name="u5"></a>**[↑ Paragraph 6](#p6)** which begins *“I see you did. Don’t speak. Wait till you...*
 
 *Basil's inner evil genius: Apologize. Take it back. Say Harry laughed at you. Make it a joke.*
 
@@ -137537,9 +137432,7 @@ The library names this plainly because Basil wraps his love in the words worship
 
 *Basil worries afterward: Made to be worshipped. That's a cage too. I've put him in a frame with words.*
 
-### The peril was over:
-
-*The book's relief with Dorian's inner voices made plain*
+<a name="u6"></a>**[↑ Paragraph 7](#p7)** which begins *Dorian Gray drew a long breath. The colour came...*
 
 Dorian draws a long breath. The colour comes back to his cheeks. A smile plays about his lips.
 
@@ -137551,9 +137444,7 @@ Dorian draws a long breath. The colour comes back to his cheeks. A smile plays a
 
 *Dorian answers in his head: Harry is too clever to be really fond of. Maybe I am too.*
 
-### That is not even a compliment:
-
-*The book's dismissal with each person's inner voices around the spoken lines*
+<a name="u7"></a>**[↑ Paragraphs 10 to 15](#p10)** which begins *“Well, you don’t mind my looking at the thing...*
 
 *Basil's inner evil genius: Ask to see the portrait. Now. He owes you.*
 
@@ -137581,9 +137472,7 @@ Dorian draws a long breath. The colour comes back to his cheeks. A smile plays a
 
 *Dorian worries afterward: Was that cruel? It was meant to be light.*
 
-### Perhaps one should never put one's worship into words:
-
-*The book's last exchange with each person's inner voices around the spoken lines*
+<a name="u8"></a>**[↑ Paragraphs 16 to 19](#p16)** which begins *“It was not intended as a compliment. It was...*
 
 *Basil's inner evil genius: Agree. Say it was nothing. Save your dignity.*
 
@@ -137611,7 +137500,11 @@ Dorian draws a long breath. The colour comes back to his cheeks. A smile plays a
 
 The library names this plainly because Dorian hears the deepest confession of Basil's life and calls it disappointing and lies about the portrait in the same breath which means a person hiding a dark secret can use another person's tender confession as cover and shrink it so nobody looks closer at his own.
 
-### Basil walking home:
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**Basil walking home:**
 
 *An invented scene as Basil walks home through the London fog that evening with his inner voices made plain*
 
@@ -137623,7 +137516,7 @@ The library names this plainly because Dorian hears the deepest confession of Ba
 
 *Basil answers in his head: Then I'll be there when he's ready to tell me. If he ever is.*
 
-### A rehearsal in the library:
+**A rehearsal in the library:**
 
 *An invented rehearsal of the moment Dorian says that is not even a compliment*
 
@@ -137645,7 +137538,7 @@ In this invented rehearsal Dorian sits down again.
 
 The rehearsal ends with two men sitting across from each other in a darkening library with a screen standing between them and a painting while each holds the other's secret a little more gently than before.
 
-### The servants' hall:
+**The servants' hall:**
 
 *An invented conversation in Dorian's servants' hall where the footman gossips and the old housekeeper Mrs. Leaf answers with each person's inner voices around the spoken lines*
 
@@ -137675,7 +137568,7 @@ The rehearsal ends with two men sitting across from each other in a darkening li
 
 **The speaker:** "A boy's letters burned by your father sounds so lonely and I'm sorry. You press a coat better than any valet in Mayfair and you whistle the old French songs so sweetly and those are real gifts. You could open the door to Mr. Hallward yourself next time because you know what it is to hide what you love."
 
-### A garden path with Basil and Jane Eyre:
+**A garden path with Basil and Jane Eyre:**
 
 *An invented crossover where Jane Eyre from Jane Eyre meets Basil Hallward in a dream*
 
@@ -137697,7 +137590,7 @@ Jane Eyre is a young woman from another novel in this library who told the man s
 
 *Jane worries afterward: I hope he doesn't think I'm making his pain small.*
 
-### The same library on a phone screen:
+**The same library on a phone screen:**
 
 The library has a modern twin in a painter who has loved his young friend and model for years and whose friend presses him to explain why he won't put the portrait in a show and who finally texts him everything and gets back a single line saying lol that's it?
 
@@ -137721,11 +137614,11 @@ The library has a modern twin in a painter who has loved his young friend and mo
 
 *The painter decodes in his head: Glad you told me. Coffee. Something else he's freaking out about.*
 
-### What the confession cost:
+## What the confession cost:
 
 Basil masked his love as worship and idolatry and art and Dorian masked his own terror about the changing portrait as a bargain of secrets and then as a teasing dismissal which means one man's deepest confession was received by a listener who used it to hide his own. The novel shows where the confession leads because Dorian locks the portrait in an attic and grows more cruel and corrupt over eighteen years while his face stays young and when Basil at last asks to see his soul Dorian shows him the ruined portrait and then in a sudden rage murders the man who loved him. The library names plainly that the laws of Wilde's time could send a man to prison for loving another man which means Basil's confession carried a real risk of arrest and ruin and that risk is why he wrapped his love in words like worship. The pro-human answer is a library where the listener says I'm not laughing I'm glad you told me and I'm frightened of something too.
 
-### A screen in a darkening room:
+## A screen in a darkening room:
 
 Long after that afternoon the house in Mayfair stands quiet. I picture a gentle bearded painter sitting forward in a leather chair with his hands clasped and his eyes on the floor after the longest speech of his life while a beautiful young man across from him breathes out slowly and in the corner behind them a tall screen covers a canvas that neither of them will look at.
 
@@ -151744,22 +151637,8 @@ This page follows the method the Astra 6.3 chatbot uses in its five-reading coll
 Every scene and conversation that I invented is labeled as invented so a reader can tell Wilkie Collins's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with the-woman-in-white.
 
 1. [The passage](#the-passage)
-2. [I speak from my own thoughts](#i-speak-from-my-own-thoughts)
-3. [I decline to accept it](#i-decline-to-accept-it)
-4. [My father's influence and advice](#my-fathers-influence-and-advice)
-5. [The breaking must be entirely your act](#the-breaking-must-be-entirely-your-act)
-6. [A change in me](#a-change-in-me-1)
-7. [Will you pardon me and spare me](#will-you-pardon-me-and-spare-me)
-8. [Have you nothing to say](#have-you-nothing-to-say)
-9. [My fault has begun and ended in my own thoughts](#my-fault-has-begun-and-ended-in-my-own-thoughts)
-10. [To keep the engagement](#to-keep-the-engagement)
-11. [Marian's diary that night](#marians-diary-that-night)
-12. [A rehearsal across the table](#a-rehearsal-across-the-table)
-13. [The servants' hall at Limmeridge](#the-servants-hall-at-limmeridge)
-14. [A Helstone inn with Margaret Hale](#a-helstone-inn-with-margaret-hale)
-15. [The same sitting room on a phone screen](#the-same-sitting-room-on-a-phone-screen)
-16. [What the confession cost](#what-the-confession-cost)
-17. [A foot beating under a table](#a-foot-beating-under-a-table)
+2. [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+3. [After the scene](#after-the-scene)
 
 ---
 
@@ -151771,30 +151650,30 @@ Laura Fairlie is a gentle young heiress who lives at Limmeridge House in Cumberl
 
 [Read lines 6707–6880 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-woman-in-white.txt#L6707-L6880) · [Project Gutenberg 583](https://www.gutenberg.org/ebooks/583)
 
-> “I wish to speak to you, Sir Percival,” she said, “on a subject that
+> <a name="p1"></a>**[1](#u0)** “I wish to speak to you, Sir Percival,” she said, “on a subject that
 > is very important to us both. My sister is here, because her presence
 > helps me and gives me confidence. She has not suggested one word of
 > what I am going to say—I speak from my own thoughts, not from hers.
 > I am sure you will be kind enough to understand that before I go any
 > farther?”
 >
-> Sir Percival bowed. She had proceeded thus far, with perfect outward
+> <a name="p2"></a>**2** Sir Percival bowed. She had proceeded thus far, with perfect outward
 > tranquillity and perfect propriety of manner. She looked at him, and
 > he looked at her. They seemed, at the outset, at least, resolved to
 > understand one another plainly.
 >
-> “I have heard from Marian,” she went on, “that I have only to claim my
+> <a name="p3"></a>**[3](#u1)** “I have heard from Marian,” she went on, “that I have only to claim my
 > release from our engagement to obtain that release from you. It was
 > forbearing and generous on your part, Sir Percival, to send me such a
 > message. It is only doing you justice to say that I am grateful for the
 > offer, and I hope and believe that it is only doing myself justice to
 > tell you that I decline to accept it.”
 >
-> His attentive face relaxed a little. But I saw one of his feet, softly,
+> <a name="p4"></a>**4** His attentive face relaxed a little. But I saw one of his feet, softly,
 > quietly, incessantly beating on the carpet under the table, and I felt
 > that he was secretly as anxious as ever.
 >
-> “I have not forgotten,” she said, “that you asked my father’s
+> <a name="p5"></a>**[5](#u2)** “I have not forgotten,” she said, “that you asked my father’s
 > permission before you honoured me with a proposal of marriage. Perhaps
 > you have not forgotten either what I said when I consented to our
 > engagement? I ventured to tell you that my father’s influence and
@@ -151806,15 +151685,15 @@ Laura Fairlie is a gentle young heiress who lives at Limmeridge House in Cumberl
 > believed, that he knew what was best, and that his hopes and wishes
 > ought to be my hopes and wishes too.”
 >
-> Her voice trembled for the first time. Her restless fingers stole their
+> <a name="p6"></a>**[6](#u2)** Her voice trembled for the first time. Her restless fingers stole their
 > way into my lap, and held fast by one of my hands. There was another
 > moment of silence, and then Sir Percival spoke.
 >
-> “May I ask,” he said, “if I have ever proved myself unworthy of the
+> <a name="p7"></a>**[7](#u2)** “May I ask,” he said, “if I have ever proved myself unworthy of the
 > trust which it has been hitherto my greatest honour and greatest
 > happiness to possess?”
 >
-> “I have found nothing in your conduct to blame,” she answered. “You
+> <a name="p8"></a>**[8](#u3)** “I have found nothing in your conduct to blame,” she answered. “You
 > have always treated me with the same delicacy and the same forbearance.
 > You have deserved my trust, and, what is of far more importance in my
 > estimation, you have deserved my father’s trust, out of which mine
@@ -151827,42 +151706,42 @@ Laura Fairlie is a gentle young heiress who lives at Limmeridge House in Cumberl
 > engagement must be entirely your wish and your act, Sir Percival—not
 > mine.”
 >
-> The uneasy beating of his foot suddenly stopped, and he leaned forward
+> <a name="p9"></a>**[9](#u3)** The uneasy beating of his foot suddenly stopped, and he leaned forward
 > eagerly across the table.
 >
-> “My act?” he said. “What reason can there be on my side for
+> <a name="p10"></a>**[10](#u3)** “My act?” he said. “What reason can there be on my side for
 > withdrawing?”
 >
-> I heard her breath quickening—I felt her hand growing cold. In spite
+> <a name="p11"></a>**11** I heard her breath quickening—I felt her hand growing cold. In spite
 > of what she had said to me when we were alone, I began to be afraid of
 > her. I was wrong.
 >
-> “A reason that it is very hard to tell you,” she answered. “There is a
+> <a name="p12"></a>**[12](#u4)** “A reason that it is very hard to tell you,” she answered. “There is a
 > change in me, Sir Percival—a change which is serious enough to justify
 > you, to yourself and to me, in breaking off our engagement.”
 >
-> His face turned so pale again that even his lips lost their colour.
+> <a name="p13"></a>**[13](#u4)** His face turned so pale again that even his lips lost their colour.
 > He raised the arm which lay on the table, turned a little away in his
 > chair, and supported his head on his hand, so that his profile only was
 > presented to us.
 >
-> “What change?” he asked. The tone in which he put the question jarred
+> <a name="p14"></a>**14** “What change?” he asked. The tone in which he put the question jarred
 > on me—there was something painfully suppressed in it.
 >
-> She sighed heavily, and leaned towards me a little, so as to rest her
+> <a name="p15"></a>**15** She sighed heavily, and leaned towards me a little, so as to rest her
 > shoulder against mine. I felt her trembling, and tried to spare her by
 > speaking myself. She stopped me by a warning pressure of her hand, and
 > then addressed Sir Percival one more, but this time without looking at
 > him.
 >
-> “I have heard,” she said, “and I believe it, that the fondest and
+> <a name="p16"></a>**[16](#u5)** “I have heard,” she said, “and I believe it, that the fondest and
 > truest of all affections is the affection which a woman ought to bear
 > to her husband. When our engagement began that affection was mine to
 > give, if I could, and yours to win, if you could. Will you pardon me,
 > and spare me, Sir Percival, if I acknowledge that it is not so any
 > longer?”
 >
-> A few tears gathered in her eyes, and dropped over her cheeks slowly as
+> <a name="p17"></a>**[17](#u5)** A few tears gathered in her eyes, and dropped over her cheeks slowly as
 > she paused and waited for his answer. He did not utter a word. At the
 > beginning of her reply he had moved the hand on which his head rested,
 > so that it hid his face. I saw nothing but the upper part of his figure
@@ -151873,34 +151752,34 @@ Laura Fairlie is a gentle young heiress who lives at Limmeridge House in Cumberl
 > nothing, to tell the secret of his thoughts at that moment—the moment
 > which was the crisis of his life and the crisis of hers.
 >
-> I was determined to make him declare himself, for Laura’s sake.
+> <a name="p18"></a>**18** I was determined to make him declare himself, for Laura’s sake.
 >
-> “Sir Percival!” I interposed sharply, “have you nothing to say when
+> <a name="p19"></a>**[19](#u6)** “Sir Percival!” I interposed sharply, “have you nothing to say when
 > my sister has said so much? More, in my opinion,” I added, my unlucky
 > temper getting the better of me, “than any man alive, in your position,
 > has a right to hear from her.”
 >
-> That last rash sentence opened a way for him by which to escape me if
+> <a name="p20"></a>**[20](#u6)** That last rash sentence opened a way for him by which to escape me if
 > he chose, and he instantly took advantage of it.
 >
-> “Pardon me, Miss Halcombe,” he said, still keeping his hand over his
+> <a name="p21"></a>**[21](#u6)** “Pardon me, Miss Halcombe,” he said, still keeping his hand over his
 > face, “pardon me if I remind you that I have claimed no such right.”
 >
-> The few plain words which would have brought him back to the point from
+> <a name="p22"></a>**22** The few plain words which would have brought him back to the point from
 > which he had wandered were just on my lips, when Laura checked me by
 > speaking again.
 >
-> “I hope I have not made my painful acknowledgment in vain,” she
+> <a name="p23"></a>**23** “I hope I have not made my painful acknowledgment in vain,” she
 > continued. “I hope it has secured me your entire confidence in what I
 > have still to say?”
 >
-> “Pray be assured of it.” He made that brief reply warmly, dropping
+> <a name="p24"></a>**24** “Pray be assured of it.” He made that brief reply warmly, dropping
 > his hand on the table while he spoke, and turning towards us again.
 > Whatever outward change had passed over him was gone now. His face was
 > eager and expectant—it expressed nothing but the most intense anxiety
 > to hear her next words.
 >
-> “I wish you to understand that I have not spoken from any selfish
+> <a name="p25"></a>**[25](#u7)** “I wish you to understand that I have not spoken from any selfish
 > motive,” she said. “If you leave me, Sir Percival, after what you
 > have just heard, you do not leave me to marry another man, you only
 > allow me to remain a single woman for the rest of my life. My fault
@@ -151918,21 +151797,21 @@ Laura Fairlie is a gentle young heiress who lives at Limmeridge House in Cumberl
 > hear, at any sacrifice of my own feelings. I trust to his generosity to
 > pardon me, and to his honour to keep my secret.”
 >
-> “Both those trusts are sacred to me,” he said, “and both shall be
+> <a name="p26"></a>**[26](#u7)** “Both those trusts are sacred to me,” he said, “and both shall be
 > sacredly kept.”
 >
-> After answering in those terms he paused, and looked at her as if he
+> <a name="p27"></a>**27** After answering in those terms he paused, and looked at her as if he
 > was waiting to hear more.
 >
-> “I have said all I wish to say,” she added quietly—“I have said more
+> <a name="p28"></a>**[28](#u8)** “I have said all I wish to say,” she added quietly—“I have said more
 > than enough to justify you in withdrawing from your engagement.”
 >
-> “You have said more than enough,” he answered, “to make it the dearest
+> <a name="p29"></a>**[29](#u8)** “You have said more than enough,” he answered, “to make it the dearest
 > object of my life to KEEP the engagement.” With those words he rose
 > from his chair, and advanced a few steps towards the place where she
 > was sitting.
 >
-> She started violently, and a faint cry of surprise escaped her. Every
+> <a name="p30"></a>**[30](#u8)** She started violently, and a faint cry of surprise escaped her. Every
 > word she had spoken had innocently betrayed her purity and truth to a
 > man who thoroughly understood the priceless value of a pure and true
 > woman. Her own noble conduct had been the hidden enemy, throughout, of
@@ -151942,13 +151821,15 @@ Laura Fairlie is a gentle young heiress who lives at Limmeridge House in Cumberl
 > word from Sir Percival that would give me the opportunity of putting
 > him in the wrong.
 >
-> “You have left it to ME, Miss Fairlie, to resign you,” he continued. “I
+> <a name="p31"></a>**[31](#u8)** “You have left it to ME, Miss Fairlie, to resign you,” he continued. “I
 > am not heartless enough to resign a woman who has just shown herself to
 > be the noblest of her sex.”
 
-### I speak from my own thoughts:
+## The scene paragraph by paragraph:
 
-*The book's opening with each person's inner voices around the spoken lines*
+Each part below starts with the number of the passage paragraph it unpacks and the first words of that paragraph. Tap the number with the arrow to jump up and read the paragraph in the original text. Tap a number in the passage to jump down to the part that unpacks it.
+
+<a name="u0"></a>**[↑ Paragraph 1](#p1)** which begins *“I wish to speak to you, Sir Percival,” she...*
 
 Sir Percival sits across the table. His dry cough troubles him. He is paler than either of them.
 
@@ -151962,9 +151843,7 @@ Sir Percival sits across the table. His dry cough troubles him. He is paler than
 
 *Laura worries afterward: Did I sound too formal? Too cold?*
 
-### I decline to accept it:
-
-*The book's surprise with each person's inner voices around the spoken lines*
+<a name="u1"></a>**[↑ Paragraph 3](#p3)** which begins *“I have heard from Marian,” she went on, “that...*
 
 *Laura's inner evil genius: Take the release. He offered it. Walk out free.*
 
@@ -151980,9 +151859,7 @@ His face relaxes. But under the table one foot beats softly and quietly and endl
 
 *Marian decodes the foot: He's anxious as ever. His face lies. His foot doesn't.*
 
-### My father's influence and advice:
-
-*The book's reason with each person's inner voices around the spoken lines*
+<a name="u2"></a>**[↑ Paragraphs 5 to 7](#p5)** which begins *“I have not forgotten,” she said, “that you asked...*
 
 *Laura's inner evil genius: Don't mention papa. You'll cry.*
 
@@ -152002,9 +151879,7 @@ Her voice trembles for the first time. Her fingers steal into Marian's lap and h
 
 *Laura decodes in her head: Unworthy. He wants me to say he's blameless. He is. As far as I know.*
 
-### The breaking must be entirely your act:
-
-*The book's plea with each person's inner voices around the spoken lines*
+<a name="u3"></a>**[↑ Paragraphs 8 to 10](#p8)** which begins *“I have found nothing in your conduct to blame,”...*
 
 *Laura's inner evil genius: Say he's been perfect. Then ask him to leave anyway. He'll think you're mad.*
 
@@ -152020,9 +151895,7 @@ The foot stops. He leans forward eagerly.
 
 *Laura worries afterward: Now I have to tell him why.*
 
-### A change in me:
-
-*The book's confession with each person's inner voices around the spoken lines*
+<a name="u4"></a>**[↑ Paragraphs 12 and 13](#p12)** which begins *“A reason that it is very hard to tell...*
 
 *Laura's inner evil genius: Make something up. Say you're ill. Say you're afraid of marriage. Anything but the truth.*
 
@@ -152040,9 +151913,7 @@ His face turns so pale even his lips lose their color. He turns a little away an
 
 *Marian decodes his voice: Suppressed. Something is being held down. Anger. Or fear.*
 
-### Will you pardon me and spare me:
-
-*The book's deepest confession with each person's inner voices around the spoken lines*
+<a name="u5"></a>**[↑ Paragraphs 16 and 17](#p16)** which begins *“I have heard,” she said, “and I believe it,...*
 
 Laura sighs heavily and leans her shoulder against Marian. Marian tries to speak for her. Laura stops her with a warning press of the hand.
 
@@ -152060,9 +151931,7 @@ A few tears drop slowly down her cheeks. He does not move. His hand hides his fa
 
 *Marian decodes the fingers: Anger or grief. I can't tell which.*
 
-### Have you nothing to say:
-
-*The book's outburst with each person's inner voices around the spoken lines*
+<a name="u6"></a>**[↑ Paragraphs 19 to 21](#p19)** which begins *“Sir Percival!” I interposed sharply, “have you nothing to...*
 
 *Marian's inner evil genius: Make him speak. Shame him for his silence.*
 
@@ -152078,9 +151947,7 @@ A few tears drop slowly down her cheeks. He does not move. His hand hides his fa
 
 *Marian decodes in her head: No such right. He's slipped out of the question.*
 
-### My fault has begun and ended in my own thoughts:
-
-*The book's reassurance with each person's inner voices around the spoken lines*
+<a name="u7"></a>**[↑ Paragraphs 25 and 26](#p25)** which begins *“I wish you to understand that I have not...*
 
 *Laura's inner evil genius: Stop. You've said enough.*
 
@@ -152096,9 +151963,7 @@ A few tears drop slowly down her cheeks. He does not move. His hand hides his fa
 
 *Laura worries afterward: Have I said enough? Too much?*
 
-### To keep the engagement:
-
-*The book's trap with each person's inner voices around the spoken lines*
+<a name="u8"></a>**[↑ Paragraphs 28 to 31](#p28)** which begins *“I have said all I wish to say,” she...*
 
 **Laura:** Quietly. "I have said all I wish to say. I have said more than enough to justify you in withdrawing from your engagement."
 
@@ -152122,7 +151987,11 @@ She starts violently. A faint cry escapes her.
 
 The library names this plainly because Sir Percival hears a young woman tell him she does not love him and asks to be released and he chooses to hold her to the promise because her honesty makes her a safer prize which means a man with power over her future turned her truthfulness into a lock and later the novel shows him marrying her for her money and imprisoning her.
 
-### Marian's diary that night:
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**Marian's diary that night:**
 
 *An invented diary entry that night in Marian's room with her inner voices made plain*
 
@@ -152134,7 +152003,7 @@ The library names this plainly because Sir Percival hears a young woman tell him
 
 *Marian answers in her head: Write what he did. The foot. The hand over his face. Keep the engagement. Let the facts speak.*
 
-### A rehearsal across the table:
+**A rehearsal across the table:**
 
 *An invented rehearsal of the moment Sir Percival rises*
 
@@ -152154,7 +152023,7 @@ In this invented rehearsal he stays in his chair.
 
 The rehearsal ends with a young woman in a sitting room at Limmeridge crying into her sister's shoulder from relief while a baronet walks out to his carriage with his debts unpaid and his conscience a little lighter.
 
-### The servants' hall at Limmeridge:
+**The servants' hall at Limmeridge:**
 
 *An invented conversation in the servants' hall where a footman gossips and Laura's maid answers with each person's inner voices around the spoken lines*
 
@@ -152184,7 +152053,7 @@ The rehearsal ends with a young woman in a sitting room at Limmeridge crying int
 
 **The speaker:** "A girl you loved marrying for land sounds so lonely and I'm sorry. You polish the silver till it sings and you carry old Mr. Fairlie's chair without a complaint and those are real gifts. You could carry the hot water bottle up yourself because you know what it is to love someone who's promised elsewhere."
 
-### A Helstone inn with Margaret Hale:
+**A Helstone inn with Margaret Hale:**
 
 *An invented crossover where Margaret Hale from North and South meets Laura Fairlie in a dream*
 
@@ -152204,7 +152073,7 @@ Margaret Hale is a young woman from another novel in this library who lied to pr
 
 *Margaret worries afterward: I hope that doesn't make her hate the truth.*
 
-### The same sitting room on a phone screen:
+**The same sitting room on a phone screen:**
 
 The sitting room has a modern twin in a young heiress whose late father arranged her engagement to an older wealthy man and who falls in love with someone else and texts her fiancé asking to meet and tells him plainly that her feelings have changed and asks him to end it and he answers that her honesty makes him want to marry her more.
 
@@ -152228,11 +152097,11 @@ The sitting room has a modern twin in a young heiress whose late father arranged
 
 *She decodes in her head: That's on him. Every option. I don't have to.*
 
-### What the confession cost:
+## What the confession cost:
 
 Laura masked nothing and confessed a change of heart with every courtesy so that the man could release her with honor while Sir Percival masked his greed as silence and then as admiration for the noblest of her sex which means a woman's truthfulness was turned into a lock on her own future by the man who heard it. The novel shows where the confession leads because Laura marries Sir Percival out of duty to her father's wish and he takes control of her money and treats her with cruelty and with his friend Count Fosco he locks her in an asylum under another woman's name until Marian and Walter Hartright rescue her and expose his frauds and Sir Percival dies in a fire while trying to destroy the evidence. The library names plainly that a man with power over a young woman's money and future used her truthful confession as a reason to keep her which means the people with power in this story turned every good quality in Laura into a tool against her. The pro-human answer is a table where the man hears the truth and says then I release you.
 
-### A foot beating under a table:
+## A foot beating under a table:
 
 Long after that morning the sitting room at Limmeridge is empty. I picture two sisters sitting side by side on a sofa with their hands clasped together in the younger one's lap while across the table a pale man hides his face in his hand and under the tablecloth his foot taps softly and endlessly on the carpet.
 

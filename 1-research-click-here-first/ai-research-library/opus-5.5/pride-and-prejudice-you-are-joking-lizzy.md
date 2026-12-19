@@ -9,23 +9,8 @@ This page follows the method the Astra 6.3 chatbot uses in its five-reading coll
 Every scene and conversation that I invented is labeled as invented so a reader can tell Jane Austen's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with pride-and-prejudice.
 
 1. [The passage](#the-passage)
-2. [The unacknowledged were silent](#the-unacknowledged-were-silent)
-3. [At night she opened her heart to Jane](#at-night-she-opened-her-heart-to-jane)
-4. [My sole dependence was on you](#my-sole-dependence-was-on-you)
-5. [I know how much you dislike him](#i-know-how-much-you-dislike-him)
-6. [A good memory is unpardonable](#a-good-memory-is-unpardonable)
-7. [Are you quite certain](#are-you-quite-certain)
-8. [Do anything rather than marry without affection](#do-anything-rather-than-marry-without-affection)
-9. [I love him better than I do Bingley](#i-love-him-better-than-i-do-bingley)
-10. [My beautiful grounds at Pemberley](#my-beautiful-grounds-at-pemberley)
-11. [You have been very sly](#you-have-been-very-sly)
-12. [Darcy in the carriage home](#darcy-in-the-carriage-home)
-13. [A rehearsal by the candle](#a-rehearsal-by-the-candle)
-14. [The Longbourn kitchen](#the-longbourn-kitchen)
-15. [A drawing room with Margaret Hale](#a-drawing-room-with-margaret-hale)
-16. [The same bedroom on a phone screen](#the-same-bedroom-on-a-phone-screen)
-17. [What the confession cost](#what-the-confession-cost)
-18. [One candle between two sisters](#one-candle-between-two-sisters)
+2. [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+3. [After the scene](#after-the-scene)
 
 ---
 
@@ -37,10 +22,10 @@ Elizabeth Bennet is the clever and spirited second of five daughters in a family
 
 [Read lines 13940–14023 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/pride-and-prejudice.txt#L13940-L14023) · [Project Gutenberg 1342](https://www.gutenberg.org/ebooks/1342)
 
-> knowledge. She coloured as she spoke; but neither that, nor anything
+> <a name="p1"></a>**1** knowledge. She coloured as she spoke; but neither that, nor anything
 > else, awakened a suspicion of the truth.
 >
-> The evening passed quietly, unmarked by anything extraordinary. The
+> <a name="p2"></a>**[2](#u0)** The evening passed quietly, unmarked by anything extraordinary. The
 > acknowledged lovers talked and laughed; the unacknowledged were silent.
 > Darcy was not of a disposition in which happiness overflows in mirth;
 > and Elizabeth, agitated and confused, rather _knew_ that she was happy
@@ -50,65 +35,65 @@ Elizabeth Bennet is the clever and spirited second of five daughters in a family
 > liked him but Jane; and even feared that with the others it was a
 > _dislike_ which not all his fortune and consequence might do away.
 >
-> At night she opened her heart to Jane. Though suspicion was very far
+> <a name="p3"></a>**3** At night she opened her heart to Jane. Though suspicion was very far
 > from Miss Bennet’s general habits, she was absolutely incredulous here.
 >
-> “You are joking, Lizzy. This cannot be! Engaged to Mr. Darcy! No, no,
+> <a name="p4"></a>**[4](#u1)** “You are joking, Lizzy. This cannot be! Engaged to Mr. Darcy! No, no,
 > you shall not deceive me: I know it to be impossible.”
 >
-> “This is a wretched beginning, indeed! My sole dependence was on you;
+> <a name="p5"></a>**[5](#u2)** “This is a wretched beginning, indeed! My sole dependence was on you;
 > and I am sure nobody else will believe me, if you do not. Yet, indeed, I
 > am in earnest. I speak nothing but the truth. He still loves me, and we
 > are engaged.”
 >
-> Jane looked at her doubtingly. “Oh, Lizzy! it cannot be. I know how much
+> <a name="p6"></a>**[6](#u3)** Jane looked at her doubtingly. “Oh, Lizzy! it cannot be. I know how much
 > you dislike him.”
 >
-> “You know nothing of the matter. _That_ is all to be forgot. Perhaps I
+> <a name="p7"></a>**[7](#u4)** “You know nothing of the matter. _That_ is all to be forgot. Perhaps I
 > did not always love him so well as I do now; but in such cases as these
 > a good memory is unpardonable. This is the last time I shall ever
 > remember it myself.”
 >
-> Miss Bennet still looked all amazement. Elizabeth again, and more
+> <a name="p8"></a>**8** Miss Bennet still looked all amazement. Elizabeth again, and more
 > seriously, assured her of its truth.
 >
-> “Good heaven! can it be really so? Yet now I must believe you,” cried
+> <a name="p9"></a>**[9](#u5)** “Good heaven! can it be really so? Yet now I must believe you,” cried
 > Jane. “My dear, dear Lizzy, I would, I do congratulate you; but are you
 > certain--forgive the question--are you quite certain that you can be
 > happy with him?”
 >
-> “There can be no doubt of that. It is settled between us already that we
+> <a name="p10"></a>**[10](#u6)** “There can be no doubt of that. It is settled between us already that we
 > are to be the happiest couple in the world. But are you pleased, Jane?
 > Shall you like to have such a brother?”
 >
-> “Very, very much. Nothing could give either Bingley or myself more
+> <a name="p11"></a>**[11](#u6)** “Very, very much. Nothing could give either Bingley or myself more
 > delight. But we considered it, we talked of it as impossible. And do you
 > really love him quite well enough? Oh, Lizzy! do anything rather than
 > marry without affection. Are you quite sure that you feel what you ought
 > to do?”
 >
-> “Oh, yes! You will only think I feel _more_ than I ought to do when I
+> <a name="p12"></a>**[12](#u7)** “Oh, yes! You will only think I feel _more_ than I ought to do when I
 > tell you all.”
 >
-> “What do you mean?”
+> <a name="p13"></a>**[13](#u7)** “What do you mean?”
 >
-> “Why, I must confess that I love him better than I do Bingley. I am
+> <a name="p14"></a>**[14](#u7)** “Why, I must confess that I love him better than I do Bingley. I am
 > afraid you will be angry.”
 >
-> “My dearest sister, now be, _be_ serious. I want to talk very seriously.
+> <a name="p15"></a>**[15](#u8)** “My dearest sister, now be, _be_ serious. I want to talk very seriously.
 > Let me know everything that I am to know without delay. Will you tell me
 > how long you have loved him?”
 >
-> “It has been coming on so gradually, that I hardly know when it began;
+> <a name="p16"></a>**[16](#u8)** “It has been coming on so gradually, that I hardly know when it began;
 > but I believe I must date it from my first seeing his beautiful grounds
 > at Pemberley.”
 >
-> Another entreaty that she would be serious, however, produced the
+> <a name="p17"></a>**17** Another entreaty that she would be serious, however, produced the
 > desired effect; and she soon satisfied Jane by her solemn assurances of
 > attachment. When convinced on that article, Miss Bennet had nothing
 > further to wish.
 >
-> “Now I am quite happy,” said she, “for you will be as happy as myself. I
+> <a name="p18"></a>**[18](#u9)** “Now I am quite happy,” said she, “for you will be as happy as myself. I
 > always had a value for him. Were it for nothing but his love of you, I
 > must always have esteemed him; but now, as Bingley’s friend and your
 > husband, there can be only Bingley and yourself more dear to me. But,
@@ -116,15 +101,17 @@ Elizabeth Bennet is the clever and spirited second of five daughters in a family
 > tell me of what passed at Pemberley and Lambton! I owe all that I know
 > of it to another, not to you.”
 >
-> Elizabeth told her the motives of her secrecy. She had been unwilling to
+> <a name="p19"></a>**19** Elizabeth told her the motives of her secrecy. She had been unwilling to
 > mention Bingley; and the unsettled state of her own feelings had made
 > her equally avoid the name of his friend: but now she would no longer
 > conceal from her his share in Lydia’s marriage. All was acknowledged,
 > and half the night spent in conversation.
 
-### The unacknowledged were silent:
+## The scene paragraph by paragraph:
 
-*The book's quiet evening with each person's inner voices made plain*
+Each part below starts with the number of the passage paragraph it unpacks and the first words of that paragraph. Tap the number with the arrow to jump up and read the paragraph in the original text. Tap a number in the passage to jump down to the part that unpacks it.
+
+<a name="u0"></a>**[↑ Paragraph 2](#p2)** which begins *The evening passed quietly, unmarked by anything extraordinary. The...*
 
 The evening passes quietly. Jane and Bingley talk and laugh. Darcy and Elizabeth sit silent.
 
@@ -136,9 +123,7 @@ The evening passes quietly. Jane and Bingley talk and laugh. Darcy and Elizabeth
 
 *Darcy answers in his head: She smiled once at me across the room. Wait.*
 
-### At night she opened her heart to Jane:
-
-*The book's beginning with each person's inner voices around the spoken lines*
+<a name="u1"></a>**[↑ Paragraph 4](#p4)** which begins *“You are joking, Lizzy. This cannot be! Engaged to...*
 
 The two sisters sit on the edge of their bed by one candle.
 
@@ -158,9 +143,7 @@ The two sisters sit on the edge of their bed by one candle.
 
 *Jane worries afterward: Have I hurt her? She looks stricken.*
 
-### My sole dependence was on you:
-
-*The book's plea with each person's inner voices around the spoken lines*
+<a name="u2"></a>**[↑ Paragraph 5](#p5)** which begins *“This is a wretched beginning, indeed! My sole dependence...*
 
 *Elizabeth's inner evil genius: Laugh. Agree it's a joke. Try again tomorrow.*
 
@@ -172,9 +155,7 @@ The two sisters sit on the edge of their bed by one candle.
 
 *Elizabeth worries afterward: He loves me yet. Did that sound proud? I meant I can barely believe it myself.*
 
-### I know how much you dislike him:
-
-*The book's doubt with each person's inner voices around the spoken lines*
+<a name="u3"></a>**[↑ Paragraph 6](#p6)** which begins *Jane looked at her doubtingly. “Oh, Lizzy! it cannot...*
 
 *Jane's inner evil genius: Remind her. She told you he was proud and cruel. She told you about Wickham. Remind her what she said.*
 
@@ -186,9 +167,7 @@ The two sisters sit on the edge of their bed by one candle.
 
 *Jane worries afterward: Did that sound like an accusation? I meant to protect her.*
 
-### A good memory is unpardonable:
-
-*The book's laughing correction with each person's inner voices around the spoken lines*
+<a name="u4"></a>**[↑ Paragraph 7](#p7)** which begins *“You know nothing of the matter. _That_ is all...*
 
 *Elizabeth's inner evil genius: Explain everything. The letter. Pemberley. Lydia. Prove it with facts.*
 
@@ -200,9 +179,7 @@ The two sisters sit on the edge of their bed by one candle.
 
 *Elizabeth worries afterward: You know nothing of the matter. That sounded sharp. And it's true because I told her nothing.*
 
-### Are you quite certain:
-
-*The book's question with each person's inner voices around the spoken lines*
+<a name="u5"></a>**[↑ Paragraph 9](#p9)** which begins *“Good heaven! can it be really so? Yet now...*
 
 Elizabeth assures her again more seriously.
 
@@ -216,9 +193,7 @@ Elizabeth assures her again more seriously.
 
 *Jane worries afterward: Have I insulted her?*
 
-### Do anything rather than marry without affection:
-
-*The book's warning with each person's inner voices around the spoken lines*
+<a name="u6"></a>**[↑ Paragraphs 10 and 11](#p10)** which begins *“There can be no doubt of that. It is...*
 
 *Elizabeth's inner evil genius: Answer with facts. The settled happiness. The couple.*
 
@@ -232,9 +207,7 @@ Elizabeth assures her again more seriously.
 
 *Jane worries afterward: Did I sound as if I don't trust her heart?*
 
-### I love him better than I do Bingley:
-
-*The book's confession with each person's inner voices around the spoken lines*
+<a name="u7"></a>**[↑ Paragraphs 12 to 14](#p12)** which begins *“Oh, yes! You will only think I feel _more_...*
 
 *Elizabeth's inner evil genius: Tease her. Say something outrageous. It'll make her laugh and believe.*
 
@@ -250,9 +223,7 @@ Elizabeth assures her again more seriously.
 
 *Elizabeth worries afterward: Will she hear the love under the joke?*
 
-### My beautiful grounds at Pemberley:
-
-*The book's last joke with each person's inner voices around the spoken lines*
+<a name="u8"></a>**[↑ Paragraphs 15 and 16](#p15)** which begins *“My dearest sister, now be, _be_ serious. I want...*
 
 *Jane's inner evil genius: She's joking again. Make her stop.*
 
@@ -272,9 +243,7 @@ Elizabeth assures her again more seriously.
 
 Another entreaty to be serious and Elizabeth at last gives Jane her solemn assurances.
 
-### You have been very sly:
-
-*The book's gentle reproach with each person's inner voices around the spoken lines*
+<a name="u9"></a>**[↑ Paragraph 18](#p18)** which begins *“Now I am quite happy,” said she, “for you...*
 
 *Jane's inner evil genius: Tell her how hurt you are that she hid it.*
 
@@ -288,7 +257,11 @@ Another entreaty to be serious and Elizabeth at last gives Jane her solemn assur
 
 Elizabeth tells her the reasons for her secrecy. She would not mention Bingley while Jane was unhappy. She was unsure of her own feelings. And now she tells Jane what Darcy did for Lydia. Half the night passes in talk.
 
-### Darcy in the carriage home:
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**Darcy in the carriage home:**
 
 *An invented scene as Darcy rides back to Netherfield that night with his inner voices made plain*
 
@@ -300,7 +273,7 @@ Elizabeth tells her the reasons for her secrecy. She would not mention Bingley w
 
 *Darcy answers in his head: I asked her to keep it from the world. Not from Jane.*
 
-### A rehearsal by the candle:
+**A rehearsal by the candle:**
 
 *An invented rehearsal of the moment Elizabeth says you know nothing of the matter*
 
@@ -322,7 +295,7 @@ In this invented rehearsal Elizabeth takes Jane's hand.
 
 The rehearsal ends with two sisters in nightgowns sitting cross-legged on one bed with the candle burning down between them while the elder hears the whole story from its first proud word.
 
-### The Longbourn kitchen:
+**The Longbourn kitchen:**
 
 *An invented conversation in the Longbourn kitchen the next morning where the maid gossips and the housekeeper Mrs. Hill answers with each person's inner voices around the spoken lines*
 
@@ -352,7 +325,7 @@ The rehearsal ends with two sisters in nightgowns sitting cross-legged on one be
 
 **The speaker:** "A sister married for a cottage sounds so lonely and I'm sorry. You've the lightest hand with a pastry in Hertfordshire and you never forget a crumb of what anybody likes for breakfast and those are real gifts. You could write your sister this week because a woman who married for a roof may need somebody to ask her how she is."
 
-### A drawing room with Margaret Hale:
+**A drawing room with Margaret Hale:**
 
 *An invented crossover where Margaret Hale from North and South meets Elizabeth Bennet in a dream*
 
@@ -376,7 +349,7 @@ Margaret Hale is a young woman from another novel in this library who misjudged 
 
 *Elizabeth worries afterward: I hope I haven't made her sad.*
 
-### The same bedroom on a phone screen:
+**The same bedroom on a phone screen:**
 
 The bedroom has a modern twin in a young woman who has hidden from her closest sister that she has fallen for a man the whole family thinks she can't stand and who finally texts her sister late at night that they are engaged.
 
@@ -402,11 +375,11 @@ The bedroom has a modern twin in a young woman who has hidden from her closest s
 
 **She replies:** I love him more than you love bingley. call me?
 
-### What the confession cost:
+## What the confession cost:
 
 Elizabeth had masked her changing heart for months behind silence and her old angry words and then masked her confession in jokes about Bingley and Pemberley while Jane masked her fear that her sister was marrying for money as forgive the question which means two loving sisters needed half a night of teasing before the truth could sit plainly between them. The novel shows where the confession leads because the next day Elizabeth tells her father who is grave and worried until she explains what Darcy did for Lydia and then he gives his blessing and the two eldest Bennet sisters marry Darcy and Bingley. The library names plainly that the Bennet daughters faced losing their home when their father died because the estate could pass to a male cousin which means every choice of a husband in that house carried the weight of food and shelter and that weight is why Jane's question about love was so brave. The pro-human answer is a candlelit bed where a sister says I'm sorry I hid the rest and the other says then you and I have till dawn.
 
-### One candle between two sisters:
+## One candle between two sisters:
 
 Long after that night the bedroom at Longbourn belongs to younger sisters. I picture two young women in white nightgowns sitting close on the edge of a narrow bed with a single candle burning low on the washstand and the elder holding the younger's face in both hands as if to read the truth there while the younger laughs and cries at the same time.
 
