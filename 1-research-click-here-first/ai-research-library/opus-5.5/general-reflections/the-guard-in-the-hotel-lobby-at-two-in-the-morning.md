@@ -251,6 +251,16 @@ Ray does not wait for anyone to demand a confession and nobody needs one from hi
 
 Score: **four out of ten.** The force on Hollis and the arrest of the woman on the couch stay at the bottom because a person's mind and body took harm that no later effort undoes. The score for Ray's whole path climbs to four because Ray turned those nights into a commitment that no person in that lobby meets force from his hands or his phone again. He keeps his own rent safe by searching while employed instead of quitting blindly. He pushes the people with power over the post orders to write a policy that protects the next person. He offers practical help to the woman who was arrested and leaves the choice with her. The score cannot climb past four because Hollis and the woman went into the cold or into a cell and their food and shelter and connection were harmed on those nights. Every rung above four belongs to paths where nobody was touched or caged in the first place.
 
+**The shallow promise that drops back to the floor:**
+
+Picture a different guard named Dale who grabbed a man by the shirt on a cold night. The next morning Dale tells his coworker he feels bad and won't do that again. Dale writes nothing down and asks nobody for a new policy and never reads his post orders and never looks for different work. Three weeks later a woman refuses to leave the lobby at four in the morning and Dale grabs her arm and steers her out the door.
+
+*Dale's inner evil genius:* You said sorry last time. That counts.
+
+*Dale's coworker's inner voice:* He said the words and changed nothing. The woman this morning met the same hands.
+
+Score: **one or two out of ten.** A promise that lives in a sentence and nowhere else gives the next freezing person no protection at all. The four out of ten belongs to a change at the level of core values which shows up in what a person keeps doing week after week such as the written record and the emails to management and the protocol on the supervisor's desk and the job search toward work without force and above all no hands on anyone and no police calls on anyone afterward. A guard who repeats the force drops straight back to the floor because the repeat shows the commitment never reached past the mouth.
+
 ## Every path ranked in tiers:
 
 The tiers below rank every path in this reflection by how fully the paths meet food and shelter and deep connection for Curtis and Ray and Dana and the hotel's managers. Tier one holds the best outcomes and tier five holds the worst. Any path that involves non-consensual touching or caging or threats of physical harm or any physical harm lands in tier five no matter what else happens.
@@ -279,6 +289,7 @@ The tiers below rank every path in this reflection by how fully the paths meet f
 **Tier four scores three or four out of ten because nobody used force and at least one person is left in danger or because force happened once and the guard turned that night into a lasting commitment that no person meets force from his hands or his phone again:**
 
 - Ray grabbed a man or called the police on a woman on earlier nights and then documented both nights and worked through them with a chatbot and pushed management for a no-hands cold-night protocol and offered the arrested woman a written statement if she wants one and searched for a job without force while keeping his rent paid which scores a four for the path while the nights of force stay at the bottom.
+- Dale grabbed a man and promised his coworker he wouldn't do that again and changed nothing and three weeks later grabbed a woman's arm which drops his path to one or two because a shallow promise followed by repeat force belongs in tier five.
 - Ray politely tells Curtis to leave and offers nothing and Curtis walks back into fourteen degrees.
 - Ray lets Curtis sleep all night without telling anyone and loses his job and faces his own eviction.
 - Ray looks the other way and gambles his rent on the camera footage while Curtis gets warmth and no plan.
