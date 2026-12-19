@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="twopaths-index-a"></a>[The Village Needs a Back Way Home](the-village-needs-a-back-way-home.md#twopaths-index-b)
+
+A courtyard, an elderly dog and a wooden duck put a neighborhood to the test. How easy is it to find company and how easy is it to leave?
+
 ## <a name="sundays-index-a"></a>[For Sale, Two Perfectly Good Sunday Afternoons](for-sale-two-perfectly-good-sunday-afternoons.md#sundays-index-b)
 
 Three people keep every minute of their free time and lose Sunday dinner. Who can get it back, and who will be doing the dishes?
