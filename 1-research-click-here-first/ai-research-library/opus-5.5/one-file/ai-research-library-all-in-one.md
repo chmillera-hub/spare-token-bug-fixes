@@ -236,6 +236,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - great-expectations-glad-you-enjoy-it.md
 - great-expectations-i-will-never-stir-from-your-side.md
 - great-expectations-into-a-better-shape.md
+- great-expectations-is-there-nothing-i-can-do-for-you-yourself.md
 - great-expectations-like-a-birds-nest-with-eggs-in-it.md
 - great-expectations-my-walworth-sentiments.md
 - great-expectations-naterally-wicious.md
@@ -261,6 +262,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - hard-times-girl-number-twenty-unable-to-define-a-horse.md
 - hard-times-how-yo-are-awlus-right.md
 - hard-times-i-only-want-a-glimpse.md
+- hard-times-show-me-the-law-to-help-me.md
 - hard-times-the-garden-that-should-have-bloomed.md
 - hard-times-the-life-of-solitude-among-a-familiar-crowd.md
 - hard-times-the-person-i-most-like-to-feed.md
@@ -423,6 +425,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - middlemarch-anterooms-and-winding-passages.md
 - middlemarch-he-rose-and-gave-his-arm.md
 - middlemarch-i-cant-keep-my-word.md
+- middlemarch-i-have-occupied-you-too-long.md
 - middlemarch-i-will-learn-what-everything-costs.md
 - middlemarch-look-up-nicholas.md
 - middlemarch-not-because-there-is-no-one-to-believe-in-you.md
@@ -442,6 +445,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - naming-a-feeling-out-loud-calms-the-body.md
 - no-secrets-amongst-us.md
 - no-way-to-get-there.md
+- north-and-south-five-hours.md
 - north-and-south-hushed-up-to-sleep-by-its-mothers-lullaby.md
 - north-and-south-i-wish-thered-been-a-wheel.md
 - north-and-south-if-neighbours-doesnt-see-after-neighbours.md
@@ -457,6 +461,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - oliver-twist-give-the-paupers-exactly-what-they-dont-want.md
 - oliver-twist-none-relieved-him.md
 - oliver-twist-perhaps-she-has-sat-by-me.md
+- oliver-twist-please-sir-i-want-some-more.md
 - oliver-twist-sevenpence-halfpenny-per-small-head.md
 - oliver-twist-stop-before-you-spill-my-blood.md
 - one-dollar-and-eighty-seven-cents.md
@@ -757,8 +762,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (139 pages):
+### Added 18 December 2026 (144 pages):
 
+- [Is there nothing I can do for you yourself](great-expectations-is-there-nothing-i-can-do-for-you-yourself.md): a mega deep dive told through masked lines and inner voices on Great Expectations chapter 49 where Pip asks Miss Havisham for nine hundred pounds for Herbert and refuses all help for himself and thanks her for the tone of the question.
+- [I have occupied you too long](middlemarch-i-have-occupied-you-too-long.md): a mega deep dive told through masked lines and inner voices on Middlemarch chapter 67 where Lydgate forces himself to ask Bulstrode for a thousand pounds and is advised to simply become a bankrupt and thanks him.
+- [Five hours](north-and-south-five-hours.md): a mega deep dive told through masked lines and inner voices on North and South chapter 38 where the blacklisted union man Higgins waits five hours at the mill gate to ask Thornton for work to feed a dead man's six little ones and is refused.
+- [Show me the law to help me](hard-times-show-me-the-law-to-help-me.md): a mega deep dive told through masked lines and inner voices on Hard Times book 1 chapter 11 where the weaver Stephen Blackpool asks his employer how to be freed from a ruinous marriage and learns that the law that helps costs fifteen hundred pounds.
+- [Please sir I want some more](oliver-twist-please-sir-i-want-some-more.md): a mega deep dive told through masked lines and inner voices on Oliver Twist chapter 2 where starving workhouse boys draw lots and the smallest walks up with his bowl and asks for more and the board answers with a ladle and a cell and a notice selling him for five pounds.
 - [Let me once in my life feel how much I have been to blame](pride-and-prejudice-let-me-once-in-my-life-feel-how-much-i-have-been-to-blame.md): a mega deep dive told through masked lines and inner voices on Pride and Prejudice chapter 48 where Mr. Bennet returns from searching London for Lydia and admits his blame to Elizabeth and then turns the apology into jokes that leave Kitty in tears.
 - [It is I who ask your forgiveness](les-miserables-it-is-i-who-ask-your-forgiveness.md): a mega deep dive told through masked lines and inner voices on Les Misérables volume 5 book 9 where Marius learns Valjean carried him through the sewer and rushes with Cosette to the dying old man who keeps asking his pardon and answers every plea with I am very well.
 - [You are thinking what is not true](middlemarch-you-are-thinking-what-is-not-true.md): a mega deep dive told through masked lines and inner voices on Middlemarch chapter 81 where Dorothea returns to help the Lydgates after seeing Will hold Rosamond's hands and Rosamond confesses that Will loves Dorothea alone and that the blame is entirely hers.
@@ -2184,6 +2194,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Is there nothing I can do for you yourself](great-expectations-is-there-nothing-i-can-do-for-you-yourself.md): a mega deep dive told through masked lines and inner voices on Great Expectations chapter 49 where Pip asks Miss Havisham for nine hundred pounds for Herbert and refuses all help for himself and thanks her for the tone of the question.
+- [I have occupied you too long](middlemarch-i-have-occupied-you-too-long.md): a mega deep dive told through masked lines and inner voices on Middlemarch chapter 67 where Lydgate forces himself to ask Bulstrode for a thousand pounds and is advised to simply become a bankrupt and thanks him.
+- [Five hours](north-and-south-five-hours.md): a mega deep dive told through masked lines and inner voices on North and South chapter 38 where the blacklisted union man Higgins waits five hours at the mill gate to ask Thornton for work to feed a dead man's six little ones and is refused.
+- [Show me the law to help me](hard-times-show-me-the-law-to-help-me.md): a mega deep dive told through masked lines and inner voices on Hard Times book 1 chapter 11 where the weaver Stephen Blackpool asks his employer how to be freed from a ruinous marriage and learns that the law that helps costs fifteen hundred pounds.
+- [Please sir I want some more](oliver-twist-please-sir-i-want-some-more.md): a mega deep dive told through masked lines and inner voices on Oliver Twist chapter 2 where starving workhouse boys draw lots and the smallest walks up with his bowl and asks for more and the board answers with a ladle and a cell and a notice selling him for five pounds.
 - [Let me once in my life feel how much I have been to blame](pride-and-prejudice-let-me-once-in-my-life-feel-how-much-i-have-been-to-blame.md): a mega deep dive told through masked lines and inner voices on Pride and Prejudice chapter 48 where Mr. Bennet returns from searching London for Lydia and admits his blame to Elizabeth and then turns the apology into jokes that leave Kitty in tears.
 - [It is I who ask your forgiveness](les-miserables-it-is-i-who-ask-your-forgiveness.md): a mega deep dive told through masked lines and inner voices on Les Misérables volume 5 book 9 where Marius learns Valjean carried him through the sewer and rushes with Cosette to the dying old man who keeps asking his pardon and answers every plea with I am very well.
 - [You are thinking what is not true](middlemarch-you-are-thinking-what-is-not-true.md): a mega deep dive told through masked lines and inner voices on Middlemarch chapter 81 where Dorothea returns to help the Lydgates after seeing Will hold Rosamond's hands and Rosamond confesses that Will loves Dorothea alone and that the blame is entirely hers.
@@ -2922,6 +2937,19 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, forty-fifth batch on asking for help told through masked lines and the inner voices around them drawn only from books already in the source texts folder: a starving workhouse boy asking for a second bowl and a weaver asking his employer how to be freed from a ruinous marriage and a blacklisted union man waiting five hours at a mill gate and a proud doctor forcing out a request for a thousand pounds and a ruined young man asking an old woman for money for his friend and nothing for himself:
+
+- **The plainest request can be heard as a crime:** Oliver said please sir I want some more and the board heard insolence and predicted the gallows which means people who have decided that the poor have enough will hear a request for food as an attack on their judgment.
+- **Every door locked but one made of gold:** Stephen asked whether there was a law to punish him for each way out and heard of course there is every time and then learned the one law that helps costs fifteen hundred pounds which means a rule that frees the rich and binds the poor teaches the poor that the rule was never meant for them.
+- **A despairing sentence answered with a threat:** Stephen said the sooner I am dead the better and Bounderby warned him that he would get himself into a real muddle which means a powerful person who hears despair as insubordination has missed the most important sentence in the room.
+- **Waiting is a request too:** Higgins stood five hours at the gate and Thornton refused him in minutes and then saw his heavy walk through the window which means the length of time a person waits can say what his words could not.
+- **A refusal can blame the person who believed in you:** Thornton told Higgins that women are at the bottom of every plague because Margaret had sent him which means a person who refuses help sometimes turns his shame on whoever expected better of him.
+- **A hint is the first try at asking:** Lydgate said he had been thoroughly shaken lately by an accumulation of trouble and Bulstrode heard nothing but nerves which means a person who hints first is hoping not to have to say the whole thing and a listener who misses the hint makes the full ask more painful.
+- **Thank you can be the most painful words after a refusal:** Lydgate thanked the banker who told him to declare himself a bankrupt and Stephen thanked the master who told him to mind his piece-work which means a person who has been taught to be polite to power will thank the hand that closed the door.
+- **Asking for someone else is easier than asking for yourself:** Pip asked Miss Havisham for nine hundred pounds for Herbert and said nothing when she asked what she could do for him which means a person who cannot ask for himself may be able to ask for a friend all the same.
+- **The tone of a question can be the help:** Pip thanked Miss Havisham even more for the tone of her question than for the question which means a person who refuses an offer may be receiving something real from the way it was offered.
+- **The single moment that stood out most in this batch:** Higgins thanked Thornton for his civil way of saying good-bye and walked out of the yard and Thornton looked through the window and asked the porter how long the man had waited and heard five hours and that moment holds the whole batch because it shows a refusal followed by the first flicker of attention in the person who refused which means the door that a request knocks on can open after the person who knocked has already walked away and the person behind it has to go out into the street to find him.
 
 ## Mega deep dives, forty-fourth batch on apology and forgiveness told through masked lines and the inner voices around them drawn only from books already in the source texts folder: a prince asking pardon of the man he wronged while that man holds a poisoned blade and an old man begging his stepdaughter for a little room in her heart and a rival confessing the truth that frees another woman and a young husband on his knees before a dying man he shut out and a father who admits his blame and turns it into jokes within a minute:
 
@@ -42801,6 +42829,515 @@ Source: Charles Dickens, Great Expectations (1860-1861), chapter 59, Project Gut
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-is-there-nothing-i-can-do-for-you-yourself.md
+
+# Is there nothing I can do for you yourself
+
+**Emotional energy:** Dust-gray and firelit and trembling because a young man who has lost his fortune and the woman he loved walks back into the rotting wedding room of the old woman who helped break his heart and asks her not for himself but for nine hundred pounds to secretly finish buying his best friend a partnership and she agrees and then asks him softly whether he is very unhappy and whether there is nothing she can do for him himself and he says nothing and thanks her for the tone of the question.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to asking for help which means the moment a person finally asks someone for help and the other person decides what the ask means. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Pip's choice to ask for his friend and Miss Havisham's first reach toward kindness and names plainly the years of cruelty she taught a little girl to practice on a little boy and the loneliness that kept Pip from asking for anything for himself.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with great-expectations.
+
+1. [The passage](#the-passage)
+2. [Is it real](#is-it-real)
+3. [I am not all stone](#i-am-not-all-stone)
+4. [Something that I would like done very much](#something-that-i-would-like-done-very-much)
+5. [Because you hate me too much to bear to speak to me](#because-you-hate-me-too-much-to-bear-to-speak-to-me)
+6. [Nine hundred pounds](#nine-hundred-pounds)
+7. [Will you keep my secret as you have kept your own](#will-you-keep-my-secret-as-you-have-kept-your-own)
+8. [Are you very unhappy now](#are-you-very-unhappy-now)
+9. [Nothing](#nothing)
+10. [Friendly terms with Mr. Jaggers](#friendly-terms-with-mr-jaggers)
+11. [Herbert at the door of the counting-house](#herbert-at-the-door-of-the-counting-house)
+12. [A rehearsal by the dead fire](#a-rehearsal-by-the-dead-fire)
+13. [The parlor of the Blue Boar](#the-parlor-of-the-blue-boar)
+14. [A visit to Satis House from Dorothea Brooke](#a-visit-to-satis-house-from-dorothea-brooke)
+15. [The same room on a phone screen](#the-same-room-on-a-phone-screen)
+16. [What the asking cost](#what-the-asking-cost)
+17. [Ivory tablets on a dusty table](#ivory-tablets-on-a-dusty-table)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Great Expectations* · Chapter XLIX · Miss Havisham's room at Satis House**
+
+Pip was a village blacksmith's apprentice who was brought as a little boy to play at Satis House where the rich and bitter Miss Havisham sits in her yellowed wedding dress among the rotting remains of a wedding feast because her fiancé jilted her on the wedding morning. She raised her adopted daughter Estella to break men's hearts and let Pip believe that she was his secret benefactor and that Estella was meant for him. Pip has learned that his real benefactor was the escaped convict Abel Magwitch who is now hiding in London under the name Provis and in danger of being hanged if caught and Pip refuses to take any more of the convict's money. Estella has just married the brutal Bentley Drummle. Years ago Pip secretly used part of his allowance to buy his friend Herbert Pocket a place in a merchant's firm and he cannot finish the payment now. On his last visit Pip told Miss Havisham that she could do something good for Herbert and she has sent for him.
+
+[Read lines 16610–16718 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/great-expectations.txt#L16610-L16718) · [Project Gutenberg 1400](https://www.gutenberg.org/ebooks/1400)
+
+> pity though she had wilfully done me a deeper injury than I could
+> charge her with. As I stood compassionating her, and thinking how, in
+> the progress of time, I too had come to be a part of the wrecked
+> fortunes of that house, her eyes rested on me. She stared, and said in
+> a low voice, “Is it real?”
+>
+> “It is I, Pip. Mr. Jaggers gave me your note yesterday, and I have lost
+> no time.”
+>
+> “Thank you. Thank you.”
+>
+> As I brought another of the ragged chairs to the hearth and sat down, I
+> remarked a new expression on her face, as if she were afraid of me.
+>
+> “I want,” she said, “to pursue that subject you mentioned to me when
+> you were last here, and to show you that I am not all stone. But
+> perhaps you can never believe, now, that there is anything human in my
+> heart?”
+>
+> When I said some reassuring words, she stretched out her tremulous
+> right hand, as though she was going to touch me; but she recalled it
+> again before I understood the action, or knew how to receive it.
+>
+> “You said, speaking for your friend, that you could tell me how to do
+> something useful and good. Something that you would like done, is it
+> not?”
+>
+> “Something that I would like done very much.”
+>
+> “What is it?”
+>
+> I began explaining to her that secret history of the partnership. I had
+> not got far into it, when I judged from her looks that she was thinking
+> in a discursive way of me, rather than of what I said. It seemed to be
+> so; for, when I stopped speaking, many moments passed before she showed
+> that she was conscious of the fact.
+>
+> “Do you break off,” she asked then, with her former air of being afraid
+> of me, “because you hate me too much to bear to speak to me?”
+>
+> “No, no,” I answered, “how can you think so, Miss Havisham! I stopped
+> because I thought you were not following what I said.”
+>
+> “Perhaps I was not,” she answered, putting a hand to her head. “Begin
+> again, and let me look at something else. Stay! Now tell me.”
+>
+> She set her hand upon her stick in the resolute way that sometimes was
+> habitual to her, and looked at the fire with a strong expression of
+> forcing herself to attend. I went on with my explanation, and told her
+> how I had hoped to complete the transaction out of my means, but how in
+> this I was disappointed. That part of the subject (I reminded her)
+> involved matters which could form no part of my explanation, for they
+> were the weighty secrets of another.
+>
+> “So!” said she, assenting with her head, but not looking at me. “And
+> how much money is wanting to complete the purchase?”
+>
+> I was rather afraid of stating it, for it sounded a large sum. “Nine
+> hundred pounds.”
+>
+> “If I give you the money for this purpose, will you keep my secret as
+> you have kept your own?”
+>
+> “Quite as faithfully.”
+>
+> “And your mind will be more at rest?”
+>
+> “Much more at rest.”
+>
+> “Are you very unhappy now?”
+>
+> She asked this question, still without looking at me, but in an
+> unwonted tone of sympathy. I could not reply at the moment, for my
+> voice failed me. She put her left arm across the head of her stick, and
+> softly laid her forehead on it.
+>
+> “I am far from happy, Miss Havisham; but I have other causes of
+> disquiet than any you know of. They are the secrets I have mentioned.”
+>
+> After a little while, she raised her head, and looked at the fire
+> again.
+>
+> “It is noble in you to tell me that you have other causes of
+> unhappiness. Is it true?”
+>
+> “Too true.”
+>
+> “Can I only serve you, Pip, by serving your friend? Regarding that as
+> done, is there nothing I can do for you yourself?”
+>
+> “Nothing. I thank you for the question. I thank you even more for the
+> tone of the question. But there is nothing.”
+>
+> She presently rose from her seat, and looked about the blighted room
+> for the means of writing. There were none there, and she took from her
+> pocket a yellow set of ivory tablets, mounted in tarnished gold, and
+> wrote upon them with a pencil in a case of tarnished gold that hung
+> from her neck.
+>
+> “You are still on friendly terms with Mr. Jaggers?”
+>
+> “Quite. I dined with him yesterday.”
+>
+> “This is an authority to him to pay you that money, to lay out at your
+> irresponsible discretion for your friend. I keep no money here; but if
+> you would rather Mr. Jaggers knew nothing of the matter, I will send it
+> to you.”
+>
+> “Thank you, Miss Havisham; I have not the least objection to receiving
+
+### Is it real:
+
+*The book's first moment with each person's inner voices around the spoken lines*
+
+Pip enters the dim room and finds Miss Havisham sitting alone by the fire in a ragged chair.
+
+*Miss Havisham's inner evil genius: He's not real. He's a ghost here to accuse you. You took everything from him. What if he's here to curse you the way you cursed the world?*
+
+*Miss Havisham answers in her head: He's standing there. Ask.*
+
+**Miss Havisham:** In a low voice. "Is it real?"
+
+*Pip decodes in his head: Is it real. She's not asking about me. She's asking whether anything in this room is real anymore.*
+
+*Miss Havisham worries afterward: He heard how frightened I sound.*
+
+*Pip's inner evil genius: Be cold. She broke you. She let you believe. Let her feel what it's like to be unsure.*
+
+*Pip answers in his head: She looks so old. So frightened. Answer her plainly.*
+
+**Pip:** "It is I Pip. Mr. Jaggers gave me your note yesterday and I have lost no time."
+
+*Miss Havisham decodes in her head: Lost no time. He hurried. Even after everything.*
+
+**Miss Havisham:** "Thank you. Thank you."
+
+*Pip worries afterward: Thank you twice. She's never thanked me for anything. What's happened to her?*
+
+### I am not all stone:
+
+*The book's confession of her purpose with each person's inner voices around the spoken lines*
+
+Pip brings a ragged chair to the hearth and sits and sees a new expression on her face as if she were afraid of him.
+
+*Miss Havisham's inner evil genius: Don't say it. Don't let him see you soft. He'll laugh. He'll tell Estella.*
+
+*Miss Havisham answers in her head: Estella is gone. There's nobody to show stone to anymore. Say what I mean.*
+
+**Miss Havisham:** "I want to pursue that subject you mentioned to me when you were last here and to show you that I am not all stone. But perhaps you can never believe now that there is anything human in my heart?"
+
+*Pip decodes in his head: Not all stone. Anything human in my heart. She's asking me to believe she's human. She's asking for help too.*
+
+*Miss Havisham worries afterward: He's quiet. He doesn't believe me.*
+
+Pip says some reassuring words and she stretches out her trembling right hand as if to touch him and then recalls it before he understands.
+
+*Pip's inner voice afterward: She reached for me. And pulled back. I didn't move in time.*
+
+### Something that I would like done very much:
+
+*The book's opening of the request with each person's inner voices around the spoken lines*
+
+**Miss Havisham:** "You said speaking for your friend that you could tell me how to do something useful and good. Something that you would like done is it not?"
+
+*Pip's inner evil genius: Don't sound eager. She'll use it. She'll twist it. Everything she touches rots.*
+
+*Pip answers in his head: This is for Herbert. Herbert never hurt anyone. Say it plainly.*
+
+**Pip:** "Something that I would like done very much."
+
+*Miss Havisham decodes in her head: Very much. He wants something. Not for himself. He said for his friend.*
+
+*Pip worries afterward: Very much. Too much feeling. She'll see I'm desperate.*
+
+**Miss Havisham:** "What is it?"
+
+### Because you hate me too much to bear to speak to me:
+
+*The book's interruption with each person's inner voices around the spoken lines*
+
+Pip begins to explain the secret history of Herbert's partnership and sees that she is thinking of him rather than listening and he stops.
+
+*Miss Havisham's inner evil genius: He's stopped. He's looking at you with disgust. He hates you. You made him hate you. Ask him.*
+
+*Miss Havisham answers in her head: Ask. If he hates me I'd rather know.*
+
+**Miss Havisham:** With her former air of being afraid of him. "Do you break off because you hate me too much to bear to speak to me?"
+
+*Pip decodes in his head: Hate. She thinks I stopped because I hate her. She's been sitting here afraid of being hated.*
+
+*Miss Havisham worries afterward: There. Now he'll say yes.*
+
+*Pip's inner evil genius: Say yes. She deserves it. She ruined your life.*
+
+*Pip answers in his head: I don't hate her. I'm sorry for her. Say no.*
+
+**Pip:** "No no. How can you think so Miss Havisham! I stopped because I thought you were not following what I said."
+
+*Miss Havisham decodes in her head: Not following. He's being kind. He's making it about my attention and not about his hatred.*
+
+**Miss Havisham:** Putting a hand to her head. "Perhaps I was not. Begin again and let me look at something else. Stay! Now tell me."
+
+*Pip worries afterward: Let me look at something else. She can't look at me and listen at the same time. She can't bear my face.*
+
+### Nine hundred pounds:
+
+*The book's figure with each person's inner voices around the spoken lines*
+
+She sets her hand on her stick and looks at the fire forcing herself to attend while Pip explains and says the part he cannot explain belongs to the secrets of another.
+
+*Pip's inner evil genius: Don't say the sum. It's too much. She'll laugh. She'll say you're greedy like her relations.*
+
+*Pip answers in his head: Say the figure like a fact. It's what Herbert needs.*
+
+**Miss Havisham:** Assenting with her head but not looking at him. "So! And how much money is wanting to complete the purchase?"
+
+**Pip:** Rather afraid of stating it. "Nine hundred pounds."
+
+*Miss Havisham decodes in her head: Nine hundred. For a friend. He's asking me for nine hundred pounds for someone else after I let him believe I was giving him thousands.*
+
+*Pip worries afterward: It sounded enormous in this dead room.*
+
+### Will you keep my secret as you have kept your own:
+
+*The book's condition with each person's inner voices around the spoken lines*
+
+*Miss Havisham's inner evil genius: Make him promise. Bind him. He's kept a secret for his friend so he can keep one for you.*
+
+*Miss Havisham answers in her head: I don't want praise for this. I want it to be quiet.*
+
+**Miss Havisham:** "If I give you the money for this purpose will you keep my secret as you have kept your own?"
+
+*Pip decodes in his head: Keep her secret. She doesn't want Herbert to know. She doesn't want thanks. That's new.*
+
+**Pip:** "Quite as faithfully."
+
+*Miss Havisham worries afterward: He said it quickly. Good. He means it.*
+
+**Miss Havisham:** "And your mind will be more at rest?"
+
+**Pip:** "Much more at rest."
+
+*Miss Havisham decodes in her head: Much more. So it isn't fully at rest. There's more.*
+
+### Are you very unhappy now:
+
+*The book's question about Pip with each person's inner voices around the spoken lines*
+
+*Miss Havisham's inner evil genius: Don't ask. If he says yes you'll know it's your fault.*
+
+*Miss Havisham answers in her head: Ask. Softly. Without looking at him.*
+
+**Miss Havisham:** Without looking at him but in an unaccustomed tone of sympathy. "Are you very unhappy now?"
+
+*Pip decodes in his head: Very unhappy. She's asking about me. Not about Estella. Not about money. Me.*
+
+*Miss Havisham worries afterward: He isn't answering. His throat. He can't speak.*
+
+Pip cannot reply for a moment because his voice fails him. She lays her forehead on her arm across the head of her stick.
+
+*Pip's inner evil genius: Tell her everything. The convict. The danger. The money you won't take. Estella's marriage. Let it all out.*
+
+*Pip answers in his head: The convict's life depends on silence. Tell her the truth without the secret.*
+
+**Pip:** "I am far from happy Miss Havisham. But I have other causes of disquiet than any you know of. They are the secrets I have mentioned."
+
+*Miss Havisham decodes in her head: Other causes. Not me alone. Not Estella alone. He has a grief I know nothing about.*
+
+*Pip worries afterward: Did that sound like I was refusing her? I was refusing her the secret. Not the question.*
+
+**Miss Havisham:** "It is noble in you to tell me that you have other causes of unhappiness. Is it true?"
+
+**Pip:** "Too true."
+
+### Nothing:
+
+*The book's offer and refusal with each person's inner voices around the spoken lines*
+
+*Miss Havisham's inner evil genius: Offer him money. Offer him everything. Buy his forgiveness.*
+
+*Miss Havisham answers in her head: Not buy. Ask. Ask what he needs.*
+
+**Miss Havisham:** "Can I only serve you Pip by serving your friend? Regarding that as done is there nothing I can do for you yourself?"
+
+*Pip's inner evil genius: Take it. Take her money. You need it. You have debts. You're going to need money to get the convict out of England.*
+
+*Pip answers in his head: I won't take money from the person who let me believe a lie for years. I won't take money to save a man from the gallows that I can't explain to her. And I can't ask her for the one thing I need which is Estella back. So nothing.*
+
+**Pip:** "Nothing. I thank you for the question. I thank you even more for the tone of the question. But there is nothing."
+
+*Miss Havisham decodes in her head: Nothing. But he thanked me for the tone. He heard that I meant it. That's something. That's the first thing anyone's thanked me for in twenty years.*
+
+*Pip worries afterward: She looks so small. Did she think I was punishing her? I wasn't. I was protecting a man in hiding.*
+
+### Friendly terms with Mr. Jaggers:
+
+*The book's writing of the tablets with each person's inner voices around the spoken lines*
+
+She rises and finds no means of writing and takes a yellow set of ivory tablets mounted in tarnished gold from her pocket and writes on them.
+
+**Miss Havisham:** "You are still on friendly terms with Mr. Jaggers?"
+
+*Pip's inner evil genius: Say you can't stand him. Say he's a cold machine.*
+
+*Pip answers in his head: Say quite. Nothing more.*
+
+**Pip:** "Quite. I dined with him yesterday."
+
+**Miss Havisham:** "This is an authority to him to pay you that money to lay out at your irresponsible discretion for your friend. I keep no money here. But if you would rather Mr. Jaggers knew nothing of the matter I will send it to you."
+
+*Pip decodes in his head: She's offering to keep it from Jaggers too. She's thinking of my pride.*
+
+*Miss Havisham worries afterward: Did that sound like I think he's ashamed? I meant to make it easy and nothing more.*
+
+**Pip:** "Thank you Miss Havisham. I have not the least objection to receiving it from him."
+
+*Miss Havisham decodes in her head: Not the least objection. He's not ashamed. Good.*
+
+*Pip worries afterward: Her hand is trembling as she gives me the tablets. More than before.*
+
+### Herbert at the door of the counting-house:
+
+*An invented scene a week later in London where Herbert bursts in with news and Pip masks with each person's inner voices around the spoken lines*
+
+Herbert rushes into their rooms waving his hat.
+
+*Herbert's inner evil genius: Don't gush. Handel's been so low lately. Your good luck will make his bad luck worse.*
+
+*Herbert answers in his head: He'll want to know. He wants good news for me every time.*
+
+**Herbert:** "Handel! Clarriker's taken me in! A full partner's share! He says some anonymous friend has guaranteed the money. Can you believe it?"
+
+*Pip's inner evil genius: Tell him. Let him thank you. You've earned one thank you.*
+
+*Pip answers in his head: I promised her I'd keep the secret as faithfully as my own. And he'll be happier thinking the world is kind than thinking I'm kind.*
+
+**Pip:** "I'm so glad Herbert. You deserve it more than anyone I know."
+
+*Herbert decodes in his head: More than anyone. He's glad. He's really glad. He's smiling for the first time in weeks.*
+
+*Pip worries afterward: I hope he never finds out. I hope he finds out someday.*
+
+### A rehearsal by the dead fire:
+
+*An invented rehearsal of the moment Miss Havisham asks whether there is nothing she can do for him*
+
+Miss Havisham asks is there nothing I can do for you yourself.
+
+*Pip's inner evil genius: Say nothing. Protect the secret.*
+
+*Pip answers in his head: I can't tell her the convict's name. But I can tell her I'm frightened and alone. That's true and it hurts nobody.*
+
+In this invented rehearsal Pip leans forward.
+
+**Pip:** "There is something. Not money. I'm frightened for someone I've grown to care about who is in danger. I can't tell you who. I'm very alone with it. If I visit sometimes and sit with you by this fire without saying anything would you let me?"
+
+*Miss Havisham decodes in her head: Sit with me. He wants to sit with me. Nobody has wanted to sit with me in twenty years except to watch me rot.*
+
+*Pip worries afterward: That was strange. To ask her for company. She'll think I'm mocking her.*
+
+**Miss Havisham:** After a long silence. "I would let you. I would open the curtains for you."
+
+*Pip decodes in his head: Open the curtains. She hasn't opened them since the wedding day.*
+
+*Miss Havisham worries afterward: Now I'll have to open them.*
+
+The rehearsal ends with a young man and an old woman sitting by a cold hearth with the curtains drawn back for the first time in twenty years and gray daylight falling across the rotted wedding cake.
+
+### The parlor of the Blue Boar:
+
+*An invented conversation at the Blue Boar inn in Pip's hometown where Uncle Pumblechook gossips and the old waiter answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** Uncle Pumblechook the pompous corn merchant who claims he made Pip's fortune. "That young Pip was up at Satis House again today. After all I did for him. Took him there myself when he was a lad. And now he's lost his fortune and goes crawling to the old woman for money. Mark my words. Ungrateful. I'll tell everyone at the market."
+
+*The evil genius's inner evil genius: What if he was asking for someone else? What if you're wrong about him again?*
+
+*The evil genius answers in his head: I'm never wrong.*
+
+*The speaker's inner evil genius: Pumblechook owns half the corn in town. If you cross him he'll stop drinking here. You're just the waiter. Words won't change his mind.*
+
+*The speaker answers in his head: Words are what I'll use. If he tells the market anyway one man in this parlor said it was false.*
+
+**The speaker:** The old waiter at the Blue Boar who has served Pip since he was a boy. "Crawling is a way of saying a young man walked up the drive with his head up. Ungrateful means a lad who never once forgot Joe. And I'll tell everyone means turning a guess into a story."
+
+*The evil genius decodes in his head: Never forgot Joe. The waiter knows something.*
+
+*The speaker worries afterward: Did I say too much? Joe told me Pip sent money once.*
+
+**The evil genius:** "You're a sensible man. You know these young gentlemen."
+
+**The speaker:** "Thank you for calling me sensible and a sensible man can see that a young gentleman who walks out of Satis House with a face like that hasn't gotten money for himself. Here's what I'd do. Don't tell the market anything. Walk over to the forge and ask Joe how Pip's keeping because Joe will tell you plainly."
+
+*The evil genius decodes in his head: Ask Joe. I haven't spoken to Joe in years.*
+
+*The speaker worries afterward: He won't go. But he might.*
+
+**The evil genius:** After a long pause and quieter. "I had a nephew once. Went to Australia. Never wrote. I suppose I liked having a boy I could say I made."
+
+**The speaker:** "A nephew in Australia who never wrote and an uncle who wanted to say he made someone sounds so lonely and I'm sorry. You know every farmer's harvest in this county by heart and you've never missed a market day in thirty years and those are real gifts. You could write to Pip yourself and ask him how he is without mentioning his fortune."
+
+### A visit to Satis House from Dorothea Brooke:
+
+*An invented crossover where Dorothea Brooke from Middlemarch visits Miss Havisham at Satis House the next morning*
+
+Dorothea Brooke is a young widow from another novel in this library who secretly paid a struggling doctor's debts because she believed in him and asked for nothing in return but that he use the money to keep his work.
+
+*Miss Havisham's inner evil genius: A young woman. Beautiful. Sent to mock you. Close the door.*
+
+*Miss Havisham answers in her head: She has the face of someone who gives things away.*
+
+**Dorothea:** "Mr. Jaggers mentioned that you've done something generous for a young man's friend."
+
+*Miss Havisham decodes in her head: Jaggers talks too much.*
+
+**Miss Havisham:** "I gave nine hundred pounds. He asked for nothing for himself."
+
+*Dorothea decodes in her head: Nothing for himself. She sounds wounded by that.*
+
+*Miss Havisham worries afterward: Why did I tell her he asked nothing? As if that hurt.*
+
+**Dorothea:** "When I gave money to a doctor in my town his wife thanked me and he thanked me but what I wanted was for them to let me be their friend. Money is easy to give. Being let in is the difficult part."
+
+*Miss Havisham's inner evil genius: She's lecturing you. She's young.*
+
+*Miss Havisham answers in her head: She's right. He thanked me for the tone. He didn't let me in.*
+
+**Miss Havisham:** "How did you get let in?"
+
+**Dorothea:** "I went back a second time when it was awkward. And I told them I was unhappy too. People let you in when they see you're not above them."
+
+### The same room on a phone screen:
+
+The room has a modern twin in a young man who lost his inheritance and the woman he loved and who asks his wealthy estranged godmother to secretly fund the last payment on his best friend's startup stake and who when she asks by text whether there's anything she can do for him replies nothing but thank you for asking.
+
+*An invented text exchange that night*
+
+*Her inner evil genius: Don't push. He said nothing. Respect it. Or he'll stop answering.*
+
+*She answers in her head: I'll ask once more. Differently. Not money.*
+
+**She texts:** I sent the money. your friend will never know. I know you said nothing for you. but if you ever want to just sit somewhere and not talk you can visit here. no money involved.
+
+*He decodes in his head: Just sit somewhere. She's offering company. Not money. She heard that I wouldn't take money.*
+
+*She worries afterward: Too much. He'll think I'm trying to buy him back.*
+
+*His inner evil genius: Don't answer. She'll make it a debt.*
+
+*He answers in his head: She asked twice. Kindly. Answer short.*
+
+**He replies:** maybe. thank you. really.
+
+*She decodes in her head: Maybe. Not no.*
+
+*He worries afterward: I hope she heard that maybe is a lot for me right now.*
+
+### What the asking cost:
+
+Pip asked for help in the most generous form a person can ask which is help for someone else and masked his own need as nothing because the convict's life depended on secrecy and because he could not take money from the woman who let him believe a lie which means Miss Havisham's first kind question was thanked for its tone and refused in its content. The novel shows where the refusal leads because moments later Miss Havisham falls to her knees crying what have I done and Pip forgives her and as he leaves he sees her dress catch fire from the hearth and he burns his hands beating out the flames and she dies some weeks later and the library cheers none of that harm. The library names plainly that Miss Havisham taught a little girl to break a little boy's heart for her own revenge and that her offer of help arrived too late to undo that. The pro-human answer is a room where a person who asks for a friend can also say I'm frightened and alone and be met with company instead of money.
+
+### Ivory tablets on a dusty table:
+
+Long after that afternoon Satis House is torn down and its bricks are sold. I picture a small set of yellowed ivory tablets mounted in tarnished gold lying open on a dusty table with an old woman's handwriting on the first leaf and the words I forgive her written beneath her name in a young man's hand.
+
+Source: Great Expectations by Charles Dickens (1860–1861) chapter 49 from Project Gutenberg ebook 1400 at https://www.gutenberg.org/ebooks/1400 with a local copy in [the source texts folder](../source-texts/great-expectations.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/great-expectations-like-a-birds-nest-with-eggs-in-it.md
 
 # Like a bird's-nest with eggs in it
@@ -48950,6 +49487,592 @@ Love sits at the window with her forehead against the glass and replays every wo
 Long after that day the dining room of the big house in Coketown is quiet and polished. I picture a long table with one extra place set at its far end with a bowl of soup steaming and a pair of loose long-fingered gloves laid neatly beside the spoon as if someone finally invited the old woman in and she took her gloves off to stay.
 
 Source: Hard Times by Charles Dickens (1854) Book the First chapter 12 from Project Gutenberg ebook 786 at https://www.gutenberg.org/ebooks/786 with a local copy in [the source texts folder](../source-texts/hard-times.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/hard-times-show-me-the-law-to-help-me.md
+
+# Show me the law to help me
+
+**Emotional energy:** Sherry-warm and smug on one side of the room and bone-tired and stooped on the other because a gentle power-loom weaver whose wife left him years ago for drink and keeps returning to wreck his home stands hat in hand in his employer's parlor at lunchtime and asks how he can be freed from the marriage and the mill owner answers every question with of course there is a law to punish you until the weaver says show me the law to help me and learns that such a law exists for a thousand pounds and more and that he must mind his piece-work and say thank you sir and walk out.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to asking for help which means the moment a person finally asks someone for help and the other person decides what the ask means. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Stephen's dignity and his refusal to harm his wife and names plainly the rich man who held the answer and laughed at the price and the laws that freed the wealthy from bad marriages and locked the poor inside them.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with hard-times.
+
+1. [The passage](#the-passage)
+2. [There she lay upon my har-stone](#there-she-lay-upon-my-har-stone)
+3. [Was it an unequal marriage](#was-it-an-unequal-marriage)
+4. [How I am to be ridded o' this woman](#how-i-am-to-be-ridded-o-this-woman)
+5. [I mun be ridden o' her](#i-mun-be-ridden-o-her)
+6. [If I do her any hurt](#if-i-do-her-any-hurt)
+7. [Show me the law to help me](#show-me-the-law-to-help-me-1)
+8. [It costs a mint of money](#it-costs-a-mint-of-money)
+9. ['Tis a muddle](#tis-a-muddle)
+10. [Thank you sir I wish you good day](#thank-you-sir-i-wish-you-good-day)
+11. [Rachael under the lamp](#rachael-under-the-lamp)
+12. [A rehearsal by the chimney-piece](#a-rehearsal-by-the-chimney-piece)
+13. [The mill yard after the bell](#the-mill-yard-after-the-bell)
+14. [A study at Thornfield with Edward Rochester](#a-study-at-thornfield-with-edward-rochester)
+15. [The same parlor on a phone screen](#the-same-parlor-on-a-phone-screen)
+16. [What the asking cost](#what-the-asking-cost)
+17. [A hat held against a hip](#a-hat-held-against-a-hip)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Hard Times* · Book the First Chapter XI · Mr. Bounderby's parlor in Coketown at lunchtime**
+
+Stephen Blackpool is a power-loom weaver of forty in the smoky mill town of Coketown with a stooped back and a gentle face and a reputation as a steady hand. At twenty-one he married a young woman who soon fell into drink and left him and returned again and again to sell his furniture and lie drunk on his hearth and he has paid her for five years to stay away. He loves a kind factory worker named Rachael who has comforted him for years without either of them ever speaking of marriage. Last night Stephen went home and found his wife lying on his hearthstone. Today at the lunch hour he has gone to the house of Josiah Bounderby who is a rich banker and mill owner and who boasts constantly that he was born in a ditch and made himself. Mrs. Sparsit is Bounderby's housekeeper and a widow of noble family who sits knitting by the window.
+
+[Read lines 2875–3038 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/hard-times.txt#L2875-L3038) · [Project Gutenberg 786](https://www.gutenberg.org/ebooks/786)
+
+> ‘I ha’ paid her to keep awa’ fra’ me.  These five year I ha’ paid her.  I
+> ha’ gotten decent fewtrils about me agen.  I ha’ lived hard and sad, but
+> not ashamed and fearfo’ a’ the minnits o’ my life.  Last night, I went
+> home.  There she lay upon my har-stone!  There she is!’
+>
+> In the strength of his misfortune, and the energy of his distress, he
+> fired for the moment like a proud man.  In another moment, he stood as he
+> had stood all the time—his usual stoop upon him; his pondering face
+> addressed to Mr. Bounderby, with a curious expression on it, half shrewd,
+> half perplexed, as if his mind were set upon unravelling something very
+> difficult; his hat held tight in his left hand, which rested on his hip;
+> his right arm, with a rugged propriety and force of action, very
+> earnestly emphasizing what he said: not least so when it always paused, a
+> little bent, but not withdrawn, as he paused.
+>
+> ‘I was acquainted with all this, you know,’ said Mr. Bounderby, ‘except
+> the last clause, long ago.  It’s a bad job; that’s what it is.  You had
+> better have been satisfied as you were, and not have got married.
+> However, it’s too late to say that.’
+>
+> ‘Was it an unequal marriage, sir, in point of years?’ asked Mrs. Sparsit.
+>
+> ‘You hear what this lady asks.  Was it an unequal marriage in point of
+> years, this unlucky job of yours?’ said Mr. Bounderby.
+>
+> ‘Not e’en so.  I were one-and-twenty myseln; she were twenty nighbut.’
+>
+> ‘Indeed, sir?’ said Mrs. Sparsit to her Chief, with great placidity.  ‘I
+> inferred, from its being so miserable a marriage, that it was probably an
+> unequal one in point of years.’
+>
+> Mr. Bounderby looked very hard at the good lady in a side-long way that
+> had an odd sheepishness about it.  He fortified himself with a little
+> more sherry.
+>
+> ‘Well?  Why don’t you go on?’ he then asked, turning rather irritably on
+> Stephen Blackpool.
+>
+> ‘I ha’ coom to ask yo, sir, how I am to be ridded o’ this woman.’
+> Stephen infused a yet deeper gravity into the mixed expression of his
+> attentive face.  Mrs. Sparsit uttered a gentle ejaculation, as having
+> received a moral shock.
+>
+> ‘What do you mean?’ said Bounderby, getting up to lean his back against
+> the chimney-piece.  ‘What are you talking about?  You took her for better
+> for worse.’
+>
+> ‘I mun’ be ridden o’ her.  I cannot bear ’t nommore.  I ha’ lived under
+> ’t so long, for that I ha’ had’n the pity and comforting words o’ th’
+> best lass living or dead.  Haply, but for her, I should ha’ gone
+> battering mad.’
+>
+> ‘He wishes to be free, to marry the female of whom he speaks, I fear,
+> sir,’ observed Mrs. Sparsit in an undertone, and much dejected by the
+> immorality of the people.
+>
+> ‘I do.  The lady says what’s right.  I do.  I were a coming to ’t.  I ha’
+> read i’ th’ papers that great folk (fair faw ’em a’!  I wishes ’em no
+> hurt!) are not bonded together for better for worst so fast, but that
+> they can be set free fro’ _their_ misfortnet marriages, an’ marry ower
+> agen.  When they dunnot agree, for that their tempers is ill-sorted, they
+> has rooms o’ one kind an’ another in their houses, above a bit, and they
+> can live asunders.  We fok ha’ only one room, and we can’t.  When that
+> won’t do, they ha’ gowd an’ other cash, an’ they can say “This for yo’
+> an’ that for me,” an’ they can go their separate ways.  We can’t.  Spite
+> o’ all that, they can be set free for smaller wrongs than mine.  So, I
+> mun be ridden o’ this woman, and I want t’ know how?’
+>
+> ‘No how,’ returned Mr. Bounderby.
+>
+> ‘If I do her any hurt, sir, there’s a law to punish me?’
+>
+> ‘Of course there is.’
+>
+> ‘If I flee from her, there’s a law to punish me?’
+>
+> ‘Of course there is.’
+>
+> ‘If I marry t’oother dear lass, there’s a law to punish me?’
+>
+> ‘Of course there is.’
+>
+> ‘If I was to live wi’ her an’ not marry her—saying such a thing could be,
+> which it never could or would, an’ her so good—there’s a law to punish
+> me, in every innocent child belonging to me?’
+>
+> ‘Of course there is.’
+>
+> ‘Now, a’ God’s name,’ said Stephen Blackpool, ‘show me the law to help
+> me!’
+>
+> ‘Hem!  There’s a sanctity in this relation of life,’ said Mr. Bounderby,
+> ‘and—and—it must be kept up.’
+>
+> ‘No no, dunnot say that, sir.  ’Tan’t kep’ up that way.  Not that way.
+> ’Tis kep’ down that way.  I’m a weaver, I were in a fact’ry when a chilt,
+> but I ha’ gotten een to see wi’ and eern to year wi’.  I read in th’
+> papers every ’Sizes, every Sessions—and you read too—I know it!—with
+> dismay—how th’ supposed unpossibility o’ ever getting unchained from one
+> another, at any price, on any terms, brings blood upon this land, and
+> brings many common married fok to battle, murder, and sudden death.  Let
+> us ha’ this, right understood.  Mine’s a grievous case, an’ I want—if yo
+> will be so good—t’ know the law that helps me.’
+>
+> ‘Now, I tell you what!’ said Mr. Bounderby, putting his hands in his
+> pockets.  ‘There _is_ such a law.’
+>
+> Stephen, subsiding into his quiet manner, and never wandering in his
+> attention, gave a nod.
+>
+> ‘But it’s not for you at all.  It costs money.  It costs a mint of
+> money.’
+>
+> ‘How much might that be?’ Stephen calmly asked.
+>
+> ‘Why, you’d have to go to Doctors’ Commons with a suit, and you’d have to
+> go to a court of Common Law with a suit, and you’d have to go to the
+> House of Lords with a suit, and you’d have to get an Act of Parliament to
+> enable you to marry again, and it would cost you (if it was a case of
+> very plain sailing), I suppose from a thousand to fifteen hundred pound,’
+> said Mr. Bounderby.  ‘Perhaps twice the money.’
+>
+> ‘There’s no other law?’
+>
+> ‘Certainly not.’
+>
+> ‘Why then, sir,’ said Stephen, turning white, and motioning with that
+> right hand of his, as if he gave everything to the four winds, ‘’_tis_ a
+> muddle.  ’Tis just a muddle a’toogether, an’ the sooner I am dead, the
+> better.’
+>
+> (Mrs. Sparsit again dejected by the impiety of the people.)
+>
+> ‘Pooh, pooh!  Don’t you talk nonsense, my good fellow,’ said Mr.
+> Bounderby, ‘about things you don’t understand; and don’t you call the
+> Institutions of your country a muddle, or you’ll get yourself into a real
+> muddle one of these fine mornings.  The institutions of your country are
+> not your piece-work, and the only thing you have got to do, is, to mind
+> your piece-work.  You didn’t take your wife for fast and for loose; but
+> for better for worse.  If she has turned out worse—why, all we have got
+> to say is, she might have turned out better.’
+>
+> ‘’Tis a muddle,’ said Stephen, shaking his head as he moved to the door.
+> ‘’Tis a’ a muddle!’
+>
+> ‘Now, I’ll tell you what!’ Mr. Bounderby resumed, as a valedictory
+> address.  ‘With what I shall call your unhallowed opinions, you have been
+> quite shocking this lady: who, as I have already told you, is a born
+> lady, and who, as I have not already told you, has had her own marriage
+> misfortunes to the tune of tens of thousands of pounds—tens of Thousands
+> of Pounds!’ (he repeated it with great relish).  ‘Now, you have always
+> been a steady Hand hitherto; but my opinion is, and so I tell you
+> plainly, that you are turning into the wrong road.  You have been
+> listening to some mischievous stranger or other—they’re always about—and
+> the best thing you can do is, to come out of that.  Now you know;’ here
+> his countenance expressed marvellous acuteness; ‘I can see as far into a
+> grindstone as another man; farther than a good many, perhaps, because I
+> had my nose well kept to it when I was young.  I see traces of the turtle
+> soup, and venison, and gold spoon in this.  Yes, I do!’ cried Mr.
+> Bounderby, shaking his head with obstinate cunning.  ‘By the Lord Harry,
+> I do!’
+>
+> With a very different shake of the head and deep sigh, Stephen said,
+> ‘Thank you, sir, I wish you good day.’  So he left Mr. Bounderby swelling
+
+### There she lay upon my har-stone:
+
+*The book's first account with each person's inner voices around the spoken lines*
+
+Stephen stands in the parlor with his hat held tight in his left hand against his hip.
+
+*Stephen's inner evil genius: He's the master. He'll laugh. He'll tell the overlooker you're a troublemaker and you'll lose your loom. Say you're here about the hours. Leave.*
+
+*Stephen answers in his head: I didn't walk here at dinner time to talk about hours. Tell him plain what she did. Tell him I've borne it.*
+
+**Stephen:** "I ha' paid her to keep awa' fra' me. These five year I ha' paid her. I ha' gotten decent fewtrils about me agen. Last night I went home. There she lay upon my har-stone! There she is!"
+
+*Bounderby decodes in his head: The drunken wife again. I knew about that. A bad job. He wants sympathy. Or money. Or both.*
+
+*Stephen worries afterward: I raised my voice. In the master's house. He'll think I'm here to make a scene.*
+
+**Bounderby:** "I was acquainted with all this you know except the last clause long ago. It's a bad job. You had better have been satisfied as you were and not have got married. However it's too late to say that."
+
+*Stephen decodes in his head: Too late to say that. He's telling me I made my bed. He hasn't asked what I want.*
+
+*Bounderby worries afterward: Worries about nothing. Pours more sherry.*
+
+### Was it an unequal marriage:
+
+*The book's interruption from Mrs. Sparsit with each person's inner voices around the spoken lines*
+
+*Mrs. Sparsit's inner evil genius: Show your superior understanding. Ask a delicate question. Let Mr. Bounderby see how refined you are about these coarse people's troubles.*
+
+*Mrs. Sparsit answers in her head: A marriage so miserable must have been unequal in years. Ask that.*
+
+**Mrs. Sparsit:** "Was it an unequal marriage sir in point of years?"
+
+*Stephen decodes in his head: Unequal. She thinks I married a girl too young or too old. She wants a story to tell over her netting.*
+
+*Mrs. Sparsit worries afterward: Mr. Bounderby's own marriage plans. I hope he doesn't think I meant his age compared with young Miss Gradgrind's.*
+
+**Stephen:** "Not e'en so. I were one-and-twenty myseln. She were twenty nighbut."
+
+*Mrs. Sparsit decodes in her head: Equal then. How disappointing.*
+
+**Mrs. Sparsit:** With great placidity. "Indeed sir? I inferred from its being so miserable a marriage that it was probably an unequal one in point of years."
+
+*Bounderby decodes in his head: Is she needling me? About Louisa? She's looking at me sideways.*
+
+*Mrs. Sparsit worries afterward: He's looking at me. Good. Let him think about it.*
+
+### How I am to be ridded o' this woman:
+
+*The book's plain request with each person's inner voices around the spoken lines*
+
+**Bounderby:** Irritably. "Well? Why don't you go on?"
+
+*Stephen's inner evil genius: Don't say it. A weaver asking how to leave his wife. They'll call you wicked. Mrs. Sparsit will faint.*
+
+*Stephen answers in his head: I have nobody else to ask. He's a man of business. He knows the law. Ask plain.*
+
+**Stephen:** "I ha' coom to ask yo sir how I am to be ridded o' this woman."
+
+*Bounderby decodes in his head: Ridded. He wants a divorce. A weaver wants a divorce like a lord. The man's been reading the newspapers.*
+
+*Mrs. Sparsit decodes in her head: A moral shock. I shall have a moral shock.*
+
+*Stephen worries afterward: There. Said it. She made a noise. He's getting up.*
+
+**Bounderby:** Getting up to lean against the chimney-piece. "What do you mean? You took her for better for worse."
+
+*Stephen decodes in his head: Better for worse. He thinks I didn't know that. I've lived the worse for nineteen year.*
+
+*Bounderby worries afterward: Nothing. He enjoys standing at his own fireplace.*
+
+### I mun be ridden o' her:
+
+*The book's plea with each person's inner voices around the spoken lines*
+
+*Stephen's inner evil genius: Tell him about Rachael. No. Don't. They'll make it dirty. They'll say you've been sinning with her.*
+
+*Stephen answers in his head: I'll say she gave me pity and comfort. That's the truth and it's all the truth.*
+
+**Stephen:** "I mun' be ridden o' her. I cannot bear 't nommore. I ha' lived under 't so long for that I ha' had'n the pity and comforting words o' th' best lass living or dead. Haply but for her I should ha' gone battering mad."
+
+*Mrs. Sparsit's inner evil genius: There it is. Another woman. Say it before he does.*
+
+*Mrs. Sparsit answers in her head: Say it softly so I seem sorry.*
+
+**Mrs. Sparsit:** In an undertone and much dejected by the immorality of the people. "He wishes to be free to marry the female of whom he speaks I fear sir."
+
+*Stephen decodes in his head: The female. She's made Rachael a female. Like a beast in a field. But she's right. I do.*
+
+*Mrs. Sparsit worries afterward: Did that sound cruel? It was meant to sound sorrowful.*
+
+**Stephen:** "I do. The lady says what's right. I do. I were a coming to 't."
+
+*Bounderby decodes in his head: He admits it. Brazen.*
+
+*Stephen worries afterward: I told the truth. I hope he heard the truth and not a scandal.*
+
+### If I do her any hurt:
+
+*The book's questions about the law with each person's inner voices around the spoken lines*
+
+*Stephen's inner evil genius: Ask him every way. Every door. Let him see they're all locked.*
+
+*Stephen answers in his head: Ask calm. One by one. He'll see.*
+
+**Stephen:** "If I do her any hurt sir there's a law to punish me?"
+
+**Bounderby:** "Of course there is."
+
+**Stephen:** "If I flee from her there's a law to punish me?"
+
+**Bounderby:** "Of course there is."
+
+**Stephen:** "If I marry t'oother dear lass there's a law to punish me?"
+
+**Bounderby:** "Of course there is."
+
+*Bounderby decodes in his head: He's lining them up like bobbins. Let him. Every answer is the same.*
+
+*Stephen worries afterward: He's not listening to the questions. He's just saying the words.*
+
+**Stephen:** "If I was to live wi' her an' not marry her saying such a thing could be which it never could or would an' her so good there's a law to punish me in every innocent child belonging to me?"
+
+**Bounderby:** "Of course there is."
+
+*Stephen decodes in his head: Every door locked. Every one. Ask for the door that opens.*
+
+### Show me the law to help me:
+
+*The book's central question with each person's inner voices around the spoken lines*
+
+*Stephen's inner evil genius: Shout. Curse him. Curse the law.*
+
+*Stephen answers in his head: No cursing. Ask in God's name. Ask for the one thing.*
+
+**Stephen:** "Now a' God's name show me the law to help me!"
+
+*Bounderby decodes in his head: The law to help him. He wants the law to serve him. The law isn't for serving weavers. It's for keeping things kept.*
+
+*Stephen worries afterward: I said God's name in the master's parlor. Mrs. Sparsit will report me to the chapel.*
+
+*Bounderby's inner evil genius: Don't tell him there's a law. He'll want it. Talk about sanctity.*
+
+*Bounderby answers in his head: Sanctity. That's a good word.*
+
+**Bounderby:** "Hem! There's a sanctity in this relation of life and and it must be kept up."
+
+*Stephen decodes in his head: Kept up. He means kept down. On weavers. Not on masters.*
+
+*Bounderby worries afterward: He doesn't look convinced.*
+
+**Stephen:** "No no dunnot say that sir. 'Tan't kep' up that way. 'Tis kep' down that way. Mine's a grievous case an' I want if yo will be so good t' know the law that helps me."
+
+### It costs a mint of money:
+
+*The book's answer about the price with each person's inner voices around the spoken lines*
+
+*Bounderby's inner evil genius: Tell him. Watch his face. Watch a weaver learn what a thousand pounds means.*
+
+*Bounderby answers in his head: Yes. Tell him. It'll end this.*
+
+**Bounderby:** Putting his hands in his pockets. "Now I tell you what! There is such a law. But it's not for you at all. It costs money. It costs a mint of money."
+
+*Stephen decodes in his head: Not for you at all. There's a door. It's made of gold.*
+
+*Bounderby worries afterward: He's not angry. Why isn't he angry?*
+
+*Stephen's inner evil genius: Ask how much. Know the size of the wall.*
+
+*Stephen answers in his head: Ask calm.*
+
+**Stephen:** Calmly. "How much might that be?"
+
+**Bounderby:** "Why you'd have to go to Doctors' Commons with a suit and you'd have to go to a court of Common Law with a suit and you'd have to go to the House of Lords with a suit and you'd have to get an Act of Parliament to enable you to marry again and it would cost you I suppose from a thousand to fifteen hundred pound. Perhaps twice the money."
+
+*Stephen decodes in his head: Fifteen hundred pound. I make fifteen shilling a week. Forty year of every shilling I'll ever earn and not a crust eaten.*
+
+*Bounderby worries afterward: Pleased with himself. He likes to name large sums.*
+
+### 'Tis a muddle:
+
+*The book's despair with each person's inner voices around the spoken lines*
+
+**Stephen:** "There's no other law?"
+
+**Bounderby:** "Certainly not."
+
+*Stephen's inner evil genius: Then there's nothing. Nothing for you anywhere. Say so. Say you'd be better off dead.*
+
+*Stephen answers in his head: It's not a thought I chose. It's where the road ends that he just showed me. I'll say the muddle. And then I'll say the rest because it's true this minute.*
+
+**Stephen:** Turning white and motioning with his right hand as if he gave everything to the four winds. "Why then sir 'tis a muddle. 'Tis just a muddle a'toogether an' the sooner I am dead the better."
+
+*Bounderby decodes in his head: Dead. Theatrical. These people threaten dramatic things every week. Nonsense.*
+
+*Mrs. Sparsit decodes in her head: Impiety.*
+
+*Stephen worries afterward: I said dead in front of a lady. I didn't mean to frighten her. I meant I can't see a way.*
+
+**Bounderby:** "Pooh pooh! Don't you talk nonsense my good fellow about things you don't understand. And don't you call the Institutions of your country a muddle or you'll get yourself into a real muddle one of these fine mornings."
+
+*Stephen decodes in his head: A real muddle. He means the sack. He means the Hands' blacklist. He heard I want to die and he threatened my job.*
+
+*Bounderby worries afterward: Nothing. He goes on to the turtle soup.*
+
+### Thank you sir I wish you good day:
+
+*The book's parting with each person's inner voices around the spoken lines*
+
+Bounderby says that Stephen has shocked the lady and that he sees traces of turtle soup and venison and a gold spoon in this which means troublemakers and union men.
+
+*Stephen's inner evil genius: Answer back. Tell him you've never tasted turtle soup. Tell him your wife sold your bed. Tell him what fifteen shilling buys.*
+
+*Stephen answers in his head: He's not listening. He never was. Say good day and keep my loom.*
+
+**Stephen:** With a very different shake of the head and a deep sigh. "Thank you sir. I wish you good day."
+
+*Bounderby decodes in his head: Thank you sir. Good. He's been put in his place. Steady Hand after all.*
+
+*Stephen worries afterward: Thank you. Thank you for what? For telling me there's a law for the rich? I thanked him because a hand thanks a master. I hope Rachael never hears I said thank you.*
+
+He leaves Mr. Bounderby swelling at his own portrait on the wall.
+
+### Rachael under the lamp:
+
+*An invented scene that evening outside the mill gate where Stephen meets Rachael with each person's inner voices around the spoken lines*
+
+Rachael waits under the gas lamp at the corner in her shawl.
+
+*Stephen's inner evil genius: Don't tell her. She'll know you asked about marrying her. She'll be ashamed. She'll stop walking home with you.*
+
+*Stephen answers in his head: She'll see my face anyway. Tell her the part that won't shame her.*
+
+**Stephen:** "I went to Bounderby."
+
+*Rachael decodes in her head: Bounderby. At dinner time. His face is gray. Something about the wife. Or about me.*
+
+*Stephen worries afterward: She's gone quiet. She knows.*
+
+*Rachael's inner evil genius: Don't ask what he asked. If he says he asked about you you'll have to answer.*
+
+*Rachael answers in her head: I'll ask how he is. Not what he asked.*
+
+**Rachael:** "How art tha Stephen?"
+
+*Stephen decodes in his head: How art tha. Not what did he say. She's giving me a door that doesn't need a key.*
+
+*Rachael worries afterward: I hope he knows I'd listen to all of it.*
+
+**Stephen:** "'Tis a muddle Rachael. That's all. 'Tis a muddle."
+
+**Rachael:** "Then I'll walk wi' thee through the muddle. Same as every night."
+
+### A rehearsal by the chimney-piece:
+
+*An invented rehearsal of the moment Stephen asks to be shown the law that helps him*
+
+Stephen says show me the law to help me and Bounderby opens his mouth to speak of sanctity.
+
+*Bounderby's inner evil genius: Sanctity. Institutions. Mind your piece-work.*
+
+*Bounderby answers in his head: I was born in a ditch. That's what I tell everybody. If I'd been born in a ditch this man's question would be my question.*
+
+In this invented rehearsal he closes his mouth and sits down.
+
+**Bounderby:** "There is a law. It costs fifteen hundred pounds. That's wrong. A weaver should have the same door as a lord. I can't change Parliament. But I can give you a week's leave with pay and the name of a lawyer in Manchester who takes poor men's cases and I'll stand for the costs of a separation in the local court."
+
+*Stephen decodes in his head: Leave with pay. A lawyer. The master's paying. Is it a trick?*
+
+*Bounderby worries afterward: Mrs. Sparsit is staring at me as if I've gone mad.*
+
+*Stephen's inner evil genius: Refuse. You'll owe him forever.*
+
+*Stephen answers in his head: I owe him nothing now and I have nothing. Owing him and having a way out is better.*
+
+**Stephen:** "Thank you sir." And this time the words mean what they say.
+
+The rehearsal ends with a weaver walking out of the master's parlor with a lawyer's name written on a card in his pocket and the master sitting under his own portrait feeling smaller than it and better for it.
+
+### The mill yard after the bell:
+
+*An invented conversation in the mill yard where two hands gossip about Stephen and a third answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** A young carder lighting his pipe. "Old Stephen went to Bounderby's house at dinner. Mrs. Sparsit's maid says he asked how to get shut of his wife so he can have Rachael. Dirty old fool. Bounderby told him he'd hang. Let's make it hot for him at the loom tomorrow. Sing a song about Rachael when he walks in."
+
+*The evil genius's inner evil genius: What if your own wife drank? What if you had a Rachael and no money?*
+
+*The evil genius answers in his head: My wife doesn't drink.*
+
+*The speaker's inner evil genius: You're nobody. A fustian weaver. If you speak up they'll sing about you too. You can't stop a whole shed from singing.*
+
+*The speaker answers in his head: Words are what I'll use. If they sing anyway Stephen will know one man in the yard didn't.*
+
+**The speaker:** An old weaver who has worked beside Stephen for twenty years. "Get shut of his wife is a way of saying a man whose wife sold his bed and lay drunk on his hearth wants to stop living in fear. Dirty old fool means a man who's never once touched Rachael. And sing a song means turning his trouble into sport."
+
+*The evil genius decodes in his head: Never touched her. How would he know?*
+
+*The speaker worries afterward: Does he believe me? I'd swear to it.*
+
+**The evil genius:** "You're a wise old man. You know a man takes a wife for better or worse."
+
+**The speaker:** "Thank you for calling me wise and a wise man can see that Bounderby could leave his own wife tomorrow if he paid fifteen hundred pound and Stephen can't leave his for any money he'll ever see. Here's what I'd do. No song. Tomorrow at the loom tell Stephen good morning same as every day. And if his wife shows up at the mill gate asking for money send for Rachael because she's the one who knows how to talk her down."
+
+*The evil genius decodes in his head: Fifteen hundred. Bounderby could. Stephen can't.*
+
+*The speaker worries afterward: I hope he heard the money and not just the old man.*
+
+**The evil genius:** After a long pause and quieter. "My mother left my father for a sailor when I was six. He couldn't get free either. He drank himself dead by my tenth birthday. I suppose I hate any man who wants to leave."
+
+**The speaker:** "A mother gone with a sailor and a father who drank himself dead by your tenth birthday sounds so lonely and I'm sorry. You're the fastest hand on the carding engine and you've kept yourself fed since you were ten and those are real gifts. You could walk home with Stephen tomorrow and say nothing at all because you know what a man's face looks like when he can't get free."
+
+### A study at Thornfield with Edward Rochester:
+
+*An invented crossover where Edward Rochester from Jane Eyre meets Stephen Blackpool on the road outside Coketown*
+
+Edward Rochester is a wealthy gentleman from another novel in this library who was married young to a woman named Bertha Mason who later lost her mind and grew violent and who could not obtain a divorce even with all his money because the law then did not allow it for madness and who kept her locked in an upper room and nearly married another woman in secret.
+
+*Rochester's inner evil genius: He's a weaver. What can he know about your trouble? You had a mansion.*
+
+*Rochester answers in his head: He's stooped like a man carrying a wife on his back. I know that stoop.*
+
+**Rochester:** "You look like a man who's just been told there's no way out."
+
+*Stephen decodes in his head: A gentleman. Rich coat. Why would he speak to me?*
+
+**Stephen:** "There's a way out. It costs fifteen hundred pound."
+
+*Rochester decodes in his head: A divorce. He asked about a divorce.*
+
+*Stephen worries afterward: Why did I tell a stranger?*
+
+**Rochester:** "I had fifteen hundred pounds a hundred times over. There was no way out for me all the same. The law wouldn't free a man from a wife who'd lost her mind. So I locked her in an attic and lied to the woman I loved and nearly made her my wife in a church while my true wife screamed upstairs. Money didn't free me. It just gave me more rooms to hide in."
+
+*Stephen's inner evil genius: He's a liar and a scoundrel. He nearly ruined an innocent lass.*
+
+*Stephen answers in his head: He's telling me what he did. A man who tells you his worst thing has nothing left to sell you.*
+
+**Stephen:** "I'll ne'er lie to Rachael. Nor hide anything."
+
+**Rochester:** "Then you're a better man than I was. Keep it so. Walk home with her. Tell her everything. The one thing I ever did right was finally tell Jane the truth. It cost me everything I thought I had and gave me everything I needed."
+
+### The same parlor on a phone screen:
+
+The parlor has a modern twin in a warehouse worker whose spouse struggles with addiction and has emptied their shared account again and who asks his wealthy boss during lunch whether the company's legal benefit covers a divorce and is told that it doesn't and that a divorce would cost tens of thousands and that he shouldn't bring personal drama to work.
+
+*An invented text exchange that night with a coworker who is his closest friend now*
+
+*His inner evil genius: Don't text her. She'll think you're asking her out. She'll think you want something.*
+
+*He answers in his head: She's the one person I talk to. I'll tell her what happened. I won't ask for anything.*
+
+**He texts her:** asked the boss about divorce. costs more than I make in three years. he said don't bring drama to work. really feel like there's no point to anything.
+
+*She decodes in her head: No point to anything. Is that a figure of speech or does he mean it? He said really. He never says really.*
+
+*He worries afterward: That last part. I shouldn't have sent that. She'll think I'm being dramatic.*
+
+*Her inner evil genius: Make a joke. Lighten it. Don't make it a big deal.*
+
+*She answers in her head: If he means it and I joke I'll never forgive myself. Ask plainly. Offer something real.*
+
+**She replies:** I'm glad you told me. when you say no point do you mean you're thinking about hurting yourself? if you are I'm driving over right now and you and I can call 988 together and read their page first about when they send anyone. if you're not I'm bringing pizza anyway and a legal aid number I found.
+
+*He decodes in his head: She asked straight out. She's not scared of the question. She's driving over either way.*
+
+*She worries afterward: I hope that didn't feel like an interrogation. I hope he answers.*
+
+**He replies:** not that. just tired. pizza sounds good. thank you for asking straight.
+
+### What the asking cost:
+
+Stephen asked for the plainest help a man can ask which was a way out of a marriage that was destroying his home and Bounderby masked his refusal as sanctity and institutions and mind your piece-work which means a man who said the sooner I am dead the better was answered with a threat to his livelihood instead of a question about his life. The novel shows where the refusal leads because Stephen later refuses to join the union and is shunned by his fellow workers and then fired by Bounderby for speaking plainly and leaves Coketown in search of work and is falsely accused of robbing Bounderby's bank and falls into an abandoned mine shaft on his way back to clear his name and dies after being pulled out with Rachael holding his hand. The library gives Bounderby no benefit of the doubt because he held the wages and the house and the knowledge of the law and used all three to keep a poor man in place and laughed at the price of freedom. The pro-human answer is a law that frees a weaver from a destroyed marriage for the same price it frees a lord and a master who answers show me the law to help me with a name and a week's pay.
+
+### A hat held against a hip:
+
+Long after that lunchtime Mr. Bounderby's parlor has a new portrait over the fireplace. I picture a worn felt hat crushed against a weaver's hip and a man's rough right hand raised and paused and not withdrawn in the warm air of a rich man's room that smells of sherry and coal smoke.
+
+Source: Hard Times by Charles Dickens (1854) book 1 chapter 11 from Project Gutenberg ebook 786 at https://www.gutenberg.org/ebooks/786 with a local copy in [the source texts folder](../source-texts/hard-times.txt).
 
 
 ---
@@ -82476,6 +83599,524 @@ Source: Middlemarch by George Eliot (1871–1872) chapter 24 from Project Gutenb
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-i-have-occupied-you-too-long.md
+
+# I have occupied you too long
+
+**Emotional energy:** Dry and clinical and humiliating because a proud young doctor who swore he would never stoop to begging from rich men sits in the banker's study after a medical consultation and listens to the banker talk about his own nerves and the cholera and his plans to withdraw from the hospital the doctor built and then forces out every word like biting a bitter leek and asks for a thousand pounds to save his furniture from the bailiffs and the banker advises him in a silvery voice to simply declare himself a bankrupt and the doctor says thank you I have occupied you too long good-day.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to asking for help which means the moment a person finally asks someone for help and the other person decides what the ask means. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Lydgate's courage in naming his need directly after months of silence and names plainly the banker who held the money and answered a young man's plea with a recommendation of ruin because his own secret fear filled the room.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell George Eliot's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with middlemarch.
+
+1. [The passage](#the-passage)
+2. [Thoroughly shaken lately](#thoroughly-shaken-lately)
+3. [Oh yes](#oh-yes)
+4. [No doubt that is a good device](#no-doubt-that-is-a-good-device)
+5. [What did Mrs. Casaubon say](#what-did-mrs-casaubon-say)
+6. [I get chiefly patients who can't pay me](#i-get-chiefly-patients-who-cant-pay-me)
+7. [It would take a thousand pounds to clear me](#it-would-take-a-thousand-pounds-to-clear-me)
+8. [You should simply become a bankrupt](#you-should-simply-become-a-bankrupt)
+9. [Trial my dear sir is our portion here](#trial-my-dear-sir-is-our-portion-here)
+10. [Rosamond at the window](#rosamond-at-the-window)
+11. [A rehearsal at the vicarage](#a-rehearsal-at-the-vicarage)
+12. [The clerks' desk at the bank](#the-clerks-desk-at-the-bank)
+13. [A road between towns with Michael Henchard](#a-road-between-towns-with-michael-henchard)
+14. [The same study on a phone screen](#the-same-study-on-a-phone-screen)
+15. [What the asking cost](#what-the-asking-cost)
+16. [A medical bag on a study chair](#a-medical-bag-on-a-study-chair)
+
+---
+
+## The passage:
+
+**George Eliot · *Middlemarch* · Chapter LXVII · Mr. Bulstrode's study at the bank in Middlemarch**
+
+Tertius Lydgate is a brilliant young doctor who moved to Middlemarch to reform medicine and runs the New Hospital that the rich banker Nicholas Bulstrode paid to build. Lydgate married the beautiful Rosamond Vincy who is Bulstrode's niece by marriage and their spending has sunk them deep in debt so that a creditor named Dover is about to seize their furniture. Lydgate has prided himself for years on never asking favors of men like Bulstrode. Bulstrode himself is secretly terrified because a man named Raffles who knows his shameful past has returned to Middlemarch and Bulstrode has called Lydgate to consult about his own nerves and health. Lydgate has decided that after the consultation he will ask Bulstrode for help.
+
+[Read lines 27109–27287 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/middlemarch.txt#L27109-L27287) · [Project Gutenberg 145](https://www.gutenberg.org/ebooks/145)
+
+> “One sees how any mental strain, however slight, may affect a delicate
+> frame,” said Lydgate at that stage of the consultation when the remarks
+> tend to pass from the personal to the general, “by the deep stamp which
+> anxiety will make for a time even on the young and vigorous. I am
+> naturally very strong; yet I have been thoroughly shaken lately by an
+> accumulation of trouble.”
+>
+> “I presume that a constitution in the susceptible state in which mine
+> at present is, would be especially liable to fall a victim to cholera,
+> if it visited our district. And since its appearance near London, we
+> may well besiege the Mercy-seat for our protection,” said Mr.
+> Bulstrode, not intending to evade Lydgate’s allusion, but really
+> preoccupied with alarms about himself.
+>
+> “You have at all events taken your share in using good practical
+> precautions for the town, and that is the best mode of asking for
+> protection,” said Lydgate, with a strong distaste for the broken
+> metaphor and bad logic of the banker’s religion, somewhat increased by
+> the apparent deafness of his sympathy. But his mind had taken up its
+> long-prepared movement towards getting help, and was not yet arrested.
+> He added, “The town has done well in the way of cleansing, and finding
+> appliances; and I think that if the cholera should come, even our
+> enemies will admit that the arrangements in the Hospital are a public
+> good.”
+>
+> “Truly,” said Mr. Bulstrode, with some coldness. “With regard to what
+> you say, Mr. Lydgate, about the relaxation of my mental labor, I have
+> for some time been entertaining a purpose to that effect—a purpose of a
+> very decided character. I contemplate at least a temporary withdrawal
+> from the management of much business, whether benevolent or commercial.
+> Also I think of changing my residence for a time: probably I shall
+> close or let ‘The Shrubs,’ and take some place near the coast—under
+> advice of course as to salubrity. That would be a measure which you
+> would recommend?”
+>
+> “Oh yes,” said Lydgate, falling backward in his chair, with
+> ill-repressed impatience under the banker’s pale earnest eyes and
+> intense preoccupation with himself.
+>
+> “I have for some time felt that I should open this subject with you in
+> relation to our Hospital,” continued Bulstrode. “Under the
+> circumstances I have indicated, of course I must cease to have any
+> personal share in the management, and it is contrary to my views of
+> responsibility to continue a large application of means to an
+> institution which I cannot watch over and to some extent regulate. I
+> shall therefore, in case of my ultimate decision to leave Middlemarch,
+> consider that I withdraw other support to the New Hospital than that
+> which will subsist in the fact that I chiefly supplied the expenses of
+> building it, and have contributed further large sums to its successful
+> working.”
+>
+> Lydgate’s thought, when Bulstrode paused according to his wont, was,
+> “He has perhaps been losing a good deal of money.” This was the most
+> plausible explanation of a speech which had caused rather a startling
+> change in his expectations. He said in reply—
+>
+> “The loss to the Hospital can hardly be made up, I fear.”
+>
+> “Hardly,” returned Bulstrode, in the same deliberate, silvery tone;
+> “except by some changes of plan. The only person who may be certainly
+> counted on as willing to increase her contributions is Mrs. Casaubon. I
+> have had an interview with her on the subject, and I have pointed out
+> to her, as I am about to do to you, that it will be desirable to win a
+> more general support to the New Hospital by a change of system.”
+> Another pause, but Lydgate did not speak.
+>
+> “The change I mean is an amalgamation with the Infirmary, so that the
+> New Hospital shall be regarded as a special addition to the elder
+> institution, having the same directing board. It will be necessary,
+> also, that the medical management of the two shall be combined. In this
+> way any difficulty as to the adequate maintenance of our new
+> establishment will be removed; the benevolent interests of the town
+> will cease to be divided.”
+>
+> Mr. Bulstrode had lowered his eyes from Lydgate’s face to the buttons
+> of his coat as he again paused.
+>
+> “No doubt that is a good device as to ways and means,” said Lydgate,
+> with an edge of irony in his tone. “But I can’t be expected to rejoice
+> in it at once, since one of the first results will be that the other
+> medical men will upset or interrupt my methods, if it were only because
+> they are mine.”
+>
+> “I myself, as you know, Mr. Lydgate, highly valued the opportunity of
+> new and independent procedure which you have diligently employed: the
+> original plan, I confess, was one which I had much at heart, under
+> submission to the Divine Will. But since providential indications
+> demand a renunciation from me, I renounce.”
+>
+> Bulstrode showed a rather exasperating ability in this conversation.
+> The broken metaphor and bad logic of motive which had stirred his
+> hearer’s contempt were quite consistent with a mode of putting the
+> facts which made it difficult for Lydgate to vent his own indignation
+> and disappointment. After some rapid reflection, he only asked—
+>
+> “What did Mrs. Casaubon say?”
+>
+> “That was the further statement which I wished to make to you,” said
+> Bulstrode, who had thoroughly prepared his ministerial explanation.
+> “She is, you are aware, a woman of most munificent disposition, and
+> happily in possession—not I presume of great wealth, but of funds which
+> she can well spare. She has informed me that though she has destined
+> the chief part of those funds to another purpose, she is willing to
+> consider whether she cannot fully take my place in relation to the
+> Hospital. But she wishes for ample time to mature her thoughts on the
+> subject, and I have told her that there is no need for haste—that, in
+> fact, my own plans are not yet absolute.”
+>
+> Lydgate was ready to say, “If Mrs. Casaubon would take your place,
+> there would be gain, instead of loss.” But there was still a weight on
+> his mind which arrested this cheerful candor. He replied, “I suppose,
+> then, that I may enter into the subject with Mrs. Casaubon.”
+>
+> “Precisely; that is what she expressly desires. Her decision, she says,
+> will much depend on what you can tell her. But not at present: she is,
+> I believe, just setting out on a journey. I have her letter here,” said
+> Mr. Bulstrode, drawing it out, and reading from it. “‘I am immediately
+> otherwise engaged,’ she says. ‘I am going into Yorkshire with Sir James
+> and Lady Chettam; and the conclusions I come to about some land which I
+> am to see there may affect my power of contributing to the Hospital.’
+> Thus, Mr. Lydgate, there is no haste necessary in this matter; but I
+> wished to apprise you beforehand of what may possibly occur.”
+>
+> Mr. Bulstrode returned the letter to his side-pocket, and changed his
+> attitude as if his business were closed. Lydgate, whose renewed hope
+> about the Hospital only made him more conscious of the facts which
+> poisoned his hope, felt that his effort after help, if made at all,
+> must be made now and vigorously.
+>
+> “I am much obliged to you for giving me full notice,” he said, with a
+> firm intention in his tone, yet with an interruptedness in his delivery
+> which showed that he spoke unwillingly. “The highest object to me is my
+> profession, and I had identified the Hospital with the best use I can
+> at present make of my profession. But the best use is not always the
+> same with monetary success. Everything which has made the Hospital
+> unpopular has helped with other causes—I think they are all connected
+> with my professional zeal—to make me unpopular as a practitioner. I get
+> chiefly patients who can’t pay me. I should like them best, if I had
+> nobody to pay on my own side.” Lydgate waited a little, but Bulstrode
+> only bowed, looking at him fixedly, and he went on with the same
+> interrupted enunciation—as if he were biting an objectional leek.
+>
+> “I have slipped into money difficulties which I can see no way out of,
+> unless some one who trusts me and my future will advance me a sum
+> without other security. I had very little fortune left when I came
+> here. I have no prospects of money from my own family. My expenses, in
+> consequence of my marriage, have been very much greater than I had
+> expected. The result at this moment is that it would take a thousand
+> pounds to clear me. I mean, to free me from the risk of having all my
+> goods sold in security of my largest debt—as well as to pay my other
+> debts—and leave anything to keep us a little beforehand with our small
+> income. I find that it is out of the question that my wife’s father
+> should make such an advance. That is why I mention my position to—to
+> the only other man who may be held to have some personal connection
+> with my prosperity or ruin.”
+>
+> Lydgate hated to hear himself. But he had spoken now, and had spoken
+> with unmistakable directness. Mr. Bulstrode replied without haste, but
+> also without hesitation.
+>
+> “I am grieved, though, I confess, not surprised by this information,
+> Mr. Lydgate. For my own part, I regretted your alliance with my
+> brother-in-law’s family, which has always been of prodigal habits, and
+> which has already been much indebted to me for sustainment in its
+> present position. My advice to you, Mr. Lydgate, would be, that instead
+> of involving yourself in further obligations, and continuing a doubtful
+> struggle, you should simply become a bankrupt.”
+>
+> “That would not improve my prospect,” said Lydgate, rising and speaking
+> bitterly, “even if it were a more agreeable thing in itself.”
+>
+> “It is always a trial,” said Mr. Bulstrode; “but trial, my dear sir, is
+> our portion here, and is a needed corrective. I recommend you to weigh
+> the advice I have given.”
+>
+> “Thank you,” said Lydgate, not quite knowing what he said. “I have
+> occupied you too long. Good-day.”
+
+### Thoroughly shaken lately:
+
+*The book's turn from the consultation with each person's inner voices around the spoken lines*
+
+The consultation is ending and Lydgate tries to move the talk from Bulstrode's nerves toward his own trouble.
+
+*Lydgate's inner evil genius: Don't. He's a hypocrite. He prays over his money. You swore you'd never ask a man like this for anything. Pack your bag and leave.*
+
+*Lydgate answers in his head: Dover will strip the house next week. Rosamond will have no chairs. Start with a hint. If he hears the hint I won't have to say the whole thing.*
+
+**Lydgate:** "I am naturally very strong. Yet I have been thoroughly shaken lately by an accumulation of trouble."
+
+*Bulstrode decodes in his head: Shaken. Trouble. Yes. Nerves. The cholera. He's speaking of strain in general. As I am.*
+
+*Lydgate worries afterward: He didn't hear it. Or he heard it and chose not to.*
+
+*Bulstrode's inner evil genius: Raffles. Raffles is in Middlemarch. Raffles could destroy you. Talk about your own fear. The cholera. Prayer.*
+
+*Bulstrode answers in his head: Yes. Protection. The Mercy-seat.*
+
+**Bulstrode:** "I presume that a constitution in the susceptible state in which mine at present is would be especially liable to fall a victim to cholera if it visited our district. We may well besiege the Mercy-seat for our protection."
+
+*Lydgate decodes in his head: The Mercy-seat. Broken metaphor. Bad logic. He's thinking of himself and nobody else. He hasn't heard a word.*
+
+*Bulstrode worries afterward: Did he think I was evading him? I was. But not on purpose.*
+
+### Oh yes:
+
+*The book's announcement of withdrawal with each person's inner voices around the spoken lines*
+
+*Bulstrode's inner evil genius: Tell him you're leaving. Close The Shrubs. Get away from Raffles. Make it sound like health. Ask the doctor to approve it.*
+
+*Bulstrode answers in his head: He'll recommend the coast. Doctors recommend the coast every time.*
+
+**Bulstrode:** "I contemplate at least a temporary withdrawal from the management of much business. I think of changing my residence for a time and take some place near the coast. That would be a measure which you would recommend?"
+
+*Lydgate's inner evil genius: Say what you think. That he's a hypochondriac and a fraud.*
+
+*Lydgate answers in his head: Say yes. Move it along. Get to your own question.*
+
+**Lydgate:** Falling back in his chair with ill-repressed impatience. "Oh yes."
+
+*Bulstrode decodes in his head: Oh yes. He approves. Good. It's medically sanctioned.*
+
+*Lydgate worries afterward: That was rude. I need him. I can't be rude.*
+
+### No doubt that is a good device:
+
+*The book's news about the hospital with each person's inner voices around the spoken lines*
+
+Bulstrode says he will withdraw his support from the New Hospital and that it must be merged with the old Infirmary under one board and one medical management.
+
+*Lydgate's inner evil genius: He's destroying your hospital. Everything you built. The other doctors will tear your methods apart. Tell him what you think of him.*
+
+*Lydgate answers in his head: Irony. Just a touch. He won't catch it.*
+
+**Lydgate:** With an edge of irony. "No doubt that is a good device as to ways and means. But I can't be expected to rejoice in it at once since one of the first results will be that the other medical men will upset or interrupt my methods if it were only because they are mine."
+
+*Bulstrode decodes in his head: Irony. He resents it. Well. Providence demands renunciation.*
+
+*Lydgate worries afterward: I sounded bitter. A man who needs a thousand pounds shouldn't sound bitter.*
+
+**Bulstrode:** "Since providential indications demand a renunciation from me I renounce."
+
+### What did Mrs. Casaubon say:
+
+*The book's mention of Dorothea with each person's inner voices around the spoken lines*
+
+*Lydgate's inner evil genius: Mrs. Casaubon. She has money. She believes in the hospital. Ask about her. Maybe there's hope there and you won't have to ask him.*
+
+*Lydgate answers in his head: Ask about her. Neutral.*
+
+**Lydgate:** "What did Mrs. Casaubon say?"
+
+*Bulstrode decodes in his head: He wants to know whether she'll take my place. Of course.*
+
+*Lydgate worries afterward: Did that sound like I want her money? I don't. I want the hospital.*
+
+**Bulstrode:** "She has informed me that she is willing to consider whether she cannot fully take my place in relation to the Hospital. But she wishes for ample time. She is just setting out on a journey."
+
+*Lydgate decodes in his head: Ample time. A journey. No help there this month. Dover is this month.*
+
+*Bulstrode worries afterward: Nothing. He returns the letter to his pocket as if business were closed.*
+
+### I get chiefly patients who can't pay me:
+
+*The book's beginning of the ask with each person's inner voices around the spoken lines*
+
+Bulstrode changes his attitude as if the interview were over.
+
+*Lydgate's inner evil genius: He's done. He's dismissing you. Stand up and go. You never have to say it. You can keep your pride.*
+
+*Lydgate answers in his head: Now or never. If I leave I'll have to say it to someone worse. Say it now and vigorously.*
+
+**Lydgate:** With firm intention in his tone but an interruptedness in his delivery. "I am much obliged to you for giving me full notice. The highest object to me is my profession. But the best use is not always the same with monetary success. I get chiefly patients who can't pay me. I should like them best if I had nobody to pay on my own side."
+
+*Bulstrode decodes in his head: Patients who can't pay. Nobody to pay on his own side. He's in debt. I know he's in debt. The Vincys are in debt every year. He's about to ask.*
+
+*Lydgate worries afterward: He's looking at me fixedly. Bowing. Saying nothing. He knows. He's making me say it all.*
+
+### It would take a thousand pounds to clear me:
+
+*The book's direct request with each person's inner voices around the spoken lines*
+
+*Lydgate's inner evil genius: Stop. You've said enough. Let him offer. Make him offer.*
+
+*Lydgate answers in his head: He won't offer. He'll sit there bowing until I name the figure. Name it like a diagnosis.*
+
+**Lydgate:** As if biting an objectionable leek. "I have slipped into money difficulties which I can see no way out of unless some one who trusts me and my future will advance me a sum without other security. It would take a thousand pounds to clear me. I mean to free me from the risk of having all my goods sold. That is why I mention my position to the only other man who may be held to have some personal connection with my prosperity or ruin."
+
+*Bulstrode decodes in his head: A thousand pounds. Without security. To a young man who married into my brother-in-law's prodigal family. And if I give it he'll be bound to me. Do I want him bound to me? Raffles. If Raffles talks to him.*
+
+*Lydgate worries afterward: I hated hearing myself. Every word. But I said it directly. At least it was direct.*
+
+### You should simply become a bankrupt:
+
+*The book's refusal with each person's inner voices around the spoken lines*
+
+*Bulstrode's inner evil genius: Refuse. You need your money for flight. You need distance from everyone who knows you. Refuse and blame the Vincys.*
+
+*Bulstrode answers in his head: Refuse. Wisely. With spiritual counsel.*
+
+**Bulstrode:** Without haste and without hesitation. "I am grieved though I confess not surprised by this information Mr. Lydgate. For my own part I regretted your alliance with my brother-in-law's family which has always been of prodigal habits. My advice to you Mr. Lydgate would be that instead of involving yourself in further obligations and continuing a doubtful struggle you should simply become a bankrupt."
+
+*Lydgate decodes in his head: Become a bankrupt. Simply. He says it like advice about the weather. A bankrupt doctor. My practice gone. My name gone. Every patient in Middlemarch will hear of it by Friday.*
+
+*Bulstrode worries afterward: Was that too cold? He's gone white. No. It was sound advice. Trial is the portion of every soul.*
+
+### Trial my dear sir is our portion here:
+
+*The book's parting with each person's inner voices around the spoken lines*
+
+*Lydgate's inner evil genius: Tell him what you think. Tell him his religion is a mask for his greed.*
+
+*Lydgate answers in his head: Bitter. Brief. Then leave.*
+
+**Lydgate:** Rising and speaking bitterly. "That would not improve my prospect even if it were a more agreeable thing in itself."
+
+*Bulstrode decodes in his head: Bitter. Young men are bitter. He'll learn.*
+
+**Bulstrode:** "It is always a trial. But trial my dear sir is our portion here and is a needed corrective. I recommend you to weigh the advice I have given."
+
+*Lydgate's inner evil genius: Slam the door. Say something unforgivable.*
+
+*Lydgate answers in his head: I can't think. I can't feel my hands. Say the polite thing and get out.*
+
+**Lydgate:** Not quite knowing what he says. "Thank you. I have occupied you too long. Good-day."
+
+*Bulstrode decodes in his head: Thank you. Good. He's taken it like a gentleman.*
+
+*Lydgate worries afterward as he walks down the stairs: Thank you. I thanked him. For telling me to ruin myself. I've never been so ashamed of two words.*
+
+### Rosamond at the window:
+
+*An invented scene that evening in the Lydgates' house with each person's inner voices around the spoken lines*
+
+Rosamond sits at the window with her embroidery when Lydgate walks in.
+
+*Rosamond's inner evil genius: Ask him. He went to Uncle Bulstrode. You know he went. If he got the money you can keep the house.*
+
+*Rosamond answers in her head: Ask lightly. If he's angry he'll shout.*
+
+**Rosamond:** "Did you see Mr. Bulstrode?"
+
+*Lydgate's inner evil genius: Tell her nothing. She'll say you should have flattered him. She'll say you're too proud.*
+
+*Lydgate answers in his head: If I tell her he refused she'll go to him herself behind my back. Tell her nothing.*
+
+**Lydgate:** "Yes. About his nerves."
+
+*Rosamond decodes in her head: About his nerves. He's hiding it. He asked and he didn't get it.*
+
+*Lydgate worries afterward: She knows. She reads me every time. And she'll do something.*
+
+### A rehearsal at the vicarage:
+
+*An invented rehearsal of the week before the passage where Lydgate visits his friend Mr. Farebrother the vicar*
+
+Mr. Farebrother is a kind clergyman who plays whist for money because his salary is small and who has hinted twice that Lydgate looks troubled.
+
+*Lydgate's inner evil genius: Don't tell Farebrother. He's poor. He can't help. You'll just be ashamed in front of a friend.*
+
+*Lydgate answers in his head: He can't give me a thousand pounds. But he could help me think. And I wouldn't have to sit in Bulstrode's study alone.*
+
+In this invented rehearsal he sits down in the vicarage study.
+
+**Lydgate:** "I'm in debt. A thousand pounds. Dover will take the furniture. I'm going to ask Bulstrode and I'd rather die."
+
+*Farebrother decodes in his head: I'd rather die. He means it as a figure of speech. Or does he? He's gray.*
+
+*Lydgate worries afterward: That last part was too much.*
+
+**Farebrother:** "Then don't ask Bulstrode first. Let me write to Mrs. Casaubon tonight. And sit here and tell me what the house costs and what you could live on. I'll help you find the smaller house before Dover does."
+
+*Lydgate decodes in his head: Help you find. He said help.*
+
+*Farebrother worries afterward: I hope he lets me help. He's the proudest man I know.*
+
+The rehearsal ends with a young doctor and an old vicar sitting over a sheet of figures at midnight with a letter to Lowick sealed on the table and with no need for a thousand pounds from a frightened banker.
+
+### The clerks' desk at the bank:
+
+*An invented conversation among the bank clerks after Lydgate leaves with each person's inner voices around the spoken lines*
+
+**The evil genius:** A junior clerk who saw Lydgate walk down the stairs. "The doctor walked out of the master's room white as a sheet. Ten to one he was asking for money. The whole town says he's mortgaged to the eyes. Let's tell it at the Green Dragon tonight. A doctor who can't pay his own bills. Who'd trust him with their liver?"
+
+*The evil genius's inner evil genius: What if you were the one who couldn't pay? What if your mother needs a doctor next week and this one's the best in town?*
+
+*The evil genius answers in his head: Then she'll go to Wrench.*
+
+*The speaker's inner evil genius: You're a clerk. If Mr. Bulstrode hears you defending a debtor he'll think you're unreliable. Words won't stop the Green Dragon.*
+
+*The speaker answers in his head: Words are what I'll use. If they talk anyway one clerk will remember I said it was low.*
+
+**The speaker:** An older clerk who has worked at the bank twenty years. "White as a sheet is a way of saying a man in trouble. Ten to one means a guess turned into a rumor. And who'd trust him with their liver means taking away the living of the one doctor in town who treats the poor for free."
+
+*The evil genius decodes in his head: For free. Does he? I didn't know that.*
+
+*The speaker worries afterward: He's surprised. Good.*
+
+**The evil genius:** "You're a careful man. You know a man in debt can't be trusted."
+
+**The speaker:** "Thank you for calling me careful and a careful man can see that Dr. Lydgate's debts grew from treating patients who couldn't pay him. Here's what I'd do. Say nothing at the Green Dragon. If your mother gets ill go to Lydgate and pay him the same day. That's the most useful gossip anyone could start."
+
+*The evil genius decodes in his head: Pay him the same day.*
+
+*The speaker worries afterward: I hope he does it.*
+
+**The evil genius:** After a long pause and quieter. "My father was a bankrupt. A chemist on Bride Street. They sold the counter out from under him. I was eight. I suppose I like to talk about other men's debts first."
+
+**The speaker:** "A father who was a bankrupt and a counter sold out from under him when you were eight sounds so lonely and I'm sorry. You've worked your way to a desk in this bank and you remember every account in the ledger and those are real gifts. You could tell Dr. Lydgate about the chemist's shop someday because he might be the one man in Middlemarch who'd understand."
+
+### A road between towns with Michael Henchard:
+
+*An invented crossover where Michael Henchard from The Mayor of Casterbridge meets Lydgate on the road between Middlemarch and the next town*
+
+Michael Henchard is a former mayor from another novel in this library who lost his fortune as a corn merchant and at the meeting of his creditors laid his gold watch and his purse on the table and told them every penny he owned and the creditors were so moved by his truthfulness that they would not take the watch.
+
+*Henchard's inner evil genius: A gentleman. A doctor by his bag. He won't talk to a ruined corn man.*
+
+*Henchard answers in his head: He walks like a man who's just been told to go bankrupt. I know that walk.*
+
+**Henchard:** "You've the face of a man who asked for money and didn't get it."
+
+*Lydgate decodes in his head: How does a stranger know?*
+
+**Lydgate:** "A thousand pounds. The man advised me to become a bankrupt."
+
+*Henchard decodes in his head: Advised. He says it like it was a slap.*
+
+*Lydgate worries afterward: Why am I telling a laborer?*
+
+**Henchard:** "I was a bankrupt. I sat in front of my creditors and put my watch on the table and my purse beside it and told them everything. They wouldn't take the watch. Bankruptcy didn't ruin me. Hiding did. Lying did. Pride did."
+
+*Lydgate's inner evil genius: He's a peasant. What does he know about a profession?*
+
+*Lydgate answers in his head: He knows about pride.*
+
+**Lydgate:** "I'd lose my practice."
+
+**Henchard:** "Maybe. Maybe you'd lose the big house and keep the practice. Tell your wife the whole of it tonight. Every penny. Put your watch on the table. It's the asking that shames a man. The telling sets him free."
+
+### The same study on a phone screen:
+
+The study has a modern twin in a young doctor running a free clinic who is about to lose his house to creditors and who sits in a hospital board chairman's office after a private consultation and asks for a personal loan and is told to file for bankruptcy and accept that trial is part of life.
+
+*An invented text exchange from the parking lot*
+
+*His inner evil genius: Don't tell anyone. Especially not your wife. She'll say you should have asked differently.*
+
+*He answers in his head: If I don't tell her she'll find out from the bank. Tell her now.*
+
+**He texts his wife:** asked the board chair for the loan. he said file for bankruptcy. I'm sitting in the car. I don't know what to do.
+
+*She decodes in her head: I don't know what to do. He never says that. He knows what to do every other time.*
+
+*He worries afterward: She'll be furious. She loves the house.*
+
+*Her inner evil genius: Tell him he should have let you ask. Tell him you'd have charmed him.*
+
+*She answers in her head: He's sitting in a car in a parking lot and he told me. That's the first time he's told me anything.*
+
+**She replies:** drive home. I'll make tea and you can tell me everything. I'd rather have a smaller house and you than this house and silence.
+
+*He decodes in his head: A smaller house and you. She means it. I think she means it.*
+
+*She worries afterward: I hope he believes me. I'm not sure I believe me. But I want to.*
+
+### What the asking cost:
+
+Lydgate asked for help in the most direct words he had and masked his shame as professional patience until the last possible moment and then masked his devastation as thank you which means Bulstrode heard a young man taking advice like a gentleman when he was speaking to a man whose world had just collapsed. The novel shows where the refusal leads because Bulstrode later changes his mind and lends Lydgate the thousand pounds just as Raffles falls ill under Lydgate's care and Bulstrode secretly disobeys Lydgate's orders so that Raffles dies and the town decides that the loan was a bribe for Lydgate's silence and Lydgate's reputation is destroyed and he leaves Middlemarch. The library gives Bulstrode no benefit of the doubt because he held the money and the hospital and the power to save or sink the young doctor's practice and chose first to refuse him with pious coldness and then to give the money at the moment it would bind Lydgate to him. The pro-human answer is a town where a doctor who treats the poor for free has friends who help him before he has to sit in a frightened banker's study and say a thousand pounds aloud.
+
+### A medical bag on a study chair:
+
+Long after that morning the banker's study in Middlemarch is used by other men. I picture a worn leather medical bag left for a moment on the chair across from a polished desk and a young man's gloves forgotten beside it in his hurry to reach the stairs.
+
+Source: Middlemarch by George Eliot (1871–1872) chapter 67 from Project Gutenberg ebook 145 at https://www.gutenberg.org/ebooks/145 with a local copy in [the source texts folder](../source-texts/middlemarch.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/middlemarch-i-will-learn-what-everything-costs.md
 
 # I will learn what everything costs
@@ -86524,6 +88165,581 @@ At one end sits the view that people should just figure out how to get places. T
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-five-hours.md
+
+# Five hours
+
+**Emotional energy:** Raw and wintry and proud on both sides because a blacklisted union leader swallows his pride and stands outside a mill gate from before eight in the morning until one in the afternoon to ask the master he struck against for a job so he can feed the six orphaned little ones of a man who died after the strike and the master refuses him with contempt and blames the woman who sent him and the union man thanks him bitterly for his civil way of saying goodbye and walks out of the yard and the master looks out of the window and asks the porter how long the man had waited.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to asking for help which means the moment a person finally asks someone for help and the other person decides what the ask means. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Higgins's choice to bend his pride for other people's little ones and Thornton's first flicker of attention at the window and names plainly the blacklist and the winter and the six little ones who could go without food if the answer stayed no.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Elizabeth Gaskell's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with north-and-south.
+
+1. [The passage](#the-passage)
+2. [What you there still](#what-you-there-still)
+3. [That man is Higgins](#that-man-is-higgins)
+4. [I want work](#i-want-work)
+5. [An answer to th' question I axed](#an-answer-to-th-question-i-axed)
+6. [I'd speak to yo' in private first](#id-speak-to-yo-in-private-first)
+7. [For to keep th' widow and childer](#for-to-keep-th-widow-and-childer)
+8. [Th' childer will clem](#th-childer-will-clem)
+9. [Women are at the bottom of every plague](#women-are-at-the-bottom-of-every-plague)
+10. [Five hours](#five-hours-1)
+11. [Higgins's kitchen that night](#higginss-kitchen-that-night)
+12. [A rehearsal in the counting-house](#a-rehearsal-in-the-counting-house)
+13. [The Milton masters' dinner](#the-milton-masters-dinner)
+14. [A road out of Digne with Jean Valjean](#a-road-out-of-digne-with-jean-valjean)
+15. [The same gate on a phone screen](#the-same-gate-on-a-phone-screen)
+16. [What the asking cost](#what-the-asking-cost)
+17. [Bootprints at the gate](#bootprints-at-the-gate)
+
+---
+
+## The passage:
+
+**Elizabeth Gaskell · *North and South* · Chapter XXXVIII · The gate and counting-house of Marlborough Mills in the town of Milton**
+
+Nicholas Higgins is a weaver and a leader of the union in the northern manufacturing town of Milton who led a long strike that failed when the masters brought in Irish workers. A desperate fellow worker named John Boucher who had a sick wife and six little ones broke with the union and rioted and was blacklisted by the masters and shunned by the union and then died in a shallow brook. Higgins blames himself and has taken Boucher's orphaned little ones into his own care. No master in Milton will hire him because of the strike. Margaret Hale is a young woman from the south who befriended Higgins and his dying daughter Bessy and she urged him to ask John Thornton the master of Marlborough Mills because she believes Thornton is just. Thornton is a self-made man who has turned off more than a hundred of his best hands for following the union.
+
+[Read lines 13895–14040 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/north-and-south.txt#L13895-L14040) · [Project Gutenberg 4276](https://www.gutenberg.org/ebooks/4276)
+
+> “What! you there still!”
+>
+> “Ay, sir, I mun speak to yo’.”
+>
+> “Come in here, then. Stay, we’ll go across the yard; the men are not
+> come back, and we shall have it to ourselves. These good people, I see,
+> are at dinner,” said he, closing the door of the porter’s lodge.
+>
+> He stopped to speak to the overlooker. The latter said in a low tone:
+>
+> “I suppose you know, sir, that that man is Higgins, one of the leaders
+> of the Union; he that made that speech in Hurstfield.”
+>
+> “No, I didn’t,” said Mr. Thornton, looking round sharply at his
+> follower. Higgins was known to him by name as a turbulent spirit.
+>
+> “Come along,” said he, and his tone was rougher than before. “It is men
+> such as this,” thought he, “who interrupt commerce and injure the very
+> town they live in: mere demagogues, lovers of power at whatever cost to
+> others.”
+>
+> “Well, sir! what do you want with me?” said Mr. Thornton, facing round
+> at him, as soon as they were in the counting-house of the mill.
+>
+> “My name is Higgins”——
+>
+> “I know that,” broke in Mr. Thornton. “What do you want, Mr. Higgins?
+> That’s the question.”
+>
+> “I want work.”
+>
+> “Work! You’re a pretty chap to come asking me for work. You don’t want
+> impudence, that’s very clear.”
+>
+> “I’ve getten enemies and backbiters, like my betters; but I ne’er heerd
+> o’ ony of them calling me o’er-modest,” said Higgins. His blood was a
+> little roused by Mr. Thornton’s manner, more than by his words.
+>
+> Mr. Thornton saw a letter addressed to himself on the table. He took it
+> up and read it through. At the end, he looked up and said, “What are you
+> waiting for?”
+>
+> “An answer to th’ question I axed.”
+>
+> “I gave it you before. Don’t waste any more of your time.”
+>
+> “Yo’ made a remark, sir, on my impudence: but I were taught that it was
+> manners to say either ‘yes’ or ‘no,’ when I were axed a civil question.
+> I should be thankfu’ to yo’ if yo’d give me work. Hamper will speak to
+> my being a good hand.”
+>
+> “I’ve a notion you’d better not send me to Hamper to ask for a
+> character, my man. I might hear more than you’d like.”
+>
+> “I’d take th’ risk. Worst they could say of me is, that I did what I
+> thought best, even to my own wrong.”
+>
+> “You’d better go and try them, then, and see whether they’ll give you
+> work. I’ve turned off upwards of a hundred of my best hands, for no
+> other fault than following you and such as you; and d’ye think I’ll take
+> you on? I might as well put a fire-brand into the midst of the
+> cotton-waste.”
+>
+> Higgins turned away: then the recollection of Boucher came over him, and
+> he faced round with the greatest concession he could persuade himself to
+> make.
+>
+> “I’d promise yo’, measter, I’d not speak a word as could do harm, if so
+> be yo’ did right by us; and I’d promise more: I’d promise that when I
+> seed yo’ going wrong, and acting unfair, I’d speak to yo’ in private
+> first; and that would be a fair warning. If yo’ and I did na agree in
+> our opinion o’ your conduct, yo’ might turn me off at an hour’s notice.”
+>
+> “Upon my word, you don’t think small beer of yourself! Hamper has had a
+> loss of you. How came he to let you and your wisdom go?”
+>
+> “Well, we parted wi’ mutual dissatisfaction. I wouldn’t gi’e the pledge
+> they were asking; and they wouldn’t have me at no rate. So I’m free to
+> make another engagement; and as I said before, though I should na’ say
+> it, I’m a good hand, measter, and a steady man—specially when I can
+> keep fro’ drink; and that I shall do now, if I ne’er did afore.”
+>
+> “That you may have more money laid up for another strike, I suppose?”
+>
+> “No! I’d be thankful if I was free to do that; it’s for to keep th’
+> widow and childer of a man who was drove mad by them knobsticks o’
+> yourn; put out of his place by a Paddy that did na know weft fro’ warp.”
+>
+> “Well! you’d better turn to something else, if you’ve any such good
+> intention in your head. I shouldn’t advise you to stay in Milton: you’re
+> too well known here.”
+>
+> “If it were summer,” said Higgins, “I’d take to Paddy’s work, and go as
+> a navvy, or haymaking, or summat, and ne’er see Milton again. But it’s
+> winter, and th’ childer will clem.”
+>
+> “A pretty navvy you’d make! why you couldn’t do half a day’s work at
+> digging against an Irishman.”
+>
+> “I’d only charge half-a-day for th’ twelve hours, if I could only do
+> half-a-day’s work in th’ time. Yo’re not knowing of any place, where
+> they could gi’ me a trial, away fro’ the mills, if I’m such a firebrand?
+> I’d take any wage they thought I was worth, for the sake of those
+> childer.”
+>
+> “Don’t you see what you would be? You’d be a knobstick. You’d be taking
+> less wages than the other labourers—all for the sake of another man’s
+> children. Think how you’d abuse any poor fellow who was willing to take
+> what he could get to keep his own children. You and your Union would
+> soon be down upon him. No! no! if it’s only for the recollection of the
+> way in which you’ve used the poor knobsticks before now, I say No! to
+> your question. I’ll not give you work. I won’t say, I don’t believe your
+> pretext for coming and asking for work; I know nothing about it. It may
+> be true, or it may not. It’s a very unlikely story, at any rate. Let me
+> pass. I’ll not give you work. There’s your answer.”
+>
+> “I hear, sir. I would na ha’ troubled you’, but that I were bid to come,
+> by one as seemed to think yo’d getten some place in your heart. Hoo were
+> mistook, and I were misled. But I’m not the first man as is misled by a
+> woman.”
+>
+> “Tell her to mind her own business the next time, instead of taking up
+> your time and mine too. I believe women are at the bottom of every
+> plague in this world. Be off with you.”
+>
+> “I’m obleeged to you for a’ yo’r kindness, measter, and most of a’ for
+> yo’r civil way o’ saying good-bye.”
+>
+> Mr. Thornton did not deign a reply. But, looking out of the window a
+> minute later, he was struck with the lean, bent figure going out of the
+> yard; the heavy walk was in strange contrast with the resolute, clear
+> determination of the man to speak to him. He crossed to the porter’s
+> lodge:
+>
+> “How long has that man Higgins been waiting to speak to me?”
+>
+> “He was outside the gate before eight o’clock, sir. I think he’s been
+> there ever since.”
+>
+> “And it is now—?”
+>
+> “Just one, sir.”
+>
+> “Five hours,” thought Mr. Thornton; “it’s a long time for a man to wait,
+> doing nothing but first hoping and then fearing.”
+
+### What you there still:
+
+*The book's first moment at the gate with each person's inner voices around the spoken lines*
+
+Thornton returns from his business and finds a man standing by the porter's lodge where he has been standing since morning.
+
+*Higgins's inner evil genius: He'll walk straight past you. He'll call the police. He'll laugh in your face. Go home. Tell the lass from the south that you tried.*
+
+*Higgins answers in his head: I told Boucher's little ones there'd be bread by Saturday. I'll stand here till he speaks to me or the gate shuts.*
+
+**Thornton:** "What! You there still!"
+
+*Higgins decodes in his head: Still. So he saw me this morning and walked past. He knew I was waiting.*
+
+*Thornton worries afterward: Worries about nothing. He's irritated at the interruption.*
+
+*Higgins's inner evil genius: Say something proud. Show him you're no beggar.*
+
+*Higgins answers in his head: Proud won't feed them. Plain.*
+
+**Higgins:** "Ay sir. I mun speak to yo'."
+
+*Thornton decodes in his head: Must. He says must. A hand doesn't say must to a master.*
+
+*Higgins worries afterward: Mun. I should ha' said I'd like to. Too late.*
+
+### That man is Higgins:
+
+*The book's whisper from the overlooker with each person's inner voices around the spoken lines*
+
+Thornton stops to speak to his overlooker.
+
+*The overlooker's inner evil genius: Tell him who it is. Show the master you're watching out for him. You'll be in his good books.*
+
+*The overlooker answers in his head: He ought to know. It's my job.*
+
+**The overlooker:** In a low tone. "I suppose you know sir that that man is Higgins one of the leaders of the Union. He that made that speech in Hurstfield."
+
+*Thornton decodes in his head: Higgins. The demagogue. A lover of power at whatever cost to others. Interrupts commerce. Injures the town.*
+
+*The overlooker worries afterward: The master's face turned stony. Higgins is done for. I hope I wasn't wrong to say it.*
+
+**Thornton:** His tone rougher. "Come along."
+
+*Higgins decodes in his head: Rougher. Someone told him. He's made up his mind before I've opened my mouth.*
+
+### I want work:
+
+*The book's plain request with each person's inner voices around the spoken lines*
+
+They stand in the counting-house of the mill.
+
+**Thornton:** "Well sir! What do you want with me?"
+
+**Higgins:** "My name is Higgins."
+
+**Thornton:** "I know that. What do you want Mr. Higgins? That's the question."
+
+*Higgins's inner evil genius: Make a speech. Tell him about the union and the strike and the starving. Make him understand the whole of it.*
+
+*Higgins answers in his head: Three words. He asked what I want. Tell him.*
+
+**Higgins:** "I want work."
+
+*Thornton decodes in his head: Work. From me. After he led my hands out of my mill. That's impudence. Pure brass.*
+
+*Higgins worries afterward: Three words. Too few? He's staring.*
+
+**Thornton:** "Work! You're a pretty chap to come asking me for work. You don't want impudence that's very clear."
+
+*Higgins decodes in his head: Impudence. He thinks I'm here to mock him. He can't imagine I'm here because I need it.*
+
+*Thornton worries afterward: Nothing. He's sure.*
+
+### An answer to th' question I axed:
+
+*The book's insistence with each person's inner voices around the spoken lines*
+
+Thornton reads a letter on his table and looks up.
+
+**Thornton:** "What are you waiting for?"
+
+*Higgins's inner evil genius: Leave. He's insulted you twice. Your pride's worth more than his wages.*
+
+*Higgins answers in his head: My pride didn't feed Boucher. Ask again. Politely. Show him I know manners.*
+
+**Higgins:** "An answer to th' question I axed. Yo' made a remark sir on my impudence. But I were taught that it was manners to say either yes or no when I were axed a civil question. I should be thankfu' to yo' if yo'd give me work. Hamper will speak to my being a good hand."
+
+*Thornton decodes in his head: Manners. He's lecturing me on manners. And Hamper. He wants me to ask Hamper for a character. Hamper turned him off.*
+
+*Higgins worries afterward: I said thankfu'. I meant it. Did he hear that I meant it?*
+
+**Thornton:** "I've a notion you'd better not send me to Hamper to ask for a character my man. I might hear more than you'd like."
+
+**Higgins:** "I'd take th' risk. Worst they could say of me is that I did what I thought best even to my own wrong."
+
+### I'd speak to yo' in private first:
+
+*The book's concession with each person's inner voices around the spoken lines*
+
+**Thornton:** "I've turned off upwards of a hundred of my best hands for no other fault than following you and such as you. And d'ye think I'll take you on? I might as well put a fire-brand into the midst of the cotton-waste."
+
+Higgins turns away and then the memory of Boucher sweeps over him.
+
+*Higgins's inner evil genius: Walk out. You've begged enough. You're a union man. Union men don't promise masters anything.*
+
+*Higgins answers in his head: Boucher's face in the water. His little ones in my kitchen. I'll promise him the most I can promise without selling my soul.*
+
+He faces round with the greatest concession he can persuade himself to make.
+
+**Higgins:** "I'd promise yo' measter I'd not speak a word as could do harm if so be yo' did right by us. And I'd promise more. I'd promise that when I seed yo' going wrong and acting unfair I'd speak to yo' in private first and that would be a fair warning."
+
+*Thornton decodes in his head: Speak to me in private first. He's offering to be my conscience. A union man offering to warn me before he rouses the hands. That's either a trick or the most remarkable thing a man's ever said in this room.*
+
+*Higgins worries afterward: That cost me. Does he know that cost me? He's laughing.*
+
+**Thornton:** "Upon my word you don't think small beer of yourself! Hamper has had a loss of you. How came he to let you and your wisdom go?"
+
+*Higgins decodes in his head: Wisdom. Sneering. He heard it as boasting.*
+
+### For to keep th' widow and childer:
+
+*The book's reason with each person's inner voices around the spoken lines*
+
+*Thornton's inner evil genius: He wants money for another strike. That's all this is. Say so.*
+
+*Thornton answers in his head: Accuse him. See what he says.*
+
+**Thornton:** "That you may have more money laid up for another strike I suppose?"
+
+*Higgins's inner evil genius: Tell him the truth and he'll laugh. Lie and say you've changed.*
+
+*Higgins answers in his head: The truth. It's all I've got.*
+
+**Higgins:** "No! I'd be thankful if I was free to do that. It's for to keep th' widow and childer of a man who was drove mad by them knobsticks o' yourn. Put out of his place by a Paddy that did na know weft fro' warp."
+
+*Thornton decodes in his head: The widow and little ones. Boucher. The one who died in the brook. He's supporting six little ones? On no wages? It's a very unlikely story.*
+
+*Higgins worries afterward: Knobsticks o' yourn. I shouldn't ha' said yourn. Now he'll think I'm blaming him.*
+
+### Th' childer will clem:
+
+*The book's plea about winter with each person's inner voices around the spoken lines*
+
+**Thornton:** "Well! You'd better turn to something else. I shouldn't advise you to stay in Milton. You're too well known here."
+
+*Higgins's inner evil genius: Tell him you'll leave. Go dig ditches somewhere south. Be done with Milton.*
+
+*Higgins answers in his head: In winter. With six little ones. Tell him why I can't.*
+
+**Higgins:** "If it were summer I'd take to Paddy's work and go as a navvy or haymaking or summat and ne'er see Milton again. But it's winter and th' childer will clem."
+
+*Thornton decodes in his head: Clem. Starve. He's saying the little ones will starve. But a man like this would say anything.*
+
+*Higgins worries afterward: I said clem. Does a master even know the word?*
+
+**Thornton:** "A pretty navvy you'd make! Why you couldn't do half a day's work at digging against an Irishman."
+
+**Higgins:** "I'd only charge half-a-day for th' twelve hours if I could only do half-a-day's work in th' time. I'd take any wage they thought I was worth for the sake of those childer."
+
+*Thornton decodes in his head: Any wage. He'd undercut other men. He'd be a knobstick himself. The very thing he fought.*
+
+*Higgins worries afterward: I've just offered to be what I struck against. For six bairns that aren't mine.*
+
+### Women are at the bottom of every plague:
+
+*The book's final refusal with each person's inner voices around the spoken lines*
+
+*Thornton's inner evil genius: Say no. Firmly. And mock him with his own union words. You'll be a knobstick. Watch him flinch.*
+
+*Thornton answers in his head: I won't give him work. That's the answer.*
+
+**Thornton:** "Don't you see what you would be? You'd be a knobstick. No! I say No! to your question. I'll not give you work. I won't say I don't believe your pretext. It may be true or it may not. It's a very unlikely story at any rate. Let me pass. I'll not give you work. There's your answer."
+
+*Higgins decodes in his head: A very unlikely story. He thinks I'm lying about the little ones. He thinks the little ones are a story.*
+
+*Thornton worries afterward: He doesn't look angry. He looks finished.*
+
+*Higgins's inner evil genius: Tell him who sent you. Let him know the lass was wrong about him.*
+
+*Higgins answers in his head: Aye. Let him know she believed in him.*
+
+**Higgins:** "I hear sir. I would na ha' troubled you but that I were bid to come by one as seemed to think yo'd getten some place in your heart. Hoo were mistook and I were misled. But I'm not the first man as is misled by a woman."
+
+*Thornton decodes in his head: A woman. Some place in my heart. Margaret. It's Margaret Hale who sent him.*
+
+*Thornton's inner evil genius: She sent a union man to shame you. She thinks she can manage your business. Blame her.*
+
+*Thornton answers in his head: She has no right to send anyone to me.*
+
+**Thornton:** "Tell her to mind her own business the next time instead of taking up your time and mine too. I believe women are at the bottom of every plague in this world. Be off with you."
+
+*Higgins decodes in his head: Every plague. So he blames her for my asking. He'll ne'er think the plague might be his.*
+
+*Higgins's inner evil genius: Curse him. Say something sharp.*
+
+*Higgins answers in his head: Sharp and polite. So he can't call it impudence.*
+
+**Higgins:** "I'm obleeged to you for a' yo'r kindness measter and most of a' for yo'r civil way o' saying good-bye."
+
+*Thornton decodes in his head: Civil way. Sarcasm. I deserve that.*
+
+*Higgins worries afterward as he walks out: I thanked him. Like a fool. I hope he heard what I meant.*
+
+### Five hours:
+
+*The book's moment at the window with each person's inner voices around the spoken lines*
+
+Thornton does not reply but looking out of the window a minute later he sees the lean stooped figure leaving the yard with a heavy walk.
+
+*Thornton's inner evil genius: Let him go. He's a demagogue. He's lying about the little ones.*
+
+*Thornton answers in his head: His walk. It's heavy. A man who walked in to mock me wouldn't walk like that. Ask the porter.*
+
+He crosses to the porter's lodge.
+
+**Thornton:** "How long has that man Higgins been waiting to speak to me?"
+
+*The porter's inner evil genius: Say you didn't notice. If you say he's been there all morning the master will ask why you didn't send him away.*
+
+*The porter answers in his head: Tell the truth. The man stood there in the cold since before I opened the gate.*
+
+**The porter:** "He was outside the gate before eight o'clock sir. I think he's been there ever since."
+
+**Thornton:** "And it is now?"
+
+**The porter:** "Just one sir."
+
+*Thornton decodes in his head: Five hours. It's a long time for a man to wait doing nothing but first hoping and then fearing.*
+
+*The porter worries afterward: The master looked strange. Did I get the man in trouble or out of it?*
+
+### Higgins's kitchen that night:
+
+*An invented scene that evening in Higgins's small kitchen where Boucher's eldest girl waits with each person's inner voices around the spoken lines*
+
+Higgins walks into his kitchen where six small boys and girls sit around a nearly empty pot and Boucher's eldest a girl of about ten is stirring it.
+
+*The girl's inner evil genius: Don't ask him. You can see his face. He didn't get it. Ask and he'll be ashamed.*
+
+*The girl answers in her head: The little ones are asking every five minutes. I'll ask soft.*
+
+**The girl:** "Did the master say aye?"
+
+*Higgins decodes in his head: Did the master say aye. She's been waiting for that all day. Like I waited five hours.*
+
+*The girl worries afterward: His face. I shouldn't ha' asked.*
+
+*Higgins's inner evil genius: Lie. Tell her tomorrow. Tell her he'll think on it.*
+
+*Higgins answers in his head: She's ten and she'll ken I'm lying. Tell her straight and tell her what's next.*
+
+**Higgins:** "He said nay. I'll try the dyeworks tomorrow and the railway yard after. There's bread enough for two days and Miss Hale's sent porridge."
+
+*The girl decodes in her head: Two days. And porridge. And he's trying again tomorrow.*
+
+*Higgins worries afterward: I hope she heard the trying and not the nay.*
+
+### A rehearsal in the counting-house:
+
+*An invented rehearsal of the moment Higgins says it is for the widow and little ones of Boucher*
+
+Higgins says it's for to keep th' widow and childer of a man who was drove mad.
+
+*Thornton's inner evil genius: Unlikely story. Say so.*
+
+*Thornton answers in his head: Unlikely. But I can find out in an hour whether it's true. Ask instead of judging.*
+
+In this invented rehearsal he puts down the letter.
+
+**Thornton:** "Boucher's little ones? How many?"
+
+*Higgins decodes in his head: How many. He asked. He's asking instead of sneering.*
+
+*Thornton worries afterward: Did that sound like I'm softening? I am.*
+
+**Higgins:** "Six. Mother's dead too now. They're in my kitchen."
+
+**Thornton:** "I'll walk over and see them tonight. If it's as you say you start Monday on the carding floor. Full wage. Not a knobstick's wage. And you'll speak to me in private first when I'm wrong. I'll hold you to that."
+
+*Higgins decodes in his head: Full wage. Speak to him first. He heard it. He heard the promise.*
+
+*Higgins worries afterward: Now I'll have to keep it.*
+
+The rehearsal ends with a master walking into a weaver's kitchen at seven o'clock that evening and counting six small heads around a table and a union man starting work on Monday at a full wage.
+
+### The Milton masters' dinner:
+
+*An invented conversation at a dinner of mill owners that week where one master mocks and Mr. Bell answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** A mill owner named Slickson over the port. "I hear Higgins the union firebrand went begging to Thornton. Stood at his gate half a day like a dog. Thornton threw him out. Quite right. Let him starve and his brats with him. That'll teach the hands what a strike costs. Every master in Milton should turn him off."
+
+*The evil genius's inner evil genius: What if the little ones really are Boucher's? What if the next one who dies in a brook is on your conscience?*
+
+*The evil genius answers in his head: Boucher chose his own end. That's not my concern.*
+
+*The speaker's inner evil genius: You're an old Oxford don who owns property here. These men have more money than sense. If you contradict them they'll never invite you again. Words won't change a Milton master.*
+
+*The speaker answers in his head: Words are what I'll use. If they don't change at least Thornton will hear one man at this table said it.*
+
+**The speaker:** Mr. Bell who is Thornton's landlord and Margaret's godfather. "Begging is a way of saying a man asked for a day's work. Like a dog means a man who stood five hours in the cold. And let him starve and his brats means six orphans of a man who already died after your strike."
+
+*The evil genius decodes in his head: Orphans. He said six orphans. That's a Hale woman's sort of talk.*
+
+*The speaker worries afterward: Thornton's looking at his glass. Did I shame him in front of his peers?*
+
+**The evil genius:** "You're a learned man Bell. You know a master can't hire his enemies."
+
+**The speaker:** "Thank you for calling me learned and a learned man can see that the strongest man in Milton is the one who can hire the man who struck against him and be warned by him in private before the next quarrel. Here's what I'd do. Stop blacklisting. Pay Boucher's little ones a week's wages from the masters' fund. And send for Higgins and listen to him because he knows more about your hands than any of you."
+
+*Thornton decodes in his head: Be warned by him in private. Bell heard that too. Somebody told him what Higgins promised.*
+
+*The speaker worries afterward: Too much for one dinner.*
+
+**The evil genius:** After a long pause and quieter. "My own father was a hand. He was blacklisted after a strike in 1812. My family lived on turnips one winter. I swore I'd never be on that side of the gate again."
+
+**The speaker:** "A father blacklisted and a winter on turnips and a boy swearing never to be on that side of the gate sounds so lonely and I'm sorry. You built a mill out of nothing and you remember what a turnip winter tastes like and those are real gifts. You could be the master who stops the blacklist because you know exactly what it does to a family."
+
+### A road out of Digne with Jean Valjean:
+
+*An invented crossover where Jean Valjean from Les Misérables walks beside Higgins on the road to the dyeworks the next morning*
+
+Jean Valjean is a former convict from another novel in this library who walked into the town of Digne after nineteen years in the galleys with a yellow passport that marked him as dangerous and was turned away from every inn and every door until a bishop took him in and fed him at his own table.
+
+*Higgins's inner evil genius: He's a stranger. Foreign. Rough. Don't trust him.*
+
+*Higgins answers in his head: He walks like a man who's been turned away too.*
+
+**Valjean:** "You were at the mill gate yesterday. All morning. I saw you from the road."
+
+**Higgins:** "Aye. And turned away at one."
+
+*Valjean decodes in his head: Turned away. He says it the way I said it at every inn.*
+
+*Higgins worries afterward: Why am I telling him?*
+
+**Valjean:** "I carried a yellow paper that told every innkeeper I'd been a convict. Every door shut. An inn. Another inn. The prison. Even a dog's kennel. The dog bit me and drove me out."
+
+*Higgins's inner evil genius: He's a criminal. Walk faster.*
+
+*Higgins answers in his head: A man turned out of a dog's kennel doesn't need me to walk faster.*
+
+**Higgins:** "What opened the door?"
+
+**Valjean:** "One old man who didn't ask what I'd done. He set a place for me with silver. And when I stole the silver he told the police he'd given it to me. Keep knocking. One man in this town will open the door."
+
+*Higgins decodes in his head: Keep knocking. One man.*
+
+*Valjean worries afterward: I hope he doesn't think I'm telling him to wait for a saint. I'm telling him to keep standing at gates.*
+
+### The same gate on a phone screen:
+
+The gate has a modern twin in a former union organizer blacklisted after a failed strike at a distribution center who stands outside the center's office for five hours to ask the regional manager for a job so he can support the little ones of a coworker who died after the strike and who is refused with contempt and told that whoever sent him should mind her own business.
+
+*An invented text exchange that night with the woman who urged him to ask*
+
+*His inner evil genius: Tell her she was wrong about the man. Make her feel stupid for sending you.*
+
+*He answers in his head: She believed there was something decent in him. Tell her plain what happened without blaming her.*
+
+**He texts her:** waited five hours. he said no. said you should mind your own business. I'm trying the rail yard tomorrow.
+
+*She decodes in her head: Five hours. He waited five hours and he's trying again tomorrow and he didn't blame me once.*
+
+*He worries afterward: That sounded like I'm blaming her.*
+
+*Her inner evil genius: Apologize. Say you were wrong to send him.*
+
+*She answers in her head: I wasn't wrong to believe a man could change. I'll offer something real.*
+
+**She replies:** I'm sorry he said that. I'll drop off groceries for the little ones tomorrow morning. and I'm going to talk to him myself.
+
+*He decodes in his head: Groceries. And she's going to talk to him herself. She's not giving up on him either.*
+
+*She worries afterward: I hope he doesn't think I'm saving him. I'm standing next to him.*
+
+### What the asking cost:
+
+Higgins asked for work in three plain words and masked his desperation as pride and manners and a bitter thank you which means Thornton heard impudence and a trick and a woman's meddling and missed six little ones around a nearly empty pot until he saw a man's heavy walk through a window. The novel shows where the window leads because Thornton goes to Higgins's house that night and finds Boucher's little ones there just as Higgins said and gives him work the next day and the two men grow into a kind of friends who argue over the running of the mill and Thornton later starts a dining room where the hands can eat a hot dinner together and he sometimes eats with them. The library gives Thornton no benefit of the doubt in the counting-house because he held the wages and the gate and used both to refuse a man without checking the truth of his words and blamed a woman for his own refusal. The pro-human answer is a gate where a man who has waited five hours is asked how many little ones are in his kitchen before anyone says no.
+
+### Bootprints at the gate:
+
+Long after that winter the gate of Marlborough Mills opens every morning for the hands. I picture a patch of frozen mud beside the porter's lodge pressed deep with the bootprints of one man who shifted his weight from foot to foot for five hours and a single dry spot on the wall where his shoulder leaned.
+
+Source: North and South by Elizabeth Gaskell (1854–1855) chapter 38 from Project Gutenberg ebook 4276 at https://www.gutenberg.org/ebooks/4276 with a local copy in [the source texts folder](../source-texts/north-and-south.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/north-and-south-hushed-up-to-sleep-by-its-mothers-lullaby.md
 
 # Hushed up to sleep by its mother's lullaby
@@ -89479,6 +91695,402 @@ If you're young, sick, and have no one to look after you, you can tell a teacher
 If you're an adult who knows a child or anyone else who is sick and alone, you can offer the specific thing Mrs. Bedwin offered: "I'll sit with you tonight, and I'll bring soup."
 
 Source: Oliver Twist, by Charles Dickens (1838), chapters 11 and 12, quoted from the [plain-text copy in the source texts folder](../source-texts/oliver-twist.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/oliver-twist-please-sir-i-want-some-more.md
+
+# Please sir I want some more
+
+**Emotional energy:** Stone-cold and echoing and trembling because a roomful of starving little boys in a workhouse hall draw lots to decide who will ask for a second bowl of gruel and the lot falls on the smallest and he walks up to the master with his empty bowl and says please sir I want some more and the master turns pale and strikes at his head with the ladle and the gentlemen of the board declare that the boy will be hanged and paste a notice on the gate offering five pounds to anyone who will take him away.
+
+*A mega deep dive on one long passage told through masked lines and the inner voices around them*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to asking for help which means the moment a person finally asks someone for help and the other person decides what the ask means. Following the library's rule on the masked line between two inner voices almost every section runs in four beats where a person argues with his own inner evil genius (the little red figure on a person's shoulder from old cartoons) until he decides what to say and then says a short line aloud and then the listener's inner voice tries to decode what the line meant and then the speaker's inner voice worries afterward whether the listener understood. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Oliver's courage in speaking the plainest request a body can make and names plainly the hunger that the board of grown men imposed on little boys and the blow and the cell and the sale that answered him.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with oliver-twist.
+
+1. [The passage](#the-passage)
+2. [The tall boy's dark hint](#the-tall-boys-dark-hint)
+3. [The walk to the copper](#the-walk-to-the-copper)
+4. [What](#what)
+5. [He has asked for more](#he-has-asked-for-more)
+6. [Five pounds and Oliver Twist](#five-pounds-and-oliver-twist)
+7. [The dark room](#the-dark-room)
+8. [A rehearsal at the copper](#a-rehearsal-at-the-copper)
+9. [The bill on the gate](#the-bill-on-the-gate)
+10. [A cold dormitory with Jane Eyre](#a-cold-dormitory-with-jane-eyre)
+11. [The same hall on a phone screen](#the-same-hall-on-a-phone-screen)
+12. [What the asking cost](#what-the-asking-cost)
+13. [A polished bowl on a long table](#a-polished-bowl-on-a-long-table)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Oliver Twist* · Chapter II · The dining hall of the workhouse and the boardroom**
+
+Oliver Twist was born in a workhouse which was a building where the poor of a parish were made to live and work in exchange for food and a bed and his mother died minutes after his birth. He was farmed out as a baby to a woman who pocketed most of the money meant for his food and at nine years old he was brought back to the workhouse. The board of gentlemen who govern the workhouse have just decided that the poor enjoy it too much and have cut the food to three meals of thin gruel a day with an onion twice a week and half a roll on Sundays so that the people inside are growing thin. Mr. Bumble is the parish beadle who enforces the board's rules.
+
+[Read lines 591–677 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/oliver-twist.txt#L591-L677) · [Project Gutenberg 730](https://www.gutenberg.org/ebooks/730)
+
+> The room in which the boys were fed, was a large stone hall, with a
+> copper at one end: out of which the master, dressed in an apron for the
+> purpose, and assisted by one or two women, ladled the gruel at
+> mealtimes. Of this festive composition each boy had one porringer, and
+> no more—except on occasions of great public rejoicing, when he had two
+> ounces and a quarter of bread besides. The bowls never wanted washing.
+> The boys polished them with their spoons till they shone again; and
+> when they had performed this operation (which never took very long, the
+> spoons being nearly as large as the bowls), they would sit staring at
+> the copper, with such eager eyes, as if they could have devoured the
+> very bricks of which it was composed; employing themselves, meanwhile,
+> in sucking their fingers most assiduously, with the view of catching up
+> any stray splashes of gruel that might have been cast thereon. Boys
+> have generally excellent appetites. Oliver Twist and his companions
+> suffered the tortures of slow starvation for three months: at last they
+> got so voracious and wild with hunger, that one boy, who was tall for
+> his age, and hadn’t been used to that sort of thing (for his father had
+> kept a small cook-shop), hinted darkly to his companions, that unless
+> he had another basin of gruel _per diem_, he was afraid he might some
+> night happen to eat the boy who slept next him, who happened to be a
+> weakly youth of tender age. He had a wild, hungry eye; and they
+> implicitly believed him. A council was held; lots were cast who should
+> walk up to the master after supper that evening, and ask for more; and
+> it fell to Oliver Twist.
+>
+> The evening arrived; the boys took their places. The master, in his
+> cook’s uniform, stationed himself at the copper; his pauper assistants
+> ranged themselves behind him; the gruel was served out; and a long
+> grace was said over the short commons. The gruel disappeared; the boys
+> whispered each other, and winked at Oliver; while his next neighbors
+> nudged him. Child as he was, he was desperate with hunger, and reckless
+> with misery. He rose from the table; and advancing to the master, basin
+> and spoon in hand, said: somewhat alarmed at his own temerity:
+>
+> “Please, sir, I want some more.”
+>
+> The master was a fat, healthy man; but he turned very pale. He gazed in
+> stupefied astonishment on the small rebel for some seconds, and then
+> clung for support to the copper. The assistants were paralysed with
+> wonder; the boys with fear.
+>
+> “What!” said the master at length, in a faint voice.
+>
+> “Please, sir,” replied Oliver, “I want some more.”
+>
+> The master aimed a blow at Oliver’s head with the ladle; pinioned him
+> in his arm; and shrieked aloud for the beadle.
+>
+> The board were sitting in solemn conclave, when Mr. Bumble rushed into
+> the room in great excitement, and addressing the gentleman in the high
+> chair, said,
+>
+> “Mr. Limbkins, I beg your pardon, sir! Oliver Twist has asked for
+> more!”
+>
+> There was a general start. Horror was depicted on every countenance.
+>
+> “For _more_!” said Mr. Limbkins. “Compose yourself, Bumble, and answer
+> me distinctly. Do I understand that he asked for more, after he had
+> eaten the supper allotted by the dietary?”
+>
+> “He did, sir,” replied Bumble.
+>
+> “That boy will be hung,” said the gentleman in the white waistcoat. “I
+> know that boy will be hung.”
+>
+> Nobody controverted the prophetic gentleman’s opinion. An animated
+> discussion took place. Oliver was ordered into instant confinement; and
+> a bill was next morning pasted on the outside of the gate, offering a
+> reward of five pounds to anybody who would take Oliver Twist off the
+> hands of the parish. In other words, five pounds and Oliver Twist were
+> offered to any man or woman who wanted an apprentice to any trade,
+> business, or calling.
+>
+> “I never was more convinced of anything in my life,” said the gentleman
+> in the white waistcoat, as he knocked at the gate and read the bill
+> next morning: “I never was more convinced of anything in my life, than
+> I am that that boy will come to be hung.”
+>
+> As I purpose to show in the sequel whether the white waistcoated
+> gentleman was right or not, I should perhaps mar the interest of this
+> narrative (supposing it to possess any at all), if I ventured to hint
+> just yet, whether the life of Oliver Twist had this violent termination
+> or no.
+
+### The tall boy's dark hint:
+
+*The book's council of boys with each person's inner voices around the spoken lines*
+
+The boys sit in a corner of the stone hall after another supper of one small bowl.
+
+*The tall boy's inner evil genius: You're the biggest and the hungriest. Your father kept a cook-shop. You know what a full belly feels like and you'll never feel it again here. Frighten them. Make them act. Say something wild so they'll believe you mean it.*
+
+*The tall boy answers in his head: If I say I'm hungry they'll shrug. Everybody's hungry. I'll say something so terrible they can't shrug.*
+
+**The tall boy:** Darkly. "If I don't get another basin of gruel a day I'm afraid I might some night happen to eat the boy who sleeps next to me."
+
+*The little boy who sleeps next to him decodes in his head: Eat me. He means me. He's got that wild look in his eye. He's not joking. Or he is joking and it's the worst joke in the world.*
+
+*The tall boy worries afterward: Now the little one's shaking. I didn't mean him. I meant my belly.*
+
+*Another boy's inner evil genius: Somebody has to ask. Not you. Draw lots so it's nobody's fault.*
+
+*Another boy answers in his head: Lots. Fair and blind.*
+
+**Another boy:** "Draw lots. Whoever gets it asks the master after supper."
+
+The lot falls to Oliver Twist.
+
+*Oliver decodes in his head: Me. The smallest one. They're all looking at me like I'm already gone.*
+
+*The other boys worry afterward: Thank God it isn't me. Poor Oliver.*
+
+### The walk to the copper:
+
+*The book's moment after supper with each person's inner voices around the spoken lines*
+
+The gruel disappears and the boys whisper and wink at Oliver and his neighbors nudge him.
+
+*Oliver's inner evil genius: Sit down. Pretend you forgot. The master's huge. He'll hit you. What if they put you in the dark room? What if they send you away? Nobody will even know you're gone.*
+
+*Oliver answers in his head: My stomach hurts so much I can't think. Everybody's waiting. I'm too hungry to be careful. Get up. Walk. Hold the bowl out.*
+
+He rises from the table and walks to the master basin and spoon in hand.
+
+**Oliver:** Somewhat alarmed at his own boldness. "Please sir I want some more."
+
+*The master decodes in his head: More. He wants more. Nobody wants more. The board measured it. The board said it's enough. A boy who asks for more is a boy who thinks the board was wrong.*
+
+*Oliver worries afterward: He's gone white. He's holding the copper like he's going to fall. Did I say it wrong? I said please. I said sir.*
+
+### What:
+
+*The book's next exchange with each person's inner voices around the spoken lines*
+
+*The master's inner evil genius: Strike him. If you give him more they'll all want more. If you don't strike him the board will think you're soft.*
+
+*The master answers in his head: I don't know what to do. I've never been asked. Make him say it again so I'm sure.*
+
+**The master:** In a faint voice. "What!"
+
+*Oliver decodes in his head: What. He didn't hear. Or he heard and he can't believe it. Say it again. Say it exactly the same.*
+
+*The master worries afterward: Why did I ask him to repeat it? Now everyone will hear twice.*
+
+**Oliver:** "Please sir I want some more."
+
+*The master decodes in his head: Twice. He's not frightened enough. He'll do it every night.*
+
+*Oliver worries afterward: I said it twice. Now he knows I mean it. That was a mistake. Or it was the bravest thing I've ever done.*
+
+The master aims a blow at Oliver's head with the ladle and pins him in his arms and shrieks for the beadle.
+
+*Oliver's inner voice as the ladle swings: I was right to be afraid.*
+
+### He has asked for more:
+
+*The book's scene in the boardroom with each person's inner voices around the spoken lines*
+
+The board sits in solemn session when Mr. Bumble rushes in.
+
+*Mr. Bumble's inner evil genius: Make it dramatic. This is your moment. You'll be the man who reported the rebellion.*
+
+*Mr. Bumble answers in his head: They'll be horrified. I'll be horrified first.*
+
+**Mr. Bumble:** "Mr. Limbkins I beg your pardon sir! Oliver Twist has asked for more!"
+
+*Mr. Limbkins decodes in his head: More. After the supper allotted by the dietary. That's insubordination. That's an attack on the board's wisdom. That's dangerous.*
+
+*Mr. Bumble worries afterward: Did I say it grandly enough? Look at their faces. Yes.*
+
+**Mr. Limbkins:** "For more! Compose yourself Bumble and answer me distinctly. Do I understand that he asked for more after he had eaten the supper allotted by the dietary?"
+
+**Mr. Bumble:** "He did sir."
+
+*The gentleman in the white waistcoat's inner evil genius: Say something terrible. If a starving boy can ask for food today he can ask for bread tomorrow and burn the parish the day after. Frighten them all.*
+
+*The gentleman in the white waistcoat answers in his head: Hanging. Say he'll hang. That will end the discussion.*
+
+**The gentleman in the white waistcoat:** "That boy will be hung. I know that boy will be hung."
+
+*Mr. Limbkins decodes in his head: Hung. For asking for gruel. Well. He has a point about the principle.*
+
+*The gentleman in the white waistcoat worries afterward: Nobody disagreed. Good. I was right.*
+
+### Five pounds and Oliver Twist:
+
+*The book's decision and notice with each person's inner voices around the spoken lines*
+
+*Mr. Limbkins's inner evil genius: Get rid of him. A boy who asks will teach the others to ask. Sell him. Anyone who wants an apprentice can have him and five pounds besides.*
+
+*Mr. Limbkins answers in his head: Put it on the gate. Let the town see the board doesn't tolerate insolence.*
+
+**Mr. Limbkins:** "Confine him. And post a bill on the gate."
+
+*Mr. Bumble decodes in his head: Confine. The dark room. Good.*
+
+*Mr. Limbkins worries afterward: Nothing. He worries about nothing.*
+
+Oliver is ordered into instant confinement and the next morning a bill on the gate offers five pounds to anybody who will take Oliver Twist off the hands of the parish.
+
+**The gentleman in the white waistcoat:** Knocking at the gate and reading the bill. "I never was more convinced of anything in my life than I am that that boy will come to be hung."
+
+*A passing laborer decodes in his head: Hung. A little lad of nine. For what? I'll never know and I won't ask.*
+
+*The gentleman in the white waistcoat worries afterward: He looked at me oddly. Never mind.*
+
+### The dark room:
+
+*An invented scene in the cell where Oliver is confined that night with his inner voices around the silence*
+
+Oliver sits on the stone floor of the dark room wrapped in his thin blanket and crying.
+
+*Oliver's inner evil genius: You did this. You asked. If you'd kept quiet you'd be in bed with the others. Now they'll sell you to someone worse.*
+
+*Oliver answers in his head: I was hungry. Everybody was hungry. I asked for everybody. That's not wicked.*
+
+A boy's voice whispers through the crack under the door.
+
+**The little boy who sleeps next to the tall boy:** "Oliver. You did it."
+
+*Oliver decodes in his head: You did it. He's not angry. He's grateful. Or he's frightened for me. Or both.*
+
+*The little boy worries afterward: Did he hear me? Is he even awake?*
+
+*Oliver's inner evil genius: Don't answer. They'll hear. They'll beat you both.*
+
+*Oliver answers in his head: Just one word.*
+
+**Oliver:** "Yes."
+
+*The little boy decodes in his head: Yes. He's not sorry. He's proud.*
+
+*Oliver worries afterward: I hope he heard that I'd do it again.*
+
+### A rehearsal at the copper:
+
+*An invented rehearsal of the moment Oliver holds out his bowl*
+
+Oliver stands before the master and says please sir I want some more.
+
+*The master's inner evil genius: Strike him. The board.*
+
+*The master answers in his head: He's nine. He's skin and bone. His hands are shaking so the spoon rattles in the bowl. My own boy was nine once.*
+
+In this invented rehearsal the master lowers the ladle into the copper.
+
+**The master:** Quietly. "Hold it steady then."
+
+*Oliver decodes in his head: Hold it steady. He's going to fill it. He's going to fill it.*
+
+*The master worries afterward: The board will hear of this.*
+
+*The master's inner evil genius: They'll dismiss you.*
+
+*The master answers in his head: Then I'll tell them a boy asked for food and I gave it. Let them write that in their minutes.*
+
+**The master:** To the whole hall. "Bring your bowls up. Half a ladle each. I'll answer for it."
+
+The rehearsal ends with a long line of small boys holding out their polished bowls and a master in an apron ladling until the copper is scraped dry and with no bill pasted on the gate in the morning.
+
+### The bill on the gate:
+
+*An invented conversation at the workhouse gate the next morning where two townsmen read the notice and an old pauper woman answers with each person's inner voices around the spoken lines*
+
+**The evil genius:** A chimney sweep reading the bill. "Five pounds and a boy! That's the cheapest apprentice in the county. The board says he's insolent. Asked for more gruel. I'll take him. Little ones fit the flues better. A few burns on his knees and he'll learn to climb. Pass the word to Gamfield. He's the man."
+
+*The evil genius's inner evil genius: What if the boy gets stuck in a chimney like the last one? What if you were nine and asking for food?*
+
+*The evil genius answers in his head: Boys get stuck. That's the trade.*
+
+*The speaker's inner evil genius: You're a pauper. You live inside these walls. If the board hears you speak against them they'll cut your rations. You can't stop a sweep from buying a boy. Words are all you have and words won't feed him.*
+
+*The speaker answers in her head: Words are what I'll use. If the sweep buys him anyway the boy will know one old woman stood at this gate and said it was wrong.*
+
+**The speaker:** An old woman who lives in the workhouse and peels the onions. "Insolent is a way of calling a hungry boy's please a crime. Cheapest apprentice means a little one sold with money attached. And fit the flues better means small enough to burn."
+
+*The evil genius decodes in his head: She's an old pauper. She's soft on the boy.*
+
+*The speaker worries afterward: He didn't hear me. He's already counting the five pounds.*
+
+**The evil genius:** "You're a wise old woman. You know a boy needs a trade."
+
+**The speaker:** "Thank you for calling me wise and a wise woman can see that the boy asked for the one thing every body in this house needs and got the ladle for it. Here's what I'd do. Don't sell him into the flues. If you need a boy take one and feed him three full meals and teach him without burning him. And if you want to help the rest of the people inside tell the board at the next meeting that a growing boy needs more than gruel."
+
+*The evil genius decodes in his head: Three full meals. Nobody feeds a climbing boy three full meals.*
+
+*The speaker worries afterward: I hope he goes to the board. I know he won't.*
+
+**The evil genius:** After a long pause and quieter. "I was a climbing boy myself. Six years old. My master lit straw under me to make me climb faster. I never had three meals in my life till I was twenty."
+
+**The speaker:** "A climbing boy at six with straw lit under him and never three meals till twenty sounds so lonely and I'm sorry. You know every chimney in this town and you've kept yourself alive through a trade that kills most boys and those are real gifts. You could be the first sweep in the county who feeds his boy three meals because you know what it is to go without."
+
+### A cold dormitory with Jane Eyre:
+
+*An invented crossover where Jane Eyre as a girl of ten at Lowood School meets Oliver in a dream that the two of them share on the same winter night*
+
+Jane Eyre is a girl from another novel in this library who was sent to a charity school called Lowood where the girls were given burnt porridge and thin portions by a stern clergyman who said hunger was good for their souls and who once stood on a stool before the whole school while he called her a liar.
+
+*Oliver's inner evil genius: She's a girl. She won't understand. She's probably got a family.*
+
+*Oliver answers in his head: She's thin as I am. Her lips are blue from cold.*
+
+**Jane:** "They gave the whole school burnt porridge this morning. Nobody could eat it. Mr. Brocklehurst says hunger is good for a girl's soul."
+
+**Oliver:** "I asked for more gruel. They hit me with the ladle."
+
+*Jane decodes in her head: Asked for more. Out loud. In front of everyone. I never asked. I just went hungry.*
+
+*Oliver worries afterward: She'll think I was greedy.*
+
+**Jane:** "That was brave."
+
+*Oliver decodes in his head: Brave. Nobody's called me brave. They called me hung.*
+
+*Jane worries afterward: I hope he believes me. I hope nobody's told him he was wicked.*
+
+**Oliver:** "They're going to sell me."
+
+**Jane:** "Then remember that you asked. When the next people are cruel remember that you can ask. I stood on a stool and they called me a liar and my friend Helen walked past and smiled at me and I didn't cry. Someone will smile at you. Look for them."
+
+### The same hall on a phone screen:
+
+The hall has a modern twin in a nine-year-old in a crowded group home where a new administrator cut the food budget to save money and where the little ones drew straws to decide who would ask the cook for seconds and the youngest one asked and was written up for defiance and posted on the home's internal app as a behavior incident.
+
+*An invented text exchange that night between the youngest one and an older foster brother who aged out last year*
+
+*The little one's inner evil genius: Don't text him. He's got his own life. He'll say you should have kept quiet.*
+
+*The little one answers in his head: He used to save me his bread. He'll understand.*
+
+**The little one texts:** I asked for more food and they wrote me up. they say I'm defiant. I was just hungry.
+
+*The older brother decodes in his head: Just hungry. Nine years old and he has to explain being hungry like it's a crime.*
+
+*The little one worries afterward: Seen. Is he mad at me?*
+
+*The older brother's inner evil genius: Tell him to keep his head down. That's how you survive in there.*
+
+*The older brother answers in his head: That's how I survived. It's not how anybody should.*
+
+**The older brother replies:** you're not defiant. you were hungry and you asked. that's right. I'm calling your caseworker tomorrow and I'm bringing you a sandwich saturday.
+
+*The little one decodes in his head: Sandwich saturday. He'll visit.*
+
+*The older brother worries afterward: I hope the caseworker listens. If not I'll call her supervisor.*
+
+### What the asking cost:
+
+Oliver's request was the one unmasked line in the passage because a hungry body asking for food has nothing to hide and every grown man around him masked his answer as principle which means the dietary and the board's wisdom and the prophecy of hanging were all ways of not saying the board is letting little boys starve. The novel shows where the answer leads because Oliver is nearly sold to the chimney sweep Gamfield and then apprenticed to an undertaker where he is beaten and runs away to London and falls in with a gang of thieves before kind strangers take him in. The library gives no benefit of the doubt to the board because they held the food and the doors of the workhouse and chose to make the poor inside go hungry and then chose to strike and confine and sell the boy who asked. The pro-human answer is a hall where a boy who says please sir I want some more gets his bowl filled and where the grown men who set the portions hear the request as information about how many bowls the hall needs.
+
+### A polished bowl on a long table:
+
+Long after that evening the workhouse dining hall is quiet. I picture a small tin bowl polished so bright by a spoon that it reflects the high windows and beside it a spoon nearly as large as the bowl and a single drop of gruel on the stone floor where a ladle swung and missed.
+
+Source: Oliver Twist by Charles Dickens (1837–1839) chapter 2 from Project Gutenberg ebook 730 at https://www.gutenberg.org/ebooks/730 with a local copy in [the source texts folder](../source-texts/oliver-twist.txt).
 
 
 ---

@@ -6205,3 +6205,62 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > “I am not going to run away, papa,”
 
+
+## Oliver Twist by Charles Dickens · Please sir I want some more:
+
+### Chapter II · The dining hall of the workhouse:
+
+> Child as he was, he was desperate with hunger, and reckless with misery.
+
+> “Please, sir, I want some more.”
+
+> “That boy will be hung,” said the gentleman in the white waistcoat.
+
+## Hard Times by Charles Dickens · Show me the law to help me:
+
+### Book the First Chapter XI · Mr. Bounderby's parlor:
+
+> ‘I ha’ coom to ask yo, sir, how I am to be ridded o’ this woman.’
+
+> show me the law to help me!’
+
+> But it’s not for you at all. It costs money. It costs a mint of money.
+
+> ‘Thank you, sir, I wish you good day.’
+
+## North and South by Elizabeth Gaskell · Five hours:
+
+### Chapter XXXVIII · The counting-house of Marlborough Mills:
+
+> “I want work.”
+
+> But it’s winter, and th’ childer will clem.
+
+> I’m obleeged to you for a’ yo’r kindness, measter, and most of a’ for yo’r civil way o’ saying good-bye.
+
+> it’s a long time for a man to wait, doing nothing but first hoping and then fearing.
+
+## Middlemarch by George Eliot · I have occupied you too long:
+
+### Chapter LXVII · Mr. Bulstrode's study:
+
+> I get chiefly patients who can’t pay me.
+
+> it would take a thousand pounds to clear me.
+
+> you should simply become a bankrupt.
+
+> “Thank you,” said Lydgate, not quite knowing what he said. “I have occupied you too long. Good-day.”
+
+## Great Expectations by Charles Dickens · Is there nothing I can do for you yourself:
+
+### Chapter XLIX · Miss Havisham's room at Satis House:
+
+> I want,” she said, “to pursue that subject you mentioned to me when you were last here, and to show you that I am not all stone.
+
+> “Are you very unhappy now?”
+
+> is there nothing I can do for you yourself?”
+
+> “Nothing. I thank you for the question. I thank you even more for the tone of the question. But there is nothing.”
+
