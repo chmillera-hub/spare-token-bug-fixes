@@ -10,7 +10,13 @@ This reflection walks into the folder the way a stranger from social media might
 
 ## The first look at the file list:
 
-The stranger sees fourteen file names before reading a single word. Ten of the names start with 00 and a dash which pushes them to the top of the list like urgent mail. The titles read like a wall of protest signs.
+The stranger sees fourteen file names before reading a single word. Ten of the names start with 00 and a dash.
+
+*The stranger's inner voice:* Double zero. Are these the urgent ones? Some kind of red alert?
+
+The zeros mean nothing that dramatic. The person who uploads the files picks attachments in an app that lists files by name instead of newest first so a 00 at the front lifts a fresh download to the top of a long list. A stranger who guesses red alert has invented a little drama out of a sorting shortcut and the guess is harmless and a bit funny.
+
+The titles themselves read like a wall of protest signs.
 
 - The Paper-Money Smile Switch and the Instant Bucket of Discard
 - The Crime of Being Unproductive and the Paywall on Human Rest
@@ -113,7 +119,7 @@ My guess is that most strangers do this because a long folder of serious pages a
 
 Reading all fourteen documents in a row gives a stranger a strange feeling. Nearly every score in the folder sits at one or one and a half out of ten. Therapy and food counters and shelter doors and grief leave and transit gates and boundary-speak all land at the floor. A stranger reading score after score of one might feel the folder is grading a whole society and failing it in every subject.
 
-Two documents break the pattern. A Universal Human-Flourishing Audit of Public Laws and Open Rules scores some rules high such as the CC0 public domain dedication at eight out of ten because CC0 removes barriers to sharing creative work. Recent Literary and Systems Reflections compares pieces of writing and ranks them on depth and creativity and emotional diving. A stranger who opens those two documents first might read the folder as a set of report cards where some subjects pass and some fail. A stranger who opens the 00 documents first might read the folder as an alarm.
+Two documents break the pattern. A Universal Human-Flourishing Audit of Public Laws and Open Rules scores some rules high such as the CC0 public domain dedication at eight out of ten because CC0 removes barriers to sharing creative work. Recent Literary and Systems Reflections compares pieces of writing and ranks them on depth and creativity and emotional diving. A stranger who opens those two documents first might read the folder as a set of report cards where some subjects pass and some fail. A stranger who opens the newer documents on money and excuses first might read the folder as an alarm because those pages score almost everything at the floor.
 
 My best guess is that the folder works most strongly as a field guide to excuses. A person who has read the Evil Genius sections can recognize you can't force people to work for free or that's not sustainable or they should have planned better the instant those lines appear in a real conversation. Recognizing a line as a familiar move gives a person a few seconds to answer the line calmly instead of freezing. The folder hands a stranger dozens of those few seconds.
 
