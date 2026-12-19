@@ -1,4 +1,6 @@
-# Mega Deep Dive: "I Need My Paycheck" — How Survival-Tied Jobs Turn Uniforms Into Permission Slips for Dehumanization
+# 00-Mega Deep Dive on Paycheck-Driven Dehumanization and Coercive Job Roles
+
+*"I Need My Paycheck" — How Survival-Tied Jobs Turn Uniforms Into Permission Slips for Dehumanization*
 
 How tying human survival to money recruits ordinary people into job roles that rely on non-consensual touching, physical control, and throwing suffering human beings out the door—while hiding the harm behind uniforms, badges, and words like *"safety," "policy,"* and *"law and order."*
 

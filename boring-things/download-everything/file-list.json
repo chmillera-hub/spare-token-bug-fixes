@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-19",
- "file_count": 3888,
- "total_bytes": 478542902,
+ "file_count": 3896,
+ "total_bytes": 478797008,
  "files": [
   {
    "path": ".gitignore",
@@ -125,6 +125,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-comment-reflections/words-not-eyebrows.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/00-Mega Deep Dive on Money as the God of Death.md",
+   "title": "Mega Deep Dive: Money as the God of Death",
+   "bytes": 15741,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-Mega%20Deep%20Dive%20on%20Money%20as%20the%20God%20of%20Death.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-Mega%20Deep%20Dive%20on%20Money%20as%20the%20God%20of%20Death.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/00-Mega Deep Dive on Paycheck-Driven Dehumanization and Coercive Job Roles.md",
+   "title": "00-Mega Deep Dive on Paycheck-Driven Dehumanization and Coercive Job Roles",
+   "bytes": 18100,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-Mega%20Deep%20Dive%20on%20Paycheck-Driven%20Dehumanization%20and%20Coercive%20Job%20Roles.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-Mega%20Deep%20Dive%20on%20Paycheck-Driven%20Dehumanization%20and%20Coercive%20Job%20Roles.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md",
    "title": "A Universal Human-Flourishing Audit of Public Laws, Ordinances, and Open Rules",
    "bytes": 28250,
@@ -141,15 +159,6 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md"
-  },
-  {
-   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Mega Deep Dive on Paycheck-Driven Dehumanization and Coercive Job Roles.md",
-   "title": "Mega Deep Dive: \"I Need My Paycheck\" — How Survival-Tied Jobs Turn Uniforms Into Permission Slips for Dehumanization",
-   "bytes": 18038,
-   "type": "md",
-   "area": "research",
-   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Mega%20Deep%20Dive%20on%20Paycheck-Driven%20Dehumanization%20and%20Coercive%20Job%20Roles.md",
-   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/Mega%20Deep%20Dive%20on%20Paycheck-Driven%20Dehumanization%20and%20Coercive%20Job%20Roles.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/Mega Deep Dive on the Money Excuse Problem.md",
@@ -181,7 +190,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 24553,
+   "bytes": 24741,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -190,7 +199,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
    "title": "General Reflections",
-   "bytes": 10355,
+   "bytes": 10642,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
@@ -269,6 +278,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-you-manage-to-have-a-nice-afternoon.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-money-before-it-lets-us-live.md",
+   "title": "How Much Money Do We Have to Give It Before It Lets Us Live?",
+   "bytes": 37199,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-money-before-it-lets-us-live.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-money-before-it-lets-us-live.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-of-that-was-just-quoting-the-books.md",
    "title": "How Much of That Was Just Quoting the Books?",
    "bytes": 4180,
@@ -307,7 +325,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-need-this-job-i-need-somewhere-to-go.md",
    "title": "I Need This Job. I Need Somewhere to Go.",
-   "bytes": 36938,
+   "bytes": 37315,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-need-this-job-i-need-somewhere-to-go.md",
@@ -1522,11 +1540,20 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 686913,
+   "bytes": 688727,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/a-christmas-carol-a-golden-one.md",
+   "title": "A golden one",
+   "bytes": 20508,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/a-christmas-carol-a-golden-one.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/a-christmas-carol-a-golden-one.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/a-christmas-carol-a-small-pudding-for-a-large-family.md",
@@ -2863,7 +2890,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 476824,
+   "bytes": 478512,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
@@ -4285,7 +4312,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 376663,
+   "bytes": 378477,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -5482,7 +5509,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 244065,
+   "bytes": 244921,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -5894,6 +5921,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/moby-dick-the-mans-a-human-being-just-as-i-am.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/money-as-a-god-of-death-in-five-scenes.md",
+   "title": "Money as a god of death in five scenes",
+   "bytes": 8233,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/money-as-a-god-of-death-in-five-scenes.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/money-as-a-god-of-death-in-five-scenes.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/more-generations-under-one-roof.md",
    "title": "More generations under one roof",
    "bytes": 14469,
@@ -6202,7 +6238,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 18643950,
+   "bytes": 18747849,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -6252,6 +6288,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/our-mutual-friend-i-dont-want-to-know-about-it.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/our-mutual-friend-i-dont-want-to-know-about-it.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/our-mutual-friend-i-hate-and-detest-being-poor.md",
+   "title": "I hate and detest being poor",
+   "bytes": 14467,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/our-mutual-friend-i-hate-and-detest-being-poor.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/our-mutual-friend-i-hate-and-detest-being-poor.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/our-mutual-friend-you-are-the-ruin-of-me.md",
@@ -6830,6 +6875,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/silas-marner-eppie-is-my-child.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/silas-marner-he-loved-the-guineas-best.md",
+   "title": "He loved the guineas best",
+   "bytes": 19801,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/silas-marner-he-loved-the-guineas-best.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/silas-marner-he-loved-the-guineas-best.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/silas-marner-if-theres-good-anywhere.md",
    "title": "If there's good anywhere, we've need of it",
    "bytes": 7276,
@@ -7260,6 +7314,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-ill-have-to-ask-you-to-quit.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-ill-have-to-ask-you-to-quit.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-no-place-where-a-man-counted.md",
+   "title": "No place where a man counted for anything against a dollar",
+   "bytes": 15975,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-no-place-where-a-man-counted.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-no-place-where-a-man-counted.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-their-home.md",
@@ -8385,6 +8448,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/timon-of-athens-one-honest-man.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/timon-of-athens-one-honest-man.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/timon-of-athens-thou-visible-god.md",
+   "title": "Thou visible god",
+   "bytes": 11197,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/timon-of-athens-thou-visible-god.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/timon-of-athens-thou-visible-god.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/timon-of-athens-we-are-fellows-still.md",

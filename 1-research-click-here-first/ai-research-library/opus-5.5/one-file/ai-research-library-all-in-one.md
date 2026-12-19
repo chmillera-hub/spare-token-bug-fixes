@@ -7,6 +7,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - README.md
 - index.md
 - discoveries-from-each-batch.md
+- a-christmas-carol-a-golden-one.md
 - a-christmas-carol-a-small-pudding-for-a-large-family.md
 - a-christmas-carol-a-solitary-child.md
 - a-christmas-carol-another-coal-scuttle.md
@@ -465,6 +466,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - moby-dick-holding-up-hope.md
 - moby-dick-not-my-commanders-vengeance.md
 - moby-dick-the-mans-a-human-being-just-as-i-am.md
+- money-as-a-god-of-death-in-five-scenes.md
 - more-generations-under-one-roof.md
 - much-ado-about-nothing-call-me-a-fool.md
 - much-ado-about-nothing-not-for-the-wide-world.md
@@ -504,6 +506,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - othello-who-steals-my-purse.md
 - our-mutual-friend-i-cannot-sit-so-near-it.md
 - our-mutual-friend-i-dont-want-to-know-about-it.md
+- our-mutual-friend-i-hate-and-detest-being-poor.md
 - our-mutual-friend-you-are-the-ruin-of-me.md
 - out-of-prison-with-nowhere-to-go.md
 - payday-loans-and-the-debt-that-repeats.md
@@ -568,6 +571,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - shirley-no-one-cared-to-listen-to-her.md
 - silas-marner-any-father-but-one.md
 - silas-marner-eppie-is-my-child.md
+- silas-marner-he-loved-the-guineas-best.md
 - silas-marner-if-theres-good-anywhere.md
 - silas-marner-lined-with-downy-patience.md
 - silas-marner-somebody-who-knew-his-father-and-mother.md
@@ -616,6 +620,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-jungle-he-was-deeply-pained.md
 - the-jungle-i-will-work-harder.md
 - the-jungle-ill-have-to-ask-you-to-quit.md
+- the-jungle-no-place-where-a-man-counted.md
 - the-jungle-their-home.md
 - the-jungle-they-were-simply-not-counting-him-at-all.md
 - the-jungle-we-dont-feed-tramps-here.md
@@ -741,6 +746,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - through-the-looking-glass-which-is-to-be-master.md
 - timon-of-athens-mouth-friends.md
 - timon-of-athens-one-honest-man.md
+- timon-of-athens-thou-visible-god.md
 - timon-of-athens-we-are-fellows-still.md
 - touch-starvation-and-why-affectionate-touch-matters.md
 - treasure-island-blacker-than-darkness.md
@@ -823,8 +829,14 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Reading a passage like a strand of DNA](general-reflections/reading-a-passage-like-a-strand-of-dna.md): added the author's point that a cell's proteins copy and repair and package their own DNA just as the behaviors a book inspires decide how the book is saved and shared and copied in a click.
 
-### Added 19 December 2026 (38 pages):
+### Added 19 December 2026 (44 pages):
 
+- [Money as a god of death in five scenes](money-as-a-god-of-death-in-five-scenes.md): an overview of the fifty-seventh batch of mega deep dives on money as a god of death which traces how fear of hunger and the street gets tied to money and how that fear can lead a person to hurt others and lose every friend with what-ifs answered and pathways for dethroning the god.
+- [A golden one](a-christmas-carol-a-golden-one.md): a mega deep dive on A Christmas Carol Stave Two where Belle releases young Scrooge and tells him another idol has displaced her because he fears the world too much. Part of the fifty-seventh batch on money as a god of death.
+- [He loved the guineas best](silas-marner-he-loved-the-guineas-best.md): a mega deep dive on Silas Marner chapter 2 where a betrayed weaver eats almost nothing so his gold can grow and counts the coins alone each night. Part of the fifty-seventh batch on money as a god of death.
+- [Thou visible god](timon-of-athens-thou-visible-god.md): a mega deep dive on Timon of Athens Act 4 Scene 3 where a man abandoned by his friends when his money ran out calls gold a visible god. Part of the fifty-seventh batch on money as a god of death.
+- [No place where a man counted for anything against a dollar](the-jungle-no-place-where-a-man-counted.md): a mega deep dive on The Jungle chapter 5 where an old man pays a third of his wages for a job in a plant where every man squeezes the man below out of terror. Part of the fifty-seventh batch on money as a god of death.
+- [I hate and detest being poor](our-mutual-friend-i-hate-and-detest-being-poor.md): a mega deep dive on Our Mutual Friend Book the Second chapter 8 where Bella Wilfer tells her father she must marry money because she cannot bear being poor. Part of the fifty-seventh batch on money as a god of death.
 - [The paycheck excuse in five scenes](the-paycheck-excuse-in-five-scenes.md): an overview of the fifty-sixth batch of mega deep dives on the paycheck excuse which holds the worker's own survival and the suffering person's survival together and states that touching a person without consent is never okay whatever uniform or word covers the touch with what-ifs answered and behavioral pathways for workers and witnesses.
 - [The prison is not an inn](les-miserables-the-prison-is-not-an-inn.md): a mega deep dive on Les Misérables where a tavern keeper puts a hand on Jean Valjean's shoulder to put him out and a prison turnkey tells him to get himself arrested if he wants a bed. Part of the fifty-sixth batch on the paycheck excuse.
 - [Full up](the-people-of-the-abyss-full-up.md): a mega deep dive on The People of the Abyss chapter 8 where two old men fear a paid workhouse porter who barely looks at them and shuts the door. Part of the fifty-sixth batch on the paycheck excuse.
@@ -2343,6 +2355,12 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Money as a god of death in five scenes](money-as-a-god-of-death-in-five-scenes.md): an overview of the fifty-seventh batch of mega deep dives on money as a god of death which traces how fear of hunger and the street gets tied to money and how that fear can lead a person to hurt others and lose every friend with what-ifs answered and pathways for dethroning the god.
+- [A golden one](a-christmas-carol-a-golden-one.md): a mega deep dive on A Christmas Carol Stave Two where Belle releases young Scrooge and tells him another idol has displaced her because he fears the world too much. Part of the fifty-seventh batch on money as a god of death.
+- [He loved the guineas best](silas-marner-he-loved-the-guineas-best.md): a mega deep dive on Silas Marner chapter 2 where a betrayed weaver eats almost nothing so his gold can grow and counts the coins alone each night. Part of the fifty-seventh batch on money as a god of death.
+- [Thou visible god](timon-of-athens-thou-visible-god.md): a mega deep dive on Timon of Athens Act 4 Scene 3 where a man abandoned by his friends when his money ran out calls gold a visible god. Part of the fifty-seventh batch on money as a god of death.
+- [No place where a man counted for anything against a dollar](the-jungle-no-place-where-a-man-counted.md): a mega deep dive on The Jungle chapter 5 where an old man pays a third of his wages for a job in a plant where every man squeezes the man below out of terror. Part of the fifty-seventh batch on money as a god of death.
+- [I hate and detest being poor](our-mutual-friend-i-hate-and-detest-being-poor.md): a mega deep dive on Our Mutual Friend Book the Second chapter 8 where Bella Wilfer tells her father she must marry money because she cannot bear being poor. Part of the fifty-seventh batch on money as a god of death.
 - [The paycheck excuse in five scenes](the-paycheck-excuse-in-five-scenes.md): an overview of the fifty-sixth batch of mega deep dives on the paycheck excuse which holds the worker's own survival and the suffering person's survival together and states that touching a person without consent is never okay whatever uniform or word covers the touch with what-ifs answered and behavioral pathways for workers and witnesses.
 - [The prison is not an inn](les-miserables-the-prison-is-not-an-inn.md): a mega deep dive on Les Misérables where a tavern keeper puts a hand on Jean Valjean's shoulder to put him out and a prison turnkey tells him to get himself arrested if he wants a bed. Part of the fifty-sixth batch on the paycheck excuse.
 - [Full up](the-people-of-the-abyss-full-up.md): a mega deep dive on The People of the Abyss chapter 8 where two old men fear a paid workhouse porter who barely looks at them and shuts the door. Part of the fifty-sixth batch on the paycheck excuse.
@@ -3166,6 +3184,15 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, fifty-seventh batch on money as a god of death told through masked lines and the inner voices around them drawn from books already in the source texts folder: a young woman releasing a man who serves a golden idol and a betrayed weaver bathing his hands in gold alone at night and a ruined lord calling gold a visible god and an old man paying a stranger for the right to work and a young woman deciding to marry money:
+
+- **Worship of money can grow from fear of poverty:** Belle told young Scrooge he feared the world too much which means a love of gold can be terror of hunger wearing a ledger.
+- **Money can replace the people who hurt a person:** Silas's coins never accused him or left him which means a person betrayed by people may give to money the trust that people broke.
+- **The god of money decides who gets loved:** Timon's friends loved him while he had gold and vanished when he had none which means people who serve money can withdraw love the moment the money runs out.
+- **Fear passes down a ladder:** every boss in the packing plant squeezed the man below out of terror of losing his own place which means fear of the god of death can turn a whole workplace into people robbing each other.
+- **Jokes can cover a heart being offered to the god:** Bella hummed a funeral march while announcing she would marry money which means humor about mercenary plans can hide grief for the person a fear is replacing.
+- **Naming the fear breaks the spell:** in every rehearsed gentler route the turning point was a person saying I am afraid of being poor out loud which means a fear spoken to someone who cares can be carried together instead of served alone.
 
 ## Mega deep dives, fifty-sixth batch on the paycheck excuse told through masked lines and the inner voices around them drawn from books already in the source texts folder: a tavern keeper laying a hand on a hungry man's shoulder and a prison turnkey telling him to get arrested for a bed and a workhouse porter saying full up to two old men and a police detective ordering a sick boy out of London after a hospital discharge and a saloon keeper hiding a cold man on the cellar stairs and a slave trader calling his trade humane:
 
@@ -5468,6 +5495,378 @@ This page gathers the deep emotional and spiritual discoveries found while writi
 If any of these discoveries touches a wound of your own, one place to bring the feeling is a person who can listen without needing to fix it, such as a friend, a neighbor or someone at a warmline, which is a free phone line staffed by people who have lived through their own painful nights. Warmlines usually don't send anyone to your door, which lowers the risk of a call turning into officers arriving, though policies vary, so asking at the start of the call what happens to what you share lets you choose what to say.
 
 Source: the reflections in this library and the discovery lists Claude reported to the author of this repository after each batch, gathered on 15 December 2026 at the author's request.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/a-christmas-carol-a-golden-one.md
+
+# A golden one
+
+**Emotional energy:** Mourning-dressed and quietly breaking because a young woman sits beside the man she was promised to marry and tells him gently that another idol has taken her place in his heart and when he asks what idol she answers in three words.
+
+This mega deep dive reads a scene from Stave Two of Charles Dickens's A Christmas Carol (1843) and belongs to the fifty-seventh batch of mega deep dives which follows money as a god of death. Money as a god of death means the way many people learn to serve money the way a frightened worshipper serves a god who punishes because running out of money can mean hunger and the street and death in the cold. In this scene the Ghost of Christmas Past shows Ebenezer Scrooge himself as a younger man in the prime of life sitting beside Belle the woman he was engaged to. Belle releases him from their engagement because she has watched his fear of poverty grow into a worship of gain.
+
+This scene stands at the root of the batch because Belle names the whole idea in one sentence. You fear the world too much. Scrooge's love of money began as fear of being poor.
+
+- [The passage](#the-passage)
+- [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+- [After the scene](#after-the-scene)
+
+## The passage:
+
+The passage runs from line 1566 to line 1660 of [a-christmas-carol.txt](../source-texts/a-christmas-carol.txt#L1566-L1660) in the library's copy of the book. Each paragraph carries a number. Tap a number to jump down to the moment that unpacks that paragraph.
+
+> <a name="p1"></a>**[1](#l1)** This was not addressed to Scrooge, or to any one whom he
+> could see, but it produced an immediate effect. For again
+> Scrooge saw himself. He was older now; a man in the prime
+> of life. His face had not the harsh and rigid lines of later
+> years; but it had begun to wear the signs of care and avarice.
+> There was an eager, greedy, restless motion in the eye, which
+> showed the passion that had taken root, and where the
+> shadow of the growing tree would fall.
+>
+> <a name="p2"></a>**[2](#l2)** He was not alone, but sat by the side of a fair young
+> girl in a mourning-dress: in whose eyes there were tears,
+> which sparkled in the light that shone out of the Ghost of
+> Christmas Past.
+>
+> <a name="p3"></a>**[3](#l3)** "It matters little," she said, softly. "To you, very little.
+> Another idol has displaced me; and if it can cheer and comfort
+> you in time to come, as I would have tried to do, I have
+> no just cause to grieve."
+>
+> <a name="p4"></a>**[4](#l4)** "What Idol has displaced you?" he rejoined.
+>
+> <a name="p5"></a>**[5](#l5)** "A golden one."
+>
+> <a name="p6"></a>**[6](#l6)** "This is the even-handed dealing of the world!" he said.
+> "There is nothing on which it is so hard as poverty; and
+> there is nothing it professes to condemn with such severity
+> as the pursuit of wealth!"
+>
+> <a name="p7"></a>**[7](#l7)** "You fear the world too much," she answered, gently.
+> "All your other hopes have merged into the hope of being
+> beyond the chance of its sordid reproach. I have seen your
+> nobler aspirations fall off one by one, until the master-passion,
+> Gain, engrosses you. Have I not?"
+>
+> <a name="p8"></a>**[8](#l8)** "What then?" he retorted. "Even if I have grown so
+> much wiser, what then? I am not changed towards you."
+>
+> <a name="p9"></a>**[9](#l9)** She shook her head.
+>
+> <a name="p10"></a>**[10](#l10)** "Am I?"
+>
+> <a name="p11"></a>**[11](#l11)** "Our contract is an old one. It was made when we were
+> both poor and content to be so, until, in good season, we could
+> improve our worldly fortune by our patient industry. You
+> are changed. When it was made, you were another man."
+>
+> <a name="p12"></a>**[12](#l12)** "I was a boy," he said impatiently.
+>
+> <a name="p13"></a>**[13](#l13)** "Your own feeling tells you that you were not what you
+> are," she returned. "I am. That which promised happiness
+> when we were one in heart, is fraught with misery now that
+> we are two. How often and how keenly I have thought of
+> this, I will not say. It is enough that I have thought of it,
+> and can release you."
+>
+> <a name="p14"></a>**[14](#l14)** "Have I ever sought release?"
+>
+> <a name="p15"></a>**[15](#l15)** "In words. No. Never."
+>
+> <a name="p16"></a>**[16](#l16)** "In what, then?"
+>
+> <a name="p17"></a>**[17](#l17)** "In a changed nature; in an altered spirit; in another
+> atmosphere of life; another Hope as its great end. In
+> everything that made my love of any worth or value in your
+> sight. If this had never been between us," said the girl,
+> looking mildly, but with steadiness, upon him; "tell me,
+> would you seek me out and try to win me now? Ah, no!"
+>
+> <a name="p18"></a>**[18](#l18)** He seemed to yield to the justice of this supposition, in
+> spite of himself. But he said with a struggle, "You think
+> not."
+>
+> <a name="p19"></a>**[19](#l19)** "I would gladly think otherwise if I could," she answered,
+> "Heaven knows! When I have learned a Truth like this,
+> I know how strong and irresistible it must be. But if you
+> were free to-day, to-morrow, yesterday, can even I believe
+> that you would choose a dowerless girl--you who, in your
+> very confidence with her, weigh everything by Gain: or,
+> choosing her, if for a moment you were false enough to your
+> one guiding principle to do so, do I not know that your
+> repentance and regret would surely follow? I do; and I
+> release you. With a full heart, for the love of him you
+> once were."
+>
+> <a name="p20"></a>**[20](#l20)** He was about to speak; but with her head turned from
+> him, she resumed.
+>
+> <a name="p21"></a>**[21](#l21)** "You may--the memory of what is past half makes me
+> hope you will--have pain in this. A very, very brief time,
+> and you will dismiss the recollection of it, gladly, as an
+> unprofitable dream, from which it happened well that you
+> awoke. May you be happy in the life you have chosen!"
+>
+> <a name="p22"></a>**[22](#l22)** She left him, and they parted.
+
+## The scene paragraph by paragraph:
+
+Every moment below carries one paragraph of the book in full after a small arrow and the paragraph's number. Tap the arrow number to jump up and read that paragraph among its neighbors. The inner voices above and below each paragraph are invented by me and are not in the book. A thin line separates each moment.
+
+<a name="l1"></a>*Old Scrooge's inner voice watching:* That is me. The lines of care are beginning. The eye is already hungry.
+
+[**↑ 1**](#p1) This was not addressed to Scrooge, or to any one whom he could see, but it produced an immediate effect. For again Scrooge saw himself. He was older now; a man in the prime of life. His face had not the harsh and rigid lines of later years; but it had begun to wear the signs of care and avarice. There was an eager, greedy, restless motion in the eye, which showed the passion that had taken root, and where the shadow of the growing tree would fall.
+
+*Old Scrooge's inner evil genius:* Look away. You know how this ends.
+
+*Old Scrooge answers in thought:* I cannot look away. The Spirit holds me here.
+
+---
+
+<a name="l2"></a>*Young Scrooge's inner voice:* Belle in black. She has been crying. I wish she would say what she wants so I can get back to the ledgers.
+
+[**↑ 2**](#p2) He was not alone, but sat by the side of a fair young girl in a mourning-dress: in whose eyes there were tears, which sparkled in the light that shone out of the Ghost of Christmas Past.
+
+*Belle's inner voice:* He looks at me the way he looks at a column that does not balance.
+
+---
+
+<a name="l3"></a>*Belle's inner evil genius:* Shout at him. Tell him he is cold and greedy and wasted your youth.
+
+*Belle answers in thought:* Shouting would make him defend himself and never hear me. I will tell him softly that something else took my place.
+
+[**↑ 3**](#p3) "It matters little," she said, softly. "To you, very little. Another idol has displaced me; and if it can cheer and comfort you in time to come, as I would have tried to do, I have no just cause to grieve."
+
+*Young Scrooge's inner voice decoding the line:* Another idol. She is being dramatic. What idol.
+
+*Belle's inner voice afterward:* I said if it can cheer and comfort you. I meant it. I wish the gold could comfort him because I cannot any longer.
+
+---
+
+<a name="l4"></a>*Young Scrooge's inner evil genius:* Ask what she means so she has to say it and sound foolish.
+
+[**↑ 4**](#p4) "What Idol has displaced you?" he rejoined.
+
+*Belle's inner voice decoding the question:* He truly does not know. He worships it without seeing the altar.
+
+---
+
+<a name="l5"></a>*Belle's inner voice:* Three words. A golden one.
+
+[**↑ 5**](#p5) "A golden one."
+
+*Young Scrooge's inner voice decoding the line:* Gold. She thinks I love money more than her. She does not understand that money is safety.
+
+---
+
+<a name="l6"></a>*Young Scrooge's inner evil genius:* Defend yourself. The world punishes the poor and then punishes the man who tries not to be poor. That is unfair and she is part of the unfairness.
+
+*Young Scrooge answers in thought:* Say the world is hardest on poverty. Say it loudly so she hears the injustice and not the coldness.
+
+[**↑ 6**](#p6) "This is the even-handed dealing of the world!" he said. "There is nothing on which it is so hard as poverty; and there is nothing it professes to condemn with such severity as the pursuit of wealth!"
+
+*Belle's inner voice decoding the line:* Nothing so hard as poverty. There it is. He is afraid. His love of gold is fear wearing a ledger.
+
+---
+
+<a name="l7"></a>*Belle's inner evil genius:* He will never admit to being afraid. Do not name it.
+
+*Belle answers in thought:* Name it gently. You fear the world too much. Every hope he had merged into one hope which is never being poor again.
+
+[**↑ 7**](#p7) "You fear the world too much," she answered, gently. "All your other hopes have merged into the hope of being beyond the chance of its sordid reproach. I have seen your nobler aspirations fall off one by one, until the master-passion, Gain, engrosses you. Have I not?"
+
+*Young Scrooge's inner voice decoding the line:* Fear the world too much. Every man who has known want fears the world. Fear is prudence.
+
+*Belle's inner voice afterward:* The master-passion Gain. I said it. I watched his better hopes fall off one by one like leaves.
+
+---
+
+<a name="l8"></a>*Young Scrooge's inner evil genius:* Say you are wiser. Say you have not changed toward her. Both sentences sound reasonable.
+
+[**↑ 8**](#p8) "What then?" he retorted. "Even if I have grown so much wiser, what then? I am not changed towards you."
+
+*Belle's inner voice decoding the line:* Grown so much wiser. Not changed towards you. He thinks wisdom and love can sit side by side in the same heart he gave to gold.
+
+---
+
+<a name="l9"></a>*Belle's inner voice:* Shake my head. Words are wearing thin.
+
+[**↑ 9**](#p9) She shook her head.
+
+---
+
+<a name="l10"></a>*Young Scrooge's inner voice:* Am I. Ask her and make her prove it.
+
+[**↑ 10**](#p10) "Am I?"
+
+---
+
+<a name="l11"></a>*Belle's inner voice:* Remind him who he and I both were. Poor and content. Patient industry. He was a different man when he promised.
+
+[**↑ 11**](#p11) "Our contract is an old one. It was made when we were both poor and content to be so, until, in good season, we could improve our worldly fortune by our patient industry. You are changed. When it was made, you were another man."
+
+*Young Scrooge's inner voice decoding the line:* Poor and content. Content to be poor. I was never content. I was afraid every day.
+
+---
+
+<a name="l12"></a>*Young Scrooge's inner evil genius:* Call your younger self a boy. Boys make foolish promises.
+
+[**↑ 12**](#p12) "I was a boy," he said impatiently.
+
+*Belle's inner voice decoding the line:* I was a boy. He calls the man who loved me a boy so the man he is now can be the grown-up.
+
+---
+
+<a name="l13"></a>*Belle's inner voice:* Tell him I can release him. I have thought about it so long and so keenly.
+
+[**↑ 13**](#p13) "Your own feeling tells you that you were not what you are," she returned. "I am. That which promised happiness when we were one in heart, is fraught with misery now that we are two. How often and how keenly I have thought of this, I will not say. It is enough that I have thought of it, and can release you."
+
+*Young Scrooge's inner voice decoding the line:* Release me. As if I asked.
+
+---
+
+<a name="l14"></a>*Young Scrooge's inner evil genius:* Ask whether you ever sought release. You never said so. Let her prove you did.
+
+[**↑ 14**](#p14) "Have I ever sought release?"
+
+---
+
+<a name="l15"></a>*Belle's inner voice:* In words no. He never said it. He said it every day in other ways.
+
+[**↑ 15**](#p15) "In words. No. Never."
+
+---
+
+<a name="l16"></a>*Young Scrooge's inner voice:* In what then.
+
+[**↑ 16**](#p16) "In what, then?"
+
+---
+
+<a name="l17"></a>*Belle's inner evil genius:* List every cold evening and every missed visit.
+
+*Belle answers in thought:* No list. One true test. Would he seek me out today. Ah no.
+
+[**↑ 17**](#p17) "In a changed nature; in an altered spirit; in another atmosphere of life; another Hope as its great end. In everything that made my love of any worth or value in your sight. If this had never been between us," said the girl, looking mildly, but with steadiness, upon him; "tell me, would you seek me out and try to win me now? Ah, no!"
+
+*Young Scrooge's inner voice decoding the line:* Would I seek her out now. A dowerless girl. My heart goes quiet and the quiet answers her.
+
+---
+
+<a name="l18"></a>*Young Scrooge's inner evil genius:* Say you think not. Leave the door half open so she carries the guilt of walking through it.
+
+[**↑ 18**](#p18) He seemed to yield to the justice of this supposition, in spite of himself. But he said with a struggle, "You think not."
+
+*Belle's inner voice decoding the line:* You think not. Weak words from a man who has stopped fighting for me.
+
+---
+
+<a name="l19"></a>*Belle's inner voice:* He weighs everything by Gain. Even me. If he chose me he would regret me. I release him for the love of the man he once was.
+
+[**↑ 19**](#p19) "I would gladly think otherwise if I could," she answered, "Heaven knows! When I have learned a Truth like this, I know how strong and irresistible it must be. But if you were free to-day, to-morrow, yesterday, can even I believe that you would choose a dowerless girl--you who, in your very confidence with her, weigh everything by Gain: or, choosing her, if for a moment you were false enough to your one guiding principle to do so, do I not know that your repentance and regret would surely follow? I do; and I release you. With a full heart, for the love of him you once were."
+
+*Young Scrooge's inner voice decoding the line:* Weigh everything by Gain. She is right and I hate that she is right.
+
+---
+
+<a name="l20"></a>*Young Scrooge's inner evil genius:* Speak. Say something. Or say nothing and let her go.
+
+[**↑ 20**](#p20) He was about to speak; but with her head turned from him, she resumed.
+
+---
+
+<a name="l21"></a>*Belle's inner voice:* He may have pain in this. A very brief time. Then the ledger will swallow the memory.
+
+[**↑ 21**](#p21) "You may--the memory of what is past half makes me hope you will--have pain in this. A very, very brief time, and you will dismiss the recollection of it, gladly, as an unprofitable dream, from which it happened well that you awoke. May you be happy in the life you have chosen!"
+
+*Young Scrooge's inner voice decoding the line:* An unprofitable dream. She used my own word. Unprofitable.
+
+---
+
+<a name="l22"></a>*Old Scrooge's inner voice watching:* She left. I let her leave. I sat there and let the gold keep me.
+
+[**↑ 22**](#p22) She left him, and they parted.
+
+*Old Scrooge's inner voice afterward:* Spirit show me no more.
+
+---
+
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**Money as a god of death under a bright light:**
+
+Belle sees what young Scrooge cannot see in himself. His love of money grew from fear of the world's reproach for being poor. He had known want as a boy left alone at school. Every hope he had merged into one hope which was to be beyond the chance of being poor again. That hope turned into an idol because an idol is something a frightened person serves to stay safe. The idol asked for more each year. It asked for his evenings and then for Belle and then for every friendship and finally for a Christmas dinner with his nephew. Fear of the world turned into service to gold and service to gold cost him every warm hand that could have held his.
+
+**The evil genius's what-ifs answered:**
+
+*Young Scrooge's inner evil genius:* What if you marry her and fall into poverty and both of you starve?
+
+*Young Scrooge answers:* Two people working together with love can face lean times better than one man alone with a ledger. Starving together is a fear and loneliness alone is the life I am choosing right now.
+
+*Young Scrooge's inner evil genius:* What if the world sneers at you for being poor?
+
+*Young Scrooge answers:* The world's sneer cannot feed me or warm me any more than gold can hold my hand at night. Belle's hand can.
+
+*Young Scrooge's inner evil genius:* What if you need more money to feel safe?
+
+*Young Scrooge answers:* Every guinea I add makes me want another guinea. The safety I am chasing moves farther away with each coin. Belle is safety I can hold today.
+
+*Young Scrooge's inner evil genius:* What if Belle leaves you anyway when the money runs short?
+
+*Young Scrooge answers:* Belle is leaving me right now because I chose money. The money is the reason she leaves and not the cure for her leaving.
+
+**A gentler route rehearsed:**
+
+*Young Scrooge's inner evil genius:* If you admit you are afraid she will think you weak.
+
+*Young Scrooge answers in thought:* She already sees the fear. Saying it out loud may be the last thing left that can keep her.
+
+"Belle you are right. I am afraid of being poor. I was hungry as a boy and alone at school and I swore never again. I let the swearing eat everything else. Do not release me yet. Help me learn to be afraid with you instead of afraid alone."
+
+*Belle's inner voice decoding the line:* Afraid with you instead of alone. That is the man I loved talking.
+
+*Young Scrooge's inner voice afterward:* I said afraid. The gold did not answer. She did.
+
+**A crossover with Silas Marner:**
+
+Silas Marner who counted his guineas alone every night for fifteen years meets old Scrooge on a winter road.
+
+*Silas's inner evil genius:* Hide your bag. Men look at a bag the way you look at the coins inside it.
+
+*Silas answers in thought:* This old man looks at nothing. His eyes look like mine looked before the little girl with golden hair crawled to my fire.
+
+Silas says "I loved the guineas like they were alive. I talked to them at night. Then they were stolen and a little girl with gold hair walked through my door and she was warmer than every coin."
+
+*Scrooge's inner voice decoding the line:* Warmer than every coin. Belle was warmer than every coin. I let her walk out.
+
+**A text exchange:**
+
+A man texts his partner of five years late at night.
+
+Him: Can't make dinner Friday. Picking up a double shift. Need to hit the savings goal.
+
+Her: That's the 4th Friday. I don't need a bigger savings account. I need you at the table.
+
+*His inner evil genius:* Tell her the money is for both of you. Tell her she's being unfair.
+
+*He answers in thought:* The savings goal was 10000. I passed it in March and raised it to 20000. The goal keeps moving because the fear keeps moving.
+
+Him: You're right. The number keeps growing because I'm scared. I'll turn down the double. Friday at 7.
+
+*Her inner voice decoding the line:* Because I'm scared. He said it. That's the most he's told me in months.
+
+**What money as a god of death cost:**
+
+Scrooge will spend his middle age and old age alone in a dark counting-house and a cold house with no fire worth the name. Belle will marry a kinder man and fill a home with laughter and sons and daughters that Scrooge will see through a window with the Spirit beside him. Fear of poverty protected Scrooge from poverty and cost him every relationship that could have made the protection worth having.
+
+**Closing image:**
+
+A young woman in a mourning dress standing to leave while a man with a restless greedy glint in his eye watches her go and says nothing.
 
 
 ---
@@ -100225,6 +100624,85 @@ Source: Moby-Dick by Herman Melville (1851) chapter 3 from Project Gutenberg ebo
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/money-as-a-god-of-death-in-five-scenes.md
+
+# Money as a god of death in five scenes
+
+**Emotional energy:** Altar-cold and midnight-counting because a person checks a bank balance at two in the morning with a racing heart the way a frightened worshipper checks whether an angry god has been satisfied and the god in question decides whether the person eats and sleeps indoors and sees the people they love.
+
+This overview opens the fifty-seventh batch of mega deep dives which follows money as a god of death. The author asked for this batch because nobody stands in front of a classroom and says your god is money. The lesson arrives anyway. A young person asks why a job matters and hears "so you don't starve or end up on the street." Fear of death gets tied to money before a person can read a bank statement. Money then works less like a god of heaven that promises paradise and more like a god of death that threatens the street and the cold and an empty stomach for anyone who runs short. A person who feels that threat every day can grow desperate enough to hurt other people to keep the god satisfied.
+
+## The five scenes:
+
+- [A golden one](a-christmas-carol-a-golden-one.md) from A Christmas Carol where Belle releases young Ebenezer Scrooge from their engagement and tells him that another idol has displaced her and that his love of gold grew from fearing the world too much.
+- [He loved the guineas best](silas-marner-he-loved-the-guineas-best.md) from Silas Marner where a betrayed weaver eats almost nothing for fifteen years so his heap of gold can grow and pours the coins out alone each night as his last company.
+- [Thou visible god](timon-of-athens-thou-visible-god.md) from Timon of Athens where a man abandoned by every friend the moment his money ran out finds gold in the wilderness and calls it a visible god that turns sons against fathers.
+- [No place where a man counted for anything against a dollar](the-jungle-no-place-where-a-man-counted.md) from The Jungle where an old man pays a third of his wages to a stranger for a job and learns that the whole packing plant runs on men squeezing the men below them out of terror of losing their place.
+- [I hate and detest being poor](our-mutual-friend-i-hate-and-detest-being-poor.md) from Our Mutual Friend where a young woman tells her father cheerfully that she has decided to marry money because she cannot bear being poor and then hums a funeral march.
+
+## The hidden lessons:
+
+Each scene shows how a person learns to serve money without anyone teaching the lesson out loud.
+
+**Scrooge learned from hunger as a boy:** Belle tells him he fears the world too much. He was left alone at school and knew want. Every hope he had merged into the hope of never being poor again. The fear turned money into the one thing worth serving.
+
+**Silas learned from betrayal:** His church accused him falsely and his friends turned on him. Gold never accused him and never left. The coins took the place of every person he had lost.
+
+**Timon learned from abandonment:** His friends loved him while he had gold and vanished when he had none. He learned that gold decides who is loved and he called gold a god because the people around him treated it as one.
+
+**The packing house men learned from terror:** Every man lived in terror of losing his job if another man made a better record. Each boss squeezed the man below. The fear passed down the ladder until it landed on an old man paying a stranger for the right to work.
+
+**Bella learned from watching:** She grew up poor and drew close to a fortune and watched the fortune pass to others. Seeing what money could do every day made love feel like a fairy tale and money feel like the one real thing.
+
+## What the god of death does to a mind:
+
+A mind that believes running out of money means death cannot rest easily. A day off carries a hum of what if the car breaks or the rent rises or the body falls ill. That hum can tighten the jaw and shorten patience and make joy feel fragile.
+
+A mind that has seen what happens to people who run out can keep collecting long after it has enough. Silas had gold for years of living and ate almost nothing. Scrooge had a counting-house and sat in the cold. The safety a frightened person chases moves farther away with each coin so the collecting never ends.
+
+A mind serving the god of death can turn against other people. The man in the corridor took a third of an old man's wages because his own boss squeezed him. Young Scrooge let Belle walk out because a dowerless wife did not fit his one guiding principle. A person afraid of the street can deny a claim or raise a rent or shove a neighbor out a doorway and whisper that the person had no choice.
+
+The god of death also eats connection. Silas shut his doors at night to be alone with his coins. Scrooge lost Belle. Timon lost every friend and then lost his hope in people. A person spending every waking hour feeding the god has little time left for long conversation or for sitting beside someone who is lonely.
+
+## The evil genius's what-ifs answered:
+
+These are the excuses heard most often when someone says money should never be treated as a god that decides who lives.
+
+*The evil genius:* What if fear of poverty is the one thing that makes people work?
+
+*The answer:* People work to provide for their families and to build things and to be useful to people they love and to earn the respect of friends. Silas worked sixteen hours a day out of fear and the work made his life narrower every year. Work done from love can be as steady as work done from terror and the worker can sleep at night.
+
+*The evil genius:* What if guaranteeing food and shelter makes people lazy?
+
+*The answer:* A person with a guaranteed roof and meal can choose work that helps people instead of work that hurts them. Some people might rest for a time while healing and letting a few people rest costs far less than letting many people go hungry and cold.
+
+*The evil genius:* What if people who run out of money made bad choices?
+
+*The answer:* An illness or a layoff or a rent increase can wipe out years of careful saving. Even when a person makes a real mistake the penalty for a mistake should never be hunger or the street or a life alone.
+
+*The evil genius:* What if money really is how the world works?
+
+*The answer:* People invented money and people wrote the rules that tie money to survival. People can rewrite those rules. Treating a human invention as a law of nature is how the invention turns into a god.
+
+*The evil genius:* What if wanting a bigger home or a vacation is greed?
+
+*The answer:* Rest and quiet space and the chance to travel to see people a person loves help a mind stay steady. Wanting those things is human. The trouble arrives when the fear of losing them makes a person willing to take them from someone else.
+
+## Behavioral pathways for dethroning the god of death:
+
+- Say out loud that money is a tool people made because naming money as a tool makes the god smaller and the cost is one sentence spoken plainly.
+- Ask young people what they love to build or learn or help with before asking what job will pay because the question teaches that a person's worth is more than earnings and the cost is a different question at the dinner table.
+- Name the fear under a money decision such as I am scared of being poor because naming the fear lets another person help carry it and the cost is the courage to admit fear.
+- Share meals and rides and childcare and an hour of listening without money changing hands because every need met between two people without a dollar weakens the god's grip and the cost is time a person chooses to give when the person has time to spare.
+- Support public guarantees of food and shelter and medical care because a person who knows the roof stays no matter what can stop serving the god out of terror and the cost belongs to the public budget where it can be shared.
+
+## Where to go next:
+
+The [money excuse batch](the-money-excuse-in-five-scenes.md) shows people who hold money using it to justify cruelty. The [paycheck excuse batch](the-paycheck-excuse-in-five-scenes.md) shows workers paid to carry the cruelty out. This batch shows the fear underneath both which is the fear that running out of money means death.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/more-generations-under-one-roof.md
 
 # More generations under one roof
@@ -109837,6 +110315,261 @@ Here is a possibility drawn from what the novel shows of the meek man: he may be
 The drawing-room is warm and bright and the piano starts up again for another set of dances. I picture a thick hearthrug before a roaring fire with a ring of black dinner coats standing on it and a crumb of plum cake on a silver plate on the mantelpiece and through the tall windows behind them the dark wet street outside where a figure in a thin shawl sits curled in a doorway with her knees drawn up to her chin while the music drifts down to her through the glass.
 
 Source: Our Mutual Friend by Charles Dickens (1865) book 1 chapter 11 from Project Gutenberg ebook 883 at https://www.gutenberg.org/ebooks/883 with a local copy in [the source texts folder](../source-texts/our-mutual-friend.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/our-mutual-friend-i-hate-and-detest-being-poor.md
+
+# I hate and detest being poor
+
+**Emotional energy:** Laughing-faced and frightened-hearted because a young woman curls her father's hair at a cheap dinner and announces cheerfully that she has decided to marry money because she cannot beg or borrow or steal it and when he asks whether she means it she hums a funeral march.
+
+This mega deep dive reads a scene from Book the Second chapter eight of Charles Dickens's novel Our Mutual Friend (1865) and belongs to the fifty-seventh batch of mega deep dives which follows money as a god of death. Money as a god of death means the way many people learn to serve money the way a frightened worshipper serves a god who punishes because running out of money can mean hunger and the street and death in the cold. Bella Wilfer an adult woman of about nineteen grew up in a poor household. She was named in a will as the future wife of a man she never met and then the man was reported drowned and the fortune passed to others. Now she lives with the rich Boffins and sees every day what money can do. In this scene she meets her father Reginald Wilfer a poor clerk she calls R. W. for a secret dinner and confesses that she has turned mercenary.
+
+This scene shows the god of money taking hold of a warm-hearted person. Bella jokes about it because the fear underneath is too heavy to say straight.
+
+- [The passage](#the-passage)
+- [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+- [After the scene](#after-the-scene)
+
+## The passage:
+
+The passage runs from line 15126 to line 15168 of [our-mutual-friend.txt](../source-texts/our-mutual-friend.txt#L15126-L15168) in the library's copy of the book. Each paragraph carries a number. Tap a number to jump down to the moment that unpacks that paragraph.
+
+> <a name="p1"></a>**[1](#l1)** ‘I have made up my mind that I must have money, Pa. I feel that I can’t
+> beg it, borrow it, or steal it; and so I have resolved that I must marry
+> it.’
+>
+> <a name="p2"></a>**[2](#l2)** R. W. cast up his eyes towards her, as well as he could under the
+> operating circumstances, and said in a tone of remonstrance, ‘My de-ar
+> Bella!’
+>
+> <a name="p3"></a>**[3](#l3)** ‘Have resolved, I say, Pa, that to get money I must marry money. In
+> consequence of which, I am always looking out for money to captivate.’
+>
+> <a name="p4"></a>**[4](#l4)** ‘My de-a-r Bella!’
+>
+> <a name="p5"></a>**[5](#l5)** ‘Yes, Pa, that is the state of the case. If ever there was a mercenary
+> plotter whose thoughts and designs were always in her mean occupation, I
+> am the amiable creature. But I don’t care. I hate and detest being
+> poor, and I won’t be poor if I can marry money. Now you are deliciously
+> fluffy, Pa, and in a state to astonish the waiter and pay the bill.’
+>
+> <a name="p6"></a>**[6](#l6)** ‘But, my dear Bella, this is quite alarming at your age.’
+>
+> <a name="p7"></a>**[7](#l7)** ‘I told you so, Pa, but you wouldn’t believe it,’ returned Bella, with a
+> pleasant childish gravity. ‘Isn’t it shocking?’
+>
+> <a name="p8"></a>**[8](#l8)** ‘It would be quite so, if you fully knew what you said, my dear, or
+> meant it.’
+>
+> <a name="p9"></a>**[9](#l9)** ‘Well, Pa, I can only tell you that I mean nothing else. Talk to me of
+> love!’ said Bella, contemptuously: though her face and figure certainly
+> rendered the subject no incongruous one. ‘Talk to me of fiery dragons!
+> But talk to me of poverty and wealth, and there indeed we touch upon
+> realities.’
+>
+> <a name="p10"></a>**[10](#l10)** ‘My De-ar, this is becoming Awful—’ her father was emphatically
+> beginning: when she stopped him.
+>
+> <a name="p11"></a>**[11](#l11)** ‘Pa, tell me. Did you marry money?’
+>
+> <a name="p12"></a>**[12](#l12)** ‘You know I didn’t, my dear.’
+>
+> <a name="p13"></a>**[13](#l13)** Bella hummed the Dead March in Saul, and said, after all it signified
+> very little! But seeing him look grave and downcast, she took him round
+> the neck and kissed him back to cheerfulness again.
+
+## The scene paragraph by paragraph:
+
+Every moment below carries one paragraph of the book in full after a small arrow and the paragraph's number. Tap the arrow number to jump up and read that paragraph among its neighbors. The inner voices above and below each paragraph are invented by me and are not in the book. A thin line separates each moment.
+
+<a name="l1"></a>*Bella's inner evil genius:* Say it while your hands are busy with his hair. Then he cannot see your face and you do not have to see his.
+
+*Bella answers in thought:* I must have money. Say it brightly. If it sounds like a joke it will hurt less.
+
+[**↑ 1**](#p1) ‘I have made up my mind that I must have money, Pa. I feel that I can’t beg it, borrow it, or steal it; and so I have resolved that I must marry it.’
+
+*R. W.'s inner voice decoding the line:* Marry money. My girl. My bright girl who used to share her bread with the dog.
+
+---
+
+<a name="l2"></a>*R. W.'s inner evil genius:* Say nothing. You never gave her money. Who are you to scold.
+
+*R. W. answers in thought:* I will say her name in the tone I used when she was small and reaching for the fire.
+
+[**↑ 2**](#p2) R. W. cast up his eyes towards her, as well as he could under the operating circumstances, and said in a tone of remonstrance, ‘My de-ar Bella!’
+
+*Bella's inner voice decoding the tone:* My de-ar Bella. He is disappointed. Good. Somebody should be.
+
+---
+
+<a name="l3"></a>*Bella's inner evil genius:* Double down. Show him you mean it so he stops hoping you are better.
+
+[**↑ 3**](#p3) ‘Have resolved, I say, Pa, that to get money I must marry money. In consequence of which, I am always looking out for money to captivate.’
+
+*R. W.'s inner voice decoding the line:* Looking out for money to captivate. She talks like a trader in a market.
+
+---
+
+<a name="l4"></a>*R. W.'s inner voice:* Her name again. The single word I have.
+
+[**↑ 4**](#p4) ‘My de-a-r Bella!’
+
+---
+
+<a name="l5"></a>*Bella's inner evil genius:* Call yourself a mercenary plotter. Say it first so nobody else can wound you with the word.
+
+*Bella answers in thought:* I hate and detest being poor. That part is true. I have never said it so plainly.
+
+[**↑ 5**](#p5) ‘Yes, Pa, that is the state of the case. If ever there was a mercenary plotter whose thoughts and designs were always in her mean occupation, I am the amiable creature. But I don’t care. I hate and detest being poor, and I won’t be poor if I can marry money. Now you are deliciously fluffy, Pa, and in a state to astonish the waiter and pay the bill.’
+
+*R. W.'s inner voice decoding the line:* Hate and detest being poor. She remembers the mended dresses and the cold rooms. The fear underneath the joke is real.
+
+*Bella's inner voice afterward:* Deliciously fluffy and pay the bill. I turned it back into a joke before he could see my eyes.
+
+---
+
+<a name="l6"></a>*R. W.'s inner voice:* At your age. She should be thinking of love and books and dances.
+
+[**↑ 6**](#p6) ‘But, my dear Bella, this is quite alarming at your age.’
+
+---
+
+<a name="l7"></a>*Bella's inner voice:* Isn't it shocking. Say it like a little girl who broke a cup. Keep it light.
+
+[**↑ 7**](#p7) ‘I told you so, Pa, but you wouldn’t believe it,’ returned Bella, with a pleasant childish gravity. ‘Isn’t it shocking?’
+
+---
+
+<a name="l8"></a>*R. W.'s inner evil genius:* Tell her she does not mean it. Let her off the hook.
+
+*R. W. answers in thought:* If she fully knew what she said. I hope she does not. I fear she does.
+
+[**↑ 8**](#p8) ‘It would be quite so, if you fully knew what you said, my dear, or meant it.’
+
+---
+
+<a name="l9"></a>*Bella's inner evil genius:* Mock love. Love does not pay rent. Love is a fiery dragon in a storybook.
+
+*Bella answers in thought:* Poverty and wealth are real. Love is a story. That is what the last year taught me.
+
+[**↑ 9**](#p9) ‘Well, Pa, I can only tell you that I mean nothing else. Talk to me of love!’ said Bella, contemptuously: though her face and figure certainly rendered the subject no incongruous one. ‘Talk to me of fiery dragons! But talk to me of poverty and wealth, and there indeed we touch upon realities.’
+
+*R. W.'s inner voice decoding the line:* Talk to me of love and fiery dragons. She thinks love is make-believe and money is the one true thing. The world taught her that and I could not teach her otherwise because I had no money to prove her wrong.
+
+---
+
+<a name="l10"></a>*R. W.'s inner voice:* This is becoming awful. I must say so.
+
+[**↑ 10**](#p10) ‘My De-ar, this is becoming Awful—’ her father was emphatically beginning: when she stopped him.
+
+---
+
+<a name="l11"></a>*Bella's inner evil genius:* Ask him. He married for love and look at his worn coat.
+
+*Bella answers in thought:* Did you marry money. I know he did not. I want to hear whether he regrets it.
+
+[**↑ 11**](#p11) ‘Pa, tell me. Did you marry money?’
+
+*R. W.'s inner voice decoding the question:* She is asking whether love was worth the poverty. I cannot answer that in front of her mother's shadow.
+
+---
+
+<a name="l12"></a>*R. W.'s inner voice:* You know I didn't. Four words and a lifetime of thin dinners.
+
+[**↑ 12**](#p12) ‘You know I didn’t, my dear.’
+
+*Bella's inner voice decoding the line:* He didn't. And he is the kindest person I know. Maybe that means something.
+
+---
+
+<a name="l13"></a>*Bella's inner evil genius:* Hum something sad so he knows you are joking. Then kiss him so he forgets.
+
+*Bella answers in thought:* The Dead March. A funeral tune for the girl I used to be. Then the kiss because I love him and I cannot bear his grave face.
+
+[**↑ 13**](#p13) Bella hummed the Dead March in Saul, and said, after all it signified very little! But seeing him look grave and downcast, she took him round the neck and kissed him back to cheerfulness again.
+
+*R. W.'s inner voice afterward:* She kissed me back to cheerfulness. She has the heart yet. The money talk sits on top of it like frost.
+
+---
+
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**Money as a god of death under a bright light:**
+
+Bella's mercenary plan grows from the same root as Scrooge's. She hates and detests being poor. She grew up wearing mended dresses and watching her father struggle. She came near a fortune and watched the fortune pass to others and now sees every day what money can buy. Her fear makes money feel like the one real thing and love feel like a fiery dragon from a storybook. She jokes and hums a funeral march because some part of her knows she is offering her heart to a god. The god of money promises she will never be poor again and asks for her chance at love in return.
+
+**The evil genius's what-ifs answered:**
+
+*Bella's inner evil genius:* What if you marry for love and end up poor and hungry like Pa?
+
+*Bella answers:* Pa is poor and he is the kindest man I know and the one person I trust with my secrets. Poverty made his coat thin and did not make his heart thin.
+
+*Bella's inner evil genius:* What if a rich husband is the one way to be safe?
+
+*Bella answers:* A husband chosen for money can leave or lose the money or make me miserable inside a big house. A partner chosen for love and character works beside me through lean years.
+
+*Bella's inner evil genius:* What if love is a fairy tale?
+
+*Bella answers:* Pa and I love each other and that love is not a fairy tale. It fed me when we had little else.
+
+*Bella's inner evil genius:* What if wanting money is just being practical?
+
+*Bella answers:* Wanting enough money for food and a roof is practical. Deciding to marry money before I meet the man is fear dressed as practical.
+
+**A gentler route rehearsed:**
+
+*Bella's inner evil genius:* Tell Pa about your plan. Make it sound clever.
+
+*Bella answers in thought:* Tell Pa the truth under the plan.
+
+"Pa I'm frightened of being poor again. I keep telling myself I'll marry money so I never have to feel that again. I don't think I want a husband I'd have to buy. Tell me how you and Ma managed when there wasn't enough."
+
+*R. W.'s inner voice decoding the line:* Frightened. She said frightened. Now I can help her.
+
+*Bella's inner voice afterward:* I didn't hum the Dead March. I didn't need to.
+
+**A crossover with Belle from A Christmas Carol:**
+
+Belle who released young Scrooge from their engagement because he worshipped gold meets Bella Wilfer in a London tea shop.
+
+*Belle's inner evil genius:* This girl has made her choice. Do not lecture her.
+
+*Belle answers in thought:* I will tell her what I saw happen to a man who made the same choice.
+
+Belle says "I was to marry a man who feared poverty so much he served gold above everything. I watched every one of his better hopes fall away. I married a kind man with little money instead. My house is loud and warm."
+
+*Bella's inner voice decoding the line:* Loud and warm. Pa's house is loud and warm.
+
+**A text exchange:**
+
+A college student texts her mother.
+
+Student: Switching my major from social work to finance. Social work pays nothing. I'm not going to be broke my whole life.
+
+Mom: You've wanted to be a social worker since you were 12. What changed?
+
+*The student's inner evil genius:* Say it's practical. Don't say you're scared.
+
+*The student answers in thought:* I watched my family get evicted when I was 9. I don't want to ever feel that again.
+
+Student: Honestly I'm scared of being poor like when we lost the apartment.
+
+Mom: That fear is real. I'm sorry you carry it. Let's look at loan forgiveness for social workers and what the pay actually is before you decide.
+
+*The student's inner voice decoding the line:* Let's look. She didn't tell me to follow my dreams. She didn't tell me to chase money. She offered to look at the numbers with me.
+
+**What money as a god of death cost:**
+
+Bella will spend months treating every man she meets as a purse to be weighed. She will watch Mr. Boffin pretend to turn into a miser and will see in him the cruelty her own plan would have grown into. Seeing the god of money up close will turn her back toward love. Many people facing the same fear never get that chance to see.
+
+**Closing image:**
+
+A young woman laughing at a restaurant table while she rolls her father's hair around her fingers and hums a funeral march and the father looks up at her from under his own curls with a face full of worry.
 
 
 ---
@@ -126854,6 +127587,241 @@ Source: Silas Marner by George Eliot (1861) chapter 18 from Project Gutenberg eb
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/silas-marner-he-loved-the-guineas-best.md
+
+# He loved the guineas best
+
+**Emotional energy:** Shutter-closed and coin-cold because a weaver works sixteen hours a day spending almost nothing on food and then at night locks every door and pours gold out of leather bags and bathes his hands in it as if the coins were the last company he has left in the world.
+
+This mega deep dive reads a scene from chapter two of George Eliot's novel Silas Marner (1861) and belongs to the fifty-seventh batch of mega deep dives which follows money as a god of death. Money as a god of death means the way many people learn to serve money the way a frightened worshipper serves a god who punishes because running out of money can mean hunger and the street and death in the cold. In this passage Silas Marner a linen weaver who was falsely accused of theft by his own church and cast out has lived for fifteen years alone in the village of Raveloe. His faith in God and in people broke when his friends betrayed him so his daily coins took the place of every relationship. The narrator traces how the heap of gold grew into a passion and how his life narrowed around it.
+
+This passage shows the inner life of a person who worships money without ever spending it. The coins promise safety and give company of a kind and ask for everything else in return.
+
+- [The passage](#the-passage)
+- [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+- [After the scene](#after-the-scene)
+
+## The passage:
+
+The passage runs from line 617 to line 698 of [silas-marner.txt](../source-texts/silas-marner.txt#L617-L698) in the library's copy of the book. Each paragraph carries a number. Tap a number to jump down to the moment that unpacks that paragraph.
+
+> <a name="p1"></a>**[1](#l1)** Gradually the guineas, the crowns, and the half-crowns grew to a heap,
+> and Marner drew less and less for his own wants, trying to solve the
+> problem of keeping himself strong enough to work sixteen hours a-day on
+> as small an outlay as possible. Have not men, shut up in solitary
+> imprisonment, found an interest in marking the moments by straight
+> strokes of a certain length on the wall, until the growth of the sum of
+> straight strokes, arranged in triangles, has become a mastering
+> purpose? Do we not wile away moments of inanity or fatigued waiting by
+> repeating some trivial movement or sound, until the repetition has bred
+> a want, which is incipient habit? That will help us to understand how
+> the love of accumulating money grows an absorbing passion in men whose
+> imaginations, even in the very beginning of their hoard, showed them no
+> purpose beyond it. Marner wanted the heaps of ten to grow into a
+> square, and then into a larger square; and every added guinea, while it
+> was itself a satisfaction, bred a new desire. In this strange world,
+> made a hopeless riddle to him, he might, if he had had a less intense
+> nature, have sat weaving, weaving—looking towards the end of his
+> pattern, or towards the end of his web, till he forgot the riddle, and
+> everything else but his immediate sensations; but the money had come to
+> mark off his weaving into periods, and the money not only grew, but it
+> remained with him. He began to think it was conscious of him, as his
+> loom was, and he would on no account have exchanged those coins, which
+> had become his familiars, for other coins with unknown faces. He
+> handled them, he counted them, till their form and colour were like the
+> satisfaction of a thirst to him; but it was only in the night, when his
+> work was done, that he drew them out to enjoy their companionship. He
+> had taken up some bricks in his floor underneath his loom, and here he
+> had made a hole in which he set the iron pot that contained his guineas
+> and silver coins, covering the bricks with sand whenever he replaced
+> them. Not that the idea of being robbed presented itself often or
+> strongly to his mind: hoarding was common in country districts in those
+> days; there were old labourers in the parish of Raveloe who were known
+> to have their savings by them, probably inside their flock-beds; but
+> their rustic neighbours, though not all of them as honest as their
+> ancestors in the days of King Alfred, had not imaginations bold enough
+> to lay a plan of burglary. How could they have spent the money in their
+> own village without betraying themselves? They would be obliged to “run
+> away”—a course as dark and dubious as a balloon journey.
+>
+> <a name="p2"></a>**[2](#l2)** So, year after year, Silas Marner had lived in this solitude, his
+> guineas rising in the iron pot, and his life narrowing and hardening
+> itself more and more into a mere pulsation of desire and satisfaction
+> that had no relation to any other being. His life had reduced itself to
+> the functions of weaving and hoarding, without any contemplation of an
+> end towards which the functions tended. The same sort of process has
+> perhaps been undergone by wiser men, when they have been cut off from
+> faith and love—only, instead of a loom and a heap of guineas, they have
+> had some erudite research, some ingenious project, or some well-knit
+> theory. Strangely Marner’s face and figure shrank and bent themselves
+> into a constant mechanical relation to the objects of his life, so that
+> he produced the same sort of impression as a handle or a crooked tube,
+> which has no meaning standing apart. The prominent eyes that used to
+> look trusting and dreamy, now looked as if they had been made to see
+> only one kind of thing that was very small, like tiny grain, for which
+> they hunted everywhere: and he was so withered and yellow, that, though
+> he was not yet forty, the children always called him “Old Master
+> Marner”.
+>
+> <a name="p3"></a>**[3](#l3)** Yet even in this stage of withering a little incident happened, which
+> showed that the sap of affection was not all gone. It was one of his
+> daily tasks to fetch his water from a well a couple of fields off, and
+> for this purpose, ever since he came to Raveloe, he had had a brown
+> earthenware pot, which he held as his most precious utensil among the
+> very few conveniences he had granted himself. It had been his companion
+> for twelve years, always standing on the same spot, always lending its
+> handle to him in the early morning, so that its form had an expression
+> for him of willing helpfulness, and the impress of its handle on his
+> palm gave a satisfaction mingled with that of having the fresh clear
+> water. One day as he was returning from the well, he stumbled against
+> the step of the stile, and his brown pot, falling with force against
+> the stones that overarched the ditch below him, was broken in three
+> pieces. Silas picked up the pieces and carried them home with grief in
+> his heart. The brown pot could never be of use to him any more, but he
+> stuck the bits together and propped the ruin in its old place for a
+> memorial.
+>
+> <a name="p4"></a>**[4](#l4)** This is the history of Silas Marner, until the fifteenth year after he
+> came to Raveloe. The livelong day he sat in his loom, his ear filled
+> with its monotony, his eyes bent close down on the slow growth of
+> sameness in the brownish web, his muscles moving with such even
+> repetition that their pause seemed almost as much a constraint as the
+
+## The scene paragraph by paragraph:
+
+Every moment below carries one paragraph of the book in full after a small arrow and the paragraph's number. Tap the arrow number to jump up and read that paragraph among its neighbors. The inner voices above and below each paragraph are invented by me and are not in the book. A thin line separates each moment.
+
+<a name="l1"></a>*Silas's inner evil genius:* Eat less. Buy nothing. Every shilling you keep is a shilling between you and the workhouse.
+
+*Silas answers in thought:* The heap grows. Squares of ten. Larger squares. When the square is complete I will feel safe.
+
+*The coins' imagined voice in Silas's mind:* Here. Staying. Your friends left and the coins stay. Count them again.
+
+[**↑ 1**](#p1) Gradually the guineas, the crowns, and the half-crowns grew to a heap, and Marner drew less and less for his own wants, trying to solve the problem of keeping himself strong enough to work sixteen hours a-day on as small an outlay as possible. Have not men, shut up in solitary imprisonment, found an interest in marking the moments by straight strokes of a certain length on the wall, until the growth of the sum of straight strokes, arranged in triangles, has become a mastering purpose? Do we not wile away moments of inanity or fatigued waiting by repeating some trivial movement or sound, until the repetition has bred a want, which is incipient habit? That will help us to understand how the love of accumulating money grows an absorbing passion in men whose imaginations, even in the very beginning of their hoard, showed them no purpose beyond it. Marner wanted the heaps of ten to grow into a square, and then into a larger square; and every added guinea, while it was itself a satisfaction, bred a new desire. In this strange world, made a hopeless riddle to him, he might, if he had had a less intense nature, have sat weaving, weaving—looking towards the end of his pattern, or towards the end of his web, till he forgot the riddle, and everything else but his immediate sensations; but the money had come to mark off his weaving into periods, and the money not only grew, but it remained with him. He began to think it was conscious of him, as his loom was, and he would on no account have exchanged those coins, which had become his familiars, for other coins with unknown faces. He handled them, he counted them, till their form and colour were like the satisfaction of a thirst to him; but it was only in the night, when his work was done, that he drew them out to enjoy their companionship. He had taken up some bricks in his floor underneath his loom, and here he had made a hole in which he set the iron pot that contained his guineas and silver coins, covering the bricks with sand whenever he replaced them. Not that the idea of being robbed presented itself often or strongly to his mind: hoarding was common in country districts in those days; there were old labourers in the parish of Raveloe who were known to have their savings by them, probably inside their flock-beds; but their rustic neighbours, though not all of them as honest as their ancestors in the days of King Alfred, had not imaginations bold enough to lay a plan of burglary. How could they have spent the money in their own village without betraying themselves? They would be obliged to “run away”—a course as dark and dubious as a balloon journey.
+
+*Silas's inner voice afterward:* I would not exchange these coins for coins with unknown faces. These know me. Nobody else in Raveloe knows me.
+
+*A neighbor's inner voice passing the cottage at night:* Shutters closed again. Old Master Marner. Something odd goes on in there.
+
+---
+
+<a name="l2"></a>*Silas's inner evil genius:* Stay inside. Neighbors bring trouble. The last people you trusted called you a thief.
+
+*Silas answers in thought:* The loom and the gold. Nothing else. Nothing else can betray me.
+
+[**↑ 2**](#p2) So, year after year, Silas Marner had lived in this solitude, his guineas rising in the iron pot, and his life narrowing and hardening itself more and more into a mere pulsation of desire and satisfaction that had no relation to any other being. His life had reduced itself to the functions of weaving and hoarding, without any contemplation of an end towards which the functions tended. The same sort of process has perhaps been undergone by wiser men, when they have been cut off from faith and love—only, instead of a loom and a heap of guineas, they have had some erudite research, some ingenious project, or some well-knit theory. Strangely Marner’s face and figure shrank and bent themselves into a constant mechanical relation to the objects of his life, so that he produced the same sort of impression as a handle or a crooked tube, which has no meaning standing apart. The prominent eyes that used to look trusting and dreamy, now looked as if they had been made to see only one kind of thing that was very small, like tiny grain, for which they hunted everywhere: and he was so withered and yellow, that, though he was not yet forty, the children always called him “Old Master Marner”.
+
+*Silas's inner voice decoding his own body:* Curled toward the loom like a handle. Eyes that see one small thing. The village boys and girls call me old and I am not yet forty.
+
+*The narrator's voice as I hear it:* A mere pulsation of desire and satisfaction that had no relation to any other being. The god asked for his whole life and he gave it.
+
+---
+
+<a name="l3"></a>*Silas's inner voice:* The brown pot. My companion at the well for twelve years. Its handle in my palm every morning.
+
+[**↑ 3**](#p3) Yet even in this stage of withering a little incident happened, which showed that the sap of affection was not all gone. It was one of his daily tasks to fetch his water from a well a couple of fields off, and for this purpose, ever since he came to Raveloe, he had had a brown earthenware pot, which he held as his most precious utensil among the very few conveniences he had granted himself. It had been his companion for twelve years, always standing on the same spot, always lending its handle to him in the early morning, so that its form had an expression for him of willing helpfulness, and the impress of its handle on his palm gave a satisfaction mingled with that of having the fresh clear water. One day as he was returning from the well, he stumbled against the step of the stile, and his brown pot, falling with force against the stones that overarched the ditch below him, was broken in three pieces. Silas picked up the pieces and carried them home with grief in his heart. The brown pot could never be of use to him any more, but he stuck the bits together and propped the ruin in its old place for a memorial.
+
+*Silas's inner voice afterward:* I glued the pieces. I propped the ruin in its place. Something in me wants a companion that is not gold.
+
+*The narrator's voice as I hear it:* The sap of affection was not all gone. A man who grieves a broken pot has a heart waiting for something living to love.
+
+---
+
+<a name="l4"></a>*Silas's inner evil genius:* Close the shutters. Bolt the doors. Now the night is yours and the gold is yours and nobody can see.
+
+*Silas answers in thought:* The bags open and the guineas pour out shining. I bathe my hands in them. I count them into piles. I think of the guineas not yet earned as if they were unborn.
+
+[**↑ 4**](#p4) This is the history of Silas Marner, until the fifteenth year after he came to Raveloe. The livelong day he sat in his loom, his ear filled with its monotony, his eyes bent close down on the slow growth of sameness in the brownish web, his muscles moving with such even repetition that their pause seemed almost as much a constraint as the
+
+*Silas's inner voice afterward:* Revelry. My single revelry. The gold is the closest thing to a family I have.
+
+*The narrator's voice as I hear it:* Thought fondly of the guineas as if they had been unborn. The love a father might give to sons and daughters waiting to be born poured into coins instead. The god took the place where a family could have lived.
+
+---
+
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**Money as a god of death under a bright light:**
+
+Silas did not start out loving money. He started out betrayed and afraid. His church cast him out on a false charge and the woman he was to marry left him. He arrived in Raveloe with a broken trust in God and in people. Gold was the thing that stayed. Coins never accused him and never left. So the coins turned into company and then a kind of worship. He fed his own body as little as possible so the heap could grow. He shut his doors at night to be alone with it. The god of money promised safety from the world that hurt him and asked for his whole life in return. He turned into a man the village children called old before forty and nobody in Raveloe knew his heart.
+
+**The evil genius's what-ifs answered:**
+
+*Silas's inner evil genius:* What if you spend the gold and fall ill with nothing left?
+
+*Silas answers:* I have enough gold to live for years. A meal with meat in it and a visit to a neighbor will not empty the bags. The fear tells me the bags are never full enough.
+
+*Silas's inner evil genius:* What if a neighbor betrays you like your church did?
+
+*Silas answers:* Some neighbors might. The gold cannot betray me and the gold cannot speak to me or sit with me when I am sick either. A risk of betrayal is the price of a living friend.
+
+*Silas's inner evil genius:* What if someone steals the gold if people know you have it?
+
+*Silas answers:* Then I lose gold. Hiding from every person to protect a pot of coins means I have already lost every person.
+
+*Silas's inner evil genius:* What if being alone is safer?
+
+*Silas answers:* Being alone kept me from new wounds and left the old wound open for fifteen years. The broken pot showed me I want company.
+
+**A gentler route rehearsed:**
+
+Dolly Winthrop a kind neighbor knocks at the cottage on a Sunday with lard cakes.
+
+*Silas's inner evil genius:* Do not open. She wants something. Everyone wants something.
+
+*Silas answers in thought:* She wants to give me cakes. Open the door and find out if a gift can be just a gift.
+
+Silas opens the door and says "Step in. I have no chair for visitors. You can have the loom stool."
+
+*Dolly's inner voice decoding the line:* Step in. Fifteen years and he never said it to anybody.
+
+*Silas's inner voice afterward:* The gold stayed under the floor and nothing bad happened while a woman sat on my stool.
+
+**A crossover with Bella Wilfer:**
+
+Bella Wilfer from Our Mutual Friend who told her father she must marry money meets Silas Marner on a country lane.
+
+*Bella's inner evil genius:* This old weaver is poor. Nothing to learn from him.
+
+*Bella answers in thought:* He is not poor. Everyone in the village says he hides gold. He looks like the loneliest man in England.
+
+Bella asks "Is it true you have gold hidden in your cottage?"
+
+Silas says "I had gold and nothing else. A little girl with golden hair walked through my door one winter night. The gold was taken and I did not miss it."
+
+*Bella's inner voice decoding the line:* Gold and nothing else. That is what I am planning for myself.
+
+**A text exchange:**
+
+A woman texts her brother on a Saturday.
+
+Her: Please join Mom's birthday dinner Sunday. Everyone misses you.
+
+Brother: Can't. Working Sunday. Need the overtime.
+
+*Her inner evil genius:* Let it go. He says that every time.
+
+*Her answer in thought:* He has worked every Sunday for three years. He has savings. He is hiding in the work.
+
+Her: I know you're scared of money running out. You've got more saved than anyone in the family. Mom is 78. Stop by for 2 hours.
+
+*The brother's inner voice decoding the line:* Scared of money running out. She named it. I thought nobody saw.
+
+Brother: OK. 2 hours.
+
+**What money as a god of death cost:**
+
+Silas lived fifteen years with no friend and no conversation and a body curled and shrunk around a loom and a heap of gold. When the gold was stolen he lost his god and felt a despair close to death. A small girl with golden hair wandered into his cottage soon after and her life restored his.
+
+**Closing image:**
+
+A weaver alone at night with his shutters closed bathing his hands in heaps of gold by candlelight while a broken brown water pot glued back together stands in its old place by the door.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/silas-marner-if-theres-good-anywhere.md
 
 # If there's good anywhere, we've need of it
@@ -134138,6 +135106,205 @@ Jurgis will spend the night on the cellar stairs shivering and unable to sleep. 
 **Closing image:**
 
 A man in steaming wet clothes sitting on a staircase between two padlocked doors listening to a violin and a cornet and dancing feet in the room above.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-jungle-no-place-where-a-man-counted.md
+
+# No place where a man counted for anything against a dollar
+
+**Emotional energy:** Corridor-dim and terror-ranked because an old man who has begged at every door in Packingtown is offered a job in a pickle room if he pays a third of his wages to a stranger and his son learns that the whole place is a ladder of frightened men each squeezing the man below.
+
+This mega deep dive reads a scene from chapter five of Upton Sinclair's novel The Jungle (1906) and belongs to the fifty-seventh batch of mega deep dives which follows money as a god of death. Money as a god of death means the way many people learn to serve money the way a frightened worshipper serves a god who punishes because running out of money can mean hunger and the street and death in the cold. In this scene Jurgis Rudkus's elderly father Dede Antanas has searched every building and store in Packingtown for work. A man in a corridor at Durham's packing plant offers him a job if he pays one third of his wages. Jurgis's friend Tamoszius explains that the plants are built on fear because every boss squeezes the men below him and every man lives in terror of losing his job.
+
+This passage shows the god of death at work in a whole workplace. Fear of losing the wage turns ordinary men into people who rob each other.
+
+- [The passage](#the-passage)
+- [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+- [After the scene](#after-the-scene)
+
+## The passage:
+
+The passage runs from line 2293 to line 2343 of [the-jungle.txt](../source-texts/the-jungle.txt#L2293-L2343) in the library's copy of the book. Each paragraph carries a number. Tap a number to jump down to the moment that unpacks that paragraph.
+
+> <a name="p1"></a>**[1](#l1)** So, after all, there was a crack in the fine structure of Jurgis’ faith
+> in things as they are. The crack was wide while Dede Antanas was
+> hunting a job—and it was yet wider when he finally got it. For one
+> evening the old man came home in a great state of excitement, with the
+> tale that he had been approached by a man in one of the corridors of
+> the pickle rooms of Durham’s, and asked what he would pay to get a job.
+> He had not known what to make of this at first; but the man had gone on
+> with matter-of-fact frankness to say that he could get him a job,
+> provided that he were willing to pay one-third of his wages for it. Was
+> he a boss? Antanas had asked; to which the man had replied that that
+> was nobody’s business, but that he could do what he said.
+>
+> <a name="p2"></a>**[2](#l2)** Jurgis had made some friends by this time, and he sought one of them
+> and asked what this meant. The friend, who was named Tamoszius
+> Kuszleika, was a sharp little man who folded hides on the killing beds,
+> and he listened to what Jurgis had to say without seeming at all
+> surprised. They were common enough, he said, such cases of petty graft.
+> It was simply some boss who proposed to add a little to his income.
+> After Jurgis had been there awhile he would know that the plants were
+> simply honeycombed with rottenness of that sort—the bosses grafted off
+> the men, and they grafted off each other; and some day the
+> superintendent would find out about the boss, and then he would graft
+> off the boss. Warming to the subject, Tamoszius went on to explain the
+> situation. Here was Durham’s, for instance, owned by a man who was
+> trying to make as much money out of it as he could, and did not care in
+> the least how he did it; and underneath him, ranged in ranks and grades
+> like an army, were managers and superintendents and foremen, each one
+> driving the man next below him and trying to squeeze out of him as much
+> work as possible. And all the men of the same rank were pitted against
+> each other; the accounts of each were kept separately, and every man
+> lived in terror of losing his job, if another made a better record than
+> he. So from top to bottom the place was simply a seething caldron of
+> jealousies and hatreds; there was no loyalty or decency anywhere about
+> it, there was no place in it where a man counted for anything against a
+> dollar. And worse than there being no decency, there was not even any
+> honesty. The reason for that? Who could say? It must have been old
+> Durham in the beginning; it was a heritage which the self-made merchant
+> had left to his son, along with his millions.
+>
+> <a name="p3"></a>**[3](#l3)** Jurgis would find out these things for himself, if he stayed there long
+> enough; it was the men who had to do all the dirty jobs, and so there
+> was no deceiving them; and they caught the spirit of the place, and did
+> like all the rest. Jurgis had come there, and thought he was going to
+> make himself useful, and rise and become a skilled man; but he would
+> soon find out his error—for nobody rose in Packingtown by doing good
+> work. You could lay that down for a rule—if you met a man who was
+> rising in Packingtown, you met a knave. That man who had been sent to
+> Jurgis’ father by the boss, _he_ would rise; the man who told tales and
+> spied upon his fellows would rise; but the man who minded his own
+> business and did his work—why, they would “speed him up” till they had
+> worn him out, and then they would throw him into the gutter.
+
+## The scene paragraph by paragraph:
+
+Every moment below carries one paragraph of the book in full after a small arrow and the paragraph's number. Tap the arrow number to jump up and read that paragraph among its neighbors. The inner voices above and below each paragraph are invented by me and are not in the book. A thin line separates each moment.
+
+<a name="l1"></a>*Dede Antanas's inner evil genius:* Pay him. A third of a wage is better than no wage. An old man with no work eats from his son's plate.
+
+*Dede Antanas answers in thought:* I will pay. I cannot sit at the table one more night watching Jurgis feed me.
+
+*The man in the corridor's inner voice:* An old one. Desperate. The old ones pay every time.
+
+[**↑ 1**](#p1) So, after all, there was a crack in the fine structure of Jurgis’ faith in things as they are. The crack was wide while Dede Antanas was hunting a job—and it was yet wider when he finally got it. For one evening the old man came home in a great state of excitement, with the tale that he had been approached by a man in one of the corridors of the pickle rooms of Durham’s, and asked what he would pay to get a job. He had not known what to make of this at first; but the man had gone on with matter-of-fact frankness to say that he could get him a job, provided that he were willing to pay one-third of his wages for it. Was he a boss? Antanas had asked; to which the man had replied that that was nobody’s business, but that he could do what he said.
+
+*Jurgis's inner voice decoding his father's news:* Pay a third of his wages to a man who will not say whether he is a boss. My faith in America has a crack in it.
+
+*The man in the corridor's inner voice afterward:* That is nobody's business. My boss takes from me so I take from the old men.
+
+---
+
+<a name="l2"></a>*Jurgis's inner evil genius:* Do not ask anyone. If you ask then you know.
+
+*Jurgis answers in thought:* Tamoszius has been here longer. He will tell me plainly.
+
+*Tamoszius's inner voice:* Another new man finding out. I will tell him all of it because pretending helps nobody.
+
+[**↑ 2**](#p2) Jurgis had made some friends by this time, and he sought one of them and asked what this meant. The friend, who was named Tamoszius Kuszleika, was a sharp little man who folded hides on the killing beds, and he listened to what Jurgis had to say without seeming at all surprised. They were common enough, he said, such cases of petty graft. It was simply some boss who proposed to add a little to his income. After Jurgis had been there awhile he would know that the plants were simply honeycombed with rottenness of that sort—the bosses grafted off the men, and they grafted off each other; and some day the superintendent would find out about the boss, and then he would graft off the boss. Warming to the subject, Tamoszius went on to explain the situation. Here was Durham’s, for instance, owned by a man who was trying to make as much money out of it as he could, and did not care in the least how he did it; and underneath him, ranged in ranks and grades like an army, were managers and superintendents and foremen, each one driving the man next below him and trying to squeeze out of him as much work as possible. And all the men of the same rank were pitted against each other; the accounts of each were kept separately, and every man lived in terror of losing his job, if another made a better record than he. So from top to bottom the place was simply a seething caldron of jealousies and hatreds; there was no loyalty or decency anywhere about it, there was no place in it where a man counted for anything against a dollar. And worse than there being no decency, there was not even any honesty. The reason for that? Who could say? It must have been old Durham in the beginning; it was a heritage which the self-made merchant had left to his son, along with his millions.
+
+*Jurgis's inner voice decoding the explanation:* Every man lived in terror of losing his job. No place where a man counted for anything against a dollar. The bosses graft off the men and each other. The whole plant is a ladder of fear.
+
+*Tamoszius's inner voice afterward:* I told him the owner wants as much money as he can get and does not care how. From there the fear runs down every rung.
+
+---
+
+<a name="l3"></a>*Jurgis's inner evil genius:* Tamoszius is a grumbler who plays the fiddle all night. Do not believe him.
+
+*Jurgis answers in thought:* I want not to believe him. If he is right then working long hours will not save my family.
+
+[**↑ 3**](#p3) Jurgis would find out these things for himself, if he stayed there long enough; it was the men who had to do all the dirty jobs, and so there was no deceiving them; and they caught the spirit of the place, and did like all the rest. Jurgis had come there, and thought he was going to make himself useful, and rise and become a skilled man; but he would soon find out his error—for nobody rose in Packingtown by doing good work. You could lay that down for a rule—if you met a man who was rising in Packingtown, you met a knave. That man who had been sent to Jurgis’ father by the boss, _he_ would rise; the man who told tales and spied upon his fellows would rise; but the man who minded his own business and did his work—why, they would “speed him up” till they had worn him out, and then they would throw him into the gutter.
+
+*Jurgis's inner voice decoding the last words:* Speed him up till they had worn him out and then throw him into the gutter. The man who does good work gets used up. The man who spies on his fellows rises.
+
+*Tamoszius's inner voice afterward:* He will learn. They all learn. Most of them learn too late.
+
+---
+
+## After the scene:
+
+These parts are invented by me and are not in the book. They step outside the passage to try other routes and other places.
+
+**Money as a god of death under a bright light:**
+
+The plant in this passage runs on fear of the god of death. The owner wants money and does not care how. Every manager and foreman lives in terror of losing his place and so squeezes the men below. Every worker fears that another man's better record will cost him his job. The man in the corridor takes a third of an old man's wages because his own boss squeezes him. Nobody in the chain is the villain alone and each person passes the fear downward until the fear lands on an old man begging for any work. The god of money promises survival to whoever squeezes best and death in the gutter to whoever falls behind. People who believe that promise learn to hurt each other to stay alive.
+
+**The evil genius's what-ifs answered:**
+
+*The man in the corridor's inner evil genius:* What if you refuse the graft and your own boss fires you?
+
+*The man in the corridor answers:* Then I tell the other men in the corridor what the boss demands and the men refuse together. One man refusing gets fired and twenty men refusing get talked to.
+
+*The man in the corridor's inner evil genius:* What if the old man would have paid someone else anyway?
+
+*The man in the corridor answers:* Someone else robbing him does not make my robbery kind. I can send him to the hiring gate with my name as a reference and take nothing.
+
+*Jurgis's inner evil genius:* What if working faster really is the way to rise?
+
+*Jurgis answers:* Tamoszius says the good workers get worn out and thrown in the gutter. Working faster feeds the machine that wears me out. Working together with the other men might feed my family better.
+
+*Jurgis's inner evil genius:* What if the union makes the bosses angry and they fire everyone?
+
+*Jurgis answers:* The bosses fire men every day already without a union. A union gives the men a voice before the firing and not just after.
+
+*Dede Antanas's inner evil genius:* What if you are a burden without a job?
+
+*Dede Antanas answers:* My son loves me. The fear of being a burden came from a world that counts men by dollars. In my village an old man was a grandfather and not a burden.
+
+**A gentler route rehearsed:**
+
+The man in the corridor watches Dede Antanas shuffle toward him.
+
+*The man in the corridor's inner evil genius:* Ask for the third. Your own boss expects his cut by Friday.
+
+*The man in the corridor answers in thought:* My own father is old. If a stranger squeezed him I would want to break something.
+
+"Old man there is a job in the pickle room. Go to the hiring office tomorrow and say Kazimieras sent you. Pay nobody."
+
+*Dede Antanas's inner voice decoding the line:* Pay nobody. In all of Packingtown nobody has said that.
+
+*The man in the corridor's inner voice afterward:* My boss will want his cut from somewhere. I will tell him I found nobody today. One lie to protect one old man.
+
+**A crossover with Silas Marner:**
+
+Silas Marner who hoarded gold for fifteen years meets Tamoszius in a Packingtown saloon.
+
+*Silas's inner evil genius:* These men are poor and grasping. Keep your hand on your purse.
+
+*Silas answers in thought:* These men are afraid the way I was afraid. Listen.
+
+Tamoszius says "Here every man fears losing his place so every man robs the next."
+
+Silas says "I was afraid of every man too. I kept my gold under the floor and my door shut. Fear made me a miser and it makes your bosses thieves. A little girl walked through my door and I learned the fear was lying about what would keep me alive."
+
+*Tamoszius's inner voice decoding the line:* The fear was lying. Maybe that is what the fiddle tells me every night.
+
+**A text exchange:**
+
+Two coworkers at a warehouse text each other after a shift.
+
+Worker 1: Supervisor says whoever has the lowest pick rate this week gets cut. Don't help the new guy. He'll drag your numbers.
+
+Worker 2: He's 61 and his knees are shot. He's going to get cut either way.
+
+*Worker 2's inner evil genius:* Leave him. Your rent depends on your rate.
+
+*Worker 2 answers in thought:* If everyone protects their own rate the supervisor wins every week and one worker loses every week.
+
+Worker 2: What if everyone slows down to the same rate so nobody is lowest? Talk to the others at lunch.
+
+*Worker 1's inner voice decoding the line:* Nobody is lowest. They can't cut everyone.
+
+**What money as a god of death cost:**
+
+Dede Antanas will pay a third of his wages and work in a damp pickle room where the chemicals eat his feet. He will catch a cough that turns into consumption and die within months. Jurgis will learn that long work does not save a man in Packingtown. The bosses will keep grafting and the owner will keep his millions.
+
+**Closing image:**
+
+An old man in a dim corridor of a packing plant nodding yes to a stranger with his hand out while a ladder of frightened men stretches up into the dark above him.
 
 
 ---
@@ -161872,6 +163039,217 @@ Timon masked his longing as I have forgot all men and masked his first softening
 Long after the scene the cave by the shore is empty. I picture a gray morning with the sea hushing on the stones and a worn cloak folded on a root at the cave mouth with a loaf wrapped in it and a single gold coin on top and two sets of footprints in the wet sand leading off in different directions.
 
 Source: Timon of Athens by William Shakespeare act 4 scene 3 from Project Gutenberg ebook 1536 at https://www.gutenberg.org/ebooks/1536 with a local copy in [the source texts folder](../source-texts/timon-of-athens.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/timon-of-athens-thou-visible-god.md
+
+# Thou visible god
+
+**Emotional energy:** Sea-wind and bitter-mouthed because a man who once fed all of Athens and was abandoned by every friend the moment his money ran out digs up gold in the wilderness and speaks to the gold as if the gold were a god that turns friends into strangers and sons against fathers.
+
+This mega deep dive reads a scene from Act Four Scene Three of William Shakespeare's play Timon of Athens (written about 1606) and belongs to the fifty-seventh batch of mega deep dives which follows money as a god of death. Money as a god of death means the way many people learn to serve money the way a frightened worshipper serves a god who punishes because running out of money can mean hunger and the street and death in the cold. Timon once gave gifts and feasts to everyone in Athens. When his money ran out every friend he had fed refused to lend him anything. Now living alone in the woods he finds buried gold while digging for roots and speaks to it. The cynic philosopher Apemantus who has walked out to mock him warns that the gold will bring the crowds back.
+
+This passage gives the batch its name for money. Timon calls gold a visible god because people bow to gold and gold decides who is loved.
+
+- [The passage](#the-passage)
+- [The scene paragraph by paragraph](#the-scene-paragraph-by-paragraph)
+- [After the scene](#after-the-scene)
+
+## The passage:
+
+The passage runs from line 3553 to line 3593 of [timon-of-athens.txt](../source-texts/timon-of-athens.txt#L3553-L3593) in the library's copy of the play. Each paragraph carries a number. Tap a number to jump down to the moment that unpacks that paragraph.
+
+> <a name="p1"></a>**[1](#l1)** I am sick of this false world, and will love nought
+> But even the mere necessities upon’t.
+> Then, Timon, presently prepare thy grave.
+> Lie where the light foam of the sea may beat
+> Thy gravestone daily. Make thine epitaph,
+> That death in me at others’ lives may laugh.
+> [_To the gold._] O thou sweet king-killer and dear divorce
+> ’Twixt natural son and sire; thou bright defiler
+> Of Hymen’s purest bed, thou valiant Mars;
+> Thou ever young, fresh, loved, and delicate wooer,
+> Whose blush doth thaw the consecrated snow
+> That lies on Dian’s lap; thou visible god,
+> That solder’st close impossibilities
+> And mak’st them kiss, that speak’st with every tongue
+> To every purpose! O thou touch of hearts,
+> Think thy slave man rebels, and by thy virtue
+> Set them into confounding odds, that beasts
+> May have the world in empire!
+>
+> <a name="p2"></a>**[2](#l2)** APEMANTUS.
+> Would ’twere so!
+> But not till I am dead. I’ll say thou’st gold;
+> Thou wilt be thronged to shortly.
+>
+> <a name="p3"></a>**[3](#l3)** TIMON.
+> Thronged to?
+>
+> <a name="p4"></a>**[4](#l4)** APEMANTUS.
+> Ay.
+>
+> <a name="p5"></a>**[5](#l5)** TIMON.
+> Thy back, I prithee.
+>
+> <a name="p6"></a>**[6](#l6)** APEMANTUS.
+> Live and love thy misery.
+>
+> <a name="p7"></a>**[7](#l7)** TIMON.
+> Long live so, and so die! I am quit.
+>
+> <a name="p8"></a>**[8](#l8)** APEMANTUS.
+> More things like men. Eat, Timon, and abhor them.
+
+## The scene paragraph by paragraph:
+
+Every moment below carries one paragraph of the play in full after a small arrow and the paragraph's number. Tap the arrow number to jump up and read that paragraph among its neighbors. The inner voices above and below each paragraph are invented by me and are not in the play. A thin line separates each moment.
+
+<a name="l1"></a>*Timon's inner evil genius:* Hate them all. Every friend you fed abandoned you when the money stopped. Prepare your grave and laugh at the living.
+
+*Timon answers in thought:* I will speak to the gold. The gold is the one thing in Athens that told the truth about my friends. They loved the gold and never me.
+
+*Apemantus's inner voice listening:* He talks to the coins like a priest at an altar. He sees what gold does and kneels anyway.
+
+[**↑ 1**](#p1) I am sick of this false world, and will love nought But even the mere necessities upon’t. Then, Timon, presently prepare thy grave. Lie where the light foam of the sea may beat Thy gravestone daily. Make thine epitaph, That death in me at others’ lives may laugh. [_To the gold._] O thou sweet king-killer and dear divorce ’Twixt natural son and sire; thou bright defiler Of Hymen’s purest bed, thou valiant Mars; Thou ever young, fresh, loved, and delicate wooer, Whose blush doth thaw the consecrated snow That lies on Dian’s lap; thou visible god, That solder’st close impossibilities And mak’st them kiss, that speak’st with every tongue To every purpose! O thou touch of hearts, Think thy slave man rebels, and by thy virtue Set them into confounding odds, that beasts May have the world in empire!
+
+*Apemantus's inner voice decoding the speech:* King-killer. Divorce between son and father. Visible god. He names every crime gold commits and every crime is a crime against love.
+
+*Timon's inner voice afterward:* Thou touch of hearts. Gold touches the heart of every man in Athens and turns each heart to stone. My friends' hearts turned the day my purse emptied.
+
+---
+
+<a name="l2"></a>*Apemantus's inner evil genius:* Mock him. Tell him the crowds will return now that he has gold. Prove that he is a fool for ever trusting men.
+
+*Apemantus answers in thought:* I will say it and I will be right. Gold will bring them back like flies.
+
+[**↑ 2**](#p2) APEMANTUS. Would ’twere so! But not till I am dead. I’ll say thou’st gold; Thou wilt be thronged to shortly.
+
+*Timon's inner voice decoding the line:* Thou wilt be thronged to shortly. With gold the friends return. Without gold they vanish. The god decides who loves me.
+
+---
+
+<a name="l3"></a>*Timon's inner voice:* Thronged to. The word makes me sick.
+
+[**↑ 3**](#p3) TIMON. Thronged to?
+
+---
+
+<a name="l4"></a>*Apemantus's inner voice:* Ay. One word is enough. The truth needs no ornament.
+
+[**↑ 4**](#p4) APEMANTUS. Ay.
+
+---
+
+<a name="l5"></a>*Timon's inner evil genius:* Send him away. Every face is a thief.
+
+[**↑ 5**](#p5) TIMON. Thy back, I prithee.
+
+*Apemantus's inner voice decoding the line:* Thy back. He wants to see me leave. He wants nobody.
+
+---
+
+<a name="l6"></a>*Apemantus's inner evil genius:* Leave him with a curse.
+
+*Apemantus answers in thought:* Live and love thy misery. A curse wearing the mask of advice.
+
+[**↑ 6**](#p6) APEMANTUS. Live and love thy misery.
+
+---
+
+<a name="l7"></a>*Timon's inner voice:* Long live so and so die. Let him live and love his misery too. He and I are quit.
+
+[**↑ 7**](#p7) TIMON. Long live so, and so die! I am quit.
+
+---
+
+<a name="l8"></a>*Apemantus's inner voice:* More things like men. Here walk thieves who will throng to his gold. Eat Timon and abhor them.
+
+[**↑ 8**](#p8) APEMANTUS. More things like men. Eat, Timon, and abhor them.
+
+*Timon's inner voice afterward:* More men. More gold seekers. The god has called them.
+
+---
+
+## After the scene:
+
+These parts are invented by me and are not in the play. They step outside the passage to try other routes and other places.
+
+**Money as a god of death under a bright light:**
+
+Timon learned the lesson of the visible god the painful way. When he had gold every lord in Athens called him friend. When the gold ran out the same lords found reasons why they could not lend him a single talent. Their love had been worship of his gold and the gold was the god. Timon now speaks to gold as a god that makes black white and foul fair and turns sons against fathers. He is right about what gold does to people who serve it. Yet his answer is to hate all of humankind and prepare his own grave. The god of money took his friends and then took his hope in people. A person betrayed by the people who worshipped money can end up worshipping despair instead.
+
+**The evil genius's what-ifs answered:**
+
+*Timon's inner evil genius:* What if every person who ever smiles at you wants your gold?
+
+*Timon answers:* My steward Flavius wept for me when I was ruined and offered me his own savings. One honest man disproves the rule that everyone loves gold more than me.
+
+*Timon's inner evil genius:* What if you go back to Athens and they abandon you again when the gold runs out?
+
+*Timon answers:* Then I choose friends who sat with me when I had nothing. Flavius did. The test of a friend is whether the friend stays at an empty table.
+
+*Timon's inner evil genius:* What if hating everyone protects you from being hurt again?
+
+*Timon answers:* Hating everyone has me digging my own grave by the sea. Protection that ends in a grave is not protection.
+
+*Timon's inner evil genius:* What if the gold is the last power you have left?
+
+*Timon answers:* The gold is power over people who worship gold. Power over those people gives me nothing I want. I want a person who knows my heart.
+
+**A gentler route rehearsed:**
+
+Flavius the steward finds Timon in the woods.
+
+*Timon's inner evil genius:* He wants the gold. Everyone wants the gold.
+
+*Timon answers in thought:* He offered me his savings when I was ruined. Test him with words and not with suspicion.
+
+"Flavius you wept when the lords refused me. Sit with me. I have found gold and I want to give it to people who need bread. Help me find them."
+
+*Flavius's inner voice decoding the line:* Sit with me. He has not said those words since the banquet days.
+
+*Timon's inner voice afterward:* I gave the gold a job. The gold feeds people and stops being a god.
+
+**A crossover with Ebenezer Scrooge:**
+
+Ebenezer Scrooge after his night with the spirits meets Timon in the wilderness.
+
+*Scrooge's inner evil genius:* He hates mankind. You used to as well. Leave him be.
+
+*Scrooge answers in thought:* I hated mankind because I served gold. He hates mankind because mankind served his gold. The same god ate his life and mine.
+
+Scrooge says "I spent my life collecting gold because I feared the world. You spent your gold to be loved by the world. Neither of us found a friend by it. I found mine by giving gold away with no thought of getting love back."
+
+*Timon's inner voice decoding the line:* No thought of getting love back. I gave and counted the thanks. Maybe that was my own worship.
+
+**A text exchange:**
+
+A man who lost his job texts a group chat of old friends.
+
+Him: Got laid off. Might need to crash with someone a week or two while I figure it out.
+
+Silence for 6 hours.
+
+Friend 1: Sorry man. My place is tight right now.
+
+*Friend 2's inner evil genius:* Say nothing. He might never leave and he can't pay rent.
+
+*Friend 2 answers in thought:* He drove me to the hospital at 2 am when my dad had his stroke. He never asked for gas money.
+
+Friend 2: Couch is yours. Head over tonight. No rush.
+
+*His inner voice decoding the line:* Couch is yours. One person. One is enough.
+
+**What money as a god of death cost:**
+
+Timon will die alone by the sea with an epitaph cursing all living men. His friends kept their gold and lost a man who once gave freely to every one of them. Flavius the steward who loved him without gold watched him die.
+
+**Closing image:**
+
+A ragged man kneeling in a hole he dug for roots holding up a handful of gold to the grey sky and calling it a god while the sea wind carries his words away.
 
 
 ---
