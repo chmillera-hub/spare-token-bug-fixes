@@ -1,39 +1,39 @@
 # The middle of the visit
 
-<a name="back-repairs-in-an-imagined-life-4-visits"></a>[↩ Previous reading](if-available.md#go-repairs-in-an-imagined-life-4-visits) · <a name="back-index-five-readings-4-visits"></a>[↩ Reading list](README.md#go-index-five-readings-4-visits)
+<a name="back-repairs-in-an-imagined-life-4-visits"></a>↩ [Repairs / Visits](if-available.md#go-repairs-in-an-imagined-life-4-visits) · <a name="back-index-five-readings-4-visits"></a>↩ [The middle of the visit](README.md#go-index-five-readings-4-visits)
 
 A child travels four hours to see her father in federal prison. How long can they talk? Can she hug him halfway through? What happens if lunch falls in the middle of their visit?
 
 The scores assess **28 CFR §§ 540.40, 540.43 and 540.51** on visiting time, supervision and contact. A <a name="go-visits-opening-4-lunch-at-mckean"></a>[separate example from FCI McKean](#back-visits-opening-4-lunch-at-mckean) shows how one prison handles meals and trash. Its local policy does not set the national scores.
 
-> <a name="go-visits-opening-10-p1"></a>[**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#back-visits-opening-10-p1) The Warden shall allow each inmate a minimum of four hours visiting time per month.
+> <a name="go-visits-opening-10-p1"></a>↑ [1 · Opening](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#back-visits-opening-10-p1) The Warden shall allow each inmate a minimum of four hours visiting time per month.
 
-<a name="context-intro-r28-540-43-1"></a>[28 CFR § 540.43 · full context](#return-context-intro-r28-540-43-1)
+<a name="context-intro-r28-540-43-1"></a>[28 CFR § 540.43 ¶1 · Intro](#return-context-intro-r28-540-43-1)
 
-<a name="go-visits-opening-5-the-middle-of-the-visit-scores"></a>[All scores](README.md#back-visits-opening-5-the-middle-of-the-visit-scores) · <a name="go-visits-opening-5-how-to-read-the-scores"></a>[Scoring guide](README.md#back-visits-opening-5-how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
+<a name="go-visits-opening-5-the-middle-of-the-visit-scores"></a>[Visits · scores](README.md#back-visits-opening-5-the-middle-of-the-visit-scores) · <a name="go-visits-opening-5-how-to-read-the-scores"></a>[Visits · guide](README.md#back-visits-opening-5-how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
-<a name="back-visits-one-wrapper-left-behind-4-quick-scores"></a>[↩ Cleanup](#go-visits-one-wrapper-left-behind-4-quick-scores)
+<a name="back-visits-one-wrapper-left-behind-4-quick-scores"></a>↩ [Prison visit scores](#go-visits-one-wrapper-left-behind-4-quick-scores)
 
-<a name="quick-scores"></a>**<a name="jump-overall"></a>[4/10](#from-top-overall) · Prison visits**  
+<a name="quick-scores"></a>**<a name="jump-overall"></a>[Overall 4/10](#from-top-overall) · Prison visits**  
 <a name="jump-food"></a>[Food 5](#from-top-food) · <a name="jump-shelter"></a>[Shelter 5](#from-top-shelter) · <a name="jump-connection"></a>[Connection 4](#from-top-connection)
 
 <a name="go-visits-opening-4-one-wrapper-left-behind"></a>[Compare cleanup policies](#back-visits-opening-4-one-wrapper-left-behind) · <a name="go-visits-opening-4-what-could-go-wrong"></a>[Objections and evidence](#back-visits-opening-4-what-could-go-wrong) · <a name="go-visits-opening-4-in-the-rule"></a>[Regulation](#back-visits-opening-4-in-the-rule) · <a name="go-visits-opening-4-in-an-imagined-life"></a>[Imagined scene](#back-visits-opening-4-in-an-imagined-life)
 
-Section ends · <a name="back-end-food"></a>[↩ Food](#end-food) · <a name="back-end-shelter"></a>[↩ Shelter](#end-shelter) · <a name="back-end-connection"></a>[↩ Connection](#end-connection) · <a name="back-end-overall"></a>[↩ Overall](#end-overall)
+Section ends · <a name="back-end-food"></a>↩ [Food scores](#end-food) · <a name="back-end-shelter"></a>↩ [Shelter scores](#end-shelter) · <a name="back-end-connection"></a>↩ [Connection scores](#end-connection) · <a name="back-end-overall"></a>↩ [Overall scores](#end-overall)
 
-Tap a link, then tap its matching ↩ label to come back.
+To come back, tap the same blue words beside ↩.
 
 ## Why these scores
 
 The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-food"></a>**Food · 5/10** · <a name="from-top-food"></a>[↩ Scores](#jump-food) · <a name="index-food"></a>[↩ Index](README.md#at-4-food)
+<a name="score-food"></a>**Food · 5/10** · <a name="from-top-food"></a>↩ [Food 5](#jump-food) · <a name="index-food"></a>↩ [Visits · Food 5](README.md#at-4-food)
 
 Indirect effect. Travel can consume grocery money. This score covers the cost of reaching a visit. <a name="go-visits-food-4-lunch-at-mckean"></a>[Food inside the visiting room](#back-visits-food-4-lunch-at-mckean) is a separate question.
 
-> <a name="go-visits-food-10-p1"></a>[**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#back-visits-food-10-p1) Exceptions may be made to any local guideline when indicated by special circumstances, such as distance the visitor must travel, frequency of the inmate's visits, or health problems of the inmate or visitor.
+> <a name="go-visits-food-10-p1"></a>↑ [1 · Food](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#back-visits-food-10-p1) Exceptions may be made to any local guideline when indicated by special circumstances, such as distance the visitor must travel, frequency of the inmate's visits, or health problems of the inmate or visitor.
 
-<a name="context-food-r28-540-43-1"></a>[28 CFR § 540.43 · full context](#return-context-food-r28-540-43-1)
+<a name="context-food-r28-540-43-1"></a>[28 CFR § 540.43 ¶1 · Food](#return-context-food-r28-540-43-1)
 
 **1/10** · A grandmother spends the week’s grocery money getting a child to a federal prison. The visit is canceled at the gate. They go home hungry and must pay again to rebook.
 
@@ -43,17 +43,17 @@ Indirect effect. Travel can consume grocery money. This score covers the cost of
 
 **Toward 10** · The Bureau could fund meals before departure and cover canceled trips without requiring a second application. Offer a paper option. If families still skip meals, ask who had to pay first and change that step.
 
-<a name="end-food"></a>[↑ Scores](#back-end-food) · <a name="go-visits-food-4-what-could-go-wrong"></a>[Objections](#back-visits-food-4-what-could-go-wrong)
+<a name="end-food"></a>↑ [Food scores](#back-end-food) · <a name="go-visits-food-4-what-could-go-wrong"></a>[Food objections](#back-visits-food-4-what-could-go-wrong)
 
 ---
 
-<a name="score-shelter"></a>**Safe shelter · 5/10** · <a name="from-top-shelter"></a>[↩ Scores](#jump-shelter) · <a name="index-shelter"></a>[↩ Index](README.md#at-4-shelter)
+<a name="score-shelter"></a>**Safe shelter · 5/10** · <a name="from-top-shelter"></a>↩ [Shelter 5](#jump-shelter) · <a name="index-shelter"></a>↩ [Visits · Shelter 5](README.md#at-4-shelter)
 
 Indirect effect. Does the visiting schedule let a family make the trip without losing rent money to missed shifts or overnight stays?
 
-> <a name="go-visits-shelter-10-p1"></a>[**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#back-visits-shelter-10-p1) The Warden shall allow each inmate a minimum of four hours visiting time per month.
+> <a name="go-visits-shelter-10-p1"></a>↑ [1 · Shelter](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#back-visits-shelter-10-p1) The Warden shall allow each inmate a minimum of four hours visiting time per month.
 
-<a name="context-shelter-r28-540-43-1"></a>[28 CFR § 540.43 · full context](#return-context-shelter-r28-540-43-1)
+<a name="context-shelter-r28-540-43-1"></a>[28 CFR § 540.43 ¶1 · Shelter](#return-context-shelter-r28-540-43-1)
 
 **1/10** · A visitor has to take two unpaid weekdays and book a hotel every month. After a date changes, she loses the deposit, falls behind on rent and sleeps in her car on the next trip.
 
@@ -63,21 +63,21 @@ Indirect effect. Does the visiting schedule let a family make the trip without l
 
 **Toward 10** · Offer weekend rotations and advance confirmations. Have the institution carry cancellation costs. Check whether weekend staffing repeatedly costs the same officers time with their families. Fund relief shifts and rotate them before expanding slots.
 
-<a name="end-shelter"></a>[↑ Scores](#back-end-shelter) · <a name="go-visits-shelter-4-what-could-go-wrong"></a>[Objections](#back-visits-shelter-4-what-could-go-wrong)
+<a name="end-shelter"></a>↑ [Shelter scores](#back-end-shelter) · <a name="go-visits-shelter-4-what-could-go-wrong"></a>[Shelter objections](#back-visits-shelter-4-what-could-go-wrong)
 
 ---
 
-<a name="score-connection"></a>**Deep human connection · 4/10** · <a name="from-top-connection"></a>[↩ Scores](#jump-connection) · <a name="index-connection"></a>[↩ Index](README.md#at-4-connection)
+<a name="score-connection"></a>**Deep human connection · 4/10** · <a name="from-top-connection"></a>↩ [Connection 4](#jump-connection) · <a name="index-connection"></a>↩ [Visits · Connection 4](README.md#at-4-connection)
 
 Can a child have time with a parent and ask for comfort when she needs it?
 
-> <a name="go-visits-connection-10-p1"></a>[**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#back-visits-connection-10-p1) The Warden shall allow each inmate a minimum of four hours visiting time per month.
+> <a name="go-visits-connection-10-p1"></a>↑ [1 · Connection](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#back-visits-connection-10-p1) The Warden shall allow each inmate a minimum of four hours visiting time per month.
 
-<a name="context-connection-r28-540-43-1"></a>[28 CFR § 540.43 · full context](#return-context-connection-r28-540-43-1)
+<a name="context-connection-r28-540-43-1"></a>[28 CFR § 540.43 ¶1 · Connection](#return-context-connection-r28-540-43-1)
 
-> <a name="go-visits-connection-11-p14"></a>[**↑ 14**](../../legal-sources/us-cfr-2025/28-cfr-540.51.md#back-visits-connection-11-p14) (2) Staff shall permit limited physical contact, such as handshaking, embracing, and kissing, between an inmate and a visitor, unless there is clear and convincing evidence that such contact would jeopardize the safety or security of the institution. Where contact visiting is provided, handshaking, embracing, and kissing are ordinarily permitted within the bounds of good taste and only at the beginning and at the end of the visit.
+> <a name="go-visits-connection-11-p14"></a>↑ [14 · Connection](../../legal-sources/us-cfr-2025/28-cfr-540.51.md#back-visits-connection-11-p14) (2) Staff shall permit limited physical contact, such as handshaking, embracing, and kissing, between an inmate and a visitor, unless there is clear and convincing evidence that such contact would jeopardize the safety or security of the institution. Where contact visiting is provided, handshaking, embracing, and kissing are ordinarily permitted within the bounds of good taste and only at the beginning and at the end of the visit.
 
-<a name="context-connection-r28-540-51-14"></a>[28 CFR § 540.51 · full context](#return-context-connection-r28-540-51-14)
+<a name="context-connection-r28-540-51-14"></a>[28 CFR § 540.51 ¶14 · Connection](#return-context-connection-r28-540-51-14)
 
 **1/10** · A father gets a slot his daughter can never reach. Calls cost more than her household can spare. Months pass. He learns about a death in the family from a returned letter.
 
@@ -87,23 +87,23 @@ Can a child have time with a parent and ask for comfort when she needs it?
 
 **Toward 10** · Offer a choice of recurring slots, funded travel, optional calls and prompt replacement dates. Pilot a way to request contact during a visit subject to consent and safety review. Track how long willing pairs go without speaking, and let either person decline without explanation to the other.
 
-<a name="end-connection"></a>[↑ Scores](#back-end-connection) · <a name="go-visits-connection-4-what-could-go-wrong"></a>[Objections](#back-visits-connection-4-what-could-go-wrong)
+<a name="end-connection"></a>↑ [Connection scores](#back-end-connection) · <a name="go-visits-connection-4-what-could-go-wrong"></a>[Connection objections](#back-visits-connection-4-what-could-go-wrong)
 
 ---
 
-<a name="back-index-five-readings-4-score-overall"></a>[↩ Reading list](README.md#go-index-five-readings-4-score-overall)
+<a name="back-index-five-readings-4-score-overall"></a>↩ [Visits review 4/10](README.md#go-index-five-readings-4-score-overall)
 
-<a name="score-overall"></a>**Overall · 4/10** · <a name="from-top-overall"></a>[↩ Scores](#jump-overall) · <a name="index-overall"></a>[↩ Index](README.md#at-4-overall)
+<a name="score-overall"></a>**Overall · 4/10** · <a name="from-top-overall"></a>↩ [Overall 4/10](#jump-overall) · <a name="index-overall"></a>↩ [Visits · 4/10](README.md#at-4-overall)
 
 Can people use the time in a way that serves the Bureau’s stated purpose, even if they live far apart?
 
-> <a name="go-visits-overall-12-p1"></a>[**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.40.md#back-visits-overall-12-p1) The Bureau of Prisons encourages visiting by family, friends, and community groups to maintain the morale of the inmate and to develop closer relationships between the inmate and family members or others in the community.
+> <a name="go-visits-overall-12-p1"></a>↑ [540.40 · 1 · Overall](../../legal-sources/us-cfr-2025/28-cfr-540.40.md#back-visits-overall-12-p1) The Bureau of Prisons encourages visiting by family, friends, and community groups to maintain the morale of the inmate and to develop closer relationships between the inmate and family members or others in the community.
 
-<a name="context-overall-r28-540-40-1"></a>[28 CFR § 540.40 · full context](#return-context-overall-r28-540-40-1)
+<a name="context-overall-r28-540-40-1"></a>[28 CFR § 540.40 ¶1 · Overall](#return-context-overall-r28-540-40-1)
 
-> <a name="go-visits-overall-10-p1"></a>[**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#back-visits-overall-10-p1) The Warden shall allow each inmate a minimum of four hours visiting time per month.
+> <a name="go-visits-overall-10-p1"></a>↑ [540.43 · 1 · Overall](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#back-visits-overall-10-p1) The Warden shall allow each inmate a minimum of four hours visiting time per month.
 
-<a name="context-overall-r28-540-43-1"></a>[28 CFR § 540.43 · full context](#return-context-overall-r28-540-43-1)
+<a name="context-overall-r28-540-43-1"></a>[28 CFR § 540.43 ¶1 · Overall](#return-context-overall-r28-540-43-1)
 
 **1/10** · The agency reports full compliance. A child goes hungry on a wasted trip, her caregiver risks eviction, and a person who has asked for no contact keeps getting pressured to arrange a reunion.
 
@@ -115,38 +115,38 @@ Can people use the time in a way that serves the Bureau’s stated purpose, even
 
 **Toward 10** · Start with canceled visits. Assign one coordinator to offer a replacement, recover costs and record whether contact actually happened. Review repeat failures by distance, disability and income with voluntary, confidential feedback. Expand only if usable contact improves without worsening safety or waiting times for others.
 
-<a name="end-overall"></a>[↑ Scores](#back-end-overall) · <a name="go-visits-overall-4-what-could-go-wrong"></a>[Objections](#back-visits-overall-4-what-could-go-wrong)
+<a name="end-overall"></a>↑ [Overall scores](#back-end-overall) · <a name="go-visits-overall-4-what-could-go-wrong"></a>[Overall objections](#back-visits-overall-4-what-could-go-wrong)
 
 ---
 
 ## Lunch at McKean
 
-<a name="back-visits-opening-4-lunch-at-mckean"></a>[↩ Opening](#go-visits-opening-4-lunch-at-mckean) · <a name="back-visits-food-4-lunch-at-mckean"></a>[↩ Food](#go-visits-food-4-lunch-at-mckean) · <a name="back-visits-overall-4-lunch-at-mckean"></a>[↩ Overall](#go-visits-overall-4-lunch-at-mckean) · <a name="back-index-score-summary-4-lunch-at-mckean"></a>[↩ Index](README.md#go-index-score-summary-4-lunch-at-mckean) · <a name="back-mckean-opening-4-lunch-at-mckean"></a>[↩ McKean](../../legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md#go-mckean-opening-4-lunch-at-mckean)
+<a name="back-visits-opening-4-lunch-at-mckean"></a>↩ [separate example from FCI McKean](#go-visits-opening-4-lunch-at-mckean) · <a name="back-visits-food-4-lunch-at-mckean"></a>↩ [Food inside the visiting room](#go-visits-food-4-lunch-at-mckean) · <a name="back-visits-overall-4-lunch-at-mckean"></a>↩ [See the meal and cleanup example](#go-visits-overall-4-lunch-at-mckean) · <a name="back-index-score-summary-4-lunch-at-mckean"></a>↩ [Prison meals and cleanup](README.md#go-index-score-summary-4-lunch-at-mckean) · <a name="back-mckean-opening-4-lunch-at-mckean"></a>↩ [Prison visit reading](../../legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md#go-mckean-opening-4-lunch-at-mckean)
 
 **One local policy · August 25, 2025**  
 <a name="go-visits-lunch-at-mckean-13-mckean"></a>[FCI McKean, Pennsylvania · §§ 20–21](../../legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md#back-visits-lunch-at-mckean-13-mckean) · <a name="go-visits-lunch-at-mckean-11-p1"></a>[Federal authority for local guidelines](../../legal-sources/us-cfr-2025/28-cfr-540.51.md#back-visits-lunch-at-mckean-11-p1)
 
 **Can a visitor bring lunch?**
 
-<a name="mck1"></a>[**↑ 1**](../../legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md#p1) No food or drink may be brought into or out of the institution by a visitor. The only exception will be baby bottles filled with formula or milk, and infant food stored in a plastic container, which can be brought into the visiting area after having passed a security check with the metal detector. There are vending machines located in the visiting area for use by the visitors.
+<a name="mck1"></a>↑ [1](../../legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md#p1) No food or drink may be brought into or out of the institution by a visitor. The only exception will be baby bottles filled with formula or milk, and infant food stored in a plastic container, which can be brought into the visiting area after having passed a security check with the metal detector. There are vending machines located in the visiting area for use by the visitors.
 
 **What if the person in prison wants the regular meal?**
 
-<a name="mck2"></a>[**↑ 2**](../../legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md#p2) Visitors will be permitted to purchase food from the vending machines for the inmate they are visiting. If an inmate elects to terminate his visit so he may eat the regularly scheduled meal in the inmate dining room, then his visitors will be required to leave the institution property and not allowed to return that same day.
+<a name="mck2"></a>↑ [2](../../legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md#p2) Visitors will be permitted to purchase food from the vending machines for the inmate they are visiting. If an inmate elects to terminate his visit so he may eat the regularly scheduled meal in the inmate dining room, then his visitors will be required to leave the institution property and not allowed to return that same day.
 
 Imagine a father with forty minutes left and a daughter who has spent the first hour working up to a question about her mother. The vending machine takes money neither has. He can stay to hear the question or end the visit for his scheduled meal. The cost of that meal, for this family, includes the last forty minutes of the conversation.
 
 **Who has to clean up?**
 
-<a name="mck3"></a>[**↑ 3**](../../legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md#p3) All trash generated by visitors is considered HOT TRASH. All trash containers will be emptied by the VISITING ROOM OFFICER and will be carried to the designated area.
+<a name="mck3"></a>↑ [3](../../legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md#p3) All trash generated by visitors is considered HOT TRASH. All trash containers will be emptied by the VISITING ROOM OFFICER and will be carried to the designated area.
 
-<a name="mck4"></a>[**↑ 4**](../../legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md#p4) Orderlies will not be permitted access to the Visiting Room until all hot trash has been disposed of and the Visiting Room has been completely searched following each visit.
+<a name="mck4"></a>↑ [4](../../legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md#p4) Orderlies will not be permitted access to the Visiting Room until all hot trash has been disposed of and the Visiting Room has been completely searched following each visit.
 
 The officer has duties that remain even if visitors leave every table spotless. A family can dispose of wrappers as directed. Emptying the containers and conducting the search remain staff work. These paragraphs don’t tell us why the outside-food rule was adopted. A cleanup plan alone leaves screening and security questions open.
 
 ## One wrapper left behind
 
-<a name="back-visits-opening-4-one-wrapper-left-behind"></a>[↩ Opening](#go-visits-opening-4-one-wrapper-left-behind) · <a name="back-index-score-summary-4-one-wrapper-left-behind"></a>[↩ Index](README.md#go-index-score-summary-4-one-wrapper-left-behind)
+<a name="back-visits-opening-4-one-wrapper-left-behind"></a>↩ [Compare cleanup policies](#go-visits-opening-4-one-wrapper-left-behind) · <a name="back-index-score-summary-4-one-wrapper-left-behind"></a>↩ [Compare responses to litter](README.md#go-index-score-summary-4-one-wrapper-left-behind)
 
 **An imagined policy test.** The following scores compare proposed responses to ordinary litter on a combined measure of cleanliness, safety, food and access to loved ones. They are separate from the federal ratings. The quoted McKean provisions prescribe no three-month or one-year penalty for a wrapper.
 
@@ -164,11 +164,11 @@ The officer has duties that remain even if visitors leave every table spotless. 
 
 **Would the change work?** Compare leftover food, staff cleanup minutes, missed meals, visits cut short and delays for the next group over comparable shifts. Ask families privately who stopped coming. A spotless room because nobody can afford to eat there would fail the test.
 
-<a name="go-visits-one-wrapper-left-behind-4-quick-scores"></a>[↑ Prison visit scores](#back-visits-one-wrapper-left-behind-4-quick-scores) · <a name="go-visits-one-wrapper-left-behind-4-in-the-rule"></a>[Federal text](#back-visits-one-wrapper-left-behind-4-in-the-rule)
+<a name="go-visits-one-wrapper-left-behind-4-quick-scores"></a>↑ [Prison visit scores](#back-visits-one-wrapper-left-behind-4-quick-scores) · <a name="go-visits-one-wrapper-left-behind-4-in-the-rule"></a>[Federal text](#back-visits-one-wrapper-left-behind-4-in-the-rule)
 
 ## What could go wrong?
 
-<a name="back-visits-opening-4-what-could-go-wrong"></a>[↩ Opening](#go-visits-opening-4-what-could-go-wrong) · <a name="back-visits-food-4-what-could-go-wrong"></a>[↩ Food](#go-visits-food-4-what-could-go-wrong) · <a name="back-visits-shelter-4-what-could-go-wrong"></a>[↩ Shelter](#go-visits-shelter-4-what-could-go-wrong) · <a name="back-visits-connection-4-what-could-go-wrong"></a>[↩ Connection](#go-visits-connection-4-what-could-go-wrong) · <a name="back-visits-overall-4-what-could-go-wrong"></a>[↩ Overall](#go-visits-overall-4-what-could-go-wrong)
+<a name="back-visits-opening-4-what-could-go-wrong"></a>↩ [Objections and evidence](#go-visits-opening-4-what-could-go-wrong) · <a name="back-visits-food-4-what-could-go-wrong"></a>↩ [Food objections](#go-visits-food-4-what-could-go-wrong) · <a name="back-visits-shelter-4-what-could-go-wrong"></a>↩ [Shelter objections](#go-visits-shelter-4-what-could-go-wrong) · <a name="back-visits-connection-4-what-could-go-wrong"></a>↩ [Connection objections](#go-visits-connection-4-what-could-go-wrong) · <a name="back-visits-overall-4-what-could-go-wrong"></a>↩ [Overall objections](#go-visits-overall-4-what-could-go-wrong)
 
 **What if a visitor is being pressured, or a particular visit creates a real danger?**
 
@@ -180,54 +180,54 @@ If staff identify a concrete safety risk, protect the person at risk first. Docu
 
 **What would move the four?** I’d move it up if willing families across distances regularly use the time, report room for honest conversation and retain the ability to say no. I’d move it down if nominal slots repeatedly yield no contact, or if refusing a visit brings retaliation. Never score a freely declined visit as a failure.
 
-<a name="go-visits-what-could-go-wrong-5-the-middle-of-the-visit-scores"></a>[↑ Score summary](README.md#back-visits-what-could-go-wrong-5-the-middle-of-the-visit-scores) · <a name="go-visits-what-could-go-wrong-4-in-an-imagined-life"></a>[Read the scene](#back-visits-what-could-go-wrong-4-in-an-imagined-life)
+<a name="go-visits-what-could-go-wrong-5-the-middle-of-the-visit-scores"></a>↑ [Visits · summary](README.md#back-visits-what-could-go-wrong-5-the-middle-of-the-visit-scores) · <a name="go-visits-what-could-go-wrong-4-in-an-imagined-life"></a>[Read the scene](#back-visits-what-could-go-wrong-4-in-an-imagined-life)
 
 ## In the rule
 
-<a name="back-visits-opening-4-in-the-rule"></a>[↩ Opening](#go-visits-opening-4-in-the-rule) · <a name="back-visits-one-wrapper-left-behind-4-in-the-rule"></a>[↩ Cleanup](#go-visits-one-wrapper-left-behind-4-in-the-rule) · <a name="back-54043-opening-4-in-the-rule"></a>[↩ 540.43](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#go-54043-opening-4-in-the-rule) · <a name="back-54051-opening-4-in-the-rule"></a>[↩ 540.51](../../legal-sources/us-cfr-2025/28-cfr-540.51.md#go-54051-opening-4-in-the-rule) · <a name="back-54040-opening-4-in-the-rule"></a>[↩ 540.40](../../legal-sources/us-cfr-2025/28-cfr-540.40.md#go-54040-opening-4-in-the-rule)
+<a name="back-visits-opening-4-in-the-rule"></a>↩ [Regulation](#go-visits-opening-4-in-the-rule) · <a name="back-visits-one-wrapper-left-behind-4-in-the-rule"></a>↩ [Federal text](#go-visits-one-wrapper-left-behind-4-in-the-rule) · <a name="back-54043-opening-4-in-the-rule"></a>↩ [Reading · 540.43](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#go-54043-opening-4-in-the-rule) · <a name="back-54051-opening-4-in-the-rule"></a>↩ [Reading · 540.51](../../legal-sources/us-cfr-2025/28-cfr-540.51.md#go-54051-opening-4-in-the-rule) · <a name="back-54040-opening-4-in-the-rule"></a>↩ [Reading · 540.40](../../legal-sources/us-cfr-2025/28-cfr-540.40.md#go-54040-opening-4-in-the-rule)
 
 2025 annual edition · Tap ↩ beside the words you came from to jump back to that exact link. Tap ↑ to see the complete section. The blue number there returns to this reading.
 
 <a name="r28-540-40-1"></a>**28 CFR § 540.40**
 
-<a name="return-read-overall-r28-540-40-1"></a>[↩ the stated purpose](#read-overall-r28-540-40-1)  
-<a name="return-context-overall-r28-540-40-1"></a>[↩ Overall](#context-overall-r28-540-40-1)
+<a name="return-read-overall-r28-540-40-1"></a>↩ [the stated purpose](#read-overall-r28-540-40-1)  
+<a name="return-context-overall-r28-540-40-1"></a>↩ [28 CFR § 540.40 ¶1 · Overall](#context-overall-r28-540-40-1)
 
-<a name="source-r28-540-40-1"></a>[**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.40.md#p1) The Bureau of Prisons encourages visiting by family, friends, and community groups to maintain the morale of the inmate and to develop closer relationships between the inmate and family members or others in the community. The Warden shall develop procedures consistent with this rule to permit inmate visiting. The Warden may restrict inmate visiting when necessary to ensure the security and good order of the institution.
+<a name="source-r28-540-40-1"></a>↑ [540.40 · 1](../../legal-sources/us-cfr-2025/28-cfr-540.40.md#p1) The Bureau of Prisons encourages visiting by family, friends, and community groups to maintain the morale of the inmate and to develop closer relationships between the inmate and family members or others in the community. The Warden shall develop procedures consistent with this rule to permit inmate visiting. The Warden may restrict inmate visiting when necessary to ensure the security and good order of the institution.
 
 ---
 
 <a name="r28-540-43-1"></a>**28 CFR § 540.43**
 
-<a name="return-read-food-r28-540-43-1"></a>[↩ travel exception](#read-food-r28-540-43-1) · <a name="return-read-shelter-r28-540-43-1"></a>[↩ same provision](#read-shelter-r28-540-43-1) · <a name="return-read-connection-r28-540-43-1"></a>[↩ minimum](#read-connection-r28-540-43-1)  
-<a name="return-context-intro-r28-540-43-1"></a>[↩ Opening](#context-intro-r28-540-43-1) · <a name="return-context-food-r28-540-43-1"></a>[↩ Food](#context-food-r28-540-43-1) · <a name="return-context-shelter-r28-540-43-1"></a>[↩ Shelter](#context-shelter-r28-540-43-1) · <a name="return-context-connection-r28-540-43-1"></a>[↩ Connection](#context-connection-r28-540-43-1) · <a name="return-context-overall-r28-540-43-1"></a>[↩ Overall](#context-overall-r28-540-43-1)
+<a name="return-read-food-r28-540-43-1"></a>↩ [travel exception](#read-food-r28-540-43-1) · <a name="return-read-shelter-r28-540-43-1"></a>↩ [same provision](#read-shelter-r28-540-43-1) · <a name="return-read-connection-r28-540-43-1"></a>↩ [minimum](#read-connection-r28-540-43-1)  
+<a name="return-context-intro-r28-540-43-1"></a>↩ [28 CFR § 540.43 ¶1 · Intro](#context-intro-r28-540-43-1) · <a name="return-context-food-r28-540-43-1"></a>↩ [28 CFR § 540.43 ¶1 · Food](#context-food-r28-540-43-1) · <a name="return-context-shelter-r28-540-43-1"></a>↩ [28 CFR § 540.43 ¶1 · Shelter](#context-shelter-r28-540-43-1) · <a name="return-context-connection-r28-540-43-1"></a>↩ [28 CFR § 540.43 ¶1 · Connection](#context-connection-r28-540-43-1) · <a name="return-context-overall-r28-540-43-1"></a>↩ [28 CFR § 540.43 ¶1 · Overall](#context-overall-r28-540-43-1)
 
-<a name="source-r28-540-43-1"></a>[**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#p1) The Warden shall allow each inmate a minimum of four hours visiting time per month. The Warden may limit the length or frequency of visits only to avoid chronic overcrowding. The Warden may establish a guideline for the maximum number of persons who may visit an inmate at one time, to prevent overcrowding in the visiting room or unusual difficulty in supervising a visit. Exceptions may be made to any local guideline when indicated by special circumstances, such as distance the visitor must travel, frequency of the inmate's visits, or health problems of the inmate or visitor.
+<a name="source-r28-540-43-1"></a>↑ [540.43 · 1](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#p1) The Warden shall allow each inmate a minimum of four hours visiting time per month. The Warden may limit the length or frequency of visits only to avoid chronic overcrowding. The Warden may establish a guideline for the maximum number of persons who may visit an inmate at one time, to prevent overcrowding in the visiting room or unusual difficulty in supervising a visit. Exceptions may be made to any local guideline when indicated by special circumstances, such as distance the visitor must travel, frequency of the inmate's visits, or health problems of the inmate or visitor.
 
 ---
 
 <a name="r28-540-51-12"></a>**28 CFR § 540.51**
 
-<a name="source-r28-540-51-12"></a>[**↑ 12**](../../legal-sources/us-cfr-2025/28-cfr-540.51.md#p12) (h) Supervision of visits. Staff shall supervise each inmate visit to prevent the passage of contraband and to ensure the security and good order of the institution. The Warden may establish procedures to enable monitoring of the visiting area, including restrooms located within the visiting area. The Warden must provide notice to both visitors and inmates of the potential for monitoring the visiting area. The Warden may monitor a visitor restroom within the visiting area when there is reasonable suspicion that a visitor and/or an inmate is engaged, or attempting or about to engage, in criminal behavior or other prohibited behavior.
+<a name="source-r28-540-51-12"></a>↑ [12](../../legal-sources/us-cfr-2025/28-cfr-540.51.md#p12) (h) Supervision of visits. Staff shall supervise each inmate visit to prevent the passage of contraband and to ensure the security and good order of the institution. The Warden may establish procedures to enable monitoring of the visiting area, including restrooms located within the visiting area. The Warden must provide notice to both visitors and inmates of the potential for monitoring the visiting area. The Warden may monitor a visitor restroom within the visiting area when there is reasonable suspicion that a visitor and/or an inmate is engaged, or attempting or about to engage, in criminal behavior or other prohibited behavior.
 
 ---
 
 <a name="r28-540-51-13"></a>**28 CFR § 540.51**
 
-<a name="source-r28-540-51-13"></a>[**↑ 13**](../../legal-sources/us-cfr-2025/28-cfr-540.51.md#p13) (1) The visiting room officer shall ensure that all visits are conducted in a quiet, orderly, and dignified manner. The visiting room officer may terminate visits that are not conducted in the appropriate manner. See 28 CFR 541.12, item 5, for description of an inmate's responsibility during visits.
+<a name="source-r28-540-51-13"></a>↑ [13](../../legal-sources/us-cfr-2025/28-cfr-540.51.md#p13) (1) The visiting room officer shall ensure that all visits are conducted in a quiet, orderly, and dignified manner. The visiting room officer may terminate visits that are not conducted in the appropriate manner. See 28 CFR 541.12, item 5, for description of an inmate's responsibility during visits.
 
 ---
 
 <a name="r28-540-51-14"></a>**28 CFR § 540.51**
 
-<a name="return-read-connection-r28-540-51-14"></a>[↩ contact rule](#read-connection-r28-540-51-14)  
-<a name="return-context-connection-r28-540-51-14"></a>[↩ Connection](#context-connection-r28-540-51-14)
+<a name="return-read-connection-r28-540-51-14"></a>↩ [contact rule](#read-connection-r28-540-51-14)  
+<a name="return-context-connection-r28-540-51-14"></a>↩ [28 CFR § 540.51 ¶14 · Connection](#context-connection-r28-540-51-14)
 
-<a name="source-r28-540-51-14"></a>[**↑ 14**](../../legal-sources/us-cfr-2025/28-cfr-540.51.md#p14) (2) Staff shall permit limited physical contact, such as handshaking, embracing, and kissing, between an inmate and a visitor, unless there is clear and convincing evidence that such contact would jeopardize the safety or security of the institution. Where contact visiting is provided, handshaking, embracing, and kissing are ordinarily permitted within the bounds of good taste and only at the beginning and at the end of the visit. The staff may limit physical contact to minimize opportunity for the introduction of contraband and to maintain the orderly operation of the visiting area.
+<a name="source-r28-540-51-14"></a>↑ [14](../../legal-sources/us-cfr-2025/28-cfr-540.51.md#p14) (2) Staff shall permit limited physical contact, such as handshaking, embracing, and kissing, between an inmate and a visitor, unless there is clear and convincing evidence that such contact would jeopardize the safety or security of the institution. Where contact visiting is provided, handshaking, embracing, and kissing are ordinarily permitted within the bounds of good taste and only at the beginning and at the end of the visit. The staff may limit physical contact to minimize opportunity for the introduction of contraband and to maintain the orderly operation of the visiting area.
 
 ## In an imagined life
 
-<a name="back-visits-opening-4-in-an-imagined-life"></a>[↩ Opening](#go-visits-opening-4-in-an-imagined-life) · <a name="back-visits-what-could-go-wrong-4-in-an-imagined-life"></a>[↩ Objections](#go-visits-what-could-go-wrong-4-in-an-imagined-life)
+<a name="back-visits-opening-4-in-an-imagined-life"></a>↩ [Imagined scene](#go-visits-opening-4-in-an-imagined-life) · <a name="back-visits-what-could-go-wrong-4-in-an-imagined-life"></a>↩ [Read the scene](#go-visits-what-could-go-wrong-4-in-an-imagined-life)
 
 **The middle of the visit**
 
@@ -247,4 +247,4 @@ The three sections belong together. One gives a purpose, one sets a minimum and 
 
 **What I’d check.** Compare hours offered with hours people could use, canceled trips, lost wages, safety incidents and whether people could say something private enough to matter to them. Ask the child separately, in a way she can decline, what she understood when her father stayed in his chair.
 
-<a name="go-visits-in-an-imagined-life-5-the-middle-of-the-visit-scores"></a>[Back to the scores](README.md#back-visits-in-an-imagined-life-5-the-middle-of-the-visit-scores) · <a name="go-visits-in-an-imagined-life-0-meals"></a>[Next reading](the-lunch-line.md#back-visits-in-an-imagined-life-0-meals)
+<a name="go-visits-in-an-imagined-life-5-the-middle-of-the-visit-scores"></a>[Visits · story](README.md#back-visits-in-an-imagined-life-5-the-middle-of-the-visit-scores) · <a name="go-visits-in-an-imagined-life-0-meals"></a>[Visits / Meals](the-lunch-line.md#back-visits-in-an-imagined-life-0-meals)

@@ -1,75 +1,75 @@
 # If available
 
-<a name="back-snap-in-an-imagined-life-3-repairs"></a>[↩ Previous reading](the-second-interview.md#go-snap-in-an-imagined-life-3-repairs) · <a name="back-index-five-readings-3-repairs"></a>[↩ Reading list](README.md#go-index-five-readings-3-repairs)
+<a name="back-snap-in-an-imagined-life-3-repairs"></a>↩ [SNAP / Repairs](the-second-interview.md#go-snap-in-an-imagined-life-3-repairs) · <a name="back-index-five-readings-3-repairs"></a>↩ [If available](README.md#go-index-five-readings-3-repairs)
 
 Where does a public housing tenant sleep if a leak makes the apartment dangerous? **24 CFR § 966.4(h)** covers notice, repairs, alternative housing and rent relief. The test is what happens between the call for help and the day the family can safely go home.
 
-> <a name="go-repairs-opening-9-p72"></a>[**↑ 72**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-opening-9-p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
+> <a name="go-repairs-opening-9-p72"></a>↑ [72 · Opening](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-opening-9-p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
 
-<a name="context-intro-r24-966-4-72"></a>[24 CFR § 966.4 · full context](#return-context-intro-r24-966-4-72)
+<a name="context-intro-r24-966-4-72"></a>[24 CFR § 966.4 ¶72 · Intro](#return-context-intro-r24-966-4-72)
 
-<a name="go-repairs-opening-5-if-available-scores"></a>[All scores](README.md#back-repairs-opening-5-if-available-scores) · <a name="go-repairs-opening-5-how-to-read-the-scores"></a>[Scoring guide](README.md#back-repairs-opening-5-how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
+<a name="go-repairs-opening-5-if-available-scores"></a>[Repairs · scores](README.md#back-repairs-opening-5-if-available-scores) · <a name="go-repairs-opening-5-how-to-read-the-scores"></a>[Repairs · guide](README.md#back-repairs-opening-5-how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
-<a name="quick-scores"></a>**<a name="jump-overall"></a>[6/10](#from-top-overall) · Public housing repairs**  
+<a name="quick-scores"></a>**<a name="jump-overall"></a>[Overall 6/10](#from-top-overall) · Public housing repairs**  
 <a name="jump-food"></a>[Food 6](#from-top-food) · <a name="jump-shelter"></a>[Shelter 7](#from-top-shelter) · <a name="jump-connection"></a>[Connection 6](#from-top-connection)
 
 <a name="go-repairs-opening-3-what-could-go-wrong"></a>[Objections and evidence](#back-repairs-opening-3-what-could-go-wrong) · <a name="go-repairs-opening-3-in-the-rule"></a>[Regulation](#back-repairs-opening-3-in-the-rule) · <a name="go-repairs-opening-3-in-an-imagined-life"></a>[Imagined scene](#back-repairs-opening-3-in-an-imagined-life)
 
-Section ends · <a name="back-end-food"></a>[↩ Food](#end-food) · <a name="back-end-shelter"></a>[↩ Shelter](#end-shelter) · <a name="back-end-connection"></a>[↩ Connection](#end-connection) · <a name="back-end-overall"></a>[↩ Overall](#end-overall)
+Section ends · <a name="back-end-food"></a>↩ [Food scores](#end-food) · <a name="back-end-shelter"></a>↩ [Shelter scores](#end-shelter) · <a name="back-end-connection"></a>↩ [Connection scores](#end-connection) · <a name="back-end-overall"></a>↩ [Overall scores](#end-overall)
 
-Tap a link, then tap its matching ↩ label to come back.
+To come back, tap the same blue words beside ↩.
 
 ## Why these scores
 
 The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-food"></a>**Food · 6/10** · <a name="from-top-food"></a>[↩ Scores](#jump-food) · <a name="index-food"></a>[↩ Index](README.md#at-3-food)
+<a name="score-food"></a>**Food · 6/10** · <a name="from-top-food"></a>↩ [Food 6](#jump-food) · <a name="index-food"></a>↩ [Repairs · Food 6](README.md#at-3-food)
 
 Indirect effect. If the unsafe room is the kitchen, who covers dinner while the repair is pending?
 
-> <a name="go-repairs-food-9-p71"></a>[**↑ 71**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-food-9-p71) (2) The PHA shall be responsible for repair of the unit within a reasonable time: Provided, That if the damage was caused by the tenant, tenant's household or guests, the reasonable cost of the repairs shall be charged to the tenant;
+> <a name="go-repairs-food-9-p71"></a>↑ [71 · Food](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-food-9-p71) (2) The PHA shall be responsible for repair of the unit within a reasonable time: Provided, That if the damage was caused by the tenant, tenant's household or guests, the reasonable cost of the repairs shall be charged to the tenant;
 
-<a name="context-food-r24-966-4-71"></a>[24 CFR § 966.4 · full context](#return-context-food-r24-966-4-71)
+<a name="context-food-r24-966-4-71"></a>[24 CFR § 966.4 ¶71 · Food](#return-context-food-r24-966-4-71)
 
 **1/10** · The stove is unusable for a week. The family pays full rent, loses refrigerated food and eats one cold meal a day to afford repairs.
 
 **10/10** · Before the next meal the household has safe cooking access or suitable prepared food. Spoiled groceries are replaced, including food needed for a restricted diet.
 
-**Why 6/10?** A <a name="read-food-r24-966-4-71"></a>[repair duty](#return-read-food-r24-966-4-71) can restore a kitchen. Six recognizes that concrete benefit. A reasonable repair timeline can still span several dinners, and this paragraph supplies no interim meal plan.
+**Why 6/10?** A <a name="read-food-r24-966-4-71"></a>[repair duty (food)](#return-read-food-r24-966-4-71) can restore a kitchen. Six recognizes that concrete benefit. A reasonable repair timeline can still span several dinners, and this paragraph supplies no interim meal plan.
 
 **Toward 10** · Have dispatch ask whether anyone can cook and store food safely. Arrange meal delivery or a unit with a usable kitchen. Check again at the next mealtime, including for neighbors affected by the same damage.
 
-<a name="end-food"></a>[↑ Scores](#back-end-food) · <a name="go-repairs-food-3-what-could-go-wrong"></a>[Objections](#back-repairs-food-3-what-could-go-wrong)
+<a name="end-food"></a>↑ [Food scores](#back-end-food) · <a name="go-repairs-food-3-what-could-go-wrong"></a>[Food objections](#back-repairs-food-3-what-could-go-wrong)
 
 ---
 
-<a name="score-shelter"></a>**Safe shelter · 7/10** · <a name="from-top-shelter"></a>[↩ Scores](#jump-shelter) · <a name="index-shelter"></a>[↩ Index](README.md#at-3-shelter)
+<a name="score-shelter"></a>**Safe shelter · 7/10** · <a name="from-top-shelter"></a>↩ [Shelter 7](#jump-shelter) · <a name="index-shelter"></a>↩ [Repairs · Shelter 7](README.md#at-3-shelter)
 
 What happens tonight when repairs will take days and there is no other apartment available?
 
-> <a name="go-repairs-shelter-9-p72"></a>[**↑ 72**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-shelter-9-p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
+> <a name="go-repairs-shelter-9-p72"></a>↑ [72 · Shelter](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-shelter-9-p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
 
-<a name="context-shelter-r24-966-4-72"></a>[24 CFR § 966.4 · full context](#return-context-shelter-r24-966-4-72)
+<a name="context-shelter-r24-966-4-72"></a>[24 CFR § 966.4 ¶72 · Shelter](#return-context-shelter-r24-966-4-72)
 
 **1/10** · A family reports a dangerous ceiling. Management keeps collecting full rent while everyone sleeps beneath it because no unit is free.
 
 **10/10** · The hazard is assessed immediately. Everyone has safe accessible lodging that night, a documented repair plan and a checked route home. Nobody must accept an unsafe room to avoid losing financial relief.
 
-**Why 7/10?** The <a name="read-shelter-r24-966-4-71"></a>[repair duty](#return-read-shelter-r24-966-4-71), <a name="read-shelter-r24-966-4-72"></a>[conditional relocation offer](#return-read-shelter-r24-966-4-72) and <a name="read-shelter-r24-966-4-73"></a>[rent provisions](#return-read-shelter-r24-966-4-73) have real value. Seven leaves a substantial gap where safe lodging is unavailable. Rent relief has exceptions and cannot itself unlock a room.
+**Why 7/10?** The <a name="read-shelter-r24-966-4-71"></a>[repair duty (shelter)](#return-read-shelter-r24-966-4-71), <a name="read-shelter-r24-966-4-72"></a>[conditional relocation offer](#return-read-shelter-r24-966-4-72) and <a name="read-shelter-r24-966-4-73"></a>[rent provisions](#return-read-shelter-r24-966-4-73) have real value. Seven leaves a substantial gap where safe lodging is unavailable. Rent relief has exceptions and cannot itself unlock a room.
 
 **Toward 10** · Contract for emergency rooms and transport, including accessible units. Assign a named contact until residents confirm safe arrival. Escalate any night without safe accommodation to a supervisor with spending authority.
 
-<a name="end-shelter"></a>[↑ Scores](#back-end-shelter) · <a name="go-repairs-shelter-3-what-could-go-wrong"></a>[Objections](#back-repairs-shelter-3-what-could-go-wrong)
+<a name="end-shelter"></a>↑ [Shelter scores](#back-end-shelter) · <a name="go-repairs-shelter-3-what-could-go-wrong"></a>[Shelter objections](#back-repairs-shelter-3-what-could-go-wrong)
 
 ---
 
-<a name="score-connection"></a>**Deep human connection · 6/10** · <a name="from-top-connection"></a>[↩ Scores](#jump-connection) · <a name="index-connection"></a>[↩ Index](README.md#at-3-connection)
+<a name="score-connection"></a>**Deep human connection · 6/10** · <a name="from-top-connection"></a>↩ [Connection 6](#jump-connection) · <a name="index-connection"></a>↩ [Repairs · Connection 6](README.md#at-3-connection)
 
 Indirect effect. Will a replacement unit put a caregiver or trusted neighbor out of reach?
 
-> <a name="go-repairs-connection-9-p72"></a>[**↑ 72**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-connection-9-p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
+> <a name="go-repairs-connection-9-p72"></a>↑ [72 · Connection](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-connection-9-p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
 
-<a name="context-connection-r24-966-4-72"></a>[24 CFR § 966.4 · full context](#return-context-connection-r24-966-4-72)
+<a name="context-connection-r24-966-4-72"></a>[24 CFR § 966.4 ¶72 · Connection](#return-context-connection-r24-966-4-72)
 
 **1/10** · An older resident is sent across town with no reachable phone or bus route. Her daily caregiver cannot get there. She eats alone and misses the conversations that helped her endure a recent death.
 
@@ -79,23 +79,23 @@ Indirect effect. Will a replacement unit put a caregiver or trusted neighbor out
 
 **Toward 10** · Ask privately who needs to remain reachable and what help is welcome. Confirm actual travel arrangements. Protect the location of anyone who needs privacy from a former partner or relative.
 
-<a name="end-connection"></a>[↑ Scores](#back-end-connection) · <a name="go-repairs-connection-3-what-could-go-wrong"></a>[Objections](#back-repairs-connection-3-what-could-go-wrong)
+<a name="end-connection"></a>↑ [Connection scores](#back-end-connection) · <a name="go-repairs-connection-3-what-could-go-wrong"></a>[Connection objections](#back-repairs-connection-3-what-could-go-wrong)
 
 ---
 
-<a name="back-index-five-readings-3-score-overall"></a>[↩ Reading list](README.md#go-index-five-readings-3-score-overall)
+<a name="back-index-five-readings-3-score-overall"></a>↩ [Repairs review 6/10](README.md#go-index-five-readings-3-score-overall)
 
-<a name="score-overall"></a>**Overall · 6/10** · <a name="from-top-overall"></a>[↩ Scores](#jump-overall) · <a name="index-overall"></a>[↩ Index](README.md#at-3-overall)
+<a name="score-overall"></a>**Overall · 6/10** · <a name="from-top-overall"></a>↩ [Overall 6/10](#jump-overall) · <a name="index-overall"></a>↩ [Repairs · 6/10](README.md#at-3-overall)
 
 Does an offer of housing or a reduction in rent solve the immediate problem of where to live?
 
-> <a name="go-repairs-overall-9-p72"></a>[**↑ 72**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-overall-9-p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
+> <a name="go-repairs-overall-9-p72"></a>↑ [72 · Overall](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-overall-9-p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
 
-<a name="context-overall-r24-966-4-72"></a>[24 CFR § 966.4 · full context](#return-context-overall-r24-966-4-72)
+<a name="context-overall-r24-966-4-72"></a>[24 CFR § 966.4 ¶72 · Overall](#return-context-overall-r24-966-4-72)
 
-> <a name="go-repairs-overall-9-p73"></a>[**↑ 73**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-overall-9-p73) (4) Provisions shall be made for abatement of rent in proportion to the seriousness of the damage and loss in value as a dwelling if repairs are not made in accordance with paragraph (h)(2) of this section or alternative accommodations not provided in accordance with paragraph (h)(3) of this section, except that no abatement of rent shall occur if the tenant rejects the alternative accommodation or if the damage was caused by the tenant, tenant's household or guests.
+> <a name="go-repairs-overall-9-p73"></a>↑ [73 · Overall](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#back-repairs-overall-9-p73) (4) Provisions shall be made for abatement of rent in proportion to the seriousness of the damage and loss in value as a dwelling if repairs are not made in accordance with paragraph (h)(2) of this section or alternative accommodations not provided in accordance with paragraph (h)(3) of this section, except that no abatement of rent shall occur if the tenant rejects the alternative accommodation or if the damage was caused by the tenant, tenant's household or guests.
 
-<a name="context-overall-r24-966-4-73"></a>[24 CFR § 966.4 · full context](#return-context-overall-r24-966-4-73)
+<a name="context-overall-r24-966-4-73"></a>[24 CFR § 966.4 ¶73 · Overall](#return-context-overall-r24-966-4-73)
 
 **1/10** · A household pays rent on dangerous rooms, loses its food and loses access to care. A rushed worker gets hurt and the leak spreads downstairs.
 
@@ -105,13 +105,13 @@ Does an offer of housing or a reduction in rent solve the immediate problem of w
 
 **Toward 10** · Run a weekend exercise with no vacant units and two damaged kitchens. Require an actual available room, meal provider, safe transport and rested crew for each household. Budget for whatever fails before the next call.
 
-<a name="end-overall"></a>[↑ Scores](#back-end-overall) · <a name="go-repairs-overall-3-what-could-go-wrong"></a>[Objections](#back-repairs-overall-3-what-could-go-wrong)
+<a name="end-overall"></a>↑ [Overall scores](#back-end-overall) · <a name="go-repairs-overall-3-what-could-go-wrong"></a>[Overall objections](#back-repairs-overall-3-what-could-go-wrong)
 
 ---
 
 ## What could go wrong?
 
-<a name="back-repairs-opening-3-what-could-go-wrong"></a>[↩ Opening](#go-repairs-opening-3-what-could-go-wrong) · <a name="back-repairs-food-3-what-could-go-wrong"></a>[↩ Food](#go-repairs-food-3-what-could-go-wrong) · <a name="back-repairs-shelter-3-what-could-go-wrong"></a>[↩ Shelter](#go-repairs-shelter-3-what-could-go-wrong) · <a name="back-repairs-connection-3-what-could-go-wrong"></a>[↩ Connection](#go-repairs-connection-3-what-could-go-wrong) · <a name="back-repairs-overall-3-what-could-go-wrong"></a>[↩ Overall](#go-repairs-overall-3-what-could-go-wrong)
+<a name="back-repairs-opening-3-what-could-go-wrong"></a>↩ [Objections and evidence](#go-repairs-opening-3-what-could-go-wrong) · <a name="back-repairs-food-3-what-could-go-wrong"></a>↩ [Food objections](#go-repairs-food-3-what-could-go-wrong) · <a name="back-repairs-shelter-3-what-could-go-wrong"></a>↩ [Shelter objections](#go-repairs-shelter-3-what-could-go-wrong) · <a name="back-repairs-connection-3-what-could-go-wrong"></a>↩ [Connection objections](#go-repairs-connection-3-what-could-go-wrong) · <a name="back-repairs-overall-3-what-could-go-wrong"></a>↩ [Overall objections](#go-repairs-overall-3-what-could-go-wrong)
 
 **What if a guest caused the damage, or the tenant refuses the room?**
 
@@ -121,54 +121,54 @@ A tenant who declines a room might have found that the bathroom is inaccessible.
 
 **What would move the six?** Verified safe nights and continuity of meals and care through full-capacity weekends would raise it. Repeated cases closed at the moment a room was offered, with no check that anyone could use it, would lower it.
 
-<a name="go-repairs-what-could-go-wrong-5-if-available-scores"></a>[↑ Score summary](README.md#back-repairs-what-could-go-wrong-5-if-available-scores) · <a name="go-repairs-what-could-go-wrong-3-in-an-imagined-life"></a>[Read the scene](#back-repairs-what-could-go-wrong-3-in-an-imagined-life)
+<a name="go-repairs-what-could-go-wrong-5-if-available-scores"></a>↑ [Repairs · summary](README.md#back-repairs-what-could-go-wrong-5-if-available-scores) · <a name="go-repairs-what-could-go-wrong-3-in-an-imagined-life"></a>[Read the scene](#back-repairs-what-could-go-wrong-3-in-an-imagined-life)
 
 ## In the rule
 
-<a name="back-repairs-opening-3-in-the-rule"></a>[↩ Opening](#go-repairs-opening-3-in-the-rule) · <a name="back-9664-opening-3-in-the-rule"></a>[↩ 966.4](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#go-9664-opening-3-in-the-rule)
+<a name="back-repairs-opening-3-in-the-rule"></a>↩ [Regulation](#go-repairs-opening-3-in-the-rule) · <a name="back-9664-opening-3-in-the-rule"></a>↩ [Reading · 966.4](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#go-9664-opening-3-in-the-rule)
 
 2025 annual edition · Tap ↩ beside the words you came from to jump back to that exact link. Tap ↑ to see the complete section. The blue number there returns to this reading.
 
 <a name="r24-966-4-69"></a>**24 CFR § 966.4**
 
-<a name="source-r24-966-4-69"></a>[**↑ 69**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p69) (h) Defects hazardous to life, health, or safety. The lease shall set forth the rights and obligations of the tenant and the PHA if the dwelling unit is damaged to the extent that conditions are created which are hazardous to life, health, or safety of the occupants and shall provide that:
+<a name="source-r24-966-4-69"></a>↑ [69](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p69) (h) Defects hazardous to life, health, or safety. The lease shall set forth the rights and obligations of the tenant and the PHA if the dwelling unit is damaged to the extent that conditions are created which are hazardous to life, health, or safety of the occupants and shall provide that:
 
 ---
 
 <a name="r24-966-4-70"></a>**24 CFR § 966.4**
 
-<a name="source-r24-966-4-70"></a>[**↑ 70**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p70) (1) The tenant shall immediately notify project management of the damage;
+<a name="source-r24-966-4-70"></a>↑ [70](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p70) (1) The tenant shall immediately notify project management of the damage;
 
 ---
 
 <a name="r24-966-4-71"></a>**24 CFR § 966.4**
 
-<a name="return-read-food-r24-966-4-71"></a>[↩ food · repair duty](#read-food-r24-966-4-71) · <a name="return-read-shelter-r24-966-4-71"></a>[↩ shelter · repair duty](#read-shelter-r24-966-4-71)  
-<a name="return-context-food-r24-966-4-71"></a>[↩ Food](#context-food-r24-966-4-71)
+<a name="return-read-food-r24-966-4-71"></a>↩ [repair duty (food)](#read-food-r24-966-4-71) · <a name="return-read-shelter-r24-966-4-71"></a>↩ [repair duty (shelter)](#read-shelter-r24-966-4-71)  
+<a name="return-context-food-r24-966-4-71"></a>↩ [24 CFR § 966.4 ¶71 · Food](#context-food-r24-966-4-71)
 
-<a name="source-r24-966-4-71"></a>[**↑ 71**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p71) (2) The PHA shall be responsible for repair of the unit within a reasonable time: Provided, That if the damage was caused by the tenant, tenant's household or guests, the reasonable cost of the repairs shall be charged to the tenant;
+<a name="source-r24-966-4-71"></a>↑ [71](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p71) (2) The PHA shall be responsible for repair of the unit within a reasonable time: Provided, That if the damage was caused by the tenant, tenant's household or guests, the reasonable cost of the repairs shall be charged to the tenant;
 
 ---
 
 <a name="r24-966-4-72"></a>**24 CFR § 966.4**
 
-<a name="return-read-shelter-r24-966-4-72"></a>[↩ conditional relocation offer](#read-shelter-r24-966-4-72) · <a name="return-read-connection-r24-966-4-72"></a>[↩ Alternative housing](#read-connection-r24-966-4-72)  
-<a name="return-context-intro-r24-966-4-72"></a>[↩ Opening](#context-intro-r24-966-4-72) · <a name="return-context-shelter-r24-966-4-72"></a>[↩ Shelter](#context-shelter-r24-966-4-72) · <a name="return-context-connection-r24-966-4-72"></a>[↩ Connection](#context-connection-r24-966-4-72) · <a name="return-context-overall-r24-966-4-72"></a>[↩ Overall](#context-overall-r24-966-4-72)
+<a name="return-read-shelter-r24-966-4-72"></a>↩ [conditional relocation offer](#read-shelter-r24-966-4-72) · <a name="return-read-connection-r24-966-4-72"></a>↩ [Alternative housing](#read-connection-r24-966-4-72)  
+<a name="return-context-intro-r24-966-4-72"></a>↩ [24 CFR § 966.4 ¶72 · Intro](#context-intro-r24-966-4-72) · <a name="return-context-shelter-r24-966-4-72"></a>↩ [24 CFR § 966.4 ¶72 · Shelter](#context-shelter-r24-966-4-72) · <a name="return-context-connection-r24-966-4-72"></a>↩ [24 CFR § 966.4 ¶72 · Connection](#context-connection-r24-966-4-72) · <a name="return-context-overall-r24-966-4-72"></a>↩ [24 CFR § 966.4 ¶72 · Overall](#context-overall-r24-966-4-72)
 
-<a name="source-r24-966-4-72"></a>[**↑ 72**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
+<a name="source-r24-966-4-72"></a>↑ [72](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
 
 ---
 
 <a name="r24-966-4-73"></a>**24 CFR § 966.4**
 
-<a name="return-read-shelter-r24-966-4-73"></a>[↩ rent provisions](#read-shelter-r24-966-4-73)  
-<a name="return-context-overall-r24-966-4-73"></a>[↩ Overall](#context-overall-r24-966-4-73)
+<a name="return-read-shelter-r24-966-4-73"></a>↩ [rent provisions](#read-shelter-r24-966-4-73)  
+<a name="return-context-overall-r24-966-4-73"></a>↩ [24 CFR § 966.4 ¶73 · Overall](#context-overall-r24-966-4-73)
 
-<a name="source-r24-966-4-73"></a>[**↑ 73**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p73) (4) Provisions shall be made for abatement of rent in proportion to the seriousness of the damage and loss in value as a dwelling if repairs are not made in accordance with paragraph (h)(2) of this section or alternative accommodations not provided in accordance with paragraph (h)(3) of this section, except that no abatement of rent shall occur if the tenant rejects the alternative accommodation or if the damage was caused by the tenant, tenant's household or guests.
+<a name="source-r24-966-4-73"></a>↑ [73](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p73) (4) Provisions shall be made for abatement of rent in proportion to the seriousness of the damage and loss in value as a dwelling if repairs are not made in accordance with paragraph (h)(2) of this section or alternative accommodations not provided in accordance with paragraph (h)(3) of this section, except that no abatement of rent shall occur if the tenant rejects the alternative accommodation or if the damage was caused by the tenant, tenant's household or guests.
 
 ## In an imagined life
 
-<a name="back-repairs-opening-3-in-an-imagined-life"></a>[↩ Opening](#go-repairs-opening-3-in-an-imagined-life) · <a name="back-repairs-what-could-go-wrong-3-in-an-imagined-life"></a>[↩ Objections](#go-repairs-what-could-go-wrong-3-in-an-imagined-life)
+<a name="back-repairs-opening-3-in-an-imagined-life"></a>↩ [Imagined scene](#go-repairs-opening-3-in-an-imagined-life) · <a name="back-repairs-what-could-go-wrong-3-in-an-imagined-life"></a>↩ [Read the scene](#go-repairs-what-could-go-wrong-3-in-an-imagined-life)
 
 **If available**
 
@@ -188,4 +188,4 @@ Read the repair obligation alongside the availability condition and the exceptio
 
 **What I’d check.** Measure nights spent in unsafe conditions, meals missed, support visits lost, hazards spreading to adjacent units and injuries or overtime among repair staff. Price emergency lodging with cooking access and transportation before the next leak. A waiting list can tell us who is waiting. It takes another question to learn where they waited.
 
-<a name="go-repairs-in-an-imagined-life-5-if-available-scores"></a>[Back to the scores](README.md#back-repairs-in-an-imagined-life-5-if-available-scores) · <a name="go-repairs-in-an-imagined-life-4-visits"></a>[Next reading](the-middle-of-the-visit.md#back-repairs-in-an-imagined-life-4-visits)
+<a name="go-repairs-in-an-imagined-life-5-if-available-scores"></a>[Repairs · story](README.md#back-repairs-in-an-imagined-life-5-if-available-scores) · <a name="go-repairs-in-an-imagined-life-4-visits"></a>[Repairs / Visits](the-middle-of-the-visit.md#back-repairs-in-an-imagined-life-4-visits)

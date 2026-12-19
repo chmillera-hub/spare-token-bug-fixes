@@ -1,35 +1,35 @@
 # Two keys for three people
 
-<a name="back-meals-in-an-imagined-life-1-shelters"></a>[↩ Previous reading](the-lunch-line.md#go-meals-in-an-imagined-life-1-shelters) · <a name="back-index-five-readings-1-shelters"></a>[↩ Reading list](README.md#go-index-five-readings-1-shelters)
+<a name="back-meals-in-an-imagined-life-1-shelters"></a>↩ [Meals / Shelters](the-lunch-line.md#go-meals-in-an-imagined-life-1-shelters) · <a name="back-index-five-readings-1-shelters"></a>↩ [Two keys for three people](README.md#go-index-five-readings-1-shelters)
 
 Can a shelter take a mother and her young daughter but turn the family away because her son is sixteen? **24 CFR § 576.102(b)** bars age-based denial for a child under eighteen at family shelters covered by this provision. The test is whether all three people have a safe place to go tonight.
 
-> <a name="go-shelters-opening-7-p39"></a>[**↑ 39**](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#back-shelters-opening-7-p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
+> <a name="go-shelters-opening-7-p39"></a>↑ [39 · Opening](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#back-shelters-opening-7-p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
 
-<a name="context-intro-r24-576-102-39"></a>[24 CFR § 576.102 · full context](#return-context-intro-r24-576-102-39)
+<a name="context-intro-r24-576-102-39"></a>[24 CFR § 576.102 ¶39 · Intro](#return-context-intro-r24-576-102-39)
 
-<a name="go-shelters-opening-5-two-keys-for-three-people-scores"></a>[All scores](README.md#back-shelters-opening-5-two-keys-for-three-people-scores) · <a name="go-shelters-opening-5-how-to-read-the-scores"></a>[Scoring guide](README.md#back-shelters-opening-5-how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
+<a name="go-shelters-opening-5-two-keys-for-three-people-scores"></a>[Shelters · scores](README.md#back-shelters-opening-5-two-keys-for-three-people-scores) · <a name="go-shelters-opening-5-how-to-read-the-scores"></a>[Shelters · guide](README.md#back-shelters-opening-5-how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
-<a name="quick-scores"></a>**<a name="jump-overall"></a>[8/10](#from-top-overall) · Family shelters**  
+<a name="quick-scores"></a>**<a name="jump-overall"></a>[Overall 8/10](#from-top-overall) · Family shelters**  
 <a name="jump-food"></a>[Food 6](#from-top-food) · <a name="jump-shelter"></a>[Shelter 9](#from-top-shelter) · <a name="jump-connection"></a>[Connection 9](#from-top-connection)
 
 <a name="go-shelters-opening-1-what-could-go-wrong"></a>[Objections and evidence](#back-shelters-opening-1-what-could-go-wrong) · <a name="go-shelters-opening-1-in-the-rule"></a>[Regulation](#back-shelters-opening-1-in-the-rule) · <a name="go-shelters-opening-1-in-an-imagined-life"></a>[Imagined scene](#back-shelters-opening-1-in-an-imagined-life)
 
-Section ends · <a name="back-end-food"></a>[↩ Food](#end-food) · <a name="back-end-shelter"></a>[↩ Shelter](#end-shelter) · <a name="back-end-connection"></a>[↩ Connection](#end-connection) · <a name="back-end-overall"></a>[↩ Overall](#end-overall)
+Section ends · <a name="back-end-food"></a>↩ [Food scores](#end-food) · <a name="back-end-shelter"></a>↩ [Shelter scores](#end-shelter) · <a name="back-end-connection"></a>↩ [Connection scores](#end-connection) · <a name="back-end-overall"></a>↩ [Overall scores](#end-overall)
 
-Tap a link, then tap its matching ↩ label to come back.
+To come back, tap the same blue words beside ↩.
 
 ## Why these scores
 
 The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-food"></a>**Food · 6/10** · <a name="from-top-food"></a>[↩ Scores](#jump-food) · <a name="index-food"></a>[↩ Index](README.md#at-1-food)
+<a name="score-food"></a>**Food · 6/10** · <a name="from-top-food"></a>↩ [Food 6](#jump-food) · <a name="index-food"></a>↩ [Shelters · Food 6](README.md#at-1-food)
 
 Indirect effect. Does keeping a household together make it easier to share supper? The clause deals with admission.
 
-> <a name="go-shelters-food-7-p39"></a>[**↑ 39**](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#back-shelters-food-7-p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
+> <a name="go-shelters-food-7-p39"></a>↑ [39 · Food](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#back-shelters-food-7-p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
 
-<a name="context-food-r24-576-102-39"></a>[24 CFR § 576.102 · full context](#return-context-food-r24-576-102-39)
+<a name="context-food-r24-576-102-39"></a>[24 CFR § 576.102 ¶39 · Food](#return-context-food-r24-576-102-39)
 
 **1/10** · A shelter feeds two family members and turns the teenager away. His mother gives him her supper outside and goes hungry herself.
 
@@ -39,17 +39,17 @@ Indirect effect. Does keeping a household together make it easier to share suppe
 
 **Toward 10** · Keep suitable late meals at intake. Before a transfer, ask who has eaten and confirm what food is available at the destination. Replenish emergency supplies without taking portions from current residents.
 
-<a name="end-food"></a>[↑ Scores](#back-end-food) · <a name="go-shelters-food-1-what-could-go-wrong"></a>[Objections](#back-shelters-food-1-what-could-go-wrong)
+<a name="end-food"></a>↑ [Food scores](#back-end-food) · <a name="go-shelters-food-1-what-could-go-wrong"></a>[Food objections](#back-shelters-food-1-what-could-go-wrong)
 
 ---
 
-<a name="score-shelter"></a>**Safe shelter · 9/10** · <a name="from-top-shelter"></a>[↩ Scores](#jump-shelter) · <a name="index-shelter"></a>[↩ Index](README.md#at-1-shelter)
+<a name="score-shelter"></a>**Safe shelter · 9/10** · <a name="from-top-shelter"></a>↩ [Shelter 9](#jump-shelter) · <a name="index-shelter"></a>↩ [Shelters · Shelter 9](README.md#at-1-shelter)
 
 Can a shelter use a teenager’s age to exclude the family, and what if every bed is occupied?
 
-> <a name="go-shelters-shelter-7-p39"></a>[**↑ 39**](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#back-shelters-shelter-7-p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
+> <a name="go-shelters-shelter-7-p39"></a>↑ [39 · Shelter](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#back-shelters-shelter-7-p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
 
-<a name="context-shelter-r24-576-102-39"></a>[24 CFR § 576.102 · full context](#return-context-shelter-r24-576-102-39)
+<a name="context-shelter-r24-576-102-39"></a>[24 CFR § 576.102 ¶39 · Shelter](#return-context-shelter-r24-576-102-39)
 
 **1/10** · A mother must choose between sending her sixteen-year-old outside alone and having the whole family sleep in a parking lot, even though there is room for them.
 
@@ -59,17 +59,17 @@ Can a shelter use a teenager’s age to exclude the family, and what if every be
 
 **Toward 10** · Fund overflow agreements with accessible rooms. Confirm the last bed before departure and give the first site responsibility for a failed handoff. Check where each member slept, including anyone recorded as having left voluntarily.
 
-<a name="end-shelter"></a>[↑ Scores](#back-end-shelter) · <a name="go-shelters-shelter-1-what-could-go-wrong"></a>[Objections](#back-shelters-shelter-1-what-could-go-wrong)
+<a name="end-shelter"></a>↑ [Shelter scores](#back-end-shelter) · <a name="go-shelters-shelter-1-what-could-go-wrong"></a>[Shelter objections](#back-shelters-shelter-1-what-could-go-wrong)
 
 ---
 
-<a name="score-connection"></a>**Deep human connection · 9/10** · <a name="from-top-connection"></a>[↩ Scores](#jump-connection) · <a name="index-connection"></a>[↩ Index](README.md#at-1-connection)
+<a name="score-connection"></a>**Deep human connection · 9/10** · <a name="from-top-connection"></a>↩ [Connection 9](#jump-connection) · <a name="index-connection"></a>↩ [Shelters · Connection 9](README.md#at-1-connection)
 
 Can siblings stay together without one of them feeling obliged to disappear?
 
-> <a name="go-shelters-connection-7-p39"></a>[**↑ 39**](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#back-shelters-connection-7-p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
+> <a name="go-shelters-connection-7-p39"></a>↑ [39 · Connection](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#back-shelters-connection-7-p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
 
-<a name="context-connection-r24-576-102-39"></a>[24 CFR § 576.102 · full context](#return-context-connection-r24-576-102-39)
+<a name="context-connection-r24-576-102-39"></a>[24 CFR § 576.102 ¶39 · Connection](#return-context-connection-r24-576-102-39)
 
 **1/10** · A teenager learns the family can get inside only if he pretends to have somewhere else to go. Nobody speaks to him alone, and the siblings lose touch.
 
@@ -79,19 +79,19 @@ Can siblings stay together without one of them feeling obliged to disappear?
 
 **Toward 10** · Offer each person a confidential check-in with trained staff. Explain any limits on confidentiality first. Provide safe options for those requesting distance and let willing family members keep contact where safe.
 
-<a name="end-connection"></a>[↑ Scores](#back-end-connection) · <a name="go-shelters-connection-1-what-could-go-wrong"></a>[Objections](#back-shelters-connection-1-what-could-go-wrong)
+<a name="end-connection"></a>↑ [Connection scores](#back-end-connection) · <a name="go-shelters-connection-1-what-could-go-wrong"></a>[Connection objections](#back-shelters-connection-1-what-could-go-wrong)
 
 ---
 
-<a name="back-index-five-readings-1-score-overall"></a>[↩ Reading list](README.md#go-index-five-readings-1-score-overall)
+<a name="back-index-five-readings-1-score-overall"></a>↩ [Shelters review 8/10](README.md#go-index-five-readings-1-score-overall)
 
-<a name="score-overall"></a>**Overall · 8/10** · <a name="from-top-overall"></a>[↩ Scores](#jump-overall) · <a name="index-overall"></a>[↩ Index](README.md#at-1-overall)
+<a name="score-overall"></a>**Overall · 8/10** · <a name="from-top-overall"></a>↩ [Overall 8/10](#jump-overall) · <a name="index-overall"></a>↩ [Shelters · 8/10](README.md#at-1-overall)
 
 How far does protection against one reason for exclusion go toward a safe night for the whole family?
 
-> <a name="go-shelters-overall-7-p39"></a>[**↑ 39**](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#back-shelters-overall-7-p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
+> <a name="go-shelters-overall-7-p39"></a>↑ [39 · Overall](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#back-shelters-overall-7-p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
 
-<a name="context-overall-r24-576-102-39"></a>[24 CFR § 576.102 · full context](#return-context-overall-r24-576-102-39)
+<a name="context-overall-r24-576-102-39"></a>[24 CFR § 576.102 ¶39 · Overall](#return-context-overall-r24-576-102-39)
 
 **1/10** · A teenager disappears from the intake record, his mother gives up dinner and a younger child believes she has to choose who gets a bed.
 
@@ -101,13 +101,13 @@ How far does protection against one reason for exclusion go toward a safe night 
 
 **Toward 10** · Review every unsuccessful placement with the receiving site on the next shift. Keep a count of people as well as households. Use repeated failures to decide where to pay for overflow beds, meals and transport.
 
-<a name="end-overall"></a>[↑ Scores](#back-end-overall) · <a name="go-shelters-overall-1-what-could-go-wrong"></a>[Objections](#back-shelters-overall-1-what-could-go-wrong)
+<a name="end-overall"></a>↑ [Overall scores](#back-end-overall) · <a name="go-shelters-overall-1-what-could-go-wrong"></a>[Overall objections](#back-shelters-overall-1-what-could-go-wrong)
 
 ---
 
 ## What could go wrong?
 
-<a name="back-shelters-opening-1-what-could-go-wrong"></a>[↩ Opening](#go-shelters-opening-1-what-could-go-wrong) · <a name="back-shelters-food-1-what-could-go-wrong"></a>[↩ Food](#go-shelters-food-1-what-could-go-wrong) · <a name="back-shelters-shelter-1-what-could-go-wrong"></a>[↩ Shelter](#go-shelters-shelter-1-what-could-go-wrong) · <a name="back-shelters-connection-1-what-could-go-wrong"></a>[↩ Connection](#go-shelters-connection-1-what-could-go-wrong) · <a name="back-shelters-overall-1-what-could-go-wrong"></a>[↩ Overall](#go-shelters-overall-1-what-could-go-wrong)
+<a name="back-shelters-opening-1-what-could-go-wrong"></a>↩ [Objections and evidence](#go-shelters-opening-1-what-could-go-wrong) · <a name="back-shelters-food-1-what-could-go-wrong"></a>↩ [Food objections](#go-shelters-food-1-what-could-go-wrong) · <a name="back-shelters-shelter-1-what-could-go-wrong"></a>↩ [Shelter objections](#go-shelters-shelter-1-what-could-go-wrong) · <a name="back-shelters-connection-1-what-could-go-wrong"></a>↩ [Connection objections](#go-shelters-connection-1-what-could-go-wrong) · <a name="back-shelters-overall-1-what-could-go-wrong"></a>↩ [Overall objections](#go-shelters-overall-1-what-could-go-wrong)
 
 **What if another resident is afraid to share sleeping space with a teenage boy?**
 
@@ -115,24 +115,24 @@ A promise of privacy deserves an actual door, partition or suitable alternative.
 
 **What would move the eight?** Confirmed safe arrivals, full meals and voluntary contact across difficult nights would move it up. I’d move it down if admission figures improved because teenagers quietly disappeared before staff counted the family.
 
-<a name="go-shelters-what-could-go-wrong-5-two-keys-for-three-people-scores"></a>[↑ Score summary](README.md#back-shelters-what-could-go-wrong-5-two-keys-for-three-people-scores) · <a name="go-shelters-what-could-go-wrong-1-in-an-imagined-life"></a>[Read the scene](#back-shelters-what-could-go-wrong-1-in-an-imagined-life)
+<a name="go-shelters-what-could-go-wrong-5-two-keys-for-three-people-scores"></a>↑ [Shelters · summary](README.md#back-shelters-what-could-go-wrong-5-two-keys-for-three-people-scores) · <a name="go-shelters-what-could-go-wrong-1-in-an-imagined-life"></a>[Read the scene](#back-shelters-what-could-go-wrong-1-in-an-imagined-life)
 
 ## In the rule
 
-<a name="back-shelters-opening-1-in-the-rule"></a>[↩ Opening](#go-shelters-opening-1-in-the-rule) · <a name="back-576102-opening-1-in-the-rule"></a>[↩ 576.102](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#go-576102-opening-1-in-the-rule)
+<a name="back-shelters-opening-1-in-the-rule"></a>↩ [Regulation](#go-shelters-opening-1-in-the-rule) · <a name="back-576102-opening-1-in-the-rule"></a>↩ [Reading · 576.102](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#go-576102-opening-1-in-the-rule)
 
 2025 annual edition · Tap ↩ beside the words you came from to jump back to that exact link. Tap ↑ to see the complete section. The blue number there returns to this reading.
 
 <a name="r24-576-102-39"></a>**24 CFR § 576.102**
 
-<a name="return-read-food-r24-576-102-39"></a>[↩ age protection](#read-food-r24-576-102-39) · <a name="return-read-shelter-r24-576-102-39"></a>[↩ covered shelters](#read-shelter-r24-576-102-39) · <a name="return-read-connection-r24-576-102-39"></a>[↩ Keeping age out of the admission decision](#read-connection-r24-576-102-39)  
-<a name="return-context-intro-r24-576-102-39"></a>[↩ Opening](#context-intro-r24-576-102-39) · <a name="return-context-food-r24-576-102-39"></a>[↩ Food](#context-food-r24-576-102-39) · <a name="return-context-shelter-r24-576-102-39"></a>[↩ Shelter](#context-shelter-r24-576-102-39) · <a name="return-context-connection-r24-576-102-39"></a>[↩ Connection](#context-connection-r24-576-102-39) · <a name="return-context-overall-r24-576-102-39"></a>[↩ Overall](#context-overall-r24-576-102-39)
+<a name="return-read-food-r24-576-102-39"></a>↩ [age protection](#read-food-r24-576-102-39) · <a name="return-read-shelter-r24-576-102-39"></a>↩ [covered shelters](#read-shelter-r24-576-102-39) · <a name="return-read-connection-r24-576-102-39"></a>↩ [Keeping age out of the admission decision](#read-connection-r24-576-102-39)  
+<a name="return-context-intro-r24-576-102-39"></a>↩ [24 CFR § 576.102 ¶39 · Intro](#context-intro-r24-576-102-39) · <a name="return-context-food-r24-576-102-39"></a>↩ [24 CFR § 576.102 ¶39 · Food](#context-food-r24-576-102-39) · <a name="return-context-shelter-r24-576-102-39"></a>↩ [24 CFR § 576.102 ¶39 · Shelter](#context-shelter-r24-576-102-39) · <a name="return-context-connection-r24-576-102-39"></a>↩ [24 CFR § 576.102 ¶39 · Connection](#context-connection-r24-576-102-39) · <a name="return-context-overall-r24-576-102-39"></a>↩ [24 CFR § 576.102 ¶39 · Overall](#context-overall-r24-576-102-39)
 
-<a name="source-r24-576-102-39"></a>[**↑ 39**](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
+<a name="source-r24-576-102-39"></a>↑ [39](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
 
 ## In an imagined life
 
-<a name="back-shelters-opening-1-in-an-imagined-life"></a>[↩ Opening](#go-shelters-opening-1-in-an-imagined-life) · <a name="back-shelters-what-could-go-wrong-1-in-an-imagined-life"></a>[↩ Objections](#go-shelters-what-could-go-wrong-1-in-an-imagined-life)
+<a name="back-shelters-opening-1-in-an-imagined-life"></a>↩ [Imagined scene](#go-shelters-opening-1-in-an-imagined-life) · <a name="back-shelters-what-could-go-wrong-1-in-an-imagined-life"></a>↩ [Read the scene](#go-shelters-what-could-go-wrong-1-in-an-imagined-life)
 
 **A family of three at a desk with two keys**
 
@@ -152,4 +152,4 @@ A rule can change what a child thinks he has to volunteer to lose. Here the firs
 
 **What I’d check.** Record where everyone who asks for beds actually sleeps that night, with permission and minimal personal data. Fund transport and overflow rooms. Check whether the receiving shelter confirmed space for the whole group and whether anyone had to invent a friend to get the others inside.
 
-<a name="go-shelters-in-an-imagined-life-5-two-keys-for-three-people-scores"></a>[Back to the scores](README.md#back-shelters-in-an-imagined-life-5-two-keys-for-three-people-scores) · <a name="go-shelters-in-an-imagined-life-2-snap"></a>[Next reading](the-second-interview.md#back-shelters-in-an-imagined-life-2-snap)
+<a name="go-shelters-in-an-imagined-life-5-two-keys-for-three-people-scores"></a>[Shelters · story](README.md#back-shelters-in-an-imagined-life-5-two-keys-for-three-people-scores) · <a name="go-shelters-in-an-imagined-life-2-snap"></a>[Shelters / SNAP](the-second-interview.md#back-shelters-in-an-imagined-life-2-snap)
