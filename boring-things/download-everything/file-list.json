@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-18",
- "file_count": 3711,
- "total_bytes": 468255025,
+ "file_count": 3716,
+ "total_bytes": 468817908,
  "files": [
   {
    "path": ".gitignore",
@@ -928,7 +928,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 639098,
+   "bytes": 641445,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -969,6 +969,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/a-christmas-carol-another-idol.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/a-christmas-carol-another-idol.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/a-christmas-carol-i-wish-to-be-left-alone.md",
+   "title": "I wish to be left alone",
+   "bytes": 52311,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/a-christmas-carol-i-wish-to-be-left-alone.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/a-christmas-carol-i-wish-to-be-left-alone.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/a-christmas-carol-ignorance-and-want.md",
@@ -1817,6 +1826,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/bleak-house-always-writing-for-ma.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/bleak-house-but-where.md",
+   "title": "But where",
+   "bytes": 51873,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/bleak-house-but-where.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/bleak-house-but-where.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/bleak-house-he-wos-wery-good-to-me.md",
    "title": "He wos wery good to me",
    "bytes": 17646,
@@ -2152,7 +2170,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch",
-   "bytes": 419568,
+   "bytes": 423797,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/discoveries-from-each-batch.md",
@@ -3394,7 +3412,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 337079,
+   "bytes": 339426,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -4049,6 +4067,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-there-was-nothing-in-this-wooden-shoe.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-where-would-you-have-me-go.md",
+   "title": "Where would you have me go",
+   "bytes": 56827,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-where-would-you-have-me-go.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-where-would-you-have-me-go.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-whether-he-has-a-grief.md",
    "title": "Whether he has a grief",
    "bytes": 19545,
@@ -4339,7 +4366,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 226152,
+   "bytes": 227598,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -4924,7 +4951,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 15520248,
+   "bytes": 15801499,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -6020,6 +6047,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-people-of-the-abyss-o-dear-soft-people.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-people-of-the-abyss-service-of-love-not-hire.md",
+   "title": "Service of love not hire",
+   "bytes": 53724,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/the-people-of-the-abyss-service-of-love-not-hire.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/the-people-of-the-abyss-service-of-love-not-hire.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/the-people-of-the-abyss-the-large-white-jug-and-corkscrew.md",
    "title": "The large white jug and corkscrew",
    "bytes": 13293,
@@ -7026,6 +7062,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/two-thousand-dollars-and-not-a-penny-more.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/two-thousand-dollars-and-not-a-penny-more.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/uncle-toms-cabin-a-warm-supper-and-a-bed.md",
+   "title": "A warm supper and a bed",
+   "bytes": 54403,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/uncle-toms-cabin-a-warm-supper-and-a-bed.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/uncle-toms-cabin-a-warm-supper-and-a-bed.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/uncle-toms-cabin-hunter-and-catcher-for-other-folks.md",
@@ -8704,7 +8749,7 @@
   {
    "path": "1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",
    "title": "Quotes from the story branch reflections",
-   "bytes": 247614,
+   "bytes": 249739,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/book-quote-selections/quotes-from-the-story-branch-reflections.md",

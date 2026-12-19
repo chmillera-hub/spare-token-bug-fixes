@@ -5878,3 +5878,70 @@ Quotes from public domain books that the AI research library revisited with a se
 
 > But boys cannot well be apprenticed ultimately
 
+
+## Les Misérables by Victor Hugo · Where would you have me go:
+
+### Volume I Book Second Chapter I · The town of D—— in the mountains:
+
+> “Food and lodging,” said the man.
+
+> There is enough food there for twenty.
+
+> I am at an inn; I am hungry, and I shall remain.
+
+> “Where would you have me go?”
+
+> The prison is not an inn. Get yourself arrested, and you will be admitted.
+
+## Bleak House by Charles Dickens · But where:
+
+### Chapter XIX Moving On · Mr. Snagsby's house in Cook's Court:
+
+> I’ve always been a-moving and a-moving on, ever since I was born.
+
+> “But where?” cries the boy.
+
+> My instructions don’t go to that
+
+> I don’t expect nothink at all, sir, much, but that’s the true hist’ry on it.
+
+## Uncle Tom's Cabin by Harriet Beecher Stowe · A warm supper and a bed:
+
+### Chapter IX In Which It Appears That a Senator Is But a Man · The Bird family's house in Ohio:
+
+> if a woman can’t give a warm supper and a bed to poor, starving creatures
+
+> would _you_ now turn away a poor, shivering, hungry creature from your door
+
+> Duty, John! don’t use that word!
+
+> Nobody shall hurt you here, poor woman
+
+> She couldn’t wear one of your gowns, could she
+
+## A Christmas Carol by Charles Dickens · I wish to be left alone:
+
+### Stave One · Scrooge's counting-house on Christmas Eve:
+
+> "Are there no prisons?" asked Scrooge.
+
+> to buy the Poor some meat and drink, and means of warmth.
+
+> "I wish to be left alone," said Scrooge.
+
+> "Many can't go there; and many would rather die."
+
+> "But you might know it," observed the gentleman.
+
+## The People of the Abyss by Jack London · Service of love not hire:
+
+### Chapter IX The Spike · The line outside the Whitechapel casual ward:
+
+> the employer did nothing, positively nothing, for the man injured in his employment
+
+> his chance for happiness in life was crossed off the books.
+
+> Now the virtue and the joy of this act lies in that it was service of love, not hire.
+
+> caught the one stray wisp of the white hair that was flying wild, deftly twirled it between his fingers, and tucked it back properly behind her ear.
+

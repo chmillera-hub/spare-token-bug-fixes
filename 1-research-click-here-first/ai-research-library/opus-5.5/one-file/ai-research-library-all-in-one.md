@@ -11,6 +11,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - a-christmas-carol-a-solitary-child.md
 - a-christmas-carol-another-coal-scuttle.md
 - a-christmas-carol-another-idol.md
+- a-christmas-carol-i-wish-to-be-left-alone.md
 - a-christmas-carol-ignorance-and-want.md
 - a-christmas-carol-its-your-uncle-scrooge.md
 - a-christmas-carol-light-hearts-caroline.md
@@ -105,6 +106,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - bleak-house-a-model-of-deportment.md
 - bleak-house-a-talkin-to-us.md
 - bleak-house-always-writing-for-ma.md
+- bleak-house-but-where.md
 - bleak-house-he-wos-wery-good-to-me.md
 - bleak-house-i-mustnt-look-to-individuals.md
 - bleak-house-i-owed-him-nothing.md
@@ -351,6 +353,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - les-miserables-the-coldest-of-all-distresses.md
 - les-miserables-there-is-evidently-a-mistake-here.md
 - les-miserables-there-was-nothing-in-this-wooden-shoe.md
+- les-miserables-where-would-you-have-me-go.md
 - les-miserables-whether-he-has-a-grief.md
 - les-miserables-who-will-be-good-and-save-the-old-man.md
 - libraries-as-daytime-shelter.md
@@ -568,6 +571,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - the-people-of-the-abyss-carrying-the-banner.md
 - the-people-of-the-abyss-go-and-get-a-bed.md
 - the-people-of-the-abyss-o-dear-soft-people.md
+- the-people-of-the-abyss-service-of-love-not-hire.md
 - the-people-of-the-abyss-the-large-white-jug-and-corkscrew.md
 - the-people-of-the-abyss-the-rules-of-the-spike.md
 - the-people-of-the-abyss-you-may-eat-or-go-hungry-as-i-elect.md
@@ -680,6 +684,7 @@ This file joins every page of the AI research library at https://github.com/chmi
 - twelfth-night-yellow-in-my-legs.md
 - twenty-dollars-against-a-fifteen-hundred-dollar-rent.md
 - two-thousand-dollars-and-not-a-penny-more.md
+- uncle-toms-cabin-a-warm-supper-and-a-bed.md
 - uncle-toms-cabin-hunter-and-catcher-for-other-folks.md
 - uncle-toms-cabin-i-spect-i-growd.md
 - uncle-toms-cabin-on-equal-terms-at-any-white-mans-table.md
@@ -732,8 +737,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (114 pages):
+### Added 18 December 2026 (119 pages):
 
+- [Service of love not hire](the-people-of-the-abyss-service-of-love-not-hire.md): a mega deep dive on The People of the Abyss chapter 9 where thirty-four worn men wait three hours outside a Whitechapel workhouse door that will admit twenty-two while smallpox survivors compare scars and a man whose back broke under a box of fish tells how his employer did nothing and a ragged man steps out of line to lift a carter's son into a cart and an old hop picker tucks a wisp of his wife's white hair behind her ear with inner evil genius voices in every conversation.
+- [I wish to be left alone](a-christmas-carol-i-wish-to-be-left-alone.md): a mega deep dive on A Christmas Carol stave one where two gentlemen ask Scrooge for money for meat and coal for the poor and he asks whether there are no prisons and says the poor had better die and decrease the surplus population and then frightens a frost-bitten boy away from his keyhole with a ruler with inner evil genius voices in every conversation.
+- [A warm supper and a bed](uncle-toms-cabin-a-warm-supper-and-a-bed.md): a mega deep dive on Uncle Tom's Cabin chapter 9 where Mrs. Bird confronts her senator husband for voting to forbid helping people fleeing slavery and minutes later Eliza faints in their kitchen with one shoe gone and a bleeding foot while two older servants warm her son's feet and the senator asks whether she might wear his wife's gown with inner evil genius voices in every conversation.
+- [But where](bleak-house-but-where.md): a mega deep dive on Bleak House chapter 19 where a constable holds the barefoot crossing sweeper Jo in Mr. Snagsby's passage for refusing to move on and Jo cries that he has been moving on since he was born and asks but where and the constable says his instructions do not go to that with inner evil genius voices in every conversation.
+- [Where would you have me go](les-miserables-where-would-you-have-me-go.md): a mega deep dive on Les Misérables volume one book two chapter 1 where the newly released Jean Valjean with money in his pocket is refused food and a bed at the best inn in a mountain town after the landlord secretly checks his yellow passport and then is turned out of a humble tavern and stoned by boys and told at the prison gate to get himself arrested if he wants a roof with inner evil genius voices in every conversation.
 - [I can't keep my word](middlemarch-i-cant-keep-my-word.md): a mega deep dive on Middlemarch chapter 24 where Fred Vincy rides to the Garths with fifty pounds instead of the hundred and sixty that Caleb Garth guaranteed and hears Mrs. Garth mention the ninety-two pounds she saved for her son's apprenticeship and then says plainly that he cannot keep his word while she gives up her son's savings without a bitter word to him with inner evil genius voices in every conversation.
 - [It is I I am Jean Valjean](les-miserables-it-is-i-i-am-jean-valjean.md): a mega deep dive on Les Misérables volume one book seven chapter 11 where a respected mayor whose hair turned white in one hour stands up in the courtroom at Arras and names himself the escaped convict so that a bewildered old laborer will not be sent to chains for life and proves it with three small memories with inner evil genius voices in every conversation.
 - [If you please aunt I am your nephew](david-copperfield-if-you-please-aunt-i-am-your-nephew.md): a mega deep dive on David Copperfield chapter 13 where a ten-year-old who walked from London to Dover in broken shoes stands at his unknown aunt's gate while she shouts no boys here and then touches her with one finger and says he is her nephew and she sits flat down on the garden path with inner evil genius voices in every conversation.
@@ -2132,6 +2142,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Service of love not hire](the-people-of-the-abyss-service-of-love-not-hire.md): a mega deep dive on The People of the Abyss chapter 9 where thirty-four worn men wait three hours outside a Whitechapel workhouse door that will admit twenty-two while smallpox survivors compare scars and a man whose back broke under a box of fish tells how his employer did nothing and a ragged man steps out of line to lift a carter's son into a cart and an old hop picker tucks a wisp of his wife's white hair behind her ear with inner evil genius voices in every conversation.
+- [I wish to be left alone](a-christmas-carol-i-wish-to-be-left-alone.md): a mega deep dive on A Christmas Carol stave one where two gentlemen ask Scrooge for money for meat and coal for the poor and he asks whether there are no prisons and says the poor had better die and decrease the surplus population and then frightens a frost-bitten boy away from his keyhole with a ruler with inner evil genius voices in every conversation.
+- [A warm supper and a bed](uncle-toms-cabin-a-warm-supper-and-a-bed.md): a mega deep dive on Uncle Tom's Cabin chapter 9 where Mrs. Bird confronts her senator husband for voting to forbid helping people fleeing slavery and minutes later Eliza faints in their kitchen with one shoe gone and a bleeding foot while two older servants warm her son's feet and the senator asks whether she might wear his wife's gown with inner evil genius voices in every conversation.
+- [But where](bleak-house-but-where.md): a mega deep dive on Bleak House chapter 19 where a constable holds the barefoot crossing sweeper Jo in Mr. Snagsby's passage for refusing to move on and Jo cries that he has been moving on since he was born and asks but where and the constable says his instructions do not go to that with inner evil genius voices in every conversation.
+- [Where would you have me go](les-miserables-where-would-you-have-me-go.md): a mega deep dive on Les Misérables volume one book two chapter 1 where the newly released Jean Valjean with money in his pocket is refused food and a bed at the best inn in a mountain town after the landlord secretly checks his yellow passport and then is turned out of a humble tavern and stoned by boys and told at the prison gate to get himself arrested if he wants a roof with inner evil genius voices in every conversation.
 - [I can't keep my word](middlemarch-i-cant-keep-my-word.md): a mega deep dive on Middlemarch chapter 24 where Fred Vincy rides to the Garths with fifty pounds instead of the hundred and sixty that Caleb Garth guaranteed and hears Mrs. Garth mention the ninety-two pounds she saved for her son's apprenticeship and then says plainly that he cannot keep his word while she gives up her son's savings without a bitter word to him with inner evil genius voices in every conversation.
 - [It is I I am Jean Valjean](les-miserables-it-is-i-i-am-jean-valjean.md): a mega deep dive on Les Misérables volume one book seven chapter 11 where a respected mayor whose hair turned white in one hour stands up in the courtroom at Arras and names himself the escaped convict so that a bewildered old laborer will not be sent to chains for life and proves it with three small memories with inner evil genius voices in every conversation.
 - [If you please aunt I am your nephew](david-copperfield-if-you-please-aunt-i-am-your-nephew.md): a mega deep dive on David Copperfield chapter 13 where a ten-year-old who walked from London to Dover in broken shoes stands at his unknown aunt's gate while she shouts no boys here and then touches her with one finger and says he is her nephew and she sits flat down on the garden path with inner evil genius voices in every conversation.
@@ -2845,6 +2860,22 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 **Emotional energy:** Reflective and gathering, the lessons the stories keep teaching about food, shelter and deep connection.
 
 This page gathers the deep emotional and spiritual discoveries found while writing each batch of reflections in this library. Each run adds its newest discoveries at the top, written as specific lessons a reader can picture, so anyone skimming the library can see what the stories have been teaching about food, shelter, deep connection and loneliness without reading every page first.
+
+## Mega deep dives, fortieth batch on a knock at the door from someone with nowhere else to go and the people on both sides of that door with every character carrying a little inner evil genius drawn only from books already in the source texts folder: a released prisoner with money in his pocket refused food and a bed at every inn in a mountain town and told at the prison gate to get himself arrested and a barefoot crossing sweeper ordered to move on who asks but where and a senator's wife who demands the right to give a warm supper and a bed minutes before a mother with a bleeding foot faints in her kitchen and a rich man who answers a plea for meat and coal by asking whether there are no prisons and a long line of worn men outside a workhouse door that will admit twenty-two:
+
+- **A town can turn hunger into crime with one piece of paper:** Valjean was refused at two inns because of his yellow passport and told at the prison that he would be admitted if he got himself arrested which means a system that offers a cage to a hungry man and nothing to a peaceful one pushes people toward the acts it punishes.
+- **Politeness can be used to close a door:** the innkeeper said he was in the habit of being polite to everyone and told Valjean to go away which means courtesy without food is a soft word wrapped around a cruel act.
+- **Elsewhere is a direction that points nowhere:** the tavern keeper answered Valjean's question of where to go with one word which means telling a person to leave without naming a place sends him into the dark alone.
+- **The plainest question in a novel can be two words:** Jo asked but where and the constable said his instructions did not go to that which means a person with power who enforces an order with no destination owns the refusal himself.
+- **A timid kind person can lend a boy his voice:** Mr. Snagsby repeated Jo's question to the constable and told him he saw no harm in the boy which means a small brave word spoken for someone without power can keep him out of a cell.
+- **A law argued in the parlor can lose to a bleeding foot in the kitchen:** Senator Bird defended his vote against helping people fleeing slavery and then asked whether his wife's gown might fit the mother who fainted in his kitchen which means a human face can undo an argument that words could not.
+- **Duty is a soft word that can hide a cruel act:** Mrs. Bird told her husband not to use the word duty for turning a woman into a snowstorm which means naming what the act does to a person's body tears the label off.
+- **The people who do the warming are often the people with the least power:** old Cudjoe rubbed the little boy's cold feet and Aunt Dinah revived his mother while the senator stood silent which means mercy was practiced in the kitchen before it was decided in the parlor.
+- **A rich man's answer to hunger can be a list of cages:** Scrooge asked whether there were no prisons and no workhouses and whether the treadmill was busy which means pointing the poor to punishment is a choice made by people who could have fed them.
+- **The wish to be left alone can be granted in the coldest way:** Scrooge said he wished to be left alone and frightened a singing boy away with a ruler which means a person who shuts out every knock shuts out his own healing too.
+- **The kindest act can come from the person who looks the worst:** one of the most ragged men in the spike line stepped out to lift a carter's son into a cart which means help given between two poor men who know each other's poverty is service of love and not hire.
+- **A broken body is not a broken person:** Ginger's back broke under a box of fish and his employer did nothing which means the people who profit from a worker's body owe him care when it breaks.
+- **The single moment that stood out most in this batch:** in a line of thirty-four worn men waiting for a workhouse door that would admit twenty-two an old hop picker reached over and caught one stray wisp of his wife's white hair and twirled it and tucked it back behind her ear because he was proud of her standing there which means the deepest connection in the poorest line in London lived in a gesture so small that a passerby would never notice it.
 
 ## Mega deep dives, thirty-ninth batch on the moments when a person works up the courage to say the one thing that could change everything with every character carrying a little inner evil genius drawn only from books already in the source texts folder: a red-haired young woman who stops the boy she refused for five years to thank him on a hill at dusk and a runaway in broken shoes who touches his fierce aunt with one finger and says he is her nephew and a squire's son who tells his wife after sixteen years that the weaver's girl is his daughter and a mayor who stands up in court and names himself a convict to save a stranger and a young man who tells his oldest friends that he cannot pay the debt they guaranteed:
 
@@ -5403,6 +5434,592 @@ If someone you love is disappearing into work, money, or worry, you can name it 
 *Afterward:* Belle and Marisol both watched the man they loved trade their faces for a golden glow, and both heard the idol speak in his voice saying "it's for us" while the mortgage letter came in red. The people who design trading apps chose bright green and red flashes, buzzing alerts and round-the-clock markets that keep a man's eyes on a phone in bed, at the trampoline park and in the middle of his wife's question, and some families lose savings and homes once the losses deepen. Marisol's wooden box by the door and the blanket fort with the bear book show one small, concrete way back, and the back-step confession that he's afraid he's lost too much shows that under the idol there can still be a frightened man waiting to be held.
 
 Source: Charles Dickens, A Christmas Carol (1843), Stave Two, Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46, with a local copy in [the source texts folder](../source-texts/a-christmas-carol.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/a-christmas-carol-i-wish-to-be-left-alone.md
+
+# I wish to be left alone
+
+**Emotional energy:** Foggy and bitter and clenched because two portly gentlemen with a subscription book walk into a freezing counting-house on Christmas Eve to ask a rich old man for a little money for meat and coal for the poor and he asks whether there are no prisons and no workhouses and says the poor who would rather die had better do it and decrease the surplus population and then sends them off and when a boy with a frozen nose stoops to sing a carol at his keyhole he seizes a ruler and the boy runs into the fog.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to a knock at the door from someone with nowhere else to go and to the people on both sides of that door which means a released prisoner refused at every inn and a boy ordered to move on with nowhere to move to and a mother with frozen bleeding feet at a senator's kitchen door and two gentlemen collecting for the poor at a rich man's office and a long line of men outside a workhouse that will let in twenty-two. Following the library's newest rule every page holds several separate conversations where each person carries a little inner evil genius (the little red figure on a person's shoulder from old cartoons) that whispers what if doubts and each person answers the doubt out loud or in thought. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors the two gentlemen's plain asking and names plainly the prisons and workhouses and treadmills that Scrooge offered as the answer to hunger and the cold that gnawed a singing boy's nose.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. Other moments from the same story are read in the Opus 5.5 pages whose file names begin with a-christmas-carol.
+
+1. [The passage](#the-passage)
+2. [This lunatic in letting Scrooge’s nephew out had let two other people in](#this-lunatic-in-letting-scrooges-nephew-out-had-let-two-other-people-in)
+3. [Portly gentlemen pleasant to behold](#portly-gentlemen-pleasant-to-behold)
+4. [Mr. Marley has been dead these seven years](#mr-marley-has-been-dead-these-seven-years)
+5. [At the ominous word liberality Scrooge frowned](#at-the-ominous-word-liberality-scrooge-frowned)
+6. [Some slight provision for the Poor and destitute](#some-slight-provision-for-the-poor-and-destitute)
+7. [Many thousands are in want of common necessaries](#many-thousands-are-in-want-of-common-necessaries)
+8. [Are there no prisons](#are-there-no-prisons)
+9. [Plenty of prisons](#plenty-of-prisons)
+10. [And the Union workhouses](#and-the-union-workhouses)
+11. [The Treadmill and the Poor Law are in full vigour then](#the-treadmill-and-the-poor-law-are-in-full-vigour-then)
+12. [That something had occurred to stop them in their useful course](#that-something-had-occurred-to-stop-them-in-their-useful-course)
+13. [They scarcely furnish Christian cheer of mind or body to the multitude](#they-scarcely-furnish-christian-cheer-of-mind-or-body-to-the-multitude)
+14. [To buy the Poor some meat and drink and means of warmth](#to-buy-the-poor-some-meat-and-drink-and-means-of-warmth)
+15. [When Want is keenly felt and Abundance rejoices](#when-want-is-keenly-felt-and-abundance-rejoices)
+16. [What shall I put you down for](#what-shall-i-put-you-down-for)
+17. [Nothing](#nothing)
+18. [You wish to be anonymous](#you-wish-to-be-anonymous)
+19. [I wish to be left alone](#i-wish-to-be-left-alone-1)
+20. [I can’t afford to make idle people merry](#i-cant-afford-to-make-idle-people-merry)
+21. [Those who are badly off must go there](#those-who-are-badly-off-must-go-there)
+22. [Many can’t go there and many would rather die](#many-cant-go-there-and-many-would-rather-die)
+23. [And decrease the surplus population](#and-decrease-the-surplus-population)
+24. [But you might know it](#but-you-might-know-it)
+25. [It’s not my business](#its-not-my-business)
+26. [An improved opinion of himself](#an-improved-opinion-of-himself)
+27. [A party of ragged men and boys were gathered warming their hands](#a-party-of-ragged-men-and-boys-were-gathered-warming-their-hands)
+28. [His lean wife and the baby sallied out to buy the beef](#his-lean-wife-and-the-baby-sallied-out-to-buy-the-beef)
+29. [Gnawed and mumbled by the hungry cold as bones are gnawed by dogs](#gnawed-and-mumbled-by-the-hungry-cold-as-bones-are-gnawed-by-dogs)
+30. [Scrooge seized the ruler with such energy of action](#scrooge-seized-the-ruler-with-such-energy-of-action)
+31. [Leaving the keyhole to the fog](#leaving-the-keyhole-to-the-fog)
+32. [From the closed door to the body](#from-the-closed-door-to-the-body)
+33. [The same counting-house with every inner evil genius speaking](#the-same-counting-house-with-every-inner-evil-genius-speaking)
+34. [A rehearsal at the keyhole](#a-rehearsal-at-the-keyhole)
+35. [Outside on the court](#outside-on-the-court)
+36. [Keeping every need in view](#keeping-every-need-in-view)
+37. [The flourishing game in the counting-house](#the-flourishing-game-in-the-counting-house)
+38. [Through Bob Cratchit's side](#through-bob-cratchits-side)
+39. [A hearth with Silas Marner](#a-hearth-with-silas-marner)
+40. [The same counting-house on a phone screen](#the-same-counting-house-on-a-phone-screen)
+41. [Bob and the boy on the steps](#bob-and-the-boy-on-the-steps)
+42. [The emotional family in the counting-house](#the-emotional-family-in-the-counting-house)
+43. [Prediction and alternative route](#prediction-and-alternative-route)
+44. [A ruler on the desk](#a-ruler-on-the-desk)
+
+---
+
+## The passage:
+
+**Charles Dickens · *A Christmas Carol* · Stave One Marley's Ghost · Scrooge's counting-house in the City of London on Christmas Eve**
+
+Ebenezer Scrooge is a rich old moneylender who keeps his clerk Bob Cratchit copying letters in a cold little cell he calls the Tank with one coal on the fire for fifteen shillings a week while Bob supports a wife and six little ones. His business partner Jacob Marley died seven years ago on this very night. A few minutes ago Scrooge's cheerful nephew Fred walked in to wish him a merry Christmas and invite him to dinner and Scrooge said bah humbug and sent him away and Fred stopped at the door to wish Bob a merry Christmas too and Bob let him out. The fog outside is so thick that the houses across the narrow court are phantoms.
+
+[Read lines 295–433 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/a-christmas-carol.txt#L295-L433) · [Project Gutenberg 46](https://www.gutenberg.org/ebooks/46)
+
+> This lunatic, in letting Scrooge's nephew out, had
+> let two other people in. They were portly gentlemen,
+> pleasant to behold, and now stood, with their hats off,
+> in Scrooge's office. They had books and papers in
+> their hands, and bowed to him.
+>
+> "Scrooge and Marley's, I believe," said one of the
+> gentlemen, referring to his list. "Have I the pleasure
+> of addressing Mr. Scrooge, or Mr. Marley?"
+>
+> "Mr. Marley has been dead these seven years,"
+> Scrooge replied. "He died seven years ago, this very
+> night."
+>
+> "We have no doubt his liberality is well represented
+> by his surviving partner," said the gentleman, presenting
+> his credentials.
+>
+> It certainly was; for they had been two kindred
+> spirits. At the ominous word "liberality," Scrooge
+> frowned, and shook his head, and handed the credentials
+> back.
+>
+> "At this festive season of the year, Mr. Scrooge,"
+> said the gentleman, taking up a pen, "it is more than
+> usually desirable that we should make some slight
+> provision for the Poor and destitute, who suffer
+> greatly at the present time. Many thousands are in
+> want of common necessaries; hundreds of thousands
+> are in want of common comforts, sir."
+>
+> "Are there no prisons?" asked Scrooge.
+>
+> "Plenty of prisons," said the gentleman, laying down
+> the pen again.
+>
+> "And the Union workhouses?" demanded Scrooge.
+> "Are they still in operation?"
+>
+> "They are. Still," returned the gentleman, "I wish
+> I could say they were not."
+>
+> "The Treadmill and the Poor Law are in full vigour,
+> then?" said Scrooge.
+>
+> "Both very busy, sir."
+>
+> "Oh! I was afraid, from what you said at first,
+> that something had occurred to stop them in their
+> useful course," said Scrooge. "I'm very glad to
+> hear it."
+>
+> "Under the impression that they scarcely furnish
+> Christian cheer of mind or body to the multitude,"
+> returned the gentleman, "a few of us are endeavouring
+> to raise a fund to buy the Poor some meat and drink,
+> and means of warmth. We choose this time, because
+> it is a time, of all others, when Want is keenly felt,
+> and Abundance rejoices. What shall I put you down
+> for?"
+>
+> "Nothing!" Scrooge replied.
+>
+> "You wish to be anonymous?"
+>
+> "I wish to be left alone," said Scrooge. "Since you
+> ask me what I wish, gentlemen, that is my answer.
+> I don't make merry myself at Christmas and I can't
+> afford to make idle people merry. I help to support
+> the establishments I have mentioned--they cost
+> enough; and those who are badly off must go there."
+>
+> "Many can't go there; and many would rather die."
+>
+> "If they would rather die," said Scrooge, "they had
+> better do it, and decrease the surplus population.
+> Besides--excuse me--I don't know that."
+>
+> "But you might know it," observed the gentleman.
+>
+> "It's not my business," Scrooge returned. "It's
+> enough for a man to understand his own business, and
+> not to interfere with other people's. Mine occupies
+> me constantly. Good afternoon, gentlemen!"
+>
+> Seeing clearly that it would be useless to pursue
+> their point, the gentlemen withdrew. Scrooge resumed
+> his labours with an improved opinion of himself,
+> and in a more facetious temper than was usual
+> with him.
+>
+> Meanwhile the fog and darkness thickened so, that
+> people ran about with flaring links, proffering their
+> services to go before horses in carriages, and conduct
+> them on their way. The ancient tower of a church,
+> whose gruff old bell was always peeping slily down
+> at Scrooge out of a Gothic window in the wall, became
+> invisible, and struck the hours and quarters in the
+> clouds, with tremulous vibrations afterwards as if
+> its teeth were chattering in its frozen head up there.
+> The cold became intense. In the main street, at the
+> corner of the court, some labourers were repairing
+> the gas-pipes, and had lighted a great fire in a brazier,
+> round which a party of ragged men and boys were
+> gathered: warming their hands and winking their
+> eyes before the blaze in rapture. The water-plug
+> being left in solitude, its overflowings sullenly congealed,
+> and turned to misanthropic ice. The brightness
+> of the shops where holly sprigs and berries
+> crackled in the lamp heat of the windows, made pale
+> faces ruddy as they passed. Poulterers' and grocers'
+> trades became a splendid joke: a glorious pageant,
+> with which it was next to impossible to believe that
+> such dull principles as bargain and sale had anything
+> to do. The Lord Mayor, in the stronghold of the
+> mighty Mansion House, gave orders to his fifty cooks
+> and butlers to keep Christmas as a Lord Mayor's
+> household should; and even the little tailor, whom he
+> had fined five shillings on the previous Monday for
+> being drunk and bloodthirsty in the streets, stirred up
+> to-morrow's pudding in his garret, while his lean
+> wife and the baby sallied out to buy the beef.
+>
+> Foggier yet, and colder. Piercing, searching, biting
+> cold. If the good Saint Dunstan had but nipped
+> the Evil Spirit's nose with a touch of such weather
+> as that, instead of using his familiar weapons, then
+> indeed he would have roared to lusty purpose. The
+> owner of one scant young nose, gnawed and mumbled
+> by the hungry cold as bones are gnawed by dogs,
+> stooped down at Scrooge's keyhole to regale him with
+> a Christmas carol: but at the first sound of
+>
+>         "God bless you, merry gentleman!
+>          May nothing you dismay!"
+>
+> Scrooge seized the ruler with such energy of action,
+> that the singer fled in terror, leaving the keyhole to
+> the fog and even more congenial frost.
+
+### This lunatic in letting Scrooge’s nephew out had let two other people in:
+
+The narrator calls Bob a lunatic in Scrooge's voice and says that in letting the nephew out he let two other people in. The words show the door opening twice because Bob's kindness to one visitor lets the next ones through. The library honors Bob's opening because a clerk who holds the door for a cheerful nephew and then for two strangers is letting the world into a cold office. The library also names that Scrooge has just called Bob a lunatic for wishing anyone a merry Christmas on fifteen shillings a week. Letting two other people in is a door that Bob keeps open while his employer keeps it shut.
+
+### Portly gentlemen pleasant to behold:
+
+The two visitors are portly gentlemen pleasant to look at who stand with their hats off and books and papers in their hands and bow to Scrooge. The words show the gentlemen approaching humbly because they remove their hats and bow. The library honors their humility because two comfortable men who bow to a stranger to ask for help for people they may never meet are putting their own dignity aside for others. The library also names that they are well fed which means they are asking on behalf of people hungrier than themselves. Portly gentlemen pleasant to behold is comfort walking into a cold room to ask for the uncomfortable.
+
+### Mr. Marley has been dead these seven years:
+
+The gentleman asks whether he is speaking to Mr. Scrooge or Mr. Marley and Scrooge says Marley has been dead seven years and died seven years ago this very night. The words show Scrooge's flat grief because he names the death without feeling. The library honors the grief that may lie under the flatness because a man who knows to the night when his one friend died is remembering him. The library also names that the gentleman's hope that Marley's generosity lives on in his partner is met with silence because the two men were alike in meanness. Mr. Marley has been dead these seven years is a lonely man counting the years since his last companion died.
+
+### At the ominous word liberality Scrooge frowned:
+
+At the word liberality which means generosity Scrooge frowns and shakes his head and hands back the credentials. The words show Scrooge recoiling from generosity because the word itself offends him. The library names the frown plainly because a man who frowns at the word generosity has trained himself to treat giving as a threat. The library also names that the narrator calls the word ominous which mocks a man for whom kindness is a danger. At the ominous word liberality is a rich man flinching at the idea of giving.
+
+### Some slight provision for the Poor and destitute:
+
+The gentleman says that at this festive season it is more than usually desirable to make some slight provision for the poor and destitute who suffer greatly. The words show the gentleman asking modestly because he calls the help slight. The library honors the modesty because a person who asks for a small gift on behalf of the suffering is making it easy for a rich man to say yes. The library also names that provision means food and warmth which are the needs of bodies in winter. Some slight provision for the Poor is a small ask for a large need.
+
+### Many thousands are in want of common necessaries:
+
+The gentleman says many thousands lack common necessities and hundreds of thousands lack common comforts. The words name the scale of the suffering because the gentleman counts the people in need. The library names plainly that common necessities means food and fuel and a roof which means many thousands of people in London that winter were hungry and cold and unhoused. The library also names that the gentleman separates necessities from comforts which shows he is asking for the minimum. Many thousands are in want of common necessaries is a city's hunger counted in thousands.
+
+### Are there no prisons:
+
+Scrooge asks whether there are no prisons. The words are Scrooge's first answer to hunger because he points to cages. The library names the answer plainly because a rich man who answers a plea for food by asking about prisons is saying that hungry people should be locked up rather than fed. The library also names that prisons meant cells and forced labor for debtors and beggars and thieves of bread which means Scrooge's answer sends the poor to cages. Are there no prisons is a rich man's whole answer to the hungry in four words.
+
+### Plenty of prisons:
+
+The gentleman lays down his pen and says there are plenty of prisons. The words show the gentleman answering plainly because he will not pretend there is a shortage of cages. The library honors the laid-down pen because a man who stops writing when he hears the word prison is feeling the weight of the answer. The library also names that plenty of prisons and too few meals is the shape of the city Scrooge helps to keep. Plenty of prisons is a gentleman telling the plain truth about what the city has more of.
+
+### And the Union workhouses:
+
+Scrooge asks whether the Union workhouses are in operation yet and the gentleman says they are and that he wishes he could say they were not. The words show Scrooge pointing to the workhouse because he thinks it is enough. The library names the mechanism plainly because the workhouses of that time took in the destitute on the condition that they gave up their homes and separated husbands from wives and parents from little ones and fed them thin gruel in exchange for hard labor which means a family who entered lost each other. The library also honors the gentleman's wish that they were not in operation because he knows what happens inside. And the Union workhouses is a rich man pointing to the place where poor families were split apart.
+
+### The Treadmill and the Poor Law are in full vigour then:
+
+Scrooge asks whether the treadmill and the Poor Law are in full force and the gentleman says both are very busy. The words show Scrooge listing punishments because he names the treadmill. The library names the treadmill plainly as a great wheel that prisoners were forced to climb step after step for hours which wore out their bodies as punishment. The library also names that the Poor Law was the set of rules that sent the destitute to the workhouse instead of giving them help at home. The Treadmill and the Poor Law are in full vigour is a list of machines for punishing the poor.
+
+### That something had occurred to stop them in their useful course:
+
+Scrooge says he was afraid from what the gentleman said that something had stopped them in their useful course and he is glad to hear it has not. The words show Scrooge calling punishment useful because he believes the poor should be punished. The library names plainly that calling cages and workhouses useful is a way of calling the suffering of the poor a public good. The library also names that his sarcasm shows a man who knows the gentleman disapproves. Their useful course is a rich man praising the machines that grind the poor.
+
+### They scarcely furnish Christian cheer of mind or body to the multitude:
+
+The gentleman says that since these institutions scarcely give Christian cheer of mind or body to the multitude some of them are trying to raise a fund to buy the poor some meat and drink and means of warmth. The words show the gentleman answering Scrooge's list with a plan because he names food and warmth. The library honors the plan because people who raise money to buy meat and coal for the hungry are meeting the needs of bodies directly. The library also names that cheer of mind or body means the gentleman sees the poor as whole persons whose minds and bodies both suffer. Christian cheer of mind or body is a gentleman insisting that the poor deserve more than a cage.
+
+### To buy the Poor some meat and drink and means of warmth:
+
+The fund is meant to buy the poor some meat and drink and means of warmth. The words name the concrete gift because the gentlemen will spend the money on food and fuel. The library honors the concreteness because a plan that names meat and drink and coal is a plan that will reach real stomachs and real hearths. The library also names that means of warmth in a London winter could mean the difference between waking and not waking. Meat and drink and means of warmth is help that a body can feel.
+
+### When Want is keenly felt and Abundance rejoices:
+
+The gentleman says they choose this time because it is the time when want is felt most keenly and abundance rejoices. The words show the gentleman naming the contrast of Christmas because the rich feast while the poor feel their lack most. The library honors the contrast because a time of feasting makes hunger next door more visible and more painful. The library also names that the gentleman is asking Scrooge to let his abundance reach the people whose want is sharpest. When Want is keenly felt and Abundance rejoices is a city divided at its own feast.
+
+### What shall I put you down for:
+
+The gentleman asks what he shall put Scrooge down for. The words ask the plain question because the gentleman holds his pen ready. The library honors the question because a person who asks a rich man directly what he will give is offering him the chance to help. The library also names that the question assumes Scrooge will give something which is a kindness of its own. What shall I put you down for is a door held open for a rich man's generosity.
+
+### Nothing:
+
+Scrooge replies nothing. The words are Scrooge's whole gift because he gives no money at all. The library names the answer plainly because a rich man who gives nothing when asked for meat and coal for the freezing is choosing to keep his money while people starve. The library gives Scrooge no benefit of the doubt because he held wealth enough to feed many households that winter and chose to keep it. Nothing is the shortest answer a rich man can give.
+
+### You wish to be anonymous:
+
+The gentleman asks whether he wishes to be anonymous. The words show the gentleman offering a kind misreading because he gives Scrooge the chance to have meant a secret gift. The library honors the misreading because a person who interprets nothing as a hidden gift is giving the rich man every benefit of the doubt. The library also names that Scrooge does not take the offered exit. You wish to be anonymous is a gentleman holding the door open one more time.
+
+### I wish to be left alone:
+
+Scrooge says he wishes to be left alone and that since they ask what he wishes that is his answer. The words are the title of this page because they name the wish that rules Scrooge's life. The library names the wish plainly because a man who wants to be left alone so much that he will not give a penny for the hungry has made loneliness his fortress. The library also names that his wish will be granted in the most frightening way that same night when the ghosts show him a future where he dies alone and nobody mourns. I wish to be left alone is a rich man choosing loneliness over every human need around him.
+
+### I can’t afford to make idle people merry:
+
+Scrooge says he does not make merry himself at Christmas and cannot afford to make idle people merry. The words show Scrooge calling the poor idle because he believes they choose their poverty. The library names plainly that calling people idle who lack food and fuel blames them for a poverty most of them work long hours inside. The library also names that I can't afford is said by one of the richest men in the story. Can't afford to make idle people merry is a wealthy man pleading poverty to avoid feeding the poor.
+
+### Those who are badly off must go there:
+
+Scrooge says he helps to support the institutions he named through his taxes and they cost enough and those who are badly off must go there. The words show Scrooge believing his taxes discharge his duty because he pays for the prisons and workhouses. The library names plainly that paying for cages and workhouses and then sending the poor to them is paying to have the poor punished rather than fed. The library also names that must go there means families broken apart in the workhouse or locked in cells. Those who are badly off must go there is a rich man pointing the poor toward the places that hurt them.
+
+### Many can’t go there and many would rather die:
+
+The gentleman says that many cannot go there and many would rather die. The words show the gentleman naming the truth of the workhouse because people chose death over its cruelty. The library names plainly that people who would rather freeze or starve than enter a workhouse were fleeing a place that separated them from their families and worked them on thin food. The library also names that the gentleman speaks this terrible fact plainly to a man who needs to hear it. Many would rather die is the truth about the workhouse spoken in a counting-house.
+
+### And decrease the surplus population:
+
+Scrooge says that if they would rather die they had better do it and decrease the surplus population and then adds that he does not know that it is true. The words are the cruelest sentence in the story because Scrooge wishes death on the poor. The library names the sentence plainly as dehumanizing because a man who calls hungry people surplus population and says they had better die is treating human lives as extra goods to be cleared off a shelf. The library also names that this exact phrase will be thrown back at him later by a ghost when he sees a little boy he loves who may die. Decrease the surplus population is the sound of a man who has stopped seeing the poor as people.
+
+### But you might know it:
+
+Scrooge says he does not know that people would rather die and the gentleman says he might know it. The words show the gentleman pointing out that ignorance is a choice because Scrooge could learn. The library honors the reply because a person who tells a rich man that he could know the suffering of the poor if he chose to look is naming the willful blindness of the comfortable. The library also names that the reply is gentle and leaves Scrooge free to learn. But you might know it is a gentleman inviting a rich man to open his eyes.
+
+### It’s not my business:
+
+Scrooge says it is not his business and that it is enough for a man to understand his own business without interfering with other people's and that his own occupies him constantly. The words show Scrooge drawing a wall around himself because he claims the suffering of others is none of his concern. The library names plainly that a man who says the hunger of his neighbors is not his business is choosing to let it continue while he holds the means to ease it. The library also names that Marley's ghost will answer that very night that mankind was his business. It's not my business is a rich man building a wall out of words.
+
+### An improved opinion of himself:
+
+The gentlemen see it is useless and leave and Scrooge returns to work with an improved opinion of himself and in a more joking temper than usual. The words show Scrooge pleased with his refusal because he enjoyed sending them away. The library names plainly that a man who feels better about himself after refusing food to the hungry has learned to take pleasure in his own hardness. The library also names that his improved mood shows how lonely his pleasures have grown. An improved opinion of himself is a man warming himself on his own cruelty.
+
+### A party of ragged men and boys were gathered warming their hands:
+
+The fog and cold thicken and in the main street laborers repairing the gas pipes light a great fire in a brazier and a party of ragged men and boys gather round warming their hands and winking their eyes in rapture before the blaze. The words show the poor finding warmth wherever a fire is lit because they have no fires of their own. The library honors the gathering because people who crowd around a workmen's brazier are sharing warmth freely in the street. The library also names that their rapture at a public fire shows how cold their homes are. Ragged men and boys warming their hands is a city's poor huddled around the warmth the rich man would not buy.
+
+### His lean wife and the baby sallied out to buy the beef:
+
+The Lord Mayor orders his fifty cooks and butlers to keep Christmas grandly and even the little tailor he fined for drunkenness stirs his pudding in his garret while his lean wife and the baby go out to buy the beef. The words show Christmas reaching even the poorest households because the tailor's family will have beef. The library honors the lean wife because a thin woman going out into the cold with her baby to buy beef is giving her family a feast from very little. The library also names that the tailor was fined five shillings by the mayor which shows how fines took money from poor families before Christmas. His lean wife and the baby sallied out to buy the beef is a poor family's Christmas carried home through the fog.
+
+### Gnawed and mumbled by the hungry cold as bones are gnawed by dogs:
+
+The owner of one small young nose gnawed by the hungry cold as bones are gnawed by dogs stoops at Scrooge's keyhole to sing him a Christmas carol. The words show a boy whose body is suffering from the cold because his nose is raw. The library names the cold plainly as harm to his body because a boy whose face is gnawed by frost is in danger of frostbite. The library also honors the boy's song because a cold boy who sings at a rich man's keyhole is offering music in hope of a penny for food. Gnawed by the hungry cold is a boy's face in the fog outside a rich man's door.
+
+### Scrooge seized the ruler with such energy of action:
+
+At the first words of the carol Scrooge seizes his ruler with such energy that the singer flees in terror leaving the keyhole to the fog and frost. The words show Scrooge threatening a boy because he grabs a ruler as a weapon. The library names plainly that seizing a ruler to frighten a boy away from a door is a threat of harm to a cold boy's body and the library cheers no part of it. The library also names that the boy loses the penny he hoped for and runs back into the cold with nothing. Scrooge seized the ruler is a rich man answering a song with a threat.
+
+### Leaving the keyhole to the fog:
+
+The singer flees leaving the keyhole to the fog and even more agreeable frost. The words show the door returned to emptiness because the boy is gone. The library names the empty keyhole plainly because a door that a singing boy has fled is a door that has chosen cold over company. The library also names that the frost is called more congenial to Scrooge which mocks a man who prefers ice to a boy's song. Leaving the keyhole to the fog is a door that wanted to be left alone and got its wish.
+
+### From the closed door to the body:
+
+The full chain from the closed door to the body runs like this: a rich moneylender who held enough money to feed many households refused to give anything for meat and coal for the poor at Christmas and pointed instead to prisons and workhouses and treadmills which means the hungry families of London were told that their choices were a cell or a workhouse that split husbands from wives and parents from little ones or death in a cold garret and a boy with a frostbitten nose was frightened away from the one door he tried with a song. The story shows where the chain leads because the ghosts later show Scrooge a little boy in his own clerk's family who may die for lack of care and two thin and ragged little ones named Ignorance and Want hiding under a spirit's robe. The library gives no benefit of the doubt to Scrooge or to the men who designed the workhouses because they held the wealth and power to feed the hungry and chose cages and gruel instead. The pro-human answer is a city where a plea for meat and coal is met with a gift and where a boy singing at a keyhole is invited in to warm his nose by the fire.
+
+### The same counting-house with every inner evil genius speaking:
+
+*An invented replay of the scene in the counting-house with each person's little inner evil genius whispering and each person answering it*
+
+Bob opens the outer door for Fred and two gentlemen step in out of the fog.
+
+*Bob's inner evil genius: Don't let them in. He'll blame you. He's already in a temper from his nephew. What if he docks your wages?*
+
+*Bob answers in his head: They took their hats off. It's Christmas Eve. I'll let them in and go back to my letters.*
+
+The first gentleman opens his book.
+
+*The first gentleman's inner evil genius: This is Scrooge and Marley's. Everyone on the 'Change knows Scrooge. What if he laughs at you? What if he throws you out? Skip him and go to the next door.*
+
+*The first gentleman answers in his head: Everyone skips him. That's why nobody ever asks. I'll ask.*
+
+**The first gentleman:** "At this festive season Mr. Scrooge it is more than usually desirable that we should make some slight provision for the Poor and destitute."
+
+*Scrooge's inner evil genius: They want your money. They want it every year. If you give once they'll be back every year. What if they tell people you gave and everyone shows up begging?*
+
+*Scrooge does not answer the voice. He has agreed with it so long that he hears it as his own thought.*
+
+**Scrooge:** "Are there no prisons?"
+
+*The first gentleman's inner evil genius: He's mocking you. Give up. Bow and leave.*
+
+*The first gentleman answers in his head: He asked a question. I'll answer it truthfully and keep going.*
+
+**The first gentleman:** "Plenty of prisons."
+
+**Scrooge:** "And the Union workhouses?"
+
+**The first gentleman:** "They are. Still. I wish I could say they were not."
+
+*The second gentleman's inner evil genius: Your friend's wasting his breath. Say something cutting. Shame him.*
+
+*The second gentleman answers in his head: Shaming him won't buy a lump of coal. Let my friend ask.*
+
+**The first gentleman:** "A few of us are endeavouring to raise a fund to buy the Poor some meat and drink and means of warmth. What shall I put you down for?"
+
+**Scrooge:** "Nothing!"
+
+*The first gentleman's inner evil genius: Then you've failed. A whole afternoon and nothing.*
+
+*The first gentleman answers in his head: Maybe he means anonymous. I'll give him the chance.*
+
+**The first gentleman:** "You wish to be anonymous?"
+
+*Scrooge's inner evil genius: Tell them the truth. You want to be left alone. You've wanted to be left alone for decades. Since Belle left. Since Marley died.*
+
+*Scrooge hears the names Belle and Marley in the voice and pushes them down with the next words.*
+
+**Scrooge:** "I wish to be left alone."
+
+In the Tank Bob stops his pen.
+
+*Bob's inner evil genius: Say nothing. You need the fifteen shillings. Tim needs the fifteen shillings.*
+
+*Bob answers in his head: I'll give the gentlemen a sixpence at the door on their way out. He won't see.*
+
+### A rehearsal at the keyhole:
+
+*An invented rehearsal of the moment the boy stoops to sing at Scrooge's keyhole*
+
+The boy's voice drifts through the keyhole thin and cold.
+
+*Scrooge's inner evil genius: A beggar. A noisy one. Grab the ruler. Scare him off before he brings others.*
+
+*Scrooge answers in his head: He's singing. Fan used to sing that one when she rode out to fetch me home from school.*
+
+In this invented rehearsal Scrooge puts down the ruler and opens the door.
+
+**Scrooge:** "You. Boy. Your nose is blue."
+
+*The boy's inner evil genius: Run. He's the meanest man in the City. He'll hit you.*
+
+*The boy answers in his head: He's just looking at my nose. I'll stand still.*
+
+**The boy:** "Yes sir. It's the fog sir."
+
+**Scrooge:** He fumbles in his waistcoat. "Here's a shilling. Go and buy a hot potato. And stand by that brazier where the workmen are."
+
+*Scrooge's inner evil genius: A whole shilling. What's next? Coal for the clerk?*
+
+*Scrooge answers in his head: Perhaps coal for the clerk.*
+
+**Scrooge:** "Cratchit. Put another coal on."
+
+The rehearsal ends with a boy running through the fog to the brazier with a hot potato steaming in his fists and Bob Cratchit stunned in the Tank warming his hands over two coals for the first time that winter.
+
+### Outside on the court:
+
+*An invented conversation on the foggy court outside Scrooge's door as the two gentlemen leave and a merchant they know passes*
+
+**The evil genius:** A merchant from the 'Change. "Scrooge turned you out? Of course. And he's right. Feeding the poor at Christmas only teaches them to expect more. Let the workhouses do their work. Do it for the economy. A city that feeds the idle goes bankrupt."
+
+*The evil genius's inner evil genius: What if your own warehouse burned and you had nothing? What if your old mother were in that workhouse?*
+
+*The evil genius answers in his head: She isn't. I made sure of that.*
+
+**The speaker:** The first gentleman closing his book. "Feeding the poor teaches them to expect more is a way of saying a hungry person's expectation of food is the problem. Let the workhouses do their work means let families be split apart. And do it for the economy puts ledgers ahead of little ones' stomachs."
+
+*The speaker's inner evil genius: You just failed with Scrooge. Now you'll fail with this one too. Words are all you have and they've done nothing today. You won't shame them and you won't threaten them. What if words are never enough and the poor freeze anyway?*
+
+*The speaker answers in his head: Words and this book are what I have and I'll use nothing else. Words got two guineas from the baker this morning and a bundle of coats from the widow at the corner. Scrooge said nothing today. He may not say nothing forever.*
+
+**The evil genius:** "You're a practical man. Practical men don't waste their breath on beggars."
+
+**The speaker:** "Thank you for calling me practical and a practical man can see that a fed family costs less than a family in the workhouse or the hospital or the grave. Here is what I'm doing. I'm going to the next door and the next. The fund buys coal by the hundredweight from the yard on Lombard Street and meat from the market at Leadenhall and my friend and I deliver it tomorrow morning to the courts off Camden Town. Will you put your name down for a hundredweight of coal?"
+
+*The evil genius's inner evil genius: Say no. Like Scrooge. Feel the warmth of saying no.*
+
+*The evil genius answers in his head: Scrooge looked colder than this fog.*
+
+**The evil genius:** After a long pause. "My father died in a debtors' prison when I was twelve. I swore I'd never be poor. I've been counting money every night since. My wife says I talk in my sleep about the rent."
+
+**The speaker:** "A father dying in a debtors' prison and a boy of twelve swearing never to be poor and a man counting money every night in his sleep sounds so lonely and I'm sorry. You built a business from nothing and you know exactly what poverty costs and those are real gifts. You could walk with me to the next door and tell them about your father."
+
+### Keeping every need in view:
+
+The passage shows how a rich man's office door can hold the needs of a whole city. The poor of London needed meat and coal and a roof and families that stayed together and the two gentlemen needed the money to buy those things and Bob needed coal for his cell and wages to feed his family and Scrooge needed someone to break through the loneliness he called a wish and the singing boy needed a penny and a warm fire. When Scrooge answered every plea with nothing every one of these needs went unmet which means loneliness entered through the very door he wanted shut because a man who pushes everyone away pushes his own healing away too. A pro-human city would keep every need on the table by making sure no family's survival depends on a rich man's mood and by giving every boy at a keyhole a place by a fire.
+
+### The flourishing game in the counting-house:
+
+Two gentlemen ask a rich man for money for meat and coal for the poor and he points them to prisons which means the passage can be played as a flourishing game where the goal is that the poor of London and Bob and his family and the singing boy and Scrooge himself keep food and a safe home and deep conversation. The opponents are Scrooge's lifelong wish to be left alone and the institutions he calls useful and the cold.
+
+**The opening score:** Food and shelter score near zero for many thousands in London and low for Bob's family and strong for Scrooge. Deep conversation scores zero for Scrooge who has pushed away his nephew and his clerk and every visitor.
+
+**The book's first turn:** The opponent's tool is Scrooge's question about prisons. The gentleman answers plainly that there are plenty and that the workhouses are no answer.
+
+**The book's second turn:** The opponent's tool is Scrooge's nothing. The gentleman answers by offering him the chance to give anonymously and by telling him plainly that many would rather die than enter a workhouse.
+
+**The book's third turn:** The opponent's tool is Scrooge's claim that the poor are not his business. The gentlemen leave and Scrooge frightens the singing boy away which means the score stays near zero until the ghosts arrive that night.
+
+**An invented turn:** In this invented turn Bob slips the gentlemen a sixpence at the outer door. The invented answer is that the gentlemen write Bob Cratchit sixpence in their book and the sixpence buys a loaf for a family in Camden Town.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the merchant who tells the gentlemen to let the workhouses do their work. The invented answer is that the gentleman's plain words and the merchant's own memories bring a hundredweight of coal.
+
+**A third invented turn:** In this invented turn the opponent tries the cold that gnaws the singing boy's nose. The invented answer is that the workmen at the brazier make room for him and share a hot potato.
+
+**The closing score:** In the book Scrooge wakes on Christmas morning after the three spirits and finds the portly gentleman in the street and whispers a gift so large that the gentleman gasps and he sends a prize turkey to Bob's family and raises Bob's wages and turns into a second father to Tiny Tim. The open need in the closing score belongs to every person in a cold room tonight whose survival waits on a rich person's change of heart.
+
+### Through Bob Cratchit's side:
+
+Bob Cratchit was Scrooge's clerk who sat in a cold little cell copying letters with one small coal on his fire and tried to warm himself at a candle because Scrooge kept the coal box in his own room. The story shows Bob earning fifteen shillings a week to feed a wife and six little ones including a small boy named Tim who walks with a crutch and needs care the family cannot afford. Bob let Scrooge's nephew out and let the gentlemen in and wished Fred a merry Christmas while his employer called him a lunatic for it. The library names plainly that a man who works long hours for wages too small to keep his son well is being harmed by the employer who sets those wages. The library also honors Bob's warmth because a clerk who greets every visitor kindly from inside a freezing cell is keeping his heart open in a room built to close it.
+
+### A hearth with Silas Marner:
+
+*An invented crossover where Silas Marner from Silas Marner sits across from Scrooge by his meagre fire in his rooms later that evening before the ghost arrives*
+
+Silas Marner is a weaver from another novel in this library who was cast out by his friends and counted his gold every night alone for fifteen years until a golden-haired little girl toddled into his cottage out of the snow and he loved her and found that the gold mattered less than she did.
+
+**Silas:** Looking at Scrooge's single small coal. "You count it too. At night."
+
+**Scrooge:** "Count what?"
+
+**Silas:** "The money. I counted mine every night. I liked the feel of the coins. They never lied to me. People had."
+
+*Scrooge's inner evil genius: Throw him out. He's a beggar who wandered in. What if he wants money?*
+
+*Scrooge answers in his head: He hasn't asked for anything. He's looking at my fire like he knows it.*
+
+**Scrooge:** "Money is the one thing in this world that keeps its value."
+
+**Silas:** "That's what I thought. Then someone stole all of it. And I sat in my cottage and wept. And then a little girl walked in out of the snow and fell asleep on my hearth."
+
+*Silas's inner evil genius: He won't understand. He's a rich man. Rich men think gold is everything.*
+
+*Silas answers in his head: I thought gold was everything too and I had far less of it than he does.*
+
+**Silas:** "I loved her more than the gold. When the gold came back I didn't want to count it anymore."
+
+**Scrooge:** He is quiet a long time. "Two men stopped by today for the poor. I told them I wished to be left alone."
+
+**Silas:** "I wished that for fifteen years. It was granted every night. It was the coldest thing I ever had."
+
+*Scrooge's inner evil genius: Don't listen. He's a sentimental old fool.*
+
+*Scrooge answers out loud:* "What would you have me do?"
+
+**Silas:** "Open the door the next time someone knocks. You don't know who it might be."
+
+### The same counting-house on a phone screen:
+
+The counting-house has a modern twin in a wealthy person who receives a text from a neighborhood group asking for donations to buy space heaters and groceries for families whose heat was shut off in a cold snap and who types back I pay my taxes and that's what shelters are for and leaves the group. He may scroll past a photo of a family wrapped in blankets in a kitchen with the oven door open for warmth. The library names the screen version plainly because a phone can bring a neighbor's freezing kitchen into a rich man's hand and can also let him leave the group with one tap. The nearest better behavior is to ask the organizer what one space heater and one week of groceries cost and to send that amount and to ask whether any family needs a ride to a warming center. A person unsure what to say to a request he feels resentful about can rehearse with a chatbot several ways to answer that keep the door open.
+
+*An invented text exchange on that phone*
+
+**The organizer texts:** hi neighbor. 14 families on this street lost heat in the cold snap. $40 buys a space heater. $60 buys a week of groceries. anything helps.
+
+*His inner evil genius: Ignore it. If you give once they'll ask every month. What if they put your name in the group as a donor and everyone starts asking?*
+
+*He answers in his head: Fourteen families on my own street. I walk past their houses.* He types and deletes. Then he types again.
+
+**He replies:** how many heaters are left to buy. I'll cover four. and do any of them need a ride to the warming center tonight? I have a car.
+
+*The organizer's inner evil genius before replying: He left the group last year. He'll back out.*
+
+*The organizer answers in her head: He offered. I'll take him at his word and say thank you.*
+
+### Bob and the boy on the steps:
+
+*An invented conversation on the steps of the counting-house as Bob leaves for the night and finds the singing boy shivering in a doorway across the court*
+
+**Bob:** Wrapping his long white comforter around his neck. "You're the one who sang at the keyhole."
+
+*The boy's inner evil genius: He works for the man with the ruler. He'll chase you off too.*
+
+*The boy answers in his head: He's wearing a scarf and no coat. He's poor too.*
+
+**The boy:** "Yes sir. I got two lines out and no more."
+
+*Bob's inner evil genius: You've got fifteen shillings and six little ones and a goose to buy. You can't give anything.*
+
+*Bob answers in his head: I can give a penny and a song and a walk to the brazier. That costs a penny.*
+
+**Bob:** "They were two good lines. Here's a penny. And there's a fire on the main street where the workmen are mending the pipes. Walk there with me. I go that way."
+
+**The boy:** "Are you going home to a fire?"
+
+**Bob:** "To a very small one. And a very large family. And tomorrow a goose if Mrs. Cratchit can find one big enough for the whole family. What's your name?"
+
+*The boy's inner evil genius: Don't tell him. He'll report you.*
+
+*The boy answers in his head: He asked like he wants to know.*
+
+**The boy:** He tells him.
+
+**Bob:** "Then merry Christmas. I'll listen for you at the keyhole next year and I'll open the door myself."
+
+### The emotional family in the counting-house:
+
+*An invented scene among Scrooge's feelings after the gentlemen leave*
+
+Fear sits on the strongbox with both arms wrapped around it and says that every coin given is a coin lost and that poverty waits outside the door like the fog. Pride straightens Scrooge's cravat and says he showed those gentlemen. Grief stands in the corner where Marley's desk used to be and does not speak and has not spoken in seven years. Loneliness huddles by the single coal and keeps whispering a name that Scrooge has not said aloud since he was young. Love has been locked in a cupboard so long that it can barely breathe but it presses its face to the keyhole when the boy begins to sing and says the plan is to open the door and give the boy a shilling and send the gentlemen after him with a guinea and put a second coal on Cratchit's fire and walk to his nephew's house tomorrow. Fear says the money will run out. Love says the money has never once kept him warm. Grief lifts its head at the sound of the carol and Pride reaches for the ruler.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Scrooge ask whether there are no prisons might predict that he will give nothing. A reader who hears him wish to be left alone might predict that the wish will be answered in a way he does not expect.
+
+**An alternative route:** In a gentler invented branch Scrooge hears the carol at his keyhole and remembers his sister and opens the door and gives the boy a shilling.
+
+**What really happens:** Bob lets the nephew out and two portly gentlemen in and they ask whether Scrooge is Scrooge or Marley and he says Marley died seven years ago this night and they hope his generosity lives on and he frowns at the word and they ask for some slight provision for the poor and destitute because thousands lack necessities and he asks whether there are no prisons and no workhouses and whether the treadmill and the Poor Law are busy and is glad to hear they are and they say they want to buy the poor meat and drink and warmth at the time when want is sharpest and ask what to put him down for and he says nothing and they ask whether he wishes to be anonymous and he says he wishes to be left alone and that the idle poor must go to the workhouses and they say many would rather die and he says they had better do it and decrease the surplus population and that it is not his business and they leave and he feels better about himself and a boy with a frost-gnawed nose sings at his keyhole and he seizes a ruler and the boy runs into the fog.
+
+**Comparing the energies:** The gentle branch is warm and small and surprising because a miser who heard his sister in a carol could have warmed a boy and a clerk before any ghost arrived. The real route is foggy and bitter and clenched because a man asked plainly for meat and coal answered with prisons and death and got exactly what he wished which was to be left alone with his cold.
+
+### A ruler on the desk:
+
+Long after that Christmas Eve the counting-house in the foggy court is warm with a second coal. I picture a wooden ruler lying on Scrooge's desk where he set it down the next Christmas when a boy's voice drifted through the keyhole and he opened the door instead.
+
+Source: A Christmas Carol by Charles Dickens (1843) stave one from Project Gutenberg ebook 46 at https://www.gutenberg.org/ebooks/46 with a local copy in [the source texts folder](../source-texts/a-christmas-carol.txt).
 
 
 ---
@@ -20122,6 +20739,565 @@ If you notice a young person like Caddy, ink-stained, worn out and alone, you ca
 *Afterward:* Mrs. Jellyby chose distant causes over the children bruised and unfed in her own house, and in Imogen's story her mother chose galas and posts with four thousand likes over her daughter's science fair, which shows how admiration from strangers can reward a parent for looking far away. Children in such homes are told they're fine because they have food and a bed, and their loneliness for the deep connection of a parent who knows their heart goes unnamed. Nana Ruth's pierogies and her lawn chair beside the science fair table show what filled the gap, and a mother turning her phone face down on Thanksgiving night shows what can happen when the real sentence is finally said.
 
 Source: Bleak House, by Charles Dickens (1853), chapter 4, quoted from the [plain-text copy in the source texts folder](../source-texts/bleak-house.txt).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/bleak-house-but-where.md
+
+# But where
+
+**Emotional energy:** Dusty and shrill and circling with no exit because a barefoot crossing sweeper held by the arm in a stationer's narrow passage cries through grimy tears that he has been moving on since the day he was born while a calm constable repeats that his instructions are that the boy must move on and the kind stationer coughs his most helpless cough and asks the one question nobody in the room can answer which is where.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to a knock at the door from someone with nowhere else to go and to the people on both sides of that door which means a released prisoner refused at every inn and a boy ordered to move on with nowhere to move to and a mother with frozen bleeding feet at a senator's kitchen door and two gentlemen collecting for the poor at a rich man's office and a long line of men outside a workhouse that will let in twenty-two. Following the library's newest rule every page holds several separate conversations where each person carries a little inner evil genius (the little red figure on a person's shoulder from old cartoons) that whispers what if doubts and each person answers the doubt out loud or in thought. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Jo's cry as the plainest truth spoken in the novel and names plainly the hand on his arm and the threat of a cell for a boy whose one offense is having nowhere to stand.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Charles Dickens's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with bleak-house.
+
+1. [The passage](#the-passage)
+2. [Who holds a ragged boy by the arm](#who-holds-a-ragged-boy-by-the-arm)
+3. [Although he’s repeatedly told to won’t move on](#although-hes-repeatedly-told-to-wont-move-on)
+4. [I’m always a-moving on sar](#im-always-a-moving-on-sar)
+5. [Ever since I was born](#ever-since-i-was-born)
+6. [Where can I possibly move to sir more nor I do move](#where-can-i-possibly-move-to-sir-more-nor-i-do-move)
+7. [Therefore I am obliged to take him into custody](#therefore-i-am-obliged-to-take-him-into-custody)
+8. [As obstinate a young gonoph as I know](#as-obstinate-a-young-gonoph-as-i-know)
+9. [Beating his bare feet upon the floor of Mr. Snagsby’s passage](#beating-his-bare-feet-upon-the-floor-of-mr-snagsbys-passage)
+10. [Giving him a passionless shake](#giving-him-a-passionless-shake)
+11. [But where](#but-where-1)
+12. [Really that does seem a question](#really-that-does-seem-a-question)
+13. [My instructions don’t go to that](#my-instructions-dont-go-to-that)
+14. [The be-all and the end-all of your strange existence upon earth](#the-be-all-and-the-end-all-of-your-strange-existence-upon-earth)
+15. [You are by no means to move off Jo](#you-are-by-no-means-to-move-off-jo)
+16. [His forlornest cough expressive of no thoroughfare in any direction](#his-forlornest-cough-expressive-of-no-thoroughfare-in-any-direction)
+17. [No he don’t](#no-he-dont)
+18. [I can’t say that there’s any harm](#i-cant-say-that-theres-any-harm)
+19. [Suppressing the half-crown fact](#suppressing-the-half-crown-fact)
+20. [That’s a nice innocent place to live in ain’t it](#thats-a-nice-innocent-place-to-live-in-aint-it)
+21. [Who ud go and let a nice innocent lodging to such a reg’lar one as me](#who-ud-go-and-let-a-nice-innocent-lodging-to-such-a-reglar-one-as-me)
+22. [You are very poor ain’t you](#you-are-very-poor-aint-you)
+23. [I shook these two half-crowns out of him](#i-shook-these-two-half-crowns-out-of-him)
+24. [A young man he thieved another five while I was asleep](#a-young-man-he-thieved-another-five-while-i-was-asleep)
+25. [You don’t expect anybody to believe this](#you-dont-expect-anybody-to-believe-this)
+26. [I don’t expect nothink at all sir much but that’s the true hist’ry on it](#i-dont-expect-nothink-at-all-sir-much-but-thats-the-true-histry-on-it)
+27. [Will you engage for his moving on](#will-you-engage-for-his-moving-on)
+28. [I’m everyways agreeable sir](#im-everyways-agreeable-sir)
+29. [The sooner you’re five mile off the better for all parties](#the-sooner-youre-five-mile-off-the-better-for-all-parties)
+30. [Pointing generally to the setting sun as a likely place to move on to](#pointing-generally-to-the-setting-sun-as-a-likely-place-to-move-on-to)
+31. [From the closed door to the body](#from-the-closed-door-to-the-body)
+32. [The same passage with every inner evil genius speaking](#the-same-passage-with-every-inner-evil-genius-speaking)
+33. [A rehearsal on Holborn](#a-rehearsal-on-holborn)
+34. [A shop step on Holborn](#a-shop-step-on-holborn)
+35. [Keeping every need in view](#keeping-every-need-in-view)
+36. [The flourishing game in Cook's Court](#the-flourishing-game-in-cooks-court)
+37. [Through the constable's side](#through-the-constables-side)
+38. [An alley with Tom Canty](#an-alley-with-tom-canty)
+39. [The same passage on a phone screen](#the-same-passage-on-a-phone-screen)
+40. [Snagsby and Jo on the stairs](#snagsby-and-jo-on-the-stairs)
+41. [The emotional family in the passage](#the-emotional-family-in-the-passage)
+42. [Prediction and alternative route](#prediction-and-alternative-route)
+43. [A broom against a lamppost](#a-broom-against-a-lamppost)
+
+---
+
+## The passage:
+
+**Charles Dickens · *Bleak House* · Chapter XIX Moving On · Mr. Snagsby's house in Cook's Court London**
+
+Jo is a crossing sweeper who sweeps a path through the mud of a London street for passersby in exchange for pennies and who sleeps in Tom-all-Alone's which is a ruined street of collapsing houses where the poorest people in London crowd together. He cannot read and knows almost nothing except that he is to move on. Weeks ago a law copyist called Nemo died of an overdose of opium in a room above a rag shop and Jo was the one person who said Nemo had been kind to him and the law stationer Mr. Snagsby slipped Jo a half crown afterward without telling his wife. Then a lady dressed as a servant paid Jo a gold sovereign to show her where Nemo lived and died and was buried. Now Mr. Snagsby is hosting tea for a preacher named Mr. Chadband and his wife when the servant girl Guster whispers that he is wanted in the shop.
+
+[Read lines 11949–12087 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/bleak-house.txt#L11949-L12087) · [Project Gutenberg 1023](https://www.gutenberg.org/ebooks/1023)
+
+> Mr. Snagsby descends and finds the two ’prentices intently
+> contemplating a police constable, who holds a ragged boy by the arm.
+>
+> “Why, bless my heart,” says Mr. Snagsby, “what’s the matter!”
+>
+> “This boy,” says the constable, “although he’s repeatedly told to,
+> won’t move on—”
+>
+> “I’m always a-moving on, sar,” cries the boy, wiping away his grimy
+> tears with his arm. “I’ve always been a-moving and a-moving on, ever
+> since I was born. Where can I possibly move to, sir, more nor I do
+> move!”
+>
+> “He won’t move on,” says the constable calmly, with a slight
+> professional hitch of his neck involving its better settlement in his
+> stiff stock, “although he has been repeatedly cautioned, and
+> therefore I am obliged to take him into custody. He’s as obstinate a
+> young gonoph as I know. He WON’T move on.”
+>
+> “Oh, my eye! Where can I move to!” cries the boy, clutching quite
+> desperately at his hair and beating his bare feet upon the floor of
+> Mr. Snagsby’s passage.
+>
+> “Don’t you come none of that or I shall make blessed short work of
+> you!” says the constable, giving him a passionless shake. “My
+> instructions are that you are to move on. I have told you so five
+> hundred times.”
+>
+> “But where?” cries the boy.
+>
+> “Well! Really, constable, you know,” says Mr. Snagsby wistfully, and
+> coughing behind his hand his cough of great perplexity and doubt,
+> “really, that does seem a question. Where, you know?”
+>
+> “My instructions don’t go to that,” replies the constable. “My
+> instructions are that this boy is to move on.”
+>
+> Do you hear, Jo? It is nothing to you or to any one else that the
+> great lights of the parliamentary sky have failed for some few years
+> in this business to set you the example of moving on. The one grand
+> recipe remains for you—the profound philosophical prescription—the
+> be-all and the end-all of your strange existence upon earth. Move on!
+> You are by no means to move off, Jo, for the great lights can’t at
+> all agree about that. Move on!
+>
+> Mr. Snagsby says nothing to this effect, says nothing at all indeed,
+> but coughs his forlornest cough, expressive of no thoroughfare in any
+> direction. By this time Mr. and Mrs. Chadband and Mrs. Snagsby,
+> hearing the altercation, have appeared upon the stairs. Guster having
+> never left the end of the passage, the whole household are assembled.
+>
+> “The simple question is, sir,” says the constable, “whether you know
+> this boy. He says you do.”
+>
+> Mrs. Snagsby, from her elevation, instantly cries out, “No he don’t!”
+>
+> “My lit-tle woman!” says Mr. Snagsby, looking up the staircase. “My
+> love, permit me! Pray have a moment’s patience, my dear. I do know
+> something of this lad, and in what I know of him, I can’t say that
+> there’s any harm; perhaps on the contrary, constable.” To whom the
+> law-stationer relates his Joful and woeful experience, suppressing
+> the half-crown fact.
+>
+> “Well!” says the constable, “so far, it seems, he had grounds for
+> what he said. When I took him into custody up in Holborn, he said you
+> knew him. Upon that, a young man who was in the crowd said he was
+> acquainted with you, and you were a respectable housekeeper, and if
+> I’d call and make the inquiry, he’d appear. The young man don’t seem
+> inclined to keep his word, but—Oh! Here IS the young man!”
+>
+> Enter Mr. Guppy, who nods to Mr. Snagsby and touches his hat with the
+> chivalry of clerkship to the ladies on the stairs.
+>
+> “I was strolling away from the office just now when I found this row
+> going on,” says Mr. Guppy to the law-stationer, “and as your name was
+> mentioned, I thought it was right the thing should be looked into.”
+>
+> “It was very good-natured of you, sir,” says Mr. Snagsby, “and I am
+> obliged to you.” And Mr. Snagsby again relates his experience, again
+> suppressing the half-crown fact.
+>
+> “Now, I know where you live,” says the constable, then, to Jo. “You
+> live down in Tom-all-Alone’s. That’s a nice innocent place to live
+> in, ain’t it?”
+>
+> “I can’t go and live in no nicer place, sir,” replies Jo. “They
+> wouldn’t have nothink to say to me if I wos to go to a nice innocent
+> place fur to live. Who ud go and let a nice innocent lodging to such
+> a reg’lar one as me!”
+>
+> “You are very poor, ain’t you?” says the constable.
+>
+> “Yes, I am indeed, sir, wery poor in gin’ral,” replies Jo. “I leave
+> you to judge now! I shook these two half-crowns out of him,” says the
+> constable, producing them to the company, “in only putting my hand
+> upon him!”
+>
+> “They’re wot’s left, Mr. Snagsby,” says Jo, “out of a sov-ring as wos
+> give me by a lady in a wale as sed she wos a servant and as come to
+> my crossin one night and asked to be showd this ’ere ouse and the
+> ouse wot him as you giv the writin to died at, and the berrin-ground
+> wot he’s berrid in. She ses to me she ses ‘are you the boy at the
+> inkwhich?’ she ses. I ses ‘yes’ I ses. She ses to me she ses ‘can you
+> show me all them places?’ I ses ‘yes I can’ I ses. And she ses to me
+> ‘do it’ and I dun it and she giv me a sov’ring and hooked it. And I
+> an’t had much of the sov’ring neither,” says Jo, with dirty tears,
+> “fur I had to pay five bob, down in Tom-all-Alone’s, afore they’d
+> square it fur to give me change, and then a young man he thieved
+> another five while I was asleep and another boy he thieved ninepence
+> and the landlord he stood drains round with a lot more on it.”
+>
+> “You don’t expect anybody to believe this, about the lady and the
+> sovereign, do you?” says the constable, eyeing him aside with
+> ineffable disdain.
+>
+> “I don’t know as I do, sir,” replies Jo. “I don’t expect nothink at
+> all, sir, much, but that’s the true hist’ry on it.”
+>
+> “You see what he is!” the constable observes to the audience. “Well,
+> Mr. Snagsby, if I don’t lock him up this time, will you engage for
+> his moving on?”
+>
+> “No!” cries Mrs. Snagsby from the stairs.
+>
+> “My little woman!” pleads her husband. “Constable, I have no doubt
+> he’ll move on. You know you really must do it,” says Mr. Snagsby.
+>
+> “I’m everyways agreeable, sir,” says the hapless Jo.
+>
+> “Do it, then,” observes the constable. “You know what you have got to
+> do. Do it! And recollect you won’t get off so easy next time. Catch
+> hold of your money. Now, the sooner you’re five mile off, the better
+> for all parties.”
+>
+> With this farewell hint and pointing generally to the setting sun as
+> a likely place to move on to, the constable bids his auditors good
+> afternoon and makes the echoes of Cook’s Court perform slow music for
+> him as he walks away on the shady side, carrying his iron-bound hat
+> in his hand for a little ventilation.
+
+### Who holds a ragged boy by the arm:
+
+Mr. Snagsby walks down to find his two apprentices staring at a police constable who holds a ragged boy by the arm. The words show Jo held in a grip because the constable has arrested him. The library names plainly that a uniformed man holding a boy's arm is an armed agent of the government touching a person without his consent to take him toward a cell. The library also names that the apprentices stare which shows how a boy's arrest turns into a spectacle in a shop doorway. Who holds a ragged boy by the arm is the opening picture of a boy with no place to stand.
+
+### Although he’s repeatedly told to won’t move on:
+
+The constable says that the boy has been told many times to move on and will not. The words name Jo's offense because standing still in a public street is treated as a crime. The library names the charge plainly because a boy who has nowhere to sleep and nowhere to work is being arrested for remaining in one place. The library also names that move on is an order that assumes there is somewhere else to go. Although he's repeatedly told to won't move on is the whole charge against a boy with nowhere.
+
+### I’m always a-moving on sar:
+
+Jo cries that he has been moving on all his life and wipes his grimy tears with his arm. The words show Jo's despair because he has done nothing but move on his whole life. The library honors the tears as fully expressive grief because a boy who weeps while he explains himself is letting his whole mind and body show how tired and frightened he is. The library also names that the grime on his face shows a boy with no place to wash. I'm always a-moving on is a boy's whole life described in four words.
+
+### Ever since I was born:
+
+Jo says he has been moving and moving on ever since he was born. The words show how long Jo has been homeless because he cannot remember a time when he was allowed to stay. The library names plainly that a boy who has been moved on since birth has never had a bed or a door or a family table of his own. The library also names that ever since I was born makes the order to move on an order he has obeyed his whole life. Ever since I was born is a life without a single place to rest.
+
+### Where can I possibly move to sir more nor I do move:
+
+Jo asks where he can possibly move to more than he already does. The words are the plainest question in the novel because nobody has told him where he is allowed to be. The library honors the question because a boy who asks where he is allowed to exist is naming the cruelty of a city with no room for him. The library also names that the question deserves an answer from every adult in the passage. Where can I possibly move to is a boy asking the city for a place on the map.
+
+### Therefore I am obliged to take him into custody:
+
+The constable says calmly that the boy has been repeatedly cautioned and so he is obliged to take him into custody. The words show the constable treating the arrest as a duty because he has been told to clear the streets. The library gives the constable no benefit of the doubt because he holds the power to lock a boy in a cell and chooses to use it against a boy whose crime is standing still. The library also names plainly that custody means a cell with a locked door and no promise of food. Obliged to take him into custody is a man with power calling his own choice a duty.
+
+### As obstinate a young gonoph as I know:
+
+The constable calls Jo as obstinate a young gonoph as he knows which means a young thief. The words label Jo a thief because the constable assumes the worst about a poor boy. The library names the label plainly because calling a boy a thief without evidence can follow him into every courtroom and shut every door. The library also names that obstinate here means a boy who keeps returning to the few places he knows. As obstinate a young gonoph as I know is a label stuck on a boy before anyone asks him a question.
+
+### Beating his bare feet upon the floor of Mr. Snagsby’s passage:
+
+Jo cries oh my eye and asks where he can move to and clutches his hair desperately and beats his bare feet on the floor of Mr. Snagsby's passage. The words show Jo's whole body in despair because he clutches his hair and stamps. The library honors the despair as fully expressive because a boy who tears at his hair and stamps his bare feet is letting his frustration out without striking anyone. The library also names that his feet are bare which means he walks the cold London mud without shoes. Beating his bare feet upon the floor is a boy's despair with nowhere to go but the floorboards.
+
+### Giving him a passionless shake:
+
+The constable threatens to make short work of Jo if he keeps up the noise and gives him a passionless shake and says his instructions are that Jo must move on and that he has told him so five hundred times. The words show the constable shaking a boy's body while staying calm. The library names the shake plainly as physical force used on a boy who has harmed no one and names the threat of short work as a threat of more force. The library also names that passionless means the constable does it without anger which shows how ordinary such force has grown for him. Giving him a passionless shake is force applied to a boy's body as calmly as one might shake a rug.
+
+### But where:
+
+Jo cries but where. The words are the title of this page because they hold the question that no adult in the house can answer. The library honors the two words as the heart of the novel because a boy who keeps asking where he may go is naming the missing place that every person needs. The library also names that the question is short and plain and true which is the shape of most cries for shelter. But where is the question every unhoused person carries.
+
+### Really that does seem a question:
+
+Mr. Snagsby says wistfully with his cough of perplexity that the question really does seem a question and asks where. The words show Snagsby siding with Jo gently because he sees that the boy has a point. The library honors the question because a respectable man who repeats a ragged boy's question to a constable is lending the boy his voice. The library also names that Snagsby's cough shows how timid his courage is in front of authority and his wife. Really that does seem a question is a kind man repeating a boy's question as loudly as he dares.
+
+### My instructions don’t go to that:
+
+The constable answers that his instructions do not go to where and that his instructions are that the boy is to move on. The words show the constable hiding behind his instructions because he has no answer. The library names plainly that a man who arrests a boy for having nowhere to go and says that where is not his concern owns that refusal himself because he chose to enforce an order with no destination. The library gives no benefit of the doubt to the people who wrote the instructions or to the man who carries them out because together they hold the power to cage a boy. My instructions don't go to that is the sound of a man refusing to answer the one question that matters.
+
+### The be-all and the end-all of your strange existence upon earth:
+
+The narrator speaks to Jo directly and says that the great lights of Parliament have failed for years to set him an example of moving on but that the one grand recipe remains for him which is move on and that this is the be-all and end-all of his strange existence upon earth. The words show the narrator mocking the leaders who give the poor nothing but an order. The library honors the narrator's anger because a writer who turns to a boy on the page and names the cruelty of his whole society is speaking for the boy. The library also names that the great lights of Parliament are the men with power over London's streets who argued for years and did nothing for Jo. The be-all and the end-all is a whole government's answer to poverty reduced to two words.
+
+### You are by no means to move off Jo:
+
+The narrator adds that Jo is by no means to move off because the great lights cannot agree about that and so he must move on. The words show the trap Jo is caught in because he may not stay and may not leave London and may not rest. The library names plainly that a boy who is forbidden to stay anywhere and given nowhere to go has been sentenced to walk forever. The library also names that the men who cannot agree are the same men whose disagreement keeps Jo on the street. You are by no means to move off is the second half of a trap with no door.
+
+### His forlornest cough expressive of no thoroughfare in any direction:
+
+Mr. Snagsby says nothing and coughs his most forlorn cough which expresses no way through in any direction. The words show Snagsby's helplessness because he sees no answer. The library honors the cough as a fully valid reaction because a person whose body says what his words cannot is feeling the trap in his own way. The library also names that no thoroughfare in any direction is the exact situation Jo lives in every day. His forlornest cough is a kind man's body saying that there is no road for this boy.
+
+### No he don’t:
+
+The constable asks whether Snagsby knows the boy because the boy says so and Mrs. Snagsby cries from the stairs no he does not. The words show Mrs. Snagsby denying the boy at once because she suspects her husband of secrets. The library names plainly that a woman who denies knowing a boy facing a cell is risking his freedom to protect her pride. The library also names that her suspicion grows from her own fears about her husband which have nothing to do with Jo. No he don't is a door slammed from the top of the stairs.
+
+### I can’t say that there’s any harm:
+
+Mr. Snagsby pleads with his little woman to be patient and tells the constable that he knows something of the lad and cannot say there is any harm in him and perhaps the contrary. The words show Snagsby defending Jo gently because he speaks up despite his wife. The library honors the defense because a timid man who contradicts his wife on the stairs to protect a ragged boy is finding courage he rarely uses. The library also names that perhaps on the contrary means Snagsby believes the boy is good. I can't say that there's any harm is a small brave word spoken for a boy.
+
+### Suppressing the half-crown fact:
+
+Snagsby tells the constable what he knows of the boy while leaving out the half crown he once gave him. The words show Snagsby hiding his kindness because his wife would be angry. The library honors the half crown as real care and names that a kindness hidden from a spouse keeps the giver anxious. The library also names that Snagsby tells the story twice and hides the half crown both times which shows how afraid he is. Suppressing the half-crown fact is generosity kept secret in its own house.
+
+### That’s a nice innocent place to live in ain’t it:
+
+The constable says he knows where Jo lives down in Tom-all-Alone's and asks sarcastically whether that is a nice innocent place to live. The words show the constable mocking the boy's home because the street is known for crime and disease. The library names plainly that mocking a boy for living in the one place that will have him is blaming him for his poverty. The library also names that Tom-all-Alone's was a street of collapsing houses where fever spread which means Jo sleeps where his body is in danger every night. That's a nice innocent place to live in is a man with a home mocking a boy without one.
+
+### Who ud go and let a nice innocent lodging to such a reg’lar one as me:
+
+Jo answers that he cannot go and live in a nicer place because nobody would let a nice innocent lodging to someone like him. The words show Jo naming the reason he lives where he does because no landlord would rent to him. The library honors the answer because a boy who explains plainly why he sleeps in the worst street in London is telling the truth about who decides where poor people live. The library also names that landlords who refuse a boy because he looks poor are choosing to keep him in danger. Who ud go and let a nice innocent lodging is a boy naming the doors that closed before he was old enough to knock.
+
+### You are very poor ain’t you:
+
+The constable asks whether Jo is very poor and Jo says yes very poor in general. The words show the constable setting a trap because he is about to show money. The library honors Jo's plain answer because a boy who admits poverty to the man arresting him is telling the truth even when it may hurt him. The library also names that very poor in general is Jo's whole life summed up in his own words. You are very poor is a question asked to catch a boy rather than to help him.
+
+### I shook these two half-crowns out of him:
+
+The constable produces two half crowns and says he shook them out of Jo by putting his hand on him. The words show the constable using the money as proof that Jo is a liar or a thief because a poor boy should not have coins. The library names plainly that shaking coins out of a boy is force used to search his body and take what he has. The library also names that the money is real money Jo earned by guiding a stranger which the constable assumes was stolen. I shook these two half-crowns out of him is a search by force presented as a joke.
+
+### A young man he thieved another five while I was asleep:
+
+Jo explains that the half crowns are what is left of a gold sovereign a lady gave him for showing her the places where Nemo lived and died and was buried and that he had to pay five shillings to get change and a young man stole five more while he slept and a boy stole ninepence and the landlord treated everyone to drinks with more. The words show how much of Jo's money was taken from him because everyone in Tom-all-Alone's took a piece. The library names plainly that a boy sleeping in a lodging where his money is stolen while he sleeps has no safe place to keep anything he earns. The library also names that Jo tells the whole story plainly without hiding anything. A young man he thieved another five while I was asleep is a boy describing how the poor are robbed by the poor.
+
+### You don’t expect anybody to believe this:
+
+The constable asks whether Jo expects anyone to believe the story about the lady and the sovereign. The words show the constable dismissing Jo's truth because a lady paying a crossing sweeper a sovereign sounds impossible. The library names plainly that disbelieving a poor boy's account because it is unusual is a way of making his truth worthless. The library also names that the story is true because the reader knows the lady was real. You don't expect anybody to believe this is a man with power deciding that a poor boy cannot be telling the truth.
+
+### I don’t expect nothink at all sir much but that’s the true hist’ry on it:
+
+Jo answers that he does not expect anything at all but that it is the true history of it. The words show Jo's hopelessness and his honesty together because he expects nothing and tells the truth anyway. The library honors the answer because a boy who tells the truth while expecting to be disbelieved is holding on to the one thing nobody can take from him. The library also names that I don't expect nothink at all is the sound of a boy who has learned to hope for nothing. That's the true hist'ry on it is a boy's truth spoken into a room that will not believe him.
+
+### Will you engage for his moving on:
+
+The constable says if he does not lock Jo up this time will Mr. Snagsby promise that the boy will move on and Mrs. Snagsby cries no from the stairs and Snagsby pleads with her and tells the constable he has no doubt the boy will move on. The words show Snagsby trading the boy's freedom for a promise that Jo will disappear because it is the one bargain offered. The library honors Snagsby for keeping Jo out of a cell and names that the bargain sends a barefoot boy back into the streets with nowhere to go. The library also names that Mrs. Snagsby's no from the stairs would have sent Jo to a cell. Will you engage for his moving on is a bargain that frees a boy into homelessness.
+
+### I’m everyways agreeable sir:
+
+Jo says he is everyways agreeable. The words show Jo agreeing to anything because he wants to escape the cell. The library honors the agreement as a survival choice because a boy facing a cell will promise whatever keeps him out of it. The library also names that everyways agreeable describes a boy who has learned that arguing with power brings force. I'm everyways agreeable is a boy saying yes to keep his freedom.
+
+### The sooner you’re five mile off the better for all parties:
+
+The constable tells Jo to take his money and to remember he will not get off so easily next time and that the sooner he is five miles off the better for all parties. The words show the constable's final order because he wants Jo out of the district. The library names plainly that five miles off means a barefoot boy walking out of the one neighborhood he knows into places where he knows no one. The library also names that all parties do not include Jo because nobody in the conversation asked what would be better for him. The sooner you're five mile off is a city pushing a boy toward its edges.
+
+### Pointing generally to the setting sun as a likely place to move on to:
+
+The constable points to the setting sun as a likely place to move on to and walks away fanning himself with his hat. The words show the constable's contempt because he sends the boy toward the sunset as if it were an address. The library names the gesture plainly because pointing a homeless boy at the sunset is a joke made at the expense of a person who will sleep outdoors that night. The library also names that the constable walks home to his own supper and bed. Pointing to the setting sun is the one address a city gave a boy that evening.
+
+### From the closed door to the body:
+
+The full chain from the closed door to the body runs like this: a boy grew up with no parents and no home and sweeps mud for pennies and sleeps in a ruined street where fever spreads and thieves take his coins while he sleeps and when he stands still in a street the constables seize him and shake him and threaten him with a cell which means he must keep walking barefoot through London with no place to rest his body and no safe place to keep his money and no adult who will tell him where he may sleep. The novel shows where the chain leads because Jo catches a fever in Tom-all-Alone's and carries it to the people who later shelter him and is moved on again and again while sick until he dies on a borrowed bed. The library gives no benefit of the doubt to the members of Parliament and the officials who argued for years while boys and girls slept in collapsing houses because they held the power to house every one of them. The pro-human answer is a city where a constable who finds a boy standing still asks him where he sleeps and walks him to a warm room and a meal and where where is a question with an answer on every street corner.
+
+### The same passage with every inner evil genius speaking:
+
+*An invented replay of the scene in Mr. Snagsby's passage with each person's little inner evil genius whispering and each person answering it*
+
+The constable holds Jo's arm and Jo's bare feet are cold on the floorboards.
+
+*Jo's inner evil genius: Run. Twist your arm and run. What if they lock you up and you never get out? What if they say you stole the sovereign and send you to the hulks?*
+
+*Jo answers in his head: If I run he'll catch me and it'll be worse. Mr. Snagsby knows me. Mr. Snagsby gave me half a crown.*
+
+**Jo:** "I'm always a-moving on sir! Where can I move to?"
+
+*The constable's inner evil genius: He's crying to make a fuss. Shake him. Show the shopkeepers you're firm. What if your sergeant hears you let a gonoph go?*
+
+*The constable answers in his head: My instructions are to move him on.* He does not ask himself where.
+
+**The constable:** He shakes the boy without heat. "My instructions are that you're to move on."
+
+**Jo:** "But where?"
+
+*Mr. Snagsby's inner evil genius: Say nothing. Your little woman is on the stairs. What if she finds out about the half crown? What if she thinks the boy has something to do with your secrets?*
+
+*Mr. Snagsby answers in his head: It's a fair question. Somebody ought to ask it out loud.*
+
+**Mr. Snagsby:** Coughing. "Really constable. That does seem a question. Where?"
+
+*Mrs. Snagsby's inner evil genius: Your husband knows this ragged boy. He's been hiding something. Deny it. Say no.*
+
+*Mrs. Snagsby answers in her head: I'll say no and find out the rest later.*
+
+**Mrs. Snagsby:** "No he don't!"
+
+*Mr. Snagsby's inner evil genius: Agree with her. Peace in the house.*
+
+*Mr. Snagsby answers in his head: Peace in the house costs this boy a cell. I'll say a little.*
+
+**Mr. Snagsby:** "My little woman. Permit me. I know something of this lad. I can't say there's any harm in him."
+
+*The constable's inner evil genius: Show them the half crowns. Prove he's a thief.*
+
+*The constable answers in his head: A boy like this with money. He must have stolen it.*
+
+**Jo:** "I don't expect nothink at all sir. But that's the true hist'ry on it."
+
+*Jo's inner evil genius: They'll never believe you. Nobody believes you.*
+
+*Jo answers in his head: Then I'll have told the truth anyway. It's the one thing I've got that nobody shook out of me.*
+
+### A rehearsal on Holborn:
+
+*An invented rehearsal of the moment hours earlier when the constable first found Jo standing still on Holborn*
+
+Jo leans against a lamppost on Holborn with his broom under his arm and his bare feet black with mud.
+
+**The constable:** "Move on."
+
+*The constable's inner evil genius: Same boy as yesterday. Same as the day before. Take him in. That's the instructions.*
+
+*The constable answers in his head: Five hundred times I've said move on. Five hundred times he's moved. Maybe the instruction is wrong and not the boy.*
+
+In this invented rehearsal the constable crouches down to the boy's height.
+
+**The constable:** "Where do you sleep son?"
+
+*Jo's inner evil genius: Don't tell him. He'll raid the place. He'll take your money.*
+
+*Jo answers in his head: He's never asked me anything before. He's asking.*
+
+**Jo:** "Tom-all-Alone's. When there's room. When there ain't I sleep in a doorway."
+
+**The constable:** "When did you eat?"
+
+**Jo:** "Yesterday."
+
+The constable buys two hot potatoes from a cart and gives one to Jo and eats the other himself standing beside him. The rehearsal ends with the constable walking Jo to the ragged school in Field Lane where a teacher gives boys bread and a bench to sleep on and with Jo asking whether he can return tomorrow and the teacher saying yes because a boy who has somewhere to go stops being told to move on.
+
+### A shop step on Holborn:
+
+*An invented conversation on Holborn that afternoon just before the constable arrives*
+
+**The evil genius:** A shopkeeper standing in his doorway. "Get off my step you little gonoph. Customers won't walk in with a ragged thing like you on the step. I'll call the constable. They ought to clear the lot of you out of Holborn."
+
+*The evil genius's inner evil genius: What if the boy really has nowhere and you're the reason he's arrested? What if your own boy ended up like that?*
+
+*The evil genius answers in his head: My boy has a bed. This one's not my business.*
+
+**The speaker:** A woman selling oranges from a basket nearby. "Get off my step is a way of saying this boy has no right to stand anywhere. Customers won't walk in treats a starving boy as bad for trade. And clear the lot of you out of Holborn doesn't say where they're to be cleared to."
+
+*The speaker's inner evil genius: Mind your own oranges. The shopkeeper will complain about you next. What if the constable takes you in for interfering? You've got nothing but a basket and your mouth.*
+
+*The speaker answers in her head: A basket and my mouth are what I'll use. I won't lay a hand on anyone. If my words aren't enough the boy will at least have heard one grown woman say he has a right to stand somewhere.*
+
+**The evil genius:** "You're a sharp one. Sharp people know a thief when they see one."
+
+**The speaker:** "Thank you for calling me sharp and a sharp woman can see that a boy who sweeps crossings for pennies is working and not thieving. Here's what I'd do. Let him stand against my wall where he won't block your door. Give him an orange. And if the constable shows up I'll tell him the boy's with me and ask him where he means the boy to go. Boy. There's a ragged school in Field Lane with bread and a bench. Try there tonight."
+
+*Jo's inner evil genius: She wants something. Nobody gives oranges for nothing.*
+
+*Jo answers in his head: She gave it already. She didn't ask for anything back.*
+
+**The evil genius:** After a long pause. "I was on the streets when I was his age. A tailor took me in and worked me fourteen hours a day for my bed. I swore I'd never be on a step again. I suppose I can't bear to see one."
+
+**The speaker:** "A boy on a step and a tailor working you fourteen hours for a bed and a promise to never be there again sounds so lonely and I'm sorry. You built a shop with your own hands and you know exactly what that boy is living through and those are real gifts. You could tell him about the tailor and maybe find him a fair trade."
+
+### Keeping every need in view:
+
+The passage shows how one boy in a narrow passage can hold the needs of a whole household and a whole city. Jo needed a place to stand and sleep and keep his money safe and food and shoes and someone to believe him and the constable needed to keep his job and Mr. Snagsby needed peace with his wife and freedom to be kind and Mrs. Snagsby needed relief from her suspicions and the apprentices and Guster needed to learn what adults do with a frightened boy and London needed a way to house its poorest people. When the men with power answered poverty with an order to move on Jo's need for shelter and safety went unmet which means loneliness entered through the word where that nobody would answer. A pro-human city would keep every need on the table by giving every constable a list of warm rooms to walk a boy to instead of instructions to push him along.
+
+### The flourishing game in Cook's Court:
+
+A barefoot boy held by a constable asks where he may go and nobody answers which means the passage can be played as a flourishing game where the goal is that Jo and Snagsby and the constable and the household keep food and a safe home and deep conversation. The opponents are the instruction to move on and Mrs. Snagsby's suspicion and the city's habit of treating poverty as a crime.
+
+**The opening score:** Food and shelter score near zero for Jo who sleeps where thieves rob him and strong for every adult in the passage. Deep conversation between Jo and any adult scores near zero because nobody has asked him a real question.
+
+**The book's first turn:** The opponent's tool is the constable's threat of custody. Jo answers with his cry of where.
+
+**The book's second turn:** The opponent's tool is Mrs. Snagsby's no from the stairs. Snagsby answers by saying he knows the boy and sees no harm in him.
+
+**The book's third turn:** The opponent's tool is the constable's disbelief about the sovereign. Snagsby answers by promising that Jo will move on and the constable lets him go which means Jo keeps his freedom while food and shelter stay near zero until Snagsby loads him with leftover meat from the tea table.
+
+**An invented turn:** In this invented turn Snagsby slips Jo a note with the address of the ragged school in Field Lane along with the meat. The invented answer is that Jo sleeps on a bench indoors for the first time in weeks.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the fever spreading through Tom-all-Alone's. The invented answer is that the teacher at the ragged school sends for a doctor when Jo begins to shiver and keeps him away from the infected houses.
+
+**A third invented turn:** In this invented turn the opponent tries the constable's next order to move on. The invented answer is that Jo tells the constable plainly that he sleeps at the ragged school in Field Lane and the constable writes it down and leaves him alone.
+
+**The closing score:** In the book Jo eats his leftover meat at Blackfriars Bridge looking up at the gold cross on St. Paul's and later catches the fever and dies after being moved on again and again. The open need in the closing score belongs to every person told to move on tonight by someone who will not say where.
+
+### Through the constable's side:
+
+The constable was a London policeman whose orders were to keep the streets clear of loitering beggars and boys and who had told Jo to move on hundreds of times before he finally seized him on Holborn. The novel shows him calm and stiff in his collar and certain that a ragged boy with money must be a thief and willing to shake a boy and threaten him with a cell and mock his home. The library gives the constable no benefit of the doubt because he carried the power to cage Jo and chose to use it on a boy whose crime was standing still and because his instructions do not excuse him since he owned the choice to enforce them. The library also names that when Jo asked where the constable said his instructions did not go to that which shows a man who had stopped asking where long ago. The library names plainly that the people who wrote his instructions and the men who argued in Parliament while boys slept in ruins share the weight of that refusal with him.
+
+### An alley with Tom Canty:
+
+*An invented crossover where Tom Canty from The Prince and the Pauper sits beside Jo on the steps of Blackfriars Bridge that evening*
+
+Tom Canty is a pauper boy from another novel in this library who grew up in a filthy court off Pudding Lane where his father beat him when he walked home without money from begging and who by chance traded clothes with a prince and lived for weeks in the palace being served and listened to.
+
+**Tom:** Sitting beside Jo. "What're you eating?"
+
+**Jo:** Hugging the meat to his chest. "Mr. Snagsby gave it me. The constable said I'm to move on five mile."
+
+*Jo's inner evil genius: He'll take your meat. Every boy takes your money.*
+
+*Jo answers in his head: He's thin like me. I'll share the bone.*
+
+**Tom:** "My father used to beat me if I walked in with no pennies. So I'd stay out all night instead. The watchmen moved me on too."
+
+**Jo:** "Where'd you go?"
+
+**Tom:** "Once I went to the palace gate to look at the prince. And he let me in. For a few weeks I was the prince by mistake. People brought me food on gold plates and asked what I thought."
+
+*Tom's inner evil genius: He won't believe you. Nobody believes a pauper who says he was a prince.*
+
+*Tom answers in his head: He told a constable about a lady with a sovereign and nobody believed him either. He'll believe me.*
+
+**Jo:** "I believe it. A lady give me a sovereign."
+
+**Tom:** "Then here's what I learned in the palace. When I asked questions people answered. When I was hungry somebody brought food without me asking twice. The one difference between me and the prince was which door he and I were standing behind."
+
+*Jo's inner evil genius: There ain't no door for you.*
+
+*Jo answers out loud:* "Is there a door for me somewhere?"
+
+**Tom:** "There's a ragged school in Field Lane. They let boys in. I'll walk you there."
+
+### The same passage on a phone screen:
+
+The passage has a modern twin in a teenager who has been sleeping in a train station for a week and is told by a security guard at midnight to move along because loitering is not allowed and who asks where and is told not here. He may sit on the curb outside and search the phone that has eight percent battery for anywhere open all night and find nothing. The library names the screen version plainly because a phone can show a young person a map of a whole city with no pin that says you may rest here. The nearest better behavior is for the teenager to call or text 211 for the nearest youth shelter and to know that the National Runaway Safeline answers young people who have nowhere to go and that a library or hospital waiting room may let a person sit until morning. A young person unsure what to say to the guard can rehearse with a chatbot several ways to ask where he is allowed to be.
+
+*An invented text exchange on that phone*
+
+**He texts a youth shelter hotline:** security kicked me out of the station. said move along. I asked where and he said not here. its 12:40. 8% battery.
+
+*His inner evil genius: They'll call your stepmom. They'll call the cops. What if they send you back?*
+
+*He answers in his head: It's cold and I've got 8 percent. I'll ask and see what they say.* He presses send.
+
+**The hotline replies:** you did the right thing texting. the center doesn't call your family without talking to you first. there's a youth drop-in center 6 blocks north open all night with a phone charger and food. want me to text you the address and let them know you're on your way?
+
+*The hotline worker's inner evil genius before she sent it: He might be lying about his age. What if this gets you in trouble?*
+
+*The hotline worker answers in her head: A teenager at 12:40 with 8 percent battery needs an address not a quiz.*
+
+### Snagsby and Jo on the stairs:
+
+*An invented conversation on the back stairs after the constable leaves while Mr. Snagsby loads Jo with leftover meat*
+
+**Mr. Snagsby:** Wrapping cold beef in a paper. "Here my lad. And here. Not to put too fine a point upon it the bread too."
+
+*Mr. Snagsby's inner evil genius: Your little woman will see. She'll ask what you're doing with the boy. What if she counts the beef?*
+
+*Mr. Snagsby answers in his head: Let her count. The boy hasn't eaten.*
+
+**Jo:** "Am I to move on now sir?"
+
+*Jo's inner evil genius: He'll say yes. He promised the constable you would.*
+
+*Jo answers in his head: He's giving me meat. Ask him where.*
+
+**Jo:** "Where should I go?"
+
+**Mr. Snagsby:** He coughs his forlornest cough and then stops coughing. "I don't know Jo. I truly don't. But there's a ragged school in Field Lane. They take boys in. Go there tonight and if they turn you away walk to the back door here on Sunday after dark and knock twice and I'll find you something."
+
+*Mr. Snagsby's inner evil genius: You just promised a gonoph your back door. Your wife will have a fit.*
+
+*Mr. Snagsby answers in his head: She will. And I'll tell her the truth about the half crown and the boy at last. It's time I stopped suppressing facts in my own house.*
+
+### The emotional family in the passage:
+
+*An invented scene among Jo's feelings while the constable holds his arm*
+
+Fear grips Jo's other arm and says the cell is waiting and nobody will ever let him out. Despair tears at his hair and stamps his bare feet on the floorboards and asks the same question over and over. Shame looks down at his muddy toes and whispers that the apprentices are staring at the boy with no shoes. Confusion scratches its head and says it has moved on its whole life so why is it in trouble for moving on. Hope stands at the bottom of the stairs looking up at Mr. Snagsby who once gave half a crown. Love is very small in Jo and has hardly ever been fed but it remembers Nemo who used to say a kind word and it says the plan is to tell the whole true history even if nobody believes it and to agree to anything that keeps him out of the cell and to take whatever food the kind man offers and to find somewhere to eat it where the river runs. Fear says nobody will ever tell him where. Love says the kind man asked where out loud and that is the first time anyone did.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees the constable holding Jo's arm might predict that he will be taken to a cell. A reader who hears Mrs. Snagsby cry no from the stairs might predict that Snagsby will abandon him.
+
+**An alternative route:** In a gentler invented branch the constable crouches down on Holborn and asks Jo where he sleeps and walks him to the ragged school in Field Lane.
+
+**What really happens:** Snagsby finds a constable holding Jo by the arm because he will not move on and Jo cries that he has been moving on since he was born and asks where he can move and beats his bare feet on the floor and the constable shakes him and says his instructions are that he must move on and Jo cries but where and Snagsby says that does seem a question and the constable says his instructions do not go to that and the narrator mocks Parliament for giving Jo nothing but move on and Snagsby coughs his most helpless cough and Mrs. Snagsby denies knowing the boy and Snagsby says he sees no harm in him and hides the half crown and the constable mocks Tom-all-Alone's and shakes two half crowns out of Jo and Jo tells of the lady and the sovereign and the thefts and says he expects nothing but it is the true history and the constable lets him go on Snagsby's promise that he will move on and points him toward the setting sun.
+
+**Comparing the energies:** The gentle branch is quiet and warm and early because a constable who asked one question could have walked a boy to a bench and bread. The real route is dusty and shrill and circling with no exit because a whole household heard a boy ask where and the kindest man in it could answer with nothing but a cough and some leftover meat.
+
+### A broom against a lamppost:
+
+Long after that afternoon the crossing on Holborn is swept by other boys. I picture a worn broom leaning against a lamppost and a pair of bare footprints in the mud leading away toward the river and the gold cross on St. Paul's shining far above them out of reach.
+
+Source: Bleak House by Charles Dickens (1853) chapter 19 from Project Gutenberg ebook 1023 at https://www.gutenberg.org/ebooks/1023 with a local copy in [the source texts folder](../source-texts/bleak-house.txt).
 
 
 ---
@@ -63318,6 +64494,687 @@ Source: Les Misérables, by Victor Hugo (1862), translated by Isabel F. Hapgood,
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-where-would-you-have-me-go.md
+
+# Where would you have me go
+
+**Emotional energy:** Firelit and cold at the edges and closing like a fist because a man who has walked twelve leagues since sunrise with money in his pocket sits by an inn's blazing kitchen fire smelling partridges and trout on the spit while the landlord quietly sends a boy to the town hall and then bends to his ear and says go away and the man is turned out of a second inn and stoned by boys in the street and finally rings the bell at the prison asking for a bed and hears that he must get himself arrested to be let in.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to a knock at the door from someone with nowhere else to go and to the people on both sides of that door which means a released prisoner refused at every inn and a boy ordered to move on with nowhere to move to and a mother with frozen bleeding feet at a senator's kitchen door and two gentlemen collecting for the poor at a rich man's office and a long line of men outside a workhouse that will let in twenty-two. Following the library's newest rule every page holds several separate conversations where each person carries a little inner evil genius (the little red figure on a person's shoulder from old cartoons) that whispers what if doubts and each person answers the doubt out loud or in thought. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Jean Valjean's patience and names plainly the yellow passport and the closed doors and the stones that left a hungry man sleeping outside in the mountain cold.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Victor Hugo's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with les-miserables.
+
+1. [The passage](#the-passage)
+2. [All the stoves were lighted](#all-the-stoves-were-lighted)
+3. [Food and lodging](#food-and-lodging)
+4. [By paying for it](#by-paying-for-it)
+5. [I have money](#i-have-money)
+6. [The evenings are cold there in October](#the-evenings-are-cold-there-in-october)
+7. [Will dinner be ready soon](#will-dinner-be-ready-soon)
+8. [Like a person who is expecting a reply](#like-a-person-who-is-expecting-a-reply)
+9. [I cannot receive you sir](#i-cannot-receive-you-sir)
+10. [Put me in the stable](#put-me-in-the-stable)
+11. [A corner of the loft then a truss of straw](#a-corner-of-the-loft-then-a-truss-of-straw)
+12. [But I am dying of hunger](#but-i-am-dying-of-hunger)
+13. [There is enough food there for twenty](#there-is-enough-food-there-for-twenty)
+14. [I am at an inn I am hungry and I shall remain](#i-am-at-an-inn-i-am-hungry-and-i-shall-remain)
+15. [Do you want me to tell you your name](#do-you-want-me-to-tell-you-your-name)
+16. [I am in the habit of being polite to every one](#i-am-in-the-habit-of-being-polite-to-every-one)
+17. [Keeping close to the houses like a sad and humiliated man](#keeping-close-to-the-houses-like-a-sad-and-humiliated-man)
+18. [Pointing him out with his finger](#pointing-him-out-with-his-finger)
+19. [People who are crushed do not look behind them](#people-who-are-crushed-do-not-look-behind-them)
+20. [All at once he felt the pangs of hunger sharply](#all-at-once-he-felt-the-pangs-of-hunger-sharply)
+21. [The traveller dare not enter by the street door](#the-traveller-dare-not-enter-by-the-street-door)
+22. [Some one who wants supper and bed](#some-one-who-wants-supper-and-bed)
+23. [A vague appearance of comfort](#a-vague-appearance-of-comfort)
+24. [Redoubling his gait](#redoubling-his-gait)
+25. [You are going to get out of here](#you-are-going-to-get-out-of-here)
+26. [Ah You know](#ah-you-know)
+27. [Where would you have me go](#where-would-you-have-me-go-1)
+28. [Elsewhere](#elsewhere)
+29. [Threw stones at him](#threw-stones-at-him)
+30. [The prison is not an inn](#the-prison-is-not-an-inn)
+31. [Get yourself arrested and you will be admitted](#get-yourself-arrested-and-you-will-be-admitted)
+32. [From the closed door to the body](#from-the-closed-door-to-the-body)
+33. [The same inn kitchen with every inner evil genius speaking](#the-same-inn-kitchen-with-every-inner-evil-genius-speaking)
+34. [A rehearsal with the note in Labarre's hand](#a-rehearsal-with-the-note-in-labarres-hand)
+35. [The town hall at dusk](#the-town-hall-at-dusk)
+36. [Keeping every need in view](#keeping-every-need-in-view)
+37. [The flourishing game in the mountain town](#the-flourishing-game-in-the-mountain-town)
+38. [Through Labarre's side](#through-labarres-side)
+39. [A stone bench with Jane Eyre](#a-stone-bench-with-jane-eyre)
+40. [The same inn on a phone screen](#the-same-inn-on-a-phone-screen)
+41. [The scullion boy and Labarre that night](#the-scullion-boy-and-labarre-that-night)
+42. [The emotional family on the dark street](#the-emotional-family-on-the-dark-street)
+43. [Prediction and alternative route](#prediction-and-alternative-route)
+44. [A bell on an iron chain](#a-bell-on-an-iron-chain)
+
+---
+
+## The passage:
+
+**Victor Hugo · *Les Misérables* · Volume I Fantine · Book Second Chapter I The Evening of a Day of Walking · The town of D—— in the mountains of southern France**
+
+Jean Valjean broke a bakery window to take a loaf of bread for his widowed sister's seven hungry little ones and was sent to chained forced labor at the galleys of Toulon for five years that grew to nineteen because he tried to escape. He has just been released in October 1815 with the small wages he earned in prison and a yellow passport that every former convict had to show at the town hall of each town he entered and that marked him as a very dangerous man. He has walked all day through the mountains and drunk at every fountain and shown his passport at the town hall of D—— where a gendarme watched him go. Now he walks toward the best inn in town.
+
+[Read lines 3866–4163 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/les-miserables.txt#L3866-L4163) · [Project Gutenberg 135](https://www.gutenberg.org/ebooks/135)
+
+> The man bent his steps towards this inn, which was the best in the
+> country-side. He entered the kitchen, which opened on a level with the
+> street. All the stoves were lighted; a huge fire blazed gayly in the
+> fireplace. The host, who was also the chief cook, was going from one
+> stew-pan to another, very busily superintending an excellent dinner
+> designed for the wagoners, whose loud talking, conversation, and
+> laughter were audible from an adjoining apartment. Any one who has
+> travelled knows that there is no one who indulges in better cheer than
+> wagoners. A fat marmot, flanked by white partridges and heather-cocks,
+> was turning on a long spit before the fire; on the stove, two huge
+> carps from Lake Lauzet and a trout from Lake Alloz were cooking.
+>
+> The host, hearing the door open and seeing a newcomer enter, said,
+> without raising his eyes from his stoves:—
+>
+> “What do you wish, sir?”
+>
+> “Food and lodging,” said the man.
+>
+> “Nothing easier,” replied the host. At that moment he turned his head,
+> took in the traveller’s appearance with a single glance, and added, “By
+> paying for it.”
+>
+> The man drew a large leather purse from the pocket of his blouse, and
+> answered, “I have money.”
+>
+> “In that case, we are at your service,” said the host.
+>
+> The man put his purse back in his pocket, removed his knapsack from his
+> back, put it on the ground near the door, retained his stick in his
+> hand, and seated himself on a low stool close to the fire. D—— is in
+> the mountains. The evenings are cold there in October.
+>
+> But as the host went back and forth, he scrutinized the traveller.
+>
+> “Will dinner be ready soon?” said the man.
+>
+> “Immediately,” replied the landlord.
+>
+> While the newcomer was warming himself before the fire, with his back
+> turned, the worthy host, Jacquin Labarre, drew a pencil from his
+> pocket, then tore off the corner of an old newspaper which was lying on
+> a small table near the window. On the white margin he wrote a line or
+> two, folded it without sealing, and then intrusted this scrap of paper
+> to a child who seemed to serve him in the capacity both of scullion and
+> lackey. The landlord whispered a word in the scullion’s ear, and the
+> child set off on a run in the direction of the town-hall.
+>
+> The traveller saw nothing of all this.
+>
+> Once more he inquired, “Will dinner be ready soon?”
+>
+> “Immediately,” responded the host.
+>
+> The child returned. He brought back the paper. The host unfolded it
+> eagerly, like a person who is expecting a reply. He seemed to read it
+> attentively, then tossed his head, and remained thoughtful for a
+> moment. Then he took a step in the direction of the traveller, who
+> appeared to be immersed in reflections which were not very serene.
+>
+> “I cannot receive you, sir,” said he.
+>
+> The man half rose.
+>
+> “What! Are you afraid that I will not pay you? Do you want me to pay
+> you in advance? I have money, I tell you.”
+>
+> “It is not that.”
+>
+> “What then?”
+>
+> “You have money—”
+>
+> “Yes,” said the man.
+>
+> “And I,” said the host, “have no room.”
+>
+> The man resumed tranquilly, “Put me in the stable.”
+>
+> “I cannot.”
+>
+> “Why?”
+>
+> “The horses take up all the space.”
+>
+> “Very well!” retorted the man; “a corner of the loft then, a truss of
+> straw. We will see about that after dinner.”
+>
+> “I cannot give you any dinner.”
+>
+> This declaration, made in a measured but firm tone, struck the stranger
+> as grave. He rose.
+>
+> “Ah! bah! But I am dying of hunger. I have been walking since sunrise.
+> I have travelled twelve leagues. I pay. I wish to eat.”
+>
+> “I have nothing,” said the landlord.
+>
+> The man burst out laughing, and turned towards the fireplace and the
+> stoves: “Nothing! and all that?”
+>
+> “All that is engaged.”
+>
+> “By whom?”
+>
+> “By messieurs the wagoners.”
+>
+> “How many are there of them?”
+>
+> “Twelve.”
+>
+> “There is enough food there for twenty.”
+>
+> “They have engaged the whole of it and paid for it in advance.”
+>
+> The man seated himself again, and said, without raising his voice, “I
+> am at an inn; I am hungry, and I shall remain.”
+>
+> Then the host bent down to his ear, and said in a tone which made him
+> start, “Go away!”
+>
+> At that moment the traveller was bending forward and thrusting some
+> brands into the fire with the iron-shod tip of his staff; he turned
+> quickly round, and as he opened his mouth to reply, the host gazed
+> steadily at him and added, still in a low voice: “Stop! there’s enough
+> of that sort of talk. Do you want me to tell you your name? Your name
+> is Jean Valjean. Now do you want me to tell you who you are? When I saw
+> you come in I suspected something; I sent to the town-hall, and this
+> was the reply that was sent to me. Can you read?”
+>
+> So saying, he held out to the stranger, fully unfolded, the paper which
+> had just travelled from the inn to the town-hall, and from the
+> town-hall to the inn. The man cast a glance upon it. The landlord
+> resumed after a pause.
+>
+> “I am in the habit of being polite to every one. Go away!”
+>
+> The man dropped his head, picked up the knapsack which he had deposited
+> on the ground, and took his departure.
+>
+> He chose the principal street. He walked straight on at a venture,
+> keeping close to the houses like a sad and humiliated man. He did not
+> turn round a single time. Had he done so, he would have seen the host
+> of the _Cross of Colbas_ standing on his threshold, surrounded by all
+> the guests of his inn, and all the passers-by in the street, talking
+> vivaciously, and pointing him out with his finger; and, from the
+> glances of terror and distrust cast by the group, he might have divined
+> that his arrival would speedily become an event for the whole town.
+>
+> He saw nothing of all this. People who are crushed do not look behind
+> them. They know but too well the evil fate which follows them.
+>
+> Thus he proceeded for some time, walking on without ceasing, traversing
+> at random streets of which he knew nothing, forgetful of his fatigue,
+> as is often the case when a man is sad. All at once he felt the pangs
+> of hunger sharply. Night was drawing near. He glanced about him, to see
+> whether he could not discover some shelter.
+>
+> The fine hostelry was closed to him; he was seeking some very humble
+> public house, some hovel, however lowly.
+>
+> Just then a light flashed up at the end of the streets; a pine branch
+> suspended from a cross-beam of iron was outlined against the white sky
+> of the twilight. He proceeded thither.
+>
+> It proved to be, in fact, a public house. The public house which is in
+> the Rue de Chaffaut.
+>
+> The wayfarer halted for a moment, and peeped through the window into
+> the interior of the low-studded room of the public house, illuminated
+> by a small lamp on a table and by a large fire on the hearth. Some men
+> were engaged in drinking there. The landlord was warming himself. An
+> iron pot, suspended from a crane, bubbled over the flame.
+>
+> The entrance to this public house, which is also a sort of an inn, is
+> by two doors. One opens on the street, the other upon a small yard
+> filled with manure. The traveller dare not enter by the street door. He
+> slipped into the yard, halted again, then raised the latch timidly and
+> opened the door.
+>
+> “Who goes there?” said the master.
+>
+> “Some one who wants supper and bed.”
+>
+> “Good. We furnish supper and bed here.”
+>
+> He entered. All the men who were drinking turned round. The lamp
+> illuminated him on one side, the firelight on the other. They examined
+> him for some time while he was taking off his knapsack.
+>
+> The host said to him, “There is the fire. The supper is cooking in the
+> pot. Come and warm yourself, comrade.”
+>
+> He approached and seated himself near the hearth. He stretched out his
+> feet, which were exhausted with fatigue, to the fire; a fine odor was
+> emitted by the pot. All that could be distinguished of his face,
+> beneath his cap, which was well pulled down, assumed a vague appearance
+> of comfort, mingled with that other poignant aspect which habitual
+> suffering bestows.
+>
+> It was, moreover, a firm, energetic, and melancholy profile. This
+> physiognomy was strangely composed; it began by seeming humble, and
+> ended by seeming severe. The eye shone beneath its lashes like a fire
+> beneath brushwood.
+>
+> One of the men seated at the table, however, was a fishmonger who,
+> before entering the public house of the Rue de Chaffaut, had been to
+> stable his horse at Labarre’s. It chanced that he had that very morning
+> encountered this unprepossessing stranger on the road between Bras
+> d’Asse and—I have forgotten the name. I think it was Escoublon. Now,
+> when he met him, the man, who then seemed already extremely weary, had
+> requested him to take him on his crupper; to which the fishmonger had
+> made no reply except by redoubling his gait. This fishmonger had been a
+> member half an hour previously of the group which surrounded Jacquin
+> Labarre, and had himself related his disagreeable encounter of the
+> morning to the people at the _Cross of Colbas_. From where he sat he
+> made an imperceptible sign to the tavern-keeper. The tavern-keeper went
+> to him. They exchanged a few words in a low tone. The man had again
+> become absorbed in his reflections.
+>
+> The tavern-keeper returned to the fireplace, laid his hand abruptly on
+> the shoulder of the man, and said to him:—
+>
+> “You are going to get out of here.”
+>
+> The stranger turned round and replied gently, “Ah! You know?—”
+>
+> “Yes.”
+>
+> “I was sent away from the other inn.”
+>
+> “And you are to be turned out of this one.”
+>
+> “Where would you have me go?”
+>
+> “Elsewhere.”
+>
+> The man took his stick and his knapsack and departed.
+>
+> As he went out, some children who had followed him from the _Cross of
+> Colbas_, and who seemed to be lying in wait for him, threw stones at
+> him. He retraced his steps in anger, and threatened them with his
+> stick: the children dispersed like a flock of birds.
+>
+> He passed before the prison. At the door hung an iron chain attached to
+> a bell. He rang.
+>
+> The wicket opened.
+>
+> “Turnkey,” said he, removing his cap politely, “will you have the
+> kindness to admit me, and give me a lodging for the night?”
+>
+> A voice replied:—
+>
+> “The prison is not an inn. Get yourself arrested, and you will be
+> admitted.”
+>
+> The wicket closed again.
+
+### All the stoves were lighted:
+
+Valjean walks into the inn's kitchen where all the stoves are lit and a huge fire blazes and the host is cooking a fine dinner for a party of wagoners with a marmot and partridges turning on the spit and carp and trout on the stove. The words show abundance pouring out of every pot because the kitchen holds more food than one party could eat. The library names the picture plainly because a hungry man walking into a room full of roasting meat is standing inside the very thing his body needs. The library also names that the abundance makes the refusal that follows sharper because there is no shortage in the room. All the stoves were lighted is a feast seen by a man who has eaten nothing all day.
+
+### Food and lodging:
+
+The host asks what he wishes without looking up and Valjean answers food and lodging. The words name the two needs plainly because a traveler at an inn asks for exactly what an inn sells. The library honors the plainness because a person who states his needs in three words is asking for the most basic things any person needs to survive a cold night. The library also names that food and lodging are two of the three needs this library measures every scene by. Food and lodging is a whole human need spoken at a kitchen door.
+
+### By paying for it:
+
+The host says nothing could be easier and then glances at the traveler's appearance and adds by paying for it. The words show the host judging the man by his clothes because the ragged blouse and shaved head look poor. The library names the glance plainly because a host who adds a condition after one look at a person's clothes is deciding who deserves service by appearance. The library also names that Valjean answers calmly that he has money which shows he expected the condition. By paying for it is a door that narrows the moment the host looks up.
+
+### I have money:
+
+Valjean draws out a large leather purse and says he has money and the host says that in that case they are at his service. The words show Valjean meeting the condition because he earned wages in prison. The library honors the purse because a man who carries nineteen years of tiny prison wages is carrying his whole fortune into the inn. The library also names that money opens the door for a moment which shows that the refusal waiting ahead of him is not about payment. I have money is a man offering exactly what the inn asked for.
+
+### The evenings are cold there in October:
+
+Valjean puts down his knapsack and keeps his stick and sits on a low stool by the fire because the town is in the mountains and the October evenings are cold. The words show Valjean's body seeking warmth because he has walked all day in mountain air. The library names plainly that a cold mountain night outdoors in October is dangerous for a tired and hungry person. The library also names that sitting close to the fire with his back to the room shows a man who believes for a moment that he is welcome. The evenings are cold there in October is the danger waiting outside the inn's door.
+
+### Will dinner be ready soon:
+
+Valjean asks whether dinner will be ready soon and the host says immediately and Valjean asks again and the host says immediately again. The words show Valjean's hunger because he asks twice. The library honors the asking because a person who has walked twelve leagues on an empty stomach is right to ask when he will eat. The library also names that the host's immediately covers a delay while he checks the man's name behind his back. Will dinner be ready soon is hunger asking politely twice.
+
+### Like a person who is expecting a reply:
+
+While Valjean warms himself the host writes a line on a scrap of newspaper and sends his scullion boy running to the town hall and when the boy returns the host unfolds the reply eagerly like a person expecting an answer. The words show the host checking up on his guest secretly because he suspects the man. The library names plainly that the host chose to send a note behind his guest's back instead of asking him directly which means the man had no chance to speak for himself. The library also names that the town hall answered at once which shows how quickly a former prisoner's record travels ahead of him. Like a person who is expecting a reply is a host gathering a reason to refuse.
+
+### I cannot receive you sir:
+
+The host steps toward the traveler and says he cannot receive him. The words begin the refusal because the reply from the town hall has decided the host's mind. The library names the refusal plainly as the host's own choice because the inn has food and room and the host decided to deny both to this one man. The library also names that the host calls him sir while turning him out which shows politeness used as a cover for exclusion. I cannot receive you sir is a door closing with good manners.
+
+### Put me in the stable:
+
+Valjean asks whether the host is afraid he will not pay and offers to pay in advance and when the host says he has no room Valjean says tranquilly to put him in the stable. The words show Valjean lowering his request because he will accept the least shelter possible. The library honors the lowering because a person who asks for a stable after being refused a room is showing how badly he needs a roof. The library also names that the host answers that the horses take up all the space which means the horses are given shelter that the man is refused. Put me in the stable is a man asking to sleep beside the animals.
+
+### A corner of the loft then a truss of straw:
+
+Valjean asks for a corner of the loft and a bundle of straw and the host says he cannot give him any dinner. The words show Valjean lowering his request again because he will take straw. The library honors the patience because a man who keeps asking for less instead of shouting is trying every door before giving up. The library also names that the host moves from refusing a bed to refusing food which shows the refusal widening. A corner of the loft then a truss of straw is a man asking for the smallest shelter there is.
+
+### But I am dying of hunger:
+
+Valjean rises and says that he is dying of hunger and has walked since sunrise and traveled twelve leagues and will pay and wishes to eat. The words name his body's need plainly because hunger has become urgent. The library names the hunger plainly as a bodily emergency because a man who has walked about thirty miles without food is weakening and will be colder and in more danger overnight. The library also names that he offers payment again which shows he is asking for a fair exchange and not a gift. Dying of hunger is a body's alarm spoken at a stove full of food.
+
+### There is enough food there for twenty:
+
+The host says he has nothing and Valjean laughs and points to the stoves and the host says all of it is engaged by twelve wagoners and Valjean says there is enough food there for twenty. The words show Valjean naming the surplus plainly because the food in the room is more than the guests could eat. The library honors the naming because a hungry man who points out that the food is enough for more people is speaking the plain truth about abundance. The library also names that the host claims the wagoners paid for all of it which is a reason that keeps extra food from a hungry man. Enough food there for twenty is a surplus that the host chooses to guard.
+
+### I am at an inn I am hungry and I shall remain:
+
+Valjean sits down again and says without raising his voice that he is at an inn and he is hungry and he will remain. The words show Valjean claiming the plain purpose of an inn because an inn exists to feed travelers. The library honors the quiet claim because a person who stays seated and states his need without raising his voice is asking for what is fair without threatening anyone. The library also names that his calm makes the host's next move more naked. I am at an inn I am hungry and I shall remain is a hungry man refusing to be talked out of the obvious.
+
+### Do you want me to tell you your name:
+
+The host bends to his ear and says go away and when Valjean turns to answer the host says that he will tell him his name which is Jean Valjean and that the town hall told him who he is and shows him the paper. The words reveal why he is refused because the yellow passport's record followed him. The library names plainly that a man who served nineteen years for a loaf of bread is refused food and lodging because of a paper that marks him for the rest of his life which means the people who designed that paper decided that a released prisoner would go hungry and cold wherever he walked. The library gives no benefit of the doubt to the officials who designed the yellow passport because they held power over every released prisoner in France. Do you want me to tell you your name is a man's record speaking before he can.
+
+### I am in the habit of being polite to every one:
+
+The host says that he is in the habit of being polite to everyone and tells him to go away. The words show the host defending his manners while he refuses a hungry man food because politeness lets him feel decent. The library names plainly that politeness that sends a hungry man into the cold is a soft word wrapped around a cruel act. The library also names that the host could have offered bread at the back door and chose to offer manners instead. I am in the habit of being polite is courtesy used to close a door.
+
+### Keeping close to the houses like a sad and humiliated man:
+
+Valjean bows his head and takes his knapsack and walks down the main street keeping close to the houses like a sad and humiliated man and never turns around. The words show Valjean's shame because he hugs the walls as if trying to disappear. The library honors his sorrow because a man turned away from food in front of strangers is feeling the humiliation of being marked as unwanted. The library also names that walking close to walls is a way of making oneself small. Keeping close to the houses is a man trying to take up as little room as possible in a town that refused him.
+
+### Pointing him out with his finger:
+
+If he had turned he would have seen the host on his threshold surrounded by guests and passersby talking and pointing at him with glances of terror and distrust. The words show the town turning against him behind his back because the host spread the news. The library names plainly that a crowd pointing at a man and spreading fear about him makes every other door in town heavier to open. The library also names that the guests who might have shared their meal joined the pointing instead. Pointing him out with his finger is a town learning to fear a hungry stranger.
+
+### People who are crushed do not look behind them:
+
+The narrator says people who are crushed do not look behind them because they know too well the bad fortune that follows them. The words name Valjean's state because years of punishment have taught him not to look back. The library honors the insight because a person who has been crushed often learns that looking back brings more pain. The library also names that the habit of not looking means Valjean does not see the crowd and does not know how far the news has spread. People who are crushed do not look behind them is a man walking forward because there is nothing behind him but harm.
+
+### All at once he felt the pangs of hunger sharply:
+
+He walks at random through streets he does not know and forgets his tiredness until all at once he feels the pangs of hunger sharply as night falls. The words show his body's need returning because sorrow had pushed it aside for a while. The library names the hunger plainly because a man walking in the dark on an empty stomach is losing strength and warmth together. The library also names that he looks for shelter in humbler places now because the best inn closed to him. The pangs of hunger sharply is the body speaking again after shame silenced it.
+
+### The traveller dare not enter by the street door:
+
+He finds a humble public house with an iron pot bubbling over the fire and peeps through the window and does not dare enter by the street door so he slips through the manure yard and lifts the latch timidly. The words show Valjean making himself smaller again because he fears being seen. The library honors the timid latch because a man who chooses the back door through the manure yard is trying to ask for help without drawing attention. The library also names that the refusal at the first inn has taught him to expect shame. Dare not enter by the street door is fear choosing the humblest way in.
+
+### Some one who wants supper and bed:
+
+The master asks who goes there and Valjean says someone who wants supper and bed and the master says they furnish supper and bed here and tells him there is the fire and the supper is cooking in the pot and to warm himself. The words show a door opening at last because the second host welcomes him. The library honors the welcome because a tavern keeper who calls a stranger comrade and points to the fire is offering the warmth every person needs. The library also names that this welcome lasts until someone who saw the crowd at the first inn speaks. Some one who wants supper and bed is a plain request answered for a few minutes with kindness.
+
+### A vague appearance of comfort:
+
+Valjean stretches his tired feet toward the fire and the smell of the pot rises and his face under his pulled-down cap takes on a vague look of comfort mixed with long suffering. The words show the man's body beginning to relax because warmth reaches him. The library honors the comfort because a few minutes by a fire after a long cold day is a real gift to a person's body and mind. The library also names that his face shows suffering that years of chains wrote into it. A vague appearance of comfort is a man's body thawing for a few minutes.
+
+### Redoubling his gait:
+
+A fishmonger drinking in the room had passed Valjean on the road that morning when the weary man asked to ride on the back of his horse and the fishmonger had answered by riding faster and nothing else and he had then joined the crowd at the first inn. The words show the morning's small refusal growing into the evening's large one because the fishmonger carries the news from one inn to the next. The library names plainly that a man on horseback who rode past a tired walker without a word made the walker's day longer and then spread fear about him. The library also names that the fishmonger's sign to the tavern keeper is imperceptible which shows how quietly exclusion spreads. Redoubling his gait is a small refusal on the road that followed the walker into town.
+
+### You are going to get out of here:
+
+The tavern keeper lays his hand on Valjean's shoulder abruptly and says he is going to get out of here. The words show the second door closing because the news reached this fire too. The library names the hand on his shoulder plainly as touch without consent used to remove a man from warmth. The library also names that the tavern keeper's earlier kindness makes the reversal crueler because Valjean had begun to relax. You are going to get out of here is a welcome taken back with a hand on the shoulder.
+
+### Ah You know:
+
+Valjean turns and says gently ah you know and the tavern keeper says yes and Valjean says he was sent away from the other inn and the keeper says he will be turned out of this one too. The words show Valjean understanding at once because he has learned how news travels. The library honors his gentleness because a man who answers a second rejection without anger is showing great restraint. The library also names that ah you know carries nineteen years of being known by his record. Ah you know is a man recognizing the shadow that walks ahead of him.
+
+### Where would you have me go:
+
+Valjean asks where he should go and the keeper says elsewhere. The words are the title of this page because they hold the question every unhoused person asks. The library names the question plainly because a man told to leave every warm room in a cold mountain town is being sent into the night with nowhere to sleep. The library also names that the keeper's one word answer gives him no place at all. Where would you have me go is the question that no door in the town would answer.
+
+### Elsewhere:
+
+The keeper answers elsewhere and Valjean takes his stick and knapsack and leaves. The words show the keeper refusing to name any place because he does not care where the man goes. The library names plainly that elsewhere is a word that pushes a person out without giving him a destination which means the person must find shelter alone in the dark. The library also names that the keeper's word is the same answer given to unhoused people in many towns today. Elsewhere is a direction that points nowhere.
+
+### Threw stones at him:
+
+As he leaves some boys who followed him from the first inn and seem to be lying in wait throw stones at him and he turns in anger and threatens them with his stick and they scatter like birds. The words show the town's fear turning into harm because boys who heard the crowd now throw stones at a man's body. The library names plainly that stones thrown at a person can wound his head and body and that the boys learned their fear from the adults pointing at the inn door. The library also names that Valjean raised his stick as a threat and struck no one and the library cheers neither the stones nor the threat. Threw stones at him is a town's fear landing on a man's body through its youngest hands.
+
+### The prison is not an inn:
+
+He passes the prison and rings the bell on the iron chain and removes his cap and politely asks the turnkey to admit him and give him lodging for the night and a voice answers that the prison is not an inn. The words show Valjean asking for shelter in the one place that held him for nineteen years because every other door closed. The library names plainly that a man asking to sleep in a prison shows how completely a town has shut him out. The library also honors his politeness because a man who removes his cap to ask a turnkey for a bed is keeping his dignity even at the prison door. The prison is not an inn is the last door in town telling him he does not belong there either.
+
+### Get yourself arrested and you will be admitted:
+
+The voice says to get himself arrested and he will be admitted and the wicket closes. The words show the cruel logic of the town because the one guaranteed shelter for a poor man is a cage. The library names the mechanism plainly because a system that offers a cell to a man who commits a crime and nothing to a man who stays peaceful is pushing hungry people toward the very acts it punishes. The library also names that Valjean does not take the advice which means he chooses the cold over harming anyone. Get yourself arrested and you will be admitted is the clearest picture in the novel of how a town turns hunger into crime.
+
+### From the closed door to the body:
+
+The full chain from the closed door to the body runs like this: a poor man broke a window for bread for seven hungry little ones and armed men put him in chains for nineteen years and when he walked out the officials who ran the prisons handed him a yellow passport that every town hall had to see which means every innkeeper could learn in minutes that he was a former convict and refuse him food and a bed and so a man with money in his pocket walked through a mountain town at nightfall turned away from two fires and stoned by boys and told at the prison gate to commit a crime if he wanted a roof. The novel shows where the chain leads because Valjean crawls into a dog's kennel for warmth and is driven out by the dog and lies down on a stone bench in the cold until an old woman points him to the bishop's door. The library gives no benefit of the doubt to the officials who designed a passport that marked released prisoners for exclusion because they held power over every such man in France. The pro-human answer is a town where a man leaving prison is met at the town hall with a meal ticket and a list of beds and where an innkeeper who learns a guest's past asks the guest one plain question instead of sending a boy running.
+
+### The same inn kitchen with every inner evil genius speaking:
+
+*An invented replay of the scene in the inn kitchen with each person's little inner evil genius whispering and each person answering it*
+
+Valjean sits on the low stool with his back to the room and his hands open toward the fire.
+
+*Valjean's inner evil genius: He looked at your clothes. He knows. Everyone knows. What if he takes your money and throws you out anyway? What if you have to sleep on the stones tonight?*
+
+*Valjean answers in his head: I have money. This is an inn. I'll ask for what an inn sells and I'll pay for it. If he refuses I'll ask for less.*
+
+Labarre stirs a pot and watches the stranger's back.
+
+*Labarre's inner evil genius: That man is trouble. Look at the shaved head and the stick. What if he robs the wagoners? What if he's one of those convicts from Toulon and the whole town hears you fed him? Send a note to the town hall. Find out.*
+
+*Labarre answers in his head: I could ask him. Where are you from friend? What brings you here?* He looks at the stick and the shaved head and reaches for his pencil instead.
+
+The scullion boy runs to the town hall with the note.
+
+*The scullion boy's inner evil genius: Read it on the way. What if he's a murderer? What if he chases you?*
+
+*The scullion boy answers in his head: He's just sitting by the fire. He looked at the partridges the way I look at them when I haven't eaten.*
+
+The boy returns and Labarre reads the paper.
+
+*Labarre's inner evil genius: There. A released convict. Throw him out before the wagoners see him. If you let him stay you'll lose their trade.*
+
+*Labarre answers in his head: He offered to pay in advance. There's food for twenty.* Then he hears the wagoners laughing in the next room and folds the paper.
+
+**Labarre:** "I cannot receive you sir."
+
+**Valjean:** "Are you afraid I won't pay? I'll pay in advance."
+
+*Valjean's inner evil genius: Shout. Knock over a pot. Make him afraid.*
+
+*Valjean answers in his head: If I shout he'll call the gendarme and the gendarme already watched me. I'll ask for the stable.*
+
+**Valjean:** "Put me in the stable."
+
+**Labarre:** "The horses take up all the space."
+
+**Valjean:** "I'm dying of hunger. There's enough food there for twenty. I'm at an inn. I'm hungry. I'll stay."
+
+*Labarre's inner evil genius: Say his name. Show him the paper. He'll go.*
+
+*Labarre answers in his head: I could slip him a loaf at the back door.* He bends to the man's ear instead.
+
+**Labarre:** "Go away. Your name is Jean Valjean."
+
+### A rehearsal with the note in Labarre's hand:
+
+*An invented rehearsal of the moment Labarre reads the reply from the town hall*
+
+Labarre unfolds the paper and reads that the stranger is a released convict and he looks at the man's back curled forward toward the fire.
+
+*Labarre's inner evil genius: Throw him out now. The wagoners pay well. A convict at your fire will cost you their custom for a year.*
+
+*Labarre answers in his head: Nineteen years. The paper says nineteen years. For what? I don't even know what for. He's asked twice for dinner and he hasn't raised his voice once.*
+
+In this invented rehearsal Labarre walks over and sits down on a second stool beside the stranger.
+
+**Labarre:** "The town hall says you were at Toulon. I'll be plain. The wagoners won't eat with you. But there's a table in the scullery and a bed of straw in the loft over the bake oven where it's warm. Will that do?"
+
+*Valjean's inner evil genius: He's mocking you. He'll lock you in and call the gendarme.*
+
+*Valjean answers in his head: He told me what he knows before he offered. A man who mocks doesn't sit down beside you.*
+
+**Valjean:** "It'll do. I'll pay what the wagoners pay."
+
+**Labarre:** "You'll pay half. What were you in for?"
+
+**Valjean:** "A loaf of bread. Nineteen years ago."
+
+The rehearsal ends with Labarre setting a plate of partridge and bread on the scullery table and standing in the doorway with his arms folded while a man eats his first hot meal in freedom and with a scullion boy watching from the stairs and learning what a host is for.
+
+### The town hall at dusk:
+
+*An invented conversation at the town hall as the scullion boy hands in Labarre's note and two people wait on the bench outside the clerk's window*
+
+**The evil genius:** The deputy clerk. "A convict from Toulon? I'll write it plain. Released convict. Very dangerous. Labarre will show it to every guest and the whole town will know by dark. Good. That's what the yellow passport is for."
+
+*The evil genius's inner evil genius: What if the man starves tonight and it's on your paper? What if somebody asks why you wrote very dangerous for a bread thief?*
+
+*The evil genius answers in his head: The passport says dangerous. I just copy it.*
+
+**The speaker:** An old washerwoman waiting on the bench to pay a small fine. "Very dangerous is a way of making a whole town afraid of a man before he's said a word. The whole town will know by dark means every door will close before he can knock. And that's what the yellow passport is for admits that the paper was made to keep a man hungry."
+
+*The speaker's inner evil genius: You're a washerwoman with a fine to pay. The clerk won't listen. What if he adds your name to some list? What if the convict really is dangerous and someone gets hurt because you spoke up? You have nothing but words.*
+
+*The speaker answers in her head: Words are what I have and I'll use nothing else. If the clerk won't listen the boy at the window will hear me and he'll carry my words back with the note.*
+
+**The evil genius:** "You're a sensible woman. Sensible women lock their doors when convicts walk the street."
+
+**The speaker:** "Thank you for calling me sensible and a sensible woman can see that a hungry man is more dangerous than a fed one. Here is what I'd do. Write what he did and nothing more. Tell Labarre to give him bread at the back door if he won't seat him. And tell him the bishop's door on the hill is never locked day or night. Boy. Tell the stranger that yourself if you see him in the street."
+
+*The scullion boy's inner evil genius: Don't. Labarre will beat you for talking to a convict.*
+
+*The scullion boy answers in his head: I'll whisper it if I see him.*
+
+**The evil genius:** After a long pause and quieter. "My father was a turnkey at Toulon. He said they were all beasts. He never once ate supper at home on time. I used to sit at the window waiting for him with my soup going cold."
+
+**The speaker:** "A father who called men beasts and a supper that went cold every night and a boy at the window waiting sounds so lonely and I'm sorry. You write a clear hand and you notice every detail on a passport and those are real gifts. You could use them to write the stranger's name on the bishop's list for a bed tonight."
+
+### Keeping every need in view:
+
+The passage shows how one man's knock at a door can hold the needs of a whole town. Valjean needed food and a bed and warmth and a chance to be seen as a man and not a record and Labarre needed his wagoners' trade and a way to feel safe in his own kitchen and the scullion boy needed to learn what a host owes a stranger and the boys in the street needed adults who did not teach them fear and the town needed to know that a released man would not be pushed toward desperation by hunger. When the officials answered a stolen loaf with a passport that closed every door Valjean's need for food and shelter went unmet which means loneliness entered through a paper that spoke before he could. A pro-human town would keep every need on the table by giving a released man a meal and a bed first and asking questions second and by teaching innkeepers to ask a guest directly instead of sending a note behind his back.
+
+### The flourishing game in the mountain town:
+
+A released prisoner with money in his pocket is turned away from every door in a mountain town at nightfall which means the passage can be played as a flourishing game where the goal is that Valjean and Labarre and the townspeople keep food and a safe home and deep conversation. The opponents are the yellow passport and the fear that spreads from one inn to the next and the officials who answer hunger with cages.
+
+**The opening score:** Food and shelter score zero for Valjean after a day of walking and strong for every household in town. Deep conversation between Valjean and anyone in the town scores zero because no one asks him a single question about himself.
+
+**The book's first turn:** The opponent's tool is the condition by paying for it. Valjean answers by showing his purse.
+
+**The book's second turn:** The opponent's tool is the note to the town hall. Valjean answers by asking for less and less until he asks for straw.
+
+**The book's third turn:** The opponent's tool is the prison's advice to get arrested. Valjean answers by refusing to harm anyone and walking on into the cold which means his food and shelter stay at zero until a bishop opens his door later that night.
+
+**An invented turn:** In this invented turn the scullion boy whispers to Valjean in the street that the bishop's door is never locked. The invented answer is that Valjean walks to the bishop's house an hour earlier and is spared the dog's kennel and the stone bench.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the crowd at Labarre's door spreading the news to every street. The invented answer is that the old washerwoman tells her neighbors that the man was jailed for a loaf of bread and two of them leave bread on their windowsills.
+
+**A third invented turn:** In this invented turn the opponent tries the yellow passport at the next town. The invented answer is that the bishop writes a letter for Valjean to carry saying he is a guest of the bishop of D—— and should be fed wherever he goes.
+
+**The closing score:** In the book the bishop feeds Valjean and gives him a bed and his silver and Valjean's life turns toward love. The open need in the closing score belongs to every person leaving prison tonight who carries a record that closes doors before they can knock.
+
+### Through Labarre's side:
+
+Jacquin Labarre was the landlord of the best inn in D—— and a man of standing in the town because his cousin had hosted the Emperor in Grenoble. The novel shows him cooking for twelve paying wagoners when a ragged stranger walks in and shows him checking the stranger's name secretly and then refusing him a room and a stable and a meal while claiming politeness. The library gives Labarre no benefit of the doubt because he held a kitchen full of food and a house full of beds and the standing to make the whole town follow his lead. The library names plainly that Labarre's choice to point at the stranger from his doorway spread fear to every other door in town which shows how one person with standing can shut a whole town against a hungry man. The library also names that Labarre could have sent bread to the back door without seating the stranger among his guests and chose not to.
+
+### A stone bench with Jane Eyre:
+
+*An invented crossover where Jane Eyre from Jane Eyre sits beside Valjean on the stone bench by the printing office later that night*
+
+Jane Eyre is a young governess from another novel in this library who fled a house where she could not stay and walked for days with no money and begged for bread at farmhouse doors and was refused and slept on the moor in the rain until a stranger let her in.
+
+**Jane:** Pulling her shawl tight. "They turned you away too?"
+
+**Valjean:** "Two inns. A house with a cradle. The prison."
+
+*Valjean's inner evil genius: She'll run when she hears what you are. Don't tell her.*
+
+*Valjean answers in his head: She's on a stone bench in the cold. She has no more than I do.*
+
+**Valjean:** "I was nineteen years at Toulon. For a loaf of bread."
+
+*Jane's inner evil genius: A convict. Get up and walk away. What if he hurts you?*
+
+*Jane answers in her head: He has a stick and he hasn't lifted it toward me. He took off his cap to speak. I was turned away by people who thought I was a thief too.*
+
+**Jane:** "I asked a woman at a bakery to take my gloves for a roll. She said she couldn't. I asked a farmer's wife for the cold porridge she was throwing to the pig and she gave it to me. I ate it standing in the lane."
+
+**Valjean:** "Did anyone open a door?"
+
+**Jane:** "A servant shut it in my face and said I should go. I lay down on the doorstep in the rain and said I could but die. And a man walking home heard me and let me in."
+
+*Valjean's inner evil genius: Nobody will hear you. You're not a governess. You're a convict.*
+
+*Valjean answers out loud:* "Do you think anyone would let me in?"
+
+**Jane:** "There's an old woman across the square who just pointed at a house on the hill. Go and knock there. And if they say no knock again. I nearly gave up at the last door and the last door was the one."
+
+### The same inn on a phone screen:
+
+The inn has a modern twin in a man released from prison after many years who books a cheap motel room on an app with the debit card his release paperwork gave him and walks four miles to the motel and is told at the desk that his reservation has been cancelled because the clerk searched his name and found his record. He may stand in the parking lot refreshing the app as every other room in town shows unavailable for his account. The library names the screen version plainly because a phone can carry a person's record ahead of him to every desk in town and close every door with one search. The nearest better behavior is for the man to call or text 211 for the nearest reentry shelter and to call the reentry office whose number is on his release papers and to keep the confirmation screenshots in case he needs to report the cancellation. A person unsure what to say at the desk can rehearse with a chatbot several ways the conversation might go including a clerk who changes her mind.
+
+*An invented text exchange on that phone*
+
+**He texts the reentry caseworker:** motel cancelled my room at the desk. clerk looked me up. its getting dark. I have $140 and nowhere to go.
+
+*His inner evil genius: She'll say it's your own fault. She'll report you for something. What if you just sleep behind the dumpster and don't bother anyone?*
+
+*He answers in his head: It's forty degrees out. I did my time. I'm asking for a bed.* He presses send.
+
+**The caseworker replies:** I'm sorry. that's not ok. the shelter on 5th holds two beds for reentry tonight. I'm calling them now to hold one in your name. walk to the gas station on the corner and wait inside. I'll text you the confirmation.
+
+*Her inner evil genius before she sent it: It's after hours. You're off the clock. What if this happens every night and you burn out?*
+
+*She answers in her head: Then I'll talk to my supervisor about after-hours coverage tomorrow. Tonight he needs a bed.*
+
+### The scullion boy and Labarre that night:
+
+*An invented conversation in the inn kitchen after the wagoners have gone to bed*
+
+**The scullion boy:** Scraping the spit. "There was half a partridge left. And the trout tail."
+
+*The scullion boy's inner evil genius: Don't say it. He'll cuff you for being cheeky.*
+
+*The scullion boy answers in his head: He's never hit me for asking a question. Ask.*
+
+**The scullion boy:** "Why couldn't the man have had it?"
+
+*Labarre's inner evil genius: Tell him convicts are animals. Tell him to mind his work.*
+
+*Labarre answers in his head: The boy watched me do it. He'll remember whatever I say tonight for the rest of his life.*
+
+**Labarre:** He sets down the pot. "Because I was afraid of what the wagoners would say."
+
+**The scullion boy:** "He said he was dying of hunger."
+
+**Labarre:** He is quiet a long time. "Wrap the partridge and the trout tail in a cloth. Take it to the bishop's house. If the man is there leave it at the kitchen door. If he isn't bring it back and I'll keep it for whoever knocks next."
+
+*The scullion boy's inner evil genius: It's dark and the man is a convict. What if he grabs you?*
+
+*The scullion boy answers in his head: He looked at the partridges the way I look at them. I'll leave it and run.*
+
+### The emotional family on the dark street:
+
+*An invented scene among Valjean's feelings after the prison wicket closes*
+
+Hunger walks beside him with an empty belly growling and says it has not eaten since the morning fountain. Cold wraps around his shoulders with the wind off the Alps and says the night will be long. Shame keeps close to the walls of the houses and whispers that the whole town pointed at him. Anger grips the knotted stick and wants to smash the wicket in the prison door. Sorrow sits down on the curb and asks why nineteen years for a loaf were not enough. Love is small and quiet tonight and has been nearly crushed in the galleys but it raises its head and says the plan is to keep walking and to find any shelter that harms no one and to knock on every door that is left and to keep his stick lowered whatever the boys throw. Anger says the town deserves to burn. Love says the town is full of people who are afraid and that a man who harms them will prove the paper right. Sorrow gets up off the curb and follows.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who sees the host send a note to the town hall might predict that the stranger will be refused. A reader who hears the prison voice say get yourself arrested might predict that a desperate man will take the advice.
+
+**An alternative route:** In a gentler invented branch Labarre sits down beside the stranger and tells him what the town hall said and offers him the scullery table and a bed of straw over the warm bake oven.
+
+**What really happens:** Valjean asks for food and lodging and the host says by paying for it and Valjean shows his purse and sits by the fire in the cold October evening and asks twice when dinner will be ready while the host sends a note to the town hall and then says he cannot receive him and refuses him a room and the stable and the loft and dinner and Valjean says he is dying of hunger and that there is food for twenty and that he will stay and the host says his name is Jean Valjean and tells him to go away politely and Valjean walks close to the houses like a humiliated man while the crowd points at him and finds a humble tavern where he is welcomed to the fire until a fishmonger signals the keeper and he is told to get out and asks where he should go and hears elsewhere and boys throw stones at him and he rings at the prison and is told it is not an inn and to get himself arrested.
+
+**Comparing the energies:** The gentle branch is warm and plain and late at night because an innkeeper who asked one question could have fed a hungry man in the scullery. The real route is firelit and cold at the edges and closing like a fist because every door in a town full of food closed on a man with money and the one roof offered to him was a cage he refused to earn.
+
+### A bell on an iron chain:
+
+Long after that October evening the prison of D—— keeps its iron chain and bell by the wicket. I picture the chain swinging slightly in the mountain wind after a man in a tattered blouse took off his cap and rang it and asked politely for a bed and walked away into the dark when the wicket closed.
+
+Source: Les Misérables by Victor Hugo (1862) in Isabel F. Hapgood's translation Volume I Book Second chapter 1 from Project Gutenberg ebook 135 at https://www.gutenberg.org/ebooks/135 with a local copy in [the source texts folder](../source-texts/les-miserables.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/les-miserables-whether-he-has-a-grief.md
 
 # Whether he has a grief
@@ -105814,6 +107671,536 @@ Source: The People of the Abyss, by Jack London (1903), chapter 8, quoted from t
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-people-of-the-abyss-service-of-love-not-hire.md
+
+# Service of love not hire
+
+**Emotional energy:** Grey and patient and suddenly tender because thirty-four worn-out men stand in a line outside a workhouse door that will open at six and let in twenty-two and while they wait two of them compare the smallpox scars on their hands and a man whose back broke under a box of fish tells how his employer did nothing and then one of the most ragged men in the line steps out to lift a carter's little son into a cart and an old hop picker reaches over to tuck a stray wisp of his wife's white hair behind her ear.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to a knock at the door from someone with nowhere else to go and to the people on both sides of that door which means a released prisoner refused at every inn and a boy ordered to move on with nowhere to move to and a mother with frozen bleeding feet at a senator's kitchen door and two gentlemen collecting for the poor at a rich man's office and a long line of men outside a workhouse that will let in twenty-two. Following the library's newest rule every page holds several separate conversations where each person carries a little inner evil genius (the little red figure on a person's shoulder from old cartoons) that whispers what if doubts and each person answers the doubt out loud or in thought. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors every man in the line as a full person and names plainly the injuries and the closed door and the twelve who would sleep in the street that night.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Jack London's words apart from mine. Other moments from the same book are read in the Opus 5.5 pages whose file names begin with the-people-of-the-abyss.
+
+1. [The passage](#the-passage)
+2. [I must beg forgiveness of my body for the vileness through which I have dragged it](#i-must-beg-forgiveness-of-my-body-for-the-vileness-through-which-i-have-dragged-it)
+3. [Joined the desolate line before three o’clock in the afternoon](#joined-the-desolate-line-before-three-oclock-in-the-afternoon)
+4. [The last ten hanging on in the slender hope of getting in by some kind of a miracle](#the-last-ten-hanging-on-in-the-slender-hope-of-getting-in-by-some-kind-of-a-miracle)
+5. [Wise to the bitter fact that the spike would be full up](#wise-to-the-bitter-fact-that-the-spike-would-be-full-up)
+6. [They had been in the smallpox hospital at the same time](#they-had-been-in-the-smallpox-hospital-at-the-same-time)
+7. [Both had emerged from the hospital broke](#both-had-emerged-from-the-hospital-broke)
+8. [The man who is struck by disease or accident](#the-man-who-is-struck-by-disease-or-accident)
+9. [He was carrying a heavy box of fish which was too much for him](#he-was-carrying-a-heavy-box-of-fish-which-was-too-much-for-him)
+10. [Kept him four hours and told him to get along](#kept-him-four-hours-and-told-him-to-get-along)
+11. [The employer did nothing positively nothing](#the-employer-did-nothing-positively-nothing)
+12. [His chance for happiness in life was crossed off the books](#his-chance-for-happiness-in-life-was-crossed-off-the-books)
+13. [England had become a prison to them](#england-had-become-a-prison-to-them)
+14. [They envied me my youth and strength](#they-envied-me-my-youth-and-strength)
+15. [Age and English hardship had broken them](#age-and-english-hardship-had-broken-them)
+16. [Ninety-five hours per week for which he had received twenty shillings](#ninety-five-hours-per-week-for-which-he-had-received-twenty-shillings)
+17. [The work and the long hours was killing me](#the-work-and-the-long-hours-was-killing-me)
+18. [A one-hundred-and-ten-mile walk](#a-one-hundred-and-ten-mile-walk)
+19. [Poor wretched beasts inarticulate and callous but for all of that in many ways very human](#poor-wretched-beasts-inarticulate-and-callous-but-for-all-of-that-in-many-ways-very-human)
+20. [Stepped out of the line and hoisted him in](#stepped-out-of-the-line-and-hoisted-him-in)
+21. [It was service of love not hire](#it-was-service-of-love-not-hire)
+22. [Even as you and I would have done and thanked](#even-as-you-and-i-would-have-done-and-thanked)
+23. [He reached forward caught the one stray wisp of the white hair](#he-reached-forward-caught-the-one-stray-wisp-of-the-white-hair)
+24. [Tucked it back properly behind her ear](#tucked-it-back-properly-behind-her-ear)
+25. [He was proud of her standing there in the spike line](#he-was-proud-of-her-standing-there-in-the-spike-line)
+26. [A sturdy affection he bore her](#a-sturdy-affection-he-bore-her)
+27. [From the closed door to the body](#from-the-closed-door-to-the-body)
+28. [The same line with every inner evil genius speaking](#the-same-line-with-every-inner-evil-genius-speaking)
+29. [A rehearsal at the fish dealer's](#a-rehearsal-at-the-fish-dealers)
+30. [At the spike door at six](#at-the-spike-door-at-six)
+31. [Keeping every need in view](#keeping-every-need-in-view)
+32. [The flourishing game in the spike line](#the-flourishing-game-in-the-spike-line)
+33. [Through the writer's side](#through-the-writers-side)
+34. [A park bench with Jurgis](#a-park-bench-with-jurgis)
+35. [The same line on a phone screen](#the-same-line-on-a-phone-screen)
+36. [The Hopper and his old woman in line](#the-hopper-and-his-old-woman-in-line)
+37. [The emotional family on the pavement](#the-emotional-family-on-the-pavement)
+38. [Prediction and alternative route](#prediction-and-alternative-route)
+39. [A wisp of white hair](#a-wisp-of-white-hair)
+
+---
+
+## The passage:
+
+**Jack London · *The People of the Abyss* · Chapter IX The Spike · The line outside the Whitechapel casual ward in the East End of London**
+
+In the summer of 1902 an American writer dressed himself in old clothes and went into the East End of London pretending to be a sailor who had lost his money so that he could live among the poorest people in the city and write about what he saw. He kept a rented room elsewhere with money and clean clothes as a refuge he could return to. The spike was the casual ward of the workhouse where a destitute person could get a hard roll of bread and thin gruel and a plank bed for a night and in return had to stay locked in until the next day and pick four pounds of old rope apart by hand or break stones or scrub floors before leaving. The writer had tried twice to get into the Whitechapel spike and arrived too late each time because the doors open at six and admit a fixed number and turn the rest away. This time he arrives before three in the afternoon.
+
+[Read lines 1980–2111 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/the-people-of-the-abyss.txt#L1980-L2111) · [Project Gutenberg 1688](https://www.gutenberg.org/ebooks/1688)
+
+> First of all, I must beg forgiveness of my body for the vileness
+> through which I have dragged it, and forgiveness of my stomach for the
+> vileness which I have thrust into it. I have been to the spike, and
+> slept in the spike, and eaten in the spike; also, I have run away from
+> the spike.
+>
+> After my two unsuccessful attempts to penetrate the Whitechapel casual
+> ward, I started early, and joined the desolate line before three
+> o’clock in the afternoon. They did not “let in” till six, but at that
+> early hour I was number twenty, while the news had gone forth that only
+> twenty-two were to be admitted. By four o’clock there were thirty-four
+> in line, the last ten hanging on in the slender hope of getting in by
+> some kind of a miracle. Many more came, looked at the line, and went
+> away, wise to the bitter fact that the spike would be “full up.”
+>
+> Conversation was slack at first, standing there, till the man on one
+> side of me and the man on the other side of me discovered that they had
+> been in the smallpox hospital at the same time, though a full house of
+> sixteen hundred patients had prevented their becoming acquainted. But
+> they made up for it, discussing and comparing the more loathsome
+> features of their disease in the most cold-blooded, matter-of-fact way.
+> I learned that the average mortality was one in six, that one of them
+> had been in three months and the other three months and a half, and
+> that they had been “rotten wi’ it.” Whereat my flesh began to creep and
+> crawl, and I asked them how long they had been out. One had been out
+> two weeks, and the other three weeks. Their faces were badly pitted
+> (though each assured the other that this was not so), and further, they
+> showed me in their hands and under the nails the smallpox “seeds” still
+> working out. Nay, one of them worked a seed out for my edification, and
+> pop it went, right out of his flesh into the air. I tried to shrink up
+> smaller inside my clothes, and I registered a fervent though silent
+> hope that it had not popped on me.
+>
+> In both instances, I found that the smallpox was the cause of their
+> being “on the doss,” which means on the tramp. Both had been working
+> when smitten by the disease, and both had emerged from the hospital
+> “broke,” with the gloomy task before them of hunting for work. So far,
+> they had not found any, and they had come to the spike for a “rest up”
+> after three days and nights on the street.
+>
+> It seems that not only the man who becomes old is punished for his
+> involuntary misfortune, but likewise the man who is struck by disease
+> or accident. Later on, I talked with another man—“Ginger” we called
+> him—who stood at the head of the line—a sure indication that he had
+> been waiting since one o’clock. A year before, one day, while in the
+> employ of a fish dealer, he was carrying a heavy box of fish which was
+> too much for him. Result: “something broke,” and there was the box on
+> the ground, and he on the ground beside it.
+>
+> At the first hospital, whither he was immediately carried, they said it
+> was a rupture, reduced the swelling, gave him some vaseline to rub on
+> it, kept him four hours, and told him to get along. But he was not on
+> the streets more than two or three hours when he was down on his back
+> again. This time he went to another hospital and was patched up. But
+> the point is, the employer did nothing, positively nothing, for the man
+> injured in his employment, and even refused him “a light job now and
+> again,” when he came out. As far as Ginger is concerned, he is a broken
+> man. His only chance to earn a living was by heavy work. He is now
+> incapable of performing heavy work, and from now until he dies, the
+> spike, the peg, and the streets are all he can look forward to in the
+> way of food and shelter. The thing happened—that is all. He put his
+> back under too great a load of fish, and his chance for happiness in
+> life was crossed off the books.
+>
+> Several men in the line had been to the United States, and they were
+> wishing that they had remained there, and were cursing themselves for
+> their folly in ever having left. England had become a prison to them, a
+> prison from which there was no hope of escape. It was impossible for
+> them to get away. They could neither scrape together the passage money,
+> nor get a chance to work their passage. The country was too overrun by
+> poor devils on that “lay.”
+>
+> I was on the seafaring-man-who-had-lost-his-clothes-and-money tack, and
+> they all condoled with me and gave me much sound advice. To sum it up,
+> the advice was something like this: To keep out of all places like the
+> spike. There was nothing good in it for me. To head for the coast and
+> bend every effort to get away on a ship. To go to work, if possible,
+> and scrape together a pound or so, with which I might bribe some
+> steward or underling to give me chance to work my passage. They envied
+> me my youth and strength, which would sooner or later get me out of the
+> country. These they no longer possessed. Age and English hardship had
+> broken them, and for them the game was played and up.
+>
+> There was one, however, who was still young, and who, I am sure, will
+> in the end make it out. He had gone to the United States as a young
+> fellow, and in fourteen years’ residence the longest period he had been
+> out of work was twelve hours. He had saved his money, grown too
+> prosperous, and returned to the mother-country. Now he was standing in
+> line at the spike.
+>
+> For the past two years, he told me, he had been working as a cook. His
+> hours had been from 7 a.m. to 10.30 p.m., and on Saturday to 12.30
+> p.m.—ninety-five hours per week, for which he had received twenty
+> shillings, or five dollars.
+>
+> “But the work and the long hours was killing me,” he said, “and I had
+> to chuck the job. I had a little money saved, but I spent it living and
+> looking for another place.”
+>
+> This was his first night in the spike, and he had come in only to get
+> rested. As soon as he emerged, he intended to start for Bristol, a
+> one-hundred-and-ten-mile walk, where he thought he would eventually get
+> a ship for the States.
+>
+> But the men in the line were not all of this calibre. Some were poor,
+> wretched beasts, inarticulate and callous, but for all of that, in many
+> ways very human. I remember a carter, evidently returning home after
+> the day’s work, stopping his cart before us so that his young hopeful,
+> who had run to meet him, could climb in. But the cart was big, the
+> young hopeful little, and he failed in his several attempts to swarm
+> up. Whereupon one of the most degraded-looking men stepped out of the
+> line and hoisted him in. Now the virtue and the joy of this act lies in
+> that it was service of love, not hire. The carter was poor, and the man
+> knew it; and the man was standing in the spike line, and the carter
+> knew it; and the man had done the little act, and the carter had
+> thanked him, even as you and I would have done and thanked.
+>
+> Another beautiful touch was that displayed by the “Hopper” and his “ole
+> woman.” He had been in line about half-an-hour when the “ole woman”
+> (his mate) came up to him. She was fairly clad, for her class, with a
+> weather-worn bonnet on her grey head and a sacking-covered bundle in
+> her arms. As she talked to him, he reached forward, caught the one
+> stray wisp of the white hair that was flying wild, deftly twirled it
+> between his fingers, and tucked it back properly behind her ear. From
+> all of which one may conclude many things. He certainly liked her well
+> enough to wish her to be neat and tidy. He was proud of her, standing
+> there in the spike line, and it was his desire that she should look
+> well in the eyes of the other unfortunates who stood in the spike line.
+> But last and best, and underlying all these motives, it was a sturdy
+> affection he bore her; for man is not prone to bother his head over
+> neatness and tidiness in a woman for whom he does not care, nor is he
+> likely to be proud of such a woman.
+
+### I must beg forgiveness of my body for the vileness through which I have dragged it:
+
+The writer begins by asking forgiveness of his body for the filth he dragged it through and of his stomach for the food he put into it because he has been to the spike and slept and eaten there and run away. The words show the writer's body remembering the spike because his flesh recoiled from it. The library honors the apology to his own body because a person who treats his body as a companion that suffered alongside him is honoring his mind and body together. The library also names plainly that the writer could leave and many men in the line could not which means his disgust was a visit while theirs was a life. I must beg forgiveness of my body is a visitor's apology for a place others lived in.
+
+### Joined the desolate line before three o’clock in the afternoon:
+
+The writer joins the line before three in the afternoon although the doors do not open until six and finds himself number twenty with word that twenty-two and no more will be admitted. The words show how early a person must arrive to get a plank bed because the line forms three hours before the door opens. The library names plainly that men who stand three hours in a street for a chance at a bed are spending their whole afternoon on survival instead of looking for work. The library also names that number twenty is close to the cutoff which means the writer barely made it. Joined the desolate line before three o'clock is a whole afternoon spent waiting for a door.
+
+### The last ten hanging on in the slender hope of getting in by some kind of a miracle:
+
+By four o'clock there are thirty-four men in line and the last ten hang on hoping for a miracle and many more arrive and look at the line and walk away knowing the spike will be full. The words show men who know they will be turned away and stay anyway because hope is all they have. The library names plainly that twelve men in line and many more who walked off will sleep in the streets of London that night because the door admits twenty-two. The library also honors the hope because a person who waits for a miracle at a closed door is refusing to give up on shelter. The last ten hanging on is hope standing in a line that has already been counted.
+
+### Wise to the bitter fact that the spike would be full up:
+
+Many men walk up and look at the line and walk away wise to the bitter fact that the spike would be full. The words show men reading the line's length because they know the number. The library names plainly that a man who walks away from a full line goes looking for a doorway or a park bench or a church step for the night. The library also names that the people who set the number twenty-two chose how many men would sleep outside. Wise to the bitter fact is a man counting the line and turning toward the street.
+
+### They had been in the smallpox hospital at the same time:
+
+Two men beside the writer discover that they were in the smallpox hospital at the same time and compare their disease in a matter-of-fact way and show him the seeds of smallpox working their way out of their hands and one pops a seed out of his flesh. The words show the men's bodies marked by disease because the scabs are not yet healed. The library names plainly that men a mere two and three weeks out of a smallpox hospital with seeds in their skin are standing in a crowded line because they have nowhere to recover. The library also honors the men's plain talk about their suffering because two strangers who find a shared ordeal are forming a bond in the line. In the smallpox hospital at the same time is two men's bodies telling the same story.
+
+### Both had emerged from the hospital broke:
+
+Both men were working when the disease struck and both left the hospital without money and with the task of hunting for work and they have not found any and have walked to the spike for a rest after three days and nights on the street. The words show how illness pushed working men into the street because they lost their jobs while sick. The library names plainly that a man who survives smallpox and walks out of the hospital with no money and no job and no room sleeps in the street with his skin half healed. The library also names that rest up means a single night on a plank in exchange for hours of forced labor. Both had emerged from the hospital broke is two survivors walking out of a hospital into the cold.
+
+### The man who is struck by disease or accident:
+
+The writer says that the old are punished for their misfortune but also the man struck by disease or accident. The words name the cruelty of a world that punishes misfortune because the men did nothing wrong. The library honors the naming because a writer who calls the suffering of the sick and injured a punishment is seeing that their poverty was imposed on them by the people around them. The library also names that punished points to the people who chose to let sick and injured workers fall into the street. The man who is struck by disease or accident is a working man paying for bad luck with his home.
+
+### He was carrying a heavy box of fish which was too much for him:
+
+A man called Ginger who has been waiting since one o'clock tells how a year ago while working for a fish dealer he carried a box of fish too heavy for him and something broke and the box fell and he fell beside it. The words show the moment a working man's body broke under his job because the load was too heavy. The library names plainly that an employer who asked a man to carry a load too heavy for his body caused the injury that ended his working life. The library also names that Ginger has been waiting since one o'clock which means he stands at the head of the line with five hours to wait. A heavy box of fish which was too much for him is a body breaking under someone else's profit.
+
+### Kept him four hours and told him to get along:
+
+At the first hospital they said it was a rupture and reduced the swelling and gave him some vaseline and kept him four hours and told him to get along and within a few hours on the street he was down on his back again and went to another hospital and was patched up. The words show the care Ginger received as too little because he was sent out too soon. The library names plainly that sending an injured laborer back to the street after four hours with a jar of vaseline left him to collapse within hours. The library also names that the doctors who sent him out chose to let a man with a rupture walk away without rest or support. Kept him four hours and told him to get along is a hospital door closing on a broken body.
+
+### The employer did nothing positively nothing:
+
+The employer did nothing for the man injured in his work and even refused him a light job now and again. The words name the employer's choice plainly because he gave nothing to the man whose body broke in his service. The library gives the fish dealer no benefit of the doubt because he held the money and the work and chose to give neither to a man hurt on his job. The library also names that a light job now and again would have kept Ginger in food and a bed. The employer did nothing positively nothing is a man who profited from another man's body and walked away when it broke.
+
+### His chance for happiness in life was crossed off the books:
+
+The writer says Ginger is a broken man who can do no heavy work now and that from now until he dies the spike and the streets are all he can look forward to for food and shelter and that his chance for happiness was crossed off the books. The words name the end of Ginger's hopes because one injury ended his ability to earn. The library names the outcome plainly as a lifelong existential emergency because a man who cannot work and has no support will be hungry and unhoused for the rest of his life. The library also names that crossed off the books is an accountant's phrase which shows how a human life was treated like a line in a ledger. His chance for happiness in life was crossed off the books is a man's whole future erased by a box of fish.
+
+### England had become a prison to them:
+
+Several men had been to the United States and wished they had stayed and cursed themselves for leaving and the writer says England had become a prison to them because they could neither raise the passage money nor get work on a ship. The words show the men trapped in poverty because they cannot leave. The library names plainly that a person who cannot afford to leave a place where he cannot earn a living is caged by poverty. The library also names that the men's regret shows they once had work and lost it by returning home. England had become a prison to them is a country turned into a cell by the price of a ticket.
+
+### They envied me my youth and strength:
+
+The men give the writer advice to stay out of the spike and head for the coast and work and save a pound to bribe his way onto a ship and they envy his youth and strength because those will get him out. The words show the men caring for a stranger because they spend their waiting time advising him. The library honors the advice because worn-out men who tell a younger stranger how to escape the life that trapped them are giving the one gift they have. The library also names plainly that the writer's youth and strength were real and that his escape was also guaranteed by the room and money he kept hidden. They envied me my youth and strength is broken men cheering on a stranger they believe is one of them.
+
+### Age and English hardship had broken them:
+
+The writer says that age and English hardship had broken the men and that for them the game was played and up. The words name the men's bodies worn out because years of labor and poverty used them up. The library names plainly that hardship here means the low wages and long hours and cold rooms and thin food that the employers and landlords and lawmakers of England imposed on working men. The library also names that game played and up is the writer's phrase for a life with no more chances. Age and English hardship had broken them is a country's treatment of its workers written on their bodies.
+
+### Ninety-five hours per week for which he had received twenty shillings:
+
+One young man in the line had worked fourteen years in the United States and was rarely out of work and returned home and for two years worked as a cook from seven in the morning to half past ten at night ninety-five hours a week for twenty shillings. The words show a man working himself to the bone for very little because he could find nothing better. The library names plainly that ninety-five hours a week for twenty shillings means a man works almost every waking hour and earns barely enough for food and a bed. The library also names that the employer who set those hours and wages profited from a man's whole life. Ninety-five hours per week for twenty shillings is a man's waking life sold for the price of a few meals.
+
+### The work and the long hours was killing me:
+
+The young cook says the work and the long hours were killing him and he had to quit and spent his small savings living and looking for another job. The words show the cook choosing to save his life because the work would have killed him. The library honors the choice because a man who quits a job that is killing him is protecting his own body even at the cost of his income. The library also names that the choice between a job that kills and a street that starves is no choice at all and that the people who set the hours created that trap. The work and the long hours was killing me is a man telling the truth about a job that ate his life.
+
+### A one-hundred-and-ten-mile walk:
+
+This is the cook's first night in the spike and as soon as he leaves he means to walk one hundred and ten miles to Bristol to find a ship to the States. The words show the cook's hope because he plans to walk the whole way. The library honors the plan because a man who will walk a hundred and ten miles to get back to a place where he could work is refusing to accept defeat. The library also names that he will walk that distance on the gruel and bread of one night in the spike. A one-hundred-and-ten-mile walk is a young man's hope measured in miles.
+
+### Poor wretched beasts inarticulate and callous but for all of that in many ways very human:
+
+The writer says not all the men in line were of the cook's quality and that some were poor wretched beasts inarticulate and callous but for all of that in many ways very human. The words show the writer struggling with his own contempt because he calls the men beasts and then corrects himself. The library names the word beasts plainly as dehumanizing because calling worn-out men animals sorts them out of the circle of people who deserve care. The library also honors the correction because a writer who says very human in the same breath is catching his own contempt and pushing back against it. In many ways very human is a writer's conscience overruling his first word.
+
+### Stepped out of the line and hoisted him in:
+
+A carter returning home stops his cart so his little son who ran to meet him can climb in but the boy is too small and fails several times and one of the most degraded-looking men in the line steps out and lifts him in. The words show a man risking his place in line to help a little boy because he steps out of the queue. The library honors the act because a man who might lose his bed for the night by stepping out of line to lift a stranger's son into a cart is choosing kindness over his own shelter. The library also names that the man looked degraded to the writer which shows how appearance hides the heart. Stepped out of the line and hoisted him in is the kindest act in the chapter done by the man who looked the worst.
+
+### It was service of love not hire:
+
+The writer says the virtue and joy of the act lie in the fact that it was service of love and not hire because the carter was poor and the man knew it and the man was in the spike line and the carter knew it. The words are the title of this page because they name the purest kind of help. The library honors the phrase because help given without pay between two poor men who know each other's poverty is love in its plainest form. The library also names that service of love is exactly what the spike's forced labor was not. Service of love not hire is two poor men seeing each other clearly across a cart wheel.
+
+### Even as you and I would have done and thanked:
+
+The man did the little act and the carter thanked him as any reader would have done and thanked. The words show the writer placing the reader inside the scene because the act and the thanks are ordinary human kindness. The library honors the ordinariness because the writer insists that a man in the spike line and a reader in a warm house share the same decency. The library also names that the writer's phrase pulls the reader toward seeing the men in the line as equals. Even as you and I would have done is a writer erasing the line between the reader and the men in the street.
+
+### He reached forward caught the one stray wisp of the white hair:
+
+A man called the Hopper has been in line half an hour when his old woman arrives in a weather-worn bonnet carrying a sacking bundle and as she talks he reaches forward and catches one stray wisp of her white hair. The words show tenderness in the middle of the line because he notices a single strand. The library honors the gesture because a man who notices one wisp of his wife's hair while waiting for a pauper's bed is keeping his love alive inside poverty. The library also names that the gesture is a touch between two people who have shared their lives which is touch freely given and welcomed. He reached forward caught the one stray wisp of the white hair is love in the smallest movement.
+
+### Tucked it back properly behind her ear:
+
+He twirls the wisp deftly between his fingers and tucks it back properly behind her ear. The words show the Hopper caring for his wife's dignity because he wants her to look neat in front of the others. The library honors the tucking because a man who smooths his wife's hair in a spike line is protecting her pride as carefully as he would in a fine house. The library also names that deftly shows hands practiced at this small gesture over many years. Tucked it back properly behind her ear is a husband's tenderness performed in public without shame.
+
+### He was proud of her standing there in the spike line:
+
+The writer says the Hopper was proud of her standing in the spike line and wanted her to look well in the eyes of the other unfortunates. The words show pride surviving poverty because the Hopper wants his wife admired even here. The library honors the pride because a man who is proud of his wife in a line of the destitute is refusing to let poverty shrink his love. The library also names that the writer asks why steady workers like these should need a pauper's lodging at all which is the right question. He was proud of her standing there in the spike line is love holding its head up in the gutter.
+
+### A sturdy affection he bore her:
+
+The writer says that underneath everything was a sturdy affection the Hopper bore her because a man does not trouble about the neatness of a woman he does not care for. The words name the love plainly because the gesture proves it. The library honors the naming because a writer who sees deep affection in a stray hair tucked behind an ear is reading love in its smallest sign. The library also names that this sturdy affection is the deep connection this library measures every scene by and that it lives in a line of men waiting to be locked in a workhouse. A sturdy affection he bore her is the richest thing in the poorest line in London.
+
+### From the closed door to the body:
+
+The full chain from the closed door to the body runs like this: employers who paid twenty shillings for ninety-five hours and sent injured workers away with nothing and hospitals that released men with ruptures after four hours and smallpox survivors who walked out with no money all fed a line of thirty-four worn men outside a workhouse door that opened at six and admitted twenty-two which means twelve men and many others who walked away slept that night in doorways and parks and on church steps with healing skin and broken backs and empty stomachs and the twenty-two who got in were locked in and fed bread and gruel and made to pick rope apart for hours before release. The book shows where the chain leads because the writer describes the men inside as worn out and sick and some so weak they could barely finish the forced work and then walking out into the street again with no money and no plan. The library gives no benefit of the doubt to the employers who broke men's bodies or to the officials who set the number at twenty-two because they held the money and the buildings to house every man in the line. The pro-human answer is a city where an injured worker is paid while he heals and where every man who stands in a line for a bed gets one without picking rope apart to earn it.
+
+### The same line with every inner evil genius speaking:
+
+*An invented replay of the line outside the spike with each person's little inner evil genius whispering and each person answering it*
+
+The writer stands at number twenty with his hands in his borrowed pockets.
+
+*The writer's inner evil genius: You don't belong here. You have a room and money. What if they find out you're a writer and turn on you? What if you catch smallpox from the men beside you? Go back to your room.*
+
+*The writer answers in his head: I walked into this line to see it with my own eyes. If I leave I'll write something easy and false. I'll stand here and listen.*
+
+The smallpox survivors compare scars.
+
+*The first survivor's inner evil genius: Don't show him your hands. He'll back away like everyone else. What if he tells the porter and they refuse you?*
+
+*The first survivor answers in his head: He's asking. Let him see. It's the truth of what happened to me.*
+
+Ginger stands at the head of the line with his hand pressed to his side.
+
+*Ginger's inner evil genius: Don't tell anyone about your back. They'll think you're a shirker. What if the porter sees you can't do the stone work and turns you away?*
+
+*Ginger answers in his head: The young sailor asked how I ended up here. I'll tell him straight. Somebody ought to know what the fish dealer did.*
+
+**Ginger:** "Something broke. And there was the box on the ground and me on the ground beside it."
+
+A carter's little son tries to climb into his father's cart and slips.
+
+*The ragged man's inner evil genius: Stay in line. Step out and someone takes your place. What if you lose your bed for a stranger's brat?*
+
+*The ragged man answers in his head: The boy's going to fall under the wheel. It'll take two seconds.* He steps out and lifts the boy.
+
+**The carter:** "Thank you mate."
+
+**The ragged man:** "That's all right." He steps back into his place and the man behind him lets him.
+
+*The man behind him's inner evil genius: Take his spot. He left it. That's the rule.*
+
+*The man behind him answers in his head: He lifted a little boy into a cart. I'll let him have it back.*
+
+The Hopper's old woman arrives with her bundle.
+
+*The Hopper's inner evil genius: She looks shabby. Everyone's staring. What if they think less of you?*
+
+*The Hopper answers in his head: She's the finest thing in this line.* He tucks the stray hair behind her ear.
+
+*The Hopper's wife's inner evil genius: He's fussing. People will laugh.*
+
+*The Hopper's wife answers in her head: Let them. He's done that every morning for thirty years.*
+
+### A rehearsal at the fish dealer's:
+
+*An invented rehearsal of the day a year earlier when Ginger lifted the box of fish that was too heavy*
+
+Ginger bends to lift a box of fish twice the size of the others and the foreman watches.
+
+*Ginger's inner evil genius: Lift it. If you say it's too heavy he'll give your job to the next man at the gate. What if you lose your place?*
+
+*Ginger answers in his head: My back's been aching all week. If I break it I'll never lift anything again.*
+
+In this invented rehearsal Ginger straightens up without lifting.
+
+**Ginger:** "That one's too much for one man. Give me a partner or split the load."
+
+*The foreman's inner evil genius: Fire him for cheek. There's twenty men at the gate who'll lift it.*
+
+*The foreman answers in his head: If he breaks his back here the guv'nor will have to pay for the cart to the hospital. Two men lift it faster anyway.*
+
+**The foreman:** "Oi. Tom. Give Ginger a hand with that."
+
+The rehearsal ends a year later with Ginger at the fish dealer's on the same morning hauling boxes with a partner and going home at night to a rented room with a loaf and a kipper and with no line and no spike in his life.
+
+### At the spike door at six:
+
+*An invented conversation at the spike door at six o'clock when the porter opens and counts*
+
+**The evil genius:** The workhouse master standing behind the porter. "Twenty-two and not one more. Shut the door on the twenty-third. Don't explain. If you let one more in they'll all be back tomorrow expecting it. The rates are high enough. Do it for the ratepayers."
+
+*The evil genius's inner evil genius: What if one of the ones outside dies in the night? What if it's in the newspaper?*
+
+*The evil genius answers in his head: Then it's the weather's fault and not mine.*
+
+**The speaker:** The porter with his hand on the door. "Twenty-two and not one more means twelve men in the street tonight with smallpox scabs and broken backs. Don't explain means send them off without even telling them where to go. And do it for the ratepayers puts the money of the comfortable ahead of the lives of the cold."
+
+*The speaker's inner evil genius: You're the porter. You'll lose your post. You can't open the door wider and you won't push the master aside. What if you say something and nothing changes and the twelve sleep outside anyway? Words are all you've got.*
+
+*The speaker answers in his head: Words are all I'll use. If the master won't open the door I can tell the twelve where to go. That's more than they'd get from silence.*
+
+**The evil genius:** "You're a sensible man. Sensible men follow the rules of the house."
+
+**The speaker:** "Thank you for calling me sensible and a sensible man can see that a rule that leaves sick men in the street costs more in the hospital than a plank bed costs here. Here's what I'm doing. I'm letting in the twenty-two. Then I'm telling the twelve that the Salvation Army shelter on the Whitechapel Road takes men till nine for a few pence and that the church hall on Commercial Street opens its floor on wet nights and that the doss house on Flower and Dean Street has beds at fourpence. And the extra rolls left over from the no-shows on Sunday I'm handing out the door tonight."
+
+*The writer's inner evil genius: You got in. Don't look back at the twelve. It's not your problem.*
+
+*The writer answers in his head: It's exactly what I walked into this line to see. I'll write their faces down tonight.*
+
+**The evil genius:** After a long pause and quieter. "I grew up in this house. My mother brought me here when I was six. They put her in the women's ward and me in the boys'. I saw her through a window once a week. When I was made master I swore it would run properly."
+
+**The speaker:** "A mother and a boy of six in different wards and a face through a window once a week sounds so lonely and I'm sorry. You know this house better than any man alive and you've kept it running and those are real gifts. You could use them to ask the guardians at the next meeting to raise the number and to let families stay together."
+
+### Keeping every need in view:
+
+The passage shows how a single door can hold the needs of a whole line of men. Ginger needed his injury paid for and a light job and the smallpox survivors needed a place to heal and the young cook needed rest and the price of a ship and the Hopper and his wife needed work in the hop fields and a dry place to sleep together and the ragged man needed his place in line back and the carter's boy needed a lift and the writer needed the truth for his book and the twelve men at the back needed a bed. When the employers and the officials answered these needs with a door that opened for twenty-two every man past that number lost his shelter for the night which means loneliness entered through the count at the door. A pro-human city would keep every need on the table by giving every person in the line a bed without forced labor and by making employers pay for the injuries their work causes.
+
+### The flourishing game in the spike line:
+
+Thirty-four men wait for a door that will admit twenty-two which means the passage can be played as a flourishing game where the goal is that Ginger and the survivors and the cook and the Hopper and his wife and the twelve at the back keep food and a safe home and deep conversation. The opponents are the employers who broke men's bodies and the fixed number at the door and the long hours that wore men out.
+
+**The opening score:** Food and shelter score near zero for every man in the line. Deep conversation scores surprisingly well because the men talk openly to each other and to the stranger.
+
+**The book's first turn:** The opponent's tool is the long wait. The men answer by sharing their stories and comparing their scars.
+
+**The book's second turn:** The opponent's tool is the stranger's apparent poverty. The men answer by giving him advice on how to escape and envying him kindly.
+
+**The book's third turn:** The opponent's tool is the hardness that poverty can breed. The ragged man answers by lifting the carter's son and the Hopper answers by tucking his wife's hair which means deep connection rises even while food and shelter stay near zero.
+
+**An invented turn:** In this invented turn the porter hands the turned-away men the leftover rolls and the addresses of other shelters. The invented answer is that eight of the twelve find beds that night.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as Ginger's inability to do the stone breaking inside. The invented answer is that the man beside him quietly does half of Ginger's stones as well as his own so that Ginger is not punished.
+
+**A third invented turn:** In this invented turn the opponent tries the cook's hundred-and-ten-mile walk on an empty stomach. The invented answer is that the Hopper's wife gives him half of their bread and cheese for the road.
+
+**The closing score:** In the book the writer goes inside and describes the gruel and the plank beds and the forced labor and runs away before finishing his task. The open need in the closing score belongs to every person standing in a line tonight who counted the people ahead of them and knew there would not be a bed.
+
+### Through the writer's side:
+
+The writer was an American who chose to dress in rags and live among the poor of the East End so that he could tell readers in comfortable homes what he saw. The book shows him standing in line beside men who believed he was one of them and listening to their stories and being given advice he did not need because he had a room and money waiting. The library honors the work because a person who stands in a line for hours to see poverty with his own eyes is refusing to write about the poor from a distance. The library also names plainly that his poverty was a disguise he could take off at any time while the men beside him wore theirs on their skin and their spines. The library names that his word beasts shows contempt slipping into his writing and that his correction very human in the same sentence shows him fighting it.
+
+### A park bench with Jurgis:
+
+*An invented crossover where Jurgis Rudkus from The Jungle sits beside Ginger on a bench in a Whitechapel park later that night after Ginger is turned away from a second door*
+
+Jurgis is a Lithuanian immigrant from another novel in this library who worked in the Chicago meatpacking plants until he turned his ankle on the slippery killing floor and was laid off without a cent and lost his family's home and later turned tramp sleeping in barns and police stations.
+
+**Jurgis:** In heavily accented English. "You are hurt. The way you sit."
+
+**Ginger:** "A box of fish. A year ago. Something broke."
+
+*Ginger's inner evil genius: He's a foreigner. He'll steal from you. What if he wants your bench?*
+
+*Ginger answers in his head: He's sitting like his own leg hurts. He's got nothing either.*
+
+**Jurgis:** "In Chicago I worked at the packing house. The floor was wet with blood from the cattle all day long. I jumped from a steer and turned my ankle. They said go home. No pay. Three months in bed. My family lost the house."
+
+**Ginger:** "Did your master do anything?"
+
+**Jurgis:** "Nothing. Nothing at all. When I could walk again there was no job for me. Another man had it."
+
+*Jurgis's inner evil genius: Don't tell him what happened after. The prison. The fields. He'll think you're a criminal.*
+
+*Jurgis answers in his head: He should know that a broken body can lead anywhere. And that people can help even then.*
+
+**Jurgis:** "Later I found men who talked about this. About all of it. How the bosses use a man and throw him away. They said it does not have to be so. That workers together can make the bosses pay for what they break."
+
+**Ginger:** "Did it work?"
+
+**Jurgis:** "I am learning. But I am not alone on the bench anymore. And neither are you."
+
+*Ginger's inner evil genius: Talk won't mend your back.*
+
+*Ginger answers out loud:* "Talk won't mend my back."
+
+**Jurgis:** "No. But talk found me a bed when nothing else did. There is a hall on the Mile End Road where the dockers meet. They share what they have. I will walk there with you in the morning."
+
+### The same line on a phone screen:
+
+The line has a modern twin in a man with a work injury who stands outside an emergency shelter at four in the afternoon checking a bed-availability app on his cracked phone that shows the shelter at full capacity and the next one across town at full capacity and the one after that closed for intake. He may refresh the screen every ten minutes while the line behind him grows and his back throbs. The library names the screen version plainly because a phone can tell a person exactly how many beds are left and can also tell him there are none anywhere within walking distance. The nearest better behavior is to call or text 211 for overflow beds and warming centers and to ask the shelter staff in person whether they keep a waitlist or know of a church opening its floor tonight and to ask a legal aid office tomorrow about workers' compensation for the injury. A person unsure what to say to shelter staff can rehearse with a chatbot several ways to ask for help without being sent away.
+
+*An invented text exchange on that phone*
+
+**He texts 211:** shelter on 3rd full. app says 4 others full. I hurt my back at work and they let me go. its going to be 28 tonight.
+
+*His inner evil genius: They'll say the same thing. Nobody has beds. What if they ask about your back and say you're too much of a liability?*
+
+*He answers in his head: 28 degrees. I'll ask.* He presses send.
+
+**211 replies:** I'm sorry you're dealing with this. the county opened an overflow warming center at the rec center on Elm tonight. no ID needed. doors open at 6. it's about a mile from you. I can also send you info on workers comp legal aid for your back.
+
+*The 211 worker's inner evil genius before she sent it: The warming center might fill too. What if you send him there and he's turned away?*
+
+*The 211 worker answers in her head: Then I'll tell him to text me back and I'll keep looking. I'll say that too.* She adds a second message: text me if it's full and I'll find another.
+
+### The Hopper and his old woman in line:
+
+*An invented conversation between the Hopper and his wife as they wait together*
+
+**The Hopper's wife:** Shifting the bundle on her hip. "They'll put you in the men's ward and me in the women's."
+
+*Her inner evil genius: You'll lie awake all night without him. What if you never get to the hop fields this year? What if he gets sick in there?*
+
+*She answers in her head: It's one night. Thirty years and we've had worse than one night apart.*
+
+**The Hopper:** "Just till morning. Then Kent. Three weeks of picking and we'll have enough for the winter room."
+
+*The Hopper's inner evil genius: You're too old for the hop fields. Your fingers are slow. What if you can't pick enough and you've dragged her down there for nothing?*
+
+*The Hopper answers in his head: We work one bin between us. Her fingers are quick enough for both.*
+
+**The Hopper:** He reaches over and tucks a stray white hair behind her ear. "There. Now you look proper."
+
+**The Hopper's wife:** "Who's to see me in a spike line?"
+
+**The Hopper:** "I am."
+
+*Her inner evil genius: He's just being soft. It doesn't change anything.*
+
+*She answers in her head: It changes the whole night.*
+
+### The emotional family on the pavement:
+
+*An invented scene among Ginger's feelings as he stands at the head of the line*
+
+Pain sits low in Ginger's side and pulls tight every time he shifts his weight. Shame stands behind him whispering that a man who cannot lift is no man at all. Anger glares down the street toward the fish market and says the dealer owes him a living. Loneliness looks at the Hopper and his wife and remembers that nobody tucks Ginger's hair. Hope sits on the curb counting the line and says that number one gets in every night. Love has been quiet in Ginger for a long time but it watches the ragged man lift the carter's boy and says the plan is to tell the sailor the truth about the fish dealer and to get his plank tonight and to ask the porter about a light job sweeping the yard and to find whoever is talking about making employers pay. Shame says nobody will hire a broken man. Love says a broken back is a broken back and not a broken man. Anger stops glaring and listens.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears that twenty-two and no more will be admitted and sees thirty-four in line might predict that twelve will be turned away. A reader who hears the writer call some men beasts might predict that he will see no humanity in them.
+
+**An alternative route:** In a gentler invented branch the fish dealer gives Ginger a partner for the heavy box and Ginger never joins the line at all.
+
+**What really happens:** The writer asks forgiveness of his body and joins the line before three as number twenty of twenty-two and by four there are thirty-four and many others walk away and two smallpox survivors compare their scars and say they left the hospital broke and Ginger tells how a box of fish broke his body and the hospital sent him away and the employer did nothing and his chance for happiness was crossed off the books and men who had been to America say England is a prison and envy the writer's youth and a young cook tells of ninety-five-hour weeks for twenty shillings and plans to walk a hundred and ten miles to Bristol and the writer calls some men beasts and then very human and a ragged man steps out of line to lift a carter's son into a cart in service of love not hire and the Hopper tucks a wisp of his wife's white hair behind her ear because he is proud of her.
+
+**Comparing the energies:** The gentle branch is busy and ordinary and safe because a foreman who split a heavy load would have kept a man at work and out of the line. The real route is grey and patient and suddenly tender because the poorest men in London stood three hours for a bed most of them would not get and found room all the same to lift a boy into a cart and smooth a wife's hair.
+
+### A wisp of white hair:
+
+Long after that afternoon the Whitechapel spike is gone and the pavement where the line stood carries other feet. I picture a single wisp of white hair tucked behind an old woman's ear by a man's practiced fingers in the middle of a line of men waiting for a door.
+
+Source: The People of the Abyss by Jack London (1903) chapter 9 from Project Gutenberg ebook 1688 at https://www.gutenberg.org/ebooks/1688 with a local copy in [the source texts folder](../source-texts/the-people-of-the-abyss.txt).
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/opus-5.5/the-people-of-the-abyss-the-large-white-jug-and-corkscrew.md
 
 # The large white jug and corkscrew
@@ -127948,6 +130335,599 @@ One extreme says SSI should have no limits at all. On the other side, people arg
 - OPB on a woman who lost benefits over a life insurance policy: https://www.opb.org/article/2024/06/08/these-disabled-people-tried-to-play-by-the-rules-it-cost-them-their-federal-benefits/
 - Center on Budget and Policy Priorities on updating SSI asset limits: https://www.cbpp.org/research/social-security/the-case-for-updating-ssi-asset-limits
 - Social Security Administration policy on resource limits: https://secure.ssa.gov/poms.NSF/lnx/0501110003
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/opus-5.5/uncle-toms-cabin-a-warm-supper-and-a-bed.md
+
+# A warm supper and a bed
+
+**Emotional energy:** Lamplit and indignant and then suddenly tender because a gentle wife who is afraid of turkeys stands up to her senator husband and demands to know whether he voted for a law that forbids giving a hungry runaway a warm supper and a bed and he wipes his glasses and cannot answer and minutes later a young mother with one shoe gone and a cut and bleeding foot faints on two chairs in his own kitchen with her little boy beside her and the senator who voted for the law asks quietly whether she might wear one of his wife's gowns.
+
+*A mega deep dive on one long passage*
+
+This page follows the method the Astra 6.3 chatbot uses in its five-reading collections because one long stretch of a story sits at the top and every section below pulls a new thread from the same stretch. This batch turns to a knock at the door from someone with nowhere else to go and to the people on both sides of that door which means a released prisoner refused at every inn and a boy ordered to move on with nowhere to move to and a mother with frozen bleeding feet at a senator's kitchen door and two gentlemen collecting for the poor at a rich man's office and a long line of men outside a workhouse that will let in twenty-two. Following the library's newest rule every page holds several separate conversations where each person carries a little inner evil genius (the little red figure on a person's shoulder from old cartoons) that whispers what if doubts and each person answers the doubt out loud or in thought. The library's rules ask that every passage be read through a radically nonviolent and pro-human lens so this page honors Mrs. Bird's fierce mercy and Eliza's flight to save her son and names plainly the slavery that bought and sold human beings and the law that made helping them a crime.
+
+Every scene and conversation that I invented is labeled as invented so a reader can tell Harriet Beecher Stowe's words apart from mine. Other moments from the same novel are read in the Opus 5.5 pages whose file names begin with uncle-toms-cabin.
+
+1. [The passage](#the-passage)
+2. [With quite a resolute air](#with-quite-a-resolute-air)
+3. [I want to know if you think such a law as that is right and Christian](#i-want-to-know-if-you-think-such-a-law-as-that-is-right-and-christian)
+4. [You didn’t vote for it](#you-didnt-vote-for-it)
+5. [Poor homeless houseless creatures](#poor-homeless-houseless-creatures)
+6. [I’ll break it for one the first time I get a chance](#ill-break-it-for-one-the-first-time-i-get-a-chance)
+7. [A warm supper and a bed](#a-warm-supper-and-a-bed-1)
+8. [We mustn’t suffer our feelings to run away with our judgment](#we-mustnt-suffer-our-feelings-to-run-away-with-our-judgment)
+9. [It’s a matter of private feeling](#its-a-matter-of-private-feeling)
+10. [Obeying God never brings on public evils](#obeying-god-never-brings-on-public-evils)
+11. [Would you now turn away a poor shivering hungry creature from your door](#would-you-now-turn-away-a-poor-shivering-hungry-creature-from-your-door)
+12. [Took out his pocket-handkerchief and began to wipe his glasses](#took-out-his-pocket-handkerchief-and-began-to-wipe-his-glasses)
+13. [Turning a woman out of doors in a snowstorm](#turning-a-woman-out-of-doors-in-a-snowstorm)
+14. [Duty John don’t use that word](#duty-john-dont-use-that-word)
+15. [Folks don’t run away when they are happy](#folks-dont-run-away-when-they-are-happy)
+16. [Law or no law I never will so help me God](#law-or-no-law-i-never-will-so-help-me-god)
+17. [I hate reasoning John](#i-hate-reasoning-john)
+18. [Started quite amazed at the sight](#started-quite-amazed-at-the-sight)
+19. [With one shoe gone and the stocking torn away from the cut and bleeding foot](#with-one-shoe-gone-and-the-stocking-torn-away-from-the-cut-and-bleeding-foot)
+20. [Chafing his little cold feet](#chafing-his-little-cold-feet)
+21. [Asked if she couldn’t warm herself here a spell](#asked-if-she-couldnt-warm-herself-here-a-spell)
+22. [O my Harry Have they got him](#o-my-harry-have-they-got-him)
+23. [Do protect us don’t let them get him](#do-protect-us-dont-let-them-get-him)
+24. [Nobody shall hurt you here poor woman](#nobody-shall-hurt-you-here-poor-woman)
+25. [Her arm encircled him with an unrelaxing clasp](#her-arm-encircled-him-with-an-unrelaxing-clasp)
+26. [No reference was made on either side to the preceding conversation](#no-reference-was-made-on-either-side-to-the-preceding-conversation)
+27. [She couldn’t wear one of your gowns could she](#she-couldnt-wear-one-of-your-gowns-could-she)
+28. [That old bombazin cloak](#that-old-bombazin-cloak)
+29. [Wanted to see Missis](#wanted-to-see-missis)
+30. [From the closed door to the body](#from-the-closed-door-to-the-body)
+31. [The same kitchen with every inner evil genius speaking](#the-same-kitchen-with-every-inner-evil-genius-speaking)
+32. [A rehearsal at the Shelby place](#a-rehearsal-at-the-shelby-place)
+33. [The riverbank on the Ohio side](#the-riverbank-on-the-ohio-side)
+34. [Keeping every need in view](#keeping-every-need-in-view)
+35. [The flourishing game in the Bird kitchen](#the-flourishing-game-in-the-bird-kitchen)
+36. [Through Senator Bird's side](#through-senator-birds-side)
+37. [A cabin step with Jim](#a-cabin-step-with-jim)
+38. [The same kitchen on a phone screen](#the-same-kitchen-on-a-phone-screen)
+39. [The senator harnesses the horses](#the-senator-harnesses-the-horses)
+40. [The emotional family in the parlor](#the-emotional-family-in-the-parlor)
+41. [Prediction and alternative route](#prediction-and-alternative-route)
+42. [A cloak over a chair](#a-cloak-over-a-chair)
+
+---
+
+## The passage:
+
+**Harriet Beecher Stowe · *Uncle Tom's Cabin* · Chapter IX In Which It Appears That a Senator Is But a Man · The Bird family's house in Ohio**
+
+Eliza Harris was an enslaved woman in Kentucky whose owner Mr. Shelby fell into debt and sold her little son Harry and the gentle older man Uncle Tom to a slave trader named Haley. Eliza overheard the sale at night and took Harry in her arms and fled and when the trader's men chased her to the Ohio River she leapt with her son across floating cakes of ice to the free shore and cut her feet on the ice and a man on the Ohio bank helped her up and pointed her toward a house. Ohio was a free state but its legislature had just passed a law forbidding people to help escaping slaves from Kentucky and Senator John Bird has returned home from the state capital where he voted for it. His wife Mary is a small and gentle woman who is roused to fury by one thing which is cruelty. She has just asked him what the legislature has been doing.
+
+[Read lines 3680–3849 in context](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts/uncle-toms-cabin.txt#L3680-L3849) · [Project Gutenberg 203](https://www.gutenberg.org/ebooks/203)
+
+> On the present occasion, Mrs. Bird rose quickly, with very red cheeks,
+> which quite improved her general appearance, and walked up to her
+> husband, with quite a resolute air, and said, in a determined tone,
+>
+> “Now, John, I want to know if you think such a law as that is right and
+> Christian?”
+>
+> “You won’t shoot me, now, Mary, if I say I do!”
+>
+> “I never could have thought it of you, John; you didn’t vote for it?”
+>
+> “Even so, my fair politician.”
+>
+> “You ought to be ashamed, John! Poor, homeless, houseless creatures!
+> It’s a shameful, wicked, abominable law, and I’ll break it, for one,
+> the first time I get a chance; and I hope I _shall_ have a chance, I
+> do! Things have got to a pretty pass, if a woman can’t give a warm
+> supper and a bed to poor, starving creatures, just because they are
+> slaves, and have been abused and oppressed all their lives, poor
+> things!”
+>
+> “But, Mary, just listen to me. Your feelings are all quite right, dear,
+> and interesting, and I love you for them; but, then, dear, we mustn’t
+> suffer our feelings to run away with our judgment; you must consider
+> it’s a matter of private feeling,—there are great public interests
+> involved,—there is such a state of public agitation rising, that we
+> must put aside our private feelings.”
+>
+> “Now, John, I don’t know anything about politics, but I can read my
+> Bible; and there I see that I must feed the hungry, clothe the naked,
+> and comfort the desolate; and that Bible I mean to follow.”
+>
+> “But in cases where your doing so would involve a great public evil—”
+>
+> “Obeying God never brings on public evils. I know it can’t. It’s always
+> safest, all round, to _do as He_ bids us.
+>
+> “Now, listen to me, Mary, and I can state to you a very clear argument,
+> to show—”
+>
+> “O, nonsense, John! you can talk all night, but you wouldn’t do it. I
+> put it to you, John,—would _you_ now turn away a poor, shivering,
+> hungry creature from your door, because he was a runaway? _Would_ you,
+> now?”
+>
+> Now, if the truth must be told, our senator had the misfortune to be a
+> man who had a particularly humane and accessible nature, and turning
+> away anybody that was in trouble never had been his forte; and what was
+> worse for him in this particular pinch of the argument was, that his
+> wife knew it, and, of course was making an assault on rather an
+> indefensible point. So he had recourse to the usual means of gaining
+> time for such cases made and provided; he said “ahem,” and coughed
+> several times, took out his pocket-handkerchief, and began to wipe his
+> glasses. Mrs. Bird, seeing the defenceless condition of the enemy’s
+> territory, had no more conscience than to push her advantage.
+>
+> “I should like to see you doing that, John—I really should! Turning a
+> woman out of doors in a snowstorm, for instance; or may be you’d take
+> her up and put her in jail, wouldn’t you? You would make a great hand
+> at that!”
+>
+> “Of course, it would be a very painful duty,” began Mr. Bird, in a
+> moderate tone.
+>
+> “Duty, John! don’t use that word! You know it isn’t a duty—it can’t be
+> a duty! If folks want to keep their slaves from running away, let ’em
+> treat ’em well,—that’s my doctrine. If I had slaves (as I hope I never
+> shall have), I’d risk their wanting to run away from me, or you either,
+> John. I tell you folks don’t run away when they are happy; and when
+> they do run, poor creatures! they suffer enough with cold and hunger
+> and fear, without everybody’s turning against them; and, law or no law,
+> I never will, so help me God!”
+>
+> “Mary! Mary! My dear, let me reason with you.”
+>
+> “I hate reasoning, John,—especially reasoning on such subjects. There’s
+> a way you political folks have of coming round and round a plain right
+> thing; and you don’t believe in it yourselves, when it comes to
+> practice. I know _you_ well enough, John. You don’t believe it’s right
+> any more than I do; and you wouldn’t do it any sooner than I.”
+>
+> At this critical juncture, old Cudjoe, the black man-of-all-work, put
+> his head in at the door, and wished “Missis would come into the
+> kitchen;” and our senator, tolerably relieved, looked after his little
+> wife with a whimsical mixture of amusement and vexation, and, seating
+> himself in the arm-chair, began to read the papers.
+>
+> After a moment, his wife’s voice was heard at the door, in a quick,
+> earnest tone,—“John! John! I do wish you’d come here, a moment.”
+>
+> He laid down his paper, and went into the kitchen, and started, quite
+> amazed at the sight that presented itself:—A young and slender woman,
+> with garments torn and frozen, with one shoe gone, and the stocking
+> torn away from the cut and bleeding foot, was laid back in a deadly
+> swoon upon two chairs. There was the impress of the despised race on
+> her face, yet none could help feeling its mournful and pathetic beauty,
+> while its stony sharpness, its cold, fixed, deathly aspect, struck a
+> solemn chill over him. He drew his breath short, and stood in silence.
+> His wife, and their only colored domestic, old Aunt Dinah, were busily
+> engaged in restorative measures; while old Cudjoe had got the boy on
+> his knee, and was busy pulling off his shoes and stockings, and chafing
+> his little cold feet.
+>
+> “Sure, now, if she an’t a sight to behold!” said old Dinah,
+> compassionately; “‘pears like ’t was the heat that made her faint. She
+> was tol’able peart when she cum in, and asked if she couldn’t warm
+> herself here a spell; and I was just a-askin’ her where she cum from,
+> and she fainted right down. Never done much hard work, guess, by the
+> looks of her hands.”
+>
+> “Poor creature!” said Mrs. Bird, compassionately, as the woman slowly
+> unclosed her large, dark eyes, and looked vacantly at her. Suddenly an
+> expression of agony crossed her face, and she sprang up, saying, “O, my
+> Harry! Have they got him?”
+>
+> The boy, at this, jumped from Cudjoe’s knee, and running to her side
+> put up his arms. “O, he’s here! he’s here!” she exclaimed.
+>
+> “O, ma’am!” said she, wildly, to Mrs. Bird, “do protect us! don’t let
+> them get him!”
+>
+> “Nobody shall hurt you here, poor woman,” said Mrs. Bird,
+> encouragingly. “You are safe; don’t be afraid.”
+>
+> “God bless you!” said the woman, covering her face and sobbing; while
+> the little boy, seeing her crying, tried to get into her lap.
+>
+> With many gentle and womanly offices, which none knew better how to
+> render than Mrs. Bird, the poor woman was, in time, rendered more calm.
+> A temporary bed was provided for her on the settle, near the fire; and,
+> after a short time, she fell into a heavy slumber, with the child, who
+> seemed no less weary, soundly sleeping on her arm; for the mother
+> resisted, with nervous anxiety, the kindest attempts to take him from
+> her; and, even in sleep, her arm encircled him with an unrelaxing
+> clasp, as if she could not even then be beguiled of her vigilant hold.
+>
+> Mr. and Mrs. Bird had gone back to the parlor, where, strange as it may
+> appear, no reference was made, on either side, to the preceding
+> conversation; but Mrs. Bird busied herself with her knitting-work, and
+> Mr. Bird pretended to be reading the paper.
+>
+> “I wonder who and what she is!” said Mr. Bird, at last, as he laid it
+> down.
+>
+> “When she wakes up and feels a little rested, we will see,” said Mrs.
+> Bird.
+>
+> “I say, wife!” said Mr. Bird after musing in silence over his
+> newspaper.
+>
+> “Well, dear!”
+>
+> “She couldn’t wear one of your gowns, could she, by any letting down,
+> or such matter? She seems to be rather larger than you are.”
+>
+> A quite perceptible smile glimmered on Mrs. Bird’s face, as she
+> answered, “We’ll see.”
+>
+> Another pause, and Mr. Bird again broke out,
+>
+> “I say, wife!”
+>
+> “Well! What now?”
+>
+> “Why, there’s that old bombazin cloak, that you keep on purpose to put
+> over me when I take my afternoon’s nap; you might as well give her
+> that,—she needs clothes.”
+>
+> At this instant, Dinah looked in to say that the woman was awake, and
+> wanted to see Missis.
+
+### With quite a resolute air:
+
+Mrs. Bird rises quickly with very red cheeks and walks up to her husband with quite a resolute air and speaks in a determined tone. The words show a timid woman finding her courage because the subject is cruelty. The library honors the rising because a gentle person who stands up to her husband on behalf of people she has never met is choosing to speak for the helpless. The library also names that her red cheeks show feeling rushing into her face as she gathers herself. With quite a resolute air is a small woman standing tall for strangers.
+
+### I want to know if you think such a law as that is right and Christian:
+
+Mrs. Bird says she wants to know whether her husband thinks such a law is right and Christian. The words ask the question plainly because she will not let politics hide the moral issue. The library honors the plainness because a person who asks whether a law is right is looking past the words of the law to what it does to people's bodies. The library also names that the law in question forbids giving food and shelter to people fleeing slavery which means it orders citizens to let hungry people stay hungry. Right and Christian is a wife asking her husband to measure a law by its cruelty.
+
+### You didn’t vote for it:
+
+Senator Bird jokes that she will not shoot him if he says he does and she says she never could have thought it of him and asks whether he voted for it and he says even so. The words reveal that the senator voted for the law because he admits it with a joke. The library names plainly that a senator who voted to forbid feeding and sheltering escaping people used his power to make mercy illegal and the library gives him no benefit of the doubt for that vote. The library also names that his joke about shooting shows a man trying to make light of a heavy subject. You didn't vote for it is a wife's disbelief that her husband would vote against the hungry.
+
+### Poor homeless houseless creatures:
+
+Mrs. Bird says he ought to be ashamed and calls the escaping people poor homeless houseless creatures and the law shameful and wicked and abominable. The words show Mrs. Bird naming the people's need first because they have no homes. The library honors the naming because a woman who sees the people behind the law as homeless before anything else is seeing their bodies in the cold. The library also names that the word creatures was a word of pity in her time and that the library sees them as persons fleeing for their lives and their little ones' lives. Poor homeless houseless creatures is a wife's pity for people with nowhere to sleep.
+
+### I’ll break it for one the first time I get a chance:
+
+Mrs. Bird says she will break the law the first time she gets a chance and that things have sunk very low if a woman cannot give a warm supper and a bed to poor starving people just because they are enslaved and have been abused all their lives. The words show Mrs. Bird choosing mercy over the law because she will not obey a law that forbids feeding the hungry. The library honors her choice because a person who refuses a law that forbids kindness is choosing to protect human bodies over obeying the people who wrote it. The library also names that her plan for breaking the law is a warm supper and a bed which harms no one. I'll break it for one is a gentle woman's promise to feed whoever knocks.
+
+### A warm supper and a bed:
+
+Mrs. Bird's protest names a warm supper and a bed as the things a woman should be free to give. The words are the title of this page because they name exactly what every knock at the door asks for. The library honors the phrase because a supper and a bed are the plainest forms of care that every person needs to survive a cold night. The library also names that the law her husband voted for made exactly these acts a crime. A warm supper and a bed is the whole of mercy in five words.
+
+### We mustn’t suffer our feelings to run away with our judgment:
+
+The senator says her feelings are right and he loves her for them but that they must not let feelings run away with judgment because great public interests are involved. The words show the senator setting feeling against judgment because he wants to defend his vote. The library names plainly that calling mercy a private feeling and the law public judgment hides the fact that the law sends real people back to be sold. The library also names that public interests here means keeping peace with the slaveholders across the river. We mustn't suffer our feelings to run away with our judgment is a powerful man calling compassion a weakness.
+
+### It’s a matter of private feeling:
+
+The senator says it is a matter of private feeling and that they must put aside private feelings because of public agitation. The words show the senator treating mercy as something to set aside because politics demands it. The library names plainly that a person's feeling for a hungry neighbor is the root of every pro-human act and that setting it aside is how cruelty turns ordinary. The library also names that the senator's words would send a freezing woman back across the river. A matter of private feeling is a man shrinking a human emergency into a mood.
+
+### Obeying God never brings on public evils:
+
+Mrs. Bird says she does not know politics but can read her Bible which tells her to feed the hungry and clothe the naked and comfort the desolate and that obeying God never brings public evils. The words show Mrs. Bird grounding her stand in the plainest care because feeding and clothing are concrete acts. The library honors her grounding because a person who measures every law by whether it lets her feed and clothe people is choosing the needs of bodies over the arguments of men in power. The library also names that the acts she lists are the very acts the new law forbids. Obeying God never brings on public evils is a wife setting her conscience against her husband's vote.
+
+### Would you now turn away a poor shivering hungry creature from your door:
+
+Mrs. Bird asks whether he himself would turn away a poor shivering hungry person from his door because the person was a runaway. The words make the question personal because she asks about his door and not the state's. The library honors the question because a person who asks a lawmaker to picture the actual knock at his own door is bringing the law down to a human face. The library also names that the senator cannot answer because his wife knows he has never turned anyone away. Would you now turn away a poor shivering hungry creature is a law tested at a kitchen door.
+
+### Took out his pocket-handkerchief and began to wipe his glasses:
+
+The senator is a kind man who has never turned anyone in trouble away and his wife knows it so he says ahem and coughs and takes out his handkerchief and wipes his glasses to gain time. The words show the senator stalling because he has no answer. The library honors the stalling as a sign of conscience because a man who cannot defend his vote when pictured at his own door knows something is wrong. The library also names that wiping his glasses is a small gesture of a man trying to see more clearly. Took out his pocket-handkerchief and began to wipe his glasses is a conscience buying time.
+
+### Turning a woman out of doors in a snowstorm:
+
+Mrs. Bird says she would like to see him turning a woman out of doors in a snowstorm or taking her up and putting her in jail. The words picture the law's real effects because she names the snow and the cell. The library names plainly that the law her husband voted for meant exactly this which is a woman pushed out into freezing weather or locked in a cell for running from slavery. The library also names that her mocking tone shows she knows he could never do it. Turning a woman out of doors in a snowstorm is the law described as a scene.
+
+### Duty John don’t use that word:
+
+The senator begins that of course it would be a very painful duty and Mrs. Bird cuts him off and tells him not to use the word duty because it cannot be a duty. The words show Mrs. Bird refusing the soft word because duty hides the cruelty. The library honors the refusal because a person who will not let the word duty cover the act of turning someone into a snowstorm is exposing the mechanism the word hides. The library also names that duty is the same word the constable and the innkeeper and the turnkey used in the other pages of this batch. Duty John don't use that word is a wife tearing the label off a cruel act.
+
+### Folks don’t run away when they are happy:
+
+Mrs. Bird says that if slaveholders want to keep people from running they should treat them well because folks don't run away when they are happy and when they run they suffer enough from cold and hunger and fear without everyone turning against them. The words show Mrs. Bird seeing the cause of the flight because people flee suffering. The library names plainly that slavery meant people were owned and worked without pay and beaten and sold away from their families which means every person who fled was fleeing harm to their bodies and their bonds. The library also names that Mrs. Bird's phrase treat them well accepts ownership even so which shows how deep the system reached even into kind hearts. Folks don't run away when they are happy is a wife naming the reason people run.
+
+### Law or no law I never will so help me God:
+
+Mrs. Bird says that law or no law she will never turn against them so help her God. The words make her stand absolute because she vows before God. The library honors the vow because a person who promises never to turn away a hungry person whatever the law says is choosing to protect human life above the commands of the powerful. The library also names that her vow harms no one and asks nothing but her own kitchen. Law or no law I never will is mercy making itself unbreakable.
+
+### I hate reasoning John:
+
+The senator says let me reason with you and Mrs. Bird says she hates reasoning especially on such subjects because political people go round and round a plain right thing and do not believe it themselves and that he would not do it any more than she would. The words show Mrs. Bird refusing endless argument because the right act is plain. The library honors the refusal because a person who sees that argument can be used to delay a plain kindness is protecting the hungry from being talked to death. The library also names that she says she knows him well enough to know he does not believe his own argument. I hate reasoning John is a wife refusing to let words bury a plain right thing.
+
+### Started quite amazed at the sight:
+
+An old Black servant named Cudjoe calls Mrs. Bird to the kitchen and then her voice calls John urgently and the senator goes in and starts amazed at the sight before him. The words show the argument meeting reality because the person they argued about is in his kitchen. The library honors the timing because a lawmaker who has just defended his law and then sees the person the law targets is facing his vote in a human face. The library also names that the senator drew his breath short and stood silent which shows the sight reaching him before any argument could. Started quite amazed at the sight is a law meeting its victim in a lamplit kitchen.
+
+### With one shoe gone and the stocking torn away from the cut and bleeding foot:
+
+A young slender woman lies in a deadly faint on two chairs with her clothes torn and frozen and one shoe gone and the stocking torn from a cut and bleeding foot. The words show Eliza's body after her flight because she crossed the ice and walked in the cold. The library names the injuries plainly because a mother who ran barefoot on ice and fainted from cold and pain is a person whose body is in danger. The library also names that the narrator describes her face with the phrase the impress of the despised race which carries the racial contempt of the time and the library sees her as a mother whose mind and body deserve every care. One shoe gone and a cut and bleeding foot is a mother's escape written on her body.
+
+### Chafing his little cold feet:
+
+Mrs. Bird and old Aunt Dinah work to revive the woman while old Cudjoe holds the little boy on his knee and pulls off his shoes and stockings and rubs his little cold feet. The words show the household caring for both mother and son at once. The library honors Cudjoe and Dinah because two older Black servants who warm a stranger's feet and revive her are giving care with their own hands while the senator stands silent. The library also names that warming cold feet is exactly the warm care Mrs. Bird demanded in the parlor. Chafing his little cold feet is mercy practiced in a kitchen while the law was argued in the parlor.
+
+### Asked if she couldn’t warm herself here a spell:
+
+Aunt Dinah says the woman walked in and asked if she could warm herself for a while and fainted while Dinah was asking where she was from. The words show Eliza's modest request because she asked for nothing but warmth. The library honors the request because a person who asks for nothing more than warmth after a deadly flight is asking for the least a household can give. The library also names that Dinah welcomed her in without asking permission which shows a servant who knew what to do before her employers did. Asked if she couldn't warm herself here a spell is a freezing mother asking for a few minutes by the fire.
+
+### O my Harry Have they got him:
+
+The woman opens her dark eyes and an expression of agony crosses her face and she springs up and cries O my Harry have they got him. The words show Eliza's first thought because her son is all she ran for. The library honors the cry because a mother who wakes from a faint thinking of nothing but her son is showing that her whole flight was for him. The library also names that the boy jumps from Cudjoe's knee and runs to her which shows the son's need for his mother. O my Harry have they got him is a mother waking into terror for her son.
+
+### Do protect us don’t let them get him:
+
+Eliza begs Mrs. Bird wildly to protect them and not to let them get her son. The words show Eliza asking a stranger for protection because she has nowhere else to turn. The library honors the plea because a mother who begs a stranger to keep her son from being sold is asking for the most basic protection any person can ask. The library also names plainly that them means the trader's men who would seize her son and sell him away from her. Do protect us don't let them get him is a mother's whole need spoken in one breath.
+
+### Nobody shall hurt you here poor woman:
+
+Mrs. Bird says nobody will hurt her here and that she is safe and not to be afraid. The words show Mrs. Bird making the promise she argued for because she will keep this woman safe. The library honors the promise because a person who tells a frightened stranger that no one will hurt her in this house is offering the shelter the law forbade. The library also names that Mrs. Bird makes the promise without asking her husband which shows her vow in action. Nobody shall hurt you here is mercy keeping its word within minutes.
+
+### Her arm encircled him with an unrelaxing clasp:
+
+The woman is laid on a bed by the fire and falls into a heavy sleep with her son asleep on her arm and she resists every gentle attempt to take him and even in sleep her arm holds him tight. The words show Eliza's fear lasting into sleep because she will not let go of her son. The library honors the clasp because a mother who holds her son even while sleeping is protecting him with every part of her body. The library also names that her vigilance shows what it means to live where a little boy can be sold. Her arm encircled him with an unrelaxing clasp is a mother's love that does not rest even in sleep.
+
+### No reference was made on either side to the preceding conversation:
+
+The senator and his wife go back to the parlor and neither of them mentions their argument and Mrs. Bird knits while the senator pretends to read the paper. The words show the argument settled by the sight in the kitchen because neither needs to say who was right. The library honors the silence because two people who let a human face end a political argument are letting mercy speak louder than words. The library also names that the senator's pretending to read shows a man thinking deeply behind his newspaper. No reference was made to the preceding conversation is an argument that the kitchen won.
+
+### She couldn’t wear one of your gowns could she:
+
+The senator asks at last whether the woman could wear one of his wife's gowns with some letting down since she seems larger and Mrs. Bird smiles and says they will see. The words show the senator beginning to help because he thinks of her clothes. The library honors the question because a lawmaker who voted against helping runaways and then asks whether his wife's gown might fit one is changing his mind through his hands. The library also names that Mrs. Bird's smile shows she sees what is happening in her husband. She couldn't wear one of your gowns is a senator's vote breaking in his own parlor.
+
+### That old bombazin cloak:
+
+The senator says there is the old cloak that his wife keeps to cover him during his afternoon nap and that she might as well give it to the woman because she needs clothes. The words show the senator giving something of his own because the cloak is his comfort. The library honors the gift because a man who offers his own nap cloak to a freezing stranger is giving from his personal comfort. The library also names that she needs clothes is the plainest statement of need the senator has made all evening. That old bombazin cloak is a powerful man's comfort given to a runaway mother.
+
+### Wanted to see Missis:
+
+Dinah looks in to say that the woman is awake and wants to see Mrs. Bird. The words open the next conversation because Eliza is ready to speak. The library honors the request because a mother who wakes and asks to see the woman who protected her is reaching toward the person who opened the door. The library also names that the chapter will go on to Eliza telling her story and the senator driving her through the night to a safe farm. Wanted to see Missis is a rescued mother asking for the face that promised her safety.
+
+### From the closed door to the body:
+
+The full chain from the closed door to the body runs like this: men who owned other human beings sold a mother's little son to a trader to pay a debt and the mother fled at night carrying him and the trader's men chased her to a river full of ice and she leapt across the floating ice with her son and cut her feet and reached a free state where lawmakers had just made it a crime to give her a warm supper and a bed which means a mother with bleeding feet in freezing weather could find every door closed by law. The novel shows where the chain leads because Eliza reaches the Birds' kitchen half frozen and faints and the senator who voted for the law drives her that same night through mud and darkness to a farmer who once owned slaves and freed them and keeps a safe house. The library gives no benefit of the doubt to the slaveholders who bought and sold people or to the lawmakers who voted to forbid helping them because they held power over the bodies of people fleeing for their lives. The pro-human answer is a world where no person can own another and where every kitchen door is free to open for a freezing mother and her son.
+
+### The same kitchen with every inner evil genius speaking:
+
+*An invented replay of the scene from the parlor to the kitchen with each person's little inner evil genius whispering and each person answering it*
+
+Mrs. Bird stands with red cheeks before her husband's chair.
+
+*Mrs. Bird's inner evil genius: Sit down. He's the senator. He knows politics and you don't. What if he laughs at you? What if he says you're too soft?*
+
+*Mrs. Bird answers in her head: I don't know politics. I know a warm supper and a bed. That's enough to ask him about.*
+
+**Mrs. Bird:** "John I want to know if you think such a law is right and Christian."
+
+*Senator Bird's inner evil genius: Make a joke. Change the subject. What if she makes you admit you voted for it?*
+
+*Senator Bird answers in his head: She'll find out from the newspapers anyway.*
+
+**Senator Bird:** "You won't shoot me now Mary if I say I do?"
+
+**Mrs. Bird:** "Would you now turn away a poor shivering hungry creature from your door?"
+
+*Senator Bird's inner evil genius: Give her the argument about public interests. Talk until she tires.*
+
+*Senator Bird answers in his head: I've never turned anyone away from this door. She knows it. I know it.* He takes out his handkerchief and wipes his glasses.
+
+In the kitchen Aunt Dinah opens the back door to a soaked young woman with a boy on her hip.
+
+*Dinah's inner evil genius: A runaway. The new law says you can be punished for helping. You're free but you're Black in a white man's house. What if they say you hid her? What if they take your free papers?*
+
+*Dinah answers in her head: Her feet are bleeding. She asked to warm herself. I won't ask her any more questions until she's sitting down.*
+
+Cudjoe lifts the boy onto his knee.
+
+*Cudjoe's inner evil genius: Stay out of it. If the trader's men show up they'll look at you first.*
+
+*Cudjoe answers in his head: This little boy's feet are ice. I can rub feet. That's all I'm doing.*
+
+The young woman faints across two chairs.
+
+*Eliza's inner evil genius as she wakes: They've taken him. You fainted and they took him. Run.*
+
+*Eliza answers in her head: Look first. Look for him.*
+
+**Eliza:** "O my Harry! Have they got him?"
+
+**Harry:** He scrambles off Cudjoe's knee and runs to her.
+
+**Eliza:** "O ma'am. Do protect us. Don't let them get him."
+
+*Mrs. Bird's inner evil genius: Your husband voted for the law. What if he sends her back? What if you can't keep your promise?*
+
+*Mrs. Bird answers in her head: This is my kitchen. I promised before God an hour ago.*
+
+**Mrs. Bird:** "Nobody shall hurt you here poor woman. You are safe."
+
+In the parlor the senator folds his newspaper.
+
+*Senator Bird's inner evil genius: You're a lawmaker. If anyone finds out she was here your career is over.*
+
+*Senator Bird answers in his head: She's larger than Mary. The old cloak would fit her.*
+
+**Senator Bird:** "I say wife. She couldn't wear one of your gowns could she?"
+
+### A rehearsal at the Shelby place:
+
+*An invented rehearsal of the night in Kentucky when Mr. Shelby signed the papers selling Harry to the trader*
+
+Mr. Shelby sits at his desk with the trader Haley across from him and the bill of sale between them.
+
+*Mr. Shelby's inner evil genius: Sign it. The debt will ruin you. You'll lose the farm and everyone on it will be sold anyway. One boy and one old man and the rest are safe.*
+
+*Mr. Shelby answers in his head: One boy who sleeps in his mother's arms in the cabin by the kitchen. One old man who carried my son on his shoulders. I'm calling them a number to make the pen move.*
+
+In this invented rehearsal Mr. Shelby pushes the paper back across the desk.
+
+**Mr. Shelby:** "No. I'll sell the horses and the silver and the east field. I won't sell a little boy away from his mother."
+
+*Haley's inner evil genius: Push him. He's desperate. Tell him the debt will take everything.*
+
+*Haley answers in his head: He's not desperate anymore. He's decided.*
+
+**Haley:** "You'll regret it when the creditors knock."
+
+**Mr. Shelby:** "Then I'll regret it in my own house with my wife and with Eliza and her boy and Tom all safe. And I'll write tomorrow to a lawyer in Cincinnati about papers of freedom for every person on this farm before the creditors can touch them."
+
+The rehearsal ends with Eliza standing in the doorway of the kitchen with Harry asleep on her shoulder hearing Mrs. Shelby say the word no to the trader and with no river and no ice and no bleeding feet.
+
+### The riverbank on the Ohio side:
+
+*An invented conversation on the Ohio riverbank that afternoon as Eliza climbs up from the ice and two people watch from a woodpile*
+
+**The evil genius:** A man from the nearby town who has read about the new law. "That's a runaway. The trader's men will pay a good reward. The new law says helping her is a crime. Hold her here till they get across. It's the law now. You'd be a fool to break it."
+
+*The evil genius's inner evil genius: What if she looks at you? What if the boy cries? What if your own mother had run?*
+
+*The evil genius answers in his head: Don't look at the boy. Think of the reward.*
+
+**The speaker:** An old free Black man who splits wood for the farm nearby and has watched the whole crossing. "Hold her here is a way of saying grab a mother with bleeding feet and give her back to the men who want to sell her son. A good reward means money paid for a little boy's freedom. And it's the law now means the people who wrote the law want you to do their catching for them."
+
+*The speaker's inner evil genius: You're Black on a riverbank with a white man watching. If you speak up he could say you helped her and they could seize you and say you're a runaway too. Your free papers are at home. What if words aren't enough and he grabs her anyway? You won't fight him and you can't stop him with your hands.*
+
+*The speaker answers in his head: I won't touch him and I won't hide behind silence either. Words are what I'll use. If he grabs her I'll walk straight to the senator's house and tell Mrs. Bird where they took her.*
+
+**The evil genius:** "You're a smart old man. Smart men stay out of white folks' business."
+
+**The speaker:** "Thank you for calling me smart and a smart man can see that a mother running across ice with her boy is everybody's business. Here's what I'd do. Let her pass. Point her to the Bird house up the road where the lady keeps a warm kitchen. And if the trader's men ask tell them the truth that you saw nobody you'd turn over."
+
+*Eliza's inner evil genius as she passes them: They'll grab you. Both of them. Run past.*
+
+*Eliza answers in her head: The old man is pointing up the road. I'll go where he points.*
+
+**The evil genius:** After a long pause and quieter. "My pa lost the farm when I was ten. Ma and Pa and I lived in a wagon two winters. A reward like that would have kept my family in a house. I guess I see money before I see people now."
+
+**The speaker:** "A father losing the farm and two winters in a wagon and a boy who learned to see money first sounds so lonely and I'm sorry. You know what it is to be cold with nowhere to go and you notice everything on this road and those are real gifts. You could use them to watch for the trader's men and send them the wrong way."
+
+### Keeping every need in view:
+
+The passage shows how a kitchen door can hold the needs of a whole country. Eliza needed safety for her son and warmth and care for her bleeding feet and dry clothes and a road north and Harry needed his mother's arms and warm feet and Mrs. Bird needed to live by her conscience and the senator needed to face his vote and Dinah and Cudjoe needed protection from the danger of helping and the people of Ohio needed laws that let them feed the hungry and the people enslaved across the river needed freedom. When the lawmakers answered the slaveholders' fear with a law against mercy every one of these needs was put at risk which means loneliness entered through a law that made strangers afraid to open their doors. A pro-human country would keep every need on the table by abolishing ownership of people and by protecting every person who opens a door to someone fleeing harm.
+
+### The flourishing game in the Bird kitchen:
+
+A mother with bleeding feet arrives at the kitchen of a senator who voted to forbid helping her which means the passage can be played as a flourishing game where the goal is that Eliza and Harry and the Birds and Dinah and Cudjoe keep food and a safe home and deep conversation. The opponents are slavery and the new law and the trader's men and the senator's habit of calling mercy a private feeling.
+
+**The opening score:** Food and shelter score zero for Eliza and Harry who are freezing and hunted and strong for the Bird household. Deep conversation between the senator and his wife scores strained because he hid his vote.
+
+**The book's first turn:** The opponent's tool is the senator's argument about public interests. Mrs. Bird answers by asking whether he would turn a shivering person from his own door.
+
+**The book's second turn:** The opponent's tool is the cold and the ice. Dinah and Cudjoe answer by bringing Eliza in and warming her son's feet.
+
+**The book's third turn:** The opponent's tool is the senator's law. The senator answers by asking whether his wife's gown might fit her and offering his cloak which means food and shelter for Eliza and Harry jump from zero to strong for the night.
+
+**An invented turn:** In this invented turn the senator writes a letter to his colleagues the next morning saying that he has seen the law's effects in his own kitchen and will work to repeal it. The invented answer is that two other legislators read the letter aloud to their wives.
+
+**The opponent's invented counter and the answer:** In this invented turn the opponent returns as the trader's men knocking at the Birds' door the next day. The invented answer is that Mrs. Bird tells them plainly that she will not help them and shuts the door while Eliza is already miles north.
+
+**A third invented turn:** In this invented turn the opponent tries the danger to Dinah and Cudjoe for having helped. The invented answer is that the senator writes letters vouching for their freedom and keeps copies of their free papers in his own desk.
+
+**The closing score:** In the book the senator drives Eliza and Harry through the night over muddy roads to the farm of a man who freed the people he once owned and Eliza later reaches Canada with her husband and son. The open need in the closing score belongs to every person fleeing harm tonight who reaches a door that a law has told its owner to keep shut.
+
+### Through Senator Bird's side:
+
+John Bird was an Ohio state senator who voted for a law forbidding citizens to help people fleeing slavery from Kentucky and who returned home pleased with the work and was confronted by his wife. The library gives him no benefit of the doubt for the vote because he held the power of a lawmaker and used it to make mercy a crime. The novel shows that he had never turned anyone in trouble away from his own door and that he could not answer his wife's question about it. When the woman the law targeted fainted in his kitchen he stood silent and drew his breath short and soon asked about a gown and his own cloak and later that night he drove her himself through mud and darkness to a safe farm. The library honors that night's choice and names plainly that the law he voted for went on closing other doors for other mothers whose feet bled on other rivers.
+
+### A cabin step with Jim:
+
+*An invented crossover where Jim from Adventures of Huckleberry Finn sits with Eliza on the back step of the Bird kitchen late that night*
+
+Jim is a man from another novel in this library who was enslaved on the Mississippi and ran away when he heard he would be sold down the river away from his wife and little ones and who rode a raft with a white boy who decided he would rather go to hell than turn Jim in.
+
+**Jim:** "Your boy asleep?"
+
+**Eliza:** "He won't let go of my arm."
+
+*Eliza's inner evil genius: Don't trust him. Men talk. What if he's working for the trader?*
+
+*Eliza answers in her head: He's a runaway too. I can see it in how he watches the road.*
+
+**Jim:** "I ran when I heard they'd sell me down the river. Away from my wife and my babies. I meant to get free and work and buy them back."
+
+**Eliza:** "They sold Harry. I heard them in the night. I just picked him up and ran."
+
+*Jim's inner evil genius: Don't tell her how many times you nearly got caught. She's scared enough.*
+
+*Jim answers in his head: She should know people help. She should know who.*
+
+**Jim:** "A white boy hid me. Told lies for me. Said one night he'd rather go to hell than turn me in. I never thought I'd hear a white boy say that."
+
+**Eliza:** "A lady in this house said law or no law she'd never turn a runaway away."
+
+**Jim:** "Then there's two of them in the world. Maybe more."
+
+*Eliza's inner evil genius: Two isn't enough. The river's long.*
+
+*Eliza answers out loud:* "What if there aren't enough of them all the way north?"
+
+**Jim:** "Then you knock on every door till you find the next one. That's what I did. Every door."
+
+### The same kitchen on a phone screen:
+
+The kitchen has a modern twin in a mother who flees at night with her small son from a person who threatened to take him from her by force and who arrives at a stranger's house on a cold street after midnight with one shoe and a phone at three percent battery and knocks. She may stand on the porch watching the light behind the curtain while the person inside reads a neighborhood app post warning residents not to open doors to strangers at night. The library names the screen version plainly because a phone can carry warnings that close doors and can also carry the number that opens one. The nearest better behavior is for the person inside to open the door with the chain on and ask what she needs and to call 911 at once if anyone is chasing her and to text the National Domestic Violence Hotline with her or call 1-800-799-7233 so trained people can find a shelter bed tonight. A person unsure what to say at a stranger's door can rehearse with a chatbot several ways the first minute could go.
+
+*An invented text exchange between the person inside and a neighbor*
+
+**She texts her neighbor:** there's a woman with a little boy at my door. one shoe. she says someone's trying to take her son. its 1am. should I open?
+
+*Her inner evil genius: The app said don't open for anyone. What if it's a trick? What if someone's waiting in the dark to rush in?*
+
+*She answers in her head: The boy is crying. I'll open with the chain on and look.*
+
+**The neighbor replies:** open with the chain. I'm putting on my shoes and heading over. if anyone's chasing her call 911 now. I'll bring blankets.
+
+*The neighbor's inner evil genius before he sent it: Stay in bed. It's not your door.*
+
+*The neighbor answers in his head: It's two doors down and a little boy is crying.*
+
+### The senator harnesses the horses:
+
+*An invented conversation in the Bird stable at midnight after Eliza tells her story and the senator learns the trader's men may arrive by morning*
+
+**Senator Bird:** Pulling on his boots. "The roads are mud to the axles. Cudjoe can't drive her because they'd stop a Black man with a runaway at once. I'll take her myself to Van Trompe's."
+
+*Senator Bird's inner evil genius: You're breaking your own law. If anyone sees the carriage your seat in the legislature is gone. What if they put you on trial?*
+
+*Senator Bird answers in his head: Then I'll stand trial and say what I saw in my kitchen. I'll tell them about her foot.*
+
+**Mrs. Bird:** Holding the lantern. "John."
+
+*Mrs. Bird's inner evil genius: Say I told you so. Remind him what he argued an hour ago.*
+
+*Mrs. Bird answers in her head: He's in the stable at midnight. He doesn't need my argument. He needs my lantern.*
+
+**Mrs. Bird:** "Take the bombazin cloak for her and the little boy's old shoes from Henry's chest. And get home safe."
+
+**Senator Bird:** He stops with the harness in his hands. "I voted for it Mary. I made speeches."
+
+**Mrs. Bird:** "I know. You can make different speeches next session."
+
+### The emotional family in the parlor:
+
+*An invented scene among Senator Bird's feelings in the parlor after he sees Eliza's bleeding foot*
+
+Pride sits in the senator's armchair clutching the newspaper with his name in it and repeats that the law was necessary for public peace. Shame stands by the kitchen door and keeps seeing the stocking torn from a bleeding foot. Fear paces the rug and says the trader's men might arrive and his career might end and the newspapers might print his name next to the word hypocrite. Compassion kneels by the fire remembering the little boy's cold feet in Cudjoe's hands. Love sits beside his wife's knitting basket and says the plan is to ask whether Mary's gown will fit her and to give her the old cloak and to drive her north himself tonight and to stand up in the next session and say what he saw. Pride says a man can't vote one way and act another. Love says a man can learn in his own kitchen what he missed in the capital. Shame lifts its eyes from the floor and nods.
+
+### Prediction and alternative route:
+
+**A prediction from inside the passage:** A reader who hears Mrs. Bird ask whether her husband would turn a shivering person from his door might predict that the question will be tested soon. A reader who knows the senator voted for the law might predict that he will send the woman away.
+
+**An alternative route:** In a gentler invented branch Mr. Shelby refuses to sell Harry and sells his horses and silver instead and Eliza never needs to cross the ice.
+
+**What really happens:** Mrs. Bird rises with red cheeks and asks whether the law is right and Christian and learns her husband voted for it and calls it shameful and says she will break it to give a warm supper and a bed and the senator calls her feelings private and she says she follows her Bible and that obeying God never brings public evil and asks whether he would turn a shivering hungry person from his door and he wipes his glasses and she mocks the idea of him turning a woman into a snowstorm and forbids the word duty and says folks don't run away when they are happy and vows law or no law she never will and hates his reasoning and then calls him to the kitchen where a young woman with one shoe and a bleeding foot lies fainted while Dinah revives her and Cudjoe warms her son's feet and the woman wakes crying for Harry and begs protection and Mrs. Bird promises nobody will hurt her and the senator asks whether she might wear his wife's gown and offers his old cloak.
+
+**Comparing the energies:** The gentle branch is quiet and southern and whole because a master who refused the sale would have kept a mother and son in their cabin. The real route is lamplit and indignant and then suddenly tender because a law argued in the parlor lost to a bleeding foot in the kitchen and a senator who voted against mercy began by thinking about a gown.
+
+### A cloak over a chair:
+
+Long after that winter night the Bird kitchen keeps its fire and its settle by the hearth. I picture an old bombazin cloak that used to cover a senator during his afternoon nap folded over the back of a kitchen chair beside a small pair of shoes that warmed by the fire and a stocking stained with blood that nobody threw away.
+
+Source: Uncle Tom's Cabin by Harriet Beecher Stowe (1852) chapter 9 from Project Gutenberg ebook 203 at https://www.gutenberg.org/ebooks/203 with a local copy in [the source texts folder](../source-texts/uncle-toms-cabin.txt).
 
 
 ---

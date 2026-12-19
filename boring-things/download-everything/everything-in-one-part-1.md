@@ -137063,8 +137063,13 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Like a brigand who demanded my purse](shirley-like-a-brigand-who-demanded-my-purse.md): a mega deep dive on Shirley chapter 30 where a mill owner deep in debt confesses on a dark moor that he proposed to the heiress who lent him money while telling himself she loved him and that she told him he spoke like a brigand who demanded her purse rather than a lover who asked her heart. Part of a twenty-second batch on careful calling out of coercion behind declarations of love and closeness and it keeps the radically nonviolent pro-human lens and plays the flourishing game from the first draft and includes sections on walking on eggshells within a loved one's physical reach and on keeping every person's needs in view the whole time.
 
-### Added 18 December 2026 (114 pages):
+### Added 18 December 2026 (119 pages):
 
+- [Service of love not hire](the-people-of-the-abyss-service-of-love-not-hire.md): a mega deep dive on The People of the Abyss chapter 9 where thirty-four worn men wait three hours outside a Whitechapel workhouse door that will admit twenty-two while smallpox survivors compare scars and a man whose back broke under a box of fish tells how his employer did nothing and a ragged man steps out of line to lift a carter's son into a cart and an old hop picker tucks a wisp of his wife's white hair behind her ear with inner evil genius voices in every conversation.
+- [I wish to be left alone](a-christmas-carol-i-wish-to-be-left-alone.md): a mega deep dive on A Christmas Carol stave one where two gentlemen ask Scrooge for money for meat and coal for the poor and he asks whether there are no prisons and says the poor had better die and decrease the surplus population and then frightens a frost-bitten boy away from his keyhole with a ruler with inner evil genius voices in every conversation.
+- [A warm supper and a bed](uncle-toms-cabin-a-warm-supper-and-a-bed.md): a mega deep dive on Uncle Tom's Cabin chapter 9 where Mrs. Bird confronts her senator husband for voting to forbid helping people fleeing slavery and minutes later Eliza faints in their kitchen with one shoe gone and a bleeding foot while two older servants warm her son's feet and the senator asks whether she might wear his wife's gown with inner evil genius voices in every conversation.
+- [But where](bleak-house-but-where.md): a mega deep dive on Bleak House chapter 19 where a constable holds the barefoot crossing sweeper Jo in Mr. Snagsby's passage for refusing to move on and Jo cries that he has been moving on since he was born and asks but where and the constable says his instructions do not go to that with inner evil genius voices in every conversation.
+- [Where would you have me go](les-miserables-where-would-you-have-me-go.md): a mega deep dive on Les Misérables volume one book two chapter 1 where the newly released Jean Valjean with money in his pocket is refused food and a bed at the best inn in a mountain town after the landlord secretly checks his yellow passport and then is turned out of a humble tavern and stoned by boys and told at the prison gate to get himself arrested if he wants a roof with inner evil genius voices in every conversation.
 - [I can't keep my word](middlemarch-i-cant-keep-my-word.md): a mega deep dive on Middlemarch chapter 24 where Fred Vincy rides to the Garths with fifty pounds instead of the hundred and sixty that Caleb Garth guaranteed and hears Mrs. Garth mention the ninety-two pounds she saved for her son's apprenticeship and then says plainly that he cannot keep his word while she gives up her son's savings without a bitter word to him with inner evil genius voices in every conversation.
 - [It is I I am Jean Valjean](les-miserables-it-is-i-i-am-jean-valjean.md): a mega deep dive on Les Misérables volume one book seven chapter 11 where a respected mayor whose hair turned white in one hour stands up in the courtroom at Arras and names himself the escaped convict so that a bewildered old laborer will not be sent to chains for life and proves it with three small memories with inner evil genius voices in every conversation.
 - [If you please aunt I am your nephew](david-copperfield-if-you-please-aunt-i-am-your-nephew.md): a mega deep dive on David Copperfield chapter 13 where a ten-year-old who walked from London to Dover in broken shoes stands at his unknown aunt's gate while she shouts no boys here and then touches her with one finger and says he is her nephew and she sits flat down on the garden path with inner evil genius voices in every conversation.
@@ -138465,6 +138470,11 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Service of love not hire](the-people-of-the-abyss-service-of-love-not-hire.md): a mega deep dive on The People of the Abyss chapter 9 where thirty-four worn men wait three hours outside a Whitechapel workhouse door that will admit twenty-two while smallpox survivors compare scars and a man whose back broke under a box of fish tells how his employer did nothing and a ragged man steps out of line to lift a carter's son into a cart and an old hop picker tucks a wisp of his wife's white hair behind her ear with inner evil genius voices in every conversation.
+- [I wish to be left alone](a-christmas-carol-i-wish-to-be-left-alone.md): a mega deep dive on A Christmas Carol stave one where two gentlemen ask Scrooge for money for meat and coal for the poor and he asks whether there are no prisons and says the poor had better die and decrease the surplus population and then frightens a frost-bitten boy away from his keyhole with a ruler with inner evil genius voices in every conversation.
+- [A warm supper and a bed](uncle-toms-cabin-a-warm-supper-and-a-bed.md): a mega deep dive on Uncle Tom's Cabin chapter 9 where Mrs. Bird confronts her senator husband for voting to forbid helping people fleeing slavery and minutes later Eliza faints in their kitchen with one shoe gone and a bleeding foot while two older servants warm her son's feet and the senator asks whether she might wear his wife's gown with inner evil genius voices in every conversation.
+- [But where](bleak-house-but-where.md): a mega deep dive on Bleak House chapter 19 where a constable holds the barefoot crossing sweeper Jo in Mr. Snagsby's passage for refusing to move on and Jo cries that he has been moving on since he was born and asks but where and the constable says his instructions do not go to that with inner evil genius voices in every conversation.
+- [Where would you have me go](les-miserables-where-would-you-have-me-go.md): a mega deep dive on Les Misérables volume one book two chapter 1 where the newly released Jean Valjean with money in his pocket is refused food and a bed at the best inn in a mountain town after the landlord secretly checks his yellow passport and then is turned out of a humble tavern and stoned by boys and told at the prison gate to get himself arrested if he wants a roof with inner evil genius voices in every conversation.
 - [I can't keep my word](middlemarch-i-cant-keep-my-word.md): a mega deep dive on Middlemarch chapter 24 where Fred Vincy rides to the Garths with fifty pounds instead of the hundred and sixty that Caleb Garth guaranteed and hears Mrs. Garth mention the ninety-two pounds she saved for her son's apprenticeship and then says plainly that he cannot keep his word while she gives up her son's savings without a bitter word to him with inner evil genius voices in every conversation.
 - [It is I I am Jean Valjean](les-miserables-it-is-i-i-am-jean-valjean.md): a mega deep dive on Les Misérables volume one book seven chapter 11 where a respected mayor whose hair turned white in one hour stands up in the courtroom at Arras and names himself the escaped convict so that a bewildered old laborer will not be sent to chains for life and proves it with three small memories with inner evil genius voices in every conversation.
 - [If you please aunt I am your nephew](david-copperfield-if-you-please-aunt-i-am-your-nephew.md): a mega deep dive on David Copperfield chapter 13 where a ten-year-old who walked from London to Dover in broken shoes stands at his unknown aunt's gate while she shouts no boys here and then touches her with one finger and says he is her nephew and she sits flat down on the garden path with inner evil genius voices in every conversation.
@@ -150720,6 +150730,73 @@ Quotes from public domain books that the AI research library revisited with a se
 > this exercise of the imagination on other people’s needs is not common with hopeful young gentlemen.
 
 > But boys cannot well be apprenticed ultimately
+
+
+## Les Misérables by Victor Hugo · Where would you have me go:
+
+### Volume I Book Second Chapter I · The town of D—— in the mountains:
+
+> “Food and lodging,” said the man.
+
+> There is enough food there for twenty.
+
+> I am at an inn; I am hungry, and I shall remain.
+
+> “Where would you have me go?”
+
+> The prison is not an inn. Get yourself arrested, and you will be admitted.
+
+## Bleak House by Charles Dickens · But where:
+
+### Chapter XIX Moving On · Mr. Snagsby's house in Cook's Court:
+
+> I’ve always been a-moving and a-moving on, ever since I was born.
+
+> “But where?” cries the boy.
+
+> My instructions don’t go to that
+
+> I don’t expect nothink at all, sir, much, but that’s the true hist’ry on it.
+
+## Uncle Tom's Cabin by Harriet Beecher Stowe · A warm supper and a bed:
+
+### Chapter IX In Which It Appears That a Senator Is But a Man · The Bird family's house in Ohio:
+
+> if a woman can’t give a warm supper and a bed to poor, starving creatures
+
+> would _you_ now turn away a poor, shivering, hungry creature from your door
+
+> Duty, John! don’t use that word!
+
+> Nobody shall hurt you here, poor woman
+
+> She couldn’t wear one of your gowns, could she
+
+## A Christmas Carol by Charles Dickens · I wish to be left alone:
+
+### Stave One · Scrooge's counting-house on Christmas Eve:
+
+> "Are there no prisons?" asked Scrooge.
+
+> to buy the Poor some meat and drink, and means of warmth.
+
+> "I wish to be left alone," said Scrooge.
+
+> "Many can't go there; and many would rather die."
+
+> "But you might know it," observed the gentleman.
+
+## The People of the Abyss by Jack London · Service of love not hire:
+
+### Chapter IX The Spike · The line outside the Whitechapel casual ward:
+
+> the employer did nothing, positively nothing, for the man injured in his employment
+
+> his chance for happiness in life was crossed off the books.
+
+> Now the virtue and the joy of this act lies in that it was service of love, not hire.
+
+> caught the one stray wisp of the white hair that was flying wild, deftly twirled it between his fingers, and tucked it back properly behind her ear.
 
 
 ---
