@@ -1,5 +1,11 @@
 # The lunch line
 
+Can a school make children who receive free or reduced-price meals stand in a different line? **7 CFR § 245.8** bars that practice in covered programs. It also protects children from being identified by their payment status. The test here is whether a child can eat with friends without having to reveal what the family earns.
+
+> [**↑ 5**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p5) (d) The children shall not be required to use a separate dining area, go through a separate serving line, enter the dining area through a separate entrance or consume their meals or milk at a different time;
+
+[7 CFR § 245.8 · full context](#r7-245-8-5)
+
 [All scores](README.md#score-summary) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
 <a name="quick-scores"></a>**[8/10](#score-overall) · School meals**  
@@ -11,7 +17,17 @@
 
 The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-food"></a>**Food** · [↑ All scores](README.md#the-lunch-line-scores)
+<a name="score-food"></a>**Food · 9/10** · [↑ All scores](README.md#the-lunch-line-scores)
+
+Can an eligible pupil get the same lunch without working for it?
+
+> [**↑ 4**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p4) (c) The children shall not be required to work for their meals or milk;
+
+[7 CFR § 245.8 · full context](#r7-245-8-4)
+
+> [**↑ 6**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p6) (e) When more than one lunch or breakfast or type of milk is offered which meets the requirements prescribed in § 210.10, § 220.8 or the definition of Milk in § 215.2 of this chapter, the children shall have the same choice of meals or milk that is available to those children who pay the full price for their meal or milk.
+
+[7 CFR § 245.8 · full context](#r7-245-8-6)
 
 **1/10** · Children who qualify must announce their family’s income in line and work through lunch for food. A child who fears ridicule regularly goes hungry.
 
@@ -25,7 +41,13 @@ The two endpoints are imagined tests. The rating assesses the linked 2025 text. 
 
 ---
 
-<a name="score-shelter"></a>**Safe shelter** · [↑ All scores](README.md#the-lunch-line-scores)
+<a name="score-shelter"></a>**Safe shelter · 6/10** · [↑ All scores](README.md#the-lunch-line-scores)
+
+Indirect effect. The rule concerns meals. The question is whether reliable lunches leave more money for rent.
+
+> [**↑ 4**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p4) (c) The children shall not be required to work for their meals or milk;
+
+[7 CFR § 245.8 · full context](#r7-245-8-4)
 
 **1/10** · An account error repeatedly forces a parent to leave paid shifts and buy replacement lunches. On rent day the family has to choose between paying the landlord and feeding the children.
 
@@ -39,7 +61,17 @@ The two endpoints are imagined tests. The rating assesses the linked 2025 text. 
 
 ---
 
-<a name="score-connection"></a>**Deep human connection** · [↑ All scores](README.md#the-lunch-line-scores)
+<a name="score-connection"></a>**Deep human connection · 8/10** · [↑ All scores](README.md#the-lunch-line-scores)
+
+Can friends stay together through the line without a public signal about who pays?
+
+> [**↑ 3**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p3) (b) There shall be no overt identification of any of the children by the use of special tokens or tickets or by any other means;
+
+[7 CFR § 245.8 · full context](#r7-245-8-3)
+
+> [**↑ 5**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p5) (d) The children shall not be required to use a separate dining area, go through a separate serving line, enter the dining area through a separate entrance or consume their meals or milk at a different time;
+
+[7 CFR § 245.8 · full context](#r7-245-8-5)
 
 **1/10** · A separate queue publicly identifies poor children. One child stops sitting with friends because every lunch begins with questions about money.
 
@@ -53,7 +85,17 @@ The two endpoints are imagined tests. The rating assesses the linked 2025 text. 
 
 ---
 
-<a name="score-overall"></a>**Overall** · [↑ All scores](README.md#the-lunch-line-scores)
+<a name="score-overall"></a>**Overall · 8/10** · [↑ All scores](README.md#the-lunch-line-scores)
+
+How much dignity and choice does this protect across the entire lunch period?
+
+> [**↑ 3**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p3) (b) There shall be no overt identification of any of the children by the use of special tokens or tickets or by any other means;
+
+[7 CFR § 245.8 · full context](#r7-245-8-3)
+
+> [**↑ 5**](../../legal-sources/us-cfr-2025/7-cfr-245.8.md#p5) (d) The children shall not be required to use a separate dining area, go through a separate serving line, enter the dining area through a separate entrance or consume their meals or milk at a different time;
+
+[7 CFR § 245.8 · full context](#r7-245-8-5)
 
 **1/10** · The district balances its meal accounts by humiliating children, shifting costs to families and making cashiers turn hungry pupils away.
 

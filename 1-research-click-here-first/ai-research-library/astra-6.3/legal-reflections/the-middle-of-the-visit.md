@@ -1,17 +1,31 @@
 # The middle of the visit
 
+A child travels four hours to see her father in federal prison. How long can they talk? Can she hug him halfway through? What happens if lunch falls in the middle of their visit?
+
+The scores assess **28 CFR §§ 540.40, 540.43 and 540.51** on visiting time, supervision and contact. A [separate example from FCI McKean](#lunch-at-mckean) shows how one prison handles meals and trash. Its local policy does not set the national scores.
+
+> [**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#p1) The Warden shall allow each inmate a minimum of four hours visiting time per month.
+
+[28 CFR § 540.43 · full context](#r28-540-43-1)
+
 [All scores](README.md#score-summary) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
 <a name="quick-scores"></a>**[4/10](#score-overall) · Prison visits**  
 [Food 5](#score-food) · [Shelter 5](#score-shelter) · [Connection 4](#score-connection)
 
-[Objections and evidence](#what-could-go-wrong) · [Regulation](#in-the-rule) · [Imagined scene](#in-an-imagined-life)
+[Compare cleanup policies](#one-wrapper-left-behind) · [Objections and evidence](#what-could-go-wrong) · [Regulation](#in-the-rule) · [Imagined scene](#in-an-imagined-life)
 
 ## Why these scores
 
 The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-food"></a>**Food** · [↑ All scores](README.md#the-middle-of-the-visit-scores)
+<a name="score-food"></a>**Food · 5/10** · [↑ All scores](README.md#the-middle-of-the-visit-scores)
+
+Indirect effect. Travel can consume grocery money. This score covers the cost of reaching a visit. [Food inside the visiting room](#lunch-at-mckean) is a separate question.
+
+> [**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#p1) Exceptions may be made to any local guideline when indicated by special circumstances, such as distance the visitor must travel, frequency of the inmate's visits, or health problems of the inmate or visitor.
+
+[28 CFR § 540.43 · full context](#r28-540-43-1)
 
 **1/10** · A grandmother spends the week’s grocery money getting a child to a federal prison. The visit is canceled at the gate. They go home hungry and must pay again to rebook.
 
@@ -25,13 +39,19 @@ The two endpoints are imagined tests. The rating assesses the linked 2025 text. 
 
 ---
 
-<a name="score-shelter"></a>**Safe shelter** · [↑ All scores](README.md#the-middle-of-the-visit-scores)
+<a name="score-shelter"></a>**Safe shelter · 5/10** · [↑ All scores](README.md#the-middle-of-the-visit-scores)
+
+Indirect effect. Does the visiting schedule let a family make the trip without losing rent money to missed shifts or overnight stays?
+
+> [**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#p1) The Warden shall allow each inmate a minimum of four hours visiting time per month.
+
+[28 CFR § 540.43 · full context](#r28-540-43-1)
 
 **1/10** · A visitor has to take two unpaid weekdays and book a hotel every month. After a date changes, she loses the deposit, falls behind on rent and sleeps in her car on the next trip.
 
 **10/10** · She can choose a confirmed day off, make the round trip safely or use prepaid lodging. A transferred prisoner’s family gets a new plan before committing money. Staying in touch never takes the rent.
 
-**Why 5/10?** The [hours provision](#r28-540-43-1) allows flexibility for distance. It provides no housing budget or guarantee that a visit will fit a work schedule. Five records how little these provisions tell us about actual housing effects.
+**Why 5/10?** A monthly minimum leaves the day and hour of a visit open. The [same provision](#r28-540-43-1) allows exceptions to local guidelines for travel distance. It provides no housing budget or guarantee that a visit will fit a work schedule. Five records how little these provisions tell us about actual housing effects.
 
 **Toward 10** · Offer weekend rotations and advance confirmations. Have the institution carry cancellation costs. Check whether weekend staffing repeatedly costs the same officers time with their families. Fund relief shifts and rotate them before expanding slots.
 
@@ -39,7 +59,17 @@ The two endpoints are imagined tests. The rating assesses the linked 2025 text. 
 
 ---
 
-<a name="score-connection"></a>**Deep human connection** · [↑ All scores](README.md#the-middle-of-the-visit-scores)
+<a name="score-connection"></a>**Deep human connection · 4/10** · [↑ All scores](README.md#the-middle-of-the-visit-scores)
+
+Can a child have time with a parent and ask for comfort when she needs it?
+
+> [**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#p1) The Warden shall allow each inmate a minimum of four hours visiting time per month.
+
+[28 CFR § 540.43 · full context](#r28-540-43-1)
+
+> [**↑ 14**](../../legal-sources/us-cfr-2025/28-cfr-540.51.md#p14) (2) Staff shall permit limited physical contact, such as handshaking, embracing, and kissing, between an inmate and a visitor, unless there is clear and convincing evidence that such contact would jeopardize the safety or security of the institution. Where contact visiting is provided, handshaking, embracing, and kissing are ordinarily permitted within the bounds of good taste and only at the beginning and at the end of the visit.
+
+[28 CFR § 540.51 · full context](#r28-540-51-14)
 
 **1/10** · A father gets a slot his daughter can never reach. Calls cost more than her household can spare. Months pass. He learns about a death in the family from a returned letter.
 
@@ -53,11 +83,23 @@ The two endpoints are imagined tests. The rating assesses the linked 2025 text. 
 
 ---
 
-<a name="score-overall"></a>**Overall** · [↑ All scores](README.md#the-middle-of-the-visit-scores)
+<a name="score-overall"></a>**Overall · 4/10** · [↑ All scores](README.md#the-middle-of-the-visit-scores)
+
+Can people use the time in a way that serves the Bureau’s stated purpose, even if they live far apart?
+
+> [**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.40.md#p1) The Bureau of Prisons encourages visiting by family, friends, and community groups to maintain the morale of the inmate and to develop closer relationships between the inmate and family members or others in the community.
+
+[28 CFR § 540.40 · full context](#r28-540-40-1)
+
+> [**↑ 1**](../../legal-sources/us-cfr-2025/28-cfr-540.43.md#p1) The Warden shall allow each inmate a minimum of four hours visiting time per month.
+
+[28 CFR § 540.43 · full context](#r28-540-43-1)
 
 **1/10** · The agency reports full compliance. A child goes hungry on a wasted trip, her caregiver risks eviction, and a person who has asked for no contact keeps getting pressured to arrange a reunion.
 
 **10/10** · Every willing pair has a safe, usable way to stay close. Nobody has to trade housing or food for access. A person at risk can refuse contact privately. Staff can respond to a genuine threat without abandoning other families.
+
+[See the meal and cleanup example](#lunch-at-mckean)
 
 **Why 4/10?** I give connection the greatest weight because [the stated purpose](#r28-540-40-1) includes closer relationships. The rules protect a real opportunity and recognize security concerns. They leave the hardest part of creating usable contact to families with very different resources. Two uncertain fives cannot lift that central four.
 
@@ -66,6 +108,49 @@ The two endpoints are imagined tests. The rating assesses the linked 2025 text. 
 [↑ Scores](#quick-scores) · [Objections](#what-could-go-wrong)
 
 ---
+
+## Lunch at McKean
+
+**One local policy · August 25, 2025**  
+[FCI McKean, Pennsylvania · §§ 20–21](../../legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md) · [Federal authority for local guidelines](../../legal-sources/us-cfr-2025/28-cfr-540.51.md#p1)
+
+**Can a visitor bring lunch?**
+
+<a name="mck1"></a>[**↑ 1**](../../legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md#p1) No food or drink may be brought into or out of the institution by a visitor. The only exception will be baby bottles filled with formula or milk, and infant food stored in a plastic container, which can be brought into the visiting area after having passed a security check with the metal detector. There are vending machines located in the visiting area for use by the visitors.
+
+**What if the person in prison wants the regular meal?**
+
+<a name="mck2"></a>[**↑ 2**](../../legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md#p2) Visitors will be permitted to purchase food from the vending machines for the inmate they are visiting. If an inmate elects to terminate his visit so he may eat the regularly scheduled meal in the inmate dining room, then his visitors will be required to leave the institution property and not allowed to return that same day.
+
+Imagine a father with forty minutes left and a daughter who has spent the first hour working up to a question about her mother. The vending machine takes money neither has. He can stay to hear the question or end the visit for his scheduled meal. The cost of that meal, for this family, includes the last forty minutes of the conversation.
+
+**Who has to clean up?**
+
+<a name="mck3"></a>[**↑ 3**](../../legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md#p3) All trash generated by visitors is considered HOT TRASH. All trash containers will be emptied by the VISITING ROOM OFFICER and will be carried to the designated area.
+
+<a name="mck4"></a>[**↑ 4**](../../legal-sources/us-bop-2025/mckean-visiting-meals-and-cleanup.md#p4) Orderlies will not be permitted access to the Visiting Room until all hot trash has been disposed of and the Visiting Room has been completely searched following each visit.
+
+The officer has duties that remain even if visitors leave every table spotless. A family can dispose of wrappers as directed. Emptying the containers and conducting the search remain staff work. These paragraphs don’t tell us why the outside-food rule was adopted. A cleanup plan alone leaves screening and security questions open.
+
+## One wrapper left behind
+
+**An imagined policy test.** The following scores compare proposed responses to ordinary litter on a combined measure of cleanliness, safety, food and access to loved ones. They are separate from the federal ratings. The quoted McKean provisions prescribe no three-month or one-year penalty for a wrapper.
+
+**1/10 · Punish everyone.** End all future contact with every visitor because someone left food behind once. The officer still has to remove the trash. A child who was never there loses her father’s visits.
+
+**3/10 · Give advance warning, then suspend that visitor for three months and allow calls.** The warning gives people a chance to comply. A call preserves a way to speak if both people can use it. Yet a single disputed wrapper could cost a child a season of visits if that adult is the only person who can drive her. Extending the ban to a year magnifies that harm without establishing that the extra months improve cleanliness.
+
+**7/10 · Ask for a reset before departure.** Put disposal instructions where people eat. Keep a reachable bin near the exit. Give visitors a chance to clear their own places before staff direct them out. An officer handles the containers and required search. This can resolve a spill today. It still depends on a rushed worker noticing every problem.
+
+**9/10 · Fix the specific problem and preserve the visit.** Start with the reset. If trash keeps turning up at the same table, check bin access, mobility needs and whether everyone is being ordered out before they can act. If one visitor repeatedly refuses after help and a fair chance to respond, try a designated eating area with staff-approved disposal. Leave unrelated visits alone. Review the measure after the next visit and end it when the problem clears.
+
+**What would earn 10/10?** Families can eat regardless of cash, speak for the full visit and leave a clean space. Staff can finish required checks safely during paid hours. A proposed pilot could start with a protected meal break or an approved meal served in the visiting area, subject to local authorization and screening. Offer equivalent options for dietary needs. Give the next family its full time too.
+
+**What if a recording appears to settle it?** A camera might show the grandmother getting up and leaving the wrapper. Ask whether she was told to leave immediately, whether she could reach the bin and whether the wrapper was there when she arrived. Let her contest a mistake before it follows her into the next visit. A credible threat or suspected contraband needs its own safety response. Ordinary litter alone supplies little information about either.
+
+**Would the change work?** Compare leftover food, staff cleanup minutes, missed meals, visits cut short and delays for the next group over comparable shifts. Ask families privately who stopped coming. A spotless room because nobody can afford to eat there would fail the test.
+
+[↑ Prison visit scores](#quick-scores) · [Federal text](#in-the-rule)
 
 ## What could go wrong?
 

@@ -1,5 +1,11 @@
 # The second interview
 
+What happens to a household’s grocery money when someone misses a SNAP renewal interview? **7 CFR § 273.14** sets out who has to act next. We follow a cashier who misses the call while serving a customer and has little time left to reschedule.
+
+> [**↑ 18**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p18) If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
+
+[7 CFR § 273.14 · full context](#r7-273-14-18)
+
 [All scores](README.md#score-summary) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
 <a name="quick-scores"></a>**[4/10](#score-overall) · SNAP renewal**  
@@ -11,7 +17,13 @@
 
 The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-food"></a>**Food** · [↑ All scores](README.md#the-second-interview-scores)
+<a name="score-food"></a>**Food · 5/10** · [↑ All scores](README.md#the-second-interview-scores)
+
+How much room does an eligible household have to recover before its grocery budget runs out?
+
+> [**↑ 18**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p18) (iii) State agencies shall schedule interviews so that the household has at least 10 days after the interview in which to provide verification before the certification period expires. If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
+
+[7 CFR § 273.14 · full context](#r7-273-14-18)
 
 **1/10** · One missed call closes an eligible household’s case with no notice or second chance. Food runs out before a fresh application is processed.
 
@@ -25,7 +37,13 @@ The two endpoints are imagined tests. The rating assesses the linked 2025 text. 
 
 ---
 
-<a name="score-shelter"></a>**Safe shelter** · [↑ All scores](README.md#the-second-interview-scores)
+<a name="score-shelter"></a>**Safe shelter · 4/10** · [↑ All scores](README.md#the-second-interview-scores)
+
+Indirect effect. Who has to find time to make another appointment, and could doing so cost a shift needed for rent?
+
+> [**↑ 13**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p13) (J) Notice that the household is responsible for rescheduling a missed interview and for providing required verification information.
+
+[7 CFR § 273.14 · full context](#r7-273-14-13)
 
 **1/10** · A worker loses wages waiting on hold, then buys groceries with rent money during a gap. Late fees accumulate until the household loses its room.
 
@@ -39,7 +57,13 @@ The two endpoints are imagined tests. The rating assesses the linked 2025 text. 
 
 ---
 
-<a name="score-connection"></a>**Deep human connection** · [↑ All scores](README.md#the-second-interview-scores)
+<a name="score-connection"></a>**Deep human connection · 4/10** · [↑ All scores](README.md#the-second-interview-scores)
+
+Indirect effect. Can someone help with the interview, and what happens to their time together if they have to?
+
+> [**↑ 16**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p16) As part of the recertification process, the State agency must conduct an interview with a member of the household or its authorized representative at least once every 12 months for households certified for 12 months or less.
+
+[7 CFR § 273.14 · full context](#r7-273-14-16)
 
 **1/10** · Every renewal forces a caregiver to cancel the only afternoon she spends with her sister. Their calls become a recurring request for grocery money.
 
@@ -53,7 +77,13 @@ The two endpoints are imagined tests. The rating assesses the linked 2025 text. 
 
 ---
 
-<a name="score-overall"></a>**Overall** · [↑ All scores](README.md#the-second-interview-scores)
+<a name="score-overall"></a>**Overall · 4/10** · [↑ All scores](README.md#the-second-interview-scores)
+
+Does the second chance work when the first thing the household sees is a denial?
+
+> [**↑ 18**](../../legal-sources/us-cfr-2025/7-cfr-273.14.md#p18) If a household misses its scheduled interview, the State agency shall send the household a Notice of Missed Interview that may be combined with the notice of denial. If a household misses its scheduled interview and requests another interview, the State agency shall schedule a second interview.
+
+[7 CFR § 273.14 · full context](#r7-273-14-18)
 
 **1/10** · The office looks efficient because unresolved households vanish from the rolls. Eligible children go hungry, rent slips and exhausted staff handle repeat applications.
 

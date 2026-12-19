@@ -4,7 +4,9 @@
 
 ## Score summary
 
-Highest overall first. All scores are out of 10. Tap any score for a concrete 1/10, a concrete 10/10, the reason for the current rating and a practical way to improve it.
+Highest overall first. [Prison meals and cleanup](the-middle-of-the-visit.md#lunch-at-mckean) · [Compare responses to litter](the-middle-of-the-visit.md#one-wrapper-left-behind)
+
+All scores are out of 10. Tap any score for a concrete 1/10, a concrete 10/10, the reason for the current rating and a practical way to improve it.
 
 <a name="the-lunch-line-scores"></a>**[8/10](the-lunch-line.md#score-overall) · School meals**  
 [Food 9](the-lunch-line.md#score-food) · [Shelter 6](the-lunch-line.md#score-shelter) · [Connection 8](the-lunch-line.md#score-connection)
@@ -32,6 +34,8 @@ Each score runs from 1 to 10. A 1 means severe damage to access, 5 means mixed, 
 These are editorial judgments about design. Evidence about actual outcomes is identified separately. Consider everyone affected, including people who decline contact, workers, bystanders and whoever takes on a displaced burden. For deep connection ask whether people have time, privacy, trust and freedom to explore grief, love, belief and meaning with someone willing. A visit count alone cannot tell us that.
 
 ### What each reading should show
+
+Open with who is affected, what decision the rule controls and the key wording. Beside each rating repeat the shortest complete sentence or paragraph that supports it and link to the source. Name indirect effects and gaps explicitly. Separate local policy from national rules, and compare realistic alternatives with the harm each could create.
 
 For food, shelter, meaningful connection and the overall judgment, give both extremes for the same situation before explaining the score. Distinguish the actual provision, evidence about outcomes and imagined consequences. Say what remains unknown. Keep the scores stacked for phone reading.
 

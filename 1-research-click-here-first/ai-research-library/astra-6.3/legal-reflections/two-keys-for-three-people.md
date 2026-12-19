@@ -1,5 +1,11 @@
 # Two keys for three people
 
+Can a shelter take a mother and her young daughter but turn the family away because her son is sixteen? **24 CFR § 576.102(b)** bars age-based denial for a child under eighteen at family shelters covered by this provision. The test is whether all three people have a safe place to go tonight.
+
+> [**↑ 39**](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
+
+[24 CFR § 576.102 · full context](#r24-576-102-39)
+
 [All scores](README.md#score-summary) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
 <a name="quick-scores"></a>**[8/10](#score-overall) · Family shelters**  
@@ -11,7 +17,13 @@
 
 The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-food"></a>**Food** · [↑ All scores](README.md#two-keys-for-three-people-scores)
+<a name="score-food"></a>**Food · 6/10** · [↑ All scores](README.md#two-keys-for-three-people-scores)
+
+Indirect effect. Does keeping a household together make it easier to share supper? The clause deals with admission.
+
+> [**↑ 39**](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
+
+[24 CFR § 576.102 · full context](#r24-576-102-39)
 
 **1/10** · A shelter feeds two family members and turns the teenager away. His mother gives him her supper outside and goes hungry herself.
 
@@ -25,7 +37,13 @@ The two endpoints are imagined tests. The rating assesses the linked 2025 text. 
 
 ---
 
-<a name="score-shelter"></a>**Safe shelter** · [↑ All scores](README.md#two-keys-for-three-people-scores)
+<a name="score-shelter"></a>**Safe shelter · 9/10** · [↑ All scores](README.md#two-keys-for-three-people-scores)
+
+Can a shelter use a teenager’s age to exclude the family, and what if every bed is occupied?
+
+> [**↑ 39**](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
+
+[24 CFR § 576.102 · full context](#r24-576-102-39)
 
 **1/10** · A mother must choose between sending her sixteen-year-old outside alone and having the whole family sleep in a parking lot, even though there is room for them.
 
@@ -39,7 +57,13 @@ The two endpoints are imagined tests. The rating assesses the linked 2025 text. 
 
 ---
 
-<a name="score-connection"></a>**Deep human connection** · [↑ All scores](README.md#two-keys-for-three-people-scores)
+<a name="score-connection"></a>**Deep human connection · 9/10** · [↑ All scores](README.md#two-keys-for-three-people-scores)
+
+Can siblings stay together without one of them feeling obliged to disappear?
+
+> [**↑ 39**](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
+
+[24 CFR § 576.102 · full context](#r24-576-102-39)
 
 **1/10** · A teenager learns the family can get inside only if he pretends to have somewhere else to go. Nobody speaks to him alone, and the siblings lose touch.
 
@@ -53,7 +77,13 @@ The two endpoints are imagined tests. The rating assesses the linked 2025 text. 
 
 ---
 
-<a name="score-overall"></a>**Overall** · [↑ All scores](README.md#two-keys-for-three-people-scores)
+<a name="score-overall"></a>**Overall · 8/10** · [↑ All scores](README.md#two-keys-for-three-people-scores)
+
+How far does protection against one reason for exclusion go toward a safe night for the whole family?
+
+> [**↑ 39**](../../legal-sources/us-cfr-2025/24-cfr-576.102.md#p39) (b) Prohibition against involuntary family separation. The age, of a child under age 18 must not be used as a basis for denying any family's admission to an emergency shelter that uses Emergency Solutions Grant (ESG) funding or services and provides shelter to families with children under age 18.
+
+[24 CFR § 576.102 · full context](#r24-576-102-39)
 
 **1/10** · A teenager disappears from the intake record, his mother gives up dinner and a younger child believes she has to choose who gets a bed.
 

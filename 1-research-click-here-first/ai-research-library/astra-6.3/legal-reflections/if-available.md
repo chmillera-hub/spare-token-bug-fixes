@@ -1,5 +1,11 @@
 # If available
 
+Where does a public housing tenant sleep if a leak makes the apartment dangerous? **24 CFR § 966.4(h)** covers notice, repairs, alternative housing and rent relief. The test is what happens between the call for help and the day the family can safely go home.
+
+> [**↑ 72**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
+
+[24 CFR § 966.4 · full context](#r24-966-4-72)
+
 [All scores](README.md#score-summary) · [Scoring guide](README.md#how-to-read-the-scores) · [Legal sources](../../legal-sources/README.md)
 
 <a name="quick-scores"></a>**[6/10](#score-overall) · Public housing repairs**  
@@ -11,7 +17,13 @@
 
 The two endpoints are imagined tests. The rating assesses the linked 2025 text. Proposed changes may require new authority, funding or staffing.
 
-<a name="score-food"></a>**Food** · [↑ All scores](README.md#if-available-scores)
+<a name="score-food"></a>**Food · 6/10** · [↑ All scores](README.md#if-available-scores)
+
+Indirect effect. If the unsafe room is the kitchen, who covers dinner while the repair is pending?
+
+> [**↑ 71**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p71) (2) The PHA shall be responsible for repair of the unit within a reasonable time: Provided, That if the damage was caused by the tenant, tenant's household or guests, the reasonable cost of the repairs shall be charged to the tenant;
+
+[24 CFR § 966.4 · full context](#r24-966-4-71)
 
 **1/10** · The stove is unusable for a week. The family pays full rent, loses refrigerated food and eats one cold meal a day to afford repairs.
 
@@ -25,7 +37,13 @@ The two endpoints are imagined tests. The rating assesses the linked 2025 text. 
 
 ---
 
-<a name="score-shelter"></a>**Safe shelter** · [↑ All scores](README.md#if-available-scores)
+<a name="score-shelter"></a>**Safe shelter · 7/10** · [↑ All scores](README.md#if-available-scores)
+
+What happens tonight when repairs will take days and there is no other apartment available?
+
+> [**↑ 72**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
+
+[24 CFR § 966.4 · full context](#r24-966-4-72)
 
 **1/10** · A family reports a dangerous ceiling. Management keeps collecting full rent while everyone sleeps beneath it because no unit is free.
 
@@ -39,7 +57,13 @@ The two endpoints are imagined tests. The rating assesses the linked 2025 text. 
 
 ---
 
-<a name="score-connection"></a>**Deep human connection** · [↑ All scores](README.md#if-available-scores)
+<a name="score-connection"></a>**Deep human connection · 6/10** · [↑ All scores](README.md#if-available-scores)
+
+Indirect effect. Will a replacement unit put a caregiver or trusted neighbor out of reach?
+
+> [**↑ 72**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
+
+[24 CFR § 966.4 · full context](#r24-966-4-72)
 
 **1/10** · An older resident is sent across town with no reachable phone or bus route. Her daily caregiver cannot get there. She eats alone and misses the conversations that helped her endure a recent death.
 
@@ -53,7 +77,17 @@ The two endpoints are imagined tests. The rating assesses the linked 2025 text. 
 
 ---
 
-<a name="score-overall"></a>**Overall** · [↑ All scores](README.md#if-available-scores)
+<a name="score-overall"></a>**Overall · 6/10** · [↑ All scores](README.md#if-available-scores)
+
+Does an offer of housing or a reduction in rent solve the immediate problem of where to live?
+
+> [**↑ 72**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p72) (3) The PHA shall offer standard alternative accommodations, if available, where necessary repairs cannot be made within a reasonable time; and
+
+[24 CFR § 966.4 · full context](#r24-966-4-72)
+
+> [**↑ 73**](../../legal-sources/us-cfr-2025/24-cfr-966.4.md#p73) (4) Provisions shall be made for abatement of rent in proportion to the seriousness of the damage and loss in value as a dwelling if repairs are not made in accordance with paragraph (h)(2) of this section or alternative accommodations not provided in accordance with paragraph (h)(3) of this section, except that no abatement of rent shall occur if the tenant rejects the alternative accommodation or if the damage was caused by the tenant, tenant's household or guests.
+
+[24 CFR § 966.4 · full context](#r24-966-4-73)
 
 **1/10** · A household pays rent on dangerous rooms, loses its food and loses access to care. A rushed worker gets hurt and the leak spreads downstairs.
 

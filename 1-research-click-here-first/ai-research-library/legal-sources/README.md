@@ -60,6 +60,10 @@ This shared shelf keeps legal texts separate from the readings. Each file contai
 [GitHub Appeal and Reinstatement](github-site-policy-2026/github-appeal-and-reinstatement.md) · How a person can appeal a moderation decision.  
 [Read the Opus 5.5 reflection](../opus-5.5/legal-reflections/github-harassment-and-appeals-policy.md)
 
+## United States · Federal prison supplements
+
+[FCI McKean · Meals and cleanup · August 25, 2025](us-bop-2025/mckean-visiting-meals-and-cleanup.md) · Sections 20 and 21. [Read the policy comparison](../astra-6.3/legal-reflections/the-middle-of-the-visit.md#lunch-at-mckean)
+
 ## Adding a source
 
 Keep one file per legal section and edition. Name the jurisdiction, official citation, revision date and public source. Preserve earlier editions when the law changes. Match local numbers to the source paragraphs in order and keep the official labels intact. Link each reading to the relevant paragraph and give readers a way back. Keep interpretation and scores in the readings. Use short paragraphs and stacked scores for phone screens.
