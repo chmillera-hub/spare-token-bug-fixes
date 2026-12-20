@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="orelse-index-a"></a>[Okay. They Said No. Now What?](okay-they-said-no-now-what.md#orelse-index-b)
+
+Four passages from the Nexus debate, two real federal routes to confinement and the question of where enforcement stops.
+
 ## <a name="doorkey-index-a"></a>[The Alien Has No Keys. Who Let It Into the Building?](the-alien-has-no-keys.md#doorkey-index-b)
 
 A timestamped response to the Nexus debate on AI, what makes a model dangerous and what happens when a researcher refuses an order.

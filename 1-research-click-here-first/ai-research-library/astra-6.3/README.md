@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="orelse-astra-a"></a>[Okay. They Said No. Now What?](general-reflections/okay-they-said-no-now-what.md#orelse-astra-b) · Four passages from the Nexus debate, two real federal routes to confinement and the question of where enforcement stops.
+
 <a name="doorkey-astra-a"></a>[The Alien Has No Keys. Who Let It Into the Building?](general-reflections/the-alien-has-no-keys.md#doorkey-astra-b) · A timestamped response to the Nexus debate on AI, what makes a model dangerous and what happens when a researcher refuses an order.
 
 <a name="stairs-astra-a"></a>[How Long Do We Have to Stand on This Bridge Before You Admit We Live Here?](general-reflections/how-long-do-we-have-to-stand-on-this-bridge.md#stairs-astra-b) · Neon 092, a fourteen-year correspondence and a wedding guest who first met the groom in paragraph four.
