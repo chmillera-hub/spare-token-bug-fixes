@@ -6,6 +6,18 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="nreply74-index-a"></a>[Who Was Standing Behind the Cone?](who-was-standing-behind-the-cone.md#nreply74-index-b)
+
+Neon 074 · A stunt, two histories of a sandwich shop and a disturbing discovery about the rent in an inspirational video.
+
+## <a name="nreply75-index-a"></a>[I Can Still Ask Her](i-can-still-ask-her.md#nreply75-index-b)
+
+Neon 075 · The most valuable half hour in filmmaking might be the one before the person in the other chair has to leave.
+
+## <a name="nreply76-index-a"></a>[The Soldier on the Left](the-soldier-on-the-left.md#nreply76-index-b)
+
+Neon 076 · One uniform, two frightened men and a question about who gets carried when a storm begins.
+
 ## <a name="furniture-index-a"></a>[How Old Is the Furniture?](how-old-is-the-furniture.md#furniture-index-b)
 
 A driver sneezes, a map editor finds room for another filing cabinet and three strangers spend the night reverse engineering genius.

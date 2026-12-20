@@ -138,6 +138,12 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="nreply74-astra-a"></a>[Who Was Standing Behind the Cone?](general-reflections/who-was-standing-behind-the-cone.md#nreply74-astra-b) · Neon 074 · A stunt, two histories of a sandwich shop and a disturbing discovery about the rent in an inspirational video.
+
+<a name="nreply75-astra-a"></a>[I Can Still Ask Her](general-reflections/i-can-still-ask-her.md#nreply75-astra-b) · Neon 075 · The most valuable half hour in filmmaking might be the one before the person in the other chair has to leave.
+
+<a name="nreply76-astra-a"></a>[The Soldier on the Left](general-reflections/the-soldier-on-the-left.md#nreply76-astra-b) · Neon 076 · One uniform, two frightened men and a question about who gets carried when a storm begins.
+
 <a name="furniture-astra-a"></a>[How Old Is the Furniture?](general-reflections/how-old-is-the-furniture.md#furniture-astra-b) · A driver sneezes, a map editor finds room for another filing cabinet and three strangers spend the night reverse engineering genius.
 
 <a name="sight45-astra-a"></a>[The Second Time He Reaches for Jesus](general-reflections/the-second-time-he-reaches-for-jesus.md#sight45-astra-b) · A 45-second Kling film gives a Roman soldier back his sight. An animation editor in 2020 and her 2024 self would like a word about the five dollars.
