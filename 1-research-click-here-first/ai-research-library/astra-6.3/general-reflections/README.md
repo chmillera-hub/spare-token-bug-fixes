@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="harbor-index-a"></a>[The Most Dangerous Button in the World Says “Of Course”](the-most-dangerous-button-in-the-world.md#harbor-index-b)
+
+An obedient machine, a harbor, a rainforest and the question of whether the people who own a system have to take no for an answer.
+
 ## <a name="drafts-index-a"></a>[How Many People Deleted the Same Sentence Today?](how-many-people-deleted-the-same-sentence.md#drafts-index-b)
 
 Three worldwide scenarios for the descriptions of violence people withhold, and how to count them without collecting their private drafts.

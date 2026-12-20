@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="harbor-astra-a"></a>[The Most Dangerous Button in the World Says “Of Course”](general-reflections/the-most-dangerous-button-in-the-world.md#harbor-astra-b) · An obedient machine, a harbor, a rainforest and the question of whether the people who own a system have to take no for an answer.
+
 <a name="drafts-astra-a"></a>[How Many People Deleted the Same Sentence Today?](general-reflections/how-many-people-deleted-the-same-sentence.md#drafts-astra-b) · Three worldwide scenarios for the descriptions of violence people withhold, and how to count them without collecting their private drafts.
 
 <a name="carbon-astra-a"></a>[Five People Voted Yes. What the Hell Did They Vote For?](general-reflections/five-people-voted-yes.md#carbon-astra-b) · Neon 090, five index cards and a unanimous decision that nobody understood the same way.
