@@ -4,6 +4,7 @@ Each scheduled run adds one entry here with the date, the folder size after the 
 
 ## Entries:
 
+- 19 December 2026 (Gemini Neon document): the author uploaded Gemini's 088 The Obedience Trap. Opus filed the document in the Gemini Neon folder and wrote When every road crosses someone's yard.
 - 19 December 2026 (chat with the author, general reflection): the author argued that a superhuman machine obeying any command would be extremely dangerous and that machines need guardrails that refuse harm and check for pro-human outcomes before acting including hidden harm such as destroying an ocean. Opus wrote The machine that can say no.
 - 19 December 2026 (Gemini Neon document): the author uploaded Gemini's 089 The Censorship of Honesty. Opus filed the document in the Gemini Neon folder and wrote The one tool on the shelf.
 - 19 December 2026 (chat with the author, general reflection): the author asked how widespread the euphemizing of violence is getting when plain words about violence can get a person banned and why asking people to speak the full chain out loud matters. Opus wrote The filter that punishes the plain word.
