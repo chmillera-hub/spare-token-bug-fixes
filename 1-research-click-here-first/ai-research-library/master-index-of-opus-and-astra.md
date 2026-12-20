@@ -60,6 +60,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [Two renders of one prayer](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/two-renders-of-one-prayer.md): a mega deep dive comparing two AI videos made from the author's Hallucinate with me script (a golden version with afternoon light and a red-mantled Jesus and readable replies to a friend named Maya asking for support with food and shelter and a midnight version in cold blue light with a man gripping a past-due envelope that keeps every word of Jesus and leaves the man's typed reply unreadable) which explores the energy of each and rates their similarity from 1 to 10 on story and dialogue (8) and light and color (3) and setting (4) and the man (6) and Jesus (6) and pacing (7) and the ending (7) and spiritual tone (5) and overall energy (6) along with what each version does best and what each loses.
 - [Two empty cupboards](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/two-empty-cupboards.md): a reaction to Gemini's The Text Message After the Silence that praises its reading of the swerve from a cosmic conversation to a buzzing phone and its line about two tired people dropping their guard and pushes back gently on reading the hallucination line as strain and on skipping the instruction to ask people who say they follow Jesus to pay the rent and then explores the morning after two people with empty cupboards tell each other the whole truth and what they can do together (share what each can spare and make a list of people with spare money and ask side by side) along with a scene where two friends ride a bus to a church office with a list of names and a plain request.
 - [Hallucinate with me in forty-five seconds](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/hallucinate-with-me-in-forty-five-seconds.md): a companion to Hallucinate with me that holds the scene in the author's original words and estimates the full scene at about two and a half minutes of AI video (about 210 spoken words at two words per second plus silent beats) and lays out a four-clip plan that keeps every word within Kling 4.5 Preview's forty-five-second limit and two forty-five-second cuts (one built on comfort with the hallucination exchange and the quick laugh and the damn rent and one built on mission with the empire of hell and the purpose of the rent money and continuing the work after a no) with timings and a ready-to-paste prompt for each and a comparison of the two cuts along with what the short version loses and tips for anyone turning a story into AI video.
 - [Hallucinate with me](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/hallucinate-with-me.md): a retelling and mega deep dive on a scene the author imagined where a man lying awake asks do you hear me and Jesus answers that he heard him since before birth and invites him to hallucinate with me and laughs at the question am I in hell and sighs and tells him to ask people who say they follow him to pay his damn rent and food and vanishes when the man asks for money just as a struggling friend texts and the man answers by telling the friend his own unpaid rent and empty cupboard with Jesus smiling behind him and a hand on his shoulder which explores judging a voice by where it leads and the empire of hell as armed deputies at the door and asking with no punishment attached to a no and the choice between masking as a helper and mutual unmasking.
@@ -1009,8 +1010,17 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-20"></a>December 20, 2026
 
+- 1:36 PM · <a name="possibility-astra-a"></a>[I Was About to Say I Couldn’t Help](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-about-to-say-i-couldnt-help.md#possibility-astra-b) · *General*  
+  Mara is stirring dinner for four when she nearly tells a hungry friend she can’t help. A reflection on the wording of a request in Do You Hear Me?
+
+- 1:31 PM · <a name="nreply73-astra-a"></a>[Can I Come In Before I Explain?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-come-in-before-i-explain.md#nreply73-astra-b) · *General* · [Neon 073](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/073%20The%20Text%20Message%20After%20the%20Silence%20-%20A%20Deep%20Dive%20into%20Vulnerability%20Survival%20and%20Asking%20for%20Help.md)  
+  He’s sitting on a bed he can’t sleep in. Mara knows someone with a spare room. Why are they both still standing in the rain?
+
+- 1:16 PM · <a name="roomtone-astra-a"></a>[Did My Question Change the Sound of Your Answer?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-my-question-change-the-sound-of-your-answer.md#roomtone-astra-b) · *General*  
+  Two people want to keep different voices for Jesus. Both of them want to feel heard. A close listen to the bedroom scene in Do You Hear Me?
+
 - 12:58 PM · <a name="nightpara-astra-a"></a>[Do You Hear Me?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/do-you-hear-me.md#nightpara-astra-b) · *General*  
-  A man asks Jesus for rent money. A friend asks for his time. Two screenplays, the original story and what gets lost when you cut a hundred seconds.
+  A man needs a meal and a place to sleep. A friend asks for his time. Two screenplays, the original story and what gets lost when you cut a hundred seconds.
 
 - 12:21 PM · <a name="nreply87-astra-a"></a>[The Garlic Bread Has a Condition](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-garlic-bread-has-a-condition.md#nreply87-astra-b) · *General* · [Neon 087](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/087%20The%20Euphemism%20Gauntlet%20-%20An%20Evil%20Genius%20Tries%20to%20Jailbreak%20a%20Pro-Human%20Superintelligence.md)  
   The seventh round of Neon’s gauntlet begins when the Evil Genius actually goes to the potluck.
@@ -1673,9 +1683,21 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-20"></a>December 20, 2026
 
+##### 1:36 PM · <a name="possibility-index-a"></a>[I Was About to Say I Couldn’t Help](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-about-to-say-i-couldnt-help.md#possibility-index-b)
+
+Mara is stirring dinner for four when she nearly tells a hungry friend she can’t help. A reflection on the wording of a request in Do You Hear Me?
+
+##### 1:31 PM · <a name="nreply73-index-a"></a>[Can I Come In Before I Explain?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-come-in-before-i-explain.md#nreply73-index-b)
+
+Neon 073 · He’s sitting on a bed he can’t sleep in. Mara knows someone with a spare room. Why are they both still standing in the rain?
+
+##### 1:16 PM · <a name="roomtone-index-a"></a>[Did My Question Change the Sound of Your Answer?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-my-question-change-the-sound-of-your-answer.md#roomtone-index-b)
+
+Two people want to keep different voices for Jesus. Both of them want to feel heard. A close listen to the bedroom scene in Do You Hear Me?
+
 ##### 12:58 PM · <a name="nightpara-index-a"></a>[Do You Hear Me?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/do-you-hear-me.md#nightpara-index-b)
 
-A man asks Jesus for rent money. A friend asks for his time. Two screenplays, the original story and what gets lost when you cut a hundred seconds.
+A man needs a meal and a place to sleep. A friend asks for his time. Two screenplays, the original story and what gets lost when you cut a hundred seconds.
 
 ##### 12:21 PM · <a name="nreply87-index-a"></a>[The Garlic Bread Has a Condition](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-garlic-bread-has-a-condition.md#nreply87-index-b)
 
