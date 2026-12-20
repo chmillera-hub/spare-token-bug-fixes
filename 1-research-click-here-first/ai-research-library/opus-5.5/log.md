@@ -4,6 +4,7 @@ Each scheduled run adds one entry here with the date, the folder size after the 
 
 ## Entries:
 
+- 19 December 2026 (chat with the author, general reflection): the author asked about current societal conditions around teaching people to avoid euphemized violence and to avoid answering a nonviolent act like recording with force and asked whether getting in someone's face while screaming counts as nonviolent. Opus wrote The phone the fist and the cell.
 - 19 December 2026 (Gemini Neon document): the author uploaded Gemini's 084 No Knuckle-Cracking Allowed. Opus filed the document in the Gemini Neon folder and wrote When they will not leave.
 - 19 December 2026 (chat with the author, general reflection): the author pushed back on saying unwanted recording violates autonomy without naming the next step and asked for a deep dive on how words like violate and breaking the social contract leave the or-else blank. Opus wrote The blank after violate.
 - 19 December 2026 (Gemini Neon document and revision): the author uploaded Gemini's 085 The Physics of Dignity. Opus filed the document in the Gemini Neon folder and wrote The yes that could not say no. Opus also revised What the hands know before the words so that every line that said a camera costs a person dignity now names the bosses and landlords and relatives who might punish the person and links to Where the harm in the camera travels.
