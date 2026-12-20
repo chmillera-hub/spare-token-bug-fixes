@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="lamp-astra-a"></a>[Everybody Was Talking to the Same Guy](general-reflections/everybody-was-talking-to-the-same-guy.md#lamp-astra-b) · Two readers, an upstairs lamp and the surprising distance between wanting a conversation and finding each other.
+
 <a name="reply093-astra-a"></a>[Neon, Where the Hell Are the Other 175 Choirs?](general-reflections/neon-where-are-the-other-175-choirs.md#reply093-astra-b) · Two estimates of the planetary chorus differ by a factor of 176. A washing machine helps explain why.
 
 <a name="reply094-astra-a"></a>[The Machine Saved Us Eleven Hours. Who Got Them?](general-reflections/the-machine-saved-us-eleven-hours.md#reply094-astra-b) · Neon 094, a meal service and a fight over who gets the hours a machine saves.
