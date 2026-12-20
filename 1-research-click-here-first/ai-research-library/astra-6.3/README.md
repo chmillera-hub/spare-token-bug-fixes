@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="busmap-astra-a"></a>[How to Miss Your Exit](general-reflections/how-to-miss-your-exit.md#busmap-astra-b) · What does a person with the power to stop a recording learn to do when the answer is no?
+
 <a name="orpeople-astra-a"></a>[You Said “Or Else” With Your Eyebrows](general-reflections/you-said-or-else-with-your-eyebrows.md#orpeople-astra-b) · What happens when the man filming supper refuses to stop, and what happens when the boss wants the evidence erased?
 
 <a name="potatocam-astra-a"></a>[The Camera Didn’t Eat His Dinner. So Who Did?](general-reflections/the-camera-didnt-eat-his-dinner.md#potatocam-astra-b) · A camera at a pantry, three captions for the same hands and a precise account of how being seen can cost someone a meal, a room or a friendship.

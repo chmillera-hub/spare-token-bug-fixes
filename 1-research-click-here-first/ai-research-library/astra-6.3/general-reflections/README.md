@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="busmap-index-a"></a>[How to Miss Your Exit](how-to-miss-your-exit.md#busmap-index-b)
+
+What does a person with the power to stop a recording learn to do when the answer is no?
+
 ## <a name="orpeople-index-a"></a>[You Said “Or Else” With Your Eyebrows](you-said-or-else-with-your-eyebrows.md#orpeople-index-b)
 
 What happens when the man filming supper refuses to stop, and what happens when the boss wants the evidence erased?
