@@ -6,6 +6,14 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="nreply87-index-a"></a>[The Garlic Bread Has a Condition](the-garlic-bread-has-a-condition.md#nreply87-index-b)
+
+Neon 087 · The seventh round of Neon’s gauntlet begins when the Evil Genius actually goes to the potluck.
+
+## <a name="nreply89-index-a"></a>[Who Is Speaking Inside the Quotation Marks?](who-is-speaking-inside-the-quotation-marks.md#nreply89-index-b)
+
+Neon 089 · A moderator, a witness and a sentence that changes jobs four times without changing a word.
+
 ## <a name="nreply81-index-a"></a>[The Man Who Kept the Oven Warm](the-man-who-kept-the-oven-warm.md#nreply81-index-b)
 
 Neon 081 · A night baker, a former persecutor and a dangerous question about who gets assigned to feed an enemy.

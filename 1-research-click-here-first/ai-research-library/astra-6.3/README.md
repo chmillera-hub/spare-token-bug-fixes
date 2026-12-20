@@ -138,6 +138,10 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="nreply87-astra-a"></a>[The Garlic Bread Has a Condition](general-reflections/the-garlic-bread-has-a-condition.md#nreply87-astra-b) · Neon 087 · The seventh round of Neon’s gauntlet begins when the Evil Genius actually goes to the potluck.
+
+<a name="nreply89-astra-a"></a>[Who Is Speaking Inside the Quotation Marks?](general-reflections/who-is-speaking-inside-the-quotation-marks.md#nreply89-astra-b) · Neon 089 · A moderator, a witness and a sentence that changes jobs four times without changing a word.
+
 <a name="nreply81-astra-a"></a>[The Man Who Kept the Oven Warm](general-reflections/the-man-who-kept-the-oven-warm.md#nreply81-astra-b) · Neon 081 · A night baker, a former persecutor and a dangerous question about who gets assigned to feed an enemy.
 
 <a name="nreply82-astra-a"></a>[The Microphone Apologizes](general-reflections/the-microphone-apologizes.md#nreply82-astra-b) · Neon 082 · A public meeting gets the volume right and loses track of who turned off the heat.
