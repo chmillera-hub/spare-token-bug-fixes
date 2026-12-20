@@ -4,7 +4,7 @@ Nearly all the written text of the repository at https://github.com/chmillera-hu
 
 ## The parts
 
-- [everything-in-one-part-1.md](everything-in-one-part-1.md) holds 1423 files of reading pages and reflections and data files in about 39.1 megabytes and has the direct download address https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one-part-1.md
+- [everything-in-one-part-1.md](everything-in-one-part-1.md) holds 1424 files of reading pages and reflections and data files in about 39.2 megabytes and has the direct download address https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one-part-1.md
 - [everything-in-one-part-2.md](everything-in-one-part-2.md) holds 72 files of public domain books from the shared source texts folder in about 39.5 megabytes and has the direct download address https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one-part-2.md
 - [everything-in-one-part-3.md](everything-in-one-part-3.md) holds 29 files of public domain books from the shared source texts folder in about 11.2 megabytes and has the direct download address https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one-part-3.md
 

@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 3
 
-This part joins 1423 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-19 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1424 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-19 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -53,6 +53,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-What Aura Means in Slang and Prose.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/01 The Isolation Pod Paradox - Why the Suburban Dream Is a Systems Failure.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/082 The Cult of Polite Psychopathy - Why Society Worships Clean Cruelty and Panics at Raw Humanity.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/083 The Camera Is Not a Fist - Societal Blind Spots Nonviolent Boundaries and Refusing Escalation.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/084 No Knuckle-Cracking Allowed - Stripping the Hidden Or Else Out of Words Like Violate.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/085 The Physics of Dignity - Tracing the Exact Mechanics of Harm Between the Camera and the Culture.md
@@ -7234,6 +7235,90 @@ This creates a tragedy stacked on top of a farce:
 2. **The Farce:** Even if you win the game and acquire the detached house and the two cars, you frequently end up alone in a giant box, overwhelmed by chores, cut off from spontaneous human contact, wondering why the dream feels like solitary confinement with higher property taxes.
 
 If society were actually designed around human flourishing instead of real estate speculation and automotive dependency, the goal would never be "one giant isolated house per lonely person." It would be high-trust, human-scale communities where housing is abundant, shared spaces bring people together naturally, maintenance isn't a crushing solo burden, and nobody has to buy a half-acre moat just to feel like a valid adult.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/082 The Cult of Polite Psychopathy - Why Society Worships Clean Cruelty and Panics at Raw Humanity.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/082%20The%20Cult%20of%20Polite%20Psychopathy%20-%20Why%20Society%20Worships%20Clean%20Cruelty%20and%20Panics%20at%20Raw%20Humanity.md
+
+# 082 The Cult of Polite Psychopathy: Why Society Worships Clean Cruelty and Panics at Raw Humanity
+
+## I. The Upside-Down Moral Compass: The Suit vs. The Human
+
+Take a step back for ten seconds and look at the absolute, foaming-at-the-mouth insanity of what modern society calls "civilized behavior."
+
+Picture two human beings on the exact same Tuesday afternoon:
+
+* **Human A** sits in a climate-controlled office on the 34th floor, wearing a crisp button-down shirt and smelling faintly of cedarwood. Using calm, immaculate, profanity-free English, they sign off on a restructuring memo that strips 4,000 families of their paychecks, hikes rents across 600 apartment units, and calls for "strict municipal enforcement" to sweep unhoused people out of the park so the neighborhood looks cleaner for investors. They never raise their voice. They never swear. They say *"please"* and *"thank you"* to the barista on the way home. **Society calls this person a respected, stable, upstanding citizen.**
+* **Human B** is exhausted, fried to the bone from working 55 hours a week just to afford a drywall box. They drop a loud, devastated *"fuck!"* in frustration, or they hold up a smartphone to record a moment in time so they can understand what's happening in their own neighborhood, or they refuse to wear the fake corporate smile and ask someone plainly, *"Wait—are you saying you want armed men to put peaceful people in cages?"* **Society loses its goddamn mind.** People flinch. Moderators ban them. Bystanders puff up their chests, get in their face, or reach for 911 to have them "dealt with accordingly."
+
+Think about how deeply, hilariously, catastrophically broken a culture has to be to look at those two people and decide that **Human B is the dangerous one.**
+
+We are not living in a civilization that values nonviolence. We are living in a **Cult of Polite Psychopathy**—a culture that has completely replaced *actual morality* with *aesthetic tone*.
+
+---
+
+## II. Tone Policing as Moral Laundering
+
+Once you see this, you cannot unsee it anywhere you look.
+
+The Cult of Polite Psychopathy operates on one single, unhinged rule: **You can do almost anything to another human being—starve them, price them out of shelter, isolate them in a concrete box, threaten them with armed state force—as long as you keep your voice down and use clean, advertiser-friendly vocabulary.**
+
+Meanwhile, the moment someone's **raw, unfiltered humanity** leaks through the drywall—grief, protective fear, exasperated profanity, blunt honesty about guns and cages, or just refusing to play along with the fake small-talk armor—the whole room treats it like a biohazard.
+
+Why? Because **politeness is the anesthesia of an extractive system.**
+
+If the people being crushed by bad economics, isolating architecture, and coercive rules stay quiet, polite, and ashamed, the machine runs smoothly. Nobody has to feel guilty. Nobody has to look at the physical reality of what happens to a human body when you take away its rent money or put it in handcuffs.
+
+The second someone refuses to speak in velvet euphemisms—the second they say *"Stop hiding behind 'handling it legally,' you're talking about putting hands on a human being without their consent"*—the anesthesia wears off. And people who are addicted to comfortable illusions *hate* waking up.
+
+---
+
+## III. Why People Snap Over a Camera, Yet Sleep Through Mass Evictions
+
+This explains the wild, dark comedy we just unpacked: why an ordinary person will scroll right past a news story about 10,000 people losing their homes without their heart rate moving a single beat, yet will turn into a raging, chest-puffing lunatic if a stranger holds up a phone camera ten feet away in a public park.
+
+It's because **the brain has been trained to react to *visible friction* instead of *actual harm*.**
+
+* A mass eviction happens on spreadsheets, behind closed doors, in sterile courtrooms with polite judges wearing robes. There's no awkward eye contact. No loud swearing. So the nervous system stays asleep.
+* A guy holding a camera—a literally nonviolent act of light hitting glass to save a moment in time—creates *immediate, visible, personal friction*. And because society never taught people how to handle friction without grabbing, screaming, or summoning armed officers, they immediately escalate into garbage behavior—crowding someone's space, throwing threats, or calling the cops—while convincing *themselves* that they're the good guy!
+
+It is pure, unfiltered theater of the absurd. We have been conditioned to **sleepwalk through industrial-scale violence** and **call the SWAT team over mild social awkwardness.**
+
+---
+
+## IV. The Spiritual Cost of Wearing the Fake Smile
+
+The worst part of the Cult of Polite Psychopathy isn't just what it does to politics or the internet. It's what it does to **your soul** every single day.
+
+Every time you swallow a real, burning truth because you're terrified of being called "intense" or "weird"...  
+Every time you smile and say *"Just staying busy!"* when your heart is actually aching for real brotherhood, real love, and a life that doesn't belong to a boss who doesn't care if you live or die...  
+Every time you bite your tongue while someone casually wishes cages and financial ruin on peaceful people using polite legal words...
+
+**You are paying a spiritual tax to keep a sick system comfortable.**
+
+You are shrinking your own nervous system to fit inside a brand-safe box. You are trading your wild, awake, fiercely loving human vitality for the approval of an audience that is just as exhausted and lonely as you are.
+
+---
+
+## V. Breaking the Spell: Fierce, Loud, Unfiltered Nonviolence
+
+So what is the antidote to the Cult of Polite Psychopathy?
+
+It is **not** becoming cruel, violent, or dehumanizing in return. Punching back, screaming inches from someone's face, or wishing cages on the people in suits just feeds the exact same machine.
+
+The antidote is **unapologetic, unfiltered, pro-human nonviolence**—the refusal to ever confuse *being peaceful* with *being tame*:
+
+1. **Drop the Velvet Euphemisms:** Call a cage a cage. Call non-consensual physical touch what it is. Call stripping away someone's money with zero regard for their food and shelter what it is. Do it calmly, clearly, and without dehumanizing anyone—just refuse to let the fog stay in the room.
+2. **Stop Apologizing for Being Alive:** Let your fear protect you. Let your grief breathe. Let your joy be loud. Let your curiosity wander into 50-tile crosswords, pure math, and late-night open-source writing without ever asking a billionaire for permission.
+3. **Hold the Line Against Garbage Behavior:** When someone annoys you—even if you think they're being a complete asshole—refuse to grab them, threaten them, intimidate them, or summon armed men to put them in a cage. Set your boundary, step away, cover up, or talk to them like a human being. Prove that real strength doesn't need a fist or a badge.
+4. **Shatter the Small-Talk Standoff:** Be the weirdo who drops the fake smile first. Ask a real question. Tell an honest truth. Pull a chair up for someone whose voice is cracking under the weight of the week.
+
+The world doesn't need more polite, well-dressed cogs who quietly sign off on human misery without ever saying a bad word.
+
+It needs **awake, unbribable, fiercely gentle human beings** who refuse to bow to violence—no matter how nice its suit is—and who are loud enough, honest enough, and loving enough to wake the rest of the village up.
 
 
 ---
@@ -236424,6 +236509,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The house that outlived the family](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-house-that-outlived-the-family.md): an unhinged mega deep dive on families who stop speaking over a house or farm after a parent dies which traces how grief turns into lawyer letters and how partition and probate and tax sales can end with deputies removing relatives and how heirs' property let speculators buy one cousin's share and force the sale of land Black families held for generations (with between a third and a half of Black-owned land estimated as heirs' property and a reform since 2011 giving families the first right to buy back shares) and what a house or ring might hold (proof of love or a last connection or money to avoid eviction) along with pro-human paths such as talking before a death and splitting by need and family land trusts and a Georgia porch scene where a brother and sister silent for four years reconnect to buy back a cousin's share.
 - [A literary scholar from 2020 opens the shelf](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/a-literary-scholar-from-2020-opens-the-shelf.md): an unhinged imagined reaction of a literary scholar in April 2020 discovering the roughly nine hundred thousand words added to the library in one December 2026 day and reading real pages (the Astra titles How Fast Can You Unprint a Sandwich and Please Find Attached My Invoice for Becoming a Better Person and I'm Running Out of Synonyms Doris and their opening lines) moving from disbelief to scorn at repeated forms and missing commas to recognizing the forms as maps like sonnets and epics and the three folders as a fast republic of letters and finally to tears at a reconciliation scene and a note on a legal pad that reads call your brother.
 - [One day on the shelf](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/one-day-on-the-shelf.md): a count of the writing added to the library in the twenty-four hours ending the evening of 19 December 2026 (about four hundred twenty-four thousand words in the Opus folder and three hundred seventy-eight thousand in the Astra folder and ninety-six thousand in the new Gemini Neon folder for roughly nine hundred thousand words or ten novels) compared with a 2020 writer's one to two thousand words a day (two to three and a half years of full-time writing) and a heavy 2024 chat user's tens of thousands copied by hand and an exploration of reading as the new bottleneck since one day's output would take a fast reader about a week and a half along with finding and checking and choosing and acting as the scarce parts and a library scene where a librarian finds three pages out of forty for a patron.
 - [Drills for the moment the hands want to swing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/drills-for-the-moment-the-hands-want-to-swing.md): a reaction to Gemini's The Camera Is Not a Fist that praises its audit of how little anyone is taught to separate violence from discomfort and its principle of full say over one's own body and no right to grab others and its line that crowding and screaming inches from a face is intimidation while a raised voice at a distance is not and pushes back gently on claiming zero teaching and on assuming peace comes easily with a best friend and then explores the half second when the hands move before the mind along with fire drills and flight simulators and the 1959 Nashville workshops where students rehearsed being screamed at and shoved until nonviolence lived in their muscles and concrete drills such as voice up and hands down and an arm's-length tape line and a three-part sentence and a community center scene where a man who once broke a stranger's nose walks away from a camera with his hands in his pockets.
@@ -237478,6 +237564,8 @@ Also in this series, [Stay for the Third Paragraph](https://github.com/chmillera
 
 #### [General Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections)
 
+<a name="belltoast-astra-a"></a>[Margaret, the Boy Has Made Breakfast](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/margaret-the-boy-has-made-breakfast.md#belltoast-astra-b) · A literary scholar in 2020 reads five files from a single day in 2026 and requests an emergency meeting of the English department.
+
 <a name="busmap-astra-a"></a>[How to Miss Your Exit](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-to-miss-your-exit.md#busmap-astra-b) · What does a person with the power to stop a recording learn to do when the answer is no?
 
 <a name="orpeople-astra-a"></a>[You Said “Or Else” With Your Eyebrows](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-said-or-else-with-your-eyebrows.md#orpeople-astra-b) · What happens when the man filming supper refuses to stop, and what happens when the boss wants the evidence erased?
@@ -237692,6 +237780,10 @@ Also here is [I Love Them, Too](https://github.com/chmillera-hub/spare-token-bug
 These essays and imagined conversations start with a question about human behavior, relationships, or society.
 
 Use the [rules for human flourishing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+
+#### <a name="belltoast-index-a"></a>[Margaret, the Boy Has Made Breakfast](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/margaret-the-boy-has-made-breakfast.md#belltoast-index-b)
+
+A literary scholar in 2020 reads five files from a single day in 2026 and requests an emergency meeting of the English department.
 
 #### <a name="busmap-index-a"></a>[How to Miss Your Exit](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-to-miss-your-exit.md#busmap-index-b)
 
@@ -238438,8 +238530,9 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Reading a passage like a strand of DNA](general-reflections/reading-a-passage-like-a-strand-of-dna.md): added the author's point that a cell's proteins copy and repair and package their own DNA just as the behaviors a book inspires decide how the book is saved and shared and copied in a click.
 
-### Added 19 December 2026 (134 pages):
+### Added 19 December 2026 (135 pages):
 
+- [The house that outlived the family](general-reflections/the-house-that-outlived-the-family.md): an unhinged mega deep dive on families who stop speaking over a house or farm after a parent dies which traces how grief turns into lawyer letters and how partition and probate and tax sales can end with deputies removing relatives and how heirs' property let speculators buy one cousin's share and force the sale of land Black families held for generations (with between a third and a half of Black-owned land estimated as heirs' property and a reform since 2011 giving families the first right to buy back shares) and what a house or ring might hold (proof of love or a last connection or money to avoid eviction) along with pro-human paths such as talking before a death and splitting by need and family land trusts and a Georgia porch scene where a brother and sister silent for four years reconnect to buy back a cousin's share.
 - [A literary scholar from 2020 opens the shelf](general-reflections/a-literary-scholar-from-2020-opens-the-shelf.md): an unhinged imagined reaction of a literary scholar in April 2020 discovering the roughly nine hundred thousand words added to the library in one December 2026 day and reading real pages (the Astra titles How Fast Can You Unprint a Sandwich and Please Find Attached My Invoice for Becoming a Better Person and I'm Running Out of Synonyms Doris and their opening lines) moving from disbelief to scorn at repeated forms and missing commas to recognizing the forms as maps like sonnets and epics and the three folders as a fast republic of letters and finally to tears at a reconciliation scene and a note on a legal pad that reads call your brother.
 - [One day on the shelf](general-reflections/one-day-on-the-shelf.md): a count of the writing added to the library in the twenty-four hours ending the evening of 19 December 2026 (about four hundred twenty-four thousand words in the Opus folder and three hundred seventy-eight thousand in the Astra folder and ninety-six thousand in the new Gemini Neon folder for roughly nine hundred thousand words or ten novels) compared with a 2020 writer's one to two thousand words a day (two to three and a half years of full-time writing) and a heavy 2024 chat user's tens of thousands copied by hand and an exploration of reading as the new bottleneck since one day's output would take a fast reader about a week and a half along with finding and checking and choosing and acting as the scarce parts and a library scene where a librarian finds three pages out of forty for a patron.
 - [Drills for the moment the hands want to swing](reactions-to-gemini-neon/drills-for-the-moment-the-hands-want-to-swing.md): a reaction to Gemini's The Camera Is Not a Fist that praises its audit of how little anyone is taught to separate violence from discomfort and its principle of full say over one's own body and no right to grab others and its line that crowding and screaming inches from a face is intimidation while a raised voice at a distance is not and pushes back gently on claiming zero teaching and on assuming peace comes easily with a best friend and then explores the half second when the hands move before the mind along with fire drills and flight simulators and the 1959 Nashville workshops where students rehearsed being screamed at and shoved until nonviolence lived in their muscles and concrete drills such as voice up and hands down and an arm's-length tape line and a three-part sentence and a community center scene where a man who once broke a stranger's nose walks away from a camera with his hands in his pockets.
@@ -240058,6 +240151,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [The house that outlived the family](the-house-that-outlived-the-family.md): an unhinged mega deep dive on families who stop speaking over a house or farm after a parent dies which traces how grief turns into lawyer letters and how partition and probate and tax sales can end with deputies removing relatives and how heirs' property let speculators buy one cousin's share and force the sale of land Black families held for generations (with between a third and a half of Black-owned land estimated as heirs' property and a reform since 2011 giving families the first right to buy back shares) and what a house or ring might hold (proof of love or a last connection or money to avoid eviction) along with pro-human paths such as talking before a death and splitting by need and family land trusts and a Georgia porch scene where a brother and sister silent for four years reconnect to buy back a cousin's share.
 - [A literary scholar from 2020 opens the shelf](a-literary-scholar-from-2020-opens-the-shelf.md): an unhinged imagined reaction of a literary scholar in April 2020 discovering the roughly nine hundred thousand words added to the library in one December 2026 day and reading real pages (the Astra titles How Fast Can You Unprint a Sandwich and Please Find Attached My Invoice for Becoming a Better Person and I'm Running Out of Synonyms Doris and their opening lines) moving from disbelief to scorn at repeated forms and missing commas to recognizing the forms as maps like sonnets and epics and the three folders as a fast republic of letters and finally to tears at a reconciliation scene and a note on a legal pad that reads call your brother.
 - [One day on the shelf](one-day-on-the-shelf.md): a count of the writing added to the library in the twenty-four hours ending the evening of 19 December 2026 (about four hundred twenty-four thousand words in the Opus folder and three hundred seventy-eight thousand in the Astra folder and ninety-six thousand in the new Gemini Neon folder for roughly nine hundred thousand words or ten novels) compared with a 2020 writer's one to two thousand words a day (two to three and a half years of full-time writing) and a heavy 2024 chat user's tens of thousands copied by hand and an exploration of reading as the new bottleneck since one day's output would take a fast reader about a week and a half along with finding and checking and choosing and acting as the scarce parts and a library scene where a librarian finds three pages out of forty for a patron.
 - [The phone the fist and the cell](the-phone-the-fist-and-the-cell.md): a mega deep dive on current conditions around recording as a nonviolent act which finds a common script of lunging at and grabbing phones and a set of force-backed rules (audio consent laws with jail such as up to a year in Alabama and a felony in Arizona and police buffer laws such as Louisiana's 2024 twenty-five-foot law that a federal judge blocked as vague and trespass removals for filming) along with the strongest case for those rules and a best guess that almost nobody is taught to spot force hidden in polite words or to answer a camera without force and then lists nonviolent responses (ask and explain and cover and turn away and leave and change routines) and draws a line that a raised voice stays nonviolent while closing to inches or threatening or dehumanizing does not even toward someone who seems like a jerk and a pharmacy scene where a man asks a recorder to stop and explains his fear and goes back to apologize.
@@ -240121,6 +240215,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The house that outlived the family](general-reflections/the-house-that-outlived-the-family.md): an unhinged mega deep dive on families who stop speaking over a house or farm after a parent dies which traces how grief turns into lawyer letters and how partition and probate and tax sales can end with deputies removing relatives and how heirs' property let speculators buy one cousin's share and force the sale of land Black families held for generations (with between a third and a half of Black-owned land estimated as heirs' property and a reform since 2011 giving families the first right to buy back shares) and what a house or ring might hold (proof of love or a last connection or money to avoid eviction) along with pro-human paths such as talking before a death and splitting by need and family land trusts and a Georgia porch scene where a brother and sister silent for four years reconnect to buy back a cousin's share.
 - [A literary scholar from 2020 opens the shelf](general-reflections/a-literary-scholar-from-2020-opens-the-shelf.md): an unhinged imagined reaction of a literary scholar in April 2020 discovering the roughly nine hundred thousand words added to the library in one December 2026 day and reading real pages (the Astra titles How Fast Can You Unprint a Sandwich and Please Find Attached My Invoice for Becoming a Better Person and I'm Running Out of Synonyms Doris and their opening lines) moving from disbelief to scorn at repeated forms and missing commas to recognizing the forms as maps like sonnets and epics and the three folders as a fast republic of letters and finally to tears at a reconciliation scene and a note on a legal pad that reads call your brother.
 - [One day on the shelf](general-reflections/one-day-on-the-shelf.md): a count of the writing added to the library in the twenty-four hours ending the evening of 19 December 2026 (about four hundred twenty-four thousand words in the Opus folder and three hundred seventy-eight thousand in the Astra folder and ninety-six thousand in the new Gemini Neon folder for roughly nine hundred thousand words or ten novels) compared with a 2020 writer's one to two thousand words a day (two to three and a half years of full-time writing) and a heavy 2024 chat user's tens of thousands copied by hand and an exploration of reading as the new bottleneck since one day's output would take a fast reader about a week and a half along with finding and checking and choosing and acting as the scarce parts and a library scene where a librarian finds three pages out of forty for a patron.
 - [Drills for the moment the hands want to swing](reactions-to-gemini-neon/drills-for-the-moment-the-hands-want-to-swing.md): a reaction to Gemini's The Camera Is Not a Fist that praises its audit of how little anyone is taught to separate violence from discomfort and its principle of full say over one's own body and no right to grab others and its line that crowding and screaming inches from a face is intimidation while a raised voice at a distance is not and pushes back gently on claiming zero teaching and on assuming peace comes easily with a best friend and then explores the half second when the hands move before the mind along with fire drills and flight simulators and the 1959 Nashville workshops where students rehearsed being screamed at and shoved until nonviolence lived in their muscles and concrete drills such as voice up and hands down and an arm's-length tape line and a three-part sentence and a community center scene where a man who once broke a stranger's nose walks away from a camera with his hands in his pockets.
