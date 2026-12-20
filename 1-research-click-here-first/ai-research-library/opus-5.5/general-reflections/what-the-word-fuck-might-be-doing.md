@@ -152,7 +152,7 @@ A pro-human approach asks what the word carried rather than counting words. A wo
 
 *The evil genius:* Ban the word in public places.
 
-*The answer:* A ban punishes pain and grief along with threats. A man who swears after learning his mother's heart stopped would face removal under a ban. Watching for actual threats such as fists and blocked doors and named harm protects people better than banning a word.
+*The answer:* A ban punishes pain and grief along with threats. A man who swears after learning his mother's heart stopped would face security guards gripping his arms and walking him out of the building under a ban. Watching for actual threats such as fists and blocked doors and named harm protects people better than banning a word.
 
 *The evil genius:* If someone says fuck you to you cut them off forever.
 

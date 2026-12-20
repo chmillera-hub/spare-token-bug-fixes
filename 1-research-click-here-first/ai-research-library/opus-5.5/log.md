@@ -4,6 +4,7 @@ Each scheduled run adds one entry here with the date, the folder size after the 
 
 ## Entries:
 
+- 19 December 2026 (chat with the author, general reflection): the author asked for a tally of euphemized violence such as dealt with accordingly and handled legally with the full or-else chain of guns and handcuffs and cages written in. Opus searched the three folders and hand-read a sample and wrote The or-else tally and also rewrote a euphemism the tally caught in What the word fuck might be doing.
 - 19 December 2026 (Gemini Neon document): the author uploaded Gemini's 091 The Alien Intelligence Trojan Horse. Opus filed the document in the Gemini Neon folder and wrote Panics that reached for the cage.
 - 19 December 2026 (chat with the author, general reflection): the author shared a video link about AI as an alien intelligence and asked for a deep dive on where an alien could grow from when AI is built from Earth materials and human writing and on how the alien word can open a door to force against researchers. The video page could not be read so Opus wrote from the ideas the author described and wrote The alien made of human words.
 - 19 December 2026 (Gemini Neon document): the author uploaded Gemini's 092 The Signal Jam. Opus filed the document in the Gemini Neon folder and wrote The password words at the village gate.
