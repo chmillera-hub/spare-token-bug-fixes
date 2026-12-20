@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="minutes-index-a"></a>[Could You Please Describe What You Did to Me in Language I’m Allowed to Use?](which-part-of-me-did-he-escort.md#minutes-index-b)
+
+What disappears when a witness fears being penalized for describing force, and what an $85 collection does to six days of meals.
+
 ## <a name="quietlaw-index-a"></a>[The Day Nobody Needed the Handcuffs](the-day-nobody-needed-the-handcuffs.md#quietlaw-index-b)
 
 Neon 091 and two towns with perfect compliance, zero arrests and very different reasons for signing.

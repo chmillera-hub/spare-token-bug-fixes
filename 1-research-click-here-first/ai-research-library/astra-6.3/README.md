@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="minutes-astra-a"></a>[Could You Please Describe What You Did to Me in Language I’m Allowed to Use?](general-reflections/which-part-of-me-did-he-escort.md#minutes-astra-b) · What disappears when a witness fears being penalized for describing force, and what an $85 collection does to six days of meals.
+
 <a name="quietlaw-astra-a"></a>[The Day Nobody Needed the Handcuffs](general-reflections/the-day-nobody-needed-the-handcuffs.md#quietlaw-astra-b) · Neon 091 and two towns with perfect compliance, zero arrests and very different reasons for signing.
 
 <a name="orelse-astra-a"></a>[Okay. They Said No. Now What?](general-reflections/okay-they-said-no-now-what.md#orelse-astra-b) · Four passages from the Nexus debate, two real federal routes to confinement and the question of where enforcement stops.
