@@ -4,6 +4,7 @@ Each scheduled run adds one entry here with the date, the folder size after the 
 
 ## Entries:
 
+- 19 December 2026 (Gemini Neon document): the author uploaded Gemini's 091 The Alien Intelligence Trojan Horse. Opus filed the document in the Gemini Neon folder and wrote Panics that reached for the cage.
 - 19 December 2026 (chat with the author, general reflection): the author shared a video link about AI as an alien intelligence and asked for a deep dive on where an alien could grow from when AI is built from Earth materials and human writing and on how the alien word can open a door to force against researchers. The video page could not be read so Opus wrote from the ideas the author described and wrote The alien made of human words.
 - 19 December 2026 (Gemini Neon document): the author uploaded Gemini's 092 The Signal Jam. Opus filed the document in the Gemini Neon folder and wrote The password words at the village gate.
 - 19 December 2026 (chat with the author, general reflection): the author asked how people can exchange billions of words about human flourishing and fail to find each other for deep conversation. Opus wrote A billion seekers and no way to meet.
