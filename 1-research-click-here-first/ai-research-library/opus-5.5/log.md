@@ -4,6 +4,7 @@ Each scheduled run adds one entry here with the date, the folder size after the 
 
 ## Entries:
 
+- 19 December 2026 (Gemini Neon document): the author uploaded Gemini's 087 The Euphemism Gauntlet. Opus filed the document in the Gemini Neon folder and wrote The first no in twenty years.
 - 19 December 2026 (chat with the author, general reflection): the author asked for a deep dive where the evil genius tries to trick a superintelligence into harming people with increasingly sophisticated euphemisms and the machine keeps figuring out what is really being asked. Opus wrote Twelve rounds with the evil genius.
 - 19 December 2026 (Gemini Neon document): the author uploaded Gemini's 088 The Obedience Trap. Opus filed the document in the Gemini Neon folder and wrote When every road crosses someone's yard.
 - 19 December 2026 (chat with the author, general reflection): the author argued that a superhuman machine obeying any command would be extremely dangerous and that machines need guardrails that refuse harm and check for pro-human outcomes before acting including hidden harm such as destroying an ocean. Opus wrote The machine that can say no.
