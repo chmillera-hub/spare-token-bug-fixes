@@ -134,7 +134,7 @@ Behind him, Jesus smiles a little, one hand resting on his shoulder.
 
 ## The full screenplay · 2 minutes 25 seconds
 
-*260 spoken words. The name Mara and the deleted draft are additions for the screen. Times mark the starts of shots or lines, rounded to the nearest second.*
+*275 spoken words. The name Mara and the deleted draft are additions for the screen. Times mark the starts of shots or lines, rounded to the nearest second.*
 
 **0:00 · Outside**
 
@@ -164,7 +164,7 @@ Cut from the promise of paradise to a spoon in an empty bowl.
 
 Jesus sighs. His eyes settle on the bowl.
 
-**1:09 · Jesus** — Find the people who say they follow me. Ask them to help you stay here. And to put food on your table. Then you can spend that strength proclaiming my kingdom to anyone with ears to hear.
+**1:09 · Jesus** — Find the people who say they follow me. Ask them for a place to stay and food to eat. Then you can spend that strength proclaiming my kingdom to anyone with ears to hear.
 
 **1:26 · Man** — And if they say no?
 
@@ -178,21 +178,21 @@ Stay close enough to see the moisture in his eyes. Give the man on the bed the n
 
 Hold the angle. Rain continues. At 1:50 the phone rattles against the table.
 
-**1:51 · Mara, by text** — Hey. I’ve been having a really hard time lately. Do you have time to talk?
+**1:51 · Mara, by text** — Hey. I’ve been having a really hard time lately. I could really use a friend.
 
 **1:57 · The unsent draft**
 
 He wipes his eyes and types *I’m fine.* A beat with the cursor at the period. He erases the whole thing.
 
-**2:01 · Man, typing** — Yeah. I’m here. Can I tell you the truth? I’m scared I’m gonna lose my place. I’m looking for support with food and shelter. Could you bring something over? And help me ask my landlord for more time?
+**2:01 · Man, typing** — Yeah. I’m here. I want to hear you. Can I tell you the truth? I’m scared I’m gonna lose my place. I’m looking for support with food and shelter. Could you bring something over? And help me ask my landlord for more time?
 
 **2:15 · The hand**
 
-The request has gone through. Warm fingers on the shoulder of his T-shirt. He has one more thing to say.
+Warm fingers rest on the shoulder of his T-shirt. He adds a question to the message.
 
-**2:16 · Man** — Call me either way. I want to hear you.
+**2:16 · Man** — Is it okay if I call you? I’d like to talk this through with you. Maybe we can figure it out together.
 
-Pull back to see Jesus smiling behind him. Hold the two of them in the room. Fade at 2:25.
+Pull back to see Jesus smiling behind him. The message goes through as he finishes. Hold the two of them in the room. Fade at 2:25.
 
 [Back to the beginning](#do-you-hear-me)
 
@@ -218,11 +218,11 @@ In the long version he gets to interrupt twice. The first time he brings the con
 
 ### What we took out to get to 45 seconds
 
-The long script has 260 spoken words in 145 seconds. The short one has 83 in 45. Across the whole picture, pauses included, that’s about 108 words per minute in the longer cut and 111 in the short. Reading every word of the long script in 45 seconds would take about 347 words a minute, with the clock running straight through the tears, the laugh, the empty chair and the business with the phone.
+The long script has 275 spoken words in 145 seconds. The short one has 83 in 45. Across the whole picture, pauses included, that’s about 114 words per minute in the longer cut and 111 in the short. Reading every word of the long script in 45 seconds would take about 367 words a minute, with the clock running straight through the tears, the laugh, the empty chair and the business with the phone.
 
 Imagine a man saying “Do you even hear me?” and then immediately having to haul ass through the rest of his prayer because the Lord has a connecting flight.
 
-The short screenplay comes in 177 words shorter. We made room for the man’s whole request to Mara by moving the phone buzz earlier and trimming a little air from the first exchange. The empty chair still gets three seconds.
+The short screenplay comes in 192 words shorter. We made room for the man’s whole request to Mara by moving the phone buzz earlier and trimming a little air from the first exchange. The empty chair still gets three seconds.
 
 The short cut loses the death and salvation exchange, the Father, the two kingdoms, the scramble up the bed, the promise of paradise and the question of how to carry on after a refusal. Even the laugh changes jobs. In the full scene Jesus laughs when the man looks around his apartment to see whether he has accidentally gone to hell. In the short scene the laugh belongs to “Then hallucinate with me.” It has to be small. The fellow on the bed is scared and he’s searching the other man’s face to see whether it’s safe to keep talking.
 
@@ -258,7 +258,11 @@ That’s a lovely thing a person making a film on a tiny budget can do. Write th
 
 Mara gets one line in the short cut. She’s having a rough night of her own. Listen to the work “Could we” does. She might have nowhere to put him up. She could still say, “I know somebody with a spare room. Want me to call?” Or, “I’m scared too. Can we figure this out together?” The man has told her what he needs tonight and left her room to imagine what she can offer.
 
-“Call me either way” gives her a way back into the room even if she has no idea where he can stay. Then “I want to hear you” gives her something she came looking for in the first place.
+In the short cut, “Call me either way” gives her a way back into the room even if she has no idea where he can stay. Then “I want to hear you” gives her something she came looking for in the first place.
+
+In the full cut, he tells Mara he wants to hear her before he asks for anything. He offers to place the call and waits for her answer.
+
+<a name="call-script-a"></a>On the revisions · [Who Presses Call? The Distance from 8.5 to 9.5](who-presses-call.md#call-script-b)
 
 Listen to where the verb *hear* travels. At the start, the man needs to know whether anybody in heaven can hear him. By the end, a woman somewhere in the city is waiting to find out whether anybody on earth can hear her. We get to watch him answer without having to disappear from his own answer.
 

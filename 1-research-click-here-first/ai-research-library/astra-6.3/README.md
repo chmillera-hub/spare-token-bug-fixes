@@ -8,6 +8,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+- 3:14 PM · <a name="call-astra-a"></a>[Who Presses Call? The Distance from 8.5 to 9.5](general-reflections/who-presses-call.md#call-astra-b) · *General* · [Neon 072](../Gemini%20Neon/072%20Two%20Rooms%20One%20Light%20-%20Comparing%20the%20Energies%20of%20Both%20Kling%204.5%20Animations.md)  
+  A place to stay, a table for one and the seven words that let one friend offer to call while the other gets to decide. With an imagined scene after the credits.
+
 - 3:02 PM · <a name="shoulder-astra-a"></a>[The Hand on His Shoulder](general-reflections/the-hand-on-his-shoulder.md#shoulder-astra-b) · *General*  
   Two animated cuts of Do You Hear Me? end on almost the same picture. Back up three seconds and the experience of asking for help changes. A 7/10 match overall.
 
