@@ -138,6 +138,12 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="breadkeys0-astra-a"></a>[The Room Sold While We Were Praying](general-reflections/the-room-sold-while-we-were-praying.md#breadkeys0-astra-b) · Love in deed and truth 1/3 · A room sells during approval. James asks what the body got. John asks what happened to the person who saw it happen.
+
+<a name="breadkeys1-astra-a"></a>[Who Gets to Hand the Enemy His Plate?](general-reflections/who-gets-to-hand-the-enemy-his-plate.md#breadkeys1-astra-b) · Love in deed and truth 2/3 · A camera, a closed fist, an enemy at supper and the difference between offering forgiveness and volunteering somebody else to serve.
+
+<a name="breadkeys2-astra-a"></a>[The Sword Is Still in the Sentence](general-reflections/the-sword-is-still-in-the-sentence.md#breadkeys2-astra-b) · Love in deed and truth 3/3 · A former persecutor asks for work. A witness wants her seat back. What survives famine, abandonment and a locked door?
+
 <a name="wetfloor-astra-a"></a>[Which One of You Is Sorry About the Carpet?](general-reflections/which-one-of-you-is-sorry-about-the-carpet.md#wetfloor-astra-b) · Professor Bell missed a message from the woman on the stairs. Richie didn’t.
 
 <a name="belltoast-astra-a"></a>[Margaret, the Boy Has Made Breakfast](general-reflections/margaret-the-boy-has-made-breakfast.md#belltoast-astra-b) · A literary scholar in 2020 reads five files from a single day in 2026 and requests an emergency meeting of the English department.

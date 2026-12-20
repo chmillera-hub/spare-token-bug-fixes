@@ -6,6 +6,18 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="breadkeys0-index-a"></a>[The Room Sold While We Were Praying](the-room-sold-while-we-were-praying.md#breadkeys0-index-b)
+
+Love in deed and truth 1/3 · A room sells during approval. James asks what the body got. John asks what happened to the person who saw it happen.
+
+## <a name="breadkeys1-index-a"></a>[Who Gets to Hand the Enemy His Plate?](who-gets-to-hand-the-enemy-his-plate.md#breadkeys1-index-b)
+
+Love in deed and truth 2/3 · A camera, a closed fist, an enemy at supper and the difference between offering forgiveness and volunteering somebody else to serve.
+
+## <a name="breadkeys2-index-a"></a>[The Sword Is Still in the Sentence](the-sword-is-still-in-the-sentence.md#breadkeys2-index-b)
+
+Love in deed and truth 3/3 · A former persecutor asks for work. A witness wants her seat back. What survives famine, abandonment and a locked door?
+
 ## <a name="wetfloor-index-a"></a>[Which One of You Is Sorry About the Carpet?](which-one-of-you-is-sorry-about-the-carpet.md#wetfloor-index-b)
 
 Professor Bell missed a message from the woman on the stairs. Richie didn’t.
