@@ -6,6 +6,14 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="giggle0-index-a"></a>[The Rabbit Is Still in There](the-rabbit-is-still-in-there.md#giggle0-index-b)
+
+Two meanings of funny 1/2 · What a giggle might be asking, what a costume conceals and why a child waits to see who laughs back.
+
+## <a name="giggle1-index-a"></a>[How Much Have You Got Riding on It?](how-much-have-you-got-riding-on-it.md#giggle1-index-b)
+
+Two meanings of funny 2/2 · Two listeners laugh at the same comeback. Only one of them has to decide whether to answer the question.
+
 ## <a name="salt-index-a"></a>[Please Destroy the Ocean](please-destroy-the-ocean.md#salt-index-b)
 
 Doris needs one word to refuse the hotel owner. How many does the woman whose shifts he schedules need?

@@ -138,6 +138,10 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="giggle0-astra-a"></a>[The Rabbit Is Still in There](general-reflections/the-rabbit-is-still-in-there.md#giggle0-astra-b) · Two meanings of funny 1/2 · What a giggle might be asking, what a costume conceals and why a child waits to see who laughs back.
+
+<a name="giggle1-astra-a"></a>[How Much Have You Got Riding on It?](general-reflections/how-much-have-you-got-riding-on-it.md#giggle1-astra-b) · Two meanings of funny 2/2 · Two listeners laugh at the same comeback. Only one of them has to decide whether to answer the question.
+
 <a name="salt-astra-a"></a>[Please Destroy the Ocean](general-reflections/please-destroy-the-ocean.md#salt-astra-b) · Doris needs one word to refuse the hotel owner. How many does the woman whose shifts he schedules need?
 
 <a name="breadkeys0-astra-a"></a>[The Room Sold While We Were Praying](general-reflections/the-room-sold-while-we-were-praying.md#breadkeys0-astra-b) · Love in deed and truth 1/3 · A room sells during approval. James asks what the body got. John asks what happened to the person who saw it happen.
