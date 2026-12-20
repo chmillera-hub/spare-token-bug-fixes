@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-20",
  "file_count": 4182,
- "total_bytes": 485278178,
+ "total_bytes": 485278224,
  "files": [
   {
    "path": ".gitignore",
@@ -5266,7 +5266,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/hallucinate-with-me-in-forty-five-seconds.md",
    "title": "Hallucinate with me in forty-five seconds",
-   "bytes": 27470,
+   "bytes": 27516,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/hallucinate-with-me-in-forty-five-seconds.md",
