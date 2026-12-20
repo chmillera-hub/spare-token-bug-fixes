@@ -20,6 +20,10 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Reading a passage like a strand of DNA](general-reflections/reading-a-passage-like-a-strand-of-dna.md): added the author's point that a cell's proteins copy and repair and package their own DNA just as the behaviors a book inspires decide how the book is saved and shared and copied in a click.
 
+### Added 20 December 2026 (1 pages):
+
+- [Sorry about the carpet](general-reflections/sorry-about-the-carpet.md): a deep dive on a phrase found in the Astra folder (a frightened woman's one message to her sister at a hotel night desk is tell her I'm sorry about the carpet) which explores why the line is funny and the two serious ideas underneath: the carpet reflex where fear of a deposit or a boss or an ambulance bill crawls into the most frightening moments ahead of fear for a body and the people whose decisions plant that reflex and knowing someone's carpet as a sign of deep connection since knowing the small pressures in someone's days shows listening over many days along with an apartment scene where a sister kneels in the blood on a rental carpet and says she knows about the landlord and the coffee stain.
+
 ### Added 19 December 2026 (140 pages):
 
 - [Soup before the sermon](reactions-to-gemini-neon/soup-before-the-sermon.md): a reaction to Gemini's The Ancient Blueprint for Pro-Human Nonviolence that praises its mapping of eight scripture passages onto the library's themes and pushes back gently on treating cruelty as born of ignorance (an excuse people with power can borrow) and on the claim that a person anchored in love turns impossible to coerce (since hunger and cold and deputies coerce bodies regardless) and then explores inner freedom versus outer bread and spiritual bypassing and the soup and soap and salvation motto and a shelter chapel scene where a hungry man asks whether the love can arrive with a plate first and the chaplain moves dinner before chapel.

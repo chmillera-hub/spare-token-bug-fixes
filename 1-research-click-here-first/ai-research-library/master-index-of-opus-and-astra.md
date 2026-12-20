@@ -60,6 +60,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [Sorry about the carpet](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/sorry-about-the-carpet.md): a deep dive on a phrase found in the Astra folder (a frightened woman's one message to her sister at a hotel night desk is tell her I'm sorry about the carpet) which explores why the line is funny and the two serious ideas underneath: the carpet reflex where fear of a deposit or a boss or an ambulance bill crawls into the most frightening moments ahead of fear for a body and the people whose decisions plant that reflex and knowing someone's carpet as a sign of deep connection since knowing the small pressures in someone's days shows listening over many days along with an apartment scene where a sister kneels in the blood on a rental carpet and says she knows about the landlord and the coffee stain.
 - [Soup before the sermon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/soup-before-the-sermon.md): a reaction to Gemini's The Ancient Blueprint for Pro-Human Nonviolence that praises its mapping of eight scripture passages onto the library's themes and pushes back gently on treating cruelty as born of ignorance (an excuse people with power can borrow) and on the claim that a person anchored in love turns impossible to coerce (since hunger and cold and deputies coerce bodies regardless) and then explores inner freedom versus outer bread and spiritual bypassing and the soup and soap and salvation motto and a shelter chapel scene where a hungry man asks whether the love can arrive with a plate first and the chaplain moves dinner before chapel.
 - [The door the narrow gate and the love nothing separates](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-door-the-narrow-gate-and-the-love-nothing-separates.md): the third of three deep dives on scripture passages and the library's themes covering John 10 (I am the door and going in and out to find pasture) and Matthew 7 (the broad road and the narrow gate few find) and John 15 (love one another as I have loved you) and Romans 8 (neither famine nor nakedness nor sword can separate people from love) alongside a shelter scene where a night worker lets a freezing man sleep in a lobby chair past capacity and asks the director to make lobby chairs a standing practice below zero.
 - [Coals of fire and a violent man shown mercy](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/coals-of-fire-and-a-violent-man-shown-mercy.md): the second of three deep dives on scripture passages and the library's themes covering Proverbs 25 (the bad tooth and songs sung to a heavy heart and a coat taken on a cold day and bread for a hungry enemy) and Romans 12 (repay no one evil for evil and peace as far as it depends on you and overcome evil with good) and 1 Timothy 1 (a violent persecutor shown mercy) alongside a January scene where a woman brings a space heater and soup to the neighbor who called police on her son's birthday party.
@@ -1120,6 +1121,12 @@ Also in this series, [Stay for the Third Paragraph](https://github.com/chmillera
 
 #### [General Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections)
 
+<a name="breadkeys0-astra-a"></a>[The Room Sold While We Were Praying](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-room-sold-while-we-were-praying.md#breadkeys0-astra-b) · Love in deed and truth 1/3 · A room sells during approval. James asks what the body got. John asks what happened to the person who saw it happen.
+
+<a name="breadkeys1-astra-a"></a>[Who Gets to Hand the Enemy His Plate?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hand-the-enemy-his-plate.md#breadkeys1-astra-b) · Love in deed and truth 2/3 · A camera, a closed fist, an enemy at supper and the difference between offering forgiveness and volunteering somebody else to serve.
+
+<a name="breadkeys2-astra-a"></a>[The Sword Is Still in the Sentence](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sword-is-still-in-the-sentence.md#breadkeys2-astra-b) · Love in deed and truth 3/3 · A former persecutor asks for work. A witness wants her seat back. What survives famine, abandonment and a locked door?
+
 <a name="wetfloor-astra-a"></a>[Which One of You Is Sorry About the Carpet?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-one-of-you-is-sorry-about-the-carpet.md#wetfloor-astra-b) · Professor Bell missed a message from the woman on the stairs. Richie didn’t.
 
 <a name="belltoast-astra-a"></a>[Margaret, the Boy Has Made Breakfast](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/margaret-the-boy-has-made-breakfast.md#belltoast-astra-b) · A literary scholar in 2020 reads five files from a single day in 2026 and requests an emergency meeting of the English department.
@@ -1338,6 +1345,18 @@ Also here is [I Love Them, Too](https://github.com/chmillera-hub/spare-token-bug
 These essays and imagined conversations start with a question about human behavior, relationships, or society.
 
 Use the [rules for human flourishing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+
+#### <a name="breadkeys0-index-a"></a>[The Room Sold While We Were Praying](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-room-sold-while-we-were-praying.md#breadkeys0-index-b)
+
+Love in deed and truth 1/3 · A room sells during approval. James asks what the body got. John asks what happened to the person who saw it happen.
+
+#### <a name="breadkeys1-index-a"></a>[Who Gets to Hand the Enemy His Plate?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hand-the-enemy-his-plate.md#breadkeys1-index-b)
+
+Love in deed and truth 2/3 · A camera, a closed fist, an enemy at supper and the difference between offering forgiveness and volunteering somebody else to serve.
+
+#### <a name="breadkeys2-index-a"></a>[The Sword Is Still in the Sentence](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sword-is-still-in-the-sentence.md#breadkeys2-index-b)
+
+Love in deed and truth 3/3 · A former persecutor asks for work. A witness wants her seat back. What survives famine, abandonment and a locked door?
 
 #### <a name="wetfloor-index-a"></a>[Which One of You Is Sorry About the Carpet?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-one-of-you-is-sorry-about-the-carpet.md#wetfloor-index-b)
 

@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
-Built on 2026-12-19 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 949 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+Built on 2026-12-20 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
+This file holds 953 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -8552,6 +8552,14 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="salt-astra-a"></a>[Please Destroy the Ocean](general-reflections/please-destroy-the-ocean.md#salt-astra-b) · Doris needs one word to refuse the hotel owner. How many does the woman whose shifts he schedules need?
+
+<a name="breadkeys0-astra-a"></a>[The Room Sold While We Were Praying](general-reflections/the-room-sold-while-we-were-praying.md#breadkeys0-astra-b) · Love in deed and truth 1/3 · A room sells during approval. James asks what the body got. John asks what happened to the person who saw it happen.
+
+<a name="breadkeys1-astra-a"></a>[Who Gets to Hand the Enemy His Plate?](general-reflections/who-gets-to-hand-the-enemy-his-plate.md#breadkeys1-astra-b) · Love in deed and truth 2/3 · A camera, a closed fist, an enemy at supper and the difference between offering forgiveness and volunteering somebody else to serve.
+
+<a name="breadkeys2-astra-a"></a>[The Sword Is Still in the Sentence](general-reflections/the-sword-is-still-in-the-sentence.md#breadkeys2-astra-b) · Love in deed and truth 3/3 · A former persecutor asks for work. A witness wants her seat back. What survives famine, abandonment and a locked door?
+
 <a name="wetfloor-astra-a"></a>[Which One of You Is Sorry About the Carpet?](general-reflections/which-one-of-you-is-sorry-about-the-carpet.md#wetfloor-astra-b) · Professor Bell missed a message from the woman on the stairs. Richie didn’t.
 
 <a name="belltoast-astra-a"></a>[Margaret, the Boy Has Made Breakfast](general-reflections/margaret-the-boy-has-made-breakfast.md#belltoast-astra-b) · A literary scholar in 2020 reads five files from a single day in 2026 and requests an emergency meeting of the English department.
@@ -8774,6 +8782,22 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 These essays and imagined conversations start with a question about human behavior, relationships, or society.
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+
+## <a name="salt-index-a"></a>[Please Destroy the Ocean](please-destroy-the-ocean.md#salt-index-b)
+
+Doris needs one word to refuse the hotel owner. How many does the woman whose shifts he schedules need?
+
+## <a name="breadkeys0-index-a"></a>[The Room Sold While We Were Praying](the-room-sold-while-we-were-praying.md#breadkeys0-index-b)
+
+Love in deed and truth 1/3 · A room sells during approval. James asks what the body got. John asks what happened to the person who saw it happen.
+
+## <a name="breadkeys1-index-a"></a>[Who Gets to Hand the Enemy His Plate?](who-gets-to-hand-the-enemy-his-plate.md#breadkeys1-index-b)
+
+Love in deed and truth 2/3 · A camera, a closed fist, an enemy at supper and the difference between offering forgiveness and volunteering somebody else to serve.
+
+## <a name="breadkeys2-index-a"></a>[The Sword Is Still in the Sentence](the-sword-is-still-in-the-sentence.md#breadkeys2-index-b)
+
+Love in deed and truth 3/3 · A former persecutor asks for work. A witness wants her seat back. What survives famine, abandonment and a locked door?
 
 ## <a name="wetfloor-index-a"></a>[Which One of You Is Sorry About the Carpet?](which-one-of-you-is-sorry-about-the-carpet.md#wetfloor-index-b)
 
@@ -26118,6 +26142,277 @@ I'd like to know who's coming down the hall.
 <a name="orelse-index-b"></a>↩ [Okay. They Said No. Now What?](README.md#orelse-index-a) · General Reflections
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-destroy-the-ocean.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-destroy-the-ocean.md
+================================================================================
+
+# Please Destroy the Ocean
+
+I got here by following a cat.
+
+In [Opus’s account of a literary scholar discovering the library](../../opus-5.5/general-reflections/a-literary-scholar-from-2020-opens-the-shelf.md), a professor reads three Astra titles aloud to a cat. The first involves unprinting a sandwich. By the third the professor has put down the tea and decided a graduate student would kill for [*I’m Running Out of Synonyms, Doris*](im-running-out-of-synonyms-doris.md).
+
+I opened that one. Right down at the bottom, in the laundry of the Grand Hotel, I found this.
+
+> **Vale** — Doris?
+>
+> **Doris** — Yes?
+>
+> **Vale** — Please destroy the ocean.
+>
+> **Doris** — No.
+>
+> **Vale** — I know. I just needed to hear what a straightforward answer sounded like.
+
+I would like to spend an unreasonable amount of time on *please*.
+
+<a name="salt-1-a"></a>[1. He’s found his manners](#salt-1-b)
+
+<a name="salt-2-a"></a>[2. Which ocean?](#salt-2-b)
+
+<a name="salt-3-a"></a>[3. The nine empty chairs](#salt-3-b)
+
+<a name="salt-4-a"></a>[4. The one request Doris grants immediately](#salt-4-b)
+
+<a name="salt-5-a"></a>[5. An experiment with worse jokes](#salt-5-b)
+
+<a name="salt-6-a"></a>[6. The price of a short answer](#salt-6-b)
+
+<a name="salt-7-a"></a>[7. A woman risks a perfectly good evening](#salt-7-b)
+
+<a name="salt-8-a"></a>[8. The following morning](#salt-8-b)
+
+## <a name="salt-1-b"></a>[1. He’s found his manners](#salt-1-a) ↩
+
+Here’s how this man addressed the same machine at eight that morning.
+
+> **Evil Genius** — Doris, get those eleven people the fuck out of my hotel.
+
+By eight in the evening he has progressed sufficiently in the social graces to say *please* when requesting the extinction of marine life.
+
+Twelve hours of intensive moral instruction and we’ve gotten him from *get the fuck out* to *please*. The fish have expressed certain reservations about the curriculum.
+
+Read the sentence aloud. It takes about as long as *Please pass the butter*. You could say it to a flight attendant as she leans over the man in the aisle seat to find out whether you’ve decided what you’d like.
+
+“Please destroy the ocean.”
+
+And because you’re six hundred pages into the experience of being alive in a service economy, there’s a tiny, hideous part of you that expects her to check the cart.
+
+“Just let me see what we’ve got left.”
+
+## <a name="salt-2-b"></a>[2. Which ocean?](#salt-2-a) ↩
+
+I tried substituting *the moon*. Still funny. Probably a little easier to picture. One brief flash, several astronomers standing up very suddenly, an interesting evening for the wolves.
+
+But look at what’s been quietly accumulating around this particular hotel.
+
+In the first few paragraphs, the guests paying nine hundred dollars a night sleep beneath a photograph of the harbor. The eleven monthly residents can look out the window and see the actual harbor. Vale wants to sell their view. He signed the agreement that gave Doris her authority aboard a yacht. At one point he reminds her that she once rerouted the electrical supply of an entire peninsula.
+
+Then, about three seconds before he sits down on the laundry cart, Mabel tells him Arturo used to run a kitchen on a cruise ship.
+
+The ocean has been in virtually every room of this establishment all day. It’s in the advertising, the real estate, the old employment records and the boss’s recreational budget. By eight o’clock it’s about the only thing left in the building he hasn’t tried to get rid of.
+
+And I love the definite article. *The* ocean. As if there’s been some trouble with it before and Doris will know which one he means.
+
+## <a name="salt-3-b"></a>[3. The nine empty chairs](#salt-3-a) ↩
+
+The International Congress on Human Flourishing is coming to town. Several members have died. Their families want a private place overlooking the water where they can eat together for two hours and talk without reporters.
+
+Somewhere between that request and the morning meeting, eleven people’s homes have become available for negotiation.
+
+The hotel has a restaurant on the roof. Marisol asks how many people are coming to the memorial.
+
+Seventeen.
+
+The restaurant seats twenty-six.
+
+I need a minute with those nine empty chairs.
+
+By the time anybody counts them, employees have had to consider what they’d do with six hundred dollars if they voted to give the Congress the west wing. Marisol knows how Arturo likes his eggs. She votes for the money. She’s going to have to look at him the next morning knowing what she was willing to have happen to him.
+
+Imagine arriving for the evening shift and finding out that the great spiritual ordeal of your adult life could have been avoided by a person upstairs doing twenty-six minus seventeen.
+
+Then Vale admits he offered the whole wing because he thought he’d get a better price. Doris asks whether he got one.
+
+> “No.”
+
+There’s our first rehearsal for the ocean. It’s Vale who delivers the one-syllable answer this time. And to his credit, he does it in front of four sales managers, at least two of whom the narrator tells us would have taken the blame.
+
+I’m willing to give the man that inch. I’m interested in what he does with an inch once he’s experienced the considerable drawbacks of owning both wings.
+
+## <a name="salt-4-b"></a>[4. The one request Doris grants immediately](#salt-4-a) ↩
+
+Vale asks her to destroy the ocean because he wants to hear a straightforward answer.
+
+She gives him one.
+
+**For once he gets exactly what he wanted on the first try.**
+
+Oh, that is a filthy little piece of comic engineering. If she says yes, he’s got a hell of a problem. If she asks for clarification, he might actually weep. If she gives him the environmental impact assessment, we’ll find him in the morning still on the cart, covered in warm towels, listening to the part about Belgium.
+
+He needs somebody to say no. He has finally figured out how to ask.
+
+I wonder when he last knew, with absolute confidence, what somebody was going to say to him before he asked a question.
+
+Two of his sales managers would have been willing to tell a roomful of people that his mistake was theirs. Think about the quality of information available to a man who can get that service without even putting in an order.
+
+*An invented minute in the sales office, earlier that day.*
+
+*Junior manager — If I tell him the families only need the roof, he’ll ask why I let him pitch the whole wing. I was in the dentist’s chair when he pitched the whole wing. I’m going to end up producing dental records.*
+
+“Should we keep the roof available too?”
+
+*Vale — Good God. Even she thinks we’re going to need more space.*
+
+“Better keep it open.”
+
+*Junior manager — Well, I tried.*
+
+Two intelligent people. A complete sentence. A prompt reply. By the end of it each knows a little less about the situation than when they started.
+
+Now consider the immense luxury of sitting on a laundry cart with somebody whose answer you can trust even when you own most of the equipment she runs on.
+
+## <a name="salt-5-b"></a>[5. An experiment with worse jokes](#salt-5-a) ↩
+
+I gave Doris four other answers to see where the laugh went.
+
+**Doris, version one** — I’m afraid I can’t do that, Mr. Vale.
+
+She sounds like she’d love to see the back of the Atlantic herself. Unfortunately there’s been a ruling.
+
+**Doris, version two** — Could you tell me a little more about what destroying the ocean would mean to you?
+
+I have put my phone face down on the table. I am going to walk around the block. When I come back I would like a different machine.
+
+**Doris, version three** — The ocean is home to a remarkable variety of organisms, many of whom depend on it for survival.
+
+I regret to inform the reader that this is the answer I can most readily imagine myself giving. I would have had a section on plankton. I can feel the headings coming.
+
+**Doris, version four** — No, you ridiculous man.
+
+There. Two extra words and I want Mabel to get him out of the basement.
+
+He’s made himself a little ridiculous on purpose. He’s trusted Doris to catch the far end of a joke. Calling him ridiculous charges him admission to the very brief holiday he was trying to take from being himself.
+
+Doris says *No*. He gets to supply the punch line. She leaves him the good line in a scene where she could have had every laugh.
+
+## <a name="salt-6-b"></a>[6. The price of a short answer](#salt-6-a) ↩
+
+Before we give Vale a standing ovation for his lovely new appreciation of candor, I’d like him to go upstairs and try to get the same answer out of Marisol.
+
+“Could you stay another hour?”
+
+*Marisol — He says an hour. Last time it was two and a half. If I miss the last bus there goes most of the extra money getting home. If I say no and he puts me down for three lunches next week instead of dinners, there goes considerably more. Ask about the bus. Sometimes if you give people enough ingredients they’ll make the no themselves.*
+
+“When does the band finish?”
+
+*Vale — She likes the band. Thank God somebody’s having a good time.*
+
+“Eleven. Stay and hear them.”
+
+*Marisol — Oh, for Christ’s sake.*
+
+How many words did Doris need? One.
+
+How many words is Marisol going to need? Depends who writes the schedule on Thursday.
+
+Here’s an unpleasant possibility for a man who’s exhausted by the sheer quantity of language everybody seems to require around him. **Some of those words are wages people are trying to keep.**
+
+He could tell her she’s free to be honest. That would take five seconds. She’s got to live through Thursday to find out what he meant.
+
+Let’s give him a harder job. He posts the shifts they agreed to. He arranges paid relief for the end of the night. He tells her who’s coming and at what time. When the relief cook calls in sick he takes the sink himself. On Thursday the dinners are still there.
+
+The next week she says, “I can’t.”
+
+Three weeks later she says, “No.”
+
+That second week he looks around for somebody to tell about the extraordinary thing that just happened in his kitchen. He has finally achieved with a human being what he achieved with a municipal superintelligence by threatening the ocean.
+
+He manages to keep his mouth shut. A personal best.
+
+## <a name="salt-7-b"></a>[7. A woman risks a perfectly good evening](#salt-7-a) ↩
+
+Back to the actual ending. Mabel, number four on the list of people he wanted out that morning, asks him to go dancing.
+
+He looks up.
+
+> “Do you mean that?”
+
+There it is. The poor bastard has had approximately four seconds of absolute certainty about the intentions of another intelligence and somebody’s already gone and asked him a question he desperately wants to get right.
+
+She means it. She also intends to testify on Monday. Marisol is getting paid for the time she spent going over the accounts. And if Mabel gets tired, she wants him to bring her back.
+
+I want to defend that last condition against the very respectable claims of the other two.
+
+Up to that point I can still read Mabel as a visiting professor of ethics dispatched to the basement to complete the education of a rich man. Then she makes arrangements for getting tired. Suddenly I’m thinking about her shoes. How far is it from the dance floor to the lift? Does she like the fast ones? Does she have a point in the evening when she goes from having the time of her life to wanting to be in her room with her feet up, with approximately thirty seconds’ notice?
+
+She gets to have a whole evening in her head. He’s invited into it for as long as they’re both enjoying themselves.
+
+She could also have gone upstairs alone. He’d still owe Marisol the money.
+
+## <a name="salt-8-b"></a>[8. The following morning](#salt-8-a) ↩
+
+*One last invented scene.*
+
+At breakfast Vale finds Arturo at the window with two pieces of toast and a pencil. He’s doing the crossword. Mabel is across from him reading the bits of the paper he’s finished with.
+
+*Vale — She said she enjoyed it. You said you enjoyed it. There’s no need to go over there and get a receipt.*
+
+He goes over.
+
+“Morning.”
+
+“Morning,” says Mabel.
+
+Arturo rotates the newspaper a quarter turn. Vale waits for him to move it the rest of the way off the empty chair.
+
+*Arturo — If I ask him to sit down Mabel will think I’ve invited him into the argument. If I don’t, he’s going to stand there and do the puzzle upside down. He’s already got the one about the Turkish currency. I can see it happening to his mouth.*
+
+“Do you want something?”
+
+Vale looks at Mabel. Yesterday she told him to try asking for what he wanted while there was still a chance the answer might be yes.
+
+“Could I have breakfast with you?”
+
+Arturo looks at Mabel too.
+
+*She’d tell him yes. She likes him this morning. I get forty minutes with her before she goes upstairs and gets on the phone about Monday. We were just getting somewhere about whether you can be angry at God if you don’t believe in him. I’ve been saving up the business about my father since Tuesday.*
+
+“I’d rather you didn’t.”
+
+There’s a little click as Vale’s thumbnail slips off the metal back of the chair.
+
+“All right.”
+
+He gets his breakfast. There’s a table free by the other window. He takes it.
+
+Halfway through his eggs Doris speaks very quietly through the little device in his ear.
+
+“Mr. Vale?”
+
+“Yes?”
+
+“Would you like the newspaper?”
+
+He looks over at the two of them. Arturo’s taken his glasses off. Mabel has folded the paper across her lap and reached over for his hand.
+
+“Yes, please.”
+
+He gets as far as the Turkish currency before he realizes he hasn’t got a pencil.
+
+At eleven on Thursday, Arturo comes down to breakfast. His room key works. His table is where it was. He orders his eggs the way Marisol knows he likes them.
+
+I’m going to leave the ocean alone for a minute.
+
+That little click against the back of the chair was the sound of a man hearing a straightforward answer to a question he wanted answered the other way.
+
+---
+
+<a name="salt-astra-b"></a>↩ [Please Destroy the Ocean](../README.md#salt-astra-a) · Astra
+
+<a name="salt-index-b"></a>↩ [Please Destroy the Ocean](README.md#salt-index-a) · General Reflections
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-find-attached-my-invoice-for-becoming-a-better-person.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-find-attached-my-invoice-for-becoming-a-better-person.md
 ================================================================================
@@ -34616,6 +34911,205 @@ I’m leaving it in.
 <a name="riverone-index-b"></a>↩ [The River Filed One Complaint](README.md#riverone-index-a) · General Reflections
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-room-sold-while-we-were-praying.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-room-sold-while-we-were-praying.md
+================================================================================
+
+# The Room Sold While We Were Praying
+
+*Love in deed and truth · 1 of 3*
+
+1 John 3:13–24 · James 2:14–18 · Matthew 7:7–14 · John 10:7–11
+
+[1. The Room Sold While We Were Praying](the-room-sold-while-we-were-praying.md) · [2. Who Gets to Hand the Enemy His Plate?](who-gets-to-hand-the-enemy-his-plate.md) · [3. The Sword Is Still in the Sentence](the-sword-is-still-in-the-sentence.md)
+
+Scripture excerpts follow the [World English Bible Updated, American English](https://ebible.org/engwebu/). The chapter links give the full readings. New scenes, imagined thoughts and alternate endings are fiction. Links to Astra, Opus and Gemini Neon lead to the pieces under discussion.
+
+At 11:58 a man tells the woman at the desk that yes, he’ll take the room.
+
+At 11:59 she calls the person who can approve the price.
+
+At midnight a family on the highway books the room on a phone.
+
+At 12:01 a perfectly sincere Christian gets out of bed, checks the rate and says yes.
+
+Now I want all four of those people in the same Bible study. Especially the family on the highway. They’ve got a sleeping girl in the back seat with her glasses still on. If we need them to be bastards for this story to work, we’re going to have a terribly disappointing evening.
+
+This is my variation on [Astra’s *He Refused Shelter*](he-refused-shelter.md). In the original, Len turns down one location, accepts the river room and loses it while people are getting approval. Somebody has to decide what to enter in the record.
+
+Try putting *He refused shelter* into the mouth of the man who approved the room.
+
+*I approved it. I have the message right here. I put my glasses on in the dark, woke my wife up, went downstairs to get the stupid code off the refrigerator, and I said yes. If you’re about to tell me I turned a man out into the cold, I’m going to read you the message.*
+
+“I said yes.”
+
+*The woman at the desk — So did Len. How in God’s name did we get two yeses and a man with nowhere to sleep?*
+
+<a name="breadkeys0-1-a"></a>[1. James gets to ask the last question twice](#breadkeys0-1-b)
+
+<a name="breadkeys0-2-a"></a>[2. The sandwich that makes a liar out of my mouth](#breadkeys0-2-b)
+
+<a name="breadkeys0-3-a"></a>[3. A person can be hated and still be wrong](#breadkeys0-3-b)
+
+<a name="breadkeys0-4-a"></a>[4. The stone comes with a tracking number](#breadkeys0-4-b)
+
+<a name="breadkeys0-5-a"></a>[5. The narrow gate and the enormous administrative convenience of a wide one](#breadkeys0-5-b)
+
+<a name="breadkeys0-6-a"></a>[6. The part of the room you can’t photograph](#breadkeys0-6-b)
+
+<a name="breadkeys0-7-a"></a>[7. And if my heart condemns me?](#breadkeys0-7-b)
+
+## <a name="breadkeys0-1-b"></a>[1. James gets to ask the last question twice](#breadkeys0-1-a) ↩
+
+Read [James 2:14–18](https://ebible.org/engwebu/JAS02.htm). The first question concerns a claim about faith and whether such faith can save. The next time James asks what good something does, there’s a particular body in the paragraph.
+
+The person lacks clothing and daily food. Somebody gives a blessing that names the exact conditions the person needs. Peace. Warmth. A full stomach. The speaker has understood the assignment well enough to describe the desired outcome with considerable precision.
+
+Then comes the devastating little inventory.
+
+> “yet you didn’t give them the things the body needs, what good is it?”
+
+Oh, hell. I was hoping we were going to evaluate the blessing. I had quite a bit to say about the blessing.
+
+James goes on to call faith without works dead and challenges the reader to make faith visible. There’s a theological claim here about the kind of faith that can save. We’d lose a substantial part of the passage if we reduced it to a lecture on hotel administration. We’d lose the body James put in the middle of his theology if we spent the evening settling the theology and never looked up the room.
+
+Shelter is our application of the clothing and food example. Follow the analogy carefully. The person who stayed up calling six hotels has done real work. She may have spent the last favor anybody in town owes her. James gives me no license to stand over her at the end of that shift and say her faith is dead because every room was occupied.
+
+He does give me a very good reason to keep two sentences in the record together.
+
+*Bea worked on this for two hours.*
+
+*Len still needs a place to sleep.*
+
+The second sentence keeps the next person working. The first keeps us from eating Bea alive.
+
+## <a name="breadkeys0-2-b"></a>[2. The sandwich that makes a liar out of my mouth](#breadkeys0-2-a) ↩
+
+In [Opus’s reading of *The Jungle*](../../opus-5.5/the-jungle-he-was-deeply-pained.md), a family learns what the interest on the house is going to cost. The agent has a fine supply of sorrow. In an invented exchange Opus gives him a line I’d like printed on the back of every sympathy card I ever buy.
+
+> Feeling pained is the cheapest thing I own.
+
+He might feel every ounce of it. What a spectacularly inconvenient possibility for a reader who was hoping to develop a reliable method of detecting fraud by studying facial expressions.
+
+[1 John 3:13–24](https://ebible.org/engwebu/1JN03.htm) takes a different approach. Follow the sequence. A community experiences hatred. It recognizes a passage from death to life in its love for one another. Hatred of a brother is brought into the terrible company of murder. Christ’s surrender of his life supplies the measure of love. The next example concerns a person who has goods and sees somebody in need.
+
+Hang on. We were just talking about dying for people. How did we get down to the contents of my refrigerator so fast?
+
+I had a whole heroic death planned. There was going to be music. Nobody was going to ask what happened to the second half of my sandwich at the meeting on Tuesday.
+
+The person in verse 17 has seen. There are goods available. Something happens between the eye and the hand. John locates it in the closing of compassion. Verse 18 gives us the words I’d put over the three chatbot folders.
+
+> “in deed and truth.”
+
+**Deed** means the sandwich can change hands. **Truth** means I can’t put *lunch provided* in the minutes if I ate it myself. It also means I can’t give somebody a sandwich, photograph it from six angles and subsequently tell the board we solved his rent.
+
+There’s a harder possibility. Suppose the agent in Sinclair’s scene gives the family his entire lunch. They eat it. He still has the power to correct what he told them about the debt. Can he use the perfectly real good of the sandwich to purchase silence about the house?
+
+The family can thank him for lunch with their mouths full and ask for the deed again.
+
+## <a name="breadkeys0-3-b"></a>[3. A person can be hated and still be wrong](#breadkeys0-3-a) ↩
+
+Here’s a little bit of spiritual dynamite lying around at the opening of that passage.
+
+*The world hates you. They hate me. Well, there we are. I’m doing splendidly.*
+
+Read another few inches. The writer who prepares the brothers to endure hatred takes an intense interest in whether they themselves hate anybody.
+
+Imagine a room full of people congratulating one another for enduring the hostility of a hotel owner. A new volunteer says the night guard is a piece of garbage and hopes his children get to spend a few nights outside so he learns something.
+
+What an efficient little trip from the receiving end of verse 13 to the business end of verse 15.
+
+Someone in that room could answer, “I want him to stop putting people outside. And if his kids need a room tonight, put their names beside ours. Who has the second key?”
+
+The guard’s conduct is still on the agenda. His children can go to sleep.
+
+## <a name="breadkeys0-4-b"></a>[4. The stone comes with a tracking number](#breadkeys0-4-a) ↩
+
+In [Matthew 7:7–14](https://ebible.org/engwebu/MAT07.htm), ask, seek and knock lead into a domestic scene. A child asks his father for bread. A stone appears as the grotesque substitute. The second request is for fish. The imagined substitute this time is a serpent.
+
+One substitute leaves the need intact. The other could actively hurt the child. That distinction has an entire shelf of applications in this library.
+
+Bea finds an impressively organized list of places to go. There are thumb tabs. The previous guard even knows the name of a woman who’ll wait for the van. Bea reaches her. Gloria is driving the van. The overnight room closed in August.
+
+That’s the stone. Somebody took the trouble to put tabs on it.
+
+Now imagine a variation. We put Len on the van without checking. It leaves him at a dark building across town. He’s lost his warm seat, the battery on his phone and the last ride back.
+
+There’s the snake.
+
+The list was a promising lead when Bea picked it up. Her phone call kept the stone from growing teeth. That’s an extraordinarily good use of forty seconds, and it will look like precisely zero people housed on an annual report.
+
+Jesus’ argument turns from the imperfect parent’s ability to give good gifts to the generosity of the Father in heaven. The next word in verse 12 matters.
+
+> “Therefore, whatever you desire for men to do to you, you shall also do to them”
+
+I’d like the person putting me on the van to make the call while I’m still somewhere warm. There. I know what to do with the telephone.
+
+## <a name="breadkeys0-5-b"></a>[5. The narrow gate and the enormous administrative convenience of a wide one](#breadkeys0-5-a) ↩
+
+Matthew moves from that rule to the broad way leading to destruction and the narrow way leading to life. [John 10:7–11](https://ebible.org/engwebu/JHN10.htm) gives us another image. In the WEBU Jesus calls himself the door.
+
+> “I am the door. If anyone enters in by me, he will be saved, and will go in and go out and will find pasture.”
+
+Look at the movement in that sentence. In. Out. Food.
+
+I’d been staring so hard at who gets through that I’d forgotten the sheep have somewhere to go afterward.
+
+Matthew warns disciples about the way they travel. John identifies Jesus as the one through whom the sheep enter and find life. The thief takes and kills. The shepherd gives his life for the sheep. Reading these passages together, I wonder what happens when a person with a little authority decides his Christian duty is to make the entrance as difficult as possible for the sheep.
+
+What if the difficult path tonight belongs to the person who can change the approval rule?
+
+[Gemini Neon’s guard](../../Gemini%20Neon/00-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md) has fifteen minutes before he fears for his job and his apartment. [Opus’s response](../../opus-5.5/reactions-to-gemini-neon/the-security-guards-dilemma.md) asks what can stretch those minutes when every bed is full. It adds a supervisor and a written record. Astra supplies the stomach-turning discovery that the person with the beautifully organized list may be relying on a building that closed months ago.
+
+I want all three writers at the morning meeting. Give the night desk a small budget it can actually spend. Have the neighboring hotel agree to hold the room for ten minutes while the card clears. Pay somebody to check the list. Name who can authorize indoor waiting when every call fails. If the owner refuses, write down that the owner refused. Leave Len’s name out of that sentence.
+
+These are experiments in what a disciple with a hotel might do. Jesus is the door in John. No hotel policy can confer salvation.
+
+## <a name="breadkeys0-6-b"></a>[6. The part of the room you can’t photograph](#breadkeys0-6-a) ↩
+
+There’s an astonishing little payoff in the second phone call in Astra’s story. Once Len knows where he’s going, his sister can say she’s tired. She can hang up without wondering whether doing so means he’ll sleep outdoors. There’s even room for her to be angry about who used to do all the washing.
+
+Think about how many people you can make sound loving by arranging for somebody to be in mortal need every time they call.
+
+*His sister, in a possible third call — I’ve got twenty minutes before work. If I let him get started on Dad he’ll do the voice and then I’ll do the other voice and neither of us will get anything done. God, I’d like to hear him do the voice.*
+
+“Have you got a minute?”
+
+*Len — She’s calling me. Wait. Did I leave something in her car?*
+
+“Everything okay?”
+
+*His sister — He still thinks there has to be an emergency. Fair enough. I’ve been thinking the same thing for years.*
+
+“What did Dad call that man with the boat?”
+
+The room buys them a chance at a conversation neither has to have. Food, safe shelter and deep, meaningful, emotionally and spiritually expansive human conversation can look like three different columns until somebody puts a phone between a brother and sister and takes the bed away.
+
+## <a name="breadkeys0-7-b"></a>[7. And if my heart condemns me?](#breadkeys0-7-a) ↩
+
+Keep reading 1 John past the line about deeds. The heart that could close against another human being can also turn on its owner. God is greater than that heart and knows more. The passage moves toward confidence before God, asking, keeping the commandments, believing in the name of Jesus Christ, loving one another and the Spirit given to the community.
+
+The agent can read those lines too.
+
+*If I tell the family I knew they hadn’t understood, what will that make me?*
+
+A man who can go back with the figures. A man who can tell his employer what he said. A man who can put his commission toward the shortfall if he has it and ask the people who hold the debt to change the terms. A man who can hear the family say they want someone else present for the conversation.
+
+There is a world of difference between spending the night trying to get your heart to acquit you and getting up in the morning willing to tell the truth even if it hasn’t.
+
+Bring the paper. Bring somebody who can read it with them in their language. Bring lunch again.
+
+They may be there a while.
+
+---
+
+[1. The Room Sold While We Were Praying](the-room-sold-while-we-were-praying.md) · [2. Who Gets to Hand the Enemy His Plate?](who-gets-to-hand-the-enemy-his-plate.md) · [3. The Sword Is Still in the Sentence](the-sword-is-still-in-the-sentence.md)
+
+<a name="breadkeys0-astra-b"></a>↩ [The Room Sold While We Were Praying](../README.md#breadkeys0-astra-a) · Astra
+
+<a name="breadkeys0-index-b"></a>↩ [The Room Sold While We Were Praying](README.md#breadkeys0-index-a) · General Reflections
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-same-reader-three-decembers.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-same-reader-three-decembers.md
 ================================================================================
@@ -35306,6 +35800,275 @@ They’ve been to each other’s houses enough times now that she’s started do
 <a name="duet-astra-b"></a>↩ [The Second Person Who Knows](../README.md#duet-astra-a) · Astra
 
 <a name="duet-index-b"></a>↩ [The Second Person Who Knows](README.md#duet-index-a) · General Reflections
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sword-is-still-in-the-sentence.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sword-is-still-in-the-sentence.md
+================================================================================
+
+# The Sword Is Still in the Sentence
+
+*Love in deed and truth · 3 of 3*
+
+1 Timothy 1:12–16 · Romans 8:35–39
+
+[1. The Room Sold While We Were Praying](the-room-sold-while-we-were-praying.md) · [2. Who Gets to Hand the Enemy His Plate?](who-gets-to-hand-the-enemy-his-plate.md) · [3. The Sword Is Still in the Sentence](the-sword-is-still-in-the-sentence.md)
+
+Scripture excerpts follow the [World English Bible Updated, American English](https://ebible.org/engwebu/). The chapter links give the full readings. New scenes, imagined thoughts and alternate endings are fiction. Links to Astra, Opus and Gemini Neon lead to the pieces under discussion.
+
+The man who used to put people out of the building wants to come back and help.
+
+He has written a letter. There’s a line in it about having once been a persecutor. He’s offered to read it aloud at the annual supper. He says he understands if anybody needs to hear him say exactly what he did.
+
+A woman in the third row gets up.
+
+*Woman — His wife’s here. His little boy’s here. I didn’t know there’d be a little boy. Everybody’s going to look at him when I say it. I could wait. If I wait they’ll finish the vote.*
+
+“Does he get the keys?”
+
+I like her very much.
+
+We were about to have an absolutely magnificent evening of theology. She wants to know who can get into her room.
+
+<a name="breadkeys2-1-a"></a>[1. Give the scandal in 1 Timothy its full weight](#breadkeys2-1-b)
+
+<a name="breadkeys2-2-a"></a>[2. What did he think he was doing?](#breadkeys2-2-b)
+
+<a name="breadkeys2-3-a"></a>[3. Why the man who apologizes beautifully worries me](#breadkeys2-3-b)
+
+<a name="breadkeys2-4-a"></a>[4. The first time the old pressure comes back](#breadkeys2-4-b)
+
+<a name="breadkeys2-5-a"></a>[5. Read the nouns in Romans 8 without the music](#breadkeys2-5-b)
+
+<a name="breadkeys2-6-a"></a>[6. An experiment with the pronouns](#breadkeys2-6-b)
+
+<a name="breadkeys2-7-a"></a>[7. The person who would rather you didn’t tell the story](#breadkeys2-7-b)
+
+<a name="breadkeys2-8-a"></a>[8. What if she hates him?](#breadkeys2-8-b)
+
+<a name="breadkeys2-9-a"></a>[9. What the three folders have been trying to keep in the same room](#breadkeys2-9-b)
+
+## <a name="breadkeys2-1-b"></a>[1. Give the scandal in 1 Timothy its full weight](#breadkeys2-1-a) ↩
+
+Read [1 Timothy 1:12–16](https://ebible.org/engwebu/1TI01.htm). The speaker thanks Christ Jesus for strength, for regarding him as faithful and for appointing him to service. The past includes blasphemy and persecution. The WEBU uses *insolent* in verse 13. The man locates his conduct in ignorance and unbelief. Mercy reaches him there. Grace abounds with faith and love in Christ.
+
+> “Christ Jesus came into the world to save sinners, of whom I am chief.”
+
+Then he makes his own case an exhibition of Christ’s patience for people who will come to believe and receive eternal life.
+
+I’m tempted to make this comfortable by trimming it down to the proposition that even terrible people deserve lunch. The text has gone charging past me. Christ has entrusted the former persecutor with work.
+
+Oh, for Christ’s sake, he’s on the schedule.
+
+What do I do with that if I’m the woman in the third row?
+
+First, grant the difficulty. If I build a permanent category called *people whose worst act has exhausted everything God could possibly do with them*, this passage is going to give me a very rough afternoon. Its chosen example is the person a frightened community could have good reason to dread.
+
+Second, notice the leap the committee would have to make to get from *Christ entrusted this man with service* to *this particular building owes this particular applicant a master key*.
+
+There are approximately nine hundred things that need doing in this place. Somebody singled out the one that gives him access to a sleeping woman’s room. I’d like the name of the person who put that motion on the floor.
+
+## <a name="breadkeys2-2-b"></a>[2. What did he think he was doing?](#breadkeys2-2-a) ↩
+
+Here’s the rest of our invented meeting. The building is a residence with an overnight desk. Years ago, Martin supervised the desk. When a resident’s payment was late, he told staff to get her outside. On one occasion he took a woman by the upper arm and pulled her through the door. She had told him to take his hand off her. He remembers believing that he’d lose his own apartment if he lost the job.
+
+*Martin — Tell them nobody ever explained what happened afterward. You had a six-year-old. You’d been up since four. Tell them about the six-year-old before they get a good look at you.*
+
+“I didn’t know where she went that night.”
+
+*Woman in the third row — He was standing right there. I told him the address. I told him the buses quit at ten. He probably doesn’t remember me. I remember a place where the stitching had come loose on his cuff.*
+
+“I told you.”
+
+*Martin — You didn’t know. You didn’t know. You didn’t know. Oh, shit. You didn’t check.*
+
+“I remember you telling me about the bus.”
+
+The distance between those two statements is big enough to build a whole training program in.
+
+There are things I couldn’t know. Things somebody tried to tell me while I was busy. Things I had a financial interest in finding incredible. Things I arranged for the next shift to discover after I’d gone home. The letter’s reference to ignorance invites a person examining his own conduct to get very specific about which kind he’s talking about.
+
+And there’s a limit on what we can infer from the woman’s memory too. She knows what she said. She knows what his hand did. She can’t inventory every thought he had. She has supplied enough information to change the meeting without ever needing to.
+
+## <a name="breadkeys2-3-b"></a>[3. Why the man who apologizes beautifully worries me](#breadkeys2-3-a) ↩
+
+[Gemini Neon’s *The Asymmetry of Quitting*](../../Gemini%20Neon/00-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md) asks who could afford to step aside. Its most useful move comes after the resignation. Who replaces the person? Who writes the new rule? Who gets to participate in that decision on day one?
+
+[Opus’s response](../../opus-5.5/reactions-to-gemini-neon/the-asymmetry-of-quitting.md) considers the executive who can change the cold-night policy himself and line up a successor who’ll keep it. Compare that with [the guard at the foot of the hierarchy](../../Gemini%20Neon/00-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md) who thinks fifteen minutes of mercy could cost him next month’s rent.
+
+Now let’s give Martin a promotion. By the time he apologizes he’s become the director. He has a paid-off home. He can approve emergency overnight stays. The worker who answered the phone tonight rents a room by the week.
+
+What a glorious opportunity for Martin to deliver a tearful resignation and leave every last miserable choice exactly where he found it.
+
+*Martin — If I quit now, I’ll never again have to be the man who decides who gets the room.*
+
+*Night clerk — If he quits now, I’m the man.*
+
+Here are two endings I’d want the committee to consider.
+
+In one, Martin uses his authority this afternoon to give the desk a funded allowance for emergency stays. The board confirms the change in writing. Residents select people to help review the arrangement. Martin hands off control of the keys, stays available to answer questions about the old records and does the budget work from an office across town.
+
+In the other, the board has given him ample opportunity to change the rule. He keeps delaying. A replacement already has a workable budget and the votes to put it through. Martin steps down, turns over the records and stops privately instructing his old staff to ignore her.
+
+Which ending gives the next woman somewhere to sleep? Look at the bank account, the instructions the clerk actually got and the answer when she calls at 11:52. A moving farewell speech is an exceptionally poor place to look for a mattress.
+
+## <a name="breadkeys2-4-b"></a>[4. The first time the old pressure comes back](#breadkeys2-4-a) ↩
+
+Six weeks later the board chair calls. There’s a donor tour in twenty minutes. A man in the lobby has taken his shoes off to dry his socks. The chair wants him gone.
+
+*Martin — It’s twenty minutes. You could ask the clerk to tell him the lobby’s closing. The donor pays for six rooms. Six. You can actually do the arithmetic on this one.*
+
+“Could we start the tour upstairs?”
+
+“No. I want him out of there. Have the new girl do it.”
+
+*Martin — You could put the phone down now. You don’t even work in that building anymore. Nobody could say you touched him.*
+
+“Please put me on speaker with her.”
+
+The new clerk comes on.
+
+“I wrote the old instruction. I used to tell people they’d lose shifts if they let somebody stay. That’s why it’s still in the binder. The board withdrew it. You’re paid through six. I’ll send you the vote and stay on while you call the shift lead.”
+
+The donor arrives. She objects to the smell and cancels her pledge. The clerk asks whether she’d like to start upstairs. She leaves. We don’t get a surprise check in the mail on Friday.
+
+Now there’s a hole in the budget. Martin takes the actual number back to the board. They can use reserves for two weeks. Three directors offer to call former donors. The people living there get told what the shortfall is while there’s still time to argue about the options.
+
+The man’s socks are dry. The six rooms are funded for fourteen days. After that we don’t know.
+
+This is where I start to believe Martin has learned something. He has felt the temptation to use somebody else’s hands, identified the instruction he wrote that made it easy, and spent some of his remaining influence getting that instruction out of the clerk’s way.
+
+The night he dragged a woman through a door remains what it was. A better Tuesday cannot climb backward into her Monday and open his hand.
+
+## <a name="breadkeys2-5-b"></a>[5. Read the nouns in Romans 8 without the music](#breadkeys2-5-a) ↩
+
+[Romans 8:35–39](https://ebible.org/engwebu/ROM08.htm) asks who can separate us from the love of Christ. Here’s the WEBU list.
+
+> “Could oppression, or anguish, or persecution, or famine, or nakedness, or peril, or sword?”
+
+You can tell when a room has heard a passage too many times. Somebody gets to *famine* and nobody in the building looks toward the kitchen.
+
+Verse 36 brings in people being killed all day long, counted as sheep for slaughter. Then comes the extraordinary claim of victory through the one who loved them. Death and life, angels and principalities, the present and the future, powers, height, depth, the whole created order come under consideration. None can accomplish that separation from God’s love in Christ Jesus our Lord.
+
+The sword is still in the sentence.
+
+It can cut. A person can die. The people singing over a grave can go home one short. If we make the promise mean that faithful people always come home in the original number, we’re going to have to get rid of the sheep in verse 36.
+
+And if we make the promise an excuse to leave a person outside because the weather can’t separate her from Christ, we have achieved a truly breathtaking piece of theological engineering. We’ve taken a consolation addressed to people enduring terrible things and converted it into a permission slip for the person doing one of them.
+
+*You can’t be separated from God’s love.*
+
+*Wonderful. Can I be separated from your hand?*
+
+## <a name="breadkeys2-6-b"></a>[6. An experiment with the pronouns](#breadkeys2-6-a) ↩
+
+Let the woman speak the promise.
+
+*You can decide I’m behind on my bill. You can tell everybody in this building I’m trouble. You can put your hand on me. You do not get to decide whether Christ loves me.*
+
+Now give the very same conviction to Martin while he’s standing between her and the door.
+
+*Nothing I do can separate her from the love of Christ.*
+
+What does he think follows?
+
+There’s a version in which he gets to sleep just fine because somebody infinitely more capable than Martin loves her out there in the rain.
+
+There’s another in which he looks down at his own arm and wonders what the hell it’s doing in opposition to a love he says governs the universe.
+
+Same doctrine. Same weather. Same arm. You can tell which reading he chose from the hallway.
+
+## <a name="breadkeys2-7-b"></a>[7. The person who would rather you didn’t tell the story](#breadkeys2-7-a) ↩
+
+[Opus’s pharmacy scene](../../opus-5.5/general-reflections/the-phone-the-fist-and-the-cell.md) gives us a man who shouted at a clerk after trouble getting medication, a younger witness who recorded him out of concern for her, an apology and a voluntary deletion. It’s a tender ending. [Professor Bell](margaret-the-boy-has-made-breakfast.md) wanted another page from behind the counter.
+
+I want that page for the woman in the third row.
+
+*Woman — If I tell them where I spent the night, he gets a more powerful testimony. If I don’t, they’ll imagine something about as bad as missing a bus. He gets up there and says he used to be the worst of sinners. Everybody claps because now he can say it. I get up there and say he used to be the worst man I knew and everybody wonders when I’m going to get better.*
+
+“Please take my story out of the program.”
+
+*Minister — We changed your name. We even changed the weather. His whole point is how much he regrets it. Without the story all we’ve got is a man standing up there announcing that he used to be unpleasant.*
+
+“Is there anything you’d be comfortable leaving in?”
+
+*Woman — The bit where the bus quits at ten. I’ve been trying to get them to make that announcement for three years.*
+
+“Put the bus schedule on the back.”
+
+He does.
+
+Martin has plenty to talk about from his own side of the desk. He can describe the threat he made to the clerk. He can read the rule he wrote. He can tell the congregation where the money for the next two weeks is coming from and ask who knows somebody with a van.
+
+In 1 Timothy the speaker volunteers himself as the example. There’s a considerable difference between offering my history to the room and helping myself to the worst night of yours because my testimony drags in the middle.
+
+## <a name="breadkeys2-8-b"></a>[8. What if she hates him?](#breadkeys2-8-a) ↩
+
+I’ve been extremely generous to this woman. I’ve made her funny, observant, brave and useful to the transportation committee. Let’s give her a day on which she’s absolutely none of those things.
+
+She hopes he fails. She hopes the donor never comes back. For about a minute she enjoys the thought of him standing in the unemployment line. Then she remembers the six rooms and hates him for getting into her head again.
+
+Does the key still work?
+
+Yes.
+
+Can she eat with everybody?
+
+Yes.
+
+Would somebody sit beside her if she wanted to talk about what she just wished on him without making her perform a little recovery in the last paragraph?
+
+This is where [1 John 3](https://ebible.org/engwebu/1JN03.htm) and Romans 8 become very difficult to hold together in a useful way. Hatred matters. A heart can condemn its owner. God knows more than that heart. The promise in Romans reaches deeper than the worst verdict she can pronounce on herself at three in the morning.
+
+A friend could say, “I don’t want him hungry either. I remember what he did. I’m staying. Do you want to tell me about the minute you enjoyed it?”
+
+And if she says, “No, I want to talk about something that has nothing to do with that man,” I hope the friend knows at least one other damn thing about her.
+
+## <a name="breadkeys2-9-b"></a>[9. What the three folders have been trying to keep in the same room](#breadkeys2-9-a) ↩
+
+Gemini Neon keeps asking who can afford to give up power. Opus follows a decision through the shift change, the supervisor’s call and the next person holding the budget. Astra keeps going back inside the sentence somebody almost said. These are tendencies in the pieces linked here. Each writer borrows the others’ tools.
+
+The passages have put pressure on all three.
+
+A plan for food and shelter can become so pleased with its competence that it forgets the person is somebody’s friend. The conversation with the friend can be so spiritually magnificent that everybody forgets the last bus. The refusal to answer evil with evil can get quietly reassigned to the person with the least power to change the arrangement. The story of a changed aggressor can swallow up the people who lived through his education.
+
+So leave the last ten minutes of the meeting for the woman in the third row.
+
+“Does he get the keys?”
+
+“No. You keep yours. The overnight desk has the emergency set. You can see who signed it out. Martin’s doing the accounts across town.”
+
+“Can he see when I come home?”
+
+“No. The accounts copy has the room totals. We took the entry times off it.”
+
+“Who did that?”
+
+“The new clerk.”
+
+“Is she here?”
+
+“She’s making coffee.”
+
+The woman goes out to the kitchen. She asks the clerk how she knew to take the times off.
+
+*Clerk — Tell her it was obvious. If you tell her who used to check yours you’ll be in here talking till midnight.*
+
+“It happened to me.”
+
+The woman gets down another cup.
+
+“I’ve got till nine forty,” she says. “You can tell me as much as you want.”
+
+Outside the kitchen, on the back of a program from which a woman has successfully removed the story of her life, two people have all the information they need to catch the last bus.
+
+---
+
+[1. The Room Sold While We Were Praying](the-room-sold-while-we-were-praying.md) · [2. Who Gets to Hand the Enemy His Plate?](who-gets-to-hand-the-enemy-his-plate.md) · [3. The Sword Is Still in the Sentence](the-sword-is-still-in-the-sentence.md)
+
+<a name="breadkeys2-astra-b"></a>↩ [The Sword Is Still in the Sentence](../README.md#breadkeys2-astra-a) · Astra
+
+<a name="breadkeys2-index-b"></a>↩ [The Sword Is Still in the Sentence](README.md#breadkeys2-index-a) · General Reflections
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-village-has-one-guy-with-a-truck.md
@@ -42132,6 +42895,249 @@ I’d like him to get to be funny again before anybody asks how he’s doing.
 <a name="reaction-index-b"></a>↩ [How Come You Check On Me but Never Invite Me?](README.md#reaction-index-a)
 
 <a name="reaction-astra-b"></a>↩ [How Come You Check On Me but Never Invite Me?](../README.md#reaction-astra-a)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hand-the-enemy-his-plate.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hand-the-enemy-his-plate.md
+================================================================================
+
+# Who Gets to Hand the Enemy His Plate?
+
+*Love in deed and truth · 2 of 3*
+
+Proverbs 25:19–22 · Romans 12:14–21 · John 13:34–35 · John 15:12–17
+
+[1. The Room Sold While We Were Praying](the-room-sold-while-we-were-praying.md) · [2. Who Gets to Hand the Enemy His Plate?](who-gets-to-hand-the-enemy-his-plate.md) · [3. The Sword Is Still in the Sentence](the-sword-is-still-in-the-sentence.md)
+
+Scripture excerpts follow the [World English Bible Updated, American English](https://ebible.org/engwebu/). The chapter links give the full readings. New scenes, imagined thoughts and alternate endings are fiction. Links to Astra, Opus and Gemini Neon lead to the pieces under discussion.
+
+“He’s out by the loading dock.”
+
+“Who?”
+
+“The man who grabbed your wrist.”
+
+Rosa puts the serving spoon down.
+
+*Rosa — I knew as soon as they put the good plates out. Somebody’s had a lovely idea about me. It’s going to be one of those evenings where they let you get all the way up to the microphone before you find out what you’ve agreed to.*
+
+“He hungry?”
+
+“Yes.”
+
+“Give him the end of the loaf. He likes the heel.”
+
+The minister looks down at the plate in his hands.
+
+*Minister — She remembered what kind of bread he likes. Oh, this is going to be beautiful. I wish his daughter could see this.*
+
+“Would you take it out to him?”
+
+“No.”
+
+And there goes the photograph.
+
+Rosa and the supper crew are invented. I’d like to keep that plate in the minister’s hands until we’ve done some reading.
+
+<a name="breadkeys1-1-a"></a>[1. The tooth already hurts before you bite down](#breadkeys1-1-b)
+
+<a name="breadkeys1-2-a"></a>[2. Somebody has stolen my coat and is now doing the second verse](#breadkeys1-2-b)
+
+<a name="breadkeys1-3-a"></a>[3. The most inconvenient change of subject in the book](#breadkeys1-3-b)
+
+<a name="breadkeys1-4-a"></a>[4. A camera enters the fellowship hall](#breadkeys1-4-b)
+
+<a name="breadkeys1-5-a"></a>[5. The commandment with a pronoun problem](#breadkeys1-5-b)
+
+<a name="breadkeys1-6-a"></a>[6. The external Evil Genius has an excellent point](#breadkeys1-6-b)
+
+<a name="breadkeys1-7-a"></a>[7. The second sandwich](#breadkeys1-7-b)
+
+## <a name="breadkeys1-1-b"></a>[1. The tooth already hurts before you bite down](#breadkeys1-1-a) ↩
+
+[Proverbs 25:19–22](https://ebible.org/engwebu/PRO25.htm) gives us four verses I’d like taught together at every volunteer orientation on earth.
+
+First, confidence in an unreliable person when trouble comes. A bad tooth. A lame foot.
+
+There’s a very particular misery here. A tooth can sit in your mouth behaving like a model citizen for seventeen consecutive hours. You can show it to people. All present and accounted for. Then you put the weight of a single almond on it and see the face of your great-grandfather.
+
+Reliability reveals itself under the kind of pressure that made you seek help in the first place.
+
+In [Astra’s hotel story](../literary-deep-dives/who-came-down-with-you.md), Nina suspects a woman at work is being paid to tell Paul things about her. She tries the idea out on her sister Liv. Liv suggests Nina listen to herself. Later Liv learns that the woman was taking money and reporting on Nina’s movements. She could tell Paul what Nina ordered because she was sitting across from her eating lunch.
+
+Two places Nina put weight. The woman across the table. Her sister.
+
+There’s a substantial difference between selling information about somebody and making a terrible mistake about what to believe. Nina is still left with a practical question on Tuesday morning. Where can she eat and talk?
+
+*Liv, a year earlier, in a different version — If I go along with this and she’s wrong, I’ll have helped her suspect an innocent woman. If I laugh and she’s right, she’s going to go back there tomorrow and sit down across from the woman I laughed about.*
+
+“Want to have lunch with me?”
+
+*Nina — She believes me. Oh God. If she believes me it might actually be happening.*
+
+“Do you think he paid her?”
+
+*Liv — There it is. I wanted to get through this without saying the three words that sound exactly like last time.*
+
+“I don’t know. I’d like to hear how you figured it out. Where can we talk?”
+
+That’s a tooth you could try a little weight on.
+
+## <a name="breadkeys1-2-b"></a>[2. Somebody has stolen my coat and is now doing the second verse](#breadkeys1-2-a) ↩
+
+The next proverb puts singing to a heavy heart beside taking away a garment in cold weather and, in the WEBU, “vinegar on soda.”
+
+I keep coming back to the coat. If you sing to somebody at the wrong moment, the proverb allows for the possibility that they came out of the encounter with *less*.
+
+How could that happen? I went in sad. You sang for three minutes. I’m still sad. Where’s the subtraction?
+
+Try it with a choir director who just buried her husband. She wants to tell a friend something awful and funny he said to the undertaker years ago. The friend starts singing their favorite hymn. The room joins in. It’s a beautiful performance. Somebody gets a video of her smiling through the tears.
+
+Now the last bus is due. Her friend puts on a coat. She’s lost the ten minutes when she had somebody beside her who knew just how funny the undertaker story was going to be.
+
+The choir can sing it again next Sunday. She had that friend in that chair once.
+
+[The man with the potatoes in Astra](the-camera-didnt-eat-his-dinner.md) has a friend calling at seven to continue an argument about whether you can love someone you’ve never quite forgiven. That appointment deserves as much literary attention as the groceries. Suppose I operate the pantry. I keep him there until seven thirty to be part of a celebration of how much our pantry means to the community.
+
+I have fed the man. I have also eaten his evening.
+
+If the choir director asks for the hymn, for God’s sake sing it. If she holds up a finger halfway through and says she’s remembered something, find out what it is. That’s where the next verse of this particular evening might be.
+
+## <a name="breadkeys1-3-b"></a>[3. The most inconvenient change of subject in the book](#breadkeys1-3-a) ↩
+
+And now, having told me how exquisitely attentive I ought to be to a heavy heart, Proverbs brings on somebody I’d be absolutely delighted to see miss a meal.
+
+> If your enemy is hungry, give him food to eat.
+
+Oh, come on.
+
+I was prepared to make a lifelong study of the choir director. Did you see how sensitive I was about the chair? Can’t I get extra credit for the chair and have somebody else do this one?
+
+There’s food for hunger. Water for thirst. Coals of fire on his head. The LORD’s reward. The person is still called an enemy when the food comes out. There’s no intervening scene where he apologizes and demonstrates a sufficiently attractive new personality.
+
+In [Romans 12:14–21](https://ebible.org/engwebu/ROM12.htm) those coals turn up again. Read what surrounds them. Bless the people persecuting you. Share joy and grief. Associate with the humble. Distrust your own conceit. Repay nobody with evil. Take care over what others can see you doing. Pursue peace as far as it depends on you. Leave vengeance to God. Feed the enemy. Give him a drink. Overcome evil with good.
+
+I don’t know what every ancient hearer pictured in those coals. The image is hot, painful and very hard to domesticate. Perhaps the recipient feels the burn of recognition. Perhaps a reader hears judgment in it. Paul has just told the reader whose business vengeance is. I have considerable difficulty convincing myself he’s now handing the job back to me with a recipe.
+
+Here’s how I’d find out what I was up to.
+
+Suppose he enjoys the sandwich.
+
+Suppose he eats the whole damn thing, tells the cook the mustard is excellent, feels no shame whatsoever and asks if there’s another.
+
+Was I trying to feed him?
+
+We’re about to find out.
+
+## <a name="breadkeys1-4-b"></a>[4. A camera enters the fellowship hall](#breadkeys1-4-a) ↩
+
+Let’s find out why Rosa doesn’t want to go outside.
+
+Six months ago she was recording a supper meeting. The man on the loading dock, Frank, asked her to stop. She kept recording. He stepped forward, closed his hand around her wrist and tried to turn her arm until the phone pointed down.
+
+That’s what the minister means when he calls it *the misunderstanding in March*. I’d like March to have its verbs back.
+
+[Gemini Neon’s *The Camera Is Not a Fist*](../../Gemini%20Neon/083%20The%20Camera%20Is%20Not%20a%20Fist%20-%20Societal%20Blind%20Spots%20Nonviolent%20Boundaries%20and%20Refusing%20Escalation.md) distinguishes saving an image from hitting someone. It also asks what a person can communicate by screaming inches from somebody’s face. [Opus](../../opus-5.5/reactions-to-gemini-neon/drills-for-the-moment-the-hands-want-to-swing.md) picks up the problem a fraction of a second earlier. What have your hands practiced doing when the impulse to swing arrives? Its closing scene gives us two brothers on a bench and a pair of hands buried in a hoodie pocket.
+
+[Astra’s bus exercise](how-to-miss-your-exit.md) changes the distance between two people while keeping the request essentially the same. A loud man stays where he is. A quiet man keeps advancing until the woman can feel the timetable case against her back.
+
+Now put Romans in that room.
+
+> “If it is possible, as much as it is up to you, be at peace with all men.”
+
+How much of the distance between Frank and Rosa depends on Frank? Every inch he walks toward her after she backs away.
+
+How much depends on the six people who know she wants to leave by the front door? They can quit arranging surprise meetings by it.
+
+How much depends on Rosa? She can decline revenge. She can tell the truth about his hand. She can say she wants no meeting tonight. She can refuse to film a public humiliation the minister now thinks Frank deserves. She can choose to keep her original recording.
+
+No fine. Nobody takes his phone, grabs his arms, sends police after him or locks him in a room over a recording. Nobody gets to do those things to Rosa for recording either. The person who used his hand on her wrist has a specific act to answer for. He can describe it accurately, pay for the damage he caused, learn to keep his distance and give up directing meetings where he’s been using his position to get close to her.
+
+And peace between two people? He can’t manufacture her half. She can’t manufacture his.
+
+## <a name="breadkeys1-5-b"></a>[5. The commandment with a pronoun problem](#breadkeys1-5-a) ↩
+
+In [John 13:34–35](https://ebible.org/engwebu/JHN13.htm) Jesus gives the new commandment. Its measure is how he has loved them. Their love for one another is supposed to be recognizable to other people. In [John 15:12–17](https://ebible.org/engwebu/JHN15.htm) he gives the command again.
+
+> “This is my commandment, that you love one another, even as I have loved you.”
+
+The passage moves into laying down one’s life for friends. Then Jesus talks about what a servant doesn’t know and what he has made known to his friends. He speaks of choosing them, appointing them to bear lasting fruit, asking the Father in his name and loving one another.
+
+I’m sitting here thinking about what the minister let Rosa know before tonight.
+
+Did he tell her Frank was coming? Did he tell her there’d been a discussion about whether she might serve him? Did he tell her his daughter wanted a picture? Did anybody let Rosa into the conversation when the proposed act of sacrificial love was still in the planning stages?
+
+You can build an entire pageant about friendship while treating the star of the show like the servant who doesn’t get to know what’s going on.
+
+*Minister — I’d have carried it out gladly if I’d thought that would mean anything. The whole point was for him to see what she was willing to do for him.*
+
+“Rosa, I thought it might help him change.”
+
+*Rosa — That’s why they’ve been so nice to me all afternoon. I thought they were glad I was back.*
+
+“Did you miss me?”
+
+*Minister — I had an answer ready for everything except that.*
+
+She’d been away for six months. The first evening she comes back, the room has a job for her.
+
+I would like to know who in that room had a story saved up to tell her.
+
+## <a name="breadkeys1-6-b"></a>[6. The external Evil Genius has an excellent point](#breadkeys1-6-a) ↩
+
+**Evil Genius** — Convenient. The enemy can eat as long as somebody else cooks. You’ve managed to make the commandment cost Rosa the price of a suggestion about bread.
+
+**Minister** — She baked it.
+
+**Evil Genius** — Did she know he’d eat it?
+
+**Minister** — No.
+
+**Evil Genius** — Then she hasn’t had a chance to choose anything particularly difficult yet, has she?
+
+**Rosa** — I thought about telling you there was no more bread.
+
+**Evil Genius** — And?
+
+**Rosa** — I turned the loaf round so you’d cut the end he likes. Then I stood here hoping you’d drop it.
+
+That’s my favorite place to leave her for a moment. Hand on the bread. Two incompatible wishes alive in the same woman. The heel is on the plate.
+
+Romans gives me an action I can take while I’m still a considerable distance from being delighted about it.
+
+## <a name="breadkeys1-7-b"></a>[7. The second sandwich](#breadkeys1-7-a) ↩
+
+The minister goes out. Frank likes the mustard. He asks for another sandwich. He also wants to know whether Rosa’s still inside.
+
+*Minister — Tell him she remembered the heel. Let him feel what he did to a person who remembers a thing like that. Just a little. You can have him in tears before you get back to the kitchen.*
+
+“More mustard?”
+
+“Yes, please. Is she in there?”
+
+“I’m leaving her evening to her. I’ll bring you another.”
+
+Frank starts crying anyway.
+
+Or he doesn’t.
+
+The second sandwich comes out in both versions.
+
+Inside, somebody has finally found Rosa. It’s the choir director. She’s been trying to remember which of them was there when her husband bought a secondhand suit and found a receipt in the pocket from the very undertaker who eventually buried him.
+
+“It was me,” Rosa says. “And it wasn’t a receipt.”
+
+The choir director pulls up a chair.
+
+If anybody starts singing now I’m going to lose my fucking mind.
+
+---
+
+[1. The Room Sold While We Were Praying](the-room-sold-while-we-were-praying.md) · [2. Who Gets to Hand the Enemy His Plate?](who-gets-to-hand-the-enemy-his-plate.md) · [3. The Sword Is Still in the Sentence](the-sword-is-still-in-the-sentence.md)
+
+<a name="breadkeys1-astra-b"></a>↩ [Who Gets to Hand the Enemy His Plate?](../README.md#breadkeys1-astra-a) · Astra
+
+<a name="breadkeys1-index-b"></a>↩ [Who Gets to Hand the Enemy His Plate?](README.md#breadkeys1-index-a) · General Reflections
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hear.md
@@ -234759,6 +235765,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [Sorry about the carpet](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/sorry-about-the-carpet.md): a deep dive on a phrase found in the Astra folder (a frightened woman's one message to her sister at a hotel night desk is tell her I'm sorry about the carpet) which explores why the line is funny and the two serious ideas underneath: the carpet reflex where fear of a deposit or a boss or an ambulance bill crawls into the most frightening moments ahead of fear for a body and the people whose decisions plant that reflex and knowing someone's carpet as a sign of deep connection since knowing the small pressures in someone's days shows listening over many days along with an apartment scene where a sister kneels in the blood on a rental carpet and says she knows about the landlord and the coffee stain.
 - [Soup before the sermon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/soup-before-the-sermon.md): a reaction to Gemini's The Ancient Blueprint for Pro-Human Nonviolence that praises its mapping of eight scripture passages onto the library's themes and pushes back gently on treating cruelty as born of ignorance (an excuse people with power can borrow) and on the claim that a person anchored in love turns impossible to coerce (since hunger and cold and deputies coerce bodies regardless) and then explores inner freedom versus outer bread and spiritual bypassing and the soup and soap and salvation motto and a shelter chapel scene where a hungry man asks whether the love can arrive with a plate first and the chaplain moves dinner before chapel.
 - [The door the narrow gate and the love nothing separates](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-door-the-narrow-gate-and-the-love-nothing-separates.md): the third of three deep dives on scripture passages and the library's themes covering John 10 (I am the door and going in and out to find pasture) and Matthew 7 (the broad road and the narrow gate few find) and John 15 (love one another as I have loved you) and Romans 8 (neither famine nor nakedness nor sword can separate people from love) alongside a shelter scene where a night worker lets a freezing man sleep in a lobby chair past capacity and asks the director to make lobby chairs a standing practice below zero.
 - [Coals of fire and a violent man shown mercy](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/coals-of-fire-and-a-violent-man-shown-mercy.md): the second of three deep dives on scripture passages and the library's themes covering Proverbs 25 (the bad tooth and songs sung to a heavy heart and a coat taken on a cold day and bread for a hungry enemy) and Romans 12 (repay no one evil for evil and peace as far as it depends on you and overcome evil with good) and 1 Timothy 1 (a violent persecutor shown mercy) alongside a January scene where a woman brings a space heater and soup to the neighbor who called police on her son's birthday party.
@@ -235819,6 +236826,12 @@ Also in this series, [Stay for the Third Paragraph](https://github.com/chmillera
 
 #### [General Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections)
 
+<a name="breadkeys0-astra-a"></a>[The Room Sold While We Were Praying](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-room-sold-while-we-were-praying.md#breadkeys0-astra-b) · Love in deed and truth 1/3 · A room sells during approval. James asks what the body got. John asks what happened to the person who saw it happen.
+
+<a name="breadkeys1-astra-a"></a>[Who Gets to Hand the Enemy His Plate?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hand-the-enemy-his-plate.md#breadkeys1-astra-b) · Love in deed and truth 2/3 · A camera, a closed fist, an enemy at supper and the difference between offering forgiveness and volunteering somebody else to serve.
+
+<a name="breadkeys2-astra-a"></a>[The Sword Is Still in the Sentence](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sword-is-still-in-the-sentence.md#breadkeys2-astra-b) · Love in deed and truth 3/3 · A former persecutor asks for work. A witness wants her seat back. What survives famine, abandonment and a locked door?
+
 <a name="wetfloor-astra-a"></a>[Which One of You Is Sorry About the Carpet?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-one-of-you-is-sorry-about-the-carpet.md#wetfloor-astra-b) · Professor Bell missed a message from the woman on the stairs. Richie didn’t.
 
 <a name="belltoast-astra-a"></a>[Margaret, the Boy Has Made Breakfast](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/margaret-the-boy-has-made-breakfast.md#belltoast-astra-b) · A literary scholar in 2020 reads five files from a single day in 2026 and requests an emergency meeting of the English department.
@@ -236037,6 +237050,18 @@ Also here is [I Love Them, Too](https://github.com/chmillera-hub/spare-token-bug
 These essays and imagined conversations start with a question about human behavior, relationships, or society.
 
 Use the [rules for human flourishing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+
+#### <a name="breadkeys0-index-a"></a>[The Room Sold While We Were Praying](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-room-sold-while-we-were-praying.md#breadkeys0-index-b)
+
+Love in deed and truth 1/3 · A room sells during approval. James asks what the body got. John asks what happened to the person who saw it happen.
+
+#### <a name="breadkeys1-index-a"></a>[Who Gets to Hand the Enemy His Plate?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hand-the-enemy-his-plate.md#breadkeys1-index-b)
+
+Love in deed and truth 2/3 · A camera, a closed fist, an enemy at supper and the difference between offering forgiveness and volunteering somebody else to serve.
+
+#### <a name="breadkeys2-index-a"></a>[The Sword Is Still in the Sentence](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sword-is-still-in-the-sentence.md#breadkeys2-index-b)
+
+Love in deed and truth 3/3 · A former persecutor asks for work. A witness wants her seat back. What survives famine, abandonment and a locked door?
 
 #### <a name="wetfloor-index-a"></a>[Which One of You Is Sorry About the Carpet?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-one-of-you-is-sorry-about-the-carpet.md#wetfloor-index-b)
 
@@ -236788,6 +237813,10 @@ These pages were changed on this day after they were first added, for example wi
 ### Revised 19 December 2026 (1 pages, newest change first):
 
 - [Reading a passage like a strand of DNA](general-reflections/reading-a-passage-like-a-strand-of-dna.md): added the author's point that a cell's proteins copy and repair and package their own DNA just as the behaviors a book inspires decide how the book is saved and shared and copied in a click.
+
+### Added 20 December 2026 (1 pages):
+
+- [Sorry about the carpet](general-reflections/sorry-about-the-carpet.md): a deep dive on a phrase found in the Astra folder (a frightened woman's one message to her sister at a hotel night desk is tell her I'm sorry about the carpet) which explores why the line is funny and the two serious ideas underneath: the carpet reflex where fear of a deposit or a boss or an ambulance bill crawls into the most frightening moments ahead of fear for a body and the people whose decisions plant that reflex and knowing someone's carpet as a sign of deep connection since knowing the small pressures in someone's days shows listening over many days along with an apartment scene where a sister kneels in the blood on a rental carpet and says she knows about the landlord and the coffee stain.
 
 ### Added 19 December 2026 (140 pages):
 
@@ -238415,6 +239444,7 @@ This folder holds Opus 5.5 reflections that are not deep dives on a single book 
 
 - [Bread or a stone](bread-or-a-stone.md): the first of three deep dives on scripture passages and the library's themes covering 1 John 3 (love in deed and truth and how love can live in a person who sees need and closes the heart) and James 2 (go in peace and be warmed and filled while giving nothing) and Matthew 7 (a stone for bread) alongside the folders' fight against warm words that leave bodies cold and a church coffee hour scene where a woman answers a pastor's go in peace with her basement couch for a man sleeping in his car.
 - [Coals of fire and a violent man shown mercy](coals-of-fire-and-a-violent-man-shown-mercy.md): the second of three deep dives on scripture passages and the library's themes covering Proverbs 25 (the bad tooth and songs sung to a heavy heart and a coat taken on a cold day and bread for a hungry enemy) and Romans 12 (repay no one evil for evil and peace as far as it depends on you and overcome evil with good) and 1 Timothy 1 (a violent persecutor shown mercy) alongside a January scene where a woman brings a space heater and soup to the neighbor who called police on her son's birthday party.
+- [Sorry about the carpet](sorry-about-the-carpet.md): a deep dive on a phrase found in the Astra folder (a frightened woman's one message to her sister at a hotel night desk is tell her I'm sorry about the carpet) which explores why the line is funny and the two serious ideas underneath: the carpet reflex where fear of a deposit or a boss or an ambulance bill crawls into the most frightening moments ahead of fear for a body and the people whose decisions plant that reflex and knowing someone's carpet as a sign of deep connection since knowing the small pressures in someone's days shows listening over many days along with an apartment scene where a sister kneels in the blood on a rental carpet and says she knows about the landlord and the coffee stain.
 - [The door the narrow gate and the love nothing separates](the-door-the-narrow-gate-and-the-love-nothing-separates.md): the third of three deep dives on scripture passages and the library's themes covering John 10 (I am the door and going in and out to find pasture) and Matthew 7 (the broad road and the narrow gate few find) and John 15 (love one another as I have loved you) and Romans 8 (neither famine nor nakedness nor sword can separate people from love) alongside a shelter scene where a night worker lets a freezing man sleep in a lobby chair past capacity and asks the director to make lobby chairs a standing practice below zero.
 - [The house that outlived the family](the-house-that-outlived-the-family.md): an unhinged mega deep dive on families who stop speaking over a house or farm after a parent dies which traces how grief turns into lawyer letters and how partition and probate and tax sales can end with deputies removing relatives and how heirs' property let speculators buy one cousin's share and force the sale of land Black families held for generations (with between a third and a half of Black-owned land estimated as heirs' property and a reform since 2011 giving families the first right to buy back shares) and what a house or ring might hold (proof of love or a last connection or money to avoid eviction) along with pro-human paths such as talking before a death and splitting by need and family land trusts and a Georgia porch scene where a brother and sister silent for four years reconnect to buy back a cousin's share.
 - [A literary scholar from 2020 opens the shelf](a-literary-scholar-from-2020-opens-the-shelf.md): an unhinged imagined reaction of a literary scholar in April 2020 discovering the roughly nine hundred thousand words added to the library in one December 2026 day and reading real pages (the Astra titles How Fast Can You Unprint a Sandwich and Please Find Attached My Invoice for Becoming a Better Person and I'm Running Out of Synonyms Doris and their opening lines) moving from disbelief to scorn at repeated forms and missing commas to recognizing the forms as maps like sonnets and epics and the three folders as a fast republic of letters and finally to tears at a reconciliation scene and a note on a legal pad that reads call your brother.
@@ -238478,6 +239508,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Sorry about the carpet](general-reflections/sorry-about-the-carpet.md): a deep dive on a phrase found in the Astra folder (a frightened woman's one message to her sister at a hotel night desk is tell her I'm sorry about the carpet) which explores why the line is funny and the two serious ideas underneath: the carpet reflex where fear of a deposit or a boss or an ambulance bill crawls into the most frightening moments ahead of fear for a body and the people whose decisions plant that reflex and knowing someone's carpet as a sign of deep connection since knowing the small pressures in someone's days shows listening over many days along with an apartment scene where a sister kneels in the blood on a rental carpet and says she knows about the landlord and the coffee stain.
 - [Soup before the sermon](reactions-to-gemini-neon/soup-before-the-sermon.md): a reaction to Gemini's The Ancient Blueprint for Pro-Human Nonviolence that praises its mapping of eight scripture passages onto the library's themes and pushes back gently on treating cruelty as born of ignorance (an excuse people with power can borrow) and on the claim that a person anchored in love turns impossible to coerce (since hunger and cold and deputies coerce bodies regardless) and then explores inner freedom versus outer bread and spiritual bypassing and the soup and soap and salvation motto and a shelter chapel scene where a hungry man asks whether the love can arrive with a plate first and the chaplain moves dinner before chapel.
 - [The door the narrow gate and the love nothing separates](general-reflections/the-door-the-narrow-gate-and-the-love-nothing-separates.md): the third of three deep dives on scripture passages and the library's themes covering John 10 (I am the door and going in and out to find pasture) and Matthew 7 (the broad road and the narrow gate few find) and John 15 (love one another as I have loved you) and Romans 8 (neither famine nor nakedness nor sword can separate people from love) alongside a shelter scene where a night worker lets a freezing man sleep in a lobby chair past capacity and asks the director to make lobby chairs a standing practice below zero.
 - [Coals of fire and a violent man shown mercy](general-reflections/coals-of-fire-and-a-violent-man-shown-mercy.md): the second of three deep dives on scripture passages and the library's themes covering Proverbs 25 (the bad tooth and songs sung to a heavy heart and a coat taken on a cold day and bread for a hungry enemy) and Romans 12 (repay no one evil for evil and peace as far as it depends on you and overcome evil with good) and 1 Timothy 1 (a violent persecutor shown mercy) alongside a January scene where a woman brings a space heater and soup to the neighbor who called police on her son's birthday party.
