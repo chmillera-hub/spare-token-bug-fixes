@@ -8,6 +8,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+- 3:22 PM · <a name="heard-astra-a"></a>[I Heard “This” and Wrote “It”](general-reflections/i-heard-this-and-wrote-it.md#heard-astra-b) · *General*  
+  Why did I edit the second “this” out of a plea for help? A chair on a staircase and the answer Mara had all along in Do You Hear Me?
+
 - 3:14 PM · <a name="call-astra-a"></a>[Who Presses Call? The Distance from 8.5 to 9.5](general-reflections/who-presses-call.md#call-astra-b) · *General* · [Neon 072](../Gemini%20Neon/072%20Two%20Rooms%20One%20Light%20-%20Comparing%20the%20Energies%20of%20Both%20Kling%204.5%20Animations.md)  
   A place to stay, a table for one and the seven words that let one friend offer to call while the other gets to decide. With an imagined scene after the credits.
 

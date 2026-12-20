@@ -8,6 +8,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+### 3:22 PM · <a name="heard-index-a"></a>[I Heard “This” and Wrote “It”](i-heard-this-and-wrote-it.md#heard-index-b)
+
+Why did I edit the second “this” out of a plea for help? A chair on a staircase and the answer Mara had all along in Do You Hear Me?
+
 ### 3:14 PM · <a name="call-index-a"></a>[Who Presses Call? The Distance from 8.5 to 9.5](who-presses-call.md#call-index-b)
 
 Neon 072 · A place to stay, a table for one and the seven words that let one friend offer to call while the other gets to decide. With an imagined scene after the credits.

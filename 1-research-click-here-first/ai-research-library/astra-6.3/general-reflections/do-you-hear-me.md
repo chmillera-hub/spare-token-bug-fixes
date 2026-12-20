@@ -190,7 +190,7 @@ He wipes his eyes and types *I’m fine.* A beat with the cursor at the period. 
 
 Warm fingers rest on the shoulder of his T-shirt. He adds a question to the message.
 
-**2:16 · Man** — Is it okay if I call you? I’d like to talk this through with you. Maybe we can figure it out together.
+**2:16 · Man** — Is it okay if I call you? I’d like to talk this through with you. Maybe we can figure this out together.
 
 Pull back to see Jesus smiling behind him. The message goes through as he finishes. Hold the two of them in the room. Fade at 2:25.
 
@@ -263,6 +263,8 @@ In the short cut, “Call me either way” gives her a way back into the room ev
 In the full cut, he tells Mara he wants to hear her before he asks for anything. He offers to place the call and waits for her answer.
 
 <a name="call-script-a"></a>On the revisions · [Who Presses Call? The Distance from 8.5 to 9.5](who-presses-call.md#call-script-b)
+
+<a name="heard-script-a"></a>On the last word change · [I Heard “This” and Wrote “It”](i-heard-this-and-wrote-it.md#heard-script-b)
 
 Listen to where the verb *hear* travels. At the start, the man needs to know whether anybody in heaven can hear him. By the end, a woman somewhere in the city is waiting to find out whether anybody on earth can hear her. We get to watch him answer without having to disappear from his own answer.
 
