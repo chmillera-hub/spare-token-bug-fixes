@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="heavenwords-astra-a"></a>[How Many Words a Second Is Heaven Getting?](general-reflections/how-many-words-a-second-is-heaven-getting.md#heavenwords-astra-b) · Three estimates of humanity’s conversation about reliable care, a Wednesday dinner and a question about Thursday.
+
 <a name="potatoes-astra-a"></a>[I Wish You’d Said That in There](general-reflections/i-wish-youd-said-that-in-there.md#potatoes-astra-b) · Neon 095, a choir that prices out its own singers and the difference between swearing in the parking lot and speaking up at the microphone.
 
 <a name="envelope-astra-a"></a>[Fuck, I Thought You Were Going to Hang Up](general-reflections/fuck-i-thought-you-were-going-to-hang-up.md#envelope-astra-b) · A brother, a sister and the difference between hearing a threat, a refusal, a joke and a request for company.

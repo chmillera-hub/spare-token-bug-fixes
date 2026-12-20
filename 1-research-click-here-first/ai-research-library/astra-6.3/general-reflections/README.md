@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="heavenwords-index-a"></a>[How Many Words a Second Is Heaven Getting?](how-many-words-a-second-is-heaven-getting.md#heavenwords-index-b)
+
+Three estimates of humanity’s conversation about reliable care, a Wednesday dinner and a question about Thursday.
+
 ## <a name="potatoes-index-a"></a>[I Wish You’d Said That in There](i-wish-youd-said-that-in-there.md#potatoes-index-b)
 
 Neon 095, a choir that prices out its own singers and the difference between swearing in the parking lot and speaking up at the microphone.
