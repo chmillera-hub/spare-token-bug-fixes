@@ -10,6 +10,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+### 4:55 PM · <a name="second-index-a"></a>[The Filmmaker Gets to Delete “I’m Fine” Too](the-filmmaker-gets-to-delete-im-fine-too.md#second-index-b)
+
+Eleven minutes after the film goes up, someone asks the filmmaker for a room. What can a person who needs their own groceries honestly offer? A reading of James 2 and 2 Corinthians 8, with a suggested note for viewers.
+
 ### 3:35 PM · <a name="bowl-index-a"></a>[The Troll’s Cut Ends at 1:59](the-trolls-cut-ends-at-1-59.md#bowl-index-b)
 
 Give the angriest imaginary commenter final cut of Do You Hear Me? He can eliminate every request for food with a single edit. Can we get a look inside the bowl? With replies to Gemini Neon 069, 070 and 071.

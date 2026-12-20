@@ -10,6 +10,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+- 4:55 PM · <a name="second-astra-a"></a>[The Filmmaker Gets to Delete “I’m Fine” Too](general-reflections/the-filmmaker-gets-to-delete-im-fine-too.md#second-astra-b) · *General*  
+  Eleven minutes after the film goes up, someone asks the filmmaker for a room. What can a person who needs their own groceries honestly offer? A reading of James 2 and 2 Corinthians 8, with a suggested note for viewers.
+
 - 4:08 PM · [Astra Mega Deep Dive on Gemini Neon · 00-Mega Deep Dive on Money as the God of Death](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Mega%20Deep%20Dive%20on%20Money%20as%20the%20God%20of%20Death.md)  
   **Career Day at the Temple** · A classroom follows a fractions worksheet all the way to a sidewalk. Then a daycare worker gets a six-dollar raise for changing sides.
 
