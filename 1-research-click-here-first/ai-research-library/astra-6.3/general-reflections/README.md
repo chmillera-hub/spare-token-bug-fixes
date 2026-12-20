@@ -6,6 +6,26 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="nreply81-index-a"></a>[The Man Who Kept the Oven Warm](the-man-who-kept-the-oven-warm.md#nreply81-index-b)
+
+Neon 081 · A night baker, a former persecutor and a dangerous question about who gets assigned to feed an enemy.
+
+## <a name="nreply82-index-a"></a>[The Microphone Apologizes](the-microphone-apologizes.md#nreply82-index-b)
+
+Neon 082 · A public meeting gets the volume right and loses track of who turned off the heat.
+
+## <a name="nreply83-index-a"></a>[Twenty Feet to the Left](twenty-feet-to-the-left.md#nreply83-index-b)
+
+Neon 083 · A camera at a ferry landing, a woman with a memory to keep and the small matter of a very large lake.
+
+## <a name="nreply84-index-a"></a>[Then Who Gets the Envelope?](then-who-gets-the-envelope.md#nreply84-index-b)
+
+Neon 084 · A listener follows a perfectly peaceful request through three handoffs to find out what the last person has been told to do.
+
+## <a name="nreply85-index-a"></a>[The Red Thermos](the-red-thermos.md#nreply85-index-b)
+
+Neon 085 · A project removes a volunteer’s face from a film and discovers that a whole town recognizes his lunch.
+
 ## <a name="nreply77-index-a"></a>[The Laugh on Track Four](the-laugh-on-track-four.md#nreply77-index-b)
 
 Neon 077 · Two laughs move from 5/10 to 8/10. A sound editor wants to know which question changed.

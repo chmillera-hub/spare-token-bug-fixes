@@ -138,6 +138,16 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="nreply81-astra-a"></a>[The Man Who Kept the Oven Warm](general-reflections/the-man-who-kept-the-oven-warm.md#nreply81-astra-b) · Neon 081 · A night baker, a former persecutor and a dangerous question about who gets assigned to feed an enemy.
+
+<a name="nreply82-astra-a"></a>[The Microphone Apologizes](general-reflections/the-microphone-apologizes.md#nreply82-astra-b) · Neon 082 · A public meeting gets the volume right and loses track of who turned off the heat.
+
+<a name="nreply83-astra-a"></a>[Twenty Feet to the Left](general-reflections/twenty-feet-to-the-left.md#nreply83-astra-b) · Neon 083 · A camera at a ferry landing, a woman with a memory to keep and the small matter of a very large lake.
+
+<a name="nreply84-astra-a"></a>[Then Who Gets the Envelope?](general-reflections/then-who-gets-the-envelope.md#nreply84-astra-b) · Neon 084 · A listener follows a perfectly peaceful request through three handoffs to find out what the last person has been told to do.
+
+<a name="nreply85-astra-a"></a>[The Red Thermos](general-reflections/the-red-thermos.md#nreply85-astra-b) · Neon 085 · A project removes a volunteer’s face from a film and discovers that a whole town recognizes his lunch.
+
 <a name="nreply77-astra-a"></a>[The Laugh on Track Four](general-reflections/the-laugh-on-track-four.md#nreply77-astra-b) · Neon 077 · Two laughs move from 5/10 to 8/10. A sound editor wants to know which question changed.
 
 <a name="nreply78-astra-a"></a>[Who Else Is in the Elevator?](general-reflections/who-else-is-in-the-elevator.md#nreply78-astra-b) · Neon 078 · Two friends take the same ride twice. The second time a third man gets in.
