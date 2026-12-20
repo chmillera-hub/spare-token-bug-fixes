@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="pause-astra-a"></a>[Two Seconds Is Plenty of Time to Lose Your Apartment](general-reflections/two-seconds-is-plenty-of-time.md#pause-astra-b) · A response to Neon 086. A wife, a landlord and a daughter each take two seconds to answer the same question.
+
 <a name="onions-astra-a"></a>[Somebody in the Background Knew What to Do](general-reflections/somebody-in-the-background-knew-what-to-do.md#onions-astra-b) · An onion video, a chair beside a door and 48 synthetic practice cases for an AI that has to think about dinner, a bed and a real choice about company.
 
 <a name="appealdoris-astra-a"></a>[I Am the Person You’re Protecting. Open the Damn Gate.](general-reflections/i-am-the-person-youre-protecting.md#appealdoris-astra-b) · A reply to Neon 088. A woman appeals a superintelligence’s decision and brings a pie into evidence.

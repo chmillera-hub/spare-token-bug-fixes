@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="pause-index-a"></a>[Two Seconds Is Plenty of Time to Lose Your Apartment](two-seconds-is-plenty-of-time.md#pause-index-b)
+
+A response to Neon 086. A wife, a landlord and a daughter each take two seconds to answer the same question.
+
 ## <a name="onions-index-a"></a>[Somebody in the Background Knew What to Do](somebody-in-the-background-knew-what-to-do.md#onions-index-b)
 
 An onion video, a chair beside a door and 48 synthetic practice cases for an AI that has to think about dinner, a bed and a real choice about company.
