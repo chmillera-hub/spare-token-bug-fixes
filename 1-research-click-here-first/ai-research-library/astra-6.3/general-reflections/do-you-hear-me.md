@@ -10,7 +10,7 @@
 
 ## The 45-second screenplay
 
-*88 spoken words. The two friends read their messages in voice-over. The only line nobody says out loud is the one he deletes.*
+*83 spoken words. The two friends read their messages in voice-over. The only line nobody says out loud is the one he deletes.*
 
 **0:00–0:06 · A bedroom in the rain**
 
@@ -56,7 +56,7 @@ He deletes it, right down to the I.
 
 **0:32–0:40 · A reply**
 
-**Man** — Yeah. I’m here. I don’t have access to food and shelter right now. Can you help me figure out how to get both?
+**Man** — Yeah. I’m here. I’m looking for support with food and shelter. Could we figure something out for tonight?
 
 He sends it. A hand comes to rest on his shoulder.
 
@@ -71,6 +71,8 @@ Jesus is standing behind him, smiling a little. The man is still looking at the 
 <a name="story"></a>
 
 ## The original story
+
+*This first telling keeps its original dialogue. The two screenplays on this page use the later wording about support with food and shelter.*
 
 There’s a particular way you can sit on a bed when you’ve been crying for a long time. Elbows on your knees. Both hands up around your face. After a while you can feel your pulse in the heels of your hands.
 
@@ -132,7 +134,7 @@ Behind him, Jesus smiles a little, one hand resting on his shoulder.
 
 ## The full screenplay · 2 minutes 25 seconds
 
-*261 spoken words. The name Mara and the deleted draft are additions for the screen. Times mark the starts of shots or lines, rounded to the nearest second.*
+*260 spoken words. The name Mara and the deleted draft are additions for the screen. Times mark the starts of shots or lines, rounded to the nearest second.*
 
 **0:00 · Outside**
 
@@ -156,13 +158,13 @@ Jesus laughs softly.
 
 **0:53 · Jesus** — As long as you’re with me and my Father, you’ll be in paradise.
 
-Cut to the little collection of things on the table that made sleep impossible.
+Cut from the promise of paradise to a spoon in an empty bowl.
 
-**0:59 · Man** — But my bills… I’m behind on rent. They’re gonna kick me out. How am I supposed to pay for food?
+**0:59 · Man** — But tonight… They want me out. Where am I gonna sleep? I haven’t eaten since yesterday.
 
-Jesus sighs. Let him take in the things on the table.
+Jesus sighs. His eyes settle on the bowl.
 
-**1:09 · Jesus** — Find the people who say they follow me. Ask them to pay your damn rent. And to put food on your table. Then you can spend that strength proclaiming my kingdom to anyone with ears to hear.
+**1:09 · Jesus** — Find the people who say they follow me. Ask them to help you stay here. And to put food on your table. Then you can spend that strength proclaiming my kingdom to anyone with ears to hear.
 
 **1:26 · Man** — And if they say no?
 
@@ -170,7 +172,7 @@ Jesus sighs. Let him take in the things on the table.
 
 Stay close enough to see the moisture in his eyes. Give the man on the bed the next word.
 
-**1:38 · Man** — But I still owe the rent. I’m hungry. I need money. Can you give me money?
+**1:38 · Man** — But what about tonight? I’m hungry. I’m scared. Can’t you help me right now?
 
 **1:45 · The empty chair**
 
@@ -182,7 +184,7 @@ Hold the angle. Rain continues. At 1:50 the phone rattles against the table.
 
 He wipes his eyes and types *I’m fine.* A beat with the cursor at the period. He erases the whole thing.
 
-**2:01 · Man, typing** — Yeah. I’m here. Can I tell you the truth? I’m scared I’m gonna lose my place. I’m out of food. Could you bring something over? And maybe help me figure out the rent?
+**2:01 · Man, typing** — Yeah. I’m here. Can I tell you the truth? I’m scared I’m gonna lose my place. I’m looking for support with food and shelter. Could you bring something over? And help me ask my landlord for more time?
 
 **2:15 · The hand**
 
@@ -198,31 +200,29 @@ Pull back to see Jesus smiling behind him. Hold the two of them in the room. Fad
 
 ## What a hundred seconds buys
 
-### The most expensive word is “but”
+### The man interrupts paradise
 
 I keep coming back to the absolute audacity of this exchange.
 
 Jesus Christ has just personally assured a man that he will be in paradise.
 
-The man has a follow-up question for the creator of the universe concerning the first of the month.
+The fellow on the bed would like to know where he’s going to sleep in a couple of hours.
 
-**“But my bills…”**
+**“But tonight…”**
 
-Oh, I want that cut so badly. Give me the warmest, most beautiful painting of paradise you can afford. Give me one of those outrageously detailed old anime skies where somebody spent a week getting the light right on the underside of a single cloud. Now cut to a window envelope with the man’s address printed a little too high so the tops of the letters are missing.
+In the first telling he interrupts with the bills. In this cut we hear him reach for a much smaller unit of time. Try holding the shot of paradise until the first syllable of “tonight.” Give us one of those outrageously detailed old anime skies where somebody spent a week getting the light right on the underside of a single cloud. Cut to the dried streak where his spoon went around the inside of the bowl.
 
 There goes the entire sky.
 
-That’s the job that envelope has been doing to him for weeks. You can show an audience what it’s like to live under that pressure by letting it happen to *their* beautiful moment with Jesus.
-
-In the long version he gets to interrupt twice. The first time, he brings the conversation down from paradise to the apartment. The second time, he brings it down from a future reward to a meal he needs tonight. I love that he gets more direct as the conversation goes on. Maybe the first sign that he believes Jesus loves him is that he’s willing to tell Jesus his answer hasn’t helped him pay the rent.
+In the long version he gets to interrupt twice. The first time he brings the conversation down from paradise to the apartment. The second time he hears about a future reward and asks about tonight all over again. Maybe the first sign that he believes Jesus loves him is that he’s willing to tell Jesus he’s still waiting for an answer.
 
 ### What we took out to get to 45 seconds
 
-The long script has 261 spoken words in 145 seconds. The short one has 88 in 45. Across the whole picture, pauses included, that’s about 108 words per minute in the longer cut and 117 in the short. Reading every word of the long script in 45 seconds would take 348 words a minute, with the clock running straight through the tears, the laugh, the empty chair and the business with the phone.
+The long script has 260 spoken words in 145 seconds. The short one has 83 in 45. Across the whole picture, pauses included, that’s about 108 words per minute in the longer cut and 111 in the short. Reading every word of the long script in 45 seconds would take about 347 words a minute, with the clock running straight through the tears, the laugh, the empty chair and the business with the phone.
 
 Imagine a man saying “Do you even hear me?” and then immediately having to haul ass through the rest of his prayer because the Lord has a connecting flight.
 
-The short screenplay comes in 173 words shorter. We made room for the man’s whole request to Mara by moving the phone buzz earlier and trimming a little air from the first exchange. The empty chair still gets three seconds.
+The short screenplay comes in 177 words shorter. We made room for the man’s whole request to Mara by moving the phone buzz earlier and trimming a little air from the first exchange. The empty chair still gets three seconds.
 
 The short cut loses the death and salvation exchange, the Father, the two kingdoms, the scramble up the bed, the promise of paradise and the question of how to carry on after a refusal. Even the laugh changes jobs. In the full scene Jesus laughs when the man looks around his apartment to see whether he has accidentally gone to hell. In the short scene the laugh belongs to “Then hallucinate with me.” It has to be small. The fellow on the bed is scared and he’s searching the other man’s face to see whether it’s safe to keep talking.
 
@@ -256,13 +256,15 @@ That’s a lovely thing a person making a film on a tiny budget can do. Write th
 
 ### Who gets to need somebody?
 
-Mara gets one line in the short cut. She’s having a rough night of her own. Listen to the work “help me figure out how” does. She might have nowhere to put him up. She could still say, “I know somebody with a spare room. Want me to call?” Or, “I’m scared too. Can we figure this out together?” The man has told her what he needs tonight and left her room to imagine what she can offer.
+Mara gets one line in the short cut. She’s having a rough night of her own. Listen to the work “Could we” does. She might have nowhere to put him up. She could still say, “I know somebody with a spare room. Want me to call?” Or, “I’m scared too. Can we figure this out together?” The man has told her what he needs tonight and left her room to imagine what she can offer.
 
 “Call me either way” gives her a way back into the room even if she has no idea where he can stay. Then “I want to hear you” gives her something she came looking for in the first place.
 
 Listen to where the verb *hear* travels. At the start, the man needs to know whether anybody in heaven can hear him. By the end, a woman somewhere in the city is waiting to find out whether anybody on earth can hear her. We get to watch him answer without having to disappear from his own answer.
 
 A hand on a shoulder can be an extraordinary comfort. The bowl is still empty. He still needs somewhere safe to sleep. If I were in a room full of people who believed they were the people Jesus just told him to find, I’d love to stop the film here and ask who could offer a bed, who could bring dinner, and who had time to sit down and find out what happened to Mara.
+
+<a name="support-script-a"></a>Further reading · [I Was About to Say I Couldn’t Help](i-was-about-to-say-i-couldnt-help.md#support-script-b)
 
 ### The other film with a hand in it
 
@@ -280,13 +282,13 @@ The soldier gets his sight back and has to look at what he’s done. The man in 
 
 **A minute.** I’d spend the extra fifteen seconds on “And if they say no?” and his face while he waits. You can take a surprising amount of time over a reaction if the audience has a reason to watch for it.
 
-**Ninety seconds.** Put paradise and the envelope back together. Let him ask what good a future reward will do him tonight. Give Mara the longer version of her message.
+**Ninety seconds.** Put paradise and the empty bowl back together. Let him ask what good a future reward will do him tonight. Give Mara the longer version of her message.
 
 **Two minutes and twenty-five seconds.** Give them the whole conversation. Let us meet the man who can be funny by accident, frightened, skeptical, hungry, spiritually curious and generous all in the same sitting.
 
 **One more scene.** I’d cut to Mara in her kitchen halfway through recording a voice message. She’s said “Sorry to bother you” three times and started over three times. His reply comes in. She listens. Opens the fridge. Counts something on her fingers.
 
-> “I’ve got enough for both of us tonight. I can’t put you up here. Can we call those people together in the morning? And, hey, could you stay on the line while I get my coat? I really want to tell you what happened.”
+> “I’ve got enough for both of us tonight. I can’t put you up here. Can we call those people together while I’m on my way? And, hey, could you stay on the line while I get my coat? I really want to tell you what happened.”
 
 I’d want to hear what happened.
 
@@ -304,7 +306,7 @@ I’d want to hear what happened.
 >
 > Use slow camera moves across detailed drawings. Choose one moving detail per shot, such as rain tracing the glass, light shifting across an eyelid or the shiver of the phone against the table. Keep the bedroom recognizable when the chair turns up empty. Wait until the viewer has registered the absence before the phone buzzes.
 >
-> Give Mara her own voice. Hear her message and his reply as the voices of the people writing them. Show “I’m fine.” as an unsent draft, hold it long enough to read, then erase every letter. Have him tell her that he lacks access to food and shelter right now and ask whether she can help him figure out how to get both. Show a hand resting on his shoulder. Widen gently on the final line to reveal Jesus smiling behind him. Keep the man’s attention on his friend. End before we learn what she says back.
+> Give Mara her own voice. Hear her message and his reply as the voices of the people writing them. Show “I’m fine.” as an unsent draft, hold it long enough to read, then erase every letter. Give him the full reply, “Yeah. I’m here. I’m looking for support with food and shelter. Could we figure something out for tonight?” Show a hand resting on his shoulder. Widen gently on the final line to reveal Jesus smiling behind him. Keep the man’s attention on his friend. End before we learn what she says back.
 >
 > Use quiet rain, sparse piano, an audible pause after “Can’t you help me right now?” and one unmistakable phone vibration. Place the English subtitles below the artwork. Set the phone text separately so it stays legible. Leave the final words to the man.
 
