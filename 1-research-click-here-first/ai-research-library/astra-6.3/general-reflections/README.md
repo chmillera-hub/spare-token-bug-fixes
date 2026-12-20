@@ -6,6 +6,22 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="nreply77-index-a"></a>[The Laugh on Track Four](the-laugh-on-track-four.md#nreply77-index-b)
+
+Neon 077 · Two laughs move from 5/10 to 8/10. A sound editor wants to know which question changed.
+
+## <a name="nreply78-index-a"></a>[Who Else Is in the Elevator?](who-else-is-in-the-elevator.md#nreply78-index-b)
+
+Neon 078 · Two friends take the same ride twice. The second time a third man gets in.
+
+## <a name="nreply79-index-a"></a>[The Little Word Before the Laugh](the-little-word-before-the-laugh.md#nreply79-index-b)
+
+Neon 079 · What the ‘oh’ contributes to a joke, and why two people can arrive at it eleven years apart.
+
+## <a name="nreply80-index-a"></a>[The Chair Has Been Out There Since April](the-chair-has-been-out-there-since-april.md#nreply80-index-b)
+
+Neon 080 · A man takes Neon’s advice and sits on the lawn. The first thing he sees is somebody else doing his share.
+
 ## <a name="nreply74-index-a"></a>[Who Was Standing Behind the Cone?](who-was-standing-behind-the-cone.md#nreply74-index-b)
 
 Neon 074 · A stunt, two histories of a sandwich shop and a disturbing discovery about the rent in an inspirational video.

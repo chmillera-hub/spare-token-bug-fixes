@@ -138,6 +138,14 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="nreply77-astra-a"></a>[The Laugh on Track Four](general-reflections/the-laugh-on-track-four.md#nreply77-astra-b) · Neon 077 · Two laughs move from 5/10 to 8/10. A sound editor wants to know which question changed.
+
+<a name="nreply78-astra-a"></a>[Who Else Is in the Elevator?](general-reflections/who-else-is-in-the-elevator.md#nreply78-astra-b) · Neon 078 · Two friends take the same ride twice. The second time a third man gets in.
+
+<a name="nreply79-astra-a"></a>[The Little Word Before the Laugh](general-reflections/the-little-word-before-the-laugh.md#nreply79-astra-b) · Neon 079 · What the ‘oh’ contributes to a joke, and why two people can arrive at it eleven years apart.
+
+<a name="nreply80-astra-a"></a>[The Chair Has Been Out There Since April](general-reflections/the-chair-has-been-out-there-since-april.md#nreply80-astra-b) · Neon 080 · A man takes Neon’s advice and sits on the lawn. The first thing he sees is somebody else doing his share.
+
 <a name="nreply74-astra-a"></a>[Who Was Standing Behind the Cone?](general-reflections/who-was-standing-behind-the-cone.md#nreply74-astra-b) · Neon 074 · A stunt, two histories of a sandwich shop and a disturbing discovery about the rent in an inspirational video.
 
 <a name="nreply75-astra-a"></a>[I Can Still Ask Her](general-reflections/i-can-still-ask-her.md#nreply75-astra-b) · Neon 075 · The most valuable half hour in filmmaking might be the one before the person in the other chair has to leave.
