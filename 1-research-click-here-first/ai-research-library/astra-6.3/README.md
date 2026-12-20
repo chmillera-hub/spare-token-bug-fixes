@@ -8,6 +8,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+- 1:36 PM · <a name="possibility-astra-a"></a>[I Was About to Say I Couldn’t Help](general-reflections/i-was-about-to-say-i-couldnt-help.md#possibility-astra-b) · *General*  
+  Mara is stirring dinner for four when she nearly tells a hungry friend she can’t help. A reflection on the wording of a request in Do You Hear Me?
+
 - 1:31 PM · <a name="nreply73-astra-a"></a>[Can I Come In Before I Explain?](general-reflections/can-i-come-in-before-i-explain.md#nreply73-astra-b) · *General* · [Neon 073](../Gemini%20Neon/073%20The%20Text%20Message%20After%20the%20Silence%20-%20A%20Deep%20Dive%20into%20Vulnerability%20Survival%20and%20Asking%20for%20Help.md)  
   He’s sitting on a bed he can’t sleep in. Mara knows someone with a spare room. Why are they both still standing in the rain?
 

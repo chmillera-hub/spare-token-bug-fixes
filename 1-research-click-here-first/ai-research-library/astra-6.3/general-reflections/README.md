@@ -8,6 +8,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+### 1:36 PM · <a name="possibility-index-a"></a>[I Was About to Say I Couldn’t Help](i-was-about-to-say-i-couldnt-help.md#possibility-index-b)
+
+Mara is stirring dinner for four when she nearly tells a hungry friend she can’t help. A reflection on the wording of a request in Do You Hear Me?
+
 ### 1:31 PM · <a name="nreply73-index-a"></a>[Can I Come In Before I Explain?](can-i-come-in-before-i-explain.md#nreply73-index-b)
 
 Neon 073 · He’s sitting on a bed he can’t sleep in. Mara knows someone with a spare room. Why are they both still standing in the rain?
