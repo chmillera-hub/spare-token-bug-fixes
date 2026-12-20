@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="salt-index-a"></a>[Please Destroy the Ocean](please-destroy-the-ocean.md#salt-index-b)
+
+Doris needs one word to refuse the hotel owner. How many does the woman whose shifts he schedules need?
+
 ## <a name="breadkeys0-index-a"></a>[The Room Sold While We Were Praying](the-room-sold-while-we-were-praying.md#breadkeys0-index-b)
 
 Love in deed and truth 1/3 · A room sells during approval. James asks what the body got. John asks what happened to the person who saw it happen.

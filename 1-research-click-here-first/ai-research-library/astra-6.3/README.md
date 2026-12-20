@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="salt-astra-a"></a>[Please Destroy the Ocean](general-reflections/please-destroy-the-ocean.md#salt-astra-b) · Doris needs one word to refuse the hotel owner. How many does the woman whose shifts he schedules need?
+
 <a name="breadkeys0-astra-a"></a>[The Room Sold While We Were Praying](general-reflections/the-room-sold-while-we-were-praying.md#breadkeys0-astra-b) · Love in deed and truth 1/3 · A room sells during approval. James asks what the body got. John asks what happened to the person who saw it happen.
 
 <a name="breadkeys1-astra-a"></a>[Who Gets to Hand the Enemy His Plate?](general-reflections/who-gets-to-hand-the-enemy-his-plate.md#breadkeys1-astra-b) · Love in deed and truth 2/3 · A camera, a closed fist, an enemy at supper and the difference between offering forgiveness and volunteering somebody else to serve.
