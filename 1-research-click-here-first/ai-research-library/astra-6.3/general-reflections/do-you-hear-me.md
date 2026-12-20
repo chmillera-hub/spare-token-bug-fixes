@@ -10,11 +10,11 @@
 
 ## The 45-second screenplay
 
-*90 spoken words. The two friends read their messages in voice-over. The only line nobody says out loud is the one he deletes.*
+*88 spoken words. The two friends read their messages in voice-over. The only line nobody says out loud is the one he deletes.*
 
 **0:00–0:06 · A bedroom in the rain**
 
-A man sits on the edge of his bed. Move close enough to see a warm reflection in his wet eye. A voice comes from the chair by the window.
+A man sits on the edge of a bed in a room he has to leave tonight. Move close enough to see a warm reflection in his wet eye. A voice comes from the chair by the window.
 
 **Man** — Do you even hear me?
 
@@ -30,17 +30,17 @@ Jesus gives a little laugh. He leans toward him.
 
 **0:10–0:14 · The table**
 
-An envelope. An empty bowl.
+An empty bowl. A spoon resting against the rim.
 
-**Man** — I can’t pay rent. I’m out of food.
+**Man** — I’m hungry. I’ve got nowhere to sleep tonight.
 
 **0:14–0:21 · Back to the two men**
 
-**Jesus** — Find the people who say they follow me. Ask them to pay your damn rent. And feed you.
+**Jesus** — Find the people who say they follow me. Ask them to take you in. And feed you.
 
 **0:21–0:26 · Leave the chair in the picture**
 
-**Man** — Can’t you give me the money?
+**Man** — Can’t you help me right now?
 
 The chair is empty. Hold. At about 0:25.5 the phone vibrates against the wood.
 
@@ -56,7 +56,7 @@ He deletes it, right down to the I.
 
 **0:32–0:40 · A reply**
 
-**Man** — Yeah. I’m here. Can you help me figure out how to get food and shelter? I don’t have the money for either right now.
+**Man** — Yeah. I’m here. I don’t have access to food and shelter right now. Can you help me figure out how to get both?
 
 He sends it. A hand comes to rest on his shoulder.
 
@@ -218,11 +218,11 @@ In the long version he gets to interrupt twice. The first time, he brings the co
 
 ### What we took out to get to 45 seconds
 
-The long script has 261 spoken words in 145 seconds. The short one has 90 in 45. Across the whole picture, pauses included, that’s about 108 words per minute in the longer cut and 120 in the short. Reading every word of the long script in 45 seconds would take 348 words a minute, with the clock running straight through the tears, the laugh, the empty chair and the business with the phone.
+The long script has 261 spoken words in 145 seconds. The short one has 88 in 45. Across the whole picture, pauses included, that’s about 108 words per minute in the longer cut and 117 in the short. Reading every word of the long script in 45 seconds would take 348 words a minute, with the clock running straight through the tears, the laugh, the empty chair and the business with the phone.
 
 Imagine a man saying “Do you even hear me?” and then immediately having to haul ass through the rest of his prayer because the Lord has a connecting flight.
 
-The short screenplay comes in 171 words shorter. We made room for the man’s whole request to Mara by moving the phone buzz earlier and trimming a little air from the first exchange. The empty chair still gets three seconds.
+The short screenplay comes in 173 words shorter. We made room for the man’s whole request to Mara by moving the phone buzz earlier and trimming a little air from the first exchange. The empty chair still gets three seconds.
 
 The short cut loses the death and salvation exchange, the Father, the two kingdoms, the scramble up the bed, the promise of paradise and the question of how to carry on after a refusal. Even the laugh changes jobs. In the full scene Jesus laughs when the man looks around his apartment to see whether he has accidentally gone to hell. In the short scene the laugh belongs to “Then hallucinate with me.” It has to be small. The fellow on the bed is scared and he’s searching the other man’s face to see whether it’s safe to keep talking.
 
@@ -232,9 +232,9 @@ Those five words give the audience a chance to remember the last person who aske
 
 ### Why spend three seconds on an empty chair?
 
-Run two edits in your head. In the first, he asks for money and the phone buzzes on the last syllable. The timing promises that the screen will show a deposit. A distressed friend pops up instead. If you get the timing just wrong, the audience laughs at her.
+Run two edits in your head. In the first, he asks “Can’t you help me right now?” and the phone buzzes on the last syllable. A viewer might expect somebody offering to bring him dinner. Instead a friend needs his ear. If you get the timing just wrong, the audience might hear her distress as the punch line.
 
-Now let him finish. Let him look at the chair. Give the viewer long enough to think, *Oh hell. Did I just watch this guy get left alone the second he asked for something expensive?*
+Now let him finish. Let him look at the chair. Give the viewer long enough to think, *Oh hell. Did I just watch this guy get left alone the second he asked for help tonight?*
 
 Then let the phone buzz.
 
@@ -256,13 +256,13 @@ That’s a lovely thing a person making a film on a tiny budget can do. Write th
 
 ### Who gets to need somebody?
 
-Mara gets one line in the short cut. She’s having a rough night of her own. Listen to the work “help me figure out how” does. She might have no money either. She could still say, “I know somebody with a spare room. Want me to call?” Or, “I’m scared too. Can we figure this out together?” The man has told her the truth about how little he has and left her room to imagine what she can offer.
+Mara gets one line in the short cut. She’s having a rough night of her own. Listen to the work “help me figure out how” does. She might have nowhere to put him up. She could still say, “I know somebody with a spare room. Want me to call?” Or, “I’m scared too. Can we figure this out together?” The man has told her what he needs tonight and left her room to imagine what she can offer.
 
-“Call me either way” gives her a way back into the room even if she’s broke. Then “I want to hear you” gives her something she came looking for in the first place.
+“Call me either way” gives her a way back into the room even if she has no idea where he can stay. Then “I want to hear you” gives her something she came looking for in the first place.
 
 Listen to where the verb *hear* travels. At the start, the man needs to know whether anybody in heaven can hear him. By the end, a woman somewhere in the city is waiting to find out whether anybody on earth can hear her. We get to watch him answer without having to disappear from his own answer.
 
-And the rent is still due. A hand on a shoulder can be an extraordinary comfort. The owner of the building can still put this man out of his home. If I were in a room full of people who believed they were the people Jesus just told him to find, I’d love to stop the film here and ask who in that room could actually cover the rent, who could bring dinner, and who had time to sit down and find out what happened to Mara.
+A hand on a shoulder can be an extraordinary comfort. The bowl is still empty. He still needs somewhere safe to sleep. If I were in a room full of people who believed they were the people Jesus just told him to find, I’d love to stop the film here and ask who could offer a bed, who could bring dinner, and who had time to sit down and find out what happened to Mara.
 
 ### The other film with a hand in it
 
@@ -274,7 +274,7 @@ The soldier gets his sight back and has to look at what he’s done. The man in 
 
 **Fifteen seconds.** Begin on the draft. Let Mara’s message play over it. Show the deletion, give him one sentence of his own and pull back to the hand. It becomes a tiny film about a text somebody almost sent.
 
-**Thirty seconds.** Start at “I can’t pay rent.” Keep the empty chair and let the friend ask her question in full. You can get some of the opening prayer back by letting the title ask it.
+**Thirty seconds.** Start at “I’m hungry.” Keep the empty chair and let the friend ask her question in full. You can get some of the opening prayer back by letting the title ask it.
 
 **Forty-five seconds.** You have room to hear the question twice, once from a man speaking into the dark and once in the way he answers his friend. Save the last thirteen seconds for him.
 
@@ -286,7 +286,7 @@ The soldier gets his sight back and has to look at what he’s done. The man in 
 
 **One more scene.** I’d cut to Mara in her kitchen halfway through recording a voice message. She’s said “Sorry to bother you” three times and started over three times. His reply comes in. She listens. Opens the fridge. Counts something on her fingers.
 
-> “I’ve got enough for both of us tonight. I’m short on rent too. Can we call those people together in the morning? And, hey, could you stay on the line while I get my coat? I really want to tell you what happened.”
+> “I’ve got enough for both of us tonight. I can’t put you up here. Can we call those people together in the morning? And, hey, could you stay on the line while I get my coat? I really want to tell you what happened.”
 
 I’d want to hear what happened.
 
@@ -298,15 +298,15 @@ I’d want to hear what happened.
 
 *Copy this direction together with the [45-second dialogue](#forty-five). For a longer adaptation, use the [full screenplay](#full) and its timings. The story also works as a sequence of held drawings with a few moving details.*
 
-> Make an original 45-second intimate night scene in the style of a hand-painted 1990s anime drama. Set it in a small rented apartment with rain on the window, a wooden chair, a bedside lamp, overdue bills, an empty bowl and a phone. Draw an adult man with messy black hair, wet eyes and a loose pale T-shirt. Draw Jesus with dark wavy hair, a beard, warm brown skin and an ordinary cream robe. Keep the faces, clothes, room geography and direction of light consistent.
+> Make an original 45-second intimate night scene in the style of a hand-painted 1990s anime drama. Set it in a small room he has to leave tonight, with rain on the window, a wooden chair, a bedside lamp, an empty bowl and a phone. Draw an adult man with messy black hair, wet eyes and a loose pale T-shirt. Draw Jesus with dark wavy hair, a beard, warm brown skin and an ordinary cream robe. Keep the faces, clothes, room geography and direction of light consistent.
 >
-> Open close on the man sitting on the bed. Catch amber light in his eye just before we see Jesus in the chair. The first question costs the man some effort. Jesus sounds like someone who has time to stay. Let the little laugh be affectionate. Give the line about rent the plain delivery of someone asking a neighbor to pass the bread.
+> Open close on the man sitting on the bed. Catch amber light in his eye just before we see Jesus in the chair. The first question costs the man some effort. Jesus sounds like someone who has time to stay. Let the little laugh be affectionate. Give the line about taking him in the plain delivery of someone asking a neighbor to pass the bread.
 >
 > Use slow camera moves across detailed drawings. Choose one moving detail per shot, such as rain tracing the glass, light shifting across an eyelid or the shiver of the phone against the table. Keep the bedroom recognizable when the chair turns up empty. Wait until the viewer has registered the absence before the phone buzzes.
 >
-> Give Mara her own voice. Hear her message and his reply as the voices of the people writing them. Show “I’m fine.” as an unsent draft, hold it long enough to read, then erase every letter. Have him ask her to help him figure out how to get food and shelter. Let him say plainly that he has the money for neither. Show a hand resting on his shoulder. Widen gently on the final line to reveal Jesus smiling behind him. Keep the man’s attention on his friend. End before we learn what she says back.
+> Give Mara her own voice. Hear her message and his reply as the voices of the people writing them. Show “I’m fine.” as an unsent draft, hold it long enough to read, then erase every letter. Have him tell her that he lacks access to food and shelter right now and ask whether she can help him figure out how to get both. Show a hand resting on his shoulder. Widen gently on the final line to reveal Jesus smiling behind him. Keep the man’s attention on his friend. End before we learn what she says back.
 >
-> Use quiet rain, sparse piano, an audible pause after the question about money and one unmistakable phone vibration. Place the English subtitles below the artwork. Set the phone text separately so it stays legible. Leave the final words to the man.
+> Use quiet rain, sparse piano, an audible pause after “Can’t you help me right now?” and one unmistakable phone vibration. Place the English subtitles below the artwork. Set the phone text separately so it stays legible. Leave the final words to the man.
 
 **A way to make the story yours.** Think of the last time you almost told someone what you needed. What did your fingers type first? What would you have had to delete? Start with those two messages. Build the room around the person who has to choose between them.
 
