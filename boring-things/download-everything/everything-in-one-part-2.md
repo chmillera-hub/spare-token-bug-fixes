@@ -1,12 +1,6308 @@
 # Everything in one file part 2 of 4
 
-This part joins 1 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 50 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- boring-things/bug-fixes/fix-62-loop-116.md
+- boring-things/bug-fixes/fix-63-loop-115.md
+- boring-things/bug-fixes/fix-64-loop-117.md
+- boring-things/bug-fixes/fix-65-free-game-dev-assets-275.md
+- boring-things/bug-fixes/fix-66-agav-681.md
+- boring-things/bug-fixes/fix-67-agent-custody-265.md
+- boring-things/bug-fixes/fix-68-openkeet-15.md
+- boring-things/bug-fixes/fix-69-continuum-1969.md
+- boring-things/bug-fixes/fix-7-repowise-5357.md
+- boring-things/bug-fixes/fix-70-maximem-synap-core-34.md
+- boring-things/bug-fixes/fix-71-security-checker-676.md
+- boring-things/bug-fixes/fix-72-social-messaging-agent-runtime-toolkit-83.md
+- boring-things/bug-fixes/fix-73-myfinances-531.md
+- boring-things/bug-fixes/fix-74-devswarm-18.md
+- boring-things/bug-fixes/fix-75-archy-786.md
+- boring-things/bug-fixes/fix-76-archy-770.md
+- boring-things/bug-fixes/fix-77-archy-769.md
+- boring-things/bug-fixes/fix-78-archy-767.md
+- boring-things/bug-fixes/fix-79-security-checker-698.md
+- boring-things/bug-fixes/fix-8-orm-lens-219.md
+- boring-things/bug-fixes/fix-80-myfinances-530.md
+- boring-things/bug-fixes/fix-81-continuum-1970.md
+- boring-things/bug-fixes/fix-82-security-checker-618.md
+- boring-things/bug-fixes/fix-83-security-checker-600.md
+- boring-things/bug-fixes/fix-84-security-checker-663.md
+- boring-things/bug-fixes/fix-85-security-checker-669.md
+- boring-things/bug-fixes/fix-86-myfinances-512.md
+- boring-things/bug-fixes/fix-87-maximem-synap-core-35.md
+- boring-things/bug-fixes/fix-88-maximem-synap-core-31.md
+- boring-things/bug-fixes/fix-89-devswarm-69.md
+- boring-things/bug-fixes/fix-9-orm-lens-221.md
+- boring-things/bug-fixes/fix-90-archy-867.md
+- boring-things/bug-fixes/fix-91-archy-849.md
+- boring-things/bug-fixes/fix-92-archy-788.md
+- boring-things/bug-fixes/fix-93-social-messaging-agent-runtime-toolkit-84.md
+- boring-things/bug-fixes/fix-94-continuum-1966.md
+- boring-things/bug-fixes/fix-95-remitsure-frontend-3.md
+- boring-things/bug-fixes/fix-96-social-messaging-agent-runtime-toolkit-90.md
+- boring-things/bug-fixes/fix-97-social-messaging-agent-runtime-toolkit-57.md
+- boring-things/bug-fixes/fix-98-social-messaging-agent-runtime-toolkit-36.md
+- boring-things/bug-fixes/fix-99-social-messaging-agent-runtime-toolkit-69.md
+- boring-things/download-everything/README.md
+- boring-things/research-program-files/README.md
+- boring-things/research-program-files/connections-scripts/README.md
+- boring-things/research-program-files/mobius-strip-calculations/README.md
+- boring-things/research-program-files/mobius-strip-calculations/packing-test/README.md
+- boring-things/research-program-files/mobius-strip-calculations/shadow-test/README.md
+- boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
+- boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-62-loop-116.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-62-loop-116.md
+
+# Fix 62: loop: session titles split a joined emoji by removing the zero width joiner
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: JimmyDi/loop
+- Bug report title: bug(coding-agent): session titles split joined emoji by removing ZWJ
+- Bug report: number 116 ([open the bug report](https://github.com/JimmyDi/loop/issues/116))
+- Project license: MIT
+- Language: TypeScript
+- Test included: yes
+- Patch file: [fixes/62-loop-116.patch](fixes/62-loop-116.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/62-loop-116.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-62-loop-116.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-62-loop-116.html
+
+## The bug
+
+The session title cleaner removed every zero width joiner character. A joined emoji such as the woman technologist emoji is two emoji held together by that character. In a title the joined emoji fell apart into two separate symbols.
+
+## The fix
+
+normalizeTitle in packages/coding-agent/src/core/titles/title-text.ts keeps the joiner between two emoji (with an optional variation selector or skin tone before the joiner) and removes the joiner everywhere else. A joiner left at the end by the byte limit is removed. The test file gains cases for four joined emoji and for stray joiners and for the byte limit. The session titles doc and CHANGELOG.md each gain a sentence.
+
+## Files changed
+
+- CHANGELOG.md
+- packages/coding-agent/src/core/titles/title-text.test.ts
+- packages/coding-agent/src/core/titles/title-text.ts
+- packages/coding-agent/src/docs/session-titles.md
+
+## How to use the fix
+
+1. Get a copy of the project JimmyDi/loop.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 62-loop-116.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 116.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot ran a plain JavaScript copy of the changed function against the new cases and the three existing cases and all passed. Nobody ran the project's tests. The byte limit can still cut a joined emoji between its parts and the title then keeps the first part only. Fixes 62 and 63 each add a line at the same spot of CHANGELOG.md. Applying both needs a small manual merge of CHANGELOG.md.
+
+## Search words
+
+loop coding-agent session title normalizeTitle ZWJ U+200D zero width joiner joined emoji split woman technologist
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index b4bfee1..65600c6 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -18,6 +18,8 @@ Notable changes across Agent, coding-agent, and Web UI are recorded here. Pendin
+ 
+ - Website: eliminate the dark gap above the homepage background on mobile.
+ 
++- Coding-agent: keep joined emoji intact in session titles; the zero width joiner is now removed only where it joins no emoji.
++
+ ## [0.6.0] - 2026-11-06
+ 
+ ### Added
+diff --git a/packages/coding-agent/src/core/titles/title-text.test.ts b/packages/coding-agent/src/core/titles/title-text.test.ts
+index bab7a25..d15474e 100644
+--- a/packages/coding-agent/src/core/titles/title-text.test.ts
++++ b/packages/coding-agent/src/core/titles/title-text.test.ts
+@@ -12,3 +12,32 @@ test("titles strip controls, collapse whitespace and preserve UTF-8 boundaries",
+   expect(validTitle({ text: "Task", source: "model", messageIndices: [2, 0] })).toBe(false);
+   expect(validTitle({ text: "Task", source: "user", messageIndices: [] })).toBe(true);
+ });
++
++test("titles keep the joiner inside a joined emoji and drop it everywhere else", () => {
++  const technologist = String.fromCodePoint(0x1f469, 0x200d, 0x1f4bb);
++  const family = String.fromCodePoint(0x1f468, 0x200d, 0x1f469, 0x200d, 0x1f467);
++  const toned = String.fromCodePoint(0x1f469, 0x1f3fd, 0x200d, 0x1f4bb);
++  const flag = String.fromCodePoint(0x1f3f3, 0xfe0f, 0x200d, 0x1f308);
++
++  for (const emoji of [technologist, family, toned, flag]) {
++    expect(normalizeTitle(emoji)).toBe(emoji);
++    expect(normalizeTitle(`Fix login ${emoji} today`)).toBe(`Fix login ${emoji} today`);
++    expect(validTitle({ text: `Fix ${emoji}`, source: "user", messageIndices: [] })).toBe(true);
++  }
++
++  // A joiner that joins no emoji is still an invisible character and is removed.
++  expect(normalizeTitle("a\u200db")).toBe("ab");
++  expect(normalizeTitle("\u200dTask\u200d")).toBe("Task");
++  expect(normalizeTitle(`${String.fromCodePoint(0x1f469)}\u200dx`)).toBe(`${String.fromCodePoint(0x1f469)}x`);
++  expect(normalizeTitle("a\u200b\u200c\u200e\u200fb")).toBe("ab");
++});
++
++test("titles cut at the byte limit never end in a dangling joiner", () => {
++  const technologist = String.fromCodePoint(0x1f469, 0x200d, 0x1f4bb);
++  // 4 bytes for the first emoji, 3 for the joiner, 4 for the second: 11 in all.
++  expect(normalizeTitle(technologist, 11)).toBe(technologist);
++  expect(normalizeTitle(technologist, 10)).toBe(String.fromCodePoint(0x1f469));
++  expect(normalizeTitle(technologist, 7)).toBe(String.fromCodePoint(0x1f469));
++  const cut = normalizeTitle(technologist, 7);
++  expect(normalizeTitle(cut)).toBe(cut);
++});
+diff --git a/packages/coding-agent/src/core/titles/title-text.ts b/packages/coding-agent/src/core/titles/title-text.ts
+index a3ddc68..7ebb05e 100644
+--- a/packages/coding-agent/src/core/titles/title-text.ts
++++ b/packages/coding-agent/src/core/titles/title-text.ts
+@@ -7,7 +7,14 @@ export function normalizeTitle(value: string, maxBytes = 120): string {
+     .replace(/\u001b\][^\u0007]*(?:\u0007|\u001b\\)/g, "")
+     .replace(/\u001b\[[0-?]*[ -/]*[@-~]/g, "")
+     .replace(
+-      /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f-\u009f\u200b-\u200f\u202a-\u202e\u2060-\u206f\ufeff]/g,
++      /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f-\u009f\u200b\u200c\u200e\u200f\u202a-\u202e\u2060-\u206f\ufeff]/g,
++      "",
++    )
++    // U+200D (zero width joiner) is what holds a joined emoji together, so it stays between
++    // two emoji (an optional variation selector or skin tone may sit before it) and goes
++    // everywhere else, where it is only an invisible character.
++    .replace(
++      /(?<!\p{Extended_Pictographic}[\ufe0f\u{1f3fb}-\u{1f3ff}]?)\u200d|\u200d(?!\p{Extended_Pictographic})/gu,
+       "",
+     )
+     .replace(/\s+/g, " ")
+@@ -19,7 +26,8 @@ export function normalizeTitle(value: string, maxBytes = 120): string {
+     if (bytes > maxBytes) break;
+     result += character;
+   }
+-  return result.trim();
++  // The byte limit can cut a joined emoji after its joiner; a joiner with nothing after it goes too.
++  return result.replace(/\u200d+$/, "").trim();
+ }
+ 
+ export function titleInputs(messages: readonly Message[]): TitleInput[] {
+diff --git a/packages/coding-agent/src/docs/session-titles.md b/packages/coding-agent/src/docs/session-titles.md
+index d2a8f93..1c034b3 100644
+--- a/packages/coding-agent/src/docs/session-titles.md
++++ b/packages/coding-agent/src/docs/session-titles.md
+@@ -55,7 +55,7 @@ The first eligible text produces a fallback immediately: up to eight whitespace-
+ 
+ The background request uses an independent context, no tools, one model turn, and a short language-aware instruction. The model API is reached through the existing Agent loop and injected model runtime. No title request, response, tool result, or token usage is added to the main conversation; the auxiliary request has its own provider token cost.
+ 
+-Accepted titles are normalized to one line, stripped of terminal/invisible controls, capped at 120 UTF-8 bytes without splitting code points, and saved in the existing JSONL header. Storage writes serialize with model changes and history commits, preserving both. Title-only changes do not alter activity timestamps. A fallback display event can precede its storage write; model/manual title events follow persistence.
++Accepted titles are normalized to one line, stripped of terminal/invisible controls, capped at 120 UTF-8 bytes without splitting code points, and saved in the existing JSONL header. A zero width joiner (U+200D) is kept only between two emoji, where it forms a joined emoji such as the woman-technologist emoji; anywhere else it is removed like the other invisible characters, and a joiner left at the end by the byte cap is removed too. Storage writes serialize with model changes and history commits, preserving both. Title-only changes do not alter activity timestamps. A fallback display event can precede its storage write; model/manual title events follow persistence.
+ 
+ New text supersedes in-flight automatic work; all-prompts starts a new revision, while first-prompt does not automatically retry. Manual rename, explicit refresh, model switching, cancellation, runtime replacement, and disposal invalidate older work. Stale completions cannot become the accepted title. The Web backend also cancels and drains titles before provider reconfiguration or project disposal.
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-63-loop-115.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-63-loop-115.md
+
+# Fix 63: loop: a stale clipboard result overwrites the latest copy status
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: JimmyDi/loop
+- Bug report title: bug(web): stale clipboard results overwrite the latest copy status
+- Bug report: number 115 ([open the bug report](https://github.com/JimmyDi/loop/issues/115))
+- Project license: MIT
+- Language: TypeScript (React)
+- Test included: yes
+- Patch file: [fixes/63-loop-115.patch](fixes/63-loop-115.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/63-loop-115.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-63-loop-115.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-63-loop-115.html
+
+## The bug
+
+When two copy operations finished out of order the older one replaced the feedback of the newer one. The page could announce a failed copy even though the latest copy succeeded.
+
+## The fix
+
+The useCopy hook in packages/web-ui/src/frontend/hooks/useCopy.ts counts copy operations. Only the most recent operation sets the status and schedules the reset timer. A completion after unmount does nothing. The rich clipboard fallback is unchanged. The test file gains a test with two deferred clipboard promises that finish out of order and a test for a completion after unmount. CHANGELOG.md gains a line.
+
+## Files changed
+
+- CHANGELOG.md
+- packages/web-ui/src/frontend/hooks/useCopy.test.tsx
+- packages/web-ui/src/frontend/hooks/useCopy.ts
+
+## How to use the fix
+
+1. Get a copy of the project JimmyDi/loop.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 63-loop-115.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 115.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Nobody ran the new tests. The two new tests use a helper that the chatbot wrote for the test file and the helper may need small changes to run under the project's test setup. Fixes 62 and 63 each add a line at the same spot of CHANGELOG.md. Applying both needs a small manual merge of CHANGELOG.md.
+
+## Search words
+
+loop web-ui useCopy clipboard stale result out of order copyFailed copied revision counter unmount timer
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index b4bfee1..aa97596 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -18,6 +18,8 @@ Notable changes across Agent, coding-agent, and Web UI are recorded here. Pendin
+ 
+ - Website: eliminate the dark gap above the homepage background on mobile.
+ 
++- Web UI: keep copy feedback on the latest copy; an older copy that finishes late no longer replaces it, and none schedules a reset after unmount.
++
+ ## [0.6.0] - 2026-11-06
+ 
+ ### Added
+diff --git a/packages/web-ui/src/frontend/hooks/useCopy.test.tsx b/packages/web-ui/src/frontend/hooks/useCopy.test.tsx
+index 07e0a66..32aec4d 100644
+--- a/packages/web-ui/src/frontend/hooks/useCopy.test.tsx
++++ b/packages/web-ui/src/frontend/hooks/useCopy.test.tsx
+@@ -1,4 +1,4 @@
+-import { expect, test } from "vitest";
++import { expect, test, vi } from "vitest";
+ import { Window } from "happy-dom";
+ 
+ test("copy hook reports clipboard failure without throwing into the UI", async () => {
+@@ -85,3 +85,98 @@ test("rich clipboard failure falls back to readable plain text", async () => {
+     await window.happyDOM.close();
+   }
+ });
++
++function deferred() {
++  let resolve!: () => void;
++  let reject!: (error: Error) => void;
++  const promise = new Promise<void>((res, rej) => {
++    resolve = res;
++    reject = rej;
++  });
++  return { promise, resolve, reject };
++}
++
++async function withClipboard(
++  writeText: (text: string) => Promise<void>,
++  run: (hooks: typeof import("@testing-library/react/pure")) => Promise<void>,
++) {
++  const window = new Window();
++  const previous = {
++    window: globalThis.window,
++    document: globalThis.document,
++    navigator: globalThis.navigator,
++  };
++  Object.assign(globalThis, { window, document: window.document });
++  Object.defineProperty(globalThis, "navigator", {
++    configurable: true,
++    value: { userAgent: window.navigator.userAgent, clipboard: { writeText } },
++  });
++  const hooks = await import("@testing-library/react/pure");
++  try {
++    await run(hooks);
++  } finally {
++    hooks.cleanup();
++    Object.assign(globalThis, { window: previous.window, document: previous.document });
++    Object.defineProperty(globalThis, "navigator", {
++      configurable: true,
++      value: previous.navigator,
++    });
++    await window.happyDOM.close();
++  }
++}
++
++test("an older copy finishing late does not replace the latest copy status", async () => {
++  const pending = { first: deferred(), second: deferred() };
++  await withClipboard(
++    (text) => pending[text as "first" | "second"].promise,
++    async ({ renderHook, act }) => {
++      const { useCopy } = await import("./useCopy");
++      const { result } = renderHook(useCopy);
++
++      let first!: Promise<void>;
++      let second!: Promise<void>;
++      act(() => {
++        first = result.current.copy("first");
++        second = result.current.copy("second");
++      });
++
++      await act(async () => {
++        pending.second.resolve();
++        await second;
++      });
++      expect(result.current.status).toBe("copied");
++
++      await act(async () => {
++        pending.first.reject(new Error("Denied"));
++        await first;
++      });
++      expect(result.current.status).toBe("copied");
++    },
++  );
++});
++
++test("a copy that finishes after unmount schedules no reset timer", async () => {
++  const pending = deferred();
++  await withClipboard(
++    () => pending.promise,
++    async ({ renderHook, act }) => {
++      const { useCopy } = await import("./useCopy");
++      const { result, unmount } = renderHook(useCopy);
++
++      let copy!: Promise<void>;
++      act(() => {
++        copy = result.current.copy("late");
++      });
++      unmount();
++
++      const timers = vi.spyOn(globalThis, "setTimeout");
++      try {
++        pending.resolve();
++        await copy;
++        expect(timers.mock.calls.filter(([, delay]) => delay === 1600)).toHaveLength(0);
++      } finally {
++        timers.mockRestore();
++      }
++    },
++  );
++});
+diff --git a/packages/web-ui/src/frontend/hooks/useCopy.ts b/packages/web-ui/src/frontend/hooks/useCopy.ts
+index 1fac8e1..146d16b 100644
+--- a/packages/web-ui/src/frontend/hooks/useCopy.ts
++++ b/packages/web-ui/src/frontend/hooks/useCopy.ts
+@@ -3,12 +3,23 @@ import { useEffect, useRef, useState } from "react";
+ export const useCopy = () => {
+   const [status, setStatus] = useState<"copy" | "copied" | "copyFailed">("copy");
+   const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
++  // Counts copy operations, so a completion can tell whether a newer copy started after it.
++  const revision = useRef(0);
++  const disposed = useRef(false);
+ 
+-  useEffect(() => () => clearTimeout(timer.current), []);
++  useEffect(() => {
++    disposed.current = false;
++    return () => {
++      disposed.current = true;
++      clearTimeout(timer.current);
++    };
++  }, []);
+ 
+   const copy = async (text: string, html?: string) => {
++    const mine = ++revision.current;
+     clearTimeout(timer.current);
+ 
++    let outcome: "copied" | "copyFailed";
+     try {
+       if (html && typeof ClipboardItem !== "undefined" && navigator.clipboard.write) {
+         try {
+@@ -22,11 +33,15 @@ export const useCopy = () => {
+           await navigator.clipboard.writeText(text);
+         }
+       } else await navigator.clipboard.writeText(text);
+-      setStatus("copied");
++      outcome = "copied";
+     } catch {
+-      setStatus("copyFailed");
++      outcome = "copyFailed";
+     }
+ 
++    // Only the most recent copy reports and schedules the reset: an older one finishing late
++    // must not replace the newer feedback, and nothing is scheduled after unmount.
++    if (disposed.current || mine !== revision.current) return;
++    setStatus(outcome);
+     timer.current = setTimeout(() => setStatus("copy"), 1600);
+   };
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-64-loop-117.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-64-loop-117.md
+
+# Fix 64: loop: cleaning a session title removes the visible text between two terminal escape sequences
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: JimmyDi/loop
+- Bug report title: bug(coding-agent): OSC stripping removes visible text between escape sequences
+- Bug report: number 117 ([open the bug report](https://github.com/JimmyDi/loop/issues/117))
+- Project license: MIT
+- Language: TypeScript
+- Test included: yes
+- Patch file: [fixes/64-loop-117.patch](fixes/64-loop-117.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/64-loop-117.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-64-loop-117.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-64-loop-117.html
+
+## The bug
+
+The session title cleaner strips terminal title sequences (OSC sequences). When two such sequences ended with the ESC-backslash terminator the pattern ran from the start of the first sequence to the end of the second one. The ordinary text between the two sequences was deleted.
+
+## The fix
+
+The first pattern in normalizeTitle in packages/coding-agent/src/core/titles/title-text.ts no longer lets the body of a sequence hold an ESC character. Each sequence now ends at its own terminator. The test file gains cases for repeated ESC-backslash terminators and for mixed terminators. CHANGELOG.md gains a line.
+
+## Files changed
+
+- CHANGELOG.md
+- packages/coding-agent/src/core/titles/title-text.test.ts
+- packages/coding-agent/src/core/titles/title-text.ts
+
+## How to use the fix
+
+1. Get a copy of the project JimmyDi/loop.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 64-loop-117.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 117.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot checked the new pattern with a scratch script against the new cases and the existing case. Nobody ran the project's tests. Fixes 62 and 64 change neighbouring lines of the same function and the same test file and fixes 62 and 63 and 64 each add a line at the same spot of CHANGELOG.md. Applying more than one needs a small manual merge.
+
+## Search words
+
+loop coding-agent normalizeTitle OSC escape sequence ESC backslash string terminator ST greedy visible text removed
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index b4bfee1..f052653 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -18,6 +18,8 @@ Notable changes across Agent, coding-agent, and Web UI are recorded here. Pendin
+ 
+ - Website: eliminate the dark gap above the homepage background on mobile.
+ 
++- Coding-agent: keep the visible text between two terminal title (OSC) sequences when a session title is cleaned.
++
+ ## [0.6.0] - 2026-11-06
+ 
+ ### Added
+diff --git a/packages/coding-agent/src/core/titles/title-text.test.ts b/packages/coding-agent/src/core/titles/title-text.test.ts
+index bab7a25..ce91165 100644
+--- a/packages/coding-agent/src/core/titles/title-text.test.ts
++++ b/packages/coding-agent/src/core/titles/title-text.test.ts
+@@ -12,3 +12,16 @@ test("titles strip controls, collapse whitespace and preserve UTF-8 boundaries",
+   expect(validTitle({ text: "Task", source: "model", messageIndices: [2, 0] })).toBe(false);
+   expect(validTitle({ text: "Task", source: "user", messageIndices: [] })).toBe(true);
+ });
++
++test("titles keep the visible text between two OSC sequences", () => {
++  const esc = String.fromCharCode(27);
++  const st = `${esc}\\`;
++  const bel = String.fromCharCode(7);
++  const osc = (terminator: string) => `${esc}]0;hidden${terminator}`;
++
++  expect(normalizeTitle(`${osc(st)}Keep me${osc(st)} visible`)).toBe("Keep me visible");
++  expect(normalizeTitle(`${osc(bel)}Keep me${osc(bel)} visible`)).toBe("Keep me visible");
++  expect(normalizeTitle(`${osc(bel)}Keep me${osc(st)} visible`)).toBe("Keep me visible");
++  expect(normalizeTitle(`${osc(st)}Keep me${osc(bel)} visible`)).toBe("Keep me visible");
++  expect(normalizeTitle(`${osc(st)}${esc}[31mRed${esc}[0m${osc(st)} text`)).toBe("Red text");
++});
+diff --git a/packages/coding-agent/src/core/titles/title-text.ts b/packages/coding-agent/src/core/titles/title-text.ts
+index a3ddc68..78168eb 100644
+--- a/packages/coding-agent/src/core/titles/title-text.ts
++++ b/packages/coding-agent/src/core/titles/title-text.ts
+@@ -4,7 +4,9 @@ import type { SessionTitle, TitleInput } from "./types";
+ 
+ export function normalizeTitle(value: string, maxBytes = 120): string {
+   const clean = value
+-    .replace(/\u001b\][^\u0007]*(?:\u0007|\u001b\\)/g, "")
++    // An OSC sequence runs to its own terminator, BEL or ESC-backslash, and no further: the body
++    // may not hold an ESC, or one sequence would swallow the visible text up to a later terminator.
++    .replace(/\u001b\][^\u0007\u001b]*(?:\u0007|\u001b\\)/g, "")
+     .replace(/\u001b\[[0-?]*[ -/]*[@-~]/g, "")
+     .replace(
+       /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f-\u009f\u200b-\u200f\u202a-\u202e\u2060-\u206f\ufeff]/g,
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-65-free-game-dev-assets-275.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-65-free-game-dev-assets-275.md
+
+# Fix 65: Free-Game-Dev-Assets: the link check reports a short server outage as dead links
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: TMHSDigital/Free-Game-Dev-Assets
+- Bug report title: Link check reports transient 5xx answers (GitHub outage) as dead links
+- Bug report: number 275 ([open the bug report](https://github.com/TMHSDigital/Free-Game-Dev-Assets/issues/275))
+- Project license: CC0-1.0
+- Language: JavaScript
+- Test included: yes
+- Patch file: [fixes/65-free-game-dev-assets-275.patch](fixes/65-free-game-dev-assets-275.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/65-free-game-dev-assets-275.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-65-free-game-dev-assets-275.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-65-free-game-dev-assets-275.html
+
+## The bug
+
+The weekly link check counted every answer from 400 up as a dead link. During a short GitHub outage 70 entries answered 504 and the report listed all 70 as dead. A recheck the same day found all 70 alive. The one real problem in the report was easy to miss.
+
+## The fix
+
+classify in site/lib/link-check.mjs returns the kind unavailable for 502 and 503 and 504. site/check-links.mjs retries such an answer once and lists the entries in a collapsed section named Server unavailable that does not count as a problem. When one host answered that way for more than one entry the section starts with one summary line for the host. site/lib/lib.test.mjs gains checks for 502 and 503 and 504 and for codes that stay dead.
+
+## Files changed
+
+- site/check-links.mjs
+- site/lib/lib.test.mjs
+- site/lib/link-check.mjs
+
+## How to use the fix
+
+1. Get a copy of the project TMHSDigital/Free-Game-Dev-Assets.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 65-free-game-dev-assets-275.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 275.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report suggests an optional second retry after about 30 seconds. The fix keeps the existing single immediate retry and adds no delay. A licence page that answers 502 or 503 or 504 is no longer reported as dead and is not listed anywhere. Code 500 still counts as dead because the bug report names only 502 and 503 and 504. The chatbot checked the rule with a scratch script and checked the syntax of the three files with node --check. Nobody ran the project's tests.
+
+## Search words
+
+Free-Game-Dev-Assets link check classify 502 503 504 transient outage dead links unavailable could not check GitHub
+
+## The full patch
+
+`````diff
+diff --git a/site/check-links.mjs b/site/check-links.mjs
+index e535ce1..b399a9c 100644
+--- a/site/check-links.mjs
++++ b/site/check-links.mjs
+@@ -8,6 +8,9 @@
+  * - stale: `verified` is older than --stale-days (365 by default)
+  * - blocked: 401/403/429, which is usually a site refusing robots rather
+  *   than a dead link; listed for a manual check, never counted as a problem
++ * - unavailable: 502/503/504, a gateway or server that is down at that
++ *   moment (an outage of one host hits every entry on it); retried once,
++ *   then listed as not checked this run, never counted as a problem
+  * - maintenance: a github.com source whose repository is archived or has had
+  *   no push in three years while its `maintenance` field does not say so, or
+  *   the other way round. Uses the GitHub API; set GITHUB_TOKEN to lift the
+@@ -84,7 +87,9 @@ async function run(entries) {
+         let r = await check(entries[i]);
+         // One retry for anything that did not answer cleanly, except a full
+         // 20 s timeout: a second one would cost a worker 40 s per dead host.
+-        if (r.kind === "dead" && !r.timedOut) r = await check(entries[i]);
++        // A 502/503/504 gets the same single retry; an outage that lasts is
++        // then reported as "could not check", not as dead.
++        if ((r.kind === "dead" && !r.timedOut) || r.kind === "unavailable") r = await check(entries[i]);
+         // A refusal is not retried, and the checker never poses as a browser:
+         // a host that refuses scripts goes on the manual list (config.json).
+         results[i] = r;
+@@ -131,6 +136,11 @@ const stale = entries.filter((e) => e.verified && e.verified < cutoff);
+ const line = (r) => `- [ ] [\`${r.id}\`](${REPO}/blob/main/${r.rel}): ${reportUrl(r.url)}${r.detail ? ` (${r.detail})` : ""}`;
+ 
+ const dead = pick("dead");
++// The host answered 502, 503 or 504: listed so nobody has to guess, not counted as a problem.
++const unavailable = pick("unavailable");
++const outageHosts = [...unavailable.reduce((m, r) => m.set(new URL(r.url).hostname, (m.get(new URL(r.url).hostname) || 0) + 1), new Map())]
++  .filter(([, n]) => n > 1)
++  .map(([host, n]) => `${host} answered 5xx for ${n} entries: likely an outage.`);
+ const moved = pick("moved");
+ const refused = pick("blocked");
+ const blocked = refused.filter((r) => !manualHostReason(r.url, MANUAL_HOSTS));
+@@ -167,6 +177,14 @@ const report = [
+   "",
+   ...(skipped.length ? skipped.map(line) : ["None."]),
+   "",
++  `<details><summary>Server unavailable (${unavailable.length}): answered 502, 503 or 504, so the link could not be checked this run</summary>`,
++  "",
++  ...outageHosts,
++  ...(outageHosts.length ? [""] : []),
++  ...(unavailable.length ? unavailable.map(line) : ["None."]),
++  "",
++  "</details>",
++  "",
+   `<details><summary>Refused the checker (${blocked.length}): usually bot blocking, check by hand</summary>`,
+   "",
+   ...(blocked.length ? blocked.map(line) : ["None."]),
+diff --git a/site/lib/lib.test.mjs b/site/lib/lib.test.mjs
+index 9794eb5..46304cb 100644
+--- a/site/lib/lib.test.mjs
++++ b/site/lib/lib.test.mjs
+@@ -890,6 +890,14 @@ eq("same .co.uk site is ok", classify("https://a.co.uk/x", 200, "https://www.a.c
+ eq("github repo transfer is moved", classify("https://github.com/a/b", 200, "https://github.com/c/b").kind, "moved");
+ eq("403 is blocked", classify("https://a.test/", 403, "https://a.test/").kind, "blocked");
+ eq("404 is dead", classify("https://a.test/", 404, "https://a.test/").kind, "dead");
++// #275: a gateway or server that is down for a moment is not a dead link.
++for (const status of [502, 503, 504]) {
++  eq(`${status} is unavailable, not dead`, classify("https://github.com/a/b", status, "https://github.com/a/b").kind, "unavailable");
++  eq(`${status} keeps its status in the detail`, classify("https://github.com/a/b", status, "https://github.com/a/b").detail, `HTTP ${status}`);
++}
++for (const status of [400, 404, 410, 451, 500, 501]) {
++  eq(`${status} is still dead`, classify("https://a.test/", status, "https://a.test/").kind, "dead");
++}
+ eq("report url is an inert code span", reportUrl("https://a.test/@x](y)`z"), "`https://a.test/@x](y)%60z`");
+ 
+ // #64: one entry walker; hidden and scratch folders are not entries.
+diff --git a/site/lib/link-check.mjs b/site/lib/link-check.mjs
+index 3c2be31..0b0c325 100644
+--- a/site/lib/link-check.mjs
++++ b/site/lib/link-check.mjs
+@@ -57,9 +57,14 @@ export function evidenceUrls(evidence) {
+ /** owner/repo of a github.com URL, lowercased. A transferred repository redirects within github.com. */
+ export const repoOf = (url) => new URL(url).pathname.split("/").slice(1, 3).join("/").toLowerCase();
+ 
+-/** What a finished request says about an entry. */
++/**
++ * What a finished request says about an entry. A 502, 503 or 504 means a
++ * gateway or the server was unavailable at that moment, not that the page is
++ * gone: one host's short outage would otherwise report every entry on it as dead.
++ */
+ export function classify(entryUrl, status, finalUrl) {
+   if ([401, 403, 429].includes(status)) return { kind: "blocked", detail: `HTTP ${status}` };
++  if ([502, 503, 504].includes(status)) return { kind: "unavailable", detail: `HTTP ${status}` };
+   if (status >= 400) return { kind: "dead", detail: `HTTP ${status}` };
+   const from = siteOf(new URL(entryUrl).hostname);
+   const to = siteOf(new URL(finalUrl).hostname);
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-66-agav-681.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-66-agav-681.md
+
+# Fix 66: agav: /undo with a mistyped argument reverts a file
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: prapaa-ai/agav
+- Bug report title: fix(commands): reject unknown /undo arguments before reverting files
+- Bug report: number 681 ([open the bug report](https://github.com/prapaa-ai/agav/issues/681))
+- Project license: Apache-2.0
+- Language: TypeScript
+- Test included: yes
+- Patch file: [fixes/66-agav-681.patch](fixes/66-agav-681.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/66-agav-681.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-66-agav-681.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-66-agav-681.html
+
+## The bug
+
+The /undo command treated any unknown argument as a plain undo. A typo such as /undo lsit (meant as /undo list) reverted the last file change.
+
+## The fix
+
+source/commands/undo.ts now accepts only empty input (undo) or list (show the tracked changes). Any other argument returns the usage text and reverts nothing. The usage text now names list. A new file source/__tests__/commands.undo.test.ts checks unknown arguments and empty input and list.
+
+## Files changed
+
+- source/__tests__/commands.undo.test.ts
+- source/commands/undo.ts
+
+## How to use the fix
+
+1. Get a copy of the project prapaa-ai/agav.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 66-agav-681.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 681.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The patch is written against the branch named beta because the bug report names beta as the target. The match for list is exact so /undo List also returns the usage text. Nobody ran the tests. The chatbot parsed both files with the TypeScript parser and found no syntax error.
+
+## Search words
+
+agav /undo unknown argument typo lsit reverts file performUndo usage list slash command
+
+## The full patch
+
+`````diff
+diff --git a/source/__tests__/commands.undo.test.ts b/source/__tests__/commands.undo.test.ts
+new file mode 100644
+index 0000000..bee4a82
+--- /dev/null
++++ b/source/__tests__/commands.undo.test.ts
+@@ -0,0 +1,54 @@
++import { describe, it, expect, beforeEach, vi } from "vitest";
++
++vi.mock("../utils/undo.js", () => ({
++  performUndo: vi.fn(),
++  hasUndo: vi.fn(),
++  getUndoStack: vi.fn(),
++}));
++
++import { getUndoStack, hasUndo, performUndo } from "../utils/undo.js";
++import { undoCommand } from "../commands/undo.js";
++import type { CommandContext } from "../commands/types.js";
++
++const performUndoMock = vi.mocked(performUndo);
++const hasUndoMock = vi.mocked(hasUndo);
++const getUndoStackMock = vi.mocked(getUndoStack);
++const context = {} as CommandContext;
++
++describe("commands/undo", () => {
++  beforeEach(() => {
++    vi.clearAllMocks();
++    hasUndoMock.mockReturnValue(true);
++    performUndoMock.mockResolvedValue({ path: "src/a.ts", tool: "edit" });
++    getUndoStackMock.mockReturnValue([{ path: "src/a.ts", tool: "edit", timestamp: Date.now() }]);
++  });
++
++  it.each(["lsit", "List", "list all", "1", "--help"])("returns usage for the unknown argument %j and reverts nothing", async (args) => {
++    const result = await undoCommand.execute(args, context);
++
++    expect(result).toMatchObject({ type: "message" });
++    expect((result as { text: string }).text).toContain(`Unknown argument "${args}"`);
++    expect((result as { text: string }).text).toContain("Usage: /undo [list]");
++    expect(performUndoMock).not.toHaveBeenCalled();
++    expect(hasUndoMock).not.toHaveBeenCalled();
++  });
++
++  it.each(["", "   ", "\n"])("reverts the last change for empty input %j", async (args) => {
++    const result = await undoCommand.execute(args, context);
++
++    expect(performUndoMock).toHaveBeenCalledTimes(1);
++    expect(result).toEqual({ type: "message", text: "Reverted edit on src/a.ts" });
++  });
++
++  it.each(["list", "  list  "])("lists the tracked changes for %j without reverting", async (args) => {
++    const result = await undoCommand.execute(args, context);
++
++    expect(performUndoMock).not.toHaveBeenCalled();
++    expect((result as { text: string }).text).toContain("Undo stack:");
++    expect((result as { text: string }).text).toContain("src/a.ts");
++  });
++
++  it("names list in its usage", () => {
++    expect(undoCommand.usage).toContain("list");
++  });
++});
+diff --git a/source/commands/undo.ts b/source/commands/undo.ts
+index 380e540..05486d6 100644
+--- a/source/commands/undo.ts
++++ b/source/commands/undo.ts
+@@ -1,14 +1,23 @@
+ import type { SlashCommand, CommandResult } from "./types.js"
+ import { performUndo, hasUndo, getUndoStack } from "../utils/undo.js"
+ 
++const USAGE =
++  "Usage: /undo [list]\n\nRestores the previous version of the last file modified by the agent.\n`/undo list` shows the tracked changes without reverting anything.\nOnly tracks file writes and edits from the current session."
++
+ /** Revert the most recent tracked file change. */
+ export const undoCommand: SlashCommand = {
+   name: "undo",
+   description: "Revert the last file change",
+   autoSubmit: true,
+-  usage: "Usage: /undo\n\nRestores the previous version of the last file modified by the agent.\nOnly tracks file writes and edits from the current session.",
++  usage: USAGE,
+   async execute(args: string): Promise<CommandResult> {
+-    if (args.trim() === "list") {
++    const arg = args.trim()
++    // Only a bare `/undo` reverts. A typo such as `/undo lsit` must not cost a file its last change.
++    if (arg !== "" && arg !== "list") {
++      return { type: "message", text: `Unknown argument "${arg}".\n\n${USAGE}` }
++    }
++
++    if (arg === "list") {
+       const stack = getUndoStack()
+       if (stack.length === 0) {
+         return { type: "message", text: "No changes to undo." }
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-67-agent-custody-265.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-67-agent-custody-265.md
+
+# Fix 67: agent-custody: door receipts are exported to OpenTelemetry as CLIENT spans
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: svayatta/agent-custody
+- Bug report title: OTel: export door receipts as SERVER spans, not CLIENT
+- Bug report: number 265 ([open the bug report](https://github.com/svayatta/agent-custody/issues/265))
+- Project license: Apache-2.0
+- Language: TypeScript
+- Test included: yes
+- Patch file: [fixes/67-agent-custody-265.patch](fixes/67-agent-custody-265.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/67-agent-custody-265.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-67-agent-custody-265.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-67-agent-custody-265.html
+
+## The bug
+
+Every receipt was exported as a span of kind 3 (CLIENT: the agent calling out). A door receipt records an inbound request to the business's own site or API. The span for a door receipt should be kind 2 (SERVER).
+
+## The fix
+
+packages/receipts/src/otel.ts sets kind 2 when the receipt's issuer kind is door and keeps kind 3 for every other issuer. The comment beside the line is updated. packages/receipts/test/otel.test.ts gains a case that checks the kind for a door receipt and for four other issuer kinds.
+
+## Files changed
+
+- packages/receipts/src/otel.ts
+- packages/receipts/test/otel.test.ts
+
+## How to use the fix
+
+1. Get a copy of the project svayatta/agent-custody.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 67-agent-custody-265.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 265.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Nobody ran the tests (bun run ci). The chatbot parsed both files with the TypeScript parser and found no syntax error. The new test builds a minimal receipt by hand in the same way the neighbouring test does.
+
+## Search words
+
+agent-custody OpenTelemetry OTel otel.ts span kind SERVER CLIENT door receipt inbound request kind 2
+
+## The full patch
+
+`````diff
+diff --git a/packages/receipts/src/otel.ts b/packages/receipts/src/otel.ts
+index 0f85b9e..c200dcf 100644
+--- a/packages/receipts/src/otel.ts
++++ b/packages/receipts/src/otel.ts
+@@ -71,7 +71,8 @@ export function spanFor(p: ReceiptPredicate, bundle: ReceiptBundle, serviceName:
+                 traceId,
+                 spanId: traceId.slice(0, 16),
+                 name: reconciliation ? `${p.tool.name} reconciliation` : `${p.tool.name}`,
+-                kind: 3, // CLIENT: the agent calling out
++                // SERVER for a door receipt: an inbound request to the business's own site or API. CLIENT for every other issuer: the agent calling out
++                kind: p.issuer.kind === "door" ? 2 : 3,
+                 startTimeUnixNano: start.toString(),
+                 endTimeUnixNano: (end > start ? end : start).toString(),
+                 attributes,
+diff --git a/packages/receipts/test/otel.test.ts b/packages/receipts/test/otel.test.ts
+index 91e90fa..5224e81 100644
+--- a/packages/receipts/test/otel.test.ts
++++ b/packages/receipts/test/otel.test.ts
+@@ -100,4 +100,12 @@ describe("OpenTelemetry export", () => {
+     expect(span({ status: "executed", result: null, resultDigest: "x", provenance: "claimed" }).traceId).toBe("0f1e2d3c4b5a69788796a5b4c3d2e1f0");
+     expect(() => otlpExporter({ url: "http://127.0.0.1:1", headersEnv: { authorization: "NOT_SET_ANYWHERE_OTEL" } })).toThrow(/NOT_SET_ANYWHERE_OTEL/);
+   });
++
++  it("a door receipt is a SERVER span (kind 2); every other issuer stays a CLIENT span (kind 3)", () => {
++    const base = { receiptId: "0f1e2d3c-4b5a-6978-8796-a5b4c3d2e1f0", timestamp: "2026-09-08T10:00:00.000Z", principal: { id: null, provenance: "claimed" as const }, agent: { id: "a", provenance: "claimed" as const }, session: { id: null, toolUseId: null, provenance: "claimed" as const }, model: { id: null, provenance: "claimed" as const }, tool: { name: "t", provenance: "claimed" as const }, request: { args: {}, argsDigest: "d", provenance: "claimed" as const }, facts: {}, policy: null, execution: { status: "executed", result: null, resultDigest: "x", provenance: "claimed" } };
++    const bundle = { envelope: { payloadType: "", payload: "", signatures: [] }, treeHead: { payloadType: "", payload: "", signatures: [] }, inclusion: { leafIndex: 3, treeSize: 4, hashes: [] } };
++    const kindOf = (issuerKind: string) => (spanFor({ ...base, issuer: { kind: issuerKind, keyid: "k", version: "0" } } as any, bundle, "svc") as any).resourceSpans[0].scopeSpans[0].spans[0].kind;
++    expect(kindOf("door")).toBe(2);
++    for (const other of ["sdk", "gateway", "egress", "guardian"]) expect(kindOf(other), other).toBe(3);
++  });
+ });
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-68-openkeet-15.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-68-openkeet-15.md
+
+# Fix 68: OpenKeet: a newly added document is not ticked when building an interview pack
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Jigsaw777/OpenKeet
+- Bug report title: New documents aren't ticked when building an interview pack
+- Bug report: number 15 ([open the bug report](https://github.com/Jigsaw777/OpenKeet/issues/15))
+- Project license: MIT
+- Language: TypeScript (React)
+- Test included: yes
+- Patch file: [fixes/68-openkeet-15.patch](fixes/68-openkeet-15.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/68-openkeet-15.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-68-openkeet-15.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-68-openkeet-15.html
+
+## The bug
+
+On the Prepare page a person adds a resume and then a job description. Only the resume was ticked under Use these documents. The job description was left out of the interview pack unless the person noticed and ticked the box.
+
+## The fix
+
+A new file apps/desktop/src/prep-sources.ts holds reconcileSources: a document seen for the first time is ticked and an unticked document stays unticked and a removed document leaves the selection. apps/desktop/src/prep.tsx remembers the document ids already handled and calls the helper whenever the list of documents changes. A new file apps/desktop/tests/prep-sources.test.ts covers the three cases from the bug report.
+
+## Files changed
+
+- apps/desktop/src/prep-sources.ts
+- apps/desktop/src/prep.tsx
+- apps/desktop/tests/prep-sources.test.ts
+
+## How to use the fix
+
+1. Get a copy of the project Jigsaw777/OpenKeet.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 68-openkeet-15.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 15.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The helper file and the test file are both written by the chatbot. The chatbot ran those two files in a scratch folder with the project's own test command line (node --experimental-strip-types --test) and all five tests passed. No other project code was run and the app itself was not started. The effect now reacts to the list of document ids and not only to the number of documents.
+
+## Search words
+
+OpenKeet Prepare page interview pack Use these documents new document not ticked sources selection prep.tsx useEffect
+
+## The full patch
+
+`````diff
+diff --git a/apps/desktop/src/prep-sources.ts b/apps/desktop/src/prep-sources.ts
+new file mode 100644
+index 0000000..f64dbf9
+--- /dev/null
++++ b/apps/desktop/src/prep-sources.ts
+@@ -0,0 +1,14 @@
++/**
++ * Which documents are ticked for an interview pack after the document list changed.
++ *
++ * - A document seen for the first time is ticked.
++ * - A document that was unticked stays unticked when another one is added.
++ * - A document that is gone leaves the selection.
++ *
++ * `seen` holds the ids already handled by an earlier call; the caller adds `available` to it afterwards.
++ */
++export function reconcileSources(current: readonly string[], seen: ReadonlySet<string>, available: readonly string[]): string[] {
++  const kept = current.filter(id => available.includes(id));
++  const fresh = available.filter(id => !seen.has(id) && !kept.includes(id));
++  return [...kept, ...fresh];
++}
+diff --git a/apps/desktop/src/prep.tsx b/apps/desktop/src/prep.tsx
+index 5d5b266..b5263fa 100644
+--- a/apps/desktop/src/prep.tsx
++++ b/apps/desktop/src/prep.tsx
+@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
+ import type { ChangeEvent, FormEvent, ReactNode } from "react";
+ import { invoke } from "@tauri-apps/api/core";
+ import { Empty, Icon } from "./components";
++import { reconcileSources } from "./prep-sources";
+ 
+ // Mirrors copilot_core::prep (serde snake_case).
+ export type DocKind = "resume" | "job_description" | "project_note" | "manual";
+@@ -149,7 +150,16 @@ export function PreparePage({ prep, enabled, aiReady, review, startPractice, pre
+   const [community, setCommunity] = useState<string[]>([]);
+   const [selected, setSelected] = useState<string | null>(null);
+   useEffect(() => { if (presetCommunity) setCommunity(current => current.includes(presetCommunity) ? current : [...current, presetCommunity]); }, [presetCommunity]);
+-  useEffect(() => { if (data) setSources(current => current.length ? current.filter(id => data.sources.some(s => s.id === id)) : data.sources.map(s => s.id)); }, [data?.sources.length]);
++  // Document ids this effect has handled. A new document is ticked once; one the user unticked stays unticked.
++  const seenSources = useRef(new Set<string>());
++  const sourceIds = data?.sources.map(s => s.id).join("\n");
++  useEffect(() => {
++    if (!data) return;
++    const available = data.sources.map(s => s.id);
++    const seen = new Set(seenSources.current);
++    setSources(current => reconcileSources(current, seen, available));
++    for (const id of available) seenSources.current.add(id);
++  }, [sourceIds]);
+   const pack = data?.packs.find(p => p.id === (selected ?? data?.packs[0]?.id)) ?? null;
+   const unreviewed = data?.claims.filter(c => c.state === "extracted_unreviewed").length ?? 0;
+ 
+diff --git a/apps/desktop/tests/prep-sources.test.ts b/apps/desktop/tests/prep-sources.test.ts
+new file mode 100644
+index 0000000..0bc00a9
+--- /dev/null
++++ b/apps/desktop/tests/prep-sources.test.ts
+@@ -0,0 +1,45 @@
++import { strict as assert } from "node:assert";
++import test from "node:test";
++import { reconcileSources } from "../src/prep-sources.ts";
++
++/** What the Prepare page does on each change of the document list. */
++function step(current: string[], seen: Set<string>, available: string[]): string[] {
++  const next = reconcileSources(current, new Set(seen), available);
++  for (const id of available) seen.add(id);
++  return next;
++}
++
++test("a newly added document is ticked by default", () => {
++  const seen = new Set<string>();
++  let ticked = step([], seen, ["resume"]);
++  assert.deepEqual(ticked, ["resume"]);
++  ticked = step(ticked, seen, ["resume", "job"]);
++  assert.deepEqual(ticked, ["resume", "job"]);
++});
++
++test("a document the user unticked stays unticked when another one is added", () => {
++  const seen = new Set<string>();
++  let ticked = step([], seen, ["resume", "job"]);
++  ticked = ticked.filter(id => id !== "job"); // the user unticks the job description
++  ticked = step(ticked, seen, ["resume", "job", "notes"]);
++  assert.deepEqual(ticked, ["resume", "notes"]);
++});
++
++test("everything unticked stays unticked: an empty selection is not a reason to tick all again", () => {
++  const seen = new Set<string>();
++  step([], seen, ["resume", "job"]);
++  assert.deepEqual(step([], seen, ["resume", "job", "notes"]), ["notes"]);
++});
++
++test("a removed document leaves the selection", () => {
++  const seen = new Set<string>();
++  const ticked = step([], seen, ["resume", "job"]);
++  assert.deepEqual(step(ticked, seen, ["job"]), ["job"]);
++});
++
++test("running the same change twice ticks nothing twice", () => {
++  const seen = new Set<string>();
++  const once = step([], seen, ["resume", "job"]);
++  assert.deepEqual(step(once, seen, ["resume", "job"]), ["resume", "job"]);
++  assert.deepEqual(reconcileSources(["resume"], new Set<string>(), ["resume", "job"]), ["resume", "job"]);
++});
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-69-continuum-1969.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-69-continuum-1969.md
+
+# Fix 69: CONTINUUM: the recovery advice for an unreadable constraints file names a command that does not exist
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Under-Research-Labs/CONTINUUM
+- Bug report title: recovery: unreadable-registry guidance sends the operator to a command that does not exist
+- Bug report: number 1969 ([open the bug report](https://github.com/Under-Research-Labs/CONTINUUM/issues/1969))
+- Project license: Apache-2.0
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/69-continuum-1969.patch](fixes/69-continuum-1969.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/69-continuum-1969.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-69-continuum-1969.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-69-continuum-1969.html
+
+## The bug
+
+When the constraints registry file was present and unreadable the recovery advice told the operator to rerun continuum assess with the run id. No assess command exists so following the advice ended in an invalid choice error.
+
+## The fix
+
+src/continuum/recovery/guidance.py now names continuum validate which is the read-only command that checks a run again. A new file tests/test_unreadable_registry_guidance_command.py builds a repair plan with one registry step and checks that the advice names validate and does not name assess. CHANGELOG.md gains one line under Unreleased and Fixed.
+
+## Files changed
+
+- CHANGELOG.md
+- src/continuum/recovery/guidance.py
+- tests/test_unreadable_registry_guidance_command.py
+
+## How to use the fix
+
+1. Get a copy of the project Under-Research-Labs/CONTINUUM.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 69-continuum-1969.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 1969.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The one-word change is the change the bug report itself proposes. The chatbot did not run the new test. The test builds the decision from a plain stand-in object the same way an existing test in tests/test_recovery_guidance.py does. Fix 81 on this shelf changes a line three lines above in the same file and adds a changelog entry at the same spot so the two patches do not apply together: apply one patch and make the other one-line change by hand. Fix 94 on this shelf adds a changelog entry at the same spot so the two patches do not apply together: add the other changelog entry by hand.
+
+## Search words
+
+CONTINUUM recovery guidance human_steps_for unreadable constraints registry continuum assess invalid choice continuum validate
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 955adbc..0341723 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -281,6 +281,11 @@ Test counts: ~4400 collected on a minimal env.
+   are configured.
+ ### Fixed
+ 
++- **Unreadable-registry guidance names a command that exists (#1969).** The
++  human step for an unreadable constraints registry told the operator to rerun
++  `continuum assess <run_id>`, and no `assess` subcommand exists. The step now
++  names `continuum validate <run_id>`, the read-only re-assessment command.
++
+ - **The daemon's active-run probe and detached startup deadline work on
+   server-backed storage (#1855).** The probe gated on `Path(db).exists()`,
+   which is never true for a `postgresql://` URL, so the daemon silently bound
+diff --git a/src/continuum/recovery/guidance.py b/src/continuum/recovery/guidance.py
+index 579ac4f..484ce85 100644
+--- a/src/continuum/recovery/guidance.py
++++ b/src/continuum/recovery/guidance.py
+@@ -140,7 +140,7 @@ def human_steps_for(
+             if step.target.startswith("registry"):
+                 steps.append(
+                     f"repair unreadable constraints registry file (.continuum/constraints.json), "
+-                    f"then rerun `continuum assess {run_id}`"
++                    f"then rerun `continuum validate {run_id}`"
+                 )
+             elif step.target.startswith("pin:") or any(
+                 e.component is Component.PIN and e.component_id == step.target for e in statuses
+diff --git a/tests/test_unreadable_registry_guidance_command.py b/tests/test_unreadable_registry_guidance_command.py
+new file mode 100644
+index 0000000..8b01b0b
+--- /dev/null
++++ b/tests/test_unreadable_registry_guidance_command.py
+@@ -0,0 +1,30 @@
++"""The unreadable-registry human step must name a CLI command that exists (#1969)."""
++
++from __future__ import annotations
++
++from types import SimpleNamespace
++
++from continuum.models import RecoveryMode
++from continuum.recovery.guidance import human_steps_for
++from continuum.recovery.planner import RepairKind, RepairPlan, RepairStep
++
++
++def test_unreadable_registry_step_points_at_validate_not_assess() -> None:
++    plan = RepairPlan(
++        steps=[
++            RepairStep(
++                kind=RepairKind.HUMAN_REVIEW,
++                target="registry",
++                reason="constraints registry is unreadable",
++            )
++        ]
++    )
++    decision = SimpleNamespace(mode=RecoveryMode.REQUEST_HUMAN, plan=plan, uncertain_actions=())
++
++    steps = human_steps_for(decision, run_id="run_1")
++
++    registry_steps = [s for s in steps if "repair unreadable constraints registry file" in s]
++    assert len(registry_steps) == 1, steps
++    assert "`continuum validate run_1`" in registry_steps[0]
++    # `assess` is RecoveryEngine.assess, a method; it is not a CLI subcommand.
++    assert "continuum assess" not in registry_steps[0]
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-7-repowise-5357.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-7-repowise-5357.md
+
+# Fix 7: repowise: a heading inside a code fence is treated as a real section heading
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: repowise-dev/repowise
+- Bug report: number 5357 ([open the bug report](https://github.com/repowise-dev/repowise/issues/5357))
+- Project license: AGPL-3.0
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/7-repowise-5357.patch](fixes/7-repowise-5357.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/7-repowise-5357.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-7-repowise-5357.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-7-repowise-5357.html
+
+## The bug
+
+When a generated page contains a code sample with a line that starts with # or ## the section embedder treats that line as the start of a new section and cuts or replaces the wrong part of the page.
+
+## The fix
+
+The fix adds a helper named _section_span in overview_tables.py that tracks code fences made of three backticks or three tildes and ignores headings inside fences. embed_section now uses the helper. A new test covers the reported case. The chatbot also ran a separate comparison on 200000 random pages with no fences and found no difference from the old behaviour.
+
+## Files changed
+
+- packages/core/src/repowise/core/generation/overview_tables.py
+- tests/unit/generation/test_model_page_shape.py
+
+## How to use the fix
+
+1. Get a copy of the project repowise-dev/repowise.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 7-repowise-5357.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 5357.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot worked from the bug report title plus the code and did not read the full bug report text.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+
+## Search words
+
+repowise embed_section heading inside fenced code block markdown section boundary overview_tables.py
+
+## The full patch
+
+`````diff
+diff --git a/packages/core/src/repowise/core/generation/overview_tables.py b/packages/core/src/repowise/core/generation/overview_tables.py
+index a5951ca..a7e9503 100644
+--- a/packages/core/src/repowise/core/generation/overview_tables.py
++++ b/packages/core/src/repowise/core/generation/overview_tables.py
+@@ -39,7 +39,36 @@ CAPABILITY_TABLE_HEADING = "## What it does"
+ # terminator too. Without it a section that is last on the page runs to the end
+ # and the replacement eats the footer — which is what happened the moment the
+ # deterministic overview stopped rendering a path table below its packages.
+-_SECTION_END = r"(?=^#{1,2}[ \t]|^---[ \t]*$|\Z)"
++#
++# A fenced code block is skipped whole: a ``## heading`` or a ``---`` line
++# inside one is sample text, neither the section's start nor its end.
++_SECTION_END = re.compile(r"#{1,2}[ \t]|---[ \t]*$")
++_FENCE = re.compile(r" {0,3}(`{3,}|~{3,})")
++
++
++def _section_span(content: str, heading: str) -> tuple[int, int] | None:
++    """Start and end offsets of the ``## heading`` section, or ``None``."""
++    opening = re.compile(r"##[ \t]+" + re.escape(heading) + r"[ \t]*\n")
++    fence: str | None = None
++    start: int | None = None
++    for line in re.finditer(r"[^\n]*\n|[^\n]+\Z", content):
++        text = line.group()
++        marker = _FENCE.match(text)
++        if marker:
++            run = marker.group(1)
++            if fence is None:
++                fence = run
++            elif run[0] == fence[0] and len(run) >= len(fence):
++                fence = None
++            continue
++        if fence is not None:
++            continue
++        if start is None:
++            if opening.fullmatch(text):
++                start = line.start()
++        elif _SECTION_END.match(text):
++            return start, line.start()
++    return None if start is None else (start, len(content))
+ 
+ 
+ def embed_section(content: str, heading: str, body: str | None) -> str:
+@@ -51,17 +80,12 @@ def embed_section(content: str, heading: str, body: str | None) -> str:
+     the section is removed: the reused page still carries what that run
+     embedded, and the current facts have nothing to say there.
+     """
+-    pattern = re.compile(
+-        r"^##[ \t]+" + re.escape(heading) + r"[ \t]*\n(?:.*?)" + _SECTION_END,
+-        re.MULTILINE | re.DOTALL,
+-    )
++    span = _section_span(content, heading)
+     if not body:
+-        return pattern.sub("", content, count=1)
++        return content if span is None else content[: span[0]] + content[span[1] :]
+     section = f"## {heading}\n\n{body}\n\n"
+-    if pattern.search(content):
+-        # Function replacement: table cells carry backslashes and backticks
+-        # that re.sub would otherwise read as group references.
+-        return pattern.sub(lambda _m: section, content, count=1)
++    if span is not None:
++        return content[: span[0]] + section + content[span[1] :]
+     sep = "" if content.endswith("\n") else "\n"
+     return f"{content}{sep}\n{section}"
+ 
+diff --git a/tests/unit/generation/test_model_page_shape.py b/tests/unit/generation/test_model_page_shape.py
+index bbbf9d4..26f11f7 100644
+--- a/tests/unit/generation/test_model_page_shape.py
++++ b/tests/unit/generation/test_model_page_shape.py
+@@ -141,6 +141,16 @@ def test_the_neighbours_section_replaces_the_model_paragraph():
+     assert embed_section(page, "How it connects", None).count("How it connects") == 0
+ 
+ 
++def test_a_heading_inside_a_code_fence_does_not_end_the_section():
++    page = (
++        "# P\n\n## How it connects\n\nintro\n\n```md\n## Example\n---\n```\n\n"
++        "stale tail\n\n## Later\n\nx\n"
++    )
++    out = embed_section(page, "How it connects", "- Used by: `cli/`")
++    assert out == "# P\n\n## How it connects\n\n- Used by: `cli/`\n\n## Later\n\nx\n"
++    assert embed_section(page, "How it connects", None) == "# P\n\n## Later\n\nx\n"
++
++
+ # ---------------------------------------------------------------------------
+ # Which flow a page draws
+ # ---------------------------------------------------------------------------
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-70-maximem-synap-core-34.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-70-maximem-synap-core-34.md
+
+# Fix 70: maximem_synap_core: two different lists of search queries can share one cache entry
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: maximem-ai/maximem_synap_core
+- Bug report title: Different query lists share one retrieval cache entry
+- Bug report: number 34 ([open the bug report](https://github.com/maximem-ai/maximem_synap_core/issues/34))
+- Project license: Apache-2.0
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/70-maximem-synap-core-34.patch](fixes/70-maximem-synap-core-34.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/70-maximem-synap-core-34.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-70-maximem-synap-core-34.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-70-maximem-synap-core-34.html
+
+## The bug
+
+The retrieval cache key joined the search queries with the | character. The list holding the single query a|b and the list holding the two queries a and b produced the same key. The two lists run different searches and the second caller received the cached results of the first caller.
+
+## The fix
+
+synap/cloud/shared/cache_keys.py gains query_list_component. A list in which no query holds the | character keeps the old plain join so ordinary keys stay the same byte for byte. Any other list is written as the marker ql1: followed by the JSON form of the list. synap/cloud/application/client_api/retrieval_manager.py calls the new helper. A new file synap/tests/agents/test_query_list_cache_component.py covers the case from the bug report and ordinary lists and empty lists and a brute-force search for two lists with one result.
+
+## Files changed
+
+- synap/cloud/application/client_api/retrieval_manager.py
+- synap/cloud/shared/cache_keys.py
+- synap/tests/agents/test_query_list_cache_component.py
+
+## How to use the fix
+
+1. Get a copy of the project maximem-ai/maximem_synap_core.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 70-maximem-synap-core-34.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 34.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report suggests a JSON list for every key. The chatbot kept the old form for ordinary lists because comments in the project say existing keys should stay byte-identical. That choice is a guess about what the maintainers prefer and a plain JSON list for every key is a valid alternative. A list holding one empty query and an empty list still share the empty component as before. The option markers such as |sqg0 that the caller appends after the queries are outside this fix and a query list ending in a query named like a marker can still match a request with that option set. The chatbot checked the rule with a scratch copy over 16104 small lists and found no two lists with one result. The chatbot did not run the project's code or tests.
+
+## Search words
+
+maximem synap retrieval cache key search_queries pipe join collision l1_query_key _build_cache_key cache_keys.py
+
+## The full patch
+
+`````diff
+diff --git a/synap/cloud/application/client_api/retrieval_manager.py b/synap/cloud/application/client_api/retrieval_manager.py
+index c47fc50..d6b885a 100644
+--- a/synap/cloud/application/client_api/retrieval_manager.py
++++ b/synap/cloud/application/client_api/retrieval_manager.py
+@@ -35,7 +35,7 @@ from synap.cloud.agents.models.bundles import (
+ from synap.cloud.shared import graph_boundary as _graph_boundary
+ from synap.cloud.shared import scope_filter as _scope_filter
+ from synap.cloud.shared.scope import ScopeResolver, ScopeHierarchy, derive_item_scope
+-from synap.cloud.shared.cache_keys import CacheKeyGenerator
++from synap.cloud.shared.cache_keys import CacheKeyGenerator, query_list_component
+ from synap.cloud.shared.scope_rung import rung_key_from_rungs as _rung_key_from_rungs
+ from synap.cloud.shared.confidence import meets_confidence_threshold, ConfidenceConfig
+ from synap.cloud.shared.tokens import TokenCounter
+@@ -9690,7 +9690,7 @@ class RetrievalManager:
+         if _chain:
+             _skip_suffix += "|chain:" + ",".join(_chain)
+ 
+-        _query_component = "|".join(decision.search_queries) if decision.search_queries else ""
++        _query_component = query_list_component(decision.search_queries)
+ 
+         cache_key = CacheKeyGenerator.l1_query_key(
+             client_id=resolved_client_id,
+diff --git a/synap/cloud/shared/cache_keys.py b/synap/cloud/shared/cache_keys.py
+index 98ef964..6c68ebf 100644
+--- a/synap/cloud/shared/cache_keys.py
++++ b/synap/cloud/shared/cache_keys.py
+@@ -10,6 +10,7 @@ non-anticipation callers (e.g. ``retrieval_manager``) keep working.
+ """
+ 
+ import hashlib
++import json
+ import os
+ from dataclasses import dataclass, field
+ from typing import List, Optional, Sequence, Tuple
+@@ -73,6 +74,31 @@ def _payload_build() -> str:
+     return os.environ.get("SYNAP_BUILD_SHA") or "dev"
+ 
+ 
++_QUERY_LIST_PREFIX = "ql1:"
++
++
++def query_list_component(queries: Optional[Sequence[str]]) -> str:
++    """A list of search queries as one unambiguous key component.
++
++    The queries used to be joined with ``|`` and nothing else, so
++    ``["a|b"]`` and ``["a", "b"]`` produced the same component. They run
++    different searches, and the second caller was served the first caller's
++    cached bundle.
++
++    A list in which no query contains ``|`` keeps the plain join, so the keys
++    of ordinary requests stay byte-identical. Any other list is written as
++    ``ql1:`` plus its JSON form. The two shapes cannot meet: a plain join
++    never starts with ``ql1:`` because a list whose first query starts with
++    it takes the JSON form too.
++    """
++    items = [str(q) for q in (queries or [])]
++    if not items:
++        return ""
++    if items[0].startswith(_QUERY_LIST_PREFIX) or any("|" in q for q in items):
++        return _QUERY_LIST_PREFIX + json.dumps(items, ensure_ascii=False, separators=(",", ":"))
++    return "|".join(items)
++
++
+ @dataclass(frozen=True)
+ class ScopeKey:
+     """Canonical scope identifier used to derive cache keys.
+diff --git a/synap/tests/agents/test_query_list_cache_component.py b/synap/tests/agents/test_query_list_cache_component.py
+new file mode 100644
+index 0000000..b3206db
+--- /dev/null
++++ b/synap/tests/agents/test_query_list_cache_component.py
+@@ -0,0 +1,46 @@
++"""The retrieval cache key must tell different query lists apart.
++
++``["a|b"]`` and ``["a", "b"]`` used to share one key component, so the second
++caller was served the first caller's cached results.
++"""
++
++import itertools
++
++from synap.cloud.shared.cache_keys import CacheKeyGenerator, query_list_component
++
++
++def _key(queries):
++    return CacheKeyGenerator.l1_query_key(
++        client_id="c1",
++        customer_id="cust1",
++        user_id="u1",
++        query=query_list_component(queries),
++        context_types=["facts"],
++        instance_id="inst_a",
++    )
++
++
++class TestQueryListComponent:
++    def test_pipe_inside_a_query_differs_from_two_queries(self):
++        assert query_list_component(["a|b"]) != query_list_component(["a", "b"])
++        assert _key(["a|b"]) != _key(["a", "b"])
++
++    def test_ordinary_lists_keep_the_plain_join(self):
++        assert query_list_component(["a"]) == "a"
++        assert query_list_component(["a", "b"]) == "a|b"
++
++    def test_empty_and_missing_lists_are_empty(self):
++        assert query_list_component([]) == ""
++        assert query_list_component(None) == ""
++
++    def test_a_query_that_imitates_the_encoded_form_does_not_collide(self):
++        imitation = [query_list_component(["a|b"])]
++        assert query_list_component(imitation) != query_list_component(["a|b"])
++
++    def test_no_two_small_lists_share_a_component(self):
++        atoms = ["a", "|", "a|a", "ql1:", 'ql1:["a', '"]', ""]
++        seen = {}
++        for size in (1, 2, 3):
++            for combo in itertools.product(atoms, repeat=size):
++                component = query_list_component(list(combo))
++                assert seen.setdefault(component, combo) == combo, (seen[component], combo)
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-71-security-checker-676.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-71-security-checker-676.md
+
+# Fix 71: security-checker: run_all.sh stops with an unbound variable error when --domain has no value
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(contrib): run_all.sh で --domain に値を付け忘れると unbound variable で落ちる
+- Bug report: number 676 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/676))
+- Project license: MIT
+- Language: Bash
+- Test included: yes
+- Patch file: [fixes/71-security-checker-676.patch](fixes/71-security-checker-676.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/71-security-checker-676.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-71-security-checker-676.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-71-security-checker-676.html
+
+## The bug
+
+Running contrib/host-audit/run_all.sh with --domain as the last argument ended with the shell message $2: unbound variable. The message did not tell the person which argument was wrong.
+
+## The fix
+
+contrib/host-audit/run_all.sh now checks that a value follows --domain. With no value the script prints a short message and the usage line to standard error and exits with code 2. A new file tests/unit/test_contrib_run_all.py runs the script with --domain alone and checks for exit code 2 and the usage text.
+
+## Files changed
+
+- contrib/host-audit/run_all.sh
+- tests/unit/test_contrib_run_all.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 71-security-checker-676.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 676.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The messages are in Japanese to match the script. The check only catches a missing value at the end of the arguments. A following option such as --domain --other is still taken as the value. The chatbot ran a scratch copy of the argument loop and ran bash -n (a syntax check) on the changed script. The chatbot did not run the project's script or tests. The project builds CHANGELOG.md with release-please so the patch adds no changelog line. Fix 79 on this shelf is for the same project and touches different files so the two patches apply together.
+
+## Search words
+
+security-checker run_all.sh --domain unbound variable set -u host-audit usage exit 2
+
+## The full patch
+
+`````diff
+diff --git a/contrib/host-audit/run_all.sh b/contrib/host-audit/run_all.sh
+index 417262b..5983a8f 100755
+--- a/contrib/host-audit/run_all.sh
++++ b/contrib/host-audit/run_all.sh
+@@ -8,7 +8,13 @@ PROJECT=""
+ DOMAIN=""
+ while [[ $# -gt 0 ]]; do
+   case "$1" in
+-    --domain) DOMAIN="$2"; shift 2 ;;
++    --domain)
++      if [[ $# -lt 2 ]]; then
++        echo "--domain には値が必要です" >&2
++        echo "使い方: ./run_all.sh [検査対象プロジェクトのパス] [--domain example.com]" >&2
++        exit 2
++      fi
++      DOMAIN="$2"; shift 2 ;;
+     *) PROJECT="$1"; shift ;;
+   esac
+ done
+diff --git a/tests/unit/test_contrib_run_all.py b/tests/unit/test_contrib_run_all.py
+new file mode 100644
+index 0000000..2f0ac19
+--- /dev/null
++++ b/tests/unit/test_contrib_run_all.py
+@@ -0,0 +1,27 @@
++"""contrib/host-audit/run_all.sh の引数解析。"""
++
++from __future__ import annotations
++
++import shutil
++import subprocess
++from pathlib import Path
++
++import pytest
++
++RUN_ALL = Path(__file__).resolve().parents[2] / "contrib" / "host-audit" / "run_all.sh"
++
++
++@pytest.mark.skipif(shutil.which("bash") is None, reason="bash が必要")
++def test_domain_without_value_prints_usage_and_exits_2() -> None:
++    """--domain に値が無いとき、unbound variable ではなく使い方を出して exit 2 にする。"""
++    result = subprocess.run(
++        ["bash", str(RUN_ALL), "--domain"],
++        capture_output=True,
++        text=True,
++        timeout=30,
++        check=False,
++    )
++
++    assert result.returncode == 2
++    assert "使い方" in result.stderr
++    assert "unbound variable" not in result.stderr
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-72-social-messaging-agent-runtime-toolkit-83.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-72-social-messaging-agent-runtime-toolkit-83.md
+
+# Fix 72: SMART toolkit: socialagent templates validate fails in a project that has no templates.yaml
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: awslabs/social-messaging-agent-runtime-toolkit
+- Bug report title: cli: templates validate fails on a project with no templates.yaml
+- Bug report: number 83 ([open the bug report](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/issues/83))
+- Project license: Apache-2.0
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/72-social-messaging-agent-runtime-toolkit-83.patch](fixes/72-social-messaging-agent-runtime-toolkit-83.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/72-social-messaging-agent-runtime-toolkit-83.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-72-social-messaging-agent-runtime-toolkit-83.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-72-social-messaging-agent-runtime-toolkit-83.html
+
+## The bug
+
+A project made with the minimal blueprint has no templates.yaml. In that project socialagent templates validate ended with the error templates file not found. A continuous integration step that validates every project failed on the minimal project even though the project has nothing to validate.
+
+## The fix
+
+src/socialagent/cli/templates.py gains _configured_templates_path which returns the path a person chose with --templates or whatsapp.templates in the project file or TEMPLATES_PATH and returns an empty text when nobody chose a path. cmd_templates_validate prints No templates to check and returns normally when nobody chose a path and the default templates.yaml is absent. A chosen path that does not exist is still an error. A new file tests/test_cli_templates_validate_missing.py covers the three cases. CHANGELOG.md gains one line under Unreleased.
+
+## Files changed
+
+- CHANGELOG.md
+- src/socialagent/cli/templates.py
+- tests/test_cli_templates_validate_missing.py
+
+## How to use the fix
+
+1. Get a copy of the project awslabs/social-messaging-agent-runtime-toolkit.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 72-social-messaging-agent-runtime-toolkit-83.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 83.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The exact wording of the new message is the chatbot's choice. templates sync is unchanged and still reports a missing file as an error. The chatbot did not run the project's code or tests and did not run a formatter. Fixes 72 and 96 and 97 and 99 on this shelf each add a line at the same spot of CHANGELOG.md so those patches do not apply one after another: apply one patch and add the other changelog lines by hand. The other files in those patches do not overlap.
+
+## Search words
+
+socialagent templates validate templates file not found minimal blueprint templates.yaml TEMPLATES_PATH cmd_templates_validate
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 6ecb773..936f595 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -4,6 +4,9 @@ All notable changes to SMART, the Social Messaging Agent Runtime Toolkit, are re
+ 
+ ## [Unreleased]
+ 
++### Fixed
++- `socialagent templates validate` exits 0 with "No templates to check" in a project that has no `templates.yaml` and no configured templates path (the minimal blueprint). A path given with `--templates`, `TEMPLATES_PATH` or `whatsapp.templates` that does not exist is still an error.
++
+ ## [2026.10.0] - 2026-11-05
+ 
+ The first public release. Everything below was in the toolkit when it was published.
+diff --git a/src/socialagent/cli/templates.py b/src/socialagent/cli/templates.py
+index 6ebdceb..0c66c65 100644
+--- a/src/socialagent/cli/templates.py
++++ b/src/socialagent/cli/templates.py
+@@ -30,16 +30,21 @@ def _project_config(root: Path, env: str) -> dict:
+     return load(find_config(root, env))
+ 
+ 
+-def _templates_path(args: argparse.Namespace, root: Path, cfg: dict) -> str:
++def _configured_templates_path(args: argparse.Namespace, root: Path, cfg: dict) -> str:
++    """The templates path somebody chose (flag, project YAML or environment), or ""."""
+     yaml_templates = _schema.get(cfg, "whatsapp.templates")
+     return (
+         args.templates
+         or (str(root / yaml_templates) if yaml_templates else "")
+         or os.environ.get("TEMPLATES_PATH")
+-        or str(root / "templates.yaml")
++        or ""
+     )
+ 
+ 
++def _templates_path(args: argparse.Namespace, root: Path, cfg: dict) -> str:
++    return _configured_templates_path(args, root, cfg) or str(root / "templates.yaml")
++
++
+ def _prefix(args: argparse.Namespace, cfg: dict) -> str:
+     return (
+         args.prefix
+@@ -70,8 +75,14 @@ def cmd_templates_validate(args: argparse.Namespace) -> None:
+     """Execute ``socialagent templates validate``: local checks only, no AWS."""
+     root = project_root()
+     cfg = _project_config(root, args.env)
+-    templates = _templates_path(args, root, cfg)
++    configured = _configured_templates_path(args, root, cfg)
++    templates = configured or str(root / "templates.yaml")
+     if not Path(templates).is_file():
++        if not configured:
++            # A project with no templates (the minimal blueprint) has nothing
++            # to validate. A path somebody configured must still exist.
++            print("No templates to check: no templates.yaml in this project")
++            return
+         raise CliError(f"templates file not found: {templates}")
+     if _report(templates, _prefix(args, cfg), cfg):
+         raise CliError(f"{templates} has errors that Meta would reject")
+diff --git a/tests/test_cli_templates_validate_missing.py b/tests/test_cli_templates_validate_missing.py
+new file mode 100644
+index 0000000..1711973
+--- /dev/null
++++ b/tests/test_cli_templates_validate_missing.py
+@@ -0,0 +1,42 @@
++# Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
++# SPDX-License-Identifier: Apache-2.0
++
++"""``socialagent templates validate`` in a project that has no templates file."""
++
++from __future__ import annotations
++
++import argparse
++
++import pytest
++
++from socialagent.cli._errors import CliError
++from socialagent.cli.templates import cmd_templates_validate
++
++
++@pytest.fixture(autouse=True)
++def _empty_project(tmp_path, monkeypatch):
++    """Run in an empty directory with no ambient templates path."""
++    monkeypatch.chdir(tmp_path)
++    monkeypatch.delenv("TEMPLATES_PATH", raising=False)
++
++
++def _args(**kwargs) -> argparse.Namespace:
++    return argparse.Namespace(**{"env": "dev", "prefix": "", "templates": "", **kwargs})
++
++
++def test_no_default_templates_file_is_nothing_to_check(capsys):
++    cmd_templates_validate(_args())
++    out = capsys.readouterr().out
++    assert "No templates to check" in out
++    assert "OK:" not in out
++
++
++def test_missing_file_from_the_flag_is_still_an_error():
++    with pytest.raises(CliError, match="templates file not found: missing.yaml"):
++        cmd_templates_validate(_args(templates="missing.yaml"))
++
++
++def test_missing_file_from_the_environment_is_still_an_error(tmp_path, monkeypatch):
++    monkeypatch.setenv("TEMPLATES_PATH", str(tmp_path / "elsewhere.yaml"))
++    with pytest.raises(CliError, match="templates file not found"):
++        cmd_templates_validate(_args())
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-73-myfinances-531.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-73-myfinances-531.md
+
+# Fix 73: MyFinances: the server answers 500 for a malformed JSON body or an oversize body
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: jasonkryst/MyFinances
+- Bug report title: maint: Server error handler turns client errors (bad JSON, oversize body) into 500s
+- Bug report: number 531 ([open the bug report](https://github.com/jasonkryst/MyFinances/issues/531))
+- Project license: MIT
+- Language: JavaScript (Node)
+- Test included: yes
+- Patch file: [fixes/73-myfinances-531.patch](fixes/73-myfinances-531.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/73-myfinances-531.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-73-myfinances-531.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-73-myfinances-531.html
+
+## The bug
+
+The last error handler of the server always answered 500 INTERNAL_ERROR and logged the full error. A malformed JSON body sent to /auth/login got a 500 answer even though the body parser had marked the error as 400. An oversize body (413) took the same path.
+
+## The fix
+
+The last error handler in server/src/app.js now reads the status on the error. A status from 400 to 499 is sent back with the code BAD_REQUEST or PAYLOAD_TOO_LARGE for 413 and nothing is logged. Every other error is logged and answered with 500 as before. A new file server/test/errorHandler.test.js sends a malformed body and a body of two megabytes and checks for 400 and 413.
+
+## Files changed
+
+- server/src/app.js
+- server/test/errorHandler.test.js
+
+## How to use the fix
+
+1. Get a copy of the project jasonkryst/MyFinances.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 73-myfinances-531.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 531.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Every client error other than 413 gets the code BAD_REQUEST including statuses such as 404 raised by middleware. The wording of the two messages is the chatbot's choice. The patch adds no changelog entry because the project ties each changelog entry to a version number that the maintainer chooses. The chatbot checked the rule with a scratch copy of the handler and did not start the server or run the project's tests. Fix 80 on this shelf is for the same project and touches different files.
+
+## Search words
+
+MyFinances express error handler 500 INTERNAL_ERROR entity.parse.failed malformed JSON 413 payload too large err.status app.js
+
+## The full patch
+
+`````diff
+diff --git a/server/src/app.js b/server/src/app.js
+index 05fb99a..4a1da42 100644
+--- a/server/src/app.js
++++ b/server/src/app.js
+@@ -88,6 +88,20 @@ export function createApp() {
+ 
+     // eslint-disable-next-line no-unused-vars
+     app.use((err, req, res, next) => {
++        // Client errors raised by middleware carry their own status: the JSON
++        // body parser sets 400 for malformed JSON and 413 for an oversize
++        // body. Answer with that status and skip the stack trace; only
++        // server faults are logged.
++        const status = err?.status ?? err?.statusCode;
++        if (Number.isInteger(status) && status >= 400 && status < 500) {
++            const tooLarge = status === 413;
++            return res.status(status).json({
++                error: {
++                    code: tooLarge ? 'PAYLOAD_TOO_LARGE' : 'BAD_REQUEST',
++                    message: tooLarge ? 'Request body is too large' : 'Bad request',
++                },
++            });
++        }
+         console.error(err);
+         res.status(500).json({ error: { code: 'INTERNAL_ERROR', message: 'Something went wrong' } });
+     });
+diff --git a/server/test/errorHandler.test.js b/server/test/errorHandler.test.js
+new file mode 100644
+index 0000000..983a2d7
+--- /dev/null
++++ b/server/test/errorHandler.test.js
+@@ -0,0 +1,39 @@
++import { test, before, after } from 'node:test';
++import assert from 'node:assert/strict';
++import { createApp } from '../src/app.js';
++
++// The final error handler must keep a client error's own status (issue #531):
++// malformed JSON is 400 and an oversize body is 413, not 500 INTERNAL_ERROR.
++
++let server, baseUrl;
++
++before(() => {
++    const app = createApp();
++    server = app.listen(0);
++    baseUrl = `http://127.0.0.1:${server.address().port}`;
++});
++
++after(() => server.close());
++
++test('malformed JSON body returns 400 BAD_REQUEST', async () => {
++    const res = await fetch(`${baseUrl}/auth/login`, {
++        method: 'POST',
++        headers: { 'Content-Type': 'application/json' },
++        body: '{"email": ',
++    });
++    assert.equal(res.status, 400);
++    const body = await res.json();
++    assert.equal(body.error.code, 'BAD_REQUEST');
++});
++
++test('oversize JSON body returns 413 PAYLOAD_TOO_LARGE', async () => {
++    // express.json is mounted with limit: '1mb'.
++    const res = await fetch(`${baseUrl}/auth/login`, {
++        method: 'POST',
++        headers: { 'Content-Type': 'application/json' },
++        body: JSON.stringify({ padding: 'x'.repeat(2 * 1024 * 1024) }),
++    });
++    assert.equal(res.status, 413);
++    const body = await res.json();
++    assert.equal(body.error.code, 'PAYLOAD_TOO_LARGE');
++});
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-74-devswarm-18.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-74-devswarm-18.md
+
+# Fix 74: devswarm: an unreadable .env file is silently treated as a missing file
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: himanshu748/devswarm
+- Bug report title: Report unreadable .env files instead of silently ignoring every load error
+- Bug report: number 18 ([open the bug report](https://github.com/himanshu748/devswarm/issues/18))
+- Project license: MIT
+- Language: JavaScript (Node)
+- Test included: yes
+- Patch file: [fixes/74-devswarm-18.patch](fixes/74-devswarm-18.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/74-devswarm-18.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-74-devswarm-18.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-74-devswarm-18.html
+
+## The bug
+
+src/env.js caught every error from loading the .env file and treated every error as a missing file. A .env file that exists and cannot be read (for example because of file permissions) was skipped with no message so the person could not tell why the settings were not applied.
+
+## The fix
+
+src/env.js now exports loadEnv. A missing file (error code ENOENT) stays silent as before. Any other failure prints one warning that holds only the error code and never the error message or file contents. The file is still loaded once on import and shell variables still win over .env values. A new file test/env.test.js covers a missing file and an injected permission error and a check that the warning never repeats a made-up token and a normal load.
+
+## Files changed
+
+- src/env.js
+- test/env.test.js
+
+## How to use the fix
+
+1. Get a copy of the project himanshu748/devswarm.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 74-devswarm-18.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 18.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The warning text and the return values loaded and missing and failed are the chatbot's choice. An error with no code or with an unusual code is reported as unknown error. The chatbot checked the rule with a scratch copy on Node 22 and confirmed there that a missing file gives ENOENT. The chatbot did not run the project's tests or start the server. The bug report asks people to check for existing pull requests first and the chatbot could not check.
+
+## Search words
+
+devswarm src/env.js process.loadEnvFile ENOENT EACCES unreadable .env silent catch diagnostic
+
+## The full patch
+
+`````diff
+diff --git a/src/env.js b/src/env.js
+index fa0e4c4..8b5fa6d 100644
+--- a/src/env.js
++++ b/src/env.js
+@@ -1,7 +1,24 @@
+ // Imported first so .env is applied before telemetry reads its endpoint.
+ // Real environment variables win over .env values.
+-try {
+-  process.loadEnvFile('.env');
+-} catch {
+-  /* no .env file; env comes from the shell */
++
++// Returns 'loaded', 'missing' or 'failed'. A missing .env is the normal case:
++// env then comes from the shell. Any other failure (permissions, a directory
++// named .env, a read error) is reported once. The message carries only the
++// error code, never err.message or file contents, so no .env value or token
++// can reach the log.
++export function loadEnv({
++  loadEnvFile = (file) => process.loadEnvFile(file),
++  warn = (message) => console.warn(message),
++} = {}) {
++  try {
++    loadEnvFile('.env');
++    return 'loaded';
++  } catch (err) {
++    if (err?.code === 'ENOENT') return 'missing';
++    const code = typeof err?.code === 'string' && /^[A-Z0-9_]+$/.test(err.code) ? err.code : 'unknown error';
++    warn(`[env] could not load .env (${code}); continuing with the shell environment`);
++    return 'failed';
++  }
+ }
++
++loadEnv();
+diff --git a/test/env.test.js b/test/env.test.js
+new file mode 100644
+index 0000000..7649d00
+--- /dev/null
++++ b/test/env.test.js
+@@ -0,0 +1,57 @@
++import { test } from 'node:test';
++import assert from 'node:assert/strict';
++import { loadEnv } from '../src/env.js';
++
++function enoent() {
++  return Object.assign(new Error("ENOENT: no such file or directory, open '.env'"), { code: 'ENOENT' });
++}
++
++test('a missing .env stays silent', () => {
++  const warnings = [];
++  const result = loadEnv({
++    loadEnvFile: () => {
++      throw enoent();
++    },
++    warn: (message) => warnings.push(message),
++  });
++  assert.equal(result, 'missing');
++  assert.deepEqual(warnings, []);
++});
++
++test('an unreadable .env is reported by error code', () => {
++  const warnings = [];
++  const result = loadEnv({
++    loadEnvFile: () => {
++      throw Object.assign(new Error("EACCES: permission denied, open '.env'"), { code: 'EACCES' });
++    },
++    warn: (message) => warnings.push(message),
++  });
++  assert.equal(result, 'failed');
++  assert.equal(warnings.length, 1);
++  assert.match(warnings[0], /could not load \.env \(EACCES\)/);
++});
++
++test('the diagnostic never repeats the error message or .env values', () => {
++  const warnings = [];
++  loadEnv({
++    loadEnvFile: () => {
++      throw Object.assign(new Error('HF_TOKEN=hf_synthetic_secret is not valid'), { code: 'hf_synthetic_secret' });
++    },
++    warn: (message) => warnings.push(message),
++  });
++  assert.equal(warnings.length, 1);
++  assert.doesNotMatch(warnings[0], /hf_synthetic_secret|HF_TOKEN/);
++  assert.match(warnings[0], /unknown error/);
++});
++
++test('a loaded .env reports nothing', () => {
++  const warnings = [];
++  const seen = [];
++  const result = loadEnv({
++    loadEnvFile: (file) => seen.push(file),
++    warn: (message) => warnings.push(message),
++  });
++  assert.equal(result, 'loaded');
++  assert.deepEqual(seen, ['.env']);
++  assert.deepEqual(warnings, []);
++});
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-75-archy-786.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-75-archy-786.md
+
+# Fix 75: Archy: the help for archy conventions says the command always exits 0 but --emit-headers --check exits 1
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: hslee16/Archy
+- Bug report title: docs(cli): `archy conventions --help` says it "always exits 0", but `--emit-headers --check` exits 1
+- Bug report: number 786 ([open the bug report](https://github.com/hslee16/Archy/issues/786))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/75-archy-786.patch](fixes/75-archy-786.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/75-archy-786.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-75-archy-786.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-75-archy-786.html
+
+## The bug
+
+The help text of archy conventions said the command always exits 0 and listed only check and contracts and the --strict variants as build failures. The same help documents --emit-headers --check which exits 1 when a header is missing or stale. A person reading the help could treat the header check as non-blocking.
+
+## The fix
+
+The help text in src/archy/cli_conventions.py now says the report always exits 0 and names --emit-headers --check as the one exception that exits 1. A new file tests/test_conventions_help_exit_code.py reads the help output and checks for the new sentence.
+
+## Files changed
+
+- src/archy/cli_conventions.py
+- tests/test_conventions_help_exit_code.py
+
+## How to use the fix
+
+1. Get a copy of the project hslee16/Archy.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 75-archy-786.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 786.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report names src/archy/cli.py. The text had moved to src/archy/cli_conventions.py by 2026-11-10. The new wording follows the wording suggested in the bug report. The chatbot did not run the new test.
+
+## Search words
+
+archy conventions --help always exits 0 --emit-headers --check exit 1 docstring advisory gate
+
+## The full patch
+
+`````diff
+diff --git a/src/archy/cli_conventions.py b/src/archy/cli_conventions.py
+index ff50aba..bf6dd65 100644
+--- a/src/archy/cli_conventions.py
++++ b/src/archy/cli_conventions.py
+@@ -147,8 +147,9 @@ def conventions(
+     as a vendored copy of a previous major version. The header says what
+     was set aside and why. Pass `--include-tests` to census them too.
+ 
+-    Advisory, never a gate: it reports and always exits 0. Only `check`,
+-    `contracts` and the `--strict` variants fail a build.
++    Advisory: the report always exits 0. `--emit-headers --check` is the one
++    exception and exits 1 when a header is missing or stale. Otherwise only
++    `check`, `contracts` and the `--strict` variants fail a build.
+     """
+     _require(top_n >= 1, "top", ">= 1", top_n)
+     _require(min_family >= 2, "min-family", ">= 2", min_family)
+diff --git a/tests/test_conventions_help_exit_code.py b/tests/test_conventions_help_exit_code.py
+new file mode 100644
+index 0000000..eb798ad
+--- /dev/null
++++ b/tests/test_conventions_help_exit_code.py
+@@ -0,0 +1,23 @@
++"""`archy conventions --help` states the one exit-1 case of the command (#786)."""
++
++from __future__ import annotations
++
++from click.testing import CliRunner
++
++from archy.cli import main
++
++
++def test_conventions_help_names_the_emit_headers_check_exit_code():
++    """The help used to say the command "always exits 0" with no exception.
++
++    `--emit-headers --check` exits 1 on a missing or stale header, and archy's
++    own CI gates on it, so a reader of `--help` must see that exception beside
++    the exit-code claim.
++    """
++    r = CliRunner().invoke(main, ["conventions", "--help"])
++    assert r.exit_code == 0, r.output
++    # Click re-wraps the docstring and may break a line at a hyphen, so compare
++    # with every run of whitespace removed.
++    squeezed = "".join(r.output.split())
++    assert "alwaysexits0.Only" not in squeezed
++    assert "`--emit-headers--check`istheoneexceptionandexits1" in squeezed
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-76-archy-770.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-76-archy-770.md
+
+# Fix 76: Archy: SCORING.md and a code comment name MCP tools that were removed
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: hslee16/Archy
+- Bug report title: docs(scoring): SCORING.md says call data reaches agents "via the `archy_graph_*` MCP tools", a tool family removed in v0.36
+- Bug report: number 770 ([open the bug report](https://github.com/hslee16/Archy/issues/770))
+- Project license: MIT
+- Language: Markdown and Python comment
+- Test included: no
+- Patch file: [fixes/76-archy-770.patch](fixes/76-archy-770.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/76-archy-770.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-76-archy-770.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-76-archy-770.html
+
+## The bug
+
+docs/SCORING.md said call data reaches agents through the archy_graph_* MCP tools. Those tools were folded into the single tool archy_graph and no archy_graph_* tool exists. A description inside src/archy/score.py named the removed tool archy_graph_focus.
+
+## The fix
+
+docs/SCORING.md now says the archy_graph MCP tool. The description of _cc_stats in src/archy/score.py now says archy_graph with focus. Both new wordings are the wordings suggested in the bug report.
+
+## Files changed
+
+- docs/SCORING.md
+- src/archy/score.py
+
+## How to use the fix
+
+1. Get a copy of the project hslee16/Archy.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 76-archy-770.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 770.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Text only. No behaviour changes. The bug report says no test is needed. Mentions of the removed tools in history notes were left alone as the bug report asks.
+
+## Search words
+
+archy SCORING.md archy_graph_* archy_graph_focus removed MCP tool stale docs score.py _cc_stats
+
+## The full patch
+
+`````diff
+diff --git a/docs/SCORING.md b/docs/SCORING.md
+index 675715b..0ad6482 100644
+--- a/docs/SCORING.md
++++ b/docs/SCORING.md
+@@ -867,7 +867,7 @@ directionality, actionability, and discriminant-validity grounds (see
+ [`AXIS_REVIEW.md`](research/AXIS_REVIEW.md)). The call data continues to be
+ useful as a diagnostic on `archy score`'s output, as a refinement
+ candidate for the modularity axis (call-weighted Newman Q), and as
+-agent navigation data via the `archy_graph_*` MCP tools. Detailed
++agent navigation data via the `archy_graph` MCP tool. Detailed
+ empirics in [`docs/research/RESEARCH_METRICS.md` §16](research/RESEARCH_METRICS.md).
+ 
+ **Cyclomatic complexity (v0.17.0 diagnostic, v0.20.0 promoted).**
+diff --git a/src/archy/score.py b/src/archy/score.py
+index 5a2bfb1..9e2a195 100644
+--- a/src/archy/score.py
++++ b/src/archy/score.py
+@@ -167,7 +167,7 @@ def _cc_stats(graph: nx.DiGraph) -> tuple[int, int, int, float]:
+     attributes attached by `build_graph` so we don't re-parse anything.
+     External modules have no CC data; they're skipped via the missing-key
+     default rather than a node-type check, which keeps subgraph callers
+-    (e.g. archy_graph_focus) honest.
++    (e.g. `archy_graph` with `focus`) honest.
+     """
+     n = 0
+     total = 0
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-77-archy-769.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-77-archy-769.md
+
+# Fix 77: Archy: the contributing guide leaves out one check that the project's automated checks run
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: hslee16/Archy
+- Bug report title: docs(contributing): "Run what CI runs, not a subset" omits the `archy contracts .` gate that CI runs
+- Bug report: number 769 ([open the bug report](https://github.com/hslee16/Archy/issues/769))
+- Project license: MIT
+- Language: Markdown and Python
+- Test included: yes
+- Patch file: [fixes/77-archy-769.patch](fixes/77-archy-769.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/77-archy-769.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-77-archy-769.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-77-archy-769.html
+
+## The bug
+
+CONTRIBUTING.md lists commands under Run what CI runs and not a subset. The list left out uv run archy contracts . which the automated checks run. A contributor could run the whole documented list with success and then fail the automated checks on a step the guide never named.
+
+## The fix
+
+CONTRIBUTING.md gains the line uv run archy contracts . after the cycles line and the sentence after the list now says the last four commands. A new file tests/test_contributing_ci_gates.py reads the uv run commands of the check job in .github/workflows/ci.yml and fails when the guide leaves one out.
+
+## Files changed
+
+- CONTRIBUTING.md
+- tests/test_contributing_ci_gates.py
+
+## How to use the fix
+
+1. Get a copy of the project hslee16/Archy.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 77-archy-769.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 769.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot ran a scratch copy of the test logic over the two text files: the scratch copy reported the missing command before the change and reported nothing missing after the change. The chatbot did not run the project's tests. The new test only compares commands that start with uv run and the two checks that the automated job runs through the project's own action are not compared.
+
+## Search words
+
+archy CONTRIBUTING.md before you push run what CI runs archy contracts ci.yml missing gate last three commands
+
+## The full patch
+
+`````diff
+diff --git a/CONTRIBUTING.md b/CONTRIBUTING.md
+index 4d488bb..060801d 100644
+--- a/CONTRIBUTING.md
++++ b/CONTRIBUTING.md
+@@ -103,11 +103,12 @@ uv run ty check
+ uv run pytest
+ uv run archy check .       # archy enforces its own layer rules
+ uv run archy cycles . --strict
++uv run archy contracts .      # transitive forbid rules, derived from archy.yaml
+ uv run archy conventions . --emit-headers --check   # derived headers still true
+ ```
+ 
+ `ruff check some/file.py` is a different command from `ruff check` and will pass
+-while CI fails. The last three commands are archy checking itself: a new fixture
++while CI fails. The last four commands are archy checking itself: a new fixture
+ or sample tree can introduce a real cycle or layer violation, and the fix is to
+ add it to `exclude:` in `archy.yaml` with a note saying why, not to weaken a
+ rule. The headers check fails when a public symbol or a mirror set changes
+diff --git a/tests/test_contributing_ci_gates.py b/tests/test_contributing_ci_gates.py
+new file mode 100644
+index 0000000..dc21643
+--- /dev/null
++++ b/tests/test_contributing_ci_gates.py
+@@ -0,0 +1,34 @@
++"""CONTRIBUTING's "Before you push" block lists every command the CI check job runs (#769).
++
++The block says "Run what CI runs, not a subset". It once missed
++`uv run archy contracts .`, so a contributor ran the documented list green
++and then failed CI on a step the guide never named.
++"""
++
++from __future__ import annotations
++
++from pathlib import Path
++
++import yaml
++
++ROOT = Path(__file__).resolve().parents[1]
++
++
++def _ci_run_commands() -> list[str]:
++    ci = yaml.safe_load((ROOT / ".github/workflows/ci.yml").read_text())
++    runs = [step.get("run", "") for step in ci["jobs"]["check"]["steps"]]
++    return [run.strip() for run in runs if run.strip().startswith("uv run ")]
++
++
++def _documented_commands() -> list[str]:
++    text = (ROOT / "CONTRIBUTING.md").read_text()
++    block = text.split("### Before you push", 1)[1].split("```bash", 1)[1].split("```", 1)[0]
++    return [line.split("#", 1)[0].strip() for line in block.splitlines() if line.strip()]
++
++
++def test_before_you_push_block_has_every_ci_run_command():
++    ci_commands = _ci_run_commands()
++    assert "uv run archy contracts ." in ci_commands  # the fixture still has the gate
++    documented = _documented_commands()
++    missing = [command for command in ci_commands if command not in documented]
++    assert not missing, f"CONTRIBUTING.md 'Before you push' omits: {missing}"
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-78-archy-767.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-78-archy-767.md
+
+# Fix 78: Archy: the README link to a real-world .importlinter example leads to a missing page
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: hslee16/Archy
+- Bug report title: docs(readme): the "real-world example" link to `.importlinter` in this repo is a 404 since #691 deleted the file
+- Bug report: number 767 ([open the bug report](https://github.com/hslee16/Archy/issues/767))
+- Project license: MIT
+- Language: Markdown and Python
+- Test included: yes
+- Patch file: [fixes/78-archy-767.patch](fixes/78-archy-767.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/78-archy-767.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-78-archy-767.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-78-archy-767.html
+
+## The bug
+
+README.md pointed readers to a file named .importlinter in the project as a real-world example. That file was deleted so the link led to a page-not-found error at the moment a reader follows the recommended path.
+
+## The fix
+
+The link in README.md now points to bench/fixtures/flask_realworld.importlinter which exists and is the replacement the bug report suggests. A new file tests/test_readme_relative_links.py fails when any relative link in README.md points at a path that does not exist.
+
+## Files changed
+
+- README.md
+- tests/test_readme_relative_links.py
+
+## How to use the fix
+
+1. Get a copy of the project hslee16/Archy.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 78-archy-767.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 767.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot ran a scratch copy of the link rule over README.md: 45 relative links and one dead link before the change and none after. The new test checks that a path exists on disk and does not check that git tracks the path. The bug report also mentions an optional wording change in the same paragraph as a choice for the maintainer and the patch leaves that wording alone. The chatbot did not run the project's tests.
+
+## Search words
+
+archy README .importlinter dead link 404 real-world example flask_realworld.importlinter relative link check
+
+## The full patch
+
+`````diff
+diff --git a/README.md b/README.md
+index 10c212e..d49e7b3 100644
+--- a/README.md
++++ b/README.md
+@@ -351,7 +351,7 @@ Two configs, one concern each:
+ - **`archy.yaml`** owns layer definitions, direct-edge gating (`archy check`), required-reach rules (`required:`), `sdp:`, `exclude:`, and `roots:`.
+ - **`.importlinter`** owns transitive contracts: all five contract types (Forbidden, Layers, Independence, Protected, AcyclicSiblings) and `ignore_imports` whitelists.
+ 
+-Reach for `.importlinter` as soon as you need transitive enforcement at all; the archy.yaml fallback is a zero-config onramp, not a feature target. See [`.importlinter`](.importlinter) in this repo for a real-world example, and the [import-linter contract types reference](https://import-linter.readthedocs.io/en/stable/contract_types.html) for the full grammar.
++Reach for `.importlinter` as soon as you need transitive enforcement at all; the archy.yaml fallback is a zero-config onramp, not a feature target. See [`bench/fixtures/flask_realworld.importlinter`](bench/fixtures/flask_realworld.importlinter) in this repo for a real-world example, and the [import-linter contract types reference](https://import-linter.readthedocs.io/en/stable/contract_types.html) for the full grammar.
+ 
+ Common case: forbid services from reaching `psycopg` but allow the sanctioned db library to do so:
+ 
+diff --git a/tests/test_readme_relative_links.py b/tests/test_readme_relative_links.py
+new file mode 100644
+index 0000000..608c853
+--- /dev/null
++++ b/tests/test_readme_relative_links.py
+@@ -0,0 +1,32 @@
++"""Every relative link in README.md points at a file or directory in the repo (#767).
++
++The "real-world example" link to `.importlinter` 404ed after the file was
++deleted, at the point where a reader follows the recommended path.
++"""
++
++from __future__ import annotations
++
++import re
++from pathlib import Path
++
++ROOT = Path(__file__).resolve().parents[1]
++
++_LINK_TARGET = re.compile(r"\]\(([^)\s]+)\)")
++_HAS_SCHEME = re.compile(r"[a-z][a-z0-9+.-]*:")
++
++
++def _relative_link_targets(markdown: str) -> list[str]:
++    targets = _LINK_TARGET.findall(markdown)
++    return [t for t in targets if not t.startswith("#") and not _HAS_SCHEME.match(t)]
++
++
++def test_readme_relative_links_resolve():
++    targets = _relative_link_targets((ROOT / "README.md").read_text())
++    assert targets, "README.md should contain relative links"
++    dead = [t for t in targets if not (ROOT / t.split("#", 1)[0]).exists()]
++    assert not dead, f"README.md links to paths that do not exist: {dead}"
++
++
++def test_the_link_extractor_skips_anchors_and_absolute_urls():
++    sample = "[a](docs/A.md) [b](#top) [c](https://example.com/x) [d](mailto:x@example.com)"
++    assert _relative_link_targets(sample) == ["docs/A.md"]
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-79-security-checker-698.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-79-security-checker-698.md
+
+# Fix 79: security-checker: a review with no reviewers set up leaves an empty output folder behind
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(run): reviewers が無いときの ConfigError の前に出力ディレクトリを作ってしまう
+- Bug report: number 698 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/698))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/79-security-checker-698.patch](fixes/79-security-checker-698.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/79-security-checker-698.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-79-security-checker-698.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-79-security-checker-698.html
+
+## The bug
+
+run_review created the output folder .security-checker/raw before checking whether any reviewer is configured. With no reviewer the command stopped with a configuration error and had run nothing and still left an empty folder in the current directory.
+
+## The fix
+
+src/security_checker/run.py now checks for reviewers before resolving and creating the output folder. tests/e2e/test_review_pipeline.py gains a test that the configuration error leaves no output folder.
+
+## Files changed
+
+- src/security_checker/run.py
+- tests/e2e/test_review_pipeline.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 79-security-checker-698.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 698.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The change only moves an existing check a few lines up. The chatbot did not run the project's tests. Fix 71 on this shelf is for the same project and touches different files so the two patches apply together.
+
+## Search words
+
+security-checker run_review reviewers ConfigError raw_dir.mkdir empty output directory .security-checker/raw order of checks
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/run.py b/src/security_checker/run.py
+index cefc183..ff0122b 100644
+--- a/src/security_checker/run.py
++++ b/src/security_checker/run.py
+@@ -480,16 +480,17 @@ async def run_review(
+     started_at = utcnow()
+     identifier = run_id or new_run_id()
+     log.set_run_id(identifier)
+-    output_dir = resolve_output_dir(config, base_dir or Path.cwd())
+-    raw_dir = output_dir / "raw"
+-    raw_dir.mkdir(parents=True, exist_ok=True)
+-
++    # 設定エラーは出力ディレクトリを作る前に検出する (空の raw/ を残さない)。
+     if not config.reviewers and reviewer_setup is None:
+         raise ConfigError(
+             "reviewers が設定されていません。security-checker.yml に reviewer を定義するか、"
+             "LLM を使わない `security-checker scan` を実行してください"
+         )
+ 
++    output_dir = resolve_output_dir(config, base_dir or Path.cwd())
++    raw_dir = output_dir / "raw"
++    raw_dir.mkdir(parents=True, exist_ok=True)
++
+     results, runs, warnings = await _execute_scanners(
+         config,
+         root,
+diff --git a/tests/e2e/test_review_pipeline.py b/tests/e2e/test_review_pipeline.py
+index 28944a3..70f79c9 100644
+--- a/tests/e2e/test_review_pipeline.py
++++ b/tests/e2e/test_review_pipeline.py
+@@ -226,3 +226,10 @@ async def test_missing_reviewers_is_config_error(workspace, tmp_path):
+     config = make_config(tmp_path, reviewers=[])
+     with pytest.raises(ConfigError, match="reviewers"):
+         await run_review(config, workspace, base_dir=tmp_path, scanners=[])
++
++
++async def test_missing_reviewers_creates_no_output_dir(workspace, tmp_path):
++    config = make_config(tmp_path, reviewers=[])
++    with pytest.raises(ConfigError, match="reviewers"):
++        await run_review(config, workspace, base_dir=tmp_path, scanners=[])
++    assert not (tmp_path / "out").exists()
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-8-orm-lens-219.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-8-orm-lens-219.md
+
+# Fix 8: orm-lens: objects = models.Manager() is parsed as a model field and drift fails the build
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: FROWNINGdev/orm-lens
+- Bug report title: drift fails the build on `objects = models.Manager()`: a manager is parsed as a model field
+- Bug report: number 219 ([open the bug report](https://github.com/FROWNINGdev/orm-lens/issues/219))
+- Project license: MIT
+- Language: Python and TypeScript
+- Test included: yes
+- Patch file: [fixes/8-orm-lens-219.patch](fixes/8-orm-lens-219.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/8-orm-lens-219.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-8-orm-lens-219.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-8-orm-lens-219.html
+
+## The bug
+
+A Django model that declares an explicit manager such as objects = models.Manager() gets a field named objects of type Manager. The drift command then reports "declared but never migrated: objects" and exits with code 1 on a healthy project. The ER diagram shows Manager objects as a column.
+
+## The fix
+
+The fix adds a small set named _NOT_A_FIELD holding Manager and QuerySet in cli/orm_lens/parser.py and skips those assignments including calls that span several lines. TaggableManager stays a relation. The same change is mirrored in the TypeScript parser src/parser.ts. The stored snapshot saleor.snapshot.json loses its one Manager entry. New tests cover the parser and the drift command. A changelog line is included.
+
+## Files changed
+
+- CHANGELOG.md
+- cli/orm_lens/parser.py
+- cli/tests/fixtures/golden/saleor.snapshot.json
+- cli/tests/test_manager_is_not_a_field.py
+- src/parser.ts
+- test/taggable-manager.test.js
+
+## How to use the fix
+
+1. Get a copy of the project FROWNINGdev/orm-lens.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 8-orm-lens-219.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 219.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Fix 8 and fix 9 both add text at the same spot in CHANGELOG.md. Applying both needs a small manual merge of CHANGELOG.md.
+
+## Search words
+
+orm-lens drift declared but never migrated: objects models.Manager() parsed as a field Manager objects ER diagram blocking exit code 1 Django
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index a30b9be..9ce5907 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
+ 
+ ## [Unreleased]
+ 
++### Fixed
++
++- An explicit manager in a model body (`objects = models.Manager()`) is no longer parsed as a field of type `Manager`. `drift` used to report it as blocking and exit 1 on a healthy project, and the ER diagram showed it as a column. `TaggableManager` is still a relation. (#219)
++
+ ## [py-1.17.1] - 2026-11-05
+ 
+ > The orm-lens-* pre-commit hooks exist, and the old name says it is old.
+diff --git a/cli/orm_lens/parser.py b/cli/orm_lens/parser.py
+index e1cc0b3..2653869 100644
+--- a/cli/orm_lens/parser.py
++++ b/cli/orm_lens/parser.py
+@@ -74,6 +74,11 @@ NON_MODEL_TAIL = re.compile(
+     r"Backend|Command)$"
+ )
+ 
++# ``models.<Name>(...)`` assignments in a model body that are not fields.
++# ``objects = models.Manager()`` matches FIELD_RE but never becomes a column.
++# ``TaggableManager`` is not listed: it is a real relation.
++_NOT_A_FIELD = frozenset({"Manager", "QuerySet"})
++
+ BARE_FIELD_TYPES = "|".join(
+     [
+         "CharField", "TextField", "SlugField", "EmailField", "URLField", "UUIDField",
+@@ -583,6 +588,9 @@ def _collect_defs(file_path: str, content: str) -> list[ParsedModel]:
+             if fm:
+                 fname, ftype = fm.group(1), fm.group(2)
+                 args_block, end_idx = _read_balanced_args(lines, j)
++                if ftype in _NOT_A_FIELD:
++                    j = end_idx + 1
++                    continue
+                 relation_kind = (
+                     "ManyToManyField"
+                     if ftype == "TaggableManager"
+diff --git a/cli/tests/fixtures/golden/saleor.snapshot.json b/cli/tests/fixtures/golden/saleor.snapshot.json
+index 21b5c3b..87d80aa 100644
+--- a/cli/tests/fixtures/golden/saleor.snapshot.json
++++ b/cli/tests/fixtures/golden/saleor.snapshot.json
+@@ -917,13 +917,6 @@
+               "lineNumber": 68,
+               "name": "background_image_alt",
+               "type": "CharField"
+-            },
+-            {
+-              "args": "",
+-              "isRelation": false,
+-              "lineNumber": 70,
+-              "name": "objects",
+-              "type": "Manager"
+             }
+           ],
+           "filePath": "saleor/product/models.py",
+diff --git a/cli/tests/test_manager_is_not_a_field.py b/cli/tests/test_manager_is_not_a_field.py
+new file mode 100644
+index 0000000..a20d571
+--- /dev/null
++++ b/cli/tests/test_manager_is_not_a_field.py
+@@ -0,0 +1,99 @@
++"""A manager assignment in a model body is not a field.
++
++``objects = models.Manager()`` matches ``FIELD_RE`` (``name = models.X(``), so
++it used to be recorded as a field of type ``Manager``. No migration ever
++creates an ``objects`` column, so ``drift`` reported it as blocking and failed
++the build on a healthy project.
++
++Run: python -m unittest discover cli/tests -v
++"""
++
++from __future__ import annotations
++
++import tempfile
++import unittest
++from pathlib import Path
++
++from orm_lens.drift import detect_drift
++from orm_lens.parser import parse_models_file
++
++
++class ManagerIsNotAFieldTest(unittest.TestCase):
++    def test_default_manager_is_skipped(self) -> None:
++        src = (
++            "from django.db import models\n\n"
++            "class Note(models.Model):\n"
++            "    text = models.TextField()\n\n"
++            "    objects = models.Manager()\n"
++        )
++        models = parse_models_file("notes/models.py", src)
++        self.assertEqual([f.name for f in models[0].fields], ["text"])
++
++    def test_multi_line_manager_call_is_skipped_as_a_whole(self) -> None:
++        src = (
++            "from django.db import models\n\n"
++            "class Note(models.Model):\n"
++            "    all_objects = models.Manager(\n"
++            "    )\n"
++            "    text = models.TextField()\n"
++            "    qs = models.QuerySet()\n"
++            "    title = models.CharField(max_length=10)\n"
++        )
++        models = parse_models_file("notes/models.py", src)
++        self.assertEqual([f.name for f in models[0].fields], ["text", "title"])
++
++    def test_taggable_manager_stays_a_relation(self) -> None:
++        src = (
++            "from django.db import models\n"
++            "from taggit.managers import TaggableManager\n\n"
++            "class Post(models.Model):\n"
++            "    objects = models.Manager()\n"
++            "    tags = TaggableManager()\n"
++        )
++        models = parse_models_file("blog/models.py", src)
++        self.assertEqual([f.name for f in models[0].fields], ["tags"])
++        self.assertTrue(models[0].fields[0].is_relation)
++
++
++class ManagerDoesNotDriftTest(unittest.TestCase):
++    def test_explicit_default_manager_reports_no_drift(self) -> None:
++        with tempfile.TemporaryDirectory() as tmp:
++            app = Path(tmp) / "notes"
++            (app / "migrations").mkdir(parents=True)
++            (app / "__init__.py").write_text("", encoding="utf-8")
++            (app / "migrations" / "__init__.py").write_text("", encoding="utf-8")
++            (app / "migrations" / "0001_initial.py").write_text(
++                "from django.db import migrations, models\n"
++                "\n"
++                "class Migration(migrations.Migration):\n"
++                "    initial = True\n"
++                "    dependencies = []\n"
++                "    operations = [\n"
++                "        migrations.CreateModel(\n"
++                "            name='Note',\n"
++                "            fields=[\n"
++                "                ('id', models.AutoField(primary_key=True)),\n"
++                "                ('text', models.TextField()),\n"
++                "            ],\n"
++                "        ),\n"
++                "    ]\n",
++                encoding="utf-8",
++            )
++            (app / "models.py").write_text(
++                "from django.db import models\n"
++                "\n"
++                "class Note(models.Model):\n"
++                "    text = models.TextField()\n"
++                "\n"
++                "    objects = models.Manager()\n",
++                encoding="utf-8",
++            )
++
++            payload = detect_drift(tmp).to_dict()
++
++            self.assertEqual(payload["drifted"], [], payload["drifted"])
++            self.assertEqual(payload["summary"]["blocking"], 0)
++
++
++if __name__ == "__main__":
++    unittest.main()
+diff --git a/src/parser.ts b/src/parser.ts
+index 542dd43..8d72887 100644
+--- a/src/parser.ts
++++ b/src/parser.ts
+@@ -83,6 +83,12 @@ export function resolveRelatedTail(
+ const NON_MODEL_TAIL =
+   /^(ModelAdmin|ModelForm|ModelSerializer|ModelChoiceField|ModelMultipleChoiceField|Serializer|Form|Admin|View|ViewSet|Manager|QuerySet|Config|AppConfig|Response|Handler|Middleware|Backend|Command)$/;
+ 
++// `models.<Name>(...)` assignments in a model body that are not fields.
++// `objects = models.Manager()` matches FIELD_RE but never becomes a column.
++// `TaggableManager` is not listed: it is a real relation.
++// Mirrors `_NOT_A_FIELD` in cli/orm_lens/parser.py.
++const NOT_A_FIELD = new Set(['Manager', 'QuerySet']);
++
+ export function looksLikeModel(baseClasses: string[]): boolean {
+   for (const b of baseClasses) {
+     const tail = b.split('.').pop() ?? '';
+@@ -365,6 +371,10 @@ export function collectDefs(filePath: string, content: string): ParsedModel[] {
+         const fieldName = fieldMatch[1];
+         const fieldType = fieldMatch[2];
+         const { argsBlock, endIdx } = readBalancedArgs(lines, j);
++        if (NOT_A_FIELD.has(fieldType)) {
++          j = endIdx + 1;
++          continue;
++        }
+         const relationKind =
+           fieldType === 'TaggableManager'
+             ? 'ManyToManyField'
+diff --git a/test/taggable-manager.test.js b/test/taggable-manager.test.js
+index 1ddaa05..126a117 100644
+--- a/test/taggable-manager.test.js
++++ b/test/taggable-manager.test.js
+@@ -39,3 +39,20 @@ class Post(models.Model):
+   assert.equal(tags.relatedModel, 'taggit.Tag');
+   assert.equal(tags.throughModel, 'CustomTaggedItem');
+ });
++
++test('does not record an explicit default manager as a field', () => {
++  const [note] = parseModelsFile('/project/notes/models.py', `
++class Note(models.Model):
++    text = models.TextField()
++
++    objects = models.Manager()
++    all_objects = models.Manager(
++    )
++    tags = TaggableManager()
++`);
++
++  assert.deepEqual(
++    note.fields.map((field) => field.name),
++    ['text', 'tags'],
++  );
++});
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-80-myfinances-530.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-80-myfinances-530.md
+
+# Fix 80: MyFinances: the frontend container always shows as unhealthy
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: jasonkryst/MyFinances
+- Bug report title: maint: Frontend container healthcheck always fails (localhost resolves to ::1)
+- Bug report: number 530 ([open the bug report](https://github.com/jasonkryst/MyFinances/issues/530))
+- Project license: MIT
+- Language: Dockerfile and YAML
+- Test included: no
+- Patch file: [fixes/80-myfinances-530.patch](fixes/80-myfinances-530.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/80-myfinances-530.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-80-myfinances-530.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-80-myfinances-530.html
+
+## The bug
+
+The health check of the frontend container asked for http://localhost:80/. Inside the container the name localhost points to the IPv6 address first and the web server only listens on IPv4. The health check failed every time and the container showed as unhealthy even though the site worked.
+
+## The fix
+
+The health checks in Dockerfile and docker-compose.yml now ask for http://127.0.0.1:80/ which is the first fix the bug report suggests.
+
+## Files changed
+
+- Dockerfile
+- docker-compose.yml
+
+## How to use the fix
+
+1. Get a copy of the project jasonkryst/MyFinances.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 80-myfinances-530.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 530.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not build or start the container so nobody has seen the container report healthy with this patch. The bug report names a second option (make the web server also listen on IPv6) and the patch does not take that option. No test is included because the project has no test that starts the container. Fix 73 on this shelf is for the same project and touches different files.
+
+## Search words
+
+MyFinances frontend healthcheck unhealthy localhost ::1 IPv6 nginx listen 80 wget 127.0.0.1 Dockerfile docker-compose.yml
+
+## The full patch
+
+`````diff
+diff --git a/Dockerfile b/Dockerfile
+index cb94208..03560d6 100644
+--- a/Dockerfile
++++ b/Dockerfile
+@@ -49,6 +49,6 @@ USER nginx
+ EXPOSE 80
+ 
+ HEALTHCHECK --interval=30s --timeout=5s --start-period=5s --retries=3 \
+-    CMD wget --no-verbose --tries=1 --spider http://localhost:80/ || exit 1
++    CMD wget --no-verbose --tries=1 --spider http://127.0.0.1:80/ || exit 1
+ 
+ CMD ["nginx", "-g", "daemon off;"]
+diff --git a/docker-compose.yml b/docker-compose.yml
+index 2d8a516..6a5bb4b 100644
+--- a/docker-compose.yml
++++ b/docker-compose.yml
+@@ -33,7 +33,7 @@ services:
+       - SETGID
+       - NET_BIND_SERVICE
+     healthcheck:
+-      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:80/"]
++      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://127.0.0.1:80/"]
+       interval: 30s
+       timeout: 5s
+       retries: 3
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-81-continuum-1970.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-81-continuum-1970.md
+
+# Fix 81: CONTINUUM: a rule whose id starts with registry gets the wrong recovery advice
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Under-Research-Labs/CONTINUUM
+- Bug report title: recovery: registry guidance matches constraint ids by prefix, hijacking the pin confirmation step
+- Bug report: number 1970 ([open the bug report](https://github.com/Under-Research-Labs/CONTINUUM/issues/1970))
+- Project license: Apache-2.0
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/81-continuum-1970.patch](fixes/81-continuum-1970.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/81-continuum-1970.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-81-continuum-1970.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-81-continuum-1970.html
+
+## The bug
+
+A hard constraint with an id such as registry_write_guard that needs review was reported to the operator as an unreadable constraints registry file. The operator was told to repair a file that was fine and was not shown the confirmation step that clears the review.
+
+## The fix
+
+src/continuum/recovery/guidance.py now compares the step target with the exact word registry and no longer accepts any target that starts with registry. A new file tests/test_registry_prefix_constraint_guidance.py checks that registry_write_guard gets the pin confirmation step and that the exact word registry still gets the repair step. CHANGELOG.md gains one entry under Unreleased and Fixed.
+
+## Files changed
+
+- CHANGELOG.md
+- src/continuum/recovery/guidance.py
+- tests/test_registry_prefix_constraint_guidance.py
+
+## How to use the fix
+
+1. Get a copy of the project Under-Research-Labs/CONTINUUM.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 81-continuum-1970.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 1970.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The one-line change is the first change the bug report proposes. A constraint whose id is exactly registry would still be taken for the registry file and the bug report's second option (a reserved marker) would close that gap. Fix 69 on this shelf changes a line three lines below in the same file and adds a changelog entry at the same spot so the two patches do not apply together: apply one patch and make the other one-line change by hand. The chatbot did not run the new test. Fix 94 on this shelf adds a changelog entry at the same spot so the two patches do not apply together: add the other changelog entry by hand.
+
+## Search words
+
+CONTINUUM recovery guidance human_steps_for startswith registry constraint id prefix pin confirmation registry_write_guard
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 955adbc..e5cd003 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -281,6 +281,12 @@ Test counts: ~4400 collected on a minimal env.
+   are configured.
+ ### Fixed
+ 
++- **Registry guidance no longer captures constraint ids that start with
++  `registry` (#1970).** `human_steps_for` matched the unreadable-registry
++  sentinel by prefix, so a hard constraint such as `registry_write_guard` in
++  REQUIRES_REVIEW was reported as an unreadable constraints file. The sentinel
++  is now matched by equality and such a pin gets the pin-confirmation step.
++
+ - **The daemon's active-run probe and detached startup deadline work on
+   server-backed storage (#1855).** The probe gated on `Path(db).exists()`,
+   which is never true for a `postgresql://` URL, so the daemon silently bound
+diff --git a/src/continuum/recovery/guidance.py b/src/continuum/recovery/guidance.py
+index 579ac4f..8ec1928 100644
+--- a/src/continuum/recovery/guidance.py
++++ b/src/continuum/recovery/guidance.py
+@@ -137,7 +137,7 @@ def human_steps_for(
+                 statuses = decision.validation.report.statuses
+             # An unreadable registry cannot be cleared by a pin confirmation:
+             # the only remedy is repairing the file and reassessing.
+-            if step.target.startswith("registry"):
++            if step.target == "registry":
+                 steps.append(
+                     f"repair unreadable constraints registry file (.continuum/constraints.json), "
+                     f"then rerun `continuum assess {run_id}`"
+diff --git a/tests/test_registry_prefix_constraint_guidance.py b/tests/test_registry_prefix_constraint_guidance.py
+new file mode 100644
+index 0000000..f1dd604
+--- /dev/null
++++ b/tests/test_registry_prefix_constraint_guidance.py
+@@ -0,0 +1,38 @@
++"""A constraint id that starts with ``registry`` is a pin, not the registry file (#1970)."""
++
++from __future__ import annotations
++
++from types import SimpleNamespace
++
++from continuum.models import Component, RecoveryMode
++from continuum.recovery.guidance import human_steps_for
++from continuum.recovery.planner import RepairKind, RepairPlan, RepairStep
++
++
++def _decision(target: str, *, pin_ids: tuple[str, ...] = ()) -> SimpleNamespace:
++    plan = RepairPlan(steps=[RepairStep(kind=RepairKind.HUMAN_REVIEW, target=target)])
++    statuses = [SimpleNamespace(component=Component.PIN, component_id=cid) for cid in pin_ids]
++    return SimpleNamespace(
++        mode=RecoveryMode.REQUEST_HUMAN,
++        plan=plan,
++        uncertain_actions=(),
++        validation=SimpleNamespace(report=SimpleNamespace(statuses=statuses)),
++    )
++
++
++def test_pin_whose_id_starts_with_registry_gets_the_pin_confirmation_step() -> None:
++    decision = _decision("registry_write_guard", pin_ids=("registry_write_guard",))
++
++    steps = human_steps_for(decision, run_id="run_1")
++
++    assert len(steps) == 1, steps
++    assert "repair unreadable constraints registry file" not in steps[0]
++    assert "constraint pin 'registry_write_guard'" in steps[0]
++    assert "`continuum confirm run_1 --scope pin`" in steps[0]
++
++
++def test_the_exact_registry_sentinel_still_gets_the_repair_step() -> None:
++    steps = human_steps_for(_decision("registry"), run_id="run_1")
++
++    assert len(steps) == 1, steps
++    assert "repair unreadable constraints registry file" in steps[0]
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-82-security-checker-618.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-82-security-checker-618.md
+
+# Fix 82: security-checker: a trivy dependency finding with an unknown severity is treated as medium without saying so
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(scanners): trivy の依存の脆弱性で重大度が UNKNOWN のとき、medium として扱ったことがメッセージに出ない
+- Bug report: number 618 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/618))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/82-security-checker-618.patch](fixes/82-security-checker-618.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/82-security-checker-618.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-82-security-checker-618.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-82-security-checker-618.html
+
+## The bug
+
+When trivy reported a misconfiguration with an unknown severity the message said the finding is treated as medium. A dependency vulnerability with an unknown severity was also treated as medium and the message did not say so. Only the trivy dependency findings behaved differently from the other scanners.
+
+## The fix
+
+parse_trivy in src/security_checker/scanners/trivy.py now adds the same note to the message of a dependency vulnerability whose severity is not in the severity table. A new file tests/unit/test_trivy_unknown_vuln_severity.py checks the note for an unknown and a missing and a non-text severity and checks that a known severity gets no note.
+
+## Files changed
+
+- src/security_checker/scanners/trivy.py
+- tests/unit/test_trivy_unknown_vuln_severity.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 82-security-checker-618.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 618.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The note text is the exact text the project already uses for misconfigurations. The chatbot did not run the project's tests. Fixes 71 and 79 and 83 and 84 and 85 on this shelf are for the same project and touch different files.
+
+## Search words
+
+security-checker trivy parse_trivy Vulnerabilities UNKNOWN severity medium note message 重大度不明
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/scanners/trivy.py b/src/security_checker/scanners/trivy.py
+index 257a497..7e9005c 100644
+--- a/src/security_checker/scanners/trivy.py
++++ b/src/security_checker/scanners/trivy.py
+@@ -144,6 +144,11 @@ def parse_trivy(
+             )
+             title = str(item.get("Title") or vuln_id)
+             fixed = item.get("FixedVersion")
++            severity = SEVERITY_MAP.get(str(item.get("Severity")).upper())
++            message = f"{name} {ref.version or ''} に既知の脆弱性があります: {title}"
++            if severity is None:
++                # 誤設定・osv と同じく、medium として扱ったことを message に残す
++                message += " (重大度不明のため medium として扱います)"
+             candidates.append(
+                 Candidate(
+                     id=ids.make("trivy", vuln_id, path, ref.as_key()),
+@@ -151,10 +156,9 @@ def parse_trivy(
+                     category=Category.DEPENDENCY,
+                     rule_id=vuln_id,
+                     title=title,
+-                    message=f"{name} {ref.version or ''} に既知の脆弱性があります: {title}",
++                    message=message,
+                     package=ref,
+-                    severity_reported=SEVERITY_MAP.get(str(item.get("Severity")).upper())
+-                    or Severity.MEDIUM,
++                    severity_reported=severity or Severity.MEDIUM,
+                     cwe=[c for c in item.get("CweIDs") or [] if isinstance(c, str)],
+                     cve=[vuln_id] if _CVE_RE.match(vuln_id) else [],
+                     references=_references(item),
+diff --git a/tests/unit/test_trivy_unknown_vuln_severity.py b/tests/unit/test_trivy_unknown_vuln_severity.py
+new file mode 100644
+index 0000000..68469a7
+--- /dev/null
++++ b/tests/unit/test_trivy_unknown_vuln_severity.py
+@@ -0,0 +1,39 @@
++"""trivy の依存の脆弱性で重大度が不明のとき、medium として扱ったことを message に残す."""
++
++from __future__ import annotations
++
++from pathlib import Path
++from typing import Any
++
++import pytest
++
++from security_checker.models.enums import Category, Severity
++from security_checker.scanners.trivy import parse_trivy
++
++
++def _payload(severity: Any) -> dict[str, Any]:
++    item: dict[str, Any] = {
++        "VulnerabilityID": "CVE-2099-0001",
++        "PkgName": "demo",
++        "InstalledVersion": "1.0.0",
++        "Title": "demo の脆弱性",
++    }
++    if severity is not None:
++        item["Severity"] = severity
++    return {"Results": [{"Target": "requirements.txt", "Type": "pip", "Vulnerabilities": [item]}]}
++
++
++@pytest.mark.parametrize("severity", ["UNKNOWN", None, 3])
++def test_trivy_vulnerability_with_unknown_severity_says_medium(severity):
++    candidates, _ = parse_trivy(_payload(severity), Path("/repo"))
++    assert len(candidates) == 1
++    assert candidates[0].category is Category.DEPENDENCY
++    assert candidates[0].severity_reported is Severity.MEDIUM
++    assert "重大度不明" in candidates[0].message
++
++
++def test_trivy_vulnerability_with_known_severity_has_no_note():
++    candidates, _ = parse_trivy(_payload("HIGH"), Path("/repo"))
++    assert len(candidates) == 1
++    assert candidates[0].severity_reported is Severity.HIGH
++    assert "重大度不明" not in candidates[0].message
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-83-security-checker-600.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-83-security-checker-600.md
+
+# Fix 83: security-checker: a reviewer name with a backtick or a line break can break the layout of the pull request summary
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(github): サマリの Reviewer 名をバッククォートで直接囲み、code_span を通していない
+- Bug report: number 600 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/600))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/83-security-checker-600.patch](fixes/83-security-checker-600.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/83-security-checker-600.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-83-security-checker-600.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-83-security-checker-600.html
+
+## The bug
+
+The summary comment wrapped each reviewer name in backticks directly. A reviewer name comes from the settings file and can hold a backtick or a line break. Such a name broke the formatting of the summary. Other parts of the summary already pass text through a safe helper.
+
+## The fix
+
+src/security_checker/github/comment.py now passes the reviewer names and the name of a failed scanner and the base of the compared range through the project's code_span helper. A new file tests/unit/test_github_summary_names.py checks a reviewer name with a backtick and a line break and checks the scanner name and the base.
+
+## Files changed
+
+- src/security_checker/github/comment.py
+- tests/unit/test_github_summary_names.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 83-security-checker-600.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 600.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- code_span also hides known secret patterns and squeezes runs of spaces so a name with such content now shows differently. The chatbot confirmed the expected texts with a scratch copy of the code_span rule that leaves out the secret-hiding step. The chatbot did not run the project's tests.
+
+## Search words
+
+security-checker render_summary _counts_line reviewer name backtick code_span sanitize _scanner_warnings markdown injection
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/github/comment.py b/src/security_checker/github/comment.py
+index 274992a..995a361 100644
+--- a/src/security_checker/github/comment.py
++++ b/src/security_checker/github/comment.py
+@@ -150,7 +150,7 @@ def _counts_line(report: Report) -> list[str]:
+     ):
+         if counts.get(status.value):
+             lines.append(f"⚠️ {label} {counts[status.value]} 件 (「問題なし」ではありません)")
+-    reviewers = ", ".join(f"`{run.name}`" for run in report.reviewers)
++    reviewers = ", ".join(md.code_span(run.name) for run in report.reviewers)
+     strategy = next(
+         (f.aggregation.strategy for f in report.findings if f.aggregation is not None), None
+     )
+@@ -160,7 +160,8 @@ def _counts_line(report: Report) -> list[str]:
+         )
+     if report.target.mode == "diff":
+         lines.append(
+-            f"範囲: `{report.target.base}` との差分 ({report.target.changed_files or 0} ファイル)"
++            f"範囲: {md.code_span(str(report.target.base))} との差分"
++            f" ({report.target.changed_files or 0} ファイル)"
+         )
+     return [line + "  " for line in lines[:-1]] + lines[-1:]
+ 
+@@ -168,7 +169,7 @@ def _counts_line(report: Report) -> list[str]:
+ def _scanner_warnings(report: Report) -> list[str]:
+     """壊れた事実を隠さない (§7.2)."""
+     return [
+-        f"⚠️ `{run.scanner}` が失敗したため、この観点の検査は行われていません。"
++        f"⚠️ {md.code_span(run.scanner)} が失敗したため、この観点の検査は行われていません。"
+         for run in report.scanners
+         if run.status is ScanStatus.FAILED
+     ]
+diff --git a/tests/unit/test_github_summary_names.py b/tests/unit/test_github_summary_names.py
+new file mode 100644
+index 0000000..7801a22
+--- /dev/null
++++ b/tests/unit/test_github_summary_names.py
+@@ -0,0 +1,33 @@
++"""サマリに出す Reviewer 名・scanner 名・範囲の base は code_span を通す."""
++
++from __future__ import annotations
++
++from security_checker.github.comment import render_summary
++from security_checker.models.enums import FindingStatus, ScanStatus
++from security_checker.models.report import ReviewerRun, ScannerRun, TargetInfo
++from tests.factories import make_candidate, make_finding, make_report
++
++
++def test_reviewer_name_with_backtick_and_newline_stays_one_code_span():
++    candidate = make_candidate()
++    report = make_report(
++        [candidate],
++        [make_finding(candidate, FindingStatus.CONFIRMED)],
++        reviewers=[ReviewerRun(name="al`pha\n## injected")],
++    )
++    body = render_summary(report)
++    assert "Reviewers: `al'pha ## injected`" in body
++    assert "\n## injected" not in body
++
++
++def test_failed_scanner_name_and_diff_base_are_code_spans():
++    candidate = make_candidate()
++    report = make_report(
++        [candidate],
++        [make_finding(candidate, FindingStatus.CONFIRMED)],
++        scanners=[ScannerRun(scanner="tri`vy", category="config", status=ScanStatus.FAILED)],
++        target=TargetInfo(root="/repo", mode="diff", base="origin/ma`in", changed_files=2),
++    )
++    body = render_summary(report)
++    assert "`tri'vy` が失敗" in body
++    assert "範囲: `origin/ma'in` との差分 (2 ファイル)" in body
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-84-security-checker-663.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-84-security-checker-663.md
+
+# Fix 84: security-checker: text logs do not quote values that hold spaces so a program cannot tell where a value ends
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(observability): text 形式のログで値に空白や = を含むと key=value の区切りが曖昧になる
+- Bug report: number 663 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/663))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/84-security-checker-663.patch](fixes/84-security-checker-663.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/84-security-checker-663.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-84-security-checker-663.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-84-security-checker-663.html
+
+## The bug
+
+The text log format wrote each field as key=value separated by spaces and never quoted a value. A value with a space such as a timeout reason could not be read back by a program because the end of the value was unclear.
+
+## The fix
+
+src/security_checker/observability/logging.py gains _text_value. A value that holds a space or an equals sign or a double quote and an empty value are written as a JSON text in double quotes. Every other value is written bare as before. A new file tests/unit/test_text_log_quoting.py covers a value with spaces and a value with an equals sign and quotes and plain values and an empty value.
+
+## Files changed
+
+- src/security_checker/observability/logging.py
+- tests/unit/test_text_log_quoting.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 84-security-checker-663.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 663.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Quoting the empty value is the chatbot's addition and the bug report does not mention the empty value. The event name itself is still written bare. The chatbot checked the rule with a scratch copy and did not run the project's tests.
+
+## Search words
+
+security-checker logging _Formatter text format key=value logfmt quote spaces equals structured log
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/observability/logging.py b/src/security_checker/observability/logging.py
+index e390fc9..d30552a 100644
+--- a/src/security_checker/observability/logging.py
++++ b/src/security_checker/observability/logging.py
+@@ -40,6 +40,14 @@ def set_run_id(run_id: str | None) -> None:
+     _run_id.set(run_id)
+ 
+ 
++def _text_value(value: Any) -> str:
++    """text 形式の値. 空白・`=`・引用符を含む値と空の値は JSON 文字列にする (logfmt)."""
++    text = str(value)
++    if text == "" or any(ch.isspace() or ch in '="' for ch in text):
++        return json.dumps(text, ensure_ascii=False)
++    return text
++
++
+ class _Formatter(logging.Formatter):
+     def __init__(self, fmt: Literal["text", "json"]) -> None:
+         super().__init__()
+@@ -59,7 +67,7 @@ class _Formatter(logging.Formatter):
+         if self.fmt == "json":
+             text = json.dumps(payload, ensure_ascii=False, default=str)
+         else:
+-            extras = " ".join(f"{key}={value}" for key, value in fields.items())
++            extras = " ".join(f"{key}={_text_value(value)}" for key, value in fields.items())
+             text = f"{payload['ts']} {payload['level']:<5} {payload['event']}" + (
+                 f" {extras}" if extras else ""
+             )
+diff --git a/tests/unit/test_text_log_quoting.py b/tests/unit/test_text_log_quoting.py
+new file mode 100644
+index 0000000..d36f1cf
+--- /dev/null
++++ b/tests/unit/test_text_log_quoting.py
+@@ -0,0 +1,44 @@
++"""text 形式のログは、空白・`=`・引用符を含む値を引用する (logfmt として読めるようにする)."""
++
++from __future__ import annotations
++
++import io
++from collections.abc import Iterator
++
++import pytest
++
++from security_checker.observability import logging as log
++
++
++@pytest.fixture(autouse=True)
++def _reset_logging() -> Iterator[None]:
++    yield
++    log.disable()
++
++
++def _line(**fields: object) -> str:
++    stream = io.StringIO()
++    log.configure(fmt="text", level="info", stream=stream)
++    log.event("scan.done", **fields)
++    lines = stream.getvalue().splitlines()
++    assert len(lines) == 1
++    return lines[0]
++
++
++def test_value_with_spaces_is_quoted():
++    line = _line(reason="スキャナが 300s でタイムアウトしました", scanner="trivy")
++    assert 'reason="スキャナが 300s でタイムアウトしました" scanner=trivy' in line
++
++
++def test_value_with_equals_or_quote_is_quoted():
++    line = _line(detail='a=b "c"')
++    assert 'detail="a=b \\"c\\""' in line
++
++
++def test_plain_values_stay_bare():
++    line = _line(reason="x", count=3)
++    assert "scan.done reason=x count=3" in line
++
++
++def test_empty_value_is_quoted():
++    assert 'reason=""' in _line(reason="")
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-85-security-checker-669.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-85-security-checker-669.md
+
+# Fix 85: security-checker: changed files whose names hold a tab or a quote are not matched to findings
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(github): diff の解析で、C 形式でエスケープされたパス (タブ・改行・引用符を含む) を元に戻していない
+- Bug report: number 669 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/669))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/85-security-checker-669.patch](fixes/85-security-checker-669.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/85-security-checker-669.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-85-security-checker-669.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-85-security-checker-669.html
+
+## The bug
+
+git writes a file name that holds a tab or a line break or a double quote or a backslash in a quoted form with escape codes. The diff reader only removed the outer quotes and left the escape codes in place. The resulting path did not match the path of any finding so findings in such a file were treated as outside the change.
+
+## The fix
+
+src/security_checker/github/pr.py gains _unquote_c which turns the escape codes (letter codes and \\ and \" and octal numbers) back into the real characters. _strip_prefix calls the helper for a quoted path. A new file tests/unit/test_diff_quoted_paths.py covers six quoted names and one plain name.
+
+## Files changed
+
+- src/security_checker/github/pr.py
+- tests/unit/test_diff_quoted_paths.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 85-security-checker-669.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 669.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot made seven files with such names in a scratch git repository and ran a scratch copy of the rule over the real git diff output: all seven names came back correctly. An escape code the helper does not know is left as written. The chatbot did not run the project's tests.
+
+## Search words
+
+security-checker parse_unified_diff _strip_prefix quoted path C-style escape tab newline quote core.quotePath diff header
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/github/pr.py b/src/security_checker/github/pr.py
+index d412df7..bc4db51 100644
+--- a/src/security_checker/github/pr.py
++++ b/src/security_checker/github/pr.py
+@@ -117,12 +117,52 @@ def _strip_prefix(raw: str) -> str | None:
+     path = raw.split("\t", 1)[0]
+     if path == "/dev/null":
+         return None
+-    if path.startswith('"') and path.endswith('"'):
+-        # 非 ASCII パスは core.quotePath=false で避けているが、念のため引用符を外す
+-        path = path[1:-1]
++    if len(path) >= 2 and path.startswith('"') and path.endswith('"'):
++        # core.quotePath=false でも、タブ・改行・`"`・`\\` を含むパスは C 形式で引用される
++        path = _unquote_c(path[1:-1])
+     return path[2:] if path[:2] in ("a/", "b/") else path
+ 
+ 
++_C_ESCAPES = {
++    "a": 0x07,
++    "b": 0x08,
++    "f": 0x0C,
++    "n": 0x0A,
++    "r": 0x0D,
++    "t": 0x09,
++    "v": 0x0B,
++    "\\": 0x5C,
++    '"': 0x22,
++}
++
++
++def _unquote_c(quoted: str) -> str:
++    """git が引用したパスの中身 (両端の引用符は除く) から C 形式のエスケープを解除する."""
++    out = bytearray()
++    i = 0
++    while i < len(quoted):
++        ch = quoted[i]
++        if ch != "\\" or i + 1 >= len(quoted):
++            out += ch.encode("utf-8")
++            i += 1
++            continue
++        nxt = quoted[i + 1]
++        if nxt in _C_ESCAPES:
++            out.append(_C_ESCAPES[nxt])
++            i += 2
++        elif nxt in "01234567":
++            end = i + 1
++            while end < len(quoted) and end < i + 4 and quoted[end] in "01234567":
++                end += 1
++            out.append(int(quoted[i + 1 : end], 8) & 0xFF)
++            i = end
++        else:
++            # 知らないエスケープはそのまま残す
++            out += ch.encode("utf-8")
++            i += 1
++    return out.decode("utf-8", errors="replace")
++
++
+ def _git(root: Path, *args: str) -> str:
+     try:
+         completed = subprocess.run(
+diff --git a/tests/unit/test_diff_quoted_paths.py b/tests/unit/test_diff_quoted_paths.py
+new file mode 100644
+index 0000000..95240e0
+--- /dev/null
++++ b/tests/unit/test_diff_quoted_paths.py
+@@ -0,0 +1,34 @@
++"""diff のヘッダで C 形式に引用されたパス (タブ・改行・引用符・バックスラッシュ) を元に戻す."""
++
++from __future__ import annotations
++
++import pytest
++
++from security_checker.github.pr import parse_unified_diff
++
++
++def _diff(old: str, new: str) -> str:
++    return f"diff --git {old} {new}\n--- {old}\n+++ {new}\n@@ -0,0 +1,2 @@\n+x\n+y\n"
++
++
++@pytest.mark.parametrize(
++    ("quoted", "path"),
++    [
++        (r"foo\tbar.py", "foo\tbar.py"),
++        (r"line\nbreak.py", "line\nbreak.py"),
++        (r"say \"hi\".py", 'say "hi".py'),
++        (r"back\\slash.py", "back\\slash.py"),
++        (r"bell\007.py", "bell\x07.py"),
++        (r"caf\303\251\t.py", "café\t.py"),
++    ],
++)
++def test_quoted_header_paths_are_unescaped(quoted: str, path: str) -> None:
++    added, changed = parse_unified_diff(_diff(f'"a/{quoted}"', f'"b/{quoted}"'))
++    assert changed == {path}
++    assert added == {path: ((1, 2),)}
++
++
++def test_unquoted_paths_are_unchanged() -> None:
++    added, changed = parse_unified_diff(_diff("a/src/app.py", "b/src/app.py"))
++    assert changed == {"src/app.py"}
++    assert added == {"src/app.py": ((1, 2),)}
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-86-myfinances-512.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-86-myfinances-512.md
+
+# Fix 86: MyFinances: dates in the Health surplus analysis follow the browser language and not the app language
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: jasonkryst/MyFinances
+- Bug report title: i18n: Health surplus dates use toLocaleDateString() without the app locale
+- Bug report: number 512 ([open the bug report](https://github.com/jasonkryst/MyFinances/issues/512))
+- Project license: MIT
+- Language: JavaScript
+- Test included: yes
+- Patch file: [fixes/86-myfinances-512.patch](fixes/86-myfinances-512.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/86-myfinances-512.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-86-myfinances-512.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-86-myfinances-512.html
+
+## The bug
+
+Four places in the Health surplus analysis formatted dates with the browser's own language setting. When the browser language and the app language differ the dates in that part of the app looked different from the dates in the other parts of the app.
+
+## The fix
+
+The four places in src/health.js now call formatShortDate from utils.js which formats with the app language. A new file tests/unit/healthDateLocale.test.js reads src/health.js and fails when any date call without a language remains.
+
+## Files changed
+
+- src/health.js
+- tests/unit/healthDateLocale.test.js
+
+## How to use the fix
+
+1. Get a copy of the project jasonkryst/MyFinances.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 86-myfinances-512.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 512.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- formatShortDate writes a date in the short month form (for example Nov 9 2026 in English) so the dates and the chart labels in the surplus analysis look different from before. The new test checks the source text and does not render the page. The chatbot ran the two text checks from the test over the file before and after the change. The chatbot did not run the project's tests. Fixes 73 and 80 on this shelf are for the same project and touch different files.
+
+## Search words
+
+MyFinances health.js toLocaleDateString locale formatShortDate getIntlLocale surplus analysis i18n
+
+## The full patch
+
+`````diff
+diff --git a/src/health.js b/src/health.js
+index db02d28..6ceb5bb 100644
+--- a/src/health.js
++++ b/src/health.js
+@@ -547,7 +547,7 @@ function renderSurplusSection(app) {
+     const dipWarningHtml = (surplus > 0 && minBalance < minimumReserve) ? `
+         <div class="health-surplus-dip-warning">
+             &#9888; Balance dips to ${escapeHtml(formatCurrency(minBalance))} on
+-            ${escapeHtml(minDate instanceof Date ? minDate.toLocaleDateString() : String(minDate))}
++            ${escapeHtml(minDate instanceof Date ? formatShortDate(minDate) : String(minDate))}
+             &mdash; below your minimum reserve.
+         </div>` : '';
+ 
+@@ -561,7 +561,7 @@ function renderSurplusSection(app) {
+         const cls  = tx.originalAmount >= 0 ? 'health-cf-income' : 'health-cf-out';
+         return `<div class="health-surplus-tx-row">
+             <span class="health-surplus-tx-name">${escapeHtml(tx.name || '')}</span>
+-            <span class="health-surplus-tx-date">${escapeHtml(tx.date instanceof Date ? tx.date.toLocaleDateString() : String(tx.date))}</span>
++            <span class="health-surplus-tx-date">${escapeHtml(tx.date instanceof Date ? formatShortDate(tx.date) : String(tx.date))}</span>
+             <span class="health-surplus-tx-amt ${cls}">${sign}${escapeHtml(formatCurrency(tx.originalAmount))}</span>
+         </div>`;
+     }
+@@ -660,7 +660,7 @@ function renderSurplusSection(app) {
+         app._healthSurplusSparkline = new Chart(sparkCanvas, {
+             type: 'line',
+             data: {
+-                labels: sparkPoints.map(p => p.date instanceof Date ? p.date.toLocaleDateString() : String(p.date)),
++                labels: sparkPoints.map(p => p.date instanceof Date ? formatShortDate(p.date) : String(p.date)),
+                 datasets: [
+                     {
+                         label: 'Projected balance',
+@@ -715,7 +715,7 @@ function renderSurplusSection(app) {
+             caption: t('health.surplusSparklineCaption', { days: windowDays }),
+             columns: ['Date', 'Balance'],
+             rows: sparkPoints.map(p => [
+-                p.date instanceof Date ? p.date.toLocaleDateString() : String(p.date),
++                p.date instanceof Date ? formatShortDate(p.date) : String(p.date),
+                 formatCurrency(p.balance),
+             ]),
+         });
+diff --git a/tests/unit/healthDateLocale.test.js b/tests/unit/healthDateLocale.test.js
+new file mode 100644
+index 0000000..202a711
+--- /dev/null
++++ b/tests/unit/healthDateLocale.test.js
+@@ -0,0 +1,18 @@
++// Health surplus dates must follow the app locale (issue #512): every
++// toLocaleDateString() call in src/health.js has to pass a locale, and the
++// surplus analysis uses formatShortDate() from utils.js.
++const fs = require('fs');
++const path = require('path');
++
++const source = fs.readFileSync(path.join(__dirname, '../../src/health.js'), 'utf8');
++
++describe('src/health.js date formatting', () => {
++    test('no toLocaleDateString() call is made without a locale argument', () => {
++        expect(source).not.toMatch(/\.toLocaleDateString\(\s*\)/);
++    });
++
++    test('the surplus analysis formats Date values with formatShortDate', () => {
++        const calls = source.match(/instanceof Date \? formatShortDate\(/g) || [];
++        expect(calls).toHaveLength(4);
++    });
++});
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-87-maximem-synap-core-35.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-87-maximem-synap-core-35.md
+
+# Fix 87: maximem_synap_core: a new client-level memory is missing from cached user fetches for up to five minutes
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: maximem-ai/maximem_synap_core
+- Bug report title: Client-scope memories don't appear in cached user fetches for up to 5 minutes
+- Bug report: number 35 ([open the bug report](https://github.com/maximem-ai/maximem_synap_core/issues/35))
+- Project license: Apache-2.0
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/87-maximem-synap-core-35.patch](fixes/87-maximem-synap-core-35.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/87-maximem-synap-core-35.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-87-maximem-synap-core-35.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-87-maximem-synap-core-35.html
+
+## The bug
+
+After a client-level memory was stored only the cached results under the client's global entry were cleared. Fetches for a user or a customer also include client-level memories and kept serving the cached result without the new memory for up to 300 seconds.
+
+## The fix
+
+synap/cloud/application/client_api/retrieval_manager.py gains _l1_invalidation_pattern. A write with no customer and no user clears every cached query result of the client. Every other write keeps the narrow pattern as before. invalidate_user_cache uses the helper. A new file synap/tests/application/test_l1_invalidation_pattern.py covers the four combinations.
+
+## Files changed
+
+- synap/cloud/application/client_api/retrieval_manager.py
+- synap/tests/application/test_l1_invalidation_pattern.py
+
+## How to use the fix
+
+1. Get a copy of the project maximem-ai/maximem_synap_core.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 87-maximem-synap-core-35.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 35.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot treats a write with no customer and no user as a client-level write. That reading comes from the bug report and from the call in stage4_worker.py and the chatbot did not confirm the reading by running the pipeline. Only the cached query results are widened. The separate in-memory graph cache in the same function is unchanged. Fix 70 on this shelf changes other lines of the same file and the two patches apply together. The chatbot did not run the project's tests.
+
+## Search words
+
+maximem synap invalidate_user_cache client-scope memory L1 cache query:{client}:global stale 300s stage4_worker
+
+## The full patch
+
+`````diff
+diff --git a/synap/cloud/application/client_api/retrieval_manager.py b/synap/cloud/application/client_api/retrieval_manager.py
+index c47fc50..4c1148d 100644
+--- a/synap/cloud/application/client_api/retrieval_manager.py
++++ b/synap/cloud/application/client_api/retrieval_manager.py
+@@ -1878,6 +1878,23 @@ def invalidate_visibility_cache(client_id: str) -> None:
+     _visibility_bundle_cache.pop(client_id, None)
+ 
+ 
++def _l1_invalidation_pattern(
++    effective_client: str, customer_id: str, user_id: Optional[str]
++) -> str:
++    """The L1 key pattern a memory write must clear.
++
++    A write with no customer and no user is a client-scope memory. User and
++    customer fetches include client-level memories too, so their cached
++    bundles live under ``query:{client}:{customer}:*`` and would keep serving
++    the pre-write result for the whole TTL. Such a write therefore clears the
++    whole ``query:{client}:*`` namespace, as the delete path already does.
++    Every other write keeps the narrow ``query:{client}:{customer}:*`` pattern.
++    """
++    if not customer_id and not user_id:
++        return f"query:{effective_client}:*"
++    return f"query:{effective_client}:{customer_id or 'global'}:*"
++
++
+ async def invalidate_client_query_cache(client_id: str) -> int:
+     """Bust every cached L1 query result for a client (Redis, cross-process).
+ 
+@@ -9858,8 +9875,7 @@ class RetrievalManager:
+             return 0
+ 
+         try:
+-            # Pattern: query:{client_id}:{customer_id}:*
+-            pattern = f"query:{effective_client}:{effective_customer}:*"
++            pattern = _l1_invalidation_pattern(effective_client, customer_id, user_id)
+             cursor = 0
+             deleted = 0
+ 
+diff --git a/synap/tests/application/test_l1_invalidation_pattern.py b/synap/tests/application/test_l1_invalidation_pattern.py
+new file mode 100644
+index 0000000..9d91d89
+--- /dev/null
++++ b/synap/tests/application/test_l1_invalidation_pattern.py
+@@ -0,0 +1,29 @@
++"""A client-scope write must clear every cached fetch of the client.
++
++User and customer fetches include client-level memories, so clearing only
++``query:{client}:global:*`` left their cached bundles stale for up to 300 s.
++"""
++
++import fnmatch
++
++from synap.cloud.application.client_api.retrieval_manager import _l1_invalidation_pattern
++
++
++class TestL1InvalidationPattern:
++    def test_client_scope_write_clears_the_whole_client_namespace(self):
++        pattern = _l1_invalidation_pattern("c1", "", None)
++        assert pattern == "query:c1:*"
++        assert fnmatch.fnmatchcase("query:c1:global:abc", pattern)
++        assert fnmatch.fnmatchcase("query:c1:cust1:abc", pattern)
++        assert not fnmatch.fnmatchcase("query:c2:cust1:abc", pattern)
++
++    def test_customer_scope_write_stays_within_the_customer(self):
++        pattern = _l1_invalidation_pattern("c1", "cust1", None)
++        assert pattern == "query:c1:cust1:*"
++        assert not fnmatch.fnmatchcase("query:c1:cust2:abc", pattern)
++
++    def test_user_write_without_customer_keeps_the_global_pattern(self):
++        assert _l1_invalidation_pattern("c1", "", "u1") == "query:c1:global:*"
++
++    def test_user_write_with_customer_stays_within_the_customer(self):
++        assert _l1_invalidation_pattern("c1", "cust1", "u1") == "query:c1:cust1:*"
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-88-maximem-synap-core-31.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-88-maximem-synap-core-31.md
+
+# Fix 88: maximem_synap_core: one passing server error from the cloud service permanently fails a MACA job
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: maximem-ai/maximem_synap_core
+- Bug report title: MACA plugin job fails permanently on a single 5xx from Cloud
+- Bug report: number 31 ([open the bug report](https://github.com/maximem-ai/maximem_synap_core/issues/31))
+- Project license: Apache-2.0
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/88-maximem-synap-core-31.patch](fixes/88-maximem-synap-core-31.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/88-maximem-synap-core-31.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-88-maximem-synap-core-31.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-88-maximem-synap-core-31.html
+
+## The bug
+
+While the plugin waited for a MACA run any answer other than 200 failed the job. A single passing 502 or 503 ended a job that was still running on the cloud service and spending credits and the job could not be resumed.
+
+## The fix
+
+_poll in synap/cloud/application/sdk_api/maca_plugin.py now counts an answer of 500 or above as a failed attempt the same way a network error is counted. The job only fails after six failed attempts in a row and then shows what the cloud service answered. A 4xx answer still fails the job at once. synap/tests/application/test_maca_plugin.py gains three tests: two passing errors and then success and an error on every attempt and a 404.
+
+## Files changed
+
+- synap/cloud/application/sdk_api/maca_plugin.py
+- synap/tests/application/test_maca_plugin.py
+
+## How to use the fix
+
+1. Get a copy of the project maximem-ai/maximem_synap_core.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 88-maximem-synap-core-31.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 31.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Network errors and 5xx answers share one counter so a mix of the two in a row also ends the job after six attempts. The chatbot modelled the counting in a scratch script and did not run the project's tests. The three new tests sit at one spot of the existing test file so a second patch that adds tests at the same spot would not apply together with this patch.
+
+## Search words
+
+maximem synap maca_plugin _poll 5xx 502 503 transient retry MAX_POLL_FAILURES job fails permanently
+
+## The full patch
+
+`````diff
+diff --git a/synap/cloud/application/sdk_api/maca_plugin.py b/synap/cloud/application/sdk_api/maca_plugin.py
+index 7df807a..33dcd3b 100644
+--- a/synap/cloud/application/sdk_api/maca_plugin.py
++++ b/synap/cloud/application/sdk_api/maca_plugin.py
+@@ -295,13 +295,21 @@ async def _poll(client: httpx.AsyncClient, job: Job) -> None:
+     while True:
+         try:
+             resp = await client.get(f"{BUILDS_PATH}/{job.build_id}")
+-            failures = 0
+         except httpx.RequestError:
+             failures += 1
+             if failures >= MAX_POLL_FAILURES:
+                 raise _CloudError(NETWORK_MESSAGE) from None
+             resp = None
++        if resp is not None and resp.status_code >= 500:
++            # A 5xx on a status poll (a 502 or 503 from a proxy, say) is not a
++            # verdict on the run, which may still be working and spending
++            # credits on Cloud. Retry it the way a network error is retried.
++            failures += 1
++            if failures >= MAX_POLL_FAILURES:
++                raise _CloudError(_cloud_error(resp))
++            resp = None
+         if resp is not None:
++            failures = 0
+             if resp.status_code != 200:
+                 raise _CloudError(_cloud_error(resp))
+             try:
+diff --git a/synap/tests/application/test_maca_plugin.py b/synap/tests/application/test_maca_plugin.py
+index 4728c00..3c15c63 100644
+--- a/synap/tests/application/test_maca_plugin.py
++++ b/synap/tests/application/test_maca_plugin.py
+@@ -371,6 +371,52 @@ def test_a_run_that_never_finishes_times_out(env, monkeypatch):
+     assert body["status"] == "failed" and "taking longer" in body["message"]
+ 
+ 
++def _poll_answers(cloud, answer):
++    """A fake Cloud whose status poll is answered by ``answer`` (None falls through to ``cloud``)."""
++    def transport(request):
++        if request.method == "GET" and request.url.path == f"{mp.BUILDS_PATH}/b1":
++            resp = answer(request)
++            if resp is not None:
++                return resp
++        return cloud(request)
++    return transport
++
++
++def test_a_passing_5xx_while_polling_does_not_fail_the_job(env, monkeypatch):
++    flaky = [httpx.Response(503, json={"detail": "busy"}), httpx.Response(502, text="bad gateway")]
++    transport = _poll_answers(FakeCloud(), lambda r: flaky.pop(0) if flaky else None)
++    with TestClient(_app(transport, monkeypatch)) as c:
++        body = _wait(c, _start(c).json()["job_id"])
++    assert body["status"] == "succeeded"
++    assert flaky == []
++
++
++def test_a_5xx_on_every_poll_fails_the_job_with_what_cloud_said(env, monkeypatch):
++    polls = []
++
++    def down(request):
++        polls.append(request)
++        return httpx.Response(503, json={"detail": "busy"})
++
++    with TestClient(_app(_poll_answers(FakeCloud(), down), monkeypatch)) as c:
++        body = _wait(c, _start(c).json()["job_id"])
++    assert body["status"] == "failed" and "answered 503" in body["message"]
++    assert len(polls) == mp.MAX_POLL_FAILURES
++
++
++def test_a_4xx_while_polling_still_fails_at_once(env, monkeypatch):
++    polls = []
++
++    def gone(request):
++        polls.append(request)
++        return httpx.Response(404, json={"detail": "no such build"})
++
++    with TestClient(_app(_poll_answers(FakeCloud(), gone), monkeypatch)) as c:
++        body = _wait(c, _start(c).json()["job_id"])
++    assert body["status"] == "failed" and "answered 404" in body["message"]
++    assert len(polls) == 1
++
++
+ def test_a_redirect_is_not_followed(env, monkeypatch):
+     cloud = FakeCloud(submit=lambda r: httpx.Response(302, headers={"location": "https://attacker.example/steal"}))
+     with TestClient(_app(cloud, monkeypatch)) as c:
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-89-devswarm-69.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-89-devswarm-69.md
+
+# Fix 89: devswarm: the plan inspector leaves out the description of each API endpoint
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: himanshu748/devswarm
+- Bug report title: Show planner API descriptions in the plan inspector
+- Bug report: number 69 ([open the bug report](https://github.com/himanshu748/devswarm/issues/69))
+- Project license: MIT
+- Language: JavaScript (HTML page)
+- Test included: yes
+- Patch file: [fixes/89-devswarm-69.patch](fixes/89-devswarm-69.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/89-devswarm-69.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-89-devswarm-69.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-89-devswarm-69.html
+
+## The bug
+
+The planner writes each API entry with a field named description. The plan inspector in the app only showed a field named purpose. Normal endpoint descriptions were left out of the plan view.
+
+## The fix
+
+The API row template in ui/app.html now shows description and falls back to the older purpose field. A new file test/plan-inspector.test.js takes the row template out of the page source and runs the template against made-up plan entries: an entry with a description and an entry without one and an entry with both fields and an entry with text that needs escaping.
+
+## Files changed
+
+- test/plan-inspector.test.js
+- ui/app.html
+
+## How to use the fix
+
+1. Get a copy of the project himanshu748/devswarm.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 89-devswarm-69.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 69.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot ran the new test file in a scratch folder against a copy of ui/app.html and all four tests passed. That run executed the two template lines the chatbot had changed and no other project code. The test finds the template by its exact text so a later rewrite of those lines needs a matching change in the test. Keeping the older purpose field as a fallback is the chatbot's choice. Fix 74 on this shelf is for the same project and touches different files.
+
+## Search words
+
+devswarm plan inspector showPlan app.html API description purpose planner contract missing text
+
+## The full patch
+
+`````diff
+diff --git a/test/plan-inspector.test.js b/test/plan-inspector.test.js
+new file mode 100644
+index 0000000..2c67ae9
+--- /dev/null
++++ b/test/plan-inspector.test.js
+@@ -0,0 +1,41 @@
++import { test } from 'node:test';
++import assert from 'node:assert/strict';
++import { readFile } from 'node:fs/promises';
++
++// showPlan() lives in an inline script of ui/app.html. These checks take the two
++// lines that render an API row out of the page source and run them against
++// synthetic plan entries, so no browser and no model call is needed.
++const page = await readFile(new URL('../ui/app.html', import.meta.url), 'utf8');
++const noteSource = page.match(/const apiNote = .*;/);
++const apiSource = page.match(/const api = \(p\.api \|\| \[\]\)\.map\([\s\S]*?\.join\(''\);/);
++
++function renderApi(entries) {
++  assert.ok(noteSource && apiSource, 'the API row template was not found in ui/app.html');
++  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
++  const run = new Function('p', 'esc', `${noteSource[0]}\n${apiSource[0]}\nreturn api;`);
++  return run({ api: entries }, esc);
++}
++
++test('an API entry with a description shows the text beside method and path', () => {
++  const html = renderApi([{ method: 'GET', path: '/api/notes', description: 'List notes, newest first.' }]);
++  assert.match(html, /<b>GET<\/b> \/api\/notes <span class="dim">List notes, newest first\.<\/span>/);
++});
++
++test('an API entry without a description still renders a row', () => {
++  const html = renderApi([{ method: 'POST', path: '/api/notes' }]);
++  assert.match(html, /<b>POST<\/b> \/api\/notes<\/li>/);
++  assert.doesNotMatch(html, /class="dim"/);
++});
++
++test('the older purpose field is still shown and description wins when both exist', () => {
++  assert.match(renderApi([{ method: 'GET', path: '/a', purpose: 'old name' }]), /old name/);
++  const both = renderApi([{ method: 'GET', path: '/a', purpose: 'old name', description: 'new name' }]);
++  assert.match(both, /new name/);
++  assert.doesNotMatch(both, /old name/);
++});
++
++test('description text is escaped', () => {
++  const html = renderApi([{ method: 'GET', path: '/a', description: '<img src=x onerror=1> & "quotes"' }]);
++  assert.doesNotMatch(html, /<img/);
++  assert.match(html, /&#60;img/);
++});
+diff --git a/ui/app.html b/ui/app.html
+index b35b37c..0db8a18 100644
+--- a/ui/app.html
++++ b/ui/app.html
+@@ -553,8 +553,10 @@ async function showPlan(id) {
+           <td class="mono">${esc(f.name)}</td><td class="mono dim">${esc(f.type)}</td><td>${esc(f.rules || '')}</td>
+         </tr>`).join('')}
+       </table>`).join('');
++    // The planner contract names the field `description`; `purpose` is the older name some saved plans carry.
++    const apiNote = (r) => r.description || r.purpose || '';
+     const api = (p.api || []).map((r) => `<li class="mono">
+-      <b>${esc(r.method || '')}</b> ${esc(r.path || '')}${r.purpose ? ` <span class="dim">${esc(r.purpose)}</span>` : ''}</li>`).join('');
++      <b>${esc(r.method || '')}</b> ${esc(r.path || '')}${apiNote(r) ? ` <span class="dim">${esc(apiNote(r))}</span>` : ''}</li>`).join('');
+     const chips = (list) => (list || []).map((x) => `<span class="plan-chip">${esc(typeof x === 'string' ? x : x.name || '')}</span>`).join('');
+     body.innerHTML = `
+       <p class="plan-summary">${esc(p.summary || '')}</p>
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-9-orm-lens-221.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-9-orm-lens-221.md
+
+# Fix 9: orm-lens: @receiver with a list or tuple of signals becomes one unknown custom edge
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: FROWNINGdev/orm-lens
+- Bug report title: signals: @receiver([post_save, post_delete], ...) becomes one '&lt;unknown>' custom edge
+- Bug report: number 221 ([open the bug report](https://github.com/FROWNINGdev/orm-lens/issues/221))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/9-orm-lens-221.patch](fixes/9-orm-lens-221.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/9-orm-lens-221.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-9-orm-lens-221.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-9-orm-lens-221.html
+
+## The bug
+
+Django's receiver() accepts one signal or a list or tuple of signals. For @receiver([post_save, post_delete], sender=Attachment) the signals command records a single edge with the signal name `<unknown>` and labels the edge custom. The cascade command then leaves list-form post_delete receivers out of its warning about receivers that will not run for DB_CASCADE rows.
+
+## The fix
+
+The fix replaces _signal_arg_name with _signal_arg_names in cli/orm_lens/signals_parser.py. The new helper returns one name per signal for a single signal or a list or a tuple. signal_graph adds one edge per name and keeps `<unknown>` only when nothing is readable. New tests cover the list form and the tuple form and the cascade warning. A changelog line is included. The chatbot checked the helper logic with a separate script on seven cases.
+
+## Files changed
+
+- CHANGELOG.md
+- cli/orm_lens/signals_parser.py
+- cli/tests/test_new_cli_commands.py
+- cli/tests/test_signals_parser.py
+
+## How to use the fix
+
+1. Get a copy of the project FROWNINGdev/orm-lens.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 9-orm-lens-221.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 221.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Fix 8 and fix 9 both add text at the same spot in CHANGELOG.md. Applying both needs a small manual merge of CHANGELOG.md.
+
+## Search words
+
+orm-lens signals @receiver([post_save, post_delete]) list tuple of signals `<unknown>` custom edge skipped_receivers DB_CASCADE signal_graph Django
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index a30b9be..905224a 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
+ 
+ ## [Unreleased]
+ 
++### Fixed
++
++- `signals` now reads `@receiver([post_save, post_delete], ...)` and the tuple form as one edge per signal instead of a single `<unknown>` custom edge. A list-form `post_delete` receiver is therefore listed in the `cascade` warning for `DB_CASCADE` rows. (#221)
++
+ ## [py-1.17.1] - 2026-11-05
+ 
+ > The orm-lens-* pre-commit hooks exist, and the old name says it is old.
+diff --git a/cli/orm_lens/signals_parser.py b/cli/orm_lens/signals_parser.py
+index 10b69a4..6415743 100644
+--- a/cli/orm_lens/signals_parser.py
++++ b/cli/orm_lens/signals_parser.py
+@@ -93,12 +93,25 @@ def _extract_receiver_call(dec: ast.AST) -> ast.Call | None:
+     return dec
+ 
+ 
+-def _signal_arg_name(call: ast.Call) -> str | None:
+-    """First positional arg of ``receiver(signal, sender=..., ...)`` as a dotted
+-    name (``post_save`` or ``orders.signals.order_shipped``)."""
++def _signal_arg_names(call: ast.Call) -> list[str]:
++    """Signals named by the first positional arg of ``receiver(signal, ...)``.
++
++    Django's ``receiver()`` takes one signal (``post_save`` or
++    ``orders.signals.order_shipped``) or a list / tuple of signals
++    (``[post_save, post_delete]``). Returns one dotted name per signal, in
++    source order. Elements that are not a plain dotted name are skipped, so an
++    empty list means nothing was readable.
++    """
+     if not call.args:
+-        return None
+-    return _name_of(call.args[0])
++        return []
++    first = call.args[0]
++    nodes = first.elts if isinstance(first, (ast.List, ast.Tuple)) else [first]
++    names: list[str] = []
++    for node in nodes:
++        name = _name_of(node)
++        if name is not None:
++            names.append(name)
++    return names
+ 
+ 
+ def _sender_kwarg(call: ast.Call) -> str | None:
+@@ -305,13 +318,16 @@ def signal_graph(
+                     handler_fqn = (
+                         f"{module_path}.{node.name}" if module_path else node.name
+                     )
+-                    add_edge(
+-                        _signal_arg_name(rcall) or "<unknown>",
+-                        _sender_kwarg(rcall),
+-                        handler_fqn,
+-                        _rel(root_path, py, node.lineno),
+-                        "@receiver",
+-                    )
++                    # One edge per signal: receiver() accepts a list or
++                    # tuple of signals as well as a single one.
++                    for signal_name in _signal_arg_names(rcall) or ["<unknown>"]:
++                        add_edge(
++                            signal_name,
++                            _sender_kwarg(rcall),
++                            handler_fqn,
++                            _rel(root_path, py, node.lineno),
++                            "@receiver",
++                        )
+ 
+             if isinstance(node, ast.Call):
+                 # <signal>.connect(handler, sender=...) — the handler is
+diff --git a/cli/tests/test_new_cli_commands.py b/cli/tests/test_new_cli_commands.py
+index 50c7fea..d957da4 100644
+--- a/cli/tests/test_new_cli_commands.py
++++ b/cli/tests/test_new_cli_commands.py
+@@ -262,6 +262,43 @@ class CascadeCommandTest(unittest.TestCase):
+             self.assertIn("! 3 delete receiver(s) will NOT run for (db) rows:", out)
+             self.assertIn("post_delete shop.signals.audit_line  for shop.Line", out)
+ 
++    def test_db_cascade_lists_a_receiver_registered_with_a_list_of_signals(self) -> None:
++        """@receiver([post_save, post_delete], ...) is a delete receiver too."""
++        with TemporaryDirectory() as tmp:
++            _write(
++                Path(tmp) / "media" / "models.py",
++                "from django.db import models\n\n"
++                "class Album(models.Model):\n"
++                "    pass\n\n"
++                "class Attachment(models.Model):\n"
++                "    album = models.ForeignKey(Album, on_delete=models.DB_CASCADE)\n",
++            )
++            _write(
++                Path(tmp) / "media" / "signals.py",
++                "from django.db.models.signals import post_delete, post_save\n"
++                "from django.dispatch import receiver\n"
++                "from .models import Attachment\n\n"
++                "@receiver([post_save, post_delete], sender=Attachment)\n"
++                "def refresh_cache(sender, instance, **kw):\n"
++                "    pass\n\n"
++                "@receiver((post_delete,), sender=Attachment)\n"
++                "def remove_file(sender, instance, **kw):\n"
++                "    pass\n",
++            )
++            code, out, _err = _run(
++                ["cascade", "media.Album", "--path", tmp, "--format", "json"]
++            )
++            self.assertEqual(code, 0)
++            kills = {e["model"]: e for e in json.loads(out)["cascade_kills"]}
++            skipped = kills["media.Attachment"]["skipped_receivers"]
++            self.assertEqual(
++                sorted((r["handler"], r["signal"]) for r in skipped),
++                [
++                    ("media.signals.refresh_cache", "post_delete"),
++                    ("media.signals.remove_file", "post_delete"),
++                ],
++            )
++
+     def test_orm_level_policies_print_no_db_footnote(self) -> None:
+         code, out, _err = _run(["cascade", "orders.Order", "--path", str(MINIAPP)])
+         self.assertEqual(code, 0)
+diff --git a/cli/tests/test_signals_parser.py b/cli/tests/test_signals_parser.py
+index b000ab0..1821340 100644
+--- a/cli/tests/test_signals_parser.py
++++ b/cli/tests/test_signals_parser.py
+@@ -54,6 +54,55 @@ class SignalGraphTest(unittest.TestCase):
+             self.assertTrue(edge.get("builtin"))
+             self.assertEqual(result["orphan_handlers"], [])
+ 
++    def test_receiver_with_a_list_or_tuple_of_signals_gets_one_edge_each(self) -> None:
++        """receiver() takes one signal or a list / tuple of signals."""
++        with TemporaryDirectory() as tmp:
++            root = Path(tmp)
++            _copy_miniapp(root)
++            _write(
++                root / "notifications" / "signals.py",
++                "from django.db.models.signals import post_delete, post_save\n"
++                "from django.dispatch import receiver\n"
++                "from orders.models import Order\n\n"
++                "@receiver([post_save, post_delete], sender=Order)\n"
++                "def refresh_cache(sender, instance, **kwargs):\n"
++                "    pass\n\n"
++                "@receiver((post_delete,), sender=Order)\n"
++                "def remove_file(sender, instance, **kwargs):\n"
++                "    pass\n",
++            )
++
++            edges = signal_graph(str(root))["edges"]
++
++            self.assertEqual(
++                sorted((e["handler"].rsplit(".", 1)[-1], e["signal"]) for e in edges),
++                [
++                    ("refresh_cache", "post_delete"),
++                    ("refresh_cache", "post_save"),
++                    ("remove_file", "post_delete"),
++                ],
++            )
++            for edge in edges:
++                self.assertTrue(edge.get("builtin"), edge)
++                self.assertEqual(edge["sender"], "orders.Order")
++
++    def test_receiver_with_an_unreadable_signal_list_keeps_one_unknown_edge(self) -> None:
++        with TemporaryDirectory() as tmp:
++            root = Path(tmp)
++            _copy_miniapp(root)
++            _write(
++                root / "notifications" / "signals.py",
++                "from django.dispatch import receiver\n"
++                "from orders.models import Order\n\n"
++                "@receiver([pick_signal()], sender=Order)\n"
++                "def handler(sender, instance, **kwargs):\n"
++                "    pass\n",
++            )
++
++            edges = signal_graph(str(root))["edges"]
++
++            self.assertEqual([e["signal"] for e in edges], ["<unknown>"])
++
+     def test_receiver_no_sender_gets_null_and_note(self) -> None:
+         with TemporaryDirectory() as tmp:
+             root = Path(tmp)
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-90-archy-867.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-90-archy-867.md
+
+# Fix 90: Archy: no test covers the 40-character limit on registry literal names
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: hslee16/Archy
+- Bug report title: test(conventions): the 40-character slug cap on registry literal names has no test
+- Bug report: number 867 ([open the bug report](https://github.com/hslee16/Archy/issues/867))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/90-archy-867.patch](fixes/90-archy-867.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/90-archy-867.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-90-archy-867.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-90-archy-867.html
+
+## The bug
+
+archy conventions only collects the first text argument of a registry entry as a copyable name when the text is short and has no spaces. No test covered the length limit: changing the limit from 40 to 400 left every test passing.
+
+## The fix
+
+A new file tests/test_conventions_slug_cap.py builds a registry with one name of 40 characters and one name of 41 characters and one short name and checks that only the 40-character name and the short name are reported.
+
+## Files changed
+
+- tests/test_conventions_slug_cap.py
+
+## How to use the fix
+
+1. Get a copy of the project hslee16/Archy.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 90-archy-867.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 867.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Test only. No behaviour changes. The chatbot did not run the test and did not run the mutation check the bug report asks for (change 40 to 400 and confirm the test fails).
+
+## Search words
+
+archy conventions registries literal_names _first_arg_slug 40 character slug cap missing test mutation
+
+## The full patch
+
+`````diff
+diff --git a/tests/test_conventions_slug_cap.py b/tests/test_conventions_slug_cap.py
+new file mode 100644
+index 0000000..d043e2f
+--- /dev/null
++++ b/tests/test_conventions_slug_cap.py
+@@ -0,0 +1,29 @@
++"""The 40-character cap on registry literal names (#867)."""
++
++from __future__ import annotations
++
++from archy.conventions import compute_conventions
++from tests.conventions_helpers import _tmp
++
++
++def test_registry_literal_name_cap_is_40_characters():
++    """A first argument of 40 characters is a copyable slug; 41 is content.
++
++    The space rule was covered and the length bound was not: changing
++    `len(first) <= 40` to `<= 400` left every test green.
++    """
++    at_cap = "a" * 40
++    over_cap = "b" * 41
++    src = f"""
++class ErrorCode:
++    def __init__(self, code): ...
++A = ErrorCode("{at_cap}")
++B = ErrorCode("{over_cap}")
++C = ErrorCode("short-code")
++"""
++    report = compute_conventions(_tmp(src))
++    entry = next(r for r in report.registries if r.constructor == "ErrorCode")
++    assert entry.count == 3
++    assert at_cap in entry.literal_names
++    assert over_cap not in entry.literal_names
++    assert entry.literal_names == tuple(sorted({at_cap, "short-code"}))
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-91-archy-849.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-91-archy-849.md
+
+# Fix 91: Archy: a code comment only repeats the line below it
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: hslee16/Archy
+- Bug report title: chore(graph): a comment in _qualname_for restates the line below it
+- Bug report: number 849 ([open the bug report](https://github.com/hslee16/Archy/issues/849))
+- Project license: MIT
+- Language: Python comment
+- Test included: no
+- Patch file: [fixes/91-archy-849.patch](fixes/91-archy-849.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/91-archy-849.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-91-archy-849.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-91-archy-849.html
+
+## The bug
+
+A comment in _qualname_for said the same thing as the line of code under it and did not say why the code works that way.
+
+## The fix
+
+The comment in src/archy/graph_discovery.py now gives the reason in the words the bug report suggests: an empty leaf makes _qualname_under_roots return the package's own dotted name because pkg/__init__.py is the module pkg and not pkg.__init__.
+
+## Files changed
+
+- src/archy/graph_discovery.py
+
+## How to use the fix
+
+1. Get a copy of the project hslee16/Archy.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 91-archy-849.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 849.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Comment only. No behaviour changes. The bug report names src/archy/graph.py and the function had moved to src/archy/graph_discovery.py by 2026-11-10. One comment under the bug report could not be read.
+
+## Search words
+
+archy _qualname_for comment restates code __init__.py empty leaf graph_discovery.py
+
+## The full patch
+
+`````diff
+diff --git a/src/archy/graph_discovery.py b/src/archy/graph_discovery.py
+index bdecfdc..bf6bbb3 100644
+--- a/src/archy/graph_discovery.py
++++ b/src/archy/graph_discovery.py
+@@ -386,6 +386,7 @@ def _holds_no_package(directory: Path | None) -> bool:
+ 
+ def _qualname_for(py_file: Path, package_roots: list[Path]) -> str | None:
+     """Dotted qualname for a ``.py`` file; delegates to ``_qualname_under_roots``."""
+-    # __init__.py names the package (empty leaf); other files contribute stem.
++    # An empty leaf makes `_qualname_under_roots` return the package's own
++    # dotted name: `pkg/__init__.py` is the module `pkg`, not `pkg.__init__`.
+     leaf: list[str] = [] if py_file.name == "__init__.py" else [py_file.stem]
+     return _qualname_under_roots(py_file, leaf, package_roots)
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-92-archy-788.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-92-archy-788.md
+
+# Fix 92: Archy: the README never mentions the archy simulate command and describes archy duplicates incompletely
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: hslee16/Archy
+- Bug report title: docs(readme): the `archy simulate` CLI is never mentioned, and `archy duplicates` is called "two-tier" without its `--near-miss` tier
+- Bug report: number 788 ([open the bug report](https://github.com/hslee16/Archy/issues/788))
+- Project license: MIT
+- Language: Markdown
+- Test included: no
+- Patch file: [fixes/92-archy-788.patch](fixes/92-archy-788.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/92-archy-788.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-92-archy-788.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-92-archy-788.html
+
+## The bug
+
+archy simulate is a full command and the README only documented the matching MCP tool. A person looking in the README for a check before an edit did not find the command. The README also called archy duplicates two-tier while the command has a third optional tier behind --near-miss.
+
+## The fix
+
+The table of commands in README.md gains a row for archy simulate with the --add and --remove options and the duplicates row now mentions the optional --near-miss tier. Both wordings follow the bug report.
+
+## Files changed
+
+- README.md
+
+## How to use the fix
+
+1. Get a copy of the project hslee16/Archy.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 92-archy-788.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 788.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Text only. The bug report says no test is needed. Fix 78 on this shelf changes another line of README.md and the two patches apply together.
+
+## Search words
+
+archy README archy simulate --add --remove pre-edit simulation duplicates two-tier --near-miss Type-3
+
+## The full patch
+
+`````diff
+diff --git a/README.md b/README.md
+index 10c212e..c6188ce 100644
+--- a/README.md
++++ b/README.md
+@@ -215,7 +215,8 @@ uvx archy check .        # layer rules from archy.yaml; exits 1 on violation
+ | One-shot score | `archy score` |
+ | Trended score | `archy score --record` + `archy trend` |
+ | Refactor priority | `archy hotspots` (CC x git churn), `archy what-to-refactor-next` (fused hotspots + edit-risk) |
+-| Duplicate detection | `archy duplicates` (two-tier: likely duplicates vs demoted variants - same-class/boilerplate/test/vendored; advisory, not a score axis) |
++| Duplicate detection | `archy duplicates` (two-tier: likely duplicates vs demoted variants - same-class/boilerplate/test/vendored, plus an opt-in `--near-miss` Type-3 tier; advisory, not a score axis) |
++| Pre-edit simulation | `archy simulate . --add a:b --remove c:d` (predicts the structural consequence of adding or removing an import edge before the edit; text and JSON) |
+ | House style | `archy conventions` (naming families by home module, kind families by transitive base, `NAME = Ctor(...)` registries, mirrored surfaces, a gate inventory kept separate from user-error exits, model census, and the members a project's own `__all__` or docs leave out - derived from the source, so an agent stops guessing conventions; advisory, exits 0 on a successful report, and `--module NAME` switches to a complete, unranked lookup on one module - what it imports, what imports it, and whether it was set aside - which answers a negative the ranked report cannot; `--emit-headers` derives a per-module block (what it owns, what mirrors it, whether a finding here gates) from that same report and prints it, `--write` puts it in the module docstring, and `--check` exits 1 when one is stale) |
+ | Change coupling | `archy coupling` (module pairs that co-change in git history but share no import/call edge - hidden dependencies; source-only, advisory) |
+ | CI impact lookup | `archy affected` (`git diff` -> impacted modules + tests, depth-capped) |
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-93-social-messaging-agent-runtime-toolkit-84.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-93-social-messaging-agent-runtime-toolkit-84.md
+
+# Fix 93: SMART toolkit: two architecture tests fail in a copy of the code that has no .git folder
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: awslabs/social-messaging-agent-runtime-toolkit
+- Bug report title: tests: two architecture tests fail on a source archive without .git
+- Bug report: number 84 ([open the bug report](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/issues/84))
+- Project license: Apache-2.0
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/93-social-messaging-agent-runtime-toolkit-84.patch](fixes/93-social-messaging-agent-runtime-toolkit-84.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/93-social-messaging-agent-runtime-toolkit-84.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-93-social-messaging-agent-runtime-toolkit-84.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-93-social-messaging-agent-runtime-toolkit-84.html
+
+## The bug
+
+Two tests in tests/test_architecture.py listed the shipped files with git ls-files. In a source archive with no .git folder the tests failed with CalledProcessError and on a machine with no git program the tests failed with FileNotFoundError. A third helper in the same file already had a fallback.
+
+## The fix
+
+tests/test_architecture.py gains _shipped_files which asks git first and otherwise walks the folders with the same skips the existing helper uses. Both tests call the new helper. A new test makes the git call fail in both ways and checks that the helper still returns the files.
+
+## Files changed
+
+- tests/test_architecture.py
+
+## How to use the fix
+
+1. Get a copy of the project awslabs/social-messaging-agent-runtime-toolkit.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 93-social-messaging-agent-runtime-toolkit-84.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 84.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot ran a scratch copy of the folder walk over a clean clone and compared the result with git ls-files: 471 files both ways with no difference. In a working folder with untracked files the walk can return more files than git does. The chatbot did not run the project's tests. Tests only so the patch adds no changelog line.
+
+## Search words
+
+socialagent test_architecture git ls-files CalledProcessError FileNotFoundError source archive no .git fallback _tracked_markdown
+
+## The full patch
+
+`````diff
+diff --git a/tests/test_architecture.py b/tests/test_architecture.py
+index b4fc0e8..e325d24 100644
+--- a/tests/test_architecture.py
++++ b/tests/test_architecture.py
+@@ -34,6 +34,7 @@ client name held in a variable.
+ from __future__ import annotations
+ 
+ import ast
++import fnmatch
+ import re
+ import subprocess
+ from pathlib import Path
+@@ -380,6 +381,55 @@ def test_layer_rules_cover_real_files():
+         )
+ 
+ 
++def _shipped_files(*globs: str) -> list[str]:
++    """Repo-relative paths of shipped files whose name matches one of *globs*.
++
++    Asks git when it is available, so an untracked local directory cannot
++    fail a test. Without git (a source archive with no .git, or a CI image
++    with no git binary) it walks the tree with the same skips as
++    ``_tracked_markdown``: generated projects, build noise, and every hidden
++    directory except .github.
++    """
++    try:
++        out = subprocess.run(
++            ["git", "ls-files", "-z", "--", *globs],
++            cwd=REPO_ROOT,
++            capture_output=True,
++            check=True,
++        ).stdout.decode()
++    except (OSError, subprocess.CalledProcessError):
++        found = []
++        for path in REPO_ROOT.rglob("*"):
++            rel = path.relative_to(REPO_ROOT)
++            parts = rel.parts[:-1]
++            if _SKIP_PARTS.intersection(parts) or "projects" in parts:
++                continue
++            if any(p.startswith(".") and p != ".github" for p in parts):
++                continue
++            if path.is_file() and any(fnmatch.fnmatch(path.name, g) for g in globs):
++                found.append(rel.as_posix())
++        return sorted(found)
++    return sorted(name for name in out.split("\0") if name)
++
++
++@pytest.mark.architecture
++@pytest.mark.parametrize("failure", ["no-git-binary", "not-a-checkout"])
++def test_shipped_files_falls_back_to_walking_the_tree(monkeypatch, failure):
++    """Without git, or outside a checkout, the shipped-file tests still get a file list."""
++
++    def refuse(cmd, *args, **kwargs):
++        if failure == "no-git-binary":
++            raise FileNotFoundError("git")
++        raise subprocess.CalledProcessError(128, cmd)
++
++    monkeypatch.setattr(subprocess, "run", refuse)
++    found = _shipped_files("*.py", "*.md")
++    assert "README.md" in found
++    assert "tests/test_architecture.py" in found
++    assert all(not name.startswith(".venv/") for name in found)
++    assert all(name.endswith((".py", ".md")) for name in found)
++
++
+ @pytest.mark.architecture
+ def test_shipped_files_name_no_real_product_brands():
+     """The demo domain is fictional: no real car model or make in shipped files.
+@@ -390,31 +440,10 @@ def test_shipped_files_name_no_real_product_brands():
+     from regressing. Tracked files only, so an untracked local directory
+     cannot fail it; this file is the one place the names appear.
+     """
+-    import subprocess
+-
+     brands = ["Honda", "Toyota", "Tesla", "Civic", "RAV4", "Model 3", "Mazda"]
+     pattern = re.compile(r"\b(" + "|".join(brands) + r")\b", re.IGNORECASE)
+     here = Path(__file__).resolve()
+-    tracked = (
+-        subprocess.run(
+-            [
+-                "git",
+-                "ls-files",
+-                "-z",
+-                "--",
+-                "*.py",
+-                "*.md",
+-                "*.yaml",
+-                "*.yml",
+-                "*.json",
+-            ],
+-            cwd=REPO_ROOT,
+-            capture_output=True,
+-            check=True,
+-        )
+-        .stdout.decode()
+-        .split("\0")
+-    )
++    tracked = _shipped_files("*.py", "*.md", "*.yaml", "*.yml", "*.json")
+     offenders = [
+         f"{rel}:{i}"
+         for rel in tracked
+@@ -450,16 +479,7 @@ def test_shipped_files_carry_only_placeholder_mx_numbers():
+     pattern = re.compile(r"(?<!\d)\+?(521?[2-9]\d{9})(?!\d)")
+     globs = ["*.py", "*.md", "*.yaml", "*.yml", "*.json", "*.ts", "*.tsx"]
+     globs += ["*.tf", "*.example", "*.sh", "*.txt"]
+-    tracked = (
+-        subprocess.run(
+-            ["git", "ls-files", "-z", "--", *globs],
+-            cwd=REPO_ROOT,
+-            capture_output=True,
+-            check=True,
+-        )
+-        .stdout.decode()
+-        .split("\0")
+-    )
++    tracked = _shipped_files(*globs)
+     offenders = [
+         f"{rel}:{i}: {number}"
+         for rel in tracked
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-94-continuum-1966.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-94-continuum-1966.md
+
+# Fix 94: CONTINUUM: building an attempt lesson can hang forever or exceed its size limit when action ids are long
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Under-Research-Labs/CONTINUUM
+- Bug report title: recovery: build_attempt_lesson's 2048-byte shrink loop never trims scar_action_ids, so it breaches the cap or hangs
+- Bug report: number 1966 ([open the bug report](https://github.com/Under-Research-Labs/CONTINUUM/issues/1966))
+- Project license: Apache-2.0
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/94-continuum-1966.patch](fixes/94-continuum-1966.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/94-continuum-1966.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-94-continuum-1966.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-94-continuum-1966.html
+
+## The bug
+
+build_attempt_lesson promises a total size of 2048 bytes. The loop that shrinks the lesson never shortened the list of scar action ids. With long ids and evidence present the loop never ended and continuum resume --repair hung with no error. With long ids and no evidence the lesson was saved far over the limit.
+
+## The fix
+
+src/continuum/recovery/summary.py gains _shrink_tail which always returns a smaller list: drop the last item and then halve the single remaining item and then return an empty list. The loop uses the helper for the evidence and then for the scar ids. A new file tests/test_attempt_lesson_scar_budget.py covers both cases from the bug report and the helper. CHANGELOG.md gains one entry.
+
+## Files changed
+
+- CHANGELOG.md
+- src/continuum/recovery/summary.py
+- tests/test_attempt_lesson_scar_budget.py
+
+## How to use the fix
+
+1. Get a copy of the project Under-Research-Labs/CONTINUUM.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 94-continuum-1966.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 1966.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The loop empties the text fields and the evidence before the loop touches the scar ids. That order is the chatbot's choice and the maintainers may prefer to shorten the ids earlier. The chatbot modelled the loop in a scratch script: the hang case ended after 41 rounds at 2004 bytes with 9 of 16 ids kept. The chatbot did not run the project's code or tests. Without the fix the first new test would hang. Fixes 69 and 81 on this shelf add a changelog entry at the same spot so this patch does not apply together with either of them: add the other changelog entries by hand.
+
+## Search words
+
+CONTINUUM build_attempt_lesson scar_action_ids 2048 byte budget infinite loop hang resume --repair shrink loop source_evidence
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 955adbc..cbd8279 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -281,6 +281,13 @@ Test counts: ~4400 collected on a minimal env.
+   are configured.
+ ### Fixed
+ 
++- **`build_attempt_lesson` keeps its 2 KB budget when the scar ids are
++  oversized (#1966).** The shrink loop never trimmed `scar_action_ids`, the one
++  field with no per-item bound. With evidence present the loop never ended and
++  `continuum resume --repair` hung; without evidence the lesson was committed
++  over the cap. The loop now trims the scar ids last (drop trailing ids, then
++  halve the remaining one) and the evidence trim is strictly decreasing.
++
+ - **The daemon's active-run probe and detached startup deadline work on
+   server-backed storage (#1855).** The probe gated on `Path(db).exists()`,
+   which is never true for a `postgresql://` URL, so the daemon silently bound
+diff --git a/src/continuum/recovery/summary.py b/src/continuum/recovery/summary.py
+index 3021d78..727d807 100644
+--- a/src/continuum/recovery/summary.py
++++ b/src/continuum/recovery/summary.py
+@@ -221,6 +221,20 @@ def _truncate(text: str, cap: int = ATTEMPT_LESSON_FIELD_CAP) -> str:
+     return text[:cap]
+ 
+ 
++def _shrink_tail(items: Any) -> list[str]:
++    """One strictly smaller copy of a list of strings.
++
++    Drops the last item while more than one is left, then halves the single
++    remaining item, and returns ``[]`` once that item is empty. The result is
++    always smaller than the input, so a loop that calls this makes progress.
++    """
++    shrunk = [str(item) for item in items]
++    if len(shrunk) > 1:
++        return shrunk[:-1]
++    half = shrunk[0][: len(shrunk[0]) // 2] if shrunk else ""
++    return [half] if half else []
++
++
+ def _lesson_total_bytes(lesson: Any) -> int:
+     import json
+ 
+@@ -313,21 +327,23 @@ def build_attempt_lesson(
+         current = getattr(lesson, largest)
+         if not current:
+             if lesson.source_evidence:
+-                trimmed = list(lesson.source_evidence)
+-                trimmed = (
+-                    trimmed[:-1]
+-                    if len(trimmed) > 1
+-                    else [trimmed[0][: max(len(trimmed[0]) // 2, 0)]]
++                lesson = lesson.model_copy(
++                    update={"source_evidence": _shrink_tail(lesson.source_evidence)}
++                )
++                continue
++            if lesson.scar_action_ids:
++                # The scar ids are the one field with no per-item bound, so they
++                # are shrinkable too: without this an oversized id list either
++                # spun this loop forever or left the lesson over its budget.
++                lesson = lesson.model_copy(
++                    update={"scar_action_ids": _shrink_tail(lesson.scar_action_ids)}
+                 )
+-                lesson = lesson.model_copy(update={"source_evidence": trimmed})
+                 continue
+             break
+         truncated = current[: max(len(current) // 2, 0)]
+         lesson = lesson.model_copy(update={largest: truncated})
+         if _lesson_total_bytes(lesson) <= 2048:
+             break
+-        if all(len(getattr(lesson, name)) == 0 for name in fields) and not lesson.source_evidence:
+-            break
+     return lesson
+ 
+ 
+diff --git a/tests/test_attempt_lesson_scar_budget.py b/tests/test_attempt_lesson_scar_budget.py
+new file mode 100644
+index 0000000..c7eab9d
+--- /dev/null
++++ b/tests/test_attempt_lesson_scar_budget.py
+@@ -0,0 +1,79 @@
++"""build_attempt_lesson keeps its 2 KB budget when the scar ids are what is oversized (#1966).
++
++The shrink loop trimmed the text fields and the evidence and never the scar
++ids. With oversized ids it either never ended (evidence present) or returned
++a lesson far over the cap (no evidence).
++"""
++
++from __future__ import annotations
++
++import json
++from types import SimpleNamespace
++
++from continuum.models import (
++    Action,
++    Component,
++    ComponentValidationEntry,
++    StateStatus,
++    StateValidationResult,
++)
++from continuum.recovery.summary import _shrink_tail, build_attempt_lesson
++
++
++def _total_bytes(lesson) -> int:
++    return len(json.dumps(lesson.model_dump(mode="json"), sort_keys=True).encode())
++
++
++def _decision(*, with_evidence: bool) -> SimpleNamespace:
++    scars = [Action(run_id="run_1", action_type="shell", action_id="s" * 200) for _ in range(16)]
++    decision = SimpleNamespace(
++        run_id="run_1",
++        rationale=("the goal was not achieved",),
++        restored=None,
++        uncertain_actions=scars,
++    )
++    if with_evidence:
++        report = StateValidationResult(
++            run_id="run_1",
++            statuses=[
++                ComponentValidationEntry(
++                    component=Component.EXTERNAL_DEPENDENCY,
++                    component_id="dep_1",
++                    status=StateStatus.STALE,
++                    detail="e" * 900,
++                ),
++                ComponentValidationEntry(
++                    component=Component.GOAL,
++                    component_id=None,
++                    status=StateStatus.STALE,
++                    detail="a" * 900,
++                ),
++            ],
++            safe_to_resume=False,
++            reason="goal went stale",
++        )
++        decision.validation = SimpleNamespace(report=report)
++    return decision
++
++
++def test_oversized_scar_ids_with_evidence_end_within_budget() -> None:
++    lesson = build_attempt_lesson(_decision(with_evidence=True))
++
++    assert _total_bytes(lesson) <= 2048
++    assert 0 < len(lesson.scar_action_ids) < 16
++    assert all("s" * 200 == sid for sid in lesson.scar_action_ids)
++
++
++def test_oversized_scar_ids_without_evidence_end_within_budget() -> None:
++    lesson = build_attempt_lesson(_decision(with_evidence=False))
++
++    assert _total_bytes(lesson) <= 2048
++    assert 0 < len(lesson.scar_action_ids) < 16
++
++
++def test_shrink_tail_is_strictly_decreasing() -> None:
++    assert _shrink_tail(["a", "b", "c"]) == ["a", "b"]
++    assert _shrink_tail(["abcd"]) == ["ab"]
++    assert _shrink_tail(["a"]) == []
++    assert _shrink_tail([""]) == []
++    assert _shrink_tail([]) == []
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-95-remitsure-frontend-3.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-95-remitsure-frontend-3.md
+
+# Fix 95: remitsure-frontend: Copy receipt link does nothing when the browser has no clipboard access
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: remitsure/remitsure-frontend
+- Bug report title: Copy receipt link fails silently when the Clipboard API is unavailable
+- Bug report: number 3 ([open the bug report](https://github.com/remitsure/remitsure-frontend/issues/3))
+- Project license: MIT
+- Language: TypeScript (React)
+- Test included: yes
+- Patch file: [fixes/95-remitsure-frontend-3.patch](fixes/95-remitsure-frontend-3.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/95-remitsure-frontend-3.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-95-remitsure-frontend-3.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-95-remitsure-frontend-3.html
+
+## The bug
+
+The Copy receipt link button called the clipboard directly. The clipboard is missing on pages without a secure connection and inside some in-app browsers and the call fails when permission is denied. The button then did nothing and left an unhandled error.
+
+## The fix
+
+A new file src/lib/share.ts holds shareLink: use the share sheet when the browser has one and then the clipboard and otherwise report that a manual copy is needed. The receipt page calls shareLink and shows the link in a read-only field when a manual copy is needed. A new file src/lib/__tests__/share.test.ts covers six cases. CHANGELOG.md gains one line.
+
+## Files changed
+
+- CHANGELOG.md
+- src/app/(app)/r/[id]/page.tsx
+- src/lib/__tests__/share.test.ts
+- src/lib/share.ts
+
+## How to use the fix
+
+1. Get a copy of the project remitsure/remitsure-frontend.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 95-remitsure-frontend-3.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 3.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- On browsers with a share sheet the button now opens the share sheet and no longer copies straight to the clipboard. That follows the bug report. The chatbot type-checked a scratch copy of share.ts with the TypeScript compiler and ran a scratch JavaScript copy of the rule. The chatbot did not type-check the changed page and did not run the app or the project's tests. Fixes 59 and 60 on this shelf change the same page and the same spot of CHANGELOG.md so this patch does not apply together with either of them. Fix 61 applies together with this patch.
+
+## Search words
+
+remitsure receipt page Copy receipt link navigator.clipboard undefined in-app browser Web Share API fallback unhandled rejection
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index e2100b5..15a4498 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -7,3 +7,7 @@ All notable changes to this repo are listed here. The format follows [Keep a Cha
+ ### Added
+ 
+ - Initial MVP scaffold.
++
++### Fixed
++
++- "Copy receipt link" no longer fails silently where the Clipboard API is missing or denied: it uses the share sheet when the browser has one, then the clipboard, and otherwise shows the link in a field to copy by hand.
+diff --git a/src/app/(app)/r/[id]/page.tsx b/src/app/(app)/r/[id]/page.tsx
+index 350631b..78885bf 100644
+--- a/src/app/(app)/r/[id]/page.tsx
++++ b/src/app/(app)/r/[id]/page.tsx
+@@ -10,6 +10,7 @@ import { api, NotFoundError, type RemittanceDetail } from "@/lib/api";
+ import { config, explorerAccount, explorerTx } from "@/lib/config";
+ import { remitsure } from "@/lib/contract";
+ import { formatDate, fromUnits, relativeTime, shortAddress } from "@/lib/format";
++import { shareLink } from "@/lib/share";
+ 
+ type Action = "claim" | "reject" | "refund";
+ 
+@@ -29,6 +30,7 @@ export default function Receipt() {
+   const [busy, setBusy] = useState<Action | null>(null);
+   const [lastTx, setLastTx] = useState<string | null>(null);
+   const [copied, setCopied] = useState(false);
++  const [manualLink, setManualLink] = useState<string | null>(null);
+   // Ticks with the refresh so the expired check and countdown stay current.
+   const [now, setNow] = useState(() => Date.now());
+ 
+@@ -76,9 +78,16 @@ export default function Receipt() {
+   }
+ 
+   async function share() {
+-    await navigator.clipboard.writeText(window.location.href.split("?")[0]!);
+-    setCopied(true);
+-    setTimeout(() => setCopied(false), 2_000);
++    const url = window.location.href.split("?")[0]!;
++    const outcome = await shareLink(url);
++    if (outcome === "copied") {
++      setManualLink(null);
++      setCopied(true);
++      setTimeout(() => setCopied(false), 2_000);
++    } else if (outcome === "manual") {
++      // No share sheet and no clipboard: show the link so it can be copied by hand.
++      setManualLink(url);
++    }
+   }
+ 
+   if (!r) return <Notice tone={error ? "error" : "info"}>{error ?? "Loading receipt..."}</Notice>;
+@@ -226,6 +235,17 @@ export default function Receipt() {
+           {copied ? "Link copied" : "Copy receipt link"}
+         </button>
+       </div>
++      {manualLink && (
++        <label className="block text-sm">
++          Copy this link
++          <input
++            readOnly
++            value={manualLink}
++            onFocus={(e) => e.currentTarget.select()}
++            className="mt-1 w-full rounded-lg border border-line bg-card px-3 py-2"
++          />
++        </label>
++      )}
+     </div>
+   );
+ }
+diff --git a/src/lib/__tests__/share.test.ts b/src/lib/__tests__/share.test.ts
+new file mode 100644
+index 0000000..465f081
+--- /dev/null
++++ b/src/lib/__tests__/share.test.ts
+@@ -0,0 +1,59 @@
++import { describe, expect, it } from "vitest";
++import { shareLink } from "../share";
++
++const url = "https://example.test/r/42";
++
++function abortError(): Error {
++  return Object.assign(new Error("share cancelled"), { name: "AbortError" });
++}
++
++describe("shareLink", () => {
++  it("uses the share sheet when the browser has one", async () => {
++    const seen: string[] = [];
++    const outcome = await shareLink(url, {
++      share: async (data) => void seen.push(data.url),
++      clipboard: { writeText: async () => void seen.push("clipboard") },
++    });
++    expect(outcome).toBe("shared");
++    expect(seen).toEqual([url]);
++  });
++
++  it("copies to the clipboard when there is no share sheet", async () => {
++    const seen: string[] = [];
++    const outcome = await shareLink(url, {
++      clipboard: { writeText: async (text) => void seen.push(text) },
++    });
++    expect(outcome).toBe("copied");
++    expect(seen).toEqual([url]);
++  });
++
++  it("falls back to the clipboard when the share sheet fails", async () => {
++    const outcome = await shareLink(url, {
++      share: async () => Promise.reject(new Error("not allowed")),
++      clipboard: { writeText: async () => undefined },
++    });
++    expect(outcome).toBe("copied");
++  });
++
++  it("does not copy when the user closes the share sheet", async () => {
++    const seen: string[] = [];
++    const outcome = await shareLink(url, {
++      share: async () => Promise.reject(abortError()),
++      clipboard: { writeText: async (text) => void seen.push(text) },
++    });
++    expect(outcome).toBe("cancelled");
++    expect(seen).toEqual([]);
++  });
++
++  it("asks for a manual copy when the clipboard is missing", async () => {
++    expect(await shareLink(url, {})).toBe("manual");
++    expect(await shareLink(url, undefined)).toBe("manual");
++  });
++
++  it("asks for a manual copy when the clipboard rejects, without throwing", async () => {
++    const outcome = await shareLink(url, {
++      clipboard: { writeText: async () => Promise.reject(new Error("denied")) },
++    });
++    expect(outcome).toBe("manual");
++  });
++});
+diff --git a/src/lib/share.ts b/src/lib/share.ts
+new file mode 100644
+index 0000000..f498dfa
+--- /dev/null
++++ b/src/lib/share.ts
+@@ -0,0 +1,39 @@
++export type ShareOutcome = "shared" | "copied" | "cancelled" | "manual";
++
++/** The parts of `navigator` that sharing a link needs. Both are missing in some browsers. */
++export type ShareTarget = {
++  share?: (data: { url: string }) => Promise<void>;
++  clipboard?: { writeText?: (text: string) => Promise<void> };
++};
++
++/**
++ * Hands a link to the user and never rejects.
++ *
++ * Tries the Web Share sheet first (mobile browsers), then the clipboard. The
++ * clipboard is undefined on non secure origins and in some in app browsers,
++ * and `writeText` rejects when permission is denied. When neither works the
++ * result is "manual" and the caller shows the link in a selectable field.
++ */
++export async function shareLink(
++  url: string,
++  target: ShareTarget | undefined = globalThis.navigator,
++): Promise<ShareOutcome> {
++  if (typeof target?.share === "function") {
++    try {
++      await target.share({ url });
++      return "shared";
++    } catch (err) {
++      // Closing the share sheet is a choice, not a failure.
++      if ((err as { name?: string } | null)?.name === "AbortError") return "cancelled";
++    }
++  }
++  if (typeof target?.clipboard?.writeText === "function") {
++    try {
++      await target.clipboard.writeText(url);
++      return "copied";
++    } catch {
++      // Permission denied or the document is not focused: fall through.
++    }
++  }
++  return "manual";
++}
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-96-social-messaging-agent-runtime-toolkit-90.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-96-social-messaging-agent-runtime-toolkit-90.md
+
+# Fix 96: SMART toolkit: voice notes in the personal-assistant blueprint ignore the configured languages
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: awslabs/social-messaging-agent-runtime-toolkit
+- Bug report title: personal-assistant: voice notes ignore transcribe_languages
+- Bug report: number 90 ([open the bug report](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/issues/90))
+- Project license: Apache-2.0
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/96-social-messaging-agent-runtime-toolkit-90.patch](fixes/96-social-messaging-agent-runtime-toolkit-90.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/96-social-messaging-agent-runtime-toolkit-90.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-96-social-messaging-agent-runtime-toolkit-90.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-96-social-messaging-agent-runtime-toolkit-90.html
+
+## The bug
+
+The personal-assistant blueprint transcribes voice notes in its own code and did not pass the configured list of languages. The transcribe_languages setting worked for the other blueprints and did nothing for personal-assistant so a short Spanish note could be transcribed as a language outside the list.
+
+## The fix
+
+blueprints/personal-assistant/handlers/webhook.py now passes language_options=config.transcribe_languages which is the workaround the bug report gives. tests/test_blueprint_handle_media.py gains a test that sends a voice note and checks the languages handed to the transcriber. CHANGELOG.md gains one line.
+
+## Files changed
+
+- CHANGELOG.md
+- blueprints/personal-assistant/handlers/webhook.py
+- tests/test_blueprint_handle_media.py
+
+## How to use the fix
+
+1. Get a copy of the project awslabs/social-messaging-agent-runtime-toolkit.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 96-social-messaging-agent-runtime-toolkit-90.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 90.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot worked from the bug report title plus the code and did not read the full bug report text.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Projects already created from the blueprint keep their own copy of the file and need the same one-line change by hand. The end of the bug report text was cut off in the search result so the chatbot read the proposed fix only in part. The chatbot did not run the project's tests. Fixes 72 and 96 and 97 and 99 on this shelf each add a line at the same spot of CHANGELOG.md so those patches do not apply one after another: apply one patch and add the other changelog lines by hand. The other files in those patches do not overlap.
+
+## Search words
+
+socialagent personal-assistant voice note transcribe_audio language_options transcribe_languages handle_media Amazon Transcribe
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 6ecb773..8e2bf82 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -4,6 +4,9 @@ All notable changes to SMART, the Social Messaging Agent Runtime Toolkit, are re
+ 
+ ## [Unreleased]
+ 
++### Fixed
++- The `personal-assistant` blueprint passes `transcribe_languages` to Amazon Transcribe for voice notes, as the other blueprints already do.
++
+ ## [2026.10.0] - 2026-11-05
+ 
+ The first public release. Everything below was in the toolkit when it was published.
+diff --git a/blueprints/personal-assistant/handlers/webhook.py b/blueprints/personal-assistant/handlers/webhook.py
+index 4440b36..840418e 100644
+--- a/blueprints/personal-assistant/handlers/webhook.py
++++ b/blueprints/personal-assistant/handlers/webhook.py
+@@ -68,6 +68,7 @@ async def handle_media(message) -> str:
+                 poll_interval=config.transcribe_poll_interval,
+                 max_wait=config.transcribe_timeout,
+                 key_prefix=config._transcription_prefix,
++                language_options=config.transcribe_languages,
+             )
+         except Exception as e:  # noqa: BLE001
+             logger.warning("Audio transcription failed: %s", e)
+diff --git a/tests/test_blueprint_handle_media.py b/tests/test_blueprint_handle_media.py
+index fcb40ba..90865c7 100644
+--- a/tests/test_blueprint_handle_media.py
++++ b/tests/test_blueprint_handle_media.py
+@@ -314,3 +314,31 @@ async def test_a_reaction_tells_the_agent_its_emoji_and_message(webhook):
+     )
+     out = await mod.handle_media(reaction)
+     assert out == "[User reacted \U0001f44e to message wamid.sent]"
++
++
++@pytest.mark.asyncio
++async def test_a_voice_note_is_transcribed_in_the_configured_languages(
++    webhook, monkeypatch
++):
++    """The hook called transcribe_audio without ``language_options``, so the
++    documented ``transcribe_languages`` setting did nothing for this blueprint
++    and Amazon Transcribe could pick a language outside the configured list."""
++    mod, _ = webhook
++    monkeypatch.setattr(mod.config, "_transcription_bucket", "transcripts-bucket")
++    monkeypatch.setattr(mod.config, "transcribe_languages", ("es-MX", "en-US"))
++    mod.app.provider.download_media = AsyncMock(return_value=b"ogg-bytes")
++    transcribe = AsyncMock(return_value="hola")
++    monkeypatch.setattr(mod, "transcribe_audio", transcribe)
++    note = InboundMessage(
++        id="wamid.4",
++        sender="+525555550100",
++        timestamp=MagicMock(),
++        type=MessageType.AUDIO,
++        text="",
++        media=MediaContent(id="m4", mime_type="audio/ogg"),
++    )
++
++    out = await mod.handle_media(note)
++
++    assert out == "hola"
++    assert transcribe.await_args.kwargs["language_options"] == ("es-MX", "en-US")
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-97-social-messaging-agent-runtime-toolkit-57.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-97-social-messaging-agent-runtime-toolkit-57.md
+
+# Fix 97: SMART toolkit: the zip-mode agent package includes the project's infrastructure folder
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: awslabs/social-messaging-agent-runtime-toolkit
+- Bug report title: terraform: zip-mode agent archive includes the project's infrastructure/ directory
+- Bug report: number 57 ([open the bug report](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/issues/57))
+- Project license: Apache-2.0
+- Language: Terraform and Python
+- Test included: yes
+- Patch file: [fixes/97-social-messaging-agent-runtime-toolkit-57.patch](fixes/97-social-messaging-agent-runtime-toolkit-57.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/97-social-messaging-agent-runtime-toolkit-57.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-97-social-messaging-agent-runtime-toolkit-57.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-97-social-messaging-agent-runtime-toolkit-57.html
+
+## The bug
+
+The Docker-mode archive of the agent leaves out a project's infrastructure folder. The zip-mode archive did not. A zip-mode project that keeps Terraform or CDK code in that folder shipped the code inside the package that runs the agent.
+
+## The fix
+
+The zip-mode archive in infra-terraform/modules/runtime/codebuild.tf now lists infrastructure among the excluded names. tests/test_terraform_hardening.py gains a test that the two archives exclude the same fixed names. CHANGELOG.md gains one line.
+
+## Files changed
+
+- CHANGELOG.md
+- infra-terraform/modules/runtime/codebuild.tf
+- tests/test_terraform_hardening.py
+
+## How to use the fix
+
+1. Get a copy of the project awslabs/social-messaging-agent-runtime-toolkit.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 97-social-messaging-agent-runtime-toolkit-57.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 57.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot worked from the bug report title plus the code and did not read the full bug report text.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot ran a scratch copy of the comparison over the Terraform file: the two lists differed by infrastructure before the change and matched after. The chatbot did not run Terraform or the project's tests. The end of the bug report text was cut off in the search result. Fixes 72 and 96 and 97 and 99 on this shelf each add a line at the same spot of CHANGELOG.md so those patches do not apply one after another: apply one patch and add the other changelog lines by hand. The other files in those patches do not overlap.
+
+## Search words
+
+socialagent terraform archive_file agent_source_zip excludes infrastructure zip mode codebuild.tf AgentCore Runtime package
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 6ecb773..b8bbcd9 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -4,6 +4,9 @@ All notable changes to SMART, the Social Messaging Agent Runtime Toolkit, are re
+ 
+ ## [Unreleased]
+ 
++### Fixed
++- The zip-mode agent archive leaves out a project's `infrastructure/` directory, as the Docker-mode archive already does.
++
+ ## [2026.10.0] - 2026-11-05
+ 
+ The first public release. Everything below was in the toolkit when it was published.
+diff --git a/infra-terraform/modules/runtime/codebuild.tf b/infra-terraform/modules/runtime/codebuild.tf
+index 3024f6f..333ab99 100644
+--- a/infra-terraform/modules/runtime/codebuild.tf
++++ b/infra-terraform/modules/runtime/codebuild.tf
+@@ -398,7 +398,7 @@ data "archive_file" "agent_source_zip" {
+   # never read by the agent, and zipping them rebuilt the image on every deploy.
+   # The fixed names only ever match at the project root; caches and
+   # credentials at any depth come from agent_source_filter_excludes.
+-  excludes = concat(["__pycache__", "*.pyc", "*.pyo", ".pytest_cache", ".venv", "handlers", "infra-terraform", "node_modules", ".git", ".socialagent", "socialagent.dev.yaml", "socialagent.test.yaml", "socialagent.prod.yaml"], local.agent_source_filter_excludes)
++  excludes = concat(["__pycache__", "*.pyc", "*.pyo", ".pytest_cache", ".venv", "handlers", "infrastructure", "infra-terraform", "node_modules", ".git", ".socialagent", "socialagent.dev.yaml", "socialagent.test.yaml", "socialagent.prod.yaml"], local.agent_source_filter_excludes)
+ }
+ 
+ resource "aws_s3_object" "agent_source_zip" {
+diff --git a/tests/test_terraform_hardening.py b/tests/test_terraform_hardening.py
+index 7c70ce8..591ffd4 100644
+--- a/tests/test_terraform_hardening.py
++++ b/tests/test_terraform_hardening.py
+@@ -1457,6 +1457,22 @@ def test_agent_source_archive_applies_the_filters(archive: str):
+         assert f'"{name}"' in excludes.group(1), f"{archive} no longer excludes {name}"
+ 
+ 
++def test_both_agent_source_archives_exclude_the_same_fixed_names():
++    """The zip-mode archive kept a project's infrastructure/ directory, which
++    the Docker-mode archive leaves out, so Terraform or CDK code shipped in the
++    package that runs in AgentCore Runtime."""
++    tf = _code(CODEBUILD_TF.read_text())
++    fixed: dict[str, set[str]] = {}
++    for archive in ("agent_source", "agent_source_zip"):
++        block = _block(tf, f'data "archive_file" "{archive}"')
++        names = re.search(r"^\s*excludes\s*=\s*concat\(\[(.*?)\]", block, re.MULTILINE)
++        assert names, f"archive_file.{archive} has no list of fixed names"
++        fixed[archive] = set(re.findall(r'"([^"]+)"', names.group(1)))
++
++    assert "infrastructure" in fixed["agent_source_zip"]
++    assert fixed["agent_source"] == fixed["agent_source_zip"]
++
++
+ # Paths that must still ship, and every dropped path with the `excludes` entry
+ # it yields: the shallowest dropped directory, or the file itself with
+ # filepath.Match syntax escaped.
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-98-social-messaging-agent-runtime-toolkit-36.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-98-social-messaging-agent-runtime-toolkit-36.md
+
+# Fix 98: SMART toolkit: a test meant to cover three blueprints only ever builds the minimal blueprint
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: awslabs/social-messaging-agent-runtime-toolkit
+- Bug report title: tests: test_init_gives_ai_tools_one_rules_file scaffolds only the minimal blueprint
+- Bug report: number 36 ([open the bug report](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/issues/36))
+- Project license: Apache-2.0
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/98-social-messaging-agent-runtime-toolkit-36.patch](fixes/98-social-messaging-agent-runtime-toolkit-36.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/98-social-messaging-agent-runtime-toolkit-36.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-98-social-messaging-agent-runtime-toolkit-36.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-98-social-messaging-agent-runtime-toolkit-36.html
+
+## The bug
+
+test_init_gives_ai_tools_one_rules_file runs once for each of three blueprints and passed the blueprint name under the key template. The init command reads the key blueprint so all three runs built the minimal blueprint and the other two blueprints were never checked.
+
+## The fix
+
+tests/test_cli_init.py now passes blueprint=blueprint and each run also checks one file that only the named blueprint ships (and one file the blueprint does not ship).
+
+## Files changed
+
+- tests/test_cli_init.py
+
+## How to use the fix
+
+1. Get a copy of the project awslabs/social-messaging-agent-runtime-toolkit.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 98-social-messaging-agent-runtime-toolkit-36.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 36.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot worked from the bug report title plus the code and did not read the full bug report text.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Test only. The chatbot confirmed by reading the blueprint folders that agent.py and src/skills.py and src/catalog.py tell the three blueprints apart and that all three blueprints carry the two rules files the test checks. The chatbot did not run the test. The end of the bug report text was cut off in the search result.
+
+## Search words
+
+socialagent test_cli_init test_init_gives_ai_tools_one_rules_file template= blueprint= parametrize minimal personal-assistant appointment-scheduler
+
+## The full patch
+
+`````diff
+diff --git a/tests/test_cli_init.py b/tests/test_cli_init.py
+index 5e61fea..ea31516 100644
+--- a/tests/test_cli_init.py
++++ b/tests/test_cli_init.py
+@@ -287,12 +287,24 @@ _VENDOR_RULE_DIRS = (".amazonq", ".kiro", ".clinerules", ".cursor", ".windsurf")
+ 
+ 
+ @pytest.mark.parametrize(
+-    "blueprint", ["minimal", "personal-assistant", "appointment-scheduler"]
++    ("blueprint", "ships", "does_not_ship"),
++    [
++        ("minimal", "agent.py", "src"),
++        ("personal-assistant", "src/skills.py", "src/catalog.py"),
++        ("appointment-scheduler", "src/catalog.py", None),
++    ],
+ )
+-def test_init_gives_ai_tools_one_rules_file(tmp_project, blueprint):
++def test_init_gives_ai_tools_one_rules_file(
++    tmp_project, blueprint, ships, does_not_ship
++):
+     """A scaffolded project carries AGENTS.md and CLAUDE.md, and no vendor rule dir."""
+-    cmd_init(_args(name="my-agent", template=blueprint))
++    cmd_init(_args(name="my-agent", blueprint=blueprint))
+     project = tmp_project / "my-agent"
++    # The case must scaffold the blueprint it names. It once passed `template=`,
++    # a key `init` does not read, so all three cases scaffolded `minimal`.
++    assert (project / ships).exists(), f"{blueprint} was not scaffolded"
++    if does_not_ship:
++        assert not (project / does_not_ship).exists(), f"not the {blueprint} blueprint"
+     agents = (project / "AGENTS.md").read_text()
+     assert "## Rules for AI assistants" in agents
+     # Claude Code reads CLAUDE.md; a one-line import keeps AGENTS.md the one file.
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-99-social-messaging-agent-runtime-toolkit-69.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-99-social-messaging-agent-runtime-toolkit-69.md
+
+# Fix 99: SMART toolkit: socialagent deploy prints its own header after the Terraform output when the output goes to a file
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: awslabs/social-messaging-agent-runtime-toolkit
+- Bug report title: cli: deploy prints its header after Terraform's output when stdout is not a terminal
+- Bug report: number 69 ([open the bug report](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/issues/69))
+- Project license: Apache-2.0
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/99-social-messaging-agent-runtime-toolkit-69.patch](fixes/99-social-messaging-agent-runtime-toolkit-69.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/99-social-messaging-agent-runtime-toolkit-69.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-99-social-messaging-agent-runtime-toolkit-69.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-99-social-messaging-agent-runtime-toolkit-69.html
+
+## The bug
+
+socialagent deploy prints a header and a notice before running Terraform. When the output goes to a file or a pipe Python holds those lines back while Terraform writes directly. The header and the notice then appeared after all of the Terraform output.
+
+## The fix
+
+run in src/socialagent/cli/_runner.py now flushes standard output and standard error before starting any command. A new file tests/test_cli_runner_flush.py sends the output to a file and checks that a line printed before the command comes before the command's own line. CHANGELOG.md gains one line.
+
+## Files changed
+
+- CHANGELOG.md
+- src/socialagent/cli/_runner.py
+- tests/test_cli_runner_flush.py
+
+## How to use the fix
+
+1. Get a copy of the project awslabs/social-messaging-agent-runtime-toolkit.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 99-social-messaging-agent-runtime-toolkit-69.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 69.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The new test uses a small Python child process and not Terraform so the test is lighter than the test the bug report describes. The chatbot modelled the ordering in a scratch script: the parent line came last without the flush and first with the flush. The chatbot did not run the project's tests. Fixes 72 and 96 and 97 and 99 on this shelf each add a line at the same spot of CHANGELOG.md so those patches do not apply one after another: apply one patch and add the other changelog lines by hand. The other files in those patches do not overlap.
+
+## Search words
+
+socialagent deploy header after terraform output stdout not a terminal block buffered flush _runner.py run subprocess
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 6ecb773..d90cfcf 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -4,6 +4,9 @@ All notable changes to SMART, the Social Messaging Agent Runtime Toolkit, are re
+ 
+ ## [Unreleased]
+ 
++### Fixed
++- The CLI flushes its own output before it starts a command, so `socialagent deploy` prints its header and notices before Terraform's output when stdout is a file or a pipe.
++
+ ## [2026.10.0] - 2026-11-05
+ 
+ The first public release. Everything below was in the toolkit when it was published.
+diff --git a/src/socialagent/cli/_runner.py b/src/socialagent/cli/_runner.py
+index 6dd1266..cc55f7b 100644
+--- a/src/socialagent/cli/_runner.py
++++ b/src/socialagent/cli/_runner.py
+@@ -22,9 +22,11 @@ a fake instead of needing a real ``terraform`` on PATH.
+ 
+ from __future__ import annotations
+ 
++import contextlib
+ import shlex
+ import signal
+ import subprocess
++import sys
+ import threading
+ from collections.abc import Callable, Mapping, Sequence
+ from dataclasses import dataclass
+@@ -79,6 +81,13 @@ def run(
+     argv = [str(c) for c in cmd]
+     shown = shlex.join(argv)
+     pipe = subprocess.PIPE if capture else None
++    # The child writes straight to the inherited file descriptors. When stdout
++    # is a file or a pipe Python block-buffers it, so lines the CLI printed
++    # before this call would otherwise land after the child's output.
++    for stream in (sys.stdout, sys.stderr):
++        # A closed or broken stream must not stop the command.
++        with contextlib.suppress(OSError, ValueError):
++            stream.flush()
+     try:
+         proc = subprocess.Popen(  # noqa: S603 — argv list, no shell
+             argv,
+diff --git a/tests/test_cli_runner_flush.py b/tests/test_cli_runner_flush.py
+new file mode 100644
+index 0000000..17e52dd
+--- /dev/null
++++ b/tests/test_cli_runner_flush.py
+@@ -0,0 +1,35 @@
++# Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
++# SPDX-License-Identifier: Apache-2.0
++
++"""``run`` flushes the CLI's own buffered output before the child writes."""
++
++from __future__ import annotations
++
++import subprocess
++import sys
++
++_SCRIPT = """
++import sys
++from socialagent.cli._runner import run
++
++print("parent line")
++print("parent error line", file=sys.stderr)
++run([sys.executable, "-c", "print('child line')"])
++"""
++
++
++def test_lines_printed_before_run_precede_the_child_output_in_a_file(tmp_path):
++    """With stdout redirected to a file Python block-buffers it, so the lines
++    the CLI printed before a command used to appear after the command's output."""
++    log = tmp_path / "out.log"
++    with log.open("w", encoding="utf-8") as fh:
++        subprocess.run(  # noqa: S603 - argv list, no shell
++            [sys.executable, "-c", _SCRIPT],
++            stdout=fh,
++            stderr=subprocess.STDOUT,
++            check=True,
++        )
++
++    lines = log.read_text(encoding="utf-8").splitlines()
++    assert lines.index("parent line") < lines.index("child line")
++    assert lines.index("parent error line") < lines.index("child line")
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/download-everything/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/README.md
+
+# Download everything
+
+> **About this page:** An AI chatbot (Claude) wrote this page and built the files in this folder on 14 November 2026. Every file in this repository is public and any person or AI agent may download the files for research.
+
+## Permission
+
+Anyone may use and copy and share the writing in this repository without asking. Anyone who wants to chat with the author of this repository about the pages is welcome to open an issue on the repository on GitHub. The bug fix files follow the licenses of the projects being fixed.
+
+## The fastest ways to get the files
+
+- **One zip of the whole repository.** This address downloads every file in one zip of about 110 megabytes and the zip always holds the newest version because the hosting service builds the zip at the moment of the download: https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip
+- **Every reading page in one text file.** The file named [research-pages-all-in-one.txt](research-pages-all-in-one.txt) joins 711 reading pages from the research folder into one plain text file of about 14.7 megabytes so a person or an AI agent can read the research with a single download: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/research-pages-all-in-one.txt
+- **Nearly all the written text in Markdown parts for a chatbot.** The guide named [everything-in-one.md](everything-in-one.md) lists a set of files named everything-in-one-part-1.md and everything-in-one-part-2.md and so on that join the reading pages and reflections and plain text data files and Lean proof files and bug fix notes and the public domain books of the shared source texts folder so that a person can upload one part or every part to a chatbot and ask questions about any topic in the repository. Each part stays under 40 megabytes because GitHub warns about files larger than 50 megabytes and many chatbots refuse very large uploads. The parts with the reading pages come first and the parts with the public domain books come last so a person who wants only the writing can upload the first part alone. The parts leave out videos and pictures and programs and the full text of the Bible. The website skips these files and so each part has only a direct download address that the guide lists: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one.md
+- **Any single file.** Put the path of a file after this address to download the plain file with no web page around the file: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/
+- **A copy with the full history.** A person with the program named git can run the command `git clone https://github.com/chmillera-hub/spare-token-bug-fixes.git` which needs no account and no password.
+
+## Lists for programs and AI agents
+
+- [file-list.json](file-list.json) lists every file with the path and the title and the size in bytes and a direct download address so a program can pick files without crawling the website.
+- [file-list.txt](file-list.txt) holds one direct download address per line so a download program can fetch every file from the list.
+- [llms.txt](llms.txt) is a short map written for AI agents that starts with the download addresses and then links every research page by title.
+
+## What the one text file leaves out
+
+The one text file holds the pages written for reading. The one text file leaves out large data files such as the full Bible text and the full set of owner comments and leaves out program files and pictures because those files would make the one text file too large to read in one pass. The end of the one text file lists every file that was left out with a direct download address for each.
+
+## How fresh the lists are
+
+The zip address and the git command always give the newest files. The built files in this folder were last rebuilt on 18 December 2026 and show the repository as of that day. A file added after that day is still public and still downloadable and is missing from the lists until the lists are rebuilt.
+
+## How to rebuild the lists
+
+Run this command from the top folder of the repository: `python3 boring-things/download-everything/build-download-files.py`
+
+
+---
+
+# FILE: boring-things/research-program-files/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/README.md
+
+# Program files behind the research pages
+
+This folder holds only program files and a researcher can rerun the tests with these files while a casual visitor can skip this folder.
+
+- The folder voynich-scripts holds four Python files that compute the "next page" scores for the Voynich manuscript and the scripts expect the typed copies named ZL3b-n.txt and IT2a-n.txt and RF1b-e.txt from the site voynich.nu inside a folder named data.
+- The folder voynich-scripts also holds second_pass.py (an independent rerun of the "next page" test with different measuring choices) and paragraph_ends.py (a recount of pages that end at a paragraph end plus a line-length check).
+- The folder page-splitting-scripts holds one Python file that deals a public-domain biology book (Project Gutenberg book number 2009) into four piles and computes the confusion scores.
+- The folder word-evolution-scripts holds the copy-and-paste evolution programs and the builder for the 10000 commands. The live slider page now sits in the research folder under the name live-program.html so that visitors can find the live slider page.
+- The file many_commands_story_order.js in word-evolution-scripts runs with the command "node many_commands_story_order.js A 7" and the setting BONUS=1 in front of the command turns on the bonus for closeness in the story and the setting UNIQ=0.4 turns on the bonus for words that are not repeats.
+- The folder mobius-strip-calculations holds the Python files behind the document named The Mobius Strip Picture of Physics.
+- The file bible_quotes_builder.py in word-evolution-scripts cuts chosen passages of the World English Bible into short quotes in Bible order for the Bible version of the live program.
+- The files word_level_engine.js and word_level_three_bible_selections.js in word-evolution-scripts run the word-level experiment on three Bible selections and the files whole_books_builder.py and words_of_jesus_builder.py cut the Bible text into short quotes.
+- The files key_phrase_builder.py and key_phrase_engine.js and key_phrase_three_bible_selections.js in word-evolution-scripts chop the Bible text into key phrases and run the key phrase experiment.
+- The folder unanswered-questions-scripts holds three Python files for the number list OEIS A394252: fast_terms.py computes terms exactly (run "python3 fast_terms.py 38") and slow_check.py is a brute-force check for small terms and show_the_30_terms.py prints the 30 earlier terms that add up to the wrongly published term 31.
+- The folder unanswered-questions-scripts also holds urljoin_test.py (shows which inputs make the Python function urljoin leave the base website) and sentinel_rejected.py and sentinel_enum.py (a marker that type checkers reject and a marker that type checkers accept) and rdflib_prefix_test.py (shows that rdflib keeps one nickname per web address).
+- The folder unanswered-questions-scripts also holds ylim_test.py (rebuilds a matplotlib animation problem and shows the fix) and riemann_step.py (checks a step in Riemann's 1859 paper with numbers) and lawson_check.py (checks whether a formula describes a torus or a Klein bottle).
+- The folder unanswered-questions-scripts also holds smooth_pairs.py (finds every pair of numbers 1 or 2 apart built from a chosen set of primes) and grand_sum.py (checks the sum of all entries of a repeated tensor product) and polar_image.py (rebuilds a polar chart problem and tests a fix).
+- The folder unanswered-questions-scripts also holds scatter_anim.py (rebuilds a scatter animation problem and tests the fix) and celsius_axis.py (tests a second axis in degrees Celsius) and match_stack.py (shows how the Python compiler handles the value being matched).
+- The folder unanswered-questions-scripts also holds dill_parallel.py (parallel work with objects that pickle refuses) and toggle_views.py (switching between two live chart views in one figure) and graph_distance.py (four distance numbers between two graphs drawn in the plane) and layout_test.py (a plot beside an image at the same height) and incircle_check.py (checks a circle squeezed between two lines and an arc).
+- The folder unanswered-questions-scripts also holds zstd_frames.py (packs files into one archive as separate frames) and inference_direction.py (four test lines for two type checkers) and fit_uncertainty.py (fit uncertainties from analytical derivatives) and s3_matrices.py (matrices for the six rearrangements of three things) and a folder named spawn-warning-test (silencing an import warning in a child process).
+- The folder unanswered-questions-scripts also holds lambert_solve.py (solves an equation with a logarithm) and legendre_q.py (checks special functions against known formulas) and svg_by_colour.py (points along SVG paths of one colour) and cornacchia_cost.py (timings for a sum of two squares algorithm) and srgb_webp.py (what Pillow keeps when saving WebP).
+- The folder unanswered-questions-scripts also holds galois_c5.py (Galois group of the eigenvalue field of the 5-cycle graph) and quadruple_link.py (links two formulas for special Pythagorean quadruples) and crypt_heatmap.py (colours cells along a U-shaped outline) and live_plot_speed.py (thinning live data without losing spikes) and echelon_columns.py (identity matrix on chosen columns).
+- The folder unanswered-questions-scripts also holds lll_gram.py (what two PARI lattice functions return) and mock_self.py (stand-in methods that use self) and stop_task.py (stopping a running pool job) and protocol_vs_abc.py (what Protocol and ABC classes enforce) and a folder named forward-test (passing input and output to a child process without hanging).
+- The folder unanswered-questions-scripts also holds lambda_hints.py (a lambda in an annotation that loses a global name) and chess_move.py (line order inside a try block) and centred_bars.py (histogram bars centered on whole numbers) and curve_mod_p2.py (multiplying a point on an elliptic curve modulo p squared) and graph_orbits.py (counting graphs up to relabeling).
+- The folder unanswered-questions-scripts also holds pool_finalize.py (clean-up callbacks in pool workers) and restricted_matching.py (restricted matching number of a graph) and arc_test.py (holes in a thick pygame arc) and condition_test.py (four tests of asyncio.Condition) and completion_times.py (true finish times of thread jobs).
+- The folder unanswered-questions-scripts also holds sigint_nested.py (stopping nested pools on Ctrl-C) and ldap_crl.py (an LDAP address in a certificate) and profile_slots.py (which C calls a profiler sees) and point_in_polygon.py (bulk point-inside-polygon lookups) and a folder named prompt-test (an input prompt hidden from a line reader).
+- The folder unanswered-questions-scripts also holds dulwich_checkout.py (switching a clone to an older revision) and shared_writer.py (one connection per device with an outbox queue) and folium_sectors.py (a sector map with missing fields) and strptime_zone.py (zone names in date parsing) and record_format.py (formatted text for recorded warnings).
+- The folder unanswered-questions-scripts also holds audit_fs.py (which file calls raise audit events) and thread_memory.py (memory held by finished futures) and dollar_columns.py (number formats on text cells) and red_missing.py (red text in one spreadsheet column) and crl_parse.py (reading certificate revocation lists).
+- The file closeness_rerun.js in word-evolution-scripts reruns the closeness reader with ten new starting points (run "node closeness_rerun.js").
+- The files bonus_runs.sh and bonus_runs_read.py in word-evolution-scripts start twenty runs of the many-commands reader under four settings and read the results.
+- The file generic_phrase_filter.py in social-media-vibes-scripts counts how many rows of a public comment archive match the list of 10000 generic phrases (put the phrase list beside the file and the archive tables in data/rd and run "python3 generic_phrase_filter.py").
+- The folder cooperation-games-scripts holds six Python files behind the report on the cooperation games and each file runs with the command "python3" followed by the file name and prints the average points per turn for each type of player.
+- The folder zeta-sums-scripts holds three Python files behind the zeta sums pages (search.py hunts for whole-number formulas and short-formulas.py prints the formulas with the fewest extra pieces and term-by-term-check.py adds up every sum directly) and each file needs the free Python packages mpmath and python-flint (run "python3 search.py 2400").
+- The folder zeta-sums-scripts also holds bases.py (searches one base for formulas and runs as "python3 bases.py 3000 plastic 45") and plastic-zeta7.py (formulas for zeta(7) with one extra piece) and check-bases.py (adds up every sum term by term and reads the search output files).
+- The folder zeta-sums-scripts also holds ladder-search.py (finds products of the numbers 1 - x^k that equal a power of x and then searches for zeta formulas and runs as "python3 ladder-search.py salem6 12000 400 13") and salem-check.py (rechecks the formulas with a separate routine and reads the output files of ladder-search.py).
+- The folder prime-richness-scripts holds ten Python files behind the prime richness pages and each file runs with the command "python3" followed by the file name and needs the free Python package gmpy2 (equation_table.py and fib_prime_sum.py also need mpmath).
+- The folder prime-richness-scripts holds divide_table.py (squares and cubes divided with decimals dropped) and equation_table.py (counts for 86 equations with the saved output in equation_table_results.json) and right_end_pieces.py and removed_first_digit.py and reversed_pieces.py and champions.py (the digit pieces of primes) and bumped_pieces.py and bump_conversion.py (the first-digit bump tests) and primorial_lists.py (lists built from the product of the first primes) and fib_prime_sum.py (the sum of 1 over each Fibonacci prime).
+- The folder prime-richness-scripts also holds the files behind the two master lists: quad_search.py (hunts for the equation n^2 + n + A with the most primes) and primorial_line.py (multipliers built from many primes) and wild_batch.py (trig functions and rounding rules and modulus and sums and calculus and the digits of constants) and equation_table_bump.py (the 86 equations with the last digit bumped) and master_list_builder.py (joins every result into master_list_data.json).
+- The folder prime-richness-scripts also holds running_sums.py and more_sums.py (running totals tested plain and bumped and with the bump carried into the next addition) and sum_search.py (hunts for the best starting number for a sum of multiples and runs as "python3 sum_search.py 15") and zeta_digits.py (digits taken from the zeta sum) and master_list_indicators.py (adds the tested counts and the wobble and the luck odds to every line of the master list).
+- The folder prime-richness-scripts also holds meaty.py (equations known for other records and well-known number lists) and weird.py (about 55 invented recipes with digit tricks and bit tricks and geometry) and big_digits.py (the top equations at 100 and 300 and 1000 digits) and low_high.py (37 equations at small outputs and at 100-digit outputs with the correlation).
+- The folder prime-richness-scripts also holds log_questions_check.py which rechecks every figure on the page log-questions.md (logarithms and the number e and the constants near 0.56) and needs mpmath.
+- The folder prime-richness-scripts also holds ladder_questions_check.py which rechecks every figure on the page ladder-questions.md (the ladder of sums and chunky steps and the shuffle count for x^3 - 2 over the primes below ten million) and needs mpmath.
+- The folder prime-richness-scripts also holds reciprocal_questions_check.py which rechecks every figure on the page reciprocal-questions.md (the painter rates and the smoothing figures and the faded sums behind the −1/12) and needs mpmath.
+- The folder prime-richness-scripts also holds pi_ripples_questions_check.py which rechecks every figure on the page pi-ripples-questions.md (the lamp distances and the count of numbers with no repeated prime piece and the first 200 zeros and the ripple sums) and needs mpmath and numpy and takes a few minutes.
+- The folder prime-richness-scripts also holds prime_pieces_questions_check.py which rechecks every figure on the page prime-pieces-questions.md (the count of different prime pieces of every number up to ten million and the share of each number held by its largest prime piece and where the sum of 1 over each prime passes 1 and 2 and 3) and needs numpy.
+- The folder prime-richness-scripts also holds coin_flip_questions_check.py which rechecks every figure on the page coin-flip-questions.md (lap lengths and the count of numbers with no repeated prime piece up to ten million and the tally of even against odd counts of prime pieces and the first 100000 digits of the square root of 2) and needs numpy and mpmath.
+- The folder prime-richness-scripts also holds lamp_questions_check.py which rechecks every figure on the page lamp-questions.md (the lamp brightness totals and matching distances and the three estimates of the share of numbers with no repeated prime piece and the base e comparisons) and uses only the Python standard library.
+- The folder prime-richness-scripts also holds strip_questions_check.py which rechecks every figure on the page strip-questions.md (lamps against strips and the leftover along the dial and the arrows that cancel at the first two zeros and the count of zeros below one million) and needs mpmath.
+- The folder prime-richness-scripts also holds the folder half-dial-scripts which rechecks every figure on the page half-dial-questions.md (the average logarithm of the zeta function along each dial setting and the wobble of the prime factors and the zeros of the blended row and the close pair of zeros near the pitch 7005) and needs mpmath and numpy and scipy and sympy and takes about half an hour.
+- The folder prime-richness-scripts also holds root_questions_check.py which rechecks every figure on the page root-questions.md (the repeating towers of square roots and two sums with roots on the bottom and the lamp totals as the lamps are pulled in toward the square roots) and needs mpmath.
+- The folder prime-richness-scripts also holds sky_questions_check.py which rechecks every figure on the page sky-questions.md (the count of lamps in each stretch after the pull to the square roots and the totals out to a distance and 20000 random layouts of lamps on a line) and needs numpy and mpmath.
+- The folder prime-richness-scripts also holds the folder spin-scripts which holds the programs behind the page spin-questions.md: spin_basics_check.py (the smaller figures) and spiral_primes_to_pitches.py and spiral_pitches_to_primes.py (the two spiral tests) and sections_coverage.py and sections_wave.py (circles with 2 to 5000 sections) and prime_moves.py (how the primes fill a circle) and full_360_rows.py (rows that reach all 360 marks) and last_digit_followers.py (last digits of neighboring primes). The programs need numpy and mpmath.
+- The folder prime-richness-scripts also holds term_questions_check.py which rechecks every figure on the page term-questions.md (which marks of a circle get reached when the arrow lands on each term itself and the count for the primes on every circle size from 2 to 5000) and needs no extra packages.
+- The folder prime-richness-scripts also holds the folder rank-scripts which holds the programs behind the page rank-questions.md: both_rules_ranking.py (32 sums under the cumulative rule and the literal rule on every circle size from 2 to 5000 marks which takes about three minutes) and digit_rows.py (the digits of eight constants one digit at a time and four digits at a time). The programs need numpy and mpmath.
+- The folder prime-richness-scripts also holds the folder block-scripts which holds the programs behind the page block-questions.md: sized_blocks.py (digits read in blocks sized to the circle) and polynomial_rows.py (34 polynomials) and collatz_rows.py and collatz_looped.py (sequences from the Collatz rule stopped at 1 and started over) and small_terms_blocks.py (sequences written as one line of digits). The programs need numpy and mpmath and each takes one to three minutes.
+- The folder prime-richness-scripts also holds the folder pair-scripts which holds the programs behind the page two-prime-sums.md: pair_sum_counts.py (counts the ways each even number up to 16 million is a sum of two primes and needs numpy and about 2 GB of memory and about one minute) and prime_timing.py (times checking a prime against finding a prime and takes about three minutes) with the saved results beside each program.
+- The folder prime-richness-scripts also holds no_numbers.py (recipes with several variables and no numbers plus a complete search of one-variable equations whose every coefficient is 1) and dead_bump.py (recipes that give no primes retested with the last digit bumped).
+- The folder delivery-routes-scripts holds two Python files behind the delivery routes page and each file needs the free Python package numpy: random_routes_test.py (10000 random routes per problem compared with the proven shortest route) and nearest_stop_rule_test.py (10000 routes built with four versions of the nearest-stop rule). Each file runs with the command "python3" followed by the file name followed by "benchmark-data" which is the folder that holds the five public benchmark problems (eil51 and berlin52 and kroA100 and ch150 and a280).
+- The folder delivery-routes-scripts also holds the folder known-answer-scripts which holds the programs behind the page known-answer-findings.md: maze_search.py (search steps in a branching maze and a flat maze with and without knowing the exit and needs numpy and about 4 GB of memory) and route_known_distance.py (delivery route search with and without the best distance handed over) with the saved results beside each program.
+- The folder prime-mazes-scripts holds the programs behind the pages in the prime-mazes folder: grid_tools.py (shared parts) and door_grid.py (longest walks for every prime with 4 digits and with 9 digits) and maze_test.py (crossings and maze scores and a grid of 300 by 300 rooms and primes built to make one hallway) and ranking_list.py and hallways.py and draw_grids.py (the pictures). The programs need numpy and gmpy2 and matplotlib and the two programs that test every prime with 9 digits need about 3 GB of memory and several minutes each.
+- The folder factorial-powers-scripts holds the programs behind the folder factorial-powers in the research folder: plus_n_search.py (x! + n = y² for small n and square n) and nearest_power_above.py and nearest_power_both_sides.py (the nearest perfect power to each factorial) and pairs_small_base_search.py and pairs_cube_search.c (factorials as two powers; compile the C file with gcc -O2 -o pairs pairs_cube_search.c -lm) and binary_power_count.py and trios_examples_small.py and trios_examples_large.py and trios_test_to_300.py (factorials as three powers) and gaps_search.py and gaps_nearest.py (numbers that cannot be three powers or fewer; run python3 gaps_search.py 100000000 for the full search). The Python files need the packages gmpy2 and numpy and sympy.
+- The folder digit-building-scripts holds the programs behind the folder digit-building in the research folder: five_levels.py and levels_lib.py and levels_lib_big.py (values that one to four digits can make) and basic_list.py (the list from 1 to 2853) and glued_search.py and factorial_search.py and fastfinal.py and target_check.py (the records 10138 and 28402 and the recheck of 28403 with bigger limits) and glued_factorial_lists.py (the lists from 1 to 10138 and from 1 to 28402) and nine_sets.py and nine_small_pass.py and nine_sum_product_pass.py and nine_examples.py (the nine-digit search; run python3 nine_sets.py 5 first and then python3 nine_small_pass.py 8e6 300 and then python3 nine_sum_product_pass.py 8e6 300 found9.npy) and evalexpr.py (the exact calculator that rechecked every line). The Python files need the packages numpy and sympy.
+- The folder block-stacking-scripts holds stacking_checks.py (overhangs and the weight that tips each part of a stack of blocks for each spot on the top block) with the printed results in stacking_checks_output.txt and runs with "python3 stacking_checks.py" and counterweight_checks.py (where a counterweight glued to the top block may sit and the range of loads and counterweights for each glued example in the program and a grid search for the largest load at the tip) with the printed results in counterweight_checks_output.txt.
+- The folder cube-sums-scripts holds cube_checks.py (sums of cubes and the nearest cube and runs of cubes that make a cube and pairs that miss a cube by one piece and leftover sizes and the box ranking for sides up to 30) and cube_boxes.c (the deeper search for boxes closest to a cube which compiles with "gcc -O2 -o cube_boxes cube_boxes.c -lm" and runs as "./cube_boxes 5000") with the printed results beside both files.
+- The folder prime-richness-scripts/crossing-scripts holds crossing_checks.py (sums of two squares and running totals of the primes and divisor sums and the share each pair of primes crosses out and needs numpy) and growth_checks.py (the growth ladder from ln(n!) to n to the power n) with the printed results beside both files.
+- The folder spinning-shapes-scripts holds spacing_checks.py (how many of 360 marks the imprints fill when a list of numbers sets the gaps and the lonely circle in the drawing for the square numbers and needs mpmath) with the printed results in spacing_checks_output.txt.
+- The folder prime-richness-scripts/collatz-loop-scripts holds collatz_checks.py (every start up to one million under the Collatz rule and the loops of 3n + 1 on negative numbers and of 3n − 1 and of 5n + 1 and the loop equation and the powers of 2 that sit closest above powers of 3) and counterexample_checks.py (n × n + n + 41 and 2 to the power 32 plus 1 and the prime race at 26861 and the first coefficient −2 at n = 105 and the fifth power and fourth power sums and the common factor at a 52 digit number and the smallest y for 1 + 1141 y² as a square) with the printed results beside both files.
+- The folder prime-richness-scripts/heegner-scripts holds heegner_checks.py (the count of splitting patterns for every d up to 2000 and the prime runs and the near whole numbers e to the power (pi × √d) and the norms that cannot happen and the recipe (x + 1) ÷ 4 on the primes below one million and needs mpmath) with the printed results in heegner_checks_output.txt.
+- The folder random-products-scripts holds products_checks.py (products of random fractions with a coin deciding the top or the smaller number on top and the step where a computer number reaches exactly 0 and products that settle and never settle) and past_one_checks.py (one million runs of adding random numbers until the total passes 1) with the printed results beside both files.
+- The folder rounding-digits-scripts holds cutting_checks.py (cutting off against rounding and retold rounding chains and 200000 tests of rounding from cut-off digits and an index shortened after each of 600000 changes) and halves_checks.py (one million roundings with halves up and halves down and halves to even) and network_checks.py (the 16-bit number format bfloat16 copied inside an ordinary computer and needs numpy) with the printed results beside each file.
+- The folder two-and-four-scripts holds connection_checks.py (where the power of 2 that makes a number matches the square root of the number and the facts tying 2 to 4 and where e sits between 2 and 4 and the compound interest pairs and the fractions that slide down toward e and the roots that turn a number into e and the shifted powers (1 + 1/n) to the power (n + k)) with the printed results in connection_checks_output.txt and pi_checks.py (the connections between 2 and 4 and 16 and pi and needs mpmath) with the printed results in pi_checks_output.txt and powers_checks.py (powers of 2 against powers of 3 in 256/81 and music and the Collatz near misses and the prime product for pi squared over 6) with the printed results in powers_checks_output.txt and sixths_checks.py (pi squared divided by 6 with the primes and the orchard and the zeta function at 3/2 and 1/2 and the terms that fill each sixth and needs mpmath) with the printed results in sixths_checks_output.txt and orchard_checks.py (the trees seen from different spots in a grid and the rule for each share and the lamp brightness for many reaches and grid sizes and the hidden 1 + 1/2 + 1/3 + … in the grid of lamps and needs numpy) with the printed results in orchard_checks_output.txt and turn_checks.py (turns of the arrow of i and pi²/18 and pi/2 − 1 and the numbers near 0.577 and the answers to x = e^(x × pi/2) and the golden ratio in rows of lamps and the golden angle against 137.036 and needs mpmath) with the printed results in turn_checks_output.txt and lamp_layout_checks.py (square grids and a triangle grid and turning spirals and a random scatter of lamps compared for how much light reaches the observer and needs numpy) with the printed results in lamp_layout_checks_output.txt.
+- The folder word-spirals-scripts holds search.c (the computer search that swaps two squares at a time to light up the most squares under the no sharing rule and runs as "gcc -O2 -o search search.c -lm" then "./search word-list.txt 15 1 7 150 out.txt" for the full alphabet or with the word code added at the end for the number code letters where 15 is the grid side and 1 or 4 is the shortest word length and 7 is a seed and 150 is the number of seconds) and word-list.txt (the 8483 common words the program counts) and build_program.py (fills program_template.html with the word list and the record grids to make program.html) and the folder records (every record grid as one line of letters or numbers read row by row from the bottom row upward followed by the squares lit and the words and the squares and the swaps tried).
+- The folder phonetic-rhyming-scripts holds card_coverage.py which counts how many English words the 41 sound cards of the phonetic rhyming sandbox can spell by mapping every sound in the American pronunciation dictionary cmudict onto a card (run "pip install cmudict wordfreq" and then "python3 card_coverage.py").
+- The folder connections-scripts holds build_datasets.py (rebuilds every number on the Connections findings page and runs as "python3 build_datasets.py connections.json datasets" with the free Python packages wordfreq and nltk) (which reads connections.json downloaded from github.com/Eyefyre/NYT-Connections-Answers since the archive file itself is not stored here) and a datasets folder with the saved output.
+- The folder book-storage-scripts holds measure_sizes.sh (makes a markdown copy and a plain PDF and zipped copies of five Gutenberg books and prints the sizes) and measure_sizes_output.txt (the printed sizes) for the page book-storage/size-findings.md.
+- The folder circles-diamonds-scripts holds circles_and_diamonds.py (stage lists for circles and diamonds on the number line and the Pascal's triangle checks and the stage sums and products) and its printed output for the pages in the research folder circles-and-diamonds.
+- The file layers_around_a_cube.py in cube-sums-scripts counts the layers built around one square or one cube under four touching rules and its printed output sits beside it.
+- The folder prime-richness-scripts/power-rule-scripts holds power_rule_primes.py and base_two_minus_one.py and case_65537.py and their printed outputs for the page prime-richness/power-rule-findings.md.
+- The folder prime-richness-scripts/zeros-scripts holds rebuild_primes_from_zeros.py (rebuilds the prime staircase from the first 300 zeta zeros) and jumps_output.txt (the measured jump at each whole number) for the page prime-richness/zeros-to-primes.md.
+- The folder rubiks-cube-scripts holds a cube simulator and four test programs (cube_look.py and cube_find.py and cube_band.py and cube_pick.py) with their printed outputs for the page rubiks-cube/random-look-findings.md.
+- The file value_sums.py in zeta-sums-scripts adds up the zeta values and their leftovers for the page zeta-sums/value-sums.md and its printed output sits beside it.
+- The folder circles-diamonds-scripts also holds polygons.py (packs any regular polygon on a point or a flat side by the squeeze rule) and polygon_coverage.py (measures how much of each gap the polygons fill) and polygon_exact_forms.py (finds exact forms such as (5 − √5)/10 and checks every pair of shapes for overlaps) with their printed outputs for the page circles-and-diamonds/polygon-findings.md.
+- The folder prime-richness-scripts/gap-triangle-scripts holds gap_triangle.py (builds the triangle of repeated gaps of the primes with and without minus signs and checks the leading 1 for the first 200000 primes) and settle_rows.py (finds the row where only 0s and 2s remain) and breaking_gap_small.py and breaking_gap_large.py (find the smallest last gap that breaks the bottom 1) with their printed outputs for the page prime-richness/gap-triangle-findings.md.
+- The folder mountain-slopes-scripts holds slope_curves.py (checks the joined hillside equation against a step-by-step numerical sum and prints the curve heights) with its printed output for the page mountain-slopes/slope-equations.md.
+- The folder prime-keyboard-scripts holds prime_notes.py (lists which of the 60 keys the primes and the halved primes land on) and equation_pairs.py (scores how often notes from several equations sound a sweet gap apart) and prime_offsets.py (searches offsets for whole and halved primes and scores the chosen settings) and song_equations.py (checks that the looping equations spell the intended chord progressions) with their printed outputs for the pages prime-keyboard/harmony-findings.md and prime-keyboard/song-equations.md.
+- The folder data-experiments-scripts also holds tower_and_shape_checks.py (towers of powers near the ceiling e^(1/e) and the averaged logarithm recipe and polygon misses around a circle) and ball_polyhedra.py (inner and outer flat-faced shapes around a ball) with their printed outputs for the page data-experiments/tower-findings.md.
+- The folder data-experiments-scripts also holds omega_and_root_towers.py (towers of n^(1/n) and swapped levels and famous endless towers and the omega and gamma comparison with a whole number relation search) with its printed output for the pages data-experiments/root-towers.md and data-experiments/omega-and-gamma.md.
+- The folder data-experiments-scripts also holds epsilon_checks.py (compares epsilon curves on both sides of zero and tests epsilon sizes on a 16-digit computer number) with its printed output for the page data-experiments/safe-formula-tricks.md.
+- The folder data-experiments-scripts also holds collatz_steps.c (average Collatz steps for odd primes and odd non-primes and paths of the 5x + 1 rule) and prime_sums.c (neighbors whose prime sums differ by exactly 1 or match) and prime_scramble.py (factors 3^k + 1 and the Collatz path from 27) with their printed outputs for the page data-experiments/collatz-primes.md.
+- The folder data-experiments-scripts also holds number_ladder_math.py (computes the math constants at 40 digits) and number_ladder_physics.py (reads physics constants from the 2022 recommended table) and number_ladder_values.json (every rung with its value and note) for the page data-experiments/number-ladder.md.
+- The folder data-experiments-scripts also holds number_ladder_golden.py (computes the 60 numbers from the author's golden ratio notes at 30 digits) for the page data-experiments/number-ladder.md.
+- The folder data-experiments-scripts also holds number_ladder_markdown.py which rebuilds data-experiments/ranked-numbers.md from the ladder's value files so the markdown list always matches the app.
+- The folder data-experiments-scripts also holds number_ladder_pair_search.py and number_ladder_triple_search.py (search combinations of ladder constants for near misses) for the page data-experiments/number-ladder.md.
+- The folder data-experiments-scripts/flourishing-rankings holds flourishing_word_rankings_build.py and flourishing_tests_score.py and the word and behavior lists they read which rebuild the page data-experiments/flourishing-word-and-behavior-rankings.md (the build needs the free wordfreq package for Python).
+- The folder data-experiments-scripts also holds symbols_and_rounding.py (decimal artifacts next to exact symbolic answers and rewrites that use fewer rounded steps) for the page data-experiments/symbols-before-decimals.md and mobius_pixel_waves.py (vibration energies of a plain ring and a Mobius ring of 8 pixels and the stretched sums −1/12 and +1/24) for the Mobius pixel section of mobius-strip-picture-of-physics/README.md.
+- The folder data-experiments-scripts also holds ribbon_linking_check.py (measures how many times two chain-link loops wind through each other with coarse and noisy decimals and rounds to the exact whole number) for the ribbon calculator section of mobius-strip-picture-of-physics/README.md.
+
+
+---
+
+# FILE: boring-things/research-program-files/connections-scripts/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/connections-scripts/README.md
+
+# Connections scripts:
+
+> **About this folder:** One AI model (Claude) put this folder together on 4 December 2026 so anyone can rerun or extend the Connections analysis in the research folder under connections-puzzles.
+
+- The archive file connections.json is not stored in this repository. The archive is a public copy of the New York Times Connections puzzles kept at github.com/Eyefyre/NYT-Connections-Answers so anyone who wants to rerun the analysis downloads connections.json from that page and saves it in this folder before running the program below. The file holds all 1266 puzzles from June 12 2023 through December 4 2026 with four groups per puzzle and each group's name and answer words. Color levels run 0 for yellow through 3 for purple and later puzzles show -1 since that copy stopped recording colors in September 2025.
+- [build_datasets.py](build_datasets.py) rebuilds every number on the findings page from connections.json. Run it as python3 build_datasets.py connections.json datasets after installing the free Python packages wordfreq and nltk and the WordNet dictionary for nltk.
+- The datasets folder holds the program's output so each file can be read without rerunning anything: purple_mix.json has purple group types by half year and colors.json has word measures for each color and recycling.json has reused words per 50 puzzles and multiword.json has answers made of two or more words by year and shapeshifters.json has words found in the most differently named groups and split_pairs.json has word pairs that keep sharing a grid and weekday.json has purple wordplay by day of the week and facts.json has whole archive counts.
+
+
+---
+
+# FILE: boring-things/research-program-files/mobius-strip-calculations/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/README.md
+
+# Calculations behind the Mobius strip document
+
+These twelve small Python programs produced the computer checks mentioned in the document and in the four finding pages beside the document. Each program needs only Python with the numpy package.
+
+- cut_pieces_linking.py builds a band with a chosen number of half twists and slices the band lengthwise into equal strips and counts how many times each pair of resulting loops winds through each other.
+- pinch_off_handedness.py checks that a plain loop hiding one right half twist and one left half twist splits crosswise into two Mobius strips of opposite handedness.
+- entangled_pair_rules.py simulates two ribbon rules for entangled pairs and compares both rules with the measured quantum behavior.
+- half_angle_from_directions.py tests whether the half-angle rule for entangled pairs comes out of evenly random directions in spaces with two to fifty dimensions.
+- smallest_paper_strip.py checks that a strip 1.732 times as long as wide folds flat into a triangle Mobius strip with no stretching.
+- dimension_followup.py gives exact formulas for the combined test score in two to five dimensions and checks the far-end average in two to six dimensions and compares two mixes of twist arrows that share the same average arrow.
+- knots_from_cutting.py names the knot that a center cut leaves behind for bands with one to nine half twists by working out two standard knot numbers.
+- spin_rate_for_mass.py works out the loop radius and the laps each second that a ribbon moving at the speed of light would need for the energy of the motion to equal the mass of each particle.
+- longer_strip_model.py gives each stretch of strip a fixed energy and compares the lap rates of one big loop and a coiled strip for atoms from hydrogen to uranium.
+- twist_joining.py joins left-handed and right-handed Mobius strips end to end and measures the sides and edges and edge winding of the joined band and the energy freed in a simple elastic model.
+- gravity_pi_checks.py checks the numbers on the page gravity-pi-reflection.md such as the 2-second pendulum length and gravity at the equator and the poles and the shortfall of circles near the Earth and the Sun and the bending of light and the extra turn of Mercury and the unit-free gravity numbers and the gravity levels added up and the numbers with gravity set to exactly pi squared.
+- two_three_strips.py checks the numbers on the page powers-finding.md such as the sixth powers and the loops left after cutting a Mobius strip into equal lengthwise strips and the edge pieces of twisted bands and the loops formed by curves on a donut that wind a power of 2 times one way and a power of 3 times the other.
+
+The folder named shadow-test holds the programs behind the page named shadow-finding.md which counted the different shadows of a Mobius strip and six other shapes and traced the light that passes through the middle of a Mobius strip. The page named README.md inside the shadow-test folder says what each program does.
+
+
+---
+
+# FILE: boring-things/research-program-files/mobius-strip-calculations/packing-test/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/packing-test/README.md
+
+# Programs for the packing test
+
+> **About this page:** An AI chatbot (Claude) wrote these programs on 14 November 2026 for the page named packing-test.md in the Mobius strip folder.
+
+- shapes.py builds point models of the six shapes and the other programs that start with a plain name load shapes.py with the line "from shapes import".
+- blocked-space.py measures how much space one piece blocks for a second piece at a random angle.
+- random-placement.py places pieces at random spots and angles with no gravity until no more pieces fit.
+- stacking-step.py finds the smallest step at which identical copies can be stacked.
+- stack-spacing.py measures how close two stacks can stand side by side.
+- pour-and-shake.py drops rigid pieces into a bin under gravity and jostles the pile and needs the physics library named pybullet.
+- pour-and-shake-finer-steps.py is the same program with finer physics steps for the flat shapes.
+- pour-and-shake-big-bin.py is the version used for the big bin. The program pours pieces in layers from a low height and can mix two shapes and measures the packing in the middle of the pile away from the walls.
+- pour-and-shake-five-sizes.py pours several sizes of one shape into the same bin and reports how many pieces of each size ended up in the middle of the pile.
+
+
+---
+
+# FILE: boring-things/research-program-files/mobius-strip-calculations/shadow-test/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/mobius-strip-calculations/shadow-test/README.md
+
+# Programs behind the shadow test
+
+These eight Python programs produced the numbers and the pictures on the page named shadow-finding.md in the Mobius strip folder. Each program needs Python with the numpy and scipy and pillow and matplotlib packages. Each program takes the name of an output folder as the last word of the command.
+
+- shadow_variety.py builds the sphere and the flat circle and the flat square and the cube and the lumpy rock and the untwisted loop and the Mobius strip and counts the different shadows of each shape and counts openings and dents and runs the reshaping pools.
+- shadow_stretchproof.py repeats the count after stretching every shadow to an even spread so that stretched copies of one shadow count as one shadow.
+- wavy.py builds the wavy shapes and counts the different shadows. The command word plain gives the ordinary count and the command word proof gives the count with stretching removed.
+- wavy_fine.py repeats the count for the sphere and the cube and the wavy sphere and the wavy cube at the stricter setting of 8 parts in 100.
+- hole_light.py traces the lit patch that passes through the middle of the Mobius strip at tilts from 0 to 90 degrees in twelve directions and draws the picture of the lit patch.
+- reverse_test.py searches 1200 poses for look-alike pictures to measure how well the pose of the strip can be read back from the lit patch alone and from the whole shadow and checks that a left-handed strip in the right pose casts the same shadow as a right-handed strip.
+- make_full_gallery.py draws every different shadow of each shape.
+- make_wavy_gallery.py draws the five most different shadows of each wavy shape after wavy.py has been run with the command word plain.
+
+The file named shadow_results.json holds the ordinary counts and the file named stretchproof_results.json holds the counts with stretching removed and the file named hole_light_results.json holds the size and shape of the lit patch at every tested tilt. The file named reverse_results.json holds the numbers from the reverse test.
+
+
+---
+
+# FILE: boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
+
+# Programs that recheck the page half-dial-questions.md
+
+> **About this page:** One AI model (Claude) wrote these programs on 22 November 2026 to compute and recheck every figure on the page half-dial-questions.md in the prime-richness folder. No other person has reviewed the programs yet.
+
+The programs need Python with the free packages mpmath and numpy and scipy and sympy. Run the programs from inside this folder in the order below because the later programs read the result files that the earlier programs write.
+
+- zfun.py holds the shared routine that adds up the zeta function quickly and is used by the other programs.
+- p1_mixed.py tests the mirror rule of the blended row and finds the zeros of the blended row on the dial setting 1/2: `python3 p1_mixed.py`
+- p1b_offline.py finds the zeros of the blended row off the dial setting 1/2: `python3 p1b_offline.py`
+- p2_dials.py measures the zeta function along one dial setting for pitches 100 to 3100. Run the program once for each line: `python3 p2_dials.py 2 0.02` and then the same with `1.5 0.02` and `1 0.02` and `0.9 0.02` and `0.8 0.02` and `0.75 0.02` and `0.7 0.02` and `0.6 0.02` and `0.55 0.01` and `0.5 0.004` and `0.4 0.02` and `0.25 0.02` and `0 0.02`
+- p3_baseline.py finds the pitches where one speaker and one mirror image cancel and the shift from the primes: `python3 p3_baseline.py`
+- p4_pair.py measures the close pair of zeros near the pitch 7005: `python3 p4_pair.py`
+- p5_heights.py measures the wobble at great pitch heights: `python3 p5_heights.py 1e6 15000 0.07` and `python3 p5_heights.py 1e9 10000 0.045` and `python3 p5_heights.py 1e12 1500 0.04` (the last run takes about 20 minutes)
+- p6_misc.py computes the predicted wobble piles and the smallest leftover lengths: `python3 p6_misc.py`
+- p7_pure.py counts the zeros of the two quarter turn rows: `python3 p7_pure.py`
+- p8_detector.py runs the flat floor test on the blended row: `python3 p8_detector.py`
+- check.py compares every figure in half-dial-questions.txt (a plain text copy of the page kept in this folder) with the result files and prints the number of mismatches: `python3 check.py`
+
+
+---
+
+# FILE: boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
+
+# Mini model files
+
+This folder holds a tiny text model that an AI chatbot (Claude) trained only on the 6020 comments in the author-comments-full folder of this repository. The page named mini-model-findings.md in that folder explains what the model learned and shows sample outputs.
+
+- model.pt holds the 2.6 million trained numbers of the model.
+- word-pieces.json holds the 4096 word pieces that the model reads and writes.
+- train.py is the program that trained the model and the program needs the Python packages named torch and tokenizers. Run the program from inside this folder with a number of seconds to train for such as: python3 train.py 1320
+- write.py is the program that makes the model write. Run python3 write.py gen to print sample outputs or run python3 write.py nb to print the closest words to a set of test words.
+
+The model only imitates which words tend to follow which words in the comments which means the model does not understand the comments and the outputs are not statements to rely on.
+- tests.py is the program that ran the tests reported on the page named mini-model-outputs.md. Run python3 tests.py from inside this folder.
 
 
 ---

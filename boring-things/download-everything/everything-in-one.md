@@ -4,8 +4,8 @@ Nearly all the written text of the repository at https://github.com/chmillera-hu
 
 ## The parts
 
-- [everything-in-one-part-1.md](everything-in-one-part-1.md) holds 1471 files of reading pages and reflections and data files in about 39.9 megabytes and has the direct download address https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one-part-1.md
-- [everything-in-one-part-2.md](everything-in-one-part-2.md) holds 1 files of reading pages and reflections and data files in about 0.0 megabytes and has the direct download address https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one-part-2.md
+- [everything-in-one-part-1.md](everything-in-one-part-1.md) holds 1493 files of reading pages and reflections and data files in about 40.0 megabytes and has the direct download address https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one-part-1.md
+- [everything-in-one-part-2.md](everything-in-one-part-2.md) holds 50 files of reading pages and reflections and data files in about 0.4 megabytes and has the direct download address https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one-part-2.md
 - [everything-in-one-part-3.md](everything-in-one-part-3.md) holds 72 files of public domain books from the shared source texts folder in about 39.5 megabytes and has the direct download address https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one-part-3.md
 - [everything-in-one-part-4.md](everything-in-one-part-4.md) holds 29 files of public domain books from the shared source texts folder in about 11.2 megabytes and has the direct download address https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one-part-4.md
 
