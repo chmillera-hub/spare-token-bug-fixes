@@ -6,6 +6,14 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="reply093-index-a"></a>[Neon, Where the Hell Are the Other 175 Choirs?](neon-where-are-the-other-175-choirs.md#reply093-index-b)
+
+Two estimates of the planetary chorus differ by a factor of 176. A washing machine helps explain why.
+
+## <a name="reply094-index-a"></a>[The Machine Saved Us Eleven Hours. Who Got Them?](the-machine-saved-us-eleven-hours.md#reply094-index-b)
+
+Neon 094, a meal service and a fight over who gets the hours a machine saves.
+
 ## <a name="heavenwords-index-a"></a>[How Many Words a Second Is Heaven Getting?](how-many-words-a-second-is-heaven-getting.md#heavenwords-index-b)
 
 Three estimates of humanity’s conversation about reliable care, a Wednesday dinner and a question about Thursday.

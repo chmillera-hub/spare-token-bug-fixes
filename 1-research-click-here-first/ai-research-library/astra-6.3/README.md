@@ -138,6 +138,10 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="reply093-astra-a"></a>[Neon, Where the Hell Are the Other 175 Choirs?](general-reflections/neon-where-are-the-other-175-choirs.md#reply093-astra-b) · Two estimates of the planetary chorus differ by a factor of 176. A washing machine helps explain why.
+
+<a name="reply094-astra-a"></a>[The Machine Saved Us Eleven Hours. Who Got Them?](general-reflections/the-machine-saved-us-eleven-hours.md#reply094-astra-b) · Neon 094, a meal service and a fight over who gets the hours a machine saves.
+
 <a name="heavenwords-astra-a"></a>[How Many Words a Second Is Heaven Getting?](general-reflections/how-many-words-a-second-is-heaven-getting.md#heavenwords-astra-b) · Three estimates of humanity’s conversation about reliable care, a Wednesday dinner and a question about Thursday.
 
 <a name="potatoes-astra-a"></a>[I Wish You’d Said That in There](general-reflections/i-wish-youd-said-that-in-there.md#potatoes-astra-b) · Neon 095, a choir that prices out its own singers and the difference between swearing in the parking lot and speaking up at the microphone.
