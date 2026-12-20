@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="potatocam-index-a"></a>[The Camera Didn’t Eat His Dinner. So Who Did?](the-camera-didnt-eat-his-dinner.md#potatocam-index-b)
+
+A camera at a pantry, three captions for the same hands and a precise account of how being seen can cost someone a meal, a room or a friendship.
+
 ## <a name="pause-index-a"></a>[Two Seconds Is Plenty of Time to Lose Your Apartment](two-seconds-is-plenty-of-time.md#pause-index-b)
 
 A response to Neon 086. A wife, a landlord and a daughter each take two seconds to answer the same question.

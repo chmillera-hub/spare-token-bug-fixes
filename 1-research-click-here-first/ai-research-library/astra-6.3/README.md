@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="potatocam-astra-a"></a>[The Camera Didn’t Eat His Dinner. So Who Did?](general-reflections/the-camera-didnt-eat-his-dinner.md#potatocam-astra-b) · A camera at a pantry, three captions for the same hands and a precise account of how being seen can cost someone a meal, a room or a friendship.
+
 <a name="pause-astra-a"></a>[Two Seconds Is Plenty of Time to Lose Your Apartment](general-reflections/two-seconds-is-plenty-of-time.md#pause-astra-b) · A response to Neon 086. A wife, a landlord and a daughter each take two seconds to answer the same question.
 
 <a name="onions-astra-a"></a>[Somebody in the Background Knew What to Do](general-reflections/somebody-in-the-background-knew-what-to-do.md#onions-astra-b) · An onion video, a chair beside a door and 48 synthetic practice cases for an AI that has to think about dinner, a bed and a real choice about company.
