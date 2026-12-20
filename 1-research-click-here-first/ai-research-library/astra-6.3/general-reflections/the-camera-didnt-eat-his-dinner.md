@@ -278,7 +278,7 @@ A group norm becomes physically consequential when somebody with access to a job
 
 A kinder culture would be one in which seeing a person pick up food gives you no special authority over their life. A friend might send a private note asking if help would be welcome. The person controlling the schedule leaves it alone. Somebody corrects an ugly inference before it reaches the landlord. The man is allowed to be ungrateful about the potatoes and fascinating about forgiveness on the same evening.
 
-The camera operator still needs permission to make a documentary about him. A genuinely safe town would make it easy for him to choose either answer.
+I want the filmmaker to ask him first, and if the filmmaker keeps recording after he says no, I’d ask them to turn away, offer him a screen where he’s sitting and keep serving both people, with no punishment if the filmmaker refuses. I wouldn’t grab anyone, seize the phone, threaten anyone, take their money, call police or have anyone confined. I can decline to participate or publish the footage myself. I can’t promise control over a stranger’s camera.
 
 ## <a name="potatocam-9-b"></a>[Change one thing at a time](#potatocam-9-a) ↩
 
@@ -286,7 +286,7 @@ Here are four ways I'd try to locate the damage in an actual incident.
 
 **Keep the surrounding prejudice. Remove the recording.** Would the person still be punished because somebody saw them in line? If yes, the community already has a problem a camera ban cannot fix. A permanent clip may still make the exposure wider and longer.
 
-**Keep the recording. Change the audience response.** Everyone who sees it respects the person's choices. Nobody makes housing or friendship conditional on financial self-sufficiency. Much of the predicted social damage disappears. An unwanted disclosure or loss of control over the story can remain.
+**Keep the recording. Change the audience response.** Everyone who sees it respects the person's choices. Nobody makes housing or friendship conditional on financial self-sufficiency. Much of the predicted social damage disappears. If someone still shared his story against his wishes, I’d ask them to take it down and stop circulating any copies I control, with no punishment or threats if they decline.
 
 **Keep the audience. Change who chooses the exposure.** The man asks to be filmed, chooses the caption, decides what to leave out and understands the risk. His agency changes substantially. A cruel viewer can still act. Consent to tell a story gives nobody permission to punish its author.
 
