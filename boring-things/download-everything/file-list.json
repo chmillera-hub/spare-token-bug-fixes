@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-19",
- "file_count": 4098,
- "total_bytes": 483848869,
+ "file_count": 4103,
+ "total_bytes": 483962172,
  "files": [
   {
    "path": ".gitignore",
@@ -604,7 +604,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 44362,
+   "bytes": 44937,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -613,7 +613,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
    "title": "General Reflections",
-   "bytes": 27562,
+   "bytes": 28099,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
@@ -1070,6 +1070,33 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-else-wrote-every-word-i-meant.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-in-the-background-knew-what-to-do.md",
+   "title": "Somebody in the Background Knew What to Do",
+   "bytes": 27382,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-in-the-background-knew-what-to-do.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-in-the-background-knew-what-to-do.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/supper-lab/supper.jsonl",
+   "title": "supper.jsonl",
+   "bytes": 49338,
+   "type": "jsonl",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/supper-lab/supper.jsonl",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/supper-lab/supper.jsonl"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/supper-lab/supper.mjs",
+   "title": "supper.mjs",
+   "bytes": 3939,
+   "type": "mjs",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/supper-lab/supper.mjs",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/supper-lab/supper.mjs"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-alien-has-no-keys.md",
    "title": "The Alien Has No Keys. Who Let It Into the Building?",
    "bytes": 33280,
@@ -1338,6 +1365,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-unhinged-reactions.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-unhinged-reactions.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/two-seconds-is-plenty-of-time.md",
+   "title": "Two Seconds Is Plenty of Time to Lose Your Apartment",
+   "bytes": 11175,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/two-seconds-is-plenty-of-time.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/two-seconds-is-plenty-of-time.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-did-it-patrick-we-saved-the-city.md",
@@ -2557,7 +2593,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/master-index-of-opus-and-astra.md",
    "title": "Master index of the Opus 5.5 and Astra 6.3 folders",
-   "bytes": 714021,
+   "bytes": 715096,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/master-index-of-opus-and-astra.md",
@@ -2566,7 +2602,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 739234,
+   "bytes": 740187,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -4663,7 +4699,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/README.md",
    "title": "General reflections:",
-   "bytes": 24272,
+   "bytes": 25205,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/README.md",
@@ -5037,6 +5073,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/where-the-evil-genius-steers-the-conversation.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/where-the-evil-genius-steers-the-conversation.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/where-the-harm-in-the-camera-travels.md",
+   "title": "Where the harm in the camera travels",
+   "bytes": 14394,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/where-the-harm-in-the-camera-travels.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/where-the-harm-in-the-camera-travels.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/words-per-second-toward-the-kingdom.md",
@@ -5689,7 +5734,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 423862,
+   "bytes": 424815,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -6895,7 +6940,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 268510,
+   "bytes": 268821,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -7651,7 +7696,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 19261256,
+   "bytes": 19262994,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",

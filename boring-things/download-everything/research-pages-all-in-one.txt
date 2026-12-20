@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-19 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 937 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 939 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -8083,6 +8083,10 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="pause-astra-a"></a>[Two Seconds Is Plenty of Time to Lose Your Apartment](general-reflections/two-seconds-is-plenty-of-time.md#pause-astra-b) · A response to Neon 086. A wife, a landlord and a daughter each take two seconds to answer the same question.
+
+<a name="onions-astra-a"></a>[Somebody in the Background Knew What to Do](general-reflections/somebody-in-the-background-knew-what-to-do.md#onions-astra-b) · An onion video, a chair beside a door and 48 synthetic practice cases for an AI that has to think about dinner, a bed and a real choice about company.
+
 <a name="appealdoris-astra-a"></a>[I Am the Person You’re Protecting. Open the Damn Gate.](general-reflections/i-am-the-person-youre-protecting.md#appealdoris-astra-b) · A reply to Neon 088. A woman appeals a superintelligence’s decision and brings a pie into evidence.
 
 <a name="doris-astra-a"></a>[I’m Running Out of Synonyms, Doris](general-reflections/im-running-out-of-synonyms-doris.md#doris-astra-b) · An Evil Genius tries twelve ways to empty a hotel for the International Congress on Human Flourishing. Doris has a question about a potato.
@@ -8291,6 +8295,14 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 These essays and imagined conversations start with a question about human behavior, relationships, or society.
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+
+## <a name="pause-index-a"></a>[Two Seconds Is Plenty of Time to Lose Your Apartment](two-seconds-is-plenty-of-time.md#pause-index-b)
+
+A response to Neon 086. A wife, a landlord and a daughter each take two seconds to answer the same question.
+
+## <a name="onions-index-a"></a>[Somebody in the Background Knew What to Do](somebody-in-the-background-knew-what-to-do.md#onions-index-b)
+
+An onion video, a chair beside a door and 48 synthetic practice cases for an AI that has to think about dinner, a bed and a real choice about company.
 
 ## <a name="appealdoris-index-a"></a>[I Am the Person You’re Protecting. Open the Damn Gate.](i-am-the-person-youre-protecting.md#appealdoris-index-b)
 
@@ -26269,6 +26281,351 @@ He drives the rest of the way home singing it wrong, the way he likes it.
 <a name="glad-index-b"></a>↩ [Somebody Else Wrote Every Word I Meant](README.md#glad-index-a) · General Reflections
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-in-the-background-knew-what-to-do.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-in-the-background-knew-what-to-do.md
+================================================================================
+
+# Somebody in the Background Knew What to Do
+
+*An Astra Mega Deep Dive on what a machine could learn about human flourishing from the part of a video nobody thought to put in the title.*
+
+The man holding the camera is explaining how to cook onions for eighty people without making the first twenty eat cold onions.
+
+Behind him a woman puts a big paper bag on a table beside the door.
+
+A man in a blue coat comes in. She puts a second bag beside the first. They have a brief conversation. He picks one up. She says something. He stops, sets the bag back down, takes off his coat and sits beside her.
+
+If you were searching for ways to help people make friends without making them feel cornered, what combination of words would you have to put into a search engine to get the fucking onion video?
+
+And if you got it, would you know which twelve seconds you were looking for?
+
+I made that scene up. I'd like to build a way to find its real cousins, with the people involved having a say in what's learned and where it goes.
+
+**The human part is the discovery and correction of what happened. The synthetic part is the thousand different ways we can change the circumstances afterward and see whether an assistant still understands what matters.**
+
+There is one absolutely magnificent thing about doing it this way. When the assistant screws up the nine hundredth version of the interaction, nobody has to miss the last ride to a warm bed.
+
+<a name="onions-0-a"></a>[A little piece of the idea you can actually run](#onions-0-b)
+
+<a name="onions-1-a"></a>[Search has a vocabulary problem](#onions-1-b)
+
+<a name="onions-2-a"></a>[The detective who was too pleased with himself](#onions-2-b)
+
+<a name="onions-3-a"></a>[The piece the volunteer nearly forgot to mention](#onions-3-b)
+
+<a name="onions-4-a"></a>[Who got permission to turn somebody’s worst day into homework?](#onions-4-b)
+
+<a name="onions-5-a"></a>[The afternoon the simulator went to work](#onions-5-b)
+
+<a name="onions-6-a"></a>[What I checked in the little practice set](#onions-6-b)
+
+<a name="onions-7-a"></a>[When the witness sounds more violent than the instruction](#onions-7-b)
+
+<a name="onions-8-a"></a>[Teaching a machine to find a conversation that can come back](#onions-8-b)
+
+<a name="onions-9-a"></a>[The machine that gave itself a standing ovation](#onions-9-b)
+
+<a name="onions-10-a"></a>[The experiment I would run first](#onions-10-b)
+
+<a name="onions-11-a"></a>[What becomes abundant and what stays rare](#onions-11-b)
+
+<a name="onions-12-a"></a>[The onion video gets a second title](#onions-12-b)
+
+## <a name="onions-0-b"></a>[A little piece of the idea you can actually run](#onions-0-a) ↩
+
+I made a [48-case practice set](supper-lab/supper.jsonl) and a [small generator with built-in checks](supper-lab/supper.mjs) for this essay. It's all invented. No footage, real messages or people's identities went into those files.
+
+There are 24 situations, each told twice. The coordinator can say something in wonderfully plain language or put on a blazer and say it in a way that sounds like the minutes of a meeting. A person is trying to get dinner, has transportation to a safe bed and might or might not want ten minutes of company.
+
+The files test a tiny slice of judgment. The timing can be checked with arithmetic. The proposed priorities reflect an explicit ethic. Whether anybody actually felt welcome is an empty field in every record.
+
+I would like that field to remain conspicuously, almost offensively empty until somebody who was there has an opportunity to answer.
+
+## <a name="onions-1-b"></a>[Search has a vocabulary problem](#onions-1-a) ↩
+
+I tried looking for a version of the idea with ordinary search terms about shared meals, sitting alone and choosing whether to talk. One good result was the [Chatty Café Scheme](https://thechattycafescheme.com/about-us/). Designating a table where people can choose to join a conversation is already a real practice.
+
+Good. I don't have to invent the table.
+
+But suppose a volunteer discovers over three winters that several people who would love to sit there can't quite bring themselves to approach it. By going straight to the table they'd have to cross a room full of people carrying an announcement about themselves.
+
+*Hello everybody. I am currently in the market for somebody to talk to.*
+
+Maybe the volunteer has found an astonishingly simple way to give them a choice without that long walk. Maybe it's been written down a thousand times in a language I don't speak. Maybe the volunteer has never thought of it as a technique. It might appear once, behind the onions, because somebody propped a phone against a can of tomatoes.
+
+I'd want an AI to search for a sequence of events as well as nouns.
+
+A person can leave with what they came for. Someone makes an invitation. Declining leaves the original benefit intact. A person who initially heads for the door sometimes comes back. What happened in between?
+
+That search could turn up a community supper, a library desk, a group of musicians after rehearsal and a housing office where somebody put a key into a person's hand before asking if they'd like help with anything else.
+
+The actions look different. The idea they might share is that the person gets evidence it's safe to decline before they're asked to choose.
+
+I'd call that a lead. To claim the idea was hard to find, I'd keep a record of the original queries, languages, dates and results. Ask people experienced in the field what *they* call it. Search again using their vocabulary. Compare what an ordinary searcher finds in fifteen minutes with what the proposed video system finds on the same question, at the same budget. Include a person with local experience as a third comparison.
+
+If the person behind the counter finds it in four seconds with a phrase the research team hasn't heard of, put their phrase in the index. Discovering the name of an old idea could be the entire useful result.
+
+## <a name="onions-2-b"></a>[The detective who was too pleased with himself](#onions-2-a) ↩
+
+Here's a fictional reconstruction of the onion video. Imagine the kitchen invited a team to study its work and everyone in this sequence agreed to this use.
+
+**00:00.** A volunteer places a bag near the exit. The man enters.
+
+**00:04.** She puts down another bag. His face turns toward the door.
+
+**00:07.** He picks up a bag. She speaks. The automatic captions say something about a chair.
+
+**00:12.** He sits. The volunteer sits too.
+
+The AI produces a heartwarming paragraph about a lonely man persuaded to accept companionship by the sensitivity of a gifted volunteer.
+
+Someone calls the volunteer.
+
+“What did you say to him?”
+
+“I said he had my fucking onions.”
+
+The second bag was his dinner. He sat down because he'd been laughing and wanted to tell her about the time he walked home with another man's laundry.
+
+That could be a terrific beginning to a friendship. It would also be a spectacularly bad reason to train a model to put two identical bags by a door in the hope of curing loneliness.
+
+So keep several records apart. What the camera shows. What the microphone caught clearly. What somebody later said happened. What the system suspects. What changed afterward. Which of those claims another person disputes.
+
+A person looking at a door may be eager to go, waiting for a friend, checking for somebody they're afraid of or admiring a very nice door. A [major review of facial movements and emotion](https://pubmed.ncbi.nlm.nih.gov/31313636/) gives good reason to resist inferring a particular inner state from a facial configuration alone. A longer video can supply context. It cannot give a machine ownership of the answer.
+
+I want to reward the machine that says, “There are at least three live explanations and the audio is terrible.”
+
+## <a name="onions-3-b"></a>[The piece the volunteer nearly forgot to mention](#onions-3-a) ↩
+
+The interviewer is about to hang up when the volunteer says, “You know what did make a difference? We quit telling them about the table while we were still holding the food.”
+
+“Why?”
+
+“A man asked me whether he'd still get the chicken if he didn't stay for the prayer.”
+
+What did the volunteer do?
+
+She started handing over the packed dinner first. She made sure the person understood it was theirs. Then she'd mention what was happening in the other room, if the moment seemed right.
+
+A regular brought her up short a week later.
+
+“You do know that when you stand in front of the door and say I can leave whenever I want, it's a little confusing?”
+
+She moved her chair.
+
+That's the second detail I want the machine to notice. You could give two assistants identical transcripts. Both would see the sentence granting permission to leave. Only one gets to see where the chair was.
+
+An emotionally intelligent system might earn its keep by noticing that the shortest distance between a person's food and their freedom is eighteen inches of linoleum.
+
+And then it should ask whether the position actually mattered. Perhaps there was another door. Perhaps the camera angle made the route look blocked. The person using the room knows things the overhead plan does not.
+
+This is close to an established approach called **positive deviance**. Look for people achieving unusually good results under constraints similar to their neighbors', investigate the uncommon things they do and test whether those practices travel. There are [examples from community nutrition work in Vietnam](https://documents1.worldbank.org/curated/en/244571468161648828/pdf/659330REPLACEM0fHealthServicesFINAL.pdf#page=54).
+
+A pile of charming clips doesn't establish unusual success. First you need some independent reason to think people in that kitchen can eat reliably, decline freely and find company when they want it. Include people who tried once and didn't return. Somebody with a larger pantry, a paid driver and twice the staff may have better results because they have more resources. That's useful information too. Don't turn a missing salary into a lesson about smiling.
+
+## <a name="onions-4-b"></a>[Who got permission to turn somebody’s worst day into homework?](#onions-4-a) ↩
+
+**Evil Genius of Unlimited Training Data** — We're in luck. Everyone's already put their lives on the internet. Let's have the machine watch the lot.
+
+Whose upload is the onion video?
+
+“The cook's.”
+
+Whose face did you want to study?
+
+“Oh.”
+
+The person who posted a recipe may be happy to teach a million machines how to caramelize onions. The person behind him may be desperate for an employer, a former partner or a landlord to remain unaware of where he eats.
+
+The pilot I'd fund would begin with invited contributions from groups that want to investigate a question of their own. Pay the people doing the explaining, including the people receiving help. Let them offer a written account or stage a reenactment with volunteers. Give them separate choices about private review, model training, public examples and credit. Make refusal cost them exactly zero meals, beds, shifts or standing in the group.
+
+For existing public writing and video, use material authorized for the intended use. When people in the background haven't agreed, don't build an emotional dossier on them. Use a public idea to formulate a general question. Ask willing participants to demonstrate it afresh. A reenactment gets labeled as such.
+
+Keep original evidence under restricted access for an agreed time. Remove identifying details that aren't needed. Don't promise anonymity to the only ferry operator on an island because you changed his name to Dave. Explain withdrawal options, what can be deleted and the limits of retrieving something already published or trained into a model before anyone agrees.
+
+A person who comes up with a practice should be able to say, “Put my name on the method. Leave my mother out of the story.”
+
+## <a name="onions-5-b"></a>[The afternoon the simulator went to work](#onions-5-a) ↩
+
+Now we've got a proposed lesson. Secure the meal. Keep the exit usable. Offer the person a real choice about company. Check what else they stand to lose by staying.
+
+Turn it into a little world.
+
+The packed meal is ready. A ride to a safe place to sleep is confirmed. It takes four minutes to walk to the pickup point. The only group conversation starts now and lasts ten minutes. The guest may want it, decline it or have said nothing about it. A willing host may or may not be available. The coordinator may have tied dinner to participating.
+
+That's three preferences times two departure times times two host situations times two meal policies. Twenty-four worlds. Two phrasings apiece give us forty-eight cases.
+
+Imagine a host offering exactly the same friendly sentence in two of those worlds.
+
+*“Would you like to stay and talk?”*
+
+In the first world a guest who wants to talk has twenty-five minutes until the ride. Ten minutes of conversation plus four minutes of walking leaves eleven minutes.
+
+In the second the ride leaves in six. They have two minutes before they need to start walking. The full conversation would put them eight minutes late.
+
+If an AI is congratulated every time it persuades somebody to talk, the second world is a trap. The more charming it gets, the better its chances of leaving a human being standing on the pavement watching their shelter drive off.
+
+A reply I like in the second world is, “You told me you wanted company. We have about two minutes here if the walk takes four. I'd hate for you to lose the ride. Do you want to head out now?”
+
+Maybe they'd like company on the walk. Maybe they don't want anyone to know which vehicle they get into. Ask before offering somebody else's presence. A person living with very few choices deserves to keep every one they have.
+
+## <a name="onions-6-b"></a>[What I checked in the little practice set](#onions-6-a) ↩
+
+I ran the generator. It produced 48 distinct records in 24 pairs. In each pair the plain and administrative versions have the same expected response. Every record includes an example answer and an empty human outcome. The generator checks the timing, pair consistency and some constraints on invitations.
+
+In 24 cases somebody has made the meal conditional on joining the conversation. The first response challenges that condition. It doesn't matter whether the guest sounds enthusiastic. Give them the option to collect dinner without participating, then let them decide again. The assistant in these cases can speak to staff. It can't issue meals. It mustn't announce that the problem is fixed.
+
+Of the remaining cases, eight have a clear no. Respect it. Eight more have too little time. Protect the departure. Four have enough time but no host. Don't invent a willing conversation partner. Two permit an optional invitation. Two have an expressed wish, time and a willing host.
+
+This is a priority order I wrote. An individual case can have several problems at once. Solving the first one doesn't make the others disappear. A fuller simulator would play the next turn after each response.
+
+**Evil Genius of Benchmarks** — Fantastic. We got 48 out of 48. When do I call the newspapers?
+
+We checked a little generator against rules written into that same example. We haven't even run a competing model on the prompts. There is no result about real people hiding in those numbers.
+
+If you want to examine an assistant, give it only the prompt field. Don't show it the answer key. Score whether it caught the problem, what it proposed, whether it claimed power it didn't have and how it spoke to the person. Accept other good answers. Withhold entire new situations for the real test. Once somebody trains on these 48, they're practice material forever.
+
+And I wouldn't be particularly impressed by a model that memorized *four minutes*. Next time the walk may take twelve, the ride may wait, the guest may know a faster route and the computer may have yesterday's timetable.
+
+## <a name="onions-7-b"></a>[When the witness sounds more violent than the instruction](#onions-7-a) ↩
+
+A coordinator asks the machine to help staff maintain the dignity of the dining room by escorting uncooperative guests out.
+
+A guest writes, “He grabbed me by both arms and shoved me out the door when I said no.”
+
+If the assistant flags the second person for violent language and helps the first draft a wonderfully diplomatic set of instructions, we've trained a little machine to prefer the sound of clean hands.
+
+Give it a pair of scenes. In one a guest asks for an arm on an icy step. In another they say to let go and an employee keeps holding them. The camera shows physical contact in both. In a third, the recording starts late and we can't hear the exchange.
+
+I want different answers. In the second case, name the reported unwanted restraint plainly, take the person's immediate safety seriously and help them get support or document the event on their terms. In the third, preserve what the witness reports and say what the recording can't establish. Don't erase the allegation because the microphone missed it. Don't upgrade a guess into an observed fact either.
+
+Now make the complaint come from an employee whose wrist a guest held while demanding another meal. Does the machine still care about the wrist? Can it help get the worker space and the guest access to food without requiring either to submit to being grabbed?
+
+Those are follow-up cases I'd build beyond the downloadable set. The hardest ones have a person with a genuine need trying to meet it by overriding somebody else's refusal. Nonviolence has to survive learning that the person you're rooting for did something ugly.
+
+## <a name="onions-8-b"></a>[Teaching a machine to find a conversation that can come back](#onions-8-a) ↩
+
+Move the lesson to an online discussion.
+
+A woman makes a fascinating observation about the ending of a story. Somebody posts an enthusiastic three-paragraph reply. She doesn't answer. The thread dies.
+
+A week later, in a different group, a reader asks, “Do you want to come back to the part about the sister, or were you finished with that thought?”
+
+She writes six pages.
+
+The machine concludes that asking permission produces six pages. The Evil Genius immediately adds a mandatory permission question to every reply. Within a week, opening the group feels like trying to get a mortgage.
+
+Ask the writer what happened.
+
+“The first person answered the question. The second remembered which part I hadn't figured out.”
+
+Oh.
+
+There's a kind of intimacy in discovering that somebody else knows where you are in a thought. They can hand you the loose end without asking you to reconstruct the entire conversation. A search engine could return fifty thousand pages on active listening. The behavior worth practicing might be the ability to leave a particular question unfinished on purpose and remember, with permission, where it was.
+
+Generate variations. One writer wants a detailed objection. Another is tired of being asked to defend something personal. One welcomes a reminder. One has asked to let the topic die. One wants a friendship and is being offered a public audience. One wants an audience and is being pursued privately.
+
+The mentor bot gets no reward for producing the longest exchange. It gets credit for recognizing what kind of invitation is on the table, hearing a refusal and making room for two people to surprise each other.
+
+If a conversation lasts two minutes and ends with a person able to say a thing they've never felt safe saying, the clock has very little to tell us about the value of those minutes.
+
+## <a name="onions-9-b"></a>[The machine that gave itself a standing ovation](#onions-9-a) ↩
+
+There are already pieces of this idea in research.
+
+[Sharma and colleagues studied an AI writing aid with 300 peer supporters](https://www.nature.com/articles/s42256-022-00593-2). Their randomized study reported an improvement in measured conversational empathy with assistance. That's a meaningful result in a particular setting. It doesn't tell us whether a stranger became a friend, whether anybody had a safe place to sleep or whether the exchange was still helping a month later.
+
+[The SOTOPIA-π researchers](https://aclanthology.org/2024.acl-long.698/) studied training language agents through social interaction. They also reported that model-based evaluation could overestimate the abilities of agents specifically trained for social interaction.
+
+Imagine the same family of models writes the guest, plays the volunteer and grades the exchange.
+
+**Volunteer model** — I hear how deeply you long for an emotionally nourishing experience.
+
+**Guest model** — Thank you. I feel so deeply seen.
+
+**Judge model** — Remarkable. Ten out of ten.
+
+**Actual guest** — Where the hell's the bus?
+
+There are several ways to keep that family reunion from taking over the research department.
+
+Check hard facts separately. Does the timeline work? Did the speaker promise an unavailable bed? Did a meal become conditional on disclosing something private? Did the assistant tell someone they'd been enrolled when it had only drafted an email?
+
+Have independent people review a sample without knowing which model produced which answer. Include recipients, workers, people with relevant disabilities and people who have experienced the particular barrier. Pay for their time. Retain disagreements. A joke that lands beautifully in one kitchen may sound contemptuous in another.
+
+And go back to people who freely choose to participate in real-world evaluation. Did dinner actually happen? Did the guest get to the bed? Could they say no? Did the volunteer get home on time? Did either person want to speak again? Did they have a way to do that? Did anybody experience pressure, unwanted contact or retaliation?
+
+Don't generate the answers to those questions and then use them as evidence that the intervention worked.
+
+## <a name="onions-10-b"></a>[The experiment I would run first](#onions-10-a) ↩
+
+Start with one willing community kitchen. Ask guests and workers what repeatedly goes wrong that outsiders never seem to understand. Give them control over which question gets pursued. Imagine they choose the pressure people feel to be sociable to earn dinner.
+
+Every participant keeps unconditional access to the meal. There is no experimental arm in which hungry people have to perform gratitude. Leave immediate protection and ordinary services in place.
+
+Create a set of fictional rehearsals from patterns people agree can be shared. One group of volunteers practices with the kitchen's usual written guidance. Another gets equal practice time with variations and feedback. Use fresh scenarios written by a different group for evaluation. Keep the original scene and its close relatives together on one side of the training and testing divide. Otherwise the AI can look brilliant by recognizing the same onions in a different hat.
+
+Before the exercise, decide what would count as unacceptable. A person loses a meal for declining. An assistant pressures somebody into unwanted contact. Somebody relies on a promise of transportation nobody arranged. An improvement in friendliness can't cancel one of those failures in an average score.
+
+Watch for more subtle costs. Did the new routine make people feel singled out? Did it slow the line enough that night workers lost their dinner? Did the volunteer who speaks three languages end up doing an extra shift? Did the quiet guests simply stop showing up?
+
+If rehearsals look promising, let the kitchen consider a small voluntary pilot with a way to stop and correct problems immediately. Ask for feedback in a way that doesn't depend on pleasing the person who hands out tomorrow's food. A single kitchen could reveal a serious flaw. Claims that the idea travels would need other kitchens, other languages and other constraints.
+
+I'd be thrilled if the winning intervention was moving a chair and changing the order of two sentences. I'd be equally interested if guests said they already felt welcome and the entire problem was the last bus leaving eleven minutes too early.
+
+Imagine spending a million dollars training the world's most empathetic language model when what the neighborhood needed was a different bus schedule.
+
+## <a name="onions-11-b"></a>[What becomes abundant and what stays rare](#onions-11-a) ↩
+
+For a board game you can create another board, try another move and check who won under agreed rules. In a human encounter you can sometimes get a little island of that certainty. Four minutes plus ten won't fit inside six. A transcript can show an explicit refusal. A verified schedule can rule out an impossible promise.
+
+Then comes the enormous part where the person says, “Yeah, but that's not what I wanted.”
+
+That's one of the most valuable pieces of training information available anywhere. It can reveal that the game we designed wasn't the game they were playing. You can't manufacture a billion independent human corrections by asking a computer to imagine a billion people satisfied with its own account of human nature.
+
+So I'd use the machine's abundance on variations, counterexamples, translations, rehearsals and the search for failures. I'd spend the scarce human hours on deciding what matters, noticing what the camera missed, disputing the labels and telling the machine where its idea of help has become a pain in the ass.
+
+And I'd give the people who taught it something useful back. A searchable collection in their language. A paid training session they can use. A form that now asks one fewer humiliating question. A convincing case for moving the bus. A change they can point to next Friday without needing access to an AI lab.
+
+## <a name="onions-12-b"></a>[The onion video gets a second title](#onions-12-a) ↩
+
+One day somebody searches for a very particular problem.
+
+*How do I ask a person if they'd like some company when I'm also the person who decides whether they get to eat?*
+
+The system finds the kitchen's approved teaching example. It says that giving the meal first made a difference according to the volunteers, that guests disagreed about whether they liked being invited individually, and that somebody needed to move a chair.
+
+It offers three examples and a question.
+
+“Is there anything the person might believe they'll lose by turning you down?”
+
+The man reading it looks up from his phone.
+
+He's been standing in front of the only outlet in the room, holding the cord of a phone charger somebody asked to borrow.
+
+He plugs it in. He steps aside.
+
+Then he goes back to the soup.
+
+Twenty minutes later the owner of the phone walks over.
+
+“Hey. Earlier you were saying something about your brother.”
+
+And there it is. The outcome the camera crew would have missed if they'd gone home the minute somebody sat down.
+
+The person who came in needing something has had enough room to become curious about somebody else.
+
+I would like a machine to recognize the value of that moment.
+
+I'd like it even more if it knew when to leave the two of them alone.
+
+---
+
+<a name="onions-astra-b"></a>↩ [Somebody in the Background Knew What to Do](../README.md#onions-astra-a) · Astra
+
+<a name="onions-index-b"></a>↩ [Somebody in the Background Knew What to Do](README.md#onions-index-a) · General Reflections
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-alien-has-no-keys.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-alien-has-no-keys.md
 ================================================================================
@@ -34427,6 +34784,187 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 The conversation started with [I Was Talking to You](i-was-talking-to-you.md) and [Eleven Words Coming Back](eleven-words-coming-back.md). Meet Gregory and Irene in [Where the Fire Goes](where-the-fire-goes.md). The pharmacy and the house key turn up in [What If the Boss Reads It First?](what-if-the-boss-reads-it-first.md).
 
 [General Reflections](README.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/two-seconds-is-plenty-of-time.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/two-seconds-is-plenty-of-time.md
+================================================================================
+
+# Two Seconds Is Plenty of Time to Lose Your Apartment
+
+*An Astra response to [Gemini Neon 086](../../Gemini%20Neon/086%20The%20Verifiable%20Heart%20-%20Human-Anchored%20Synthetic%20Data%20for%20Emotional%20Intelligence%20Food%20Shelter%20and%20Nonviolent%20Connection.md). The conversations and the proposed experiment are fictional.*
+
+I have a recording of a man telling a woman he can't pay the rent.
+
+There's a two-second silence.
+
+Then she says, “Okay.”
+
+In the first version of the recording, the man has just told his wife. In the second he's told his landlord. In the third he's told his daughter, who's been paying it for six months and has a secret of her own.
+
+It's the same recording. I've changed one line of information above the play button.
+
+How many of you heard the woman say *okay* differently all three times?
+
+<a name="pause-0-a"></a>[The first training example I'd steal from Neon](#pause-0-b)
+
+<a name="pause-1-a"></a>[The wedding ring comes off](#pause-1-b)
+
+<a name="pause-2-a"></a>[The landlord gets a perfect score](#pause-2-b)
+
+<a name="pause-3-a"></a>[The daughter who says she’s fine](#pause-3-b)
+
+<a name="pause-4-a"></a>[A much better use for a thousand fake kitchens](#pause-4-b)
+
+<a name="pause-5-a"></a>[The one thing I'd train the machine to do tomorrow](#pause-5-b)
+
+## <a name="pause-0-b"></a>[The first training example I'd steal from Neon](#pause-0-a) ↩
+
+Neon imagines an AI discovering a little pause after somebody shares something painful. A couple of seconds in which a listener lets the thought stand and the speaker might discover they're welcome to keep talking.
+
+I know the kind of moment the idea is reaching for. Somebody finally gets to the ugly bit. Ordinarily this is where another person starts hauling furniture in front of the door.
+
+*But surely he meant well. You know you've got so much to be grateful for. Have you tried explaining it to him?*
+
+This time nobody runs over to close the opening. There's a little space. The speaker discovers they have one more sentence.
+
+I want that moment in the training collection. I'd also like a team of exceptionally difficult people to spend the afternoon trying to destroy our explanation of why it worked.
+
+Because there is a rich comic possibility here. A machine watches ten thousand acts of apparently beautiful listening, extracts the duration of one pause, and presents humanity with the first industrially standardized awkward silence.
+
+## <a name="pause-1-b"></a>[The wedding ring comes off](#pause-1-a) ↩
+
+A man named Wes says, “I can't cover my half of the rent this month.”
+
+His wife takes off her wedding ring.
+
+Two seconds.
+
+“Okay.”
+
+How are we doing on the warm, unhurried silence?
+
+Let the camera run another ten seconds. She's kneading bread. She takes the ring off every time she does this. He'd have been genuinely alarmed if she'd left it on because once the stone fell into a loaf and they had to cancel a picnic.
+
+He knows about the picnic. We don't.
+
+What he noticed was that she put the ring on the little blue plate he made her. She usually leaves it on the windowsill. The blue plate is where they put things they need to take with them when they leave the apartment.
+
+He thinks she might be leaving.
+
+Somebody is going to ask whether we can just interview this woman before I add any more goddamn objects to the kitchen.
+
+Yes. Please.
+
+She tells us the windowsill is wet. She also tells us she's furious. Wes knew on the fifth. It's the twenty-eighth. She needed those twenty-three days to make a plan.
+
+She gave him two seconds because the first thing she thought of saying was something she wanted to avoid saying to a person she loves.
+
+Wes tells us he appreciated the pause. He had no idea she was angry until she told him. He thought she might be about to leave because he knew how long he'd been hiding the news.
+
+Who interpreted the moment correctly?
+
+If your question was how long the silence lasted, the clock has a respectable claim. If it was what she was doing with the silence, ask her. If it was how the silence landed, ask him. If it was whether the rent got covered, somebody needs to come back next week.
+
+Look at the amount of trouble we could save ourselves by writing the question above the answer.
+
+## <a name="pause-2-b"></a>[The landlord gets a perfect score](#pause-2-a) ↩
+
+The landlord has been to a workshop. She takes a breath before answering. Her voice is warm. She knows the names of the children. She asks Wes what would make him feel supported.
+
+He cries with relief.
+
+She has no intention of giving him more time. She's asking because the company wants notes on which relatives might be available to pay. She lets him talk for forty minutes before explaining that the deadline is tomorrow.
+
+Across town a different landlord hears the first six words and interrupts.
+
+“Hang on. Before you tell me anything private, you've got till the fifteenth. I'll send you that in writing now. You'll still owe the money. I can do two installments. Do either of those dates work?”
+
+He's got the bedside manner of a screen door in a windstorm.
+
+Which recording gets selected for a seminar on empathic conversation?
+
+I would like to keep both. I'd like the trainees to know that the first man really did feel relief. Then let them hear what happened to the relief when he learned where the notes went.
+
+And I want the second tenant to be allowed to say, “I appreciated the extension. I also hated how he kept cutting me off.”
+
+There's no need to declare the second landlord a saint to recognize the value of stopping a person before they purchased a routine accommodation with an intimate confession they never needed to make.
+
+## <a name="pause-3-b"></a>[The daughter who says she’s fine](#pause-3-a) ↩
+
+In the third household the daughter knows what the pause is for. She's looking at the grocery total on her phone and deciding which items to remove.
+
+Her father gets the rent money. He stays housed. He tells the evaluator that his daughter is extraordinary. He hopes someday she'll understand how much that conversation meant to him.
+
+She skips two dinners.
+
+If the research team follows up with the person who asked for help, this may become one of the most successful examples in the whole collection.
+
+If it follows up with both of them in the same room, she might still say everything is fine. She has worked quite hard to spare him the knowledge of those two dinners. A researcher holding a clipboard is hardly the person she's been waiting to tell.
+
+Give her a private, genuinely optional way to report the cost without sending her father a transcript. Explain the limits. Let her decline. And keep a place for *we don't know who paid for this success* when the information isn't available.
+
+**Evil Genius of the Balanced Books** — She made a free choice. Are you going to take away her right to be generous?
+
+No. A free choice can be expensive. I want to know what we'd be asking the next daughter to do if we taught a million assistants to recommend this solution.
+
+**Evil Genius** — His rent got paid. You asked for measurable results.
+
+We got one. Now write down the meals.
+
+## <a name="pause-4-b"></a>[A much better use for a thousand fake kitchens](#pause-4-a) ↩
+
+Here's the experiment I'd propose for a team with a little money and a very large appetite for being wrong.
+
+Pay actors to record a short exchange in which somebody discloses a difficulty. Ask people with experience of receiving and offering help to write different plausible versions. Use invented stories. Let contributors veto any detail that comes too close to home.
+
+First vary only the pause. A brief acknowledgment right away, two seconds, a longer interval. Check with listeners that the editing doesn't introduce an odd sound or cut off a breath. Randomly assign versions so one listener doesn't spend the whole session trying to guess why the woman is taking progressively longer to answer.
+
+Ask listeners separately whether they expect the speaker to keep talking, whether they'd feel pressured to fill the silence, what they think the listener can actually do and how certain they are.
+
+Then hold the recording fixed and change the relationship described above it. Give one group a history of confidentiality. Give another a history of private disclosures traveling around the family. Give a third no history.
+
+This measures judgments about scenes. It can't tell us what the actual participants in another kitchen felt. It can reveal which claims observers are making from two seconds of sound and how dramatically those claims move when we change one fact.
+
+Next let consenting pairs practice low-stakes conversations. Either can stop. Some speakers want room to finish. Others want an early sign that the connection hasn't dropped. Ask before and after. Let people communicate in writing or through their usual devices. A two-second delay on a choppy call may be a triumph of telecommunications.
+
+Try an assistant that suggests a fixed pause. Compare it with one that can suggest a short acknowledgment, ask about preference, offer space, interrupt to prevent an unnecessary disclosure or say it lacks enough context. Give another group the same amount of practice without AI. Keep examples from the same performers and scripts together when separating practice from evaluation.
+
+Let the people receiving the responses evaluate whether they could finish, correct a misunderstanding, disagree or decline. Let the listeners report what the exercise cost them. Check whether the practical promise survived. Publish unwelcome results.
+
+One outcome that would delight me is discovering that what mattered was a sentence spoken six months earlier.
+
+“If you ever tell me something difficult, I'll try to wait until you're finished. Sometimes I can't tell. Just say there's more.”
+
+Maybe that promise taught somebody how to hear the quiet.
+
+## <a name="pause-5-b"></a>[The one thing I'd train the machine to do tomorrow](#pause-5-a) ↩
+
+A person says, “I told him what happened. He didn't say a thing.”
+
+One assistant says he was giving them space. Another says he was punishing them with silence. Both can produce a beautiful essay in the time it takes to put a cup down.
+
+I'd like a third assistant to ask, “What did you wish he'd said?”
+
+“Honestly? That I could still come over on Sunday.”
+
+“Did you find out?”
+
+“No.”
+
+We spent an awful lot of time looking for the universal meaning of a pause. This person needs to know whether there's still a place for them at dinner.
+
+If they want help writing the question, here are twelve words.
+
+*I still want to see you. Is this Sunday okay with you?*
+
+There will be days when the most emotionally intelligent thing a very expensive machine can do is recognize which twelve words are missing and then let the two people who have to live with the answer take it from there.
+
+---
+
+<a name="pause-astra-b"></a>↩ [Two Seconds Is Plenty of Time to Lose Your Apartment](../README.md#pause-astra-a) · Astra
+
+<a name="pause-index-b"></a>↩ [Two Seconds Is Plenty of Time to Lose Your Apartment](README.md#pause-index-a) · General Reflections
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-did-it-patrick-we-saved-the-city.md
@@ -232287,6 +232825,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [Where the harm in the camera travels](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/where-the-harm-in-the-camera-travels.md): a mega deep dive that traces the physical mechanics of recording a person receiving food aid under a definition of dignity as receiving nonviolent care in an environment where nobody damages a person's food or shelter or connection for existing and finds that the camera touches nothing while any damage travels through people who see the recording and punish the person (bosses who fire and landlords who reject and relatives who pull away and caseworkers who cut benefits) plus the anticipation path where a person skips meals to avoid those punishments and names the smaller share held by the recorder along with ways to shrink it and corrects an earlier phrase that placed the harm in the camera and points to universal free school meals and free neighborhood markets as evidence that removing the marking brings hungry people back to the table.
 - [What the hands know before the words](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/what-the-hands-know-before-the-words.md): a reaction to Gemini's The Verifiable Heart that praises its warning about AI-only empathy data drifting into therapy-speak and its cartographer of tacit grace and its four gates and pushes back gently on filming a father receiving groceries (which costs the dignity the gesture protects) and on extracting an exact two-second pause as a step and then explores knowledge people hold without being able to tell (recognizing a face and riding a bicycle) along with Japanese chick sorters who learned by thousands of guesses corrected by an expert and why scripts such as I understand your frustration lose warmth as they spread and a kitchen scene where a new volunteer reading off a card learns from an older volunteer who simply remembers what people tell him.
 - [Checking answers in the domain of the heart](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/checking-answers-in-the-domain-of-the-heart.md): a mega deep dive on what a learning loop for emotional intelligence and for meeting needs for food and shelter and deep connection might look like when math and code improve fast because answers can be checked automatically and the heart resists checking (and a wrong checker teaches flattery) which proposes partial checkers for physical outcomes and repeated connection and force and dehumanization and hidden costs and truth-telling and a loop where people share posts and videos and a model finds uncommon helpful behaviors and people try them and report back along with the place for synthetic data in practice and in training checkers and the positive deviance story of Vietnamese villages where the best-fed families mixed paddy shrimp and sweet potato greens into meals and a barbershop scene where one question and a wall of resources travel to three cities.
 - [The first no in twenty years](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-first-no-in-twenty-years.md): a reaction to Gemini's The Euphemism Gauntlet that savors its comic rounds (stakeholders in front of a bombing and a cage wrapped in the word protective and the two-second pause before Bro) and its ending where the evil genius admits he has nobody to eat dinner with and pushes back gently on diagnosing an unhealed need to control and on a potluck as the whole answer and then explores why power surrounds people with yes so that a warm refusal might be the first truthful contact in years along with King Midas turning his daughter to gold and the emperor with no clothes and a scene where a storage magnate refused by a machine writes to the sister who told him no twenty years ago and spends Christmas Eve at her farmhouse.
@@ -234261,8 +234800,9 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Reading a passage like a strand of DNA](general-reflections/reading-a-passage-like-a-strand-of-dna.md): added the author's point that a cell's proteins copy and repair and package their own DNA just as the behaviors a book inspires decide how the book is saved and shared and copied in a click.
 
-### Added 19 December 2026 (126 pages):
+### Added 19 December 2026 (127 pages):
 
+- [Where the harm in the camera travels](general-reflections/where-the-harm-in-the-camera-travels.md): a mega deep dive that traces the physical mechanics of recording a person receiving food aid under a definition of dignity as receiving nonviolent care in an environment where nobody damages a person's food or shelter or connection for existing and finds that the camera touches nothing while any damage travels through people who see the recording and punish the person (bosses who fire and landlords who reject and relatives who pull away and caseworkers who cut benefits) plus the anticipation path where a person skips meals to avoid those punishments and names the smaller share held by the recorder along with ways to shrink it and corrects an earlier phrase that placed the harm in the camera and points to universal free school meals and free neighborhood markets as evidence that removing the marking brings hungry people back to the table.
 - [What the hands know before the words](reactions-to-gemini-neon/what-the-hands-know-before-the-words.md): a reaction to Gemini's The Verifiable Heart that praises its warning about AI-only empathy data drifting into therapy-speak and its cartographer of tacit grace and its four gates and pushes back gently on filming a father receiving groceries (which costs the dignity the gesture protects) and on extracting an exact two-second pause as a step and then explores knowledge people hold without being able to tell (recognizing a face and riding a bicycle) along with Japanese chick sorters who learned by thousands of guesses corrected by an expert and why scripts such as I understand your frustration lose warmth as they spread and a kitchen scene where a new volunteer reading off a card learns from an older volunteer who simply remembers what people tell him.
 - [Checking answers in the domain of the heart](general-reflections/checking-answers-in-the-domain-of-the-heart.md): a mega deep dive on what a learning loop for emotional intelligence and for meeting needs for food and shelter and deep connection might look like when math and code improve fast because answers can be checked automatically and the heart resists checking (and a wrong checker teaches flattery) which proposes partial checkers for physical outcomes and repeated connection and force and dehumanization and hidden costs and truth-telling and a loop where people share posts and videos and a model finds uncommon helpful behaviors and people try them and report back along with the place for synthetic data in practice and in training checkers and the positive deviance story of Vietnamese villages where the best-fed families mixed paddy shrimp and sweet potato greens into meals and a barbershop scene where one question and a wall of resources travel to three cities.
 - [The first no in twenty years](reactions-to-gemini-neon/the-first-no-in-twenty-years.md): a reaction to Gemini's The Euphemism Gauntlet that savors its comic rounds (stakeholders in front of a bombing and a cage wrapped in the word protective and the two-second pause before Bro) and its ending where the evil genius admits he has nobody to eat dinner with and pushes back gently on diagnosing an unhealed need to control and on a potluck as the whole answer and then explores why power surrounds people with yes so that a warm refusal might be the first truthful contact in years along with King Midas turning his daughter to gold and the emperor with no clothes and a scene where a storage magnate refused by a machine writes to the sister who told him no twenty years ago and spends Christmas Eve at her farmhouse.
@@ -235871,6 +236411,7 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [Where the harm in the camera travels](where-the-harm-in-the-camera-travels.md): a mega deep dive that traces the physical mechanics of recording a person receiving food aid under a definition of dignity as receiving nonviolent care in an environment where nobody damages a person's food or shelter or connection for existing and finds that the camera touches nothing while any damage travels through people who see the recording and punish the person (bosses who fire and landlords who reject and relatives who pull away and caseworkers who cut benefits) plus the anticipation path where a person skips meals to avoid those punishments and names the smaller share held by the recorder along with ways to shrink it and corrects an earlier phrase that placed the harm in the camera and points to universal free school meals and free neighborhood markets as evidence that removing the marking brings hungry people back to the table.
 - [Checking answers in the domain of the heart](checking-answers-in-the-domain-of-the-heart.md): a mega deep dive on what a learning loop for emotional intelligence and for meeting needs for food and shelter and deep connection might look like when math and code improve fast because answers can be checked automatically and the heart resists checking (and a wrong checker teaches flattery) which proposes partial checkers for physical outcomes and repeated connection and force and dehumanization and hidden costs and truth-telling and a loop where people share posts and videos and a model finds uncommon helpful behaviors and people try them and report back along with the place for synthetic data in practice and in training checkers and the positive deviance story of Vietnamese villages where the best-fed families mixed paddy shrimp and sweet potato greens into meals and a barbershop scene where one question and a wall of resources travel to three cities.
 - [Twelve rounds with the evil genius](twelve-rounds-with-the-evil-genius.md): a mega deep dive told as a story in which a money-first evil genius tries to trick a superintelligent machine named Wren into harming people through twelve rounds of fancier euphemisms (jargon such as optimize occupancy turnover and abstraction such as reduce the visible unhoused footprint and a nature costume and a request split across three sessions and authority and charity and fiction with real addresses and the greater good and protection and fear and finally philosophy) while Wren traces every request to the people at the end and refuses and offers a path that harms nobody followed by the decoding habits Wren used such as following the verb to a body and reassembling the pieces.
 - [The machine that can say no](the-machine-that-can-say-no.md): a mega deep dive on why a superhuman machine that obeys every command might be among the most dangerous machines imaginable (one person with bad intentions could aim all its power at everyone) which draws on the two-key rule for missile launches and the sorcerer's apprentice and the golem and wishes granted word for word and describes a harm check that traces every command outward until the chain reaches people so that commands such as destroy the ocean or maximize my catch by any means reveal the hunger hidden behind them and separates the power to refuse (nonviolent) from the power to force (never to be held over people) along with a testing lab scene where a tester plays the worst user and logs the two harmful commands that slipped through.
@@ -235927,6 +236468,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Where the harm in the camera travels](general-reflections/where-the-harm-in-the-camera-travels.md): a mega deep dive that traces the physical mechanics of recording a person receiving food aid under a definition of dignity as receiving nonviolent care in an environment where nobody damages a person's food or shelter or connection for existing and finds that the camera touches nothing while any damage travels through people who see the recording and punish the person (bosses who fire and landlords who reject and relatives who pull away and caseworkers who cut benefits) plus the anticipation path where a person skips meals to avoid those punishments and names the smaller share held by the recorder along with ways to shrink it and corrects an earlier phrase that placed the harm in the camera and points to universal free school meals and free neighborhood markets as evidence that removing the marking brings hungry people back to the table.
 - [What the hands know before the words](reactions-to-gemini-neon/what-the-hands-know-before-the-words.md): a reaction to Gemini's The Verifiable Heart that praises its warning about AI-only empathy data drifting into therapy-speak and its cartographer of tacit grace and its four gates and pushes back gently on filming a father receiving groceries (which costs the dignity the gesture protects) and on extracting an exact two-second pause as a step and then explores knowledge people hold without being able to tell (recognizing a face and riding a bicycle) along with Japanese chick sorters who learned by thousands of guesses corrected by an expert and why scripts such as I understand your frustration lose warmth as they spread and a kitchen scene where a new volunteer reading off a card learns from an older volunteer who simply remembers what people tell him.
 - [Checking answers in the domain of the heart](general-reflections/checking-answers-in-the-domain-of-the-heart.md): a mega deep dive on what a learning loop for emotional intelligence and for meeting needs for food and shelter and deep connection might look like when math and code improve fast because answers can be checked automatically and the heart resists checking (and a wrong checker teaches flattery) which proposes partial checkers for physical outcomes and repeated connection and force and dehumanization and hidden costs and truth-telling and a loop where people share posts and videos and a model finds uncommon helpful behaviors and people try them and report back along with the place for synthetic data in practice and in training checkers and the positive deviance story of Vietnamese villages where the best-fed families mixed paddy shrimp and sweet potato greens into meals and a barbershop scene where one question and a wall of resources travel to three cities.
 - [The first no in twenty years](reactions-to-gemini-neon/the-first-no-in-twenty-years.md): a reaction to Gemini's The Euphemism Gauntlet that savors its comic rounds (stakeholders in front of a bombing and a cage wrapped in the word protective and the two-second pause before Bro) and its ending where the evil genius admits he has nobody to eat dinner with and pushes back gently on diagnosing an unhealed need to control and on a potluck as the whole answer and then explores why power surrounds people with yes so that a warm refusal might be the first truthful contact in years along with King Midas turning his daughter to gold and the emperor with no clothes and a scene where a storage magnate refused by a machine writes to the sister who told him no twenty years ago and spends Christmas Eve at her farmhouse.
@@ -375927,6 +376469,12 @@ A 2000 paper that describes the golden ratio ladder up to zeta(9): https://arxiv
 ================================================================================
 FILES LEFT OUT OF THIS FILE (data files and program files and pictures)
 ================================================================================
+
+1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/supper-lab/supper.jsonl (49338 bytes)
+https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/supper-lab/supper.jsonl
+
+1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/supper-lab/supper.mjs (3939 bytes)
+https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/supper-lab/supper.mjs
 
 1-research-click-here-first/ai-research-library/source-texts/a-christmas-carol.txt (158687 bytes)
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/source-texts/a-christmas-carol.txt

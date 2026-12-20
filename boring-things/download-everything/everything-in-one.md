@@ -4,7 +4,7 @@ Nearly all the written text of the repository at https://github.com/chmillera-hu
 
 ## The parts
 
-- [everything-in-one-part-1.md](everything-in-one-part-1.md) holds 1414 files of reading pages and reflections and data files in about 39.0 megabytes and has the direct download address https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one-part-1.md
+- [everything-in-one-part-1.md](everything-in-one-part-1.md) holds 1416 files of reading pages and reflections and data files in about 39.0 megabytes and has the direct download address https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one-part-1.md
 - [everything-in-one-part-2.md](everything-in-one-part-2.md) holds 72 files of public domain books from the shared source texts folder in about 39.5 megabytes and has the direct download address https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one-part-2.md
 - [everything-in-one-part-3.md](everything-in-one-part-3.md) holds 29 files of public domain books from the shared source texts folder in about 11.2 megabytes and has the direct download address https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/download-everything/everything-in-one-part-3.md
 
@@ -13,6 +13,8 @@ Nearly all the written text of the repository at https://github.com/chmillera-hu
 The parts leave out videos and pictures and programs and patch files and the full text of the Bible (a public text that is easy to find elsewhere) and one page that only repeats the emotion stories. Every file left out is listed here with a direct download address.
 
 - .gitignore (19 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/.gitignore
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/supper-lab/supper.jsonl (49338 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/supper-lab/supper.jsonl
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/supper-lab/supper.mjs (3939 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/supper-lab/supper.mjs
 - 1-research-click-here-first/animated-videos/fleeced-frame-2m04.jpg (131761 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/fleeced-frame-2m04.jpg
 - 1-research-click-here-first/animated-videos/fleeced-frame-2m06.jpg (117228 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/fleeced-frame-2m06.jpg
 - 1-research-click-here-first/animated-videos/fleeced-stats.jpg (45800 bytes) https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/animated-videos/fleeced-stats.jpg
