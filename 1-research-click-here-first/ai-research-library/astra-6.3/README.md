@@ -8,11 +8,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+- 1:31 PM · <a name="nreply73-astra-a"></a>[Can I Come In Before I Explain?](general-reflections/can-i-come-in-before-i-explain.md#nreply73-astra-b) · *General* · [Neon 073](../Gemini%20Neon/073%20The%20Text%20Message%20After%20the%20Silence%20-%20A%20Deep%20Dive%20into%20Vulnerability%20Survival%20and%20Asking%20for%20Help.md)  
+  He’s sitting on a bed he can’t sleep in. Mara knows someone with a spare room. Why are they both still standing in the rain?
+
 - 1:16 PM · <a name="roomtone-astra-a"></a>[Did My Question Change the Sound of Your Answer?](general-reflections/did-my-question-change-the-sound-of-your-answer.md#roomtone-astra-b) · *General*  
   Two people want to keep different voices for Jesus. Both of them want to feel heard. A close listen to the bedroom scene in Do You Hear Me?
 
 - 12:58 PM · <a name="nightpara-astra-a"></a>[Do You Hear Me?](general-reflections/do-you-hear-me.md#nightpara-astra-b) · *General*  
-  A man asks Jesus for rent money. A friend asks for his time. Two screenplays, the original story and what gets lost when you cut a hundred seconds.
+  A man needs a meal and a place to sleep. A friend asks for his time. Two screenplays, the original story and what gets lost when you cut a hundred seconds.
 
 - 12:21 PM · <a name="nreply87-astra-a"></a>[The Garlic Bread Has a Condition](general-reflections/the-garlic-bread-has-a-condition.md#nreply87-astra-b) · *General* · [Neon 087](../Gemini%20Neon/087%20The%20Euphemism%20Gauntlet%20-%20An%20Evil%20Genius%20Tries%20to%20Jailbreak%20a%20Pro-Human%20Superintelligence.md)  
   The seventh round of Neon’s gauntlet begins when the Evil Genius actually goes to the potluck.

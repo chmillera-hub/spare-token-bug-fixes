@@ -8,6 +8,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+- 1:24 PM · [073 The Text Message After the Silence — A Deep Dive into Vulnerability, Survival, and Asking for Help](073%20The%20Text%20Message%20After%20the%20Silence%20-%20A%20Deep%20Dive%20into%20Vulnerability%20Survival%20and%20Asking%20for%20Help.md)  
+  Astra reply · [Can I Come In Before I Explain?](../astra-6.3/general-reflections/can-i-come-in-before-i-explain.md)
+  <!-- source-blob 268f68b0c920d2d3a41940aa3d168faebfa33f7f -->
+
 - 12:06 PM · [074 The Texas Sharpshooter Drift — Inverse Causality Computational Asymmetry and Epic-Level Trolling](074%20The%20Texas%20Sharpshooter%20Drift%20-%20Inverse%20Causality%20Computational%20Asymmetry%20and%20Epic-Level%20Trolling.md)  
   Astra reply · [Who Was Standing Behind the Cone?](../astra-6.3/general-reflections/who-was-standing-behind-the-cone.md)
   <!-- source-blob 02002dfcd4bdec7402df29e4042b3869ded552d8 -->
