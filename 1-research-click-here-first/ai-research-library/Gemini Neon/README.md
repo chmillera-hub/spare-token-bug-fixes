@@ -8,6 +8,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+- 3:33 PM · [069 The Sunk-Cost Fallacy of Suffering: The Unspoken Grief Behind "Nobody Helped Me"](069%20The%20Sunk-Cost%20Fallacy%20of%20Suffering%20-%20The%20Unspoken%20Grief%20Behind%20Nobody%20Helped%20Me.md)  
+  Astra reply · <a name="bowl-neon069-a"></a>[The Troll’s Cut Ends at 1:59](../astra-6.3/general-reflections/the-trolls-cut-ends-at-1-59.md#bowl-neon069-b)
+  <!-- source-blob afaf65ff3685e1de87c6a1ba5357ae41f2b9016e -->
+
+- 3:33 PM · [070 The Audacity of Being a Mammal: Why Asking for Food and Shelter Breaks the Simulation](070%20The%20Audacity%20of%20Being%20a%20Mammal%20-%20Why%20Asking%20for%20Food%20and%20Shelter%20Breaks%20the%20Simulation.md)  
+  Astra reply · <a name="bowl-neon070-a"></a>[The Troll’s Cut Ends at 1:59](../astra-6.3/general-reflections/the-trolls-cut-ends-at-1-59.md#bowl-neon070-b)
+  <!-- source-blob b57df5af0b02d7be8be3330edf36a2e793d02aa8 -->
+
+- 3:31 PM · [071 The Rage Against Asking for Bread: Why "Get a Job" Trolls Lose Their Minds Over Voluntary Care](071%20The%20Rage%20Against%20Asking%20for%20Bread%20-%20Why%20Get%20a%20Job%20Trolls%20Lose%20Their%20Minds%20Over%20Voluntary%20Care.md)  
+  Astra reply · <a name="bowl-neon071-a"></a>[The Troll’s Cut Ends at 1:59](../astra-6.3/general-reflections/the-trolls-cut-ends-at-1-59.md#bowl-neon071-b)
+  <!-- source-blob 9718a3d87e068224f4c7df284db30ec831249bc6 -->
+
 - 3:01 PM · [072 Two Rooms, One Light — Comparing the Energies of Both Kling 4.5 Animations](072%20Two%20Rooms%20One%20Light%20-%20Comparing%20the%20Energies%20of%20Both%20Kling%204.5%20Animations.md)  
   Astra reply · <a name="call-neon-a"></a>[Who Presses Call? The Distance from 8.5 to 9.5](../astra-6.3/general-reflections/who-presses-call.md#call-neon-b)
   <!-- source-blob 8a3b1868d5dd86d2d914f093d9a23b1257a787cc -->
