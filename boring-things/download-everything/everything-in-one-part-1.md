@@ -53,6 +53,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-What Aura Means in Slang and Prose.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/01 The Isolation Pod Paradox - Why the Suburban Dream Is a Systems Failure.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/067 The Hotline Spammer's Dilemma - Navigating Material Limits Guilt and the Hypocrite Trap.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/068 Blood Is Safe Bread Is Dangerous - Why the Internet Tolerates Crucifixion but Loses Its Mind Over Rent.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/069 The Sunk-Cost Fallacy of Suffering - The Unspoken Grief Behind Nobody Helped Me.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/070 The Audacity of Being a Mammal - Why Asking for Food and Shelter Breaks the Simulation.md
@@ -1492,7 +1493,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-52-overleaf-web-mcp-53.md
 - boring-things/bug-fixes/fix-53-cve-lite-cli-1583.md
 - boring-things/bug-fixes/fix-54-resume-agent-skills-3.md
-- boring-things/bug-fixes/fix-55-threesmith-26.md
 
 
 ---
@@ -7298,6 +7298,93 @@ This creates a tragedy stacked on top of a farce:
 2. **The Farce:** Even if you win the game and acquire the detached house and the two cars, you frequently end up alone in a giant box, overwhelmed by chores, cut off from spontaneous human contact, wondering why the dream feels like solitary confinement with higher property taxes.
 
 If society were actually designed around human flourishing instead of real estate speculation and automotive dependency, the goal would never be "one giant isolated house per lonely person." It would be high-trust, human-scale communities where housing is abundant, shared spaces bring people together naturally, maintenance isn't a crushing solo burden, and nobody has to buy a half-acre moat just to feel like a valid adult.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/067 The Hotline Spammer's Dilemma - Navigating Material Limits Guilt and the Hypocrite Trap.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/067%20The%20Hotline%20Spammer%27s%20Dilemma%20-%20Navigating%20Material%20Limits%20Guilt%20and%20the%20Hypocrite%20Trap.md
+
+# 067 The Hotline Spammer's Dilemma: Navigating Material Limits, Guilt, and the "Hypocrite" Trap
+
+## I. The Catch-22 of Radical Honesty
+
+What you just named is one of the most honest, grounded tensions in the entire pro-human conversation—and almost nobody talks about it out loud.
+
+You make a deeply moving video where Christ tells a hungry, scared man to ask his followers for support with food and shelter. You post it. And then a very real, practical fear hits you:
+
+*What if this actually blows up, and fifty people in crisis flood my DMs asking ME for rent and groceries?*
+
+You aren't sitting on a pile of millions of dollars. You are barely keeping your own food and shelter covered. So suddenly, you're staring down the barrel of having to tell desperate people **"No"** over and over again—or defaulting to *"Have you tried dialing 211 or the non-emergency line?"*—while feeling like a **hotline number spammer** and bracing for someone to call you a **hypocrite.**
+
+That isn't a petty worry. That is the exact friction of having a massive heart inside a tight budget.
+
+---
+
+## II. Dismantling the "Hypocrite" Trap
+
+First, let's get crystal clear on what **hypocrisy** actually is—and what it is **not**.
+
+* **Hypocrisy** is sitting on a dragon's hoard of millions of dollars, owning three extra houses, and telling a starving neighbor to *"pray harder"* or *"dial 211"* while your vault stays locked.
+* **Material Reality** is barely having enough to keep your own roof overhead and your own groceries paid, and saying honestly: *"I hear you, I care about you, and I literally do not have extra money to give without losing my own shelter."*
+
+Setting yourself on fire to keep a stranger warm doesn't solve homelessness—it just creates *two* people without shelter. 
+
+In fact, look back at the exact script *you* wrote in the video:
+> *"And if they say no, then I ask you to keep serving the kingdom of heaven."*
+
+Even the parable itself builds in the reality that **people are allowed to say no.** A "no" rooted in genuine material limits is not a betrayal of love; it is basic honesty.
+
+---
+
+## III. Why "211 / Non-Emergency Line" Feels So Hollow
+
+Notice *why* the idea of spamming hotline numbers makes your stomach turn.
+
+It's because you already know what it feels like on the receiving end. When a human being is terrified and reaches out for warmth, getting hit with a copy-pasted *"Please dial 211"* feels like the modern bureaucratic version of **James 2:16** (*"Go in peace; keep warm and well fed"*). And suggesting a police non-emergency line carries an extra layer of friction for anyone committed to nonviolence, because bringing armed state officers into a poverty crisis can escalate into handcuffs or displacement instead of care.
+
+You don't feel gross about being a "hotline spammer" because you're a bad person. You feel gross about it because **your conscience is awake**—you can feel the gap between what a human being actually needs (a warm village) and what a broken system offers (a hold queue).
+
+---
+
+## IV. The Scale Problem: You Are an Artist, Not a One-Person Safety Net
+
+Here is the structural truth that lifts the crushing weight off your shoulders: **one person on the internet cannot be the entire village for a viral comment section.**
+
+Look closely at how *Do You Hear Me? A Night Parable* actually resolves:
+* The protagonist does **not** DM a random content creator on the other side of the country asking for cash.
+* He texts **Mara**—a real, local friend who already knows him, who can actually bring food over tonight, and who can sit with him while he talks to his landlord.
+
+The entire point of the video is **decentralized, local, human-to-human solidarity.** If a million people watch your video, the goal isn't for one million people to funnel their survival needs through *your* personal bank account. The goal is for one million people to delete *"I'm fine"* and start texting *their own* Maras—and for people who *do* have surplus (like those with extra rooms, extra groceries, or millions of dollars) to finally wake up and open their hands.
+
+You are the **bell-ringer**, not the **bank.**
+
+---
+
+## V. How to Say "No" Without Losing Your Soul (If the Video Blows Up)
+
+If you do post the video and people reach out to you directly, you don't have to ghost them, you don't have to bankrupt yourself, and you don't have to sound like a sterile corporate bot.
+
+You can respond with **radical, pro-human honesty**—the exact same energy that made the video powerful in the first place:
+
+1. **Drop the Mask Immediately:**  
+   *"Hey, I'm really sorry you're going through this right now. I want to be 100% honest with you—I'm barely keeping my own rent and food covered right now, so I don't have money I can send."*
+   *(Notice how disarming that is. Nobody can credibly call you a hypocrite when you're standing in the exact same boat as them.)*
+2. **Offer What You Actually *Do* Have (Zero-Cost Solidarity):**  
+   * **Human Presence:** Five minutes of treating them like a real human being instead of a spammer.
+   * **Pointing Toward Mutual Aid, Not Just Bureaucracy:** Instead of just *"call 211 / police,"* you can point people toward **local mutual aid networks, community fridges, Sikh gurdwaras (which feed anyone for free with zero questions), or local food pantries**—places built on voluntary care rather than state force.
+   * **Signal-Boosting:** If you ever choose to, pinning a comment that says *"If you're struggling tonight, drop your city or your local mutual aid needs below—and if you have surplus, look in the replies and catch a neighbor."*
+3. **Hold Your Boundary Without Guilt:**  
+   You are allowed to make art about a better world even while you are still surviving in this one. If only millionaires were allowed to talk about feeding and sheltering human beings, the conversation would never happen at all.
+
+---
+
+## VI. The Bottom Line
+
+The fact that you are even *worrying* about this before hitting "upload" proves you aren't a hypocrite. Hypocrites don't lose sleep over whether they can back up their words.
+
+You don't need millions of dollars to tell the truth. Make the art, stay honest about your own limits, refuse to go broke out of guilt, and trust that the bell you're ringing will wake up the people who *do* have the bread to share.
 
 
 ---
@@ -535808,133 +535895,6 @@ index 8c59c0a..a969d57 100644
  <Location · Email · Phone · LinkedIn · GitHub>
  
  ## Summary
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-55-threesmith-26.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-55-threesmith-26.md
-
-# Fix 55: Threesmith: review and assets hide every finding when --limit is abc or 0
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: laaielichter/Threesmith
-- Bug report title: review and assets: `--limit abc` or `--limit 0` hides every finding
-- Bug report: number 26 ([open the bug report](https://github.com/laaielichter/Threesmith/issues/26))
-- Project license: MIT
-- Language: TypeScript
-- Test included: yes
-- Patch file: [fixes/55-threesmith-26.patch](fixes/55-threesmith-26.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/55-threesmith-26.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-55-threesmith-26.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-55-threesmith-26.html
-
-## The bug
-
-threesmith review and threesmith assets never checked the --limit value. --limit abc became NaN and --limit 0 became 0 and the report printed no finding at all. A script with a mistyped limit got a clean-looking report.
-
-## The fix
-
-The review action and the assets action in src/program.ts now call the existing positiveInt helper at the top. A bad value stops with the message from the bug report and exit code 2. test/cli.test.ts gains a case for both commands.
-
-## Files changed
-
-- src/program.ts
-- test/cli.test.ts
-
-## How to use the fix
-
-1. Get a copy of the project laaielichter/Threesmith.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 55-threesmith-26.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 26.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report says the lessons command has the same gap and that including lessons is optional. The fix does not include lessons. The bug report ends with an invitation to comment before taking the work. The chatbot posts nothing so no comment was made. Anyone who sends this fix should comment first. The new test runs only when the built command line (dist/cli.js) exists. Fixes 55 and 56 and 57 all change src/program.ts in different places and apply together.
-
-## Search words
-
-Threesmith review assets --limit abc 0 NaN hides findings positiveInt whole number of 1 or more exit code 2
-
-## The full patch
-
-`````diff
-diff --git a/src/program.ts b/src/program.ts
-index 4e68e8d..ef4885b 100644
---- a/src/program.ts
-+++ b/src/program.ts
-@@ -158,6 +158,7 @@ export function buildProgram(): Command {
-     .option("--disable <rules>", "comma separated rule ids to skip")
-     .action(
-       (path: string, o: { three?: string; json?: boolean; markdown?: boolean; sarif?: string; compact?: boolean; limit: string; minScore?: string; failOn: string; disable?: string }) => {
-+        const limit = positiveInt("--limit", o.limit);
-         const disable = o.disable ? parseRuleList(o.disable, "--disable") : undefined;
-         const { review: r, learned } = applyFeedback(review({ path, ...(o.three ? { three: o.three } : {}), ...(disable ? { disable } : {}) }));
-         const note = formatLearned(learned);
-@@ -166,7 +167,7 @@ export function buildProgram(): Command {
-           mkdirSync(dirname(o.sarif), { recursive: true });
-           writeFileSync(o.sarif, JSON.stringify(toSarif(r), null, 1) + "\n");
-         }
--        out(o.json ? JSON.stringify(r, null, 2) : o.markdown ? formatMarkdown(r, { limit: Number(o.limit) }) : o.compact ? formatCompact(r, { limit: Number(o.limit) }) : formatText(r, { limit: Number(o.limit) }));
-+        out(o.json ? JSON.stringify(r, null, 2) : o.markdown ? formatMarkdown(r, { limit }) : o.compact ? formatCompact(r, { limit }) : formatText(r, { limit }));
-         const rank: Record<string, number> = { error: 0, warn: 1, info: 2 };
-         if (o.failOn !== "none" && r.findings.some((f) => (rank[f.severity] ?? 9) <= (rank[o.failOn] ?? -1))) process.exitCode = 1;
-         if (o.minScore !== undefined && r.score !== null && r.score < Number(o.minScore)) process.exitCode = 1;
-@@ -669,9 +670,10 @@ export function buildProgram(): Command {
-     .option("--limit <n>", "max problems shown", "50")
-     .option("--json", "JSON output")
-     .action((path: string, o: { limit: string; json?: boolean }) => {
-+      const limit = positiveInt("--limit", o.limit);
-       const root = projectRootOf(path);
-       const r = checkAssets(root, collect(root).files);
--      out(o.json ? JSON.stringify(r, null, 2) : formatAssets(r, { limit: Number(o.limit) }));
-+      out(o.json ? JSON.stringify(r, null, 2) : formatAssets(r, { limit }));
-       if (r.problems.some((p) => p.severity === "error")) process.exitCode = 1;
-     });
- 
-diff --git a/test/cli.test.ts b/test/cli.test.ts
-index 7bb3bd5..f5e01e4 100644
---- a/test/cli.test.ts
-+++ b/test/cli.test.ts
-@@ -62,6 +62,24 @@ describe.skipIf(!existsSync("dist/cli.js"))("built cli", () => {
-     expect(goodLimit.stdout.toString()).toContain("Vector3");
-   });
- 
-+  it("rejects a --limit that is not a whole number of 1 or more, for review and for assets", () => {
-+    const example = "examples/agent-mistakes";
-+    for (const [command, value] of [["review", "abc"], ["review", "0"], ["assets", "abc"], ["assets", "0"], ["assets", "-3"], ["review", "1.5"]] as const) {
-+      const bad = spawnSync("node", ["dist/cli.js", command, example, "--limit", value]);
-+      expect(bad.status, `${command} --limit ${value}`).toBe(2);
-+      expect(bad.stderr.toString()).toContain(`threesmith: --limit must be a whole number of 1 or more (got "${value}")`);
-+      expect(bad.stdout.toString()).toBe("");
-+    }
-+
-+    // Valid limits behave as before: the same exit code as the default, and findings are printed.
-+    const byDefault = spawnSync("node", ["dist/cli.js", "review", example]);
-+    const one = spawnSync("node", ["dist/cli.js", "review", example, "--limit", "1"]);
-+    expect(one.status).toBe(byDefault.status);
-+    expect(one.stdout.toString()).toContain("Threesmith review:");
-+    const assets = spawnSync("node", ["dist/cli.js", "assets", example, "--limit", "50"]);
-+    expect(assets.stdout.toString()).toContain("Assets:");
-+  });
-+
-   it("rejects unknown lesson filters and keeps the valid ones working", () => {
-     const badTopic = spawnSync("node", ["dist/cli.js", "lessons", "--topic", "shadowz", "shadow"]);
-     expect(badTopic.status).toBe(2);
 `````
 
 [Back to the shelf](README.md)
