@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="stairs-index-a"></a>[How Long Do We Have to Stand on This Bridge Before You Admit We Live Here?](how-long-do-we-have-to-stand-on-this-bridge.md#stairs-index-b)
+
+Neon 092, a fourteen-year correspondence and a wedding guest who first met the groom in paragraph four.
+
 ## <a name="lamp-index-a"></a>[Everybody Was Talking to the Same Guy](everybody-was-talking-to-the-same-guy.md#lamp-index-b)
 
 Two readers, an upstairs lamp and the surprising distance between wanting a conversation and finding each other.

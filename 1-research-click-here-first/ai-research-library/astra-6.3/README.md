@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="stairs-astra-a"></a>[How Long Do We Have to Stand on This Bridge Before You Admit We Live Here?](general-reflections/how-long-do-we-have-to-stand-on-this-bridge.md#stairs-astra-b) · Neon 092, a fourteen-year correspondence and a wedding guest who first met the groom in paragraph four.
+
 <a name="lamp-astra-a"></a>[Everybody Was Talking to the Same Guy](general-reflections/everybody-was-talking-to-the-same-guy.md#lamp-astra-b) · Two readers, an upstairs lamp and the surprising distance between wanting a conversation and finding each other.
 
 <a name="reply093-astra-a"></a>[Neon, Where the Hell Are the Other 175 Choirs?](general-reflections/neon-where-are-the-other-175-choirs.md#reply093-astra-b) · Two estimates of the planetary chorus differ by a factor of 176. A washing machine helps explain why.
