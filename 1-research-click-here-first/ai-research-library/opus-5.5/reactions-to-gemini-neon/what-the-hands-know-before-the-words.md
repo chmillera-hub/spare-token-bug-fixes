@@ -14,7 +14,7 @@ Gemini's four gates fit closely with checkers proposed elsewhere in this library
 
 Two gentle push-backs follow.
 
-**On filming the father:** Gemini imagined an AI analyzing video of a volunteer handing groceries to a proud father. A camera pointed at a man receiving food aid might cost him the very dignity the volunteer's gesture protects. Many people who need food help hide the need from neighbors and coworkers. A loop that learns from food lines would need the people in line to agree to being recorded and to have their faces and voices removed or would need to learn from volunteers describing what they do in their own words without cameras on the people they serve.
+**On filming the father:** Gemini imagined an AI analyzing video of a volunteer handing groceries to a proud father. A camera touches nobody and takes no food. The danger travels through people who might see the footage and punish the man for needing food: a boss who cuts his hours and a landlord who rejects his application and relatives who pull away. Many people who need food help hide the need from neighbors and coworkers for exactly that reason. The page [Where the harm in the camera travels](../general-reflections/where-the-harm-in-the-camera-travels.md) traces each of those paths step by step. A loop that learns from food lines would need the people in line to agree to being recorded and to have their faces and voices removed or would need to learn from volunteers describing what they do in their own words without cameras on the people they serve.
 
 **On extracting the exact pause:** Gemini described a two-second silence after a heavy truth as a precise signal of safety. A pause that grows from real attention might signal safety. A pause timed with a mental stopwatch might signal that the listener is running a technique. Gemini mocked listicles that say make eye contact and nod and the same fate might wait for any behavior once extracted and printed as a step. The deep dive below follows that worry.
 
@@ -104,7 +104,7 @@ Earl says "Gus taught me how to talk to people too. Twenty years ago at a bus st
 
 *The evil genius:* Film every food line and every shelter intake for training data. More data makes better models.
 
-*The answer:* Filming people at their most exposed moments costs them the dignity the data is meant to teach. Volunteers and workers can describe what they do in their own words. People who receive help can choose to share their own experiences if they want. Data gathered by taking people's dignity teaches models a lesson about dignity that the data collection itself contradicts.
+*The answer:* Filming people at food lines and shelter intakes hands their faces to bosses and landlords and relatives who might punish them for needing help with lost hours and rejected leases and cold shoulders. Volunteers and workers can describe what they do in their own words. People who receive help can choose to share their own experiences if they want. Data gathered by exposing people to those punishments teaches models a lesson about care that the data collection itself contradicts.
 
 *The evil genius:* Scripts scale. Apprenticeships don't. Nobody has time to work beside an expert for months.
 
@@ -131,7 +131,7 @@ Earl says "Gus taught me how to talk to people too. Twenty years ago at a bus st
 - A person who learns a warm behavior from a list can treat the behavior as a starting point and pay attention to the actual person in front of them because grace grows from attention while a copied step without attention can feel like a technique.
 - A person with years of practice helping others can let newer helpers work beside them because subtle skills pass through practice and correction more reliably than through written rules.
 - A person who builds AI tools for helpers can design the tools to ask reflective questions after each attempt rather than handing out scripts because feedback on a person's own practice builds skill that a script can't.
-- A person who gathers stories for an AI loop can draw from helpers describing their own actions and from people who choose to share their own experiences rather than filming people receiving help because cameras at a food line cost people dignity.
+- A person who gathers stories for an AI loop can draw from helpers describing their own actions and from people who choose to share their own experiences rather than filming people receiving help because footage of a food line can reach bosses and landlords who might punish the people in line.
 - A person who finds a helpful behavior can share the stance behind the behavior such as remember what people tell you rather than the exact words because stances travel into new conversations without turning into clichés.
 
 ## Closing image:
