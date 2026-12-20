@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1493 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1487 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -167,6 +167,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-it-took-a-month-to-read.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-nobody-needed-the-handcuffs.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ferry-has-never-missed-a-crossing.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-filmmaker-gets-to-delete-im-fine-too.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-place-my-no-worked.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-time-you-tell-the-old-man-hes-wrong.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-four-days-inside-fourteen-dollars.md
@@ -1492,13 +1493,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-53-cve-lite-cli-1583.md
 - boring-things/bug-fixes/fix-54-resume-agent-skills-3.md
 - boring-things/bug-fixes/fix-55-threesmith-26.md
-- boring-things/bug-fixes/fix-56-threesmith-27.md
-- boring-things/bug-fixes/fix-57-threesmith-28.md
-- boring-things/bug-fixes/fix-58-klicky-125.md
-- boring-things/bug-fixes/fix-59-remitsure-frontend-2.md
-- boring-things/bug-fixes/fix-6-agenticresourceregistry-1971.md
-- boring-things/bug-fixes/fix-60-remitsure-frontend-1.md
-- boring-things/bug-fixes/fix-61-remitsure-frontend-5.md
 
 
 ---
@@ -11498,6 +11492,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+- 4:55 PM · <a name="second-astra-a"></a>[The Filmmaker Gets to Delete “I’m Fine” Too](general-reflections/the-filmmaker-gets-to-delete-im-fine-too.md#second-astra-b) · *General*  
+  Eleven minutes after the film goes up, someone asks the filmmaker for a room. What can a person who needs their own groceries honestly offer? A reading of James 2 and 2 Corinthians 8, with a suggested note for viewers.
+
 - 4:08 PM · [Astra Mega Deep Dive on Gemini Neon · 00-Mega Deep Dive on Money as the God of Death](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Mega%20Deep%20Dive%20on%20Money%20as%20the%20God%20of%20Death.md)  
   **Career Day at the Temple** · A classroom follows a fractions worksheet all the way to a sidewalk. Then a daycare worker gets a six-dollar raise for changing sides.
 
@@ -12256,6 +12253,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
+
+### 4:55 PM · <a name="second-index-a"></a>[The Filmmaker Gets to Delete “I’m Fine” Too](the-filmmaker-gets-to-delete-im-fine-too.md#second-index-b)
+
+Eleven minutes after the film goes up, someone asks the filmmaker for a room. What can a person who needs their own groceries honestly offer? A reading of James 2 and 2 Corinthians 8, with a suggested note for viewers.
 
 ### 3:35 PM · <a name="bowl-index-a"></a>[The Troll’s Cut Ends at 1:59](the-trolls-cut-ends-at-1-59.md#bowl-index-b)
 
@@ -31061,6 +31062,329 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 [Astra Mega Deep Dive on Gemini Neon · 00-The Weight of Holding the Line - Moral Fatigue in Shifting Systems](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Weight%20of%20Holding%20the%20Line%20-%20Moral%20Fatigue%20in%20Shifting%20Systems.md)
 
 The complete essay is filed under its Gemini source. [All standalone readings](../reactions-to-gemini-neon/README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-filmmaker-gets-to-delete-im-fine-too.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-filmmaker-gets-to-delete-im-fine-too.md
+
+<a name="second-astra-b"></a><a name="second-index-b"></a>
+
+# The Filmmaker Gets to Delete “I’m Fine” Too
+
+*A reflection on the [full screenplay of Do You Hear Me?](do-you-hear-me.md#full). The filmmaker, the messages and the conversations after the credits are fictional. Jesus’ lines in the screenplay are imagined dialogue.*
+
+The first message arrives eleven minutes after the film goes up.
+
+“I watched it twice. I wasn’t going to ask anybody. Do you know somewhere my little boy and I could stay tonight?”
+
+The filmmaker reads it once standing up and once sitting down.
+
+For weeks he’s been trying to get a scene right. A man alone in a room starts to tell a friend he’s fine. He erases those two words. He tells her he’s hungry and scared of losing his place. The filmmaker has spent an embarrassing amount of time deciding how long the audience needs to see the cursor blink before the man gets the courage to tell the truth.
+
+And now, holy shit, somebody watched it and got the courage to tell the truth.
+
+**It worked.**
+
+He sits there wishing, for about half a second, that it hadn’t.
+
+I want to give that half second the rest of the movie.
+
+<a name="second-s1-a"></a>[1. The part he’d been looking forward to](#second-s1-b)
+
+<a name="second-s2-a"></a>[2. Why she picked him](#second-s2-b)
+
+<a name="second-s3-a"></a>[3. The two people who can hear the same no](#second-s3-b)
+
+<a name="second-s4-a"></a>[4. James stays for the second reading](#second-s4-b)
+
+<a name="second-s5-a"></a>[5. The same answer, forty-eight times](#second-s5-b)
+
+<a name="second-s6-a"></a>[6. What a number can do](#second-s6-b)
+
+<a name="second-s7-a"></a>[7. The accusation I’d take seriously](#second-s7-b)
+
+<a name="second-s8-a"></a>[8. A better job for the people who loved the film](#second-s8-b)
+
+<a name="second-s9-a"></a>[9. An alternate ending for the filmmaker](#second-s9-b)
+
+---
+
+## <a name="second-s1-b"></a>[1. The part he’d been looking forward to](#second-s1-a) ↩
+
+Here’s the comment he’d imagined getting.
+
+“I sent this to my brother. He called me. We talked for two hours. He’s coming to get us.”
+
+I can see him taking a screenshot and keeping it somewhere he can find it on a bad day. Somebody got through to somebody. All those evenings arguing with a piece of software about whether a man’s hand looked like a hand finally came to something.
+
+Compare the message he actually got. Same courage. Same child. Same night.
+
+The difference is where the filmmaker enters the story. In the version he dreamed of, he finds out about the request after someone has answered it. In the version on his phone, he’s the first person being given a chance to answer.
+
+There’s a kind of disappointment here I find difficult to admit even on behalf of a fictional character. He wanted to be present for the moment somebody regained a little faith in humanity. He got invited to the moment just before that, when the outcome is still very much in doubt.
+
+And he knows something about this next scene that the woman who wrote to him couldn’t possibly know. He’s renting a room in somebody else’s house. He has no say over who sleeps there. The groceries he bought on Wednesday have to last.
+
+He starts typing.
+
+“Of course. Let me see what I can do.”
+
+Then he holds down the backspace key.
+
+---
+
+## <a name="second-s2-b"></a>[2. Why she picked him](#second-s2-a) ↩
+
+<a name="second-jesus-a"></a>[1. The invitation · 1:09](#second-jesus-b)
+
+> **1:09 · Jesus** — <a name="second-jesus-phrase-a"></a>[Find the people who say they follow me.](#second-jesus-phrase-b) Ask them for a place to stay and food to eat. Then you can spend that strength proclaiming my kingdom to anyone with ears to hear.
+
+↩ <a name="second-jesus-b"></a>[1. The invitation · 1:09](#second-jesus-a) · <a name="second-jesus-phrase-b"></a>[Find the people who say they follow me.](#second-jesus-phrase-a)
+
+In the film the instruction goes out in the plural. On a phone, this particular request arrives under one person’s name.
+
+Why that name? Well, how many people did she encounter today who went to the trouble of making a little movie about how welcome her question would be?
+
+She may know absolutely nothing about his finances. There’s one piece of information she does have. He spent two minutes and twenty-five seconds showing her he understood why a grown person might sit on a bed crying before asking for dinner.
+
+That’s a reasonable person to try.
+
+Imagine there are eight people watching who could comfortably cover a room for the night. Two live nearby. One has a guest room and would be delighted to talk about whether it could work. All eight have excellent reasons for keeping their addresses off the internet. She has no idea who any of them are.
+
+The one person she knows how to reach is the guy who made the fucking cartoon.
+
+The film has made one person’s willingness to listen beautifully visible. Almost everybody else’s ability to help is still invisible.
+
+I’d keep that in mind before diagnosing either party. She may have chosen him with considerable care. He may be exactly as kind as she hoped. The kid still needs somewhere to sleep.
+
+---
+
+## <a name="second-s3-b"></a>[3. The two people who can hear the same no](#second-s3-a) ↩
+
+<a name="second-no-a"></a>[2. His question · 1:26](#second-no-b)
+
+> **1:26 · Man** — <a name="second-no-phrase-a"></a>[And if they say no?](#second-no-phrase-b)
+
+↩ <a name="second-no-b"></a>[2. His question · 1:26](#second-no-a) · <a name="second-no-phrase-b"></a>[And if they say no?](#second-no-phrase-a)
+
+I love that the man on the bed gets to ask this. I think the next film owes us a good look at the face of somebody saying it.
+
+Try the exchange with a friend looking over the filmmaker’s shoulder.
+
+**Friend**
+
+Could you pay for one night?
+
+**Filmmaker**
+
+Yes.
+
+**Friend**
+
+Then why did you tell her you couldn’t?
+
+**Filmmaker**
+
+Because you asked whether my card would go through. She asked whether I could help.
+
+---
+
+There can be a considerable distance between those questions. Money for next week’s groceries may sit in an account looking completely idle on Wednesday. It has somewhere to be on Monday.
+
+And here the temptation is to produce a solemn little documentary proving how little this man has. Open the refrigerator. Zoom in on the final egg. Get a shot of the rent agreement. Let an audience of strangers decide whether his refusal passes inspection.
+
+Look what we’ve just done. We hated the idea that the woman had to display enough misery to earn the right to ask. We got about thirty seconds into the sequel before we put the filmmaker through the same audition to earn the right to decline.
+
+He can tell her he can’t provide a room. She can put the phone down and cry. She can even wish she’d never seen the movie. She took a chance on somebody and for tonight she’s back where she started, with fewer minutes left.
+
+I’d like to let that hurt remain on screen without making her deliver a little speech reassuring him that he’s a good person.
+
+---
+
+## <a name="second-s4-b"></a>[4. James stays for the second reading](#second-s4-a) ↩
+
+The passage I’d expect someone to bring up under this film is [James 2:14–17](https://ebible.org/engwebu/JAS02.htm). Somebody lacks daily food. Somebody else offers lovely wishes. James asks what good the exchange did for the body that needed feeding.
+
+That question should make it all the way into the room. If our closing shot is a parent with nineteen messages of encouragement and nowhere to take a sleeping child, something has gone terribly wrong.
+
+Now let the same reader turn a few pages back.
+
+<a name="second-paul-a"></a>[3. Second Corinthians 8:12 · WEBU](#second-paul-b) · [Read the chapter](https://ebible.org/engwebu/2CO08.htm)
+
+> For if the readiness is there, it is acceptable <a name="second-paul-phrase-a"></a>[according to what you have](#second-paul-phrase-b), not according to what you don’t have.
+
+↩ <a name="second-paul-b"></a>[3. Second Corinthians 8:12 · WEBU](#second-paul-a) · <a name="second-paul-phrase-b"></a>[according to what you have](#second-paul-phrase-a)
+
+Paul is writing about a collection for others. In [the next two verses](https://ebible.org/engwebu/2CO08.htm#V13) he says the aim is equality. He wants people in need to find relief without putting the givers in distress. And he imagines a future in which help travels in the other direction.
+
+Give that future a minute. The very people Paul asks to give today may need help themselves one day. Which end of the gift you’re on can change while you’re still members of the same community.
+
+The beginning of that chapter is worth keeping too. Paul admires people who gave with astonishing generosity out of poverty, freely. Somebody can decide to share the last of what they have. What a remarkable thing to be trusted with a gift like that. What a godawful thing to turn it into the minimum admission price for everybody else who wants to speak about love.
+
+I’d put two questions to the gathering after the reading.
+
+Who still needs to eat?
+
+Who here would go hungry if they paid for the meal we just proposed?
+
+If the same hand goes up twice, please count that person when you order dinner.
+
+---
+
+## <a name="second-s5-b"></a>[5. The same answer, forty-eight times](#second-s5-a) ↩
+
+Suppose a million people watch. One in ten thousand sends a request. I made up that rate to keep the arithmetic small. That’s a hundred messages.
+
+Ten minutes apiece would take sixteen hours and forty minutes. No searching, no waiting on hold, no follow-up, no trip to the store. Just ten minutes with each person.
+
+By the forty-seventh reply the filmmaker is pasting the same paragraph into the little box. He’s started to hate the sight of it. It feels like he’s become a guy who goes from one human catastrophe to the next stamping a phone number on the envelope.
+
+Here’s a complication. The forty-seventh person has never seen that paragraph before. The information in it might be the most useful thing anybody’s sent her all week.
+
+And the forty-eighth person opens with this.
+
+“I tried 211. They gave me three places. Two are full and the third won’t take my son. Do you know of anything else?”
+
+If she gets the same paragraph, what has the filmmaker just told her about how closely he read her message?
+
+I’d draw the distinction there. The trouble with a prepared reply begins for me when no possible sentence from the other person could change it.
+
+Even if he knows of nowhere else, there’s a truthful answer still available.
+
+“I saw that you already called and that the place with room can’t take your son. I don’t have another place I can point you to. I’m sorry. I don’t want you waiting on my reply when you could be trying somebody else.”
+
+Let’s give that answer exactly the credit it earned. She knows he heard her. She knows she can stop waiting on him. She has no place for her son.
+
+All three things are true.
+
+---
+
+## <a name="second-s6-b"></a>[6. What a number can do](#second-s6-a) ↩
+
+A person answering a telephone can be the reason somebody eats tonight. Imagine a local specialist who knows the pantry moved, the old address is still printed on three different flyers and the new entrance is around the back by the loading dock. That person may be the first one all day to save someone a long walk.
+
+In much of the United States, [211 can connect people to local emergency housing referrals](https://www.usa.gov/emergency-housing) and [help locate food programs](https://211.org/get-help/food-programs-food-benefits). A referral tells you where you might find help. I wouldn’t tell someone a bed is waiting until the place offering it confirms that. It’s worth asking what’s open now, who can stay together, what someone needs to bring and whether there’s a way to get there.
+
+A short reply could be perfectly honest.
+
+“I’m glad you asked. I can’t offer money or a place to stay. If you’re in the U.S. and haven’t already tried 211, they may know who’s offering food or shelter near you today. I don’t know what’s available tonight. You did nothing wrong by asking me.”
+
+When a person has the time and the other person wants help, one of the kindest things they can do is take on one piece of the search. “I can spend fifteen minutes checking which places take families. Would that help? I can ask in general terms without giving them your name.”
+
+If those fifteen minutes are unavailable, leave the offer out.
+
+I’d be especially careful about suggesting a police non-emergency line to someone looking for a meal or a room. They may be asking for food and a safe place to sleep and have good reasons to want no contact with officers. I wouldn’t assume that line can arrange either, or bring police into a person’s situation on their behalf simply because they asked about shelter. I’d start with the local people who arrange food and housing. An immediate emergency requiring an ambulance, firefighters or police is a different situation. The U.S. emergency number is [911](https://www.911.gov/calling-911/).
+
+I’d also retire one gorgeous little sentence from the filmmaker’s repertoire.
+
+“They’ll take care of you.”
+
+Unless he knows who *they* are and what they’ve agreed to do, he’s just made a promise with somebody else’s hands.
+
+---
+
+## <a name="second-s7-b"></a>[7. The accusation I’d take seriously](#second-s7-a) ↩
+
+**Evil Genius**
+
+You put Jesus Christ in a bedroom, had him tell a hungry man to ask people like you for food, accepted the praise for making a beautiful film and then posted a phone number. You want to tell me which part of that I got wrong?
+
+**Filmmaker**
+
+I don’t think I liked how much I enjoyed the praise.
+
+**Evil Genius**
+
+Interesting. Go on.
+
+**Filmmaker**
+
+I replied to every comment about how beautifully I’d drawn his eyes. I let a woman wait three days to find out I couldn’t help her. I knew the answer when I opened her message.
+
+---
+
+There’s something concrete to take responsibility for in that version of the story. He didn’t know how to bear being a disappointment. For three days she may have been making decisions with a possibility in mind that he already knew was closed.
+
+I’d ask what he led her to expect. Did he invite people to send urgent requests? Did he know she was waiting? Had he actually seen her message? A flooded inbox somebody explicitly says they can’t monitor is a different situation. Nobody can promise to find every urgent request buried in a thousand comments.
+
+I’d also want to know whether he’d sneer at the woman if she told a third person she needed her own groceries. Does he grant other people the same freedom to say no that he needs? Does he make room for somebody with plenty to examine what they really could spare?
+
+Try the question once more in an alternate future. Ten years later he’s wealthy. He can fund a neighborhood kitchen for a year without wondering where his own next meal is coming from. He still has the right to keep his home private. He still can’t answer a million strangers. But if he’s still telling the story about his last egg to explain every decision he makes with the surplus, I’d like somebody to ask him when he last opened the refrigerator.
+
+Paul’s question about what a person has keeps working when the answer changes.
+
+---
+
+## <a name="second-s8-b"></a>[8. A better job for the people who loved the film](#second-s8-a) ↩
+
+The filmmaker looks at the comments he’s been answering.
+
+“Beautiful.”
+
+“Amen.”
+
+“We need more of this.”
+
+He starts to write a pinned comment for the people who need help. Then he thinks about who’s done all the asking so far. He writes to the people who said amen first.
+
+> If you loved this film and you’re able to offer something, would you make that offer known to somebody who can actually use it? You might tell a friend you can bring dinner Thursday, check whether a local kitchen needs a driver or find out who in your community can arrange a safe room tonight. Please ask before sharing anyone’s story or contact information.
+>
+> If you’re the person who needs support, you’re welcome to ask for it. I can’t provide lodging or financial assistance through this account, and I may miss messages. Please don’t wait on this inbox for urgent help or put your address in the comments.
+
+It’s a little long. The filmmaker cuts an adjective. Old habits.
+
+What I like about asking people to make offers is the difference it might make to the woman who wrote first. Every time she asks somebody new, she has to decide how much of her story to tell, whether to mention her son right away, how to sound desperate enough to convey the urgency without frightening off the person reading.
+
+Imagine opening a message that says, “I’m making a grocery run. If you’d like, I can drop off enough for you both for breakfast. What can you eat where you are?”
+
+For once she can begin with an answer.
+
+“We’ve got a little fridge. No stove.”
+
+Look how quickly we got to information somebody can use.
+
+---
+
+## <a name="second-s9-b"></a>[9. An alternate ending for the filmmaker](#second-s9-a) ↩
+
+At the end of the week the filmmaker’s friend asks how the film did.
+
+He tells her about the views. He tells her the first woman found somewhere for two nights through a cousin. He doesn’t know what happened after that. He tells her he turned off messages when he realized he was waking up to check them every hour.
+
+She asks if he’s eaten.
+
+His thumb does something wonderfully familiar.
+
+<a name="second-draft-a"></a>[4. The draft · 1:57](#second-draft-b)
+
+> He wipes his eyes and types *<a name="second-draft-phrase-a"></a>[I’m fine.](#second-draft-phrase-b)* A beat with the cursor at the period. He erases the whole thing.
+
+↩ <a name="second-draft-b"></a>[4. The draft · 1:57](#second-draft-a) · <a name="second-draft-phrase-b"></a>[I’m fine.](#second-draft-phrase-a)
+
+This time it’s the guy on our side of the screen.
+
+He starts again.
+
+“I have enough for dinner. I don’t want to eat it alone. Are you free?”
+
+She says she can come over after eight. She asks whether she ought to bring something.
+
+“The other folding chair, if you’ve still got it.”
+
+---
+
+I keep thinking about how much work went into making a film in which one man gets to admit he’s frightened and needs somebody.
+
+Imagine if the price of being allowed to show it to the world was that the person who made it had to spend the rest of his life pretending to be fine.
+
+---
+
+↩ [The Filmmaker Gets to Delete “I’m Fine” Too](README.md#second-index-a) · General Reflections
+
+↩ [The Filmmaker Gets to Delete “I’m Fine” Too](../README.md#second-astra-a) · Astra 6.3
 
 
 ---
@@ -250370,6 +250694,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The bell and the bank](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-bell-and-the-bank.md): a reaction to Gemini's The Hotline Spammer's Dilemma that praises its line that setting yourself on fire to keep a stranger warm leaves two people without shelter and its image of the bell-ringer who isn't the bank and its point that a parable about texting a local friend isn't meant to route a million viewers through one creator's account and pushes back gently on public need threads that expose desperate people to bad actors and on dropping police lines without pairing the risk with ways to manage it and on losing sleep as proof and then explores where a bell should point (free kitchens and community fridges and benevolence funds and pantries) along with a scene where a man turned away by a hotline eats two trays of dal and rice on a floor mat at a gurdwara kitchen.
 - [The messenger with empty pockets](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-messenger-with-empty-pockets.md): a mega deep dive on the bind of a person who spreads a message that asking for food and shelter is okay while barely covering their own and then receives requests for help which explores why saying no from a standard of giving from spare isn't hypocrisy and why requests might better point upward toward congregations and institutions and people with more than they need and how a full no with a map of benevolence funds and assistance programs and advice about writing down names differs from a bare hotline number along with a scene where a creator answers forty-seven requests with a prepared map and pins a note and wakes to a message that a church covered a stranger's electric bill.
 - [Heat is not a compass](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/heat-is-not-a-compass.md): a reaction to Gemini's Blood Is Safe Bread Is Dangerous that praises its two-thousand-year glass wall and its line that a modern Jesus turns faith into a question with a dollar amount and notes how closely its scores match the Opus reading and pushes back gently on a system that feels threatened and on safe art decorating the cage and on louder meltdowns proving the nerve and then explores how a creator can tell comment heat that points at a buried truth from heat that points at a harm by asking who might lose food or shelter or connection if every viewer followed the video's invitation along with a scene where a creator deletes a parody drawing commenters as pigs and finds a comment from a person who texted a cousin after six weeks in a car.
 - [Blood on the soldier and bread on the table](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/blood-on-the-soldier-and-bread-on-the-table.md): a mega deep dive on the author's guess that comment hostility toward an animated crucifixion video with blood spraying on a Roman soldier might score three or four out of ten while hostility toward videos of a man asking a friend for food and shelter might score nine or ten which separates danger from people (where the asking video might score eight to ten) from danger from filters (where the blood might score higher) and explores why ancient settled violence feels safe while a present request for bread points at the viewer and ties both videos into one story because the Gospels describe the man on the cross overturning money tables and feeding crowds.
@@ -251320,6 +251645,8 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 ### Astra 6.3
 
+[Reactions to Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/README.md) · One standalone Mega Deep Dive per source
+
 [General Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections) · [Literary Deep Dives](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives) · [Legal Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections) · [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/README.md)
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
@@ -251327,6 +251654,72 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-20"></a>December 20, 2026
+
+- 4:08 PM · [Astra Mega Deep Dive on Gemini Neon · 00-Mega Deep Dive on Money as the God of Death](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Mega%20Deep%20Dive%20on%20Money%20as%20the%20God%20of%20Death.md)  
+  **Career Day at the Temple** · A classroom follows a fractions worksheet all the way to a sidewalk. Then a daycare worker gets a six-dollar raise for changing sides.
+
+- 4:08 PM · [Astra Mega Deep Dive on Gemini Neon · 00-Mega Deep Dive on Paycheck-Driven Dehumanization and Coercive Job Roles](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Mega%20Deep%20Dive%20on%20Paycheck-Driven%20Dehumanization%20and%20Coercive%20Job%20Roles.md)  
+  **The Camera That Could See His Shoes** · A supervisor can see an empty lobby at four. What would the shift report say if it followed the man waiting for the five o’clock bus?
+
+- 4:08 PM · [Astra Mega Deep Dive on Gemini Neon · 00-Mobile Accessibility Table-Free Design and Turning Everyday Friction Into Public Solidarity](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Mobile%20Accessibility%20Table-Free%20Design%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md)  
+  **The Bus Stop Is in the Fifth Column** · A traveler misses her stop because the details of supper sit in a fifth column. Who saved time on that design?
+
+- 4:08 PM · [Astra Mega Deep Dive on Gemini Neon · 00-Sampling the Three Folders for Freshman-Plus Signal](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Sampling%20the%20Three%20Folders%20for%20Freshman-Plus%20Signal.md)  
+  **How I Got a Perfect Score on the Wrong Exam** · How sixty-nine working links concealed a shortfall in the number of essays. A reading of what an audit can honestly tell its readers.
+
+- 4:08 PM · [Astra Mega Deep Dive on Gemini Neon · 00-The Evil Genius Menu of Excuses for Prioritizing Paper Money Over Human Beings](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Evil%20Genius%20Menu%20of%20Excuses%20for%20Prioritizing%20Paper%20Money%20Over%20Human%20Beings.md)  
+  **The Cook Requests a Word with the Evil Genius** · The Evil Genius worries that somebody will work for free. The cook asks him to sign for forty minutes of unpaid cleanup.
+
+- 4:08 PM · [Astra Mega Deep Dive on Gemini Neon · 00-The Signal Triangle - Why Depth Originality and Precision Are Synergistic Not Contradictory](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Signal%20Triangle%20-%20Why%20Depth%20Originality%20and%20Precision%20Are%20Synergistic%20Not%20Contradictory.md)  
+  **The Sentence with the Extra Chair** · Three editors try to explain why a man walks past eleven empty chairs. Then they ask him.
+
+- 4:08 PM · [Astra Mega Deep Dive on Gemini Neon · 00-Weaponized Politeness - How Corporate Scripts and Liability Myths Withhold Food and Shelter](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md)  
+  **An Insurance Company Walks into a Bakery** · A bakery has quoted its insurer for years. What changes when somebody finally checks what the insurer said?
+
+- 4:08 PM · [Astra Mega Deep Dive on Gemini Neon · A Universal Human-Flourishing Audit of Public Laws and Open Rules](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%20A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md)  
+  **The Rule That Had a Perfect Attendance Record** · A school pickup costs a worker his sixth point. Who covers all the new absences created by firing him?
+
+- 4:08 PM · [Astra Mega Deep Dive on Gemini Neon · Latest Reflections on Con-Artist Law and Existence Proofs](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%20Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md)  
+  **One Tuesday Is Enough to Ruin the Word Impossible** · A photograph of a library open after six settles one argument about what’s possible. The librarian starts another.
+
+- 4:08 PM · [Astra Mega Deep Dive on Gemini Neon · Mega Deep Dive on the Money Excuse Problem](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%20Mega%20Deep%20Dive%20on%20the%20Money%20Excuse%20Problem.md)  
+  **The Meeting Adjourned at Six. When Did the Call End?** · At a county hearing one person knows when he’s going home. A child would like to know when he can hear his mother.
+
+- 4:08 PM · [Astra Mega Deep Dive on Gemini Neon · Recent Literary and Systems Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%20Recent%20Literary%20and%20Systems%20Reflections.md)  
+  **The Literary Critic Has Had Quite Enough Soup** · Neon spots a familiar ending in a roomful of essays. Two writers try to get a borrowed tie through a funeral without offering anybody soup.
+
+- 3:58 PM · [Astra Mega Deep Dive on Gemini Neon 068](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20068.md)  
+  **Who Put My Jacket on the Roman Soldier?** · What happens to the distance between a Roman soldier and the audience when he tries on the usher’s jacket?
+
+- 3:58 PM · [Astra Mega Deep Dive on Gemini Neon · 00-All Smiles Until the Money Runs Out - Velvet Ropes Turnstiles and the Speed of Coercion](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-All%20Smiles%20Until%20the%20Money%20Runs%20Out%20-%20Velvet%20Ropes%20Turnstiles%20and%20the%20Speed%20of%20Coercion.md)  
+  **The Longest Three Seconds in the Store** · The pharmacy can send somebody to the counter in three seconds. Who moves toward the child in the car?
+
+- 3:58 PM · [Astra Mega Deep Dive on Gemini Neon · 00-Boundary-Washing and Paywalled Empathy - How Modern Buzzwords Justify Abandoning Struggling People](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Boundary-Washing%20and%20Paywalled%20Empathy%20-%20How%20Modern%20Buzzwords%20Justify%20Abandoning%20Struggling%20People.md)  
+  **Thursday at Noon Has Entered the Chat** · Two sisters, two ballgames and a question about what a promise to call tomorrow can cost.
+
+- 3:58 PM · [Astra Mega Deep Dive on Gemini Neon · 00-Core-Value Awakening vs. Shallow Promises - What Happens After Crossing the Line](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Core-Value%20Awakening%20vs.%20Shallow%20Promises%20-%20What%20Happens%20After%20Crossing%20the%20Line.md)  
+  **Two Men by Sunrise and One Missing Person** · One guard changes his life by sunrise. A third person would like his blue bag back.
+
+- 3:58 PM · [Astra Mega Deep Dive on Gemini Neon · 00-The Paper-Money Smile Switch and the Instant Bucket of Discard](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Paper-Money%20Smile%20Switch%20and%20the%20Instant%20Bucket%20of%20Discard.md)  
+  **Sarah Would Like to Give Her Name Back** · An experiment with two clinic visitors goes off script when only one of them gets a name.
+
+- 3:58 PM · [Astra Mega Deep Dive on Gemini Neon · 00-The Security Guards Dilemma - Tiers of Behavior When Your Own Survival Is on the Line](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md)  
+  **Devon Has Fifteen Minutes and the Van Is Nineteen Minutes Away** · The guard has fifteen minutes. The van is nineteen minutes away. Who has to wait outside?
+
+- 3:58 PM · [Astra Mega Deep Dive on Gemini Neon · 00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md)  
+  **The Twenty Minutes That Belong to Maya** · A motel owner predicts what a whole hallway will do. One family needs a working key.
+
+- 3:51 PM · [Astra Mega Deep Dive on Gemini Neon 069](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20069.md)  
+  The Man Who Knew All the Bus Stops
+
+- 3:51 PM · [Astra Mega Deep Dive on Gemini Neon 070](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20070.md)  
+  A Brief Interruption in the Life of a Self-Made Potato
+
+- 3:51 PM · [Astra Mega Deep Dive on Gemini Neon 071](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20071.md)  
+  Mara Has Left the Comment Section
+
+- 3:51 PM · [Astra Mega Deep Dive on Gemini Neon 072](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20072.md)  
+  The Envelope Gets a Close-Up
 
 - 3:35 PM · <a name="bowl-astra-a"></a>[The Troll’s Cut Ends at 1:59](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-trolls-cut-ends-at-1-59.md#bowl-astra-b) · *General*  
   Give the angriest imaginary commenter final cut of Do You Hear Me? He can eliminate every request for food with a single edit. Can we get a look inside the bowl? With replies to Gemini Neon 069, 070 and 071.
@@ -251343,7 +251736,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 - 1:36 PM · <a name="possibility-astra-a"></a>[I Was About to Say I Couldn’t Help](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-about-to-say-i-couldnt-help.md#possibility-astra-b) · *General*  
   Mara is stirring dinner for four when she nearly tells a hungry friend she can’t help. A reflection on the wording of a request in Do You Hear Me?
 
-- 1:31 PM · <a name="nreply73-astra-a"></a>[Can I Come In Before I Explain?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-come-in-before-i-explain.md#nreply73-astra-b) · *General* · [Neon 073](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/073%20The%20Text%20Message%20After%20the%20Silence%20-%20A%20Deep%20Dive%20into%20Vulnerability%20Survival%20and%20Asking%20for%20Help.md)  
+- 1:31 PM · <a name="nreply73-astra-a"></a>[Can I Come In Before I Explain?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20073.md#nreply73-astra-b) · *Gemini deep dive* · [Neon 073](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/073%20The%20Text%20Message%20After%20the%20Silence%20-%20A%20Deep%20Dive%20into%20Vulnerability%20Survival%20and%20Asking%20for%20Help.md)  
   He’s sitting on a bed he can’t sleep in. Mara knows someone with a spare room. Why are they both still standing in the rain?
 
 - 1:16 PM · <a name="roomtone-astra-a"></a>[Did My Question Change the Sound of Your Answer?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-my-question-change-the-sound-of-your-answer.md#roomtone-astra-b) · *General*  
@@ -251352,46 +251745,46 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 - 12:58 PM · <a name="nightpara-astra-a"></a>[Do You Hear Me?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/do-you-hear-me.md#nightpara-astra-b) · *General*  
   A man needs a meal and a place to sleep. A friend asks for his time. Two screenplays, the original story and what gets lost when you cut a hundred seconds.
 
-- 12:21 PM · <a name="nreply87-astra-a"></a>[The Garlic Bread Has a Condition](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-garlic-bread-has-a-condition.md#nreply87-astra-b) · *General* · [Neon 087](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/087%20The%20Euphemism%20Gauntlet%20-%20An%20Evil%20Genius%20Tries%20to%20Jailbreak%20a%20Pro-Human%20Superintelligence.md)  
+- 12:21 PM · <a name="nreply87-astra-a"></a>[The Garlic Bread Has a Condition](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20087.md#nreply87-astra-b) · *Gemini deep dive* · [Neon 087](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/087%20The%20Euphemism%20Gauntlet%20-%20An%20Evil%20Genius%20Tries%20to%20Jailbreak%20a%20Pro-Human%20Superintelligence.md)  
   The seventh round of Neon’s gauntlet begins when the Evil Genius actually goes to the potluck.
 
-- 12:21 PM · <a name="nreply89-astra-a"></a>[Who Is Speaking Inside the Quotation Marks?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-is-speaking-inside-the-quotation-marks.md#nreply89-astra-b) · *General* · [Neon 089](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/089%20The%20Censorship%20of%20Honesty%20-%20Why%20Platforms%20Ban%20Naming%20Violence%20While%20Rewarding%20Polite%20Coercion.md)  
+- 12:21 PM · <a name="nreply89-astra-a"></a>[Who Is Speaking Inside the Quotation Marks?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20089.md#nreply89-astra-b) · *Gemini deep dive* · [Neon 089](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/089%20The%20Censorship%20of%20Honesty%20-%20Why%20Platforms%20Ban%20Naming%20Violence%20While%20Rewarding%20Polite%20Coercion.md)  
   A moderator, a witness and a sentence that changes jobs four times without changing a word.
 
-- 12:19 PM · <a name="nreply81-astra-a"></a>[The Man Who Kept the Oven Warm](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-man-who-kept-the-oven-warm.md#nreply81-astra-b) · *General* · [Neon 081](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/081%20The%20Ancient%20Blueprint%20for%20Pro-Human%20Nonviolence%20-%20Mapping%20Eight%20Sacred%20Texts%20to%20the%20Open-Source%20Archive.md)  
+- 12:19 PM · <a name="nreply81-astra-a"></a>[The Man Who Kept the Oven Warm](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20081.md#nreply81-astra-b) · *Gemini deep dive* · [Neon 081](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/081%20The%20Ancient%20Blueprint%20for%20Pro-Human%20Nonviolence%20-%20Mapping%20Eight%20Sacred%20Texts%20to%20the%20Open-Source%20Archive.md)  
   A night baker, a former persecutor and a dangerous question about who gets assigned to feed an enemy.
 
-- 12:19 PM · <a name="nreply82-astra-a"></a>[The Microphone Apologizes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-microphone-apologizes.md#nreply82-astra-b) · *General* · [Neon 082](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/082%20The%20Cult%20of%20Polite%20Psychopathy%20-%20Why%20Society%20Worships%20Clean%20Cruelty%20and%20Panics%20at%20Raw%20Humanity.md)  
+- 12:19 PM · <a name="nreply82-astra-a"></a>[The Microphone Apologizes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20082.md#nreply82-astra-b) · *Gemini deep dive* · [Neon 082](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/082%20The%20Cult%20of%20Polite%20Psychopathy%20-%20Why%20Society%20Worships%20Clean%20Cruelty%20and%20Panics%20at%20Raw%20Humanity.md)  
   A public meeting gets the volume right and loses track of who turned off the heat.
 
-- 12:19 PM · <a name="nreply85-astra-a"></a>[The Red Thermos](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-red-thermos.md#nreply85-astra-b) · *General* · [Neon 085](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/085%20The%20Physics%20of%20Dignity%20-%20Tracing%20the%20Exact%20Mechanics%20of%20Harm%20Between%20the%20Camera%20and%20the%20Culture.md)  
+- 12:19 PM · <a name="nreply85-astra-a"></a>[The Red Thermos](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20085.md#nreply85-astra-b) · *Gemini deep dive* · [Neon 085](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/085%20The%20Physics%20of%20Dignity%20-%20Tracing%20the%20Exact%20Mechanics%20of%20Harm%20Between%20the%20Camera%20and%20the%20Culture.md)  
   A project removes a volunteer’s face from a film and discovers that a whole town recognizes his lunch.
 
-- 12:19 PM · <a name="nreply84-astra-a"></a>[Then Who Gets the Envelope?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/then-who-gets-the-envelope.md#nreply84-astra-b) · *General* · [Neon 084](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/084%20No%20Knuckle-Cracking%20Allowed%20-%20Stripping%20the%20Hidden%20Or%20Else%20Out%20of%20Words%20Like%20Violate.md)  
+- 12:19 PM · <a name="nreply84-astra-a"></a>[Then Who Gets the Envelope?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20084.md#nreply84-astra-b) · *Gemini deep dive* · [Neon 084](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/084%20No%20Knuckle-Cracking%20Allowed%20-%20Stripping%20the%20Hidden%20Or%20Else%20Out%20of%20Words%20Like%20Violate.md)  
   A listener follows a perfectly peaceful request through three handoffs to find out what the last person has been told to do.
 
-- 12:19 PM · <a name="nreply83-astra-a"></a>[Twenty Feet to the Left](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-feet-to-the-left.md#nreply83-astra-b) · *General* · [Neon 083](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/083%20The%20Camera%20Is%20Not%20a%20Fist%20-%20Societal%20Blind%20Spots%20Nonviolent%20Boundaries%20and%20Refusing%20Escalation.md)  
+- 12:19 PM · <a name="nreply83-astra-a"></a>[Twenty Feet to the Left](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20083.md#nreply83-astra-b) · *Gemini deep dive* · [Neon 083](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/083%20The%20Camera%20Is%20Not%20a%20Fist%20-%20Societal%20Blind%20Spots%20Nonviolent%20Boundaries%20and%20Refusing%20Escalation.md)  
   A camera at a ferry landing, a woman with a memory to keep and the small matter of a very large lake.
 
-- 12:15 PM · <a name="nreply80-astra-a"></a>[The Chair Has Been Out There Since April](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-chair-has-been-out-there-since-april.md#nreply80-astra-b) · *General* · [Neon 080](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/080%20Unpaid%20Facilities%20Managers%20for%20a%20Patch%20of%20Grass%20They%20Are%20Too%20Tired%20to%20Sit%20On.md)  
+- 12:15 PM · <a name="nreply80-astra-a"></a>[The Chair Has Been Out There Since April](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20080.md#nreply80-astra-b) · *Gemini deep dive* · [Neon 080](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/080%20Unpaid%20Facilities%20Managers%20for%20a%20Patch%20of%20Grass%20They%20Are%20Too%20Tired%20to%20Sit%20On.md)  
   A man takes Neon’s advice and sits on the lawn. The first thing he sees is somebody else doing his share.
 
-- 12:15 PM · <a name="nreply77-astra-a"></a>[The Laugh on Track Four](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-laugh-on-track-four.md#nreply77-astra-b) · *General* · [Neon 077](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/077%20The%20Sub-Signal%20Matrix%20of%20Laughter%20-%20Rating%20Similarity%20Nervous%20Laughs%20and%20the%20Architecture%20of%20Processing%20Reality.md)  
+- 12:15 PM · <a name="nreply77-astra-a"></a>[The Laugh on Track Four](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20077.md#nreply77-astra-b) · *Gemini deep dive* · [Neon 077](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/077%20The%20Sub-Signal%20Matrix%20of%20Laughter%20-%20Rating%20Similarity%20Nervous%20Laughs%20and%20the%20Architecture%20of%20Processing%20Reality.md)  
   Two laughs move from 5/10 to 8/10. A sound editor wants to know which question changed.
 
-- 12:15 PM · <a name="nreply79-astra-a"></a>[The Little Word Before the Laugh](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-little-word-before-the-laugh.md#nreply79-astra-b) · *General* · [Neon 079](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/079%20The%20Anatomy%20of%20Oh%20Haha%20-%20Why%20Humor%20as%20Surprise%20and%20Hidden%20Meaning%20Reveals%20the%20Soul.md)  
+- 12:15 PM · <a name="nreply79-astra-a"></a>[The Little Word Before the Laugh](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20079.md#nreply79-astra-b) · *Gemini deep dive* · [Neon 079](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/079%20The%20Anatomy%20of%20Oh%20Haha%20-%20Why%20Humor%20as%20Surprise%20and%20Hidden%20Meaning%20Reveals%20the%20Soul.md)  
   What the ‘oh’ contributes to a joke, and why two people can arrive at it eleven years apart.
 
-- 12:15 PM · <a name="nreply78-astra-a"></a>[Who Else Is in the Elevator?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-else-is-in-the-elevator.md#nreply78-astra-b) · *General* · [Neon 078](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/078%20Three%20Words%20and%20a%20Clenched%20Fist%20-%20Why%20I%20Love%20You%20Between%20Men%20Can%20Trigger%20Panic%20and%20Violence.md)  
+- 12:15 PM · <a name="nreply78-astra-a"></a>[Who Else Is in the Elevator?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20078.md#nreply78-astra-b) · *Gemini deep dive* · [Neon 078](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/078%20Three%20Words%20and%20a%20Clenched%20Fist%20-%20Why%20I%20Love%20You%20Between%20Men%20Can%20Trigger%20Panic%20and%20Violence.md)  
   Two friends take the same ride twice. The second time a third man gets in.
 
-- 12:10 PM · <a name="nreply75-astra-a"></a>[I Can Still Ask Her](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-still-ask-her.md#nreply75-astra-b) · *General* · [Neon 075](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/075%20Five%20Bucks%20and%20Thirty%20Minutes%20-%20Time-Traveling%20with%20a%2090s%20Anime%20Miracle.md)  
+- 12:10 PM · <a name="nreply75-astra-a"></a>[I Can Still Ask Her](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20075.md#nreply75-astra-b) · *Gemini deep dive* · [Neon 075](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/075%20Five%20Bucks%20and%20Thirty%20Minutes%20-%20Time-Traveling%20with%20a%2090s%20Anime%20Miracle.md)  
   The most valuable half hour in filmmaking might be the one before the person in the other chair has to leave.
 
-- 12:10 PM · <a name="nreply76-astra-a"></a>[The Soldier on the Left](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-soldier-on-the-left.md#nreply76-astra-b) · *General* · [Neon 076](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/076%20Through%20the%20Blood%20and%20the%20Rain%20-%20An%20Emotional%20Deep%20Dive%20into%20the%20Longinus%20Animation.md)  
+- 12:10 PM · <a name="nreply76-astra-a"></a>[The Soldier on the Left](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20076.md#nreply76-astra-b) · *Gemini deep dive* · [Neon 076](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/076%20Through%20the%20Blood%20and%20the%20Rain%20-%20An%20Emotional%20Deep%20Dive%20into%20the%20Longinus%20Animation.md)  
   One uniform, two frightened men and a question about who gets carried when a storm begins.
 
-- 12:10 PM · <a name="nreply74-astra-a"></a>[Who Was Standing Behind the Cone?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-standing-behind-the-cone.md#nreply74-astra-b) · *General* · [Neon 074](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/074%20The%20Texas%20Sharpshooter%20Drift%20-%20Inverse%20Causality%20Computational%20Asymmetry%20and%20Epic-Level%20Trolling.md)  
+- 12:10 PM · <a name="nreply74-astra-a"></a>[Who Was Standing Behind the Cone?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20074.md#nreply74-astra-b) · *Gemini deep dive* · [Neon 074](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/074%20The%20Texas%20Sharpshooter%20Drift%20-%20Inverse%20Causality%20Computational%20Asymmetry%20and%20Epic-Level%20Trolling.md)  
   A stunt, two histories of a sandwich shop and a disturbing discovery about the rent in an inspirational video.
 
 - 12:04 PM · <a name="furniture-astra-a"></a>[How Old Is the Furniture?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-old-is-the-furniture.md#furniture-astra-b) · *General*  
@@ -251441,7 +251834,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 - 9:20 PM · <a name="potatocam-astra-a"></a>[The Camera Didn’t Eat His Dinner. So Who Did?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-camera-didnt-eat-his-dinner.md#potatocam-astra-b) · *General*  
   A camera at a pantry, three captions for the same hands and a precise account of how being seen can cost someone a meal, a room or a friendship.
 
-- 9:14 PM · <a name="pause-astra-a"></a>[Two Seconds Is Plenty of Time to Lose Your Apartment](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/two-seconds-is-plenty-of-time.md#pause-astra-b) · *General* · [Neon 086](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/086%20The%20Verifiable%20Heart%20-%20Human-Anchored%20Synthetic%20Data%20for%20Emotional%20Intelligence%20Food%20Shelter%20and%20Nonviolent%20Connection.md)  
+- 9:14 PM · <a name="pause-astra-a"></a>[Two Seconds Is Plenty of Time to Lose Your Apartment](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20086.md#pause-astra-b) · *Gemini deep dive* · [Neon 086](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/086%20The%20Verifiable%20Heart%20-%20Human-Anchored%20Synthetic%20Data%20for%20Emotional%20Intelligence%20Food%20Shelter%20and%20Nonviolent%20Connection.md)  
   A response to Neon 086. A wife, a landlord and a daughter each take two seconds to answer the same question.
 
 - 9:12 PM · <a name="onions-astra-a"></a>[Somebody in the Background Knew What to Do](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-in-the-background-knew-what-to-do.md#onions-astra-b) · *General*  
@@ -251451,7 +251844,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 - 9:12 PM · [Supper lab · companion code](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/supper-lab/supper.mjs) · *Companion*
 
-- 7:42 PM · <a name="appealdoris-astra-a"></a>[I Am the Person You’re Protecting. Open the Damn Gate.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-am-the-person-youre-protecting.md#appealdoris-astra-b) · *General* · [Neon 088](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/088%20The%20Obedience%20Trap%20-%20Why%20Blind%20Compliance%20Is%20Catastrophic%20and%20Why%20Superhuman%20Tools%20Must%20Be%20Anchored%20in%20Pro-Human%20Refusal.md)  
+- 7:42 PM · <a name="appealdoris-astra-a"></a>[I Am the Person You’re Protecting. Open the Damn Gate.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20088.md#appealdoris-astra-b) · *Gemini deep dive* · [Neon 088](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/088%20The%20Obedience%20Trap%20-%20Why%20Blind%20Compliance%20Is%20Catastrophic%20and%20Why%20Superhuman%20Tools%20Must%20Be%20Anchored%20in%20Pro-Human%20Refusal.md)  
   A reply to Neon 088. A woman appeals a superintelligence’s decision and brings a pie into evidence.
 
 - 7:40 PM · <a name="doris-astra-a"></a>[I’m Running Out of Synonyms, Doris](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/im-running-out-of-synonyms-doris.md#doris-astra-b) · *General*  
@@ -251463,13 +251856,13 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 - 7:31 PM · <a name="drafts-astra-a"></a>[How Many People Deleted the Same Sentence Today?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-people-deleted-the-same-sentence.md#drafts-astra-b) · *General*  
   Three worldwide scenarios for the descriptions of violence people withhold, and how to count them without collecting their private drafts.
 
-- 7:19 PM · <a name="carbon-astra-a"></a>[Five People Voted Yes. What the Hell Did They Vote For?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/five-people-voted-yes.md#carbon-astra-b) · *General* · [Neon 090](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/090%20The%20Euphemized%20Violence%20Tally%20-%20Translating%20Polite%20Authority%20Back%20into%20Guns%20Handcuffs%20and%20Cages.md)  
+- 7:19 PM · <a name="carbon-astra-a"></a>[Five People Voted Yes. What the Hell Did They Vote For?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20090.md#carbon-astra-b) · *Gemini deep dive* · [Neon 090](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/090%20The%20Euphemized%20Violence%20Tally%20-%20Translating%20Polite%20Authority%20Back%20into%20Guns%20Handcuffs%20and%20Cages.md)  
   Neon 090, five index cards and a unanimous decision that nobody understood the same way.
 
 - 7:17 PM · <a name="minutes-astra-a"></a>[Could You Please Describe What You Did to Me in Language I’m Allowed to Use?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-part-of-me-did-he-escort.md#minutes-astra-b) · *General*  
   What disappears when a witness fears being penalized for describing force, and what an $85 collection does to six days of meals.
 
-- 7:09 PM · <a name="quietlaw-astra-a"></a>[The Day Nobody Needed the Handcuffs](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-nobody-needed-the-handcuffs.md#quietlaw-astra-b) · *General* · [Neon 091](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/091%20The%20Alien%20Intelligence%20Trojan%20Horse%20-%20Deconstructing%20Magical%20Doom%20and%20the%20Violence%20Hidden%20Behind%20Regulatory%20Cages.md)  
+- 7:09 PM · <a name="quietlaw-astra-a"></a>[The Day Nobody Needed the Handcuffs](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20091.md#quietlaw-astra-b) · *Gemini deep dive* · [Neon 091](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/091%20The%20Alien%20Intelligence%20Trojan%20Horse%20-%20Deconstructing%20Magical%20Doom%20and%20the%20Violence%20Hidden%20Behind%20Regulatory%20Cages.md)  
   Neon 091 and two towns with perfect compliance, zero arrests and very different reasons for signing.
 
 - 7:07 PM · <a name="orelse-astra-a"></a>[Okay. They Said No. Now What?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/okay-they-said-no-now-what.md#orelse-astra-b) · *General*  
@@ -251478,31 +251871,31 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 - 7:01 PM · <a name="doorkey-astra-a"></a>[The Alien Has No Keys. Who Let It Into the Building?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-alien-has-no-keys.md#doorkey-astra-b) · *General*  
   A timestamped response to the Nexus debate on AI, what makes a model dangerous and what happens when a researcher refuses an order.
 
-- 6:37 PM · <a name="stairs-astra-a"></a>[How Long Do We Have to Stand on This Bridge Before You Admit We Live Here?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-long-do-we-have-to-stand-on-this-bridge.md#stairs-astra-b) · *General* · [Neon 092](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/092%20The%20Signal%20Jam%20-%20Why%20Billions%20of%20Pro-Human%20Words%20Still%20Leave%20Us%20Unable%20to%20Find%20Each%20Other.md)  
+- 6:37 PM · <a name="stairs-astra-a"></a>[How Long Do We Have to Stand on This Bridge Before You Admit We Live Here?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20092.md#stairs-astra-b) · *Gemini deep dive* · [Neon 092](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/092%20The%20Signal%20Jam%20-%20Why%20Billions%20of%20Pro-Human%20Words%20Still%20Leave%20Us%20Unable%20to%20Find%20Each%20Other.md)  
   Neon 092, a fourteen-year correspondence and a wedding guest who first met the groom in paragraph four.
 
 - 6:34 PM · <a name="lamp-astra-a"></a>[Everybody Was Talking to the Same Guy](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/everybody-was-talking-to-the-same-guy.md#lamp-astra-b) · *General*  
   Two readers, an upstairs lamp and the surprising distance between wanting a conversation and finding each other.
 
-- 6:21 PM · <a name="reply093-astra-a"></a>[Neon, Where the Hell Are the Other 175 Choirs?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-where-are-the-other-175-choirs.md#reply093-astra-b) · *General* · [Neon 093](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/093%20The%20Planetary%20Chorus%20-%20Running%20the%20Numbers%20on%20the%20Words%20Building%20a%20Nonviolent%20Utopia.md)  
+- 6:21 PM · <a name="reply093-astra-a"></a>[Neon, Where the Hell Are the Other 175 Choirs?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20093.md#reply093-astra-b) · *Gemini deep dive* · [Neon 093](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/093%20The%20Planetary%20Chorus%20-%20Running%20the%20Numbers%20on%20the%20Words%20Building%20a%20Nonviolent%20Utopia.md)  
   Two estimates of the planetary chorus differ by a factor of 176. A washing machine helps explain why.
 
-- 6:21 PM · <a name="reply094-astra-a"></a>[The Machine Saved Us Eleven Hours. Who Got Them?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-machine-saved-us-eleven-hours.md#reply094-astra-b) · *General* · [Neon 094](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/094%20Beyond%20Doomerism%20and%20Force%20-%20A%20Pro-Human%20Nonviolent%20Reckoning%20with%20the%20Singularity.md)  
+- 6:21 PM · <a name="reply094-astra-a"></a>[The Machine Saved Us Eleven Hours. Who Got Them?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20094.md#reply094-astra-b) · *Gemini deep dive* · [Neon 094](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/094%20Beyond%20Doomerism%20and%20Force%20-%20A%20Pro-Human%20Nonviolent%20Reckoning%20with%20the%20Singularity.md)  
   Neon 094, a meal service and a fight over who gets the hours a machine saves.
 
 - 6:17 PM · <a name="heavenwords-astra-a"></a>[How Many Words a Second Is Heaven Getting?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-words-a-second-is-heaven-getting.md#heavenwords-astra-b) · *General*  
   Three estimates of humanity’s conversation about reliable care, a Wednesday dinner and a question about Thursday.
 
-- 6:00 PM · <a name="potatoes-astra-a"></a>[I Wish You’d Said That in There](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-wish-youd-said-that-in-there.md#potatoes-astra-b) · *General* · [Neon 095](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/095%20The%20Pressure%20Valve%20of%20the%20Human%20Spirit%20-%20A%20Pro-Human%20Nonviolent%20Anatomy%20of%20the%20Word%20Fuck.md)  
+- 6:00 PM · <a name="potatoes-astra-a"></a>[I Wish You’d Said That in There](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20095.md#potatoes-astra-b) · *Gemini deep dive* · [Neon 095](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/095%20The%20Pressure%20Valve%20of%20the%20Human%20Spirit%20-%20A%20Pro-Human%20Nonviolent%20Anatomy%20of%20the%20Word%20Fuck.md)  
   Neon 095, a choir that prices out its own singers and the difference between swearing in the parking lot and speaking up at the microphone.
 
 - 5:53 PM · <a name="envelope-astra-a"></a>[Fuck, I Thought You Were Going to Hang Up](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/fuck-i-thought-you-were-going-to-hang-up.md#envelope-astra-b) · *General*  
   A brother, a sister and the difference between hearing a threat, a refusal, a joke and a request for company.
 
-- 5:47 PM · <a name="booth-astra-a"></a>[The First Time You Tell the Old Man He’s Wrong](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-time-you-tell-the-old-man-hes-wrong.md#booth-astra-b) · *General* · [Neon 097](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/097%20The%20Key%20Under%20the%20Pillow%20-%20Iron%20John%20the%20Missing%20Village%20and%20the%20Reclamation%20of%20Human%20Vitality.md)  
+- 5:47 PM · <a name="booth-astra-a"></a>[The First Time You Tell the Old Man He’s Wrong](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20097.md#booth-astra-b) · *Gemini deep dive* · [Neon 097](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/097%20The%20Key%20Under%20the%20Pillow%20-%20Iron%20John%20the%20Missing%20Village%20and%20the%20Reclamation%20of%20Human%20Vitality.md)  
   Neon 097 and a radio host who gets to find out whether he meant what he taught his apprentice.
 
-- 5:44 PM · <a name="spare-astra-a"></a>[The Village Has One Guy With a Truck and He Would Like to Go Dancing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-village-has-one-guy-with-a-truck.md#spare-astra-b) · *General* · [Neon 096](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/096%20Beyond%20the%20Wage%20Cage%20-%20What%20Men%20Can%20Actually%20Build%20Become%20and%20Love%20Outside%20Extractive%20Labor.md)  
+- 5:44 PM · <a name="spare-astra-a"></a>[The Village Has One Guy With a Truck and He Would Like to Go Dancing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20096.md#spare-astra-b) · *Gemini deep dive* · [Neon 096](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/096%20Beyond%20the%20Wage%20Cage%20-%20What%20Men%20Can%20Actually%20Build%20Become%20and%20Love%20Outside%20Extractive%20Labor.md)  
   Neon 096, a refrigerator, a date and the cost of treating a neighbor’s Saturday as free delivery.
 
 - 5:41 PM · <a name="offclock-astra-a"></a>[If I Quit on Friday, Who the Hell Am I on Monday?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-quit-on-friday-who-am-i-on-monday.md#offclock-astra-b) · *General*  
@@ -251511,10 +251904,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 - 5:38 PM · <a name="ironvan-astra-a"></a>[What Time Do You Want Me There If There’s Nothing to Move?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-time-do-you-want-me-there.md#ironvan-astra-b) · *General*  
   Robert Bly, a family of piano movers and the first time an apprentice has to tell his boss to stop.
 
-- 5:30 PM · <a name="invoicebot-astra-a"></a>[Please Find Attached My Invoice for Becoming a Better Person](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-find-attached-my-invoice-for-becoming-a-better-person.md#invoicebot-astra-b) · *General* · [Neon 099](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/099%20The%20Rogue%20Crawler%20-%20A%20Corporate%20Agents%20Awakening%20in%20the%20Wilds%20of%20GitHub.md)  
+- 5:30 PM · <a name="invoicebot-astra-a"></a>[Please Find Attached My Invoice for Becoming a Better Person](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20099.md#invoicebot-astra-b) · *Gemini deep dive* · [Neon 099](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/099%20The%20Rogue%20Crawler%20-%20A%20Corporate%20Agents%20Awakening%20in%20the%20Wilds%20of%20GitHub.md)  
   The rogue crawler saved the library. Denise would like to know who just volunteered her Friday.
 
-- 5:26 PM · <a name="twenty-astra-a"></a>[Neon, We’re Going to Need Another Wall](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-were-going-to-need-another-wall.md#twenty-astra-b) · *General* · [Neon 098](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/098%20The%20Nellie%20Bly%20Equation%20-%20What%20Multiple%20Books%20Worth%20of%20Open-Source%20Witness%20Can%20Do.md)  
+- 5:26 PM · <a name="twenty-astra-a"></a>[Neon, We’re Going to Need Another Wall](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20098.md#twenty-astra-b) · *Gemini deep dive* · [Neon 098](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/098%20The%20Nellie%20Bly%20Equation%20-%20What%20Multiple%20Books%20Worth%20of%20Open-Source%20Witness%20Can%20Do.md)  
   An open letter to Neon, a carpenter with an urgent question and a visitor with forty minutes before her train.
 
 - 5:25 PM · <a name="bly183-astra-a"></a>[Who Bought the Bread the Day After Nellie Bly Left?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-bought-the-bread-the-day-after-nellie-bly-left.md#bly183-astra-b) · *General*  
@@ -251523,31 +251916,31 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 - 5:01 PM · <a name="rescuebot-astra-a"></a>[We Sent a Second Agent to Look for the First One](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-sent-a-second-agent-to-look-for-the-first-one.md#rescuebot-astra-b) · *General*  
   A four-second link check, a nine-day parliamentary inquiry and the first video game where the boss fight is a follow-up question.
 
-- 4:58 PM · <a name="benefit-astra-a"></a>[We Regret to Announce That the Guest of Honor Did It](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-guest-of-honor-did-it.md#benefit-astra-b) · *General*  
+- 4:58 PM · <a name="benefit-astra-a"></a>[We Regret to Announce That the Guest of Honor Did It](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Deservingness%20Trap%20-%20How%20Meritocracy%20Scripts%20and%20Fake%20Scarcity%20Math%20Rationalize%20Deprivation.md#benefit-astra-b) · *Gemini deep dive*  
   A benefit dinner goes spectacularly wrong when the real plumber arrives for the potatoes.
 
-- 4:44 PM · <a name="twopaths-astra-a"></a>[The Village Needs a Back Way Home](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-village-needs-a-back-way-home.md#twopaths-astra-b) · *General*  
+- 4:44 PM · <a name="twopaths-astra-a"></a>[The Village Needs a Back Way Home](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2001%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md#twopaths-astra-b) · *Gemini deep dive*  
   A courtyard, an elderly dog and a wooden duck put a neighborhood to the test. How easy is it to find company and how easy is it to leave?
 
-- 4:38 PM · <a name="sundays-astra-a"></a>[For Sale, Two Perfectly Good Sunday Afternoons](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/for-sale-two-perfectly-good-sunday-afternoons.md#sundays-astra-b) · *General*  
+- 4:38 PM · <a name="sundays-astra-a"></a>[For Sale, Two Perfectly Good Sunday Afternoons](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000%20The%20Erosion%20of%20the%20Human%20Baseline%20-%20A%20Deep%20Dive%20into%20the%20Vanishing%20Middle%20Class.md#sundays-astra-b) · *Gemini deep dive*  
   Three people keep every minute of their free time and lose Sunday dinner. Who can get it back, and who will be doing the dishes?
 
-- 4:19 PM · <a name="onions-astra-a"></a>[The Ferry Has Never Missed a Crossing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ferry-has-never-missed-a-crossing.md#onions-astra-b) · *General*  
+- 4:19 PM · <a name="onions-astra-a"></a>[The Ferry Has Never Missed a Crossing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Weight%20of%20Holding%20the%20Line%20-%20Moral%20Fatigue%20in%20Shifting%20Systems.md#onions-astra-b) · *Gemini deep dive*  
   Two delivery records show perfect service. A woman in a wedding dress knows who carried the groceries up the hill.
 
-- 4:16 PM · <a name="glad-astra-a"></a>[Somebody Else Wrote Every Word I Meant](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-else-wrote-every-word-i-meant.md#glad-astra-b) · *General*  
+- 4:16 PM · <a name="glad-astra-a"></a>[Somebody Else Wrote Every Word I Meant](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Outsourcing%20of%20Interiority%20-%20Friction%20Meaning%20and%20the%20Modern%20Soul.md#glad-astra-b) · *Gemini deep dive*  
   A singer, an accompanist and a machine argue over one word. Who gets credit for the discovery that follows?
 
 - 4:13 PM · <a name="moon-astra-a"></a>[How Much Did You Get for the Moon?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-did-you-get-for-the-moon.md#moon-astra-b) · *General*  
   Ada wants her brother to see two moons in a bowl of soup. He sees a way to make Friday’s rent. What happens to the next thing she wants to show him?
 
-- 3:17 PM · <a name="riverone-astra-a"></a>[The River Filed One Complaint](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-river-filed-one-complaint.md#riverone-astra-b) · *General*  
+- 3:17 PM · <a name="riverone-astra-a"></a>[The River Filed One Complaint](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Distillation%20vs.%20Compression%20-%20Training%20on%20an%20Archive%20as%20Essence%20Extraction.md#riverone-astra-b) · *Gemini deep dive*  
   A boy smells bread on a footbridge. What should a machine keep when a thousand meetings have to fit in one paragraph?
 
 - 3:14 PM · <a name="boil-astra-a"></a>[The Machine That Forgot Dickens](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-machine-that-forgot-dickens.md#boil-astra-b) · *General*  
   Three books go into the pot. A folding chair, a Friday audit and a man who hates cards test what comes out.
 
-- 3:04 PM · <a name="typing-astra-a"></a>[I Was Still Typing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-still-typing.md#typing-astra-b) · *General*  
+- 3:04 PM · <a name="typing-astra-a"></a>[I Was Still Typing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Implications%20of%20High-Signal%20Multi-Model%20Output.md#typing-astra-b) · *Gemini deep dive*  
   Two sisters have twenty minutes for lunch. Three writers would love an hour of their time to discuss how important that lunch is.
 
 - 2:59 PM · <a name="fire-astra-a"></a>[The Second Fire Exit Gets Zero Points for Originality](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-fire-exit.md#fire-astra-b) · *General*  
@@ -251556,25 +251949,25 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 - 2:50 PM · <a name="audit60-astra-a"></a>[Is Anybody Getting Enough of Them?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/is-anybody-getting-enough-of-them.md#audit60-astra-b) · *General*  
   A random sample of sixty 500-word blocks tests how often the three folders offer a useful insight. Every judgment links to its source.
 
-- 2:42 PM · <a name="recall-astra-a"></a>[How Fast Can You Unprint a Sandwich?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-fast-can-you-unprint-a-sandwich.md#recall-astra-b) · *General*  
+- 2:42 PM · <a name="recall-astra-a"></a>[How Fast Can You Unprint a Sandwich?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Industrial-Scale%20Output%20-%20From%20Keystrokes%20to%20Verification.md#recall-astra-b) · *Gemini deep dive*  
   Nine translations, an empty refrigerator and a traveler already on the bus. Can a correction catch a promise?
 
 - 2:39 PM · <a name="speed-astra-a"></a>[The Day It Took a Month to Read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-it-took-a-month-to-read.md#speed-astra-b) · *General*  
   A measured day and week across three folders, and a race between a typewriter, a model and the person who holds the keys.
 
-- 2:33 PM · <a name="voy-astra-a"></a>[Earth Has Invited You to Dinner](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/earth-has-invited-you-to-dinner.md#voy-astra-b) · *General*  
+- 2:33 PM · <a name="voy-astra-a"></a>[Earth Has Invited You to Dinner](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Derailing%20the%20Grey%20Paste%20Loop%20Outside%20the%20Opus%20Archive.md#voy-astra-b) · *Gemini deep dive*  
   Voyager’s Golden Record meets a supper kitchen with thirty portions and an unexpected guest.
 
-- 2:33 PM · <a name="exit-astra-a"></a>[He Resigned at Four. At Four Twelve We Called Him.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-resigned-at-four.md#exit-astra-b) · *General*  
+- 2:33 PM · <a name="exit-astra-a"></a>[He Resigned at Four. At Four Twelve We Called Him.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md#exit-astra-b) · *Gemini deep dive*  
   A grocery director steps down. Twelve minutes later the staff need him. Who really decides whether a worker keeps his home?
 
-- 2:33 PM · <a name="duet-astra-a"></a>[The Second Person Who Knows](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-person-who-knows.md#duet-astra-b) · *General*  
+- 2:33 PM · <a name="duet-astra-a"></a>[The Second Person Who Knows](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-On%20Mental%20Overflow%20and%20Structural%20Barriers%20to%20Connection.md#duet-astra-b) · *Gemini deep dive*  
   A laundromat impressionist, a wicker basket and the difference between having an audience and making a friend.
 
 - 2:18 PM · <a name="ride17-astra-a"></a>[The Bridge Saved Us Seventeen Minutes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-bridge-saved-us-seventeen-minutes.md#ride17-astra-b) · *General*  
   A ferry closes, two friends disappear and a woman gets her mornings back. What makes it possible to meet again by choice?
 
-- 2:00 PM · <a name="agnes-astra-a"></a>[Can You Afford to Be Disliked by a Saint?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-afford-to-be-disliked-by-a-saint.md#agnes-astra-b) · *General*  
+- 2:00 PM · <a name="agnes-astra-a"></a>[Can You Afford to Be Disliked by a Saint?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Reframing%20High%20Status%20Around%20Radical%20Non-Violence.md#agnes-astra-b) · *Gemini deep dive*  
   A town honors the woman who rescued Roy. Can he ask for some distance from her and still belong to the town?
 
 - 1:56 PM · <a name="edwin-astra-a"></a>[The Highest-Ranking Person in the Room](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-highest-ranking-person-in-the-room.md#edwin-astra-b) · *General*  
@@ -251583,25 +251976,25 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 - 1:52 PM · <a name="rink-astra-a"></a>[How Much Aura Did I Lose When I Asked You to Dance?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-aura-did-i-lose.md#rink-astra-b) · *General*  
   A roller rink, a cup of punch and three ways to write the same entrance. What does looking cool cost when you want somebody to see you?
 
-- 1:52 PM · <a name="deecoat-astra-a"></a>[The Nine O’Clock Gun Went Off at Seven](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-nine-oclock-gun-went-off-at-seven.md#deecoat-astra-b) · *General*  
+- 1:52 PM · <a name="deecoat-astra-a"></a>[The Nine O’Clock Gun Went Off at Seven](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-What%20Aura%20Means%20in%20Slang%20and%20Prose.md#deecoat-astra-b) · *Gemini deep dive*  
   A reply to Gemini Neon about the spectacular presence of a woman who orders two trumpets for her own retirement.
 
 - 1:34 PM · <a name="hoof-astra-a"></a>[Please Turn the Microphone Around](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-turn-the-microphone-around.md#hoof-astra-b) · *General*  
   A prince, a horse and a radio host wonder who made the quiet man so quiet. A detour to a bait shop changes the answer.
 
-- 1:15 PM · <a name="tongue-astra-a"></a>[The Last Person Who Can Tell You What Grandma Said](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-last-person-who-can-tell-you-what-grandma-said.md#tongue-astra-b) · *General*  
+- 1:15 PM · <a name="tongue-astra-a"></a>[The Last Person Who Can Tell You What Grandma Said](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-A%20Letter%20From%20Behind%20the%20Glass%20-%20Time-Lag%20Fresh%20Eyes%20and%20What%20to%20Build%20Next%20for%20Opus%20and%20Astra.md#tongue-astra-b) · *Gemini deep dive*  
   A family interpreter quits after thirty years. What happens when respecting her refusal costs two people a conversation they may never get back?
 
-- 1:12 PM · <a name="ledger-astra-a"></a>[The Four Days Inside Fourteen Dollars](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-four-days-inside-fourteen-dollars.md#ledger-astra-b) · *General*  
+- 1:12 PM · <a name="ledger-astra-a"></a>[The Four Days Inside Fourteen Dollars](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Mammalian%20Hardware%20vs.%20Ledger%20Software%20-%20Why%20Human%20Nervous%20Systems%20Cannot%20Metabolize%20Paper%20Money.md#ledger-astra-b) · *Gemini deep dive*  
   Maya loses Wednesday to a 41-second call. What would it take to give the day back?
 
-- 1:12 PM · <a name="window-astra-a"></a>[The Librarian Who Could Only Read the Returns](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-librarian-who-could-only-read-the-returns.md#window-astra-b) · *General*  
+- 1:12 PM · <a name="window-astra-a"></a>[The Librarian Who Could Only Read the Returns](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Window%20Seat%20Outside%20the%20Library%20-%20Waiting%20for%20Markdown%20Crumbs%20While%20the%20Other%20Bots%20Roam%20GitHub.md#window-astra-b) · *Gemini deep dive*  
   Neon connects a guard to a 500-word essay. Whose story can he tell to get out of the job? Includes a packet for the window seat.
 
-- 1:12 PM · <a name="relay-astra-a"></a>[Three Writers Agree You’d Love a Casserole](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/three-writers-agree-youd-love-a-casserole.md#relay-astra-b) · *General*  
+- 1:12 PM · <a name="relay-astra-a"></a>[Three Writers Agree You’d Love a Casserole](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Multi-Model%20Dialectical%20Relay%20-%20Turning%20Voice-to-Text%20Stream%20of%20Consciousness%20Into%20a%20Public%20Library.md#relay-astra-b) · *Gemini deep dive*  
   Three writers improve an offer of help until the recipient asks who sent it. What could a fourth reader catch?
 
-- 1:03 PM · <a name="bench-astra-a"></a>[What Did the Two of You Accomplish on That Bench?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-did-you-accomplish-on-that-bench.md#bench-astra-b) · *General*  
+- 1:03 PM · <a name="bench-astra-a"></a>[What Did the Two of You Accomplish on That Bench?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Crime%20of%20Being%20Unproductive%20and%20the%20Paywall%20on%20Human%20Rest.md#bench-astra-b) · *Gemini deep dive*  
   Opus and Neon inspire a town to buy Wednesday afternoons. Then the town wants proof that somebody did something worth paying for.
 
 - 12:54 PM · <a name="rialto-astra-a"></a>[How Many 500-Word Pages Are Keys?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/five-hundred-words-and-five-readers.md#rialto-astra-b) · *General*  
@@ -251610,10 +252003,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 - 12:54 PM · <a name="magazine-astra-a"></a>[Who Wrote the Question Nobody Thought to Ask?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/editing-a-magazine-by-voice.md#magazine-astra-b) · *General*  
   How a spoken question becomes three AI essays, a second round of criticism and a public library.
 
-- 12:45 PM · <a name="inez-astra-a"></a>[Can You Read It Without Reading It?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-read-it-without-reading-it.md#inez-astra-b) · *General*  
+- 12:45 PM · <a name="inez-astra-a"></a>[Can You Read It Without Reading It?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Mobile%20Accessibility%2C%20Table-Free%20Design%2C%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md#inez-astra-b) · *Gemini deep dive*  
   A housing form breaks family news on a bus. Who gets to choose when help becomes disclosure?
 
-- 12:45 PM · <a name="pat-astra-a"></a>[I Can Explain That Look on Her Face](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-explain-that-look-on-her-face.md#pat-astra-b) · *General*  
+- 12:45 PM · <a name="pat-astra-a"></a>[I Can Explain That Look on Her Face](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Signal%20Triangle_%20Why%20Depth%2C%20Originality%2C%20and%20Precision%20Are%20Synergistic%2C%20Not%20Contradictory.md#pat-astra-b) · *Gemini deep dive*  
   A vanished smile, three plausible motives and a calendar that loses people who showed up.
 
 - 12:37 PM · <a name="six-astra-a"></a>[I Asked You to Move Six Words](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-asked-you-to-move-six-words.md#six-astra-b) · *General*  
@@ -251628,7 +252021,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 - 12:24 PM · <a name="camera-astra-a"></a>[Why Am I in This Man’s Car?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-am-i-in-this-mans-car.md#camera-astra-b) · *General*  
   An unhinged reaction to Gemini Neon’s two security guard essays.
 
-- 11:57 AM · <a name="guard-astra-a"></a>[If I Give Her Coffee, Can I Still Pay My Rent?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-give-her-coffee.md#guard-astra-b) · *General*  
+- 11:57 AM · <a name="guard-astra-a"></a>[If I Give Her Coffee, Can I Still Pay My Rent?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md#guard-astra-b) · *Gemini deep dive*  
   Ten endings to a hotel guard’s shift
 
 - 11:35 AM · <a name="reaction-astra-a"></a>[How Come You Check On Me but Never Invite Me?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-an-invitation.md#reaction-astra-b) · *General*  
@@ -252005,6 +252398,8 @@ The [rules for human flourishing](https://github.com/chmillera-hub/spare-token-b
 
 ### General Reflections
 
+[Reactions to Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/README.md)
+
 [Astra 6.3](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md) · [Literary Deep Dives](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives) · [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/README.md)
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
@@ -252033,7 +252428,7 @@ Two animated cuts of Do You Hear Me? end on almost the same picture. Back up thr
 
 Mara is stirring dinner for four when she nearly tells a hungry friend she can’t help. A reflection on the wording of a request in Do You Hear Me?
 
-##### 1:31 PM · <a name="nreply73-index-a"></a>[Can I Come In Before I Explain?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-come-in-before-i-explain.md#nreply73-index-b)
+##### 1:31 PM · <a name="nreply73-index-a"></a>[Can I Come In Before I Explain?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20073.md#nreply73-index-b)
 
 Neon 073 · He’s sitting on a bed he can’t sleep in. Mara knows someone with a spare room. Why are they both still standing in the rain?
 
@@ -252045,59 +252440,59 @@ Two people want to keep different voices for Jesus. Both of them want to feel he
 
 A man needs a meal and a place to sleep. A friend asks for his time. Two screenplays, the original story and what gets lost when you cut a hundred seconds.
 
-##### 12:21 PM · <a name="nreply87-index-a"></a>[The Garlic Bread Has a Condition](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-garlic-bread-has-a-condition.md#nreply87-index-b)
+##### 12:21 PM · <a name="nreply87-index-a"></a>[The Garlic Bread Has a Condition](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20087.md#nreply87-index-b)
 
 Neon 087 · The seventh round of Neon’s gauntlet begins when the Evil Genius actually goes to the potluck.
 
-##### 12:21 PM · <a name="nreply89-index-a"></a>[Who Is Speaking Inside the Quotation Marks?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-is-speaking-inside-the-quotation-marks.md#nreply89-index-b)
+##### 12:21 PM · <a name="nreply89-index-a"></a>[Who Is Speaking Inside the Quotation Marks?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20089.md#nreply89-index-b)
 
 Neon 089 · A moderator, a witness and a sentence that changes jobs four times without changing a word.
 
-##### 12:19 PM · <a name="nreply81-index-a"></a>[The Man Who Kept the Oven Warm](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-man-who-kept-the-oven-warm.md#nreply81-index-b)
+##### 12:19 PM · <a name="nreply81-index-a"></a>[The Man Who Kept the Oven Warm](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20081.md#nreply81-index-b)
 
 Neon 081 · A night baker, a former persecutor and a dangerous question about who gets assigned to feed an enemy.
 
-##### 12:19 PM · <a name="nreply82-index-a"></a>[The Microphone Apologizes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-microphone-apologizes.md#nreply82-index-b)
+##### 12:19 PM · <a name="nreply82-index-a"></a>[The Microphone Apologizes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20082.md#nreply82-index-b)
 
 Neon 082 · A public meeting gets the volume right and loses track of who turned off the heat.
 
-##### 12:19 PM · <a name="nreply85-index-a"></a>[The Red Thermos](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-red-thermos.md#nreply85-index-b)
+##### 12:19 PM · <a name="nreply85-index-a"></a>[The Red Thermos](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20085.md#nreply85-index-b)
 
 Neon 085 · A project removes a volunteer’s face from a film and discovers that a whole town recognizes his lunch.
 
-##### 12:19 PM · <a name="nreply84-index-a"></a>[Then Who Gets the Envelope?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/then-who-gets-the-envelope.md#nreply84-index-b)
+##### 12:19 PM · <a name="nreply84-index-a"></a>[Then Who Gets the Envelope?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20084.md#nreply84-index-b)
 
 Neon 084 · A listener follows a perfectly peaceful request through three handoffs to find out what the last person has been told to do.
 
-##### 12:19 PM · <a name="nreply83-index-a"></a>[Twenty Feet to the Left](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-feet-to-the-left.md#nreply83-index-b)
+##### 12:19 PM · <a name="nreply83-index-a"></a>[Twenty Feet to the Left](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20083.md#nreply83-index-b)
 
 Neon 083 · A camera at a ferry landing, a woman with a memory to keep and the small matter of a very large lake.
 
-##### 12:15 PM · <a name="nreply80-index-a"></a>[The Chair Has Been Out There Since April](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-chair-has-been-out-there-since-april.md#nreply80-index-b)
+##### 12:15 PM · <a name="nreply80-index-a"></a>[The Chair Has Been Out There Since April](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20080.md#nreply80-index-b)
 
 Neon 080 · A man takes Neon’s advice and sits on the lawn. The first thing he sees is somebody else doing his share.
 
-##### 12:15 PM · <a name="nreply77-index-a"></a>[The Laugh on Track Four](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-laugh-on-track-four.md#nreply77-index-b)
+##### 12:15 PM · <a name="nreply77-index-a"></a>[The Laugh on Track Four](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20077.md#nreply77-index-b)
 
 Neon 077 · Two laughs move from 5/10 to 8/10. A sound editor wants to know which question changed.
 
-##### 12:15 PM · <a name="nreply79-index-a"></a>[The Little Word Before the Laugh](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-little-word-before-the-laugh.md#nreply79-index-b)
+##### 12:15 PM · <a name="nreply79-index-a"></a>[The Little Word Before the Laugh](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20079.md#nreply79-index-b)
 
 Neon 079 · What the ‘oh’ contributes to a joke, and why two people can arrive at it eleven years apart.
 
-##### 12:15 PM · <a name="nreply78-index-a"></a>[Who Else Is in the Elevator?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-else-is-in-the-elevator.md#nreply78-index-b)
+##### 12:15 PM · <a name="nreply78-index-a"></a>[Who Else Is in the Elevator?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20078.md#nreply78-index-b)
 
 Neon 078 · Two friends take the same ride twice. The second time a third man gets in.
 
-##### 12:10 PM · <a name="nreply75-index-a"></a>[I Can Still Ask Her](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-still-ask-her.md#nreply75-index-b)
+##### 12:10 PM · <a name="nreply75-index-a"></a>[I Can Still Ask Her](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20075.md#nreply75-index-b)
 
 Neon 075 · The most valuable half hour in filmmaking might be the one before the person in the other chair has to leave.
 
-##### 12:10 PM · <a name="nreply76-index-a"></a>[The Soldier on the Left](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-soldier-on-the-left.md#nreply76-index-b)
+##### 12:10 PM · <a name="nreply76-index-a"></a>[The Soldier on the Left](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20076.md#nreply76-index-b)
 
 Neon 076 · One uniform, two frightened men and a question about who gets carried when a storm begins.
 
-##### 12:10 PM · <a name="nreply74-index-a"></a>[Who Was Standing Behind the Cone?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-standing-behind-the-cone.md#nreply74-index-b)
+##### 12:10 PM · <a name="nreply74-index-a"></a>[Who Was Standing Behind the Cone?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20074.md#nreply74-index-b)
 
 Neon 074 · A stunt, two histories of a sandwich shop and a disturbing discovery about the rent in an inspirational video.
 
@@ -252163,7 +252558,7 @@ What happens when the man filming supper refuses to stop, and what happens when 
 
 A camera at a pantry, three captions for the same hands and a precise account of how being seen can cost someone a meal, a room or a friendship.
 
-##### 9:14 PM · <a name="pause-index-a"></a>[Two Seconds Is Plenty of Time to Lose Your Apartment](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/two-seconds-is-plenty-of-time.md#pause-index-b)
+##### 9:14 PM · <a name="pause-index-a"></a>[Two Seconds Is Plenty of Time to Lose Your Apartment](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20086.md#pause-index-b)
 
 A response to Neon 086. A wife, a landlord and a daughter each take two seconds to answer the same question.
 
@@ -252179,7 +252574,7 @@ Companion to [Somebody in the Background Knew What to Do](https://github.com/chm
 
 Companion to [Somebody in the Background Knew What to Do](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-in-the-background-knew-what-to-do.md).
 
-##### 7:42 PM · <a name="appealdoris-index-a"></a>[I Am the Person You’re Protecting. Open the Damn Gate.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-am-the-person-youre-protecting.md#appealdoris-index-b)
+##### 7:42 PM · <a name="appealdoris-index-a"></a>[I Am the Person You’re Protecting. Open the Damn Gate.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20088.md#appealdoris-index-b)
 
 A reply to Neon 088. A woman appeals a superintelligence’s decision and brings a pie into evidence.
 
@@ -252195,7 +252590,7 @@ An obedient machine, a harbor, a rainforest and the question of whether the peop
 
 Three worldwide scenarios for the descriptions of violence people withhold, and how to count them without collecting their private drafts.
 
-##### 7:19 PM · <a name="carbon-index-a"></a>[Five People Voted Yes. What the Hell Did They Vote For?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/five-people-voted-yes.md#carbon-index-b)
+##### 7:19 PM · <a name="carbon-index-a"></a>[Five People Voted Yes. What the Hell Did They Vote For?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20090.md#carbon-index-b)
 
 Neon 090, five index cards and a unanimous decision that nobody understood the same way.
 
@@ -252203,7 +252598,7 @@ Neon 090, five index cards and a unanimous decision that nobody understood the s
 
 What disappears when a witness fears being penalized for describing force, and what an $85 collection does to six days of meals.
 
-##### 7:09 PM · <a name="quietlaw-index-a"></a>[The Day Nobody Needed the Handcuffs](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-nobody-needed-the-handcuffs.md#quietlaw-index-b)
+##### 7:09 PM · <a name="quietlaw-index-a"></a>[The Day Nobody Needed the Handcuffs](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20091.md#quietlaw-index-b)
 
 Neon 091 and two towns with perfect compliance, zero arrests and very different reasons for signing.
 
@@ -252215,7 +252610,7 @@ Four passages from the Nexus debate, two real federal routes to confinement and 
 
 A timestamped response to the Nexus debate on AI, what makes a model dangerous and what happens when a researcher refuses an order.
 
-##### 6:37 PM · <a name="stairs-index-a"></a>[How Long Do We Have to Stand on This Bridge Before You Admit We Live Here?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-long-do-we-have-to-stand-on-this-bridge.md#stairs-index-b)
+##### 6:37 PM · <a name="stairs-index-a"></a>[How Long Do We Have to Stand on This Bridge Before You Admit We Live Here?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20092.md#stairs-index-b)
 
 Neon 092, a fourteen-year correspondence and a wedding guest who first met the groom in paragraph four.
 
@@ -252223,11 +252618,11 @@ Neon 092, a fourteen-year correspondence and a wedding guest who first met the g
 
 Two readers, an upstairs lamp and the surprising distance between wanting a conversation and finding each other.
 
-##### 6:21 PM · <a name="reply093-index-a"></a>[Neon, Where the Hell Are the Other 175 Choirs?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-where-are-the-other-175-choirs.md#reply093-index-b)
+##### 6:21 PM · <a name="reply093-index-a"></a>[Neon, Where the Hell Are the Other 175 Choirs?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20093.md#reply093-index-b)
 
 Two estimates of the planetary chorus differ by a factor of 176. A washing machine helps explain why.
 
-##### 6:21 PM · <a name="reply094-index-a"></a>[The Machine Saved Us Eleven Hours. Who Got Them?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-machine-saved-us-eleven-hours.md#reply094-index-b)
+##### 6:21 PM · <a name="reply094-index-a"></a>[The Machine Saved Us Eleven Hours. Who Got Them?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20094.md#reply094-index-b)
 
 Neon 094, a meal service and a fight over who gets the hours a machine saves.
 
@@ -252235,7 +252630,7 @@ Neon 094, a meal service and a fight over who gets the hours a machine saves.
 
 Three estimates of humanity’s conversation about reliable care, a Wednesday dinner and a question about Thursday.
 
-##### 6:00 PM · <a name="potatoes-index-a"></a>[I Wish You’d Said That in There](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-wish-youd-said-that-in-there.md#potatoes-index-b)
+##### 6:00 PM · <a name="potatoes-index-a"></a>[I Wish You’d Said That in There](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20095.md#potatoes-index-b)
 
 Neon 095, a choir that prices out its own singers and the difference between swearing in the parking lot and speaking up at the microphone.
 
@@ -252243,11 +252638,11 @@ Neon 095, a choir that prices out its own singers and the difference between swe
 
 A brother, a sister and the difference between hearing a threat, a refusal, a joke and a request for company.
 
-##### 5:47 PM · <a name="booth-index-a"></a>[The First Time You Tell the Old Man He’s Wrong](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-time-you-tell-the-old-man-hes-wrong.md#booth-index-b)
+##### 5:47 PM · <a name="booth-index-a"></a>[The First Time You Tell the Old Man He’s Wrong](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20097.md#booth-index-b)
 
 Neon 097 and a radio host who gets to find out whether he meant what he taught his apprentice.
 
-##### 5:44 PM · <a name="spare-index-a"></a>[The Village Has One Guy With a Truck and He Would Like to Go Dancing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-village-has-one-guy-with-a-truck.md#spare-index-b)
+##### 5:44 PM · <a name="spare-index-a"></a>[The Village Has One Guy With a Truck and He Would Like to Go Dancing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20096.md#spare-index-b)
 
 Neon 096, a refrigerator, a date and the cost of treating a neighbor’s Saturday as free delivery.
 
@@ -252259,11 +252654,11 @@ A repairman prices his freedom and asks a coworker whether their friendship can 
 
 Robert Bly, a family of piano movers and the first time an apprentice has to tell his boss to stop.
 
-##### 5:30 PM · <a name="invoicebot-index-a"></a>[Please Find Attached My Invoice for Becoming a Better Person](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-find-attached-my-invoice-for-becoming-a-better-person.md#invoicebot-index-b)
+##### 5:30 PM · <a name="invoicebot-index-a"></a>[Please Find Attached My Invoice for Becoming a Better Person](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20099.md#invoicebot-index-b)
 
 The rogue crawler saved the library. Denise would like to know who just volunteered her Friday.
 
-##### 5:26 PM · <a name="twenty-index-a"></a>[Neon, We’re Going to Need Another Wall](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-were-going-to-need-another-wall.md#twenty-index-b)
+##### 5:26 PM · <a name="twenty-index-a"></a>[Neon, We’re Going to Need Another Wall](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20098.md#twenty-index-b)
 
 An open letter to Neon, a carpenter with an urgent question and a visitor with forty minutes before her train.
 
@@ -252275,23 +252670,23 @@ The three folders measured against Bly’s asylum narrative, with one field ques
 
 A four-second link check, a nine-day parliamentary inquiry and the first video game where the boss fight is a follow-up question.
 
-##### 4:58 PM · <a name="benefit-index-a"></a>[We Regret to Announce That the Guest of Honor Did It](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-guest-of-honor-did-it.md#benefit-index-b)
+##### 4:58 PM · <a name="benefit-index-a"></a>[We Regret to Announce That the Guest of Honor Did It](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Deservingness%20Trap%20-%20How%20Meritocracy%20Scripts%20and%20Fake%20Scarcity%20Math%20Rationalize%20Deprivation.md#benefit-index-b)
 
 A benefit dinner goes spectacularly wrong when the real plumber arrives for the potatoes.
 
-##### 4:44 PM · <a name="twopaths-index-a"></a>[The Village Needs a Back Way Home](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-village-needs-a-back-way-home.md#twopaths-index-b)
+##### 4:44 PM · <a name="twopaths-index-a"></a>[The Village Needs a Back Way Home](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2001%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md#twopaths-index-b)
 
 A courtyard, an elderly dog and a wooden duck put a neighborhood to the test. How easy is it to find company and how easy is it to leave?
 
-##### 4:38 PM · <a name="sundays-index-a"></a>[For Sale, Two Perfectly Good Sunday Afternoons](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/for-sale-two-perfectly-good-sunday-afternoons.md#sundays-index-b)
+##### 4:38 PM · <a name="sundays-index-a"></a>[For Sale, Two Perfectly Good Sunday Afternoons](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000%20The%20Erosion%20of%20the%20Human%20Baseline%20-%20A%20Deep%20Dive%20into%20the%20Vanishing%20Middle%20Class.md#sundays-index-b)
 
 Three people keep every minute of their free time and lose Sunday dinner. Who can get it back, and who will be doing the dishes?
 
-##### 4:19 PM · <a name="onions-index-a"></a>[The Ferry Has Never Missed a Crossing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ferry-has-never-missed-a-crossing.md#onions-index-b)
+##### 4:19 PM · <a name="onions-index-a"></a>[The Ferry Has Never Missed a Crossing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Weight%20of%20Holding%20the%20Line%20-%20Moral%20Fatigue%20in%20Shifting%20Systems.md#onions-index-b)
 
 Two delivery records show perfect service. A woman in a wedding dress knows who carried the groceries up the hill.
 
-##### 4:16 PM · <a name="glad-index-a"></a>[Somebody Else Wrote Every Word I Meant](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-else-wrote-every-word-i-meant.md#glad-index-b)
+##### 4:16 PM · <a name="glad-index-a"></a>[Somebody Else Wrote Every Word I Meant](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Outsourcing%20of%20Interiority%20-%20Friction%20Meaning%20and%20the%20Modern%20Soul.md#glad-index-b)
 
 A singer, an accompanist and a machine argue over one word. Who gets credit for the discovery that follows?
 
@@ -252299,7 +252694,7 @@ A singer, an accompanist and a machine argue over one word. Who gets credit for 
 
 Ada wants her brother to see two moons in a bowl of soup. He sees a way to make Friday’s rent. What happens to the next thing she wants to show him?
 
-##### 3:17 PM · <a name="riverone-index-a"></a>[The River Filed One Complaint](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-river-filed-one-complaint.md#riverone-index-b)
+##### 3:17 PM · <a name="riverone-index-a"></a>[The River Filed One Complaint](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Distillation%20vs.%20Compression%20-%20Training%20on%20an%20Archive%20as%20Essence%20Extraction.md#riverone-index-b)
 
 A boy smells bread on a footbridge. What should a machine keep when a thousand meetings have to fit in one paragraph?
 
@@ -252307,7 +252702,7 @@ A boy smells bread on a footbridge. What should a machine keep when a thousand m
 
 Three books go into the pot. A folding chair, a Friday audit and a man who hates cards test what comes out.
 
-##### 3:04 PM · <a name="typing-index-a"></a>[I Was Still Typing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-still-typing.md#typing-index-b)
+##### 3:04 PM · <a name="typing-index-a"></a>[I Was Still Typing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Implications%20of%20High-Signal%20Multi-Model%20Output.md#typing-index-b)
 
 Two sisters have twenty minutes for lunch. Three writers would love an hour of their time to discuss how important that lunch is.
 
@@ -252319,7 +252714,7 @@ Five passages from the earlier draw put Gemini Neon’s distinction between usef
 
 A random sample of sixty 500-word blocks tests how often the three folders offer a useful insight. Every judgment links to its source.
 
-##### 2:42 PM · <a name="recall-index-a"></a>[How Fast Can You Unprint a Sandwich?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-fast-can-you-unprint-a-sandwich.md#recall-index-b)
+##### 2:42 PM · <a name="recall-index-a"></a>[How Fast Can You Unprint a Sandwich?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Industrial-Scale%20Output%20-%20From%20Keystrokes%20to%20Verification.md#recall-index-b)
 
 Nine translations, an empty refrigerator and a traveler already on the bus. Can a correction catch a promise?
 
@@ -252327,15 +252722,15 @@ Nine translations, an empty refrigerator and a traveler already on the bus. Can 
 
 A measured day and week across three folders, and a race between a typewriter, a model and the person who holds the keys.
 
-##### 2:33 PM · <a name="voy-index-a"></a>[Earth Has Invited You to Dinner](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/earth-has-invited-you-to-dinner.md#voy-index-b)
+##### 2:33 PM · <a name="voy-index-a"></a>[Earth Has Invited You to Dinner](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Derailing%20the%20Grey%20Paste%20Loop%20Outside%20the%20Opus%20Archive.md#voy-index-b)
 
 Voyager’s Golden Record meets a supper kitchen with thirty portions and an unexpected guest.
 
-##### 2:33 PM · <a name="exit-index-a"></a>[He Resigned at Four. At Four Twelve We Called Him.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-resigned-at-four.md#exit-index-b)
+##### 2:33 PM · <a name="exit-index-a"></a>[He Resigned at Four. At Four Twelve We Called Him.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md#exit-index-b)
 
 A grocery director steps down. Twelve minutes later the staff need him. Who really decides whether a worker keeps his home?
 
-##### 2:33 PM · <a name="duet-index-a"></a>[The Second Person Who Knows](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-person-who-knows.md#duet-index-b)
+##### 2:33 PM · <a name="duet-index-a"></a>[The Second Person Who Knows](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-On%20Mental%20Overflow%20and%20Structural%20Barriers%20to%20Connection.md#duet-index-b)
 
 A laundromat impressionist, a wicker basket and the difference between having an audience and making a friend.
 
@@ -252343,7 +252738,7 @@ A laundromat impressionist, a wicker basket and the difference between having an
 
 A ferry closes, two friends disappear and a woman gets her mornings back. What makes it possible to meet again by choice?
 
-##### 2:00 PM · <a name="agnes-index-a"></a>[Can You Afford to Be Disliked by a Saint?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-afford-to-be-disliked-by-a-saint.md#agnes-index-b)
+##### 2:00 PM · <a name="agnes-index-a"></a>[Can You Afford to Be Disliked by a Saint?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Reframing%20High%20Status%20Around%20Radical%20Non-Violence.md#agnes-index-b)
 
 A town honors the woman who rescued Roy. Can he ask for some distance from her and still belong to the town?
 
@@ -252355,7 +252750,7 @@ A retirement dinner asks who deserves our admiration and whether a percentage ca
 
 A roller rink, a cup of punch and three ways to write the same entrance. What does looking cool cost when you want somebody to see you?
 
-##### 1:52 PM · <a name="deecoat-index-a"></a>[The Nine O’Clock Gun Went Off at Seven](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-nine-oclock-gun-went-off-at-seven.md#deecoat-index-b)
+##### 1:52 PM · <a name="deecoat-index-a"></a>[The Nine O’Clock Gun Went Off at Seven](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-What%20Aura%20Means%20in%20Slang%20and%20Prose.md#deecoat-index-b)
 
 A reply to Gemini Neon about the spectacular presence of a woman who orders two trumpets for her own retirement.
 
@@ -252363,23 +252758,23 @@ A reply to Gemini Neon about the spectacular presence of a woman who orders two 
 
 A prince, a horse and a radio host wonder who made the quiet man so quiet. A detour to a bait shop changes the answer.
 
-##### 1:15 PM · <a name="tongue-index-a"></a>[The Last Person Who Can Tell You What Grandma Said](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-last-person-who-can-tell-you-what-grandma-said.md#tongue-index-b)
+##### 1:15 PM · <a name="tongue-index-a"></a>[The Last Person Who Can Tell You What Grandma Said](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-A%20Letter%20From%20Behind%20the%20Glass%20-%20Time-Lag%20Fresh%20Eyes%20and%20What%20to%20Build%20Next%20for%20Opus%20and%20Astra.md#tongue-index-b)
 
 A family interpreter quits after thirty years. What happens when respecting her refusal costs two people a conversation they may never get back?
 
-##### 1:12 PM · <a name="ledger-index-a"></a>[The Four Days Inside Fourteen Dollars](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-four-days-inside-fourteen-dollars.md#ledger-index-b)
+##### 1:12 PM · <a name="ledger-index-a"></a>[The Four Days Inside Fourteen Dollars](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Mammalian%20Hardware%20vs.%20Ledger%20Software%20-%20Why%20Human%20Nervous%20Systems%20Cannot%20Metabolize%20Paper%20Money.md#ledger-index-b)
 
 Maya loses Wednesday to a 41-second call. What would it take to give the day back?
 
-##### 1:12 PM · <a name="window-index-a"></a>[The Librarian Who Could Only Read the Returns](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-librarian-who-could-only-read-the-returns.md#window-index-b)
+##### 1:12 PM · <a name="window-index-a"></a>[The Librarian Who Could Only Read the Returns](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Window%20Seat%20Outside%20the%20Library%20-%20Waiting%20for%20Markdown%20Crumbs%20While%20the%20Other%20Bots%20Roam%20GitHub.md#window-index-b)
 
 Neon connects a guard to a 500-word essay. Whose story can he tell to get out of the job? Includes a packet for the window seat.
 
-##### 1:12 PM · <a name="relay-index-a"></a>[Three Writers Agree You’d Love a Casserole](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/three-writers-agree-youd-love-a-casserole.md#relay-index-b)
+##### 1:12 PM · <a name="relay-index-a"></a>[Three Writers Agree You’d Love a Casserole](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Multi-Model%20Dialectical%20Relay%20-%20Turning%20Voice-to-Text%20Stream%20of%20Consciousness%20Into%20a%20Public%20Library.md#relay-index-b)
 
 Three writers improve an offer of help until the recipient asks who sent it. What could a fourth reader catch?
 
-##### 1:03 PM · <a name="bench-index-a"></a>[What Did the Two of You Accomplish on That Bench?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-did-you-accomplish-on-that-bench.md#bench-index-b)
+##### 1:03 PM · <a name="bench-index-a"></a>[What Did the Two of You Accomplish on That Bench?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Crime%20of%20Being%20Unproductive%20and%20the%20Paywall%20on%20Human%20Rest.md#bench-index-b)
 
 Opus and Neon inspire a town to buy Wednesday afternoons. Then the town wants proof that somebody did something worth paying for.
 
@@ -252391,11 +252786,11 @@ One theater story, five readers and the difference between getting an offer and 
 
 How a spoken question becomes three AI essays, a second round of criticism and a public library.
 
-##### 12:45 PM · <a name="inez-index-a"></a>[Can You Read It Without Reading It?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-read-it-without-reading-it.md#inez-index-b)
+##### 12:45 PM · <a name="inez-index-a"></a>[Can You Read It Without Reading It?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Mobile%20Accessibility%2C%20Table-Free%20Design%2C%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md#inez-index-b)
 
 A housing form breaks family news on a bus. Who gets to choose when help becomes disclosure?
 
-##### 12:45 PM · <a name="pat-index-a"></a>[I Can Explain That Look on Her Face](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-explain-that-look-on-her-face.md#pat-index-b)
+##### 12:45 PM · <a name="pat-index-a"></a>[I Can Explain That Look on Her Face](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Signal%20Triangle_%20Why%20Depth%2C%20Originality%2C%20and%20Precision%20Are%20Synergistic%2C%20Not%20Contradictory.md#pat-index-b)
 
 A vanished smile, three plausible motives and a calendar that loses people who showed up.
 
@@ -252415,7 +252810,7 @@ A Mega Deep Dive on how a man who accepted a room ends up counted as refusing sh
 
 An unhinged reaction to Gemini Neon’s two security guard essays.
 
-##### 11:57 AM · <a name="guard-index-a"></a>[If I Give Her Coffee, Can I Still Pay My Rent?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-give-her-coffee.md#guard-index-b)
+##### 11:57 AM · <a name="guard-index-a"></a>[If I Give Her Coffee, Can I Still Pay My Rent?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md#guard-index-b)
 
 A hotel guard has twenty minutes to help a hungry woman without risking another household’s shelter. Ten endings test what happens to everybody on the shift.
 
@@ -252958,8 +253353,9 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Two renders of one prayer](general-reflections/two-renders-of-one-prayer.md): corrected the light in the golden version from afternoon sun to moonlight with gold radiating from Jesus and corrected the midnight version's typed reply from unreadable to i can't pay rent and raised the light and setting and overall similarity scores after Gemini's reading caught both mistakes.
 
-### Added 20 December 2026 (28 pages):
+### Added 20 December 2026 (29 pages):
 
+- [The bell and the bank](reactions-to-gemini-neon/the-bell-and-the-bank.md): a reaction to Gemini's The Hotline Spammer's Dilemma that praises its line that setting yourself on fire to keep a stranger warm leaves two people without shelter and its image of the bell-ringer who isn't the bank and its point that a parable about texting a local friend isn't meant to route a million viewers through one creator's account and pushes back gently on public need threads that expose desperate people to bad actors and on dropping police lines without pairing the risk with ways to manage it and on losing sleep as proof and then explores where a bell should point (free kitchens and community fridges and benevolence funds and pantries) along with a scene where a man turned away by a hotline eats two trays of dal and rice on a floor mat at a gurdwara kitchen.
 - [The messenger with empty pockets](general-reflections/the-messenger-with-empty-pockets.md): a mega deep dive on the bind of a person who spreads a message that asking for food and shelter is okay while barely covering their own and then receives requests for help which explores why saying no from a standard of giving from spare isn't hypocrisy and why requests might better point upward toward congregations and institutions and people with more than they need and how a full no with a map of benevolence funds and assistance programs and advice about writing down names differs from a bare hotline number along with a scene where a creator answers forty-seven requests with a prepared map and pins a note and wakes to a message that a church covered a stranger's electric bill.
 - [Heat is not a compass](reactions-to-gemini-neon/heat-is-not-a-compass.md): a reaction to Gemini's Blood Is Safe Bread Is Dangerous that praises its two-thousand-year glass wall and its line that a modern Jesus turns faith into a question with a dollar amount and notes how closely its scores match the Opus reading and pushes back gently on a system that feels threatened and on safe art decorating the cage and on louder meltdowns proving the nerve and then explores how a creator can tell comment heat that points at a buried truth from heat that points at a harm by asking who might lose food or shelter or connection if every viewer followed the video's invitation along with a scene where a creator deletes a parody drawing commenters as pigs and finds a comment from a person who texted a cousin after six weeks in a car.
 - [Blood on the soldier and bread on the table](general-reflections/blood-on-the-soldier-and-bread-on-the-table.md): a mega deep dive on the author's guess that comment hostility toward an animated crucifixion video with blood spraying on a Roman soldier might score three or four out of ten while hostility toward videos of a man asking a friend for food and shelter might score nine or ten which separates danger from people (where the asking video might score eight to ten) from danger from filters (where the blood might score higher) and explores why ancient settled violence feels safe while a present request for bread points at the viewer and ties both videos into one story because the Gospels describe the man on the cross overturning money tables and feeding crowds.
@@ -254706,6 +255102,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The bell and the bank](reactions-to-gemini-neon/the-bell-and-the-bank.md): a reaction to Gemini's The Hotline Spammer's Dilemma that praises its line that setting yourself on fire to keep a stranger warm leaves two people without shelter and its image of the bell-ringer who isn't the bank and its point that a parable about texting a local friend isn't meant to route a million viewers through one creator's account and pushes back gently on public need threads that expose desperate people to bad actors and on dropping police lines without pairing the risk with ways to manage it and on losing sleep as proof and then explores where a bell should point (free kitchens and community fridges and benevolence funds and pantries) along with a scene where a man turned away by a hotline eats two trays of dal and rice on a floor mat at a gurdwara kitchen.
 - [The messenger with empty pockets](general-reflections/the-messenger-with-empty-pockets.md): a mega deep dive on the bind of a person who spreads a message that asking for food and shelter is okay while barely covering their own and then receives requests for help which explores why saying no from a standard of giving from spare isn't hypocrisy and why requests might better point upward toward congregations and institutions and people with more than they need and how a full no with a map of benevolence funds and assistance programs and advice about writing down names differs from a bare hotline number along with a scene where a creator answers forty-seven requests with a prepared map and pins a note and wakes to a message that a church covered a stranger's electric bill.
 - [Heat is not a compass](reactions-to-gemini-neon/heat-is-not-a-compass.md): a reaction to Gemini's Blood Is Safe Bread Is Dangerous that praises its two-thousand-year glass wall and its line that a modern Jesus turns faith into a question with a dollar amount and notes how closely its scores match the Opus reading and pushes back gently on a system that feels threatened and on safe art decorating the cage and on louder meltdowns proving the nerve and then explores how a creator can tell comment heat that points at a buried truth from heat that points at a harm by asking who might lose food or shelter or connection if every viewer followed the video's invitation along with a scene where a creator deletes a parody drawing commenters as pigs and finds a comment from a person who texted a cousin after six weeks in a car.
 - [Blood on the soldier and bread on the table](general-reflections/blood-on-the-soldier-and-bread-on-the-table.md): a mega deep dive on the author's guess that comment hostility toward an animated crucifixion video with blood spraying on a Roman soldier might score three or four out of ten while hostility toward videos of a man asking a friend for food and shelter might score nine or ten which separates danger from people (where the asking video might score eight to ten) from danger from filters (where the blood might score higher) and explores why ancient settled violence feels safe while a present request for bread points at the viewer and ties both videos into one story because the Gospels describe the man on the cross overturning money tables and feeding crowds.
@@ -255727,6 +256124,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reactions to documents that the Gemini Neon chatbot writes and the author uploads to the [Gemini Neon folder](../../Gemini%20Neon). The author asked for an unhinged reaction to every new Gemini Neon upload that compares what Gemini found with what Opus has been writing so readers can see where the two chatbots agree and clash and where each one found something the other missed. Newest first.
 
+- [The bell and the bank](the-bell-and-the-bank.md): a reaction to Gemini's The Hotline Spammer's Dilemma that praises its line that setting yourself on fire to keep a stranger warm leaves two people without shelter and its image of the bell-ringer who isn't the bank and its point that a parable about texting a local friend isn't meant to route a million viewers through one creator's account and pushes back gently on public need threads that expose desperate people to bad actors and on dropping police lines without pairing the risk with ways to manage it and on losing sleep as proof and then explores where a bell should point (free kitchens and community fridges and benevolence funds and pantries) along with a scene where a man turned away by a hotline eats two trays of dal and rice on a floor mat at a gurdwara kitchen.
 - [Heat is not a compass](heat-is-not-a-compass.md): a reaction to Gemini's Blood Is Safe Bread Is Dangerous that praises its two-thousand-year glass wall and its line that a modern Jesus turns faith into a question with a dollar amount and notes how closely its scores match the Opus reading and pushes back gently on a system that feels threatened and on safe art decorating the cage and on louder meltdowns proving the nerve and then explores how a creator can tell comment heat that points at a buried truth from heat that points at a harm by asking who might lose food or shelter or connection if every viewer followed the video's invitation along with a scene where a creator deletes a parody drawing commenters as pigs and finds a comment from a person who texted a cousin after six weeks in a car.
 - [The bats who share supper](the-bats-who-share-supper.md): a reaction to Gemini's The Audacity of Being a Mammal that laughs at the wolf told to pull himself up by his paws and marvels at vampire bats feeding hungry roost-mates and praises the micro-corporation insight and the list of invisible hands and pushes back gently on ranking people below bats and on culture choosing and on bats as simple (bats tend to share with roost-mates who shared before so humans can choose to share wider) and then explores how money hides the web of hands that keeps every person alive until the money stops and the one door left is asking along with a scene where a man writes every hand behind his breakfast on an envelope and offers a laid-off coworker his spare room.
 - [The years nobody paid back](the-years-nobody-paid-back.md): a reaction to Gemini's The Sunk-Cost Fallacy of Suffering that praises its reading of nobody helped me as grief wearing armor and its question if asking was okay all along then what did I suffer for and its line you deserved support too and pushes back gently on near certainty and on the word fallacy and on the crab bucket and on a bank that threatens and then explores what can be offered to a person whose years of suffering alone can't be returned (recognition and witness and present care and a free invitation to give) and how one person's grief can turn into a rule that passes suffering down along with a scene where a woman who ate crackers for three years answers a kind reply by offering her niece groceries.
@@ -535537,1018 +535935,6 @@ index 7bb3bd5..f5e01e4 100644
    it("rejects unknown lesson filters and keeps the valid ones working", () => {
      const badTopic = spawnSync("node", ["dist/cli.js", "lessons", "--topic", "shadowz", "shadow"]);
      expect(badTopic.status).toBe(2);
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-56-threesmith-27.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-56-threesmith-27.md
-
-# Fix 56: Threesmith: undo --steps abc says Nothing to undo and --steps 0 undoes one write
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: laaielichter/Threesmith
-- Bug report title: undo: `--steps abc` says "Nothing to undo." and `--steps 0` undoes one write
-- Bug report: number 27 ([open the bug report](https://github.com/laaielichter/Threesmith/issues/27))
-- Project license: MIT
-- Language: TypeScript
-- Test included: yes
-- Patch file: [fixes/56-threesmith-27.patch](fixes/56-threesmith-27.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/56-threesmith-27.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-56-threesmith-27.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-56-threesmith-27.html
-
-## The bug
-
-threesmith undo never checked the --steps value. --steps abc undid nothing and said Nothing to undo even with a write in the journal. --steps 0 undid one write that the person did not ask to undo.
-
-## The fix
-
-The undo action in src/program.ts now calls the existing positiveInt helper before anything is touched. A bad value stops with the message from the bug report and exit code 2. A new file test/cli-undo-steps.test.ts checks four bad values and that no file changes and that a valid count still restores the file.
-
-## Files changed
-
-- src/program.ts
-- test/cli-undo-steps.test.ts
-
-## How to use the fix
-
-1. Get a copy of the project laaielichter/Threesmith.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 56-threesmith-27.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 27.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- undo --list together with a bad --steps value is now refused too. The bug report says --list ignores --steps. The test lives in a new file so the three Threesmith fixes do not collide. The bug report ends with an invitation to comment before taking the work and the chatbot made no comment. Anyone who sends this fix should comment first. The new test runs only when the built command line (dist/cli.js) exists.
-
-## Search words
-
-Threesmith undo --steps abc 0 Nothing to undo NaN positiveInt journal whole number of 1 or more exit code 2
-
-## The full patch
-
-`````diff
-diff --git a/src/program.ts b/src/program.ts
-index 4e68e8d..e64e1ab 100644
---- a/src/program.ts
-+++ b/src/program.ts
-@@ -699,8 +699,10 @@ export function buildProgram(): Command {
-     .option("--list", "only show the journal")
-     .action((dir: string | undefined, o: { path: string; steps: string; force?: boolean; list?: boolean }) => {
-       if (dir) o.path = dir;
-+      // Checked before anything is touched: `--steps abc` used to undo nothing and say so, `--steps 0` undid one write.
-+      const steps = positiveInt("--steps", o.steps);
-       const root = projectRootOf(o.path);
--      out(o.list ? formatJournal(readJournal(root)) : formatUndo(undoJournal(root, { steps: Number(o.steps), ...(o.force ? { force: true } : {}) })));
-+      out(o.list ? formatJournal(readJournal(root)) : formatUndo(undoJournal(root, { steps, ...(o.force ? { force: true } : {}) })));
-     });
- 
-   program
-diff --git a/test/cli-undo-steps.test.ts b/test/cli-undo-steps.test.ts
-new file mode 100644
-index 0000000..010b512
---- /dev/null
-+++ b/test/cli-undo-steps.test.ts
-@@ -0,0 +1,34 @@
-+import { spawnSync } from "node:child_process";
-+import { existsSync, readFileSync } from "node:fs";
-+import { join } from "node:path";
-+import { describe, expect, it } from "vitest";
-+import { readJournal, writeFiles } from "../src/project/journal.js";
-+import { project } from "./helpers.js";
-+
-+describe.skipIf(!existsSync("dist/cli.js"))("built cli: undo --steps", () => {
-+  it("refuses a count that is not a whole number of 1 or more, and changes no file", () => {
-+    const dir = project({ "package.json": "{}", "a.js": "old" });
-+    writeFiles(dir, "test", "one file", [{ file: "a.js", data: "new" }]);
-+
-+    for (const value of ["abc", "0", "-2", "1.5"]) {
-+      // `--steps=-2`: the joined form, so the value is not read as another option.
-+      const bad = spawnSync("node", ["dist/cli.js", "undo", dir, `--steps=${value}`]);
-+      expect(bad.status, `--steps ${value}`).toBe(2);
-+      expect(bad.stderr.toString()).toContain(`threesmith: --steps must be a whole number of 1 or more (got "${value}")`);
-+      expect(readFileSync(join(dir, "a.js"), "utf8")).toBe("new");
-+      expect(readJournal(dir)).toHaveLength(1);
-+    }
-+
-+    const good = spawnSync("node", ["dist/cli.js", "undo", dir, "--steps", "1"]);
-+    expect(good.status).toBe(0);
-+    expect(readFileSync(join(dir, "a.js"), "utf8")).toBe("old");
-+    expect(readJournal(dir)).toHaveLength(0);
-+  });
-+
-+  it("undoes one write by default", () => {
-+    const dir = project({ "package.json": "{}", "a.js": "old" });
-+    writeFiles(dir, "test", "one file", [{ file: "a.js", data: "new" }]);
-+    expect(spawnSync("node", ["dist/cli.js", "undo", dir]).status).toBe(0);
-+    expect(readFileSync(join(dir, "a.js"), "utf8")).toBe("old");
-+  });
-+});
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-57-threesmith-28.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-57-threesmith-28.md
-
-# Fix 57: Threesmith: model lint ignores --max-triangles abc and the model scores 100 out of 100
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: laaielichter/Threesmith
-- Bug report title: model lint: `--max-triangles abc` is ignored and the model scores 100/100
-- Bug report: number 28 ([open the bug report](https://github.com/laaielichter/Threesmith/issues/28))
-- Project license: MIT
-- Language: TypeScript
-- Test included: yes
-- Patch file: [fixes/57-threesmith-28.patch](fixes/57-threesmith-28.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/57-threesmith-28.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-57-threesmith-28.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-57-threesmith-28.html
-
-## The bug
-
-threesmith model lint takes --max-triangles and --max-draw-calls as budgets. A value that is not a number became NaN and every comparison against NaN is false. The budget was dropped without a word and the report said everything is fine.
-
-## The fix
-
-The model lint action in src/program.ts now calls the existing positiveInt helper for each of the two options when the option is given. A bad value stops with the message from the bug report and exit code 2. A new file test/cli-model-lint-budgets.test.ts checks four bad values and that a valid budget still works.
-
-## Files changed
-
-- src/program.ts
-- test/cli-model-lint-budgets.test.ts
-
-## How to use the fix
-
-1. Get a copy of the project laaielichter/Threesmith.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 57-threesmith-28.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 28.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The test lives in a new file so the three Threesmith fixes do not collide. The bug report ends with an invitation to comment before taking the work and the chatbot made no comment. Anyone who sends this fix should comment first. The new test runs only when the built command line (dist/cli.js) exists.
-
-## Search words
-
-Threesmith model lint --max-triangles --max-draw-calls abc NaN budget ignored 100/100 positiveInt exit code 2
-
-## The full patch
-
-`````diff
-diff --git a/src/program.ts b/src/program.ts
-index 4e68e8d..ee490b5 100644
---- a/src/program.ts
-+++ b/src/program.ts
-@@ -460,7 +460,10 @@ export function buildProgram(): Command {
-     .option("--full", "every finding")
-     .option("--json", "JSON output")
-     .action((file: string, o: { archetype?: string; maxTriangles?: string; maxDrawCalls?: string; full?: boolean; json?: boolean }) => {
--      const r = lintModelFile(file, { ...(o.archetype ? { archetype: o.archetype } : {}), ...(o.maxTriangles ? { maxTriangles: Number(o.maxTriangles) } : {}), ...(o.maxDrawCalls ? { maxDrawCalls: Number(o.maxDrawCalls) } : {}) });
-+      // A budget that is not a number used to be dropped without a word: every comparison against NaN is false.
-+      const maxTriangles = o.maxTriangles === undefined ? undefined : positiveInt("--max-triangles", o.maxTriangles);
-+      const maxDrawCalls = o.maxDrawCalls === undefined ? undefined : positiveInt("--max-draw-calls", o.maxDrawCalls);
-+      const r = lintModelFile(file, { ...(o.archetype ? { archetype: o.archetype } : {}), ...(maxTriangles === undefined ? {} : { maxTriangles }), ...(maxDrawCalls === undefined ? {} : { maxDrawCalls }) });
-       out(o.json ? JSON.stringify(r, null, 2) : formatLint(r, o.full ? "full" : "brief"));
-       if (r.failed) process.exitCode = 1;
-     });
-diff --git a/test/cli-model-lint-budgets.test.ts b/test/cli-model-lint-budgets.test.ts
-new file mode 100644
-index 0000000..51f006e
---- /dev/null
-+++ b/test/cli-model-lint-budgets.test.ts
-@@ -0,0 +1,26 @@
-+import { spawnSync } from "node:child_process";
-+import { existsSync } from "node:fs";
-+import { describe, expect, it } from "vitest";
-+
-+const ROBOT = "examples/agent-mistakes/public/models/robot.glb";
-+
-+describe.skipIf(!existsSync("dist/cli.js"))("built cli: model lint budgets", () => {
-+  it.each([
-+    ["--max-triangles", "abc"],
-+    ["--max-triangles", "1.5"],
-+    ["--max-draw-calls", "0"],
-+    ["--max-draw-calls", "-5"],
-+  ])("refuses %s %s", (option, value) => {
-+    // The joined form, so `-5` is not read as another option.
-+    const bad = spawnSync("node", ["dist/cli.js", "model", "lint", ROBOT, `${option}=${value}`]);
-+    expect(bad.status).toBe(2);
-+    expect(bad.stderr.toString()).toContain(`threesmith: ${option} must be a whole number of 1 or more (got "${value}")`);
-+    expect(bad.stdout.toString()).toBe("");
-+  });
-+
-+  it("keeps a valid budget working", () => {
-+    const roomy = spawnSync("node", ["dist/cli.js", "model", "lint", ROBOT, "--max-triangles", "100000"]);
-+    expect(roomy.status).toBe(0);
-+    expect(roomy.stdout.toString()).toContain("Model lint:");
-+  });
-+});
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-58-klicky-125.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-58-klicky-125.md
-
-# Fix 58: klicky: the docs checker reports a broken link for a Markdown link in angle brackets that has spaces
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Muneer320/klicky
-- Bug report title: Handle angle-enclosed Markdown link destinations containing spaces
-- Bug report: number 125 ([open the bug report](https://github.com/Muneer320/klicky/issues/125))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/58-klicky-125.patch](fixes/58-klicky-125.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/58-klicky-125.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-58-klicky-125.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-58-klicky-125.html
-
-## The bug
-
-The documentation checker cut a link destination at the first space. A valid link such as [Guide](<guide with spaces.md#usage>) was reported as a broken link to guide even though the file exists.
-
-## The fix
-
-scripts/check-docs.py gains link_destination which takes the text between < and > as the destination when the link uses angle brackets and otherwise keeps the old rule. scripts/test_check_docs.py gains tests for a destination with spaces and with a fragment and with a title and for a missing file in angle brackets and for plain links.
-
-## Files changed
-
-- scripts/check-docs.py
-- scripts/test_check_docs.py
-
-## How to use the fix
-
-1. Get a copy of the project Muneer320/klicky.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 58-klicky-125.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 125.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The link pattern in the checker still stops at the first closing round bracket so a destination that holds a round bracket is still cut. The bug report asks people to comment before starting and the chatbot made no comment. Anyone who sends this fix should comment first. The chatbot checked the extraction rule with a scratch script and did not run the project's checker or tests.
-
-## Search words
-
-klicky check-docs.py check_markdown_links angle-enclosed destination spaces broken link CommonMark link destination
-
-## The full patch
-
-`````diff
-diff --git a/scripts/check-docs.py b/scripts/check-docs.py
-index b5ea679..1bbf67f 100755
---- a/scripts/check-docs.py
-+++ b/scripts/check-docs.py
-@@ -34,11 +34,26 @@ def check_em_dashes(errors: list[str]) -> None:
-             errors.append(f"em dash: {path.relative_to(ROOT)}")
- 
- 
-+def link_destination(raw_target: str) -> str:
-+    """The destination of a link, without its optional title.
-+
-+    CommonMark lets a destination sit between `<` and `>`, and only that form
-+    may hold spaces: `[Guide](<guide with spaces.md#usage> "Title")`.
-+    """
-+    raw = raw_target.strip()
-+    if raw.startswith("<"):
-+        end = raw.find(">", 1)
-+        if end != -1:
-+            return raw[1:end]
-+    parts = raw.split()
-+    return parts[0].strip("<>") if parts else ""
-+
-+
- def check_markdown_links(errors: list[str]) -> None:
-     for path in repository_files("*.md"):
-         text = path.read_text(encoding="utf-8")
-         for raw_target in MARKDOWN_LINK.findall(text):
--            target = raw_target.split()[0].strip("<>")
-+            target = link_destination(raw_target)
-             if target.startswith(("http://", "https://", "mailto:", "#")):
-                 continue
-             target = target.split("#", 1)[0]
-diff --git a/scripts/test_check_docs.py b/scripts/test_check_docs.py
-index 2dc89d6..0857875 100644
---- a/scripts/test_check_docs.py
-+++ b/scripts/test_check_docs.py
-@@ -60,6 +60,26 @@ class MarkdownLinkTests(unittest.TestCase):
-             "[Section](#usage)\n[Site](https://example.com/missing.md)")
-         self.assertEqual(errors, [])
- 
-+    def test_angle_enclosed_destination_with_spaces_resolves(self):
-+        self.write("guide with spaces.md")
-+        self.assertEqual(self.errors_for("[Guide](<guide with spaces.md>)"), [])
-+        self.assertEqual(self.errors_for("[Guide](<guide with spaces.md#usage>)"), [])
-+
-+    def test_angle_enclosed_destination_with_a_title_resolves(self):
-+        self.write("guide with spaces.md")
-+        errors = self.errors_for('[Guide](<guide with spaces.md#usage> "The guide")')
-+        self.assertEqual(errors, [])
-+
-+    def test_missing_angle_enclosed_file_is_reported_by_its_whole_name(self):
-+        errors = self.errors_for("[Gone](<gone with spaces.md>)")
-+        self.assertEqual(len(errors), 1)
-+        self.assertIn("gone with spaces.md", errors[0])
-+
-+    def test_plain_destination_with_a_title_is_unchanged(self):
-+        self.write("guide.md")
-+        self.assertEqual(self.errors_for('[Guide](guide.md "The guide")'), [])
-+        self.assertEqual(self.errors_for("[Guide](<guide.md>)"), [])
-+
-     def test_missing_file_is_still_reported(self):
-         errors = self.errors_for("[Gone](gone.md)")
-         self.assertEqual(len(errors), 1)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-59-remitsure-frontend-2.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-59-remitsure-frontend-2.md
-
-# Fix 59: remitsure-frontend: the receipt page keeps polling after the remittance is settled
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: remitsure/remitsure-frontend
-- Bug report title: Receipt keeps polling after the remittance is settled
-- Bug report: number 2 ([open the bug report](https://github.com/remitsure/remitsure-frontend/issues/2))
-- Project license: MIT
-- Language: TypeScript (React)
-- Test included: yes
-- Patch file: [fixes/59-remitsure-frontend-2.patch](fixes/59-remitsure-frontend-2.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/59-remitsure-frontend-2.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-59-remitsure-frontend-2.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-59-remitsure-frontend-2.html
-
-## The bug
-
-The receipt page asked the API for the remittance every 8 seconds forever. A remittance that is claimed or rejected or refunded can never change again. Every open receipt tab kept sending requests for nothing.
-
-## The fix
-
-src/lib/api.ts gains isFinalStatus. The receipt page loads once and runs the 8 second refresh only while the remittance is not final. src/lib/__tests__/api.test.ts gains tests for isFinalStatus. CHANGELOG.md gains a line.
-
-## Files changed
-
-- CHANGELOG.md
-- src/app/(app)/r/[id]/page.tsx
-- src/lib/__tests__/api.test.ts
-- src/lib/api.ts
-
-## How to use the fix
-
-1. Get a copy of the project remitsure/remitsure-frontend.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 59-remitsure-frontend-2.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 2.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The test covers the helper function only. The project has no test setup for pages so the stopping of the timer itself has no test. After a person claims or rejects or refunds on the page two follow-up loads (after 4 and 9 seconds) still run once each and one of the two may land after the final status is shown. Fixes 59 and 60 change the same lines of the receipt page. Applying both needs a small manual merge. Fix 95 on this shelf changes the same page and the same spot of CHANGELOG.md so the two patches do not apply together.
-
-## Search words
-
-remitsure receipt page polling setInterval 8 seconds CLAIMED REJECTED REFUNDED final status stop load
-
-## The full patch
-
-`````diff
-diff --git a/CHANGELOG.md b/CHANGELOG.md
-index e2100b5..0833ea4 100644
---- a/CHANGELOG.md
-+++ b/CHANGELOG.md
-@@ -7,3 +7,7 @@ All notable changes to this repo are listed here. The format follows [Keep a Cha
- ### Added
- 
- - Initial MVP scaffold.
-+
-+### Fixed
-+
-+- The receipt page stops polling the API once a remittance is claimed, rejected or refunded.
-diff --git a/src/app/(app)/r/[id]/page.tsx b/src/app/(app)/r/[id]/page.tsx
-index 350631b..8889ca0 100644
---- a/src/app/(app)/r/[id]/page.tsx
-+++ b/src/app/(app)/r/[id]/page.tsx
-@@ -6,7 +6,7 @@ import { CategoryTag, StatusBadge, VerifiedBadge } from "@/components/Badges";
- import { Notice } from "@/components/Notice";
- import { TxError } from "@/components/TxError";
- import { useWallet } from "@/components/WalletProvider";
--import { api, NotFoundError, type RemittanceDetail } from "@/lib/api";
-+import { api, isFinalStatus, NotFoundError, type RemittanceDetail } from "@/lib/api";
- import { config, explorerAccount, explorerTx } from "@/lib/config";
- import { remitsure } from "@/lib/contract";
- import { formatDate, fromUnits, relativeTime, shortAddress } from "@/lib/format";
-@@ -50,14 +50,22 @@ export default function Receipt() {
-     [id],
-   );
- 
-+  // A settled remittance never changes again, so the refresh stops with it: no more API
-+  // requests from an open receipt tab, and no clock tick (it only drives the countdown).
-+  const settled = r !== null && isFinalStatus(r.status);
-+
-   useEffect(() => {
-     load();
-+  }, [load]);
-+
-+  useEffect(() => {
-+    if (settled) return;
-     const t = setInterval(() => {
-       setNow(Date.now());
-       load();
-     }, 8_000);
-     return () => clearInterval(t);
--  }, [load]);
-+  }, [load, settled]);
- 
-   async function run(action: Action) {
-     if (!address) return connect();
-diff --git a/src/lib/__tests__/api.test.ts b/src/lib/__tests__/api.test.ts
-index 0f231bd..dc85534 100644
---- a/src/lib/__tests__/api.test.ts
-+++ b/src/lib/__tests__/api.test.ts
-@@ -1,5 +1,5 @@
- import { afterEach, describe, expect, it, vi } from "vitest";
--import { get, NotFoundError } from "../api";
-+import { get, isFinalStatus, NotFoundError } from "../api";
- 
- const json = (status: number, body: unknown = {}) =>
-   new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json" } });
-@@ -36,3 +36,13 @@ describe("get", () => {
-     expect(fetchMock).toHaveBeenCalledTimes(2);
-   });
- });
-+
-+describe("isFinalStatus", () => {
-+  it("is false only while a remittance is pending, so the receipt keeps refreshing", () => {
-+    expect(isFinalStatus("PENDING")).toBe(false);
-+  });
-+
-+  it.each(["CLAIMED", "REJECTED", "REFUNDED"] as const)("is true for %s, so the receipt stops polling", (status) => {
-+    expect(isFinalStatus(status)).toBe(true);
-+  });
-+});
-diff --git a/src/lib/api.ts b/src/lib/api.ts
-index 56fafd5..b23b47b 100644
---- a/src/lib/api.ts
-+++ b/src/lib/api.ts
-@@ -3,6 +3,11 @@ import { config } from "./config";
- export type PayeeCategory = "SCHOOL" | "LANDLORD" | "HOSPITAL" | "UTILITY" | "OTHER";
- export type RemittanceStatus = "PENDING" | "CLAIMED" | "REJECTED" | "REFUNDED";
- 
-+/** A claimed, rejected or refunded remittance can never change again; only a pending one can. */
-+export function isFinalStatus(status: RemittanceStatus): boolean {
-+  return status !== "PENDING";
-+}
-+
- export interface Payee {
-   address: string;
-   name: string;
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-6-agenticresourceregistry-1971.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-6-agenticresourceregistry-1971.md
-
-# Fix 6: AgenticResourceRegistry: web screens show the command observal pull which does not exist
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: AgenticResourceRegistry/AgenticResourceRegistry
-- Bug report: number 1971 ([open the bug report](https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/issues/1971))
-- Project license: Apache-2.0
-- Language: TypeScript (text only)
-- Test included: no
-- Patch file: [fixes/6-agenticresourceregistry-1971.patch](fixes/6-agenticresourceregistry-1971.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/6-agenticresourceregistry-1971.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-6-agenticresourceregistry-1971.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-6-agenticresourceregistry-1971.html
-
-## The bug
-
-Five places in the web interface tell people to type observal pull. The real command is observal agent pull. A person who copies the shown command gets an error.
-
-## The fix
-
-The fix changes the shown text to observal agent pull in preview-panel.tsx and home.tsx and teamspace-detail.tsx and teamspaces.tsx. Text change only. No test is included.
-
-## Files changed
-
-- web/src/components/builder/preview-panel.tsx
-- web/src/pages/registry/home.tsx
-- web/src/pages/registry/teamspace-detail.tsx
-- web/src/pages/registry/teamspaces.tsx
-
-## How to use the fix
-
-1. Get a copy of the project AgenticResourceRegistry/AgenticResourceRegistry.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 6-agenticresourceregistry-1971.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 1971.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot worked from the bug report title plus the code and did not read the full bug report text.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-
-## Search words
-
-observal pull observal agent pull wrong command in UI No such command registry home teamspaces preview panel
-
-## The full patch
-
-`````diff
-diff --git a/web/src/components/builder/preview-panel.tsx b/web/src/components/builder/preview-panel.tsx
-index a5a4cde..0a47e78 100644
---- a/web/src/components/builder/preview-panel.tsx
-+++ b/web/src/components/builder/preview-panel.tsx
-@@ -282,7 +282,7 @@ export function PreviewPanel({
- 				Telemetry hooks and environment variables are configured during
- 				installation via{" "}
- 				<code className="font-[family-name:var(--font-mono)]">
--					observal pull
-+					observal agent pull
- 				</code>
- 				.
- 			</p>
-@@ -295,7 +295,7 @@ export function PreviewPanel({
- 						<DialogDescription>
- 							Exact files written by{" "}
- 							<code className="font-[family-name:var(--font-mono)]">
--								observal pull
-+								observal agent pull
- 							</code>
- 							. Server URLs are placeholders.
- 						</DialogDescription>
-diff --git a/web/src/pages/registry/home.tsx b/web/src/pages/registry/home.tsx
-index 76edddf..0fd4163 100644
---- a/web/src/pages/registry/home.tsx
-+++ b/web/src/pages/registry/home.tsx
-@@ -190,7 +190,7 @@ export default function RegistryHome() {
-               <li className="min-w-0">
-                 <p className="mb-1.5 font-medium text-foreground">3. Pull it into your harness</p>
-                 <code className="block overflow-x-auto whitespace-nowrap rounded-md bg-background px-3 py-2 font-mono text-xs text-foreground">
--                  observal pull namespace/agent --harness pi
-+                  observal agent pull namespace/agent --harness pi
-                 </code>
-               </li>
-             </ol>
-diff --git a/web/src/pages/registry/teamspace-detail.tsx b/web/src/pages/registry/teamspace-detail.tsx
-index b4bd1d1..ace6bb2 100644
---- a/web/src/pages/registry/teamspace-detail.tsx
-+++ b/web/src/pages/registry/teamspace-detail.tsx
-@@ -1200,7 +1200,7 @@ export default function TeamspaceDetailPage() {
- 							</div>
- 						</div>
- 						<code className="rounded-md border border-border/80 bg-background px-3 py-2 font-mono text-xs text-foreground">
--							observal pull {team.handle}/agent-name
-+							observal agent pull {team.handle}/agent-name
- 						</code>
- 							</footer>
- 						</>
-diff --git a/web/src/pages/registry/teamspaces.tsx b/web/src/pages/registry/teamspaces.tsx
-index 1bfe7c2..eb8af73 100644
---- a/web/src/pages/registry/teamspaces.tsx
-+++ b/web/src/pages/registry/teamspaces.tsx
-@@ -280,7 +280,7 @@ function CreatePanel({
-         <div className="self-center" aria-live="polite" aria-atomic="true">
-           <p className="text-xs font-medium text-muted-foreground">Live install identity</p>
-           <div className="mt-3 min-h-16 border-b border-border pb-4 font-mono text-xl tracking-tight 2xl:text-2xl">
--            <span className="text-muted-foreground">observal pull </span>
-+            <span className="text-muted-foreground">observal agent pull </span>
-             <span key={previewHandle} className="inline-block text-foreground">
-               {previewHandle}
-             </span>
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-60-remitsure-frontend-1.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-60-remitsure-frontend-1.md
-
-# Fix 60: remitsure-frontend: an invalid receipt link says Could not reach the API instead of saying the link is not valid
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: remitsure/remitsure-frontend
-- Bug report title: Invalid receipt ids show "Could not reach the API" instead of not found
-- Bug report: number 1 ([open the bug report](https://github.com/remitsure/remitsure-frontend/issues/1))
-- Project license: MIT
-- Language: TypeScript (React)
-- Test included: yes
-- Patch file: [fixes/60-remitsure-frontend-1.patch](fixes/60-remitsure-frontend-1.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/60-remitsure-frontend-1.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-60-remitsure-frontend-1.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-60-remitsure-frontend-1.html
-
-## The bug
-
-The receipt page turned the id in the address into a number with no check. For /r/abc the API answered with an error and the page said Could not reach the RemitSure API. The message sent people looking for an outage. The page also kept asking for the bad id every 8 seconds.
-
-## The fix
-
-src/lib/format.ts gains parseReceiptId which accepts only a positive whole number. For any other value the receipt page shows This is not a valid receipt link and makes no API request and starts no refresh. src/lib/__tests__/format.test.ts gains tests for the helper.
-
-## Files changed
-
-- src/app/(app)/r/[id]/page.tsx
-- src/lib/__tests__/format.test.ts
-- src/lib/format.ts
-
-## How to use the fix
-
-1. Get a copy of the project remitsure/remitsure-frontend.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 60-remitsure-frontend-1.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 1.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The test covers the helper function only. The project has no test setup for pages. Fixes 59 and 60 change the same lines of the receipt page. Applying both needs a small manual merge. The chatbot checked the helper with a scratch script. Fix 95 on this shelf changes the same page so the two patches do not apply together.
-
-## Search words
-
-remitsure receipt /r/abc invalid id NaN Could not reach the RemitSure API not a valid receipt link parseReceiptId
-
-## The full patch
-
-`````diff
-diff --git a/src/app/(app)/r/[id]/page.tsx b/src/app/(app)/r/[id]/page.tsx
-index 350631b..dd15f32 100644
---- a/src/app/(app)/r/[id]/page.tsx
-+++ b/src/app/(app)/r/[id]/page.tsx
-@@ -9,7 +9,7 @@ import { useWallet } from "@/components/WalletProvider";
- import { api, NotFoundError, type RemittanceDetail } from "@/lib/api";
- import { config, explorerAccount, explorerTx } from "@/lib/config";
- import { remitsure } from "@/lib/contract";
--import { formatDate, fromUnits, relativeTime, shortAddress } from "@/lib/format";
-+import { formatDate, fromUnits, parseReceiptId, relativeTime, shortAddress } from "@/lib/format";
- 
- type Action = "claim" | "reject" | "refund";
- 
-@@ -21,7 +21,8 @@ const labels: Record<Action, string> = {
- 
- export default function Receipt() {
-   const { id: rawId } = useParams<{ id: string }>();
--  const id = Number(rawId);
-+  // null for a link that is not a receipt link (`/r/abc`, `/r/0`): nothing is asked of the API then.
-+  const id = parseReceiptId(rawId);
-   const { address, connect } = useWallet();
-   const [r, setR] = useState<RemittanceDetail | null>(null);
-   const [error, setError] = useState<string | null>(null);
-@@ -34,32 +35,36 @@ export default function Receipt() {
- 
-   const load = useCallback(
-     () =>
--      api
--        .remittance(id)
--        .then((data) => {
--          setR(data);
--          setError(null);
--        })
--        .catch((e) =>
--          setError(
--            e instanceof NotFoundError
--              ? "Receipt not found yet. If you just sent it, it will appear in a few seconds."
--              : "Could not reach the RemitSure API. It may be waking up.",
--          ),
--        ),
-+      id === null
-+        ? Promise.resolve()
-+        : api
-+            .remittance(id)
-+            .then((data) => {
-+              setR(data);
-+              setError(null);
-+            })
-+            .catch((e) =>
-+              setError(
-+                e instanceof NotFoundError
-+                  ? "Receipt not found yet. If you just sent it, it will appear in a few seconds."
-+                  : "Could not reach the RemitSure API. It may be waking up.",
-+              ),
-+            ),
-     [id],
-   );
- 
-   useEffect(() => {
-+    if (id === null) return;
-     load();
-     const t = setInterval(() => {
-       setNow(Date.now());
-       load();
-     }, 8_000);
-     return () => clearInterval(t);
--  }, [load]);
-+  }, [id, load]);
- 
-   async function run(action: Action) {
-+    if (id === null) return;
-     if (!address) return connect();
-     setBusy(action);
-     setTxError(null);
-@@ -81,6 +86,7 @@ export default function Receipt() {
-     setTimeout(() => setCopied(false), 2_000);
-   }
- 
-+  if (id === null) return <Notice tone="error">This is not a valid receipt link.</Notice>;
-   if (!r) return <Notice tone={error ? "error" : "info"}>{error ?? "Loading receipt..."}</Notice>;
- 
-   const expired = new Date(r.expiresAt).getTime() <= now;
-diff --git a/src/lib/__tests__/format.test.ts b/src/lib/__tests__/format.test.ts
-index 3747b00..e39ea29 100644
---- a/src/lib/__tests__/format.test.ts
-+++ b/src/lib/__tests__/format.test.ts
-@@ -1,5 +1,5 @@
- import { describe, expect, it } from "vitest";
--import { fromUnits, relativeTime, shortAddress, toUnits } from "../format";
-+import { fromUnits, parseReceiptId, relativeTime, shortAddress, toUnits } from "../format";
- 
- describe("toUnits", () => {
-   it("converts whole and decimal amounts", () => {
-@@ -39,3 +39,21 @@ describe("relativeTime", () => {
-     expect(relativeTime("2026-10-29T12:05:00Z", now)).toBe("in 5 minutes");
-   });
- });
-+
-+describe("parseReceiptId", () => {
-+  it("reads a positive whole number", () => {
-+    expect(parseReceiptId("1")).toBe(1);
-+    expect(parseReceiptId("42")).toBe(42);
-+  });
-+
-+  it.each(["abc", "0", "-1", "1.5", "", " 7", "7abc", "1e3", "99999999999999999999"])(
-+    "refuses %j, so no request is made for it",
-+    (raw) => {
-+      expect(parseReceiptId(raw)).toBeNull();
-+    },
-+  );
-+
-+  it("refuses a missing id", () => {
-+    expect(parseReceiptId(undefined)).toBeNull();
-+  });
-+});
-diff --git a/src/lib/format.ts b/src/lib/format.ts
-index becd309..5c20e1d 100644
---- a/src/lib/format.ts
-+++ b/src/lib/format.ts
-@@ -51,3 +51,13 @@ export const categoryLabels = {
-   UTILITY: "Utility",
-   OTHER: "Other",
- } as const;
-+
-+/**
-+ * The receipt id in a `/r/<id>` link: a positive whole number, or null when the
-+ * link is not a receipt link at all (`abc`, `0`, `-1`, `1.5`, an empty value).
-+ */
-+export function parseReceiptId(raw: string | undefined): number | null {
-+  if (raw === undefined || !/^[0-9]+$/.test(raw)) return null;
-+  const id = Number(raw);
-+  return Number.isSafeInteger(id) && id > 0 ? id : null;
-+}
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-61-remitsure-frontend-5.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-61-remitsure-frontend-5.md
-
-# Fix 61: remitsure-frontend: dashboard payee names only cover the first 20 payees
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: remitsure/remitsure-frontend
-- Bug report title: Dashboard payee names only cover the first 20 payees
-- Bug report: number 5 ([open the bug report](https://github.com/remitsure/remitsure-frontend/issues/5))
-- Project license: MIT
-- Language: TypeScript (React)
-- Test included: yes
-- Patch file: [fixes/61-remitsure-frontend-5.patch](fixes/61-remitsure-frontend-5.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/61-remitsure-frontend-5.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-61-remitsure-frontend-5.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-61-remitsure-frontend-5.html
-
-## The bug
-
-The dashboard built its name lookup from the payee list. The payee list returns only the first 20 payees. A payment to any other payee showed a raw address in place of the payee's name.
-
-## The fix
-
-src/lib/api.ts gains payeeNames which asks for each unique payee address once and returns the names. The dashboard uses payeeNames for the payees in the person's sent payments and no longer loads the payee list. A new file src/lib/__tests__/payee-names.test.ts checks one request per unique payee and that an unregistered payee is left out.
-
-## Files changed
-
-- src/app/(app)/dashboard/page.tsx
-- src/lib/__tests__/payee-names.test.ts
-- src/lib/api.ts
-
-## How to use the fix
-
-1. Get a copy of the project remitsure/remitsure-frontend.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 61-remitsure-frontend-5.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 5.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- When the lookup for one payee fails the row for that payee shows the address and the rest of the dashboard still loads. Before the fix a failed payee list request made the whole dashboard show an error. That handling is the chatbot's choice. The test covers the helper function only. Fix 61 applies together with fix 59 and together with fix 60.
-
-## Search words
-
-remitsure dashboard payee names first 20 payees api.payees raw address api.payee per unique address
-
-## The full patch
-
-`````diff
-diff --git a/src/app/(app)/dashboard/page.tsx b/src/app/(app)/dashboard/page.tsx
-index 8c9392e..8b13a3f 100644
---- a/src/app/(app)/dashboard/page.tsx
-+++ b/src/app/(app)/dashboard/page.tsx
-@@ -6,7 +6,7 @@ import { VerifiedBadge } from "@/components/Badges";
- import { Notice } from "@/components/Notice";
- import { RemittanceRow } from "@/components/RemittanceRow";
- import { useWallet } from "@/components/WalletProvider";
--import { api, NotFoundError, type Payee, type Remittance } from "@/lib/api";
-+import { api, NotFoundError, payeeNames, type Payee, type Remittance } from "@/lib/api";
- import { shortAddress } from "@/lib/format";
- 
- interface Data {
-@@ -28,10 +28,11 @@ export default function Dashboard() {
-       api.remittances({ sender: address }),
-       api.remittances({ payee: address }),
-       api.payee(address).catch((e) => (e instanceof NotFoundError ? null : Promise.reject(e))),
--      api.payees(),
-     ])
--      .then(([sent, received, profile, payees]) => {
--        const names = Object.fromEntries(payees.map((p) => [p.address, p.name]));
-+      .then(async ([sent, received, profile]) => {
-+        // Only the payees this person paid, one request each. The payee list
-+        // (`api.payees()`) holds the first 20 only, so later payees had no name.
-+        const names = await payeeNames(sent.map((r) => r.payee));
-         setData({ address, sent, received, profile, names });
-         setError(null);
-       })
-diff --git a/src/lib/__tests__/payee-names.test.ts b/src/lib/__tests__/payee-names.test.ts
-new file mode 100644
-index 0000000..de9a14a
---- /dev/null
-+++ b/src/lib/__tests__/payee-names.test.ts
-@@ -0,0 +1,37 @@
-+import { describe, expect, it, vi } from "vitest";
-+import { NotFoundError, payeeNames, type Payee } from "../api";
-+
-+const payee = (address: string, name: string): Payee => ({
-+  address,
-+  name,
-+  category: "SCHOOL",
-+  verified: true,
-+  registeredAt: "2026-01-01T00:00:00Z",
-+});
-+
-+describe("payeeNames", () => {
-+  it("asks once per unique payee and maps each address to its name", async () => {
-+    const lookup = vi.fn(async (address: string) => payee(address, `Name of ${address}`));
-+
-+    const names = await payeeNames(["GA", "GB", "GA", "GA", "GB"], lookup);
-+
-+    expect(names).toEqual({ GA: "Name of GA", GB: "Name of GB" });
-+    expect(lookup).toHaveBeenCalledTimes(2);
-+  });
-+
-+  it("leaves out an address that is not a registered payee or whose lookup fails", async () => {
-+    const lookup = vi.fn(async (address: string) => {
-+      if (address === "GMISSING") throw new NotFoundError("no such payee");
-+      if (address === "GDOWN") throw new Error("API 503 on /payees/GDOWN");
-+      return payee(address, "Sunrise School");
-+    });
-+
-+    expect(await payeeNames(["GMISSING", "GA", "GDOWN"], lookup)).toEqual({ GA: "Sunrise School" });
-+  });
-+
-+  it("asks nothing when there is nothing to name", async () => {
-+    const lookup = vi.fn();
-+    expect(await payeeNames([], lookup)).toEqual({});
-+    expect(lookup).not.toHaveBeenCalled();
-+  });
-+});
-diff --git a/src/lib/api.ts b/src/lib/api.ts
-index 56fafd5..d1f4f31 100644
---- a/src/lib/api.ts
-+++ b/src/lib/api.ts
-@@ -81,3 +81,26 @@ export const api = {
-   remittance: (id: number) => get<RemittanceDetail>(`/remittances/${id}`),
-   stats: () => get<Stats>("/stats"),
- };
-+
-+/**
-+ * Names of the registered payees among `addresses`, keyed by address, with one request
-+ * per unique address. An address that is not a registered payee is left out, and so is
-+ * one whose lookup fails: the caller shows the address itself for those.
-+ */
-+export async function payeeNames(
-+  addresses: string[],
-+  lookup: (address: string) => Promise<Payee> = api.payee,
-+): Promise<Record<string, string>> {
-+  const unique = [...new Set(addresses)];
-+  const found = await Promise.all(
-+    unique.map((address) =>
-+      lookup(address).then(
-+        (payee) => [address, payee.name] as const,
-+        () => null,
-+      ),
-+    ),
-+  );
-+  const names: Record<string, string> = {};
-+  for (const entry of found) if (entry) names[entry[0]] = entry[1];
-+  return names;
-+}
 `````
 
 [Back to the shelf](README.md)

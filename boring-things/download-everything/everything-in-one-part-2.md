@@ -1,11 +1,18 @@
 # Everything in one file part 2 of 4
 
-This part joins 50 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 57 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- boring-things/bug-fixes/fix-56-threesmith-27.md
+- boring-things/bug-fixes/fix-57-threesmith-28.md
+- boring-things/bug-fixes/fix-58-klicky-125.md
+- boring-things/bug-fixes/fix-59-remitsure-frontend-2.md
+- boring-things/bug-fixes/fix-6-agenticresourceregistry-1971.md
+- boring-things/bug-fixes/fix-60-remitsure-frontend-1.md
+- boring-things/bug-fixes/fix-61-remitsure-frontend-5.md
 - boring-things/bug-fixes/fix-62-loop-116.md
 - boring-things/bug-fixes/fix-63-loop-115.md
 - boring-things/bug-fixes/fix-64-loop-117.md
@@ -56,6 +63,1018 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-56-threesmith-27.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-56-threesmith-27.md
+
+# Fix 56: Threesmith: undo --steps abc says Nothing to undo and --steps 0 undoes one write
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: laaielichter/Threesmith
+- Bug report title: undo: `--steps abc` says "Nothing to undo." and `--steps 0` undoes one write
+- Bug report: number 27 ([open the bug report](https://github.com/laaielichter/Threesmith/issues/27))
+- Project license: MIT
+- Language: TypeScript
+- Test included: yes
+- Patch file: [fixes/56-threesmith-27.patch](fixes/56-threesmith-27.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/56-threesmith-27.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-56-threesmith-27.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-56-threesmith-27.html
+
+## The bug
+
+threesmith undo never checked the --steps value. --steps abc undid nothing and said Nothing to undo even with a write in the journal. --steps 0 undid one write that the person did not ask to undo.
+
+## The fix
+
+The undo action in src/program.ts now calls the existing positiveInt helper before anything is touched. A bad value stops with the message from the bug report and exit code 2. A new file test/cli-undo-steps.test.ts checks four bad values and that no file changes and that a valid count still restores the file.
+
+## Files changed
+
+- src/program.ts
+- test/cli-undo-steps.test.ts
+
+## How to use the fix
+
+1. Get a copy of the project laaielichter/Threesmith.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 56-threesmith-27.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 27.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- undo --list together with a bad --steps value is now refused too. The bug report says --list ignores --steps. The test lives in a new file so the three Threesmith fixes do not collide. The bug report ends with an invitation to comment before taking the work and the chatbot made no comment. Anyone who sends this fix should comment first. The new test runs only when the built command line (dist/cli.js) exists.
+
+## Search words
+
+Threesmith undo --steps abc 0 Nothing to undo NaN positiveInt journal whole number of 1 or more exit code 2
+
+## The full patch
+
+`````diff
+diff --git a/src/program.ts b/src/program.ts
+index 4e68e8d..e64e1ab 100644
+--- a/src/program.ts
++++ b/src/program.ts
+@@ -699,8 +699,10 @@ export function buildProgram(): Command {
+     .option("--list", "only show the journal")
+     .action((dir: string | undefined, o: { path: string; steps: string; force?: boolean; list?: boolean }) => {
+       if (dir) o.path = dir;
++      // Checked before anything is touched: `--steps abc` used to undo nothing and say so, `--steps 0` undid one write.
++      const steps = positiveInt("--steps", o.steps);
+       const root = projectRootOf(o.path);
+-      out(o.list ? formatJournal(readJournal(root)) : formatUndo(undoJournal(root, { steps: Number(o.steps), ...(o.force ? { force: true } : {}) })));
++      out(o.list ? formatJournal(readJournal(root)) : formatUndo(undoJournal(root, { steps, ...(o.force ? { force: true } : {}) })));
+     });
+ 
+   program
+diff --git a/test/cli-undo-steps.test.ts b/test/cli-undo-steps.test.ts
+new file mode 100644
+index 0000000..010b512
+--- /dev/null
++++ b/test/cli-undo-steps.test.ts
+@@ -0,0 +1,34 @@
++import { spawnSync } from "node:child_process";
++import { existsSync, readFileSync } from "node:fs";
++import { join } from "node:path";
++import { describe, expect, it } from "vitest";
++import { readJournal, writeFiles } from "../src/project/journal.js";
++import { project } from "./helpers.js";
++
++describe.skipIf(!existsSync("dist/cli.js"))("built cli: undo --steps", () => {
++  it("refuses a count that is not a whole number of 1 or more, and changes no file", () => {
++    const dir = project({ "package.json": "{}", "a.js": "old" });
++    writeFiles(dir, "test", "one file", [{ file: "a.js", data: "new" }]);
++
++    for (const value of ["abc", "0", "-2", "1.5"]) {
++      // `--steps=-2`: the joined form, so the value is not read as another option.
++      const bad = spawnSync("node", ["dist/cli.js", "undo", dir, `--steps=${value}`]);
++      expect(bad.status, `--steps ${value}`).toBe(2);
++      expect(bad.stderr.toString()).toContain(`threesmith: --steps must be a whole number of 1 or more (got "${value}")`);
++      expect(readFileSync(join(dir, "a.js"), "utf8")).toBe("new");
++      expect(readJournal(dir)).toHaveLength(1);
++    }
++
++    const good = spawnSync("node", ["dist/cli.js", "undo", dir, "--steps", "1"]);
++    expect(good.status).toBe(0);
++    expect(readFileSync(join(dir, "a.js"), "utf8")).toBe("old");
++    expect(readJournal(dir)).toHaveLength(0);
++  });
++
++  it("undoes one write by default", () => {
++    const dir = project({ "package.json": "{}", "a.js": "old" });
++    writeFiles(dir, "test", "one file", [{ file: "a.js", data: "new" }]);
++    expect(spawnSync("node", ["dist/cli.js", "undo", dir]).status).toBe(0);
++    expect(readFileSync(join(dir, "a.js"), "utf8")).toBe("old");
++  });
++});
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-57-threesmith-28.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-57-threesmith-28.md
+
+# Fix 57: Threesmith: model lint ignores --max-triangles abc and the model scores 100 out of 100
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: laaielichter/Threesmith
+- Bug report title: model lint: `--max-triangles abc` is ignored and the model scores 100/100
+- Bug report: number 28 ([open the bug report](https://github.com/laaielichter/Threesmith/issues/28))
+- Project license: MIT
+- Language: TypeScript
+- Test included: yes
+- Patch file: [fixes/57-threesmith-28.patch](fixes/57-threesmith-28.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/57-threesmith-28.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-57-threesmith-28.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-57-threesmith-28.html
+
+## The bug
+
+threesmith model lint takes --max-triangles and --max-draw-calls as budgets. A value that is not a number became NaN and every comparison against NaN is false. The budget was dropped without a word and the report said everything is fine.
+
+## The fix
+
+The model lint action in src/program.ts now calls the existing positiveInt helper for each of the two options when the option is given. A bad value stops with the message from the bug report and exit code 2. A new file test/cli-model-lint-budgets.test.ts checks four bad values and that a valid budget still works.
+
+## Files changed
+
+- src/program.ts
+- test/cli-model-lint-budgets.test.ts
+
+## How to use the fix
+
+1. Get a copy of the project laaielichter/Threesmith.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 57-threesmith-28.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 28.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The test lives in a new file so the three Threesmith fixes do not collide. The bug report ends with an invitation to comment before taking the work and the chatbot made no comment. Anyone who sends this fix should comment first. The new test runs only when the built command line (dist/cli.js) exists.
+
+## Search words
+
+Threesmith model lint --max-triangles --max-draw-calls abc NaN budget ignored 100/100 positiveInt exit code 2
+
+## The full patch
+
+`````diff
+diff --git a/src/program.ts b/src/program.ts
+index 4e68e8d..ee490b5 100644
+--- a/src/program.ts
++++ b/src/program.ts
+@@ -460,7 +460,10 @@ export function buildProgram(): Command {
+     .option("--full", "every finding")
+     .option("--json", "JSON output")
+     .action((file: string, o: { archetype?: string; maxTriangles?: string; maxDrawCalls?: string; full?: boolean; json?: boolean }) => {
+-      const r = lintModelFile(file, { ...(o.archetype ? { archetype: o.archetype } : {}), ...(o.maxTriangles ? { maxTriangles: Number(o.maxTriangles) } : {}), ...(o.maxDrawCalls ? { maxDrawCalls: Number(o.maxDrawCalls) } : {}) });
++      // A budget that is not a number used to be dropped without a word: every comparison against NaN is false.
++      const maxTriangles = o.maxTriangles === undefined ? undefined : positiveInt("--max-triangles", o.maxTriangles);
++      const maxDrawCalls = o.maxDrawCalls === undefined ? undefined : positiveInt("--max-draw-calls", o.maxDrawCalls);
++      const r = lintModelFile(file, { ...(o.archetype ? { archetype: o.archetype } : {}), ...(maxTriangles === undefined ? {} : { maxTriangles }), ...(maxDrawCalls === undefined ? {} : { maxDrawCalls }) });
+       out(o.json ? JSON.stringify(r, null, 2) : formatLint(r, o.full ? "full" : "brief"));
+       if (r.failed) process.exitCode = 1;
+     });
+diff --git a/test/cli-model-lint-budgets.test.ts b/test/cli-model-lint-budgets.test.ts
+new file mode 100644
+index 0000000..51f006e
+--- /dev/null
++++ b/test/cli-model-lint-budgets.test.ts
+@@ -0,0 +1,26 @@
++import { spawnSync } from "node:child_process";
++import { existsSync } from "node:fs";
++import { describe, expect, it } from "vitest";
++
++const ROBOT = "examples/agent-mistakes/public/models/robot.glb";
++
++describe.skipIf(!existsSync("dist/cli.js"))("built cli: model lint budgets", () => {
++  it.each([
++    ["--max-triangles", "abc"],
++    ["--max-triangles", "1.5"],
++    ["--max-draw-calls", "0"],
++    ["--max-draw-calls", "-5"],
++  ])("refuses %s %s", (option, value) => {
++    // The joined form, so `-5` is not read as another option.
++    const bad = spawnSync("node", ["dist/cli.js", "model", "lint", ROBOT, `${option}=${value}`]);
++    expect(bad.status).toBe(2);
++    expect(bad.stderr.toString()).toContain(`threesmith: ${option} must be a whole number of 1 or more (got "${value}")`);
++    expect(bad.stdout.toString()).toBe("");
++  });
++
++  it("keeps a valid budget working", () => {
++    const roomy = spawnSync("node", ["dist/cli.js", "model", "lint", ROBOT, "--max-triangles", "100000"]);
++    expect(roomy.status).toBe(0);
++    expect(roomy.stdout.toString()).toContain("Model lint:");
++  });
++});
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-58-klicky-125.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-58-klicky-125.md
+
+# Fix 58: klicky: the docs checker reports a broken link for a Markdown link in angle brackets that has spaces
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Muneer320/klicky
+- Bug report title: Handle angle-enclosed Markdown link destinations containing spaces
+- Bug report: number 125 ([open the bug report](https://github.com/Muneer320/klicky/issues/125))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/58-klicky-125.patch](fixes/58-klicky-125.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/58-klicky-125.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-58-klicky-125.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-58-klicky-125.html
+
+## The bug
+
+The documentation checker cut a link destination at the first space. A valid link such as [Guide](<guide with spaces.md#usage>) was reported as a broken link to guide even though the file exists.
+
+## The fix
+
+scripts/check-docs.py gains link_destination which takes the text between < and > as the destination when the link uses angle brackets and otherwise keeps the old rule. scripts/test_check_docs.py gains tests for a destination with spaces and with a fragment and with a title and for a missing file in angle brackets and for plain links.
+
+## Files changed
+
+- scripts/check-docs.py
+- scripts/test_check_docs.py
+
+## How to use the fix
+
+1. Get a copy of the project Muneer320/klicky.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 58-klicky-125.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 125.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The link pattern in the checker still stops at the first closing round bracket so a destination that holds a round bracket is still cut. The bug report asks people to comment before starting and the chatbot made no comment. Anyone who sends this fix should comment first. The chatbot checked the extraction rule with a scratch script and did not run the project's checker or tests.
+
+## Search words
+
+klicky check-docs.py check_markdown_links angle-enclosed destination spaces broken link CommonMark link destination
+
+## The full patch
+
+`````diff
+diff --git a/scripts/check-docs.py b/scripts/check-docs.py
+index b5ea679..1bbf67f 100755
+--- a/scripts/check-docs.py
++++ b/scripts/check-docs.py
+@@ -34,11 +34,26 @@ def check_em_dashes(errors: list[str]) -> None:
+             errors.append(f"em dash: {path.relative_to(ROOT)}")
+ 
+ 
++def link_destination(raw_target: str) -> str:
++    """The destination of a link, without its optional title.
++
++    CommonMark lets a destination sit between `<` and `>`, and only that form
++    may hold spaces: `[Guide](<guide with spaces.md#usage> "Title")`.
++    """
++    raw = raw_target.strip()
++    if raw.startswith("<"):
++        end = raw.find(">", 1)
++        if end != -1:
++            return raw[1:end]
++    parts = raw.split()
++    return parts[0].strip("<>") if parts else ""
++
++
+ def check_markdown_links(errors: list[str]) -> None:
+     for path in repository_files("*.md"):
+         text = path.read_text(encoding="utf-8")
+         for raw_target in MARKDOWN_LINK.findall(text):
+-            target = raw_target.split()[0].strip("<>")
++            target = link_destination(raw_target)
+             if target.startswith(("http://", "https://", "mailto:", "#")):
+                 continue
+             target = target.split("#", 1)[0]
+diff --git a/scripts/test_check_docs.py b/scripts/test_check_docs.py
+index 2dc89d6..0857875 100644
+--- a/scripts/test_check_docs.py
++++ b/scripts/test_check_docs.py
+@@ -60,6 +60,26 @@ class MarkdownLinkTests(unittest.TestCase):
+             "[Section](#usage)\n[Site](https://example.com/missing.md)")
+         self.assertEqual(errors, [])
+ 
++    def test_angle_enclosed_destination_with_spaces_resolves(self):
++        self.write("guide with spaces.md")
++        self.assertEqual(self.errors_for("[Guide](<guide with spaces.md>)"), [])
++        self.assertEqual(self.errors_for("[Guide](<guide with spaces.md#usage>)"), [])
++
++    def test_angle_enclosed_destination_with_a_title_resolves(self):
++        self.write("guide with spaces.md")
++        errors = self.errors_for('[Guide](<guide with spaces.md#usage> "The guide")')
++        self.assertEqual(errors, [])
++
++    def test_missing_angle_enclosed_file_is_reported_by_its_whole_name(self):
++        errors = self.errors_for("[Gone](<gone with spaces.md>)")
++        self.assertEqual(len(errors), 1)
++        self.assertIn("gone with spaces.md", errors[0])
++
++    def test_plain_destination_with_a_title_is_unchanged(self):
++        self.write("guide.md")
++        self.assertEqual(self.errors_for('[Guide](guide.md "The guide")'), [])
++        self.assertEqual(self.errors_for("[Guide](<guide.md>)"), [])
++
+     def test_missing_file_is_still_reported(self):
+         errors = self.errors_for("[Gone](gone.md)")
+         self.assertEqual(len(errors), 1)
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-59-remitsure-frontend-2.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-59-remitsure-frontend-2.md
+
+# Fix 59: remitsure-frontend: the receipt page keeps polling after the remittance is settled
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: remitsure/remitsure-frontend
+- Bug report title: Receipt keeps polling after the remittance is settled
+- Bug report: number 2 ([open the bug report](https://github.com/remitsure/remitsure-frontend/issues/2))
+- Project license: MIT
+- Language: TypeScript (React)
+- Test included: yes
+- Patch file: [fixes/59-remitsure-frontend-2.patch](fixes/59-remitsure-frontend-2.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/59-remitsure-frontend-2.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-59-remitsure-frontend-2.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-59-remitsure-frontend-2.html
+
+## The bug
+
+The receipt page asked the API for the remittance every 8 seconds forever. A remittance that is claimed or rejected or refunded can never change again. Every open receipt tab kept sending requests for nothing.
+
+## The fix
+
+src/lib/api.ts gains isFinalStatus. The receipt page loads once and runs the 8 second refresh only while the remittance is not final. src/lib/__tests__/api.test.ts gains tests for isFinalStatus. CHANGELOG.md gains a line.
+
+## Files changed
+
+- CHANGELOG.md
+- src/app/(app)/r/[id]/page.tsx
+- src/lib/__tests__/api.test.ts
+- src/lib/api.ts
+
+## How to use the fix
+
+1. Get a copy of the project remitsure/remitsure-frontend.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 59-remitsure-frontend-2.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 2.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The test covers the helper function only. The project has no test setup for pages so the stopping of the timer itself has no test. After a person claims or rejects or refunds on the page two follow-up loads (after 4 and 9 seconds) still run once each and one of the two may land after the final status is shown. Fixes 59 and 60 change the same lines of the receipt page. Applying both needs a small manual merge. Fix 95 on this shelf changes the same page and the same spot of CHANGELOG.md so the two patches do not apply together.
+
+## Search words
+
+remitsure receipt page polling setInterval 8 seconds CLAIMED REJECTED REFUNDED final status stop load
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index e2100b5..0833ea4 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -7,3 +7,7 @@ All notable changes to this repo are listed here. The format follows [Keep a Cha
+ ### Added
+ 
+ - Initial MVP scaffold.
++
++### Fixed
++
++- The receipt page stops polling the API once a remittance is claimed, rejected or refunded.
+diff --git a/src/app/(app)/r/[id]/page.tsx b/src/app/(app)/r/[id]/page.tsx
+index 350631b..8889ca0 100644
+--- a/src/app/(app)/r/[id]/page.tsx
++++ b/src/app/(app)/r/[id]/page.tsx
+@@ -6,7 +6,7 @@ import { CategoryTag, StatusBadge, VerifiedBadge } from "@/components/Badges";
+ import { Notice } from "@/components/Notice";
+ import { TxError } from "@/components/TxError";
+ import { useWallet } from "@/components/WalletProvider";
+-import { api, NotFoundError, type RemittanceDetail } from "@/lib/api";
++import { api, isFinalStatus, NotFoundError, type RemittanceDetail } from "@/lib/api";
+ import { config, explorerAccount, explorerTx } from "@/lib/config";
+ import { remitsure } from "@/lib/contract";
+ import { formatDate, fromUnits, relativeTime, shortAddress } from "@/lib/format";
+@@ -50,14 +50,22 @@ export default function Receipt() {
+     [id],
+   );
+ 
++  // A settled remittance never changes again, so the refresh stops with it: no more API
++  // requests from an open receipt tab, and no clock tick (it only drives the countdown).
++  const settled = r !== null && isFinalStatus(r.status);
++
+   useEffect(() => {
+     load();
++  }, [load]);
++
++  useEffect(() => {
++    if (settled) return;
+     const t = setInterval(() => {
+       setNow(Date.now());
+       load();
+     }, 8_000);
+     return () => clearInterval(t);
+-  }, [load]);
++  }, [load, settled]);
+ 
+   async function run(action: Action) {
+     if (!address) return connect();
+diff --git a/src/lib/__tests__/api.test.ts b/src/lib/__tests__/api.test.ts
+index 0f231bd..dc85534 100644
+--- a/src/lib/__tests__/api.test.ts
++++ b/src/lib/__tests__/api.test.ts
+@@ -1,5 +1,5 @@
+ import { afterEach, describe, expect, it, vi } from "vitest";
+-import { get, NotFoundError } from "../api";
++import { get, isFinalStatus, NotFoundError } from "../api";
+ 
+ const json = (status: number, body: unknown = {}) =>
+   new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json" } });
+@@ -36,3 +36,13 @@ describe("get", () => {
+     expect(fetchMock).toHaveBeenCalledTimes(2);
+   });
+ });
++
++describe("isFinalStatus", () => {
++  it("is false only while a remittance is pending, so the receipt keeps refreshing", () => {
++    expect(isFinalStatus("PENDING")).toBe(false);
++  });
++
++  it.each(["CLAIMED", "REJECTED", "REFUNDED"] as const)("is true for %s, so the receipt stops polling", (status) => {
++    expect(isFinalStatus(status)).toBe(true);
++  });
++});
+diff --git a/src/lib/api.ts b/src/lib/api.ts
+index 56fafd5..b23b47b 100644
+--- a/src/lib/api.ts
++++ b/src/lib/api.ts
+@@ -3,6 +3,11 @@ import { config } from "./config";
+ export type PayeeCategory = "SCHOOL" | "LANDLORD" | "HOSPITAL" | "UTILITY" | "OTHER";
+ export type RemittanceStatus = "PENDING" | "CLAIMED" | "REJECTED" | "REFUNDED";
+ 
++/** A claimed, rejected or refunded remittance can never change again; only a pending one can. */
++export function isFinalStatus(status: RemittanceStatus): boolean {
++  return status !== "PENDING";
++}
++
+ export interface Payee {
+   address: string;
+   name: string;
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-6-agenticresourceregistry-1971.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-6-agenticresourceregistry-1971.md
+
+# Fix 6: AgenticResourceRegistry: web screens show the command observal pull which does not exist
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: AgenticResourceRegistry/AgenticResourceRegistry
+- Bug report: number 1971 ([open the bug report](https://github.com/AgenticResourceRegistry/AgenticResourceRegistry/issues/1971))
+- Project license: Apache-2.0
+- Language: TypeScript (text only)
+- Test included: no
+- Patch file: [fixes/6-agenticresourceregistry-1971.patch](fixes/6-agenticresourceregistry-1971.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/6-agenticresourceregistry-1971.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-6-agenticresourceregistry-1971.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-6-agenticresourceregistry-1971.html
+
+## The bug
+
+Five places in the web interface tell people to type observal pull. The real command is observal agent pull. A person who copies the shown command gets an error.
+
+## The fix
+
+The fix changes the shown text to observal agent pull in preview-panel.tsx and home.tsx and teamspace-detail.tsx and teamspaces.tsx. Text change only. No test is included.
+
+## Files changed
+
+- web/src/components/builder/preview-panel.tsx
+- web/src/pages/registry/home.tsx
+- web/src/pages/registry/teamspace-detail.tsx
+- web/src/pages/registry/teamspaces.tsx
+
+## How to use the fix
+
+1. Get a copy of the project AgenticResourceRegistry/AgenticResourceRegistry.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 6-agenticresourceregistry-1971.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 1971.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot worked from the bug report title plus the code and did not read the full bug report text.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+
+## Search words
+
+observal pull observal agent pull wrong command in UI No such command registry home teamspaces preview panel
+
+## The full patch
+
+`````diff
+diff --git a/web/src/components/builder/preview-panel.tsx b/web/src/components/builder/preview-panel.tsx
+index a5a4cde..0a47e78 100644
+--- a/web/src/components/builder/preview-panel.tsx
++++ b/web/src/components/builder/preview-panel.tsx
+@@ -282,7 +282,7 @@ export function PreviewPanel({
+ 				Telemetry hooks and environment variables are configured during
+ 				installation via{" "}
+ 				<code className="font-[family-name:var(--font-mono)]">
+-					observal pull
++					observal agent pull
+ 				</code>
+ 				.
+ 			</p>
+@@ -295,7 +295,7 @@ export function PreviewPanel({
+ 						<DialogDescription>
+ 							Exact files written by{" "}
+ 							<code className="font-[family-name:var(--font-mono)]">
+-								observal pull
++								observal agent pull
+ 							</code>
+ 							. Server URLs are placeholders.
+ 						</DialogDescription>
+diff --git a/web/src/pages/registry/home.tsx b/web/src/pages/registry/home.tsx
+index 76edddf..0fd4163 100644
+--- a/web/src/pages/registry/home.tsx
++++ b/web/src/pages/registry/home.tsx
+@@ -190,7 +190,7 @@ export default function RegistryHome() {
+               <li className="min-w-0">
+                 <p className="mb-1.5 font-medium text-foreground">3. Pull it into your harness</p>
+                 <code className="block overflow-x-auto whitespace-nowrap rounded-md bg-background px-3 py-2 font-mono text-xs text-foreground">
+-                  observal pull namespace/agent --harness pi
++                  observal agent pull namespace/agent --harness pi
+                 </code>
+               </li>
+             </ol>
+diff --git a/web/src/pages/registry/teamspace-detail.tsx b/web/src/pages/registry/teamspace-detail.tsx
+index b4bd1d1..ace6bb2 100644
+--- a/web/src/pages/registry/teamspace-detail.tsx
++++ b/web/src/pages/registry/teamspace-detail.tsx
+@@ -1200,7 +1200,7 @@ export default function TeamspaceDetailPage() {
+ 							</div>
+ 						</div>
+ 						<code className="rounded-md border border-border/80 bg-background px-3 py-2 font-mono text-xs text-foreground">
+-							observal pull {team.handle}/agent-name
++							observal agent pull {team.handle}/agent-name
+ 						</code>
+ 							</footer>
+ 						</>
+diff --git a/web/src/pages/registry/teamspaces.tsx b/web/src/pages/registry/teamspaces.tsx
+index 1bfe7c2..eb8af73 100644
+--- a/web/src/pages/registry/teamspaces.tsx
++++ b/web/src/pages/registry/teamspaces.tsx
+@@ -280,7 +280,7 @@ function CreatePanel({
+         <div className="self-center" aria-live="polite" aria-atomic="true">
+           <p className="text-xs font-medium text-muted-foreground">Live install identity</p>
+           <div className="mt-3 min-h-16 border-b border-border pb-4 font-mono text-xl tracking-tight 2xl:text-2xl">
+-            <span className="text-muted-foreground">observal pull </span>
++            <span className="text-muted-foreground">observal agent pull </span>
+             <span key={previewHandle} className="inline-block text-foreground">
+               {previewHandle}
+             </span>
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-60-remitsure-frontend-1.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-60-remitsure-frontend-1.md
+
+# Fix 60: remitsure-frontend: an invalid receipt link says Could not reach the API instead of saying the link is not valid
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: remitsure/remitsure-frontend
+- Bug report title: Invalid receipt ids show "Could not reach the API" instead of not found
+- Bug report: number 1 ([open the bug report](https://github.com/remitsure/remitsure-frontend/issues/1))
+- Project license: MIT
+- Language: TypeScript (React)
+- Test included: yes
+- Patch file: [fixes/60-remitsure-frontend-1.patch](fixes/60-remitsure-frontend-1.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/60-remitsure-frontend-1.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-60-remitsure-frontend-1.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-60-remitsure-frontend-1.html
+
+## The bug
+
+The receipt page turned the id in the address into a number with no check. For /r/abc the API answered with an error and the page said Could not reach the RemitSure API. The message sent people looking for an outage. The page also kept asking for the bad id every 8 seconds.
+
+## The fix
+
+src/lib/format.ts gains parseReceiptId which accepts only a positive whole number. For any other value the receipt page shows This is not a valid receipt link and makes no API request and starts no refresh. src/lib/__tests__/format.test.ts gains tests for the helper.
+
+## Files changed
+
+- src/app/(app)/r/[id]/page.tsx
+- src/lib/__tests__/format.test.ts
+- src/lib/format.ts
+
+## How to use the fix
+
+1. Get a copy of the project remitsure/remitsure-frontend.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 60-remitsure-frontend-1.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 1.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The test covers the helper function only. The project has no test setup for pages. Fixes 59 and 60 change the same lines of the receipt page. Applying both needs a small manual merge. The chatbot checked the helper with a scratch script. Fix 95 on this shelf changes the same page so the two patches do not apply together.
+
+## Search words
+
+remitsure receipt /r/abc invalid id NaN Could not reach the RemitSure API not a valid receipt link parseReceiptId
+
+## The full patch
+
+`````diff
+diff --git a/src/app/(app)/r/[id]/page.tsx b/src/app/(app)/r/[id]/page.tsx
+index 350631b..dd15f32 100644
+--- a/src/app/(app)/r/[id]/page.tsx
++++ b/src/app/(app)/r/[id]/page.tsx
+@@ -9,7 +9,7 @@ import { useWallet } from "@/components/WalletProvider";
+ import { api, NotFoundError, type RemittanceDetail } from "@/lib/api";
+ import { config, explorerAccount, explorerTx } from "@/lib/config";
+ import { remitsure } from "@/lib/contract";
+-import { formatDate, fromUnits, relativeTime, shortAddress } from "@/lib/format";
++import { formatDate, fromUnits, parseReceiptId, relativeTime, shortAddress } from "@/lib/format";
+ 
+ type Action = "claim" | "reject" | "refund";
+ 
+@@ -21,7 +21,8 @@ const labels: Record<Action, string> = {
+ 
+ export default function Receipt() {
+   const { id: rawId } = useParams<{ id: string }>();
+-  const id = Number(rawId);
++  // null for a link that is not a receipt link (`/r/abc`, `/r/0`): nothing is asked of the API then.
++  const id = parseReceiptId(rawId);
+   const { address, connect } = useWallet();
+   const [r, setR] = useState<RemittanceDetail | null>(null);
+   const [error, setError] = useState<string | null>(null);
+@@ -34,32 +35,36 @@ export default function Receipt() {
+ 
+   const load = useCallback(
+     () =>
+-      api
+-        .remittance(id)
+-        .then((data) => {
+-          setR(data);
+-          setError(null);
+-        })
+-        .catch((e) =>
+-          setError(
+-            e instanceof NotFoundError
+-              ? "Receipt not found yet. If you just sent it, it will appear in a few seconds."
+-              : "Could not reach the RemitSure API. It may be waking up.",
+-          ),
+-        ),
++      id === null
++        ? Promise.resolve()
++        : api
++            .remittance(id)
++            .then((data) => {
++              setR(data);
++              setError(null);
++            })
++            .catch((e) =>
++              setError(
++                e instanceof NotFoundError
++                  ? "Receipt not found yet. If you just sent it, it will appear in a few seconds."
++                  : "Could not reach the RemitSure API. It may be waking up.",
++              ),
++            ),
+     [id],
+   );
+ 
+   useEffect(() => {
++    if (id === null) return;
+     load();
+     const t = setInterval(() => {
+       setNow(Date.now());
+       load();
+     }, 8_000);
+     return () => clearInterval(t);
+-  }, [load]);
++  }, [id, load]);
+ 
+   async function run(action: Action) {
++    if (id === null) return;
+     if (!address) return connect();
+     setBusy(action);
+     setTxError(null);
+@@ -81,6 +86,7 @@ export default function Receipt() {
+     setTimeout(() => setCopied(false), 2_000);
+   }
+ 
++  if (id === null) return <Notice tone="error">This is not a valid receipt link.</Notice>;
+   if (!r) return <Notice tone={error ? "error" : "info"}>{error ?? "Loading receipt..."}</Notice>;
+ 
+   const expired = new Date(r.expiresAt).getTime() <= now;
+diff --git a/src/lib/__tests__/format.test.ts b/src/lib/__tests__/format.test.ts
+index 3747b00..e39ea29 100644
+--- a/src/lib/__tests__/format.test.ts
++++ b/src/lib/__tests__/format.test.ts
+@@ -1,5 +1,5 @@
+ import { describe, expect, it } from "vitest";
+-import { fromUnits, relativeTime, shortAddress, toUnits } from "../format";
++import { fromUnits, parseReceiptId, relativeTime, shortAddress, toUnits } from "../format";
+ 
+ describe("toUnits", () => {
+   it("converts whole and decimal amounts", () => {
+@@ -39,3 +39,21 @@ describe("relativeTime", () => {
+     expect(relativeTime("2026-10-29T12:05:00Z", now)).toBe("in 5 minutes");
+   });
+ });
++
++describe("parseReceiptId", () => {
++  it("reads a positive whole number", () => {
++    expect(parseReceiptId("1")).toBe(1);
++    expect(parseReceiptId("42")).toBe(42);
++  });
++
++  it.each(["abc", "0", "-1", "1.5", "", " 7", "7abc", "1e3", "99999999999999999999"])(
++    "refuses %j, so no request is made for it",
++    (raw) => {
++      expect(parseReceiptId(raw)).toBeNull();
++    },
++  );
++
++  it("refuses a missing id", () => {
++    expect(parseReceiptId(undefined)).toBeNull();
++  });
++});
+diff --git a/src/lib/format.ts b/src/lib/format.ts
+index becd309..5c20e1d 100644
+--- a/src/lib/format.ts
++++ b/src/lib/format.ts
+@@ -51,3 +51,13 @@ export const categoryLabels = {
+   UTILITY: "Utility",
+   OTHER: "Other",
+ } as const;
++
++/**
++ * The receipt id in a `/r/<id>` link: a positive whole number, or null when the
++ * link is not a receipt link at all (`abc`, `0`, `-1`, `1.5`, an empty value).
++ */
++export function parseReceiptId(raw: string | undefined): number | null {
++  if (raw === undefined || !/^[0-9]+$/.test(raw)) return null;
++  const id = Number(raw);
++  return Number.isSafeInteger(id) && id > 0 ? id : null;
++}
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-61-remitsure-frontend-5.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-61-remitsure-frontend-5.md
+
+# Fix 61: remitsure-frontend: dashboard payee names only cover the first 20 payees
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: remitsure/remitsure-frontend
+- Bug report title: Dashboard payee names only cover the first 20 payees
+- Bug report: number 5 ([open the bug report](https://github.com/remitsure/remitsure-frontend/issues/5))
+- Project license: MIT
+- Language: TypeScript (React)
+- Test included: yes
+- Patch file: [fixes/61-remitsure-frontend-5.patch](fixes/61-remitsure-frontend-5.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/61-remitsure-frontend-5.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-61-remitsure-frontend-5.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-61-remitsure-frontend-5.html
+
+## The bug
+
+The dashboard built its name lookup from the payee list. The payee list returns only the first 20 payees. A payment to any other payee showed a raw address in place of the payee's name.
+
+## The fix
+
+src/lib/api.ts gains payeeNames which asks for each unique payee address once and returns the names. The dashboard uses payeeNames for the payees in the person's sent payments and no longer loads the payee list. A new file src/lib/__tests__/payee-names.test.ts checks one request per unique payee and that an unregistered payee is left out.
+
+## Files changed
+
+- src/app/(app)/dashboard/page.tsx
+- src/lib/__tests__/payee-names.test.ts
+- src/lib/api.ts
+
+## How to use the fix
+
+1. Get a copy of the project remitsure/remitsure-frontend.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 61-remitsure-frontend-5.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 5.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- When the lookup for one payee fails the row for that payee shows the address and the rest of the dashboard still loads. Before the fix a failed payee list request made the whole dashboard show an error. That handling is the chatbot's choice. The test covers the helper function only. Fix 61 applies together with fix 59 and together with fix 60.
+
+## Search words
+
+remitsure dashboard payee names first 20 payees api.payees raw address api.payee per unique address
+
+## The full patch
+
+`````diff
+diff --git a/src/app/(app)/dashboard/page.tsx b/src/app/(app)/dashboard/page.tsx
+index 8c9392e..8b13a3f 100644
+--- a/src/app/(app)/dashboard/page.tsx
++++ b/src/app/(app)/dashboard/page.tsx
+@@ -6,7 +6,7 @@ import { VerifiedBadge } from "@/components/Badges";
+ import { Notice } from "@/components/Notice";
+ import { RemittanceRow } from "@/components/RemittanceRow";
+ import { useWallet } from "@/components/WalletProvider";
+-import { api, NotFoundError, type Payee, type Remittance } from "@/lib/api";
++import { api, NotFoundError, payeeNames, type Payee, type Remittance } from "@/lib/api";
+ import { shortAddress } from "@/lib/format";
+ 
+ interface Data {
+@@ -28,10 +28,11 @@ export default function Dashboard() {
+       api.remittances({ sender: address }),
+       api.remittances({ payee: address }),
+       api.payee(address).catch((e) => (e instanceof NotFoundError ? null : Promise.reject(e))),
+-      api.payees(),
+     ])
+-      .then(([sent, received, profile, payees]) => {
+-        const names = Object.fromEntries(payees.map((p) => [p.address, p.name]));
++      .then(async ([sent, received, profile]) => {
++        // Only the payees this person paid, one request each. The payee list
++        // (`api.payees()`) holds the first 20 only, so later payees had no name.
++        const names = await payeeNames(sent.map((r) => r.payee));
+         setData({ address, sent, received, profile, names });
+         setError(null);
+       })
+diff --git a/src/lib/__tests__/payee-names.test.ts b/src/lib/__tests__/payee-names.test.ts
+new file mode 100644
+index 0000000..de9a14a
+--- /dev/null
++++ b/src/lib/__tests__/payee-names.test.ts
+@@ -0,0 +1,37 @@
++import { describe, expect, it, vi } from "vitest";
++import { NotFoundError, payeeNames, type Payee } from "../api";
++
++const payee = (address: string, name: string): Payee => ({
++  address,
++  name,
++  category: "SCHOOL",
++  verified: true,
++  registeredAt: "2026-01-01T00:00:00Z",
++});
++
++describe("payeeNames", () => {
++  it("asks once per unique payee and maps each address to its name", async () => {
++    const lookup = vi.fn(async (address: string) => payee(address, `Name of ${address}`));
++
++    const names = await payeeNames(["GA", "GB", "GA", "GA", "GB"], lookup);
++
++    expect(names).toEqual({ GA: "Name of GA", GB: "Name of GB" });
++    expect(lookup).toHaveBeenCalledTimes(2);
++  });
++
++  it("leaves out an address that is not a registered payee or whose lookup fails", async () => {
++    const lookup = vi.fn(async (address: string) => {
++      if (address === "GMISSING") throw new NotFoundError("no such payee");
++      if (address === "GDOWN") throw new Error("API 503 on /payees/GDOWN");
++      return payee(address, "Sunrise School");
++    });
++
++    expect(await payeeNames(["GMISSING", "GA", "GDOWN"], lookup)).toEqual({ GA: "Sunrise School" });
++  });
++
++  it("asks nothing when there is nothing to name", async () => {
++    const lookup = vi.fn();
++    expect(await payeeNames([], lookup)).toEqual({});
++    expect(lookup).not.toHaveBeenCalled();
++  });
++});
+diff --git a/src/lib/api.ts b/src/lib/api.ts
+index 56fafd5..d1f4f31 100644
+--- a/src/lib/api.ts
++++ b/src/lib/api.ts
+@@ -81,3 +81,26 @@ export const api = {
+   remittance: (id: number) => get<RemittanceDetail>(`/remittances/${id}`),
+   stats: () => get<Stats>("/stats"),
+ };
++
++/**
++ * Names of the registered payees among `addresses`, keyed by address, with one request
++ * per unique address. An address that is not a registered payee is left out, and so is
++ * one whose lookup fails: the caller shows the address itself for those.
++ */
++export async function payeeNames(
++  addresses: string[],
++  lookup: (address: string) => Promise<Payee> = api.payee,
++): Promise<Record<string, string>> {
++  const unique = [...new Set(addresses)];
++  const found = await Promise.all(
++    unique.map((address) =>
++      lookup(address).then(
++        (payee) => [address, payee.name] as const,
++        () => null,
++      ),
++    ),
++  );
++  const names: Record<string, string> = {};
++  for (const entry of found) if (entry) names[entry[0]] = entry[1];
++  return names;
++}
+`````
+
+[Back to the shelf](README.md)
 
 
 ---
