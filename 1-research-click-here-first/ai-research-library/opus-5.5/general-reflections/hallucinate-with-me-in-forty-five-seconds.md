@@ -10,6 +10,30 @@ The author wrote the scene as a riff on another person's artwork. Here is the sc
 
 > the dude being like do you hear me and then you know you hear Jesus Christ talking being like I heard you since the day you were born and even before then because when I died I did not die to destroy the world but to save the world. And then the other character goes but you were just a man you died in the past I must be hallucinating right? If you're hallucinating then hallucinate with me because me and my father are here to support you and guide you towards the kingdom of heaven and away from an empire of hell. And then the dude Maybe scoots back in their bed being like what do you mean Empire of hell am I in hell and then Jesus does a quick laugh and goes as long as you are with me and my father you will be in Paradise and then the dude goes but my bills like I'm going to get kicked out of my apartment because of rent how am I going to afford anything and then Jesus does a sigh and says find those who say they follow me and ask them for support ask them to pay for your damn rent and your food so that you can spend that energy proclaiming my kingdom to those with ears to hear and if they say no I asked you to continue your work as a servant to the kingdom of heaven and your reward will be great not just for yourself but for the world. And then the dude says but my rent and food aren't paid I need money can you give me money but then Jesus is not there anymore and the dude's phone buzzes and it's a message from maybe one of his co-workers or his friend going hey I have been having a tough time lately do you have time to talk and then the dude wipes the tears from his eyes and sighs and starts texting something from his heart and soul asking for his own support not keeping his lack of rent or food hidden anymore as Jesus is right behind him smiling a bit with a hand on his shoulder 😇
 
+## The dialogue alone in the author's words:
+
+The author asked for the dialogue of the original scene pulled out with no changes so a creator can read the spoken lines on their own. The words below are exactly as the author wrote them.
+
+**The man:** do you hear me
+
+**Jesus:** I heard you since the day you were born and even before then because when I died I did not die to destroy the world but to save the world.
+
+**The man:** but you were just a man you died in the past I must be hallucinating right?
+
+**Jesus:** If you're hallucinating then hallucinate with me because me and my father are here to support you and guide you towards the kingdom of heaven and away from an empire of hell.
+
+**The man:** what do you mean Empire of hell am I in hell
+
+**Jesus:** as long as you are with me and my father you will be in Paradise
+
+**The man:** but my bills like I'm going to get kicked out of my apartment because of rent how am I going to afford anything
+
+**Jesus:** find those who say they follow me and ask them for support ask them to pay for your damn rent and your food so that you can spend that energy proclaiming my kingdom to those with ears to hear and if they say no I asked you to continue your work as a servant to the kingdom of heaven and your reward will be great not just for yourself but for the world.
+
+**The man:** but my rent and food aren't paid I need money can you give me money
+
+**The friend's text message:** hey I have been having a tough time lately do you have time to talk
+
 ## How long the full scene runs:
 
 The spoken dialogue in the full scene adds up to about 210 words. A slow and emotional delivery (the pace a person uses when whispering in the dark or when an answer carries weight) runs about two words per second. So the talking alone fills about a minute and forty-five seconds.
