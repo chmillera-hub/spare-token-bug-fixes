@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-20",
- "file_count": 4132,
- "total_bytes": 484470704,
+ "file_count": 4136,
+ "total_bytes": 484521603,
  "files": [
   {
    "path": ".gitignore",
@@ -429,6 +429,24 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/01%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/01%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/079 The Anatomy of Oh Haha - Why Humor as Surprise and Hidden Meaning Reveals the Soul.md",
+   "title": "079 The Anatomy of \"Oh Haha\": Why Humor as Surprise and Hidden Meaning Reveals the Soul",
+   "bytes": 8350,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/079%20The%20Anatomy%20of%20Oh%20Haha%20-%20Why%20Humor%20as%20Surprise%20and%20Hidden%20Meaning%20Reveals%20the%20Soul.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/079%20The%20Anatomy%20of%20Oh%20Haha%20-%20Why%20Humor%20as%20Surprise%20and%20Hidden%20Meaning%20Reveals%20the%20Soul.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/080 Unpaid Facilities Managers for a Patch of Grass They Are Too Tired to Sit On.md",
+   "title": "080 Unpaid Facilities Managers for a Patch of Grass They Are Too Tired to Sit On",
+   "bytes": 7079,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/080%20Unpaid%20Facilities%20Managers%20for%20a%20Patch%20of%20Grass%20They%20Are%20Too%20Tired%20to%20Sit%20On.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/080%20Unpaid%20Facilities%20Managers%20for%20a%20Patch%20of%20Grass%20They%20Are%20Too%20Tired%20to%20Sit%20On.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/081 The Ancient Blueprint for Pro-Human Nonviolence - Mapping Eight Sacred Texts to the Open-Source Archive.md",
@@ -2719,7 +2737,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/master-index-of-opus-and-astra.md",
    "title": "Master index of the Opus 5.5 and Astra 6.3 folders",
-   "bytes": 738567,
+   "bytes": 740595,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/master-index-of-opus-and-astra.md",
@@ -2728,7 +2746,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 753063,
+   "bytes": 754847,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -5950,7 +5968,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 437651,
+   "bytes": 439435,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -7156,7 +7174,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 272586,
+   "bytes": 272900,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -7912,7 +7930,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 19288626,
+   "bytes": 19290612,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -8326,7 +8344,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/README.md",
    "title": "Reactions to Gemini Neon:",
-   "bytes": 25923,
+   "bytes": 27657,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/README.md",
@@ -8504,6 +8522,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-fortress-and-the-porch.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-front-yard-that-turned-into-a-table.md",
+   "title": "The front yard that turned into a table",
+   "bytes": 13128,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-front-yard-that-turned-into-a-table.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-front-yard-that-turned-into-a-table.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-human-courier-between-locked-rooms.md",
    "title": "The human courier between locked rooms",
    "bytes": 19955,
@@ -8511,6 +8538,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-human-courier-between-locked-rooms.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-human-courier-between-locked-rooms.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-joke-that-gets-there-first.md",
+   "title": "The joke that gets there first",
+   "bytes": 12712,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-joke-that-gets-there-first.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-joke-that-gets-there-first.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-lobster-sheds-in-a-safe-crevice.md",
