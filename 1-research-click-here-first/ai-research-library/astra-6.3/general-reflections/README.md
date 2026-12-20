@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="wetfloor-index-a"></a>[Which One of You Is Sorry About the Carpet?](which-one-of-you-is-sorry-about-the-carpet.md#wetfloor-index-b)
+
+Professor Bell missed a message from the woman on the stairs. Richie didn’t.
+
 ## <a name="belltoast-index-a"></a>[Margaret, the Boy Has Made Breakfast](margaret-the-boy-has-made-breakfast.md#belltoast-index-b)
 
 A literary scholar in 2020 reads five files from a single day in 2026 and requests an emergency meeting of the English department.
