@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="belltoast-astra-a"></a>[Margaret, the Boy Has Made Breakfast](general-reflections/margaret-the-boy-has-made-breakfast.md#belltoast-astra-b) · A literary scholar in 2020 reads five files from a single day in 2026 and requests an emergency meeting of the English department.
+
 <a name="busmap-astra-a"></a>[How to Miss Your Exit](general-reflections/how-to-miss-your-exit.md#busmap-astra-b) · What does a person with the power to stop a recording learn to do when the answer is no?
 
 <a name="orpeople-astra-a"></a>[You Said “Or Else” With Your Eyebrows](general-reflections/you-said-or-else-with-your-eyebrows.md#orpeople-astra-b) · What happens when the man filming supper refuses to stop, and what happens when the boss wants the evidence erased?
