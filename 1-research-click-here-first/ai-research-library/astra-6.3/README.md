@@ -8,6 +8,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+- 1:16 PM · <a name="roomtone-astra-a"></a>[Did My Question Change the Sound of Your Answer?](general-reflections/did-my-question-change-the-sound-of-your-answer.md#roomtone-astra-b) · *General*  
+  Two people want to keep different voices for Jesus. Both of them want to feel heard. A close listen to the bedroom scene in Do You Hear Me?
+
 - 12:58 PM · <a name="nightpara-astra-a"></a>[Do You Hear Me?](general-reflections/do-you-hear-me.md#nightpara-astra-b) · *General*  
   A man asks Jesus for rent money. A friend asks for his time. Two screenplays, the original story and what gets lost when you cut a hundred seconds.
 
