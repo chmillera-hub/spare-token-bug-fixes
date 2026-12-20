@@ -164,7 +164,7 @@ We spent an awful lot of time looking for the universal meaning of a pause. This
 
 If they want help writing the question, here are twelve words.
 
-*I still want to see you. Is Sunday okay with you?*
+*I still want to see you. Is this Sunday okay with you?*
 
 There will be days when the most emotionally intelligent thing a very expensive machine can do is recognize which twelve words are missing and then let the two people who have to live with the answer take it from there.
 
