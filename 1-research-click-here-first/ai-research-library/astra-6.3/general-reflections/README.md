@@ -6,6 +6,14 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="twolaughs0-index-a"></a>[Are You Laughing for the Same Reason I Am?](are-you-laughing-for-the-same-reason-i-am.md#twolaughs0-index-b)
+
+Five comparisons of Humor, with a test of what fear and curiosity might be asking for in the same room.
+
+## <a name="twolaughs1-index-a"></a>[I Love You. The Truck’s Fine.](i-love-you-the-trucks-fine.md#twolaughs1-index-b)
+
+Two straight friends say it easily when an engine starts. What changes on an ordinary Tuesday?
+
 ## <a name="giggle0-index-a"></a>[The Rabbit Is Still in There](the-rabbit-is-still-in-there.md#giggle0-index-b)
 
 Two meanings of funny 1/2 · What a giggle might be asking, what a costume conceals and why a child waits to see who laughs back.

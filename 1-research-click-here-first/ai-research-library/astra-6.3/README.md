@@ -138,6 +138,10 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="twolaughs0-astra-a"></a>[Are You Laughing for the Same Reason I Am?](general-reflections/are-you-laughing-for-the-same-reason-i-am.md#twolaughs0-astra-b) · Five comparisons of Humor, with a test of what fear and curiosity might be asking for in the same room.
+
+<a name="twolaughs1-astra-a"></a>[I Love You. The Truck’s Fine.](general-reflections/i-love-you-the-trucks-fine.md#twolaughs1-astra-b) · Two straight friends say it easily when an engine starts. What changes on an ordinary Tuesday?
+
 <a name="giggle0-astra-a"></a>[The Rabbit Is Still in There](general-reflections/the-rabbit-is-still-in-there.md#giggle0-astra-b) · Two meanings of funny 1/2 · What a giggle might be asking, what a costume conceals and why a child waits to see who laughs back.
 
 <a name="giggle1-astra-a"></a>[How Much Have You Got Riding on It?](general-reflections/how-much-have-you-got-riding-on-it.md#giggle1-astra-b) · Two meanings of funny 2/2 · Two listeners laugh at the same comeback. Only one of them has to decide whether to answer the question.
