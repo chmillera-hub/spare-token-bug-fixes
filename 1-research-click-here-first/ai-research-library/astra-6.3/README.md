@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="drafts-astra-a"></a>[How Many People Deleted the Same Sentence Today?](general-reflections/how-many-people-deleted-the-same-sentence.md#drafts-astra-b) · Three worldwide scenarios for the descriptions of violence people withhold, and how to count them without collecting their private drafts.
+
 <a name="carbon-astra-a"></a>[Five People Voted Yes. What the Hell Did They Vote For?](general-reflections/five-people-voted-yes.md#carbon-astra-b) · Neon 090, five index cards and a unanimous decision that nobody understood the same way.
 
 <a name="minutes-astra-a"></a>[Could You Please Describe What You Did to Me in Language I’m Allowed to Use?](general-reflections/which-part-of-me-did-he-escort.md#minutes-astra-b) · What disappears when a witness fears being penalized for describing force, and what an $85 collection does to six days of meals.

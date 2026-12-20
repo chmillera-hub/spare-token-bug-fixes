@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="drafts-index-a"></a>[How Many People Deleted the Same Sentence Today?](how-many-people-deleted-the-same-sentence.md#drafts-index-b)
+
+Three worldwide scenarios for the descriptions of violence people withhold, and how to count them without collecting their private drafts.
+
 ## <a name="carbon-index-a"></a>[Five People Voted Yes. What the Hell Did They Vote For?](five-people-voted-yes.md#carbon-index-b)
 
 Neon 090, five index cards and a unanimous decision that nobody understood the same way.
