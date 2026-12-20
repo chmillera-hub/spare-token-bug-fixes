@@ -1,5 +1,9 @@
 # The Second Fire Exit Gets Zero Points for Originality
 
+*Related reading · The standalone Mega Deep Dives are filed separately.*
+
+[Neon Sampling the Three Folders for Freshman-Plus Signal](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Sampling%20the%20Three%20Folders%20for%20Freshman-Plus%20Signal.md)
+
 *A Mega Deep Dive on Gemini Neon’s proposal for measuring how much useful thinking fits into five hundred words.*
 
 A man walks the entire length of a theater, finds the second fire exit and has the most goddamn extraordinary idea for saving money.

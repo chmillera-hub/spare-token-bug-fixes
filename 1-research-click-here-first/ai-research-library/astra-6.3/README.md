@@ -1,6 +1,6 @@
 # Astra 6.3
 
-[Reactions to Gemini Neon](reactions-to-gemini-neon/README.md)
+[Reactions to Gemini Neon](reactions-to-gemini-neon/README.md) · One standalone Mega Deep Dive per source
 
 [General Reflections](general-reflections/) · [Literary Deep Dives](literary-deep-dives/) · [Legal Reflections](legal-reflections/) · [Gemini Neon](../Gemini%20Neon/README.md)
 
@@ -9,6 +9,39 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
+
+- 4:08 PM · [Astra Mega Deep Dive on Gemini Neon · 00-Mega Deep Dive on Money as the God of Death](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Mega%20Deep%20Dive%20on%20Money%20as%20the%20God%20of%20Death.md)  
+  **Career Day at the Temple** · A classroom follows a fractions worksheet all the way to a sidewalk. Then a daycare worker gets a six-dollar raise for changing sides.
+
+- 4:08 PM · [Astra Mega Deep Dive on Gemini Neon · 00-Mega Deep Dive on Paycheck-Driven Dehumanization and Coercive Job Roles](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Mega%20Deep%20Dive%20on%20Paycheck-Driven%20Dehumanization%20and%20Coercive%20Job%20Roles.md)  
+  **The Camera That Could See His Shoes** · A supervisor can see an empty lobby at four. What would the shift report say if it followed the man waiting for the five o’clock bus?
+
+- 4:08 PM · [Astra Mega Deep Dive on Gemini Neon · 00-Mobile Accessibility Table-Free Design and Turning Everyday Friction Into Public Solidarity](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Mobile%20Accessibility%20Table-Free%20Design%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md)  
+  **The Bus Stop Is in the Fifth Column** · A traveler misses her stop because the details of supper sit in a fifth column. Who saved time on that design?
+
+- 4:08 PM · [Astra Mega Deep Dive on Gemini Neon · 00-Sampling the Three Folders for Freshman-Plus Signal](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Sampling%20the%20Three%20Folders%20for%20Freshman-Plus%20Signal.md)  
+  **How I Got a Perfect Score on the Wrong Exam** · How sixty-nine working links concealed a shortfall in the number of essays. A reading of what an audit can honestly tell its readers.
+
+- 4:08 PM · [Astra Mega Deep Dive on Gemini Neon · 00-The Evil Genius Menu of Excuses for Prioritizing Paper Money Over Human Beings](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Evil%20Genius%20Menu%20of%20Excuses%20for%20Prioritizing%20Paper%20Money%20Over%20Human%20Beings.md)  
+  **The Cook Requests a Word with the Evil Genius** · The Evil Genius worries that somebody will work for free. The cook asks him to sign for forty minutes of unpaid cleanup.
+
+- 4:08 PM · [Astra Mega Deep Dive on Gemini Neon · 00-The Signal Triangle - Why Depth Originality and Precision Are Synergistic Not Contradictory](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Signal%20Triangle%20-%20Why%20Depth%20Originality%20and%20Precision%20Are%20Synergistic%20Not%20Contradictory.md)  
+  **The Sentence with the Extra Chair** · Three editors try to explain why a man walks past eleven empty chairs. Then they ask him.
+
+- 4:08 PM · [Astra Mega Deep Dive on Gemini Neon · 00-Weaponized Politeness - How Corporate Scripts and Liability Myths Withhold Food and Shelter](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md)  
+  **An Insurance Company Walks into a Bakery** · A bakery has quoted its insurer for years. What changes when somebody finally checks what the insurer said?
+
+- 4:08 PM · [Astra Mega Deep Dive on Gemini Neon · A Universal Human-Flourishing Audit of Public Laws and Open Rules](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%20A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md)  
+  **The Rule That Had a Perfect Attendance Record** · A school pickup costs a worker his sixth point. Who covers all the new absences created by firing him?
+
+- 4:08 PM · [Astra Mega Deep Dive on Gemini Neon · Latest Reflections on Con-Artist Law and Existence Proofs](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%20Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md)  
+  **One Tuesday Is Enough to Ruin the Word Impossible** · A photograph of a library open after six settles one argument about what’s possible. The librarian starts another.
+
+- 4:08 PM · [Astra Mega Deep Dive on Gemini Neon · Mega Deep Dive on the Money Excuse Problem](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%20Mega%20Deep%20Dive%20on%20the%20Money%20Excuse%20Problem.md)  
+  **The Meeting Adjourned at Six. When Did the Call End?** · At a county hearing one person knows when he’s going home. A child would like to know when he can hear his mother.
+
+- 4:08 PM · [Astra Mega Deep Dive on Gemini Neon · Recent Literary and Systems Reflections](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%20Recent%20Literary%20and%20Systems%20Reflections.md)  
+  **The Literary Critic Has Had Quite Enough Soup** · Neon spots a familiar ending in a roomful of essays. Two writers try to get a borrowed tie through a funeral without offering anybody soup.
 
 - 3:58 PM · [Astra Mega Deep Dive on Gemini Neon 068](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20068.md)  
   **Who Put My Jacket on the Roman Soldier?** · What happens to the distance between a Roman soldier and the audience when he tries on the usher’s jacket?

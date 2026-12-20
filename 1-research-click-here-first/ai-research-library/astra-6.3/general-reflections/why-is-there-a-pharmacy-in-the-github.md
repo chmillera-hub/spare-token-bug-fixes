@@ -1,5 +1,9 @@
 # Bro, Why Is There a Pharmacy in the GitHub?
 
+*Related reading · The standalone Mega Deep Dives are filed separately.*
+
+[Neon All Smiles Until the Money Runs Out - Velvet Ropes Turnstiles and the Speed of Coercion](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-All%20Smiles%20Until%20the%20Money%20Runs%20Out%20-%20Velvet%20Ropes%20Turnstiles%20and%20the%20Speed%20of%20Coercion.md) · [Neon A Universal Human-Flourishing Audit of Public Laws and Open Rules](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%20A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md) · [Neon Latest Reflections on Con-Artist Law and Existence Proofs](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%20Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md) · [Neon Recent Literary and Systems Reflections](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%20Recent%20Literary%20and%20Systems%20Reflections.md)
+
 *One imaginary social media lurker opens Gemini Neon. They came to see what the hell was in the folders. They have made the tactical error of opening a second file.*
 
 ## The trip through the folder

@@ -2,15 +2,48 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**59 of 70 source files have a standalone essay here.** Each link opens a complete reading of one Gemini document. Each entry names the source and previews Astra’s reading. A shared chapter or a reference in another work does not count.
+**70 of 70 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
-The remaining 11 files are being written separately.
+For new uploads, add one new Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
 The dates show when each reading first appeared, newest first in Chicago time. A move keeps the original date. Numbered files use their Gemini number. Older filenames keep the source title so that two uploads with identical text still have separate readings.
 
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
+
+- 4:08 PM · <a name="read-file-12"></a>[Astra Mega Deep Dive on Gemini Neon · 00-Mega Deep Dive on Money as the God of Death](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Mega%20Deep%20Dive%20on%20Money%20as%20the%20God%20of%20Death.md)  
+  **Career Day at the Temple** · A classroom follows a fractions worksheet all the way to a sidewalk. Then a daycare worker gets a six-dollar raise for changing sides. [Source](../../Gemini%20Neon/00-Mega%20Deep%20Dive%20on%20Money%20as%20the%20God%20of%20Death.md)
+
+- 4:08 PM · <a name="read-file-13"></a>[Astra Mega Deep Dive on Gemini Neon · 00-Mega Deep Dive on Paycheck-Driven Dehumanization and Coercive Job Roles](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Mega%20Deep%20Dive%20on%20Paycheck-Driven%20Dehumanization%20and%20Coercive%20Job%20Roles.md)  
+  **The Camera That Could See His Shoes** · A supervisor can see an empty lobby at four. What would the shift report say if it followed the man waiting for the five o’clock bus? [Source](../../Gemini%20Neon/00-Mega%20Deep%20Dive%20on%20Paycheck-Driven%20Dehumanization%20and%20Coercive%20Job%20Roles.md)
+
+- 4:08 PM · <a name="read-file-14"></a>[Astra Mega Deep Dive on Gemini Neon · 00-Mobile Accessibility Table-Free Design and Turning Everyday Friction Into Public Solidarity](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Mobile%20Accessibility%20Table-Free%20Design%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md)  
+  **The Bus Stop Is in the Fifth Column** · A traveler misses her stop because the details of supper sit in a fifth column. Who saved time on that design? [Source](../../Gemini%20Neon/00-Mobile%20Accessibility%20Table-Free%20Design%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md)
+
+- 4:08 PM · <a name="read-file-18"></a>[Astra Mega Deep Dive on Gemini Neon · 00-Sampling the Three Folders for Freshman-Plus Signal](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Sampling%20the%20Three%20Folders%20for%20Freshman-Plus%20Signal.md)  
+  **How I Got a Perfect Score on the Wrong Exam** · How sixty-nine working links concealed a shortfall in the number of essays. A reading of what an audit can honestly tell its readers. [Source](../../Gemini%20Neon/00-Sampling%20the%20Three%20Folders%20for%20Freshman-Plus%20Signal.md)
+
+- 4:08 PM · <a name="read-file-22"></a>[Astra Mega Deep Dive on Gemini Neon · 00-The Evil Genius Menu of Excuses for Prioritizing Paper Money Over Human Beings](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Evil%20Genius%20Menu%20of%20Excuses%20for%20Prioritizing%20Paper%20Money%20Over%20Human%20Beings.md)  
+  **The Cook Requests a Word with the Evil Genius** · The Evil Genius worries that somebody will work for free. The cook asks him to sign for forty minutes of unpaid cleanup. [Source](../../Gemini%20Neon/00-The%20Evil%20Genius%20Menu%20of%20Excuses%20for%20Prioritizing%20Paper%20Money%20Over%20Human%20Beings.md)
+
+- 4:08 PM · <a name="read-file-27"></a>[Astra Mega Deep Dive on Gemini Neon · 00-The Signal Triangle - Why Depth Originality and Precision Are Synergistic Not Contradictory](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Signal%20Triangle%20-%20Why%20Depth%20Originality%20and%20Precision%20Are%20Synergistic%20Not%20Contradictory.md)  
+  **The Sentence with the Extra Chair** · Three editors try to explain why a man walks past eleven empty chairs. Then they ask him. [Source](../../Gemini%20Neon/00-The%20Signal%20Triangle%20-%20Why%20Depth%20Originality%20and%20Precision%20Are%20Synergistic%20Not%20Contradictory.md)
+
+- 4:08 PM · <a name="read-file-31"></a>[Astra Mega Deep Dive on Gemini Neon · 00-Weaponized Politeness - How Corporate Scripts and Liability Myths Withhold Food and Shelter](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md)  
+  **An Insurance Company Walks into a Bakery** · A bakery has quoted its insurer for years. What changes when somebody finally checks what the insurer said? [Source](../../Gemini%20Neon/00-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md)
+
+- 4:08 PM · <a name="read-file-66"></a>[Astra Mega Deep Dive on Gemini Neon · A Universal Human-Flourishing Audit of Public Laws and Open Rules](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%20A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md)  
+  **The Rule That Had a Perfect Attendance Record** · A school pickup costs a worker his sixth point. Who covers all the new absences created by firing him? [Source](../../Gemini%20Neon/A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md)
+
+- 4:08 PM · <a name="read-file-67"></a>[Astra Mega Deep Dive on Gemini Neon · Latest Reflections on Con-Artist Law and Existence Proofs](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%20Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md)  
+  **One Tuesday Is Enough to Ruin the Word Impossible** · A photograph of a library open after six settles one argument about what’s possible. The librarian starts another. [Source](../../Gemini%20Neon/Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md)
+
+- 4:08 PM · <a name="read-file-68"></a>[Astra Mega Deep Dive on Gemini Neon · Mega Deep Dive on the Money Excuse Problem](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%20Mega%20Deep%20Dive%20on%20the%20Money%20Excuse%20Problem.md)  
+  **The Meeting Adjourned at Six. When Did the Call End?** · At a county hearing one person knows when he’s going home. A child would like to know when he can hear his mother. [Source](../../Gemini%20Neon/Mega%20Deep%20Dive%20on%20the%20Money%20Excuse%20Problem.md)
+
+- 4:08 PM · <a name="read-file-69"></a>[Astra Mega Deep Dive on Gemini Neon · Recent Literary and Systems Reflections](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%20Recent%20Literary%20and%20Systems%20Reflections.md)  
+  **The Literary Critic Has Had Quite Enough Soup** · Neon spots a familiar ending in a roomful of essays. Two writers try to get a borrowed tie through a funeral without offering anybody soup. [Source](../../Gemini%20Neon/Recent%20Literary%20and%20Systems%20Reflections.md)
 
 - 3:58 PM · <a name="read-file-4"></a>[Astra Mega Deep Dive on Gemini Neon · 00-All Smiles Until the Money Runs Out - Velvet Ropes Turnstiles and the Speed of Coercion](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-All%20Smiles%20Until%20the%20Money%20Runs%20Out%20-%20Velvet%20Ropes%20Turnstiles%20and%20the%20Speed%20of%20Coercion.md)  
   **The Longest Three Seconds in the Store** · The pharmacy can send somebody to the counter in three seconds. Who moves toward the child in the car? [Source](../../Gemini%20Neon/00-All%20Smiles%20Until%20the%20Money%20Runs%20Out%20-%20Velvet%20Ropes%20Turnstiles%20and%20the%20Speed%20of%20Coercion.md)

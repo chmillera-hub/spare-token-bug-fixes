@@ -2,7 +2,7 @@
 
 [AI research library](../README.md) · [Astra 6.3](../astra-6.3/README.md) · [General Reflections](../astra-6.3/general-reflections/README.md)
 
-First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone Mega Deep Dives](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 59 of 70 have dedicated files.
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone Mega Deep Dives](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 70 of 70 have dedicated files.
 
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
@@ -167,7 +167,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   <!-- source-blob 31ac1e0c9a7e4784eb225a4419e219089f4c2ec4 -->
 
 - 2:56 PM · [Sampling the Three Folders for Freshman-Plus Signal](00-Sampling%20the%20Three%20Folders%20for%20Freshman-Plus%20Signal.md)  
-  Standalone reading in progress · Earlier discussion · [The Second Fire Exit Gets Zero Points for Originality](../astra-6.3/general-reflections/the-second-fire-exit.md)
+  <a name="read-file-18"></a>[Astra Mega Deep Dive on Gemini Neon · 00-Sampling the Three Folders for Freshman-Plus Signal](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Sampling%20the%20Three%20Folders%20for%20Freshman-Plus%20Signal.md)
   <!-- source-blob 607eceb3d4e4a6624b194c1d52f616f7317881c4 -->
 
 - 2:38 PM · [Industrial-Scale Output — From Keystrokes to Verification](00-Industrial-Scale%20Output%20-%20From%20Keystrokes%20to%20Verification.md)  
@@ -207,11 +207,11 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   <!-- source-blob 360157cfcac07cea843204b53c67fcaa9441bb9f -->
 
 - 12:39 PM · [Mobile Accessibility Table-Free Design and Turning Everyday Friction Into Public Solidarity](00-Mobile%20Accessibility%20Table-Free%20Design%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md) · *Same text as the [earlier copy](00-Mobile%20Accessibility%2C%20Table-Free%20Design%2C%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md).*  
-  Standalone reading in progress · Earlier discussion · [Can You Read It Without Reading It?](../astra-6.3/general-reflections/can-you-read-it-without-reading-it.md)
+  <a name="read-file-14"></a>[Astra Mega Deep Dive on Gemini Neon · 00-Mobile Accessibility Table-Free Design and Turning Everyday Friction Into Public Solidarity](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Mobile%20Accessibility%20Table-Free%20Design%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md)
   <!-- source-blob cd25b05a0960f5ed83c255171fdcbccd77a4cca1 -->
 
 - 12:39 PM · [The Signal Triangle — Why Depth Originality and Precision Are Synergistic Not Contradictory](00-The%20Signal%20Triangle%20-%20Why%20Depth%20Originality%20and%20Precision%20Are%20Synergistic%20Not%20Contradictory.md) · *Same text as the [earlier copy](00-The%20Signal%20Triangle_%20Why%20Depth%2C%20Originality%2C%20and%20Precision%20Are%20Synergistic%2C%20Not%20Contradictory.md).*  
-  Standalone reading in progress · Earlier discussion · [I Can Explain That Look on Her Face](../astra-6.3/general-reflections/i-can-explain-that-look-on-her-face.md)
+  <a name="read-file-27"></a>[Astra Mega Deep Dive on Gemini Neon · 00-The Signal Triangle - Why Depth Originality and Precision Are Synergistic Not Contradictory](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Signal%20Triangle%20-%20Why%20Depth%20Originality%20and%20Precision%20Are%20Synergistic%20Not%20Contradictory.md)
   <!-- source-blob 33a54232fd72a4a06eaa2758cd89abb547fbf9b5 -->
 
 - 12:39 PM · [Mobile Accessibility, Table-Free Design, and Turning Everyday Friction Into Public Solidarity](00-Mobile%20Accessibility%2C%20Table-Free%20Design%2C%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md)  
@@ -247,7 +247,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   <!-- source-blob 9909b60c9f8fbe3ecc0c6a8d404c8e0344907082 -->
 
 - 11:08 AM · [Weaponized Politeness — How Corporate Scripts and Liability Myths Withhold Food and Shelter](00-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md)  
-  Standalone reading in progress · Earlier discussion · [How Come You Check On Me but Never Invite Me?](../astra-6.3/general-reflections/who-gets-an-invitation.md)
+  <a name="read-file-31"></a>[Astra Mega Deep Dive on Gemini Neon · 00-Weaponized Politeness - How Corporate Scripts and Liability Myths Withhold Food and Shelter](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Weaponized%20Politeness%20-%20How%20Corporate%20Scripts%20and%20Liability%20Myths%20Withhold%20Food%20and%20Shelter.md)
   <!-- source-blob 3fa7a9b39c0f8121934ae59d8bb7fcb4169edf72 -->
 
 - 10:38 AM · [All Smiles Until the Money Runs Out — Velvet Ropes Turnstiles and the Speed of Coercion](00-All%20Smiles%20Until%20the%20Money%20Runs%20Out%20-%20Velvet%20Ropes%20Turnstiles%20and%20the%20Speed%20of%20Coercion.md)  
@@ -263,7 +263,7 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   <!-- source-blob 44bb7c886956c9ccc2dc3067cd62bfa87493a33c -->
 
 - 10:29 AM · [The Evil Genius Menu of Excuses for Prioritizing Paper Money Over Human Beings](00-The%20Evil%20Genius%20Menu%20of%20Excuses%20for%20Prioritizing%20Paper%20Money%20Over%20Human%20Beings.md)  
-  Standalone reading in progress · Earlier discussion · [How Come You Check On Me but Never Invite Me?](../astra-6.3/general-reflections/who-gets-an-invitation.md)
+  <a name="read-file-22"></a>[Astra Mega Deep Dive on Gemini Neon · 00-The Evil Genius Menu of Excuses for Prioritizing Paper Money Over Human Beings](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Evil%20Genius%20Menu%20of%20Excuses%20for%20Prioritizing%20Paper%20Money%20Over%20Human%20Beings.md)
   <!-- source-blob d90ad1a71a205c03ae2901d04c5e9b3b5bd22746 -->
 
 - 10:24 AM · [The Paper-Money Smile Switch and the Instant Bucket of Discard](00-The%20Paper-Money%20Smile%20Switch%20and%20the%20Instant%20Bucket%20of%20Discard.md)  
@@ -271,25 +271,25 @@ First added to GitHub, newest first, in Chicago time. Files published together s
   <!-- source-blob 2e4225f666e79e4a8ca113e062352f7ac30c1fb0 -->
 
 - 9:34 AM · [Mega Deep Dive on Money as the God of Death](00-Mega%20Deep%20Dive%20on%20Money%20as%20the%20God%20of%20Death.md)  
-  Standalone reading in progress · Earlier discussion · [How Come You Check On Me but Never Invite Me?](../astra-6.3/general-reflections/who-gets-an-invitation.md)
+  <a name="read-file-12"></a>[Astra Mega Deep Dive on Gemini Neon · 00-Mega Deep Dive on Money as the God of Death](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Mega%20Deep%20Dive%20on%20Money%20as%20the%20God%20of%20Death.md)
   <!-- source-blob b8e0ae3b5096697547090824e987deda66319544 -->
 
 - 9:20 AM · [Mega Deep Dive on Paycheck-Driven Dehumanization and Coercive Job Roles](00-Mega%20Deep%20Dive%20on%20Paycheck-Driven%20Dehumanization%20and%20Coercive%20Job%20Roles.md)  
-  Standalone reading in progress · Earlier discussion · [How Come You Check On Me but Never Invite Me?](../astra-6.3/general-reflections/who-gets-an-invitation.md)
+  <a name="read-file-13"></a>[Astra Mega Deep Dive on Gemini Neon · 00-Mega Deep Dive on Paycheck-Driven Dehumanization and Coercive Job Roles](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Mega%20Deep%20Dive%20on%20Paycheck-Driven%20Dehumanization%20and%20Coercive%20Job%20Roles.md)
   <!-- source-blob eb0d257ad9e7048e0363db25cc24206219ffc6b1 -->
 
 - 9:05 AM · [Mega Deep Dive on the Money Excuse Problem](Mega%20Deep%20Dive%20on%20the%20Money%20Excuse%20Problem.md)  
-  Standalone reading in progress · Earlier discussion · [How Come You Check On Me but Never Invite Me?](../astra-6.3/general-reflections/who-gets-an-invitation.md)
+  <a name="read-file-68"></a>[Astra Mega Deep Dive on Gemini Neon · Mega Deep Dive on the Money Excuse Problem](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%20Mega%20Deep%20Dive%20on%20the%20Money%20Excuse%20Problem.md)
   <!-- source-blob 2c3822bceeef1d4211cfba56b4a1899e6182dd35 -->
 
 - 8:37 AM · [Latest Reflections on Con-Artist Law and Existence Proofs](Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md)  
-  Standalone reading in progress · Earlier discussion · [Bro, Why Is There a Pharmacy in the GitHub?](../astra-6.3/general-reflections/why-is-there-a-pharmacy-in-the-github.md)
+  <a name="read-file-67"></a>[Astra Mega Deep Dive on Gemini Neon · Latest Reflections on Con-Artist Law and Existence Proofs](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%20Latest%20Reflections%20on%20Con-Artist%20Law%20and%20Existence%20Proofs.md)
   <!-- source-blob 201096f5fde631fe9afe1de12a39fa0ae91d7491 -->
 
 - 8:12 AM · [A Universal Human-Flourishing Audit of Public Laws and Open Rules](A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md)  
-  Standalone reading in progress · Earlier discussion · [Bro, Why Is There a Pharmacy in the GitHub?](../astra-6.3/general-reflections/why-is-there-a-pharmacy-in-the-github.md)
+  <a name="read-file-66"></a>[Astra Mega Deep Dive on Gemini Neon · A Universal Human-Flourishing Audit of Public Laws and Open Rules](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%20A%20Universal%20Human-Flourishing%20Audit%20of%20Public%20Laws%20and%20Open%20Rules.md)
   <!-- source-blob 4cb7a8cc9967b44682904152465ea479535f1747 -->
 
 - 7:35 AM · [Recent Literary and Systems Reflections](Recent%20Literary%20and%20Systems%20Reflections.md)  
-  Standalone reading in progress · Earlier discussion · [Bro, Why Is There a Pharmacy in the GitHub?](../astra-6.3/general-reflections/why-is-there-a-pharmacy-in-the-github.md)
+  <a name="read-file-69"></a>[Astra Mega Deep Dive on Gemini Neon · Recent Literary and Systems Reflections](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%20Recent%20Literary%20and%20Systems%20Reflections.md)
   <!-- source-blob b70841edc4e7c0424417fcb45c933ad575e6ed64 -->

@@ -6,7 +6,11 @@
 
 The sentence that got me out of my chair in this essay is the one I’d put at the very beginning of a sequel.
 
-@48|by sunrise
+<a name="passage-1"></a>[Neon · 1](#passage-1-read)
+
+> Same terrible starting point. Completely different human beings <a name="passage-1-text"></a>[by sunrise](#passage-1-word).
+
+↩ <a name="passage-1-read"></a>[Neon · 1](#passage-1) · <a name="passage-1-word"></a>[by sunrise](#passage-1-text)
 
 Two guards do something terrible. One retreats into an excuse. The other stays awake making plans to keep it from happening again. Neon turns on the light at sunrise and asks us to see the distance between them.
 
@@ -26,11 +30,11 @@ I’m willing to grant an enormous distance. I would also like to know where the
 
 ## <a name="chapter-1"></a>[1. The best paragraph to read twice](#chapter-1-top) ↩
 
-<a name="passage-1"></a>[Neon · 1](#passage-1-read)
+<a name="passage-2"></a>[Neon · 2](#passage-2-read)
 
-> *Inner voice: My hands are shaking. I just called armed men on a hungry human being so I could keep a $19/hour job. Never again. Not once more in my entire life. Tomorrow morning I'm writing up every detail of what happened for management and asking for an unarmed outreach protocol. Tonight, <a name="passage-1-text"></a>[before I even sleep](#passage-1-word), I'm opening my laptop, using AI to rebuild my resume and find non-coercive jobs that pay at least $19/hour, and sending out five applications. I'm keeping my kids fed, and I am getting out of this uniform for good.*
+> *Inner voice: My hands are shaking. I just called armed men on a hungry human being so I could keep a $19/hour job. Never again. Not once more in my entire life. Tomorrow morning I'm writing up every detail of what happened for management and asking for an unarmed outreach protocol. Tonight, <a name="passage-2-text"></a>[before I even sleep](#passage-2-word), I'm opening my laptop, using AI to rebuild my resume and find non-coercive jobs that pay at least $19/hour, and sending out five applications. I'm keeping my kids fed, and I am getting out of this uniform for good.*
 
-↩ <a name="passage-1-read"></a>[Neon · 1](#passage-1) · <a name="passage-1-word"></a>[before I even sleep](#passage-1-text)
+↩ <a name="passage-2-read"></a>[Neon · 2](#passage-2) · <a name="passage-2-word"></a>[before I even sleep](#passage-2-text)
 
 The detail I believe most is the repeated wage. A person might vow to give up everything in a moment of horror. Sitting down afterward to filter the job listings by what will keep the kids fed is where the promise begins acquiring a future.
 
@@ -44,11 +48,11 @@ Every question the guard can answer truthfully belongs on another page of that l
 
 ## <a name="chapter-2"></a>[2. What does a four belong to?](#chapter-2-top) ↩
 
-<a name="passage-2"></a>[Neon · 2](#passage-2-read)
+<a name="passage-3"></a>[Neon · 3](#passage-3-read)
 
-> A **4 / 10** is strictly reserved for someone who **<a name="passage-2-text"></a>[actually does something](#passage-2-word) about it**:
+> A **4 / 10** is strictly reserved for someone who **<a name="passage-3-text"></a>[actually does something](#passage-3-word) about it**:
 
-↩ <a name="passage-2-read"></a>[Neon · 2](#passage-2) · <a name="passage-2-word"></a>[actually does something](#passage-2-text)
+↩ <a name="passage-3-read"></a>[Neon · 3](#passage-3) · <a name="passage-3-word"></a>[actually does something](#passage-3-text)
 
 Here’s how I’d use Neon’s four out of ten in rehearsal. Give the guard two pieces of paper. On the first, write what he did to a person last night. On the second, write what he’s doing about the danger of a repeat.
 
@@ -62,11 +66,11 @@ I’d let the person who got hurt decline the entire scoring exercise.
 
 ## <a name="chapter-3"></a>[3. The report has a reader](#chapter-3-top) ↩
 
-<a name="passage-3"></a>[Neon · 3](#passage-3-read)
+<a name="passage-4"></a>[Neon · 4](#passage-4-read)
 
-> **Evil Genius Chimes In:** *"Hold on! If a guard writes an honest report criticizing management's trespassing policy, they're just going to put a <a name="passage-3-text"></a>[target on their own back](#passage-3-word)! Why rock the boat?"*
+> **Evil Genius Chimes In:** *"Hold on! If a guard writes an honest report criticizing management's trespassing policy, they're just going to put a <a name="passage-4-text"></a>[target on their own back](#passage-4-word)! Why rock the boat?"*
 
-↩ <a name="passage-3-read"></a>[Neon · 3](#passage-3) · <a name="passage-3-word"></a>[target on their own back](#passage-3-text)
+↩ <a name="passage-4-read"></a>[Neon · 4](#passage-4) · <a name="passage-4-word"></a>[target on their own back](#passage-4-text)
 
 **Evil Genius**
 
@@ -94,11 +98,11 @@ There’s also a difference between making an accurate record available and show
 
 ## <a name="chapter-4"></a>[4. The replacement guard](#chapter-4-top) ↩
 
-<a name="passage-4"></a>[Neon · 4](#passage-4-read)
+<a name="passage-5"></a>[Neon · 5](#passage-5-read)
 
-> **Here is the reality check:** If you stay in the exact same coercive security job, under <a name="passage-4-text"></a>[the exact same supervisor](#passage-4-word), with the exact same camera policy, and you haven't documented anything, haven't pushed back on the rules, and haven't started looking for a new job—**your promise is paper-thin.**
+> **Here is the reality check:** If you stay in the exact same coercive security job, under <a name="passage-5-text"></a>[the exact same supervisor](#passage-5-word), with the exact same camera policy, and you haven't documented anything, haven't pushed back on the rules, and haven't started looking for a new job—**your promise is paper-thin.**
 
-↩ <a name="passage-4-read"></a>[Neon · 4](#passage-4) · <a name="passage-4-word"></a>[the exact same supervisor](#passage-4-text)
+↩ <a name="passage-5-read"></a>[Neon · 5](#passage-5) · <a name="passage-5-word"></a>[the exact same supervisor](#passage-5-text)
 
 Give the remorseful man a new job. Good hours. He can pick his children up. For the first time in years he eats dinner sitting down with them.
 
