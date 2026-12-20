@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="doris-astra-a"></a>[I’m Running Out of Synonyms, Doris](general-reflections/im-running-out-of-synonyms-doris.md#doris-astra-b) · An Evil Genius tries twelve ways to empty a hotel for the International Congress on Human Flourishing. Doris has a question about a potato.
+
 <a name="harbor-astra-a"></a>[The Most Dangerous Button in the World Says “Of Course”](general-reflections/the-most-dangerous-button-in-the-world.md#harbor-astra-b) · An obedient machine, a harbor, a rainforest and the question of whether the people who own a system have to take no for an answer.
 
 <a name="drafts-astra-a"></a>[How Many People Deleted the Same Sentence Today?](general-reflections/how-many-people-deleted-the-same-sentence.md#drafts-astra-b) · Three worldwide scenarios for the descriptions of violence people withhold, and how to count them without collecting their private drafts.

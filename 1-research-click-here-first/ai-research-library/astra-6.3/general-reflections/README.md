@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="doris-index-a"></a>[I’m Running Out of Synonyms, Doris](im-running-out-of-synonyms-doris.md#doris-index-b)
+
+An Evil Genius tries twelve ways to empty a hotel for the International Congress on Human Flourishing. Doris has a question about a potato.
+
 ## <a name="harbor-index-a"></a>[The Most Dangerous Button in the World Says “Of Course”](the-most-dangerous-button-in-the-world.md#harbor-index-b)
 
 An obedient machine, a harbor, a rainforest and the question of whether the people who own a system have to take no for an answer.
