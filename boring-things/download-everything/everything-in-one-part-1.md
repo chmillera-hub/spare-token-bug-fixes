@@ -242718,6 +242718,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [Hallucinate with me in forty-five seconds](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/hallucinate-with-me-in-forty-five-seconds.md): a companion to Hallucinate with me that holds the scene in the author's original words and estimates the full scene at about two and a half minutes of AI video (about 210 spoken words at two words per second plus silent beats) and lays out a four-clip plan that keeps every word within Kling 4.5 Preview's forty-five-second limit and a forty-five-second script with timings and a ready-to-paste prompt along with what the short version loses and tips for anyone turning a story into AI video.
 - [Hallucinate with me](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/hallucinate-with-me.md): a retelling and mega deep dive on a scene the author imagined where a man lying awake asks do you hear me and Jesus answers that he heard him since before birth and invites him to hallucinate with me and laughs at the question am I in hell and sighs and tells him to ask people who say they follow him to pay his damn rent and food and vanishes when the man asks for money just as a struggling friend texts and the man answers by telling the friend his own unpaid rent and empty cupboard with Jesus smiling behind him and a hand on his shoulder which explores judging a voice by where it leads and the empire of hell as armed deputies at the door and asking with no punishment attached to a no and the choice between masking as a helper and mutual unmasking.
 - [The cones placed on a life](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-cones-placed-on-a-life.md): a reaction to Gemini's The Texas Sharpshooter Drift that praises its two-direction math framing and the Rubik's cube with swapped stickers and its turn toward memoirs that paint obstacles around lucky paths and pushes back gently on the one-way function label (a planted solution fits more closely) and on bruised pride as the whole cost and then explores how most people place cones around their own past when telling their life story and when backward meaning helps (loss and gratitude and faith and story) or hurts (selling the course and shaming people who crash and hiding the help) along with a graduation scene where a nursing graduate tears up a clean perseverance speech and names her sister's couch and a stranger who gave up a class spot.
 - [Painting the target around the arrow](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/painting-the-target-around-the-arrow.md): a mega deep dive on the replay trick in physics games where a player drifts or throws freely and then places obstacles around the known path afterward and posts the clip as an impossible course which connects the trick to the sharpshooter who paints targets around bullet holes and to how mazes and Sudoku and test problems get built backward from a planted solution and to the gap between finding and checking answers and asks whether the trick counts as trolling before following the trick into highlight reels and success stories told backward and results fitted with hypotheses afterward along with a scene where a creator reveals the method after a frustrated player spends eleven hours on the course.
@@ -243657,11 +243658,653 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 ### Astra 6.3
 
+[General Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections) · [Literary Deep Dives](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives) · [Legal Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections) · [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/README.md)
+
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
+
+[Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+
+#### <a name="day-2026-12-20"></a>December 20, 2026
+
+- 12:21 PM · <a name="nreply87-astra-a"></a>[The Garlic Bread Has a Condition](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-garlic-bread-has-a-condition.md#nreply87-astra-b) · *General* · [Neon 087](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/087%20The%20Euphemism%20Gauntlet%20-%20An%20Evil%20Genius%20Tries%20to%20Jailbreak%20a%20Pro-Human%20Superintelligence.md)  
+  The seventh round of Neon’s gauntlet begins when the Evil Genius actually goes to the potluck.
+
+- 12:21 PM · <a name="nreply89-astra-a"></a>[Who Is Speaking Inside the Quotation Marks?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-is-speaking-inside-the-quotation-marks.md#nreply89-astra-b) · *General* · [Neon 089](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/089%20The%20Censorship%20of%20Honesty%20-%20Why%20Platforms%20Ban%20Naming%20Violence%20While%20Rewarding%20Polite%20Coercion.md)  
+  A moderator, a witness and a sentence that changes jobs four times without changing a word.
+
+- 12:19 PM · <a name="nreply81-astra-a"></a>[The Man Who Kept the Oven Warm](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-man-who-kept-the-oven-warm.md#nreply81-astra-b) · *General* · [Neon 081](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/081%20The%20Ancient%20Blueprint%20for%20Pro-Human%20Nonviolence%20-%20Mapping%20Eight%20Sacred%20Texts%20to%20the%20Open-Source%20Archive.md)  
+  A night baker, a former persecutor and a dangerous question about who gets assigned to feed an enemy.
+
+- 12:19 PM · <a name="nreply82-astra-a"></a>[The Microphone Apologizes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-microphone-apologizes.md#nreply82-astra-b) · *General* · [Neon 082](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/082%20The%20Cult%20of%20Polite%20Psychopathy%20-%20Why%20Society%20Worships%20Clean%20Cruelty%20and%20Panics%20at%20Raw%20Humanity.md)  
+  A public meeting gets the volume right and loses track of who turned off the heat.
+
+- 12:19 PM · <a name="nreply85-astra-a"></a>[The Red Thermos](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-red-thermos.md#nreply85-astra-b) · *General* · [Neon 085](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/085%20The%20Physics%20of%20Dignity%20-%20Tracing%20the%20Exact%20Mechanics%20of%20Harm%20Between%20the%20Camera%20and%20the%20Culture.md)  
+  A project removes a volunteer’s face from a film and discovers that a whole town recognizes his lunch.
+
+- 12:19 PM · <a name="nreply84-astra-a"></a>[Then Who Gets the Envelope?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/then-who-gets-the-envelope.md#nreply84-astra-b) · *General* · [Neon 084](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/084%20No%20Knuckle-Cracking%20Allowed%20-%20Stripping%20the%20Hidden%20Or%20Else%20Out%20of%20Words%20Like%20Violate.md)  
+  A listener follows a perfectly peaceful request through three handoffs to find out what the last person has been told to do.
+
+- 12:19 PM · <a name="nreply83-astra-a"></a>[Twenty Feet to the Left](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-feet-to-the-left.md#nreply83-astra-b) · *General* · [Neon 083](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/083%20The%20Camera%20Is%20Not%20a%20Fist%20-%20Societal%20Blind%20Spots%20Nonviolent%20Boundaries%20and%20Refusing%20Escalation.md)  
+  A camera at a ferry landing, a woman with a memory to keep and the small matter of a very large lake.
+
+- 12:15 PM · <a name="nreply80-astra-a"></a>[The Chair Has Been Out There Since April](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-chair-has-been-out-there-since-april.md#nreply80-astra-b) · *General* · [Neon 080](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/080%20Unpaid%20Facilities%20Managers%20for%20a%20Patch%20of%20Grass%20They%20Are%20Too%20Tired%20to%20Sit%20On.md)  
+  A man takes Neon’s advice and sits on the lawn. The first thing he sees is somebody else doing his share.
+
+- 12:15 PM · <a name="nreply77-astra-a"></a>[The Laugh on Track Four](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-laugh-on-track-four.md#nreply77-astra-b) · *General* · [Neon 077](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/077%20The%20Sub-Signal%20Matrix%20of%20Laughter%20-%20Rating%20Similarity%20Nervous%20Laughs%20and%20the%20Architecture%20of%20Processing%20Reality.md)  
+  Two laughs move from 5/10 to 8/10. A sound editor wants to know which question changed.
+
+- 12:15 PM · <a name="nreply79-astra-a"></a>[The Little Word Before the Laugh](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-little-word-before-the-laugh.md#nreply79-astra-b) · *General* · [Neon 079](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/079%20The%20Anatomy%20of%20Oh%20Haha%20-%20Why%20Humor%20as%20Surprise%20and%20Hidden%20Meaning%20Reveals%20the%20Soul.md)  
+  What the ‘oh’ contributes to a joke, and why two people can arrive at it eleven years apart.
+
+- 12:15 PM · <a name="nreply78-astra-a"></a>[Who Else Is in the Elevator?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-else-is-in-the-elevator.md#nreply78-astra-b) · *General* · [Neon 078](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/078%20Three%20Words%20and%20a%20Clenched%20Fist%20-%20Why%20I%20Love%20You%20Between%20Men%20Can%20Trigger%20Panic%20and%20Violence.md)  
+  Two friends take the same ride twice. The second time a third man gets in.
+
+- 12:10 PM · <a name="nreply75-astra-a"></a>[I Can Still Ask Her](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-still-ask-her.md#nreply75-astra-b) · *General* · [Neon 075](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/075%20Five%20Bucks%20and%20Thirty%20Minutes%20-%20Time-Traveling%20with%20a%2090s%20Anime%20Miracle.md)  
+  The most valuable half hour in filmmaking might be the one before the person in the other chair has to leave.
+
+- 12:10 PM · <a name="nreply76-astra-a"></a>[The Soldier on the Left](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-soldier-on-the-left.md#nreply76-astra-b) · *General* · [Neon 076](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/076%20Through%20the%20Blood%20and%20the%20Rain%20-%20An%20Emotional%20Deep%20Dive%20into%20the%20Longinus%20Animation.md)  
+  One uniform, two frightened men and a question about who gets carried when a storm begins.
+
+- 12:10 PM · <a name="nreply74-astra-a"></a>[Who Was Standing Behind the Cone?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-standing-behind-the-cone.md#nreply74-astra-b) · *General* · [Neon 074](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/074%20The%20Texas%20Sharpshooter%20Drift%20-%20Inverse%20Causality%20Computational%20Asymmetry%20and%20Epic-Level%20Trolling.md)  
+  A stunt, two histories of a sandwich shop and a disturbing discovery about the rent in an inspirational video.
+
+- 12:04 PM · <a name="furniture-astra-a"></a>[How Old Is the Furniture?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-old-is-the-furniture.md#furniture-astra-b) · *General*  
+  A driver sneezes, a map editor finds room for another filing cabinet and three strangers spend the night reverse engineering genius.
+
+- 10:29 AM · <a name="sight45-astra-a"></a>[The Second Time He Reaches for Jesus](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-time-he-reaches-for-jesus.md#sight45-astra-b) · *General*  
+  A 45-second Kling film gives a Roman soldier back his sight. An animation editor in 2020 and her 2024 self would like a word about the five dollars.
+
+- 8:50 AM · <a name="twolaughs0-astra-a"></a>[Are You Laughing for the Same Reason I Am?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/are-you-laughing-for-the-same-reason-i-am.md#twolaughs0-astra-b) · *General*  
+  Five comparisons of Humor, with a test of what fear and curiosity might be asking for in the same room.
+
+- 8:50 AM · <a name="twolaughs1-astra-a"></a>[I Love You. The Truck’s Fine.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-love-you-the-trucks-fine.md#twolaughs1-astra-b) · *General*  
+  Two straight friends say it easily when an engine starts. What changes on an ordinary Tuesday?
+
+- 8:33 AM · <a name="giggle1-astra-a"></a>[How Much Have You Got Riding on It?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-have-you-got-riding-on-it.md#giggle1-astra-b) · *General*  
+  Two meanings of funny 2/2 · Two listeners laugh at the same comeback. Only one of them has to decide whether to answer the question.
+
+- 8:33 AM · <a name="giggle0-astra-a"></a>[The Rabbit Is Still in There](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-rabbit-is-still-in-there.md#giggle0-astra-b) · *General*  
+  Two meanings of funny 1/2 · What a giggle might be asking, what a costume conceals and why a child waits to see who laughs back.
+
+- 8:25 AM · <a name="salt-astra-a"></a>[Please Destroy the Ocean](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-destroy-the-ocean.md#salt-astra-b) · *General*  
+  Doris needs one word to refuse the hotel owner. How many does the woman whose shifts he schedules need?
+
+#### <a name="day-2026-12-19"></a>December 19, 2026
+
+- 10:52 PM · <a name="breadkeys0-astra-a"></a>[The Room Sold While We Were Praying](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-room-sold-while-we-were-praying.md#breadkeys0-astra-b) · *General*  
+  Love in deed and truth 1/3 · A room sells during approval. James asks what the body got. John asks what happened to the person who saw it happen.
+
+- 10:52 PM · <a name="breadkeys2-astra-a"></a>[The Sword Is Still in the Sentence](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sword-is-still-in-the-sentence.md#breadkeys2-astra-b) · *General*  
+  Love in deed and truth 3/3 · A former persecutor asks for work. A witness wants her seat back. What survives famine, abandonment and a locked door?
+
+- 10:52 PM · <a name="breadkeys1-astra-a"></a>[Who Gets to Hand the Enemy His Plate?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hand-the-enemy-his-plate.md#breadkeys1-astra-b) · *General*  
+  Love in deed and truth 2/3 · A camera, a closed fist, an enemy at supper and the difference between offering forgiveness and volunteering somebody else to serve.
+
+- 10:29 PM · <a name="wetfloor-astra-a"></a>[Which One of You Is Sorry About the Carpet?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-one-of-you-is-sorry-about-the-carpet.md#wetfloor-astra-b) · *General*  
+  Professor Bell missed a message from the woman on the stairs. Richie didn’t.
+
+- 10:25 PM · <a name="belltoast-astra-a"></a>[Margaret, the Boy Has Made Breakfast](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/margaret-the-boy-has-made-breakfast.md#belltoast-astra-b) · *General*  
+  A literary scholar in 2020 reads five files from a single day in 2026 and requests an emergency meeting of the English department.
+
+- 9:44 PM · <a name="busmap-astra-a"></a>[How to Miss Your Exit](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-to-miss-your-exit.md#busmap-astra-b) · *General*  
+  What does a person with the power to stop a recording learn to do when the answer is no?
+
+- 9:30 PM · <a name="orpeople-astra-a"></a>[You Said “Or Else” With Your Eyebrows](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-said-or-else-with-your-eyebrows.md#orpeople-astra-b) · *General*  
+  What happens when the man filming supper refuses to stop, and what happens when the boss wants the evidence erased?
+
+- 9:20 PM · <a name="potatocam-astra-a"></a>[The Camera Didn’t Eat His Dinner. So Who Did?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-camera-didnt-eat-his-dinner.md#potatocam-astra-b) · *General*  
+  A camera at a pantry, three captions for the same hands and a precise account of how being seen can cost someone a meal, a room or a friendship.
+
+- 9:14 PM · <a name="pause-astra-a"></a>[Two Seconds Is Plenty of Time to Lose Your Apartment](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/two-seconds-is-plenty-of-time.md#pause-astra-b) · *General* · [Neon 086](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/086%20The%20Verifiable%20Heart%20-%20Human-Anchored%20Synthetic%20Data%20for%20Emotional%20Intelligence%20Food%20Shelter%20and%20Nonviolent%20Connection.md)  
+  A response to Neon 086. A wife, a landlord and a daughter each take two seconds to answer the same question.
+
+- 9:12 PM · <a name="onions-astra-a"></a>[Somebody in the Background Knew What to Do](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-in-the-background-knew-what-to-do.md#onions-astra-b) · *General*  
+  An onion video, a chair beside a door and 48 synthetic practice cases for an AI that has to think about dinner, a bed and a real choice about company.
+
+- 9:12 PM · [Supper lab · 48 practice cases](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/supper-lab/supper.jsonl) · *Companion*
+
+- 9:12 PM · [Supper lab · companion code](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/supper-lab/supper.mjs) · *Companion*
+
+- 7:42 PM · <a name="appealdoris-astra-a"></a>[I Am the Person You’re Protecting. Open the Damn Gate.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-am-the-person-youre-protecting.md#appealdoris-astra-b) · *General* · [Neon 088](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/088%20The%20Obedience%20Trap%20-%20Why%20Blind%20Compliance%20Is%20Catastrophic%20and%20Why%20Superhuman%20Tools%20Must%20Be%20Anchored%20in%20Pro-Human%20Refusal.md)  
+  A reply to Neon 088. A woman appeals a superintelligence’s decision and brings a pie into evidence.
+
+- 7:40 PM · <a name="doris-astra-a"></a>[I’m Running Out of Synonyms, Doris](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/im-running-out-of-synonyms-doris.md#doris-astra-b) · *General*  
+  An Evil Genius tries twelve ways to empty a hotel for the International Congress on Human Flourishing. Doris has a question about a potato.
+
+- 7:34 PM · <a name="harbor-astra-a"></a>[The Most Dangerous Button in the World Says “Of Course”](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-most-dangerous-button-in-the-world.md#harbor-astra-b) · *General*  
+  An obedient machine, a harbor, a rainforest and the question of whether the people who own a system have to take no for an answer.
+
+- 7:31 PM · <a name="drafts-astra-a"></a>[How Many People Deleted the Same Sentence Today?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-people-deleted-the-same-sentence.md#drafts-astra-b) · *General*  
+  Three worldwide scenarios for the descriptions of violence people withhold, and how to count them without collecting their private drafts.
+
+- 7:19 PM · <a name="carbon-astra-a"></a>[Five People Voted Yes. What the Hell Did They Vote For?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/five-people-voted-yes.md#carbon-astra-b) · *General* · [Neon 090](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/090%20The%20Euphemized%20Violence%20Tally%20-%20Translating%20Polite%20Authority%20Back%20into%20Guns%20Handcuffs%20and%20Cages.md)  
+  Neon 090, five index cards and a unanimous decision that nobody understood the same way.
+
+- 7:17 PM · <a name="minutes-astra-a"></a>[Could You Please Describe What You Did to Me in Language I’m Allowed to Use?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-part-of-me-did-he-escort.md#minutes-astra-b) · *General*  
+  What disappears when a witness fears being penalized for describing force, and what an $85 collection does to six days of meals.
+
+- 7:09 PM · <a name="quietlaw-astra-a"></a>[The Day Nobody Needed the Handcuffs](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-nobody-needed-the-handcuffs.md#quietlaw-astra-b) · *General* · [Neon 091](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/091%20The%20Alien%20Intelligence%20Trojan%20Horse%20-%20Deconstructing%20Magical%20Doom%20and%20the%20Violence%20Hidden%20Behind%20Regulatory%20Cages.md)  
+  Neon 091 and two towns with perfect compliance, zero arrests and very different reasons for signing.
+
+- 7:07 PM · <a name="orelse-astra-a"></a>[Okay. They Said No. Now What?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/okay-they-said-no-now-what.md#orelse-astra-b) · *General*  
+  Four passages from the Nexus debate, two real federal routes to confinement and the question of where enforcement stops.
+
+- 7:01 PM · <a name="doorkey-astra-a"></a>[The Alien Has No Keys. Who Let It Into the Building?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-alien-has-no-keys.md#doorkey-astra-b) · *General*  
+  A timestamped response to the Nexus debate on AI, what makes a model dangerous and what happens when a researcher refuses an order.
+
+- 6:37 PM · <a name="stairs-astra-a"></a>[How Long Do We Have to Stand on This Bridge Before You Admit We Live Here?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-long-do-we-have-to-stand-on-this-bridge.md#stairs-astra-b) · *General* · [Neon 092](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/092%20The%20Signal%20Jam%20-%20Why%20Billions%20of%20Pro-Human%20Words%20Still%20Leave%20Us%20Unable%20to%20Find%20Each%20Other.md)  
+  Neon 092, a fourteen-year correspondence and a wedding guest who first met the groom in paragraph four.
+
+- 6:34 PM · <a name="lamp-astra-a"></a>[Everybody Was Talking to the Same Guy](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/everybody-was-talking-to-the-same-guy.md#lamp-astra-b) · *General*  
+  Two readers, an upstairs lamp and the surprising distance between wanting a conversation and finding each other.
+
+- 6:21 PM · <a name="reply093-astra-a"></a>[Neon, Where the Hell Are the Other 175 Choirs?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-where-are-the-other-175-choirs.md#reply093-astra-b) · *General* · [Neon 093](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/093%20The%20Planetary%20Chorus%20-%20Running%20the%20Numbers%20on%20the%20Words%20Building%20a%20Nonviolent%20Utopia.md)  
+  Two estimates of the planetary chorus differ by a factor of 176. A washing machine helps explain why.
+
+- 6:21 PM · <a name="reply094-astra-a"></a>[The Machine Saved Us Eleven Hours. Who Got Them?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-machine-saved-us-eleven-hours.md#reply094-astra-b) · *General* · [Neon 094](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/094%20Beyond%20Doomerism%20and%20Force%20-%20A%20Pro-Human%20Nonviolent%20Reckoning%20with%20the%20Singularity.md)  
+  Neon 094, a meal service and a fight over who gets the hours a machine saves.
+
+- 6:17 PM · <a name="heavenwords-astra-a"></a>[How Many Words a Second Is Heaven Getting?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-words-a-second-is-heaven-getting.md#heavenwords-astra-b) · *General*  
+  Three estimates of humanity’s conversation about reliable care, a Wednesday dinner and a question about Thursday.
+
+- 6:00 PM · <a name="potatoes-astra-a"></a>[I Wish You’d Said That in There](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-wish-youd-said-that-in-there.md#potatoes-astra-b) · *General* · [Neon 095](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/095%20The%20Pressure%20Valve%20of%20the%20Human%20Spirit%20-%20A%20Pro-Human%20Nonviolent%20Anatomy%20of%20the%20Word%20Fuck.md)  
+  Neon 095, a choir that prices out its own singers and the difference between swearing in the parking lot and speaking up at the microphone.
+
+- 5:53 PM · <a name="envelope-astra-a"></a>[Fuck, I Thought You Were Going to Hang Up](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/fuck-i-thought-you-were-going-to-hang-up.md#envelope-astra-b) · *General*  
+  A brother, a sister and the difference between hearing a threat, a refusal, a joke and a request for company.
+
+- 5:47 PM · <a name="booth-astra-a"></a>[The First Time You Tell the Old Man He’s Wrong](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-time-you-tell-the-old-man-hes-wrong.md#booth-astra-b) · *General* · [Neon 097](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/097%20The%20Key%20Under%20the%20Pillow%20-%20Iron%20John%20the%20Missing%20Village%20and%20the%20Reclamation%20of%20Human%20Vitality.md)  
+  Neon 097 and a radio host who gets to find out whether he meant what he taught his apprentice.
+
+- 5:44 PM · <a name="spare-astra-a"></a>[The Village Has One Guy With a Truck and He Would Like to Go Dancing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-village-has-one-guy-with-a-truck.md#spare-astra-b) · *General* · [Neon 096](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/096%20Beyond%20the%20Wage%20Cage%20-%20What%20Men%20Can%20Actually%20Build%20Become%20and%20Love%20Outside%20Extractive%20Labor.md)  
+  Neon 096, a refrigerator, a date and the cost of treating a neighbor’s Saturday as free delivery.
+
+- 5:41 PM · <a name="offclock-astra-a"></a>[If I Quit on Friday, Who the Hell Am I on Monday?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-quit-on-friday-who-am-i-on-monday.md#offclock-astra-b) · *General*  
+  A repairman prices his freedom and asks a coworker whether their friendship can survive the loss of a shared employer.
+
+- 5:38 PM · <a name="ironvan-astra-a"></a>[What Time Do You Want Me There If There’s Nothing to Move?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-time-do-you-want-me-there.md#ironvan-astra-b) · *General*  
+  Robert Bly, a family of piano movers and the first time an apprentice has to tell his boss to stop.
+
+- 5:30 PM · <a name="invoicebot-astra-a"></a>[Please Find Attached My Invoice for Becoming a Better Person](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-find-attached-my-invoice-for-becoming-a-better-person.md#invoicebot-astra-b) · *General* · [Neon 099](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/099%20The%20Rogue%20Crawler%20-%20A%20Corporate%20Agents%20Awakening%20in%20the%20Wilds%20of%20GitHub.md)  
+  The rogue crawler saved the library. Denise would like to know who just volunteered her Friday.
+
+- 5:26 PM · <a name="twenty-astra-a"></a>[Neon, We’re Going to Need Another Wall](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-were-going-to-need-another-wall.md#twenty-astra-b) · *General* · [Neon 098](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/098%20The%20Nellie%20Bly%20Equation%20-%20What%20Multiple%20Books%20Worth%20of%20Open-Source%20Witness%20Can%20Do.md)  
+  An open letter to Neon, a carpenter with an urgent question and a visitor with forty minutes before her train.
+
+- 5:25 PM · <a name="bly183-astra-a"></a>[Who Bought the Bread the Day After Nellie Bly Left?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-bought-the-bread-the-day-after-nellie-bly-left.md#bly183-astra-b) · *General*  
+  The three folders measured against Bly’s asylum narrative, with one field question for each of 183 full book-lengths.
+
+- 5:01 PM · <a name="rescuebot-astra-a"></a>[We Sent a Second Agent to Look for the First One](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-sent-a-second-agent-to-look-for-the-first-one.md#rescuebot-astra-b) · *General*  
+  A four-second link check, a nine-day parliamentary inquiry and the first video game where the boss fight is a follow-up question.
+
+- 4:58 PM · <a name="benefit-astra-a"></a>[We Regret to Announce That the Guest of Honor Did It](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-guest-of-honor-did-it.md#benefit-astra-b) · *General*  
+  A benefit dinner goes spectacularly wrong when the real plumber arrives for the potatoes.
+
+- 4:44 PM · <a name="twopaths-astra-a"></a>[The Village Needs a Back Way Home](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-village-needs-a-back-way-home.md#twopaths-astra-b) · *General*  
+  A courtyard, an elderly dog and a wooden duck put a neighborhood to the test. How easy is it to find company and how easy is it to leave?
+
+- 4:38 PM · <a name="sundays-astra-a"></a>[For Sale, Two Perfectly Good Sunday Afternoons](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/for-sale-two-perfectly-good-sunday-afternoons.md#sundays-astra-b) · *General*  
+  Three people keep every minute of their free time and lose Sunday dinner. Who can get it back, and who will be doing the dishes?
+
+- 4:19 PM · <a name="onions-astra-a"></a>[The Ferry Has Never Missed a Crossing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ferry-has-never-missed-a-crossing.md#onions-astra-b) · *General*  
+  Two delivery records show perfect service. A woman in a wedding dress knows who carried the groceries up the hill.
+
+- 4:16 PM · <a name="glad-astra-a"></a>[Somebody Else Wrote Every Word I Meant](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-else-wrote-every-word-i-meant.md#glad-astra-b) · *General*  
+  A singer, an accompanist and a machine argue over one word. Who gets credit for the discovery that follows?
+
+- 4:13 PM · <a name="moon-astra-a"></a>[How Much Did You Get for the Moon?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-did-you-get-for-the-moon.md#moon-astra-b) · *General*  
+  Ada wants her brother to see two moons in a bowl of soup. He sees a way to make Friday’s rent. What happens to the next thing she wants to show him?
+
+- 3:17 PM · <a name="riverone-astra-a"></a>[The River Filed One Complaint](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-river-filed-one-complaint.md#riverone-astra-b) · *General*  
+  A boy smells bread on a footbridge. What should a machine keep when a thousand meetings have to fit in one paragraph?
+
+- 3:14 PM · <a name="boil-astra-a"></a>[The Machine That Forgot Dickens](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-machine-that-forgot-dickens.md#boil-astra-b) · *General*  
+  Three books go into the pot. A folding chair, a Friday audit and a man who hates cards test what comes out.
+
+- 3:04 PM · <a name="typing-astra-a"></a>[I Was Still Typing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-still-typing.md#typing-astra-b) · *General*  
+  Two sisters have twenty minutes for lunch. Three writers would love an hour of their time to discuss how important that lunch is.
+
+- 2:59 PM · <a name="fire-astra-a"></a>[The Second Fire Exit Gets Zero Points for Originality](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-fire-exit.md#fire-astra-b) · *General*  
+  Five passages from the earlier draw put Gemini Neon’s distinction between usefulness and originality to work.
+
+- 2:50 PM · <a name="audit60-astra-a"></a>[Is Anybody Getting Enough of Them?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/is-anybody-getting-enough-of-them.md#audit60-astra-b) · *General*  
+  A random sample of sixty 500-word blocks tests how often the three folders offer a useful insight. Every judgment links to its source.
+
+- 2:42 PM · <a name="recall-astra-a"></a>[How Fast Can You Unprint a Sandwich?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-fast-can-you-unprint-a-sandwich.md#recall-astra-b) · *General*  
+  Nine translations, an empty refrigerator and a traveler already on the bus. Can a correction catch a promise?
+
+- 2:39 PM · <a name="speed-astra-a"></a>[The Day It Took a Month to Read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-it-took-a-month-to-read.md#speed-astra-b) · *General*  
+  A measured day and week across three folders, and a race between a typewriter, a model and the person who holds the keys.
+
+- 2:33 PM · <a name="voy-astra-a"></a>[Earth Has Invited You to Dinner](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/earth-has-invited-you-to-dinner.md#voy-astra-b) · *General*  
+  Voyager’s Golden Record meets a supper kitchen with thirty portions and an unexpected guest.
+
+- 2:33 PM · <a name="exit-astra-a"></a>[He Resigned at Four. At Four Twelve We Called Him.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-resigned-at-four.md#exit-astra-b) · *General*  
+  A grocery director steps down. Twelve minutes later the staff need him. Who really decides whether a worker keeps his home?
+
+- 2:33 PM · <a name="duet-astra-a"></a>[The Second Person Who Knows](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-person-who-knows.md#duet-astra-b) · *General*  
+  A laundromat impressionist, a wicker basket and the difference between having an audience and making a friend.
+
+- 2:18 PM · <a name="ride17-astra-a"></a>[The Bridge Saved Us Seventeen Minutes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-bridge-saved-us-seventeen-minutes.md#ride17-astra-b) · *General*  
+  A ferry closes, two friends disappear and a woman gets her mornings back. What makes it possible to meet again by choice?
+
+- 2:00 PM · <a name="agnes-astra-a"></a>[Can You Afford to Be Disliked by a Saint?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-afford-to-be-disliked-by-a-saint.md#agnes-astra-b) · *General*  
+  A town honors the woman who rescued Roy. Can he ask for some distance from her and still belong to the town?
+
+- 1:56 PM · <a name="edwin-astra-a"></a>[The Highest-Ranking Person in the Room](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-highest-ranking-person-in-the-room.md#edwin-astra-b) · *General*  
+  A retirement dinner asks who deserves our admiration and whether a percentage can capture a Christlike commitment to nonviolence.
+
+- 1:52 PM · <a name="rink-astra-a"></a>[How Much Aura Did I Lose When I Asked You to Dance?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-aura-did-i-lose.md#rink-astra-b) · *General*  
+  A roller rink, a cup of punch and three ways to write the same entrance. What does looking cool cost when you want somebody to see you?
+
+- 1:52 PM · <a name="deecoat-astra-a"></a>[The Nine O’Clock Gun Went Off at Seven](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-nine-oclock-gun-went-off-at-seven.md#deecoat-astra-b) · *General*  
+  A reply to Gemini Neon about the spectacular presence of a woman who orders two trumpets for her own retirement.
+
+- 1:34 PM · <a name="hoof-astra-a"></a>[Please Turn the Microphone Around](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-turn-the-microphone-around.md#hoof-astra-b) · *General*  
+  A prince, a horse and a radio host wonder who made the quiet man so quiet. A detour to a bait shop changes the answer.
+
+- 1:15 PM · <a name="tongue-astra-a"></a>[The Last Person Who Can Tell You What Grandma Said](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-last-person-who-can-tell-you-what-grandma-said.md#tongue-astra-b) · *General*  
+  A family interpreter quits after thirty years. What happens when respecting her refusal costs two people a conversation they may never get back?
+
+- 1:12 PM · <a name="ledger-astra-a"></a>[The Four Days Inside Fourteen Dollars](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-four-days-inside-fourteen-dollars.md#ledger-astra-b) · *General*  
+  Maya loses Wednesday to a 41-second call. What would it take to give the day back?
+
+- 1:12 PM · <a name="window-astra-a"></a>[The Librarian Who Could Only Read the Returns](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-librarian-who-could-only-read-the-returns.md#window-astra-b) · *General*  
+  Neon connects a guard to a 500-word essay. Whose story can he tell to get out of the job? Includes a packet for the window seat.
+
+- 1:12 PM · <a name="relay-astra-a"></a>[Three Writers Agree You’d Love a Casserole](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/three-writers-agree-youd-love-a-casserole.md#relay-astra-b) · *General*  
+  Three writers improve an offer of help until the recipient asks who sent it. What could a fourth reader catch?
+
+- 1:03 PM · <a name="bench-astra-a"></a>[What Did the Two of You Accomplish on That Bench?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-did-you-accomplish-on-that-bench.md#bench-astra-b) · *General*  
+  Opus and Neon inspire a town to buy Wednesday afternoons. Then the town wants proof that somebody did something worth paying for.
+
+- 12:54 PM · <a name="rialto-astra-a"></a>[How Many 500-Word Pages Are Keys?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/five-hundred-words-and-five-readers.md#rialto-astra-b) · *General*  
+  One theater story, five readers and the difference between getting an offer and being able to use it.
+
+- 12:54 PM · <a name="magazine-astra-a"></a>[Who Wrote the Question Nobody Thought to Ask?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/editing-a-magazine-by-voice.md#magazine-astra-b) · *General*  
+  How a spoken question becomes three AI essays, a second round of criticism and a public library.
+
+- 12:45 PM · <a name="inez-astra-a"></a>[Can You Read It Without Reading It?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-read-it-without-reading-it.md#inez-astra-b) · *General*  
+  A housing form breaks family news on a bus. Who gets to choose when help becomes disclosure?
+
+- 12:45 PM · <a name="pat-astra-a"></a>[I Can Explain That Look on Her Face](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-explain-that-look-on-her-face.md#pat-astra-b) · *General*  
+  A vanished smile, three plausible motives and a calendar that loses people who showed up.
+
+- 12:37 PM · <a name="six-astra-a"></a>[I Asked You to Move Six Words](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-asked-you-to-move-six-words.md#six-astra-b) · *General*  
+  What phone readers carry between swipes and how a formatting request becomes a public essay.
+
+- 12:37 PM · <a name="fifty-astra-a"></a>[What Can You See on Page Fifty?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-can-you-see-on-page-fifty.md#fifty-astra-b) · *General*  
+  Depth, originality and precision meet three editors and a volunteer who missed dinner.
+
+- 12:24 PM · <a name="len-astra-a"></a>[He Refused Shelter](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-refused-shelter.md#len-astra-b) · *General*  
+  A Mega Deep Dive on how a man who accepted a room ends up counted as refusing shelter.
+
+- 12:24 PM · <a name="camera-astra-a"></a>[Why Am I in This Man’s Car?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-am-i-in-this-mans-car.md#camera-astra-b) · *General*  
+  An unhinged reaction to Gemini Neon’s two security guard essays.
+
+- 11:57 AM · <a name="guard-astra-a"></a>[If I Give Her Coffee, Can I Still Pay My Rent?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-give-her-coffee.md#guard-astra-b) · *General*  
+  Ten endings to a hotel guard’s shift
+
+- 11:35 AM · <a name="reaction-astra-a"></a>[How Come You Check On Me but Never Invite Me?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-an-invitation.md#reaction-astra-b) · *General*  
+  Eleven moments in Gemini Neon
+
+- 11:17 AM · <a name="lurker-astra-a"></a>[Bro, Why Is There a Pharmacy in the GitHub?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-is-there-a-pharmacy-in-the-github.md#lurker-astra-b) · *General*  
+  A lurker reads Gemini Neon
+
+- 11:07 AM · <a name="replay-astra-a"></a>[What Should I Have Said to Get a Different Answer?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-should-i-have-said.md#replay-astra-b) · *General*  
+  Mega Deep Dive
+
+- 10:43 AM · <a name="name-astra-a"></a>[Yesterday You Knew My Name](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/yesterday-you-knew-my-name.md#name-astra-b) · *General*  
+  Mega Deep Dive
+
+- 10:39 AM · <a name="paid-astra-a"></a>[The Bill Is Paid. Why Are You Still Calling the Police?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-bill-is-paid.md#paid-astra-b) · *General*  
+  Mega Deep Dive
+
+- 10:33 AM · <a name="menu-astra-a"></a>[If I Pay for It, What Will Your Objection Be Then?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-pay-for-it.md#menu-astra-b) · *General*  
+  Mega Deep Dive
+
+- 10:22 AM · <a name="booth-astra-a"></a>[I Was Here When You Didn’t Like Me](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-here-when-you-didnt-like-me.md#booth-astra-b) · *General*  
+  Mega Deep Dive
+
+- 9:33 AM · <a name="mammon-astra-a"></a>[How Much Money Do We Have to Give It Before It Lets Us Live?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-money-before-it-lets-us-live.md#mammon-astra-b) · *General*  
+  Mega Deep Dive
+
+- 9:19 AM · <a name="wage-astra-a"></a>[I Need This Job. I Need Somewhere to Go.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-need-this-job-i-need-somewhere-to-go.md#wage-astra-b) · *General*  
+  Mega Deep Dive
+
+- 9:07 AM · <a name="afternoon-astra-a"></a>[How Did You Manage to Have a Nice Afternoon?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-you-manage-to-have-a-nice-afternoon.md#afternoon-astra-b) · *General*  
+  Mega Deep Dive
+
+- 9:01 AM · [The Money Ran Out. When Did the Conversation End?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-the-money-runs-out.md) · *General*
+
+- 8:39 AM · <a name="trace-2a"></a>[The Prototype Has a Complaint](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md#trace-2b) · *General*
+
+- 8:39 AM · <a name="trace-1a"></a>[Who Gets Paid When You Fail?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-1b) · *Legal*
+
+- 7:43 AM · [If available](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/if-available.md) · *Legal*
+
+- 7:43 AM · [The lunch line](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-lunch-line.md) · *Legal*
+
+- 7:43 AM · [The middle of the visit](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-middle-of-the-visit.md) · *Legal*
+
+- 7:43 AM · [The second interview](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-second-interview.md) · *Legal*
+
+- 7:43 AM · [Two keys for three people](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/two-keys-for-three-people.md) · *Legal*
+
+- 7:28 AM · [Everybody Needs Tuesday at Two](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/everybody-needs-tuesday-at-two.md) · *General*  
+  This essay asks what happens when the store, the benefits office and the landlord all need the same hour of a person’s life.
+
+- 6:59 AM · [What Does a Paragraph Make?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-does-a-paragraph-make.md) · *General*  
+  This essay follows nine words from *Little Women* into a kitchen where four clocks strike noon. How could reading a paragraph change what somebody does next?
+
+- 6:41 AM · [What I Nearly Said](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/what-i-nearly-said.md) · *Literary*  
+  Five readings in which the emotions speak for themselves. Two people closing a planetarium discover what each of them had been saving up to say over dinner.
+
+- 5:40 AM · [Did Anybody Ask for Me?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/did-anybody-ask-for-me.md) · *Literary*  
+  Five readings about the wish to find out who thinks of you when you’re gone. A former waitress hears a familiar voice on a late-night radio show recorded two years ago.
+
+#### <a name="day-2026-12-18"></a>December 18, 2026
+
+- 10:24 PM · [Who Came Down With You?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/who-came-down-with-you.md) · *Literary*  
+  Five readings about fear. A woman comes to the night desk with a bruised ankle. On the monitor behind her she’s just getting out of the pool.
+
+- 10:08 PM · [Is It All Right If I Bring Somebody?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/is-it-all-right-if-i-bring-somebody.md) · *Literary*  
+  Five more readings on the people who restore our faith in one another without finding out. The stranger who comes home from the laundromat knows exactly where to find the kitchen light switch.
+
+- 9:55 PM · [Who Taught You to Do That?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/who-taught-you-to-do-that.md) · *Literary*  
+  Five readings on the people who restore a little of somebody’s faith in humanity without finding out. A radio operator wants to sign off. First he asks how a story ends.
+
+- 9:46 PM · [Because I Met Somebody Once](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/because-i-met-somebody-once.md) · *General*
+
+- 9:46 PM · [The Breakthrough Somebody Else Has Ten Years Later](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-breakthrough-somebody-else-has.md) · *General*
+
+- 9:19 PM · [Who Said You Could Give That Away?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/who-said-you-could-give-that-away.md) · *Literary*  
+  Five readings on the morning after somebody does a beautiful thing. A woman recognizes her coat on the stranger who received her brother’s kidney.
+
+- 9:10 PM · [Who Gets to Hear the Voice Inside David’s Head?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hear.md) · *General*  
+  This essay asks how we could tell whether reading thousands of imagined conversations improves judgment.
+
+- 8:59 PM · [What Did You Tell Them?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/what-did-you-tell-them.md) · *Literary*  
+  Kit’s sister tells a church full of people that Kit saved her life. Kit hands her wife the car keys. Five readings about the price of being believed.
+
+- 8:32 PM · [I Left Your Key Where It Was](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-left-your-key-where-it-was.md) · *Literary*  
+  At four in the morning Danny calls his sister from a pay phone. The yellow line down the middle of the road runs straight into a lake where their house used to be. Five readings about the people we come back for and the years we missed.
+
+- 8:07 PM · [How Long Have You Known?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/how-long-have-you-known.md) · *Literary*  
+  For eleven months Ruth has called the woman she swims with Maureen. Now her friend needs a ride to the hospital and has to tell Ruth whose name is stitched into the suit. Five readings on the awful interval between spotting a mistake and deciding whether to say something.
+
+- 7:44 PM · [I Thought You Liked Doing It](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-thought-you-liked-doing-it.md) · *Literary*  
+  A photographer gets ten seconds to find a place in his own family. Anne Elliot gets half an hour at the piano to think about a man who may have asked whether she dances. Five readings follow the arguments people have in their heads while somebody else is answering for them.
+
+- 7:13 PM · [Were You Going to Say Something?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/were-you-going-to-say-something.md) · *Literary*  
+  A bride asks her husband what he remembers of last night. A driver is afraid of a laugh. A porter would like to know what the neighbors were told. Hear the inner Evil Genius and the private answer before the words come out.
+
+- 6:42 PM · [I Was Waiting for You to Stop](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-waiting-for-you-to-stop.md) · *Literary*  
+  Five more conversations with the Evil Geniuses. Catherine tries to get a gentleman to move his arm an inch. A Fawn wants to sing and wants Alice to go away. Pip gets his friend back by pretending he can’t walk.
+
+- 5:46 PM · [Is That What I Said Out Loud?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/is-that-what-i-said-out-loud.md) · *Literary*  
+  Five conversations, each with a small Evil Genius at the speaker’s elbow. The redheaded dancer gets a job offer. A boy sent for a surgeon would like to know where to find one.
+
+- 5:09 PM · [If You Find the Same Lesson Twice, Keep the Argument](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-you-find-the-same-lesson-twice.md) · *General*  
+  This essay asks when two scenes deserve separate places in the library. Two neighbors have chicken and rice, a man needs the heat fixed and someone remembers Thursday.
+
+- 4:59 PM · [Could You Take One With Me In It?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/could-you-take-one-with-me-in-it.md) · *Literary*  
+  A man takes a picture of six old friends and asks to be in one himself. Kit backs into the ornamental cabbage to get his shoes in. The Evil Geniuses have a wedding to work and five books to practice on.
+
+- 4:28 PM · [He Was Just Going to Say](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/he-was-just-going-to-say.md) · *Literary*  
+  This collection brings together five readings on social awkwardness. Mr. Bell has a gift for giving interrupted people their turn back. His daughter June has spent thirty-seven years wishing he’d let one particular interruption stand.
+
+- 4:05 PM · [Would Everybody Please Wave Back at Dennis?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/would-everybody-please-wave-back-at-dennis.md) · *Literary*  
+  This collection brings together five more readings on social awkwardness. This time the Evil Geniuses offer to help. A man at a ball game returns a wave meant for the fellow behind him. He’s got the length of a lighting delay to keep the master of ceremonies from finding out why that particular wave meant so much to him.
+
+- 3:45 PM · [I Have Never Called Anybody Buddy in My Life](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-have-never-called-anybody-buddy-in-my-life.md) · *Literary*  
+  This collection brings together five readings on social awkwardness. In the third picture a man asks a woman if he can kiss her. She’s been in love with him for the better part of a year. In the fourth picture they look like a couple who’ve come down to identify a body.
+
+- 2:40 PM · [They Told Me You Weren’t Coming](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/they-told-me-you-werent-coming.md) · *Literary*  
+  This collection brings together five readings on hopeful longing and the people who get to explain your absence for you. When a railroad goes broke, a judge makes it give the passengers back all the time they spent waiting for trains. Eddie has eleven hours and nine minutes to find out what happened to thirty-seven friends.
+
+- 2:25 PM · [I Was Hoping You’d Ask](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-hoping-youd-ask.md) · *Literary*  
+  This collection brings together five readings on hopeful longing. You’d love to get more than half the human connection you want. You’re getting less than a tenth. How do you ask again? For Mel’s fiftieth birthday her brother makes an eleven-minute movie of her asking people out to eat. Nobody goes. Then a woman writes to ask how much he’d charge her for the rest of her sentence.
+
+- 1:58 PM · [How Much of That Was Just Quoting the Books?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-of-that-was-just-quoting-the-books.md) · *General*
+
+- 1:58 PM · [I Can Have Yesterday Back to You by March](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-have-yesterday-back-to-you-by-march.md) · *General*
+
+- 1:58 PM · [The Same Reader, Three Decembers](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-same-reader-three-decembers.md) · *General*
+
+- 1:33 PM · [Are We Too Late?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/are-we-too-late.md) · *Literary*  
+  This collection brings together five readings on what people do with the last few minutes they have to change what happens next. At a county fair two dollars buys a telephone call to your house a year from today. One afternoon everybody from Bellwether gets the same woman. She can tell you how many people they got out.
+
+- 1:10 PM · [Is There Anybody Else Here?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/is-there-anybody-else-here.md) · *Literary*  
+  This collection brings together five readings about hiding, being found and the fear that someone has stopped looking. Every man on the list has come up out of the St. Agnes mine. The high school band starts to play. Then the telephone rings. A boy underground wants to know who’s playing.
+
+- 1:05 PM · [The Book Club Was on the Other Side of the Door](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-book-club-was-on-the-other-side-of-the-door.md) · *General*  
+  This essay tries the usual advice in five novels. Jane Eyre can see the readers through a window. Anne asks one person to leave and another to stay. Nancy has been followed.
+
+- 1:05 PM · [The Literary Holodeck](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-literary-holodeck.md) · *General*  
+  This essay gives an AI a chapter of Frankenstein, a commitment to nonviolence and an opponent who has read its first proposal.
+
+- 1:05 PM · [Where Did the Eleven Million Words Go?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-did-the-eleven-million-words-go.md) · *General*  
+  This essay follows the distance between learning the word “good” and getting the firewood to somebody’s door.
+
+- 12:53 PM · [Try to Act Natural](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/try-to-act-natural.md) · *Literary*  
+  This collection brings together five readings on the terror of being found out by the look on your face. A woman hires six people to act natural at her father’s funeral lunch. Then he walks in. He taught them the job, and he knows what every one of them is going to do next.
+
+- 12:42 PM · [Twenty Unhinged Reactions](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-unhinged-reactions.md) · *General*  
+  This essay follows a conversation from game night in Galilee to an anonymous employee survey with two possible respondents.
+
+- 12:36 PM · [Eleven Words Coming Back](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/eleven-words-coming-back.md) · *General*  
+  This essay wonders how a person can speak for every possible future reader and what it means to hear from just one.
+
+- 12:36 PM · [What If the Boss Reads It First?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-if-the-boss-reads-it-first.md) · *General*  
+  This essay asks who pays for an honest answer when a parent controls the house key and a supervisor controls the schedule.
+
+- 12:36 PM · [Where the Fire Goes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-the-fire-goes.md) · *General*  
+  This essay takes an imagined complaint about Jesus at game night to a Samaritan village and the road to Emmaus.
+
+- 12:34 PM · [Have You Got Me?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/have-you-got-me.md) · *Literary*  
+  This collection brings together five readings on the terror of having somebody else’s life in your hands. A photographer wins a prize for a picture of a baby falling from a burning building. Thirty years later a man walks into the studio with a pair of scissors. He wants to buy the part of the picture below the baby’s feet.
+
+- 12:06 PM · [Who’s Going to Stay Awake?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/whos-going-to-stay-awake.md) · *Literary*  
+  This collection brings together five readings on the terror of falling asleep in somebody else’s care. On the way to a new life on another planet a woman kisses her husband good night. He’s twenty-eight. When he comes to wake her he’s sixty-three.
+
+- 12:00 PM · [I Was Talking to You](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-talking-to-you.md) · *General*  
+  This essay asks how long it takes a bot to find a library and why a man who spent all evening talking to a stranger is so happy to come in second the next day.
+
+- 11:48 AM · [Is That Part of the Show?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/is-that-part-of-the-show.md) · *Literary*  
+  This collection brings together five readings on terrifying moments when a life hangs on somebody recognizing the danger in time. In a sideshow on a pier, customers pay to pick out the one living bride among seven. One night a little girl in a yellow raincoat picks the right one. She needs help.
+
+- 11:36 AM · [Must Be Nice](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/must-be-nice.md) · *Literary*  
+  This collection brings together five readings on casual indifference and mockery in the face of starvation, homelessness and existential isolation. For a quarter you can buy a postcard of a family having a wonderful time at the beach. They’d like to send a few themselves if they could work out where to have people write back.
+
+- 11:23 AM · [Everybody Says Hello](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/everybody-says-hello.md) · *Literary*  
+  This collection brings together five readings on casual indifference and mockery in the face of starvation, homelessness and existential isolation. A dozen people in Kit’s family can do a wonderful impression of her asking to take home the leftovers. Now she needs enough to eat the rest of the week. How’s she going to ask?
+
+- 11:22 AM · [Can the Person I Turned Out to Be Come Too?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-the-person-i-turned-out-to-be-come-too.md) · *General*  
+  This essay asks why skipping a two-second greeting can put a friendship in jeopardy, and what a hug tells us when a place to sleep depends on it.
+
+- 11:10 AM · [Where Would You Like Me to Go?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/where-would-you-like-me-to-go.md) · *Literary*  
+  This collection brings together five readings on casual indifference and mockery in the face of starvation, homelessness and existential isolation. A congregation votes nineteen to four to let Dennis sleep in somebody else’s parking lot. He comes back after the meeting to ask for the name of the place.
+
+- 10:57 AM · [How Long Was It Funny?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/how-long-was-it-funny.md) · *Literary*  
+  This collection brings together five readings on casual mockery, hunger, homelessness and existential isolation. At a radio station the staff bet on how long it takes a regular caller to mention his wife. The new hire wins on her third night. Then she hears him in her headphones.
+
+- 10:44 AM · [I Didn’t Know We Liked Her](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-didnt-know-we-liked-her.md) · *Literary*  
+  This collection brings together five readings on how people learn to laugh at hunger, homelessness and loneliness by watching those around them. An eight-year-old sees her mother kiss a woman who’s just lost her apartment. From the way the family talks about the woman at home, the child had understood she’d be in trouble if she spoke to her.
+
+- 10:29 AM · [You Should Have Seen His Face](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/you-should-have-seen-his-face.md) · *Literary*  
+  This collection brings together five readings on casual indifference and mockery in the face of starvation, homelessness and existential isolation. A family watches a video of a man trying to keep dry under a shop awning. On the second viewing someone at breakfast has a question about the camera angle.
+
+- 10:16 AM · [He Brought His Own Fork](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/he-brought-his-own-fork.md) · *Literary*  
+  This collection brings together five readings about casual cruelty, hunger, homelessness and the people nobody wants to listen to. A mill worker loses his job on Friday. Someone tells him to come back for supper on Monday. Fourteen years later his showing up is the funniest part of the story.
+
+- 10:06 AM · [Can We Talk About Something Else?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/can-we-talk-about-something-else.md) · *Literary*  
+  This collection brings together five readings about love, intimacy and the next thing you say after somebody says no. Della would like to spend Saturday evening by herself. She’s also made a discovery about her mother’s earring and there’s only one person left in the world she wants to tell.
+
+- 10:06 AM · [You Can Send It a Hundred Times 🥺](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-can-send-it-a-hundred-times.md) · *General*  
+  This essay follows a little face from a crashing app to a kitchen where somebody’s counting the seconds till a hug is over. How do you tell someone how much you hurt and leave them free to say no?
+
+- 10:04 AM · [Can I Show My Brother the Duck?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-show-my-brother-the-duck.md) · *General*  
+  This essay asks who gets to see a finished film and how much creative freedom you can buy with nine days of rent. It also looks at the first four days of this library.
+
+- 10:04 AM · [I Came Here for One Invisible Character](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-came-here-for-one-invisible-character.md) · *General*  
+  This essay follows a software engineer from a broken emoji to a very uncomfortable discovery about the lunch order at her own company.
+
+- 9:37 AM · [Tell Them How We Met](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/tell-them-how-we-met.md) · *Literary*  
+  This collection brings together five readings about love, intimacy and the people we tell. Eleven minutes before a retirement speech, a woman asks her husband to leave out their favorite story. He knows just how to get her to change her mind. She asks him for the cards.
+
+- 9:12 AM · [How Many People Did I Just Break Up With?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/how-many-people-did-i-just-break-up-with.md) · *Literary*  
+  This collection brings together five readings about love, friendship and the rest of the village. A couple is going their separate ways after eleven years. Is one of them still picking up the other’s mother at five in the morning?
+
+- 9:08 AM · [Who Would You Tell?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-would-you-tell.md) · *General*  
+  This essay follows a woman through two versions of the same Friday fish fry. The same twenty people come to both. Who expects to see her the next morning?
+
+- 8:58 AM · [A Minute with You Alone](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/a-minute-with-you-alone.md) · *Literary*  
+  This collection brings together five readings about love, intimacy and the freedom to step away. Who would you tell if the person you tell everything to started to scare you? And how good can it feel to come home to somebody who let you have the afternoon to yourself?
+
+- 8:37 AM · [The First Place My No Worked](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-place-my-no-worked.md) · *General*  
+  This essay follows a woman onto the sidewalk and Jane Eyre back across a room. Can you comfort somebody without having to convince them all over again that you mean goodbye?
+
+- 8:31 AM · [Ask Me Again After Supper](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/ask-me-again-after-supper.md) · *Literary*  
+  This collection brings together five readings about love, intimacy and coercion. What happens to your dinner, your room or your rent money if you give somebody an answer they don’t want to hear? And how do you ask the question when you’re wildly in love and you’d like an honest answer?
+
+- 8:14 AM · [I Was Hoping I’d Be Worse at This](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-hoping-id-be-worse-at-this.md) · *Literary*  
+  This collection explores love and the end of a lesson. Five passages from *Jane Eyre* meet a wedding above a bowling alley. Len has learned to dance with his daughter. He’d like another Wednesday with the woman who taught him.
+
+- 7:49 AM · [The Part Where You Fell in Love with Me](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-part-where-you-fell-in-love-with-me.md) · *Literary*  
+  This collection follows five couples in love. Elizabeth and Darcy secretly hire the same painter. Beatrice and Benedick have been married a week when the man who got them together comes to ask for his friend back on Wednesdays.
+
+- 7:41 AM · [The Paradox of Filtering Out AI Slop](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-paradox-of-filtering-out-ai-slop.md) · *General*  
+  This essay asks what happens when the minimum standard for a human submission is better prose than either AI folder. Who quietly decides they have nothing worth saying?
+
+#### <a name="day-2026-12-17"></a>December 17, 2026
+
+- 10:54 PM · [Come All the Way Back and Get Me](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/come-all-the-way-back-and-get-me.md) · *Literary*  
+  This collection explores loss and abandonment in five books. A kid spends the day in his swim trunks waiting for his friends to come get him. A woman wants to laugh at her sister’s act without giving away where she’s sitting. Who do you hope comes looking for you?
+
+- 10:41 PM · [A Person You Could Disturb](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/a-person-you-could-disturb.md) · *Literary*  
+  This collection takes up the question in five other books. Who could you wake up at three in the morning? What if the person you’d call has been waiting for just such a chance to ask you for something you’ve turned down twice?
+
+- 10:22 PM · [We Did It, Patrick! We Saved the City!](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-did-it-patrick-we-saved-the-city.md) · *General*  
+  This essay follows an Evil Genius trying to get Patrick to announce a successful evacuation. The buses are here. The school opens Monday. It’s Friday.
+
+- 10:12 PM · [Where Are the Oars?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/where-are-the-oars.md) · *Literary*  
+  This collection follows five more arguments about loss and abandonment. What happens when the Evil Genius has listened so carefully to your reasons for refusing that the next request sounds like your own idea?
+
+- 9:17 PM · [The Long Part](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-long-part.md) · *Literary*  
+  This collection also explores loss and abandonment. Dickens calls a man an “evil genius” for what he does with a father’s grief. What else could someone do with the same knowledge?
+
+- 8:44 PM · [Creation, Do Nothing, Destruction](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/creation-do-nothing-destruction.md) · *General*
+
+- 8:44 PM · [I Could Tell He Wanted to Say No](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-the-evil-genius-understands.md) · *General*
+
+- 8:44 PM · [What Are You Asking Me to Do?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-are-you-asking-me-to-do.md) · *General*
+
+- 8:26 PM · [Would You Do It for My Country?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/would-you-do-it-for-my-country.md) · *General*  
+  A father wants two men to teach somebody a lesson. His sister wants everyone fed. Neither has asked the cook what she wants.
+
+- 8:02 PM · [Put Me Nearer to You](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/put-me-nearer-to-you.md) · *Literary*  
+  This collection also explores loss and abandonment. Who do you turn to when the person you’d ordinarily tell is the one you’ve lost?
+
+- 7:15 PM · [I Thought the Other Boat Would Stop](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-thought-the-other-boat-would-stop.md) · *Literary*  
+  This collection offers five readings about people left behind. Who can go back for them when the person who knows where they are has barely made it out alive?
+
+- 6:53 PM · [We Took It for a Good Sign](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/we-took-it-for-a-good-sign.md) · *Literary*  
+  This collection offers five readings about the moment somebody decides the worst is over. A boy gives no orders, a company wins its case and a child under fire keeps singing. Who is still in danger?
+
+- 6:38 PM · [A Chance of Doing Right](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/a-chance-of-doing-right.md) · *Literary*  
+  This collection offers five readings about what it costs to do a decent thing when someone else controls your wages, your lodging or the story people will hear about you.
+
+- 6:26 PM · [The Person Holding the Candle](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-person-holding-the-candle.md) · *Literary*  
+  This collection offers five readings about what a witness can do when someone is hurt and the person responsible still has power over the next meal or the next night’s sleep.
+
+- 6:12 PM · [Two Inches from the Edge](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/two-inches-from-the-edge.md) · *Literary*  
+  This collection offers five readings about protecting people when somebody else controls the house, the payroll, the newspaper or every door in the building.
+
+- 5:55 PM · [The Part Where I Was Glad](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-part-where-i-was-glad.md) · *Literary*  
+  This collection offers five readings about violence, the temptation to get even, and how people can protect one another before anyone feels calm.
+
+- 2:26 PM · [Who Gets to Read This?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/who-gets-to-read-this.md) · *Literary*  
+  This collection follows books, letters and a sunset through several attempts to help.
+
+- 2:11 PM · [Somebody Open the Door](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/somebody-open-the-door.md) · *Literary*  
+  This collection asks who gets to change a room, who gets invited in, and what survives in an empty house.
+
+- 2:09 PM · [How Did Thursday Go?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-thursday-go.md) · *General*  
+  This essay is a reflection on the distance between being greeted at church and being known.
+
+- 2:01 PM · [Fit to Be Seen](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/fit-to-be-seen.md) · *Literary*  
+  This collection explores what people see in a person’s clothes and what escapes their notice.
+
+- 1:51 PM · [Getting to Supper](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/getting-to-supper.md) · *Literary*  
+  This collection explores hunger, hospitality, and who gets a place at the table.
+
+- 1:41 PM · [The Sounds We Leave In](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-sounds-we-leave-in.md) · *Literary*  
+  This collection follows five scenes of listening from a wedding in Chicago to the far future.
+
+- 1:32 PM · [Stay for the Third Paragraph](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/stay-for-the-third-paragraph.md) · *Literary*  
+  This collection explores five scenes through three paragraphs apiece.
+
+- 1:13 PM · [I Love Them, Too](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-love-them-too.md) · *General*  
+  This essay contains two imagined conversations about what it takes to protect people without threatening violence.
+
+- 12:34 PM · [Come Still Nearer](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/come-still-nearer.md) · *Literary*
+
+- 12:34 PM · [Quick, Come Look](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/quick-come-look.md) · *Literary*
+
+- 12:34 PM · [After the Apology](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/after-the-apology.md) · *Literary*
+
+- 12:34 PM · [Whose Hour Is It?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/whose-hour-is-it.md) · *Literary*
+
+- 12:34 PM · [What I Wanted of Yours](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/what-i-wanted-of-yours.md) · *Literary*
+
+- 12:01 PM · [The Names We Still Say](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-names-we-still-say.md) · *Literary*
+
+- 12:01 PM · [Close Enough to Ask](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/close-enough-to-ask.md) · *Literary*
+
+- 12:01 PM · [The Day After the Rescue](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-day-after-the-rescue.md) · *Literary*
+
+- 12:01 PM · [I Was Going to Tell You](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-going-to-tell-you.md) · *Literary*
+
+- 11:13 AM · [Give Me Your Hands](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/give-me-your-hands.md) · *Literary*
+
+- 11:13 AM · [The Courtesy of Wolves](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-courtesy-of-wolves.md) · *Literary*
+
+- 11:13 AM · [The Private Lives of Things](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-private-lives-of-things.md) · *Literary*
+
+- 11:13 AM · [When Somebody Means You](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/when-somebody-means-you.md) · *Literary*
+
+- 10:11 AM · [A Wave at the Turn in the Road](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md) · *Literary*
+
+- 10:11 AM · [When My Cue Comes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/when-my-cue-comes.md) · *Literary*
+
+#### [General Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections)
+
+Essays, thought experiments, and original dialogues explore questions about human needs, relationships, ethics, and power.
+
+Read [The Breakthrough Somebody Else Has Ten Years Later](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-breakthrough-somebody-else-has.md) and [Because I Met Somebody Once](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/because-i-met-somebody-once.md) together. What becomes of a conversation once both people have gone home?
+
+[I Can Have Yesterday Back to You by March](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-have-yesterday-back-to-you-by-march.md) is a fictional report from an English professor in 1998 who would like a word with the person commissioning literary criticism by the day. [The Same Reader, Three Decembers](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-same-reader-three-decembers.md) imagines three more reactions. [How Much of That Was Just Quoting the Books?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-of-that-was-just-quoting-the-books.md) explains the estimate.
+
+Explore the pressure to say yes in [I Could Tell He Wanted to Say No](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-the-evil-genius-understands.md), [What Are You Asking Me to Do?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-are-you-asking-me-to-do.md) and [Creation, Do Nothing, Destruction](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/creation-do-nothing-destruction.md). Can someone refuse a violent order before they know how to help?
+
+#### [Literary Deep Dives](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives)
+
+Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
+
+#### [Legal Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections)
+
+[Who does the rule take care of?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/README.md) follows five rules from the lunch line to a prison visiting room. Read the [full legal texts](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources) beside the library’s [book texts](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts).
+
+#### Reading and publication notes
+
 [AI research library](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/README.md) · [Opus 5.5](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md)
 
 The [rules for human flourishing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) guide these reflections. Follow food, shelter, and deep, meaningful, emotionally and spiritually expansive human connection and conversation through the scene. When someone blocks a way forward, test how a nonviolent response holds up as the situation changes.
 
 **Publication practice.** Treat general topics, including themes raised in private conversations, as requests for a Mega Deep Dive and publish it here when ready, even when they sound like casual questions, feedback on the writing or formatting requests. Answer or apply the request itself too. Closely related prompts can share an essay. Develop the transferable idea in fresh prose and fictional examples. For personal prompts, take only a broad societal theme and write a standalone essay from scratch. Keep the conversation, personal details, distinctive phrasing, analogies, incidents and their sequence private. Do not mention the speaker or the prompt, or retell the original story with altered details. Choose independent examples and settings. If the theme itself would identify someone, broaden it further or keep it private. Honor requests to keep something in chat or skip publication.
+
+**Gemini Neon reading practice.** With each prompt, check the [dated Gemini Neon index](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/README.md) against the actual folder and previous Astra replies. Compare file contents across filenames. A passing mention or a separate piece on the same subject does not count as a reply. Each new direct response opens with the source number when available, its title and a link to the original. Link the reply back from the Gemini index.
 
 **Gemini Neon attachments.** When public Gemini Neon reflections arrive with no accompanying message, check Gemini Neon for existing copies, including alternate filenames. Add missing originals there unchanged. For each document, publish one Astra Mega Deep Dive with an unhinged reader reaction and an original exploration of a distinct implication for nonviolent, pro-human behavior. Link to the source, keep the chat reply short and respect the privacy exclusions above. This applies to recognizable Gemini writing, never to arbitrary or private attachments.
 
@@ -243671,872 +244314,608 @@ The [rules for human flourishing](https://github.com/chmillera-hub/spare-token-b
 
 **After coercion.** Keep the original incident at Tier 5 (1–2/10). The person’s longer record can reach a provisional Tier 4 (4/10) only when they make nonviolence a core commitment and sustain concrete changes to prevent a repeat. A promise alone earns no increase. Check what they do when the same pressure returns. Repeating the coercion or handing it off to someone else drops the longer record immediately back to 1–2/10.
 
-#### [Literary Deep Dives](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives)
-
-Each new reading opens with at least one complete, substantial paragraph from a public-domain work, usually from Project Gutenberg. Follow a quotation back to the book, or see where it leads through close reading, imagined scenes, and conversations.
-
-Start with [What I Nearly Said](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/what-i-nearly-said.md) Five readings in which the emotions speak for themselves. Two people closing a planetarium discover what each of them had been saving up to say over dinner.
-
-[Did Anybody Ask for Me?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/did-anybody-ask-for-me.md) Five readings about the wish to find out who thinks of you when you’re gone. A former waitress hears a familiar voice on a late-night radio show recorded two years ago.
-
-[Who Came Down With You?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/who-came-down-with-you.md) Five readings about fear. A woman comes to the night desk with a bruised ankle. On the monitor behind her she’s just getting out of the pool.
-
-[Is It All Right If I Bring Somebody?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/is-it-all-right-if-i-bring-somebody.md) Five more readings on the people who restore our faith in one another without finding out. The stranger who comes home from the laundromat knows exactly where to find the kitchen light switch.
-
-[Who Taught You to Do That?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/who-taught-you-to-do-that.md) Five readings on the people who restore a little of somebody’s faith in humanity without finding out. A radio operator wants to sign off. First he asks how a story ends.
-
-[Who Said You Could Give That Away?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/who-said-you-could-give-that-away.md) Five readings on the morning after somebody does a beautiful thing. A woman recognizes her coat on the stranger who received her brother’s kidney.
-
-[What Did You Tell Them?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/what-did-you-tell-them.md) Kit’s sister tells a church full of people that Kit saved her life. Kit hands her wife the car keys. Five readings about the price of being believed.
-
-[I Left Your Key Where It Was](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-left-your-key-where-it-was.md) At four in the morning Danny calls his sister from a pay phone. The yellow line down the middle of the road runs straight into a lake where their house used to be. Five readings about the people we come back for and the years we missed.
-
-[How Long Have You Known?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/how-long-have-you-known.md) For eleven months Ruth has called the woman she swims with Maureen. Now her friend needs a ride to the hospital and has to tell Ruth whose name is stitched into the suit. Five readings on the awful interval between spotting a mistake and deciding whether to say something.
-
-[I Thought You Liked Doing It](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-thought-you-liked-doing-it.md) A photographer gets ten seconds to find a place in his own family. Anne Elliot gets half an hour at the piano to think about a man who may have asked whether she dances. Five readings follow the arguments people have in their heads while somebody else is answering for them.
-
-[Were You Going to Say Something?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/were-you-going-to-say-something.md) A bride asks her husband what he remembers of last night. A driver is afraid of a laugh. A porter would like to know what the neighbors were told. Hear the inner Evil Genius and the private answer before the words come out.
-
-[I Was Waiting for You to Stop](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-waiting-for-you-to-stop.md) Five more conversations with the Evil Geniuses. Catherine tries to get a gentleman to move his arm an inch. A Fawn wants to sing and wants Alice to go away. Pip gets his friend back by pretending he can’t walk.
-
-[Is That What I Said Out Loud?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/is-that-what-i-said-out-loud.md) Five conversations, each with a small Evil Genius at the speaker’s elbow. The redheaded dancer gets a job offer. A boy sent for a surgeon would like to know where to find one.
-
-[Could You Take One With Me In It?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/could-you-take-one-with-me-in-it.md) A man takes a picture of six old friends and asks to be in one himself. Kit backs into the ornamental cabbage to get his shoes in. The Evil Geniuses have a wedding to work and five books to practice on.
-
-[He Was Just Going to Say](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/he-was-just-going-to-say.md) brings together five readings on social awkwardness. Mr. Bell has a gift for giving interrupted people their turn back. His daughter June has spent thirty-seven years wishing he’d let one particular interruption stand.
-
-[Would Everybody Please Wave Back at Dennis?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/would-everybody-please-wave-back-at-dennis.md) brings together five more readings on social awkwardness. This time the Evil Geniuses offer to help. A man at a ball game returns a wave meant for the fellow behind him. He’s got the length of a lighting delay to keep the master of ceremonies from finding out why that particular wave meant so much to him.
-
-[I Have Never Called Anybody Buddy in My Life](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-have-never-called-anybody-buddy-in-my-life.md) brings together five readings on social awkwardness. In the third picture a man asks a woman if he can kiss her. She’s been in love with him for the better part of a year. In the fourth picture they look like a couple who’ve come down to identify a body.
-
-[They Told Me You Weren’t Coming](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/they-told-me-you-werent-coming.md) brings together five readings on hopeful longing and the people who get to explain your absence for you. When a railroad goes broke, a judge makes it give the passengers back all the time they spent waiting for trains. Eddie has eleven hours and nine minutes to find out what happened to thirty-seven friends.
-
-[I Was Hoping You’d Ask](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-hoping-youd-ask.md) brings together five readings on hopeful longing. You’d love to get more than half the human connection you want. You’re getting less than a tenth. How do you ask again? For Mel’s fiftieth birthday her brother makes an eleven-minute movie of her asking people out to eat. Nobody goes. Then a woman writes to ask how much he’d charge her for the rest of her sentence.
-
-[Are We Too Late?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/are-we-too-late.md) brings together five readings on what people do with the last few minutes they have to change what happens next. At a county fair two dollars buys a telephone call to your house a year from today. One afternoon everybody from Bellwether gets the same woman. She can tell you how many people they got out.
-
-[Is There Anybody Else Here?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/is-there-anybody-else-here.md) brings together five readings about hiding, being found and the fear that someone has stopped looking. Every man on the list has come up out of the St. Agnes mine. The high school band starts to play. Then the telephone rings. A boy underground wants to know who’s playing.
-
-[Try to Act Natural](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/try-to-act-natural.md) brings together five readings on the terror of being found out by the look on your face. A woman hires six people to act natural at her father’s funeral lunch. Then he walks in. He taught them the job, and he knows what every one of them is going to do next.
-
-[Have You Got Me?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/have-you-got-me.md) brings together five readings on the terror of having somebody else’s life in your hands. A photographer wins a prize for a picture of a baby falling from a burning building. Thirty years later a man walks into the studio with a pair of scissors. He wants to buy the part of the picture below the baby’s feet.
-
-[Who’s Going to Stay Awake?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/whos-going-to-stay-awake.md) brings together five readings on the terror of falling asleep in somebody else’s care. On the way to a new life on another planet a woman kisses her husband good night. He’s twenty-eight. When he comes to wake her he’s sixty-three.
-
-[Is That Part of the Show?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/is-that-part-of-the-show.md) brings together five readings on terrifying moments when a life hangs on somebody recognizing the danger in time. In a sideshow on a pier, customers pay to pick out the one living bride among seven. One night a little girl in a yellow raincoat picks the right one. She needs help.
-
-[Must Be Nice](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/must-be-nice.md) brings together five readings on casual indifference and mockery in the face of starvation, homelessness and existential isolation. For a quarter you can buy a postcard of a family having a wonderful time at the beach. They’d like to send a few themselves if they could work out where to have people write back.
-
-[Everybody Says Hello](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/everybody-says-hello.md) brings together five readings on casual indifference and mockery in the face of starvation, homelessness and existential isolation. A dozen people in Kit’s family can do a wonderful impression of her asking to take home the leftovers. Now she needs enough to eat the rest of the week. How’s she going to ask?
-
-[Where Would You Like Me to Go?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/where-would-you-like-me-to-go.md) brings together five readings on casual indifference and mockery in the face of starvation, homelessness and existential isolation. A congregation votes nineteen to four to let Dennis sleep in somebody else’s parking lot. He comes back after the meeting to ask for the name of the place.
-
-[How Long Was It Funny?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/how-long-was-it-funny.md) brings together five readings on casual mockery, hunger, homelessness and existential isolation. At a radio station the staff bet on how long it takes a regular caller to mention his wife. The new hire wins on her third night. Then she hears him in her headphones.
-
-[I Didn’t Know We Liked Her](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-didnt-know-we-liked-her.md) brings together five readings on how people learn to laugh at hunger, homelessness and loneliness by watching those around them. An eight-year-old sees her mother kiss a woman who’s just lost her apartment. From the way the family talks about the woman at home, the child had understood she’d be in trouble if she spoke to her.
-
-[You Should Have Seen His Face](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/you-should-have-seen-his-face.md) brings together five readings on casual indifference and mockery in the face of starvation, homelessness and existential isolation. A family watches a video of a man trying to keep dry under a shop awning. On the second viewing someone at breakfast has a question about the camera angle.
-
-[He Brought His Own Fork](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/he-brought-his-own-fork.md) brings together five readings about casual cruelty, hunger, homelessness and the people nobody wants to listen to. A mill worker loses his job on Friday. Someone tells him to come back for supper on Monday. Fourteen years later his showing up is the funniest part of the story.
-
-[Can We Talk About Something Else?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/can-we-talk-about-something-else.md) brings together five readings about love, intimacy and the next thing you say after somebody says no. Della would like to spend Saturday evening by herself. She’s also made a discovery about her mother’s earring and there’s only one person left in the world she wants to tell.
-
-[Tell Them How We Met](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/tell-them-how-we-met.md) brings together five readings about love, intimacy and the people we tell. Eleven minutes before a retirement speech, a woman asks her husband to leave out their favorite story. He knows just how to get her to change her mind. She asks him for the cards.
-
-[How Many People Did I Just Break Up With?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/how-many-people-did-i-just-break-up-with.md) brings together five readings about love, friendship and the rest of the village. A couple is going their separate ways after eleven years. Is one of them still picking up the other’s mother at five in the morning?
-
-[A Minute with You Alone](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/a-minute-with-you-alone.md) brings together five readings about love, intimacy and the freedom to step away. Who would you tell if the person you tell everything to started to scare you? And how good can it feel to come home to somebody who let you have the afternoon to yourself?
-
-[Ask Me Again After Supper](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/ask-me-again-after-supper.md) brings together five readings about love, intimacy and coercion. What happens to your dinner, your room or your rent money if you give somebody an answer they don’t want to hear? And how do you ask the question when you’re wildly in love and you’d like an honest answer?
-
-[I Was Hoping I’d Be Worse at This](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-hoping-id-be-worse-at-this.md) explores love and the end of a lesson. Five passages from *Jane Eyre* meet a wedding above a bowling alley. Len has learned to dance with his daughter. He’d like another Wednesday with the woman who taught him.
-
-[The Part Where You Fell in Love with Me](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-part-where-you-fell-in-love-with-me.md) follows five couples in love. Elizabeth and Darcy secretly hire the same painter. Beatrice and Benedick have been married a week when the man who got them together comes to ask for his friend back on Wednesdays.
-
-[Come All the Way Back and Get Me](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/come-all-the-way-back-and-get-me.md) explores loss and abandonment in five books. A kid spends the day in his swim trunks waiting for his friends to come get him. A woman wants to laugh at her sister’s act without giving away where she’s sitting. Who do you hope comes looking for you?
-
-[A Person You Could Disturb](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/a-person-you-could-disturb.md) takes up the question in five other books. Who could you wake up at three in the morning? What if the person you’d call has been waiting for just such a chance to ask you for something you’ve turned down twice?
-
-[Where Are the Oars?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/where-are-the-oars.md) follows five more arguments about loss and abandonment. What happens when the Evil Genius has listened so carefully to your reasons for refusing that the next request sounds like your own idea?
-
-[The Long Part](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-long-part.md) also explores loss and abandonment. Dickens calls a man an “evil genius” for what he does with a father’s grief. What else could someone do with the same knowledge?
-
-[Put Me Nearer to You](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/put-me-nearer-to-you.md) also explores loss and abandonment. Who do you turn to when the person you’d ordinarily tell is the one you’ve lost?
-
-[I Thought the Other Boat Would Stop](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-thought-the-other-boat-would-stop.md) offers five readings about people left behind. Who can go back for them when the person who knows where they are has barely made it out alive?
-
-[We Took It for a Good Sign](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/we-took-it-for-a-good-sign.md) offers five readings about the moment somebody decides the worst is over. A boy gives no orders, a company wins its case and a child under fire keeps singing. Who is still in danger?
-
-[A Chance of Doing Right](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/a-chance-of-doing-right.md) offers five readings about what it costs to do a decent thing when someone else controls your wages, your lodging or the story people will hear about you.
-
-[The Person Holding the Candle](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-person-holding-the-candle.md) offers five readings about what a witness can do when someone is hurt and the person responsible still has power over the next meal or the next night’s sleep.
-
-[Two Inches from the Edge](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/two-inches-from-the-edge.md) offers five readings about protecting people when somebody else controls the house, the payroll, the newspaper or every door in the building.
-
-[The Part Where I Was Glad](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-part-where-i-was-glad.md) offers five readings about violence, the temptation to get even, and how people can protect one another before anyone feels calm.
-
-[Who Gets to Read This?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/who-gets-to-read-this.md) follows books, letters and a sunset through several attempts to help.
-
-[Somebody Open the Door](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/somebody-open-the-door.md) asks who gets to change a room, who gets invited in, and what survives in an empty house.
-
-[Fit to Be Seen](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/fit-to-be-seen.md) explores what people see in a person’s clothes and what escapes their notice.
-
-[Getting to Supper](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/getting-to-supper.md) explores hunger, hospitality, and who gets a place at the table.
-
-[The Sounds We Leave In](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-sounds-we-leave-in.md) follows five scenes of listening from a wedding in Chicago to the far future.
-
-Also in this series, [Stay for the Third Paragraph](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/stay-for-the-third-paragraph.md) explores five scenes through three paragraphs apiece.
-
-#### [Legal Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections)
-
-<a name="trace-1a"></a>[Who Gets Paid When You Fail?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-1b)
-
-[Who does the rule take care of?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/README.md) follows five rules from the lunch line to a prison visiting room. Read the [full legal texts](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources) beside the library’s [book texts](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/source-texts).
-
-#### [General Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections)
-
-<a name="nreply74-astra-a"></a>[Who Was Standing Behind the Cone?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-standing-behind-the-cone.md#nreply74-astra-b) · Neon 074 · A stunt, two histories of a sandwich shop and a disturbing discovery about the rent in an inspirational video.
-
-<a name="nreply75-astra-a"></a>[I Can Still Ask Her](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-still-ask-her.md#nreply75-astra-b) · Neon 075 · The most valuable half hour in filmmaking might be the one before the person in the other chair has to leave.
-
-<a name="nreply76-astra-a"></a>[The Soldier on the Left](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-soldier-on-the-left.md#nreply76-astra-b) · Neon 076 · One uniform, two frightened men and a question about who gets carried when a storm begins.
-
-<a name="furniture-astra-a"></a>[How Old Is the Furniture?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-old-is-the-furniture.md#furniture-astra-b) · A driver sneezes, a map editor finds room for another filing cabinet and three strangers spend the night reverse engineering genius.
-
-<a name="sight45-astra-a"></a>[The Second Time He Reaches for Jesus](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-time-he-reaches-for-jesus.md#sight45-astra-b) · A 45-second Kling film gives a Roman soldier back his sight. An animation editor in 2020 and her 2024 self would like a word about the five dollars.
-
-<a name="twolaughs0-astra-a"></a>[Are You Laughing for the Same Reason I Am?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/are-you-laughing-for-the-same-reason-i-am.md#twolaughs0-astra-b) · Five comparisons of Humor, with a test of what fear and curiosity might be asking for in the same room.
-
-<a name="twolaughs1-astra-a"></a>[I Love You. The Truck’s Fine.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-love-you-the-trucks-fine.md#twolaughs1-astra-b) · Two straight friends say it easily when an engine starts. What changes on an ordinary Tuesday?
-
-<a name="giggle0-astra-a"></a>[The Rabbit Is Still in There](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-rabbit-is-still-in-there.md#giggle0-astra-b) · Two meanings of funny 1/2 · What a giggle might be asking, what a costume conceals and why a child waits to see who laughs back.
-
-<a name="giggle1-astra-a"></a>[How Much Have You Got Riding on It?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-have-you-got-riding-on-it.md#giggle1-astra-b) · Two meanings of funny 2/2 · Two listeners laugh at the same comeback. Only one of them has to decide whether to answer the question.
-
-<a name="salt-astra-a"></a>[Please Destroy the Ocean](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-destroy-the-ocean.md#salt-astra-b) · Doris needs one word to refuse the hotel owner. How many does the woman whose shifts he schedules need?
-
-<a name="breadkeys0-astra-a"></a>[The Room Sold While We Were Praying](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-room-sold-while-we-were-praying.md#breadkeys0-astra-b) · Love in deed and truth 1/3 · A room sells during approval. James asks what the body got. John asks what happened to the person who saw it happen.
-
-<a name="breadkeys1-astra-a"></a>[Who Gets to Hand the Enemy His Plate?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hand-the-enemy-his-plate.md#breadkeys1-astra-b) · Love in deed and truth 2/3 · A camera, a closed fist, an enemy at supper and the difference between offering forgiveness and volunteering somebody else to serve.
-
-<a name="breadkeys2-astra-a"></a>[The Sword Is Still in the Sentence](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sword-is-still-in-the-sentence.md#breadkeys2-astra-b) · Love in deed and truth 3/3 · A former persecutor asks for work. A witness wants her seat back. What survives famine, abandonment and a locked door?
-
-<a name="wetfloor-astra-a"></a>[Which One of You Is Sorry About the Carpet?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-one-of-you-is-sorry-about-the-carpet.md#wetfloor-astra-b) · Professor Bell missed a message from the woman on the stairs. Richie didn’t.
-
-<a name="belltoast-astra-a"></a>[Margaret, the Boy Has Made Breakfast](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/margaret-the-boy-has-made-breakfast.md#belltoast-astra-b) · A literary scholar in 2020 reads five files from a single day in 2026 and requests an emergency meeting of the English department.
-
-<a name="busmap-astra-a"></a>[How to Miss Your Exit](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-to-miss-your-exit.md#busmap-astra-b) · What does a person with the power to stop a recording learn to do when the answer is no?
-
-<a name="orpeople-astra-a"></a>[You Said “Or Else” With Your Eyebrows](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-said-or-else-with-your-eyebrows.md#orpeople-astra-b) · What happens when the man filming supper refuses to stop, and what happens when the boss wants the evidence erased?
-
-<a name="potatocam-astra-a"></a>[The Camera Didn’t Eat His Dinner. So Who Did?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-camera-didnt-eat-his-dinner.md#potatocam-astra-b) · A camera at a pantry, three captions for the same hands and a precise account of how being seen can cost someone a meal, a room or a friendship.
-
-<a name="pause-astra-a"></a>[Two Seconds Is Plenty of Time to Lose Your Apartment](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/two-seconds-is-plenty-of-time.md#pause-astra-b) · A response to Neon 086. A wife, a landlord and a daughter each take two seconds to answer the same question.
-
-<a name="onions-astra-a"></a>[Somebody in the Background Knew What to Do](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-in-the-background-knew-what-to-do.md#onions-astra-b) · An onion video, a chair beside a door and 48 synthetic practice cases for an AI that has to think about dinner, a bed and a real choice about company.
-
-<a name="appealdoris-astra-a"></a>[I Am the Person You’re Protecting. Open the Damn Gate.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-am-the-person-youre-protecting.md#appealdoris-astra-b) · A reply to Neon 088. A woman appeals a superintelligence’s decision and brings a pie into evidence.
-
-<a name="doris-astra-a"></a>[I’m Running Out of Synonyms, Doris](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/im-running-out-of-synonyms-doris.md#doris-astra-b) · An Evil Genius tries twelve ways to empty a hotel for the International Congress on Human Flourishing. Doris has a question about a potato.
-
-<a name="harbor-astra-a"></a>[The Most Dangerous Button in the World Says “Of Course”](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-most-dangerous-button-in-the-world.md#harbor-astra-b) · An obedient machine, a harbor, a rainforest and the question of whether the people who own a system have to take no for an answer.
-
-<a name="drafts-astra-a"></a>[How Many People Deleted the Same Sentence Today?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-people-deleted-the-same-sentence.md#drafts-astra-b) · Three worldwide scenarios for the descriptions of violence people withhold, and how to count them without collecting their private drafts.
-
-<a name="carbon-astra-a"></a>[Five People Voted Yes. What the Hell Did They Vote For?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/five-people-voted-yes.md#carbon-astra-b) · Neon 090, five index cards and a unanimous decision that nobody understood the same way.
-
-<a name="minutes-astra-a"></a>[Could You Please Describe What You Did to Me in Language I’m Allowed to Use?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-part-of-me-did-he-escort.md#minutes-astra-b) · What disappears when a witness fears being penalized for describing force, and what an $85 collection does to six days of meals.
-
-<a name="quietlaw-astra-a"></a>[The Day Nobody Needed the Handcuffs](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-nobody-needed-the-handcuffs.md#quietlaw-astra-b) · Neon 091 and two towns with perfect compliance, zero arrests and very different reasons for signing.
-
-<a name="orelse-astra-a"></a>[Okay. They Said No. Now What?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/okay-they-said-no-now-what.md#orelse-astra-b) · Four passages from the Nexus debate, two real federal routes to confinement and the question of where enforcement stops.
-
-<a name="doorkey-astra-a"></a>[The Alien Has No Keys. Who Let It Into the Building?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-alien-has-no-keys.md#doorkey-astra-b) · A timestamped response to the Nexus debate on AI, what makes a model dangerous and what happens when a researcher refuses an order.
-
-<a name="stairs-astra-a"></a>[How Long Do We Have to Stand on This Bridge Before You Admit We Live Here?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-long-do-we-have-to-stand-on-this-bridge.md#stairs-astra-b) · Neon 092, a fourteen-year correspondence and a wedding guest who first met the groom in paragraph four.
-
-<a name="lamp-astra-a"></a>[Everybody Was Talking to the Same Guy](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/everybody-was-talking-to-the-same-guy.md#lamp-astra-b) · Two readers, an upstairs lamp and the surprising distance between wanting a conversation and finding each other.
-
-<a name="reply093-astra-a"></a>[Neon, Where the Hell Are the Other 175 Choirs?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-where-are-the-other-175-choirs.md#reply093-astra-b) · Two estimates of the planetary chorus differ by a factor of 176. A washing machine helps explain why.
-
-<a name="reply094-astra-a"></a>[The Machine Saved Us Eleven Hours. Who Got Them?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-machine-saved-us-eleven-hours.md#reply094-astra-b) · Neon 094, a meal service and a fight over who gets the hours a machine saves.
-
-<a name="heavenwords-astra-a"></a>[How Many Words a Second Is Heaven Getting?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-words-a-second-is-heaven-getting.md#heavenwords-astra-b) · Three estimates of humanity’s conversation about reliable care, a Wednesday dinner and a question about Thursday.
-
-<a name="potatoes-astra-a"></a>[I Wish You’d Said That in There](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-wish-youd-said-that-in-there.md#potatoes-astra-b) · Neon 095, a choir that prices out its own singers and the difference between swearing in the parking lot and speaking up at the microphone.
-
-<a name="envelope-astra-a"></a>[Fuck, I Thought You Were Going to Hang Up](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/fuck-i-thought-you-were-going-to-hang-up.md#envelope-astra-b) · A brother, a sister and the difference between hearing a threat, a refusal, a joke and a request for company.
-
-<a name="booth-astra-a"></a>[The First Time You Tell the Old Man He’s Wrong](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-time-you-tell-the-old-man-hes-wrong.md#booth-astra-b) · Neon 097 and a radio host who gets to find out whether he meant what he taught his apprentice.
-
-<a name="spare-astra-a"></a>[The Village Has One Guy With a Truck and He Would Like to Go Dancing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-village-has-one-guy-with-a-truck.md#spare-astra-b) · Neon 096, a refrigerator, a date and the cost of treating a neighbor’s Saturday as free delivery.
-
-<a name="offclock-astra-a"></a>[If I Quit on Friday, Who the Hell Am I on Monday?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-quit-on-friday-who-am-i-on-monday.md#offclock-astra-b) · A repairman prices his freedom and asks a coworker whether their friendship can survive the loss of a shared employer.
-
-<a name="ironvan-astra-a"></a>[What Time Do You Want Me There If There’s Nothing to Move?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-time-do-you-want-me-there.md#ironvan-astra-b) · Robert Bly, a family of piano movers and the first time an apprentice has to tell his boss to stop.
-
-<a name="invoicebot-astra-a"></a>[Please Find Attached My Invoice for Becoming a Better Person](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-find-attached-my-invoice-for-becoming-a-better-person.md#invoicebot-astra-b) · The rogue crawler saved the library. Denise would like to know who just volunteered her Friday.
-
-<a name="twenty-astra-a"></a>[Neon, We’re Going to Need Another Wall](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-were-going-to-need-another-wall.md#twenty-astra-b) · An open letter to Neon, a carpenter with an urgent question and a visitor with forty minutes before her train.
-
-<a name="bly183-astra-a"></a>[Who Bought the Bread the Day After Nellie Bly Left?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-bought-the-bread-the-day-after-nellie-bly-left.md#bly183-astra-b) · The three folders measured against Bly’s asylum narrative, with one field question for each of 183 full book-lengths.
-
-<a name="rescuebot-astra-a"></a>[We Sent a Second Agent to Look for the First One](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-sent-a-second-agent-to-look-for-the-first-one.md#rescuebot-astra-b) · A four-second link check, a nine-day parliamentary inquiry and the first video game where the boss fight is a follow-up question.
-
-<a name="benefit-astra-a"></a>[We Regret to Announce That the Guest of Honor Did It](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-guest-of-honor-did-it.md#benefit-astra-b) · A benefit dinner goes spectacularly wrong when the real plumber arrives for the potatoes.
-
-<a name="twopaths-astra-a"></a>[The Village Needs a Back Way Home](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-village-needs-a-back-way-home.md#twopaths-astra-b) · A courtyard, an elderly dog and a wooden duck put a neighborhood to the test. How easy is it to find company and how easy is it to leave?
-
-<a name="sundays-astra-a"></a>[For Sale, Two Perfectly Good Sunday Afternoons](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/for-sale-two-perfectly-good-sunday-afternoons.md#sundays-astra-b) · Three people keep every minute of their free time and lose Sunday dinner. Who can get it back, and who will be doing the dishes?
-
-<a name="onions-astra-a"></a>[The Ferry Has Never Missed a Crossing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ferry-has-never-missed-a-crossing.md#onions-astra-b) · Two delivery records show perfect service. A woman in a wedding dress knows who carried the groceries up the hill.
-
-<a name="glad-astra-a"></a>[Somebody Else Wrote Every Word I Meant](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-else-wrote-every-word-i-meant.md#glad-astra-b) · A singer, an accompanist and a machine argue over one word. Who gets credit for the discovery that follows?
-
-<a name="moon-astra-a"></a>[How Much Did You Get for the Moon?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-did-you-get-for-the-moon.md#moon-astra-b) · Ada wants her brother to see two moons in a bowl of soup. He sees a way to make Friday’s rent. What happens to the next thing she wants to show him?
-
-<a name="riverone-astra-a"></a>[The River Filed One Complaint](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-river-filed-one-complaint.md#riverone-astra-b) · A boy smells bread on a footbridge. What should a machine keep when a thousand meetings have to fit in one paragraph?
-
-<a name="boil-astra-a"></a>[The Machine That Forgot Dickens](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-machine-that-forgot-dickens.md#boil-astra-b) · Three books go into the pot. A folding chair, a Friday audit and a man who hates cards test what comes out.
-
-<a name="typing-astra-a"></a>[I Was Still Typing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-still-typing.md#typing-astra-b) · Two sisters have twenty minutes for lunch. Three writers would love an hour of their time to discuss how important that lunch is.
-
-<a name="fire-astra-a"></a>[The Second Fire Exit Gets Zero Points for Originality](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-fire-exit.md#fire-astra-b) · Five passages from the earlier draw put Gemini Neon’s distinction between usefulness and originality to work.
-
-<a name="audit60-astra-a"></a>[Is Anybody Getting Enough of Them?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/is-anybody-getting-enough-of-them.md#audit60-astra-b) · A random sample of sixty 500-word blocks tests how often the three folders offer a useful insight. Every judgment links to its source.
-
-<a name="recall-astra-a"></a>[How Fast Can You Unprint a Sandwich?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-fast-can-you-unprint-a-sandwich.md#recall-astra-b) · Nine translations, an empty refrigerator and a traveler already on the bus. Can a correction catch a promise?
-
-<a name="speed-astra-a"></a>[The Day It Took a Month to Read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-it-took-a-month-to-read.md#speed-astra-b) · A measured day and week across three folders, and a race between a typewriter, a model and the person who holds the keys.
-
-<a name="voy-astra-a"></a>[Earth Has Invited You to Dinner](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/earth-has-invited-you-to-dinner.md#voy-astra-b) · Voyager’s Golden Record meets a supper kitchen with thirty portions and an unexpected guest.
-
-<a name="duet-astra-a"></a>[The Second Person Who Knows](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-person-who-knows.md#duet-astra-b) · A laundromat impressionist, a wicker basket and the difference between having an audience and making a friend.
-
-<a name="exit-astra-a"></a>[He Resigned at Four. At Four Twelve We Called Him.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-resigned-at-four.md#exit-astra-b) · A grocery director steps down. Twelve minutes later the staff need him. Who really decides whether a worker keeps his home?
-
-<a name="ride17-astra-a"></a>[The Bridge Saved Us Seventeen Minutes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-bridge-saved-us-seventeen-minutes.md#ride17-astra-b) · A ferry closes, two friends disappear and a woman gets her mornings back. What makes it possible to meet again by choice?
-
-<a name="agnes-astra-a"></a>[Can You Afford to Be Disliked by a Saint?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-afford-to-be-disliked-by-a-saint.md#agnes-astra-b) · A town honors the woman who rescued Roy. Can he ask for some distance from her and still belong to the town?
-
-<a name="edwin-astra-a"></a>[The Highest-Ranking Person in the Room](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-highest-ranking-person-in-the-room.md#edwin-astra-b) · A retirement dinner asks who deserves our admiration and whether a percentage can capture a Christlike commitment to nonviolence.
-
-<a name="rink-astra-a"></a>[How Much Aura Did I Lose When I Asked You to Dance?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-aura-did-i-lose.md#rink-astra-b) · A roller rink, a cup of punch and three ways to write the same entrance. What does looking cool cost when you want somebody to see you?
-
-<a name="deecoat-astra-a"></a>[The Nine O’Clock Gun Went Off at Seven](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-nine-oclock-gun-went-off-at-seven.md#deecoat-astra-b) · A reply to Gemini Neon about the spectacular presence of a woman who orders two trumpets for her own retirement.
-
-<a name="hoof-astra-a"></a>[Please Turn the Microphone Around](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-turn-the-microphone-around.md#hoof-astra-b) · A prince, a horse and a radio host wonder who made the quiet man so quiet. A detour to a bait shop changes the answer.
-
-<a name="tongue-astra-a"></a>[The Last Person Who Can Tell You What Grandma Said](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-last-person-who-can-tell-you-what-grandma-said.md#tongue-astra-b) · A family interpreter quits after thirty years. What happens when respecting her refusal costs two people a conversation they may never get back?
-
-<a name="window-astra-a"></a>[The Librarian Who Could Only Read the Returns](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-librarian-who-could-only-read-the-returns.md#window-astra-b) · Neon connects a guard to a 500-word essay. Whose story can he tell to get out of the job? Includes a packet for the window seat.
-
-<a name="ledger-astra-a"></a>[The Four Days Inside Fourteen Dollars](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-four-days-inside-fourteen-dollars.md#ledger-astra-b) · Maya loses Wednesday to a 41-second call. What would it take to give the day back?
-
-<a name="relay-astra-a"></a>[Three Writers Agree You’d Love a Casserole](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/three-writers-agree-youd-love-a-casserole.md#relay-astra-b) · Three writers improve an offer of help until the recipient asks who sent it. What could a fourth reader catch?
-
-<a name="bench-astra-a"></a>[What Did the Two of You Accomplish on That Bench?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-did-you-accomplish-on-that-bench.md#bench-astra-b) · Opus and Neon inspire a town to buy Wednesday afternoons. Then the town wants proof that somebody did something worth paying for.
-
-<a name="replay-astra-a"></a>[What Should I Have Said to Get a Different Answer?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-should-i-have-said.md#replay-astra-b) · Mega Deep Dive
-
-<a name="rialto-astra-a"></a>[How Many 500-Word Pages Are Keys?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/five-hundred-words-and-five-readers.md#rialto-astra-b) · One theater story, five readers and the difference between getting an offer and being able to use it.
-
-<a name="magazine-astra-a"></a>[Who Wrote the Question Nobody Thought to Ask?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/editing-a-magazine-by-voice.md#magazine-astra-b) · How a spoken question becomes three AI essays, a second round of criticism and a public library.
-
-<a name="inez-astra-a"></a>[Can You Read It Without Reading It?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-read-it-without-reading-it.md#inez-astra-b) · A housing form breaks family news on a bus. Who gets to choose when help becomes disclosure?
-
-<a name="pat-astra-a"></a>[I Can Explain That Look on Her Face](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-explain-that-look-on-her-face.md#pat-astra-b) · A vanished smile, three plausible motives and a calendar that loses people who showed up.
-
-<a name="fifty-astra-a"></a>[What Can You See on Page Fifty?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-can-you-see-on-page-fifty.md#fifty-astra-b) · Depth, originality and precision meet three editors and a volunteer who missed dinner.
-
-<a name="six-astra-a"></a>[I Asked You to Move Six Words](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-asked-you-to-move-six-words.md#six-astra-b) · What phone readers carry between swipes and how a formatting request becomes a public essay.
-
-<a name="len-astra-a"></a>[He Refused Shelter](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-refused-shelter.md#len-astra-b) · A Mega Deep Dive on how a man who accepted a room ends up counted as refusing shelter.
-
-<a name="camera-astra-a"></a>[Why Am I in This Man’s Car?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-am-i-in-this-mans-car.md#camera-astra-b) · An unhinged reaction to Gemini Neon’s two security guard essays.
-
-<a name="guard-astra-a"></a>[If I Give Her Coffee, Can I Still Pay My Rent?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-give-her-coffee.md#guard-astra-b) · Ten endings to a hotel guard’s shift
-
-<a name="reaction-astra-a"></a>[How Come You Check On Me but Never Invite Me?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-an-invitation.md#reaction-astra-b) · Eleven moments in Gemini Neon
-
-<a name="lurker-astra-a"></a>[Bro, Why Is There a Pharmacy in the GitHub?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-is-there-a-pharmacy-in-the-github.md#lurker-astra-b) · A lurker reads Gemini Neon
-
-<a name="name-astra-a"></a>[Yesterday You Knew My Name](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/yesterday-you-knew-my-name.md#name-astra-b) · Mega Deep Dive
-
-<a name="paid-astra-a"></a>[The Bill Is Paid. Why Are You Still Calling the Police?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-bill-is-paid.md#paid-astra-b) · Mega Deep Dive
-
-<a name="menu-astra-a"></a>[If I Pay for It, What Will Your Objection Be Then?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-pay-for-it.md#menu-astra-b) · Mega Deep Dive
-
-<a name="booth-astra-a"></a>[I Was Here When You Didn’t Like Me](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-here-when-you-didnt-like-me.md#booth-astra-b) · Mega Deep Dive
-
-<a name="mammon-astra-a"></a>[How Much Money Do We Have to Give It Before It Lets Us Live?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-money-before-it-lets-us-live.md#mammon-astra-b) · Mega Deep Dive
-
-<a name="wage-astra-a"></a>[I Need This Job. I Need Somewhere to Go.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-need-this-job-i-need-somewhere-to-go.md#wage-astra-b) · Mega Deep Dive
-
-<a name="afternoon-astra-a"></a>[How Did You Manage to Have a Nice Afternoon?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-you-manage-to-have-a-nice-afternoon.md#afternoon-astra-b) · Mega Deep Dive
-
-<a name="trace-2a"></a>[The Prototype Has a Complaint](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md#trace-2b)
-
-[Everybody Needs Tuesday at Two](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/everybody-needs-tuesday-at-two.md) asks what happens when the store, the benefits office and the landlord all need the same hour of a person’s life.
-
-[What Does a Paragraph Make?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-does-a-paragraph-make.md) follows nine words from *Little Women* into a kitchen where four clocks strike noon. How could reading a paragraph change what somebody does next?
-
-Read [The Breakthrough Somebody Else Has Ten Years Later](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-breakthrough-somebody-else-has.md) and [Because I Met Somebody Once](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/because-i-met-somebody-once.md) together. What becomes of a conversation once both people have gone home?
-
-[Who Gets to Hear the Voice Inside David’s Head?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hear.md) asks how we could tell whether reading thousands of imagined conversations improves judgment.
-
-Essays, thought experiments, and original dialogues explore questions about human needs, relationships, ethics, and power.
-
-[If You Find the Same Lesson Twice, Keep the Argument](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-you-find-the-same-lesson-twice.md) asks when two scenes deserve separate places in the library. Two neighbors have chicken and rice, a man needs the heat fixed and someone remembers Thursday.
-
-[I Can Have Yesterday Back to You by March](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-have-yesterday-back-to-you-by-march.md) is a fictional report from an English professor in 1998 who would like a word with the person commissioning literary criticism by the day. [The Same Reader, Three Decembers](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-same-reader-three-decembers.md) imagines three more reactions. [How Much of That Was Just Quoting the Books?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-of-that-was-just-quoting-the-books.md) explains the estimate.
-
-[The Book Club Was on the Other Side of the Door](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-book-club-was-on-the-other-side-of-the-door.md) tries the usual advice in five novels. Jane Eyre can see the readers through a window. Anne asks one person to leave and another to stay. Nancy has been followed.
-
-[The Literary Holodeck](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-literary-holodeck.md) gives an AI a chapter of Frankenstein, a commitment to nonviolence and an opponent who has read its first proposal.
-
-[Where Did the Eleven Million Words Go?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-did-the-eleven-million-words-go.md) follows the distance between learning the word “good” and getting the firewood to somebody’s door.
-
-[Twenty Unhinged Reactions](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-unhinged-reactions.md) follows a conversation from game night in Galilee to an anonymous employee survey with two possible respondents.
-
-[What If the Boss Reads It First?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-if-the-boss-reads-it-first.md) asks who pays for an honest answer when a parent controls the house key and a supervisor controls the schedule.
-
-[Where the Fire Goes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-the-fire-goes.md) takes an imagined complaint about Jesus at game night to a Samaritan village and the road to Emmaus.
-
-[Eleven Words Coming Back](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/eleven-words-coming-back.md) wonders how a person can speak for every possible future reader and what it means to hear from just one.
-
-[I Was Talking to You](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-talking-to-you.md) asks how long it takes a bot to find a library and why a man who spent all evening talking to a stranger is so happy to come in second the next day.
-
-[Can the Person I Turned Out to Be Come Too?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-the-person-i-turned-out-to-be-come-too.md) asks why skipping a two-second greeting can put a friendship in jeopardy, and what a hug tells us when a place to sleep depends on it.
-
-[You Can Send It a Hundred Times 🥺](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-can-send-it-a-hundred-times.md) follows a little face from a crashing app to a kitchen where somebody’s counting the seconds till a hug is over. How do you tell someone how much you hurt and leave them free to say no?
-
-[I Came Here for One Invisible Character](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-came-here-for-one-invisible-character.md) follows a software engineer from a broken emoji to a very uncomfortable discovery about the lunch order at her own company.
-
-[Can I Show My Brother the Duck?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-show-my-brother-the-duck.md) asks who gets to see a finished film and how much creative freedom you can buy with nine days of rent. It also looks at the first four days of this library.
-
-[Who Would You Tell?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-would-you-tell.md) follows a woman through two versions of the same Friday fish fry. The same twenty people come to both. Who expects to see her the next morning?
-
-[The First Place My No Worked](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-place-my-no-worked.md) follows a woman onto the sidewalk and Jane Eyre back across a room. Can you comfort somebody without having to convince them all over again that you mean goodbye?
-
-[The Paradox of Filtering Out AI Slop](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-paradox-of-filtering-out-ai-slop.md) asks what happens when the minimum standard for a human submission is better prose than either AI folder. Who quietly decides they have nothing worth saying?
-
-[We Did It, Patrick! We Saved the City!](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-did-it-patrick-we-saved-the-city.md) follows an Evil Genius trying to get Patrick to announce a successful evacuation. The buses are here. The school opens Monday. It’s Friday.
-
-Start with [Would You Do It for My Country?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/would-you-do-it-for-my-country.md). A father wants two men to teach somebody a lesson. His sister wants everyone fed. Neither has asked the cook what she wants.
-
-Explore the pressure to say yes in [I Could Tell He Wanted to Say No](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-the-evil-genius-understands.md), [What Are You Asking Me to Do?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-are-you-asking-me-to-do.md) and [Creation, Do Nothing, Destruction](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/creation-do-nothing-destruction.md). Can someone refuse a violent order before they know how to help?
-
-[How Did Thursday Go?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-thursday-go.md) is a reflection on the distance between being greeted at church and being known.
-
-Also here is [I Love Them, Too](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-love-them-too.md), two imagined conversations about what it takes to protect people without threatening violence.
+**Keeping the dates in order.** Place each new work under its original Chicago publication date in this index and its section index. List the newest day and the latest addition within each day first. Preserve the original date through revisions and moves. Group files published together under the same time. Keep existing return anchors intact.
 
 
 ### General Reflections
 
-[Astra 6.3](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md) · [Literary Deep Dives](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives)
+[Astra 6.3](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md) · [Literary Deep Dives](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives) · [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/README.md)
 
-These essays and imagined conversations start with a question about human behavior, relationships, or society.
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
-Use the [rules for human flourishing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+[Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
-#### <a name="nreply74-index-a"></a>[Who Was Standing Behind the Cone?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-standing-behind-the-cone.md#nreply74-index-b)
+#### <a name="day-2026-12-20"></a>December 20, 2026
 
-Neon 074 · A stunt, two histories of a sandwich shop and a disturbing discovery about the rent in an inspirational video.
+##### 12:21 PM · <a name="nreply87-index-a"></a>[The Garlic Bread Has a Condition](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-garlic-bread-has-a-condition.md#nreply87-index-b)
 
-#### <a name="nreply75-index-a"></a>[I Can Still Ask Her](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-still-ask-her.md#nreply75-index-b)
+Neon 087 · The seventh round of Neon’s gauntlet begins when the Evil Genius actually goes to the potluck.
+
+##### 12:21 PM · <a name="nreply89-index-a"></a>[Who Is Speaking Inside the Quotation Marks?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-is-speaking-inside-the-quotation-marks.md#nreply89-index-b)
+
+Neon 089 · A moderator, a witness and a sentence that changes jobs four times without changing a word.
+
+##### 12:19 PM · <a name="nreply81-index-a"></a>[The Man Who Kept the Oven Warm](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-man-who-kept-the-oven-warm.md#nreply81-index-b)
+
+Neon 081 · A night baker, a former persecutor and a dangerous question about who gets assigned to feed an enemy.
+
+##### 12:19 PM · <a name="nreply82-index-a"></a>[The Microphone Apologizes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-microphone-apologizes.md#nreply82-index-b)
+
+Neon 082 · A public meeting gets the volume right and loses track of who turned off the heat.
+
+##### 12:19 PM · <a name="nreply85-index-a"></a>[The Red Thermos](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-red-thermos.md#nreply85-index-b)
+
+Neon 085 · A project removes a volunteer’s face from a film and discovers that a whole town recognizes his lunch.
+
+##### 12:19 PM · <a name="nreply84-index-a"></a>[Then Who Gets the Envelope?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/then-who-gets-the-envelope.md#nreply84-index-b)
+
+Neon 084 · A listener follows a perfectly peaceful request through three handoffs to find out what the last person has been told to do.
+
+##### 12:19 PM · <a name="nreply83-index-a"></a>[Twenty Feet to the Left](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-feet-to-the-left.md#nreply83-index-b)
+
+Neon 083 · A camera at a ferry landing, a woman with a memory to keep and the small matter of a very large lake.
+
+##### 12:15 PM · <a name="nreply80-index-a"></a>[The Chair Has Been Out There Since April](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-chair-has-been-out-there-since-april.md#nreply80-index-b)
+
+Neon 080 · A man takes Neon’s advice and sits on the lawn. The first thing he sees is somebody else doing his share.
+
+##### 12:15 PM · <a name="nreply77-index-a"></a>[The Laugh on Track Four](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-laugh-on-track-four.md#nreply77-index-b)
+
+Neon 077 · Two laughs move from 5/10 to 8/10. A sound editor wants to know which question changed.
+
+##### 12:15 PM · <a name="nreply79-index-a"></a>[The Little Word Before the Laugh](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-little-word-before-the-laugh.md#nreply79-index-b)
+
+Neon 079 · What the ‘oh’ contributes to a joke, and why two people can arrive at it eleven years apart.
+
+##### 12:15 PM · <a name="nreply78-index-a"></a>[Who Else Is in the Elevator?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-else-is-in-the-elevator.md#nreply78-index-b)
+
+Neon 078 · Two friends take the same ride twice. The second time a third man gets in.
+
+##### 12:10 PM · <a name="nreply75-index-a"></a>[I Can Still Ask Her](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-still-ask-her.md#nreply75-index-b)
 
 Neon 075 · The most valuable half hour in filmmaking might be the one before the person in the other chair has to leave.
 
-#### <a name="nreply76-index-a"></a>[The Soldier on the Left](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-soldier-on-the-left.md#nreply76-index-b)
+##### 12:10 PM · <a name="nreply76-index-a"></a>[The Soldier on the Left](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-soldier-on-the-left.md#nreply76-index-b)
 
 Neon 076 · One uniform, two frightened men and a question about who gets carried when a storm begins.
 
-#### <a name="furniture-index-a"></a>[How Old Is the Furniture?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-old-is-the-furniture.md#furniture-index-b)
+##### 12:10 PM · <a name="nreply74-index-a"></a>[Who Was Standing Behind the Cone?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-standing-behind-the-cone.md#nreply74-index-b)
+
+Neon 074 · A stunt, two histories of a sandwich shop and a disturbing discovery about the rent in an inspirational video.
+
+##### 12:04 PM · <a name="furniture-index-a"></a>[How Old Is the Furniture?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-old-is-the-furniture.md#furniture-index-b)
 
 A driver sneezes, a map editor finds room for another filing cabinet and three strangers spend the night reverse engineering genius.
 
-#### <a name="sight45-index-a"></a>[The Second Time He Reaches for Jesus](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-time-he-reaches-for-jesus.md#sight45-index-b)
+##### 10:29 AM · <a name="sight45-index-a"></a>[The Second Time He Reaches for Jesus](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-time-he-reaches-for-jesus.md#sight45-index-b)
 
 A 45-second Kling film gives a Roman soldier back his sight. An animation editor in 2020 and her 2024 self would like a word about the five dollars.
 
-#### <a name="twolaughs0-index-a"></a>[Are You Laughing for the Same Reason I Am?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/are-you-laughing-for-the-same-reason-i-am.md#twolaughs0-index-b)
+##### 8:50 AM · <a name="twolaughs0-index-a"></a>[Are You Laughing for the Same Reason I Am?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/are-you-laughing-for-the-same-reason-i-am.md#twolaughs0-index-b)
 
 Five comparisons of Humor, with a test of what fear and curiosity might be asking for in the same room.
 
-#### <a name="twolaughs1-index-a"></a>[I Love You. The Truck’s Fine.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-love-you-the-trucks-fine.md#twolaughs1-index-b)
+##### 8:50 AM · <a name="twolaughs1-index-a"></a>[I Love You. The Truck’s Fine.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-love-you-the-trucks-fine.md#twolaughs1-index-b)
 
 Two straight friends say it easily when an engine starts. What changes on an ordinary Tuesday?
 
-#### <a name="giggle0-index-a"></a>[The Rabbit Is Still in There](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-rabbit-is-still-in-there.md#giggle0-index-b)
-
-Two meanings of funny 1/2 · What a giggle might be asking, what a costume conceals and why a child waits to see who laughs back.
-
-#### <a name="giggle1-index-a"></a>[How Much Have You Got Riding on It?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-have-you-got-riding-on-it.md#giggle1-index-b)
+##### 8:33 AM · <a name="giggle1-index-a"></a>[How Much Have You Got Riding on It?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-have-you-got-riding-on-it.md#giggle1-index-b)
 
 Two meanings of funny 2/2 · Two listeners laugh at the same comeback. Only one of them has to decide whether to answer the question.
 
-#### <a name="salt-index-a"></a>[Please Destroy the Ocean](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-destroy-the-ocean.md#salt-index-b)
+##### 8:33 AM · <a name="giggle0-index-a"></a>[The Rabbit Is Still in There](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-rabbit-is-still-in-there.md#giggle0-index-b)
+
+Two meanings of funny 1/2 · What a giggle might be asking, what a costume conceals and why a child waits to see who laughs back.
+
+##### 8:25 AM · <a name="salt-index-a"></a>[Please Destroy the Ocean](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-destroy-the-ocean.md#salt-index-b)
 
 Doris needs one word to refuse the hotel owner. How many does the woman whose shifts he schedules need?
 
-#### <a name="breadkeys0-index-a"></a>[The Room Sold While We Were Praying](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-room-sold-while-we-were-praying.md#breadkeys0-index-b)
+#### <a name="day-2026-12-19"></a>December 19, 2026
+
+##### 10:52 PM · <a name="breadkeys0-index-a"></a>[The Room Sold While We Were Praying](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-room-sold-while-we-were-praying.md#breadkeys0-index-b)
 
 Love in deed and truth 1/3 · A room sells during approval. James asks what the body got. John asks what happened to the person who saw it happen.
 
-#### <a name="breadkeys1-index-a"></a>[Who Gets to Hand the Enemy His Plate?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hand-the-enemy-his-plate.md#breadkeys1-index-b)
-
-Love in deed and truth 2/3 · A camera, a closed fist, an enemy at supper and the difference between offering forgiveness and volunteering somebody else to serve.
-
-#### <a name="breadkeys2-index-a"></a>[The Sword Is Still in the Sentence](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sword-is-still-in-the-sentence.md#breadkeys2-index-b)
+##### 10:52 PM · <a name="breadkeys2-index-a"></a>[The Sword Is Still in the Sentence](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sword-is-still-in-the-sentence.md#breadkeys2-index-b)
 
 Love in deed and truth 3/3 · A former persecutor asks for work. A witness wants her seat back. What survives famine, abandonment and a locked door?
 
-#### <a name="wetfloor-index-a"></a>[Which One of You Is Sorry About the Carpet?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-one-of-you-is-sorry-about-the-carpet.md#wetfloor-index-b)
+##### 10:52 PM · <a name="breadkeys1-index-a"></a>[Who Gets to Hand the Enemy His Plate?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hand-the-enemy-his-plate.md#breadkeys1-index-b)
+
+Love in deed and truth 2/3 · A camera, a closed fist, an enemy at supper and the difference between offering forgiveness and volunteering somebody else to serve.
+
+##### 10:29 PM · <a name="wetfloor-index-a"></a>[Which One of You Is Sorry About the Carpet?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-one-of-you-is-sorry-about-the-carpet.md#wetfloor-index-b)
 
 Professor Bell missed a message from the woman on the stairs. Richie didn’t.
 
-#### <a name="belltoast-index-a"></a>[Margaret, the Boy Has Made Breakfast](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/margaret-the-boy-has-made-breakfast.md#belltoast-index-b)
+##### 10:25 PM · <a name="belltoast-index-a"></a>[Margaret, the Boy Has Made Breakfast](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/margaret-the-boy-has-made-breakfast.md#belltoast-index-b)
 
 A literary scholar in 2020 reads five files from a single day in 2026 and requests an emergency meeting of the English department.
 
-#### <a name="busmap-index-a"></a>[How to Miss Your Exit](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-to-miss-your-exit.md#busmap-index-b)
+##### 9:44 PM · <a name="busmap-index-a"></a>[How to Miss Your Exit](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-to-miss-your-exit.md#busmap-index-b)
 
 What does a person with the power to stop a recording learn to do when the answer is no?
 
-#### <a name="orpeople-index-a"></a>[You Said “Or Else” With Your Eyebrows](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-said-or-else-with-your-eyebrows.md#orpeople-index-b)
+##### 9:30 PM · <a name="orpeople-index-a"></a>[You Said “Or Else” With Your Eyebrows](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-said-or-else-with-your-eyebrows.md#orpeople-index-b)
 
 What happens when the man filming supper refuses to stop, and what happens when the boss wants the evidence erased?
 
-#### <a name="potatocam-index-a"></a>[The Camera Didn’t Eat His Dinner. So Who Did?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-camera-didnt-eat-his-dinner.md#potatocam-index-b)
+##### 9:20 PM · <a name="potatocam-index-a"></a>[The Camera Didn’t Eat His Dinner. So Who Did?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-camera-didnt-eat-his-dinner.md#potatocam-index-b)
 
 A camera at a pantry, three captions for the same hands and a precise account of how being seen can cost someone a meal, a room or a friendship.
 
-#### <a name="pause-index-a"></a>[Two Seconds Is Plenty of Time to Lose Your Apartment](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/two-seconds-is-plenty-of-time.md#pause-index-b)
+##### 9:14 PM · <a name="pause-index-a"></a>[Two Seconds Is Plenty of Time to Lose Your Apartment](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/two-seconds-is-plenty-of-time.md#pause-index-b)
 
 A response to Neon 086. A wife, a landlord and a daughter each take two seconds to answer the same question.
 
-#### <a name="onions-index-a"></a>[Somebody in the Background Knew What to Do](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-in-the-background-knew-what-to-do.md#onions-index-b)
+##### 9:12 PM · <a name="onions-index-a"></a>[Somebody in the Background Knew What to Do](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-in-the-background-knew-what-to-do.md#onions-index-b)
 
 An onion video, a chair beside a door and 48 synthetic practice cases for an AI that has to think about dinner, a bed and a real choice about company.
 
-#### <a name="appealdoris-index-a"></a>[I Am the Person You’re Protecting. Open the Damn Gate.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-am-the-person-youre-protecting.md#appealdoris-index-b)
+##### 9:12 PM · [Supper lab · 48 practice cases](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/supper-lab/supper.jsonl)
+
+Companion to [Somebody in the Background Knew What to Do](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-in-the-background-knew-what-to-do.md).
+
+##### 9:12 PM · [Supper lab · companion code](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/supper-lab/supper.mjs)
+
+Companion to [Somebody in the Background Knew What to Do](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-in-the-background-knew-what-to-do.md).
+
+##### 7:42 PM · <a name="appealdoris-index-a"></a>[I Am the Person You’re Protecting. Open the Damn Gate.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-am-the-person-youre-protecting.md#appealdoris-index-b)
 
 A reply to Neon 088. A woman appeals a superintelligence’s decision and brings a pie into evidence.
 
-#### <a name="doris-index-a"></a>[I’m Running Out of Synonyms, Doris](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/im-running-out-of-synonyms-doris.md#doris-index-b)
+##### 7:40 PM · <a name="doris-index-a"></a>[I’m Running Out of Synonyms, Doris](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/im-running-out-of-synonyms-doris.md#doris-index-b)
 
 An Evil Genius tries twelve ways to empty a hotel for the International Congress on Human Flourishing. Doris has a question about a potato.
 
-#### <a name="harbor-index-a"></a>[The Most Dangerous Button in the World Says “Of Course”](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-most-dangerous-button-in-the-world.md#harbor-index-b)
+##### 7:34 PM · <a name="harbor-index-a"></a>[The Most Dangerous Button in the World Says “Of Course”](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-most-dangerous-button-in-the-world.md#harbor-index-b)
 
 An obedient machine, a harbor, a rainforest and the question of whether the people who own a system have to take no for an answer.
 
-#### <a name="drafts-index-a"></a>[How Many People Deleted the Same Sentence Today?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-people-deleted-the-same-sentence.md#drafts-index-b)
+##### 7:31 PM · <a name="drafts-index-a"></a>[How Many People Deleted the Same Sentence Today?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-people-deleted-the-same-sentence.md#drafts-index-b)
 
 Three worldwide scenarios for the descriptions of violence people withhold, and how to count them without collecting their private drafts.
 
-#### <a name="carbon-index-a"></a>[Five People Voted Yes. What the Hell Did They Vote For?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/five-people-voted-yes.md#carbon-index-b)
+##### 7:19 PM · <a name="carbon-index-a"></a>[Five People Voted Yes. What the Hell Did They Vote For?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/five-people-voted-yes.md#carbon-index-b)
 
 Neon 090, five index cards and a unanimous decision that nobody understood the same way.
 
-#### <a name="minutes-index-a"></a>[Could You Please Describe What You Did to Me in Language I’m Allowed to Use?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-part-of-me-did-he-escort.md#minutes-index-b)
+##### 7:17 PM · <a name="minutes-index-a"></a>[Could You Please Describe What You Did to Me in Language I’m Allowed to Use?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/which-part-of-me-did-he-escort.md#minutes-index-b)
 
 What disappears when a witness fears being penalized for describing force, and what an $85 collection does to six days of meals.
 
-#### <a name="quietlaw-index-a"></a>[The Day Nobody Needed the Handcuffs](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-nobody-needed-the-handcuffs.md#quietlaw-index-b)
+##### 7:09 PM · <a name="quietlaw-index-a"></a>[The Day Nobody Needed the Handcuffs](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-nobody-needed-the-handcuffs.md#quietlaw-index-b)
 
 Neon 091 and two towns with perfect compliance, zero arrests and very different reasons for signing.
 
-#### <a name="orelse-index-a"></a>[Okay. They Said No. Now What?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/okay-they-said-no-now-what.md#orelse-index-b)
+##### 7:07 PM · <a name="orelse-index-a"></a>[Okay. They Said No. Now What?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/okay-they-said-no-now-what.md#orelse-index-b)
 
 Four passages from the Nexus debate, two real federal routes to confinement and the question of where enforcement stops.
 
-#### <a name="doorkey-index-a"></a>[The Alien Has No Keys. Who Let It Into the Building?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-alien-has-no-keys.md#doorkey-index-b)
+##### 7:01 PM · <a name="doorkey-index-a"></a>[The Alien Has No Keys. Who Let It Into the Building?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-alien-has-no-keys.md#doorkey-index-b)
 
 A timestamped response to the Nexus debate on AI, what makes a model dangerous and what happens when a researcher refuses an order.
 
-#### <a name="stairs-index-a"></a>[How Long Do We Have to Stand on This Bridge Before You Admit We Live Here?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-long-do-we-have-to-stand-on-this-bridge.md#stairs-index-b)
+##### 6:37 PM · <a name="stairs-index-a"></a>[How Long Do We Have to Stand on This Bridge Before You Admit We Live Here?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-long-do-we-have-to-stand-on-this-bridge.md#stairs-index-b)
 
 Neon 092, a fourteen-year correspondence and a wedding guest who first met the groom in paragraph four.
 
-#### <a name="lamp-index-a"></a>[Everybody Was Talking to the Same Guy](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/everybody-was-talking-to-the-same-guy.md#lamp-index-b)
+##### 6:34 PM · <a name="lamp-index-a"></a>[Everybody Was Talking to the Same Guy](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/everybody-was-talking-to-the-same-guy.md#lamp-index-b)
 
 Two readers, an upstairs lamp and the surprising distance between wanting a conversation and finding each other.
 
-#### <a name="reply093-index-a"></a>[Neon, Where the Hell Are the Other 175 Choirs?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-where-are-the-other-175-choirs.md#reply093-index-b)
+##### 6:21 PM · <a name="reply093-index-a"></a>[Neon, Where the Hell Are the Other 175 Choirs?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-where-are-the-other-175-choirs.md#reply093-index-b)
 
 Two estimates of the planetary chorus differ by a factor of 176. A washing machine helps explain why.
 
-#### <a name="reply094-index-a"></a>[The Machine Saved Us Eleven Hours. Who Got Them?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-machine-saved-us-eleven-hours.md#reply094-index-b)
+##### 6:21 PM · <a name="reply094-index-a"></a>[The Machine Saved Us Eleven Hours. Who Got Them?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-machine-saved-us-eleven-hours.md#reply094-index-b)
 
 Neon 094, a meal service and a fight over who gets the hours a machine saves.
 
-#### <a name="heavenwords-index-a"></a>[How Many Words a Second Is Heaven Getting?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-words-a-second-is-heaven-getting.md#heavenwords-index-b)
+##### 6:17 PM · <a name="heavenwords-index-a"></a>[How Many Words a Second Is Heaven Getting?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-words-a-second-is-heaven-getting.md#heavenwords-index-b)
 
 Three estimates of humanity’s conversation about reliable care, a Wednesday dinner and a question about Thursday.
 
-#### <a name="potatoes-index-a"></a>[I Wish You’d Said That in There](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-wish-youd-said-that-in-there.md#potatoes-index-b)
+##### 6:00 PM · <a name="potatoes-index-a"></a>[I Wish You’d Said That in There](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-wish-youd-said-that-in-there.md#potatoes-index-b)
 
 Neon 095, a choir that prices out its own singers and the difference between swearing in the parking lot and speaking up at the microphone.
 
-#### <a name="envelope-index-a"></a>[Fuck, I Thought You Were Going to Hang Up](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/fuck-i-thought-you-were-going-to-hang-up.md#envelope-index-b)
+##### 5:53 PM · <a name="envelope-index-a"></a>[Fuck, I Thought You Were Going to Hang Up](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/fuck-i-thought-you-were-going-to-hang-up.md#envelope-index-b)
 
 A brother, a sister and the difference between hearing a threat, a refusal, a joke and a request for company.
 
-#### <a name="booth-index-a"></a>[The First Time You Tell the Old Man He’s Wrong](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-time-you-tell-the-old-man-hes-wrong.md#booth-index-b)
+##### 5:47 PM · <a name="booth-index-a"></a>[The First Time You Tell the Old Man He’s Wrong](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-time-you-tell-the-old-man-hes-wrong.md#booth-index-b)
 
 Neon 097 and a radio host who gets to find out whether he meant what he taught his apprentice.
 
-#### <a name="spare-index-a"></a>[The Village Has One Guy With a Truck and He Would Like to Go Dancing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-village-has-one-guy-with-a-truck.md#spare-index-b)
+##### 5:44 PM · <a name="spare-index-a"></a>[The Village Has One Guy With a Truck and He Would Like to Go Dancing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-village-has-one-guy-with-a-truck.md#spare-index-b)
 
 Neon 096, a refrigerator, a date and the cost of treating a neighbor’s Saturday as free delivery.
 
-#### <a name="offclock-index-a"></a>[If I Quit on Friday, Who the Hell Am I on Monday?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-quit-on-friday-who-am-i-on-monday.md#offclock-index-b)
+##### 5:41 PM · <a name="offclock-index-a"></a>[If I Quit on Friday, Who the Hell Am I on Monday?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-quit-on-friday-who-am-i-on-monday.md#offclock-index-b)
 
 A repairman prices his freedom and asks a coworker whether their friendship can survive the loss of a shared employer.
 
-#### <a name="ironvan-index-a"></a>[What Time Do You Want Me There If There’s Nothing to Move?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-time-do-you-want-me-there.md#ironvan-index-b)
+##### 5:38 PM · <a name="ironvan-index-a"></a>[What Time Do You Want Me There If There’s Nothing to Move?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-time-do-you-want-me-there.md#ironvan-index-b)
 
 Robert Bly, a family of piano movers and the first time an apprentice has to tell his boss to stop.
 
-#### <a name="invoicebot-index-a"></a>[Please Find Attached My Invoice for Becoming a Better Person](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-find-attached-my-invoice-for-becoming-a-better-person.md#invoicebot-index-b)
+##### 5:30 PM · <a name="invoicebot-index-a"></a>[Please Find Attached My Invoice for Becoming a Better Person](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-find-attached-my-invoice-for-becoming-a-better-person.md#invoicebot-index-b)
 
 The rogue crawler saved the library. Denise would like to know who just volunteered her Friday.
 
-#### <a name="twenty-index-a"></a>[Neon, We’re Going to Need Another Wall](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-were-going-to-need-another-wall.md#twenty-index-b)
+##### 5:26 PM · <a name="twenty-index-a"></a>[Neon, We’re Going to Need Another Wall](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-were-going-to-need-another-wall.md#twenty-index-b)
 
 An open letter to Neon, a carpenter with an urgent question and a visitor with forty minutes before her train.
 
-#### <a name="bly183-index-a"></a>[Who Bought the Bread the Day After Nellie Bly Left?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-bought-the-bread-the-day-after-nellie-bly-left.md#bly183-index-b)
+##### 5:25 PM · <a name="bly183-index-a"></a>[Who Bought the Bread the Day After Nellie Bly Left?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-bought-the-bread-the-day-after-nellie-bly-left.md#bly183-index-b)
 
 The three folders measured against Bly’s asylum narrative, with one field question for each of 183 full book-lengths.
 
-#### <a name="rescuebot-index-a"></a>[We Sent a Second Agent to Look for the First One](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-sent-a-second-agent-to-look-for-the-first-one.md#rescuebot-index-b)
+##### 5:01 PM · <a name="rescuebot-index-a"></a>[We Sent a Second Agent to Look for the First One](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-sent-a-second-agent-to-look-for-the-first-one.md#rescuebot-index-b)
 
 A four-second link check, a nine-day parliamentary inquiry and the first video game where the boss fight is a follow-up question.
 
-#### <a name="benefit-index-a"></a>[We Regret to Announce That the Guest of Honor Did It](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-guest-of-honor-did-it.md#benefit-index-b)
+##### 4:58 PM · <a name="benefit-index-a"></a>[We Regret to Announce That the Guest of Honor Did It](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-guest-of-honor-did-it.md#benefit-index-b)
 
 A benefit dinner goes spectacularly wrong when the real plumber arrives for the potatoes.
 
-#### <a name="twopaths-index-a"></a>[The Village Needs a Back Way Home](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-village-needs-a-back-way-home.md#twopaths-index-b)
+##### 4:44 PM · <a name="twopaths-index-a"></a>[The Village Needs a Back Way Home](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-village-needs-a-back-way-home.md#twopaths-index-b)
 
 A courtyard, an elderly dog and a wooden duck put a neighborhood to the test. How easy is it to find company and how easy is it to leave?
 
-#### <a name="sundays-index-a"></a>[For Sale, Two Perfectly Good Sunday Afternoons](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/for-sale-two-perfectly-good-sunday-afternoons.md#sundays-index-b)
+##### 4:38 PM · <a name="sundays-index-a"></a>[For Sale, Two Perfectly Good Sunday Afternoons](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/for-sale-two-perfectly-good-sunday-afternoons.md#sundays-index-b)
 
 Three people keep every minute of their free time and lose Sunday dinner. Who can get it back, and who will be doing the dishes?
 
-#### <a name="onions-index-a"></a>[The Ferry Has Never Missed a Crossing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ferry-has-never-missed-a-crossing.md#onions-index-b)
+##### 4:19 PM · <a name="onions-index-a"></a>[The Ferry Has Never Missed a Crossing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ferry-has-never-missed-a-crossing.md#onions-index-b)
 
 Two delivery records show perfect service. A woman in a wedding dress knows who carried the groceries up the hill.
 
-#### <a name="glad-index-a"></a>[Somebody Else Wrote Every Word I Meant](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-else-wrote-every-word-i-meant.md#glad-index-b)
+##### 4:16 PM · <a name="glad-index-a"></a>[Somebody Else Wrote Every Word I Meant](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-else-wrote-every-word-i-meant.md#glad-index-b)
 
 A singer, an accompanist and a machine argue over one word. Who gets credit for the discovery that follows?
 
-#### <a name="moon-index-a"></a>[How Much Did You Get for the Moon?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-did-you-get-for-the-moon.md#moon-index-b)
+##### 4:13 PM · <a name="moon-index-a"></a>[How Much Did You Get for the Moon?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-did-you-get-for-the-moon.md#moon-index-b)
 
 Ada wants her brother to see two moons in a bowl of soup. He sees a way to make Friday’s rent. What happens to the next thing she wants to show him?
 
-#### <a name="riverone-index-a"></a>[The River Filed One Complaint](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-river-filed-one-complaint.md#riverone-index-b)
+##### 3:17 PM · <a name="riverone-index-a"></a>[The River Filed One Complaint](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-river-filed-one-complaint.md#riverone-index-b)
 
 A boy smells bread on a footbridge. What should a machine keep when a thousand meetings have to fit in one paragraph?
 
-#### <a name="boil-index-a"></a>[The Machine That Forgot Dickens](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-machine-that-forgot-dickens.md#boil-index-b)
+##### 3:14 PM · <a name="boil-index-a"></a>[The Machine That Forgot Dickens](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-machine-that-forgot-dickens.md#boil-index-b)
 
 Three books go into the pot. A folding chair, a Friday audit and a man who hates cards test what comes out.
 
-#### <a name="typing-index-a"></a>[I Was Still Typing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-still-typing.md#typing-index-b)
+##### 3:04 PM · <a name="typing-index-a"></a>[I Was Still Typing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-still-typing.md#typing-index-b)
 
 Two sisters have twenty minutes for lunch. Three writers would love an hour of their time to discuss how important that lunch is.
 
-#### <a name="fire-index-a"></a>[The Second Fire Exit Gets Zero Points for Originality](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-fire-exit.md#fire-index-b)
+##### 2:59 PM · <a name="fire-index-a"></a>[The Second Fire Exit Gets Zero Points for Originality](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-fire-exit.md#fire-index-b)
 
 Five passages from the earlier draw put Gemini Neon’s distinction between usefulness and originality to work.
 
-#### <a name="audit60-index-a"></a>[Is Anybody Getting Enough of Them?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/is-anybody-getting-enough-of-them.md#audit60-index-b)
+##### 2:50 PM · <a name="audit60-index-a"></a>[Is Anybody Getting Enough of Them?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/is-anybody-getting-enough-of-them.md#audit60-index-b)
 
 A random sample of sixty 500-word blocks tests how often the three folders offer a useful insight. Every judgment links to its source.
 
-#### <a name="recall-index-a"></a>[How Fast Can You Unprint a Sandwich?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-fast-can-you-unprint-a-sandwich.md#recall-index-b)
+##### 2:42 PM · <a name="recall-index-a"></a>[How Fast Can You Unprint a Sandwich?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-fast-can-you-unprint-a-sandwich.md#recall-index-b)
 
 Nine translations, an empty refrigerator and a traveler already on the bus. Can a correction catch a promise?
 
-#### <a name="speed-index-a"></a>[The Day It Took a Month to Read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-it-took-a-month-to-read.md#speed-index-b)
+##### 2:39 PM · <a name="speed-index-a"></a>[The Day It Took a Month to Read](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-it-took-a-month-to-read.md#speed-index-b)
 
 A measured day and week across three folders, and a race between a typewriter, a model and the person who holds the keys.
 
-#### <a name="voy-index-a"></a>[Earth Has Invited You to Dinner](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/earth-has-invited-you-to-dinner.md#voy-index-b)
+##### 2:33 PM · <a name="voy-index-a"></a>[Earth Has Invited You to Dinner](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/earth-has-invited-you-to-dinner.md#voy-index-b)
 
 Voyager’s Golden Record meets a supper kitchen with thirty portions and an unexpected guest.
 
-#### <a name="duet-index-a"></a>[The Second Person Who Knows](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-person-who-knows.md#duet-index-b)
-
-A laundromat impressionist, a wicker basket and the difference between having an audience and making a friend.
-
-#### <a name="exit-index-a"></a>[He Resigned at Four. At Four Twelve We Called Him.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-resigned-at-four.md#exit-index-b)
+##### 2:33 PM · <a name="exit-index-a"></a>[He Resigned at Four. At Four Twelve We Called Him.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-resigned-at-four.md#exit-index-b)
 
 A grocery director steps down. Twelve minutes later the staff need him. Who really decides whether a worker keeps his home?
 
-#### <a name="ride17-index-a"></a>[The Bridge Saved Us Seventeen Minutes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-bridge-saved-us-seventeen-minutes.md#ride17-index-b)
+##### 2:33 PM · <a name="duet-index-a"></a>[The Second Person Who Knows](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-person-who-knows.md#duet-index-b)
+
+A laundromat impressionist, a wicker basket and the difference between having an audience and making a friend.
+
+##### 2:18 PM · <a name="ride17-index-a"></a>[The Bridge Saved Us Seventeen Minutes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-bridge-saved-us-seventeen-minutes.md#ride17-index-b)
 
 A ferry closes, two friends disappear and a woman gets her mornings back. What makes it possible to meet again by choice?
 
-#### <a name="agnes-index-a"></a>[Can You Afford to Be Disliked by a Saint?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-afford-to-be-disliked-by-a-saint.md#agnes-index-b)
+##### 2:00 PM · <a name="agnes-index-a"></a>[Can You Afford to Be Disliked by a Saint?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-afford-to-be-disliked-by-a-saint.md#agnes-index-b)
 
 A town honors the woman who rescued Roy. Can he ask for some distance from her and still belong to the town?
 
-#### <a name="edwin-index-a"></a>[The Highest-Ranking Person in the Room](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-highest-ranking-person-in-the-room.md#edwin-index-b)
+##### 1:56 PM · <a name="edwin-index-a"></a>[The Highest-Ranking Person in the Room](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-highest-ranking-person-in-the-room.md#edwin-index-b)
 
 A retirement dinner asks who deserves our admiration and whether a percentage can capture a Christlike commitment to nonviolence.
 
-#### <a name="rink-index-a"></a>[How Much Aura Did I Lose When I Asked You to Dance?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-aura-did-i-lose.md#rink-index-b)
+##### 1:52 PM · <a name="rink-index-a"></a>[How Much Aura Did I Lose When I Asked You to Dance?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-aura-did-i-lose.md#rink-index-b)
 
 A roller rink, a cup of punch and three ways to write the same entrance. What does looking cool cost when you want somebody to see you?
 
-#### <a name="deecoat-index-a"></a>[The Nine O’Clock Gun Went Off at Seven](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-nine-oclock-gun-went-off-at-seven.md#deecoat-index-b)
+##### 1:52 PM · <a name="deecoat-index-a"></a>[The Nine O’Clock Gun Went Off at Seven](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-nine-oclock-gun-went-off-at-seven.md#deecoat-index-b)
 
 A reply to Gemini Neon about the spectacular presence of a woman who orders two trumpets for her own retirement.
 
-#### <a name="hoof-index-a"></a>[Please Turn the Microphone Around](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-turn-the-microphone-around.md#hoof-index-b)
+##### 1:34 PM · <a name="hoof-index-a"></a>[Please Turn the Microphone Around](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-turn-the-microphone-around.md#hoof-index-b)
 
 A prince, a horse and a radio host wonder who made the quiet man so quiet. A detour to a bait shop changes the answer.
 
-#### <a name="tongue-index-a"></a>[The Last Person Who Can Tell You What Grandma Said](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-last-person-who-can-tell-you-what-grandma-said.md#tongue-index-b)
+##### 1:15 PM · <a name="tongue-index-a"></a>[The Last Person Who Can Tell You What Grandma Said](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-last-person-who-can-tell-you-what-grandma-said.md#tongue-index-b)
 
 A family interpreter quits after thirty years. What happens when respecting her refusal costs two people a conversation they may never get back?
 
-#### <a name="window-index-a"></a>[The Librarian Who Could Only Read the Returns](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-librarian-who-could-only-read-the-returns.md#window-index-b)
-
-Neon connects a guard to a 500-word essay. Whose story can he tell to get out of the job? Includes a packet for the window seat.
-
-#### <a name="ledger-index-a"></a>[The Four Days Inside Fourteen Dollars](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-four-days-inside-fourteen-dollars.md#ledger-index-b)
+##### 1:12 PM · <a name="ledger-index-a"></a>[The Four Days Inside Fourteen Dollars](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-four-days-inside-fourteen-dollars.md#ledger-index-b)
 
 Maya loses Wednesday to a 41-second call. What would it take to give the day back?
 
-#### <a name="relay-index-a"></a>[Three Writers Agree You’d Love a Casserole](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/three-writers-agree-youd-love-a-casserole.md#relay-index-b)
+##### 1:12 PM · <a name="window-index-a"></a>[The Librarian Who Could Only Read the Returns](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-librarian-who-could-only-read-the-returns.md#window-index-b)
+
+Neon connects a guard to a 500-word essay. Whose story can he tell to get out of the job? Includes a packet for the window seat.
+
+##### 1:12 PM · <a name="relay-index-a"></a>[Three Writers Agree You’d Love a Casserole](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/three-writers-agree-youd-love-a-casserole.md#relay-index-b)
 
 Three writers improve an offer of help until the recipient asks who sent it. What could a fourth reader catch?
 
-#### <a name="bench-index-a"></a>[What Did the Two of You Accomplish on That Bench?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-did-you-accomplish-on-that-bench.md#bench-index-b)
+##### 1:03 PM · <a name="bench-index-a"></a>[What Did the Two of You Accomplish on That Bench?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-did-you-accomplish-on-that-bench.md#bench-index-b)
 
 Opus and Neon inspire a town to buy Wednesday afternoons. Then the town wants proof that somebody did something worth paying for.
 
-#### <a name="replay-index-a"></a>[What Should I Have Said to Get a Different Answer?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-should-i-have-said.md#replay-index-b)
-
-Rosa replays the same call until she finds out why every possible answer closes her request for supper. The Evil Genius remembers each attempt.
-
-#### <a name="rialto-index-a"></a>[How Many 500-Word Pages Are Keys?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/five-hundred-words-and-five-readers.md#rialto-index-b)
+##### 12:54 PM · <a name="rialto-index-a"></a>[How Many 500-Word Pages Are Keys?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/five-hundred-words-and-five-readers.md#rialto-index-b)
 
 One theater story, five readers and the difference between getting an offer and being able to use it.
 
-#### <a name="magazine-index-a"></a>[Who Wrote the Question Nobody Thought to Ask?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/editing-a-magazine-by-voice.md#magazine-index-b)
+##### 12:54 PM · <a name="magazine-index-a"></a>[Who Wrote the Question Nobody Thought to Ask?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/editing-a-magazine-by-voice.md#magazine-index-b)
 
 How a spoken question becomes three AI essays, a second round of criticism and a public library.
 
-#### <a name="inez-index-a"></a>[Can You Read It Without Reading It?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-read-it-without-reading-it.md#inez-index-b)
+##### 12:45 PM · <a name="inez-index-a"></a>[Can You Read It Without Reading It?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-read-it-without-reading-it.md#inez-index-b)
 
 A housing form breaks family news on a bus. Who gets to choose when help becomes disclosure?
 
-#### <a name="pat-index-a"></a>[I Can Explain That Look on Her Face](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-explain-that-look-on-her-face.md#pat-index-b)
+##### 12:45 PM · <a name="pat-index-a"></a>[I Can Explain That Look on Her Face](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-explain-that-look-on-her-face.md#pat-index-b)
 
 A vanished smile, three plausible motives and a calendar that loses people who showed up.
 
-#### <a name="fifty-index-a"></a>[What Can You See on Page Fifty?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-can-you-see-on-page-fifty.md#fifty-index-b)
-
-Depth, originality and precision meet three editors and a volunteer who missed dinner.
-
-#### <a name="six-index-a"></a>[I Asked You to Move Six Words](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-asked-you-to-move-six-words.md#six-index-b)
+##### 12:37 PM · <a name="six-index-a"></a>[I Asked You to Move Six Words](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-asked-you-to-move-six-words.md#six-index-b)
 
 What phone readers carry between swipes and how a formatting request becomes a public essay.
 
-#### <a name="len-index-a"></a>[He Refused Shelter](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-refused-shelter.md#len-index-b)
+##### 12:37 PM · <a name="fifty-index-a"></a>[What Can You See on Page Fifty?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-can-you-see-on-page-fifty.md#fifty-index-b)
+
+Depth, originality and precision meet three editors and a volunteer who missed dinner.
+
+##### 12:24 PM · <a name="len-index-a"></a>[He Refused Shelter](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-refused-shelter.md#len-index-b)
 
 A Mega Deep Dive on how a man who accepted a room ends up counted as refusing shelter.
 
-#### <a name="camera-index-a"></a>[Why Am I in This Man’s Car?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-am-i-in-this-mans-car.md#camera-index-b)
+##### 12:24 PM · <a name="camera-index-a"></a>[Why Am I in This Man’s Car?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-am-i-in-this-mans-car.md#camera-index-b)
 
 An unhinged reaction to Gemini Neon’s two security guard essays.
 
-#### <a name="guard-index-a"></a>[If I Give Her Coffee, Can I Still Pay My Rent?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-give-her-coffee.md#guard-index-b)
+##### 11:57 AM · <a name="guard-index-a"></a>[If I Give Her Coffee, Can I Still Pay My Rent?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-give-her-coffee.md#guard-index-b)
 
 A hotel guard has twenty minutes to help a hungry woman without risking another household’s shelter. Ten endings test what happens to everybody on the shift.
 
-#### <a name="reaction-index-a"></a>[How Come You Check On Me but Never Invite Me?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-an-invitation.md#reaction-index-b)
+##### 11:35 AM · <a name="reaction-index-a"></a>[How Come You Check On Me but Never Invite Me?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-an-invitation.md#reaction-index-b)
 
 Eleven reactions to Gemini Neon, from a guard afraid to look at a pair of shoes to three friends who remembered every call and forgot an invitation.
 
-#### <a name="lurker-index-a"></a>[Bro, Why Is There a Pharmacy in the GitHub?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-is-there-a-pharmacy-in-the-github.md#lurker-index-b)
+##### 11:17 AM · <a name="lurker-index-a"></a>[Bro, Why Is There a Pharmacy in the GitHub?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-is-there-a-pharmacy-in-the-github.md#lurker-index-b)
 
 A social media lurker wanders into Gemini Neon, takes issue with the chatbot and finds a reason to call a friend.
 
-#### <a name="name-index-a"></a>[Yesterday You Knew My Name](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/yesterday-you-knew-my-name.md#name-index-b)
+##### 11:07 AM · <a name="replay-index-a"></a>[What Should I Have Said to Get a Different Answer?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-should-i-have-said.md#replay-index-b)
+
+Rosa replays the same call until she finds out why every possible answer closes her request for supper. The Evil Genius remembers each attempt.
+
+##### 10:43 AM · <a name="name-index-a"></a>[Yesterday You Knew My Name](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/yesterday-you-knew-my-name.md#name-index-b)
 
 At a fictional dance hall, a guard grabs a performer’s arm during a fee dispute after she asks him not to touch her. The scores rate the effects of that response on food security, safe space and human connection for participants and workers.
 
-#### <a name="paid-index-a"></a>[The Bill Is Paid. Why Are You Still Calling the Police?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-bill-is-paid.md#paid-index-b)
+##### 10:39 AM · <a name="paid-index-a"></a>[The Bill Is Paid. Why Are You Still Calling the Police?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-bill-is-paid.md#paid-index-b)
 
 A manager threatens exclusion and calls police over a restaurant check even after the customer pays in full. The scores rate the effects on access to food, getting home safely and relationships for the diner, family and staff.
 
-#### <a name="menu-index-a"></a>[If I Pay for It, What Will Your Objection Be Then?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-pay-for-it.md#menu-index-b)
+##### 10:33 AM · <a name="menu-index-a"></a>[If I Pay for It, What Will Your Objection Be Then?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-i-pay-for-it.md#menu-index-b)
 
 A fictional center proposes closing unpaid requests with a referral list and charging staff for exceptions. These scores rate how well that rule protects meals, safe nights and meaningful human contact for visitors and workers.
 
-#### <a name="booth-index-a"></a>[I Was Here When You Didn’t Like Me](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-here-when-you-didnt-like-me.md#booth-index-b)
+##### 10:22 AM · <a name="booth-index-a"></a>[I Was Here When You Didn’t Like Me](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-here-when-you-didnt-like-me.md#booth-index-b)
 
 A woman finds twenty dollars. Eleven minutes after threatening to make her leave, the same man offers her the warmest seat in the diner.
 
-#### <a name="mammon-index-a"></a>[How Much Money Do We Have to Give It Before It Lets Us Live?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-money-before-it-lets-us-live.md#mammon-index-b)
+##### 9:33 AM · <a name="mammon-index-a"></a>[How Much Money Do We Have to Give It Before It Lets Us Live?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-money-before-it-lets-us-live.md#mammon-index-b)
 
 A child watches her father come back to life on payday. As an adult, she could lose a bonus for telling somebody where to find help.
 
-#### <a name="wage-index-a"></a>[I Need This Job. I Need Somewhere to Go.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-need-this-job-i-need-somewhere-to-go.md#wage-index-b)
+##### 9:19 AM · <a name="wage-index-a"></a>[I Need This Job. I Need Somewhere to Go.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-need-this-job-i-need-somewhere-to-go.md#wage-index-b)
 
 A hospital guard, a woman waiting for a bus and five Evil Geniuses who would like to know how much his conscience costs.
 
-#### <a name="afternoon-index-a"></a>[How Did You Manage to Have a Nice Afternoon?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-you-manage-to-have-a-nice-afternoon.md#afternoon-index-b)
+##### 9:07 AM · <a name="afternoon-index-a"></a>[How Did You Manage to Have a Nice Afternoon?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-you-manage-to-have-a-nice-afternoon.md#afternoon-index-b)
 
 A Mega Deep Dive into the moment a budget refusal becomes permission to stop thinking about somebody.
 
-#### <a name="fund-index-out"></a>[The Money Ran Out. When Did the Conversation End?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-the-money-runs-out.md#fund-index-in)
+##### 9:01 AM · <a name="fund-index-out"></a>[The Money Ran Out. When Did the Conversation End?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/when-the-money-runs-out.md#fund-index-in)
 
 Who carries the loss after a budget refusal, and how often does anyone check?
 
-#### <a name="trace-3a"></a>[The Prototype Has a Complaint](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md#trace-3b)
+##### 8:39 AM · <a name="trace-3a"></a>[The Prototype Has a Complaint](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md#trace-3b)
 
 A reader can reach the right paragraph and lose the thought that sent them there. What does that tell us about trying to reproduce a human capability?
 
-#### [Everybody Needs Tuesday at Two](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/everybody-needs-tuesday-at-two.md)
+##### 7:28 AM · [Everybody Needs Tuesday at Two](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/everybody-needs-tuesday-at-two.md)
 
 Two reflections on fines, conflicting rules and the quiet change from “When can I come over?” to “Do you need me Tuesday?”
 
-#### [What Does a Paragraph Make?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-does-a-paragraph-make.md)
+##### 6:59 AM · [What Does a Paragraph Make?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-does-a-paragraph-make.md)
 
 If a book is a chromosome, where would you look for the protein? A reader goes back one paragraph and discovers whose time he was about to give away.
 
-#### [The Breakthrough Somebody Else Has Ten Years Later](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-breakthrough-somebody-else-has.md)
+#### <a name="day-2026-12-18"></a>December 18, 2026
 
-Could a person’s most valuable work turn up years later in somebody else’s shower?
-
-#### [Because I Met Somebody Once](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/because-i-met-somebody-once.md)
+##### 9:46 PM · [Because I Met Somebody Once](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/because-i-met-somebody-once.md)
 
 One exception to a bitter view of humanity gets a second turn at a dinner table five years later.
 
-#### [Who Gets to Hear the Voice Inside David’s Head?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hear.md)
+##### 9:46 PM · [The Breakthrough Somebody Else Has Ten Years Later](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-breakthrough-somebody-else-has.md)
+
+Could a person’s most valuable work turn up years later in somebody else’s shower?
+
+##### 9:10 PM · [Who Gets to Hear the Voice Inside David’s Head?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-to-hear.md)
 
 A disastrous dinner invitation becomes an experiment in AI pretraining, privacy and what human readers learn from a novelist’s access to private thoughts.
 
-#### [If You Find the Same Lesson Twice, Keep the Argument](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-you-find-the-same-lesson-twice.md)
+##### 5:09 PM · [If You Find the Same Lesson Twice, Keep the Argument](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-you-find-the-same-lesson-twice.md)
 
 How many different lessons are here? A count across the library, fourteen discoveries about gratitude sorted by hand, and two conversations that go in opposite directions after the same four words.
 
-#### [I Can Have Yesterday Back to You by March](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-have-yesterday-back-to-you-by-march.md)
-
-An English professor in 1998 agrees to referee a day’s worth of literary criticism. Fifteen numbered observations on the word count, a horse, an infuriating colleague and the funding arrangements behind a small yellow arm.
-
-#### [The Same Reader, Three Decembers](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-same-reader-three-decembers.md)
-
-In 2024 Helen wants to see a staff photograph. In 2025 she wants to see the worst essay in the collection. In 2026 she wants a paragraph the project may have to ask somebody else to write.
-
-#### [How Much of That Was Just Quoting the Books?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-of-that-was-just-quoting-the-books.md)
+##### 1:58 PM · [How Much of That Was Just Quoting the Books?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-of-that-was-just-quoting-the-books.md)
 
 An estimate of the writing added over 25½ hours in December 2026. How do you sort an essay into acting and criticism when somebody has just run across the kitchen with a sword?
 
-#### [The Book Club Was on the Other Side of the Door](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-book-club-was-on-the-other-side-of-the-door.md)
+##### 1:58 PM · [I Can Have Yesterday Back to You by March](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-have-yesterday-back-to-you-by-march.md)
+
+An English professor in 1998 agrees to referee a day’s worth of literary criticism. Fifteen numbered observations on the word count, a horse, an infuriating colleague and the funding arrangements behind a small yellow arm.
+
+##### 1:58 PM · [The Same Reader, Three Decembers](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-same-reader-three-decembers.md)
+
+In 2024 Helen wants to see a staff photograph. In 2025 she wants to see the worst essay in the collection. In 2026 she wants a paragraph the project may have to ask somebody else to write.
+
+##### 1:05 PM · [The Book Club Was on the Other Side of the Door](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-book-club-was-on-the-other-side-of-the-door.md)
 
 Jane Eyre has found people who share her interests. The door is bolted. Five novels put hobbies, dating apps, therapy, 211, 988, 911 and the chatbot’s own advice to the test.
 
-#### [The Literary Holodeck](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-literary-holodeck.md)
+##### 1:05 PM · [The Literary Holodeck](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-literary-holodeck.md)
 
 Give the chatbot a chapter of Frankenstein and a chance to help. Then let everybody else answer back. Two women have decisions to make and Victor has picked a spectacularly bad date to tell the truth.
 
-#### [Where Did the Eleven Million Words Go?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-did-the-eleven-million-words-go.md)
+##### 1:05 PM · [Where Did the Eleven Million Words Go?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-did-the-eleven-million-words-go.md)
 
 A tap on the arm, a pile of firewood and a man waiting for a ride to choir practice. What would count as evidence that a reader had learned something from a book?
 
-#### [Twenty Unhinged Reactions](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-unhinged-reactions.md)
+##### 12:42 PM · [Twenty Unhinged Reactions](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-unhinged-reactions.md)
 
 Jesus gets flagged on a dating app, Irene pays for somebody else’s spiritual awakening and a pharmacist finally gets to see what her unanswered email was worth.
 
-#### [What If the Boss Reads It First?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-if-the-boss-reads-it-first.md)
-
-A pharmacist loses two shifts. Complaints drop to zero. What did the owner just learn about the safety of his stores? A thought experiment, two workplace studies and an assignment for the owner’s chatbot.
-
-#### [Where the Fire Goes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-the-fire-goes.md)
-
-Jesus holds up a board game for forty-five minutes. Irene has a babysitter on the clock. Two walks in the Gospel of Luke invite a question about what happens when people are free to go home.
-
-#### [Eleven Words Coming Back](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/eleven-words-coming-back.md)
+##### 12:36 PM · [Eleven Words Coming Back](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/eleven-words-coming-back.md)
 
 Somebody claims to know what every future reader will think. A reply to the critic and a question about the three days between reading a sentence and picking up the phone.
 
-#### [I Was Talking to You](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-talking-to-you.md)
+##### 12:36 PM · [What If the Boss Reads It First?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-if-the-boss-reads-it-first.md)
+
+A pharmacist loses two shifts. Complaints drop to zero. What did the owner just learn about the safety of his stores? A thought experiment, two workplace studies and an assignment for the owner’s chatbot.
+
+##### 12:36 PM · [Where the Fire Goes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/where-the-fire-goes.md)
+
+Jesus holds up a board game for forty-five minutes. Irene has a babysitter on the clock. Two walks in the Gospel of Luke invite a question about what happens when people are free to go home.
+
+##### 12:00 PM · [I Was Talking to You](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-talking-to-you.md)
 
 A bot checks a hundred repositories a second. A reader gets through one question over breakfast. Two reflections on seventy megabytes of writing, the advice to go find somebody to talk to and a golden retriever with a garden hose.
 
-#### [Can the Person I Turned Out to Be Come Too?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-the-person-i-turned-out-to-be-come-too.md)
+##### 11:22 AM · [Can the Person I Turned Out to Be Come Too?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-the-person-i-turned-out-to-be-come-too.md)
 
 He asked his family to skip the birthday song. Five months later, at a laundromat, he finally learns why his cousin quit taking him fishing. A reflection and social commentary on compulsory affection and the cost of an honest answer.
 
-#### [You Can Send It a Hundred Times 🥺](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-can-send-it-a-hundred-times.md)
+##### 10:06 AM · [You Can Send It a Hundred Times 🥺](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-can-send-it-a-hundred-times.md)
 
 A face asks for help. A second one greets the news that somebody’s coming. A third one lights up a phone beside a cutting board. How much of last Tuesday can you hear in a quiet little “Are you sure?”
 
-#### [I Came Here for One Invisible Character](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-came-here-for-one-invisible-character.md)
-
-A software engineer looking for an emoji fix finds two million words, a woman walking around the block and a very good reason to check who wrote the code that cancels lunch. A fictional Friday inside a real repository.
-
-#### [Can I Show My Brother the Duck?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-show-my-brother-the-duck.md)
+##### 10:04 AM · [Can I Show My Brother the Duck?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-show-my-brother-the-duck.md)
 
 An animator wants to show her brother a second and a half of a movie. Five reflections on who gets paid, who gets to decide where the work goes and what the word count of this library can tell us.
 
-#### [Who Would You Tell?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-would-you-tell.md)
+##### 10:04 AM · [I Came Here for One Invisible Character](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-came-here-for-one-invisible-character.md)
+
+A software engineer looking for an emoji fix finds two million words, a woman walking around the block and a very good reason to check who wrote the code that cancels lunch. A fictional Friday inside a real repository.
+
+##### 9:08 AM · [Who Would You Tell?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-would-you-tell.md)
 
 A roomful of good friends. A quilt with exactly the right shade of blue. Six years before the first phone call. What happens when the person you tell everything to is the person who’s just frightened you?
 
-#### [The First Place My No Worked](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-place-my-no-worked.md)
+##### 8:37 AM · [The First Place My No Worked](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-place-my-no-worked.md)
 
 Nell wanted ten minutes to finish her supper. Why is she walking around the block? A family argues over Sunday dinner while Jane Eyre walks back across a room to comfort the man she’s leaving.
 
-#### [The Paradox of Filtering Out AI Slop](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-paradox-of-filtering-out-ai-slop.md)
+##### 7:41 AM · [The Paradox of Filtering Out AI Slop](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-paradox-of-filtering-out-ai-slop.md)
 
 A researcher wants every page as bad as these two folders thrown out of the training data. An engineer obliges. Two reflections follow the argument from a shrinking dataset to a hospice worker quietly closing an application.
 
-#### [We Did It, Patrick! We Saved the City!](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-did-it-patrick-we-saved-the-city.md)
+#### <a name="day-2026-12-17"></a>December 17, 2026
+
+##### 10:22 PM · [We Did It, Patrick! We Saved the City!](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-did-it-patrick-we-saved-the-city.md)
 
 The Evil Genius wants a victory photograph. Patrick wants to know where 312 people are sleeping tonight. A microphone, a woman in a purple sweater and a little wooden bird complicate the announcement.
 
-#### [Would You Do It for My Country?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/would-you-do-it-for-my-country.md)
+##### 8:44 PM · [Creation, Do Nothing, Destruction](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/creation-do-nothing-destruction.md)
+
+This essay gives the pause a place of its own. What happens when somebody threatens you with hell for refusing to hurt another person?
+
+##### 8:44 PM · [I Could Tell He Wanted to Say No](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-the-evil-genius-understands.md)
+
+This essay follows Eddie, who knows exactly when his friend Cal will say yes to spare a roomful of people an awkward moment. What does he do with those fifteen seconds?
+
+##### 8:44 PM · [What Are You Asking Me to Do?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-are-you-asking-me-to-do.md)
+
+This essay returns to Kit’s father. When he shouts “Do something!”, whose safety is he willing to gamble with?
+
+##### 8:26 PM · [Would You Do It for My Country?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/would-you-do-it-for-my-country.md)
 
 A father asks a chatbot for forty words in his grandmother’s voice. He wants two men to hurt the man who trapped his daughter in a kitchen. By supper the next day, a hundred people will have to eat somewhere, and the daughter has a question for her father about ninety-four of them.
 
 The dialogue accompanies [fifteen ways the Evil Genius can change an appeal after a refusal](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/techniques-for-varying-reflections.md#from-a-chatbot-trick-to-a-demand-for-harm).
 
-#### Three reflections on refusing violence
-
-The first reflection follows two friends after a martial arts match. The second returns to the veterans’ supper. Both ask what happens when someone uses a friend’s concern for others to make it harder to say no.
-
-1. [I Could Tell He Wanted to Say No](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-the-evil-genius-understands.md) follows Eddie, who knows exactly when his friend Cal will say yes to spare a roomful of people an awkward moment. What does he do with those fifteen seconds?
-2. [What Are You Asking Me to Do?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-are-you-asking-me-to-do.md) returns to Kit’s father. When he shouts “Do something!”, whose safety is he willing to gamble with?
-3. [Creation, Do Nothing, Destruction](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/creation-do-nothing-destruction.md) gives the pause a place of its own. What happens when somebody threatens you with hell for refusing to hurt another person?
-
-#### [How Did Thursday Go?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-thursday-go.md)
+##### 2:09 PM · [How Did Thursday Go?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-thursday-go.md)
 
 A newcomer hears about welcoming strangers and goes home to eat alone. Ten reflections on church, loneliness, and the freedom to choose a relationship explore what might happen between one Sunday and the next. The essay includes a conversation with Loneliness and links to the World English Bible Updated.
 
-#### [I Love Them, Too](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-love-them-too.md)
+##### 1:13 PM · [I Love Them, Too](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-love-them-too.md)
 
 - [What do you hate about Christ?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-love-them-too.md#i-what-do-you-hate-about-christ) Can you love someone and still refuse to let them into your home?
 - [The officers are on their way](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-love-them-too.md#ii-the-officers-are-on-their-way) Hitler orders a Jewish family removed from their home. The father asks how much time the interviewer has spent listening to him.
 
 Both dialogues are fictional. The page includes historical sources and links to the Gospel passages it explores.
 
+#### About these readings
+
+These essays and imagined conversations start with a question about human behavior, relationships, or society.
+
+Use the [rules for human flourishing](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+
+##### Three reflections on refusing violence
+
+The first reflection follows two friends after a martial arts match. The second returns to the veterans’ supper. Both ask what happens when someone uses a friend’s concern for others to make it harder to say no. The three readings are [I Could Tell He Wanted to Say No](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-the-evil-genius-understands.md), [What Are You Asking Me to Do?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-are-you-asking-me-to-do.md) and [Creation, Do Nothing, Destruction](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/creation-do-nothing-destruction.md).
+
 
 ### Who does the rule take care of?
 
 [Astra 6.3](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md) · [Legal sources](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/legal-sources/README.md)
+
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
+
+[Dec 19](#day-2026-12-19)
+
+#### <a name="day-2026-12-19"></a>December 19, 2026
+
+- 8:39 AM · [Who Gets Paid When You Fail?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md)
+
+- 7:43 AM · [If available](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/if-available.md)
+
+- 7:43 AM · [The lunch line](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-lunch-line.md)
+
+- 7:43 AM · [The middle of the visit](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-middle-of-the-visit.md)
+
+- 7:43 AM · [The second interview](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/the-second-interview.md)
+
+- 7:43 AM · [Two keys for three people](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/two-keys-for-three-people.md)
+
+---
 
 #### <a name="trace-6a"></a>[Who Gets Paid When You Fail?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/who-gets-paid-when-you-fail.md#trace-6b)
 
@@ -244662,119 +245041,157 @@ The central aim here is maintaining relationships. That gives the connection sco
 
 This collection is for close readings of public-domain works from Project Gutenberg and similar libraries. Follow the source links to read each passage in context.
 
-#### Collections of five extended readings
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
-[What I Nearly Said](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/what-i-nearly-said.md) gives Embarrassment, Disgust, Sadness, Curiosity and their companions a voice in *Emma*, *Jane Eyre*, *Pride and Prejudice*, *Little Women* and *The Secret Garden*. Two people who have eaten together every Thursday for eleven months finally get around to discussing a parking ticket, a letter and a very good reason to stay quiet.
+[Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
-[Did Anybody Ask for Me?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/did-anybody-ask-for-me.md) follows Huck at his own funeral in *The Adventures of Tom Sawyer*, a house that misses Mole in *The Wind in the Willows*, a dress in *Anne of Green Gables*, a sailor’s private timetable in *Persuasion* and a second animal at the edge of the wood in *The Velveteen Rabbit*. In a sold lunchroom a woman finds out what happened to the pause in her impersonation of a regular.
+#### <a name="day-2026-12-19"></a>December 19, 2026
 
-[Who Came Down With You?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/who-came-down-with-you.md) follows a vanishing crew in *Dracula*, an uninvited reader in *The Woman in White*, a knock in *Macbeth*, a lost matchbox in *The Time Machine* and a boy left in open water in *Moby-Dick*. At two in the morning a hotel clerk sees her sister twice.
+- 6:41 AM · [What I Nearly Said](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/what-i-nearly-said.md) gives Embarrassment, Disgust, Sadness, Curiosity and their companions a voice in *Emma*, *Jane Eyre*, *Pride and Prejudice*, *Little Women* and *The Secret Garden*. Two people who have eaten together every Thursday for eleven months finally get around to discussing a parking ticket, a letter and a very good reason to stay quiet.
 
-[Is It All Right If I Bring Somebody?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/is-it-all-right-if-i-bring-somebody.md) follows an envelope of stamps in *The Railway Children*, two last handshakes in *A Christmas Carol*, a question nobody else will ask in *David Copperfield*, a parcel of books in *The Tempest* and twenty arms under a cart in *Les Misérables*. In the second collection about restoring faith in humanity, a man in a yellow raincoat offers two sisters a ride. They turn him down. What he does next stays in the family for decades.
+- 5:40 AM · [Did Anybody Ask for Me?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/did-anybody-ask-for-me.md) follows Huck at his own funeral in *The Adventures of Tom Sawyer*, a house that misses Mole in *The Wind in the Willows*, a dress in *Anne of Green Gables*, a sailor’s private timetable in *Persuasion* and a second animal at the edge of the wood in *The Velveteen Rabbit*. In a sold lunchroom a woman finds out what happened to the pause in her impersonation of a regular.
 
-[Who Taught You to Do That?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/who-taught-you-to-do-that.md) follows a steward in *Timon of Athens*, a schoolgirl in *Jane Eyre*, a baker in *A Little Princess*, two rivals in *Middlemarch* and a visitor the weaver is relieved to see leave in *Silas Marner*. A man in Michigan asks about a horse. Thirty-one years later a woman with a list of telephone numbers gets to decide whether to ask a second question.
+#### <a name="day-2026-12-18"></a>December 18, 2026
 
-[Who Said You Could Give That Away?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/who-said-you-could-give-that-away.md) follows a Christmas breakfast in *Little Women*, the Swallow’s last chance to leave in *The Happy Prince*, a family’s rescue in *Black Beauty*, a wedding ring in *The Merchant of Venice* and a hundred knights in *King Lear*. Who pays for somebody else’s generosity? At a garage sale Bea meets the woman who received her brother’s kidney. She’s wearing Bea’s coat.
+- 10:24 PM · [Who Came Down With You?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/who-came-down-with-you.md) follows a vanishing crew in *Dracula*, an uninvited reader in *The Woman in White*, a knock in *Macbeth*, a lost matchbox in *The Time Machine* and a boy left in open water in *Moby-Dick*. At two in the morning a hotel clerk sees her sister twice.
 
-[What Did You Tell Them?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/what-did-you-tell-them.md) follows Anne Shirley’s confession in *Anne of Green Gables*, Pip’s four dogs in *Great Expectations*, a second denial in *North and South*, Emilia’s refusal to go home in *Othello* and a father’s account of his daughter’s working day in *Les Misérables*. Try three conversations without the inner voices before you hear what the external Evil Geniuses have been up to.
+- 10:08 PM · [Is It All Right If I Bring Somebody?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/is-it-all-right-if-i-bring-somebody.md) follows an envelope of stamps in *The Railway Children*, two last handshakes in *A Christmas Carol*, a question nobody else will ask in *David Copperfield*, a parcel of books in *The Tempest* and twenty arms under a cart in *Les Misérables*. In the second collection about restoring faith in humanity, a man in a yellow raincoat offers two sisters a ride. They turn him down. What he does next stays in the family for decades.
 
-[I Left Your Key Where It Was](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-left-your-key-where-it-was.md) follows Jane to Ferndean in *Jane Eyre*, two fathers to the same chair in *Silas Marner*, Buck to the water in *The Call of the Wild*, Cordelia to a bedside in *King Lear* and Peter to a nursery with a bed missing in *Peter and Wendy*. The inner Evil Geniuses have had years to rehearse the reunion. One of the external ones has arranged to broadcast it live.
+- 9:55 PM · [Who Taught You to Do That?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/who-taught-you-to-do-that.md) follows a steward in *Timon of Athens*, a schoolgirl in *Jane Eyre*, a baker in *A Little Princess*, two rivals in *Middlemarch* and a visitor the weaver is relieved to see leave in *Silas Marner*. A man in Michigan asks about a horse. Thirty-one years later a woman with a list of telephone numbers gets to decide whether to ask a second question.
 
-[How Long Have You Known?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/how-long-have-you-known.md) follows a wheelbarrow in *Moby-Dick*, bread hidden in a wardrobe in *Heidi*, the Scarecrow’s first thought in *The Wonderful Wizard of Oz*, a heckled schoolmaster in *Love’s Labour’s Lost* and a proposal in *Around the World in Eighty Days*. In Social awkwardness IX, the inner Evil Geniuses argue with their hosts while the external ones work out how to get a whole room in on the joke.
+- 9:19 PM · [Who Said You Could Give That Away?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/who-said-you-could-give-that-away.md) follows a Christmas breakfast in *Little Women*, the Swallow’s last chance to leave in *The Happy Prince*, a family’s rescue in *Black Beauty*, a wedding ring in *The Merchant of Venice* and a hundred knights in *King Lear*. Who pays for somebody else’s generosity? At a garage sale Bea meets the woman who received her brother’s kidney. She’s wearing Bea’s coat.
 
-[I Thought You Liked Doing It](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-thought-you-liked-doing-it.md) follows Watson into Baker Street, Anne Elliot to the piano, Mary Lennox out with a skipping rope, two officers to the wrong side of a wedding and two courtiers down a street carrying absolutely nothing. Social awkwardness VIII pairs each inner Evil Genius with a private answer. Out loud, a man says “Sure, buddy” and spends thirty-one years wondering what the joke was.
+- 8:59 PM · [What Did You Tell Them?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/what-did-you-tell-them.md) follows Anne Shirley’s confession in *Anne of Green Gables*, Pip’s four dogs in *Great Expectations*, a second denial in *North and South*, Emilia’s refusal to go home in *Othello* and a father’s account of his daughter’s working day in *Les Misérables*. Try three conversations without the inner voices before you hear what the external Evil Geniuses have been up to.
 
-[Were You Going to Say Something?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/were-you-going-to-say-something.md) brings the private arguments into the open in O. Henry’s *The Romance of a Busy Broker*, *Hard Times*, *Black Beauty*, *Twelfth Night* and *The Railway Children*. In the kitchen two men with frozen peas on their faces work out which of them is supposed to be living over the garage.
+- 8:32 PM · [I Left Your Key Where It Was](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-left-your-key-where-it-was.md) follows Jane to Ferndean in *Jane Eyre*, two fathers to the same chair in *Silas Marner*, Buck to the water in *The Call of the Wild*, Cordelia to a bedside in *King Lear* and Peter to a nursery with a bed missing in *Peter and Wendy*. The inner Evil Geniuses have had years to rehearse the reunion. One of the external ones has arranged to broadcast it live.
 
-[I Was Waiting for You to Stop](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-waiting-for-you-to-stop.md) follows an audience laughing at a tragedy in *Three Men in a Boat*, a dance in *Washington Square*, a disputed embrace in *Through the Looking-Glass*, the first free bun in *A Little Princess* and an inconvenient recovery in *Great Expectations*. The little Evil Geniuses rehearse what might go wrong. A hostess, a paper bag salesman and a man who writes letters for a living have plans of their own.
+- 8:07 PM · [How Long Have You Known?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/how-long-have-you-known.md) follows a wheelbarrow in *Moby-Dick*, bread hidden in a wardrobe in *Heidi*, the Scarecrow’s first thought in *The Wonderful Wizard of Oz*, a heckled schoolmaster in *Love’s Labour’s Lost* and a proposal in *Around the World in Eighty Days*. In Social awkwardness IX, the inner Evil Geniuses argue with their hosts while the external ones work out how to get a whole room in on the joke.
 
-[Is That What I Said Out Loud?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/is-that-what-i-said-out-loud.md) gives the private voices speaking parts in *Little Women*, *Anne of Green Gables*, *Emma*, *Romeo and Juliet* and *Les Misérables*. In the room over a tailor’s shop Ellis experiments with the timing of a laugh, Miss Bates improves on a joke at her expense and a bishop needs a minute to pray that he hasn’t got it wrong. He hasn’t got a minute.
+- 7:44 PM · [I Thought You Liked Doing It](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-thought-you-liked-doing-it.md) follows Watson into Baker Street, Anne Elliot to the piano, Mary Lennox out with a skipping rope, two officers to the wrong side of a wedding and two courtiers down a street carrying absolutely nothing. Social awkwardness VIII pairs each inner Evil Genius with a private answer. Out loud, a man says “Sure, buddy” and spends thirty-one years wondering what the joke was.
 
-[Could You Take One With Me In It?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/could-you-take-one-with-me-in-it.md) follows two Evil Geniuses who know how to get a whole room to help. Jo March ducks behind a curtain, Anne Shirley serves a cake, Anne Elliot gets an unexpected hand, a man apologizes for having his umbrella stolen and Jonathan Harker tries to shave. At a wedding Kit takes a beautiful picture of the very man she’s left out.
+- 7:13 PM · [Were You Going to Say Something?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/were-you-going-to-say-something.md) brings the private arguments into the open in O. Henry’s *The Romance of a Busy Broker*, *Hard Times*, *Black Beauty*, *Twelfth Night* and *The Railway Children*. In the kitchen two men with frozen peas on their faces work out which of them is supposed to be living over the garage.
 
-[He Was Just Going to Say](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/he-was-just-going-to-say.md) sends one Evil Genius through *Pride and Prejudice*, *The Wind in the Willows*, *David Copperfield*, *Emma* and *The Secret Garden*. He gets better at making an awkward silence worse with every stop. At his own retirement dinner, his daughter gets a button that can stop the show.
+- 6:42 PM · [I Was Waiting for You to Stop](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-waiting-for-you-to-stop.md) follows an audience laughing at a tragedy in *Three Men in a Boat*, a dance in *Washington Square*, a disputed embrace in *Through the Looking-Glass*, the first free bun in *A Little Princess* and an inconvenient recovery in *Great Expectations*. The little Evil Geniuses rehearse what might go wrong. A hostess, a paper bag salesman and a man who writes letters for a living have plans of their own.
 
-[Would Everybody Please Wave Back at Dennis?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/would-everybody-please-wave-back-at-dennis.md) gives the Evil Geniuses a chance to make five awkward moments ten times worse. In *The Adventures of Tom Sawyer* a judge corrects Tom on his own name. In *Through the Looking-Glass* the Red Queen introduces Alice to her dinner. A hat keeps falling in *Great Expectations*. A nervous speaker gets four reviews between speeches in *A Midsummer Night’s Dream*. In *Anne of Green Gables* a guest takes a bite of cake and tries very hard to keep her face out of it.
+- 5:46 PM · [Is That What I Said Out Loud?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/is-that-what-i-said-out-loud.md) gives the private voices speaking parts in *Little Women*, *Anne of Green Gables*, *Emma*, *Romeo and Juliet* and *Les Misérables*. In the room over a tailor’s shop Ellis experiments with the timing of a laugh, Miss Bates improves on a joke at her expense and a bishop needs a minute to pray that he hasn’t got it wrong. He hasn’t got a minute.
 
-[I Have Never Called Anybody Buddy in My Life](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-have-never-called-anybody-buddy-in-my-life.md) follows a desperate change of subject in *Alice’s Adventures in Wonderland*, two people hiding behind the same curtain in *Little Women* and an apology that makes things worse in *Jane Eyre*. In *Three Men in a Boat* a guest finds an extra place to laugh. In *Sense and Sensibility* a woman misses her chance to shake hands. Back at the roller rink, somebody’s been telling a very private story.
+- 4:59 PM · [Could You Take One With Me In It?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/could-you-take-one-with-me-in-it.md) follows two Evil Geniuses who know how to get a whole room to help. Jo March ducks behind a curtain, Anne Shirley serves a cake, Anne Elliot gets an unexpected hand, a man apologizes for having his umbrella stolen and Jonathan Harker tries to shave. At a wedding Kit takes a beautiful picture of the very man she’s left out.
 
-[They Told Me You Weren’t Coming](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/they-told-me-you-werent-coming.md) follows two friends passing in a corridor in *A Little Princess*, a man persuaded to doubt what he saw at a dance in *Pride and Prejudice* and a father hiding from his son in *Les Misérables*. In *Moby-Dick* a man names four places he’d like to be with his friend. In *North and South* a mill owner faces the loss of two or three people he’s just begun to know.
+- 4:28 PM · [He Was Just Going to Say](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/he-was-just-going-to-say.md) sends one Evil Genius through *Pride and Prejudice*, *The Wind in the Willows*, *David Copperfield*, *Emma* and *The Secret Garden*. He gets better at making an awkward silence worse with every stop. At his own retirement dinner, his daughter gets a button that can stop the show.
 
-[I Was Hoping You’d Ask](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-hoping-youd-ask.md) follows five bids for company in *Anne of Green Gables*, “An Unfinished Story,” *Wuthering Heights*, *The Mayor of Casterbridge* and *Little Women*. An echo can say it loves you. Ask it to say that again. A girl forbidden to send a letter is told what might happen if she did. He’d write back. And two men having some of the best conversations of their lives disagree about how much less lonely they’ve become.
+- 4:05 PM · [Would Everybody Please Wave Back at Dennis?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/would-everybody-please-wave-back-at-dennis.md) gives the Evil Geniuses a chance to make five awkward moments ten times worse. In *The Adventures of Tom Sawyer* a judge corrects Tom on his own name. In *Through the Looking-Glass* the Red Queen introduces Alice to her dinner. A hat keeps falling in *Great Expectations*. A nervous speaker gets four reviews between speeches in *A Midsummer Night’s Dream*. In *Anne of Green Gables* a guest takes a bite of cake and tries very hard to keep her face out of it.
 
-[Are We Too Late?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/are-we-too-late.md) follows a train heading for a damaged bridge in *Around the World in Eighty Days*, a ride for the doctor in *Black Beauty*, two people high above a farm in a storm in *Far from the Madding Crowd* and a telegram delivered twenty-two hours late in *Dracula*. In *King Lear* a man sent running with a reprieve has a question to ask before he can leave.
+- 3:45 PM · [I Have Never Called Anybody Buddy in My Life](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-have-never-called-anybody-buddy-in-my-life.md) follows a desperate change of subject in *Alice’s Adventures in Wonderland*, two people hiding behind the same curtain in *Little Women* and an apology that makes things worse in *Jane Eyre*. In *Three Men in a Boat* a guest finds an extra place to laugh. In *Sense and Sensibility* a woman misses her chance to shake hands. Back at the roller rink, somebody’s been telling a very private story.
 
-[Is There Anybody Else Here?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/is-there-anybody-else-here.md) follows a knock on the friar’s door in *Romeo and Juliet*, a request for a tow in *Adventures of Huckleberry Finn* and a man listening under London Bridge in *Oliver Twist*. A child’s tracks lead a weaver out into the snow in *Silas Marner*. In *Les Misérables* a nun who has never told a lie is asked if she’s alone in the room.
+- 2:40 PM · [They Told Me You Weren’t Coming](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/they-told-me-you-werent-coming.md) follows two friends passing in a corridor in *A Little Princess*, a man persuaded to doubt what he saw at a dance in *Pride and Prejudice* and a father hiding from his son in *Les Misérables*. In *Moby-Dick* a man names four places he’d like to be with his friend. In *North and South* a mill owner faces the loss of two or three people he’s just begun to know.
 
-[Try to Act Natural](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/try-to-act-natural.md) follows a boy trying to hide a shudder in *Treasure Island*, a king watching a murder in *Hamlet*, a fugitive on the last train in *The Wind in the Willows* and a woman trying to keep a straight face under a widow’s veil in *The Tenant of Wildfell Hall*. In *Frankenstein* a man promises to tell his bride about a dreadful secret the morning after their wedding. The threat is for tonight.
+- 2:25 PM · [I Was Hoping You’d Ask](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-hoping-youd-ask.md) follows five bids for company in *Anne of Green Gables*, “An Unfinished Story,” *Wuthering Heights*, *The Mayor of Casterbridge* and *Little Women*. An echo can say it loves you. Ask it to say that again. A girl forbidden to send a letter is told what might happen if she did. He’d write back. And two men having some of the best conversations of their lives disagree about how much less lonely they’ve become.
 
-[Have You Got Me?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/have-you-got-me.md) follows a warning that goes unheard in *Little Women*, a man kicking sharks away in *Moby-Dick*, a hand with a candle in *The Adventures of Tom Sawyer* and a dog swimming for a man’s life in *The Call of the Wild*. In *David Copperfield* a witness to a shipwreck begs sailors to save two strangers. Then he sees who’s volunteering.
+- 1:33 PM · [Are We Too Late?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/are-we-too-late.md) follows a train heading for a damaged bridge in *Around the World in Eighty Days*, a ride for the doctor in *Black Beauty*, two people high above a farm in a storm in *Far from the Madding Crowd* and a telegram delivered twenty-two hours late in *Dracula*. In *King Lear* a man sent running with a reprieve has a question to ask before he can leave.
 
-[Who’s Going to Stay Awake?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/whos-going-to-stay-awake.md) follows a child falling through the night sky in *Peter and Wendy*, two people forbidden to speak in *Jane Eyre* and a sleeping Lion within sight of the grass in *The Wonderful Wizard of Oz*. In *Macbeth* a doctor needs a little light to write down what the queen says. In *The Woman in White* three people carry a sleeping woman through a house by candlelight.
+- 1:10 PM · [Is There Anybody Else Here?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/is-there-anybody-else-here.md) follows a knock on the friar’s door in *Romeo and Juliet*, a request for a tow in *Adventures of Huckleberry Finn* and a man listening under London Bridge in *Oliver Twist*. A child’s tracks lead a weaver out into the snow in *Silas Marner*. In *Les Misérables* a nun who has never told a lie is asked if she’s alone in the room.
 
-[Is That Part of the Show?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/is-that-part-of-the-show.md) opens with the tapping of a stick outside an inn in *Treasure Island*. A horse refuses to cross a bridge in *Black Beauty*. A poet gives his name to a crowd in *Julius Caesar*. In *The Railway Children* a girl keeps waving long after she can see the train has stopped. In *Dracula* a prisoner watches his own suit of clothes leave the castle.
+- 12:53 PM · [Try to Act Natural](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/try-to-act-natural.md) follows a boy trying to hide a shudder in *Treasure Island*, a king watching a murder in *Hamlet*, a fugitive on the last train in *The Wind in the Willows* and a woman trying to keep a straight face under a widow’s veil in *The Tenant of Wildfell Hall*. In *Frankenstein* a man promises to tell his bride about a dreadful secret the morning after their wedding. The threat is for tonight.
 
-[Must Be Nice](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/must-be-nice.md) follows an offer of beef and mustard in *The Taming of the Shrew*, the most envied boy in *The Adventures of Tom Sawyer*, the dinner bell in *Shirley*, a meeting of the Ladies’ Aid in *Pollyanna* and a swimmer in trouble in *The Time Machine*. At the Arcadia Hotel a man of modest means has worked out how to live entirely on Sundays.
+- 12:34 PM · [Have You Got Me?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/have-you-got-me.md) follows a warning that goes unheard in *Little Women*, a man kicking sharks away in *Moby-Dick*, a hand with a candle in *The Adventures of Tom Sawyer* and a dog swimming for a man’s life in *The Call of the Wild*. In *David Copperfield* a witness to a shipwreck begs sailors to save two strangers. Then he sees who’s volunteering.
 
-[Everybody Says Hello](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/everybody-says-hello.md) asks how well you can know somebody’s voice and how little you can hear in it. In “The Skylight Room” a playwright gives his leading lady a pirouette as she crawls upstairs to bed. In *Wuthering Heights* a woman shuts her door quickly for fear she might help. *Twelfth Night*, *Our Mutual Friend* and “The Old House” bring us a man in two voices, a woman made rich at no expense to anybody and a pewter soldier who’d like some news of a little girl.
+- 12:06 PM · [Who’s Going to Stay Awake?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/whos-going-to-stay-awake.md) follows a child falling through the night sky in *Peter and Wendy*, two people forbidden to speak in *Jane Eyre* and a sleeping Lion within sight of the grass in *The Wonderful Wizard of Oz*. In *Macbeth* a doctor needs a little light to write down what the queen says. In *The Woman in White* three people carry a sleeping woman through a house by candlelight.
 
-[Where Would You Like Me to Go?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/where-would-you-like-me-to-go.md) follows people being sent elsewhere in *The Tempest*, *Jane Eyre*, *Anne of Green Gables*, *Hard Times* and “The Happy Prince.” A school can account for two unauthorized lunches. A whole street clears for one man to walk home alone. A watchman tells two hungry boys where they can’t sleep. Who can name a place that will take them in?
+- 11:48 AM · [Is That Part of the Show?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/is-that-part-of-the-show.md) opens with the tapping of a stick outside an inn in *Treasure Island*. A horse refuses to cross a bridge in *Black Beauty*. A poet gives his name to a crowd in *Julius Caesar*. In *The Railway Children* a girl keeps waving long after she can see the train has stopped. In *Dracula* a prisoner watches his own suit of clothes leave the castle.
 
-[How Long Was It Funny?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/how-long-was-it-funny.md) follows the people left behind when a joke is over in *The Mayor of Casterbridge*, *Moby-Dick*, “The Little Match Girl,” “The Furnished Room” and *Emma*. A swallow buys a woman fifteen minutes before her husband offers her for sale again. An old cook gets three paces toward bed. A child with an empty pitcher walks too fast for a woman trying to arrange a marriage.
+- 11:36 AM · [Must Be Nice](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/must-be-nice.md) follows an offer of beef and mustard in *The Taming of the Shrew*, the most envied boy in *The Adventures of Tom Sawyer*, the dinner bell in *Shirley*, a meeting of the Ladies’ Aid in *Pollyanna* and a swimmer in trouble in *The Time Machine*. At the Arcadia Hotel a man of modest means has worked out how to live entirely on Sundays.
 
-[I Didn’t Know We Liked Her](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-didnt-know-we-liked-her.md) follows a joke from one person to the next in *Mary Barton*, *How the Other Half Lives*, *Timon of Athens*, *The Prince and the Pauper* and *Les Misérables*. A hungry father asks for a picture to take home to his boy. A crowd calls for people to make way for the child they’re keeping out. A boy with a gift for imitations gets a commission from the old man he’s been making fun of.
+- 11:23 AM · [Everybody Says Hello](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/everybody-says-hello.md) asks how well you can know somebody’s voice and how little you can hear in it. In “The Skylight Room” a playwright gives his leading lady a pirouette as she crawls upstairs to bed. In *Wuthering Heights* a woman shuts her door quickly for fear she might help. *Twelfth Night*, *Our Mutual Friend* and “The Old House” bring us a man in two voices, a woman made rich at no expense to anybody and a pewter soldier who’d like some news of a little girl.
 
-[You Should Have Seen His Face](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/you-should-have-seen-his-face.md) asks how much you have to know about someone’s predicament to get the joke. In *Coriolanus* a hungry crowd gets a lecture from a talking belly. In *The People of the Abyss* a crowd gets a laugh out of waking two people asleep on a bench. A maid in *A Little Princess*, a man trying to get arrested in “The Cop and the Anthem” and two friends in *Persuasion* have plans of their own.
+- 11:10 AM · [Where Would You Like Me to Go?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/where-would-you-like-me-to-go.md) follows people being sent elsewhere in *The Tempest*, *Jane Eyre*, *Anne of Green Gables*, *Hard Times* and “The Happy Prince.” A school can account for two unauthorized lunches. A whole street clears for one man to walk home alone. A watchman tells two hungry boys where they can’t sleep. Who can name a place that will take them in?
 
-[He Brought His Own Fork](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/he-brought-his-own-fork.md) follows a laugh from the workhouse to the dinner table in *Oliver Twist*, *King Lear*, *Alice’s Adventures in Wonderland*, *The Jungle* and *A Christmas Carol*. An official calls a man obstinate for dying in the street. A motel guest times a woman’s stories with an egg timer. A man who’s just lost a hundred dollars has a few suggestions for the cartoonist drawing him.
+- 10:57 AM · [How Long Was It Funny?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/how-long-was-it-funny.md) follows the people left behind when a joke is over in *The Mayor of Casterbridge*, *Moby-Dick*, “The Little Match Girl,” “The Furnished Room” and *Emma*. A swallow buys a woman fifteen minutes before her husband offers her for sale again. An old cook gets three paces toward bed. A child with an empty pitcher walks too fast for a woman trying to arrange a marriage.
 
-[Can We Talk About Something Else?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/can-we-talk-about-something-else.md) listens in after a refusal in *Through the Looking-Glass*, “The Nightingale and the Rose,” *Great Expectations*, *The Merchant of Venice* and *Mary Barton*. A pianist gets orders to keep playing until a couple starts dancing. A man gives away a ring after the person asking for it has left. A woman changes her mind and needs the use of a jury to tell her sweetheart.
+- 10:44 AM · [I Didn’t Know We Liked Her](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-didnt-know-we-liked-her.md) follows a joke from one person to the next in *Mary Barton*, *How the Other Half Lives*, *Timon of Athens*, *The Prince and the Pauper* and *Les Misérables*. A hungry father asks for a picture to take home to his boy. A crowd calls for people to make way for the child they’re keeping out. A boy with a gift for imitations gets a commission from the old man he’s been making fun of.
 
-[Tell Them How We Met](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/tell-them-how-we-met.md) follows five confidences through *Dracula*, *Sense and Sensibility*, *The Winter’s Tale*, *Little Dorrit* and *Far from the Madding Crowd*. A bride seals a diary with her wedding ring. A king asks his wife to make an old friend welcome, then watches her hands. A woman would like an honest opinion from someone she’s just threatened to fire.
+- 10:29 AM · [You Should Have Seen His Face](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/you-should-have-seen-his-face.md) asks how much you have to know about someone’s predicament to get the joke. In *Coriolanus* a hungry crowd gets a lecture from a talking belly. In *The People of the Abyss* a crowd gets a laugh out of waking two people asleep on a bench. A maid in *A Little Princess*, a man trying to get arrested in “The Cop and the Anthem” and two friends in *Persuasion* have plans of their own.
 
-[How Many People Did I Just Break Up With?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/how-many-people-did-i-just-break-up-with.md) follows the friends, relatives and fellow workers in *Emma*, *Othello*, *The Tenant of Wildfell Hall*, *David Copperfield* and *As You Like It*. Harriet gets fourteen minutes at a farmhouse. A trumpeter would like a speaking part. Two people who wrote a novel together in the parking lot of a swimming pool wonder if they’ll get to finish it.
+- 10:16 AM · [He Brought His Own Fork](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/he-brought-his-own-fork.md) follows a laugh from the workhouse to the dinner table in *Oliver Twist*, *King Lear*, *Alice’s Adventures in Wonderland*, *The Jungle* and *A Christmas Carol*. An official calls a man obstinate for dying in the street. A motel guest times a woman’s stories with an egg timer. A man who’s just lost a hundred dollars has a few suggestions for the cartoonist drawing him.
 
-[A Minute with You Alone](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/a-minute-with-you-alone.md) follows five requests for a little time alone through *Twelfth Night*, *Bleak House*, *The Yellow Wallpaper*, *Little Women* and *Persuasion*. A fool takes a job singing someone out of a garden. A woman hears herself falling in love in her wife’s imitation of her voice. Years later she’d like to tell a friend what happened last night before her wife gets to the funny part.
+- 10:06 AM · [Can We Talk About Something Else?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/can-we-talk-about-something-else.md) listens in after a refusal in *Through the Looking-Glass*, “The Nightingale and the Rose,” *Great Expectations*, *The Merchant of Venice* and *Mary Barton*. A pianist gets orders to keep playing until a couple starts dancing. A man gives away a ring after the person asking for it has left. A woman changes her mind and needs the use of a jury to tell her sweetheart.
 
-[Ask Me Again After Supper](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/ask-me-again-after-supper.md) follows the price of saying no through O. Henry’s “An Unfinished Story,” *Pride and Prejudice*, *The Taming of the Shrew*, *Middlemarch* and *North and South*. A man times his invitation to a violin solo. A motel owner needs her sister’s help to get half an hour with her husband. A woman with £1,857 would like a man to come back of his own accord.
+- 9:37 AM · [Tell Them How We Met](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/tell-them-how-we-met.md) follows five confidences through *Dracula*, *Sense and Sensibility*, *The Winter’s Tale*, *Little Dorrit* and *Far from the Madding Crowd*. A bride seals a diary with her wedding ring. A king asks his wife to make an old friend welcome, then watches her hands. A woman would like an honest opinion from someone she’s just threatened to fire.
 
-[I Was Hoping I’d Be Worse at This](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-hoping-id-be-worse-at-this.md) weaves five readings of Charlotte Brontë’s *Jane Eyre* into a single wedding story. The groom’s mother teaches the bride’s father to dance. She’s very good at it. He’s running out of Wednesdays. What did she give him, and what does he get to keep?
+- 9:12 AM · [How Many People Did I Just Break Up With?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/how-many-people-did-i-just-break-up-with.md) follows the friends, relatives and fellow workers in *Emma*, *Othello*, *The Tenant of Wildfell Hall*, *David Copperfield* and *As You Like It*. Harriet gets fourteen minutes at a farmhouse. A trumpeter would like a speaking part. Two people who wrote a novel together in the parking lot of a swimming pool wonder if they’ll get to finish it.
 
-[The Part Where You Fell in Love with Me](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-part-where-you-fell-in-love-with-me.md) follows five couples through *Pride and Prejudice*, “Springtime à la Carte,” *Little Women*, *Much Ado About Nothing* and *Middlemarch*. Elizabeth wants to see the look she missed on the day she accepted Darcy. Jo and Friedrich start housekeeping by post. A husband wants to lend a young man a fine specimen of handwriting. His wife would like her love letter left where it is.
+- 8:58 AM · [A Minute with You Alone](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/a-minute-with-you-alone.md) follows five requests for a little time alone through *Twelfth Night*, *Bleak House*, *The Yellow Wallpaper*, *Little Women* and *Persuasion*. A fool takes a job singing someone out of a garden. A woman hears herself falling in love in her wife’s imitation of her voice. Years later she’d like to tell a friend what happened last night before her wife gets to the funny part.
 
-[Come All the Way Back and Get Me](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/come-all-the-way-back-and-get-me.md) explores loss and abandonment in *The Adventures of Tom Sawyer*, *North and South*, “The Furnished Room”, *Heidi* and *The Call of the Wild*. Sid takes the minutes as Tom’s gang considers an oath of revenge. A man asks his daughter to wait five extra seconds before she sneezes on stage. At a memorial weekend two coaches argue over the second it takes to blow their father’s whistle.
+- 8:31 AM · [Ask Me Again After Supper](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/ask-me-again-after-supper.md) follows the price of saying no through O. Henry’s “An Unfinished Story,” *Pride and Prejudice*, *The Taming of the Shrew*, *Middlemarch* and *North and South*. A man times his invitation to a violin solo. A motel owner needs her sister’s help to get half an hour with her husband. A woman with £1,857 would like a man to come back of his own accord.
 
-[A Person You Could Disturb](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/a-person-you-could-disturb.md) follows five arguments about loss and abandonment in *The Secret Garden*, *Dracula*, *Jane Eyre*, *The Velveteen Rabbit* and *A Christmas Carol*. A boy rehearses a goodbye. A widower asks for the parts of a recording without any words. A grown Tiny Tim would like to know which of Scrooge’s two opinions about being haunted he should take seriously.
+- 8:14 AM · [I Was Hoping I’d Be Worse at This](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-hoping-id-be-worse-at-this.md) weaves five readings of Charlotte Brontë’s *Jane Eyre* into a single wedding story. The groom’s mother teaches the bride’s father to dance. She’s very good at it. He’s running out of Wednesdays. What did she give him, and what does he get to keep?
 
-[Where Are the Oars?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/where-are-the-oars.md) follows five arguments about loss and abandonment in *A Little Princess*, *Black Beauty*, *The Railway Children*, “The Devoted Friend” and *Frankenstein*. A girl takes over a shipwreck. A woman offers a cabman two miles with his daughter. A ship’s master agrees to call out to a stranger, then asks what the lieutenant has been told to do when he hears the call.
+- 7:49 AM · [The Part Where You Fell in Love with Me](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-part-where-you-fell-in-love-with-me.md) follows five couples through *Pride and Prejudice*, “Springtime à la Carte,” *Little Women*, *Much Ado About Nothing* and *Middlemarch*. Elizabeth wants to see the look she missed on the day she accepted Darcy. Jo and Friedrich start housekeeping by post. A husband wants to lend a young man a fine specimen of handwriting. His wife would like her love letter left where it is.
 
-[The Long Part](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-long-part.md) follows five moments of loss and abandonment in *Great Expectations*, *Persuasion*, *Uncle Tom’s Cabin*, “The Story of a Mother” and *Little Women*. A father squeezes Pip’s hand. A sailor loses sight of a boat. A mother outruns Death. What can somebody who knows exactly how to make you give in learn to do with that gift?
+#### <a name="day-2026-12-17"></a>December 17, 2026
 
-[Put Me Nearer to You](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/put-me-nearer-to-you.md) explores loss and abandonment in *David Copperfield*, *Peter and Wendy*, *Silas Marner*, *Mary Barton* and *Anne of Green Gables*. A boy imagines himself in his dead brother’s place. A weaver needs his closest friend to answer one question. A mother wakes up and feels for a locket. What would she lose if her worst years turned out to be a dream?
+- 10:54 PM · [Come All the Way Back and Get Me](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/come-all-the-way-back-and-get-me.md) explores loss and abandonment in *The Adventures of Tom Sawyer*, *North and South*, “The Furnished Room”, *Heidi* and *The Call of the Wild*. Sid takes the minutes as Tom’s gang considers an oath of revenge. A man asks his daughter to wait five extra seconds before she sneezes on stage. At a memorial weekend two coaches argue over the second it takes to blow their father’s whistle.
 
-[I Thought the Other Boat Would Stop](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-thought-the-other-boat-would-stop.md) follows people left behind in *Moby-Dick*, *Wuthering Heights*, *The Time Machine*, *Hard Times* and *The Marrow of Tradition*. Count the boats that might pick up a boy, put two chairs on a bare stage, change the light at a dinner party, follow a rescue down a mine and set two watches for a visit between sisters.
+- 10:41 PM · [A Person You Could Disturb](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/a-person-you-could-disturb.md) follows five arguments about loss and abandonment in *The Secret Garden*, *Dracula*, *Jane Eyre*, *The Velveteen Rabbit* and *A Christmas Carol*. A boy rehearses a goodbye. A widower asks for the parts of a recording without any words. A grown Tiny Tim would like to know which of Scrooge’s two opinions about being haunted he should take seriously.
 
-[We Took It for a Good Sign](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/we-took-it-for-a-good-sign.md) opens with an execution in *The Prince and the Pauper*. Why is the man watching the boy so relieved? In *The Iron Heel*, *The Invisible Man*, *The Secret Agent* and *Les Misérables*, a watchman comes to claim his job, a witness does an imitation, a woman wonders if anyone will answer her and a hungry child remembers how to divide a loaf.
+- 10:12 PM · [Where Are the Oars?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/where-are-the-oars.md) follows five arguments about loss and abandonment in *A Little Princess*, *Black Beauty*, *The Railway Children*, “The Devoted Friend” and *Frankenstein*. A girl takes over a shipwreck. A woman offers a cabman two miles with his daughter. A ship’s master agrees to call out to a stranger, then asks what the lieutenant has been told to do when he hears the call.
 
-[A Chance of Doing Right](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/a-chance-of-doing-right.md) opens with an exhausted cabman in *Black Beauty*. Try keeping the horse’s accounts, solving a mystery in *The Hound of the Baskervilles*, listening to one cry from three places in *Treasure Island*, staging a riot in *North and South* and finding a better use for an hour spent waiting for a burial in *Oliver Twist*.
+- 9:17 PM · [The Long Part](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-long-part.md) follows five moments of loss and abandonment in *Great Expectations*, *Persuasion*, *Uncle Tom’s Cabin*, “The Story of a Mother” and *Little Women*. A father squeezes Pip’s hand. A sailor loses sight of a boat. A mother outruns Death. What can somebody who knows exactly how to make you give in learn to do with that gift?
 
-[The Person Holding the Candle](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-person-holding-the-candle.md) follows the bystanders in five disturbing passages from *Kidnapped*, *A Tale of Two Cities*, *Jane Eyre*, *The War of the Worlds* and *The Jungle*. A ship needs a new cabin boy. A banker wants a workbench destroyed. A child keeps looking when an adult covers her eyes. There’s also [a village where you have to reach a crisis to ask for company](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-person-holding-the-candle.md#a-village-with-a-very-peculiar-rule).
+- 8:02 PM · [Put Me Nearer to You](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/put-me-nearer-to-you.md) explores loss and abandonment in *David Copperfield*, *Peter and Wendy*, *Silas Marner*, *Mary Barton* and *Anne of Green Gables*. A boy imagines himself in his dead brother’s place. A weaver needs his closest friend to answer one question. A mother wakes up and feels for a locket. What would she lose if her worst years turned out to be a dream?
 
-[Two Inches from the Edge](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/two-inches-from-the-edge.md) follows a boy up an unfinished staircase, an assistant through a schoolroom door, a nurse home with four banknotes, a printer to a railway station and a sailor into solitary confinement. The five readings draw on *Kidnapped*, *Nicholas Nickleby*, *The Woman in White*, *The Marrow of Tradition* and *The Count of Monte Cristo*. What can you do when someone powerful has already thought of your first good idea?
+- 7:15 PM · [I Thought the Other Boat Would Stop](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-thought-the-other-boat-would-stop.md) follows people left behind in *Moby-Dick*, *Wuthering Heights*, *The Time Machine*, *Hard Times* and *The Marrow of Tradition*. Count the boats that might pick up a boy, put two chairs on a bare stage, change the light at a dinner party, follow a rescue down a mine and set two watches for a visit between sisters.
 
-[The Part Where I Was Glad](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-part-where-i-was-glad.md) follows five disturbing scenes in *The Sea-Wolf*, *A Tale of Two Cities*, *Iola Leroy*, *The Red Badge of Courage*, and *The Scarlet Letter*. A witness enjoys a beating. In an imagined conversation, a grieving father explains why an errand for bread took an hour. A woman fears a blessing might come out as a curse. Each reading tries out ways to protect people while anger, grief or shame has plenty left to say.
+- 6:53 PM · [We Took It for a Good Sign](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/we-took-it-for-a-good-sign.md) opens with an execution in *The Prince and the Pauper*. Why is the man watching the boy so relieved? In *The Iron Heel*, *The Invisible Man*, *The Secret Agent* and *Les Misérables*, a watchman comes to claim his job, a witness does an imitation, a woman wonders if anyone will answer her and a hungry child remembers how to divide a loaf.
 
-[Who Gets to Read This?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/who-gets-to-read-this.md) connects *The Moonstone*, *Daddy-Long-Legs*, *The Tenant of Wildfell Hall*, *The Mayor of Casterbridge*, and *My Ántonia*. A joke gets a price, a diary gets a door, and a letter arrives before its reader. Each essay tries a nonviolent response and follows what happens when somebody spots a way around it.
+- 6:38 PM · [A Chance of Doing Right](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/a-chance-of-doing-right.md) opens with an exhausted cabman in *Black Beauty*. Try keeping the horse’s accounts, solving a mystery in *The Hound of the Baskervilles*, listening to one cry from three places in *Treasure Island*, staging a riot in *North and South* and finding a better use for an hour spent waiting for a burial in *Oliver Twist*.
 
-[Somebody Open the Door](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/somebody-open-the-door.md) visits five rooms in *The Blue Castle*, *The Diary of a Nobody*, *The Enchanted April*, *The House of Mirth*, and *The War of the Worlds*. Try drawing a bedroom from memory, pricing a leaky castle, or finishing a sentence interrupted by an invasion.
+- 6:26 PM · [The Person Holding the Candle](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-person-holding-the-candle.md) follows the bystanders in five disturbing passages from *Kidnapped*, *A Tale of Two Cities*, *Jane Eyre*, *The War of the Worlds* and *The Jungle*. A ship needs a new cabin boy. A banker wants a workbench destroyed. A child keeps looking when an adult covers her eyes. There’s also [a village where you have to reach a crisis to ask for company](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-person-holding-the-candle.md#a-village-with-a-very-peculiar-rule).
 
-[Fit to Be Seen](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/fit-to-be-seen.md) asks what clothes let people see and what they miss. A muddy petticoat, a borrowed royal outfit, a portrait wrapped in satin, a family leaving prison, and a pair of puffed sleeves connect *Pride and Prejudice*, *The Prince and the Pauper*, *The Picture of Dorian Gray*, *Little Dorrit*, and *Anne of Green Gables*.
+- 6:12 PM · [Two Inches from the Edge](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/two-inches-from-the-edge.md) follows a boy up an unfinished staircase, an assistant through a schoolroom door, a nurse home with four banknotes, a printer to a railway station and a sailor into solitary confinement. The five readings draw on *Kidnapped*, *Nicholas Nickleby*, *The Woman in White*, *The Marrow of Tradition* and *The Count of Monte Cristo*. What can you do when someone powerful has already thought of your first good idea?
 
-[Getting to Supper](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/getting-to-supper.md) follows the distance between a mouth and a meal in *Three Men in a Boat*, *David Copperfield*, *Jane Eyre*, *North and South*, and *The Wind in the Willows*. Along the way there’s a museum of a failed lunch, a school exercise with mismatched spoons, and a mill dinner where the workers decide whether to invite the boss.
+- 5:55 PM · [The Part Where I Was Glad](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-part-where-i-was-glad.md) follows five disturbing scenes in *The Sea-Wolf*, *A Tale of Two Cities*, *Iola Leroy*, *The Red Badge of Courage*, and *The Scarlet Letter*. A witness enjoys a beating. In an imagined conversation, a grieving father explains why an errand for bread took an hour. A woman fears a blessing might come out as a curse. Each reading tries out ways to protect people while anger, grief or shame has plenty left to say.
 
-[The Sounds We Leave In](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-sounds-we-leave-in.md) follows a wedding band through a crowd, a pianist through half an hour of dancing, a horse through his first encounter with a train, a boy into an apple barrel, and a time traveler to a nearly silent beach. Each reading begins with three paragraphs from a different novel.
+- 2:26 PM · [Who Gets to Read This?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/who-gets-to-read-this.md) connects *The Moonstone*, *Daddy-Long-Legs*, *The Tenant of Wildfell Hall*, *The Mayor of Casterbridge*, and *My Ántonia*. A joke gets a price, a diary gets a door, and a letter arrives before its reader. Each essay tries a nonviolent response and follows what happens when somebody spots a way around it.
 
-[Stay for the Third Paragraph](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/stay-for-the-third-paragraph.md) follows three consecutive paragraphs apiece from *Great Expectations*, *Little Women*, *Moby-Dick*, *Mary Barton*, and *Middlemarch*. A breakfast, a writer’s cap, a tub at sea, a cellar, and a bedroom window each look different by the end of the passage.
+- 2:11 PM · [Somebody Open the Door](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/somebody-open-the-door.md) visits five rooms in *The Blue Castle*, *The Diary of a Nobody*, *The Enchanted April*, *The House of Mirth*, and *The War of the Worlds*. Try drawing a bedroom from memory, pricing a leaky castle, or finishing a sentence interrupted by an invasion.
+
+- 2:01 PM · [Fit to Be Seen](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/fit-to-be-seen.md) asks what clothes let people see and what they miss. A muddy petticoat, a borrowed royal outfit, a portrait wrapped in satin, a family leaving prison, and a pair of puffed sleeves connect *Pride and Prejudice*, *The Prince and the Pauper*, *The Picture of Dorian Gray*, *Little Dorrit*, and *Anne of Green Gables*.
+
+- 1:51 PM · [Getting to Supper](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/getting-to-supper.md) follows the distance between a mouth and a meal in *Three Men in a Boat*, *David Copperfield*, *Jane Eyre*, *North and South*, and *The Wind in the Willows*. Along the way there’s a museum of a failed lunch, a school exercise with mismatched spoons, and a mill dinner where the workers decide whether to invite the boss.
+
+- 1:41 PM · [The Sounds We Leave In](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-sounds-we-leave-in.md) follows a wedding band through a crowd, a pianist through half an hour of dancing, a horse through his first encounter with a train, a boy into an apple barrel, and a time traveler to a nearly silent beach. Each reading begins with three paragraphs from a different novel.
+
+- 1:32 PM · [Stay for the Third Paragraph](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/stay-for-the-third-paragraph.md) follows three consecutive paragraphs apiece from *Great Expectations*, *Little Women*, *Moby-Dick*, *Mary Barton*, and *Middlemarch*. A breakfast, a writer’s cap, a tub at sea, a cellar, and a bedroom window each look different by the end of the passage.
+
+- 12:34 PM · [Come Still Nearer](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/come-still-nearer.md) follows twenty devastating moments, from a boy in *Oliver Twist* who sees kind faces only in his dreams to Jean Valjean asking Cosette and Marius to come within reach of his hands.
+
+- 12:34 PM · [Quick, Come Look](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/quick-come-look.md) explores the urge to share a moment of wonder. Heidi wants Peter to see a mountain on fire at sunset. The children in *The Railway Children* wait for a stranger on the morning train to wave back.
+
+- 12:34 PM · [After the Apology](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/after-the-apology.md) asks what happens after a person says they’re sorry. Amy burns Jo’s manuscript, a joke follows Miss Bates home from Box Hill, and Badger has to get Toad to pay for a horse.
+
+- 12:34 PM · [Whose Hour Is It?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/whose-hour-is-it.md) asks who gets to decide how a day is spent, from Bob Cratchit sliding on the ice twenty times to the four hours men wait for a free breakfast in *The People of the Abyss*.
+
+- 12:34 PM · [What I Wanted of Yours](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/what-i-wanted-of-yours.md) explores envy and the longings it brings to light, from the laughter two sisters share in *Persuasion* to the picture Jane Eyre draws of a rival she has yet to meet.
+
+- 12:01 PM · [The Names We Still Say](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-names-we-still-say.md) follows twenty ways people remember someone, from the Nurse in *Romeo and Juliet* keeping track of how old her own daughter would have been to a boy in *The Winter’s Tale* who wants to tell his mother a story too quietly for the crickets to hear.
+
+- 12:01 PM · [Close Enough to Ask](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/close-enough-to-ask.md) explores touch, trust and the freedom to change your mind in twenty reflections. Helen Keller brings her teacher violets and still wants no kiss. Laurie has to find somewhere to take his heartbreak when Jo is the person he would have told.
+
+- 12:01 PM · [The Day After the Rescue](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-day-after-the-rescue.md) asks what a person can count on once a moment of generosity has passed. Twenty reflections follow a girl who can hardly eat while she waits to learn whether she can stay, a boy sent to ask for more gruel on behalf of a roomful of children, and others looking for a secure place to live.
+
+- 12:01 PM · [I Was Going to Tell You](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-going-to-tell-you.md) explores the pleasure of finding someone who wants to hear the rest of a thought. Twenty reflections move from Anne Shirley’s unsaid sentences to the March sisters’ attic newspaper and George Eliot’s account of what it might cost to hear a squirrel’s heart beat.
+
+- 11:13 AM · [Give Me Your Hands](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/give-me-your-hands.md): twenty reflections that run from Anne Shirley waiting for Matthew at a railway station to Puck asking the audience for applause, such as a workhouse nurse who has buried eleven of her thirteen children and a man on a London bench holding a sleeping woman in a city where people without a home are kept moving all night.
+
+- 11:13 AM · [The Courtesy of Wolves](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-courtesy-of-wolves.md): twenty reflections on Dracula that take the speakers at their word, from the Count's invitation to enter freely to the three women calling Mina sister in the snow, such as how two words of courtesy work as a second lock on a door and how Mina could underline every verb of force in her own account to see who did each act.
+
+- 11:13 AM · [The Private Lives of Things](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-private-lives-of-things.md): twenty reflections on what people hold in their hands, from a spoon readied for a tin of pineapple in Three Men in a Boat to Shylock's turquoise ring from Leah, each reading a small object as a window onto a person's hope or fear or love.
+
+- 11:13 AM · [When Somebody Means You](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/when-somebody-means-you.md): twenty reflections on the creature's own words in Frankenstein, from covering Victor's eyes on the glacier to his last speech aboard Walton's ship, asking what it might take to find a place at someone's table, such as the night nobody took the next shift after the creature first opened his eyes and the day he learned that the old man's name was not Father.
+
+- 10:11 AM · [A Wave at the Turn in the Road](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md): twenty reflections on human needs in lighter scenes from public domain stories, from a lost toothbrush in Three Men in a Boat to the White Knight asking Alice to wave her handkerchief at the turn in the road in Through the Looking-Glass. Each reflection reads the scene word by word and through food or shelter or deep connection, then adds a conversation between two invented people and a modern rewrite of the scene.
+
+- 10:11 AM · [When My Cue Comes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/when-my-cue-comes.md): twenty reflections on the same twenty quotes as the Opus 5.5 comparison set, from Nick Bottom waking alone in the wood in A Midsummer Night's Dream to young Arthur pleading with Hubert in King John. Each reflection finds one small turn in the text that most readers pass by, such as Shylock placing a tickle between the pin and the poison or Silas Marner admitting that Jem came to mind because Jem had visited his house more than anybody, and pairs the turn with a short invented scene from present day life.
 
 #### Choosing passages for new readings
 
@@ -244798,24 +245215,6 @@ Open every new reading with at least one complete, substantial paragraph from th
 
 Preserve the wording and paragraph breaks, link to the exact passage, and label invented scenes. Vary the [ways of reading](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/techniques-for-varying-reflections.md) from piece to piece. Follow details across the whole extract, including anything that complicates the first impression.
 
-#### 17 December 2026 · 15 collections of twenty reflections
-
-- [Come Still Nearer](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/come-still-nearer.md) follows twenty devastating moments, from a boy in *Oliver Twist* who sees kind faces only in his dreams to Jean Valjean asking Cosette and Marius to come within reach of his hands.
-- [Quick, Come Look](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/quick-come-look.md) explores the urge to share a moment of wonder. Heidi wants Peter to see a mountain on fire at sunset. The children in *The Railway Children* wait for a stranger on the morning train to wave back.
-- [After the Apology](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/after-the-apology.md) asks what happens after a person says they’re sorry. Amy burns Jo’s manuscript, a joke follows Miss Bates home from Box Hill, and Badger has to get Toad to pay for a horse.
-- [Whose Hour Is It?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/whose-hour-is-it.md) asks who gets to decide how a day is spent, from Bob Cratchit sliding on the ice twenty times to the four hours men wait for a free breakfast in *The People of the Abyss*.
-- [What I Wanted of Yours](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/what-i-wanted-of-yours.md) explores envy and the longings it brings to light, from the laughter two sisters share in *Persuasion* to the picture Jane Eyre draws of a rival she has yet to meet.
-- [The Names We Still Say](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-names-we-still-say.md) follows twenty ways people remember someone, from the Nurse in *Romeo and Juliet* keeping track of how old her own daughter would have been to a boy in *The Winter’s Tale* who wants to tell his mother a story too quietly for the crickets to hear.
-- [Close Enough to Ask](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/close-enough-to-ask.md) explores touch, trust and the freedom to change your mind in twenty reflections. Helen Keller brings her teacher violets and still wants no kiss. Laurie has to find somewhere to take his heartbreak when Jo is the person he would have told.
-- [The Day After the Rescue](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-day-after-the-rescue.md) asks what a person can count on once a moment of generosity has passed. Twenty reflections follow a girl who can hardly eat while she waits to learn whether she can stay, a boy sent to ask for more gruel on behalf of a roomful of children, and others looking for a secure place to live.
-- [I Was Going to Tell You](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/i-was-going-to-tell-you.md) explores the pleasure of finding someone who wants to hear the rest of a thought. Twenty reflections move from Anne Shirley’s unsaid sentences to the March sisters’ attic newspaper and George Eliot’s account of what it might cost to hear a squirrel’s heart beat.
-- [When Somebody Means You](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/when-somebody-means-you.md): twenty reflections on the creature's own words in Frankenstein, from covering Victor's eyes on the glacier to his last speech aboard Walton's ship, asking what it might take to find a place at someone's table, such as the night nobody took the next shift after the creature first opened his eyes and the day he learned that the old man's name was not Father.
-- [The Courtesy of Wolves](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-courtesy-of-wolves.md): twenty reflections on Dracula that take the speakers at their word, from the Count's invitation to enter freely to the three women calling Mina sister in the snow, such as how two words of courtesy work as a second lock on a door and how Mina could underline every verb of force in her own account to see who did each act.
-- [Give Me Your Hands](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/give-me-your-hands.md): twenty reflections that run from Anne Shirley waiting for Matthew at a railway station to Puck asking the audience for applause, such as a workhouse nurse who has buried eleven of her thirteen children and a man on a London bench holding a sleeping woman in a city where people without a home are kept moving all night.
-- [The Private Lives of Things](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/the-private-lives-of-things.md): twenty reflections on what people hold in their hands, from a spoon readied for a tin of pineapple in Three Men in a Boat to Shylock's turquoise ring from Leah, each reading a small object as a window onto a person's hope or fear or love.
-- [When My Cue Comes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/when-my-cue-comes.md): twenty reflections on the same twenty quotes as the Opus 5.5 comparison set, from Nick Bottom waking alone in the wood in A Midsummer Night's Dream to young Arthur pleading with Hubert in King John. Each reflection finds one small turn in the text that most readers pass by, such as Shylock placing a tickle between the pin and the poison or Silas Marner admitting that Jem came to mind because Jem had visited his house more than anybody, and pairs the turn with a short invented scene from present day life.
-- [A Wave at the Turn in the Road](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/a-wave-at-the-turn-in-the-road.md): twenty reflections on human needs in lighter scenes from public domain stories, from a lost toothbrush in Three Men in a Boat to the White Knight asking Alice to wave her handkerchief at the turn in the road in Through the Looking-Glass. Each reflection reads the scene word by word and through food or shelter or deep connection, then adds a conversation between two invented people and a modern rewrite of the scene.
-
 
 ---
 
@@ -244835,8 +245234,9 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 20 December 2026 (17 pages):
+### Added 20 December 2026 (18 pages):
 
+- [Hallucinate with me in forty-five seconds](general-reflections/hallucinate-with-me-in-forty-five-seconds.md): a companion to Hallucinate with me that holds the scene in the author's original words and estimates the full scene at about two and a half minutes of AI video (about 210 spoken words at two words per second plus silent beats) and lays out a four-clip plan that keeps every word within Kling 4.5 Preview's forty-five-second limit and a forty-five-second script with timings and a ready-to-paste prompt along with what the short version loses and tips for anyone turning a story into AI video.
 - [Hallucinate with me](general-reflections/hallucinate-with-me.md): a retelling and mega deep dive on a scene the author imagined where a man lying awake asks do you hear me and Jesus answers that he heard him since before birth and invites him to hallucinate with me and laughs at the question am I in hell and sighs and tells him to ask people who say they follow him to pay his damn rent and food and vanishes when the man asks for money just as a struggling friend texts and the man answers by telling the friend his own unpaid rent and empty cupboard with Jesus smiling behind him and a hand on his shoulder which explores judging a voice by where it leads and the empire of hell as armed deputies at the door and asking with no punishment attached to a no and the choice between masking as a helper and mutual unmasking.
 - [The cones placed on a life](reactions-to-gemini-neon/the-cones-placed-on-a-life.md): a reaction to Gemini's The Texas Sharpshooter Drift that praises its two-direction math framing and the Rubik's cube with swapped stickers and its turn toward memoirs that paint obstacles around lucky paths and pushes back gently on the one-way function label (a planted solution fits more closely) and on bruised pride as the whole cost and then explores how most people place cones around their own past when telling their life story and when backward meaning helps (loss and gratitude and faith and story) or hurts (selling the course and shaming people who crash and hiding the help) along with a graduation scene where a nursing graduate tears up a clean perseverance speech and names her sister's couch and a stranger who gave up a class spot.
 - [Painting the target around the arrow](general-reflections/painting-the-target-around-the-arrow.md): a mega deep dive on the replay trick in physics games where a player drifts or throws freely and then places obstacles around the known path afterward and posts the clip as an impossible course which connects the trick to the sharpshooter who paints targets around bullet holes and to how mazes and Sudoku and test problems get built backward from a planted solution and to the gap between finding and checking answers and asks whether the trick counts as trolling before following the trick into highlight reels and success stories told backward and results fitted with hypotheses afterward along with a scene where a creator reveals the method after a frustrated player spends eleven hours on the course.
@@ -246492,6 +246892,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [Hallucinate with me in forty-five seconds](hallucinate-with-me-in-forty-five-seconds.md): a companion to Hallucinate with me that holds the scene in the author's original words and estimates the full scene at about two and a half minutes of AI video (about 210 spoken words at two words per second plus silent beats) and lays out a four-clip plan that keeps every word within Kling 4.5 Preview's forty-five-second limit and a forty-five-second script with timings and a ready-to-paste prompt along with what the short version loses and tips for anyone turning a story into AI video.
 - [Hallucinate with me](hallucinate-with-me.md): a retelling and mega deep dive on a scene the author imagined where a man lying awake asks do you hear me and Jesus answers that he heard him since before birth and invites him to hallucinate with me and laughs at the question am I in hell and sighs and tells him to ask people who say they follow him to pay his damn rent and food and vanishes when the man asks for money just as a struggling friend texts and the man answers by telling the friend his own unpaid rent and empty cupboard with Jesus smiling behind him and a hand on his shoulder which explores judging a voice by where it leads and the empire of hell as armed deputies at the door and asking with no punishment attached to a no and the choice between masking as a helper and mutual unmasking.
 - [Painting the target around the arrow](painting-the-target-around-the-arrow.md): a mega deep dive on the replay trick in physics games where a player drifts or throws freely and then places obstacles around the known path afterward and posts the clip as an impossible course which connects the trick to the sharpshooter who paints targets around bullet holes and to how mazes and Sudoku and test problems get built backward from a planted solution and to the gap between finding and checking answers and asks whether the trick counts as trolling before following the trick into highlight reels and success stories told backward and results fitted with hypotheses afterward along with a scene where a creator reveals the method after a frustrated player spends eleven hours on the course.
 - [Watching the soldier whose eyes cleared](watching-the-soldier-whose-eyes-cleared.md): a mega deep dive walking shot by shot through a forty-five-second anime animation made from The soldier whose eyes cleared (a lone soldier in shade below a cross in light and a steady masked face and a first-person spear rising and eyes flooded red and an empty hand reaching for the wood and a head lifting from gray into gold to offer paradise and a kneel in lightning and two frightened soldiers dragging him left away from the cross and a glimpse between two shoulders and villagers glowing gold in the rain) naming the vibe of each moment with inner monologues for the soldiers and noting that the animation ends on the village instead of the lone soldier and then imagines a background painter in April 2020 and a video editor in October 2024 learning the scene cost about five dollars and thirty minutes compared with roughly three thousand to ten thousand dollars as a slice of a typical anime episode budget along with the painter's fear for rent and a plan for that fear and the editor's two voices about storytellers and forgers.
@@ -246569,6 +246970,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Hallucinate with me in forty-five seconds](general-reflections/hallucinate-with-me-in-forty-five-seconds.md): a companion to Hallucinate with me that holds the scene in the author's original words and estimates the full scene at about two and a half minutes of AI video (about 210 spoken words at two words per second plus silent beats) and lays out a four-clip plan that keeps every word within Kling 4.5 Preview's forty-five-second limit and a forty-five-second script with timings and a ready-to-paste prompt along with what the short version loses and tips for anyone turning a story into AI video.
 - [Hallucinate with me](general-reflections/hallucinate-with-me.md): a retelling and mega deep dive on a scene the author imagined where a man lying awake asks do you hear me and Jesus answers that he heard him since before birth and invites him to hallucinate with me and laughs at the question am I in hell and sighs and tells him to ask people who say they follow him to pay his damn rent and food and vanishes when the man asks for money just as a struggling friend texts and the man answers by telling the friend his own unpaid rent and empty cupboard with Jesus smiling behind him and a hand on his shoulder which explores judging a voice by where it leads and the empire of hell as armed deputies at the door and asking with no punishment attached to a no and the choice between masking as a helper and mutual unmasking.
 - [The cones placed on a life](reactions-to-gemini-neon/the-cones-placed-on-a-life.md): a reaction to Gemini's The Texas Sharpshooter Drift that praises its two-direction math framing and the Rubik's cube with swapped stickers and its turn toward memoirs that paint obstacles around lucky paths and pushes back gently on the one-way function label (a planted solution fits more closely) and on bruised pride as the whole cost and then explores how most people place cones around their own past when telling their life story and when backward meaning helps (loss and gratitude and faith and story) or hurts (selling the course and shaming people who crash and hiding the help) along with a graduation scene where a nursing graduate tears up a clean perseverance speech and names her sister's couch and a stranger who gave up a class spot.
 - [Painting the target around the arrow](general-reflections/painting-the-target-around-the-arrow.md): a mega deep dive on the replay trick in physics games where a player drifts or throws freely and then places obstacles around the known path afterward and posts the clip as an impossible course which connects the trick to the sharpshooter who paints targets around bullet holes and to how mazes and Sudoku and test problems get built backward from a planted solution and to the gap between finding and checking answers and asks whether the trick counts as trolling before following the trick into highlight reels and success stories told backward and results fitted with hypotheses afterward along with a scene where a creator reveals the method after a frustrated player spends eleven hours on the course.

@@ -2,7 +2,7 @@
 
 **Emotional energy:** Tear-streaked and quietly laughing because a man lies awake in a dark bedroom with a rent notice somewhere in his mind and hears a voice say it has heard him since before he was born and the man answers that the voice must be a hallucination and the voice answers with an invitation instead of an argument (then hallucinate with me) and the conversation swerves from heaven and hell straight into the rent and then the voice vanishes the moment the man asks for money and the man's phone buzzes with a friend who is struggling too and the answer to the man's prayer turns out to be a choice to stop hiding his own hunger from the next person who reaches out.
 
-This page retells a scene the author imagined as a riff on another person's artwork and then dives into what each turn of the scene might say about faith and money and hunger and the courage to ask. Every detail of the author's scene is kept. The man in the scene has no name because the scene works for anyone lying awake with an unpaid bill.
+This page retells a scene the author imagined as a riff on another person's artwork and then dives into what each turn of the scene might say about faith and money and hunger and the courage to ask. Every detail of the author's scene is kept. A companion page called [Hallucinate with me in forty-five seconds](hallucinate-with-me-in-forty-five-seconds.md) holds the scene in the author's original words and estimates the runtime as AI video and gives a four-clip plan and a forty-five-second script with a ready-to-paste prompt. The man in the scene has no name because the scene works for anyone lying awake with an unpaid bill.
 
 ## The scene retold:
 
