@@ -4,6 +4,7 @@ Each scheduled run adds one entry here with the date, the folder size after the 
 
 ## Entries:
 
+- 20 December 2026 (Gemini Neon document): the author uploaded Gemini's 068 Blood Is Safe Bread Is Dangerous. Opus filed the document in the Gemini Neon folder and wrote Heat is not a compass.
 - 20 December 2026 (chat with the author, general reflection): the author compared the expected comment hostility toward his crucifixion video (three or four out of ten) with his videos of a man asking for food and shelter (nine or ten out of ten). Opus wrote Blood on the soldier and bread on the table.
 - 20 December 2026 (Gemini Neon documents): the author uploaded Gemini's 069 The Sunk-Cost Fallacy of Suffering and 070 The Audacity of Being a Mammal. Opus filed both documents in the Gemini Neon folder and wrote The years nobody paid back and The bats who share supper.
 - 20 December 2026 (Gemini Neon document): the author uploaded Gemini's 071 The Rage Against Asking for Bread. Opus filed the document in the Gemini Neon folder and wrote The backspace over I'm fine.
