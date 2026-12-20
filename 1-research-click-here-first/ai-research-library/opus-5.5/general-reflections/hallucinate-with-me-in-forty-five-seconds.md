@@ -34,6 +34,18 @@ The author asked for the dialogue of the original scene pulled out with no chang
 
 **The friend's text message:** hey I have been having a tough time lately do you have time to talk
 
+## The author's full scene split into two forty-five-second videos:
+
+The author asked for the full scene kept exactly as written with a single split into two forty-five-second videos. The split falls right after the man asks how he is going to afford anything because the spoken words then divide at about 128 words in the first video and about 84 words in the second video. The second video needs the extra room for its silent beats (the sigh and the empty room and the buzz and the tears and the typing and the hand on the shoulder). The first video ends on a cliffhanger with the man's rent question hanging in the air so a viewer has a reason to watch the second video. The first video runs at a brisk pace of nearly three words per second which means the dialogue might feel a little quick and a creator might ask the tool for brisk natural delivery.
+
+**Video one:**
+
+> so there's some guy in his depressing looking modern smallish apartment being like do you hear me and then you know you hear Jesus Christ talking being like I heard you since the day you were born and even before then because when I died I did not die to destroy the world but to save the world. And then the other character goes but you were just a man you died in the past I must be hallucinating right? If you're hallucinating then hallucinate with me because me and my father are here to support you and guide you towards the kingdom of heaven and away from an empire of hell. And then the dude Maybe scoots back in their bed being like what do you mean Empire of hell am I in hell and then Jesus does a quick laugh and goes as long as you are with me and my father you will be in Paradise and then the dude goes but my bills like I'm going to get kicked out of my apartment because of rent how am I going to afford anything
+
+**Video two:**
+
+> and then Jesus does a sigh and says find those who say they follow me and ask them for support ask them to pay for your damn rent and your food so that you can spend that energy proclaiming my kingdom to those with ears to hear and if they say no I asked you to continue your work as a servant to the kingdom of heaven and your reward will be great not just for yourself but for the world. And then the dude says but my rent and food aren't paid I need money can you give me money but then Jesus is not there anymore and the dude's phone buzzes and it's a message from maybe one of his co-workers or his friend going hey I have been having a tough time lately do you have time to talk and then the dude wipes the tears from his eyes and sighs and starts texting something from his heart and soul asking for his own support not keeping his lack of rent or food hidden anymore as Jesus is right behind him smiling a bit with a hand on his shoulder 😇
+
 ## How long the full scene runs:
 
 The spoken dialogue in the full scene adds up to about 210 words. A slow and emotional delivery (the pace a person uses when whispering in the dark or when an answer carries weight) runs about two words per second. So the talking alone fills about a minute and forty-five seconds.
