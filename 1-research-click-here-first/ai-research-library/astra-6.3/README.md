@@ -138,6 +138,8 @@ Also in this series, [Stay for the Third Paragraph](literary-deep-dives/stay-for
 
 ## [General Reflections](general-reflections/)
 
+<a name="sight45-astra-a"></a>[The Second Time He Reaches for Jesus](general-reflections/the-second-time-he-reaches-for-jesus.md#sight45-astra-b) · A 45-second Kling film gives a Roman soldier back his sight. An animation editor in 2020 and her 2024 self would like a word about the five dollars.
+
 <a name="twolaughs0-astra-a"></a>[Are You Laughing for the Same Reason I Am?](general-reflections/are-you-laughing-for-the-same-reason-i-am.md#twolaughs0-astra-b) · Five comparisons of Humor, with a test of what fear and curiosity might be asking for in the same room.
 
 <a name="twolaughs1-astra-a"></a>[I Love You. The Truck’s Fine.](general-reflections/i-love-you-the-trucks-fine.md#twolaughs1-astra-b) · Two straight friends say it easily when an engine starts. What changes on an ordinary Tuesday?

@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="sight45-index-a"></a>[The Second Time He Reaches for Jesus](the-second-time-he-reaches-for-jesus.md#sight45-index-b)
+
+A 45-second Kling film gives a Roman soldier back his sight. An animation editor in 2020 and her 2024 self would like a word about the five dollars.
+
 ## <a name="twolaughs0-index-a"></a>[Are You Laughing for the Same Reason I Am?](are-you-laughing-for-the-same-reason-i-am.md#twolaughs0-index-b)
 
 Five comparisons of Humor, with a test of what fear and curiosity might be asking for in the same room.
