@@ -2,7 +2,7 @@
 
 **Emotional energy:** Scissors-in-hand focus mixed with a lump in the throat because squeezing a two-and-a-half-minute scene about a man facing eviction and a voice in the dark into forty-five seconds of AI video forces a choice about every single word and each cut reveals which words carry the heart of the story and the words that survive the scissors turn out to be the question in the dark and the invitation to share the hallucination and the damn rent and the friend's text and the hand on the shoulder.
 
-This page is a companion to [Hallucinate with me](hallucinate-with-me.md) which retells a scene the author imagined and explores each turn. This page holds the scene in the author's original words and estimates how long the full scene would run as an AI-generated video and lays out a four-clip version and a forty-five-second version with a ready-to-paste prompt. The page is meant to help anyone who wants to turn the scene into a video or to cut their own story down to a single clip.
+This page is a companion to [Hallucinate with me](hallucinate-with-me.md) which retells a scene the author imagined and explores each turn. This page holds the scene in the author's original words and estimates how long the full scene would run as an AI-generated video and lays out a four-clip version and two forty-five-second cuts built from different lines with a ready-to-paste prompt for each and a comparison of what each cut says. The page is meant to help anyone who wants to turn the scene into a video or to cut their own story down to a single clip.
 
 ## The scene in the author's words:
 
@@ -83,7 +83,45 @@ The cut drops what happens if the followers say no (keep working as a servant of
 
 The four-clip version keeps every word. The forty-five-second version keeps the heartbeat.
 
-## A ready-to-paste prompt for the forty-five-second version:
+## A second forty-five-second cut built from the lines the first cut dropped:
+
+The author asked for a second forty-five-second cut that uses the lines the first cut left out so the two cuts can be compared side by side. The second cut keeps the empire of hell and the purpose of the rent money and the instruction for what to do if the followers say no. To make room the second cut drops the line about hearing the man since before birth and the hallucination exchange and the question about hell with the quick laugh and the Paradise answer and the word damn. The second cut keeps the same opening question and the same ending with the friend's message so the comparison stays fair. The spoken words add up to about sixty.
+
+Here is the second cut with timings:
+
+**Zero to four seconds:** a dark bedroom at night with a thin line of streetlight under the blinds and a refrigerator humming in the next room. A man lies curled on his side under a thin blanket and whispers: Do you hear me?
+
+**Four to thirteen seconds:** a soft warm glow appears beside the bed showing Jesus sitting close. Jesus: Me and my father are here to guide you towards the kingdom of heaven and away from an empire of hell.
+
+**Thirteen to eighteen seconds:** the man scoots back until his shoulder blades press the headboard and his voice shakes. Man: But my rent. How am I going to afford anything?
+
+**Eighteen to thirty-two seconds:** Jesus lets out a long tired sigh and leans in. Jesus: Ask those who say they follow me to pay your rent so you can proclaim my kingdom. If they say no continue your work. Your reward will be great for the world.
+
+**Thirty-two to thirty-seven seconds:** the man leans forward with tears in his eyes. Man: But I need money. The glow vanishes and the room sits empty for two seconds with the refrigerator humming.
+
+**Thirty-seven to forty seconds:** the phone on the nightstand buzzes and lights the ceiling blue. The screen shows a message: Hey I have been having a tough time lately. Do you have time to talk?
+
+**Forty to forty-five seconds:** the man wipes tears from his eyes with the heel of his hand and sighs and types slowly. His reply appears on screen: Yes I have time. And I need support too. My rent and food aren't paid. Behind him in the blue light Jesus stands smiling a little with one hand resting on the man's shoulder.
+
+## Comparing the two cuts:
+
+**The first cut is a story about comfort:** the man doubts his own mind and hears an invitation to share the hallucination and fears he is in hell and hears that he is in Paradise and the damn rent line lands like a friend cursing alongside him. A viewer walks away feeling that a frightened person was held.
+
+**The second cut is a story about a mission:** the man hears from the start that he is being guided out of an empire of hell and the rent money has a purpose (freeing his energy to proclaim the kingdom) and a refusal from the followers carries no punishment because the next step is to continue the work. A viewer walks away feeling that a struggling person was given a job and a direction.
+
+**The first cut keeps the laughter and the second cut keeps the stakes:** the quick laugh in the first cut gives the scene warmth in the middle. The second cut has no laugh and runs more serious from start to finish because the phrase empire of hell sets a weight that never lifts until the hand on the shoulder.
+
+**The rent request reads differently in each cut:** in the first cut a viewer might hear the request as charity for a person in pain. In the second cut the request reads as support for a person's work because the line names what the freed hours are for.
+
+**The ending changes meaning a little:** in the first cut the man's text to his friend feels like the first step out of hiding. In the second cut the same text feels like the man starting the work Jesus gave him because the first person he speaks the kingdom to is a struggling friend and the first truth he shares is his own hunger.
+
+**Which cut to pick might depend on the audience:** viewers scrolling late at night who feel alone might stop for the first cut because the comfort and the laugh reach them fast. Viewers who already believe and wonder what to do about rent and hunger in a congregation might stop for the second cut because the instruction speaks to them directly. A creator could post both and see which one people share.
+
+## A ready-to-paste prompt for the second cut:
+
+A forty-five-second single continuous scene in a vertical 9:16 frame with cinematic low light and natural English dialogue. A dark small bedroom at night with a thin gray line of streetlight under the window blinds and a water stain on the ceiling and a refrigerator humming softly in the next room. A man in his thirties with tired eyes lies curled on his side under a thin blanket and whispers "Do you hear me?" A soft warm golden glow appears beside the bed revealing Jesus in a simple robe sitting close with a gentle face. Jesus says calmly "Me and my father are here to guide you towards the kingdom of heaven and away from an empire of hell." The man scoots backward until his back presses against the headboard and says in a shaking voice "But my rent. How am I going to afford anything?" Jesus lets out a long tired sigh and leans in and says "Ask those who say they follow me to pay your rent so you can proclaim my kingdom. If they say no continue your work. Your reward will be great for the world." The man leans forward with tears in his eyes and says "But I need money." The golden glow vanishes and the room is empty and silent except for the refrigerator hum. A phone on the nightstand buzzes and lights the ceiling blue and the screen shows a text message reading "Hey I have been having a tough time lately. Do you have time to talk?" The man wipes tears from his eyes with the heel of his hand and sighs and types slowly and the reply on screen reads "Yes I have time. And I need support too. My rent and food aren't paid." In the final shot Jesus stands behind the man in the blue light smiling a little with one hand resting on the man's shoulder. Quiet piano music starts softly when the phone buzzes.
+
+## A ready-to-paste prompt for the first forty-five-second cut:
 
 A creator can paste the following description into a video tool and adjust the details:
 
