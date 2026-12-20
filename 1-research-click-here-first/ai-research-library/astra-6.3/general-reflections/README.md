@@ -8,6 +8,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+### 12:58 PM · <a name="nightpara-index-a"></a>[Do You Hear Me?](do-you-hear-me.md#nightpara-index-b)
+
+A man asks Jesus for rent money. A friend asks for his time. Two screenplays, the original story and what gets lost when you cut a hundred seconds.
+
 ### 12:21 PM · <a name="nreply87-index-a"></a>[The Garlic Bread Has a Condition](the-garlic-bread-has-a-condition.md#nreply87-index-b)
 
 Neon 087 · The seventh round of Neon’s gauntlet begins when the Evil Genius actually goes to the potluck.

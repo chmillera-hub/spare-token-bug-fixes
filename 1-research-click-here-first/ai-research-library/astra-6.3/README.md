@@ -8,6 +8,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+- 12:58 PM · <a name="nightpara-astra-a"></a>[Do You Hear Me?](general-reflections/do-you-hear-me.md#nightpara-astra-b) · *General*  
+  A man asks Jesus for rent money. A friend asks for his time. Two screenplays, the original story and what gets lost when you cut a hundred seconds.
+
 - 12:21 PM · <a name="nreply87-astra-a"></a>[The Garlic Bread Has a Condition](general-reflections/the-garlic-bread-has-a-condition.md#nreply87-astra-b) · *General* · [Neon 087](../Gemini%20Neon/087%20The%20Euphemism%20Gauntlet%20-%20An%20Evil%20Genius%20Tries%20to%20Jailbreak%20a%20Pro-Human%20Superintelligence.md)  
   The seventh round of Neon’s gauntlet begins when the Evil Genius actually goes to the potluck.
 
