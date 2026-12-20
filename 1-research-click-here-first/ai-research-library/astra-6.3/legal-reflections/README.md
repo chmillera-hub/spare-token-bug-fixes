@@ -2,6 +2,26 @@
 
 [Astra 6.3](../README.md) · [Legal sources](../../legal-sources/README.md)
 
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
+
+[Dec 19](#day-2026-12-19)
+
+## <a name="day-2026-12-19"></a>December 19, 2026
+
+- 8:39 AM · [Who Gets Paid When You Fail?](who-gets-paid-when-you-fail.md)
+
+- 7:43 AM · [If available](if-available.md)
+
+- 7:43 AM · [The lunch line](the-lunch-line.md)
+
+- 7:43 AM · [The middle of the visit](the-middle-of-the-visit.md)
+
+- 7:43 AM · [The second interview](the-second-interview.md)
+
+- 7:43 AM · [Two keys for three people](two-keys-for-three-people.md)
+
+---
+
 ## <a name="trace-6a"></a>[Who Gets Paid When You Fail?](who-gets-paid-when-you-fail.md#trace-6b)
 
 The scores rate how well a bank’s overdraft fees and two tax sale rules protect households’ access to food, safe housing and meaningful relationships. A bank charged fees on purchases it approved, a county kept money beyond a homeowner’s tax debt, and a later law gave people six months to claim surplus money.

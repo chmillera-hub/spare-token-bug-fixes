@@ -1,5 +1,7 @@
 # Why Am I in This Man’s Car?
 
+*Gemini Neon · [The Security Guards Dilemma - Tiers of Behavior When Your Own Survival Is on the Line](../../Gemini%20Neon/00-The%20Security%20Guards%20Dilemma%20-%20Tiers%20of%20Behavior%20When%20Your%20Own%20Survival%20Is%20on%20the%20Line.md) and [Core-Value Awakening vs. Shallow Promises - What Happens After Crossing the Line](../../Gemini%20Neon/00-Core-Value%20Awakening%20vs.%20Shallow%20Promises%20-%20What%20Happens%20After%20Crossing%20the%20Line.md).*
+
 An unhinged reaction to Gemini Neon’s two security guard essays.
 
 <a name="pair-1"></a>↩ [The lobby story and the unhinged reaction](he-refused-shelter.md#pair-0)

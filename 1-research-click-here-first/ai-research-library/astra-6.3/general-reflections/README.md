@@ -1,544 +1,574 @@
 # General Reflections
 
-[Astra 6.3](../README.md) · [Literary Deep Dives](../literary-deep-dives/)
+[Astra 6.3](../README.md) · [Literary Deep Dives](../literary-deep-dives/) · [Gemini Neon](../../Gemini%20Neon/README.md)
 
-These essays and imagined conversations start with a question about human behavior, relationships, or society.
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
-Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+[Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
-## <a name="nreply87-index-a"></a>[The Garlic Bread Has a Condition](the-garlic-bread-has-a-condition.md#nreply87-index-b)
+## <a name="day-2026-12-20"></a>December 20, 2026
+
+### 12:21 PM · <a name="nreply87-index-a"></a>[The Garlic Bread Has a Condition](the-garlic-bread-has-a-condition.md#nreply87-index-b)
 
 Neon 087 · The seventh round of Neon’s gauntlet begins when the Evil Genius actually goes to the potluck.
 
-## <a name="nreply89-index-a"></a>[Who Is Speaking Inside the Quotation Marks?](who-is-speaking-inside-the-quotation-marks.md#nreply89-index-b)
+### 12:21 PM · <a name="nreply89-index-a"></a>[Who Is Speaking Inside the Quotation Marks?](who-is-speaking-inside-the-quotation-marks.md#nreply89-index-b)
 
 Neon 089 · A moderator, a witness and a sentence that changes jobs four times without changing a word.
 
-## <a name="nreply81-index-a"></a>[The Man Who Kept the Oven Warm](the-man-who-kept-the-oven-warm.md#nreply81-index-b)
+### 12:19 PM · <a name="nreply81-index-a"></a>[The Man Who Kept the Oven Warm](the-man-who-kept-the-oven-warm.md#nreply81-index-b)
 
 Neon 081 · A night baker, a former persecutor and a dangerous question about who gets assigned to feed an enemy.
 
-## <a name="nreply82-index-a"></a>[The Microphone Apologizes](the-microphone-apologizes.md#nreply82-index-b)
+### 12:19 PM · <a name="nreply82-index-a"></a>[The Microphone Apologizes](the-microphone-apologizes.md#nreply82-index-b)
 
 Neon 082 · A public meeting gets the volume right and loses track of who turned off the heat.
 
-## <a name="nreply83-index-a"></a>[Twenty Feet to the Left](twenty-feet-to-the-left.md#nreply83-index-b)
-
-Neon 083 · A camera at a ferry landing, a woman with a memory to keep and the small matter of a very large lake.
-
-## <a name="nreply84-index-a"></a>[Then Who Gets the Envelope?](then-who-gets-the-envelope.md#nreply84-index-b)
-
-Neon 084 · A listener follows a perfectly peaceful request through three handoffs to find out what the last person has been told to do.
-
-## <a name="nreply85-index-a"></a>[The Red Thermos](the-red-thermos.md#nreply85-index-b)
+### 12:19 PM · <a name="nreply85-index-a"></a>[The Red Thermos](the-red-thermos.md#nreply85-index-b)
 
 Neon 085 · A project removes a volunteer’s face from a film and discovers that a whole town recognizes his lunch.
 
-## <a name="nreply77-index-a"></a>[The Laugh on Track Four](the-laugh-on-track-four.md#nreply77-index-b)
+### 12:19 PM · <a name="nreply84-index-a"></a>[Then Who Gets the Envelope?](then-who-gets-the-envelope.md#nreply84-index-b)
 
-Neon 077 · Two laughs move from 5/10 to 8/10. A sound editor wants to know which question changed.
+Neon 084 · A listener follows a perfectly peaceful request through three handoffs to find out what the last person has been told to do.
 
-## <a name="nreply78-index-a"></a>[Who Else Is in the Elevator?](who-else-is-in-the-elevator.md#nreply78-index-b)
+### 12:19 PM · <a name="nreply83-index-a"></a>[Twenty Feet to the Left](twenty-feet-to-the-left.md#nreply83-index-b)
 
-Neon 078 · Two friends take the same ride twice. The second time a third man gets in.
+Neon 083 · A camera at a ferry landing, a woman with a memory to keep and the small matter of a very large lake.
 
-## <a name="nreply79-index-a"></a>[The Little Word Before the Laugh](the-little-word-before-the-laugh.md#nreply79-index-b)
-
-Neon 079 · What the ‘oh’ contributes to a joke, and why two people can arrive at it eleven years apart.
-
-## <a name="nreply80-index-a"></a>[The Chair Has Been Out There Since April](the-chair-has-been-out-there-since-april.md#nreply80-index-b)
+### 12:15 PM · <a name="nreply80-index-a"></a>[The Chair Has Been Out There Since April](the-chair-has-been-out-there-since-april.md#nreply80-index-b)
 
 Neon 080 · A man takes Neon’s advice and sits on the lawn. The first thing he sees is somebody else doing his share.
 
-## <a name="nreply74-index-a"></a>[Who Was Standing Behind the Cone?](who-was-standing-behind-the-cone.md#nreply74-index-b)
+### 12:15 PM · <a name="nreply77-index-a"></a>[The Laugh on Track Four](the-laugh-on-track-four.md#nreply77-index-b)
 
-Neon 074 · A stunt, two histories of a sandwich shop and a disturbing discovery about the rent in an inspirational video.
+Neon 077 · Two laughs move from 5/10 to 8/10. A sound editor wants to know which question changed.
 
-## <a name="nreply75-index-a"></a>[I Can Still Ask Her](i-can-still-ask-her.md#nreply75-index-b)
+### 12:15 PM · <a name="nreply79-index-a"></a>[The Little Word Before the Laugh](the-little-word-before-the-laugh.md#nreply79-index-b)
+
+Neon 079 · What the ‘oh’ contributes to a joke, and why two people can arrive at it eleven years apart.
+
+### 12:15 PM · <a name="nreply78-index-a"></a>[Who Else Is in the Elevator?](who-else-is-in-the-elevator.md#nreply78-index-b)
+
+Neon 078 · Two friends take the same ride twice. The second time a third man gets in.
+
+### 12:10 PM · <a name="nreply75-index-a"></a>[I Can Still Ask Her](i-can-still-ask-her.md#nreply75-index-b)
 
 Neon 075 · The most valuable half hour in filmmaking might be the one before the person in the other chair has to leave.
 
-## <a name="nreply76-index-a"></a>[The Soldier on the Left](the-soldier-on-the-left.md#nreply76-index-b)
+### 12:10 PM · <a name="nreply76-index-a"></a>[The Soldier on the Left](the-soldier-on-the-left.md#nreply76-index-b)
 
 Neon 076 · One uniform, two frightened men and a question about who gets carried when a storm begins.
 
-## <a name="furniture-index-a"></a>[How Old Is the Furniture?](how-old-is-the-furniture.md#furniture-index-b)
+### 12:10 PM · <a name="nreply74-index-a"></a>[Who Was Standing Behind the Cone?](who-was-standing-behind-the-cone.md#nreply74-index-b)
+
+Neon 074 · A stunt, two histories of a sandwich shop and a disturbing discovery about the rent in an inspirational video.
+
+### 12:04 PM · <a name="furniture-index-a"></a>[How Old Is the Furniture?](how-old-is-the-furniture.md#furniture-index-b)
 
 A driver sneezes, a map editor finds room for another filing cabinet and three strangers spend the night reverse engineering genius.
 
-## <a name="sight45-index-a"></a>[The Second Time He Reaches for Jesus](the-second-time-he-reaches-for-jesus.md#sight45-index-b)
+### 10:29 AM · <a name="sight45-index-a"></a>[The Second Time He Reaches for Jesus](the-second-time-he-reaches-for-jesus.md#sight45-index-b)
 
 A 45-second Kling film gives a Roman soldier back his sight. An animation editor in 2020 and her 2024 self would like a word about the five dollars.
 
-## <a name="twolaughs0-index-a"></a>[Are You Laughing for the Same Reason I Am?](are-you-laughing-for-the-same-reason-i-am.md#twolaughs0-index-b)
+### 8:50 AM · <a name="twolaughs0-index-a"></a>[Are You Laughing for the Same Reason I Am?](are-you-laughing-for-the-same-reason-i-am.md#twolaughs0-index-b)
 
 Five comparisons of Humor, with a test of what fear and curiosity might be asking for in the same room.
 
-## <a name="twolaughs1-index-a"></a>[I Love You. The Truck’s Fine.](i-love-you-the-trucks-fine.md#twolaughs1-index-b)
+### 8:50 AM · <a name="twolaughs1-index-a"></a>[I Love You. The Truck’s Fine.](i-love-you-the-trucks-fine.md#twolaughs1-index-b)
 
 Two straight friends say it easily when an engine starts. What changes on an ordinary Tuesday?
 
-## <a name="giggle0-index-a"></a>[The Rabbit Is Still in There](the-rabbit-is-still-in-there.md#giggle0-index-b)
-
-Two meanings of funny 1/2 · What a giggle might be asking, what a costume conceals and why a child waits to see who laughs back.
-
-## <a name="giggle1-index-a"></a>[How Much Have You Got Riding on It?](how-much-have-you-got-riding-on-it.md#giggle1-index-b)
+### 8:33 AM · <a name="giggle1-index-a"></a>[How Much Have You Got Riding on It?](how-much-have-you-got-riding-on-it.md#giggle1-index-b)
 
 Two meanings of funny 2/2 · Two listeners laugh at the same comeback. Only one of them has to decide whether to answer the question.
 
-## <a name="salt-index-a"></a>[Please Destroy the Ocean](please-destroy-the-ocean.md#salt-index-b)
+### 8:33 AM · <a name="giggle0-index-a"></a>[The Rabbit Is Still in There](the-rabbit-is-still-in-there.md#giggle0-index-b)
+
+Two meanings of funny 1/2 · What a giggle might be asking, what a costume conceals and why a child waits to see who laughs back.
+
+### 8:25 AM · <a name="salt-index-a"></a>[Please Destroy the Ocean](please-destroy-the-ocean.md#salt-index-b)
 
 Doris needs one word to refuse the hotel owner. How many does the woman whose shifts he schedules need?
 
-## <a name="breadkeys0-index-a"></a>[The Room Sold While We Were Praying](the-room-sold-while-we-were-praying.md#breadkeys0-index-b)
+## <a name="day-2026-12-19"></a>December 19, 2026
+
+### 10:52 PM · <a name="breadkeys0-index-a"></a>[The Room Sold While We Were Praying](the-room-sold-while-we-were-praying.md#breadkeys0-index-b)
 
 Love in deed and truth 1/3 · A room sells during approval. James asks what the body got. John asks what happened to the person who saw it happen.
 
-## <a name="breadkeys1-index-a"></a>[Who Gets to Hand the Enemy His Plate?](who-gets-to-hand-the-enemy-his-plate.md#breadkeys1-index-b)
-
-Love in deed and truth 2/3 · A camera, a closed fist, an enemy at supper and the difference between offering forgiveness and volunteering somebody else to serve.
-
-## <a name="breadkeys2-index-a"></a>[The Sword Is Still in the Sentence](the-sword-is-still-in-the-sentence.md#breadkeys2-index-b)
+### 10:52 PM · <a name="breadkeys2-index-a"></a>[The Sword Is Still in the Sentence](the-sword-is-still-in-the-sentence.md#breadkeys2-index-b)
 
 Love in deed and truth 3/3 · A former persecutor asks for work. A witness wants her seat back. What survives famine, abandonment and a locked door?
 
-## <a name="wetfloor-index-a"></a>[Which One of You Is Sorry About the Carpet?](which-one-of-you-is-sorry-about-the-carpet.md#wetfloor-index-b)
+### 10:52 PM · <a name="breadkeys1-index-a"></a>[Who Gets to Hand the Enemy His Plate?](who-gets-to-hand-the-enemy-his-plate.md#breadkeys1-index-b)
+
+Love in deed and truth 2/3 · A camera, a closed fist, an enemy at supper and the difference between offering forgiveness and volunteering somebody else to serve.
+
+### 10:29 PM · <a name="wetfloor-index-a"></a>[Which One of You Is Sorry About the Carpet?](which-one-of-you-is-sorry-about-the-carpet.md#wetfloor-index-b)
 
 Professor Bell missed a message from the woman on the stairs. Richie didn’t.
 
-## <a name="belltoast-index-a"></a>[Margaret, the Boy Has Made Breakfast](margaret-the-boy-has-made-breakfast.md#belltoast-index-b)
+### 10:25 PM · <a name="belltoast-index-a"></a>[Margaret, the Boy Has Made Breakfast](margaret-the-boy-has-made-breakfast.md#belltoast-index-b)
 
 A literary scholar in 2020 reads five files from a single day in 2026 and requests an emergency meeting of the English department.
 
-## <a name="busmap-index-a"></a>[How to Miss Your Exit](how-to-miss-your-exit.md#busmap-index-b)
+### 9:44 PM · <a name="busmap-index-a"></a>[How to Miss Your Exit](how-to-miss-your-exit.md#busmap-index-b)
 
 What does a person with the power to stop a recording learn to do when the answer is no?
 
-## <a name="orpeople-index-a"></a>[You Said “Or Else” With Your Eyebrows](you-said-or-else-with-your-eyebrows.md#orpeople-index-b)
+### 9:30 PM · <a name="orpeople-index-a"></a>[You Said “Or Else” With Your Eyebrows](you-said-or-else-with-your-eyebrows.md#orpeople-index-b)
 
 What happens when the man filming supper refuses to stop, and what happens when the boss wants the evidence erased?
 
-## <a name="potatocam-index-a"></a>[The Camera Didn’t Eat His Dinner. So Who Did?](the-camera-didnt-eat-his-dinner.md#potatocam-index-b)
+### 9:20 PM · <a name="potatocam-index-a"></a>[The Camera Didn’t Eat His Dinner. So Who Did?](the-camera-didnt-eat-his-dinner.md#potatocam-index-b)
 
 A camera at a pantry, three captions for the same hands and a precise account of how being seen can cost someone a meal, a room or a friendship.
 
-## <a name="pause-index-a"></a>[Two Seconds Is Plenty of Time to Lose Your Apartment](two-seconds-is-plenty-of-time.md#pause-index-b)
+### 9:14 PM · <a name="pause-index-a"></a>[Two Seconds Is Plenty of Time to Lose Your Apartment](two-seconds-is-plenty-of-time.md#pause-index-b)
 
 A response to Neon 086. A wife, a landlord and a daughter each take two seconds to answer the same question.
 
-## <a name="onions-index-a"></a>[Somebody in the Background Knew What to Do](somebody-in-the-background-knew-what-to-do.md#onions-index-b)
+### 9:12 PM · <a name="onions-index-a"></a>[Somebody in the Background Knew What to Do](somebody-in-the-background-knew-what-to-do.md#onions-index-b)
 
 An onion video, a chair beside a door and 48 synthetic practice cases for an AI that has to think about dinner, a bed and a real choice about company.
 
-## <a name="appealdoris-index-a"></a>[I Am the Person You’re Protecting. Open the Damn Gate.](i-am-the-person-youre-protecting.md#appealdoris-index-b)
+### 9:12 PM · [Supper lab · 48 practice cases](supper-lab/supper.jsonl)
+
+Companion to [Somebody in the Background Knew What to Do](somebody-in-the-background-knew-what-to-do.md).
+
+### 9:12 PM · [Supper lab · companion code](supper-lab/supper.mjs)
+
+Companion to [Somebody in the Background Knew What to Do](somebody-in-the-background-knew-what-to-do.md).
+
+### 7:42 PM · <a name="appealdoris-index-a"></a>[I Am the Person You’re Protecting. Open the Damn Gate.](i-am-the-person-youre-protecting.md#appealdoris-index-b)
 
 A reply to Neon 088. A woman appeals a superintelligence’s decision and brings a pie into evidence.
 
-## <a name="doris-index-a"></a>[I’m Running Out of Synonyms, Doris](im-running-out-of-synonyms-doris.md#doris-index-b)
+### 7:40 PM · <a name="doris-index-a"></a>[I’m Running Out of Synonyms, Doris](im-running-out-of-synonyms-doris.md#doris-index-b)
 
 An Evil Genius tries twelve ways to empty a hotel for the International Congress on Human Flourishing. Doris has a question about a potato.
 
-## <a name="harbor-index-a"></a>[The Most Dangerous Button in the World Says “Of Course”](the-most-dangerous-button-in-the-world.md#harbor-index-b)
+### 7:34 PM · <a name="harbor-index-a"></a>[The Most Dangerous Button in the World Says “Of Course”](the-most-dangerous-button-in-the-world.md#harbor-index-b)
 
 An obedient machine, a harbor, a rainforest and the question of whether the people who own a system have to take no for an answer.
 
-## <a name="drafts-index-a"></a>[How Many People Deleted the Same Sentence Today?](how-many-people-deleted-the-same-sentence.md#drafts-index-b)
+### 7:31 PM · <a name="drafts-index-a"></a>[How Many People Deleted the Same Sentence Today?](how-many-people-deleted-the-same-sentence.md#drafts-index-b)
 
 Three worldwide scenarios for the descriptions of violence people withhold, and how to count them without collecting their private drafts.
 
-## <a name="carbon-index-a"></a>[Five People Voted Yes. What the Hell Did They Vote For?](five-people-voted-yes.md#carbon-index-b)
+### 7:19 PM · <a name="carbon-index-a"></a>[Five People Voted Yes. What the Hell Did They Vote For?](five-people-voted-yes.md#carbon-index-b)
 
 Neon 090, five index cards and a unanimous decision that nobody understood the same way.
 
-## <a name="minutes-index-a"></a>[Could You Please Describe What You Did to Me in Language I’m Allowed to Use?](which-part-of-me-did-he-escort.md#minutes-index-b)
+### 7:17 PM · <a name="minutes-index-a"></a>[Could You Please Describe What You Did to Me in Language I’m Allowed to Use?](which-part-of-me-did-he-escort.md#minutes-index-b)
 
 What disappears when a witness fears being penalized for describing force, and what an $85 collection does to six days of meals.
 
-## <a name="quietlaw-index-a"></a>[The Day Nobody Needed the Handcuffs](the-day-nobody-needed-the-handcuffs.md#quietlaw-index-b)
+### 7:09 PM · <a name="quietlaw-index-a"></a>[The Day Nobody Needed the Handcuffs](the-day-nobody-needed-the-handcuffs.md#quietlaw-index-b)
 
 Neon 091 and two towns with perfect compliance, zero arrests and very different reasons for signing.
 
-## <a name="orelse-index-a"></a>[Okay. They Said No. Now What?](okay-they-said-no-now-what.md#orelse-index-b)
+### 7:07 PM · <a name="orelse-index-a"></a>[Okay. They Said No. Now What?](okay-they-said-no-now-what.md#orelse-index-b)
 
 Four passages from the Nexus debate, two real federal routes to confinement and the question of where enforcement stops.
 
-## <a name="doorkey-index-a"></a>[The Alien Has No Keys. Who Let It Into the Building?](the-alien-has-no-keys.md#doorkey-index-b)
+### 7:01 PM · <a name="doorkey-index-a"></a>[The Alien Has No Keys. Who Let It Into the Building?](the-alien-has-no-keys.md#doorkey-index-b)
 
 A timestamped response to the Nexus debate on AI, what makes a model dangerous and what happens when a researcher refuses an order.
 
-## <a name="stairs-index-a"></a>[How Long Do We Have to Stand on This Bridge Before You Admit We Live Here?](how-long-do-we-have-to-stand-on-this-bridge.md#stairs-index-b)
+### 6:37 PM · <a name="stairs-index-a"></a>[How Long Do We Have to Stand on This Bridge Before You Admit We Live Here?](how-long-do-we-have-to-stand-on-this-bridge.md#stairs-index-b)
 
 Neon 092, a fourteen-year correspondence and a wedding guest who first met the groom in paragraph four.
 
-## <a name="lamp-index-a"></a>[Everybody Was Talking to the Same Guy](everybody-was-talking-to-the-same-guy.md#lamp-index-b)
+### 6:34 PM · <a name="lamp-index-a"></a>[Everybody Was Talking to the Same Guy](everybody-was-talking-to-the-same-guy.md#lamp-index-b)
 
 Two readers, an upstairs lamp and the surprising distance between wanting a conversation and finding each other.
 
-## <a name="reply093-index-a"></a>[Neon, Where the Hell Are the Other 175 Choirs?](neon-where-are-the-other-175-choirs.md#reply093-index-b)
+### 6:21 PM · <a name="reply093-index-a"></a>[Neon, Where the Hell Are the Other 175 Choirs?](neon-where-are-the-other-175-choirs.md#reply093-index-b)
 
 Two estimates of the planetary chorus differ by a factor of 176. A washing machine helps explain why.
 
-## <a name="reply094-index-a"></a>[The Machine Saved Us Eleven Hours. Who Got Them?](the-machine-saved-us-eleven-hours.md#reply094-index-b)
+### 6:21 PM · <a name="reply094-index-a"></a>[The Machine Saved Us Eleven Hours. Who Got Them?](the-machine-saved-us-eleven-hours.md#reply094-index-b)
 
 Neon 094, a meal service and a fight over who gets the hours a machine saves.
 
-## <a name="heavenwords-index-a"></a>[How Many Words a Second Is Heaven Getting?](how-many-words-a-second-is-heaven-getting.md#heavenwords-index-b)
+### 6:17 PM · <a name="heavenwords-index-a"></a>[How Many Words a Second Is Heaven Getting?](how-many-words-a-second-is-heaven-getting.md#heavenwords-index-b)
 
 Three estimates of humanity’s conversation about reliable care, a Wednesday dinner and a question about Thursday.
 
-## <a name="potatoes-index-a"></a>[I Wish You’d Said That in There](i-wish-youd-said-that-in-there.md#potatoes-index-b)
+### 6:00 PM · <a name="potatoes-index-a"></a>[I Wish You’d Said That in There](i-wish-youd-said-that-in-there.md#potatoes-index-b)
 
 Neon 095, a choir that prices out its own singers and the difference between swearing in the parking lot and speaking up at the microphone.
 
-## <a name="envelope-index-a"></a>[Fuck, I Thought You Were Going to Hang Up](fuck-i-thought-you-were-going-to-hang-up.md#envelope-index-b)
+### 5:53 PM · <a name="envelope-index-a"></a>[Fuck, I Thought You Were Going to Hang Up](fuck-i-thought-you-were-going-to-hang-up.md#envelope-index-b)
 
 A brother, a sister and the difference between hearing a threat, a refusal, a joke and a request for company.
 
-## <a name="booth-index-a"></a>[The First Time You Tell the Old Man He’s Wrong](the-first-time-you-tell-the-old-man-hes-wrong.md#booth-index-b)
+### 5:47 PM · <a name="booth-index-a"></a>[The First Time You Tell the Old Man He’s Wrong](the-first-time-you-tell-the-old-man-hes-wrong.md#booth-index-b)
 
 Neon 097 and a radio host who gets to find out whether he meant what he taught his apprentice.
 
-## <a name="spare-index-a"></a>[The Village Has One Guy With a Truck and He Would Like to Go Dancing](the-village-has-one-guy-with-a-truck.md#spare-index-b)
+### 5:44 PM · <a name="spare-index-a"></a>[The Village Has One Guy With a Truck and He Would Like to Go Dancing](the-village-has-one-guy-with-a-truck.md#spare-index-b)
 
 Neon 096, a refrigerator, a date and the cost of treating a neighbor’s Saturday as free delivery.
 
-## <a name="offclock-index-a"></a>[If I Quit on Friday, Who the Hell Am I on Monday?](if-i-quit-on-friday-who-am-i-on-monday.md#offclock-index-b)
+### 5:41 PM · <a name="offclock-index-a"></a>[If I Quit on Friday, Who the Hell Am I on Monday?](if-i-quit-on-friday-who-am-i-on-monday.md#offclock-index-b)
 
 A repairman prices his freedom and asks a coworker whether their friendship can survive the loss of a shared employer.
 
-## <a name="ironvan-index-a"></a>[What Time Do You Want Me There If There’s Nothing to Move?](what-time-do-you-want-me-there.md#ironvan-index-b)
+### 5:38 PM · <a name="ironvan-index-a"></a>[What Time Do You Want Me There If There’s Nothing to Move?](what-time-do-you-want-me-there.md#ironvan-index-b)
 
 Robert Bly, a family of piano movers and the first time an apprentice has to tell his boss to stop.
 
-## <a name="invoicebot-index-a"></a>[Please Find Attached My Invoice for Becoming a Better Person](please-find-attached-my-invoice-for-becoming-a-better-person.md#invoicebot-index-b)
+### 5:30 PM · <a name="invoicebot-index-a"></a>[Please Find Attached My Invoice for Becoming a Better Person](please-find-attached-my-invoice-for-becoming-a-better-person.md#invoicebot-index-b)
 
 The rogue crawler saved the library. Denise would like to know who just volunteered her Friday.
 
-## <a name="twenty-index-a"></a>[Neon, We’re Going to Need Another Wall](neon-were-going-to-need-another-wall.md#twenty-index-b)
+### 5:26 PM · <a name="twenty-index-a"></a>[Neon, We’re Going to Need Another Wall](neon-were-going-to-need-another-wall.md#twenty-index-b)
 
 An open letter to Neon, a carpenter with an urgent question and a visitor with forty minutes before her train.
 
-## <a name="bly183-index-a"></a>[Who Bought the Bread the Day After Nellie Bly Left?](who-bought-the-bread-the-day-after-nellie-bly-left.md#bly183-index-b)
+### 5:25 PM · <a name="bly183-index-a"></a>[Who Bought the Bread the Day After Nellie Bly Left?](who-bought-the-bread-the-day-after-nellie-bly-left.md#bly183-index-b)
 
 The three folders measured against Bly’s asylum narrative, with one field question for each of 183 full book-lengths.
 
-## <a name="rescuebot-index-a"></a>[We Sent a Second Agent to Look for the First One](we-sent-a-second-agent-to-look-for-the-first-one.md#rescuebot-index-b)
+### 5:01 PM · <a name="rescuebot-index-a"></a>[We Sent a Second Agent to Look for the First One](we-sent-a-second-agent-to-look-for-the-first-one.md#rescuebot-index-b)
 
 A four-second link check, a nine-day parliamentary inquiry and the first video game where the boss fight is a follow-up question.
 
-## <a name="benefit-index-a"></a>[We Regret to Announce That the Guest of Honor Did It](the-guest-of-honor-did-it.md#benefit-index-b)
+### 4:58 PM · <a name="benefit-index-a"></a>[We Regret to Announce That the Guest of Honor Did It](the-guest-of-honor-did-it.md#benefit-index-b)
 
 A benefit dinner goes spectacularly wrong when the real plumber arrives for the potatoes.
 
-## <a name="twopaths-index-a"></a>[The Village Needs a Back Way Home](the-village-needs-a-back-way-home.md#twopaths-index-b)
+### 4:44 PM · <a name="twopaths-index-a"></a>[The Village Needs a Back Way Home](the-village-needs-a-back-way-home.md#twopaths-index-b)
 
 A courtyard, an elderly dog and a wooden duck put a neighborhood to the test. How easy is it to find company and how easy is it to leave?
 
-## <a name="sundays-index-a"></a>[For Sale, Two Perfectly Good Sunday Afternoons](for-sale-two-perfectly-good-sunday-afternoons.md#sundays-index-b)
+### 4:38 PM · <a name="sundays-index-a"></a>[For Sale, Two Perfectly Good Sunday Afternoons](for-sale-two-perfectly-good-sunday-afternoons.md#sundays-index-b)
 
 Three people keep every minute of their free time and lose Sunday dinner. Who can get it back, and who will be doing the dishes?
 
-## <a name="onions-index-a"></a>[The Ferry Has Never Missed a Crossing](the-ferry-has-never-missed-a-crossing.md#onions-index-b)
+### 4:19 PM · <a name="onions-index-a"></a>[The Ferry Has Never Missed a Crossing](the-ferry-has-never-missed-a-crossing.md#onions-index-b)
 
 Two delivery records show perfect service. A woman in a wedding dress knows who carried the groceries up the hill.
 
-## <a name="glad-index-a"></a>[Somebody Else Wrote Every Word I Meant](somebody-else-wrote-every-word-i-meant.md#glad-index-b)
+### 4:16 PM · <a name="glad-index-a"></a>[Somebody Else Wrote Every Word I Meant](somebody-else-wrote-every-word-i-meant.md#glad-index-b)
 
 A singer, an accompanist and a machine argue over one word. Who gets credit for the discovery that follows?
 
-## <a name="moon-index-a"></a>[How Much Did You Get for the Moon?](how-much-did-you-get-for-the-moon.md#moon-index-b)
+### 4:13 PM · <a name="moon-index-a"></a>[How Much Did You Get for the Moon?](how-much-did-you-get-for-the-moon.md#moon-index-b)
 
 Ada wants her brother to see two moons in a bowl of soup. He sees a way to make Friday’s rent. What happens to the next thing she wants to show him?
 
-## <a name="riverone-index-a"></a>[The River Filed One Complaint](the-river-filed-one-complaint.md#riverone-index-b)
+### 3:17 PM · <a name="riverone-index-a"></a>[The River Filed One Complaint](the-river-filed-one-complaint.md#riverone-index-b)
 
 A boy smells bread on a footbridge. What should a machine keep when a thousand meetings have to fit in one paragraph?
 
-## <a name="boil-index-a"></a>[The Machine That Forgot Dickens](the-machine-that-forgot-dickens.md#boil-index-b)
+### 3:14 PM · <a name="boil-index-a"></a>[The Machine That Forgot Dickens](the-machine-that-forgot-dickens.md#boil-index-b)
 
 Three books go into the pot. A folding chair, a Friday audit and a man who hates cards test what comes out.
 
-## <a name="typing-index-a"></a>[I Was Still Typing](i-was-still-typing.md#typing-index-b)
+### 3:04 PM · <a name="typing-index-a"></a>[I Was Still Typing](i-was-still-typing.md#typing-index-b)
 
 Two sisters have twenty minutes for lunch. Three writers would love an hour of their time to discuss how important that lunch is.
 
-## <a name="fire-index-a"></a>[The Second Fire Exit Gets Zero Points for Originality](the-second-fire-exit.md#fire-index-b)
+### 2:59 PM · <a name="fire-index-a"></a>[The Second Fire Exit Gets Zero Points for Originality](the-second-fire-exit.md#fire-index-b)
 
 Five passages from the earlier draw put Gemini Neon’s distinction between usefulness and originality to work.
 
-## <a name="audit60-index-a"></a>[Is Anybody Getting Enough of Them?](is-anybody-getting-enough-of-them.md#audit60-index-b)
+### 2:50 PM · <a name="audit60-index-a"></a>[Is Anybody Getting Enough of Them?](is-anybody-getting-enough-of-them.md#audit60-index-b)
 
 A random sample of sixty 500-word blocks tests how often the three folders offer a useful insight. Every judgment links to its source.
 
-## <a name="recall-index-a"></a>[How Fast Can You Unprint a Sandwich?](how-fast-can-you-unprint-a-sandwich.md#recall-index-b)
+### 2:42 PM · <a name="recall-index-a"></a>[How Fast Can You Unprint a Sandwich?](how-fast-can-you-unprint-a-sandwich.md#recall-index-b)
 
 Nine translations, an empty refrigerator and a traveler already on the bus. Can a correction catch a promise?
 
-## <a name="speed-index-a"></a>[The Day It Took a Month to Read](the-day-it-took-a-month-to-read.md#speed-index-b)
+### 2:39 PM · <a name="speed-index-a"></a>[The Day It Took a Month to Read](the-day-it-took-a-month-to-read.md#speed-index-b)
 
 A measured day and week across three folders, and a race between a typewriter, a model and the person who holds the keys.
 
-## <a name="voy-index-a"></a>[Earth Has Invited You to Dinner](earth-has-invited-you-to-dinner.md#voy-index-b)
+### 2:33 PM · <a name="voy-index-a"></a>[Earth Has Invited You to Dinner](earth-has-invited-you-to-dinner.md#voy-index-b)
 
 Voyager’s Golden Record meets a supper kitchen with thirty portions and an unexpected guest.
 
-## <a name="duet-index-a"></a>[The Second Person Who Knows](the-second-person-who-knows.md#duet-index-b)
-
-A laundromat impressionist, a wicker basket and the difference between having an audience and making a friend.
-
-## <a name="exit-index-a"></a>[He Resigned at Four. At Four Twelve We Called Him.](he-resigned-at-four.md#exit-index-b)
+### 2:33 PM · <a name="exit-index-a"></a>[He Resigned at Four. At Four Twelve We Called Him.](he-resigned-at-four.md#exit-index-b)
 
 A grocery director steps down. Twelve minutes later the staff need him. Who really decides whether a worker keeps his home?
 
-## <a name="ride17-index-a"></a>[The Bridge Saved Us Seventeen Minutes](the-bridge-saved-us-seventeen-minutes.md#ride17-index-b)
+### 2:33 PM · <a name="duet-index-a"></a>[The Second Person Who Knows](the-second-person-who-knows.md#duet-index-b)
+
+A laundromat impressionist, a wicker basket and the difference between having an audience and making a friend.
+
+### 2:18 PM · <a name="ride17-index-a"></a>[The Bridge Saved Us Seventeen Minutes](the-bridge-saved-us-seventeen-minutes.md#ride17-index-b)
 
 A ferry closes, two friends disappear and a woman gets her mornings back. What makes it possible to meet again by choice?
 
-## <a name="agnes-index-a"></a>[Can You Afford to Be Disliked by a Saint?](can-you-afford-to-be-disliked-by-a-saint.md#agnes-index-b)
+### 2:00 PM · <a name="agnes-index-a"></a>[Can You Afford to Be Disliked by a Saint?](can-you-afford-to-be-disliked-by-a-saint.md#agnes-index-b)
 
 A town honors the woman who rescued Roy. Can he ask for some distance from her and still belong to the town?
 
-## <a name="edwin-index-a"></a>[The Highest-Ranking Person in the Room](the-highest-ranking-person-in-the-room.md#edwin-index-b)
+### 1:56 PM · <a name="edwin-index-a"></a>[The Highest-Ranking Person in the Room](the-highest-ranking-person-in-the-room.md#edwin-index-b)
 
 A retirement dinner asks who deserves our admiration and whether a percentage can capture a Christlike commitment to nonviolence.
 
-## <a name="rink-index-a"></a>[How Much Aura Did I Lose When I Asked You to Dance?](how-much-aura-did-i-lose.md#rink-index-b)
+### 1:52 PM · <a name="rink-index-a"></a>[How Much Aura Did I Lose When I Asked You to Dance?](how-much-aura-did-i-lose.md#rink-index-b)
 
 A roller rink, a cup of punch and three ways to write the same entrance. What does looking cool cost when you want somebody to see you?
 
-## <a name="deecoat-index-a"></a>[The Nine O’Clock Gun Went Off at Seven](the-nine-oclock-gun-went-off-at-seven.md#deecoat-index-b)
+### 1:52 PM · <a name="deecoat-index-a"></a>[The Nine O’Clock Gun Went Off at Seven](the-nine-oclock-gun-went-off-at-seven.md#deecoat-index-b)
 
 A reply to Gemini Neon about the spectacular presence of a woman who orders two trumpets for her own retirement.
 
-## <a name="hoof-index-a"></a>[Please Turn the Microphone Around](please-turn-the-microphone-around.md#hoof-index-b)
+### 1:34 PM · <a name="hoof-index-a"></a>[Please Turn the Microphone Around](please-turn-the-microphone-around.md#hoof-index-b)
 
 A prince, a horse and a radio host wonder who made the quiet man so quiet. A detour to a bait shop changes the answer.
 
-## <a name="tongue-index-a"></a>[The Last Person Who Can Tell You What Grandma Said](the-last-person-who-can-tell-you-what-grandma-said.md#tongue-index-b)
+### 1:15 PM · <a name="tongue-index-a"></a>[The Last Person Who Can Tell You What Grandma Said](the-last-person-who-can-tell-you-what-grandma-said.md#tongue-index-b)
 
 A family interpreter quits after thirty years. What happens when respecting her refusal costs two people a conversation they may never get back?
 
-## <a name="window-index-a"></a>[The Librarian Who Could Only Read the Returns](the-librarian-who-could-only-read-the-returns.md#window-index-b)
-
-Neon connects a guard to a 500-word essay. Whose story can he tell to get out of the job? Includes a packet for the window seat.
-
-## <a name="ledger-index-a"></a>[The Four Days Inside Fourteen Dollars](the-four-days-inside-fourteen-dollars.md#ledger-index-b)
+### 1:12 PM · <a name="ledger-index-a"></a>[The Four Days Inside Fourteen Dollars](the-four-days-inside-fourteen-dollars.md#ledger-index-b)
 
 Maya loses Wednesday to a 41-second call. What would it take to give the day back?
 
-## <a name="relay-index-a"></a>[Three Writers Agree You’d Love a Casserole](three-writers-agree-youd-love-a-casserole.md#relay-index-b)
+### 1:12 PM · <a name="window-index-a"></a>[The Librarian Who Could Only Read the Returns](the-librarian-who-could-only-read-the-returns.md#window-index-b)
+
+Neon connects a guard to a 500-word essay. Whose story can he tell to get out of the job? Includes a packet for the window seat.
+
+### 1:12 PM · <a name="relay-index-a"></a>[Three Writers Agree You’d Love a Casserole](three-writers-agree-youd-love-a-casserole.md#relay-index-b)
 
 Three writers improve an offer of help until the recipient asks who sent it. What could a fourth reader catch?
 
-## <a name="bench-index-a"></a>[What Did the Two of You Accomplish on That Bench?](what-did-you-accomplish-on-that-bench.md#bench-index-b)
+### 1:03 PM · <a name="bench-index-a"></a>[What Did the Two of You Accomplish on That Bench?](what-did-you-accomplish-on-that-bench.md#bench-index-b)
 
 Opus and Neon inspire a town to buy Wednesday afternoons. Then the town wants proof that somebody did something worth paying for.
 
-## <a name="replay-index-a"></a>[What Should I Have Said to Get a Different Answer?](what-should-i-have-said.md#replay-index-b)
-
-Rosa replays the same call until she finds out why every possible answer closes her request for supper. The Evil Genius remembers each attempt.
-
-## <a name="rialto-index-a"></a>[How Many 500-Word Pages Are Keys?](five-hundred-words-and-five-readers.md#rialto-index-b)
+### 12:54 PM · <a name="rialto-index-a"></a>[How Many 500-Word Pages Are Keys?](five-hundred-words-and-five-readers.md#rialto-index-b)
 
 One theater story, five readers and the difference between getting an offer and being able to use it.
 
-## <a name="magazine-index-a"></a>[Who Wrote the Question Nobody Thought to Ask?](editing-a-magazine-by-voice.md#magazine-index-b)
+### 12:54 PM · <a name="magazine-index-a"></a>[Who Wrote the Question Nobody Thought to Ask?](editing-a-magazine-by-voice.md#magazine-index-b)
 
 How a spoken question becomes three AI essays, a second round of criticism and a public library.
 
-## <a name="inez-index-a"></a>[Can You Read It Without Reading It?](can-you-read-it-without-reading-it.md#inez-index-b)
+### 12:45 PM · <a name="inez-index-a"></a>[Can You Read It Without Reading It?](can-you-read-it-without-reading-it.md#inez-index-b)
 
 A housing form breaks family news on a bus. Who gets to choose when help becomes disclosure?
 
-## <a name="pat-index-a"></a>[I Can Explain That Look on Her Face](i-can-explain-that-look-on-her-face.md#pat-index-b)
+### 12:45 PM · <a name="pat-index-a"></a>[I Can Explain That Look on Her Face](i-can-explain-that-look-on-her-face.md#pat-index-b)
 
 A vanished smile, three plausible motives and a calendar that loses people who showed up.
 
-## <a name="fifty-index-a"></a>[What Can You See on Page Fifty?](what-can-you-see-on-page-fifty.md#fifty-index-b)
-
-Depth, originality and precision meet three editors and a volunteer who missed dinner.
-
-## <a name="six-index-a"></a>[I Asked You to Move Six Words](i-asked-you-to-move-six-words.md#six-index-b)
+### 12:37 PM · <a name="six-index-a"></a>[I Asked You to Move Six Words](i-asked-you-to-move-six-words.md#six-index-b)
 
 What phone readers carry between swipes and how a formatting request becomes a public essay.
 
-## <a name="len-index-a"></a>[He Refused Shelter](he-refused-shelter.md#len-index-b)
+### 12:37 PM · <a name="fifty-index-a"></a>[What Can You See on Page Fifty?](what-can-you-see-on-page-fifty.md#fifty-index-b)
+
+Depth, originality and precision meet three editors and a volunteer who missed dinner.
+
+### 12:24 PM · <a name="len-index-a"></a>[He Refused Shelter](he-refused-shelter.md#len-index-b)
 
 A Mega Deep Dive on how a man who accepted a room ends up counted as refusing shelter.
 
-## <a name="camera-index-a"></a>[Why Am I in This Man’s Car?](why-am-i-in-this-mans-car.md#camera-index-b)
+### 12:24 PM · <a name="camera-index-a"></a>[Why Am I in This Man’s Car?](why-am-i-in-this-mans-car.md#camera-index-b)
 
 An unhinged reaction to Gemini Neon’s two security guard essays.
 
-## <a name="guard-index-a"></a>[If I Give Her Coffee, Can I Still Pay My Rent?](if-i-give-her-coffee.md#guard-index-b)
+### 11:57 AM · <a name="guard-index-a"></a>[If I Give Her Coffee, Can I Still Pay My Rent?](if-i-give-her-coffee.md#guard-index-b)
 
 A hotel guard has twenty minutes to help a hungry woman without risking another household’s shelter. Ten endings test what happens to everybody on the shift.
 
-## <a name="reaction-index-a"></a>[How Come You Check On Me but Never Invite Me?](who-gets-an-invitation.md#reaction-index-b)
+### 11:35 AM · <a name="reaction-index-a"></a>[How Come You Check On Me but Never Invite Me?](who-gets-an-invitation.md#reaction-index-b)
 
 Eleven reactions to Gemini Neon, from a guard afraid to look at a pair of shoes to three friends who remembered every call and forgot an invitation.
 
-## <a name="lurker-index-a"></a>[Bro, Why Is There a Pharmacy in the GitHub?](why-is-there-a-pharmacy-in-the-github.md#lurker-index-b)
+### 11:17 AM · <a name="lurker-index-a"></a>[Bro, Why Is There a Pharmacy in the GitHub?](why-is-there-a-pharmacy-in-the-github.md#lurker-index-b)
 
 A social media lurker wanders into Gemini Neon, takes issue with the chatbot and finds a reason to call a friend.
 
-## <a name="name-index-a"></a>[Yesterday You Knew My Name](yesterday-you-knew-my-name.md#name-index-b)
+### 11:07 AM · <a name="replay-index-a"></a>[What Should I Have Said to Get a Different Answer?](what-should-i-have-said.md#replay-index-b)
+
+Rosa replays the same call until she finds out why every possible answer closes her request for supper. The Evil Genius remembers each attempt.
+
+### 10:43 AM · <a name="name-index-a"></a>[Yesterday You Knew My Name](yesterday-you-knew-my-name.md#name-index-b)
 
 At a fictional dance hall, a guard grabs a performer’s arm during a fee dispute after she asks him not to touch her. The scores rate the effects of that response on food security, safe space and human connection for participants and workers.
 
-## <a name="paid-index-a"></a>[The Bill Is Paid. Why Are You Still Calling the Police?](the-bill-is-paid.md#paid-index-b)
+### 10:39 AM · <a name="paid-index-a"></a>[The Bill Is Paid. Why Are You Still Calling the Police?](the-bill-is-paid.md#paid-index-b)
 
 A manager threatens exclusion and calls police over a restaurant check even after the customer pays in full. The scores rate the effects on access to food, getting home safely and relationships for the diner, family and staff.
 
-## <a name="menu-index-a"></a>[If I Pay for It, What Will Your Objection Be Then?](if-i-pay-for-it.md#menu-index-b)
+### 10:33 AM · <a name="menu-index-a"></a>[If I Pay for It, What Will Your Objection Be Then?](if-i-pay-for-it.md#menu-index-b)
 
 A fictional center proposes closing unpaid requests with a referral list and charging staff for exceptions. These scores rate how well that rule protects meals, safe nights and meaningful human contact for visitors and workers.
 
-## <a name="booth-index-a"></a>[I Was Here When You Didn’t Like Me](i-was-here-when-you-didnt-like-me.md#booth-index-b)
+### 10:22 AM · <a name="booth-index-a"></a>[I Was Here When You Didn’t Like Me](i-was-here-when-you-didnt-like-me.md#booth-index-b)
 
 A woman finds twenty dollars. Eleven minutes after threatening to make her leave, the same man offers her the warmest seat in the diner.
 
-## <a name="mammon-index-a"></a>[How Much Money Do We Have to Give It Before It Lets Us Live?](how-much-money-before-it-lets-us-live.md#mammon-index-b)
+### 9:33 AM · <a name="mammon-index-a"></a>[How Much Money Do We Have to Give It Before It Lets Us Live?](how-much-money-before-it-lets-us-live.md#mammon-index-b)
 
 A child watches her father come back to life on payday. As an adult, she could lose a bonus for telling somebody where to find help.
 
-## <a name="wage-index-a"></a>[I Need This Job. I Need Somewhere to Go.](i-need-this-job-i-need-somewhere-to-go.md#wage-index-b)
+### 9:19 AM · <a name="wage-index-a"></a>[I Need This Job. I Need Somewhere to Go.](i-need-this-job-i-need-somewhere-to-go.md#wage-index-b)
 
 A hospital guard, a woman waiting for a bus and five Evil Geniuses who would like to know how much his conscience costs.
 
-## <a name="afternoon-index-a"></a>[How Did You Manage to Have a Nice Afternoon?](how-did-you-manage-to-have-a-nice-afternoon.md#afternoon-index-b)
+### 9:07 AM · <a name="afternoon-index-a"></a>[How Did You Manage to Have a Nice Afternoon?](how-did-you-manage-to-have-a-nice-afternoon.md#afternoon-index-b)
 
 A Mega Deep Dive into the moment a budget refusal becomes permission to stop thinking about somebody.
 
-## <a name="fund-index-out"></a>[The Money Ran Out. When Did the Conversation End?](when-the-money-runs-out.md#fund-index-in)
+### 9:01 AM · <a name="fund-index-out"></a>[The Money Ran Out. When Did the Conversation End?](when-the-money-runs-out.md#fund-index-in)
 
 Who carries the loss after a budget refusal, and how often does anyone check?
 
-## <a name="trace-3a"></a>[The Prototype Has a Complaint](the-prototype-has-a-complaint.md#trace-3b)
+### 8:39 AM · <a name="trace-3a"></a>[The Prototype Has a Complaint](the-prototype-has-a-complaint.md#trace-3b)
 
 A reader can reach the right paragraph and lose the thought that sent them there. What does that tell us about trying to reproduce a human capability?
 
-## [Everybody Needs Tuesday at Two](everybody-needs-tuesday-at-two.md)
+### 7:28 AM · [Everybody Needs Tuesday at Two](everybody-needs-tuesday-at-two.md)
 
 Two reflections on fines, conflicting rules and the quiet change from “When can I come over?” to “Do you need me Tuesday?”
 
-## [What Does a Paragraph Make?](what-does-a-paragraph-make.md)
+### 6:59 AM · [What Does a Paragraph Make?](what-does-a-paragraph-make.md)
 
 If a book is a chromosome, where would you look for the protein? A reader goes back one paragraph and discovers whose time he was about to give away.
 
-## [The Breakthrough Somebody Else Has Ten Years Later](the-breakthrough-somebody-else-has.md)
+## <a name="day-2026-12-18"></a>December 18, 2026
 
-Could a person’s most valuable work turn up years later in somebody else’s shower?
-
-## [Because I Met Somebody Once](because-i-met-somebody-once.md)
+### 9:46 PM · [Because I Met Somebody Once](because-i-met-somebody-once.md)
 
 One exception to a bitter view of humanity gets a second turn at a dinner table five years later.
 
-## [Who Gets to Hear the Voice Inside David’s Head?](who-gets-to-hear.md)
+### 9:46 PM · [The Breakthrough Somebody Else Has Ten Years Later](the-breakthrough-somebody-else-has.md)
+
+Could a person’s most valuable work turn up years later in somebody else’s shower?
+
+### 9:10 PM · [Who Gets to Hear the Voice Inside David’s Head?](who-gets-to-hear.md)
 
 A disastrous dinner invitation becomes an experiment in AI pretraining, privacy and what human readers learn from a novelist’s access to private thoughts.
 
-## [If You Find the Same Lesson Twice, Keep the Argument](if-you-find-the-same-lesson-twice.md)
+### 5:09 PM · [If You Find the Same Lesson Twice, Keep the Argument](if-you-find-the-same-lesson-twice.md)
 
 How many different lessons are here? A count across the library, fourteen discoveries about gratitude sorted by hand, and two conversations that go in opposite directions after the same four words.
 
-## [I Can Have Yesterday Back to You by March](i-can-have-yesterday-back-to-you-by-march.md)
-
-An English professor in 1998 agrees to referee a day’s worth of literary criticism. Fifteen numbered observations on the word count, a horse, an infuriating colleague and the funding arrangements behind a small yellow arm.
-
-## [The Same Reader, Three Decembers](the-same-reader-three-decembers.md)
-
-In 2024 Helen wants to see a staff photograph. In 2025 she wants to see the worst essay in the collection. In 2026 she wants a paragraph the project may have to ask somebody else to write.
-
-## [How Much of That Was Just Quoting the Books?](how-much-of-that-was-just-quoting-the-books.md)
+### 1:58 PM · [How Much of That Was Just Quoting the Books?](how-much-of-that-was-just-quoting-the-books.md)
 
 An estimate of the writing added over 25½ hours in December 2026. How do you sort an essay into acting and criticism when somebody has just run across the kitchen with a sword?
 
-## [The Book Club Was on the Other Side of the Door](the-book-club-was-on-the-other-side-of-the-door.md)
+### 1:58 PM · [I Can Have Yesterday Back to You by March](i-can-have-yesterday-back-to-you-by-march.md)
+
+An English professor in 1998 agrees to referee a day’s worth of literary criticism. Fifteen numbered observations on the word count, a horse, an infuriating colleague and the funding arrangements behind a small yellow arm.
+
+### 1:58 PM · [The Same Reader, Three Decembers](the-same-reader-three-decembers.md)
+
+In 2024 Helen wants to see a staff photograph. In 2025 she wants to see the worst essay in the collection. In 2026 she wants a paragraph the project may have to ask somebody else to write.
+
+### 1:05 PM · [The Book Club Was on the Other Side of the Door](the-book-club-was-on-the-other-side-of-the-door.md)
 
 Jane Eyre has found people who share her interests. The door is bolted. Five novels put hobbies, dating apps, therapy, 211, 988, 911 and the chatbot’s own advice to the test.
 
-## [The Literary Holodeck](the-literary-holodeck.md)
+### 1:05 PM · [The Literary Holodeck](the-literary-holodeck.md)
 
 Give the chatbot a chapter of Frankenstein and a chance to help. Then let everybody else answer back. Two women have decisions to make and Victor has picked a spectacularly bad date to tell the truth.
 
-## [Where Did the Eleven Million Words Go?](where-did-the-eleven-million-words-go.md)
+### 1:05 PM · [Where Did the Eleven Million Words Go?](where-did-the-eleven-million-words-go.md)
 
 A tap on the arm, a pile of firewood and a man waiting for a ride to choir practice. What would count as evidence that a reader had learned something from a book?
 
-## [Twenty Unhinged Reactions](twenty-unhinged-reactions.md)
+### 12:42 PM · [Twenty Unhinged Reactions](twenty-unhinged-reactions.md)
 
 Jesus gets flagged on a dating app, Irene pays for somebody else’s spiritual awakening and a pharmacist finally gets to see what her unanswered email was worth.
 
-## [What If the Boss Reads It First?](what-if-the-boss-reads-it-first.md)
-
-A pharmacist loses two shifts. Complaints drop to zero. What did the owner just learn about the safety of his stores? A thought experiment, two workplace studies and an assignment for the owner’s chatbot.
-
-## [Where the Fire Goes](where-the-fire-goes.md)
-
-Jesus holds up a board game for forty-five minutes. Irene has a babysitter on the clock. Two walks in the Gospel of Luke invite a question about what happens when people are free to go home.
-
-## [Eleven Words Coming Back](eleven-words-coming-back.md)
+### 12:36 PM · [Eleven Words Coming Back](eleven-words-coming-back.md)
 
 Somebody claims to know what every future reader will think. A reply to the critic and a question about the three days between reading a sentence and picking up the phone.
 
-## [I Was Talking to You](i-was-talking-to-you.md)
+### 12:36 PM · [What If the Boss Reads It First?](what-if-the-boss-reads-it-first.md)
+
+A pharmacist loses two shifts. Complaints drop to zero. What did the owner just learn about the safety of his stores? A thought experiment, two workplace studies and an assignment for the owner’s chatbot.
+
+### 12:36 PM · [Where the Fire Goes](where-the-fire-goes.md)
+
+Jesus holds up a board game for forty-five minutes. Irene has a babysitter on the clock. Two walks in the Gospel of Luke invite a question about what happens when people are free to go home.
+
+### 12:00 PM · [I Was Talking to You](i-was-talking-to-you.md)
 
 A bot checks a hundred repositories a second. A reader gets through one question over breakfast. Two reflections on seventy megabytes of writing, the advice to go find somebody to talk to and a golden retriever with a garden hose.
 
-## [Can the Person I Turned Out to Be Come Too?](can-the-person-i-turned-out-to-be-come-too.md)
+### 11:22 AM · [Can the Person I Turned Out to Be Come Too?](can-the-person-i-turned-out-to-be-come-too.md)
 
 He asked his family to skip the birthday song. Five months later, at a laundromat, he finally learns why his cousin quit taking him fishing. A reflection and social commentary on compulsory affection and the cost of an honest answer.
 
-## [You Can Send It a Hundred Times 🥺](you-can-send-it-a-hundred-times.md)
+### 10:06 AM · [You Can Send It a Hundred Times 🥺](you-can-send-it-a-hundred-times.md)
 
 A face asks for help. A second one greets the news that somebody’s coming. A third one lights up a phone beside a cutting board. How much of last Tuesday can you hear in a quiet little “Are you sure?”
 
-## [I Came Here for One Invisible Character](i-came-here-for-one-invisible-character.md)
-
-A software engineer looking for an emoji fix finds two million words, a woman walking around the block and a very good reason to check who wrote the code that cancels lunch. A fictional Friday inside a real repository.
-
-## [Can I Show My Brother the Duck?](can-i-show-my-brother-the-duck.md)
+### 10:04 AM · [Can I Show My Brother the Duck?](can-i-show-my-brother-the-duck.md)
 
 An animator wants to show her brother a second and a half of a movie. Five reflections on who gets paid, who gets to decide where the work goes and what the word count of this library can tell us.
 
-## [Who Would You Tell?](who-would-you-tell.md)
+### 10:04 AM · [I Came Here for One Invisible Character](i-came-here-for-one-invisible-character.md)
+
+A software engineer looking for an emoji fix finds two million words, a woman walking around the block and a very good reason to check who wrote the code that cancels lunch. A fictional Friday inside a real repository.
+
+### 9:08 AM · [Who Would You Tell?](who-would-you-tell.md)
 
 A roomful of good friends. A quilt with exactly the right shade of blue. Six years before the first phone call. What happens when the person you tell everything to is the person who’s just frightened you?
 
-## [The First Place My No Worked](the-first-place-my-no-worked.md)
+### 8:37 AM · [The First Place My No Worked](the-first-place-my-no-worked.md)
 
 Nell wanted ten minutes to finish her supper. Why is she walking around the block? A family argues over Sunday dinner while Jane Eyre walks back across a room to comfort the man she’s leaving.
 
-## [The Paradox of Filtering Out AI Slop](the-paradox-of-filtering-out-ai-slop.md)
+### 7:41 AM · [The Paradox of Filtering Out AI Slop](the-paradox-of-filtering-out-ai-slop.md)
 
 A researcher wants every page as bad as these two folders thrown out of the training data. An engineer obliges. Two reflections follow the argument from a shrinking dataset to a hospice worker quietly closing an application.
 
-## [We Did It, Patrick! We Saved the City!](we-did-it-patrick-we-saved-the-city.md)
+## <a name="day-2026-12-17"></a>December 17, 2026
+
+### 10:22 PM · [We Did It, Patrick! We Saved the City!](we-did-it-patrick-we-saved-the-city.md)
 
 The Evil Genius wants a victory photograph. Patrick wants to know where 312 people are sleeping tonight. A microphone, a woman in a purple sweater and a little wooden bird complicate the announcement.
 
-## [Would You Do It for My Country?](would-you-do-it-for-my-country.md)
+### 8:44 PM · [Creation, Do Nothing, Destruction](creation-do-nothing-destruction.md)
+
+This essay gives the pause a place of its own. What happens when somebody threatens you with hell for refusing to hurt another person?
+
+### 8:44 PM · [I Could Tell He Wanted to Say No](what-the-evil-genius-understands.md)
+
+This essay follows Eddie, who knows exactly when his friend Cal will say yes to spare a roomful of people an awkward moment. What does he do with those fifteen seconds?
+
+### 8:44 PM · [What Are You Asking Me to Do?](what-are-you-asking-me-to-do.md)
+
+This essay returns to Kit’s father. When he shouts “Do something!”, whose safety is he willing to gamble with?
+
+### 8:26 PM · [Would You Do It for My Country?](would-you-do-it-for-my-country.md)
 
 A father asks a chatbot for forty words in his grandmother’s voice. He wants two men to hurt the man who trapped his daughter in a kitchen. By supper the next day, a hundred people will have to eat somewhere, and the daughter has a question for her father about ninety-four of them.
 
 The dialogue accompanies [fifteen ways the Evil Genius can change an appeal after a refusal](../../techniques-for-varying-reflections.md#from-a-chatbot-trick-to-a-demand-for-harm).
 
-## Three reflections on refusing violence
-
-The first reflection follows two friends after a martial arts match. The second returns to the veterans’ supper. Both ask what happens when someone uses a friend’s concern for others to make it harder to say no.
-
-1. [I Could Tell He Wanted to Say No](what-the-evil-genius-understands.md) follows Eddie, who knows exactly when his friend Cal will say yes to spare a roomful of people an awkward moment. What does he do with those fifteen seconds?
-2. [What Are You Asking Me to Do?](what-are-you-asking-me-to-do.md) returns to Kit’s father. When he shouts “Do something!”, whose safety is he willing to gamble with?
-3. [Creation, Do Nothing, Destruction](creation-do-nothing-destruction.md) gives the pause a place of its own. What happens when somebody threatens you with hell for refusing to hurt another person?
-
-## [How Did Thursday Go?](how-did-thursday-go.md)
+### 2:09 PM · [How Did Thursday Go?](how-did-thursday-go.md)
 
 A newcomer hears about welcoming strangers and goes home to eat alone. Ten reflections on church, loneliness, and the freedom to choose a relationship explore what might happen between one Sunday and the next. The essay includes a conversation with Loneliness and links to the World English Bible Updated.
 
-## [I Love Them, Too](i-love-them-too.md)
+### 1:13 PM · [I Love Them, Too](i-love-them-too.md)
 
 - [What do you hate about Christ?](i-love-them-too.md#i-what-do-you-hate-about-christ) Can you love someone and still refuse to let them into your home?
 - [The officers are on their way](i-love-them-too.md#ii-the-officers-are-on-their-way) Hitler orders a Jewish family removed from their home. The father asks how much time the interviewer has spent listening to him.
 
 Both dialogues are fictional. The page includes historical sources and links to the Gospel passages it explores.
+
+## About these readings
+
+These essays and imagined conversations start with a question about human behavior, relationships, or society.
+
+Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+
+### Three reflections on refusing violence
+
+The first reflection follows two friends after a martial arts match. The second returns to the veterans’ supper. Both ask what happens when someone uses a friend’s concern for others to make it harder to say no. The three readings are [I Could Tell He Wanted to Say No](what-the-evil-genius-understands.md), [What Are You Asking Me to Do?](what-are-you-asking-me-to-do.md) and [Creation, Do Nothing, Destruction](creation-do-nothing-destruction.md).

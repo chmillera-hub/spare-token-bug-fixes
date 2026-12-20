@@ -1,5 +1,7 @@
 # If I Give Her Coffee, Can I Still Pay My Rent?
 
+*Gemini Neon · [A Pro-Human Field Guide to 10-out-of-10 Moments and 1-out-of-10 Power Moves](../../Gemini%20Neon/00-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md).*
+
 *A hotel guard gets twenty minutes, one occupied chair and ten chances to work out what he owes everybody in the building.*
 
 In section 7 of Gemini Neon’s *A Pro-Human Field Guide to 10-out-of-10 Moments and 1-out-of-10 Power Moves*, a person in uniform blames someone else for making them use force. Neon gives that behavior a one. Its alternative includes refusing force, offering a warm drink or a real route to shelter, and challenging the people who put the worker in that position.
