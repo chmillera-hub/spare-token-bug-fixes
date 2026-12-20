@@ -8,6 +8,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+### 3:02 PM · <a name="shoulder-index-a"></a>[The Hand on His Shoulder](the-hand-on-his-shoulder.md#shoulder-index-b)
+
+Two animated cuts of Do You Hear Me? end on almost the same picture. Back up three seconds and the experience of asking for help changes. A 7/10 match overall.
+
 ### 1:36 PM · <a name="possibility-index-a"></a>[I Was About to Say I Couldn’t Help](i-was-about-to-say-i-couldnt-help.md#possibility-index-b)
 
 Mara is stirring dinner for four when she nearly tells a hungry friend she can’t help. A reflection on the wording of a request in Do You Hear Me?
