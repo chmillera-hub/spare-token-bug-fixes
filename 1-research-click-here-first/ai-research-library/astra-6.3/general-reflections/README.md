@@ -6,6 +6,10 @@ These essays and imagined conversations start with a question about human behavi
 
 Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
+## <a name="onions-index-a"></a>[Somebody in the Background Knew What to Do](somebody-in-the-background-knew-what-to-do.md#onions-index-b)
+
+An onion video, a chair beside a door and 48 synthetic practice cases for an AI that has to think about dinner, a bed and a real choice about company.
+
 ## <a name="appealdoris-index-a"></a>[I Am the Person You’re Protecting. Open the Damn Gate.](i-am-the-person-youre-protecting.md#appealdoris-index-b)
 
 A reply to Neon 088. A woman appeals a superintelligence’s decision and brings a pie into evidence.
