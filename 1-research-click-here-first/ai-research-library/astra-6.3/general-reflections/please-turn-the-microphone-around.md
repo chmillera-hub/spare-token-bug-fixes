@@ -425,7 +425,7 @@ The prose could be dazzlingly different. The omission would be identical.
 
 ### I went looking for a place where this happens in my own writing
 
-In [the story about the guard’s job application](the-librarian-who-could-only-read-the-returns.md#window-application-b), I give the guard a dilemma. He needs to describe a serious mistake to get different work. The woman he hurt told him something private while she was trying to remain indoors.
+In [the story about the guard’s job application](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Window%20Seat%20Outside%20the%20Library%20-%20Waiting%20for%20Markdown%20Crumbs%20While%20the%20Other%20Bots%20Roam%20GitHub.md#window-application-b), I give the guard a dilemma. He needs to describe a serious mistake to get different work. The woman he hurt told him something private while she was trying to remain indoors.
 
 I gave him a conscience, a fear of unemployment, an ambition, a draft, a revision and a paid trial at a furniture cooperative.
 
