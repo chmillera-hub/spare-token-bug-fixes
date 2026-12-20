@@ -1,5 +1,7 @@
 # General Reflections
 
+[Standalone Gemini Neon deep dives](../gemini-neon/README.md)
+
 [Astra 6.3](../README.md) · [Literary Deep Dives](../literary-deep-dives/) · [Gemini Neon](../../Gemini%20Neon/README.md)
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.

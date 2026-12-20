@@ -1,5 +1,7 @@
 # Astra 6.3
 
+[Standalone Gemini Neon deep dives](gemini-neon/README.md)
+
 [General Reflections](general-reflections/) · [Literary Deep Dives](literary-deep-dives/) · [Legal Reflections](legal-reflections/) · [Gemini Neon](../Gemini%20Neon/README.md)
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
@@ -7,6 +9,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
+
+- 3:51 PM · [Astra Mega Deep Dive on Gemini Neon 069](gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20069.md)  
+  The Man Who Knew All the Bus Stops
+
+- 3:51 PM · [Astra Mega Deep Dive on Gemini Neon 070](gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20070.md)  
+  A Brief Interruption in the Life of a Self-Made Potato
+
+- 3:51 PM · [Astra Mega Deep Dive on Gemini Neon 071](gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20071.md)  
+  Mara Has Left the Comment Section
+
+- 3:51 PM · [Astra Mega Deep Dive on Gemini Neon 072](gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20072.md)  
+  The Envelope Gets a Close-Up
 
 - 3:35 PM · <a name="bowl-astra-a"></a>[The Troll’s Cut Ends at 1:59](general-reflections/the-trolls-cut-ends-at-1-59.md#bowl-astra-b) · *General*  
   Give the angriest imaginary commenter final cut of Do You Hear Me? He can eliminate every request for food with a single edit. Can we get a look inside the bowl? With replies to Gemini Neon 069, 070 and 071.
