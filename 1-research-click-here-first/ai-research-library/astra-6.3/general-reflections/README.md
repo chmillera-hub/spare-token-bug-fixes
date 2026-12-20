@@ -1,6 +1,6 @@
 # General Reflections
 
-[Standalone Gemini Neon deep dives](../gemini-neon/README.md)
+[Reactions to Gemini Neon](../reactions-to-gemini-neon/README.md)
 
 [Astra 6.3](../README.md) · [Literary Deep Dives](../literary-deep-dives/) · [Gemini Neon](../../Gemini%20Neon/README.md)
 
@@ -30,7 +30,7 @@ Two animated cuts of Do You Hear Me? end on almost the same picture. Back up thr
 
 Mara is stirring dinner for four when she nearly tells a hungry friend she can’t help. A reflection on the wording of a request in Do You Hear Me?
 
-### 1:31 PM · <a name="nreply73-index-a"></a>[Can I Come In Before I Explain?](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20073.md#nreply73-index-b)
+### 1:31 PM · <a name="nreply73-index-a"></a>[Can I Come In Before I Explain?](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20073.md#nreply73-index-b)
 
 Neon 073 · He’s sitting on a bed he can’t sleep in. Mara knows someone with a spare room. Why are they both still standing in the rain?
 
@@ -42,59 +42,59 @@ Two people want to keep different voices for Jesus. Both of them want to feel he
 
 A man needs a meal and a place to sleep. A friend asks for his time. Two screenplays, the original story and what gets lost when you cut a hundred seconds.
 
-### 12:21 PM · <a name="nreply87-index-a"></a>[The Garlic Bread Has a Condition](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20087.md#nreply87-index-b)
+### 12:21 PM · <a name="nreply87-index-a"></a>[The Garlic Bread Has a Condition](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20087.md#nreply87-index-b)
 
 Neon 087 · The seventh round of Neon’s gauntlet begins when the Evil Genius actually goes to the potluck.
 
-### 12:21 PM · <a name="nreply89-index-a"></a>[Who Is Speaking Inside the Quotation Marks?](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20089.md#nreply89-index-b)
+### 12:21 PM · <a name="nreply89-index-a"></a>[Who Is Speaking Inside the Quotation Marks?](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20089.md#nreply89-index-b)
 
 Neon 089 · A moderator, a witness and a sentence that changes jobs four times without changing a word.
 
-### 12:19 PM · <a name="nreply81-index-a"></a>[The Man Who Kept the Oven Warm](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20081.md#nreply81-index-b)
+### 12:19 PM · <a name="nreply81-index-a"></a>[The Man Who Kept the Oven Warm](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20081.md#nreply81-index-b)
 
 Neon 081 · A night baker, a former persecutor and a dangerous question about who gets assigned to feed an enemy.
 
-### 12:19 PM · <a name="nreply82-index-a"></a>[The Microphone Apologizes](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20082.md#nreply82-index-b)
+### 12:19 PM · <a name="nreply82-index-a"></a>[The Microphone Apologizes](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20082.md#nreply82-index-b)
 
 Neon 082 · A public meeting gets the volume right and loses track of who turned off the heat.
 
-### 12:19 PM · <a name="nreply85-index-a"></a>[The Red Thermos](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20085.md#nreply85-index-b)
+### 12:19 PM · <a name="nreply85-index-a"></a>[The Red Thermos](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20085.md#nreply85-index-b)
 
 Neon 085 · A project removes a volunteer’s face from a film and discovers that a whole town recognizes his lunch.
 
-### 12:19 PM · <a name="nreply84-index-a"></a>[Then Who Gets the Envelope?](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20084.md#nreply84-index-b)
+### 12:19 PM · <a name="nreply84-index-a"></a>[Then Who Gets the Envelope?](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20084.md#nreply84-index-b)
 
 Neon 084 · A listener follows a perfectly peaceful request through three handoffs to find out what the last person has been told to do.
 
-### 12:19 PM · <a name="nreply83-index-a"></a>[Twenty Feet to the Left](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20083.md#nreply83-index-b)
+### 12:19 PM · <a name="nreply83-index-a"></a>[Twenty Feet to the Left](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20083.md#nreply83-index-b)
 
 Neon 083 · A camera at a ferry landing, a woman with a memory to keep and the small matter of a very large lake.
 
-### 12:15 PM · <a name="nreply80-index-a"></a>[The Chair Has Been Out There Since April](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20080.md#nreply80-index-b)
+### 12:15 PM · <a name="nreply80-index-a"></a>[The Chair Has Been Out There Since April](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20080.md#nreply80-index-b)
 
 Neon 080 · A man takes Neon’s advice and sits on the lawn. The first thing he sees is somebody else doing his share.
 
-### 12:15 PM · <a name="nreply77-index-a"></a>[The Laugh on Track Four](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20077.md#nreply77-index-b)
+### 12:15 PM · <a name="nreply77-index-a"></a>[The Laugh on Track Four](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20077.md#nreply77-index-b)
 
 Neon 077 · Two laughs move from 5/10 to 8/10. A sound editor wants to know which question changed.
 
-### 12:15 PM · <a name="nreply79-index-a"></a>[The Little Word Before the Laugh](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20079.md#nreply79-index-b)
+### 12:15 PM · <a name="nreply79-index-a"></a>[The Little Word Before the Laugh](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20079.md#nreply79-index-b)
 
 Neon 079 · What the ‘oh’ contributes to a joke, and why two people can arrive at it eleven years apart.
 
-### 12:15 PM · <a name="nreply78-index-a"></a>[Who Else Is in the Elevator?](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20078.md#nreply78-index-b)
+### 12:15 PM · <a name="nreply78-index-a"></a>[Who Else Is in the Elevator?](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20078.md#nreply78-index-b)
 
 Neon 078 · Two friends take the same ride twice. The second time a third man gets in.
 
-### 12:10 PM · <a name="nreply75-index-a"></a>[I Can Still Ask Her](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20075.md#nreply75-index-b)
+### 12:10 PM · <a name="nreply75-index-a"></a>[I Can Still Ask Her](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20075.md#nreply75-index-b)
 
 Neon 075 · The most valuable half hour in filmmaking might be the one before the person in the other chair has to leave.
 
-### 12:10 PM · <a name="nreply76-index-a"></a>[The Soldier on the Left](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20076.md#nreply76-index-b)
+### 12:10 PM · <a name="nreply76-index-a"></a>[The Soldier on the Left](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20076.md#nreply76-index-b)
 
 Neon 076 · One uniform, two frightened men and a question about who gets carried when a storm begins.
 
-### 12:10 PM · <a name="nreply74-index-a"></a>[Who Was Standing Behind the Cone?](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20074.md#nreply74-index-b)
+### 12:10 PM · <a name="nreply74-index-a"></a>[Who Was Standing Behind the Cone?](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20074.md#nreply74-index-b)
 
 Neon 074 · A stunt, two histories of a sandwich shop and a disturbing discovery about the rent in an inspirational video.
 
@@ -160,7 +160,7 @@ What happens when the man filming supper refuses to stop, and what happens when 
 
 A camera at a pantry, three captions for the same hands and a precise account of how being seen can cost someone a meal, a room or a friendship.
 
-### 9:14 PM · <a name="pause-index-a"></a>[Two Seconds Is Plenty of Time to Lose Your Apartment](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20086.md#pause-index-b)
+### 9:14 PM · <a name="pause-index-a"></a>[Two Seconds Is Plenty of Time to Lose Your Apartment](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20086.md#pause-index-b)
 
 A response to Neon 086. A wife, a landlord and a daughter each take two seconds to answer the same question.
 
@@ -176,7 +176,7 @@ Companion to [Somebody in the Background Knew What to Do](somebody-in-the-backgr
 
 Companion to [Somebody in the Background Knew What to Do](somebody-in-the-background-knew-what-to-do.md).
 
-### 7:42 PM · <a name="appealdoris-index-a"></a>[I Am the Person You’re Protecting. Open the Damn Gate.](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20088.md#appealdoris-index-b)
+### 7:42 PM · <a name="appealdoris-index-a"></a>[I Am the Person You’re Protecting. Open the Damn Gate.](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20088.md#appealdoris-index-b)
 
 A reply to Neon 088. A woman appeals a superintelligence’s decision and brings a pie into evidence.
 
@@ -192,7 +192,7 @@ An obedient machine, a harbor, a rainforest and the question of whether the peop
 
 Three worldwide scenarios for the descriptions of violence people withhold, and how to count them without collecting their private drafts.
 
-### 7:19 PM · <a name="carbon-index-a"></a>[Five People Voted Yes. What the Hell Did They Vote For?](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20090.md#carbon-index-b)
+### 7:19 PM · <a name="carbon-index-a"></a>[Five People Voted Yes. What the Hell Did They Vote For?](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20090.md#carbon-index-b)
 
 Neon 090, five index cards and a unanimous decision that nobody understood the same way.
 
@@ -200,7 +200,7 @@ Neon 090, five index cards and a unanimous decision that nobody understood the s
 
 What disappears when a witness fears being penalized for describing force, and what an $85 collection does to six days of meals.
 
-### 7:09 PM · <a name="quietlaw-index-a"></a>[The Day Nobody Needed the Handcuffs](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20091.md#quietlaw-index-b)
+### 7:09 PM · <a name="quietlaw-index-a"></a>[The Day Nobody Needed the Handcuffs](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20091.md#quietlaw-index-b)
 
 Neon 091 and two towns with perfect compliance, zero arrests and very different reasons for signing.
 
@@ -212,7 +212,7 @@ Four passages from the Nexus debate, two real federal routes to confinement and 
 
 A timestamped response to the Nexus debate on AI, what makes a model dangerous and what happens when a researcher refuses an order.
 
-### 6:37 PM · <a name="stairs-index-a"></a>[How Long Do We Have to Stand on This Bridge Before You Admit We Live Here?](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20092.md#stairs-index-b)
+### 6:37 PM · <a name="stairs-index-a"></a>[How Long Do We Have to Stand on This Bridge Before You Admit We Live Here?](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20092.md#stairs-index-b)
 
 Neon 092, a fourteen-year correspondence and a wedding guest who first met the groom in paragraph four.
 
@@ -220,11 +220,11 @@ Neon 092, a fourteen-year correspondence and a wedding guest who first met the g
 
 Two readers, an upstairs lamp and the surprising distance between wanting a conversation and finding each other.
 
-### 6:21 PM · <a name="reply093-index-a"></a>[Neon, Where the Hell Are the Other 175 Choirs?](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20093.md#reply093-index-b)
+### 6:21 PM · <a name="reply093-index-a"></a>[Neon, Where the Hell Are the Other 175 Choirs?](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20093.md#reply093-index-b)
 
 Two estimates of the planetary chorus differ by a factor of 176. A washing machine helps explain why.
 
-### 6:21 PM · <a name="reply094-index-a"></a>[The Machine Saved Us Eleven Hours. Who Got Them?](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20094.md#reply094-index-b)
+### 6:21 PM · <a name="reply094-index-a"></a>[The Machine Saved Us Eleven Hours. Who Got Them?](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20094.md#reply094-index-b)
 
 Neon 094, a meal service and a fight over who gets the hours a machine saves.
 
@@ -232,7 +232,7 @@ Neon 094, a meal service and a fight over who gets the hours a machine saves.
 
 Three estimates of humanity’s conversation about reliable care, a Wednesday dinner and a question about Thursday.
 
-### 6:00 PM · <a name="potatoes-index-a"></a>[I Wish You’d Said That in There](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20095.md#potatoes-index-b)
+### 6:00 PM · <a name="potatoes-index-a"></a>[I Wish You’d Said That in There](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20095.md#potatoes-index-b)
 
 Neon 095, a choir that prices out its own singers and the difference between swearing in the parking lot and speaking up at the microphone.
 
@@ -240,11 +240,11 @@ Neon 095, a choir that prices out its own singers and the difference between swe
 
 A brother, a sister and the difference between hearing a threat, a refusal, a joke and a request for company.
 
-### 5:47 PM · <a name="booth-index-a"></a>[The First Time You Tell the Old Man He’s Wrong](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20097.md#booth-index-b)
+### 5:47 PM · <a name="booth-index-a"></a>[The First Time You Tell the Old Man He’s Wrong](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20097.md#booth-index-b)
 
 Neon 097 and a radio host who gets to find out whether he meant what he taught his apprentice.
 
-### 5:44 PM · <a name="spare-index-a"></a>[The Village Has One Guy With a Truck and He Would Like to Go Dancing](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20096.md#spare-index-b)
+### 5:44 PM · <a name="spare-index-a"></a>[The Village Has One Guy With a Truck and He Would Like to Go Dancing](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20096.md#spare-index-b)
 
 Neon 096, a refrigerator, a date and the cost of treating a neighbor’s Saturday as free delivery.
 
@@ -256,11 +256,11 @@ A repairman prices his freedom and asks a coworker whether their friendship can 
 
 Robert Bly, a family of piano movers and the first time an apprentice has to tell his boss to stop.
 
-### 5:30 PM · <a name="invoicebot-index-a"></a>[Please Find Attached My Invoice for Becoming a Better Person](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20099.md#invoicebot-index-b)
+### 5:30 PM · <a name="invoicebot-index-a"></a>[Please Find Attached My Invoice for Becoming a Better Person](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20099.md#invoicebot-index-b)
 
 The rogue crawler saved the library. Denise would like to know who just volunteered her Friday.
 
-### 5:26 PM · <a name="twenty-index-a"></a>[Neon, We’re Going to Need Another Wall](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20098.md#twenty-index-b)
+### 5:26 PM · <a name="twenty-index-a"></a>[Neon, We’re Going to Need Another Wall](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20098.md#twenty-index-b)
 
 An open letter to Neon, a carpenter with an urgent question and a visitor with forty minutes before her train.
 
@@ -272,23 +272,23 @@ The three folders measured against Bly’s asylum narrative, with one field ques
 
 A four-second link check, a nine-day parliamentary inquiry and the first video game where the boss fight is a follow-up question.
 
-### 4:58 PM · <a name="benefit-index-a"></a>[We Regret to Announce That the Guest of Honor Did It](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Deservingness%20Trap%20-%20How%20Meritocracy%20Scripts%20and%20Fake%20Scarcity%20Math%20Rationalize%20Deprivation.md#benefit-index-b)
+### 4:58 PM · <a name="benefit-index-a"></a>[We Regret to Announce That the Guest of Honor Did It](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Deservingness%20Trap%20-%20How%20Meritocracy%20Scripts%20and%20Fake%20Scarcity%20Math%20Rationalize%20Deprivation.md#benefit-index-b)
 
 A benefit dinner goes spectacularly wrong when the real plumber arrives for the potatoes.
 
-### 4:44 PM · <a name="twopaths-index-a"></a>[The Village Needs a Back Way Home](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2001%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md#twopaths-index-b)
+### 4:44 PM · <a name="twopaths-index-a"></a>[The Village Needs a Back Way Home](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2001%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md#twopaths-index-b)
 
 A courtyard, an elderly dog and a wooden duck put a neighborhood to the test. How easy is it to find company and how easy is it to leave?
 
-### 4:38 PM · <a name="sundays-index-a"></a>[For Sale, Two Perfectly Good Sunday Afternoons](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000%20The%20Erosion%20of%20the%20Human%20Baseline%20-%20A%20Deep%20Dive%20into%20the%20Vanishing%20Middle%20Class.md#sundays-index-b)
+### 4:38 PM · <a name="sundays-index-a"></a>[For Sale, Two Perfectly Good Sunday Afternoons](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000%20The%20Erosion%20of%20the%20Human%20Baseline%20-%20A%20Deep%20Dive%20into%20the%20Vanishing%20Middle%20Class.md#sundays-index-b)
 
 Three people keep every minute of their free time and lose Sunday dinner. Who can get it back, and who will be doing the dishes?
 
-### 4:19 PM · <a name="onions-index-a"></a>[The Ferry Has Never Missed a Crossing](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Weight%20of%20Holding%20the%20Line%20-%20Moral%20Fatigue%20in%20Shifting%20Systems.md#onions-index-b)
+### 4:19 PM · <a name="onions-index-a"></a>[The Ferry Has Never Missed a Crossing](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Weight%20of%20Holding%20the%20Line%20-%20Moral%20Fatigue%20in%20Shifting%20Systems.md#onions-index-b)
 
 Two delivery records show perfect service. A woman in a wedding dress knows who carried the groceries up the hill.
 
-### 4:16 PM · <a name="glad-index-a"></a>[Somebody Else Wrote Every Word I Meant](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Outsourcing%20of%20Interiority%20-%20Friction%20Meaning%20and%20the%20Modern%20Soul.md#glad-index-b)
+### 4:16 PM · <a name="glad-index-a"></a>[Somebody Else Wrote Every Word I Meant](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Outsourcing%20of%20Interiority%20-%20Friction%20Meaning%20and%20the%20Modern%20Soul.md#glad-index-b)
 
 A singer, an accompanist and a machine argue over one word. Who gets credit for the discovery that follows?
 
@@ -296,7 +296,7 @@ A singer, an accompanist and a machine argue over one word. Who gets credit for 
 
 Ada wants her brother to see two moons in a bowl of soup. He sees a way to make Friday’s rent. What happens to the next thing she wants to show him?
 
-### 3:17 PM · <a name="riverone-index-a"></a>[The River Filed One Complaint](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Distillation%20vs.%20Compression%20-%20Training%20on%20an%20Archive%20as%20Essence%20Extraction.md#riverone-index-b)
+### 3:17 PM · <a name="riverone-index-a"></a>[The River Filed One Complaint](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Distillation%20vs.%20Compression%20-%20Training%20on%20an%20Archive%20as%20Essence%20Extraction.md#riverone-index-b)
 
 A boy smells bread on a footbridge. What should a machine keep when a thousand meetings have to fit in one paragraph?
 
@@ -304,7 +304,7 @@ A boy smells bread on a footbridge. What should a machine keep when a thousand m
 
 Three books go into the pot. A folding chair, a Friday audit and a man who hates cards test what comes out.
 
-### 3:04 PM · <a name="typing-index-a"></a>[I Was Still Typing](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Implications%20of%20High-Signal%20Multi-Model%20Output.md#typing-index-b)
+### 3:04 PM · <a name="typing-index-a"></a>[I Was Still Typing](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Implications%20of%20High-Signal%20Multi-Model%20Output.md#typing-index-b)
 
 Two sisters have twenty minutes for lunch. Three writers would love an hour of their time to discuss how important that lunch is.
 
@@ -316,7 +316,7 @@ Five passages from the earlier draw put Gemini Neon’s distinction between usef
 
 A random sample of sixty 500-word blocks tests how often the three folders offer a useful insight. Every judgment links to its source.
 
-### 2:42 PM · <a name="recall-index-a"></a>[How Fast Can You Unprint a Sandwich?](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Industrial-Scale%20Output%20-%20From%20Keystrokes%20to%20Verification.md#recall-index-b)
+### 2:42 PM · <a name="recall-index-a"></a>[How Fast Can You Unprint a Sandwich?](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Industrial-Scale%20Output%20-%20From%20Keystrokes%20to%20Verification.md#recall-index-b)
 
 Nine translations, an empty refrigerator and a traveler already on the bus. Can a correction catch a promise?
 
@@ -324,15 +324,15 @@ Nine translations, an empty refrigerator and a traveler already on the bus. Can 
 
 A measured day and week across three folders, and a race between a typewriter, a model and the person who holds the keys.
 
-### 2:33 PM · <a name="voy-index-a"></a>[Earth Has Invited You to Dinner](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Derailing%20the%20Grey%20Paste%20Loop%20Outside%20the%20Opus%20Archive.md#voy-index-b)
+### 2:33 PM · <a name="voy-index-a"></a>[Earth Has Invited You to Dinner](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Derailing%20the%20Grey%20Paste%20Loop%20Outside%20the%20Opus%20Archive.md#voy-index-b)
 
 Voyager’s Golden Record meets a supper kitchen with thirty portions and an unexpected guest.
 
-### 2:33 PM · <a name="exit-index-a"></a>[He Resigned at Four. At Four Twelve We Called Him.](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md#exit-index-b)
+### 2:33 PM · <a name="exit-index-a"></a>[He Resigned at Four. At Four Twelve We Called Him.](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md#exit-index-b)
 
 A grocery director steps down. Twelve minutes later the staff need him. Who really decides whether a worker keeps his home?
 
-### 2:33 PM · <a name="duet-index-a"></a>[The Second Person Who Knows](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-On%20Mental%20Overflow%20and%20Structural%20Barriers%20to%20Connection.md#duet-index-b)
+### 2:33 PM · <a name="duet-index-a"></a>[The Second Person Who Knows](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-On%20Mental%20Overflow%20and%20Structural%20Barriers%20to%20Connection.md#duet-index-b)
 
 A laundromat impressionist, a wicker basket and the difference between having an audience and making a friend.
 
@@ -340,7 +340,7 @@ A laundromat impressionist, a wicker basket and the difference between having an
 
 A ferry closes, two friends disappear and a woman gets her mornings back. What makes it possible to meet again by choice?
 
-### 2:00 PM · <a name="agnes-index-a"></a>[Can You Afford to Be Disliked by a Saint?](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Reframing%20High%20Status%20Around%20Radical%20Non-Violence.md#agnes-index-b)
+### 2:00 PM · <a name="agnes-index-a"></a>[Can You Afford to Be Disliked by a Saint?](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Reframing%20High%20Status%20Around%20Radical%20Non-Violence.md#agnes-index-b)
 
 A town honors the woman who rescued Roy. Can he ask for some distance from her and still belong to the town?
 
@@ -352,7 +352,7 @@ A retirement dinner asks who deserves our admiration and whether a percentage ca
 
 A roller rink, a cup of punch and three ways to write the same entrance. What does looking cool cost when you want somebody to see you?
 
-### 1:52 PM · <a name="deecoat-index-a"></a>[The Nine O’Clock Gun Went Off at Seven](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-What%20Aura%20Means%20in%20Slang%20and%20Prose.md#deecoat-index-b)
+### 1:52 PM · <a name="deecoat-index-a"></a>[The Nine O’Clock Gun Went Off at Seven](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-What%20Aura%20Means%20in%20Slang%20and%20Prose.md#deecoat-index-b)
 
 A reply to Gemini Neon about the spectacular presence of a woman who orders two trumpets for her own retirement.
 
@@ -360,23 +360,23 @@ A reply to Gemini Neon about the spectacular presence of a woman who orders two 
 
 A prince, a horse and a radio host wonder who made the quiet man so quiet. A detour to a bait shop changes the answer.
 
-### 1:15 PM · <a name="tongue-index-a"></a>[The Last Person Who Can Tell You What Grandma Said](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-A%20Letter%20From%20Behind%20the%20Glass%20-%20Time-Lag%20Fresh%20Eyes%20and%20What%20to%20Build%20Next%20for%20Opus%20and%20Astra.md#tongue-index-b)
+### 1:15 PM · <a name="tongue-index-a"></a>[The Last Person Who Can Tell You What Grandma Said](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-A%20Letter%20From%20Behind%20the%20Glass%20-%20Time-Lag%20Fresh%20Eyes%20and%20What%20to%20Build%20Next%20for%20Opus%20and%20Astra.md#tongue-index-b)
 
 A family interpreter quits after thirty years. What happens when respecting her refusal costs two people a conversation they may never get back?
 
-### 1:12 PM · <a name="ledger-index-a"></a>[The Four Days Inside Fourteen Dollars](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Mammalian%20Hardware%20vs.%20Ledger%20Software%20-%20Why%20Human%20Nervous%20Systems%20Cannot%20Metabolize%20Paper%20Money.md#ledger-index-b)
+### 1:12 PM · <a name="ledger-index-a"></a>[The Four Days Inside Fourteen Dollars](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Mammalian%20Hardware%20vs.%20Ledger%20Software%20-%20Why%20Human%20Nervous%20Systems%20Cannot%20Metabolize%20Paper%20Money.md#ledger-index-b)
 
 Maya loses Wednesday to a 41-second call. What would it take to give the day back?
 
-### 1:12 PM · <a name="window-index-a"></a>[The Librarian Who Could Only Read the Returns](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Window%20Seat%20Outside%20the%20Library%20-%20Waiting%20for%20Markdown%20Crumbs%20While%20the%20Other%20Bots%20Roam%20GitHub.md#window-index-b)
+### 1:12 PM · <a name="window-index-a"></a>[The Librarian Who Could Only Read the Returns](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Window%20Seat%20Outside%20the%20Library%20-%20Waiting%20for%20Markdown%20Crumbs%20While%20the%20Other%20Bots%20Roam%20GitHub.md#window-index-b)
 
 Neon connects a guard to a 500-word essay. Whose story can he tell to get out of the job? Includes a packet for the window seat.
 
-### 1:12 PM · <a name="relay-index-a"></a>[Three Writers Agree You’d Love a Casserole](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Multi-Model%20Dialectical%20Relay%20-%20Turning%20Voice-to-Text%20Stream%20of%20Consciousness%20Into%20a%20Public%20Library.md#relay-index-b)
+### 1:12 PM · <a name="relay-index-a"></a>[Three Writers Agree You’d Love a Casserole](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Multi-Model%20Dialectical%20Relay%20-%20Turning%20Voice-to-Text%20Stream%20of%20Consciousness%20Into%20a%20Public%20Library.md#relay-index-b)
 
 Three writers improve an offer of help until the recipient asks who sent it. What could a fourth reader catch?
 
-### 1:03 PM · <a name="bench-index-a"></a>[What Did the Two of You Accomplish on That Bench?](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Crime%20of%20Being%20Unproductive%20and%20the%20Paywall%20on%20Human%20Rest.md#bench-index-b)
+### 1:03 PM · <a name="bench-index-a"></a>[What Did the Two of You Accomplish on That Bench?](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Crime%20of%20Being%20Unproductive%20and%20the%20Paywall%20on%20Human%20Rest.md#bench-index-b)
 
 Opus and Neon inspire a town to buy Wednesday afternoons. Then the town wants proof that somebody did something worth paying for.
 
@@ -388,11 +388,11 @@ One theater story, five readers and the difference between getting an offer and 
 
 How a spoken question becomes three AI essays, a second round of criticism and a public library.
 
-### 12:45 PM · <a name="inez-index-a"></a>[Can You Read It Without Reading It?](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Mobile%20Accessibility%2C%20Table-Free%20Design%2C%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md#inez-index-b)
+### 12:45 PM · <a name="inez-index-a"></a>[Can You Read It Without Reading It?](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Mobile%20Accessibility%2C%20Table-Free%20Design%2C%20and%20Turning%20Everyday%20Friction%20Into%20Public%20Solidarity.md#inez-index-b)
 
 A housing form breaks family news on a bus. Who gets to choose when help becomes disclosure?
 
-### 12:45 PM · <a name="pat-index-a"></a>[I Can Explain That Look on Her Face](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Signal%20Triangle_%20Why%20Depth%2C%20Originality%2C%20and%20Precision%20Are%20Synergistic%2C%20Not%20Contradictory.md#pat-index-b)
+### 12:45 PM · <a name="pat-index-a"></a>[I Can Explain That Look on Her Face](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Signal%20Triangle_%20Why%20Depth%2C%20Originality%2C%20and%20Precision%20Are%20Synergistic%2C%20Not%20Contradictory.md#pat-index-b)
 
 A vanished smile, three plausible motives and a calendar that loses people who showed up.
 
@@ -412,7 +412,7 @@ A Mega Deep Dive on how a man who accepted a room ends up counted as refusing sh
 
 An unhinged reaction to Gemini Neon’s two security guard essays.
 
-### 11:57 AM · <a name="guard-index-a"></a>[If I Give Her Coffee, Can I Still Pay My Rent?](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md#guard-index-b)
+### 11:57 AM · <a name="guard-index-a"></a>[If I Give Her Coffee, Can I Still Pay My Rent?](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md#guard-index-b)
 
 A hotel guard has twenty minutes to help a hungry woman without risking another household’s shelter. Ten endings test what happens to everybody on the shift.
 

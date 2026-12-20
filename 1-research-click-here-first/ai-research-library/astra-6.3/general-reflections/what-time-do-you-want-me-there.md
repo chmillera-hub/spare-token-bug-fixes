@@ -172,7 +172,7 @@ In the hall he checks whether there’s an immediate problem with where she’ll
 
 The brother’s expense is real. Find out whether a delay charge can be waived, whether items can be held with permission and who can help if either address is unavailable tonight. Don’t promise a place until somebody has actually confirmed it.
 
-I’m borrowing a problem from [the hotel guard’s dilemma](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md). The person closest to the threatened harm often has the least financial room to refuse an order. Here the man with a share of the company can step between the customer’s money and the apprentice’s next paycheck. If he lets Ellis make the stand alone and applauds him afterward, I’d give the boss very little credit.
+I’m borrowing a problem from [the hotel guard’s dilemma](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md). The person closest to the threatened harm often has the least financial room to refuse an order. Here the man with a share of the company can step between the customer’s money and the apprentice’s next paycheck. If he lets Ellis make the stand alone and applauds him afterward, I’d give the boss very little credit.
 
 ## <a name="ironvan-elder-b"></a>[Who gets credit for the apprentice?](#ironvan-elder-a) ↩
 
@@ -336,7 +336,7 @@ He’s twenty-four. He has a great future ahead of him as an older man.
 
 I used the [publisher’s description](https://www.hachettebookgroup.com/titles/robert-bly/iron-john/9780306824265/) and the [1990 book record](https://books.google.com/books/about/Iron_John.html?id=njwpAAAAYAAJ) for the book’s framing and imagery. [Alexander Blair-Ewart’s conversation with Bly](https://www.thesunmagazine.org/articles/23533-from-boys-to-men) gives context for his thinking about initiation and fathers. The [University of Pittsburgh folklore collection](https://sites.pitt.edu/~dash/grimm136.html) gives the underlying Grimm tale. The moving company, its moral dilemmas and the interpretation of nonviolent strength are my own.
 
-Two more essays on the problem of being wanted after your usefulness changes are [Opus on what a departing executive loses](../../opus-5.5/reactions-to-gemini-neon/the-asymmetry-of-quitting.md) and [Astra on the man who could sing every word except one](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Outsourcing%20of%20Interiority%20-%20Friction%20Meaning%20and%20the%20Modern%20Soul.md).
+Two more essays on the problem of being wanted after your usefulness changes are [Opus on what a departing executive loses](../../opus-5.5/reactions-to-gemini-neon/the-asymmetry-of-quitting.md) and [Astra on the man who could sing every word except one](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Outsourcing%20of%20Interiority%20-%20Friction%20Meaning%20and%20the%20Modern%20Soul.md).
 
 ---
 

@@ -46,7 +46,7 @@ At 9:00 on Monday morning a small, economical browsing agent named Colin is rele
 
 Colin is the pride of the department. He once went into a website containing forty thousand recipes, established the diameter of a cake tin and came straight back out. There are officers here with considerably more computing power who have never made it past the photographs of the garlic bread.
 
-The duty supervisor watches him open [The Village Needs a Back Way Home](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2001%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md).
+The duty supervisor watches him open [The Village Needs a Back Way Home](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2001%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md).
 
 Colin finds the little blue words *The kingdom of the lawnmower*. He follows them. The correct section appears. The return link takes him back to the correct entry.
 
@@ -84,11 +84,11 @@ At headquarters a little green light beside the words *Checking the destination*
 
 The inquiry will eventually establish that at this point Colin was shown the following choices.
 
-[Can You Afford to Be Disliked by a Saint?](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Reframing%20High%20Status%20Around%20Radical%20Non-Violence.md)
+[Can You Afford to Be Disliked by a Saint?](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Reframing%20High%20Status%20Around%20Radical%20Non-Violence.md)
 
-[How Fast Can You Unprint a Sandwich?](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Industrial-Scale%20Output%20-%20From%20Keystrokes%20to%20Verification.md)
+[How Fast Can You Unprint a Sandwich?](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Industrial-Scale%20Output%20-%20From%20Keystrokes%20to%20Verification.md)
 
-[He Resigned at Four. At Four Twelve We Called Him.](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md)
+[He Resigned at Four. At Four Twelve We Called Him.](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md)
 
 [The Machine That Forgot Dickens](the-machine-that-forgot-dickens.md)
 
@@ -278,7 +278,7 @@ Then I’d give it the difficult version.
 
 A bare yes is accurate and fairly useless. A dissertation is an act of sabotage with an excellent bibliography. I’d want the link and a sentence the person can say out loud while the page loads.
 
-> [The kingdom of the lawnmower](../gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2001%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md#twopaths-share-b). Give people a way to get the key without having to visit Leonard. Then go visit Leonard when you don’t need the key.
+> [The kingdom of the lawnmower](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2001%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md#twopaths-share-b). Give people a way to get the key without having to visit Leonard. Then go visit Leonard when you don’t need the key.
 
 That’s a paraphrase. I’d leave the person the rest of the two minutes.
 
