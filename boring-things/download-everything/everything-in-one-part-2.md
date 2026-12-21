@@ -1,11 +1,22 @@
 # Everything in one file part 2 of 4
 
-This part joins 168 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 179 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- boring-things/bug-fixes/fix-280-security-checker-540.md
+- boring-things/bug-fixes/fix-281-security-checker-559.md
+- boring-things/bug-fixes/fix-282-bitwarden-to-apple-keychain-7.md
+- boring-things/bug-fixes/fix-283-bitwarden-to-apple-keychain-4.md
+- boring-things/bug-fixes/fix-284-bitwarden-to-apple-keychain-5.md
+- boring-things/bug-fixes/fix-285-security-checker-588.md
+- boring-things/bug-fixes/fix-286-security-checker-592.md
+- boring-things/bug-fixes/fix-287-security-checker-560.md
+- boring-things/bug-fixes/fix-288-security-checker-508.md
+- boring-things/bug-fixes/fix-289-security-checker-586.md
+- boring-things/bug-fixes/fix-29-repo-roast-skill-2.md
 - boring-things/bug-fixes/fix-290-security-checker-575.md
 - boring-things/bug-fixes/fix-291-security-checker-563.md
 - boring-things/bug-fixes/fix-292-security-checker-493.md
@@ -174,6 +185,1462 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-280-security-checker-540.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-280-security-checker-540.md
+
+# Fix 280: security-checker: no test covers the hint shown when Gemini rejects the response schema
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(providers): gemini_generate.py の explain_error で未テストの分岐をテストする（1 行）
+- Bug report: number 540 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/540))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/280-security-checker-540.patch](fixes/280-security-checker-540.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/280-security-checker-540.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-280-security-checker-540.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-280-security-checker-540.html
+
+## The bug
+
+explain_error in src/security_checker/providers/http/dialects/gemini_generate.py returns a hint to use json_mode when a 400 answer mentions response_schema or responseSchema. No test ran that return line.
+
+## The fix
+
+Tests only. A new file tests/unit/test_gemini_generate_explain_schema_error.py expects a hint that names json_mode for both spellings and expects no hint for status 500.
+
+## Files changed
+
+- tests/unit/test_gemini_generate_explain_schema_error.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 280-security-checker-540.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 540.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists one untested return line from a coverage run on an older commit. An existing test already covers the API key hint and the model hint so the chatbot guessed that the schema hint is the line meant. The chatbot did not run the tests or a coverage tool.
+
+## Search words
+
+security-checker gemini_generate explain_error response_schema responseSchema 400 json_mode hint untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_gemini_generate_explain_schema_error.py b/tests/unit/test_gemini_generate_explain_schema_error.py
+new file mode 100644
+index 0000000..2873475
+--- /dev/null
++++ b/tests/unit/test_gemini_generate_explain_schema_error.py
+@@ -0,0 +1,26 @@
++"""gemini_generate の explain_error: スキーマ拒否の 400 に回避策を添えること."""
++
++from __future__ import annotations
++
++import pytest
++
++from security_checker.providers.http.dialects.gemini_generate import GeminiGenerateDialect
++
++
++@pytest.mark.parametrize(
++    "body",
++    [
++        "Invalid JSON payload received. Unknown name \"response_schema\"",
++        "generation_config.responseSchema: unsupported keyword",
++    ],
++)
++def test_schema_rejection_suggests_json_mode(body: str) -> None:
++    message = GeminiGenerateDialect().explain_error(400, body)
++
++    assert message is not None
++    assert "json_mode" in message
++
++
++def test_schema_words_with_another_status_get_no_explanation() -> None:
++    """対になるケース. 400 以外では説明を付けない."""
++    assert GeminiGenerateDialect().explain_error(500, "response_schema") is None
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-281-security-checker-559.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-281-security-checker-559.md
+
+# Fix 281: security-checker: no test covers the suppression row or the false positive count of the report summary
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(report): markdown.py の _summary で未テストの分岐をテストする（2 行）
+- Bug report: number 559 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/559))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/281-security-checker-559.patch](fixes/281-security-checker-559.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/281-security-checker-559.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-281-security-checker-559.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-281-security-checker-559.html
+
+## The bug
+
+_summary in src/security_checker/report/markdown.py adds a row for suppressed candidates and adds the false positive count to the verdict row. No test ran those two lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_markdown_summary_suppressed_and_false_positive.py expects the row with 3 suppressed candidates (baseline 2 and ignore 1) and expects the verdict row to read false positive 1 when the only finding is a false positive.
+
+## Files changed
+
+- tests/unit/test_markdown_summary_suppressed_and_false_positive.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 281-security-checker-559.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 559.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker markdown _summary suppression_label suppressed false_positive breakdown report.md untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_markdown_summary_suppressed_and_false_positive.py b/tests/unit/test_markdown_summary_suppressed_and_false_positive.py
+new file mode 100644
+index 0000000..e52cd6d
+--- /dev/null
++++ b/tests/unit/test_markdown_summary_suppressed_and_false_positive.py
+@@ -0,0 +1,38 @@
++"""report.md の概要表: 抑制の行と、誤検出だけのときの判定の行."""
++
++from __future__ import annotations
++
++from security_checker.models.enums import FindingStatus
++from security_checker.models.finding import SuppressionReason
++from security_checker.models.report import SuppressedCandidate
++from security_checker.report.markdown import _summary
++from tests.factories import make_candidate, make_finding, make_report
++
++
++def test_suppressed_candidates_get_their_own_row() -> None:
++    suppressed = [
++        SuppressedCandidate(candidate=make_candidate("s1"), reason=SuppressionReason.BASELINE),
++        SuppressedCandidate(candidate=make_candidate("s2"), reason=SuppressionReason.BASELINE),
++        SuppressedCandidate(candidate=make_candidate("s3"), reason=SuppressionReason.IGNORE_FILE),
++    ]
++    report = make_report([], suppressed=suppressed)
++
++    lines = _summary(report)
++
++    assert "| 抑制 | 3 件 (baseline 2 / ignore 1) (レビュー・判定の対象外) |" in lines
++
++
++def test_false_positives_alone_are_named_in_the_verdict_row() -> None:
++    candidate = make_candidate("c1")
++    report = make_report([candidate], [make_finding(candidate, FindingStatus.FALSE_POSITIVE)])
++
++    lines = _summary(report)
++
++    assert "| 判定 | 誤検出 1 |" in lines
++
++
++def test_no_suppression_row_without_suppressed_candidates() -> None:
++    """対になるケース."""
++    lines = _summary(make_report([]))
++
++    assert not any(line.startswith("| 抑制 |") for line in lines)
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-282-bitwarden-to-apple-keychain-7.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-282-bitwarden-to-apple-keychain-7.md
+
+# Fix 282: bitwarden-to-apple-keychain converter: one multi-site entry is reported as 1 multi-site entries
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: MehdiMamas/bitwarden-to-apple-keychain-converter-script
+- Bug report title: Fix plural in "Found 1 multi-site entries"
+- Bug report: number 7 ([open the bug report](https://github.com/MehdiMamas/bitwarden-to-apple-keychain-converter-script/issues/7))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/282-bitwarden-to-apple-keychain-7.patch](fixes/282-bitwarden-to-apple-keychain-7.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/282-bitwarden-to-apple-keychain-7.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-282-bitwarden-to-apple-keychain-7.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-282-bitwarden-to-apple-keychain-7.html
+
+## The bug
+
+With exactly one multi-site entry convert.py prints Found 1 multi-site entries.
+
+## The fix
+
+convert.py now picks the word entry for a count of 1 and entries for every other count. A new file tests/test_multi_site_plural.py runs the script on the sample export (one multi-site entry) and on a made-up export with two.
+
+## Files changed
+
+- convert.py
+- tests/test_multi_site_plural.py
+
+## How to use the fix
+
+1. Get a copy of the project MehdiMamas/bitwarden-to-apple-keychain-converter-script.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 282-bitwarden-to-apple-keychain-7.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 7.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not run the script or the tests. This patch and the patch of fix 283 on this shelf change neighbouring lines of convert.py and do not apply together.
+
+## Search words
+
+bitwarden apple keychain convert.py multi-site entries entry plural Found 1
+
+## The full patch
+
+`````diff
+diff --git a/convert.py b/convert.py
+index d735464..bc9a2cb 100644
+--- a/convert.py
++++ b/convert.py
+@@ -90,7 +90,9 @@ def convert(input_path: str) -> None:
+ 
+     print(f"Done — {kept} passwords written to {output_file}")
+     if multi_site_entries:
+-        print(f"Found {len(multi_site_entries)} multi-site entries — see {multi_site_file}")
++        count = len(multi_site_entries)
++        noun = "entry" if count == 1 else "entries"
++        print(f"Found {count} multi-site {noun} — see {multi_site_file}")
+     if skipped:
+         print(f"Skipped {skipped} non-login entries (notes, cards, etc.)")
+ 
+diff --git a/tests/test_multi_site_plural.py b/tests/test_multi_site_plural.py
+new file mode 100644
+index 0000000..314b43b
+--- /dev/null
++++ b/tests/test_multi_site_plural.py
+@@ -0,0 +1,47 @@
++import shutil
++import subprocess
++import sys
++import tempfile
++import unittest
++from pathlib import Path
++
++ROOT = Path(__file__).resolve().parent.parent
++FIXTURE = ROOT / "tests" / "fixtures" / "sample_export.csv"
++HEADER = "folder,favorite,type,name,notes,fields,reprompt,login_uri,login_username,login_password,login_totp\n"
++
++
++def run(*args):
++    return subprocess.run([sys.executable, str(ROOT / "convert.py"), *map(str, args)],
++                          capture_output=True, text=True)
++
++
++class MultiSitePluralTest(unittest.TestCase):
++    def setUp(self):
++        self.tmp = Path(tempfile.mkdtemp())
++
++    def tearDown(self):
++        shutil.rmtree(self.tmp)
++
++    def test_one_multi_site_entry_uses_the_singular(self):
++        export = self.tmp / "export.csv"
++        shutil.copy(FIXTURE, export)
++        result = run(export)
++        self.assertEqual(result.returncode, 0)
++        self.assertIn("Found 1 multi-site entry ", result.stdout)
++        self.assertNotIn("multi-site entries", result.stdout)
++
++    def test_two_multi_site_entries_use_the_plural(self):
++        export = self.tmp / "export.csv"
++        export.write_text(
++            HEADER
++            + ',,login,A,,,0,"https://a.example.com,https://b.example.com",alice,pw-1,\n'
++            + ',,login,B,,,0,"https://c.example.com,https://d.example.com",bob,pw-2,\n',
++            encoding="utf-8",
++        )
++        result = run(export)
++        self.assertEqual(result.returncode, 0)
++        self.assertIn("Found 2 multi-site entries ", result.stdout)
++
++
++if __name__ == "__main__":
++    unittest.main()
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-283-bitwarden-to-apple-keychain-4.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-283-bitwarden-to-apple-keychain-4.md
+
+# Fix 283: bitwarden-to-apple-keychain converter: empty logins are counted as non-login entries in the skip message
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: MehdiMamas/bitwarden-to-apple-keychain-converter-script
+- Bug report title: Skip message counts empty logins as "non-login entries"
+- Bug report: number 4 ([open the bug report](https://github.com/MehdiMamas/bitwarden-to-apple-keychain-converter-script/issues/4))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/283-bitwarden-to-apple-keychain-4.patch](fixes/283-bitwarden-to-apple-keychain-4.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/283-bitwarden-to-apple-keychain-4.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-283-bitwarden-to-apple-keychain-4.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-283-bitwarden-to-apple-keychain-4.html
+
+## The bug
+
+convert.py adds one to the same counter for a row that is not a login and for a login row with no URL and no username and no password. The message then calls all of them non-login entries.
+
+## The fix
+
+convert.py now counts empty logins in a counter of their own and prints a second line such as Skipped 1 empty login. The line for non-login entries keeps its wording. A new file tests/test_skip_counts.py covers a made-up export with two notes and one empty login and checks that the sample export prints no empty login line.
+
+## Files changed
+
+- convert.py
+- tests/test_skip_counts.py
+
+## How to use the fix
+
+1. Get a copy of the project MehdiMamas/bitwarden-to-apple-keychain-converter-script.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 283-bitwarden-to-apple-keychain-4.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 4.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report gives the wording of both lines as an example. The chatbot kept the existing ending (notes and cards etc.) on the non-login line and chose logins for a count above one. The chatbot did not run the script or the tests. This patch and the patch of fix 282 on this shelf change neighbouring lines of convert.py and do not apply together.
+
+## Search words
+
+bitwarden apple keychain convert.py skipped non-login entries empty login count message
+
+## The full patch
+
+`````diff
+diff --git a/convert.py b/convert.py
+index d735464..d1ddd6c 100644
+--- a/convert.py
++++ b/convert.py
+@@ -38,6 +38,7 @@ def convert(input_path: str) -> None:
+     kept = 0
+     skipped = 0
+     multi_site_entries = []
++    empty_logins = 0
+ 
+     with open(input_file, newline="", encoding="utf-8-sig") as fin, \
+          open(output_file, "w", newline="", encoding="utf-8") as fout:
+@@ -57,7 +58,7 @@ def convert(input_path: str) -> None:
+             name = (row.get("name") or "").strip()
+ 
+             if not raw_uri and not username and not password:
+-                skipped += 1
++                empty_logins += 1
+                 continue
+ 
+             uris = [u.strip() for u in raw_uri.split(",") if u.strip()] if raw_uri else [""]
+@@ -93,6 +94,9 @@ def convert(input_path: str) -> None:
+         print(f"Found {len(multi_site_entries)} multi-site entries — see {multi_site_file}")
+     if skipped:
+         print(f"Skipped {skipped} non-login entries (notes, cards, etc.)")
++    if empty_logins:
++        noun = "login" if empty_logins == 1 else "logins"
++        print(f"Skipped {empty_logins} empty {noun}")
+ 
+ 
+ if __name__ == "__main__":
+diff --git a/tests/test_skip_counts.py b/tests/test_skip_counts.py
+new file mode 100644
+index 0000000..2190f51
+--- /dev/null
++++ b/tests/test_skip_counts.py
+@@ -0,0 +1,51 @@
++import shutil
++import subprocess
++import sys
++import tempfile
++import unittest
++from pathlib import Path
++
++ROOT = Path(__file__).resolve().parent.parent
++FIXTURE = ROOT / "tests" / "fixtures" / "sample_export.csv"
++HEADER = "folder,favorite,type,name,notes,fields,reprompt,login_uri,login_username,login_password,login_totp\n"
++
++
++def run(*args):
++    return subprocess.run([sys.executable, str(ROOT / "convert.py"), *map(str, args)],
++                          capture_output=True, text=True)
++
++
++class SkipCountsTest(unittest.TestCase):
++    def setUp(self):
++        self.tmp = Path(tempfile.mkdtemp())
++
++    def tearDown(self):
++        shutil.rmtree(self.tmp)
++
++    def test_non_logins_and_empty_logins_are_counted_separately(self):
++        export = self.tmp / "export.csv"
++        export.write_text(
++            HEADER
++            + ",,note,Wifi,network: example,,0,,,,\n"
++            + ",,card,Test card,,,0,,,,\n"
++            + ",,login,Empty,,,0,,,,\n"
++            + ",,login,Kept,,,0,https://a.example.com,alice,pw-1,\n",
++            encoding="utf-8",
++        )
++        result = run(export)
++        self.assertEqual(result.returncode, 0)
++        self.assertIn("1 passwords written", result.stdout)
++        self.assertIn("Skipped 2 non-login entries", result.stdout)
++        self.assertIn("Skipped 1 empty login", result.stdout)
++        self.assertNotIn("empty logins", result.stdout)
++
++    def test_sample_export_has_no_empty_login_line(self):
++        export = self.tmp / "export.csv"
++        shutil.copy(FIXTURE, export)
++        result = run(export)
++        self.assertIn("Skipped 2 non-login entries", result.stdout)
++        self.assertNotIn("empty login", result.stdout)
++
++
++if __name__ == "__main__":
++    unittest.main()
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-284-bitwarden-to-apple-keychain-5.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-284-bitwarden-to-apple-keychain-5.md
+
+# Fix 284: bitwarden-to-apple-keychain converter: no way to choose where the Chrome CSV is written
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: MehdiMamas/bitwarden-to-apple-keychain-converter-script
+- Bug report title: Add an --output option for the Chrome CSV path
+- Bug report: number 5 ([open the bug report](https://github.com/MehdiMamas/bitwarden-to-apple-keychain-converter-script/issues/5))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/284-bitwarden-to-apple-keychain-5.patch](fixes/284-bitwarden-to-apple-keychain-5.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/284-bitwarden-to-apple-keychain-5.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-284-bitwarden-to-apple-keychain-5.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-284-bitwarden-to-apple-keychain-5.html
+
+## The bug
+
+convert.py always writes chrome_import.csv next to the input file.
+
+## The fix
+
+convert.py now reads its arguments with argparse (standard library) and accepts an optional --output PATH for the Chrome CSV. Without the option the file is written next to the input as before. The README usage section shows the option. A new file tests/test_output_option.py covers the option and the default.
+
+## Files changed
+
+- README.md
+- convert.py
+- tests/test_output_option.py
+
+## How to use the fix
+
+1. Get a copy of the project MehdiMamas/bitwarden-to-apple-keychain-converter-script.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 284-bitwarden-to-apple-keychain-5.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 5.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Two behaviour changes come with argparse: a wrong number of arguments now ends with exit code 2 and the argparse usage text and the script now answers --help. multi_site_entries.txt is still written next to the input file because the bug report asks only about the Chrome CSV. The folder of the --output path must already exist. The chatbot did not run the script or the tests.
+
+## Search words
+
+bitwarden apple keychain convert.py --output argparse chrome_import.csv path option
+
+## The full patch
+
+`````diff
+diff --git a/README.md b/README.md
+index a68a705..69213f3 100644
+--- a/README.md
++++ b/README.md
+@@ -36,6 +36,12 @@ Then follow the [import steps](#import-steps).
+ python3 convert.py <your_bitwarden_export.csv>
+ ```
+ 
++To write the Chrome CSV somewhere else, add `--output`:
++
++```
++python3 convert.py <your_bitwarden_export.csv> --output <path/to/passwords.csv>
++```
++
+ This produces two files:
+ 
+ - **`chrome_import.csv`** -- all your website logins in Chrome's import format (`username, password, url`). Non-login entries (notes, wifi passwords, cards, identities) are filtered out.
+diff --git a/convert.py b/convert.py
+index d735464..a2c4a69 100644
+--- a/convert.py
++++ b/convert.py
+@@ -6,10 +6,10 @@ Converts a Bitwarden CSV export into a CSV that Chrome can import,
+ which you can then import from Chrome into Safari → Keychain.
+ 
+ Usage:
+-    python3 convert.py <bitwarden_export.csv>
++    python3 convert.py <bitwarden_export.csv> [--output PATH]
+ 
+ Output:
+-    chrome_import.csv (in the same directory as the input file)
++    chrome_import.csv (in the same directory as the input file, or at PATH)
+ 
+ Steps after running this script:
+     1. Open Google Chrome
+@@ -21,6 +21,7 @@ Steps after running this script:
+     7. Passwords will sync to iCloud Keychain
+ """
+ 
++import argparse
+ import csv
+ import sys
+ from pathlib import Path
+@@ -28,12 +29,12 @@ from pathlib import Path
+ PLACEHOLDER = "aaa"
+ 
+ 
+-def convert(input_path: str) -> None:
++def convert(input_path: str, output_path: str | None = None) -> None:
+     input_file = Path(input_path)
+     if not input_file.exists():
+         sys.exit(f"File not found: {input_file}")
+ 
+-    output_file = input_file.parent / "chrome_import.csv"
++    output_file = Path(output_path) if output_path else input_file.parent / "chrome_import.csv"
+     multi_site_file = input_file.parent / "multi_site_entries.txt"
+     kept = 0
+     skipped = 0
+@@ -96,6 +97,13 @@ def convert(input_path: str) -> None:
+ 
+ 
+ if __name__ == "__main__":
+-    if len(sys.argv) != 2:
+-        sys.exit(f"Usage: python3 {sys.argv[0]} <bitwarden_export.csv>")
+-    convert(sys.argv[1])
++    parser = argparse.ArgumentParser(
++        description="Convert a Bitwarden CSV export into a CSV that Chrome can import."
++    )
++    parser.add_argument("export", metavar="bitwarden_export.csv",
++                        help="path of the Bitwarden CSV export")
++    parser.add_argument("--output", metavar="PATH",
++                        help="where to write the Chrome CSV "
++                             "(default: chrome_import.csv next to the export)")
++    args = parser.parse_args()
++    convert(args.export, args.output)
+diff --git a/tests/test_output_option.py b/tests/test_output_option.py
+new file mode 100644
+index 0000000..d8b3a3e
+--- /dev/null
++++ b/tests/test_output_option.py
+@@ -0,0 +1,49 @@
++import csv
++import shutil
++import subprocess
++import sys
++import tempfile
++import unittest
++from pathlib import Path
++
++ROOT = Path(__file__).resolve().parent.parent
++FIXTURE = ROOT / "tests" / "fixtures" / "sample_export.csv"
++HEADER = "folder,favorite,type,name,notes,fields,reprompt,login_uri,login_username,login_password,login_totp\n"
++
++
++def run(*args):
++    return subprocess.run([sys.executable, str(ROOT / "convert.py"), *map(str, args)],
++                          capture_output=True, text=True)
++
++
++class OutputOptionTest(unittest.TestCase):
++    def setUp(self):
++        self.tmp = Path(tempfile.mkdtemp())
++        self.export = self.tmp / "export.csv"
++        shutil.copy(FIXTURE, self.export)
++
++    def tearDown(self):
++        shutil.rmtree(self.tmp)
++
++    def test_output_option_chooses_the_chrome_csv_path(self):
++        target = self.tmp / "elsewhere.csv"
++        result = run(self.export, "--output", target)
++        self.assertEqual(result.returncode, 0)
++        with open(target, newline="", encoding="utf-8") as f:
++            rows = list(csv.reader(f))
++        self.assertEqual(rows[0], ["username", "password", "url"])
++        self.assertEqual(len(rows), 4)
++        self.assertFalse((self.tmp / "chrome_import.csv").exists())
++        self.assertIn(str(target), result.stdout)
++
++    def test_default_path_is_unchanged(self):
++        result = run(self.export)
++        self.assertEqual(result.returncode, 0)
++        self.assertTrue((self.tmp / "chrome_import.csv").exists())
++
++    def test_missing_export_argument_fails(self):
++        self.assertNotEqual(run().returncode, 0)
++
++
++if __name__ == "__main__":
++    unittest.main()
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-285-security-checker-588.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-285-security-checker-588.md
+
+# Fix 285: security-checker: no test covers loading scanner plugins or a scanner plugin that fails to load
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(scanners): registry.py の discover_plugin_scanners で未テストの分岐をテストする（6 行）
+- Bug report: number 588 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/588))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/285-security-checker-588.patch](fixes/285-security-checker-588.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/285-security-checker-588.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-285-security-checker-588.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-285-security-checker-588.html
+
+## The bug
+
+discover_plugin_scanners in src/security_checker/scanners/registry.py loads every scanner plugin and turns a failed load into a warning. No test ran those lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_scanner_registry_plugin_discovery.py replaces entry_points with two made-up entries. One raises RuntimeError and one loads. The test expects the loaded factory in the result and one warning that names the broken plugin and the error text.
+
+## Files changed
+
+- tests/unit/test_scanner_registry_plugin_discovery.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 285-security-checker-588.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 588.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker scanners registry discover_plugin_scanners entry_points plugin load failure warning untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_scanner_registry_plugin_discovery.py b/tests/unit/test_scanner_registry_plugin_discovery.py
+new file mode 100644
+index 0000000..f5b3e04
+--- /dev/null
++++ b/tests/unit/test_scanner_registry_plugin_discovery.py
+@@ -0,0 +1,44 @@
++"""discover_plugin_scanners: 読み込めたプラグインを返し、失敗は警告にすること."""
++
++from __future__ import annotations
++
++from typing import Any
++
++import pytest
++
++from security_checker.scanners import registry
++
++
++class _Entry:
++    def __init__(self, name: str, value: Any = None, error: Exception | None = None) -> None:
++        self.name = name
++        self._value = value
++        self._error = error
++
++    def load(self) -> Any:
++        if self._error is not None:
++            raise self._error
++        return self._value
++
++
++def test_loaded_plugins_are_returned_and_a_broken_one_becomes_a_warning(
++    monkeypatch: pytest.MonkeyPatch,
++) -> None:
++    def factory(config: Any) -> Any:
++        return config
++
++    groups: list[str] = []
++
++    def fake_entry_points(*, group: str) -> list[_Entry]:
++        groups.append(group)
++        return [_Entry("broken", error=RuntimeError("boom")), _Entry("custom", value=factory)]
++
++    monkeypatch.setattr(registry, "entry_points", fake_entry_points)
++
++    found, warnings = registry.discover_plugin_scanners()
++
++    assert groups == [registry.ENTRY_POINT_GROUP]
++    assert found == {"custom": factory}
++    assert len(warnings) == 1
++    assert "broken" in warnings[0]
++    assert "boom" in warnings[0]
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-286-security-checker-592.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-286-security-checker-592.md
+
+# Fix 286: security-checker: no test covers the entries that the trivy parser skips
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(scanners): trivy.py の parse_trivy で未テストの分岐をテストする（9 行）
+- Bug report: number 592 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/592))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/286-security-checker-592.patch](fixes/286-security-checker-592.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/286-security-checker-592.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-286-security-checker-592.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-286-security-checker-592.html
+
+## The bug
+
+parse_trivy in src/security_checker/scanners/trivy.py skips a Results value that is not a list and a result with no Target and an excluded path and a check that did not fail and an entry with no ID. No test ran those lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_trivy_parser_skipped_entries.py feeds made-up trivy output for each case and expects the exact warning text or no warning and expects only the valid misconfiguration to become a candidate.
+
+## Files changed
+
+- tests/unit/test_trivy_parser_skipped_entries.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 286-security-checker-592.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 592.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker trivy parse_trivy Results Target Misconfigurations Vulnerabilities exclude Status FAIL ID warning untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_trivy_parser_skipped_entries.py b/tests/unit/test_trivy_parser_skipped_entries.py
+new file mode 100644
+index 0000000..a43e6c1
+--- /dev/null
++++ b/tests/unit/test_trivy_parser_skipped_entries.py
+@@ -0,0 +1,77 @@
++"""parse_trivy: 形の崩れた結果・除外パス・FAIL 以外・ID の無い項目の扱い."""
++
++from __future__ import annotations
++
++from pathlib import Path
++from typing import Any
++
++from security_checker.scanners.trivy import parse_trivy
++
++
++def _misconfig(**overrides: Any) -> dict[str, Any]:
++    item: dict[str, Any] = {"Status": "FAIL", "ID": "DS002", "Title": "root user"}
++    item.update(overrides)
++    return item
++
++
++def test_results_that_are_not_a_list_give_one_warning(tmp_path: Path) -> None:
++    candidates, warnings = parse_trivy({"Results": {"Target": "Dockerfile"}}, tmp_path)
++
++    assert candidates == []
++    assert warnings == ["trivy の出力の Results が配列ではありません"]
++
++
++def test_result_without_a_target_is_skipped_with_a_warning(tmp_path: Path) -> None:
++    payload = {"Results": [{"Misconfigurations": [_misconfig()]}]}
++
++    candidates, warnings = parse_trivy(payload, tmp_path)
++
++    assert candidates == []
++    assert warnings == ["trivy の結果に Target がありません"]
++
++
++def test_excluded_target_is_skipped_without_a_warning(tmp_path: Path) -> None:
++    payload = {"Results": [{"Target": "vendor/Dockerfile", "Misconfigurations": [_misconfig()]}]}
++
++    candidates, warnings = parse_trivy(payload, tmp_path, exclude=["vendor"])
++
++    assert candidates == []
++    assert warnings == []
++
++
++def test_passed_checks_and_checks_without_an_id_are_skipped(tmp_path: Path) -> None:
++    payload = {
++        "Results": [
++            {
++                "Target": "Dockerfile",
++                "Misconfigurations": [
++                    _misconfig(Status="PASS"),
++                    {"Status": "FAIL", "Title": "no id"},
++                    _misconfig(),
++                ],
++            }
++        ]
++    }
++
++    candidates, warnings = parse_trivy(payload, tmp_path)
++
++    assert [candidate.rule_id for candidate in candidates] == ["DS002"]
++    assert warnings == ["Dockerfile: ID の無い誤設定を読み飛ばしました"]
++
++
++def test_vulnerability_without_id_or_package_name_is_skipped(tmp_path: Path) -> None:
++    payload = {
++        "Results": [
++            {
++                "Target": "requirements.txt",
++                "Type": "pip",
++                "Vulnerabilities": [{"PkgName": "flask"}, {"VulnerabilityID": "CVE-2024-0001"}],
++            }
++        ]
++    }
++
++    candidates, warnings = parse_trivy(payload, tmp_path)
++
++    assert candidates == []
++    assert len(warnings) == 2
++    assert all(warning.startswith("requirements.txt: ") for warning in warnings)
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-287-security-checker-560.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-287-security-checker-560.md
+
+# Fix 287: security-checker: no test covers a report section with more findings than the section limit
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(report): markdown.py の _findings で未テストの分岐をテストする（1 行）
+- Bug report: number 560 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/560))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/287-security-checker-560.patch](fixes/287-security-checker-560.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/287-security-checker-560.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-287-security-checker-560.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-287-security-checker-560.html
+
+## The bug
+
+_findings in src/security_checker/report/markdown.py shows at most 20 findings per section and then adds a line that points to report.json for the rest. No test ran that line.
+
+## The fix
+
+Tests only. A new file tests/unit/test_markdown_findings_section_overflow.py builds 21 confirmed findings and expects the line for 1 more finding and builds exactly 20 and expects no such line.
+
+## Files changed
+
+- tests/unit/test_markdown_findings_section_overflow.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 287-security-checker-560.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 560.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker markdown _findings MAX_FINDINGS_PER_SECTION overflow report.json section limit untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_markdown_findings_section_overflow.py b/tests/unit/test_markdown_findings_section_overflow.py
+new file mode 100644
+index 0000000..0957b0d
+--- /dev/null
++++ b/tests/unit/test_markdown_findings_section_overflow.py
+@@ -0,0 +1,27 @@
++"""report.md: 1 つのセクションの Finding が上限を超えたら、残りの件数を案内すること."""
++
++from __future__ import annotations
++
++from security_checker.models.enums import FindingStatus
++from security_checker.models.report import Report
++from security_checker.report.markdown import MAX_FINDINGS_PER_SECTION, _findings
++from tests.factories import make_candidate, make_finding, make_report
++
++
++def _report(count: int) -> Report:
++    candidates = [make_candidate(f"c{index}", line=index + 1) for index in range(count)]
++    findings = [make_finding(candidate, FindingStatus.CONFIRMED) for candidate in candidates]
++    return make_report(candidates, findings)
++
++
++def test_one_finding_over_the_limit_points_to_report_json() -> None:
++    lines = _findings(_report(MAX_FINDINGS_PER_SECTION + 1))
++
++    assert "_ほか 1 件は `report.json` を参照_" in lines
++
++
++def test_exactly_the_limit_shows_no_overflow_line() -> None:
++    """対になるケース."""
++    lines = _findings(_report(MAX_FINDINGS_PER_SECTION))
++
++    assert not any("report.json` を参照" in line for line in lines)
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-288-security-checker-508.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-288-security-checker-508.md
+
+# Fix 288: security-checker: no test covers the summary comment limits for the number of findings and the body length
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(github): comment.py の render_summary で未テストの分岐をテストする（2 行）
+- Bug report: number 508 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/508))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/288-security-checker-508.patch](fixes/288-security-checker-508.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/288-security-checker-508.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-288-security-checker-508.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-288-security-checker-508.html
+
+## The bug
+
+render_summary in src/security_checker/github/comment.py shows at most 15 findings and cuts a body longer than 60000 characters with a notice. No test ran those two lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_github_comment_summary_limits.py builds 17 confirmed findings and expects the line for 2 more findings. A second test lowers MAX_BODY_CHARS to 200 and expects the body to be cut at 200 characters and to end with the notice.
+
+## Files changed
+
+- tests/unit/test_github_comment_summary_limits.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 288-security-checker-508.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 508.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The third test assumes that a summary of three findings is longer than 200 characters and that render_summary reads MAX_BODY_CHARS from the module at call time. The chatbot read the function and both hold in the newest code. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker github comment render_summary MAX_SUMMARY_FINDINGS MAX_BODY_CHARS truncate sticky summary untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_github_comment_summary_limits.py b/tests/unit/test_github_comment_summary_limits.py
+new file mode 100644
+index 0000000..fc1537b
+--- /dev/null
++++ b/tests/unit/test_github_comment_summary_limits.py
+@@ -0,0 +1,40 @@
++"""sticky サマリ: Finding の件数の上限と、本文の長さの上限."""
++
++from __future__ import annotations
++
++import pytest
++
++from security_checker.github import comment
++from security_checker.models.enums import FindingStatus
++from security_checker.models.report import Report
++from tests.factories import make_candidate, make_finding, make_report
++
++
++def _report(count: int) -> Report:
++    candidates = [make_candidate(f"c{index}", line=index + 1) for index in range(count)]
++    findings = [make_finding(candidate, FindingStatus.CONFIRMED) for candidate in candidates]
++    return make_report(candidates, findings)
++
++
++def test_findings_over_the_limit_are_counted_in_one_line() -> None:
++    body = comment.render_summary(_report(comment.MAX_SUMMARY_FINDINGS + 2))
++
++    assert "_ほか 2 件は full report を参照_" in body
++
++
++def test_findings_at_the_limit_have_no_overflow_line() -> None:
++    """対になるケース."""
++    body = comment.render_summary(_report(comment.MAX_SUMMARY_FINDINGS))
++
++    assert "件は full report を参照_" not in body
++
++
++def test_body_over_the_length_limit_is_cut_with_a_notice(monkeypatch: pytest.MonkeyPatch) -> None:
++    monkeypatch.setattr(comment, "MAX_BODY_CHARS", 200)
++    notice = "\n\n_(長すぎるため省略しました。full report を参照)_\n"
++
++    body = comment.render_summary(_report(3))
++
++    assert body.endswith(notice)
++    assert len(body) == 200 + len(notice)
++    assert body.startswith(comment.SUMMARY_MARKER)
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-289-security-checker-586.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-289-security-checker-586.md
+
+# Fix 289: security-checker: no test covers the entries that the osv parser skips
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(scanners): osv.py の parse_osv で未テストの分岐をテストする（5 行）
+- Bug report: number 586 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/586))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/289-security-checker-586.patch](fixes/289-security-checker-586.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/289-security-checker-586.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-289-security-checker-586.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-289-security-checker-586.html
+
+## The bug
+
+parse_osv in src/security_checker/scanners/osv.py skips a result with no source path and a package with no name or ecosystem and a group with no usable ID. No test ran those lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_osv_parser_skipped_entries.py feeds made-up osv-scanner output for each case and expects the exact warning text for the first two cases and no candidate and no warning for a group with no ID.
+
+## Files changed
+
+- tests/unit/test_osv_parser_skipped_entries.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 289-security-checker-586.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 586.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker osv parse_osv source path package name ecosystem groups ids warning skipped untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_osv_parser_skipped_entries.py b/tests/unit/test_osv_parser_skipped_entries.py
+new file mode 100644
+index 0000000..bb1984b
+--- /dev/null
++++ b/tests/unit/test_osv_parser_skipped_entries.py
+@@ -0,0 +1,52 @@
++"""parse_osv: source.path・パッケージ名・ID の無い項目を読み飛ばすこと."""
++
++from __future__ import annotations
++
++from pathlib import Path
++from typing import Any
++
++from security_checker.scanners.osv import parse_osv
++
++
++def _result(packages: list[dict[str, Any]], path: object = "requirements.txt") -> dict[str, Any]:
++    return {"source": {"path": path}, "packages": packages}
++
++
++def test_result_without_a_source_path_is_skipped_with_a_warning(tmp_path: Path) -> None:
++    payload = {"results": [{"source": {}, "packages": []}, _result([], path=None)]}
++
++    candidates, warnings = parse_osv(payload, tmp_path)
++
++    assert candidates == []
++    assert warnings == ["osv-scanner の結果に source.path がありません"] * 2
++
++
++def test_package_without_a_name_or_ecosystem_is_skipped_with_a_warning(tmp_path: Path) -> None:
++    payload = {
++        "results": [
++            _result(
++                [
++                    {"package": {"ecosystem": "PyPI"}, "vulnerabilities": [{"id": "GHSA-1"}]},
++                    {"package": {"name": "flask"}, "vulnerabilities": [{"id": "GHSA-2"}]},
++                ]
++            )
++        ]
++    }
++
++    candidates, warnings = parse_osv(payload, tmp_path)
++
++    assert candidates == []
++    assert warnings == ["requirements.txt: パッケージ名の無い結果を読み飛ばしました"] * 2
++
++
++def test_group_without_any_id_is_skipped_silently(tmp_path: Path) -> None:
++    package = {
++        "package": {"name": "flask", "ecosystem": "PyPI", "version": "1.0"},
++        "vulnerabilities": [{"id": "GHSA-1"}],
++        "groups": [{"ids": []}, {"ids": [None, 3]}, {}],
++    }
++
++    candidates, warnings = parse_osv({"results": [_result([package])]}, tmp_path)
++
++    assert candidates == []
++    assert warnings == []
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-29-repo-roast-skill-2.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-29-repo-roast-skill-2.md
+
+# Fix 29: repo-roast-skill: facts.py says 'not a git repo' when pointed at a subfolder of a repository
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: vivekbhange-hub/repo-roast-skill
+- Bug report title: facts.py reports 'not a git repo' when run from a subfolder
+- Bug report: number 2 ([open the bug report](https://github.com/vivekbhange-hub/repo-roast-skill/issues/2))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/29-repo-roast-skill-2.patch](fixes/29-repo-roast-skill-2.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/29-repo-roast-skill-2.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-29-repo-roast-skill-2.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-29-repo-roast-skill-2.html
+
+## The bug
+
+facts.py looked for a .git entry in the scanned folder only. A subfolder of a repository (one package in a monorepo) has no .git entry. facts.py reported is_git_repo false and skipped every git statistic.
+
+## The fix
+
+skills/roast-repo/facts.py gains git_toplevel() which asks git rev-parse --show-toplevel. list_files() and git_facts() use git_toplevel() in place of the .git check. In a subfolder every git statistic is limited to that subfolder with a path filter and file paths are given relative to the scanned folder. The git block gains a scoped_to_subfolder key in that case. tests/test_facts.py gains a test that builds a temporary repository with three commits and scans a subfolder.
+
+## Files changed
+
+- skills/roast-repo/facts.py
+- tests/test_facts.py
+
+## How to use the fix
+
+1. Get a copy of the project vivekbhange-hub/repo-roast-skill.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 29-repo-roast-skill-2.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 2.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- A plain folder that sits anywhere inside another git repository now counts as part of that repository. The bug report asks for that behaviour. The key name scoped_to_subfolder is the chatbot's choice. For a subfolder the first_commit date comes from git log --reverse and not from the root commit. The chatbot tried each git command by hand in a scratch repository of the chatbot's own. The project's facts.py and tests were not run.
+
+## Search words
+
+repo-roast-skill facts.py is_git_repo false subfolder monorepo git rev-parse --show-toplevel git log -- path churn_hotspots
+
+## The full patch
+
+`````diff
+diff --git a/skills/roast-repo/facts.py b/skills/roast-repo/facts.py
+index fa526d2..edc23de 100644
+--- a/skills/roast-repo/facts.py
++++ b/skills/roast-repo/facts.py
+@@ -100,12 +100,24 @@ def run_git(repo: Path, *args: str) -> str | None:
+     return proc.stdout
+ 
+ 
++def git_toplevel(repo: Path) -> Path | None:
++    """Top folder of the git repository that holds ``repo``, or None outside one.
++
++    ``repo`` may be a subfolder (one package in a monorepo), so asking git is
++    the only reliable test: only the top folder has a ``.git`` entry.
++    """
++    out = run_git(repo, "rev-parse", "--show-toplevel")
++    if out is None or not out.strip():
++        return None
++    return Path(out.strip())
++
++
+ def list_files(repo: Path) -> tuple[list[str], int, bool]:
+     """Return (relative posix paths, tracked dependency files skipped, is_git)."""
+     out = run_git(repo, "ls-files", "-z")
+     skipped_deps = 0
+     files: list[str] = []
+-    if out is not None and (repo / ".git").exists():
++    if out is not None and git_toplevel(repo) is not None:
+         for rel in out.split("\0"):
+             if not rel:
+                 continue
+@@ -246,27 +258,40 @@ def dependency_facts(repo: Path, files: list[str]) -> dict:
+ 
+ 
+ def git_facts(repo: Path) -> dict | None:
+-    if not (repo / ".git").exists():
++    top = git_toplevel(repo)
++    if top is None:
+         return None
+-    count = run_git(repo, "rev-list", "--count", "HEAD")
++    # In a subfolder of a repository every stat is limited to that subfolder.
++    subfolder = top.resolve() != repo.resolve()
++    scope = ("--", ".") if subfolder else ()
++    count = run_git(repo, "rev-list", "--count", "HEAD", *scope)
+     if count is None:
+         return {"commits": 0, "note": "repository has no commits yet"}
+     facts: dict = {"commits": int(count.strip() or 0)}
+-    shortlog = run_git(repo, "shortlog", "-sn", "HEAD") or ""
++    if subfolder:
++        facts["scoped_to_subfolder"] = repo.resolve().relative_to(top.resolve()).as_posix()
++    shortlog = run_git(repo, "shortlog", "-sn", "HEAD", *scope) or ""
+     facts["contributors"] = len([ln for ln in shortlog.splitlines() if ln.strip()])
+-    roots = (run_git(repo, "rev-list", "--max-parents=0", "HEAD") or "").split()
+-    if roots:
+-        facts["first_commit"] = (run_git(repo, "log", "-1", "--format=%cs", roots[-1]) or "").strip()
+-    facts["last_commit"] = (run_git(repo, "log", "-1", "--format=%cs") or "").strip()
+-    recent = run_git(repo, "rev-list", "--count", "--since=90.days", "HEAD")
++    if subfolder:
++        dates = (run_git(repo, "log", "--reverse", "--format=%cs", *scope) or "").split()
++        if dates:
++            facts["first_commit"] = dates[0]
++    else:
++        roots = (run_git(repo, "rev-list", "--max-parents=0", "HEAD") or "").split()
++        if roots:
++            facts["first_commit"] = (run_git(repo, "log", "-1", "--format=%cs", roots[-1]) or "").strip()
++    facts["last_commit"] = (run_git(repo, "log", "-1", "--format=%cs", *scope) or "").strip()
++    recent = run_git(repo, "rev-list", "--count", "--since=90.days", "HEAD", *scope)
+     facts["commits_last_90_days"] = int((recent or "0").strip() or 0)
+-    subjects = (run_git(repo, "log", "-n", "200", "--format=%s") or "").splitlines()
++    subjects = (run_git(repo, "log", "-n", "200", "--format=%s", *scope) or "").splitlines()
+     lazy = [s for s in subjects if LAZY_MESSAGE.match(s.strip()) or len(s.strip()) < 4]
+     facts["lazy_commit_messages"] = {"count": len(lazy), "of_last": len(subjects),
+                                      "examples": sorted(set(lazy))[:5]}
+-    churn = Counter(f for f in (run_git(repo, "log", "-n", "500", "--format=", "--name-only") or "").splitlines() if f)
++    # --relative gives paths from the scanned folder, the same form list_files uses.
++    names = run_git(repo, "log", "-n", "500", "--format=", "--name-only", "--relative", *scope) or ""
++    churn = Counter(f for f in names.splitlines() if f)
+     facts["churn_hotspots"] = [{"path": p, "changes": n} for p, n in churn.most_common(10)]
+-    status = run_git(repo, "status", "--porcelain") or ""
++    status = run_git(repo, "status", "--porcelain", *scope) or ""
+     facts["uncommitted_changes"] = len([ln for ln in status.splitlines() if ln.strip()])
+     return facts
+ 
+diff --git a/tests/test_facts.py b/tests/test_facts.py
+index 31f8f44..98e083e 100644
+--- a/tests/test_facts.py
++++ b/tests/test_facts.py
+@@ -188,6 +188,29 @@ class GitTests(FactsCase):
+         # node_modules was committed; it is counted, not scanned
+         self.assertGreaterEqual(f["files"]["tracked_dependency_files"], 1)
+ 
++    def test_subfolder_of_a_repo_is_still_a_git_repo(self):
++        self.git("init", "-q")
++        self.git("add", "-A")
++        self.git("commit", "-q", "-m", "wip")
++        self.write("README.md", "# Demo\n\nChanged outside the app folder.\n")
++        self.git("commit", "-q", "-am", "Touch only the README")
++        self.write("app/main.py", "changed\n")
++        self.git("commit", "-q", "-am", "Touch only the app folder")
++        f = facts.gather(self.repo / "app")
++        self.assertTrue(f["is_git_repo"])
++        g = f["git"]
++        # Three commits in the repository, two of them touch app/.
++        self.assertEqual(g["commits"], 2)
++        self.assertEqual(g["scoped_to_subfolder"], "app")
++        self.assertEqual(g["lazy_commit_messages"]["of_last"], 2)
++        # Paths are relative to the scanned folder, like the file list.
++        self.assertEqual(g["churn_hotspots"][0], {"path": "main.py", "changes": 2})
++        self.assertNotIn("README.md", [h["path"] for h in g["churn_hotspots"]])
++        self.assertIn("main.py", [x["path"] for x in f["largest_source_files"]])
++        whole = facts.gather(self.repo)["git"]
++        self.assertEqual(whole["commits"], 3)
++        self.assertNotIn("scoped_to_subfolder", whole)
++
+ 
+ if __name__ == "__main__":
+     unittest.main()
+`````
+
+[Back to the shelf](README.md)
 
 
 ---

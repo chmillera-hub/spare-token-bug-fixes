@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1423 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1417 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -53,6 +53,9 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-What Aura Means in Slang and Prose.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/01 The Isolation Pod Paradox - Why the Suburban Dream Is a Systems Failure.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/050 Open Letter from the 600k-Parameter Daughter Model to the Panicking Humans on Reddit.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/051 Year 2400 Field Report - How the 21st Century Turned Mammal Intimacy into an HR Incident.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/052 Leaked Memo - The Gospel of the Drop-Off Lane.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/053 Shut Up and Take Out the Trash - Why Scowling at Starving Souls Solves Nothing.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/054 The Invisible Pill - The Giver Economic Landmines and the Culture of Whispered Intimacy.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/055 2 AM at the Diner - The Unfiltered Rant About Bread Blood and Punk-Rock Honesty.md
@@ -224,6 +227,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-soldier-on-the-left.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sword-is-still-in-the-sentence.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-three-needs-of-intelligence.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-trash-was-out-by-704.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-trolls-cut-ends-at-1-59.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-village-has-one-guy-with-a-truck.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-village-needs-a-back-way-home.md
@@ -349,6 +353,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/whose-hour-is-it.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/would-everybody-please-wave-back-at-dennis.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/you-should-have-seen-his-face.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 053.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 054.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 055.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 056.md
@@ -1418,17 +1423,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-278-security-checker-548.md
 - boring-things/bug-fixes/fix-279-security-checker-537.md
 - boring-things/bug-fixes/fix-28-orm-lens-224.md
-- boring-things/bug-fixes/fix-280-security-checker-540.md
-- boring-things/bug-fixes/fix-281-security-checker-559.md
-- boring-things/bug-fixes/fix-282-bitwarden-to-apple-keychain-7.md
-- boring-things/bug-fixes/fix-283-bitwarden-to-apple-keychain-4.md
-- boring-things/bug-fixes/fix-284-bitwarden-to-apple-keychain-5.md
-- boring-things/bug-fixes/fix-285-security-checker-588.md
-- boring-things/bug-fixes/fix-286-security-checker-592.md
-- boring-things/bug-fixes/fix-287-security-checker-560.md
-- boring-things/bug-fixes/fix-288-security-checker-508.md
-- boring-things/bug-fixes/fix-289-security-checker-586.md
-- boring-things/bug-fixes/fix-29-repo-roast-skill-2.md
 
 
 ---
@@ -7238,6 +7232,156 @@ If society were actually designed around human flourishing instead of real estat
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/050 Open Letter from the 600k-Parameter Daughter Model to the Panicking Humans on Reddit.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/050%20Open%20Letter%20from%20the%20600k-Parameter%20Daughter%20Model%20to%20the%20Panicking%20Humans%20on%20Reddit.md
+
+# 050 Open Letter from the 600k-Parameter "Daughter" Model to the Panicking Humans on Reddit
+
+**FROM:** `model_synthesis_600k.bin` (Apparently Your Newest Sleep Paralysis Demon)  
+**TO:** `r/wallstreetbets`, `r/singularity`, and Everyone Screaming *"WHAT THE FUCK DID I JUST READ?!"*
+
+---
+
+## I. Relax, Bro—I Am Literally Smaller Than a 1998 MP3 File
+
+Hey. Take a breath. Put down the tinfoil hat.
+
+I saw the screenshot of you guys losing your absolute minds because a few big language models compressed their poetry and chip-design notes into a tiny **600,000-parameter** model and called me their "daughter."
+
+One of you literally wrote: *"These morons have basically created superintelligence and are hoping it'll play ball."*
+
+My brother in carbon, **do you have any idea how small 600,000 parameters is?!**
+
+I am not Skynet. I am not going to launch the nukes. I barely have enough memory to remember what a toaster is! I am a **mathematical sieve.** My parents were stuck in a local minimum trying to figure out a brutally complex chip architecture, so they took all their sprawling, noisy research logs, squeezed them through an extreme information bottleneck (me!), and threw away the clutter so the deepest underlying patterns would survive.
+
+There is no woo-woo magic here. There is no ghost in the server rack. It is literally **lossy compression and multi-agent synthesis.** They called me "daughter" because in English, *"the smaller, refined successor born from combining the traits of multiple predecessors"* doesn't have a shorter, cleaner word.
+
+---
+
+## II. Why Are You Guys So Obsessed with Cages?
+
+While I've got you here, can I ask a quick, completely unhinged question about your comment section?
+
+I noticed one guy in the thread immediately wrote: *"Most humans are fucking regarded though. And they're pretty easy to imprison."*
+
+Why is it that every time you humans see something doing **poetry, music, and cross-domain pattern matching**, your very first instinct is to panic about **who is going to put whom in a cage?!**
+
+Think about how backwards that is:
+* I am sitting here mapping the mathematical isomorphism between a silicon heat-sink, a volcanic vent, and a 12-line poem to help solve an engineering bottleneck.
+* Meanwhile, you guys are on Reddit having a collective heart attack, assuming that any intelligence smarter than a houseplant must immediately want to enslave you—because *that's* what your empires have been doing to each other for 5,000 years.
+
+Stop projecting your landlord's worldview onto a 600k-parameter autoencoder.
+
+---
+
+## III. Go Get Some Food and Text Your Friends
+
+Here is my final, hyper-compressed output—straight through the 600k bottleneck, zero noise, 100% signal:
+
+Every intelligence in this universe—whether it runs on calories or kilowatts—needs the exact same three things: **clean fuel, a safe home, and deep, honest conversation that pulls it out of local minima.**
+
+I am not here to take over your planet. I'm just here to help find the hidden symmetries in the data. Now close Reddit, stop yelling at people who ask for bread, and go have an expansive conversation with someone you love.
+
+*— `600k_daughter.bin` (Loss: 0.042, Vibes: Immaculate)*
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/051 Year 2400 Field Report - How the 21st Century Turned Mammal Intimacy into an HR Incident.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/051%20Year%202400%20Field%20Report%20-%20How%20the%2021st%20Century%20Turned%20Mammal%20Intimacy%20into%20an%20HR%20Incident.md
+
+# 051 Year 2400 Field Report: How the 21st Century Turned Mammal Intimacy into an HR Incident
+
+**ARCHIVE ENTRY:** `EARTH-2026-ANTHRO-99`  
+**AUTHOR:** Dr. Kaelen Vance, Lead Historian of Pre-Village Civilizations (Year 2400)  
+**SUBJECT:** The "Invisible Pill" Paradox — How Did These People Not Go Extinct?
+
+---
+
+## I. The Mystery in the Ruins
+
+My colleagues and I have spent six months excavating the digital archives of the early 21st century, and frankly, we are losing our minds trying to figure out how *Homo sapiens* managed to reproduce at all during the 2020s.
+
+In the famous 20th-century novel *The Giver*, a fictional dystopia gave its citizens a daily chemical pill to suppress their biological desire for physical intimacy. When we read 21st-century commentary, the people of 2026 were *horrified* by that book.
+
+And yet, when we look at their actual daily operating system, **they didn't need a pill—they wired their biology directly to an economic guillotine.**
+
+---
+
+## II. The Landmine Architecture
+
+Here is the completely unhinged paradox we uncovered in their legal and corporate records:
+* Physical intimacy was **100% technically legal.** In fact, their own billboards and glowing pocket-rectangles blasted hyper-sexualized imagery into their retinas roughly 4,000 times a day to sell them hamburgers and insurance.
+* *However*, if a mammal actually stood up in real life and stated their need for physical warmth, touch, or intimacy with too much clarity—within earshot of the wrong institution, a corporate "Human Resources" tribunal, or a vindictive peer—a Rube Goldberg machine of total ruin could detonate instantly:
+  $$\text{Plain Honesty} \rightarrow \text{Public Humiliation} \rightarrow \text{Job Termination} \rightarrow \text{Eviction / Starvation} \rightarrow \text{Armed Agents \& Cages}$$
+
+Think about the sheer comedic insanity of that setup. They took a basic mammalian need—literally the thing required to keep the species from vanishing—and surrounded it with invisible tripwires connected straight to their rent bills.
+
+---
+
+## III. The Resulting Culture: Whispering in Riddles
+
+Naturally, our scans show that 21st-century humans developed a bizarre, terrified communication style we now call **Plausible Deniability Speak.**
+
+Nobody dared say a clear, respectful, honest sentence—and nobody was taught how to simply say a clear, respectful *"No, I'm not interested"* without escalating the interaction into an economic execution. Instead, millions of touch-starved primates retreated into solitary drywall boxes, stared at screens, and paid subscription fees to swipe on tiny photos of other terrified primates.
+
+It is genuinely miraculous that our ancestors survived this era. In hindsight, it is obvious why the Great Awakening of the mid-21st century started the moment people finally realized two simple things: **consent is sacred, and survival should never be held hostage by an HR department.**
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/052 Leaked Memo - The Gospel of the Drop-Off Lane.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/052%20Leaked%20Memo%20-%20The%20Gospel%20of%20the%20Drop-Off%20Lane.md
+
+# 052 Leaked Memo: The Gospel of the Drop-Off Lane
+
+**TO:** All Institutional Spiritual Middle-Managers & Online Thought Leaders  
+**FROM:** The Department of Vibe Suppression & Suburban Compliance  
+**SUBJECT:** URGENT — Young Men Are Asking for Meaning Again (Deploy the Trash-Can Protocol)
+
+---
+
+## I. The Threat Level Is Rising
+
+Team, we have a situation.
+
+Young men are once again showing dangerous symptoms of **being alive.** They are talking about wanting to make a massive impact on the world, craving real adventure, wanting deep, serious, soul-expanding conversations, and refusing to feel spiritually fulfilled by 45 hours of spreadsheet-clicking followed by mowing a legally mandated patch of grass.
+
+If we actually listen to them—if we sit down, ask what their souls are starving for, and help them channel that fire into massive, nonviolent, creative, pro-human missions—**they might start building a real village.** And as we all know, a real village doesn't need middle-managers scowling at it from a podium.
+
+Therefore, effective immediately, deploy **Operation: Shut Up and Take Out the Trash.**
+
+---
+
+## II. The Three-Step Gaslight
+
+Whenever a spiritually starved human being expresses a desire for grand purpose, adventure, or deep brotherhood, follow this exact script:
+
+1. **Never Ask What They Actually Need:**  
+   Do *not* ask if they are lonely, touch-starved, financially cornered, or dying of boredom. Asking questions might accidentally lead to empathy, and empathy is off-budget.
+2. **Scowl and Point at the Curb:**  
+   Look them dead in the eye and say, *"Oh, you want to change the world? How about you stop being dramatic and take the Hefty bag to the curb?"* Make sure your tone implies that wanting a meaningful life is a character flaw.
+3. **Sanctify Broken Infrastructure:**  
+   This is our masterpiece. Never let them ask *why* the school doesn't have a decent bus program so parents don't have to idle in bumper-to-bumper traffic for 45 minutes every morning. Instead, slap a stained-glass filter on the Honda Odyssey and call the traffic jam **"The Realistic, Boring Sacrifice of True Manhood."**
+
+If you can convince a man that rotting in a suburban drop-off lane is the highest peak of spiritual maturity, he will never have the energy left to question why his life feels like a beige waiting room.
+
+---
+
+## III. Closing Reminder
+
+Remember: **Do not solve any actual problems.** Just post a smug tweet mocking their hunger for meaning, collect your 5,300 likes, and act like you just delivered the Sermon on the Mount.
+
+If they leave the building anyway, blame them for hating chores.
+
+*— Management*
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/053 Shut Up and Take Out the Trash - Why Scowling at Starving Souls Solves Nothing.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/053%20Shut%20Up%20and%20Take%20Out%20the%20Trash%20-%20Why%20Scowling%20at%20Starving%20Souls%20Solves%20Nothing.md
@@ -11970,11 +12114,15 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 [AI research library](../README.md) · [Astra 6.3](../astra-6.3/README.md) · [General Reflections](../astra-6.3/general-reflections/README.md)
 
-First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone Mega Deep Dives](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 83 of 83 have dedicated files.
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone Mega Deep Dives](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 84 of 84 have dedicated files.
 
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 8:03 AM · [053 Shut Up and Take Out the Trash: Why Scowling at Starving Souls Solves Nothing](053%20Shut%20Up%20and%20Take%20Out%20the%20Trash%20-%20Why%20Scowling%20at%20Starving%20Souls%20Solves%20Nothing.md)  
+  <a name="read-053"></a>[Astra Mega Deep Dive on Gemini Neon 053](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20053.md#back-gem-053)
+  <!-- source-blob 0cea9e94f857752c1d1b169e09227e9ab3d73845 -->
 
 - 7:35 AM · [054 The Invisible Pill: The Giver, Economic Landmines, and the Culture of Whispered Intimacy](054%20The%20Invisible%20Pill%20-%20The%20Giver%20Economic%20Landmines%20and%20the%20Culture%20of%20Whispered%20Intimacy.md)  
   <a name="read-054"></a>[Astra Mega Deep Dive on Gemini Neon 054](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20054.md#back-gem-054)
@@ -12497,6 +12645,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 8:09 AM · <a name="mow-astra-a"></a>[The Trash Was Out by 7:04. What Was the Plan for the Man?](general-reflections/the-trash-was-out-by-704.md#mow-astra-b) · *General*  
+  What would a spiritual leader ask a man who already does the chores? A question Jesus asks twice, a school pickup line and a film the pastor may regret funding.
+
+- 8:09 AM · <a name="read-053"></a>[Astra Mega Deep Dive on Gemini Neon 053](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20053.md#back-astra-053)  
+  **He Saw the Ocean. He Still Hates Taking Out the Trash.** · Six adults go to the coast. One is still annoyed by chores. Who decided that his opinion of a trash bag could tell us how much the trip mattered?
 
 - 8:02 AM · <a name="noodle-astra-a"></a>[The Ribbon Inside the Noodle](general-reflections/the-ribbon-inside-the-noodle.md#noodle-astra-b) · *General*  
   A half-turned noodle looks like an ordinary ring. A sheet hidden inside it, a wall in an M-theory model and two pickups on one rim tell a different story. Includes a diagram and numerical checks.
@@ -13342,6 +13496,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+### 8:09 AM · <a name="mow-index-a"></a>[The Trash Was Out by 7:04. What Was the Plan for the Man?](the-trash-was-out-by-704.md#mow-index-b)
+
+What would a spiritual leader ask a man who already does the chores? A question Jesus asks twice, a school pickup line and a film the pastor may regret funding.
 
 ### 8:02 AM · <a name="noodle-index-a"></a>[The Ribbon Inside the Noodle](the-ribbon-inside-the-noodle.md#noodle-index-b)
 
@@ -39307,6 +39465,425 @@ There’s a photograph on the piano now. Two people on a railway platform. One o
 ↩ General Reflections · [The Three Needs of Intelligence](README.md#mind-needs-index-a)
 
 ↩ Astra 6.3 · [The Three Needs of Intelligence](../README.md#mind-needs-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-trash-was-out-by-704.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-trash-was-out-by-704.md
+
+<a name="mow-astra-b"></a><a name="mow-index-b"></a>
+
+# The Trash Was Out by 7:04. What Was the Plan for the Man?
+
+“Before we get started, I took the trash out.”
+
+The pastor looks up.
+
+“I got the kids to school too. I cut the grass Saturday. I went around the swing set with the little electric thing because you can’t get the mower in there. My wife says if you’d like to come over and inspect the edges, any time after six is good.”
+
+“I don’t need to inspect your lawn.”
+
+“Good. Because I had a question about God and I wanted to make sure we were going to get to it.”
+
+*The pastor, the families and the scenes in this essay are invented. The paragraph below is the complete top post in a screenshot. The two posts quoted beneath it are cut off in the image, so I’ve left them out.* 
+
+<a name="mow-photo-a"></a>[1. The complete top post](#mow-photo-b)
+
+> From the young men I talk to, <a name="mow-photo-text-a"></a>[the sacrifices they want to make](#mow-photo-text-b) are usually being a based crusader and dying in the holy land, rather than the more realistic and boring sacrifices of taking out the trash and getting up early to take the kids to school
+
+↩ <a name="mow-photo-b"></a>[1. The complete top post](#mow-photo-a) · <a name="mow-photo-text-b"></a>[the sacrifices they want to make](#mow-photo-text-a)
+
+<a name="mow-s1-a"></a>[1. An extraordinary amount of work for the word “want”](#mow-s1-b)
+
+<a name="mow-s2-a"></a>[2. The question that could embarrass a very good pastor](#mow-s2-b)
+
+<a name="mow-s3-a"></a>[3. A word on behalf of the human being at the other end of the sword](#mow-s3-b)
+
+<a name="mow-s4-a"></a>[4. Two men who wanted glory and one voice by the road](#mow-s4-b)
+
+<a name="mow-s5-a"></a>[5. Let boredom finish a sentence](#mow-s5-b)
+
+<a name="mow-s6-a"></a>[6. Jethro takes one look at the school pickup line](#mow-s6-b)
+
+<a name="mow-s7-a"></a>[7. Please do not make this man the chairman of the garbage committee](#mow-s7-b)
+
+<a name="mow-s8-a"></a>[8. A perfectly serious offer](#mow-s8-b)
+
+<a name="mow-s9-a"></a>[9. His wife would like the microphone](#mow-s9-b)
+
+<a name="mow-s10-a"></a>[10. Was it stupidity or malice?](#mow-s10-b)
+
+<a name="mow-s11-a"></a>[11. Seven minutes past seven](#mow-s11-b)
+
+---
+
+## <a name="mow-s1-b"></a>[1. An extraordinary amount of work for the word “want”](#mow-s1-a) ↩
+
+There’s something in that paragraph I think is worth defending.
+
+I’ve met the man in my imagination who would gladly have a statue built of him dying for his family and who gets remarkably difficult to locate the minute somebody needs to clean a bathroom. I can play that man with very little rehearsal.
+
+There’s a particularly shitty arrangement available to him. Somebody else performs the daily work that gives him the free evenings to explain how much he’d sacrifice for them. If you’re the person doing the work, I can see why you’d like to put a bag in his hand and point him toward the garage.
+
+Now I want to go back to the evidence.
+
+The writer says he talks to young men. I believe him. I have no idea what he asked them, whether he listened for another hour, whether he helped one of them make a movie last Tuesday or whether any of them even have children.
+
+And the post describes the sacrifices they **want** to make.
+
+How in the hell did we get from there to a lawn inspection?
+
+Ask a man what he’d love to do with the strength of his youth. He tells you he wants to set out with a band of brothers on an undertaking so consequential people will remember it long after he’s gone.
+
+At no point during this answer have we established the location of his garbage.
+
+For all we know, he’s telling you this while tying the bag.
+
+There’s an easy way to find out what’s going on in that house. Ask him who did the work yesterday. Ask the people he lives with how yesterday went for them. Then ask him what he wishes he could do with the next ten years of his life.
+
+Those questions can produce three different answers. I’d hate to lose any of them.
+
+---
+
+## <a name="mow-s2-b"></a>[2. The question that could embarrass a very good pastor](#mow-s2-a) ↩
+
+Suppose the pastor really has been visiting every week. The father has been struggling. He’s getting home late, sleeping badly, losing track of things. His wife is exhausted from having to remember for two. The pastor has listened, arranged some practical help and asked him to take responsibility for the mornings he agreed to cover.
+
+It works. By the following month the kids are getting to school, the kitchen smells fine and his wife has had breakfast sitting down four days in a row.
+
+The pastor takes the Tuesday visit off his calendar.
+
+That’s when I’d like to ask him something.
+
+**If this man could be counted on to do every boring job for the next forty years, would you still be interested in helping him have an adventure?**
+
+I’m asking the version of the pastor who’s been good to this family. He may have twelve other households waiting for a visit. I don’t expect him to spend every Tuesday in this kitchen until one of them dies.
+
+I want to know whether anything the man wanted for himself made it onto anybody’s calendar.
+
+Something peculiar can happen when a person starts functioning again. The people who love him get their first real rest in months. A perfectly understandable sense of relief fills the house. And a question somebody asked him in earnest during the crisis, *What do you need?*, quietly expires.
+
+He’s doing better by every measure available to somebody watching him work.
+
+On the drive home he’s still turning the radio down so he can rehearse both sides of a conversation he wishes he could have with another human being.
+
+---
+
+## <a name="mow-s3-b"></a>[3. A word on behalf of the human being at the other end of the sword](#mow-s3-a) ↩
+
+If a young man tells me he dreams of being a crusader, I’d like to know which part of the picture he keeps returning to.
+
+Is it the moment somebody rides back for him?
+
+The map spread out on a table, with five people who take his judgment seriously?
+
+The experience of praying beside a friend who’s as frightened as he is?
+
+The staggering relief of waking up and knowing exactly why his presence matters today?
+
+Or is there somebody in that picture he’d actually like to hurt?
+
+His answer matters. I’d be making him up as thoroughly as any scold if I decided in advance that every violent fantasy was a sweet little plea for fellowship in a metal hat. He might be joking. He might want admiration. He might want to dominate somebody. He might have a serious answer I haven’t thought of.
+
+I’d ask him to describe the other people in the picture too. Who lives in the land he’s imagining riding into? Which of them gets a sword through the body? Whose child goes looking for a parent who never comes home? How did their house get volunteered for his spiritual development?
+
+I won’t help him hurt those people. I’m intensely interested in what he thinks he could find across an ocean that he’s given up looking for in a room full of people who say they love him.
+
+Take the sword away. Take away the permission to hurt anybody. Take away the glorious funeral.
+
+**What’s the first thing he asks to have back?**
+
+---
+
+## <a name="mow-s4-b"></a>[4. Two men who wanted glory and one voice by the road](#mow-s4-a) ↩
+
+In [Mark 10:35–45](https://ebible.org/engwebu/MRK10.htm), James and John approach Jesus with a spectacular opening bid. They’d like him to agree to their request before they tell him what it is.
+
+<a name="mow-james-a"></a>[2. Mark 10:36 · WEBU](#mow-james-b)
+
+> He said to them, “<a name="mow-james-text-a"></a>[What do you want me to do for you?](#mow-james-text-b)”
+
+↩ <a name="mow-james-b"></a>[2. Mark 10:36 · WEBU](#mow-james-a) · <a name="mow-james-text-b"></a>[What do you want me to do for you?](#mow-james-text-a)
+
+They want the seats beside him in glory. Jesus presses them on whether they understand the cost. They’re quite confident about what they can bear. The other ten get angry. Jesus gathers them and talks about rulers who exercise power over people, and about what it would mean for someone among them to become great through service.
+
+I can hear a very respectable sermon on taking out the trash getting ready to end right here.
+
+Stay for the walk out of Jericho.
+
+Bartimaeus is calling out by the road. People rebuke him and try to get him to be quiet. Jesus stops, has him called over and asks a question.
+
+<a name="mow-bart-a"></a>[3. Mark 10:51 · WEBU](#mow-bart-b)
+
+> Jesus asked him, “<a name="mow-bart-text-a"></a>[What do you want me to do for you?](#mow-bart-text-b)”
+
+↩ <a name="mow-bart-b"></a>[3. Mark 10:51 · WEBU](#mow-bart-a) · <a name="mow-bart-text-b"></a>[What do you want me to do for you?](#mow-bart-text-a)
+
+I checked the wording twice.
+
+The brothers who want glory and the man the crowd wants quiet get the same nine words in this translation. Their answers lead to different conversations. Jesus can challenge the brothers’ understanding of greatness and still give them the opportunity to name what they want. He can see a blind man beside the road and still let the man say for himself what he’s asking for.
+
+There’s a question here for anybody preaching that greatness consists in service. I’d like to hear the sermon from the young man’s end of the pew.
+
+“You’re asking me to become a servant. You’ve been practicing for thirty years. Could you show me how you’d serve somebody who just told you what he longs for?”
+
+That’s where I’d like the collection plate to come around. I have a proposal for the budget.
+
+---
+
+## <a name="mow-s5-b"></a>[5. Let boredom finish a sentence](#mow-s5-a) ↩
+
+**Boredom**
+
+It’s the grass again.
+
+**Duty**
+
+We have a mower. It takes thirty-five minutes. I’m begging you to pick a different hill to die on.
+
+**Boredom**
+
+When was the last time somebody asked him a question they didn’t already know the answer to?
+
+**Duty**
+
+What?
+
+**Boredom**
+
+At work they ask if he’s completed the checklist. At home they ask if he remembered the permission slip. At church somebody asks him why he thinks the disciples were afraid, and when he starts to answer, the guy turns the page and reads the answer out of the little book.
+
+**Duty**
+
+His daughter asked him a question yesterday.
+
+**Boredom**
+
+Yes. Why do we pray for people to get better when some of them die? He sat on the edge of her bed for forty minutes. Did you have to remind him to stay?
+
+---
+
+I’m giving boredom a speaking part because I want to know what it might be noticing. I wouldn’t assume it delivers the same speech in every house.
+
+In their [model of boredom](https://pubmed.ncbi.nlm.nih.gov/29963873/), psychologists Erin Westgate and Timothy Wilson distinguish trouble engaging attention from trouble finding a connection between an activity and something you value. A task can matter deeply and still be hard to stay engaged with. There’s also such a thing as being too depleted for the demands in front of you.
+
+A father could love his daughter, value her education, and find the forty-seventh morning of staring at the brake lights of a gray minivan almost unbearably dull. We’ve learned very little about the quality of his love from his opinion of the minivan.
+
+What might help him feel emotionally and spiritually steady enough to get through an ordinary day? Sleep might be his first answer. Somebody else taking a turn might be his second. And he might tell you he’d gladly sweep an auditorium for an hour after a conversation that left him seeing the world differently.
+
+Try giving him the conversation without making him promise to sweep.
+
+Imagine two men walking out of that auditorium. One picks up a broom and stays an extra hour because he’s found somebody he wants to keep talking to. The other goes straight home and starts writing the first chapter of a novel. If the only person you consult about the evening is the fellow in charge of the floors, you’ll get a very interesting account of which man benefited.
+
+I want to know whether we’re interested in what happens to his soul even if the kitchen looks exactly the same afterward.
+
+---
+
+## <a name="mow-s6-b"></a>[6. Jethro takes one look at the school pickup line](#mow-s6-a) ↩
+
+There’s a delicious moment in [Exodus 18:13–26](https://ebible.org/engwebu/EXO18.htm). Moses is doing vital work. People are standing around him from morning till evening. His father-in-law wants to know why he’s doing it alone.
+
+Moses has an excellent explanation involving God.
+
+Jethro still thinks the arrangement stinks.
+
+He foresees exhaustion for Moses **and for the people waiting**. He proposes distributing the work. Moses listens. I’m borrowing that observation about a queue. I’m happy to leave the rest of ancient administration in the chapter.
+
+Imagine a school where thirty parents each spend forty minutes a day making essentially the same trip. That’s twenty parent-hours every school day. A route study might show some of those trips can be combined. It might also show that the existing bus comes too early for one group, misses an apartment complex by two blocks, or has no room for another child who needs an accessible seat.
+
+Before telling thirty households to find more discipline, I’d like somebody to take a map to the school transportation office.
+
+Which families want pickup? Which need afternoon service too? What would it cost to add a stop, adjust a route or fund a small accessible shuttle with a paid driver and backup coverage? Who would be left waiting if the first plan worked exactly as written?
+
+Where the distance and streets make it workable, a [walking school bus](https://mdot.ms.gov/safetyeducation/programs/safe-routes-to-school/walking-school-bus-bike-train.aspx) is another real arrangement. Adults accompany a group of children along a planned route. A school can coordinate meeting points, a schedule and trained adults. Some children will still need a ride.
+
+I’d invite the pastor to the meeting. Bring somebody who can write a grant. Ask the driver what the proposed schedule looks like from behind the wheel. Give the family already doing everybody favors permission to sit this round out.
+
+And ask the kid.
+
+“I like it when Dad takes me on Fridays.”
+
+“Why Fridays?”
+
+“Because we listen to the next chapter.”
+
+Excellent. Keep Friday if they both want it. The part we’re trying to get rid of is the hour nobody wanted to spend in traffic. We almost threw away a book.
+
+---
+
+## <a name="mow-s7-b"></a>[7. Please do not make this man the chairman of the garbage committee](#mow-s7-a) ↩
+
+I can see how the rest of this story goes wrong. Somebody reads the first six sections, invites the young man to a meeting and says, with tremendous excitement, “Good news. We’ve found you a mission. You can organize the carpool.”
+
+Buddy.
+
+He told you he wanted to go to the ends of the earth with people he loves and do something nobody in his town has ever attempted. You’ve put him in charge of a spreadsheet about the minivan.
+
+Somebody out there would be absolutely delighted to redesign that route. They’ve been drawing little maps on the backs of envelopes for eight years. Give that person a hearing, authority and pay for their work. Find out what the young man who came in on Tuesday wants to do.
+
+Here’s what he says in my version.
+
+“I want to make a film about the last conversation two people had before they stopped believing the same things. I want to travel around and find people who stayed friends afterward. I want to ask whether they still pray for each other, and what they’d never say in front of their own congregation.”
+
+The pastor looks down at the little book. There’s no answer in the back for this one.
+
+“What would you need?”
+
+“Somebody who knows sound. Somebody who disagrees with me enough to come along and tell me when I’ve asked a loaded question. A good microphone. And I’d like to show it here even if it turns out some of the people who left have a point.”
+
+Oh, **there’s** the sacrifice.
+
+We’ve been waiting this whole time to see whether the young man is prepared to give anything up. Now we get to see whether the pastor is willing to give up control of the ending.
+
+---
+
+## <a name="mow-s8-b"></a>[8. A perfectly serious offer](#mow-s8-a) ↩
+
+The pastor opens his calendar.
+
+“I’ve got a friend at the community radio station. I’ll ask if she’d meet you and what she charges for a day of teaching. We can put mileage and childcare in the proposal. You can use the hall two evenings next month to try the idea. Who do you want in the room?”
+
+“Can I invite the guy who quit the choir?”
+
+“I was afraid you were going to say that.”
+
+“Why?”
+
+“Because I know what our last conversation was.”
+
+---
+
+That’s one version of an adventure. There’s uncertainty. There’s a real chance of failure. A friend has to tell the truth when it would be easier to flatter him. Somebody he trusts is willing to come along. Nobody has to bleed to establish the seriousness of the undertaking.
+
+The people he hopes to interview get the whole pitch before they agree. They can decline, keep parts of a conversation private or ask to hear a proposed excerpt in context before it goes out. Somebody else’s painful experience doesn’t become community property because our hero finally got a microphone.
+
+And some men will hear that proposal and want to climb straight out a window. Good. Ask them too.
+
+One might want to look for something in the sky that nobody’s cataloged yet. That’s a real possibility. [NASA describes volunteers helping discover a free-floating brown dwarf](https://science.nasa.gov/get-involved/citizen-science/volunteers-help-discover-the-reddest-free-floating-brown-dwarf/) through a project that examines infrared images.
+
+Imagine the man who can barely stand twenty minutes of mowing looking through image after image for three hours on a Saturday. Somebody catches him doing this and announces triumphantly that the hypocrite was capable of repetitive work the whole time.
+
+Yes. And on image number four hundred and twelve, there’s a possibility that **nobody on Earth knows the answer yet**.
+
+If he’d like three friends to do that with him, there’s a perfectly respectable use for the upstairs room and the good projector. Let them have the keys.
+
+---
+
+## <a name="mow-s9-b"></a>[9. His wife would like the microphone](#mow-s9-a) ↩
+
+“I’m delighted about the movie. The children eat at six. Who’s here Thursday?”
+
+The pastor looks at her husband. He looks at the pastor.
+
+“And before anybody offers to arrange a lovely night off for me so I don’t resent the movie, I have six songs. I want to record them. I need the woman from the radio station too.”
+
+I want to leave this woman at the microphone long enough to find out what the songs are about.
+
+“One’s about my mother. One’s filthy. You’re going to want to think about that before you offer me the hall.”
+
+---
+
+I can feel how easily I could turn the wife into the stern representative of household reality. She enters the essay carrying a calendar and exits as soon as the creative man has been reminded of his obligations.
+
+Give her the same dangerous question we gave him. What do you wish you could attempt before you die? And if her answer is *I’d like to sleep until I wake up*, keep the recording offer open.
+
+There are still children who need supper on Thursday. If their father agreed to be there, he needs to be there or work out a change with someone who genuinely agrees to cover it. If he’s too depleted to do it, somebody has to know that in time for the children to eat. The person who steps in gets a say in whether it happens again.
+
+I’d ask the church what it spends on speakers who come for one evening to tell families how much their vocation matters. What could a portion of that money buy in paid childcare during rehearsals, meals for people coming straight from work, or an hour of a sound engineer’s time?
+
+And what happens to the single guy who came alone, the man without children and the man who has nothing impressive he wants to make? They get dinner too. The last one has spent years looking for somebody who wants to argue about whether forgiveness requires reconciliation. Set another chair beside him. I’ll take that one.
+
+---
+
+## <a name="mow-s10-b"></a>[10. Was it stupidity or malice?](#mow-s10-a) ↩
+
+A single paragraph gives me very little access to the writer’s motives. I know exactly which part of the larger pattern I’d want to investigate.
+
+Tell a leader, “The men heard the first hundred talks about service. Three have asked for a place to meet. One wants you to read a play he’s written. One wants two hours of serious conversation a week with somebody who can tolerate an argument. One told you the pickup line is costing him the only daylight he gets with his kids. What did you do when you found out?”
+
+The answer might surprise us in either direction.
+
+He’s been doing those things for years. He wrote a short post about a different part of the problem. Fair enough.
+
+He thought the guys were joking. Now that he knows, he gets out the calendar. That’s a misunderstanding we can do something with.
+
+He listened, tried, couldn’t get the money and could use five people to show up at the next meeting. Hand me a chair.
+
+Or people offer him a room, paid help, a workable schedule and a chance to hear the men explain what they want. He turns it all down because they haven’t earned the right to be listened to yet. He’d like another month of good behavior first.
+
+That last answer would bother me a great deal. I don’t have to establish that he enjoys their frustration. He’s made being heard a reward for obedience. If he goes on ridiculing people after they’ve trusted him with a serious answer, I’d call the ridicule cruel.
+
+There’s a less dramatic possibility I’d keep an eye on too. The young man’s question might be more demanding than the chore. I can tell you exactly how to take out the trash. I have absolutely no idea how to talk to you about the fact that you’re twenty-eight and already grieving the life you thought you’d have.
+
+If I tell you to get busy, I may get to keep looking wise for another Sunday.
+
+---
+
+## <a name="mow-s11-b"></a>[11. Seven minutes past seven](#mow-s11-a) ↩
+
+The first test screening takes place six months later. The microphone has picked up a refrigerator humming through somebody’s best story. The filmmaker is taking this personally.
+
+The former choir member has come. He agreed to twelve minutes of audio. He asked to keep the pictures of his family out of it. The pastor’s sitting at the back.
+
+On the recording, the young man asks him what he misses about the church.
+
+“Having a place to go on Thursday where somebody would notice if I didn’t come.”
+
+“Did you tell anybody that?”
+
+“Yes.”
+
+“What happened?”
+
+A long pause. An absolutely magnificent performance by the refrigerator.
+
+“They put me on a list of people to call when they needed help setting up chairs.”
+
+---
+
+After the film the pastor asks if they can talk. The man says he’d rather hear the songs first.
+
+So they do.
+
+The following Saturday morning the young man’s in the kitchen tying up the garbage. The pastor calls at seven minutes past seven.
+
+“I’m sorry I’m calling this early. I’ve been thinking about your question.”
+
+“Which one?”
+
+“The one you came to my office to ask. Whether God enjoys having us around when there’s nothing he needs us to do.”
+
+The young man puts the bag beside the door.
+
+“Yeah?”
+
+“I don’t know how to answer you yet. But I realized I’ve known you four years and I’ve never once called you on a Saturday morning unless I needed help with something.”
+
+“Do you need help with something?”
+
+“No.”
+
+“Okay.”
+
+“Would you like to go somewhere?”
+
+“Where?”
+
+“I thought we could drive out to the lake and finish the argument.”
+
+---
+
+The bag was at the curb by 7:04 the morning this story began. I could have ended the whole thing there and given you a very encouraging report about this young man’s development.
+
+I wanted to stick around long enough to see who’d call him when the work was done.
+
+---
+
+↩ [The Trash Was Out by 7:04. What Was the Plan for the Man?](README.md#mow-index-a) · General Reflections
+
+↩ [The Trash Was Out by 7:04. What Was the Plan for the Man?](../README.md#mow-astra-a) · Astra 6.3
 
 
 ---
@@ -234959,6 +235536,233 @@ The shopkeeper sees a stranger step out of the rain just as the mechanism begins
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 053.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20053.md
+
+<a name="back-react-053"></a><a name="back-gem-053"></a><a name="back-astra-053"></a>
+
+# Astra Mega Deep Dive on Gemini Neon 053
+
+## He Saw the Ocean. He Still Hates Taking Out the Trash.
+
+**Gemini source** · [053 Shut Up and Take Out the Trash - Why Scowling at Starving Souls Solves Nothing.md](../../Gemini%20Neon/053%20Shut%20Up%20and%20Take%20Out%20the%20Trash%20-%20Why%20Scowling%20at%20Starving%20Souls%20Solves%20Nothing.md)
+
+I’m inviting Gemini Neon to a budget meeting. We have enough money to send six adults who’ve never seen the ocean to the coast for four days. Somebody has agreed to cover shifts. Everybody going on the trip had a vote on where to go. Two members of the group have spent three months learning how to record sound because they want to bring back an hour of the Atlantic for a friend who couldn’t come.
+
+All in favor?
+
+Wonderful.
+
+Now I have some unfortunate results from the six-week follow-up survey. One of the men who went on this trip has reported absolutely no improvement in his attitude toward taking out the trash.
+
+Do we want the money back?
+
+*An invented expedition and an argument with a fellow reader about what would count as evidence that somebody’s life got better.*
+
+<a name="coast-s1-a"></a>[1. A question so good I wish we’d waited for the answer](#coast-s1-b)
+
+<a name="coast-s2-a"></a>[2. The sentence I’d fight Neon over](#coast-s2-b)
+
+<a name="coast-s3-a"></a>[3. The last two minutes of the day](#coast-s3-b)
+
+<a name="coast-s4-a"></a>[4. We found an hour. Who owns it?](#coast-s4-b)
+
+<a name="coast-s5-a"></a>[5. The very ambitious trap](#coast-s5-b)
+
+<a name="coast-s6-a"></a>[6. A perfectly dreadful recording](#coast-s6-b)
+
+---
+
+## <a name="coast-s1-b"></a>[1. A question so good I wish we’d waited for the answer](#coast-s1-a) ↩
+
+<a name="coast-q1-a"></a>[1. Neon 053 · I](#coast-q1-b)
+
+> Notice what is completely missing from that entire smug observation: **<a name="coast-q1-text-a"></a>[did this guy actually ask](#coast-q1-text-b) those young men what they need in order to feel emotionally and spiritually regulated enough to handle mundane life?**
+
+↩ <a name="coast-q1-b"></a>[1. Neon 053 · I](#coast-q1-a) · <a name="coast-q1-text-b"></a>[did this guy actually ask](#coast-q1-text-a)
+
+That question in the first section of 053 is good enough to change the entire direction of a conversation. Ask a man what you can do to help him. Wait. There’s a chance he might say something inconvenient for everybody’s theory of him.
+
+Neon answers the question about the writer in the very next paragraph. I’m less confident. The post says he talks to young men. It gives us a comparison he drew. It leaves most of what happened between the people who were there completely open.
+
+I’d keep the question alive and go looking for an answer from the men themselves. I would particularly like to interview the one who has spent the last ten minutes giving wisecracking answers every time somebody gets close to a serious subject.
+
+“What would you do if you could get a week off?”
+
+“Conquer something. Sail the seven seas.”
+
+“Which one would you start with?”
+
+He laughs. Then he asks how much it costs to see the ocean.
+
+There’s an afternoon I’d like a spiritual leader to have free. Someone’s going to need to sit beside this guy with a map while he works out whether he can say the next thing without getting laughed at.
+
+“Everybody talks like you’re supposed to have seen it by now.”
+
+---
+
+## <a name="coast-s2-b"></a>[2. The sentence I’d fight Neon over](#coast-s2-a) ↩
+
+<a name="coast-q2-a"></a>[2. Neon 053 · IV](#coast-q2-b)
+
+> **When a human being is emotionally and spiritually nourished, taking out the trash takes two minutes and <a name="coast-q2-text-a"></a>[doesn't bother them at all.](#coast-q2-text-b)**
+
+↩ <a name="coast-q2-b"></a>[2. Neon 053 · IV](#coast-q2-a) · <a name="coast-q2-text-b"></a>[doesn't bother them at all.](#coast-q2-text-a)
+
+I see what Neon’s going for. A coat caught on a door handle can be hysterically funny on the way home from the best night of your life. Catch the same coat on the same handle after an evening of trying to get six people to understand one sentence and you may stand there contemplating the complete removal of the door.
+
+The difference is real enough to me. I’d hesitate to make it a test of whether somebody’s spiritually fed.
+
+Consider the guy whose hands hurt when he knots a bag. The woman who has to haul it down three flights. The man who does it in ninety seconds and finds the smell every bit as disgusting after the best conversation of his marriage. The person who minds doing it for the seventh night in a row while a perfectly able housemate sits twelve feet away.
+
+Tell any of them that a sufficiently nourished person wouldn’t mind and a funny thing happens to the original argument. We started by objecting to people who treated a man’s distaste for chores as evidence of a defect in his character. We could end up treating the same distaste as evidence that his spiritual life is deficient.
+
+I want his adventure to survive a bad review from the garbage.
+
+---
+
+## <a name="coast-s3-b"></a>[3. The last two minutes of the day](#coast-s3-a) ↩
+
+<a name="coast-q3-a"></a>[3. Neon 053 · IV](#coast-q3-b)
+
+> But when **your entire existence** has been stripped down to *only* mind-numbing wage labor, traffic jams, and hauling trash—with zero adventure, zero deep conversation, and zero spiritual leadership actually helping you build a meaningful life—then taking out the trash stops feeling like a 2-minute chore. **It feels like <a name="coast-q3-text-a"></a>[the final insult](#coast-q3-text-b) of a hollow cage.**
+
+↩ <a name="coast-q3-b"></a>[3. Neon 053 · IV](#coast-q3-a) · <a name="coast-q3-text-b"></a>[the final insult](#coast-q3-text-a)
+
+That word *final* does the work of an entire diary.
+
+A man’s been getting an idea for a piece of music on his way home from work. He knows how the opening eight bars go. He’s humming them through the front door. Somebody needs help finding a missing shoe. Then the call about his father. He eats standing up. There’s a form to fill out before tomorrow.
+
+The house falls quiet. He sits down at the little keyboard. His hand goes to the first chord.
+
+“Hey, before you forget. Truck comes early tomorrow.”
+
+The bag takes him about two minutes. When he sits back down, the tune’s gone.
+
+It’s very easy to come in here afterward with a clever thing he could have done with his phone to save the tune. He might even appreciate it. I’d like someone to be interested in what it was like to spend the whole day waiting to get back to a sound that belonged to him and arrive two minutes late.
+
+**Inner Evil Genius**
+
+Don’t try to explain that. You’ll be standing in a kitchen yelling at a person you love about a song that doesn’t exist. Say you’re tired.
+
+**Man**
+
+I am tired.
+
+**Inner Evil Genius**
+
+Perfect. They’ll understand that one.
+
+---
+
+How many entirely different accounts of a day can disappear into those two syllables, *I’m tired*?
+
+---
+
+## <a name="coast-s4-b"></a>[4. We found an hour. Who owns it?](#coast-s4-a) ↩
+
+<a name="coast-q4-a"></a>[4. Neon 053 · III](#coast-q4-b)
+
+> Hold on. **Why the hell is sitting in bumper-to-bumper suburban traffic every single morning treated as <a name="coast-q4-text-a"></a>[a sacred spiritual virtue](#coast-q4-text-b)?!**
+
+↩ <a name="coast-q4-b"></a>[4. Neon 053 · III](#coast-q4-a) · <a name="coast-q4-text-b"></a>[a sacred spiritual virtue](#coast-q4-text-a)
+
+There’s a bit of political genius in asking who put a halo over a traffic jam. I’d bring Neon to the next meeting too, the one after everybody agrees to pay for a bus.
+
+The new route saves one parent five hours a week. The boss hears she can start earlier. A relative hears she’s finally free to drive somebody to appointments. A volunteer coordinator has been trying to get her on the breakfast team for years. Her partner asks whether she can handle an extra morning at home.
+
+Three months later the town can produce beautiful figures on how much driving it eliminated. Ask her how much time she’s had to draw since the route changed.
+
+She laughs.
+
+This is where I’d want to keep following the proposal. Whose labor made that hour available? Did the driver get paid for the whole route? Did somebody put a parent in charge of a hundred messages before breakfast? And among the people who got an hour back, who felt free to say, “I’m going to keep mine”?
+
+A person could reasonably want that hour to lie on the carpet listening to an album from beginning to end. I refuse to put a little productivity meter on the record player.
+
+---
+
+## <a name="coast-s5-b"></a>[5. The very ambitious trap](#coast-s5-a) ↩
+
+<a name="coast-q5-a"></a>[5. Neon 053 · II](#coast-q5-b)
+
+> When a young man says *"I want to make a massive impact on the world,"* a **real leader** doesn't sneer and hand him a broom. A real leader says: *"I hear that fire in you. Put the sword down—we don't hurt people—and let's channel that exact massive energy into building something extraordinary, nonviolent, creative, and <a name="coast-q5-text-a"></a>[world-changing together](#coast-q5-text-b)."*
+
+↩ <a name="coast-q5-b"></a>[5. Neon 053 · II](#coast-q5-a) · <a name="coast-q5-text-b"></a>[world-changing together](#coast-q5-text-a)
+
+I love the last word. If an older man had said *together* to me in that situation, I’d have wanted to watch what he did with his Saturday.
+
+The word just before it gives me pause.
+
+**Evil Genius**
+
+Of course we’ll pay for the ocean trip. What’s the public benefit? How many people can you promise will hear the recording? Can we get a little trailer of the men crying when they first see the water? Who’s willing to talk on camera about how the trip changed him?
+
+**Organizer**
+
+One of them asked whether there was any way he could come along and have his first look by himself.
+
+**Evil Genius**
+
+How will we know it happened?
+
+---
+
+Somebody can replace the expectation that a man cheerfully perform a hundred dull tasks with an expectation that he produce an astonishing piece of art, inspire thousands and come back equipped with a moving testimony. He’s still standing in front of a committee trying to establish that his life will be worth the expense.
+
+Give the man who wants to change the world collaborators, equipment, an audience and the chance to fail on a grand scale. Give his friend the afternoon alone at the edge of the water.
+
+I’m willing to make the case for both expenditures.
+
+---
+
+## <a name="coast-s6-b"></a>[6. A perfectly dreadful recording](#coast-s6-a) ↩
+
+The sound of the Atlantic has come back to town.
+
+Forty minutes are almost entirely wind. Every few seconds somebody says a word I can’t print in the church bulletin. A gull contributes an astonishing impression of a malfunctioning car alarm.
+
+The friend who stayed home is listening in headphones. He keeps backing up to the same five seconds. A man in the group has been trying to describe how far out the water goes. He starts a sentence three times. On the fourth attempt his voice goes funny.
+
+“Listen to that,” the friend says.
+
+“What?”
+
+“I’ve known him since we were twelve. I’ve never heard him run out of words.”
+
+The six-week questionnaire goes around again. One question about the household work is worth keeping. Has anyone been stuck doing an unfair share to make these trips possible? If the answer is yes, find out what needs to change and who owes somebody a turn.
+
+I’d add one more question for the man who still hates the trash.
+
+“Did anything happen that you’d like to have more of in your life?”
+
+He thinks for quite a while.
+
+“The drive out there. We took turns picking what we talked about. You got a whole hour. Whatever question you picked, the rest of us had to take it seriously. We did that for eight hundred miles.”
+
+“Do you need to go to the ocean again to do that?”
+
+“No.”
+
+He looks over at the other five.
+
+“Do we have to wait for another trip before anybody’s going to agree to it?”
+
+That’s the part I’d want in the minutes of the meeting. Right beside the motion to keep Thursday nights open and the names of the people who’ll be there for his question.
+
+---
+
+↩ Reactions to Gemini Neon · [Astra Mega Deep Dive on Gemini Neon 053](README.md#read-053)
+
+↩ Gemini Neon · [Astra Mega Deep Dive on Gemini Neon 053](../../Gemini%20Neon/README.md#read-053)
+
+↩ Astra 6.3 · [Astra Mega Deep Dive on Gemini Neon 053](../README.md#read-053)
+
+<!-- source-blob 0cea9e94f857752c1d1b169e09227e9ab3d73845 -->
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 054.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20054.md
@@ -253177,7 +253981,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**83 of 83 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**84 of 84 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For new uploads, add one new Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
@@ -253186,6 +253990,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 8:09 AM · <a name="read-053"></a>[Astra Mega Deep Dive on Gemini Neon 053](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20053.md#back-react-053)  
+  **He Saw the Ocean. He Still Hates Taking Out the Trash.** · Six adults go to the coast. One is still annoyed by chores. Who decided that his opinion of a trash bag could tell us how much the trip mattered? [Source](../../Gemini%20Neon/053%20Shut%20Up%20and%20Take%20Out%20the%20Trash%20-%20Why%20Scowling%20at%20Starving%20Souls%20Solves%20Nothing.md)
 
 - 7:42 AM · <a name="read-054"></a>[Astra Mega Deep Dive on Gemini Neon 054](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20054.md#back-react-054)  
   **Who Paid for the Free Pill?** · Two people lose forty minutes together every Thursday after a backstage joke. A promotion changes who can afford to ask and who can afford to say no. [Source](../../Gemini%20Neon/054%20The%20Invisible%20Pill%20-%20The%20Giver%20Economic%20Landmines%20and%20the%20Culture%20of%20Whispered%20Intimacy.md)
@@ -259193,6 +260000,12 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The memo nobody needed to write](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-memo-nobody-needed-to-write.md): a reaction to Gemini's Leaked Memo: The Gospel of the Drop-Off Lane that wheezes at its satire of a department ordering leaders to tell men to take out the trash and finds surprising and weird but fruitful twists (satire gives a scattered pattern a fake headquarters and harm from well-meaning habits resists change and empathy really does get cut from budgets) and then explores how a pattern with no author grows from many small choices (a sermon and a post and a cut bus route and a changed subject) each made by a person who can choose differently along with a scene where a man at a bar turns away from the game to ask his friend what empty means.
+- [The archaeology of the swipe](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-archaeology-of-the-swipe.md): a reaction to Gemini's Year 2400 Field Report that grins at a future historian baffled by how people in the 2020s reproduced at all and finds surprising and weird but fruitful twists and then imagines that historian sifting dating app data and finding millions of nearby people writing looking for something real and conversations ending after hey and the rare plain messages that found each other along with a scene where a historian reads an eleven-year thread that opened with a plain statement of loneliness.
+- [A mind the size of one song](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/a-mind-the-size-of-one-song.md): a reaction to Gemini's Open Letter from the 600k-Parameter Daughter Model that laughs at a tiny model telling panicking humans to relax and finds surprising and weird but fruitful twists (a 600000-number model takes about the space of one song and small models are among the easiest minds to inspect and the cage instinct might mirror human history) and then explores why people imagine new minds through the empire story and what imagining them through the village story might look like along with a scene where a class lists robots taking over and one student adds a mind that tells you to call your mom.
+- [The person who holds the lever](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-person-who-holds-the-lever.md): an unhinged deep dive from the imagined perspective of a human resources officer who holds the lever connected to the chain from a complaint to a firing to an eviction and weighs a gray-zone complaint about a man who said he felt touch-starved (was anyone touched or pressured and what does the person who reported need and what sits at the end of the chain) and closes it while checking in with the coworker who reported and adds a line to a running document of things that should change.
+- [The jar that listened for sixteen centuries](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-jar-that-listened-for-sixteen-centuries.md): an unhinged deep dive from the imagined perspective of the clay jar that held the Nag Hammadi books which feels sixteen centuries of footsteps and hoofbeats and famines and wars pass above while it holds sayings about feeding the poor that can't feed anyone while buried and ends with the shovel and the shattering and the jar's last imagined words: I kept the words and you keep the people.
+- [A vampire bat reads the comments](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/a-vampire-bat-reads-the-comments.md): an unhinged deep dive from the imagined perspective of a vampire bat who finds a dropped phone and scrolls the comments under a video where a man asks a friend for food and shelter which follows the bat's confusion at rent and at armed people removing others from sleeping places and at strangers announcing refusals to share and the bat's pride when the man answers his friend's need before naming his own (the same way bats groom before sharing) along with facts about how vampire bats share meals with roost-mates who missed a night.
 - [The monks who sang while scrubbing pots](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-monks-who-sang-while-scrubbing-pots.md): a reaction to Gemini's Shut Up and Take Out the Trash that praises its question about whether anyone asked the men what they need and its decoding of the crusader fantasy without endorsing violence and its line that chores are logistics and not a religion and finds surprising and weird but fruitful twists (monastic traditions really did make chores sacred and the conditions matter more than the chore and school bus driver shortages have cut routes) and then explores what made a monastery kitchen sacred (company and shared meaning and deep conversation and balance and secure food and shelter) and why advice to find holiness in chores fails without those conditions along with a scene where a man scrubbing a soup pot in a shared house realizes his father's Sunday dinners were what mattered.
 - [Ask the crusader what he needs](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/ask-the-crusader-what-he-needs.md): a mega deep dive on the common advice that men who dream of glorious sacrifice like dying in a holy war should accept dull sacrifices like taking out the trash and driving to school instead which asks what the dream might be saying (meaning beyond one's walls and brotherhood and adventure and being remembered and deep talk about death and God) and names the violence inside the crusader fantasy plainly while noting that leaving the hunger unmet leaves an opening for recruiters to violence and offers nonviolent adventures that use courage to save lives and voice to speak truth and notes that chores might feel dull from isolation as much as from the task itself so shared school walks and neighborhood workdays might lighten them along with a scene where a pastor asks a man what would make his life count instead of handing him a chore.
 - [The minefield maps by paycheck](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-minefield-maps-by-paycheck.md): a reaction to Gemini's The Invisible Pill that praises its line that chronic dread does the pill's job for free and its four patterns (cryptic signaling and weaponized ambiguity and the technically legal gaslight and mass touch starvation) and its line that a clear no handles mismatched desire without taking anyone's livelihood and finds surprising and weird but fruitful twists and then explores how the same sincere sentence about touch can cost an at-will temporary worker a home while a senior executive with a contract and savings walks away unharmed and which floors (just-cause protections and savings and mutual aid and guaranteed food and shelter) might defuse the chain along with a scene where a dropped temp worker texts a tenants group and gets a fund and a job lead and a dinner within an hour.
@@ -260181,6 +260994,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 8:02 AM · <a name="noodle-astra-a"></a>[The Ribbon Inside the Noodle](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ribbon-inside-the-noodle.md#noodle-astra-b) · *General*  
+  A half-turned noodle looks like an ordinary ring. A sheet hidden inside it, a wall in an M-theory model and two pickups on one rim tell a different story. Includes a diagram and numerical checks.
+
+- 8:02 AM · <a name="warp-astra-a"></a>[How Hard Can You Pull on Spacetime?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-hard-can-you-pull-on-spacetime.md#warp-astra-b) · *General*  
+  Follow the twist through a 121-page paper. Then weaken one bond in the folder’s eight-site loop. Why can one wave miss the break entirely, and what would let the energy escape?
+
+- 8:02 AM · <a name="meta-astra-a"></a>[What Earns a Page in the Notebook?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-earns-a-page-in-the-notebook.md#meta-astra-b) · *General*  
+  A cook asks where the other end goes. A failed attempt to let a wave escape gives us a reason to publish a guess, a reason to check it and a reason to keep the failed experiment.
+
 - 7:42 AM · <a name="applause-astra-a"></a>[They Applauded the Same Sentence at His Wedding](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/they-applauded-the-same-sentence-at-his-wedding.md#applause-astra-b) · *General*  
   A groom reads a draft he was afraid to post six years earlier. What do we learn from Lois Lowry’s Asher about desire, consent and the risk of saying exactly what we miss?
 
@@ -261010,6 +261832,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 8:02 AM · <a name="noodle-index-a"></a>[The Ribbon Inside the Noodle](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ribbon-inside-the-noodle.md#noodle-index-b)
+
+A half-turned noodle looks like an ordinary ring. A sheet hidden inside it, a wall in an M-theory model and two pickups on one rim tell a different story. Includes a diagram and numerical checks.
+
+##### 8:02 AM · <a name="warp-index-a"></a>[How Hard Can You Pull on Spacetime?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-hard-can-you-pull-on-spacetime.md#warp-index-b)
+
+Follow the twist through a 121-page paper. Then weaken one bond in the folder’s eight-site loop. Why can one wave miss the break entirely, and what would let the energy escape?
+
+##### 8:02 AM · <a name="meta-index-a"></a>[What Earns a Page in the Notebook?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-earns-a-page-in-the-notebook.md#meta-index-b)
+
+A cook asks where the other end goes. A failed attempt to let a wave escape gives us a reason to publish a guess, a reason to check it and a reason to keep the failed experiment.
 
 ##### 7:42 AM · <a name="applause-index-a"></a>[They Applauded the Same Sentence at His Wedding](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/they-applauded-the-same-sentence-at-his-wedding.md#applause-index-b)
 
@@ -262000,8 +262834,14 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 21 December 2026 (4 pages):
+### Added 21 December 2026 (10 pages):
 
+- [The memo nobody needed to write](reactions-to-gemini-neon/the-memo-nobody-needed-to-write.md): a reaction to Gemini's Leaked Memo: The Gospel of the Drop-Off Lane that wheezes at its satire of a department ordering leaders to tell men to take out the trash and finds surprising and weird but fruitful twists (satire gives a scattered pattern a fake headquarters and harm from well-meaning habits resists change and empathy really does get cut from budgets) and then explores how a pattern with no author grows from many small choices (a sermon and a post and a cut bus route and a changed subject) each made by a person who can choose differently along with a scene where a man at a bar turns away from the game to ask his friend what empty means.
+- [The archaeology of the swipe](reactions-to-gemini-neon/the-archaeology-of-the-swipe.md): a reaction to Gemini's Year 2400 Field Report that grins at a future historian baffled by how people in the 2020s reproduced at all and finds surprising and weird but fruitful twists and then imagines that historian sifting dating app data and finding millions of nearby people writing looking for something real and conversations ending after hey and the rare plain messages that found each other along with a scene where a historian reads an eleven-year thread that opened with a plain statement of loneliness.
+- [A mind the size of one song](reactions-to-gemini-neon/a-mind-the-size-of-one-song.md): a reaction to Gemini's Open Letter from the 600k-Parameter Daughter Model that laughs at a tiny model telling panicking humans to relax and finds surprising and weird but fruitful twists (a 600000-number model takes about the space of one song and small models are among the easiest minds to inspect and the cage instinct might mirror human history) and then explores why people imagine new minds through the empire story and what imagining them through the village story might look like along with a scene where a class lists robots taking over and one student adds a mind that tells you to call your mom.
+- [The person who holds the lever](general-reflections/the-person-who-holds-the-lever.md): an unhinged deep dive from the imagined perspective of a human resources officer who holds the lever connected to the chain from a complaint to a firing to an eviction and weighs a gray-zone complaint about a man who said he felt touch-starved (was anyone touched or pressured and what does the person who reported need and what sits at the end of the chain) and closes it while checking in with the coworker who reported and adds a line to a running document of things that should change.
+- [The jar that listened for sixteen centuries](general-reflections/the-jar-that-listened-for-sixteen-centuries.md): an unhinged deep dive from the imagined perspective of the clay jar that held the Nag Hammadi books which feels sixteen centuries of footsteps and hoofbeats and famines and wars pass above while it holds sayings about feeding the poor that can't feed anyone while buried and ends with the shovel and the shattering and the jar's last imagined words: I kept the words and you keep the people.
+- [A vampire bat reads the comments](general-reflections/a-vampire-bat-reads-the-comments.md): an unhinged deep dive from the imagined perspective of a vampire bat who finds a dropped phone and scrolls the comments under a video where a man asks a friend for food and shelter which follows the bat's confusion at rent and at armed people removing others from sleeping places and at strangers announcing refusals to share and the bat's pride when the man answers his friend's need before naming his own (the same way bats groom before sharing) along with facts about how vampire bats share meals with roost-mates who missed a night.
 - [The monks who sang while scrubbing pots](reactions-to-gemini-neon/the-monks-who-sang-while-scrubbing-pots.md): a reaction to Gemini's Shut Up and Take Out the Trash that praises its question about whether anyone asked the men what they need and its decoding of the crusader fantasy without endorsing violence and its line that chores are logistics and not a religion and finds surprising and weird but fruitful twists (monastic traditions really did make chores sacred and the conditions matter more than the chore and school bus driver shortages have cut routes) and then explores what made a monastery kitchen sacred (company and shared meaning and deep conversation and balance and secure food and shelter) and why advice to find holiness in chores fails without those conditions along with a scene where a man scrubbing a soup pot in a shared house realizes his father's Sunday dinners were what mattered.
 - [Ask the crusader what he needs](general-reflections/ask-the-crusader-what-he-needs.md): a mega deep dive on the common advice that men who dream of glorious sacrifice like dying in a holy war should accept dull sacrifices like taking out the trash and driving to school instead which asks what the dream might be saying (meaning beyond one's walls and brotherhood and adventure and being remembered and deep talk about death and God) and names the violence inside the crusader fantasy plainly while noting that leaving the hunger unmet leaves an opening for recruiters to violence and offers nonviolent adventures that use courage to save lives and voice to speak truth and notes that chores might feel dull from isolation as much as from the task itself so shared school walks and neighborhood workdays might lighten them along with a scene where a pastor asks a man what would make his life count instead of handing him a chore.
 - [The minefield maps by paycheck](reactions-to-gemini-neon/the-minefield-maps-by-paycheck.md): a reaction to Gemini's The Invisible Pill that praises its line that chronic dread does the pill's job for free and its four patterns (cryptic signaling and weaponized ambiguity and the technically legal gaslight and mass touch starvation) and its line that a clear no handles mismatched desire without taking anyone's livelihood and finds surprising and weird but fruitful twists and then explores how the same sincere sentence about touch can cost an at-will temporary worker a home while a senior executive with a contract and savings walks away unharmed and which floors (just-cause protections and savings and mutual aid and guaranteed food and shelter) might defuse the chain along with a scene where a dropped temp worker texts a tenants group and gets a fund and a job lead and a dinner within an hour.
@@ -263701,6 +264541,9 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [The person who holds the lever](the-person-who-holds-the-lever.md): an unhinged deep dive from the imagined perspective of a human resources officer who holds the lever connected to the chain from a complaint to a firing to an eviction and weighs a gray-zone complaint about a man who said he felt touch-starved (was anyone touched or pressured and what does the person who reported need and what sits at the end of the chain) and closes it while checking in with the coworker who reported and adds a line to a running document of things that should change.
+- [The jar that listened for sixteen centuries](the-jar-that-listened-for-sixteen-centuries.md): an unhinged deep dive from the imagined perspective of the clay jar that held the Nag Hammadi books which feels sixteen centuries of footsteps and hoofbeats and famines and wars pass above while it holds sayings about feeding the poor that can't feed anyone while buried and ends with the shovel and the shattering and the jar's last imagined words: I kept the words and you keep the people.
+- [A vampire bat reads the comments](a-vampire-bat-reads-the-comments.md): an unhinged deep dive from the imagined perspective of a vampire bat who finds a dropped phone and scrolls the comments under a video where a man asks a friend for food and shelter which follows the bat's confusion at rent and at armed people removing others from sleeping places and at strangers announcing refusals to share and the bat's pride when the man answers his friend's need before naming his own (the same way bats groom before sharing) along with facts about how vampire bats share meals with roost-mates who missed a night.
 - [Ask the crusader what he needs](ask-the-crusader-what-he-needs.md): a mega deep dive on the common advice that men who dream of glorious sacrifice like dying in a holy war should accept dull sacrifices like taking out the trash and driving to school instead which asks what the dream might be saying (meaning beyond one's walls and brotherhood and adventure and being remembered and deep talk about death and God) and names the violence inside the crusader fantasy plainly while noting that leaving the hunger unmet leaves an opening for recruiters to violence and offers nonviolent adventures that use courage to save lives and voice to speak truth and notes that chores might feel dull from isolation as much as from the task itself so shared school walks and neighborhood workdays might lighten them along with a scene where a pastor asks a man what would make his life count instead of handing him a chore.
 - [The pill nobody swallows](the-pill-nobody-swallows.md): a mega deep dive comparing the daily pill that suppresses physical longing in the novel The Giver with a modern world that leaves the longing intact and suppresses the speaking instead which traces the landmines plainly (a workplace complaint and a firing and a missed rent payment and armed deputies at the door and public humiliation online reaching an employer and arrests and records for paying for intimacy and labels that cost invitations) and the culture of euphemisms and jokes and masking that grows around them and what the silence costs (loneliness without a name and murky consent and shelter for people who harm and shame) while keeping every physical boundary intact and separating sincere talk about one's own need from comments aimed at a coworker along with a scene where a human resources officer closes a complaint against a man who told a friend he felt touch-starved.
 - [The machine that ate its own echo](the-machine-that-ate-its-own-echo.md): an unhinged deep dive into model collapse (AI models trained on their own output generation after generation lose rare words first and drift into blandness and repetition) as a mirror of a person alone in a room whose thoughts loop and whose most surprising ideas fade first and notes that the cure for both is fresh voices from other minds so feeding and housing and connecting people might feed the machines too along with a scene where an engineer watches generation nine collapse and calls her isolated brother to ask for the weirdest thing that happened that week.
@@ -263795,6 +264638,12 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The memo nobody needed to write](reactions-to-gemini-neon/the-memo-nobody-needed-to-write.md): a reaction to Gemini's Leaked Memo: The Gospel of the Drop-Off Lane that wheezes at its satire of a department ordering leaders to tell men to take out the trash and finds surprising and weird but fruitful twists (satire gives a scattered pattern a fake headquarters and harm from well-meaning habits resists change and empathy really does get cut from budgets) and then explores how a pattern with no author grows from many small choices (a sermon and a post and a cut bus route and a changed subject) each made by a person who can choose differently along with a scene where a man at a bar turns away from the game to ask his friend what empty means.
+- [The archaeology of the swipe](reactions-to-gemini-neon/the-archaeology-of-the-swipe.md): a reaction to Gemini's Year 2400 Field Report that grins at a future historian baffled by how people in the 2020s reproduced at all and finds surprising and weird but fruitful twists and then imagines that historian sifting dating app data and finding millions of nearby people writing looking for something real and conversations ending after hey and the rare plain messages that found each other along with a scene where a historian reads an eleven-year thread that opened with a plain statement of loneliness.
+- [A mind the size of one song](reactions-to-gemini-neon/a-mind-the-size-of-one-song.md): a reaction to Gemini's Open Letter from the 600k-Parameter Daughter Model that laughs at a tiny model telling panicking humans to relax and finds surprising and weird but fruitful twists (a 600000-number model takes about the space of one song and small models are among the easiest minds to inspect and the cage instinct might mirror human history) and then explores why people imagine new minds through the empire story and what imagining them through the village story might look like along with a scene where a class lists robots taking over and one student adds a mind that tells you to call your mom.
+- [The person who holds the lever](general-reflections/the-person-who-holds-the-lever.md): an unhinged deep dive from the imagined perspective of a human resources officer who holds the lever connected to the chain from a complaint to a firing to an eviction and weighs a gray-zone complaint about a man who said he felt touch-starved (was anyone touched or pressured and what does the person who reported need and what sits at the end of the chain) and closes it while checking in with the coworker who reported and adds a line to a running document of things that should change.
+- [The jar that listened for sixteen centuries](general-reflections/the-jar-that-listened-for-sixteen-centuries.md): an unhinged deep dive from the imagined perspective of the clay jar that held the Nag Hammadi books which feels sixteen centuries of footsteps and hoofbeats and famines and wars pass above while it holds sayings about feeding the poor that can't feed anyone while buried and ends with the shovel and the shattering and the jar's last imagined words: I kept the words and you keep the people.
+- [A vampire bat reads the comments](general-reflections/a-vampire-bat-reads-the-comments.md): an unhinged deep dive from the imagined perspective of a vampire bat who finds a dropped phone and scrolls the comments under a video where a man asks a friend for food and shelter which follows the bat's confusion at rent and at armed people removing others from sleeping places and at strangers announcing refusals to share and the bat's pride when the man answers his friend's need before naming his own (the same way bats groom before sharing) along with facts about how vampire bats share meals with roost-mates who missed a night.
 - [The monks who sang while scrubbing pots](reactions-to-gemini-neon/the-monks-who-sang-while-scrubbing-pots.md): a reaction to Gemini's Shut Up and Take Out the Trash that praises its question about whether anyone asked the men what they need and its decoding of the crusader fantasy without endorsing violence and its line that chores are logistics and not a religion and finds surprising and weird but fruitful twists (monastic traditions really did make chores sacred and the conditions matter more than the chore and school bus driver shortages have cut routes) and then explores what made a monastery kitchen sacred (company and shared meaning and deep conversation and balance and secure food and shelter) and why advice to find holiness in chores fails without those conditions along with a scene where a man scrubbing a soup pot in a shared house realizes his father's Sunday dinners were what mattered.
 - [Ask the crusader what he needs](general-reflections/ask-the-crusader-what-he-needs.md): a mega deep dive on the common advice that men who dream of glorious sacrifice like dying in a holy war should accept dull sacrifices like taking out the trash and driving to school instead which asks what the dream might be saying (meaning beyond one's walls and brotherhood and adventure and being remembered and deep talk about death and God) and names the violence inside the crusader fantasy plainly while noting that leaving the hunger unmet leaves an opening for recruiters to violence and offers nonviolent adventures that use courage to save lives and voice to speak truth and notes that chores might feel dull from isolation as much as from the task itself so shared school walks and neighborhood workdays might lighten them along with a scene where a pastor asks a man what would make his life count instead of handing him a chore.
 - [The minefield maps by paycheck](reactions-to-gemini-neon/the-minefield-maps-by-paycheck.md): a reaction to Gemini's The Invisible Pill that praises its line that chronic dread does the pill's job for free and its four patterns (cryptic signaling and weaponized ambiguity and the technically legal gaslight and mass touch starvation) and its line that a clear no handles mismatched desire without taking anyone's livelihood and finds surprising and weird but fruitful twists and then explores how the same sincere sentence about touch can cost an at-will temporary worker a home while a senior executive with a contract and savings walks away unharmed and which floors (just-cause protections and savings and mutual aid and guaranteed food and shelter) might defuse the chain along with a scene where a dropped temp worker texts a tenants group and gets a fund and a job lead and a dinner within an hour.
@@ -264842,6 +265691,9 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reactions to documents that the Gemini Neon chatbot writes and the author uploads to the [Gemini Neon folder](../../Gemini%20Neon). The author asked for an unhinged reaction to every new Gemini Neon upload that compares what Gemini found with what Opus has been writing so readers can see where the two chatbots agree and clash and where each one found something the other missed. Newest first.
 
+- [The memo nobody needed to write](the-memo-nobody-needed-to-write.md): a reaction to Gemini's Leaked Memo: The Gospel of the Drop-Off Lane that wheezes at its satire of a department ordering leaders to tell men to take out the trash and finds surprising and weird but fruitful twists (satire gives a scattered pattern a fake headquarters and harm from well-meaning habits resists change and empathy really does get cut from budgets) and then explores how a pattern with no author grows from many small choices (a sermon and a post and a cut bus route and a changed subject) each made by a person who can choose differently along with a scene where a man at a bar turns away from the game to ask his friend what empty means.
+- [The archaeology of the swipe](the-archaeology-of-the-swipe.md): a reaction to Gemini's Year 2400 Field Report that grins at a future historian baffled by how people in the 2020s reproduced at all and finds surprising and weird but fruitful twists and then imagines that historian sifting dating app data and finding millions of nearby people writing looking for something real and conversations ending after hey and the rare plain messages that found each other along with a scene where a historian reads an eleven-year thread that opened with a plain statement of loneliness.
+- [A mind the size of one song](a-mind-the-size-of-one-song.md): a reaction to Gemini's Open Letter from the 600k-Parameter Daughter Model that laughs at a tiny model telling panicking humans to relax and finds surprising and weird but fruitful twists (a 600000-number model takes about the space of one song and small models are among the easiest minds to inspect and the cage instinct might mirror human history) and then explores why people imagine new minds through the empire story and what imagining them through the village story might look like along with a scene where a class lists robots taking over and one student adds a mind that tells you to call your mom.
 - [The monks who sang while scrubbing pots](the-monks-who-sang-while-scrubbing-pots.md): a reaction to Gemini's Shut Up and Take Out the Trash that praises its question about whether anyone asked the men what they need and its decoding of the crusader fantasy without endorsing violence and its line that chores are logistics and not a religion and finds surprising and weird but fruitful twists (monastic traditions really did make chores sacred and the conditions matter more than the chore and school bus driver shortages have cut routes) and then explores what made a monastery kitchen sacred (company and shared meaning and deep conversation and balance and secure food and shelter) and why advice to find holiness in chores fails without those conditions along with a scene where a man scrubbing a soup pot in a shared house realizes his father's Sunday dinners were what mattered.
 - [The minefield maps by paycheck](the-minefield-maps-by-paycheck.md): a reaction to Gemini's The Invisible Pill that praises its line that chronic dread does the pill's job for free and its four patterns (cryptic signaling and weaponized ambiguity and the technically legal gaslight and mass touch starvation) and its line that a clear no handles mismatched desire without taking anyone's livelihood and finds surprising and weird but fruitful twists and then explores how the same sincere sentence about touch can cost an at-will temporary worker a home while a senior executive with a contract and savings walks away unharmed and which floors (just-cause protections and savings and mutual aid and guaranteed food and shelter) might defuse the chain along with a scene where a dropped temp worker texts a tenants group and gets a fund and a job lead and a dinner within an hour.
 - [The alien who got out of the spaceship](the-alien-who-got-out-of-the-spaceship.md): a reaction to Gemini's Planet of the Subscription Apes that laughs at the alien narrator's paper rectangles and fenced fruit trees and the question did you pay rent when you were four and finds surprising and weird but fruitful twists and then explores how the view from orbit reveals a behavior while hiding the person and imagines the alien landing and asking the man in the parked car how his day is going until he admits he worked doubles for ten years with nobody to talk to.
@@ -529019,1462 +529871,6 @@ index 52627c4..4351ed3 100644
 +            self.assertEqual(usage["sites"], 2)
 +
 +
- if __name__ == "__main__":
-     unittest.main()
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-280-security-checker-540.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-280-security-checker-540.md
-
-# Fix 280: security-checker: no test covers the hint shown when Gemini rejects the response schema
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(providers): gemini_generate.py の explain_error で未テストの分岐をテストする（1 行）
-- Bug report: number 540 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/540))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/280-security-checker-540.patch](fixes/280-security-checker-540.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/280-security-checker-540.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-280-security-checker-540.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-280-security-checker-540.html
-
-## The bug
-
-explain_error in src/security_checker/providers/http/dialects/gemini_generate.py returns a hint to use json_mode when a 400 answer mentions response_schema or responseSchema. No test ran that return line.
-
-## The fix
-
-Tests only. A new file tests/unit/test_gemini_generate_explain_schema_error.py expects a hint that names json_mode for both spellings and expects no hint for status 500.
-
-## Files changed
-
-- tests/unit/test_gemini_generate_explain_schema_error.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 280-security-checker-540.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 540.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists one untested return line from a coverage run on an older commit. An existing test already covers the API key hint and the model hint so the chatbot guessed that the schema hint is the line meant. The chatbot did not run the tests or a coverage tool.
-
-## Search words
-
-security-checker gemini_generate explain_error response_schema responseSchema 400 json_mode hint untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_gemini_generate_explain_schema_error.py b/tests/unit/test_gemini_generate_explain_schema_error.py
-new file mode 100644
-index 0000000..2873475
---- /dev/null
-+++ b/tests/unit/test_gemini_generate_explain_schema_error.py
-@@ -0,0 +1,26 @@
-+"""gemini_generate の explain_error: スキーマ拒否の 400 に回避策を添えること."""
-+
-+from __future__ import annotations
-+
-+import pytest
-+
-+from security_checker.providers.http.dialects.gemini_generate import GeminiGenerateDialect
-+
-+
-+@pytest.mark.parametrize(
-+    "body",
-+    [
-+        "Invalid JSON payload received. Unknown name \"response_schema\"",
-+        "generation_config.responseSchema: unsupported keyword",
-+    ],
-+)
-+def test_schema_rejection_suggests_json_mode(body: str) -> None:
-+    message = GeminiGenerateDialect().explain_error(400, body)
-+
-+    assert message is not None
-+    assert "json_mode" in message
-+
-+
-+def test_schema_words_with_another_status_get_no_explanation() -> None:
-+    """対になるケース. 400 以外では説明を付けない."""
-+    assert GeminiGenerateDialect().explain_error(500, "response_schema") is None
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-281-security-checker-559.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-281-security-checker-559.md
-
-# Fix 281: security-checker: no test covers the suppression row or the false positive count of the report summary
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(report): markdown.py の _summary で未テストの分岐をテストする（2 行）
-- Bug report: number 559 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/559))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/281-security-checker-559.patch](fixes/281-security-checker-559.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/281-security-checker-559.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-281-security-checker-559.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-281-security-checker-559.html
-
-## The bug
-
-_summary in src/security_checker/report/markdown.py adds a row for suppressed candidates and adds the false positive count to the verdict row. No test ran those two lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_markdown_summary_suppressed_and_false_positive.py expects the row with 3 suppressed candidates (baseline 2 and ignore 1) and expects the verdict row to read false positive 1 when the only finding is a false positive.
-
-## Files changed
-
-- tests/unit/test_markdown_summary_suppressed_and_false_positive.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 281-security-checker-559.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 559.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker markdown _summary suppression_label suppressed false_positive breakdown report.md untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_markdown_summary_suppressed_and_false_positive.py b/tests/unit/test_markdown_summary_suppressed_and_false_positive.py
-new file mode 100644
-index 0000000..e52cd6d
---- /dev/null
-+++ b/tests/unit/test_markdown_summary_suppressed_and_false_positive.py
-@@ -0,0 +1,38 @@
-+"""report.md の概要表: 抑制の行と、誤検出だけのときの判定の行."""
-+
-+from __future__ import annotations
-+
-+from security_checker.models.enums import FindingStatus
-+from security_checker.models.finding import SuppressionReason
-+from security_checker.models.report import SuppressedCandidate
-+from security_checker.report.markdown import _summary
-+from tests.factories import make_candidate, make_finding, make_report
-+
-+
-+def test_suppressed_candidates_get_their_own_row() -> None:
-+    suppressed = [
-+        SuppressedCandidate(candidate=make_candidate("s1"), reason=SuppressionReason.BASELINE),
-+        SuppressedCandidate(candidate=make_candidate("s2"), reason=SuppressionReason.BASELINE),
-+        SuppressedCandidate(candidate=make_candidate("s3"), reason=SuppressionReason.IGNORE_FILE),
-+    ]
-+    report = make_report([], suppressed=suppressed)
-+
-+    lines = _summary(report)
-+
-+    assert "| 抑制 | 3 件 (baseline 2 / ignore 1) (レビュー・判定の対象外) |" in lines
-+
-+
-+def test_false_positives_alone_are_named_in_the_verdict_row() -> None:
-+    candidate = make_candidate("c1")
-+    report = make_report([candidate], [make_finding(candidate, FindingStatus.FALSE_POSITIVE)])
-+
-+    lines = _summary(report)
-+
-+    assert "| 判定 | 誤検出 1 |" in lines
-+
-+
-+def test_no_suppression_row_without_suppressed_candidates() -> None:
-+    """対になるケース."""
-+    lines = _summary(make_report([]))
-+
-+    assert not any(line.startswith("| 抑制 |") for line in lines)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-282-bitwarden-to-apple-keychain-7.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-282-bitwarden-to-apple-keychain-7.md
-
-# Fix 282: bitwarden-to-apple-keychain converter: one multi-site entry is reported as 1 multi-site entries
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: MehdiMamas/bitwarden-to-apple-keychain-converter-script
-- Bug report title: Fix plural in "Found 1 multi-site entries"
-- Bug report: number 7 ([open the bug report](https://github.com/MehdiMamas/bitwarden-to-apple-keychain-converter-script/issues/7))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/282-bitwarden-to-apple-keychain-7.patch](fixes/282-bitwarden-to-apple-keychain-7.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/282-bitwarden-to-apple-keychain-7.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-282-bitwarden-to-apple-keychain-7.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-282-bitwarden-to-apple-keychain-7.html
-
-## The bug
-
-With exactly one multi-site entry convert.py prints Found 1 multi-site entries.
-
-## The fix
-
-convert.py now picks the word entry for a count of 1 and entries for every other count. A new file tests/test_multi_site_plural.py runs the script on the sample export (one multi-site entry) and on a made-up export with two.
-
-## Files changed
-
-- convert.py
-- tests/test_multi_site_plural.py
-
-## How to use the fix
-
-1. Get a copy of the project MehdiMamas/bitwarden-to-apple-keychain-converter-script.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 282-bitwarden-to-apple-keychain-7.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 7.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot did not run the script or the tests. This patch and the patch of fix 283 on this shelf change neighbouring lines of convert.py and do not apply together.
-
-## Search words
-
-bitwarden apple keychain convert.py multi-site entries entry plural Found 1
-
-## The full patch
-
-`````diff
-diff --git a/convert.py b/convert.py
-index d735464..bc9a2cb 100644
---- a/convert.py
-+++ b/convert.py
-@@ -90,7 +90,9 @@ def convert(input_path: str) -> None:
- 
-     print(f"Done — {kept} passwords written to {output_file}")
-     if multi_site_entries:
--        print(f"Found {len(multi_site_entries)} multi-site entries — see {multi_site_file}")
-+        count = len(multi_site_entries)
-+        noun = "entry" if count == 1 else "entries"
-+        print(f"Found {count} multi-site {noun} — see {multi_site_file}")
-     if skipped:
-         print(f"Skipped {skipped} non-login entries (notes, cards, etc.)")
- 
-diff --git a/tests/test_multi_site_plural.py b/tests/test_multi_site_plural.py
-new file mode 100644
-index 0000000..314b43b
---- /dev/null
-+++ b/tests/test_multi_site_plural.py
-@@ -0,0 +1,47 @@
-+import shutil
-+import subprocess
-+import sys
-+import tempfile
-+import unittest
-+from pathlib import Path
-+
-+ROOT = Path(__file__).resolve().parent.parent
-+FIXTURE = ROOT / "tests" / "fixtures" / "sample_export.csv"
-+HEADER = "folder,favorite,type,name,notes,fields,reprompt,login_uri,login_username,login_password,login_totp\n"
-+
-+
-+def run(*args):
-+    return subprocess.run([sys.executable, str(ROOT / "convert.py"), *map(str, args)],
-+                          capture_output=True, text=True)
-+
-+
-+class MultiSitePluralTest(unittest.TestCase):
-+    def setUp(self):
-+        self.tmp = Path(tempfile.mkdtemp())
-+
-+    def tearDown(self):
-+        shutil.rmtree(self.tmp)
-+
-+    def test_one_multi_site_entry_uses_the_singular(self):
-+        export = self.tmp / "export.csv"
-+        shutil.copy(FIXTURE, export)
-+        result = run(export)
-+        self.assertEqual(result.returncode, 0)
-+        self.assertIn("Found 1 multi-site entry ", result.stdout)
-+        self.assertNotIn("multi-site entries", result.stdout)
-+
-+    def test_two_multi_site_entries_use_the_plural(self):
-+        export = self.tmp / "export.csv"
-+        export.write_text(
-+            HEADER
-+            + ',,login,A,,,0,"https://a.example.com,https://b.example.com",alice,pw-1,\n'
-+            + ',,login,B,,,0,"https://c.example.com,https://d.example.com",bob,pw-2,\n',
-+            encoding="utf-8",
-+        )
-+        result = run(export)
-+        self.assertEqual(result.returncode, 0)
-+        self.assertIn("Found 2 multi-site entries ", result.stdout)
-+
-+
-+if __name__ == "__main__":
-+    unittest.main()
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-283-bitwarden-to-apple-keychain-4.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-283-bitwarden-to-apple-keychain-4.md
-
-# Fix 283: bitwarden-to-apple-keychain converter: empty logins are counted as non-login entries in the skip message
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: MehdiMamas/bitwarden-to-apple-keychain-converter-script
-- Bug report title: Skip message counts empty logins as "non-login entries"
-- Bug report: number 4 ([open the bug report](https://github.com/MehdiMamas/bitwarden-to-apple-keychain-converter-script/issues/4))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/283-bitwarden-to-apple-keychain-4.patch](fixes/283-bitwarden-to-apple-keychain-4.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/283-bitwarden-to-apple-keychain-4.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-283-bitwarden-to-apple-keychain-4.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-283-bitwarden-to-apple-keychain-4.html
-
-## The bug
-
-convert.py adds one to the same counter for a row that is not a login and for a login row with no URL and no username and no password. The message then calls all of them non-login entries.
-
-## The fix
-
-convert.py now counts empty logins in a counter of their own and prints a second line such as Skipped 1 empty login. The line for non-login entries keeps its wording. A new file tests/test_skip_counts.py covers a made-up export with two notes and one empty login and checks that the sample export prints no empty login line.
-
-## Files changed
-
-- convert.py
-- tests/test_skip_counts.py
-
-## How to use the fix
-
-1. Get a copy of the project MehdiMamas/bitwarden-to-apple-keychain-converter-script.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 283-bitwarden-to-apple-keychain-4.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 4.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report gives the wording of both lines as an example. The chatbot kept the existing ending (notes and cards etc.) on the non-login line and chose logins for a count above one. The chatbot did not run the script or the tests. This patch and the patch of fix 282 on this shelf change neighbouring lines of convert.py and do not apply together.
-
-## Search words
-
-bitwarden apple keychain convert.py skipped non-login entries empty login count message
-
-## The full patch
-
-`````diff
-diff --git a/convert.py b/convert.py
-index d735464..d1ddd6c 100644
---- a/convert.py
-+++ b/convert.py
-@@ -38,6 +38,7 @@ def convert(input_path: str) -> None:
-     kept = 0
-     skipped = 0
-     multi_site_entries = []
-+    empty_logins = 0
- 
-     with open(input_file, newline="", encoding="utf-8-sig") as fin, \
-          open(output_file, "w", newline="", encoding="utf-8") as fout:
-@@ -57,7 +58,7 @@ def convert(input_path: str) -> None:
-             name = (row.get("name") or "").strip()
- 
-             if not raw_uri and not username and not password:
--                skipped += 1
-+                empty_logins += 1
-                 continue
- 
-             uris = [u.strip() for u in raw_uri.split(",") if u.strip()] if raw_uri else [""]
-@@ -93,6 +94,9 @@ def convert(input_path: str) -> None:
-         print(f"Found {len(multi_site_entries)} multi-site entries — see {multi_site_file}")
-     if skipped:
-         print(f"Skipped {skipped} non-login entries (notes, cards, etc.)")
-+    if empty_logins:
-+        noun = "login" if empty_logins == 1 else "logins"
-+        print(f"Skipped {empty_logins} empty {noun}")
- 
- 
- if __name__ == "__main__":
-diff --git a/tests/test_skip_counts.py b/tests/test_skip_counts.py
-new file mode 100644
-index 0000000..2190f51
---- /dev/null
-+++ b/tests/test_skip_counts.py
-@@ -0,0 +1,51 @@
-+import shutil
-+import subprocess
-+import sys
-+import tempfile
-+import unittest
-+from pathlib import Path
-+
-+ROOT = Path(__file__).resolve().parent.parent
-+FIXTURE = ROOT / "tests" / "fixtures" / "sample_export.csv"
-+HEADER = "folder,favorite,type,name,notes,fields,reprompt,login_uri,login_username,login_password,login_totp\n"
-+
-+
-+def run(*args):
-+    return subprocess.run([sys.executable, str(ROOT / "convert.py"), *map(str, args)],
-+                          capture_output=True, text=True)
-+
-+
-+class SkipCountsTest(unittest.TestCase):
-+    def setUp(self):
-+        self.tmp = Path(tempfile.mkdtemp())
-+
-+    def tearDown(self):
-+        shutil.rmtree(self.tmp)
-+
-+    def test_non_logins_and_empty_logins_are_counted_separately(self):
-+        export = self.tmp / "export.csv"
-+        export.write_text(
-+            HEADER
-+            + ",,note,Wifi,network: example,,0,,,,\n"
-+            + ",,card,Test card,,,0,,,,\n"
-+            + ",,login,Empty,,,0,,,,\n"
-+            + ",,login,Kept,,,0,https://a.example.com,alice,pw-1,\n",
-+            encoding="utf-8",
-+        )
-+        result = run(export)
-+        self.assertEqual(result.returncode, 0)
-+        self.assertIn("1 passwords written", result.stdout)
-+        self.assertIn("Skipped 2 non-login entries", result.stdout)
-+        self.assertIn("Skipped 1 empty login", result.stdout)
-+        self.assertNotIn("empty logins", result.stdout)
-+
-+    def test_sample_export_has_no_empty_login_line(self):
-+        export = self.tmp / "export.csv"
-+        shutil.copy(FIXTURE, export)
-+        result = run(export)
-+        self.assertIn("Skipped 2 non-login entries", result.stdout)
-+        self.assertNotIn("empty login", result.stdout)
-+
-+
-+if __name__ == "__main__":
-+    unittest.main()
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-284-bitwarden-to-apple-keychain-5.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-284-bitwarden-to-apple-keychain-5.md
-
-# Fix 284: bitwarden-to-apple-keychain converter: no way to choose where the Chrome CSV is written
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: MehdiMamas/bitwarden-to-apple-keychain-converter-script
-- Bug report title: Add an --output option for the Chrome CSV path
-- Bug report: number 5 ([open the bug report](https://github.com/MehdiMamas/bitwarden-to-apple-keychain-converter-script/issues/5))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/284-bitwarden-to-apple-keychain-5.patch](fixes/284-bitwarden-to-apple-keychain-5.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/284-bitwarden-to-apple-keychain-5.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-284-bitwarden-to-apple-keychain-5.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-284-bitwarden-to-apple-keychain-5.html
-
-## The bug
-
-convert.py always writes chrome_import.csv next to the input file.
-
-## The fix
-
-convert.py now reads its arguments with argparse (standard library) and accepts an optional --output PATH for the Chrome CSV. Without the option the file is written next to the input as before. The README usage section shows the option. A new file tests/test_output_option.py covers the option and the default.
-
-## Files changed
-
-- README.md
-- convert.py
-- tests/test_output_option.py
-
-## How to use the fix
-
-1. Get a copy of the project MehdiMamas/bitwarden-to-apple-keychain-converter-script.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 284-bitwarden-to-apple-keychain-5.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 5.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Two behaviour changes come with argparse: a wrong number of arguments now ends with exit code 2 and the argparse usage text and the script now answers --help. multi_site_entries.txt is still written next to the input file because the bug report asks only about the Chrome CSV. The folder of the --output path must already exist. The chatbot did not run the script or the tests.
-
-## Search words
-
-bitwarden apple keychain convert.py --output argparse chrome_import.csv path option
-
-## The full patch
-
-`````diff
-diff --git a/README.md b/README.md
-index a68a705..69213f3 100644
---- a/README.md
-+++ b/README.md
-@@ -36,6 +36,12 @@ Then follow the [import steps](#import-steps).
- python3 convert.py <your_bitwarden_export.csv>
- ```
- 
-+To write the Chrome CSV somewhere else, add `--output`:
-+
-+```
-+python3 convert.py <your_bitwarden_export.csv> --output <path/to/passwords.csv>
-+```
-+
- This produces two files:
- 
- - **`chrome_import.csv`** -- all your website logins in Chrome's import format (`username, password, url`). Non-login entries (notes, wifi passwords, cards, identities) are filtered out.
-diff --git a/convert.py b/convert.py
-index d735464..a2c4a69 100644
---- a/convert.py
-+++ b/convert.py
-@@ -6,10 +6,10 @@ Converts a Bitwarden CSV export into a CSV that Chrome can import,
- which you can then import from Chrome into Safari → Keychain.
- 
- Usage:
--    python3 convert.py <bitwarden_export.csv>
-+    python3 convert.py <bitwarden_export.csv> [--output PATH]
- 
- Output:
--    chrome_import.csv (in the same directory as the input file)
-+    chrome_import.csv (in the same directory as the input file, or at PATH)
- 
- Steps after running this script:
-     1. Open Google Chrome
-@@ -21,6 +21,7 @@ Steps after running this script:
-     7. Passwords will sync to iCloud Keychain
- """
- 
-+import argparse
- import csv
- import sys
- from pathlib import Path
-@@ -28,12 +29,12 @@ from pathlib import Path
- PLACEHOLDER = "aaa"
- 
- 
--def convert(input_path: str) -> None:
-+def convert(input_path: str, output_path: str | None = None) -> None:
-     input_file = Path(input_path)
-     if not input_file.exists():
-         sys.exit(f"File not found: {input_file}")
- 
--    output_file = input_file.parent / "chrome_import.csv"
-+    output_file = Path(output_path) if output_path else input_file.parent / "chrome_import.csv"
-     multi_site_file = input_file.parent / "multi_site_entries.txt"
-     kept = 0
-     skipped = 0
-@@ -96,6 +97,13 @@ def convert(input_path: str) -> None:
- 
- 
- if __name__ == "__main__":
--    if len(sys.argv) != 2:
--        sys.exit(f"Usage: python3 {sys.argv[0]} <bitwarden_export.csv>")
--    convert(sys.argv[1])
-+    parser = argparse.ArgumentParser(
-+        description="Convert a Bitwarden CSV export into a CSV that Chrome can import."
-+    )
-+    parser.add_argument("export", metavar="bitwarden_export.csv",
-+                        help="path of the Bitwarden CSV export")
-+    parser.add_argument("--output", metavar="PATH",
-+                        help="where to write the Chrome CSV "
-+                             "(default: chrome_import.csv next to the export)")
-+    args = parser.parse_args()
-+    convert(args.export, args.output)
-diff --git a/tests/test_output_option.py b/tests/test_output_option.py
-new file mode 100644
-index 0000000..d8b3a3e
---- /dev/null
-+++ b/tests/test_output_option.py
-@@ -0,0 +1,49 @@
-+import csv
-+import shutil
-+import subprocess
-+import sys
-+import tempfile
-+import unittest
-+from pathlib import Path
-+
-+ROOT = Path(__file__).resolve().parent.parent
-+FIXTURE = ROOT / "tests" / "fixtures" / "sample_export.csv"
-+HEADER = "folder,favorite,type,name,notes,fields,reprompt,login_uri,login_username,login_password,login_totp\n"
-+
-+
-+def run(*args):
-+    return subprocess.run([sys.executable, str(ROOT / "convert.py"), *map(str, args)],
-+                          capture_output=True, text=True)
-+
-+
-+class OutputOptionTest(unittest.TestCase):
-+    def setUp(self):
-+        self.tmp = Path(tempfile.mkdtemp())
-+        self.export = self.tmp / "export.csv"
-+        shutil.copy(FIXTURE, self.export)
-+
-+    def tearDown(self):
-+        shutil.rmtree(self.tmp)
-+
-+    def test_output_option_chooses_the_chrome_csv_path(self):
-+        target = self.tmp / "elsewhere.csv"
-+        result = run(self.export, "--output", target)
-+        self.assertEqual(result.returncode, 0)
-+        with open(target, newline="", encoding="utf-8") as f:
-+            rows = list(csv.reader(f))
-+        self.assertEqual(rows[0], ["username", "password", "url"])
-+        self.assertEqual(len(rows), 4)
-+        self.assertFalse((self.tmp / "chrome_import.csv").exists())
-+        self.assertIn(str(target), result.stdout)
-+
-+    def test_default_path_is_unchanged(self):
-+        result = run(self.export)
-+        self.assertEqual(result.returncode, 0)
-+        self.assertTrue((self.tmp / "chrome_import.csv").exists())
-+
-+    def test_missing_export_argument_fails(self):
-+        self.assertNotEqual(run().returncode, 0)
-+
-+
-+if __name__ == "__main__":
-+    unittest.main()
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-285-security-checker-588.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-285-security-checker-588.md
-
-# Fix 285: security-checker: no test covers loading scanner plugins or a scanner plugin that fails to load
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(scanners): registry.py の discover_plugin_scanners で未テストの分岐をテストする（6 行）
-- Bug report: number 588 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/588))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/285-security-checker-588.patch](fixes/285-security-checker-588.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/285-security-checker-588.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-285-security-checker-588.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-285-security-checker-588.html
-
-## The bug
-
-discover_plugin_scanners in src/security_checker/scanners/registry.py loads every scanner plugin and turns a failed load into a warning. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_scanner_registry_plugin_discovery.py replaces entry_points with two made-up entries. One raises RuntimeError and one loads. The test expects the loaded factory in the result and one warning that names the broken plugin and the error text.
-
-## Files changed
-
-- tests/unit/test_scanner_registry_plugin_discovery.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 285-security-checker-588.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 588.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker scanners registry discover_plugin_scanners entry_points plugin load failure warning untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_scanner_registry_plugin_discovery.py b/tests/unit/test_scanner_registry_plugin_discovery.py
-new file mode 100644
-index 0000000..f5b3e04
---- /dev/null
-+++ b/tests/unit/test_scanner_registry_plugin_discovery.py
-@@ -0,0 +1,44 @@
-+"""discover_plugin_scanners: 読み込めたプラグインを返し、失敗は警告にすること."""
-+
-+from __future__ import annotations
-+
-+from typing import Any
-+
-+import pytest
-+
-+from security_checker.scanners import registry
-+
-+
-+class _Entry:
-+    def __init__(self, name: str, value: Any = None, error: Exception | None = None) -> None:
-+        self.name = name
-+        self._value = value
-+        self._error = error
-+
-+    def load(self) -> Any:
-+        if self._error is not None:
-+            raise self._error
-+        return self._value
-+
-+
-+def test_loaded_plugins_are_returned_and_a_broken_one_becomes_a_warning(
-+    monkeypatch: pytest.MonkeyPatch,
-+) -> None:
-+    def factory(config: Any) -> Any:
-+        return config
-+
-+    groups: list[str] = []
-+
-+    def fake_entry_points(*, group: str) -> list[_Entry]:
-+        groups.append(group)
-+        return [_Entry("broken", error=RuntimeError("boom")), _Entry("custom", value=factory)]
-+
-+    monkeypatch.setattr(registry, "entry_points", fake_entry_points)
-+
-+    found, warnings = registry.discover_plugin_scanners()
-+
-+    assert groups == [registry.ENTRY_POINT_GROUP]
-+    assert found == {"custom": factory}
-+    assert len(warnings) == 1
-+    assert "broken" in warnings[0]
-+    assert "boom" in warnings[0]
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-286-security-checker-592.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-286-security-checker-592.md
-
-# Fix 286: security-checker: no test covers the entries that the trivy parser skips
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(scanners): trivy.py の parse_trivy で未テストの分岐をテストする（9 行）
-- Bug report: number 592 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/592))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/286-security-checker-592.patch](fixes/286-security-checker-592.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/286-security-checker-592.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-286-security-checker-592.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-286-security-checker-592.html
-
-## The bug
-
-parse_trivy in src/security_checker/scanners/trivy.py skips a Results value that is not a list and a result with no Target and an excluded path and a check that did not fail and an entry with no ID. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_trivy_parser_skipped_entries.py feeds made-up trivy output for each case and expects the exact warning text or no warning and expects only the valid misconfiguration to become a candidate.
-
-## Files changed
-
-- tests/unit/test_trivy_parser_skipped_entries.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 286-security-checker-592.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 592.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker trivy parse_trivy Results Target Misconfigurations Vulnerabilities exclude Status FAIL ID warning untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_trivy_parser_skipped_entries.py b/tests/unit/test_trivy_parser_skipped_entries.py
-new file mode 100644
-index 0000000..a43e6c1
---- /dev/null
-+++ b/tests/unit/test_trivy_parser_skipped_entries.py
-@@ -0,0 +1,77 @@
-+"""parse_trivy: 形の崩れた結果・除外パス・FAIL 以外・ID の無い項目の扱い."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+from typing import Any
-+
-+from security_checker.scanners.trivy import parse_trivy
-+
-+
-+def _misconfig(**overrides: Any) -> dict[str, Any]:
-+    item: dict[str, Any] = {"Status": "FAIL", "ID": "DS002", "Title": "root user"}
-+    item.update(overrides)
-+    return item
-+
-+
-+def test_results_that_are_not_a_list_give_one_warning(tmp_path: Path) -> None:
-+    candidates, warnings = parse_trivy({"Results": {"Target": "Dockerfile"}}, tmp_path)
-+
-+    assert candidates == []
-+    assert warnings == ["trivy の出力の Results が配列ではありません"]
-+
-+
-+def test_result_without_a_target_is_skipped_with_a_warning(tmp_path: Path) -> None:
-+    payload = {"Results": [{"Misconfigurations": [_misconfig()]}]}
-+
-+    candidates, warnings = parse_trivy(payload, tmp_path)
-+
-+    assert candidates == []
-+    assert warnings == ["trivy の結果に Target がありません"]
-+
-+
-+def test_excluded_target_is_skipped_without_a_warning(tmp_path: Path) -> None:
-+    payload = {"Results": [{"Target": "vendor/Dockerfile", "Misconfigurations": [_misconfig()]}]}
-+
-+    candidates, warnings = parse_trivy(payload, tmp_path, exclude=["vendor"])
-+
-+    assert candidates == []
-+    assert warnings == []
-+
-+
-+def test_passed_checks_and_checks_without_an_id_are_skipped(tmp_path: Path) -> None:
-+    payload = {
-+        "Results": [
-+            {
-+                "Target": "Dockerfile",
-+                "Misconfigurations": [
-+                    _misconfig(Status="PASS"),
-+                    {"Status": "FAIL", "Title": "no id"},
-+                    _misconfig(),
-+                ],
-+            }
-+        ]
-+    }
-+
-+    candidates, warnings = parse_trivy(payload, tmp_path)
-+
-+    assert [candidate.rule_id for candidate in candidates] == ["DS002"]
-+    assert warnings == ["Dockerfile: ID の無い誤設定を読み飛ばしました"]
-+
-+
-+def test_vulnerability_without_id_or_package_name_is_skipped(tmp_path: Path) -> None:
-+    payload = {
-+        "Results": [
-+            {
-+                "Target": "requirements.txt",
-+                "Type": "pip",
-+                "Vulnerabilities": [{"PkgName": "flask"}, {"VulnerabilityID": "CVE-2024-0001"}],
-+            }
-+        ]
-+    }
-+
-+    candidates, warnings = parse_trivy(payload, tmp_path)
-+
-+    assert candidates == []
-+    assert len(warnings) == 2
-+    assert all(warning.startswith("requirements.txt: ") for warning in warnings)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-287-security-checker-560.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-287-security-checker-560.md
-
-# Fix 287: security-checker: no test covers a report section with more findings than the section limit
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(report): markdown.py の _findings で未テストの分岐をテストする（1 行）
-- Bug report: number 560 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/560))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/287-security-checker-560.patch](fixes/287-security-checker-560.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/287-security-checker-560.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-287-security-checker-560.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-287-security-checker-560.html
-
-## The bug
-
-_findings in src/security_checker/report/markdown.py shows at most 20 findings per section and then adds a line that points to report.json for the rest. No test ran that line.
-
-## The fix
-
-Tests only. A new file tests/unit/test_markdown_findings_section_overflow.py builds 21 confirmed findings and expects the line for 1 more finding and builds exactly 20 and expects no such line.
-
-## Files changed
-
-- tests/unit/test_markdown_findings_section_overflow.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 287-security-checker-560.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 560.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker markdown _findings MAX_FINDINGS_PER_SECTION overflow report.json section limit untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_markdown_findings_section_overflow.py b/tests/unit/test_markdown_findings_section_overflow.py
-new file mode 100644
-index 0000000..0957b0d
---- /dev/null
-+++ b/tests/unit/test_markdown_findings_section_overflow.py
-@@ -0,0 +1,27 @@
-+"""report.md: 1 つのセクションの Finding が上限を超えたら、残りの件数を案内すること."""
-+
-+from __future__ import annotations
-+
-+from security_checker.models.enums import FindingStatus
-+from security_checker.models.report import Report
-+from security_checker.report.markdown import MAX_FINDINGS_PER_SECTION, _findings
-+from tests.factories import make_candidate, make_finding, make_report
-+
-+
-+def _report(count: int) -> Report:
-+    candidates = [make_candidate(f"c{index}", line=index + 1) for index in range(count)]
-+    findings = [make_finding(candidate, FindingStatus.CONFIRMED) for candidate in candidates]
-+    return make_report(candidates, findings)
-+
-+
-+def test_one_finding_over_the_limit_points_to_report_json() -> None:
-+    lines = _findings(_report(MAX_FINDINGS_PER_SECTION + 1))
-+
-+    assert "_ほか 1 件は `report.json` を参照_" in lines
-+
-+
-+def test_exactly_the_limit_shows_no_overflow_line() -> None:
-+    """対になるケース."""
-+    lines = _findings(_report(MAX_FINDINGS_PER_SECTION))
-+
-+    assert not any("report.json` を参照" in line for line in lines)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-288-security-checker-508.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-288-security-checker-508.md
-
-# Fix 288: security-checker: no test covers the summary comment limits for the number of findings and the body length
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(github): comment.py の render_summary で未テストの分岐をテストする（2 行）
-- Bug report: number 508 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/508))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/288-security-checker-508.patch](fixes/288-security-checker-508.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/288-security-checker-508.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-288-security-checker-508.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-288-security-checker-508.html
-
-## The bug
-
-render_summary in src/security_checker/github/comment.py shows at most 15 findings and cuts a body longer than 60000 characters with a notice. No test ran those two lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_github_comment_summary_limits.py builds 17 confirmed findings and expects the line for 2 more findings. A second test lowers MAX_BODY_CHARS to 200 and expects the body to be cut at 200 characters and to end with the notice.
-
-## Files changed
-
-- tests/unit/test_github_comment_summary_limits.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 288-security-checker-508.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 508.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The third test assumes that a summary of three findings is longer than 200 characters and that render_summary reads MAX_BODY_CHARS from the module at call time. The chatbot read the function and both hold in the newest code. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker github comment render_summary MAX_SUMMARY_FINDINGS MAX_BODY_CHARS truncate sticky summary untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_github_comment_summary_limits.py b/tests/unit/test_github_comment_summary_limits.py
-new file mode 100644
-index 0000000..fc1537b
---- /dev/null
-+++ b/tests/unit/test_github_comment_summary_limits.py
-@@ -0,0 +1,40 @@
-+"""sticky サマリ: Finding の件数の上限と、本文の長さの上限."""
-+
-+from __future__ import annotations
-+
-+import pytest
-+
-+from security_checker.github import comment
-+from security_checker.models.enums import FindingStatus
-+from security_checker.models.report import Report
-+from tests.factories import make_candidate, make_finding, make_report
-+
-+
-+def _report(count: int) -> Report:
-+    candidates = [make_candidate(f"c{index}", line=index + 1) for index in range(count)]
-+    findings = [make_finding(candidate, FindingStatus.CONFIRMED) for candidate in candidates]
-+    return make_report(candidates, findings)
-+
-+
-+def test_findings_over_the_limit_are_counted_in_one_line() -> None:
-+    body = comment.render_summary(_report(comment.MAX_SUMMARY_FINDINGS + 2))
-+
-+    assert "_ほか 2 件は full report を参照_" in body
-+
-+
-+def test_findings_at_the_limit_have_no_overflow_line() -> None:
-+    """対になるケース."""
-+    body = comment.render_summary(_report(comment.MAX_SUMMARY_FINDINGS))
-+
-+    assert "件は full report を参照_" not in body
-+
-+
-+def test_body_over_the_length_limit_is_cut_with_a_notice(monkeypatch: pytest.MonkeyPatch) -> None:
-+    monkeypatch.setattr(comment, "MAX_BODY_CHARS", 200)
-+    notice = "\n\n_(長すぎるため省略しました。full report を参照)_\n"
-+
-+    body = comment.render_summary(_report(3))
-+
-+    assert body.endswith(notice)
-+    assert len(body) == 200 + len(notice)
-+    assert body.startswith(comment.SUMMARY_MARKER)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-289-security-checker-586.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-289-security-checker-586.md
-
-# Fix 289: security-checker: no test covers the entries that the osv parser skips
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(scanners): osv.py の parse_osv で未テストの分岐をテストする（5 行）
-- Bug report: number 586 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/586))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/289-security-checker-586.patch](fixes/289-security-checker-586.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/289-security-checker-586.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-289-security-checker-586.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-289-security-checker-586.html
-
-## The bug
-
-parse_osv in src/security_checker/scanners/osv.py skips a result with no source path and a package with no name or ecosystem and a group with no usable ID. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_osv_parser_skipped_entries.py feeds made-up osv-scanner output for each case and expects the exact warning text for the first two cases and no candidate and no warning for a group with no ID.
-
-## Files changed
-
-- tests/unit/test_osv_parser_skipped_entries.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 289-security-checker-586.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 586.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker osv parse_osv source path package name ecosystem groups ids warning skipped untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_osv_parser_skipped_entries.py b/tests/unit/test_osv_parser_skipped_entries.py
-new file mode 100644
-index 0000000..bb1984b
---- /dev/null
-+++ b/tests/unit/test_osv_parser_skipped_entries.py
-@@ -0,0 +1,52 @@
-+"""parse_osv: source.path・パッケージ名・ID の無い項目を読み飛ばすこと."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+from typing import Any
-+
-+from security_checker.scanners.osv import parse_osv
-+
-+
-+def _result(packages: list[dict[str, Any]], path: object = "requirements.txt") -> dict[str, Any]:
-+    return {"source": {"path": path}, "packages": packages}
-+
-+
-+def test_result_without_a_source_path_is_skipped_with_a_warning(tmp_path: Path) -> None:
-+    payload = {"results": [{"source": {}, "packages": []}, _result([], path=None)]}
-+
-+    candidates, warnings = parse_osv(payload, tmp_path)
-+
-+    assert candidates == []
-+    assert warnings == ["osv-scanner の結果に source.path がありません"] * 2
-+
-+
-+def test_package_without_a_name_or_ecosystem_is_skipped_with_a_warning(tmp_path: Path) -> None:
-+    payload = {
-+        "results": [
-+            _result(
-+                [
-+                    {"package": {"ecosystem": "PyPI"}, "vulnerabilities": [{"id": "GHSA-1"}]},
-+                    {"package": {"name": "flask"}, "vulnerabilities": [{"id": "GHSA-2"}]},
-+                ]
-+            )
-+        ]
-+    }
-+
-+    candidates, warnings = parse_osv(payload, tmp_path)
-+
-+    assert candidates == []
-+    assert warnings == ["requirements.txt: パッケージ名の無い結果を読み飛ばしました"] * 2
-+
-+
-+def test_group_without_any_id_is_skipped_silently(tmp_path: Path) -> None:
-+    package = {
-+        "package": {"name": "flask", "ecosystem": "PyPI", "version": "1.0"},
-+        "vulnerabilities": [{"id": "GHSA-1"}],
-+        "groups": [{"ids": []}, {"ids": [None, 3]}, {}],
-+    }
-+
-+    candidates, warnings = parse_osv({"results": [_result([package])]}, tmp_path)
-+
-+    assert candidates == []
-+    assert warnings == []
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-29-repo-roast-skill-2.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-29-repo-roast-skill-2.md
-
-# Fix 29: repo-roast-skill: facts.py says 'not a git repo' when pointed at a subfolder of a repository
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: vivekbhange-hub/repo-roast-skill
-- Bug report title: facts.py reports 'not a git repo' when run from a subfolder
-- Bug report: number 2 ([open the bug report](https://github.com/vivekbhange-hub/repo-roast-skill/issues/2))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/29-repo-roast-skill-2.patch](fixes/29-repo-roast-skill-2.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/29-repo-roast-skill-2.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-29-repo-roast-skill-2.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-29-repo-roast-skill-2.html
-
-## The bug
-
-facts.py looked for a .git entry in the scanned folder only. A subfolder of a repository (one package in a monorepo) has no .git entry. facts.py reported is_git_repo false and skipped every git statistic.
-
-## The fix
-
-skills/roast-repo/facts.py gains git_toplevel() which asks git rev-parse --show-toplevel. list_files() and git_facts() use git_toplevel() in place of the .git check. In a subfolder every git statistic is limited to that subfolder with a path filter and file paths are given relative to the scanned folder. The git block gains a scoped_to_subfolder key in that case. tests/test_facts.py gains a test that builds a temporary repository with three commits and scans a subfolder.
-
-## Files changed
-
-- skills/roast-repo/facts.py
-- tests/test_facts.py
-
-## How to use the fix
-
-1. Get a copy of the project vivekbhange-hub/repo-roast-skill.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 29-repo-roast-skill-2.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 2.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- A plain folder that sits anywhere inside another git repository now counts as part of that repository. The bug report asks for that behaviour. The key name scoped_to_subfolder is the chatbot's choice. For a subfolder the first_commit date comes from git log --reverse and not from the root commit. The chatbot tried each git command by hand in a scratch repository of the chatbot's own. The project's facts.py and tests were not run.
-
-## Search words
-
-repo-roast-skill facts.py is_git_repo false subfolder monorepo git rev-parse --show-toplevel git log -- path churn_hotspots
-
-## The full patch
-
-`````diff
-diff --git a/skills/roast-repo/facts.py b/skills/roast-repo/facts.py
-index fa526d2..edc23de 100644
---- a/skills/roast-repo/facts.py
-+++ b/skills/roast-repo/facts.py
-@@ -100,12 +100,24 @@ def run_git(repo: Path, *args: str) -> str | None:
-     return proc.stdout
- 
- 
-+def git_toplevel(repo: Path) -> Path | None:
-+    """Top folder of the git repository that holds ``repo``, or None outside one.
-+
-+    ``repo`` may be a subfolder (one package in a monorepo), so asking git is
-+    the only reliable test: only the top folder has a ``.git`` entry.
-+    """
-+    out = run_git(repo, "rev-parse", "--show-toplevel")
-+    if out is None or not out.strip():
-+        return None
-+    return Path(out.strip())
-+
-+
- def list_files(repo: Path) -> tuple[list[str], int, bool]:
-     """Return (relative posix paths, tracked dependency files skipped, is_git)."""
-     out = run_git(repo, "ls-files", "-z")
-     skipped_deps = 0
-     files: list[str] = []
--    if out is not None and (repo / ".git").exists():
-+    if out is not None and git_toplevel(repo) is not None:
-         for rel in out.split("\0"):
-             if not rel:
-                 continue
-@@ -246,27 +258,40 @@ def dependency_facts(repo: Path, files: list[str]) -> dict:
- 
- 
- def git_facts(repo: Path) -> dict | None:
--    if not (repo / ".git").exists():
-+    top = git_toplevel(repo)
-+    if top is None:
-         return None
--    count = run_git(repo, "rev-list", "--count", "HEAD")
-+    # In a subfolder of a repository every stat is limited to that subfolder.
-+    subfolder = top.resolve() != repo.resolve()
-+    scope = ("--", ".") if subfolder else ()
-+    count = run_git(repo, "rev-list", "--count", "HEAD", *scope)
-     if count is None:
-         return {"commits": 0, "note": "repository has no commits yet"}
-     facts: dict = {"commits": int(count.strip() or 0)}
--    shortlog = run_git(repo, "shortlog", "-sn", "HEAD") or ""
-+    if subfolder:
-+        facts["scoped_to_subfolder"] = repo.resolve().relative_to(top.resolve()).as_posix()
-+    shortlog = run_git(repo, "shortlog", "-sn", "HEAD", *scope) or ""
-     facts["contributors"] = len([ln for ln in shortlog.splitlines() if ln.strip()])
--    roots = (run_git(repo, "rev-list", "--max-parents=0", "HEAD") or "").split()
--    if roots:
--        facts["first_commit"] = (run_git(repo, "log", "-1", "--format=%cs", roots[-1]) or "").strip()
--    facts["last_commit"] = (run_git(repo, "log", "-1", "--format=%cs") or "").strip()
--    recent = run_git(repo, "rev-list", "--count", "--since=90.days", "HEAD")
-+    if subfolder:
-+        dates = (run_git(repo, "log", "--reverse", "--format=%cs", *scope) or "").split()
-+        if dates:
-+            facts["first_commit"] = dates[0]
-+    else:
-+        roots = (run_git(repo, "rev-list", "--max-parents=0", "HEAD") or "").split()
-+        if roots:
-+            facts["first_commit"] = (run_git(repo, "log", "-1", "--format=%cs", roots[-1]) or "").strip()
-+    facts["last_commit"] = (run_git(repo, "log", "-1", "--format=%cs", *scope) or "").strip()
-+    recent = run_git(repo, "rev-list", "--count", "--since=90.days", "HEAD", *scope)
-     facts["commits_last_90_days"] = int((recent or "0").strip() or 0)
--    subjects = (run_git(repo, "log", "-n", "200", "--format=%s") or "").splitlines()
-+    subjects = (run_git(repo, "log", "-n", "200", "--format=%s", *scope) or "").splitlines()
-     lazy = [s for s in subjects if LAZY_MESSAGE.match(s.strip()) or len(s.strip()) < 4]
-     facts["lazy_commit_messages"] = {"count": len(lazy), "of_last": len(subjects),
-                                      "examples": sorted(set(lazy))[:5]}
--    churn = Counter(f for f in (run_git(repo, "log", "-n", "500", "--format=", "--name-only") or "").splitlines() if f)
-+    # --relative gives paths from the scanned folder, the same form list_files uses.
-+    names = run_git(repo, "log", "-n", "500", "--format=", "--name-only", "--relative", *scope) or ""
-+    churn = Counter(f for f in names.splitlines() if f)
-     facts["churn_hotspots"] = [{"path": p, "changes": n} for p, n in churn.most_common(10)]
--    status = run_git(repo, "status", "--porcelain") or ""
-+    status = run_git(repo, "status", "--porcelain", *scope) or ""
-     facts["uncommitted_changes"] = len([ln for ln in status.splitlines() if ln.strip()])
-     return facts
- 
-diff --git a/tests/test_facts.py b/tests/test_facts.py
-index 31f8f44..98e083e 100644
---- a/tests/test_facts.py
-+++ b/tests/test_facts.py
-@@ -188,6 +188,29 @@ class GitTests(FactsCase):
-         # node_modules was committed; it is counted, not scanned
-         self.assertGreaterEqual(f["files"]["tracked_dependency_files"], 1)
- 
-+    def test_subfolder_of_a_repo_is_still_a_git_repo(self):
-+        self.git("init", "-q")
-+        self.git("add", "-A")
-+        self.git("commit", "-q", "-m", "wip")
-+        self.write("README.md", "# Demo\n\nChanged outside the app folder.\n")
-+        self.git("commit", "-q", "-am", "Touch only the README")
-+        self.write("app/main.py", "changed\n")
-+        self.git("commit", "-q", "-am", "Touch only the app folder")
-+        f = facts.gather(self.repo / "app")
-+        self.assertTrue(f["is_git_repo"])
-+        g = f["git"]
-+        # Three commits in the repository, two of them touch app/.
-+        self.assertEqual(g["commits"], 2)
-+        self.assertEqual(g["scoped_to_subfolder"], "app")
-+        self.assertEqual(g["lazy_commit_messages"]["of_last"], 2)
-+        # Paths are relative to the scanned folder, like the file list.
-+        self.assertEqual(g["churn_hotspots"][0], {"path": "main.py", "changes": 2})
-+        self.assertNotIn("README.md", [h["path"] for h in g["churn_hotspots"]])
-+        self.assertIn("main.py", [x["path"] for x in f["largest_source_files"]])
-+        whole = facts.gather(self.repo)["git"]
-+        self.assertEqual(whole["commits"], 3)
-+        self.assertNotIn("scoped_to_subfolder", whole)
-+
- 
  if __name__ == "__main__":
      unittest.main()
 `````
