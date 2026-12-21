@@ -10,6 +10,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 9:25 AM · <a name="piano-index-a"></a>[Please Reopen Little Women. He Opened the Door.](please-reopen-little-women.md#piano-index-b)
+
+How many people with three AI subscriptions could read a world library? A count of 100 books, an argument over a piano and a volunteer who runs out of messages at exactly the right moment.
+
 ### 8:56 AM · <a name="sixbuns-index-a"></a>[Twenty Million Novels Later, Did Anybody Feed Sara?](twenty-million-novels-later-did-anybody-feed-sara.md#sixbuns-index-b)
 
 How long would a team of AI providers take to read a world library? A three-week computing estimate, a baker with six buns, and an experiment to see if the next person gets better help.
