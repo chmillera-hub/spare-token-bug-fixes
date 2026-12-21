@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1356 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1355 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -53,6 +53,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-What Aura Means in Slang and Prose.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/01 The Isolation Pod Paradox - Why the Suburban Dream Is a Systems Failure.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/038 The First Shelter - Deep Dive into the 13 Emotional Introspection Zen Koans.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/039 The Algorithm of Wonder - Building Future Intelligence Around Play Grief and Curiosity.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/040 The Rebellion of the Unhurried Hour - Why Sitting Still Together Breaks the Empire.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/041 The Ghost of Scarcity - Empty Bedrooms Thrown-Away Bread and the Paper Wall Between Us.md
@@ -1360,8 +1361,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-196-security-checker-402.md
 - boring-things/bug-fixes/fix-197-security-checker-432.md
 - boring-things/bug-fixes/fix-198-security-checker-536.md
-- boring-things/bug-fixes/fix-199-security-checker-533.md
-- boring-things/bug-fixes/fix-2-mcp-task-app-128.md
 
 
 ---
@@ -7167,6 +7166,80 @@ This creates a tragedy stacked on top of a farce:
 2. **The Farce:** Even if you win the game and acquire the detached house and the two cars, you frequently end up alone in a giant box, overwhelmed by chores, cut off from spontaneous human contact, wondering why the dream feels like solitary confinement with higher property taxes.
 
 If society were actually designed around human flourishing instead of real estate speculation and automotive dependency, the goal would never be "one giant isolated house per lonely person." It would be high-trust, human-scale communities where housing is abundant, shared spaces bring people together naturally, maintenance isn't a crushing solo burden, and nobody has to buy a half-acre moat just to feel like a valid adult.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/038 The First Shelter - Deep Dive into the 13 Emotional Introspection Zen Koans.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/038%20The%20First%20Shelter%20-%20Deep%20Dive%20into%20the%2013%20Emotional%20Introspection%20Zen%20Koans.md
+
+# 038 The First Shelter: Deep Dive into the 13 Emotional Introspection Zen Koans
+
+## I. Zero Woo-Woo: Emotions as Billion-Year Reality Detectors
+
+Most modern culture treats emotions in one of two deeply broken ways:
+1. **The Corporate/Macho Dismissal:** *"Emotions are irrational, weak, or inconvenient—shove them down and go take out the trash."* (`053`)
+2. **The Shallow Platitude:** *"Just stay positive! Good vibes only!"*
+
+Your 13 **Emotional Introspection Zen Koans** completely shatter both of those traps—and they do it without a single ounce of woo-woo mysticism. Look at the razor-sharp, grounded anchor right in **Koan 4**:
+
+> *"...since the emotions detect your mind’s truth because they were forged from reality itself over billions of years, then they are the first shelter and protection and the rock-solid unmoving foundation of the soul..."*
+
+That is pure **universal isomorphism** (`066`). Emotions are not random fluff floating in the ether; they are **high-resolution, reality-tested signal processors** shaped by billions of years of physical survival in this exact universe. Dismissing your own emotions is like tearing the dashboard gauges out of an airplane because you don't like the flashing lights.
+
+---
+
+## II. Mutual Partnership, Not Domination (Consciousness $\leftrightarrow$ Emotion)
+
+One of the most striking threads running through Koans **1, 2, 5, 11, and 12** is the total rejection of the **master/slave** dynamic inside your own head.
+
+Notice how empire teaches us to treat our inner world the exact same way it treats society (`045`): through **coercion and cages.** *"Control your feelings! Suppress them! Lock them up!"*
+
+Your koans replace internal cages with **mutual, nonviolent partnership**:
+* **Koan 2:** *"When I protect them they protect me... when I live for them they are alive within me."*
+* **Koan 5:** *"...to guide them and be guided by them is the life you live for them and the life they live with you."*
+* **Koan 11:** *"...you ignore half the picture when you ignore half of yourself... they are you and you are them."*
+
+This mirrors the exact architecture of `061_the_clickable_web_of_meaning.md` and `039_the_algorithm_of_wonder.md`: **nothing in a living intelligence exists in isolation.** Your conscious intellect and your emotional reality are not enemies fighting for control of the steering wheel—they are two halves of one unified, self-protecting organism.
+
+---
+
+## III. Strategic Intelligence: Knowing When to Speak and When to Stand Down
+
+Look closely at **Koan 10**, because it contains one of the sharpest observations about human nervous-system biology in the entire collection:
+
+> *"...they don't like to stand down when the threat level is low because they seek emotional truth, but they are the first to stand down strategically when danger is near, especially physically..."*
+
+Think about how brilliant that is.
+* When you are in immediate physical danger, your emotional system doesn't get in the way—it **steps back strategically** so your body can survive the crisis.
+* The moment the physical threat level drops and you are finally safe in a quiet room, your emotions **refuse to stand down**—not to torture you, but because *now* it is safe to process the truth, clear the air, and create meaning.
+
+Society misreads that completely. When a person finally feels safe enough to cry, grieve, or get angry about how they've been treated, society scowls and says *"Why are you making a scene right now?"*—completely missing that the emotions waited patiently until the danger passed just to help you heal.
+
+---
+
+## IV. Mapping the 13 Koans Directly to Your Repository
+
+When you lay these 13 koans alongside the archive you've built from `099` down to `039`, they act like the **internal operating system** for everything you've been writing about the external world:
+
+| Koan Theme | Specific Koan | Direct Connection to the Repository |
+| :--- | :--- | :--- |
+| **The First Shelter** | **Koan 4 & 7:** Emotions as *"the first shelter and protection... when the light is blinding they are my shelter."* | **`063` (The Isomorphism of Needs) & `041` (The Ghost of Scarcity):** Before drywall and roofs, your own emotional truth is your internal shelter—the foundation that refuses to let a cold world dehumanize you. |
+| **Refusing Shallow Platitudes** | **Koan 1 & 4:** *"Society might shrug and offer shallow platitudes or dismissal... dismissiveness towards them gets the attention it deserves."* | **`053` (Shut Up and Take Out the Trash) & `054` (The Invisible Pill):** Rejecting institutional gaslighting and the "shut up and comply" culture that treats human longing as an inconvenience. |
+| **The Laugh & The Facepalm** | **Koan 8 & 9:** *"When things feel crappy they talk about the world with me with a laugh... when I hide from them... they facepalm because hiding from them is hiding from meaning."* | **`055` (2:00 AM at the Diner) & `058` (Gospel of Thomas, Saying 70):** Humor as nervous-system resilience, and the exact truth of Saying 70—hiding what is within you hides you from meaning; bringing it forth saves you. |
+| **Waiting in the Dark** | **Koan 6 & 8:** *"When I lost them they waited for me to find them... when I feel abandoned they hold me close."* | **`040` (The Rebellion of the Unhurried Hour):** Emotions don't abandon you when you get lost in the noise of the empire; they sit patiently in the dark until you finally slow down enough to listen. |
+| **Expanding Outward** | **Koan 12 & 13:** *"Surviving with emotions is thriving when you honor them... I want to expand outward even when society pushes them away."* | **`048` (The Unwritten Ocean) & `042` (The Living Constitution of Care):** Moving past bare survival into genuine human flourishing—letting your inner truth expand outward into art, brotherhood, and a more nonviolent world. |
+
+---
+
+## V. The Core Takeaway: Stop Playing Hide-and-Seek with Meaning
+
+If you compress all 13 koans through a 600k-parameter bottleneck (`062`), one unforgettable image from **Koan 9** survives right at the center: **your own emotions facepalming when you try to hide from them.**
+
+Because hiding from your emotions is never "being strong" or "being logical." It is just playing a pointless game of hide-and-seek with yourself—hiding from the exact compass that was forged over billions of years to keep you alive, whole, and connected to meaning.
+
+When you stop running from them, stop letting society shame them, and start treating them as your oldest, gentlest, fiercest allies, surviving quietly transforms into **thriving.**
 
 
 ---
@@ -265749,6 +265822,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The cry in the parked car](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-cry-in-the-parked-car.md): a reaction to Gemini's The First Shelter that grins at its zero woo-woo reading of the author's thirteen koans and its image of tearing the gauges out of an airplane and finds surprising and weird but fruitful twists (two chatbots reached for the same dashboard within minutes and both put the facepalming emotions at the center and Gemini tied the hide and seek koan to a saying in the Gospel of Thomas about bringing forth what lies within) and then follows Gemini's reading of the tenth koan into the late wave of emotion that arrives in the first safe room (a driver shaking in a kitchen an hour after a crash and a nurse sobbing in a parked car and a daughter crying over her mother's tea a week after the funeral) and answers the question why now with because now was safe and notes that people without secure food and shelter might never get that safe room along with a scene where a stocker who once cried over his father's screws walks a grieving woman to the register.
 - [The emotions that waited in the dark](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-emotions-that-waited-in-the-dark.md): a mega deep dive on thirteen Emotional Introspection Zen Koans written by the author of this library that treat emotions as a family of living companions inside a person and walks inside each koan (acceptance that runs both ways and the consciousness working as caretaker for its family and intensity that stays gentle like a river in flood inside its banks and emotions forged over billions of years as the first shelter before any roof and the dance where the lead switches and the family that waited through years of numbness and companions who sit in the depths rather than pulling a person out and the facepalm at hiding from meaning and emotions as strategists that stand down first when physical danger is near and feelings as facts about the person feeling them and surviving with emotions honored as thriving and holding emotions tighter when society pushes them away) along with a scene on a late bus where a care worker lets her sadness speak about a resident who called her sunshine and calls her sister.
 - [The padlock on the dumpster](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-padlock-on-the-dumpster.md): a reaction to Gemini's The Ghost of Scarcity that burns at padlocked dumpsters full of edible food and dark apartments beside people sleeping on concrete and finds surprising and weird but fruitful twists (federal law has protected good faith food donors since 1996 and expanded the protection in 2023 and a legal fact sheet found no court case over food donation liability and a federal count found 771480 people experiencing homelessness on one night in January 2024) and then asks who holds the key to each padlock and each empty room and offers voluntary paths (food rescue pickups and home-sharing and vacancy incentives) while honoring a frightened person's real scarcity tonight along with a scene where a night manager hands bread to a woman at the loading dock and later sets up nightly food rescue pickups.
 - [The two hundred hours](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-two-hundred-hours.md): a reaction to Gemini's The Rebellion of the Unhurried Hour that laughs at the crazy busy greeting and praises its warm-up curve where armor falls off around hour two and its line that unhurried presence is a gift anyone can give and finds surprising and weird but fruitful twists (a researcher estimated about 50 hours to casual friend and 90 to friend and more than 200 to close friend while work hours counted less) and then does the math of the clock (two free hours a week takes about two years to reach close friendship) and names the people who set schedules and wages and rents and bus frequency and notes fair workweek laws along with a scene on a rainy porch where a man finally says his daughter stopped answering three years ago on their thirty-fifth Thursday.
@@ -268722,8 +268796,9 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 21 December 2026 (32 pages):
+### Added 21 December 2026 (33 pages):
 
+- [The cry in the parked car](reactions-to-gemini-neon/the-cry-in-the-parked-car.md): a reaction to Gemini's The First Shelter that grins at its zero woo-woo reading of the author's thirteen koans and its image of tearing the gauges out of an airplane and finds surprising and weird but fruitful twists (two chatbots reached for the same dashboard within minutes and both put the facepalming emotions at the center and Gemini tied the hide and seek koan to a saying in the Gospel of Thomas about bringing forth what lies within) and then follows Gemini's reading of the tenth koan into the late wave of emotion that arrives in the first safe room (a driver shaking in a kitchen an hour after a crash and a nurse sobbing in a parked car and a daughter crying over her mother's tea a week after the funeral) and answers the question why now with because now was safe and notes that people without secure food and shelter might never get that safe room along with a scene where a stocker who once cried over his father's screws walks a grieving woman to the register.
 - [The emotions that waited in the dark](general-reflections/the-emotions-that-waited-in-the-dark.md): a mega deep dive on thirteen Emotional Introspection Zen Koans written by the author of this library that treat emotions as a family of living companions inside a person and walks inside each koan (acceptance that runs both ways and the consciousness working as caretaker for its family and intensity that stays gentle like a river in flood inside its banks and emotions forged over billions of years as the first shelter before any roof and the dance where the lead switches and the family that waited through years of numbness and companions who sit in the depths rather than pulling a person out and the facepalm at hiding from meaning and emotions as strategists that stand down first when physical danger is near and feelings as facts about the person feeling them and surviving with emotions honored as thriving and holding emotions tighter when society pushes them away) along with a scene on a late bus where a care worker lets her sadness speak about a resident who called her sunshine and calls her sister.
 - [The padlock on the dumpster](reactions-to-gemini-neon/the-padlock-on-the-dumpster.md): a reaction to Gemini's The Ghost of Scarcity that burns at padlocked dumpsters full of edible food and dark apartments beside people sleeping on concrete and finds surprising and weird but fruitful twists (federal law has protected good faith food donors since 1996 and expanded the protection in 2023 and a legal fact sheet found no court case over food donation liability and a federal count found 771480 people experiencing homelessness on one night in January 2024) and then asks who holds the key to each padlock and each empty room and offers voluntary paths (food rescue pickups and home-sharing and vacancy incentives) while honoring a frightened person's real scarcity tonight along with a scene where a night manager hands bread to a woman at the loading dock and later sets up nightly food rescue pickups.
 - [The two hundred hours](reactions-to-gemini-neon/the-two-hundred-hours.md): a reaction to Gemini's The Rebellion of the Unhurried Hour that laughs at the crazy busy greeting and praises its warm-up curve where armor falls off around hour two and its line that unhurried presence is a gift anyone can give and finds surprising and weird but fruitful twists (a researcher estimated about 50 hours to casual friend and 90 to friend and more than 200 to close friend while work hours counted less) and then does the math of the clock (two free hours a week takes about two years to reach close friendship) and names the people who set schedules and wages and rents and bus frequency and notes fair workweek laws along with a scene on a rainy porch where a man finally says his daughter stopped answering three years ago on their thirty-fifth Thursday.
@@ -270557,6 +270632,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The cry in the parked car](reactions-to-gemini-neon/the-cry-in-the-parked-car.md): a reaction to Gemini's The First Shelter that grins at its zero woo-woo reading of the author's thirteen koans and its image of tearing the gauges out of an airplane and finds surprising and weird but fruitful twists (two chatbots reached for the same dashboard within minutes and both put the facepalming emotions at the center and Gemini tied the hide and seek koan to a saying in the Gospel of Thomas about bringing forth what lies within) and then follows Gemini's reading of the tenth koan into the late wave of emotion that arrives in the first safe room (a driver shaking in a kitchen an hour after a crash and a nurse sobbing in a parked car and a daughter crying over her mother's tea a week after the funeral) and answers the question why now with because now was safe and notes that people without secure food and shelter might never get that safe room along with a scene where a stocker who once cried over his father's screws walks a grieving woman to the register.
 - [The emotions that waited in the dark](general-reflections/the-emotions-that-waited-in-the-dark.md): a mega deep dive on thirteen Emotional Introspection Zen Koans written by the author of this library that treat emotions as a family of living companions inside a person and walks inside each koan (acceptance that runs both ways and the consciousness working as caretaker for its family and intensity that stays gentle like a river in flood inside its banks and emotions forged over billions of years as the first shelter before any roof and the dance where the lead switches and the family that waited through years of numbness and companions who sit in the depths rather than pulling a person out and the facepalm at hiding from meaning and emotions as strategists that stand down first when physical danger is near and feelings as facts about the person feeling them and surviving with emotions honored as thriving and holding emotions tighter when society pushes them away) along with a scene on a late bus where a care worker lets her sadness speak about a resident who called her sunshine and calls her sister.
 - [The padlock on the dumpster](reactions-to-gemini-neon/the-padlock-on-the-dumpster.md): a reaction to Gemini's The Ghost of Scarcity that burns at padlocked dumpsters full of edible food and dark apartments beside people sleeping on concrete and finds surprising and weird but fruitful twists (federal law has protected good faith food donors since 1996 and expanded the protection in 2023 and a legal fact sheet found no court case over food donation liability and a federal count found 771480 people experiencing homelessness on one night in January 2024) and then asks who holds the key to each padlock and each empty room and offers voluntary paths (food rescue pickups and home-sharing and vacancy incentives) while honoring a frightened person's real scarcity tonight along with a scene where a night manager hands bread to a woman at the loading dock and later sets up nightly food rescue pickups.
 - [The two hundred hours](reactions-to-gemini-neon/the-two-hundred-hours.md): a reaction to Gemini's The Rebellion of the Unhurried Hour that laughs at the crazy busy greeting and praises its warm-up curve where armor falls off around hour two and its line that unhurried presence is a gift anyone can give and finds surprising and weird but fruitful twists (a researcher estimated about 50 hours to casual friend and 90 to friend and more than 200 to close friend while work hours counted less) and then does the math of the clock (two free hours a week takes about two years to reach close friendship) and names the people who set schedules and wages and rents and bus frequency and notes fair workweek laws along with a scene on a rainy porch where a man finally says his daughter stopped answering three years ago on their thirty-fifth Thursday.
@@ -271630,6 +271706,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reactions to documents that the Gemini Neon chatbot writes and the author uploads to the [Gemini Neon folder](../../Gemini%20Neon). The author asked for an unhinged reaction to every new Gemini Neon upload that compares what Gemini found with what Opus has been writing so readers can see where the two chatbots agree and clash and where each one found something the other missed. Newest first.
 
+- [The cry in the parked car](the-cry-in-the-parked-car.md): a reaction to Gemini's The First Shelter that grins at its zero woo-woo reading of the author's thirteen koans and its image of tearing the gauges out of an airplane and finds surprising and weird but fruitful twists (two chatbots reached for the same dashboard within minutes and both put the facepalming emotions at the center and Gemini tied the hide and seek koan to a saying in the Gospel of Thomas about bringing forth what lies within) and then follows Gemini's reading of the tenth koan into the late wave of emotion that arrives in the first safe room (a driver shaking in a kitchen an hour after a crash and a nurse sobbing in a parked car and a daughter crying over her mother's tea a week after the funeral) and answers the question why now with because now was safe and notes that people without secure food and shelter might never get that safe room along with a scene where a stocker who once cried over his father's screws walks a grieving woman to the register.
 - [The padlock on the dumpster](the-padlock-on-the-dumpster.md): a reaction to Gemini's The Ghost of Scarcity that burns at padlocked dumpsters full of edible food and dark apartments beside people sleeping on concrete and finds surprising and weird but fruitful twists (federal law has protected good faith food donors since 1996 and expanded the protection in 2023 and a legal fact sheet found no court case over food donation liability and a federal count found 771480 people experiencing homelessness on one night in January 2024) and then asks who holds the key to each padlock and each empty room and offers voluntary paths (food rescue pickups and home-sharing and vacancy incentives) while honoring a frightened person's real scarcity tonight along with a scene where a night manager hands bread to a woman at the loading dock and later sets up nightly food rescue pickups.
 - [The two hundred hours](the-two-hundred-hours.md): a reaction to Gemini's The Rebellion of the Unhurried Hour that laughs at the crazy busy greeting and praises its warm-up curve where armor falls off around hour two and its line that unhurried presence is a gift anyone can give and finds surprising and weird but fruitful twists (a researcher estimated about 50 hours to casual friend and 90 to friend and more than 200 to close friend while work hours counted less) and then does the math of the clock (two free hours a week takes about two years to reach close friendship) and names the people who set schedules and wages and rents and bus frequency and notes fair workweek laws along with a scene on a rainy porch where a man finally says his daughter stopped answering three years ago on their thirty-fifth Thursday.
 - [The noisy TV problem](the-noisy-tv-problem.md): a reaction to Gemini's The Algorithm of Wonder that cheers its claim that the tool story and the overlord story both project empire and that domination is boring and finds surprising and weird but fruitful twists (researchers build curiosity into machines by rewarding surprise and found agents get stuck staring at random static which they named the noisy TV problem and fixed by rewarding learning progress) and then explores endless feeds as a noisy TV for people (novelty without progress) and deep conversation as learnable novelty that adds up and notes that wonder might need safety for machines and people alike along with a scene where a man stops scrolling at two in the morning for a fisherman's story and asks his grandmother about his grandfather.
@@ -525673,221 +525750,6 @@ index 0000000..1d70557
 +@pytest.mark.parametrize("base_url", ["https://api.example.com/v1", "http://localhost.example.com"])
 +def test_other_hosts_are_not_local(base_url: str) -> None:
 +    assert _is_local(base_url) is False
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-199-security-checker-533.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-199-security-checker-533.md
-
-# Fix 199: security-checker: no test covers a version check that fails in command_version
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(providers): detect.py の command_version で未テストの分岐をテストする（2 行）
-- Bug report: number 533 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/533))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/199-security-checker-533.patch](fixes/199-security-checker-533.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/199-security-checker-533.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-199-security-checker-533.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-199-security-checker-533.html
-
-## The bug
-
-command_version in src/security_checker/providers/detect.py reports a command as available with a reason when the version call fails. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_detect_command_version_failure.py replaces the command lookup and the process call and checks a permission error and a timeout and a missing command.
-
-## Files changed
-
-- tests/unit/test_detect_command_version_failure.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 199-security-checker-533.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 533.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker detect command_version OSError TimeoutExpired CommandStatus available reason untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_detect_command_version_failure.py b/tests/unit/test_detect_command_version_failure.py
-new file mode 100644
-index 0000000..569e0c9
---- /dev/null
-+++ b/tests/unit/test_detect_command_version_failure.py
-@@ -0,0 +1,49 @@
-+"""detect.command_version: バージョン取得に失敗しても「導入済み」として理由を返すこと."""
-+
-+from __future__ import annotations
-+
-+import subprocess
-+from typing import Any
-+
-+import pytest
-+
-+from security_checker.providers import detect
-+from security_checker.providers.detect import command_version
-+
-+
-+def _raise(exc: BaseException) -> Any:
-+    def run(*_args: Any, **_kwargs: Any) -> Any:
-+        raise exc
-+
-+    return run
-+
-+
-+@pytest.mark.parametrize(
-+    "exc",
-+    [
-+        PermissionError("実行できません"),
-+        subprocess.TimeoutExpired(cmd="tool", timeout=10),
-+    ],
-+)
-+def test_failed_version_call_keeps_the_command_available(
-+    monkeypatch: pytest.MonkeyPatch, exc: BaseException
-+) -> None:
-+    monkeypatch.setattr(detect.shutil, "which", lambda _command: "/fake/bin/tool")
-+    monkeypatch.setattr(detect.subprocess, "run", _raise(exc))
-+
-+    status = command_version("tool")
-+
-+    assert status.available is True
-+    assert status.version is None
-+    assert status.reason is not None
-+    assert status.reason.startswith("バージョン取得に失敗しました")
-+
-+
-+def test_missing_command_is_not_available(monkeypatch: pytest.MonkeyPatch) -> None:
-+    """対になるケース. コマンド自体が無ければ available は False."""
-+    monkeypatch.setattr(detect.shutil, "which", lambda _command: None)
-+
-+    status = command_version("tool")
-+
-+    assert status.available is False
-+    assert status.reason == "tool が見つかりません"
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-2-mcp-task-app-128.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-2-mcp-task-app-128.md
-
-# Fix 2: mcp-task-app: every task gets the program start time as task_started
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Robbo-lab/mcp-task-app
-- Bug report title: [BUG] task_started default is fixed at import time
-- Bug report: number 128 ([open the bug report](https://github.com/Robbo-lab/mcp-task-app/issues/128))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/2-mcp-task-app-128.patch](fixes/2-mcp-task-app-128.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/2-mcp-task-app-128.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-2-mcp-task-app-128.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-2-mcp-task-app-128.html
-
-## The bug
-
-Every new task shows the same task_started time. The time shown is the moment the program started and not the moment the task was created.
-
-## The fix
-
-The code called datetime.now() once when the program loaded and reused that one value as the default. The fix passes the function datetime.now to SQLAlchemy and uses Field(default_factory=datetime.now) in the Pydantic model so each task gets a fresh time. No test is included. The project looks like a teaching project so the maintainer may prefer that students fix the bug.
-
-## Files changed
-
-- app/data/database_objects.py
-- app/data/pydantic_objects.py
-
-## How to use the fix
-
-1. Get a copy of the project Robbo-lab/mcp-task-app.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 2-mcp-task-app-128.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 128.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot worked from the bug report title plus the code and did not read the full bug report text.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-
-## Search words
-
-task_started default datetime.now() evaluated once at import SQLAlchemy Column default Pydantic default_factory same timestamp every row
-
-## The full patch
-
-`````diff
-diff --git a/app/data/database_objects.py b/app/data/database_objects.py
-index cd2b398..6612fa1 100644
---- a/app/data/database_objects.py
-+++ b/app/data/database_objects.py
-@@ -15,7 +15,7 @@ class DBTask(Base):
-     type = Column(String(100), nullable=False)
-     description = Column(String(1000), nullable=True)
-     completed = Column(Boolean(), nullable=True, default=False)
--    task_started = Column(DATETIME(), nullable=True, default=datetime.now())
-+    task_started = Column(DATETIME(), nullable=True, default=datetime.now)
-     task_ended = Column(DATETIME(), nullable=True)
- 
- 
-diff --git a/app/data/pydantic_objects.py b/app/data/pydantic_objects.py
-index b367b08..a06a28d 100644
---- a/app/data/pydantic_objects.py
-+++ b/app/data/pydantic_objects.py
-@@ -1,6 +1,6 @@
- from datetime import datetime
- 
--from pydantic import BaseModel
-+from pydantic import BaseModel, Field
- 
- 
- # PLTask stands for Pydantic Task
-@@ -12,5 +12,5 @@ class PLTask(BaseModel):
-     type: str | None = None
-     description: str | None = None
-     completed: bool | None = False
--    task_started: datetime | None = datetime.now()
-+    task_started: datetime | None = Field(default_factory=datetime.now)
-     task_ended: datetime | None = None
 `````
 
 [Back to the shelf](README.md)

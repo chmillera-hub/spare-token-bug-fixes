@@ -1,11 +1,13 @@
 # Everything in one file part 2 of 4
 
-This part joins 268 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 270 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- boring-things/bug-fixes/fix-199-security-checker-533.md
+- boring-things/bug-fixes/fix-2-mcp-task-app-128.md
 - boring-things/bug-fixes/fix-20-agent-blueprint-84.md
 - boring-things/bug-fixes/fix-200-security-checker-529.md
 - boring-things/bug-fixes/fix-201-security-checker-528.md
@@ -274,6 +276,221 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-199-security-checker-533.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-199-security-checker-533.md
+
+# Fix 199: security-checker: no test covers a version check that fails in command_version
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(providers): detect.py の command_version で未テストの分岐をテストする（2 行）
+- Bug report: number 533 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/533))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/199-security-checker-533.patch](fixes/199-security-checker-533.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/199-security-checker-533.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-199-security-checker-533.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-199-security-checker-533.html
+
+## The bug
+
+command_version in src/security_checker/providers/detect.py reports a command as available with a reason when the version call fails. No test ran those lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_detect_command_version_failure.py replaces the command lookup and the process call and checks a permission error and a timeout and a missing command.
+
+## Files changed
+
+- tests/unit/test_detect_command_version_failure.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 199-security-checker-533.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 533.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker detect command_version OSError TimeoutExpired CommandStatus available reason untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_detect_command_version_failure.py b/tests/unit/test_detect_command_version_failure.py
+new file mode 100644
+index 0000000..569e0c9
+--- /dev/null
++++ b/tests/unit/test_detect_command_version_failure.py
+@@ -0,0 +1,49 @@
++"""detect.command_version: バージョン取得に失敗しても「導入済み」として理由を返すこと."""
++
++from __future__ import annotations
++
++import subprocess
++from typing import Any
++
++import pytest
++
++from security_checker.providers import detect
++from security_checker.providers.detect import command_version
++
++
++def _raise(exc: BaseException) -> Any:
++    def run(*_args: Any, **_kwargs: Any) -> Any:
++        raise exc
++
++    return run
++
++
++@pytest.mark.parametrize(
++    "exc",
++    [
++        PermissionError("実行できません"),
++        subprocess.TimeoutExpired(cmd="tool", timeout=10),
++    ],
++)
++def test_failed_version_call_keeps_the_command_available(
++    monkeypatch: pytest.MonkeyPatch, exc: BaseException
++) -> None:
++    monkeypatch.setattr(detect.shutil, "which", lambda _command: "/fake/bin/tool")
++    monkeypatch.setattr(detect.subprocess, "run", _raise(exc))
++
++    status = command_version("tool")
++
++    assert status.available is True
++    assert status.version is None
++    assert status.reason is not None
++    assert status.reason.startswith("バージョン取得に失敗しました")
++
++
++def test_missing_command_is_not_available(monkeypatch: pytest.MonkeyPatch) -> None:
++    """対になるケース. コマンド自体が無ければ available は False."""
++    monkeypatch.setattr(detect.shutil, "which", lambda _command: None)
++
++    status = command_version("tool")
++
++    assert status.available is False
++    assert status.reason == "tool が見つかりません"
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-2-mcp-task-app-128.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-2-mcp-task-app-128.md
+
+# Fix 2: mcp-task-app: every task gets the program start time as task_started
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Robbo-lab/mcp-task-app
+- Bug report title: [BUG] task_started default is fixed at import time
+- Bug report: number 128 ([open the bug report](https://github.com/Robbo-lab/mcp-task-app/issues/128))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/2-mcp-task-app-128.patch](fixes/2-mcp-task-app-128.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/2-mcp-task-app-128.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-2-mcp-task-app-128.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-2-mcp-task-app-128.html
+
+## The bug
+
+Every new task shows the same task_started time. The time shown is the moment the program started and not the moment the task was created.
+
+## The fix
+
+The code called datetime.now() once when the program loaded and reused that one value as the default. The fix passes the function datetime.now to SQLAlchemy and uses Field(default_factory=datetime.now) in the Pydantic model so each task gets a fresh time. No test is included. The project looks like a teaching project so the maintainer may prefer that students fix the bug.
+
+## Files changed
+
+- app/data/database_objects.py
+- app/data/pydantic_objects.py
+
+## How to use the fix
+
+1. Get a copy of the project Robbo-lab/mcp-task-app.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 2-mcp-task-app-128.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 128.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot worked from the bug report title plus the code and did not read the full bug report text.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+
+## Search words
+
+task_started default datetime.now() evaluated once at import SQLAlchemy Column default Pydantic default_factory same timestamp every row
+
+## The full patch
+
+`````diff
+diff --git a/app/data/database_objects.py b/app/data/database_objects.py
+index cd2b398..6612fa1 100644
+--- a/app/data/database_objects.py
++++ b/app/data/database_objects.py
+@@ -15,7 +15,7 @@ class DBTask(Base):
+     type = Column(String(100), nullable=False)
+     description = Column(String(1000), nullable=True)
+     completed = Column(Boolean(), nullable=True, default=False)
+-    task_started = Column(DATETIME(), nullable=True, default=datetime.now())
++    task_started = Column(DATETIME(), nullable=True, default=datetime.now)
+     task_ended = Column(DATETIME(), nullable=True)
+ 
+ 
+diff --git a/app/data/pydantic_objects.py b/app/data/pydantic_objects.py
+index b367b08..a06a28d 100644
+--- a/app/data/pydantic_objects.py
++++ b/app/data/pydantic_objects.py
+@@ -1,6 +1,6 @@
+ from datetime import datetime
+ 
+-from pydantic import BaseModel
++from pydantic import BaseModel, Field
+ 
+ 
+ # PLTask stands for Pydantic Task
+@@ -12,5 +12,5 @@ class PLTask(BaseModel):
+     type: str | None = None
+     description: str | None = None
+     completed: bool | None = False
+-    task_started: datetime | None = datetime.now()
++    task_started: datetime | None = Field(default_factory=datetime.now)
+     task_ended: datetime | None = None
+`````
+
+[Back to the shelf](README.md)
 
 
 ---
