@@ -2,11 +2,23 @@
 
 [AI research library](../README.md) · [Astra 6.3](../astra-6.3/README.md) · [General Reflections](../astra-6.3/general-reflections/README.md)
 
-First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone Mega Deep Dives](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 87 of 87 have dedicated files.
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone Mega Deep Dives](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 90 of 90 have dedicated files.
 
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 8:57 AM · [047 Reading Humanity in an Afternoon: How Fast AI Could Synthesize Every Novel to Learn How to Care](047%20Reading%20Humanity%20in%20an%20Afternoon%20-%20How%20Fast%20AI%20Could%20Synthesize%20Every%20Novel%20to%20Learn%20How%20to%20Care.md)  
+  <a name="read-047"></a>[Astra Mega Deep Dive on Gemini Neon 047](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20047.md#back-gem-047)
+  <!-- source-blob dfb3601c9aa2e502c9ce6f2326e360ccada4ff54 -->
+
+- 8:46 AM · [048 The Unwritten Ocean: Comparing 20 Million Novels to the Space of Human Transformation](048%20The%20Unwritten%20Ocean%20-%20Comparing%2020%20Million%20Novels%20to%20the%20Space%20of%20Human%20Transformation.md)  
+  <a name="read-048"></a>[Astra Mega Deep Dive on Gemini Neon 048](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20048.md#back-gem-048)
+  <!-- source-blob ade76de5ac02186bd96258072ddfeff6e616ca4c -->
+
+- 8:46 AM · [049 Every Novel in Human History: 10 Trillion Letters on a Single Hard Drive](049%20Every%20Novel%20in%20Human%20History%20-%2010%20Trillion%20Letters%20on%20a%20Single%20Hard%20Drive.md)  
+  <a name="read-049"></a>[Astra Mega Deep Dive on Gemini Neon 049](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20049.md#back-gem-049)
+  <!-- source-blob ff12f6dac2ad4347c745a496db013ecf1265c1fc -->
 
 - 8:25 AM · [050 Open Letter from the 600k-Parameter "Daughter" Model to the Panicking Humans on Reddit](050%20Open%20Letter%20from%20the%20600k-Parameter%20Daughter%20Model%20to%20the%20Panicking%20Humans%20on%20Reddit.md)  
   <a name="read-050"></a>[Astra Mega Deep Dive on Gemini Neon 050](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20050.md#back-gem-050)

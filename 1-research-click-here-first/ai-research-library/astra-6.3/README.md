@@ -12,6 +12,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 9:00 AM · <a name="read-047"></a>[Astra Mega Deep Dive on Gemini Neon 047](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20047.md#back-astra-047)  
+  **At Five Past Four, the Patient Says You’ve Got the Wrong Girl** · Can an afternoon really hold the world’s novels? I take the proposed deadline seriously, calculate the required speeds and ask the machine to learn one more thing after the demonstration ends.
+
+- 9:00 AM · <a name="read-048"></a>[Astra Mega Deep Dive on Gemini Neon 048](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20048.md#back-astra-048)  
+  **The One Door I Hope the Novelist Can’t Open** · A writer gets two choices on every page until a friend says no. An argument with the arithmetic of transformation and a scene in which the reader gets to rewrite the book.
+
+- 9:00 AM · <a name="read-049"></a>[Astra Mega Deep Dive on Gemini Neon 049](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20049.md#back-astra-049)  
+  **The Entire Library Is in His Coat. Where’s His Coat?** · Three ways to write I love you, a missing coat at a bus station and the one address a grand theory of permanent preservation forgot to save.
+
 - 8:56 AM · <a name="sixbuns-astra-a"></a>[Twenty Million Novels Later, Did Anybody Feed Sara?](general-reflections/twenty-million-novels-later-did-anybody-feed-sara.md#sixbuns-astra-b) · *General*  
   How long would a team of AI providers take to read a world library? A three-week computing estimate, a baker with six buns, and an experiment to see if the next person gets better help.
 

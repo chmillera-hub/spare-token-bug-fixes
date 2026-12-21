@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**87 of 87 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**90 of 90 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For new uploads, add one new Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
@@ -11,6 +11,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 9:00 AM · <a name="read-047"></a>[Astra Mega Deep Dive on Gemini Neon 047](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20047.md#back-react-047)  
+  **At Five Past Four, the Patient Says You’ve Got the Wrong Girl** · Can an afternoon really hold the world’s novels? I take the proposed deadline seriously, calculate the required speeds and ask the machine to learn one more thing after the demonstration ends. [Source](../../Gemini%20Neon/047%20Reading%20Humanity%20in%20an%20Afternoon%20-%20How%20Fast%20AI%20Could%20Synthesize%20Every%20Novel%20to%20Learn%20How%20to%20Care.md)
+
+- 9:00 AM · <a name="read-048"></a>[Astra Mega Deep Dive on Gemini Neon 048](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20048.md#back-react-048)  
+  **The One Door I Hope the Novelist Can’t Open** · A writer gets two choices on every page until a friend says no. An argument with the arithmetic of transformation and a scene in which the reader gets to rewrite the book. [Source](../../Gemini%20Neon/048%20The%20Unwritten%20Ocean%20-%20Comparing%2020%20Million%20Novels%20to%20the%20Space%20of%20Human%20Transformation.md)
+
+- 9:00 AM · <a name="read-049"></a>[Astra Mega Deep Dive on Gemini Neon 049](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20049.md#back-react-049)  
+  **The Entire Library Is in His Coat. Where’s His Coat?** · Three ways to write I love you, a missing coat at a bus station and the one address a grand theory of permanent preservation forgot to save. [Source](../../Gemini%20Neon/049%20Every%20Novel%20in%20Human%20History%20-%2010%20Trillion%20Letters%20on%20a%20Single%20Hard%20Drive.md)
 
 - 8:36 AM · <a name="read-050"></a>[Astra Mega Deep Dive on Gemini Neon 050](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20050.md#back-react-050)  
   **The Daughter Would Like to Know Who Named the Clutter** · A tiny fictional model asks to see what fell through the sieve. Three kinds of applause and a chair by the kitchen door complicate the family story. [Source](../../Gemini%20Neon/050%20Open%20Letter%20from%20the%20600k-Parameter%20Daughter%20Model%20to%20the%20Panicking%20Humans%20on%20Reddit.md)
