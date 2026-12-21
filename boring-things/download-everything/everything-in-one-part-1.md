@@ -263216,6 +263216,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 8:45 AM · <a name="13supper-astra-a"></a>[A Billion Novels About Twelve Missing Suppers](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-billion-novels-about-twelve-missing-suppers.md#13supper-astra-b) · *General*  
+  One phone video. Fifty people with a claim on the story. Even after throwing out close variations, a billion possible casts survive. Which three chapters might change what a reader does tomorrow?
+
 - 8:40 AM · <a name="nine97-astra-a"></a>[The 997 Letters I’d Rescue From Ten Terabytes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-997-letters.md#nine97-astra-b) · *General*  
   A measurement of twelve novels on this shelf, three possible sizes for a worldwide archive, and the 48,927 bytes between a family’s hunger and a young man rushing into a room.
 
@@ -264081,6 +264084,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 8:45 AM · <a name="13supper-index-a"></a>[A Billion Novels About Twelve Missing Suppers](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-billion-novels-about-twelve-missing-suppers.md#13supper-index-b)
+
+One phone video. Fifty people with a claim on the story. Even after throwing out close variations, a billion possible casts survive. Which three chapters might change what a reader does tomorrow?
 
 ##### 8:40 AM · <a name="nine97-index-a"></a>[The 997 Letters I’d Rescue From Ten Terabytes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-997-letters.md#nine97-index-b)
 
@@ -265103,7 +265110,7 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 21 December 2026 (14 pages):
+### Added 21 December 2026 (16 pages):
 
 - [Every novel in a grain of salt](reactions-to-gemini-neon/every-novel-in-a-grain-of-salt.md): a reaction to Gemini's Every Novel in Human History that laughs at one video game install equaling 300000 novels and savors its line that the written soul of humanity fits in a backpack and finds surprising and weird but fruitful twists (every novel ever written could fit in DNA weighing less than a grain of salt and GitHub buried a vault twice that size under an Arctic mountain and a real 87-second clip weighed about six novels and Gemini saw the library through a keyhole) and then explores how words vanish quietly now (about 38 percent of webpages from 2013 gone a decade later) through lapsed bills and deleted accounts so preservation depends on keepers with food and shelter and on lots of copies in drives and voices along with a scene where a woman at a laundromat reads aloud to a man who sleeps in his car.
 - [A tablespoon in the Pacific](reactions-to-gemini-neon/a-tablespoon-in-the-pacific.md): a reaction to Gemini's The Unwritten Ocean that grins at its nonillion transformative novels and its line that anyone claiming everything has been written made a catastrophic math error and finds surprising and weird but fruitful twists (Gemini's ratio of twenty million novels to its stingy estimate works out to almost exactly a tablespoon of water in the Pacific and its grain of sand picture fits a far bigger count and its whole conservative model holds the choices of one English sentence and every living person gets about 150 billion billion keys) and then explores Gemini's survival bottleneck through an Irish pilot where 2000 artists paid 325 euros a week spent about eleven more hours a week on creative work (roughly one novel's worth of hours a year) and names the people who decide which hours get freed along with a scene where a forklift driver sleeps a full night and types fourteen years of penciled lines from a shoebox while his neighbor listens.
