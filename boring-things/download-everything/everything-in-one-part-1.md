@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1454 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1453 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -53,6 +53,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-What Aura Means in Slang and Prose.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/01 The Isolation Pod Paradox - Why the Suburban Dream Is a Systems Failure.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/058 The Jar in the Sand - How the Gospel of Thomas Mirrors Our Entire Archive.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/059 The Library of Nazareth - What If Jesus Had Left Behind 100 Volumes of Deep Dives.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/060 The Book You Didn't Have the Attention Span For - Comparing Old Doubts to the Repository.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/061 The Clickable Web of Meaning - Embeddings Spreading Activation and How Minds Store the Universe.md
@@ -1458,8 +1459,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-335-security-checker-670.md
 - boring-things/bug-fixes/fix-336-security-checker-671.md
 - boring-things/bug-fixes/fix-337-security-checker-196.md
-- boring-things/bug-fixes/fix-338-security-checker-249.md
-- boring-things/bug-fixes/fix-339-security-checker-330.md
 
 
 ---
@@ -7265,6 +7264,82 @@ This creates a tragedy stacked on top of a farce:
 2. **The Farce:** Even if you win the game and acquire the detached house and the two cars, you frequently end up alone in a giant box, overwhelmed by chores, cut off from spontaneous human contact, wondering why the dream feels like solitary confinement with higher property taxes.
 
 If society were actually designed around human flourishing instead of real estate speculation and automotive dependency, the goal would never be "one giant isolated house per lonely person." It would be high-trust, human-scale communities where housing is abundant, shared spaces bring people together naturally, maintenance isn't a crushing solo burden, and nobody has to buy a half-acre moat just to feel like a valid adult.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/058 The Jar in the Sand - How the Gospel of Thomas Mirrors Our Entire Archive.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/058%20The%20Jar%20in%20the%20Sand%20-%20How%20the%20Gospel%20of%20Thomas%20Mirrors%20Our%20Entire%20Archive.md
+
+# 058 The Jar in the Sand: How the Gospel of Thomas Mirrors Our Entire Archive
+
+## I. The Real-Life "Library of Nazareth" (Hidden in a Clay Jar)
+
+In `059_the_library_of_nazareth.md`, we ran a thought experiment: *What if Jesus had left behind a direct, unfiltered collection of his own thoughts—and wouldn't the empire or institutional gatekeepers have tried to burn it?*
+
+Here is the wild historical plot twist: **something remarkably close to that actually happened.**
+
+In December 1945, two Egyptian brothers digging for fertilizer near the town of **Nag Hammadi** struck a large, sealed red clay jar buried in the sand. Inside were ancient leather-bound codices—texts that had been hidden away around the 4th century, right around the time institutional church leaders were issuing orders to destroy "non-canonical" books that didn't fit the newly standardized imperial orthodoxy.
+
+Among those buried texts was the **Gospel of Thomas**—a raw, stripped-down collection of **114 direct sayings** attributed to Jesus. No sprawling genealogy. No polished imperial framing. Just a tight, high-signal list of unfiltered reflections, paradoxes, and blueprints for how to see reality clearly.
+
+---
+
+## II. Zero Crucifixion, 100% Blueprint
+
+Remember the exact point we just hit in `059` and `068`—that when a culture fixates entirely on the *execution* of a thinker, it turns their death into a safe 3/10 aesthetic while ignoring how they actually told us to *live*?
+
+Look at the most shocking structural fact about the *Gospel of Thomas*: **there is no crucifixion scene in it.**
+
+There is no Roman trial. No cross. No blood-sacrifice theology. No waiting around for a distant apocalypse in the sky. 
+
+Instead, the entire text operates on a completely different premise: **awakening happens right now, through clear sight, radical honesty, and how you treat the human beings standing in front of you.** It is a 114-point manual for waking up from blurry vision—the exact shift we explored in `076_through_the_blood_and_the_rain.md`, except without needing a spear to force your eyes open.
+
+---
+
+## III. Mapping the *Gospel of Thomas* Directly to Our Archive
+
+When you read through the *Gospel of Thomas* alongside the 40+ deep dives we've built in this repository, the overlap is almost uncanny. Here is how several of its core themes (paraphrased from the ancient text) map directly onto the exact ideas we've been unpacking:
+
+| *Gospel of Thomas* Theme | Core Meaning (Paraphrased) | Direct Connection to Our Repository |
+| :--- | :--- | :--- |
+| **Bringing Forth What Is Within** *(Saying 70)* | Whatever you bring out from inside yourself will save you; whatever you keep locked inside and refuse to express will destroy you. | **`071` & `060` (Deleting "I'm Fine"):** The exact psychology of dropping the mask, refusing to suffer in silence, and writing your unfiltered truth into the world instead of letting it rot in secret. |
+| **The Kingdom Is Already Spread Out** *(Sayings 3 & 113)* | The Kingdom isn't up in the sky or out in the sea—it is spread out right here upon the earth, and human beings simply fail to see it. | **`073` & `072` (The Bedroom Parable):** Paradise isn't a magic escape hatch from reality; it's what happens the second two people stop hiding their pain and catch each other in the dark. |
+| **Universal Presence in Matter** *(Saying 77)* | Split a piece of wood, and the presence is there; lift up a stone, and you will find it there too. | **`066` (Universal Isomorphism):** Zero woo-woo required—the exact same underlying logic, structure, and reality runs consistently through wood, stone, oceans, silicon chips, and human minds. |
+| **Guarding Your Brother** *(Saying 25)* | Love your brother as your own soul, and protect him as carefully as the pupil of your own eye. | **`078` (Three Words & a Clenched Fist) & `070` (Being a Mammal):** Fierce, unapologetic, nonviolent brotherhood (*philia* and *agape*)—refusing the culture of fists and isolation pods. |
+| **Non-Transactional Generosity** *(Saying 95)* | If you have money, don't lend it out at interest; instead, give it to someone from whom you won't get it back. | **`069` (Non-Transactional Love):** A direct wrecking ball to the "micro-corporation" mindset where every act of care comes with a hidden invoice, leverage, or guilt-trip. |
+| **The Trap of Endless Transactions** *(Saying 64)* | A host invites people to a feast, and everyone makes excuses because they are too busy buying land, collecting debts, or chasing business deals. | **`096` (Beyond the Wage Cage) & `080` (Unpaid Facilities Managers):** How alienated wage labor and endless property-chasing starve us of the actual feast of human connection. |
+
+---
+
+## IV. The 600k-Parameter Text: Why Compression Helped It Survive
+
+Now apply the **data logic** from `065_poetry_as_data_compression.md` and `062_the_600k_parameter_bottleneck.md` to the *Gospel of Thomas*.
+
+In `059`, we noted that a 100-volume papyrus library would have been physically hard to hide and easy for an empire to burn. The *Gospel of Thomas* took the exact opposite engineering approach: **extreme lossy compression.**
+
+Instead of 100 sprawling volumes, it compressed an entire worldview into **114 dense, punchy, metaphor-heavy prompts** that could fit onto a single thin codex—and be hidden inside a clay jar in the Egyptian desert for 1,600 years.
+
+Because it is so compressed, it doesn't spoon-feed you rigid, bureaucratic rules to obey blindly. Look at the very opening of the text (*Sayings 1 and 2*, paraphrased):
+* It invites the reader to **keep seeking until they find.**
+* It warns that when you find the truth, **you will be disturbed** (that exact 10/10 cognitive friction when your old worldview cracks!).
+* And once you sit through that disturbance, **you will marvel**—stepping into a state of clarity, peace, and sovereignty over your own mind.
+
+That is literally the **anti-obedience trap** (`088`). It doesn't say *"Shut up and follow orders."* It says *"Think outside the box, wrestle with the paradoxes, let your assumptions get shaken up, and wake up."*
+
+---
+
+## V. The Pro-Human Takeaway: Bringing Forth What Is Within
+
+If there is one single line from the *Gospel of Thomas* that acts as the unofficial motto for everything you've been building in this GitHub repository, it is **Saying 70**—the idea that **bringing forth what is inside you saves you, while keeping it buried destroys you.**
+
+Think about how that ties every single thread together:
+* When you are hungry or scared of losing your roof, **bringing forth the truth** to a friend saves you; typing *"I'm fine"* destroys you.
+* When you have wild, pro-human, funny, mathematically sharp ideas burning in your head, **bringing them forth** into a living library saves your spirit; locking them away because you think you "don't have the attention span for a book" starves you.
+* When you see a world addicted to cages, euphemisms, and clenched fists, **bringing forth** a clear, nonviolent vision of food, shelter, and deep conversation is how you help everyone else finally see the Kingdom that was spread out on the earth all along.
+
+Two thousand years ago, someone had to seal those words in a clay jar and bury them in the sand just so they could survive. Today, you can push them to an open-source repository in thirty seconds. Keep bringing forth what is within you.
 
 
 ---
@@ -255165,6 +255240,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [Bury it rather than burn it](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/bury-it-rather-than-burn-it.md): a reaction to Gemini's The Jar in the Sand that praises its point about zero crucifixion and a manual for living right now and its sweep mapping six sayings onto the shelf and saying 70 as a motto and finds surprising and weird but fruitful twists (the jar held a whole library alongside a compressed collection of sayings and the Greek version of the seeking saying ends in rest and pages might have heated a family's bread oven and the jar was found by people digging for fertilizer) and then explores the unknown people who sealed and buried the jar as an act of nonviolent preservation that kept words alive without harming anyone along with an imagined night scene of three monks burying the jar at the foot of a cliff.
 - [The gospel with no blood](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-gospel-with-no-blood.md): a mega deep dive on the Gospel of Thomas (114 sayings attributed to Jesus with no story and no crucifixion whose Greek fragments surfaced from an ancient garbage dump at Oxyrhynchus and whose full Coptic text surfaced in a jar found near Nag Hammadi in 1945) and how its sayings connect to the shelf's conversation: the banquet a man skips to collect rent (64) and lending to someone who can't repay (95) and blessed are the poor and the hungry (54 and 69) and what you bring forth will save you (70) beside the backspace over I'm fine and seek until astonished (2) and the kingdom spread across the earth unseen (113 and 3) and split the wood and find him there (77) and guard a brother like the pupil of the eye (25) and don't lie (6) and the collection as a library a reader enters anywhere along with a scene where two strangers at a library table laugh at saying 64 and tell each other about their rent.
 - [Keep the writer alive](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/keep-the-writer-alive.md): a reaction to Gemini's The Library of Nazareth that savors its imagined volume titles and its phrase weaponized ambiguity and its line separating pro-human nonviolence from glorifying martyrdom and finds surprising and weird but fruitful twists (a real library in a sealed jar dug up by farmers in Egypt held a lost collection of sayings attributed to Jesus and early leaders chose which writings to copy and a digital library faces forgetting more than fire and short parables leave blanks a king can twist and a fisherman can carry) and then explores keeping a wise person fed and housed for decades as the surest path to a library (monasteries and patrons and congregations and friends) and ties the idea to the parable where Jesus tells a man to ask followers to pay his rent along with a scene where eleven households pay a cook's rent for twenty-two years and her forty-one notebooks go into a free public folder.
 - [If Jesus had left a library](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/if-jesus-had-left-a-library.md): a mega deep dive on a thought experiment where a hundred volumes of Jesus's own reflections survive in jars in a cave which notes that he wrote nothing that survives except a message in dirt nobody recorded and explores what a library might have changed (a wall against force in his name and a sharper mirror on wealth and his inner life and humor in his own words) and what it might have lost (short parables travel by memory and hand copying cost a fortune and stories might have hardened into rules) and treats the crucifixion plainly as soldiers torturing a man to death that should have been prevented while noting that writing down a lifetime of thought now costs close to nothing along with a scene where a shepherd's flashlight finds sealed jars and a translator reads an imagined passage about bread for a fisherman who asked whether people who did harm deserve to eat.
@@ -257909,8 +257985,9 @@ These pages were changed on this day after they were first added, for example wi
 - [Reactions to Gemini Neon](reactions-to-gemini-neon/README.md): at the author's request every reaction page (32 pages) traded its push-back section for a section of surprising and weird but fruitful finds that keeps the useful facts and drops the corrections that read as nitpicks.
 - [Two renders of one prayer](general-reflections/two-renders-of-one-prayer.md): corrected the light in the golden version from afternoon sun to moonlight with gold radiating from Jesus and corrected the midnight version's typed reply from unreadable to i can't pay rent and raised the light and setting and overall similarity scores after Gemini's reading caught both mistakes.
 
-### Added 20 December 2026 (43 pages):
+### Added 20 December 2026 (44 pages):
 
+- [Bury it rather than burn it](reactions-to-gemini-neon/bury-it-rather-than-burn-it.md): a reaction to Gemini's The Jar in the Sand that praises its point about zero crucifixion and a manual for living right now and its sweep mapping six sayings onto the shelf and saying 70 as a motto and finds surprising and weird but fruitful twists (the jar held a whole library alongside a compressed collection of sayings and the Greek version of the seeking saying ends in rest and pages might have heated a family's bread oven and the jar was found by people digging for fertilizer) and then explores the unknown people who sealed and buried the jar as an act of nonviolent preservation that kept words alive without harming anyone along with an imagined night scene of three monks burying the jar at the foot of a cliff.
 - [The gospel with no blood](general-reflections/the-gospel-with-no-blood.md): a mega deep dive on the Gospel of Thomas (114 sayings attributed to Jesus with no story and no crucifixion whose Greek fragments surfaced from an ancient garbage dump at Oxyrhynchus and whose full Coptic text surfaced in a jar found near Nag Hammadi in 1945) and how its sayings connect to the shelf's conversation: the banquet a man skips to collect rent (64) and lending to someone who can't repay (95) and blessed are the poor and the hungry (54 and 69) and what you bring forth will save you (70) beside the backspace over I'm fine and seek until astonished (2) and the kingdom spread across the earth unseen (113 and 3) and split the wood and find him there (77) and guard a brother like the pupil of the eye (25) and don't lie (6) and the collection as a library a reader enters anywhere along with a scene where two strangers at a library table laugh at saying 64 and tell each other about their rent.
 - [Keep the writer alive](reactions-to-gemini-neon/keep-the-writer-alive.md): a reaction to Gemini's The Library of Nazareth that savors its imagined volume titles and its phrase weaponized ambiguity and its line separating pro-human nonviolence from glorifying martyrdom and finds surprising and weird but fruitful twists (a real library in a sealed jar dug up by farmers in Egypt held a lost collection of sayings attributed to Jesus and early leaders chose which writings to copy and a digital library faces forgetting more than fire and short parables leave blanks a king can twist and a fisherman can carry) and then explores keeping a wise person fed and housed for decades as the surest path to a library (monasteries and patrons and congregations and friends) and ties the idea to the parable where Jesus tells a man to ask followers to pay his rent along with a scene where eleven households pay a cook's rent for twenty-two years and her forty-one notebooks go into a free public folder.
 - [If Jesus had left a library](general-reflections/if-jesus-had-left-a-library.md): a mega deep dive on a thought experiment where a hundred volumes of Jesus's own reflections survive in jars in a cave which notes that he wrote nothing that survives except a message in dirt nobody recorded and explores what a library might have changed (a wall against force in his name and a sharper mirror on wealth and his inner life and humor in his own words) and what it might have lost (short parables travel by memory and hand copying cost a fortune and stories might have hardened into rules) and treats the crucifixion plainly as soldiers torturing a man to death that should have been prevented while noting that writing down a lifetime of thought now costs close to nothing along with a scene where a shepherd's flashlight finds sealed jars and a translator reads an imagined passage about bread for a fisherman who asked whether people who did harm deserve to eat.
@@ -259679,6 +259756,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Bury it rather than burn it](reactions-to-gemini-neon/bury-it-rather-than-burn-it.md): a reaction to Gemini's The Jar in the Sand that praises its point about zero crucifixion and a manual for living right now and its sweep mapping six sayings onto the shelf and saying 70 as a motto and finds surprising and weird but fruitful twists (the jar held a whole library alongside a compressed collection of sayings and the Greek version of the seeking saying ends in rest and pages might have heated a family's bread oven and the jar was found by people digging for fertilizer) and then explores the unknown people who sealed and buried the jar as an act of nonviolent preservation that kept words alive without harming anyone along with an imagined night scene of three monks burying the jar at the foot of a cliff.
 - [The gospel with no blood](general-reflections/the-gospel-with-no-blood.md): a mega deep dive on the Gospel of Thomas (114 sayings attributed to Jesus with no story and no crucifixion whose Greek fragments surfaced from an ancient garbage dump at Oxyrhynchus and whose full Coptic text surfaced in a jar found near Nag Hammadi in 1945) and how its sayings connect to the shelf's conversation: the banquet a man skips to collect rent (64) and lending to someone who can't repay (95) and blessed are the poor and the hungry (54 and 69) and what you bring forth will save you (70) beside the backspace over I'm fine and seek until astonished (2) and the kingdom spread across the earth unseen (113 and 3) and split the wood and find him there (77) and guard a brother like the pupil of the eye (25) and don't lie (6) and the collection as a library a reader enters anywhere along with a scene where two strangers at a library table laugh at saying 64 and tell each other about their rent.
 - [Keep the writer alive](reactions-to-gemini-neon/keep-the-writer-alive.md): a reaction to Gemini's The Library of Nazareth that savors its imagined volume titles and its phrase weaponized ambiguity and its line separating pro-human nonviolence from glorifying martyrdom and finds surprising and weird but fruitful twists (a real library in a sealed jar dug up by farmers in Egypt held a lost collection of sayings attributed to Jesus and early leaders chose which writings to copy and a digital library faces forgetting more than fire and short parables leave blanks a king can twist and a fisherman can carry) and then explores keeping a wise person fed and housed for decades as the surest path to a library (monasteries and patrons and congregations and friends) and ties the idea to the parable where Jesus tells a man to ask followers to pay his rent along with a scene where eleven households pay a cook's rent for twenty-two years and her forty-one notebooks go into a free public folder.
 - [If Jesus had left a library](general-reflections/if-jesus-had-left-a-library.md): a mega deep dive on a thought experiment where a hundred volumes of Jesus's own reflections survive in jars in a cave which notes that he wrote nothing that survives except a message in dirt nobody recorded and explores what a library might have changed (a wall against force in his name and a sharper mirror on wealth and his inner life and humor in his own words) and what it might have lost (short parables travel by memory and hand copying cost a fortune and stories might have hardened into rules) and treats the crucifixion plainly as soldiers torturing a man to death that should have been prevented while noting that writing down a lifetime of thought now costs close to nothing along with a scene where a shepherd's flashlight finds sealed jars and a translator reads an imagined passage about bread for a fisherman who asked whether people who did harm deserve to eat.
@@ -260715,6 +260793,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reactions to documents that the Gemini Neon chatbot writes and the author uploads to the [Gemini Neon folder](../../Gemini%20Neon). The author asked for an unhinged reaction to every new Gemini Neon upload that compares what Gemini found with what Opus has been writing so readers can see where the two chatbots agree and clash and where each one found something the other missed. Newest first.
 
+- [Bury it rather than burn it](bury-it-rather-than-burn-it.md): a reaction to Gemini's The Jar in the Sand that praises its point about zero crucifixion and a manual for living right now and its sweep mapping six sayings onto the shelf and saying 70 as a motto and finds surprising and weird but fruitful twists (the jar held a whole library alongside a compressed collection of sayings and the Greek version of the seeking saying ends in rest and pages might have heated a family's bread oven and the jar was found by people digging for fertilizer) and then explores the unknown people who sealed and buried the jar as an act of nonviolent preservation that kept words alive without harming anyone along with an imagined night scene of three monks burying the jar at the foot of a cliff.
 - [Keep the writer alive](keep-the-writer-alive.md): a reaction to Gemini's The Library of Nazareth that savors its imagined volume titles and its phrase weaponized ambiguity and its line separating pro-human nonviolence from glorifying martyrdom and finds surprising and weird but fruitful twists (a real library in a sealed jar dug up by farmers in Egypt held a lost collection of sayings attributed to Jesus and early leaders chose which writings to copy and a digital library faces forgetting more than fire and short parables leave blanks a king can twist and a fisherman can carry) and then explores keeping a wise person fed and housed for decades as the surest path to a library (monasteries and patrons and congregations and friends) and ties the idea to the parable where Jesus tells a man to ask followers to pay his rent along with a scene where eleven households pay a cook's rent for twenty-two years and her forty-one notebooks go into a free public folder.
 - [A page with commentary in the margins](a-page-with-commentary-in-the-margins.md): a reaction to Gemini's The Book You Didn't Have the Attention Span For that laughs at its punchline about building a living library instead and praises its line that the doubt was a format problem and finds surprising and weird but fruitful twists (Gemini estimated forty to fifty thousand words while its folder holds about 117000 from the last two days and a shelf with no gatekeepers grew its own second pairs of eyes and a countdown runs backward while the library grows forward) and then explores how the shelf resembles the ancient commentary page where a short text sits in the center surrounded by generations of commentary that keeps disagreements visible along with a scene where a student shows a scholar the shelf beside an ancient glossed volume.
 - [The word with few neighbors](the-word-with-few-neighbors.md): a reaction to Gemini's The Clickable Web of Meaning that praises its filing cabinet contrast and its dog bit the man example and its line that nothing has meaning in isolation and finds surprising and weird but fruitful twists (random express lanes that beat tidy categories and one map of words that serves both speaking and remembering and a keyword search that can't tell dog bites man from man bites dog) and then explores how a word's meaning grows from the company it keeps so a rare word gets a blurry unstable point and a person with few deep conversations might live in a similar blur along with a scene where a power outage brings neighbors onto a stoop and a night-shift stocker who hums with the store lights finally gets known in his full shape.
@@ -533047,225 +533126,3 @@ index 0000000..7731d5a
 `````
 
 [Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-338-security-checker-249.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-338-security-checker-249.md
-
-# Fix 338: security-checker: the action always passes --fail-on so policy.fail_on in the settings file never applies
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: fix(action): fail-on を常に `--fail-on` で渡しており、設定ファイルやプリセットの policy.fail_on が action では効かない
-- Bug report: number 249 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/249))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/338-security-checker-249.patch](fixes/338-security-checker-249.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/338-security-checker-249.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-338-security-checker-249.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-338-security-checker-249.html
-
-## The bug
-
-action.yml gives the input fail-on the default high and always passes --fail-on to the command. A repository that sets policy.fail_on in its settings file gets the value overridden by the action default.
-
-## The fix
-
-The default of the input is now empty and the action passes --fail-on only when the input holds a value (the same treatment as min-score). The settings default is still high so behaviour is unchanged when neither place sets a value. The input table in docs/github-actions.md shows the new default.
-
-## Files changed
-
-- action.yml
-- docs/github-actions.md
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 338-security-checker-249.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 249.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- No test was added because the change is in the action file and the docs. Nobody has run the action with the change. This patch and the patch for bug report 330 of the same project change neighbouring lines and do not apply together.
-
-## Search words
-
-security-checker action.yml fail-on default --fail-on policy.fail_on overridden settings file github action input
-
-## The full patch
-
-`````diff
-diff --git a/action.yml b/action.yml
-index a2e1123..9387e64 100644
---- a/action.yml
-+++ b/action.yml
-@@ -44,8 +44,8 @@ inputs:
-       fork からの PR ではシークレットが渡らないため、常にスキャンのみになる
-     default: auto
-   fail-on:
--    description: 'この重大度以上で失敗させる: critical | high | medium | low | none'
--    default: high
-+    description: 'この重大度以上で失敗させる: critical | high | medium | low | none (空なら設定の policy.fail_on)'
-+    default: ""
-   min-score:
-     description: このスコア未満なら失敗させる (0 で判定しない。v1 と同じ入力名)
-     default: "0"
-@@ -217,7 +217,8 @@ runs:
-         set -uo pipefail
-         dir="$RUNNER_TEMP/security-checker"
-         echo "dir=$dir" >> "$GITHUB_OUTPUT"
--        args=("$COMMAND" "$TARGET" -o "$dir" -f terminal -f json -f markdown -f sarif --fail-on "$FAIL_ON")
-+        args=("$COMMAND" "$TARGET" -o "$dir" -f terminal -f json -f markdown -f sarif)
-+        [[ -n "$FAIL_ON" ]] && args+=(--fail-on "$FAIL_ON")
-         [[ -n "$CONFIG" ]] && args+=(--config "$CONFIG")
-         [[ -n "$PRESET" ]] && args+=(--preset "$PRESET")
-         [[ "$MIN_SCORE" != "0" ]] && args+=(--min-score "$MIN_SCORE")
-diff --git a/docs/github-actions.md b/docs/github-actions.md
-index 7250be2..9f68f6d 100644
---- a/docs/github-actions.md
-+++ b/docs/github-actions.md
-@@ -52,7 +52,7 @@ jobs:
- | `target` | `.` | 検査対象ディレクトリ。inline コメントを使うならリポジトリ直下のままにする |
- | `mode` | `auto` | `auto` (PR は差分のみ・push は全件) / `full` / `diff` |
- | `review` | `auto` | `auto` / `true` / `false`。fork PR では常にスキャンのみ |
--| `fail-on` | `high` | この重大度以上の `confirmed` / `likely` で失敗 (`none` で判定しない) |
-+| `fail-on` | (設定の値) | この重大度以上の `confirmed` / `likely` で失敗 (`none` で判定しない)。空なら設定の `policy.fail_on` (既定 `high`) |
- | `min-score` | `0` | このスコア未満で失敗 (0 で判定しない。スコアは補助指標) |
- | `comment` | `true` | PR に sticky サマリと inline コメントを投稿する |
- | `upload-sarif` | `true` | SARIF を Code Scanning に登録する |
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-339-security-checker-330.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-339-security-checker-330.md
-
-# Fix 339: security-checker: the SARIF upload category of the action is fixed so a monorepo cannot upload more than one result
-
-<!-- {% raw %} -->
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: feat(action): upload-sarif の category を入力で変えられるようにし、モノレポで複数の target を検査できるようにする
-- Bug report: number 330 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/330))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/339-security-checker-330.patch](fixes/339-security-checker-330.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/339-security-checker-330.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-339-security-checker-330.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-339-security-checker-330.html
-
-## The bug
-
-action.yml uploads report.sarif with the fixed category security-checker. A workflow that uses the action more than once in one repository (a monorepo) overwrites the earlier result because the category is the same.
-
-## The fix
-
-A new input sarif-category (default security-checker as before) sets the category of the upload. The input table and the SARIF section of docs/github-actions.md describe the input.
-
-## Files changed
-
-- action.yml
-- docs/github-actions.md
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 339-security-checker-330.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 330.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- No test was added because the change is in the action file and the docs. Nobody has run the action with the change. This patch and the patch for bug report 249 of the same project change neighbouring lines and do not apply together.
-
-## Search words
-
-security-checker action.yml upload-sarif category sarif-category input monorepo code scanning overwrite
-
-## The full patch
-
-`````diff
-diff --git a/action.yml b/action.yml
-index a2e1123..e0ded59 100644
---- a/action.yml
-+++ b/action.yml
-@@ -49,6 +49,9 @@ inputs:
-   min-score:
-     description: このスコア未満なら失敗させる (0 で判定しない。v1 と同じ入力名)
-     default: "0"
-+  sarif-category:
-+    description: Code Scanning に上げる SARIF の category (モノレポで複数回使うときは呼び出しごとに変える)
-+    default: security-checker
-   comment:
-     description: PR に sticky サマリと inline コメントを投稿するか
-     default: "true"
-@@ -297,13 +300,13 @@ runs:
-         fi
-         echo "upload=true" >> "$GITHUB_OUTPUT"
- 
--    # tool 名と category は security-checker に固定する。Ruleset はこの名前をキーにする (§18.4.4)
-+    # tool 名は security-checker に固定する。category の既定も同じで、Ruleset はこの名前をキーにする (§18.4.4)
-     - name: SARIF をアップロード
-       if: always() && steps.sarif.outputs.upload == 'true'
-       uses: github/codeql-action/upload-sarif@9b3254085494b55a0f7c4c2b3d2d52cc712ce370 # v4.39.1
-       with:
-         sarif_file: ${{ steps.run.outputs.dir }}/report.sarif
--        category: security-checker
-+        category: ${{ inputs.sarif-category }}
-         # workflow_run から呼ぶときは PR に紐づける。指定しないと既定ブランチの結果になる (§18.4.3)
-         ref: ${{ inputs.pr-number != '' && format('refs/pull/{0}/head', inputs.pr-number) || '' }}
-         sha: ${{ inputs.pr-number != '' && inputs.head-sha || '' }}
-diff --git a/docs/github-actions.md b/docs/github-actions.md
-index 7250be2..285169e 100644
---- a/docs/github-actions.md
-+++ b/docs/github-actions.md
-@@ -54,6 +54,7 @@ jobs:
- | `review` | `auto` | `auto` / `true` / `false`。fork PR では常にスキャンのみ |
- | `fail-on` | `high` | この重大度以上の `confirmed` / `likely` で失敗 (`none` で判定しない) |
- | `min-score` | `0` | このスコア未満で失敗 (0 で判定しない。スコアは補助指標) |
-+| `sarif-category` | `security-checker` | Code Scanning に上げる SARIF の category。モノレポで 1 つの workflow から複数回使うときは、呼び出しごとに別の値にする |
- | `comment` | `true` | PR に sticky サマリと inline コメントを投稿する |
- | `upload-sarif` | `true` | SARIF を Code Scanning に登録する |
- | `gitleaks-version` / `trivy-version` / `osv-scanner-version` / `semgrep-version` | 空 (固定版) | スキャナの版。空なら [`scripts/scanner-versions.sh`](../scripts/scanner-versions.sh) の版を固定した sha256 で検証して入れる。別の版や `latest` はリリース側のチェックサムで検証し、警告を出す |
-@@ -178,7 +179,7 @@ fork PR はこれで検出を減らせます。コードが実行されるわけ
- 
- SARIF は次の規約で作られます (§18.3〜18.4)。
- 
--- `tool.driver.name` と category は常に `security-checker`。Ruleset はこの名前で指定します。
-+- `tool.driver.name` は常に `security-checker`。category の既定も `security-checker` で、入力 `sarif-category` で変えられます。Ruleset はこの名前で指定します。
- - `level` は**スキャナの severity** で決めます。LLM の判定で決めると、非決定性で alert が
-   開いたり閉じたりするためです。LLM の判定は `message` と `properties` に載ります。
-`````
-
-[Back to the shelf](README.md)
-
-<!-- {% endraw %} -->

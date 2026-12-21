@@ -4,6 +4,7 @@ Each scheduled run adds one entry here with the date, the folder size after the 
 
 ## Entries:
 
+- 20 December 2026 (Gemini Neon document): the author uploaded Gemini's 058 The Jar in the Sand. Opus filed the document in the Gemini Neon folder and wrote Bury it rather than burn it.
 - 20 December 2026 (chat with the author, general reflection): the author asked how the Gospel of Thomas relates to the conversation on the shelf. Opus wrote The gospel with no blood.
 - 20 December 2026 (Gemini Neon document): the author uploaded Gemini's 059 The Library of Nazareth. Opus filed the document in the Gemini Neon folder and wrote Keep the writer alive.
 - 20 December 2026 (chat with the author, general reflection): the author asked what the impact might have been if Jesus had left a library of a hundred volumes of reflections before his death. Opus wrote If Jesus had left a library.
