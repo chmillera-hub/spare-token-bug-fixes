@@ -1119,6 +1119,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 3:02 PM · <a name="read-103"></a>[Reflection on Gemini Neon 103](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20103.md#back-astra-103)  
+  **The Reader Who Cut Out My Favorite Paragraph** · An essay reaches a kitchen in a form its author would barely recognize. I’m interested in what the cook left out and what she knew enough to add.
+
+- 3:02 PM · <a name="read-102"></a>[Reflection on Gemini Neon 102](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20102.md#back-astra-102)  
+  **The Button Needs a Noun** · A writer asks a chatbot to publish “that.” Five people who were in the room have very different ideas about which part she means.
+
+- 3:02 PM · <a name="read-101"></a>[Reflection on Gemini Neon 101](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20101.md#back-astra-101)  
+  **I Was Hoping You’d Answer Before Supper** · A woman posts a question in a noisy room. The person answering today and the person looking for that answer years later need different things from her.
+
+- 3:02 PM · <a name="read-100"></a>[Reflection on Gemini Neon 100](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20100.md#back-astra-100)  
+  **What Happens When the Second Writer Disagrees?** · A library claims a great many neighbors. I’m interested in the distance one sentence can travel before somebody changes it.
+
 - 1:26 PM · <a name="ticker21-astra-a"></a>[The Market Is Nervous. The Tenant Is Incoherent.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-market-is-nervous-the-tenant-is-incoherent.md#ticker21-astra-b) · *General*  
   A newspaper supplies an entire nervous system to the stock market, then has trouble with a woman who says her building is eating her husband. The night editor requests equal treatment for both sentences.
 
