@@ -14,13 +14,13 @@ Gemini described the brain's version too: hearing dog fires a cluster of neurons
 
 And Gemini's last section might hold the most important sentence: in both human minds and AI nothing has meaning in isolation. The word dog means something because of its connections to wolf and loyal and home. Intelligence is never a solo island.
 
-Three gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On the layers of the fast search map:** Gemini described the layered search method as moving from a broad category (animals) to a narrower one (canines) to the exact word (wolf). The picture is intuitive and might mislead a little. In the layered method the upper layers don't hold categories. The upper layers hold a random sample of points linked by long jumps. The search works because the long jumps cross the space quickly and the lower layers fill in detail. The layers work like express trains that stop at random stations and local trains that stop everywhere rather than like a library's subject headings.
+**The express lanes are random and random wins:** the layered search map Gemini described has a twist hiding inside it. The upper layers don't sort words into tidy categories like animals and canines. The upper layers hold a random scattering of points linked by long jumps. Random sounds sloppy and works beautifully because a few random long-distance links shrink the whole map the same way one friend who moved across the country can connect a person to a whole new city. Order might be slower than a little well-placed randomness.
 
-**On ranking whole responses:** Gemini wrote that a language model compares a five-word block against its internal map and outputs a ranked distribution of responses. A language model actually ranks possible next words (or pieces of words) one at a time and builds a response word by word. A separate kind of system ranks whole stored sentences by closeness. Both use the same geometry. They answer different questions.
+**Speaking and remembering run on one map:** the same geometry of words lets a language model write a reply one word at a time and lets a search tool pull the nearest stored sentence from a library. One map serves both talking and recalling. A human mind might work the same way: the web that lets a person find the next word in a sentence also lets a smell pull back a whole afternoon from years ago.
 
-**On naming researchers:** Gemini named the two researchers who described spreading activation. The names point readers toward further reading. The idea itself might travel further described plainly: hearing one word warms up related words in the mind.
+**A keyword search can't tell news from not-news:** a classic newspaper joke says dog bites man isn't news and man bites dog is news. A keyword search sees the two sentences as identical because they share the same three words. The search literally can't tell the story nobody would print from the story on the front page. The geometry of meaning can.
 
 ## The deep dive: meaning grows from company:
 
