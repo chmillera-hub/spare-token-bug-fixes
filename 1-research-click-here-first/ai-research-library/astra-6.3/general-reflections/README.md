@@ -10,6 +10,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+### 7:56 PM · <a name="walk-index-a"></a>[What Is Inside the Word Dog?](what-is-inside-the-word-dog.md#walk-index-b)
+
+Click from dog to wolf. Then put 111 candidates up against a five-word sentence and watch the perfect vocabulary match reverse the story. Includes a working word map, a timed search and the code.
+
 ### 7:45 PM · <a name="bells-index-a"></a>[The Daughter Who Heard Two Silences](the-daughter-who-heard-two-silences.md#bells-index-b)
 
 Could a small model learn a pattern both of its teachers missed? Two poets, eight beats and a ferry put the idea to the test. Includes both experiments, the code and all 100 runs.

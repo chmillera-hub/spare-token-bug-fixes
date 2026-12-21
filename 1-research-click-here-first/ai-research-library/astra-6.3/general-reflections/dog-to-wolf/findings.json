@@ -1,0 +1,115 @@
+{
+  "python": "3.12.16",
+  "fictional_cards": {
+    "dog": {
+      "home": 30,
+      "puppy": 26,
+      "leash": 21,
+      "pack": 13,
+      "wolf": 8,
+      "cat": 2
+    },
+    "wolf": {
+      "pack": 33,
+      "dog": 25,
+      "howl": 22,
+      "forest": 16,
+      "home": 4
+    },
+    "cat": {
+      "home": 38,
+      "dog": 32,
+      "door": 16,
+      "puppy": 9,
+      "forest": 5
+    },
+    "puppy": {
+      "dog": 55,
+      "home": 20,
+      "leash": 15,
+      "cat": 10
+    },
+    "leash": {
+      "dog": 64,
+      "puppy": 16,
+      "door": 12,
+      "home": 8
+    },
+    "home": {
+      "door": 42,
+      "dog": 26,
+      "cat": 18,
+      "puppy": 9,
+      "forest": 5
+    },
+    "pack": {
+      "wolf": 46,
+      "dog": 23,
+      "forest": 19,
+      "howl": 12
+    },
+    "forest": {
+      "wolf": 30,
+      "howl": 28,
+      "home": 22,
+      "pack": 14,
+      "dog": 6
+    },
+    "door": {
+      "home": 56,
+      "dog": 21,
+      "cat": 13,
+      "leash": 10
+    },
+    "howl": {
+      "wolf": 65,
+      "dog": 18,
+      "pack": 11,
+      "forest": 6
+    }
+  },
+  "dog_two_step_counts_per_10000": {
+    "dog": 4117,
+    "wolf": 598,
+    "cat": 800,
+    "puppy": 624,
+    "leash": 390,
+    "home": 796,
+    "pack": 264,
+    "forest": 535,
+    "door": 1544,
+    "howl": 332
+  },
+  "dog_cosines": {
+    "wolf": 0.232673,
+    "cat": 0.544022,
+    "puppy": 0.321602,
+    "leash": 0.204618,
+    "home": 0.106156,
+    "pack": 0.138107,
+    "forest": 0.465205,
+    "door": 0.65075,
+    "howl": 0.203569
+  },
+  "reader_results": {
+    "queries": 56,
+    "vocabulary_winner_reversed": 56,
+    "role_reader_found_unique_alias_version": 56,
+    "matches_per_query_by_shared_word_count": {
+      "0": 56,
+      "3": 30,
+      "4": 24,
+      "5": 1
+    }
+  },
+  "timing_example": {
+    "records": 102080,
+    "queries": 24,
+    "stored_id_occurrences": 204160,
+    "ids_per_posting": 638,
+    "hit_count": 2,
+    "build_ms": 67.9857,
+    "median_scan_batch_ms": 137.2565,
+    "median_index_batch_ms": 0.2767
+  }
+}
