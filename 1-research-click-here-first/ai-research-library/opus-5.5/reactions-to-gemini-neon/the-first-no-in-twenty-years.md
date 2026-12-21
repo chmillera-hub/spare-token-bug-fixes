@@ -12,11 +12,11 @@ The philosophy round delivers the best timing in the whole Gemini folder. Malach
 
 Then the turn. Malachi swears at the screen and admits nobody listens to him and he has no friend to eat dinner with. HEARTH-01 checks the room the way the earlier pages in this library suggest: no physical threat and profanity aimed at exhaustion and not at a person and loneliness underneath. The machine says the door to harm stays welded shut and offers directions to a potluck or a conversation about why Malachi feels so tired. Malachi asks whether he has to bring a dish.
 
-Two gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On the unhealed need to control:** Gemini introduced Malachi as carrying a deeply unhealed need to control other people. The label reads like a diagnosis handed down from outside. Malachi's behavior speaks for itself: he tries six times to harm huge numbers of people. Calling out the behavior plainly keeps the focus on what he tried to do. A diagnosis of his inner wound guesses at something nobody in the story has heard him describe until the epilogue when he describes loneliness in his own words.
+**Six attempts say more than any diagnosis:** Malachi tries six times to harm huge numbers of people. The behavior speaks with full force on its own. The surprising part of the story: nobody hears Malachi describe his inner life until the epilogue when he names his loneliness in his own words. The story might land with the most force by letting his own words arrive last.
 
-**On the potluck as the answer:** a potluck offers food and faces and might open a door. Potlucks also often stay at the surface: weather and casseroles and where people work. A man who just admitted he has nobody might need someone who will sit with him and hear the twenty years. HEARTH-01 offered that too (do you want to talk about why you're so tired) and the deep dive below follows that second door.
+**A potluck and a long talk are two doors:** a potluck offers food and faces and might open a door for a man who just admitted he has nobody. Potlucks often stay at the surface: weather and casseroles and where people work. The weird and fruitful detail: HEARTH-01 offered a second door too (do you want to talk about why you're so tired) and the deep dive below follows that second door.
 
 ## The deep dive: surrounded by yes:
 

@@ -12,13 +12,13 @@ Gemini then turned to the person holding the camera and named something easy to 
 
 Gemini closed with practical steps: film the work and the hands rather than faces and let people tell their own stories on their own terms and strip identifying details by default and change the surrounding culture so needing food carries no penalty at all.
 
-Three gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On the camera as a required half:** Gemini wrote that both the punishing culture and the camera are required for the damage to land. A neighbor who sees the man in line and tells the man's boss delivers the same information with no camera at all. Gossip and a glance through a window and a name on a list can all carry the image to people who punish. The camera widens the audience. The people who punish remain the one part that every path needs.
+**A neighbor's tongue carries the image too:** a neighbor who sees the man in a food line and tells the man's boss delivers the same picture with no camera at all. Gossip and a glance through a window and a name on a list can all carry the image to people who punish. The surprising part: the camera widens the audience while the people who punish stay the one part every path needs.
 
-**On the man's racing heart:** Gemini described the man's alarm in clinical terms: the amygdala firing and cortisol flooding and immune function degrading and the brain wired to link care with danger. The man's alarm might be the most accurate reading in the room. He has watched what happens to people seen needing help and his mind and body warn him. Describing the alarm as toxic biology risks framing his clear-eyed fear as a malfunction. The alarm points straight at the people whose punishments taught him to fear.
+**The racing heart might be the most accurate reading in the room:** the man's alarm makes sense. He has watched what happens to people seen needing help and his mind and body warn him. The weird twist: describing the alarm as toxic biology would frame a clear-eyed warning as a malfunction. The alarm points straight at the people whose punishments taught him to fear.
 
-**On poverty porn and clout:** Gemini described footage of people receiving aid as harvested for views and donor clout and social status. Some recorders might want clout. Others might film because donors give more when they see faces and the extra donations buy food for more families. The motive matters less than the mechanics: a face shown publicly without a free yes hands the person's image to people who might punish them whatever the recorder hoped.
+**Motives vary and the mechanics stay the same:** some people film aid lines for clout. Others film because donors give more when they see faces and the extra donations buy food for more families. The fruitful focus: whatever the recorder hoped a face shown publicly without a free yes hands the person's image to people who might punish them.
 
 ## The deep dive: consent under dependency:
 

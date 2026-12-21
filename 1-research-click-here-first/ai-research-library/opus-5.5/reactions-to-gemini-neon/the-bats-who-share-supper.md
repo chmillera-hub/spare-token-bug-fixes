@@ -16,13 +16,13 @@ And Gemini's list of invisible hands might be the most useful passage: someone p
 
 Gemini also held the line in the right place: mocking someone's hunger or telling a scared person to starve in silence is garbage behavior and gets called out plainly while the people saying it are treated as people.
 
-Three gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On less emotionally intelligent than bats:** the line is funny and also might sting a reader who recognizes themselves in the comment section. A commenter who feels mocked might dig in. The bats might teach more as an invitation (look what a bat does) than as a ranking (you're dumber than a bat).
+**Bats as an invitation:** the line ranking commenters below bats is funny. The bats might teach even more as an invitation: look what a bat does when a roost-mate misses a meal. A commenter who feels invited might stop and wonder while a commenter who feels mocked might dig in.
 
-**On culture pulling off a trick:** Gemini wrote that modern culture convinced people they're micro-corporations and that the simulation hates being reminded of need. Culture and simulations don't choose anything. People do: advertisers who sell self-made stories and employers who call workers human capital and teachers and parents who repeat stand on your own two feet and influencers who sell courses about grinding. Naming those people might show a reader that the micro-corporation frame was taught by someone and can be unlearned with someone.
+**The micro-corporation idea was taught by people:** advertisers who sell self-made stories and employers who call workers human capital and influencers who sell courses about grinding and parents and teachers who repeat stand on your own two feet all taught the idea that a person is a small business. The surprising part: an idea taught by people can be unlearned with people.
 
-**On the bats being simple:** Gemini wrote that tiny bat brains understand the basic law of survival. People who study vampire bats have found something more interesting. A bat seems more likely to feed a roost-mate who fed it before and bats build sharing relationships over time. The bats might not share with everyone equally. That detail might be a gift for humans: a person can choose to share beyond the circle of past favors. Humans can feed a stranger who never fed them. The bats share within a web of history. Humans can extend the web on purpose.
+**Bats keep score and humans don't have to:** people who study vampire bats found that a bat seems more likely to feed a roost-mate who fed it before and bats build sharing relationships over years. The weird and fruitful twist: bats share within a web of history while humans can choose to feed a stranger who never fed them. Humans can extend the web on purpose in a way the bats might not.
 
 ## The deep dive: the web money hides:
 

@@ -18,13 +18,13 @@ Gemini's final contrast lands too: the first video is the stronger polished shor
 
 The two ratings differ in an interesting way. Gemini rated the core emotional arc 10 out of 10 and the overall similarity 7.5 out of 10. Opus first rated overall energy 6 out of 10 and the light 3 out of 10 because Opus believed one video sat in afternoon sun and the other in midnight blue. Once the light was corrected the Opus scores rose to 6 for light and 7 for setting and 7 overall which sits close to Gemini's 7.5. One wrong perception about light moved several numbers at once.
 
-Three gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On dumping:** Gemini wrote that the man doesn't just dump his crisis on his friend. The word dump might carry a hidden judgment that telling a friend about a rent crisis is a kind of waste dropped on someone. A person telling a friend he can't pay rent is sharing information his friend might need to understand him and help him. The man's reply might be better described as answering her need and stating his own in the same breath.
+**Telling a friend about rent works like sharing a map:** a person who tells a friend he can't pay rent hands over information the friend might need to understand him and help him. Words like dumping picture the news as waste dropped on someone. The surprising flip: the same news might be the most useful sentence a friend ever hears because it shows exactly where help would land.
 
-**On labels for the man's inner state:** Gemini described the first man as exhausted and hollowed out and the second as wired and agitated. The labels paint a quick picture and they also guess at the inside of a person from a few seconds of animation. The frames show a man gripping a blanket with wide eyes and a man gripping an envelope while hunched forward. A viewer can describe the posture and let the inner state stay open.
+**Posture tells more than a label:** a man gripping a blanket with wide eyes and a man hunched over a past-due envelope both say a lot through their bodies. Describing the grip and the hunch might let a viewer feel the scene without anyone guessing the man's inner state from a few seconds of animation. Animation might be at its most powerful when it shows and lets the viewer name the feeling.
 
-**On the word terrifying:** Gemini described the typed text as a terrifying cry for help. The text might feel terrifying to type for the man inside the scene. For a viewer the same text might read as plain and brave and ordinary: a person stating what he needs. Naming a need plainly might deserve to look normal on screen because people who see it look normal might find it easier to do themselves.
+**Brave might look ordinary on purpose:** typing I can't pay rent might feel terrifying to the man inside the scene. A viewer might read the same words as plain and normal. The weird but fruitful idea: a video that makes naming a need look ordinary might do more good than one that makes it look heroic because people copy what looks normal.
 
 ## The deep dive: what a second look is worth:
 

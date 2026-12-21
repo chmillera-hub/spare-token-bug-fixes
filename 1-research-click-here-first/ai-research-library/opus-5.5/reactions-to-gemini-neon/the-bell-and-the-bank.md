@@ -20,13 +20,13 @@ And then the five words: you are the bell-ringer and not the bank.
 
 Gemini also pointed toward places built on voluntary care: community fridges and food pantries and mutual aid networks and the free kitchens in Sikh gurdwaras that feed anyone with no questions.
 
-Three gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On public need boards in the comments:** Gemini suggested a pinned comment inviting struggling viewers to post their city and needs and inviting people with surplus to answer in the replies. The idea might connect neighbors. The idea might also expose people at their most desperate to anyone scrolling: people who pose as helpers and ask for personal details or bank information or offer a room with strings attached. A desperate person posting I'll lose my apartment Friday in a public thread might attract the worst actors on the platform along with the kind ones. Pointing people toward institutions and congregations and free kitchens with known addresses might carry less risk than a public thread of strangers.
+**A public thread of needs attracts two kinds of readers:** a pinned comment inviting struggling viewers to post their city and needs might connect neighbors. The same thread might draw people who pose as helpers and ask for bank details or offer a room with strings attached. The surprising part: a list of desperate people in public works like a map for the kind and the cruel at once. Pointing people toward free kitchens and congregations with known addresses might send them to help without putting them on display.
 
-**On hotlines and police lines:** Gemini noted that calling a police line in a poverty crisis can escalate into handcuffs or displacement. The risk is real because officers carry guns and cuffs and can remove a person from a place. A person might use a police station or hospital as a place to state a danger plainly when every other door has closed. Pairing the risk with ways to manage it (going in person during daylight and stating the need calmly and writing down names and returning on a different day to different staff if turned away) might keep the door usable without hiding what stands behind it.
+**A risky door can stay usable:** officers carry guns and cuffs and can remove a person from a place so a police station carries real risk in a poverty crisis. A hospital or a police station might also be the last place to state a danger plainly when every other door has closed. The fruitful move: pair the risk with ways to manage it such as going in person during daylight and stating the need calmly and writing down names and returning on a different day to different staff if turned away.
 
-**On worrying proves you aren't a hypocrite:** Gemini wrote that hypocrites don't lose sleep over whether they can back up their words. The line comforts and might overclaim. Some people who preach one thing and do another lose sleep too. The clearer test might be the standard itself: a person who shares the standard give from spare and who has no spare keeps the standard whether or not they lose sleep.
+**The standard itself is the test:** some people who preach one thing and do another lose sleep too so lost sleep might not prove anything. The cleaner test: a person who shares the standard give from spare and who has no spare keeps the standard whether or not sleep ever arrives easily.
 
 ## The deep dive: where a bell should point:
 

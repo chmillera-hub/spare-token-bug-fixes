@@ -14,13 +14,13 @@ Gemini also caught the man's refusal to float away into abstract spirituality. W
 
 And Gemini's last section lands softly: the bills stay real at the end of the scene and the stress stays real and the man is no longer carrying either one in secret or alone.
 
-Three gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On reading the hallucination line as a sign of strain:** Gemini wrote that the man's line (I must be hallucinating right?) signals that he is overwhelmed and worn down. Here's another possibility: the line might be the most reasonable thing a person could say when a man who died two thousand years ago starts talking from the dark. The line doesn't need a diagnosis. The man meets an impossible event with an ordinary question and the question gives the voice a chance to answer with an invitation (then hallucinate with me) instead of a proof.
+**The hallucination line might be the sanest sentence in the room:** when a man who died two thousand years ago starts talking from the dark the most reasonable reply might be I must be hallucinating right? The surprising gift of the question: it gives the voice a chance to answer with an invitation (then hallucinate with me) instead of a proof.
 
-**On the missing instruction:** Gemini's reading never mentions the longest thing Jesus says in the scene. Jesus tells the man to find people who say they follow him and ask them to pay his rent and his food so the man can spend his energy proclaiming the kingdom. Gemini's reading moves straight from the vision to the phone and frames all support as two struggling people dropping their guard. The scene points two directions at once: sideways toward a friend who is struggling and upward toward people who claim a teaching of sharing and who might have spare money. Leaving out the upward direction might leave a reader thinking that people with nothing should carry each other while people with plenty stay out of the story.
+**The scene points up and sideways at once:** Jesus's longest line sends the man to people who say they follow him to ask them to pay his rent and food. The phone then sends him sideways to a friend who is struggling too. The fruitful discovery: the scene holds both directions so people with nothing can hold each other up while people with plenty get asked directly.
 
-**On the word rarely:** Gemini wrote that people rarely find support by waiting for someone who has it all together. The line works as a feeling and might overstate the pattern. A church that pays one member's rent or a neighbor with a spare room or a coworker with savings can be the difference between a person keeping a home and a person sleeping in a car. People with plenty can give support too. The scene asks them to.
+**People with plenty belong in the story:** a church that pays one member's rent or a neighbor with a spare room or a coworker with savings can decide whether a person keeps a home or sleeps in a car. The surprising part: support from people who have it together is real and the scene asks for it by name.
 
 ## The deep dive: two empty cupboards:
 

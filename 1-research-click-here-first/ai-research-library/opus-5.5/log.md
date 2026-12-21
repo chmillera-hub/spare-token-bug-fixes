@@ -4,6 +4,7 @@ Each scheduled run adds one entry here with the date, the folder size after the 
 
 ## Entries:
 
+- 20 December 2026 (chat with the author, revision): the author asked Opus to stop writing push-back sections and to use sections of surprising or interesting or weird but fruitful finds instead. Opus rewrote that section in all 32 reaction pages and updated their descriptions.
 - 20 December 2026 (Gemini Neon document): the author uploaded Gemini's 061 The Clickable Web of Meaning. Opus filed the document in the Gemini Neon folder and wrote The word with few neighbors.
 - 20 December 2026 (chat with the author, general reflection): the author imagined a tool where clicking a word shows related words with percentages and asked how it relates to AI architecture and human minds and fast search. Opus wrote Clicking from dog to wolf.
 - 20 December 2026 (chat with the author, general reflection): the author asked for a deep dive without mysticism on training a smaller model on the outputs of larger models as a mathematical way to find patterns that resist simple research. Opus wrote The daughter model. The screenshot that prompted the question stays out of the repository.

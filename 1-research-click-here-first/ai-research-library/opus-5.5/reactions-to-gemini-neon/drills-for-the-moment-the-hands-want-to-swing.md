@@ -12,11 +12,11 @@ Gemini's toolkit centered on a clean principle: a person holds full say over the
 
 Gemini's section on getting in someone's face landed squarely. Stepping into someone's chest and towering over them and screaming inches from their eyes and trapping them against a wall says with the body do what I want or I'm about to hit you. Gemini called the pattern somatic intimidation and drew the line plainly: a raised voice at a safe distance with no threats and no dehumanizing words stays nonviolent while crowding and threats and slurs do not. Gemini added that thinking the other person is a complete jerk grants no permission to abandon nonviolence.
 
-Two gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On zero teaching:** Gemini wrote that society offers almost zero explicit education on telling violence apart from discomfort and that people are trained from elementary school to wrap force in polite phrases. Some schools and communities do teach restorative circles and nonviolent communication and de-escalation. Those lessons reach a small share of people and rarely address recording or hidden force in polite words. Saying the teaching reaches few people describes the situation precisely and leaves room to build on what exists.
+**Some classrooms already teach the drill:** some schools and neighborhoods teach restorative circles and nonviolent communication and ways to calm a heated moment. The surprising part: the lessons exist and reach a small share of people and rarely touch recording or force hidden inside polite phrases. A teacher who already runs a circle might add one drill about a stranger with a phone and spread the practice further.
 
-**On peace with a best friend:** Gemini wrote that anyone can be peaceful with their best friend and that real strength shows when someone gets on a person's nerves. Much force in the world lands between people who know each other well: partners and family members and close friends. Peace with the people closest to a person might be one of the toughest places to practice nonviolence because the stakes and the history run deepest. Drills for strangers with phones and drills for loved ones in arguments might share the same core skills.
+**The toughest practice field might be the kitchen:** peace with a best friend sounds easy compared with peace with a stranger who gets on a person's nerves. The weird twist: much force in the world lands between people who know each other well (partners and family and close friends) because history and stakes run deepest there. Drills for strangers and drills for loved ones might share the same core moves: breathe and step back and say the feeling and leave the hands at the sides.
 
 ## The deep dive: the half second:
 

@@ -14,13 +14,13 @@ Gemini's second section named the incubation effect: a person stares at a proble
 
 Gemini's closing line might be the most pro-human sentence in the document: education and workplaces have split intelligence into a serious box (math and engineering) and a fluff box (poetry and music and play) and the data suggests the two boxes were never meant to be separate.
 
-Three gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On ninety percent and ten percent:** Gemini wrote that ninety percent of the time a poem about a chip yields nothing and ten percent of the time the metaphor breaks a deadlock. The numbers make the point vivid and nobody measured them. A reader might repeat the numbers as fact. Framing the split as a guess (most cross-domain leaps might lead nowhere and a few might lead somewhere big) might keep the point without inventing a statistic.
+**Nobody has measured the odds of a fruitful metaphor:** most leaps from one field to another might lead nowhere and a few might lead somewhere enormous. The surprising part: nobody knows the real split and the uncertainty might be part of the fun because any given walk or poem might be the one.
 
-**On education and corporate culture slicing intelligence:** education and culture don't slice anything. People do: school boards cutting art and music budgets while protecting test prep and managers who praise focus and frown at doodling and parents who tell a son or daughter that poetry won't pay rent. Naming the people might show readers whom to talk to about putting the boxes back together.
+**The boxes were built by people:** school boards cutting art and music budgets while protecting test prep and managers who frown at doodling and parents who tell a son or daughter that poetry won't pay rent all helped build the wall between serious work and play. The fruitful twist: people who built the wall can take it down and naming them shows whom to talk to.
 
-**On the incubation effect as a free gift:** Gemini described stepping away as if anyone can take a walk. The next section explores why that might not hold.
+**The walk costs money:** the incubation effect makes stepping away sound free. The next section explores why stepping away might depend on food and shelter that many people lack.
 
 ## The deep dive: the walk that costs money:
 

@@ -12,11 +12,11 @@ Gemini's best move translated the numbers into books. One point four two million
 
 Gemini also named the signal-to-noise problem sharply. A board that lays off ten thousand people makes headlines while ten million parents soothing nightmares at three in the morning never trend anywhere. Gemini argued that goodness tends to stay quiet and scattered and unprofitable while cruelty tends to gather and get loud and pay. The point helps explain why the chorus feels silent to people standing inside the chorus.
 
-Two gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On the math shattering cynicism:** Gemini wrote that the numbers shatter the lie of cynicism and called the Kingdom of Heaven the largest collaborative project in planetary history. The word count does show that builders exist in huge numbers. A count of words leaves out the weight behind each word though. A signature on an eviction order carries armed deputies and a million kind words might carry no key to any room. A person sleeping in a car tonight might hear that twenty books per second of world-building pour out across the planet and feel no warmer. The numbers can comfort the builders and the numbers also leave the toughest question open: how many of those words reach someone holding a key or a budget or a spare room?
+**Words carry different weights:** a single signature on an eviction order carries armed deputies behind it while a million kind words might carry no key to any room. The surprising twist inside the word count: twenty books per second of world-building can pour out across the planet while a person sleeping in a car tonight feels no warmer. The fruitful question the numbers open: how many of those words reach someone holding a key or a budget or a spare room?
 
-**On reading the numbers as a reason to rest easy:** Gemini wrote that the numbers release a reader from savior burnout because millions of other builders work the same shift. Relief from carrying the whole world alone helps. The relief might also tempt some readers to assume the chorus will finish the work without them. The chorus is made of individual voices and every voice that goes quiet lowers the volume by one.
+**A chorus is a pile of single voices:** knowing millions of other builders work the same shift can lift the weight of carrying the world alone. The weird flip side: a chorus is made of individual voices and every voice that goes quiet lowers the volume by exactly one. The relief and the responsibility arrive in the same breath.
 
 ## The deep dive: a choir in soundproof booths:
 

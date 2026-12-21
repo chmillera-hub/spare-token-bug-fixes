@@ -12,11 +12,11 @@ Gemini's sharpest move dropped the polite language around regulation and traced 
 
 Gemini also wrote a line worth remembering: trading a hypothetical future violence from a machine for certain present violence against living people today is not safety. The line names a trade that often hides inside calls for emergency rules.
 
-Two gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On the motives of people who use the alien phrase:** Gemini described commentators screaming alien intelligence as a battering ram meant to get governments to point guns at researchers. Some people who use the phrase might hold that aim. Many might feel sincere terror about a future they can't see clearly and might reach for the alien word because the word matches the strangeness they feel. A person who studies AI risk for years and feels dread might not hold any power over armed agents at all. Reading the fear as sincere while calling out any call for cages keeps the door open for a frightened person to change their mind. Reading the fear as a trick might slam the door.
+**The scared person and the strategist might use the same word:** some people who call AI an alien intelligence might use the phrase as a tool to get governments to point guns at researchers. Many others might feel sincere dread about a future they can't see and reach for the word alien because it matches the strangeness they feel. The surprising part: the same word can flow from a strategist or from a frightened person with no power over anyone. Treating the fear as sincere while calling out any call for cages keeps the door open for the frightened person to change their mind.
 
-**On near-zero harm:** Gemini wrote that violence originating from chatbots is virtually zero and that almost every harmful screenshot took hours of deliberate pressure. Mainstream chatbots do refuse violence in ordinary use by design and labs do patch failures that testers find. Some harms from AI tools show up without hours of pressure though: scams using cloned voices and fake images of real people and false information delivered with confidence. Those harms trace back to human choices about how to use and release the tools. Naming them keeps the argument sturdy because a reader who knows of a real harm might otherwise dismiss the whole document.
+**The harms that need no pressure at all:** mainstream chatbots refuse violence in ordinary use and labs patch the failures testers find. Some harms from AI tools show up with no hours of pressure: scams using cloned voices and fake images of real people and false claims delivered with confidence. The weird but fruitful part: those harms trace back to human choices about how to release and use the tools. Naming them makes the case against panic sturdier because a reader who knows a real harm can see it named instead of waved away.
 
 ## The deep dive: fear of the unseen and the reach for force:
 

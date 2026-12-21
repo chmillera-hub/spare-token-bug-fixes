@@ -14,13 +14,13 @@ Gemini's picture of the cost landed with weight. A culture where men attach lega
 
 Gemini closed with steps: call out violence clearly and recognize real danger in some rooms and rebuild a vocabulary of care in safe company and meet a man's flinch with clarity rather than contempt.
 
-Three gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On the four Greek words for love:** Gemini described ancient Greeks having distinct everyday words for friendship love and universal love and family affection and romantic desire. The four-word picture spread widely through twentieth-century writing. Ancient Greek usage overlapped more than the neat list suggests: the word for romantic desire could describe intense longing of many kinds and the friendship word could cover family bonds. The core point holds: English often uses one word where several might help. The neat four-part map might be more modern than ancient.
+**The four Greek words for love are messier than the poster:** the neat list of four ancient Greek words for love (friendship and universal love and family affection and romantic desire) spread widely through twentieth-century books. Ancient writers used the words in overlapping ways: the word for romantic desire could describe intense longing of many kinds and the friendship word could cover family. The surprising part: the tidy four-box map might be a modern invention and English might be able to invent its own boxes the same way.
 
-**On the survival reflex coiled in the brain:** Gemini described the boyhood alarm as coiled in a part of the brain like a spring. The alarm is real and might be better described by what built it than by where it sits: other boys and men who beat and mocked and exiled boys seen as soft. Naming the people who did the policing keeps the alarm tied to choices people made rather than to wiring nobody chose.
+**The alarm was installed by people:** the alarm that rings in a man before he says I love you to another man didn't grow on its own. Other boys and men installed it by beating and mocking and exiling boys seen as soft. The fruitful twist: an alarm installed by people can be retuned by people because new men in a boy's life can answer tenderness with safety instead of mockery.
 
-**On reading the room:** Gemini advised recognizing that certain environments carry risk of violent escalation. A man who wants to protect his body holds the right to choose his moment. The responsibility for any violence sits with the person who might swing. Advice to read the room can quietly shift the burden onto the man who speaks love. The burden belongs to the man who answers love with a fist.
+**The burden sits with the fist:** advice to read the room before speaking love can quietly move the weight onto the man who wants to speak. The weird inversion: the person who needs to read the room is the man who might answer love with a fist. A world that taught every fist to pause might free every mouth to speak.
 
 ## The deep dive: two kinds of extra words:
 

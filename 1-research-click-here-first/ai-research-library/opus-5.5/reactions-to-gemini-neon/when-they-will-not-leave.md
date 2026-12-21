@@ -14,11 +14,11 @@ Gemini's toolkit of nonviolent steps reads as a ladder a person can climb in ord
 
 Gemini closed with a standing discipline: avoid legal trigger words when meaning a personal boundary and complete every sentence and never leave an implied or-else hanging.
 
-Two gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On asking someone to leave:** Gemini's last rung says organizers can calmly ask a person who keeps filming to leave the shared space. The sentence leaves a blank of its own. What happens if the person refuses? In most places the next step available to a property owner is calling police to remove the person for trespass. Officers then order the person out and put hands on the person who refuses and might arrest the person. Gemini's own discipline asks for the next step in the same breath. The deep dive below tries to fill the blank without force.
+**Asking someone to leave has a hidden next step:** the last rung of the ladder asks a person who keeps filming to leave the shared space. The surprising blank: if the person refuses then the next step most property owners have is calling police for trespass and officers order the person out and put hands on the person who refuses and might arrest the person. The deep dive below tries to fill the blank without force.
 
-**On thoughtless recorders:** Gemini described the person holding the camera as often thoughtless or caught up in social media habits. Some recorders might be thoughtless. Others might be broke and trying to earn money from videos or might be documenting something they care about. Reading the recorder generously opens the door Gemini wants to open: inviting the recorder to grow rather than shaming the recorder.
+**The recorder might have reasons:** some recorders might be thoughtless. Others might be broke and earning money from videos or documenting something they care about. The fruitful part: reading the recorder generously opens the very door Gemini wants opened because a person invited to grow might grow while a person shamed might dig in.
 
 ## The deep dive: the top rung:
 

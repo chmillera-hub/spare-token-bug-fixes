@@ -12,11 +12,11 @@ Gemini's strongest section rejected violence from every direction. Gemini reject
 
 Gemini then named three concrete threats under the fear: losing rent money and medical care to automation without any safety net and tying self-worth to productivity and a small group of executives controlling the tools that shape what billions of people see. Each threat names something real that harms real people.
 
-Two gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On what a machine can never do:** Gemini wrote that no algorithm has a stake in mortality and listed grief and mercy and forgiveness as things no silicon chip can ever replicate. Nobody can see inside another mind with certainty whether the mind runs on neurons or on silicon. A person might feel strongly that AI models feel nothing and another person might feel strongly the opposite and neither can verify the inner life of the other mind from outside. Resting human worth on a claim about what AI models can never feel puts human worth on shaky ground because the claim might turn out wrong and human worth shouldn't wobble if the claim falls. Human worth stands on its own: a person deserves food and shelter and deep connection because the person exists and can suffer and love. No comparison to any machine is needed.
+**Human worth needs no machine comparison:** nobody can see inside another mind with certainty whether the mind runs on neurons or silicon. The surprising strength in that uncertainty: human worth can stand on its own without any claim about what machines can never feel. A person deserves food and shelter and deep connection because the person exists and can suffer and love. If a claim about machines ever falls human worth stays exactly where it was.
 
-**On setting boundaries with algorithms:** Gemini advised setting firm boundaries with attention-harvesting algorithms. Algorithms choose nothing. Specific product managers and executives choose to tune feeds for outrage because outrage holds attention and attention sells ads. Naming the people who choose keeps the responsibility where the choices get made and keeps readers from feeling like they fight the weather.
+**Feeds are tuned by people:** specific product managers and executives choose to tune feeds for outrage because outrage holds attention and attention sells ads. The fruitful part: a boundary set with a person can be a conversation where a boundary set with an algorithm might feel like arguing with the weather.
 
 ## The deep dive: where saved hours go:
 

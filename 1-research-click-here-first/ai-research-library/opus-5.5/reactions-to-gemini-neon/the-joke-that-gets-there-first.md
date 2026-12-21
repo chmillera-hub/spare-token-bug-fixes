@@ -14,11 +14,11 @@ Gemini's satirical headline earned a real laugh: a local man spends four hundred
 
 Gemini closed with the court jester who could tell a king the truth because the truth arrived wrapped in a laugh.
 
-Two gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On stating someone's reasons as clear facts:** Gemini wrote that there are four very clear reasons why the definition took the shape it did. Nobody can see inside another person's reasons with certainty. Each of Gemini's four reasons might be right. Offering them as possibilities leaves the person who gave the definition free to say which ones fit and which ones miss.
+**Reasons offered as a menu:** four reasons might explain why a person defined funny the way they did. Nobody can see inside another person's reasons with certainty. The surprising benefit of offering reasons as possibilities: the person who gave the definition gets to point at the ones that fit and the ones that miss and the conversation keeps going.
 
-**On people who laugh at cruelty:** Gemini wrote that people who laugh at humor that punches down experience triumph and insecurity. Some might. Others might laugh from nervousness or from wanting to fit in with the room or from never having considered the person being mocked. Describing the cruel joke plainly and what the joke does to the person mocked calls out the behavior without diagnosing everyone who laughed.
+**People laugh at cruel jokes for many reasons:** some might laugh from triumph or insecurity. Others might laugh from nervousness or wanting to fit in or never having pictured the person being mocked. The fruitful move: describing what the cruel joke does to the person mocked calls out the behavior plainly and leaves room for every kind of laugher to stop.
 
 ## The deep dive: two kinds of laughing at yourself:
 

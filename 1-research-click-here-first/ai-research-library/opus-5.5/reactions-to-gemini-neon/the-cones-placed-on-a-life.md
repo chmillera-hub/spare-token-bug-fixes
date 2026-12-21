@@ -14,11 +14,11 @@ Gemini's comparison landed perfectly: handing someone a Rubik's cube with two st
 
 Gemini's plot twist named the real-world version: people who start with generational wealth and connections and lucky timing and no risk of homelessness if they crash take wild swings and then in the replay editor of a memoir frame every lucky bounce as a calculated move and tell working people to wake up at four in the morning and copy the drift. Gemini called the gaming version comedy and the life version gaslighting.
 
-Two gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On the name for the backward direction:** Gemini compared the trick to a one-way function in cryptography. A one-way function is a precise mathematical object that runs easily forward and resists reversal. The replay trick fits a related idea from puzzle building: a planted solution where the builder creates the answer first and builds the puzzle around it. The spirit of Gemini's comparison holds. The exact label might be the planted solution rather than the one-way function.
+**Puzzle builders have a name for the trick:** Gemini compared the replay trick to a one-way function from cryptography. Puzzle builders use a related idea every day called a planted solution: create the answer first and build the puzzle around it. The surprising part: the trick that fools gamers is the same move that makes a Sudoku book possible. The difference is whether anyone admits the answer existed first.
 
-**On bruised pride as the whole cost:** Gemini wrote that nobody gets hurt in the gaming version except people's pride. Pride is one cost. Hours are another. A person who spends thirty hours failing at an impossible course has spent thirty hours that might have gone to sleep or a friend or work. A person who already doubts their own competence might take the failure as proof. Revealing the trick after a while might turn the joke from a trap into a gift.
+**The hidden cost is hours:** pride gets bruised when a player can't copy an impossible course. Hours get spent too. Thirty hours failing at a course that was built backward might have gone to sleep or a friend or work. The weird but fruitful idea: revealing the trick after a while turns a trap into a gift and hands those future hours back to every player who would have kept grinding.
 
 ## The deep dive: everyone places cones on their past:
 

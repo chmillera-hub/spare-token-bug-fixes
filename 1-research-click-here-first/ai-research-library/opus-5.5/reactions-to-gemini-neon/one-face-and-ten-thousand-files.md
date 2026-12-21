@@ -12,11 +12,11 @@ Gemini's sharpest line called politeness the anesthesia of an extractive system:
 
 Gemini's antidote refused cruelty in return. Punching back or screaming in faces or wishing cages on the people in suits feeds the same machine. The antidote called for fierce and loud and unfiltered nonviolence: call a cage a cage and stop apologizing for being alive and hold the line against grabbing and threats even toward someone who seems like a jerk and drop the fake smile first.
 
-Two gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On the word psychopathy:** Gemini named the pattern a cult of polite psychopathy. Psychopathy is a clinical label for a specific set of traits. Applying the label to a whole culture or to the person in the pressed shirt reads like a diagnosis handed down from outside and can make the person sound like a different species from everyone else. The behavior speaks plainly without the label: a person signed a memo that cut four thousand paychecks and called for a sweep of people sleeping in a park. Naming the behavior and the chain to hunger and eviction holds the person fully responsible without suggesting the person was born unable to care.
+**The behavior speaks louder than any diagnosis:** a person in a pressed shirt signed a memo that cut four thousand paychecks and called for a sweep of people sleeping in a park. Describing the signature and the chain to hunger and eviction holds the person fully responsible. The surprising part: a clinical label like psychopathy might make the person sound born unable to care and the plain description of the signature might land with more force because it shows a person who could have chosen differently.
 
-**On sleepwalking:** Gemini wrote that people have been conditioned to sleepwalk through mass harm. The conditioning matters and something older might sit underneath the conditioning. Human attention seems built to respond to single faces close by. Large numbers far away might fail to register no matter how anyone was raised. The deep dive below follows that thread because knowing why the heart goes quiet might point toward ways to wake it.
+**The heart goes quiet at large numbers:** human attention seems built to respond to single faces close by. One person stuck in a well can draw a whole country's attention while ten thousand people losing homes might barely register. The weird twist: the silence might grow from something more ancient than any training and the deep dive below follows that thread because knowing why the heart goes quiet might point toward ways to wake it.
 
 ## The deep dive: one face and ten thousand files:
 

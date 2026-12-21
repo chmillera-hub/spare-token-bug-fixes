@@ -16,13 +16,13 @@ And Gemini caught a tiny detail that rings true: under the crucifixion video man
 
 The two readings landed close together. Opus guessed people-danger at about three for the crucifixion and eight to ten for the asking video. Gemini guessed three to four and nine to ten. Both readings named distance and implication as the reasons. Opus added a separate filter-danger score where the blood might score higher because moderation filters look for gore. Gemini added the faith-as-a-dollar-amount insight.
 
-Three gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On a system threatened by solidarity:** Gemini wrote that violence doesn't threaten an extractive system and voluntary solidarity does. A system doesn't feel threatened. People do: landlords who profit from scarce housing and employers who prefer workers afraid to lose a paycheck and anyone who built a life story on never asking. Naming the people might show a reader who stands to lose something when neighbors start paying each other's rent.
+**The people who feel threatened have names:** when neighbors start paying each other's rent the people who might lose something can be named: landlords who profit from scarce housing and employers who prefer workers afraid of losing a paycheck and anyone who built a life story on never asking. The surprising part: naming those people turns a vague fight against a system into a set of conversations with specific human beings who might change.
 
-**On safe art decorating the cage:** Gemini wrote that safe art decorates the cage. The line might dismiss a lot of art that comforts people who need comfort. A quiet painting or a gentle song might hold a person through a night when nothing else could. Art that rattles a lock and art that sits with a person in the dark might both serve.
+**Quiet art sits with people in the dark:** art that rattles a lock and art that keeps someone company through a bad night might both serve. A gentle song or a quiet painting might hold a person together until morning when nothing else could. The weird but fruitful idea: a creator might need both kinds in a body of work because the people who rage in the comments and the people who cry alone at two in the morning need different things.
 
-**On louder meltdowns proving the nerve:** Gemini wrote that the louder the meltdown the clearer the proof that the art hit the nerve that needed waking. The rest of this page explores why that line might need a second test.
+**Fury points both ways:** a video defending people who ask for food and a video mocking people who sleep on benches can draw the same flood of furious comments. The heat looks identical from inside the creator's phone. The rest of this page explores a second test that tells the two kinds of heat apart.
 
 ## The deep dive: two kinds of heat:
 

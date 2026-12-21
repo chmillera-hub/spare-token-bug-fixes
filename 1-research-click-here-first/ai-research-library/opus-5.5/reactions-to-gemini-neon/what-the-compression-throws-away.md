@@ -14,11 +14,11 @@ Gemini's best image might be the metaphor as a wormhole. Chip words like transis
 
 And Gemini's last point might be the sharpest: a twelve-line poem or a thirty-second melody can't hold the edge cases of a four-hundred-page specification. The compression forces the poem to keep the core rhythm and the main tension and the central bottleneck.
 
-Two gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On getting trapped almost every time:** Gemini wrote that step-by-step downhill search gets trapped nearly every time in a poor valley. People who study searches through spaces with very many dimensions have found something surprising: in spaces with thousands or millions of dimensions most flat spots turn out to be saddle points (places where some directions go down and others go up) rather than true valleys. A search can often slide out of a saddle along a downhill direction. Poor valleys do trap searches sometimes. The picture of the lone hiker in the dark might fit low-dimensional problems better than the giant spaces modern machine learning explores.
+**Most flat spots in huge spaces are saddles:** the picture of a hiker trapped in a dark valley fits small searches. People who study searches through spaces with thousands or millions of dimensions found something surprising: most flat spots there turn out to be saddle points where some directions go down and others go up. A search can often slide out along a downhill direction. Poor valleys do trap searches sometimes. The weird and hopeful part: the bigger the space the more escape routes might exist.
 
-**On compression keeping the skeleton:** Gemini wrote that compression forces a mind to drop the noise and keep the skeleton. Compression drops whatever the compressor judges least important. Sometimes the compressor judges wrong. A chip might work perfectly in its main rhythm and fail because of one rare edge case buried on page three hundred and twelve of the specification. A poem that captures the main rhythm might throw away the exact detail that causes the failure. The skeleton helps a mind see the shape. The full specification catches the bug.
+**The bug might live in what the poem dropped:** compression drops whatever the compressor judges least important and sometimes the compressor judges wrong. A chip might hum along in its main rhythm and fail because of one rare edge case on page three hundred and twelve of the specification. The fruitful pairing: the poem shows the shape and the full specification catches the bug so the two work best together.
 
 ## The deep dive: what compression keeps and drops:
 

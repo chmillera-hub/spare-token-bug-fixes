@@ -19,11 +19,11 @@ Then Gemini matched chip problems to natural twins:
 
 Gemini's closing line might be the cleanest summary of the whole idea: a chip isn't pretending to be an ocean. Both the chip and the ocean are forced to obey the same universe.
 
-Two gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On exact sameness:** Gemini used the word isomorphism and described several pairs as following the exact same laws. An isomorphism in mathematics means a perfect structure-preserving match in both directions. Some of Gemini's pairs fit that strict standard (heat in a chip and heat in rock share the same diffusion equation). Other pairs might be looser analogies that share some structure and differ in important ways. A rule about how blood vessel thickness branches to save energy might inspire chip routing without governing it exactly. Voltage drops on a chip and earthquakes might share a pattern of buildup and release without following identical equations. Calling the looser pairs promising analogies to test (rather than exact matches) might keep readers from assuming a solution transfers without checking.
+**Some matches are exact and some are rhymes:** a few of the chip-and-nature pairs share the very same equation (heat in a chip and heat in rock both follow the diffusion equation). Other pairs rhyme without matching: the way blood vessels branch to save pumping work might inspire chip wiring without governing it. A voltage drop on a chip and an earthquake might share a rhythm of buildup and release without sharing a formula. The fruitful part: exact matches hand over solutions directly and rhymes hand over ideas worth testing so both kinds earn a place.
 
-**On naming reactions and laws after people:** Gemini named a chemical reaction and a branching rule after the people who studied them. The names point readers toward further reading. The ideas themselves might travel further described plainly: a chemical mix that pulses between colors like a heartbeat and a rule that blood vessels branch in thicknesses that minimize the work of pumping.
+**A chemical that beats like a heart:** one famous mix of chemicals pulses back and forth between colors on its own like a heartbeat in a glass dish with no living thing inside it. The weird lesson: rhythm might not need life. Any system with the right feedback might start keeping time and chips and fireflies and hearts and chemicals all find the beat the same way.
 
 ## The deep dive: falling into step:
 

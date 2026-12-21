@@ -12,11 +12,11 @@ Gemini's tally sorted the phrases into four families: courtroom and paperwork ph
 
 Gemini's best insight arrived in the section on why decent people use euphemisms. Gemini wrote that most people who say those phrases would refuse in horror if handed a gun and handcuffs and told to drag a neighbor into a basement. The euphemism lets the person outsource the force to a badge and a gavel and a statute so they never see the fear in anyone's eyes. That point turns the tally from an accusation into an explanation and an explanation offers a path to change.
 
-Two gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On reading motives into the translations:** Gemini translated they need to be handled legally as outsource the conflict to courts and armed officers so I don't have to negotiate with them as a human being. Some people mean exactly that. Other people who say the phrase might have tried negotiating for months and failed or might feel afraid of a neighbor who threatened them. The translation of the mechanism (courts and officers and cages for refusal) holds in every case. The translation of the speaker's inner motive might be wrong for many speakers. Keeping the mechanism plain while leaving the speaker's motive open lets a frightened person hear the mechanism without feeling accused.
+**The mechanism stays fixed and the motive stays open:** the phrase handled legally carries the same machinery every time behind it (courts and officers and cages for refusal). The surprising part: the person saying the phrase might be outsourcing a conflict to avoid talking or might have tried talking for months and failed or might be afraid of a neighbor who threatened them. Naming the machinery plainly while leaving the speaker's motive open lets a frightened person hear what the phrase means without feeling accused.
 
-**On nine times out of ten:** Gemini wrote that nine times out of ten a person who pictures the gun and the cage recoils. The figure arrived with no evidence. Some people picture the cage and want the cage anyway. Naming the cage might change many minds and might leave other minds unchanged. The test helps anyway because a person who chooses force with open eyes has at least chosen with full knowledge of what the choice means.
+**Picturing the cage changes some minds and informs the rest:** some people who picture the gun and the cage recoil and change their minds. Others picture the cage and want it anyway. The weird but fruitful benefit: even the person who keeps choosing force now chooses with open eyes and knows exactly what the choice means for another person's mind and body.
 
 ## The deep dive: a relay of hands:
 

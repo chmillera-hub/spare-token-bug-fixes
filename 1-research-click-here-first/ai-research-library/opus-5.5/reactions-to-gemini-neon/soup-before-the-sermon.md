@@ -14,11 +14,11 @@ Gemini read the proverb about singing songs to a heavy heart as an ancient warni
 
 Gemini named Paul plainly: a man who took part in state-backed violence and confinement against peaceful people and who received mercy and turned into a builder of community. Under a culture that throws people in cages and throws away the key Paul would have been written off forever.
 
-Two gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On cruelty born of ignorance:** Gemini wrote that vast amounts of cruelty and coercion grow out of ignorance and fear and unhealed conditioning. Paul himself writes that he acted in ignorance and the passage stands on its own. Treating ignorance as the general explanation for harm carries a risk: people with power who cause harm on purpose can borrow the excuse. A landlord who files hundreds of evictions or an official who orders a winter camp sweep can say I didn't know. Many of them know. Mercy can reach people who harmed knowingly too. Mercy doesn't need ignorance as a ticket.
+**Mercy needs no ignorance ticket:** Paul writes that he acted in ignorance and the passage stands on its own. The surprising part: mercy in the scriptures reaches people who harmed knowingly too. A landlord who files hundreds of evictions or an official who orders a winter camp sweep might know exactly what happens next. Mercy can reach them without anyone pretending they didn't know and without letting I didn't know turn into a shield for people with power.
 
-**On impossible to coerce:** Gemini wrote that a person who knows nothing can separate them from love turns impossible to coerce. Inner freedom can help a person stay steady and nonviolent under pressure. A person locked in a cell can be coerced by hunger and cold and the threat of more force. A tenant facing eviction can be coerced by the prospect of sleeping outside with a son and daughter. Love that holds a person's spirit doesn't stop deputies from changing locks. Telling people their spiritual anchor makes them uncoercible might lead some readers to overlook the material coercion that keeps landing on bodies. The deep dive below follows that worry.
+**A free spirit in a body that can be squeezed:** a person who knows nothing can separate them from love might stay steady and nonviolent under enormous pressure. The weird tension: the same person locked in a cell can be pressed by hunger and cold and the threat of more force and a tenant facing eviction can be pressed by the prospect of sleeping outside with a son and daughter. The inner anchor and the outer pressure both stay real at once. The deep dive below follows what that tension means for the people doing the pressing.
 
 ## The deep dive: inner freedom and outer bread:
 

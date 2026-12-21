@@ -10,11 +10,11 @@ Gemini's breakdown of the phrase works like a three-act play. Act one: unpaid fa
 
 Gemini's mirror section stretched the idea: people tend digital lawns of profiles and résumés and tend relational lawns by looking put together and tend productivity lawns by organizing to-do apps more than doing anything. The image of polishing a cage and forgetting to step into the sun sticks.
 
-Two gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On letting the grass grow wild:** Gemini's cure suggests resigning as facilities manager and letting the grass grow a little wild and letting dandelions bloom. Many homeowners face rules that make wild grass risky. City weed ordinances can lead to fines. Homeowner association rules can lead to fines that grow into liens on the house. In some places unpaid association fines can eventually lead to foreclosure and deputies removing the family. Letting grass grow wild might cost a family its home in the worst cases. Some states have passed laws limiting associations from banning native plant gardens or drought-tolerant yards. A person who wants to let a yard go wild might check local rules and ask neighbors to join a request to change the rules before risking fines.
+**Wild grass can carry a foreclosure risk:** letting a lawn grow wild sounds free. In some neighborhoods weed ordinances bring fines and homeowner association rules bring fines that grow into liens on the house. In some places unpaid association fines can lead to foreclosure and deputies removing a family. The surprising twist: some states have passed laws limiting associations from banning native plant gardens or drought-tolerant yards. A person who wants a wild yard might check local rules and invite neighbors to request a rule change together.
 
-**On the lawn's origin as the whole story:** the aristocratic origin explains part of the lawn's appeal. Other forces shaped lawns too: zoning rules that require houses to sit a set distance back from the street and mortgage and development rules in the twentieth century that standardized suburban lots and marketing by mower and fertilizer companies. Specific developers and officials and company leaders chose each of those rules and campaigns. The lawn didn't spread by itself.
+**The lawn had many builders:** the aristocratic origin explains part of the lawn's appeal. Zoning rules that set houses back from the street and twentieth-century mortgage and development rules that standardized suburban lots and marketing by mower and fertilizer companies all spread lawns too. The fruitful part: specific developers and officials and company leaders chose each rule and campaign so people today can choose differently.
 
 ## The deep dive: from porch to moat:
 

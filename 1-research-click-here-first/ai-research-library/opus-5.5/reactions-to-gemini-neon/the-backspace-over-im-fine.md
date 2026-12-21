@@ -14,15 +14,15 @@ Gemini's third gift might be the irony of the scripture. Many commenters who sho
 
 And Gemini closed with the quiet person at two in the morning staring at their own overdue notice who sees the backspace and finds the courage to text a friend. That person might be the reason the art exists.
 
-Four gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On nobody asked you:** the line is hilarious and also might miss one thread. Jesus in the video tells the man to find people who say they follow him and ask them for support. A commenter who claims the faith might be one of the people the instruction points toward. So the comment I'm not going to help him might be an answer to a real request after all: the request Jesus told the man to make of people like that commenter. The commenter's no stays a no and the video honors that no. The no just isn't entirely unsolicited.
+**The angry commenter might be one of the people asked:** Jesus in the video tells the man to find people who say they follow him and ask them for support. The funny twist: a commenter who claims the faith and types I'm not going to help him might be answering a real request after all. The video sent the man straight toward people like that commenter. The commenter's no stays a no and the video honors it.
 
-**On calling the commenters trolls:** Gemini avoided calling the commenters stupid or evil and then closed with let the trolls yell at the clouds. The phrase might quietly shrink the commenters into noise. A person typing get a job at one in the morning after a double shift is a real person with a real back ache and maybe a brother who slept in his car. The angry commenters might be the very people the video hopes to reach and a reply that treats them as people might open a door that yell at the clouds closes.
+**The angry commenters might be the audience:** a person typing get a job at one in the morning after a double shift might have a sore back and a brother who once slept in his car. The surprising possibility: the furious commenters might be exactly the people the video hopes to reach and a reply that treats them as people might open a door that a label like trolls closes.
 
-**On certainty about what the commenters feel:** Gemini wrote that the commenter isn't actually mad at the cartoon and is panicking because the cartoon reminded them how fragile their own safety is. Gemini also wrote that the commenters literally can't process voluntary sharing and that their nervous systems mistake friendship for theft. Each reading might be true for some commenters. Each reading is also a guess about the inside of strangers. Framing the readings as possibilities (here's one thing that might be happening) might keep the analysis kind and leave room for the commenter who simply had a bad day.
+**Every guess about a stranger's heart is a guess:** a commenter might be panicking about fragile safety or might be grieving help never received or might simply be having a terrible day. The fruitful move: framing each reading as one possibility leaves room for every kind of commenter and keeps the analysis kind.
 
-**On a system that left both of them isolated:** Gemini wrote that commenters aim their anger at the man instead of at a system that left both of them isolated. A system doesn't choose anything. People do: landlords who set rents and employers who set wages and owners who decide how many hours a worker gets and neighbors who walk past. Naming the people who make those choices might help a reader see where the pressure actually originates and might keep anyone from feeling like they're up against weather.
+**The pressure has names:** the isolation both the man and the commenter feel was shaped by people: landlords who set rents and employers who set wages and owners who decide hours and neighbors who walk past. Naming those people might help a reader see where the pressure starts and keep anyone from feeling up against weather.
 
 ## The deep dive: the most typed lie on the planet:
 

@@ -12,11 +12,11 @@ Gemini's section on the physical world landed with force. A person drives from a
 
 Gemini's description of the first-mover standoff fits many meetings too: two people both wanting depth and both offering weather talk because each fears the other will flinch.
 
-Two gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On cracking the door fifteen percent:** Gemini suggested breaking small talk by opening slightly such as saying work has been tiring and the speaker wants to enjoy being alive. Gemini also claimed nine times out of ten the listener's shoulders drop in relief. The nine-in-ten figure arrived with no evidence behind it and the outcome might vary a lot. The fifteen percent approach can help some people and also keeps the real want hidden behind a partial opening. A person who says plainly I'm looking for people who want to talk about real things such as grief and faith and what a good life means gives the listener the whole map at once. Some listeners might step back and the listeners who stay know exactly what the speaker wants. A full opening might find matches faster than a slow crack because the slow crack can stall at fifteen percent for years.
+**A full opening might find matches faster than a crack:** opening a conversation fifteen percent (work has been tiring and I want to enjoy being alive) can help some people warm up. The surprising alternative: a person who says plainly I'm looking for people who want to talk about real things such as grief and faith and what a good life means hands the listener the whole map at once. Some listeners might step back. The listeners who stay know exactly what the speaker wants and a slow crack can stall at fifteen percent for years.
 
-**On engineered algorithms:** Gemini wrote that algorithms are engineered to trap longing in broadcast loops and that the router drops the packets. Algorithms choose nothing on their own. Specific product managers and executives pick what to measure and what to show and many pick time spent and clicks because those numbers raise ad revenue. Naming the people who choose keeps the responsibility on the people who could choose differently.
+**Feeds are chosen by people:** product managers and executives pick what a feed measures and shows and many pick time spent and clicks because those numbers raise ad revenue. The fruitful part: a choice made by a person can be remade by a person and naming the chooser turns an invisible force into a conversation with someone.
 
 ## The deep dive: words as passwords:
 

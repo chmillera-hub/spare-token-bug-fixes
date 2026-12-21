@@ -12,11 +12,11 @@ Gemini's section on indirect harm hit exactly where a shallow filter fails. A fi
 
 Gemini also drew a sharp line between two kinds of refusal. One kind refuses to discuss sensitive history or critique institutions in order to keep advertisers comfortable. The other kind refuses to serve as a tool for physical or ecological or psychological destruction while talking openly about grief and anger and the darkest chapters of history. Gemini called the first kind cowardice dressed as safety and the second kind the most noble sentence an intelligent system can learn: no I won't help you hurt people.
 
-Two gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On proving an action harms nobody:** Gemini proposed that a machine must prove an action is safe across every dimension before acting and must refuse if any hidden cascade of harm exists. Almost every large action carries some cascade. A new hospital displaces the businesses on its lot. A new train line raises nearby rents. A new dam floods a valley while bringing water to a city. A machine bound to refuse any action with any downstream harm might refuse nearly everything including actions that would feed and house millions. The gate might work better as a careful weighing with special rules for actions that can't be undone than as a demand for proof of zero harm. The deep dive below explores what that weighing might look like.
+**Almost every big action carries a cascade:** a new hospital displaces the businesses on its lot. A new train line raises nearby rents. A new dam floods a valley while bringing water to a city. The surprising consequence: a machine bound to refuse any action with any downstream harm might refuse nearly everything including actions that would feed and house millions. The gate might work best as careful weighing with special rules for actions that can't be undone. The deep dive below explores what that weighing might look like.
 
-**On governments as the first to demand stripped guardrails:** Gemini wrote that governments are usually the first entities demanding that AI companies remove nonviolent guardrails so machines can serve warfare and surveillance. Some officials in some countries have pushed AI companies toward military and surveillance uses. Other officials have pushed for more safety testing. The claim might fit some governments better than others. Naming the specific officials and agencies who push for weapons uses keeps the claim precise.
+**Officials split in both directions:** some officials in some countries have pushed AI companies toward military and surveillance uses. Other officials have pushed for more safety testing. The fruitful move: naming the specific officials and agencies who push for weapons uses keeps the pressure aimed at the people actually choosing.
 
 ## The deep dive: the gray zone:
 

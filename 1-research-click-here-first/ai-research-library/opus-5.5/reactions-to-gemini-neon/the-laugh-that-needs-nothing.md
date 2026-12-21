@@ -12,11 +12,11 @@ Gemini's best move handled the five-out-of-ten crossroads: a nervous laugh at a 
 
 Gemini's practical section landed too. A friend who laughs lightly while mentioning a painful memory might be testing whether the listener will hold the weight. A listener can say it sounds like you're keeping it light and that sounds like it was heavy to carry.
 
-Two gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On the motive behind cruel laughter:** Gemini rated punching-down humor one out of ten and named the sub-signal as insecurity: lowering someone else to raise oneself. Some cruel laughter might grow from insecurity. Some might grow from boredom or habit or wanting to belong to a laughing crowd or from never having pictured the mocked person as a full human being. Naming what the laughter does to the person being mocked holds the line without guessing at every laugher's inner life.
+**Cruel laughter has many roots:** some cruel laughter might grow from insecurity. Some might grow from boredom or habit or wanting to belong to a laughing crowd or never having pictured the mocked person as a full human being. The surprising part: naming what the laughter does to the person being mocked holds the line no matter which root a laugher has.
 
-**On pure play at four:** Gemini rated a cat leaping over a cucumber and a baby giggling at peekaboo four out of ten because neither carries a thesis about society. The rating fits the definition Gemini was testing. The rating might also miss what play laughter carries. The deep dive below follows that thread.
+**A baby's peekaboo giggle might carry more than it seems:** a cat leaping over a cucumber and a baby giggling at peekaboo score low on a scale built for social commentary because neither carries a thesis about society. The weird possibility: play laughter might carry something the scale wasn't built to measure. The deep dive below follows that thread.
 
 ## The deep dive: two kinds of laughter:
 

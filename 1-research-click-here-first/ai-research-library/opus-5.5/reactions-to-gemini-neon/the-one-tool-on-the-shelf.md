@@ -12,11 +12,11 @@ Gemini named two floors beneath every polite consequence. The first floor is han
 
 Gemini's clarity questions work well because they stay calm. When someone says just fine them heavily Gemini suggests asking what happens if they can't pay and whether losing an apartment or groceries is an outcome the speaker accepts and whether officers should show up if the person keeps refusing. The questions invite the speaker to look rather than accusing the speaker of anything.
 
-Two gentle push-backs follow.
+## Surprising and weird but fruitful finds:
 
-**On platforms and advertisers as actors:** Gemini wrote that platforms are designed to keep advertisers comfortable and that advertisers don't mind posts advocating ruin. Platforms are run by specific leaders who choose filter settings and advertisers are specific brand managers who choose word lists. Some of those people might mind deeply and might not know how their lists play out. Naming the people who choose keeps the door open for those people to choose differently.
+**Word filters have authors:** platform leaders choose filter settings and brand managers at advertisers choose which words to block. The surprising part: some of those people might mind deeply that a filter punishes plain talk about force and might never have seen how their lists play out. A person who writes to a specific brand manager might reach someone who changes the list by Monday.
 
-**On walking away from the person who says yes:** Gemini wrote that a person who looks at the cage and says yes gives the listener full clarity and that the listener can set a boundary and walk away. A listener holds the right at every moment to walk away because the listener's time and energy belong to the listener. The person who says yes might also be the person with the most to reveal. A yes after seeing the cage might signal fear or exhaustion or a past harm or a belief that the cage is the single tool that exists. A listener with bandwidth might find the most important part of the conversation lies right after the yes.
+**The richest part of a conversation might sit right after a yes:** a listener can walk away at any moment because the listener's time belongs to the listener. The weird twist: a person who looks at the cage and says yes might have the most to reveal. A yes like that might signal fear or a past harm or a belief that the cage is the single tool that exists. A listener with bandwidth might find the conversation just getting started.
 
 ## The deep dive: why someone says yes to the cage:
 
