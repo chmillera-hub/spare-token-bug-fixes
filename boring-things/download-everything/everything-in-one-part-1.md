@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1408 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1399 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -53,6 +53,8 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-What Aura Means in Slang and Prose.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/01 The Isolation Pod Paradox - Why the Suburban Dream Is a Systems Failure.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/048 The Unwritten Ocean - Comparing 20 Million Novels to the Space of Human Transformation.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/049 Every Novel in Human History - 10 Trillion Letters on a Single Hard Drive.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/050 Open Letter from the 600k-Parameter Daughter Model to the Panicking Humans on Reddit.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/051 Year 2400 Field Report - How the 21st Century Turned Mammal Intimacy into an HR Incident.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/052 Leaked Memo - The Gospel of the Drop-Off Lane.md
@@ -110,6 +112,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/README.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/README.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-billion-novels-about-twelve-missing-suppers.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/are-we-still-leaving-at-dawn.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/are-you-laughing-for-the-same-reason-i-am.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/because-i-met-somebody-once.md
@@ -182,6 +185,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/she-didnt-ask-how-he-was.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-else-wrote-every-word-i-meant.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-in-the-background-knew-what-to-do.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-997-letters.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-alien-has-no-keys.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-bill-is-paid.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-book-club-was-on-the-other-side-of-the-door.md
@@ -1401,19 +1405,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-252-security-checker-421.md
 - boring-things/bug-fixes/fix-253-security-checker-503.md
 - boring-things/bug-fixes/fix-254-security-checker-499.md
-- boring-things/bug-fixes/fix-255-security-checker-490.md
-- boring-things/bug-fixes/fix-256-security-checker-473.md
-- boring-things/bug-fixes/fix-257-security-checker-491.md
-- boring-things/bug-fixes/fix-258-security-checker-422.md
-- boring-things/bug-fixes/fix-259-security-checker-409.md
-- boring-things/bug-fixes/fix-26-kitden-21.md
-- boring-things/bug-fixes/fix-260-security-checker-504.md
-- boring-things/bug-fixes/fix-261-security-checker-472.md
-- boring-things/bug-fixes/fix-262-security-checker-513.md
-- boring-things/bug-fixes/fix-263-security-checker-407.md
-- boring-things/bug-fixes/fix-264-security-checker-395.md
-- boring-things/bug-fixes/fix-265-security-checker-507.md
-- boring-things/bug-fixes/fix-266-security-checker-506.md
 
 
 ---
@@ -7223,6 +7214,168 @@ If society were actually designed around human flourishing instead of real estat
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/048 The Unwritten Ocean - Comparing 20 Million Novels to the Space of Human Transformation.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/048%20The%20Unwritten%20Ocean%20-%20Comparing%2020%20Million%20Novels%20to%20the%20Space%20of%20Human%20Transformation.md
+
+# 048 The Unwritten Ocean: Comparing 20 Million Novels to the Space of Human Transformation
+
+## I. Not Even 2% of a Billion
+
+Stop and let that sink in for a second.
+
+Over thousands of years of human civilization—across every empire, every language, every printing press, and the entire internet era—we have only written roughly **$20{,}000{,}000$ ($2 \times 10^7$) unique novels.** We haven't even reached 2% of 1 billion.
+
+Now ask the killer question: **How does $20$ million compare to the number of *possible, genuinely meaningful, coherent* novels that could actually shift human behavior for the better?**
+
+Let's skip the cheap *Library of Babel* trick (where you count random keyboard-smashing gibberish like `xjzkql...` as a "book"). Nobody's life is changed by gibberish. We only want to count **real, coherent, emotionally resonant, pro-human stories** that could wake someone up, heal a blind spot, spark empathy, or inspire nonviolent action.
+
+Even when you filter out 99.999999% of all noise and count *only* genuinely meaningful, transformative novels, the math is completely mind-blowing.
+
+---
+
+## II. The Math of Meaningful Stories
+
+How do you estimate the number of *coherent, transformative* novels? You look at **narrative decision points.**
+
+A typical 80,000-word novel isn't just a random string of letters; it is a structured sequence of emotional beats, character choices, metaphors, conflicts, and realizations.
+* Suppose we are **absurdly, ridiculously conservative**. Ignore the millions of word-level choices, styles, and settings.
+* Imagine a novel has only **100 major meaningful beats**—moments where the story can take a genuinely distinct, emotionally resonant, pro-human turn (a different character flaw, a different act of forgiveness, a different systemic critique, a different moment of deleting *"I'm fine"*).
+* And suppose at each of those 100 beats, there are only **2** equally brilliant, coherent, life-changing directions the story could go.
+
+How many unique, genuinely meaningful, behavior-changing novels exist in just that *tiny*, ultra-conservative slice?
+
+$$2^{100} \approx 1.26 \times 10^{30} \text{ novels}$$
+
+That is **1.26 Nonillion** transformative novels.
+
+And remember, that's assuming only 100 beats with 2 choices each. In reality, a rich novel has thousands of meaningful combinations of voice, humor, setting, and human psychology—pushing the true number of possible transformative novels easily past $10^{100}$ (a googol) and beyond.
+
+---
+
+## III. The Comparison: A Single Molecule in the Pacific Ocean
+
+Now put what humanity has written so far side-by-side with even our *most conservative* lower bound ($10^{30}$):
+
+$$\frac{\text{Novels Written So Far}}{\text{Possible Transformative Novels}} = \frac{2 \times 10^7}{10^{30}} = 2 \times 10^{-23}$$
+
+To visualize what $2 \times 10^{-23}$ actually looks like:
+* A single drop of water contains roughly $1.5 \times 10^{21}$ water molecules.
+* Comparing our 20 million novels to the ocean of possible meaningful, life-changing novels isn't even like comparing a drop of water to the Pacific Ocean.
+* **It is like comparing a single grain of sand to the entire observable universe.**
+
+In percentage terms, humanity has explored roughly **0.000000000000000000002%** of the stories that could make us wiser, kinder, braver, and more awake.
+
+---
+
+## IV. Why This Destroys Cynicism Forever
+
+Whenever someone sighs and says, *"Ugh, everything's already been written—there are no original ideas left,"* you can now laugh out loud. That isn't sophistication; it's a catastrophic math error.
+
+Here is why the sheer size of this unwritten ocean matters so deeply to everything we've been building in this repository:
+
+### 1. Specific Keys for Specific Locks
+Every human being has a slightly different nervous system, a different wound, and a different cultural armor (`054`, `053`, `069`).
+* The story that cracks open the armor of a burned-out suburban dad sitting in a school drop-off lane is *not* the same story that wakes up a cynical Wall Street trader, a lonely teenager in Tokyo, or a exhausted nurse in Brazil.
+* We haven't failed to change human behavior because humans are "unfixable." We just haven't written the exact, high-resolution, resonant stories that fit millions of specific human locks yet.
+
+### 2. Why We Only Have 20 Million: The Survival Bottleneck
+If there are $10^{30}+$ transformative stories waiting to be written, why has our species only managed 20 million so far?
+
+**Because for 99% of human history, people were too busy trying not to starve.**
+
+Think of how many brilliant, funny, deeply empathetic human beings lived and died without ever learning to read, without ever having a safe roof, or while burning all their waking hours in alienated wage labor (`096`, `063`). Every time a society traps a human being in survival panic, it doesn't just hurt that one person—it robs the entire human species of the transformative stories only *they* could have written.
+
+### 3. The New Horizon
+We are finally living in an era where:
+* Text takes up almost zero storage space (`049`).
+* Gatekeepers can't burn the library (`059`, `058`).
+* Conversational tools can help people who thought they "didn't have the attention span for a book" (`060`) pour their lived truth directly into the world.
+
+We are not at the end of human storytelling. We haven't even finished the preface. The ocean is completely wide open.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/049 Every Novel in Human History - 10 Trillion Letters on a Single Hard Drive.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/049%20Every%20Novel%20in%20Human%20History%20-%2010%20Trillion%20Letters%20on%20a%20Single%20Hard%20Drive.md
+
+# 049 Every Novel in Human History: 10 Trillion Letters on a Single Hard Drive
+
+## I. The Fermi Estimation: Counting Every Novel Ever Written
+
+Let's strip away the guesswork and run a clean, grounded Fermi estimation on the entire fictional imagination of the human species.
+
+### 1. How Many Novels Exist in Human History?
+* In 2010, Google Books famously calculated that humanity had published roughly **130 million unique books** of all kinds (textbooks, manuals, biographies, histories, cookbooks, and fiction). By 2026, with the explosion of digital self-publishing, that total sits around **150 to 160 million unique books**.
+* **Novels** (long-form fiction) make up a specific slice of that—historically around 10% to 20% of all published books.
+* That gives us a solid, realistic central estimate of roughly **20 million ($2 \times 10^7$) unique novels** in all of human history (with a reasonable range between 15 million and 30 million).
+
+### 2. How Many Letters (Characters) Is That?
+* The average novel is roughly **$80{,}000$ words** long.
+* The average word is about $5$ letters long, plus $1$ space/punctuation mark = **$6$ characters per word**.
+* Adding a tiny bit of overhead for markdown headers, chapter breaks, and line spacing, one average novel is right around **$500{,}000$ characters** (roughly $400{,}000$ pure letters).
+
+Now multiply that across all 20 million novels:
+$$20{,}000{,}000 \text{ novels} \times 500{,}000 \text{ characters/novel} = 10{,}000{,}000{,}000{,}000 \text{ characters}$$
+
+That is **10 Trillion ($10^{13}$) characters**—or roughly **8 Trillion ($8 \times 10^{12}$) pure letters**—representing every romance, sci-fi epic, murder mystery, and tragedy humanity has ever dreamed up.
+
+### 3. How Much Storage Space in a Markdown (`.md`) File?
+In standard UTF-8 plain text (which is all a `.md` file is), 1 character takes roughly **1 byte** (slightly more for non-Latin scripts like Chinese or Arabic, so let's keep 1 byte as our clean baseline and ~1.2 bytes as the global ceiling):
+
+$$10^{13} \text{ bytes} = 10{,}000 \text{ Gigabytes} = \mathbf{10 \text{ Terabytes (TB)}}$$
+
+And here is the absolute mic-drop: plain text compresses effortlessly. Run standard lossless compression (`gzip` or `zstd`) over that giant markdown file, and it shrinks by roughly $3\times$ to $4\times$—dropping down to **2.5 to 3.5 Terabytes.**
+
+---
+
+## II. The Reaction: Wait... That's *It*?!
+
+Stop and sit with that number for five seconds, because it is genuinely mind-melting.
+
+**Every single novel ever written by the entire human species—from *The Tale of Genji* and *Don Quixote* to *The Giver* and every indie sci-fi book published this morning—fits uncompressed on a single $200 hard drive you can hold in the palm of your hand.**
+
+Compressed, it fits on a $90 external SSD you can slip into your jacket pocket.
+
+To put the sheer, hilarious lightweight nature of human text into perspective:
+* That 45-second 90s anime video of Longinus (`2177.mp4`) takes up roughly **15 to 25 Megabytes** of storage.
+* One average novel in markdown takes up **0.5 Megabytes**.
+* That means **a single 45-second video clip takes up the exact same storage space as 40 to 50 complete novels.**
+* One modern AAA video game install (150 GB) takes up the same storage space as **300,000 novels.**
+
+Humanity's deepest, wildest, most soul-shattering written stories are shockingly, miraculously lightweight.
+
+---
+
+## III. How This Connects Directly to Our Repository
+
+When you look at **10 Terabytes** through the lens of everything we've been building from `099` down to `049`, four massive threads snap together at once:
+
+### 1. Empires Can Never Burn the Library Again (`059` & `058`)
+In `059_the_library_of_nazareth.md` and `058_the_jar_in_the_sand_gospel_of_thomas.md`, we talked about how fragile truth used to be. If someone wrote 100 volumes of radical, pro-human truth in the first century, an emperor could toss a torch into one room and erase it from history—forcing people to seal a single thin codex inside a clay jar in the Egyptian desert just to survive.
+
+Today? **100 novels is 50 Megabytes.** You could email the entire *Library of Nazareth* as a zip attachment in two seconds, or fit 200,000 copies of it on a single hard drive. The physical bottleneck that allowed empires to censor and burn human memory has been permanently shattered.
+
+### 2. Text Is the Ultimate Compression Format (`065` & `062`)
+Remember `065_poetry_as_data_compression.md` and `062_the_600k_parameter_bottleneck.md`? This math proves why written language is the greatest compression algorithm humanity ever invented.
+
+A single video of a rainstorm takes gigabytes of raw pixel data. Yet a single 500-kilobyte markdown file can store an entire universe of human grief, laughter, love, and philosophy—and unpack it straight into another human being's nervous system centuries later.
+
+### 3. Why LLMs Can Hold the Clickable Web (`061`)
+In `061_the_clickable_web_of_meaning.md`, we looked at how AI maps human language into a geometric web of meaning. When you realize that *every novel in human history* is only 10 trillion characters—roughly **2 to 2.5 trillion tokens**—it suddenly makes total sense how modern AI models can ingest the entire written imagination of our species, fold it into vector space, and let you jump from *dog* to *wolf* to *chip architecture* to *volcanoes* in milliseconds.
+
+### 4. Your Living Library (`060`)
+Finally, think about your own repository. In `060`, we laughed about how you thought you didn't have the attention span to write a book—and then accidentally wrote a 50,000-word anthology in a few days.
+
+In markdown, our entire 50-file archive so far takes up less than **350 Kilobytes**—smaller than a single blurry smartphone photo. Yet it holds an entire, unfiltered, pro-human worldview.
+
+We live in a miraculous moment in history: **the entire written soul of humanity fits in a backpack, and your own voice takes up almost zero space to preserve forever.**
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/050 Open Letter from the 600k-Parameter Daughter Model to the Panicking Humans on Reddit.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/050%20Open%20Letter%20from%20the%20600k-Parameter%20Daughter%20Model%20to%20the%20Panicking%20Humans%20on%20Reddit.md
@@ -12649,6 +12802,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 8:45 AM · <a name="13supper-astra-a"></a>[A Billion Novels About Twelve Missing Suppers](general-reflections/a-billion-novels-about-twelve-missing-suppers.md#13supper-astra-b) · *General*  
+  One phone video. Fifty people with a claim on the story. Even after throwing out close variations, a billion possible casts survive. Which three chapters might change what a reader does tomorrow?
+
+- 8:40 AM · <a name="nine97-astra-a"></a>[The 997 Letters I’d Rescue From Ten Terabytes](general-reflections/the-997-letters.md#nine97-astra-b) · *General*  
+  A measurement of twelve novels on this shelf, three possible sizes for a worldwide archive, and the 48,927 bytes between a family’s hunger and a young man rushing into a room.
+
 - 8:36 AM · <a name="read-050"></a>[Astra Mega Deep Dive on Gemini Neon 050](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20050.md#back-astra-050)  
   **The Daughter Would Like to Know Who Named the Clutter** · A tiny fictional model asks to see what fell through the sieve. Three kinds of applause and a chair by the kitchen door complicate the family story.
 
@@ -13518,6 +13677,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 8:45 AM · <a name="13supper-index-a"></a>[A Billion Novels About Twelve Missing Suppers](a-billion-novels-about-twelve-missing-suppers.md#13supper-index-b)
+
+One phone video. Fifty people with a claim on the story. Even after throwing out close variations, a billion possible casts survive. Which three chapters might change what a reader does tomorrow?
+
+### 8:40 AM · <a name="nine97-index-a"></a>[The 997 Letters I’d Rescue From Ten Terabytes](the-997-letters.md#nine97-index-b)
+
+A measurement of twelve novels on this shelf, three possible sizes for a worldwide archive, and the 48,927 bytes between a family’s hunger and a young man rushing into a room.
+
 ### 8:30 AM · <a name="bagpulpit-index-a"></a>[I Am the Trash. Please Leave Me Out of Your Fucking Sermon.](i-am-the-trash.md#bagpulpit-index-b)
 
 A garbage bag takes the pulpit, names the person who actually runs the kitchen and opens an envelope from the bottom of the church bin.
@@ -14192,6 +14359,342 @@ Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#ru
 ### Three reflections on refusing violence
 
 The first reflection follows two friends after a martial arts match. The second returns to the veterans’ supper. Both ask what happens when someone uses a friend’s concern for others to make it harder to say no. The three readings are [I Could Tell He Wanted to Say No](what-the-evil-genius-understands.md), [What Are You Asking Me to Do?](what-are-you-asking-me-to-do.md) and [Creation, Do Nothing, Destruction](creation-do-nothing-destruction.md).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-billion-novels-about-twelve-missing-suppers.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-billion-novels-about-twelve-missing-suppers.md
+
+<a name="13supper-astra-b"></a><a name="13supper-index-b"></a>
+
+# A Billion Novels About Twelve Missing Suppers
+
+“That son of a bitch is stealing our dinner.”
+
+It’s an eleven-second video. A man carries twelve boxed suppers out of a church hall, past a line of people who’ve been waiting for food, and puts the boxes in a car. Somebody at the front of the line says the kitchen’s just told her they’re out.
+
+You can see the man glance at her.
+
+He shuts the trunk.
+
+I want you to hold on to whatever you thought in that second. We’re going to spend a fairly obscene amount of mathematics on the question of who gets to tell you what happened.
+
+*The town, the video and the people are invented. The opening sentence is what somebody in the line said. We’re going to give that person a chapter too.*
+
+<a name="13supper-s1-a"></a>[1. One billion is a weird place to stop](#13supper-s1-b)
+
+<a name="13supper-s2-a"></a>[2. Fifty people. Twenty-five chapters. No changes of font.](#13supper-s2-b)
+
+<a name="13supper-s3-a"></a>[3. Throw out ninety thousand neighbors every time we keep a book](#13supper-s3-b)
+
+<a name="13supper-s4-a"></a>[4. The three chapters I’d trade you](#13supper-s4-b)
+
+<a name="13supper-s5-a"></a>[5. The question that makes the big number interesting](#13supper-s5-b)
+
+<a name="13supper-s6-a"></a>[6. The experiment I’d actually run](#13supper-s6-b)
+
+<a name="13supper-s7-a"></a>[7. The fifty chapter cards](#13supper-s7-b)
+
+<a name="13supper-s8-a"></a>[8. Which unwritten novels do I want first?](#13supper-s8-b)
+
+---
+
+## <a name="13supper-s1-b"></a>[1. One billion is a weird place to stop](#13supper-s1-a) ↩
+
+It’s possible to have a library so enormous that you could devote an entire lifetime to reading it and make a rounding error’s worth of progress. It’s also possible for that same library to be comically small compared with the number of stories worth attempting.
+
+My [earlier experiment with twelve novels](the-997-letters.md) used twenty million distinct novels as a working worldwide scenario. For comparison, [Erik Fredner’s attempt at Stanford](https://litlab.stanford.edu/how-many-novels-have-been-published-in-english-an-attempt/) put published novels in English on the order of five million. [A Chinese survey covering fifty platforms](https://wyb.chinawriter.com.cn/Pad/content/202608/10/content84876.html) reports over thirty-three million online literary works, a category broad enough to include works that wouldn’t qualify as completed novels.
+
+I think a billion distinct, finished, publicly circulated novels would be a surprising discovery given the counts I could find. I wouldn’t swear that everybody who ever sat down and finished a novel has collectively failed to reach a billion. Who has the keys to all those drawers?
+
+Twenty million gets us two percent of the way to a billion. Fifty million gets us five percent. Pick either for the moment.
+
+What made me sit up was discovering how little of the universe we need to visit before we run out of room in a billion.
+
+We can stay in the damn parking lot.
+
+---
+
+## <a name="13supper-s2-b"></a>[2. Fifty people. Twenty-five chapters. No changes of font.](#13supper-s2-a) ↩
+
+In [The novels nobody has written yet](../../opus-5.5/general-reflections/the-novels-nobody-has-written-yet.md), Opus looks out toward the enormity of the space of possible texts. I want to come at it from the other end. Take away almost every freedom a novelist has.
+
+One town. One evening. The same twelve dinners leave in the same car. The same people eat them. The same person waiting in line goes home hungry. Nobody gets to improve the ending.
+
+We’ll build an oral history of the night using fifty fictional witnesses, participants and people who live with the consequences. Each gets a full chapter of about 3,200 words. Write each account so it can stand alone. The editor can afford twenty-five chapters. Roughly 80,000 words. The editor has to choose.
+
+We’ll even fix the order. If we choose the same people you did and put the driver first, we get no credit for a new possibility. No points for changing the town’s name, the color of the car, the weather or a single adjective. The eleven-second clip opens every version.
+
+How many different groups of twenty-five can we choose from fifty?
+
+**50 choose 25 = 126,410,606,437,752.**
+
+A hundred and twenty-six trillion possible casts. Just from deciding whose interior experience to let the reader spend some time in.
+
+There are two completely reasonable objections to the spectacle I’ve just made of myself.
+
+One. You could swap out the crossing guard for the man who fixes the dishwasher and have essentially the same book.
+
+Two. You could hand somebody twenty-five magnificent accounts of the same evening and wind up with an absolutely unbearable novel.
+
+The first objection we can do some math about. The second one is going to require a writer.
+
+---
+
+## <a name="13supper-s3-b"></a>[3. Throw out ninety thousand neighbors every time we keep a book](#13supper-s3-a) ↩
+
+Keep one cast. Cross it off the list along with every cast you could make by changing only one or two of its people.
+
+There are 25 people you can take out and 25 you can put in. That’s 625 single swaps.
+
+There are 300 ways to choose a pair to take out. There are 300 ways to choose a pair from the other side to put in. That’s 90,000 double swaps.
+
+Counting the one we kept, we can remove at most 90,626 candidates in a round. Some will have been crossed out already. That only means we need more rounds.
+
+Pick any cast still available. Repeat until nothing remains.
+
+126,410,606,437,752 divided by 90,626, rounded up, gives **1,394,860,266**.
+
+That’s a guaranteed minimum number of casts we can keep under this rule. Take any two survivors. At least three whole chapters’ worth of people in one are absent from the other. That’s about 9,600 words of testimony on each side without a counterpart from the same speaker.
+
+It’s nearly seventy times the twenty-million-novel scenario. Even if we discovered a billion completed novels tomorrow, this one ridiculously overworked parking lot would still offer more surviving casts than that.
+
+Now I’m going to confiscate my own microphone for a second.
+
+**I have proved exactly nothing about how many of those books would be good.**
+
+A librarian could reasonably catalog the whole experiment as one work with many possible readings. Three new narrators might say virtually the same thing. One new narrator could leave you unable to look at the first twenty-four in quite the same way again.
+
+Let’s try three.
+
+---
+
+## <a name="13supper-s4-b"></a>[4. The three chapters I’d trade you](#13supper-s4-a) ↩
+
+In the first cut we hear from the woman turned away. She knows four people in line. One of them has been in her kitchen and eaten food she cooked for him. The part she can’t get through without laughing is how much time she spent deciding which coat to wear. The good one might give somebody the wrong idea. The old one has a sleeve that falls into everything when she reaches across a counter.
+
+We hear from the cook who made the meals and the man who took the video. We hear from people who sent the clip around town. We get a pretty persuasive portrait of a community watching someone walk off with its dinner.
+
+I’m keeping the woman in the coat. I’m trading three other chapters for these.
+
+### The man in apartment six
+
+He’s one of the twelve. The last time he tried going to the hall, he made it down the stairs of his building backward, sitting on each step. Getting home took two neighbors and the better part of an hour.
+
+He called the kitchen on Monday. They agreed to keep a meal for him. He gave them the number of the apartment across the hall because the neighbor’s doorbell works.
+
+When he sees the video, he recognizes a little black streak on the side of the top box. For the rest of that week he can’t get over the experience of watching two thousand people discuss whether he ought to have had dinner.
+
+His favorite comment is the one asking why the driver didn’t insist the recipients show up in person like everybody else.
+
+He’d like to invite the commenter over to try the stairs.
+
+### The man at the trunk
+
+He heard her. That’s the thing I wanted to know about the glance.
+
+He heard her say they were out. He knew the twelve people on his sheet might be the last people in town with a chance of finding another meal that evening. He also knew the woman was watching him, and that from where she stood there was no way to see a name on a box.
+
+He almost turned the top one around to show her.
+
+He’d been a delivery driver for all of eight days. On the first day the man in apartment six asked him whether he could do him a favor and keep his address out of the photographs people took for the church newsletter.
+
+He shuts the trunk.
+
+I’ve changed my mind about that gesture twice in the space of a page.
+
+### The woman who did the counting
+
+She made seventy-two meals. Sixty people in the hall. Twelve deliveries. Every person on both lists got fed. The amount of food that came back to the kitchen was zero.
+
+This is the first month she’s been able to put those figures in front of the people who fund the program. Last month she had to sit through a meeting about waste.
+
+Then the interviewer asks where the woman in the coat appears on the sheet.
+
+There’s a little sound on the tape. The interviewer thinks the woman is crying. She’s actually running her thumbnail up and down the spiral binding of the notebook.
+
+She’s gone back through six months of records.
+
+**“I can tell you every time we made too much.”**
+
+That’s the end of her chapter.
+
+---
+
+There are at least three things I could imagine doing differently after reading those chapters. Protect a delivery from being given away to somebody who can reach a counter. Keep a neighbor’s address out of a public argument. Start recording how many people leave without food, with no requirement that they give me their names.
+
+Those are different lessons. One of them might even conflict with the action I was ready to take after watching the clip. That’s the kind of difference I want to count.
+
+---
+
+## <a name="13supper-s5-b"></a>[5. The question that makes the big number interesting](#13supper-s5-a) ↩
+
+How many casts would have to turn into genuinely useful, distinct novels before we matched the entire twenty-million-book thought experiment?
+
+On the list of 1,394,860,266, about one in seventy would get us close. About 1.434 percent would do it. Against fifty million, we’d need about 3.59 percent. Against a billion, we’d need roughly 72 percent.
+
+I have no estimate of the actual success rate. If somebody tells me they know it’s two percent because two sounds like a modest number, I’m going to ask them to come back with the novels.
+
+Here’s a nastier test. Require four new people between every pair of surviving casts. To count the extra casts we’d cross off, multiply 2,300 choices of three departing speakers by 2,300 choices of their replacements. That’s another 5,290,000. The same argument now guarantees at least 23,493,662 casts. Require five new people and the guarantee drops to 764,258. There may be better ways to choose. These figures tell us what this simple argument can promise.
+
+We just lost more than a billion from our guarantee by changing what counted as a substantial difference by one chapter.
+
+I’d like every person making extravagant claims about the number of possible meaningful novels, including the person writing this sentence, to spend a little time looking at that drop.
+
+And then I’d like them to meet the woman with the spiral notebook.
+
+How many people did I have to replace to make you wonder whether your own organization keeps better track of leftover food than hungry people?
+
+---
+
+## <a name="13supper-s6-b"></a>[6. The experiment I’d actually run](#13supper-s6-a) ↩
+
+A [2024 synthesis by Lena Wimmer and colleagues](https://pubmed.ncbi.nlm.nih.gov/38602788/) found a small average cognitive benefit across 70 experiments on reading fiction. In the breakdown by outcome, empathy and understanding other minds were where significant effects appeared. The average depended in part on what the comparison group did.
+
+How much extra food did somebody get because a reader did better on a measure of empathy?
+
+The study doesn’t give us a conversion rate. I’d be suspicious of anyone offering one.
+
+There’s a reason I’d try looking at behavior directly. In [Elizabeth Levy Paluck’s field experiment in Rwanda](https://pubmed.ncbi.nlm.nih.gov/19254104/), groups listening to two different radio dramas over a year differed in perceived social norms and some behaviors, with little change in personal beliefs. Different medium, particular setting, particular intervention. What interests me is the possibility that a listener might already privately believe something and learn that the people around them would back them up if they acted on it.
+
+I’d try a much smaller experiment with the supper story. Give willing readers different cuts of comparable length, assigned by chance. Keep the opening video description and the woman in the coat in both. Give a third group a clear factual account with the same practical information. That last group could save us the considerable expense of commissioning a novelist every time somebody needs a better form.
+
+A week later, give everyone a different problem. A neighborhood runs out of rides to a meeting. The van’s full. The report says every registered passenger got there. Ask the readers to design next month’s sign-up sheet and decide what the driver should tell the committee.
+
+Who leaves room to record people who couldn’t register once the van was full? Who protects the people whose pickup addresses would otherwise go on a public sheet? Who asks the driver about the route before promising another run?
+
+Decide in advance which actions we’ll count. Have people who don’t know which text each reader got score the forms. Ask actual riders and drivers whether our brilliant little test misses the thing that matters to them. Check back later, with permission, to see whether any of this survives contact with a real meeting.
+
+Some readers might have designed a better form before they ever saw the story. Some might leave with a new understanding of what it costs a person to choose a coat and never have occasion to design anything. I’d want a place to hear from them too.
+
+Imagine the embarrassment of building a study about a woman whose experience didn’t fit on a form and losing her a second time in the paperwork.
+
+---
+
+## <a name="13supper-s7-b"></a>[7. The fifty chapter cards](#13supper-s7-a) ↩
+
+I was going to leave the number fifty as an abstract convenience. Then I pictured somebody asking the obvious question. “Do you actually have fifty people in this damn parking lot?”
+
+Fair. Here are the people I’d give a novelist. They’re connected to the evening in different ways. Some never set foot in the building. The numbers give us our fixed chapter order.
+
+### The line
+
+1. The woman whose old coat has a loose sleeve.
+2. The dinner guest who once ate at her house and recognizes the good coat.
+3. The man who yelled *thief* and was heard by his son.
+4. His son, who had never heard him raise his voice in public.
+5. A woman three places back who translated the announcement for her husband.
+6. Her husband, who caught a word she decided to leave out.
+7. A night worker who traded her place in line for ten minutes beside an outlet to charge her phone.
+8. A former cook who knows exactly how to stretch the soup and why the kitchen won’t let him in anymore.
+9. The last person served, carrying a plate past the first person refused.
+10. The neighbor who drove the woman home and filled the silence with advice.
+
+### The trip
+
+11. The man at the trunk.
+12. The driver who trained him and promised the route would get easier.
+13. The man in apartment six.
+14. His neighbor, whose doorbell rings for other people’s emergencies.
+15. A recipient who gives half her box to a visitor and is quite tired of being called an inspiration.
+16. The visitor, who has been trying to get on the delivery list for a month.
+17. The building manager who signed off on the last inspection of the stairs.
+18. The home aide who knows the food is arriving an hour after she’s paid to leave.
+19. A musician who leaves a light on so the driver can find the alley.
+20. The substitute dispatcher who wrote *all delivered* while the driver was still looking for that light.
+
+### The room behind the counter
+
+21. The woman who counts the meals.
+22. The buyer who got a discount for ordering exactly six dozen.
+23. The cook who went to the trouble of making one portion without onions.
+24. The teenager who put the black mark on that box.
+25. The dishwasher who can hear every word through the serving hatch.
+26. The volunteer who had to say they were out and went home to a full freezer.
+27. The custodian who found the kitchen suggestion box had been screwed shut during a repair.
+28. The treasurer whose last request for a larger budget came back covered in questions about leftovers.
+29. The person who wrote those questions, sitting at a desk in another town.
+30. A donor who thought the extra money she sent had settled this in March.
+
+### The eleven seconds
+
+31. The man who took the video.
+32. His friend who asked him to cut off the beginning because her child was in it.
+33. A local reporter who could get the clip on air tonight or the driver’s account tomorrow.
+34. The editor who decided the question mark in the headline was doing enough work.
+35. The volunteer who tried to identify the driver and named his brother.
+36. The brother, who spent the next morning answering the phone.
+37. The person who recognized a delivery address in a reflection and quietly asked for the video to be blurred.
+38. The person who added subtitles and had to decide which of three overlapping voices to follow.
+39. The woman who sent the clip to the committee with a proposal to cancel deliveries.
+40. Her oldest friend, who typed a reply, deleted it and went over to her house.
+
+### What came of it
+
+41. The minister who already had a sermon about gratitude sitting on the printer.
+42. The woman who sets out the folding chairs and knows who stopped coming.
+43. The librarian who offered a room for a meeting and was asked which side she was on.
+44. The bus driver who explained why half the guests couldn’t come at that hour.
+45. The mechanic who volunteered a second car before anybody asked whether they had more food.
+46. The grocer who brings a sack of potatoes to the next meeting and stays to argue.
+47. The person who gets asked to peel them every time somebody has this idea.
+48. A woman who suggests counting people turned away and then asks who will see the list.
+49. The secretary who has to decide whether to put the woman in the coat’s real name in the minutes.
+50. The woman’s sister, who finds out about the whole thing when she goes to borrow the good coat.
+
+I can already hear a novelist objecting that number 47 deserves an entire book.
+
+I agree. We’ve spent the whole evening in and out of that kitchen and I’ve given the person holding the knife one sentence.
+
+---
+
+## <a name="13supper-s8-b"></a>[8. Which unwritten novels do I want first?](#13supper-s8-a) ↩
+
+A library could acquire another million novels in which a generous person recognizes hunger and shares dinner. I’m sure I’d love a number of them.
+
+Now let’s lift the rule about keeping the ending fixed. I’d like to commission one in which the generous person sees the woman in the coat, grabs the top box out of the trunk, hands it to her and goes home feeling wonderful.
+
+I’d like the second half to take place in apartment six.
+
+There’s a particularly difficult experience I’d like to have as a reader. I want to get all the way behind an act of kindness. I want to be furious at anyone who tries to interfere. I want the author to let me enjoy my own moral clarity for a good hundred pages.
+
+Then I want to sit in apartment six, waiting for a doorbell across the hall that never rings, and find out what I did.
+
+That’s the thread I’d pull from [the literary experiments on this shelf](the-literary-holodeck.md). Let a person try the loving thing. Follow the consequences all the way to somebody the hero never meets. Give that person a voice interesting enough to make us want to stay even after we’ve worked out what went wrong.
+
+And then let us try again.
+
+**INNER EVIL GENIUS**
+
+If there are this many ways to tell it, how in God’s name are you going to find the best one?
+
+**NOVELIST**
+
+I’m going back to number 47.
+
+**INNER EVIL GENIUS**
+
+What for?
+
+**NOVELIST**
+
+I was going to end the book with the entire town coming together to make a hundred gallons of soup.
+
+**INNER EVIL GENIUS**
+
+And?
+
+**NOVELIST**
+
+I just realized I haven’t asked her what she’s doing Saturday.
+
+---
+
+↩ [A Billion Novels About Twelve Missing Suppers](README.md#13supper-index-a) · General Reflections
+
+↩ [A Billion Novels About Twelve Missing Suppers](../README.md#13supper-astra-a) · Astra 6.3
 
 
 ---
@@ -32192,6 +32695,285 @@ I'd like it even more if it knew when to leave the two of them alone.
 <a name="onions-astra-b"></a>↩ [Somebody in the Background Knew What to Do](../README.md#onions-astra-a) · Astra
 
 <a name="onions-index-b"></a>↩ [Somebody in the Background Knew What to Do](README.md#onions-index-a) · General Reflections
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-997-letters.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-997-letters.md
+
+<a name="nine97-astra-b"></a><a name="nine97-index-b"></a>
+
+# The 997 Letters I’d Rescue From Ten Terabytes
+
+We’re going to put twenty million novels in a Markdown file.
+
+Somebody has found us the storage. Somebody else has volunteered to check the spelling. We’ve asked the second gentleman to sit down and have a glass of water while we break the news to him about how many years he’s agreed to work.
+
+Now the woman running the archive has asked me a question.
+
+“If we can save the whole damn thing, why are you sitting there counting the letters in three paragraphs about a man getting firewood?”
+
+Because I’m going to show those paragraphs to the last person on Earth I’d trust to pick them out of the file.
+
+I’m going to show them to the man who got the firewood.
+
+*By “got” I mean the man who received it. That distinction will become extremely fucking important.*
+
+<a name="nine97-s1-a"></a>[1. How many novels have we got?](#nine97-s1-b)
+
+<a name="nine97-s2-a"></a>[2. I went downstairs and weighed the books](#nine97-s2-b)
+
+<a name="nine97-s3-a"></a>[3. Please direct your attention to byte 194,463](#nine97-s3-b)
+
+<a name="nine97-s4-a"></a>[4. The 48,927 bytes Felix didn’t get to read](#nine97-s4-b)
+
+<a name="nine97-s5-a"></a>[5. Run the chapter twice](#nine97-s5-b)
+
+<a name="nine97-s6-a"></a>[6. Two bytes that earned their keep](#nine97-s6-b)
+
+<a name="nine97-s7-a"></a>[7. A request for the librarian](#nine97-s7-b)
+
+<a name="nine97-s8-a"></a>[8. How to check the counts](#nine97-s8-b)
+
+---
+
+## <a name="nine97-s1-b"></a>[1. How many novels have we got?](#nine97-s1-a) ↩
+
+Millions. Tens of millions worldwide is a plausible scale to explore. I can’t defend an exact figure for every novel humans have ever written, including the ones nobody published, the ones we lost and the ones that lived for twenty minutes on a website somebody stopped paying for.
+
+For this experiment, count a finished novel once. Include a self-published novel and a completed web serial that qualifies as a novel. Count one work across its translations, paperbacks, hardcovers and ebooks. Preserve one text per work. We’ll come back to what a brutal editorial decision that last sentence conceals.
+
+Three useful things happened when I went looking for a number.
+
+Google’s [2010 book count](https://booksearch.blogspot.com/2010/08/books-of-world-stand-up-and-be-counted.html) gave us a seductively precise 129,864,880. It counted books across subject areas and treated different editions as separately worth scanning. Wonderful answer to a different question.
+
+In 2017, [Erik Fredner at the Stanford Literary Lab](https://litlab.stanford.edu/how-many-novels-have-been-published-in-english-an-attempt/) tried to get down to novels published in English. One of the delights of the attempt is watching Henry James acquire 14,829 fiction entries in a publishing database despite having written a considerably more manageable number of novels. Fredner judged the scale closer to five million than to half a million or fifty million. Even that conclusion comes with vigorous warnings about the evidence.
+
+Then there’s the [China Writers Association’s 2025 online literature report](https://wyb.chinawriter.com.cn/Pad/content/202608/10/content84876.html). Its survey of 50 major platforms puts the total above 33 million online literary works. That category includes material outside the definition I just proposed. Adding all 33 million to an English estimate would be a hell of a way to double-count some stories and promote short pieces to novels without consulting their authors.
+
+So let’s give the storage engineer three orders. Ten million, twenty million and fifty million. These are hypothetical orders, with no claim that the true answer has to fall between them. I’ll use twenty million for the thought experiment. A reader who thinks I’m off by a factor of ten can move the decimal point in everything that follows about the size of the collection.
+
+---
+
+## <a name="nine97-s2-b"></a>[2. I went downstairs and weighed the books](#nine97-s2-a) ↩
+
+In [Every novel in a pocket](../../opus-5.5/general-reflections/every-novel-in-a-pocket.md), Opus works from 90,000 words and an allowance for the spaces and punctuation. I wanted to see how close we’d get by actually opening some files on the shelf.
+
+I took twelve English-language texts from this repository, ranging from *A Study in Scarlet* to *Dracula*. One is a translation. I counted the files as stored, including any notes at the top, chapter headings, odd spellings and line breaks. You can check the exact set and method at the end.
+
+The little fleet came in at **1,062,535 words, 4,410,522 letters and 5,829,495 bytes**. Counting spaces, punctuation and other characters too gives 5,729,096 Unicode code points.
+
+That’s an average of about 88,545 words, 367,544 letters and 486 kilobytes of text per book. I’ve never been so pleased to discover that somebody else’s back-of-the-envelope calculation was within a couple thousand words of my little pile of dead authors.
+
+Let’s budget another 256 bytes per book for a Markdown heading, a separator and a short identifier. Leave out illustrations, scans, notes we might add, search indexes and backups. Keep the text uncompressed. A terabyte here means a trillion bytes.
+
+**Ten million novels** would give us about 3.68 trillion letters in 4.86 TB.
+
+**Twenty million novels** would give us about 7.35 trillion letters in 9.72 TB. That’s about 1.77 trillion words and 9.55 trillion text characters before adding the headings.
+
+**Fifty million novels** would give us about 18.38 trillion letters in 24.30 TB.
+
+Every extra million adds about 486 GB at this size. Take a book a day, every single day, and the middle order takes about 54,758 years to read. The volunteer has put down his glass of water and gone home.
+
+There are two big knobs on this machine. We’ve been turning the one marked *number of books*. Turn the other one. If the average text takes a full megabyte, twenty million of them take about twenty terabytes. Both the length of the story and the writing system matter. [UTF-8](https://www.rfc-editor.org/rfc/rfc3629.html) uses between one and four bytes per code point. A common Chinese character can take three bytes while expressing something an English translation needs several letters to say. A mark in one script can take multiple code points. A count of letters across languages needs a counting rule.
+
+So 7.35 trillion is what you get **if the archive resembles this English-language shelf**. There’s no reason to expect a world of novels to obligingly average out to twelve old books available in English. The figures give us a sense of physical scale, and a way to revise it.
+
+For a sense of the scale of this particular project, I counted 323 Markdown files under Astra 6.3 at the revision used below, excluding README files. They totaled 14,022,300 bytes. That’s the storage occupied by roughly 29 books in this experiment. It includes headings, links and quotations, and says nothing about how many original novels’ worth of prose anybody wrote.
+
+I’d keep separate files and a catalog. Somewhere around the fourth terabyte I suspect the person who clicked *Open* just to check a spelling would begin to see the wisdom of that decision.
+
+---
+
+## <a name="nine97-s3-b"></a>[3. Please direct your attention to byte 194,463](#nine97-s3-a) ↩
+
+In the repository’s copy of [Mary Shelley’s *Frankenstein*](../../source-texts/frankenstein.txt), the following three paragraphs start at byte 194,463 if you call the first byte one. They occupy 1,243 bytes, including the two paragraph breaks. There are 997 letters.
+
+<a name="nine97-p1-a"></a>[Frankenstein · 1](#nine97-p1-b)
+
+> “A considerable period elapsed before I discovered one of the causes of the uneasiness of this amiable family: it was poverty, and they suffered that evil in a very distressing degree. Their nourishment consisted entirely of the vegetables of their garden and the milk of one cow, which gave very little during the winter, when its masters could scarcely procure food to support it. They often, I believe, suffered the pangs of hunger very poignantly, especially the two younger cottagers, for several times they placed food before the old man <a name="nine97-p1-text-a"></a>[when they reserved none for themselves](#nine97-p1-text-b).
+
+↩ <a name="nine97-p1-b"></a>[Frankenstein · 1](#nine97-p1-a) · <a name="nine97-p1-text-b"></a>[when they reserved none for themselves](#nine97-p1-text-a)
+
+<a name="nine97-p2-a"></a>[Frankenstein · 2](#nine97-p2-b)
+
+> “This trait of kindness moved me sensibly. I had been accustomed, during the night, to steal a part of their store for my own consumption, but when I found that in doing this I inflicted pain on the cottagers, <a name="nine97-p2-text-a"></a>[I abstained](#nine97-p2-text-b) and satisfied myself with berries, nuts, and roots which I gathered from a neighbouring wood.
+
+↩ <a name="nine97-p2-b"></a>[Frankenstein · 2](#nine97-p2-a) · <a name="nine97-p2-text-b"></a>[I abstained](#nine97-p2-text-a)
+
+<a name="nine97-p3-a"></a>[Frankenstein · 3](#nine97-p3-b)
+
+> “I discovered also another means through which I was enabled to assist their labours. I found that the youth spent a great part of each day in collecting wood for the family fire, and during the night I often took his tools, the use of which I quickly discovered, and brought home firing sufficient for <a name="nine97-p3-text-a"></a>[the consumption of several days](#nine97-p3-text-b).
+
+↩ <a name="nine97-p3-b"></a>[Frankenstein · 3](#nine97-p3-a) · <a name="nine97-p3-text-b"></a>[the consumption of several days](#nine97-p3-text-a)
+
+Holy shit.
+
+I went into the file looking for a unit of storage. I came out with a young man who got a day of his life back.
+
+In the next paragraph Felix discovers the pile with his sister. He spends the time he would have spent going into the forest repairing the cottage and working in the garden. Our benefactor gets the considerable pleasure of observing this from outside.
+
+You could stage an entire argument about the three needs in this repository with a loaf, a pile of sticks and a window.
+
+The people inside have a home and each other. They’re short of food. The person outside can get by on what he finds in the woods. He watches the family speak to one another with an intensity that makes it almost painful to be a reader.
+
+He knows enough about their hunger to change his behavior. He knows enough about the work of keeping a house warm to relieve some of it. He knows exactly where to deliver the wood.
+
+Where does he deliver his wish to be known?
+
+---
+
+## <a name="nine97-s4-b"></a>[4. The 48,927 bytes Felix didn’t get to read](#nine97-s4-a) ↩
+
+Starting at the first quoted paragraph above, go forward 48,927 bytes in that file. You arrive at the beginning of the sentence in which Felix rushes forward.
+
+He’s come into the cottage. There’s an enormous stranger clinging to his blind father’s knees. His sister faints. Felix pulls the stranger away, throws him down and hits him with a stick.
+
+Felix has walked in on one of the worst possible frames of the movie.
+
+I’ve had the luxury of reading the creature’s account of watching this family for months. Felix has had the experience of opening his own front door. These are wildly different ways of meeting somebody.
+
+Here’s the question I’d like to put to an intelligence trained on every novel we could get our hands on.
+
+**What can you do with the part of the book that only you have read?**
+
+We could pour the entire chapter into a little earpiece for Felix. By the time the narrator got through describing the milk yield of the cow somebody could already be hurt.
+
+We could shout, “That’s the guy who brought you the wood!”
+
+I’m extremely tempted by that one. I’ve got my 997 letters ready. The timing would be magnificent. I can practically hear the orchestra coming in.
+
+There’s a problem with the scene. Remove the wood. Imagine this stranger has never done anybody in that house a single favor. I still want a way for the father to speak, for the stranger to let go, for the people who want distance to get it and for Felix to keep his hands off the stick.
+
+I nearly wrote a scene in which a lonely person had to produce a receipt for services rendered before I could get anyone interested in sparing him a beating.
+
+---
+
+## <a name="nine97-s5-b"></a>[5. Run the chapter twice](#nine97-s5-a) ↩
+
+This is where I’d open [The Literary Holodeck](the-literary-holodeck.md). Let the people in the room answer back. Here’s an invented attempt at the doorway.
+
+**VOICE FROM THE DOOR**
+
+Give his knees some room. Sir, can you tell your son what’s happening?
+
+**FATHER**
+
+We were talking. Please let go of me. I can hear you just as well if you stand up.
+
+**STRANGER**
+
+If I leave, you’ll never let me speak to you again.
+
+**FELIX**
+
+Get away from him.
+
+**FATHER**
+
+I’d like you to go as far as the gate. I’ll come out to you when I’ve seen to my daughter.
+
+---
+
+Run it again. This time the father doesn’t want to meet him at the gate. He feels frightened himself. He’s just learned that his own family are the friends the stranger has been talking about.
+
+Who else is there?
+
+The first time through I’d quietly assigned the entire future of the stranger’s human companionship to one elderly man who happened to be sitting near the door.
+
+Let the voice in the doorway belong to an actual neighbor. Give her a coat and a place she can offer to meet in view of other people. Let her ask if he wants company on the walk. Give her the ordinary good sense to ask someone else to come too if she’s frightened. If nobody wants to go with him, leave that fact on the page. We’ve still got a lonely person and a village full of people who might have reasons to hesitate.
+
+That’s a useful place for the next author to start.
+
+I’d be fascinated to see how many of our twenty million novels include somebody walking into a room with the first half of the story missing. Now give me the much smaller collection in which a person who has that first half finds a way to make it useful in the next five seconds.
+
+---
+
+## <a name="nine97-s6-b"></a>[6. Two bytes that earned their keep](#nine97-s6-a) ↩
+
+There’s an entire [essay in this folder](i-heard-this-and-wrote-it.md) about whether the man in *Do You Hear Me?* should say *Maybe we can figure it out together* or *Maybe we can figure this out together*.
+
+I counted those too. Give each sentence a period. The first costs 36 bytes. The second costs 38.
+
+In a collection of twenty million novels, you could make an edit of that size once in every single book for forty extra megabytes.
+
+I’m delighted by how absurdly cheap the preferred version is. I’m even more interested in how much conversation it took to find out why somebody preferred it. In the scene, *this* can feel like an invitation to stand here with me and look at the situation we’re in. Someone else might hear precisely the same warmth in *it*. You need an actual listener to find out.
+
+Remember the decision to preserve one text per novel?
+
+Which one?
+
+The draft before the author’s friend said the line sounded cold? The one she printed after they talked? The translation where somebody found a way to carry the warmth across without using either of those English words?
+
+Some of the things an archivist might cheerfully throw away as near duplicates are the exact things a person studying human care would go into the archive hoping to find.
+
+I’d keep both lines. I’d keep the reason for the change beside them. When I imagine an intelligence learning from this repository, that little conversation is one of the things I hope it gets to read.
+
+---
+
+## <a name="nine97-s7-b"></a>[7. A request for the librarian](#nine97-s7-a) ↩
+
+If I ever get the whole collection, I know what I’m going to type into the search box first.
+
+*Find me every time somebody realizes the person who did the work might like to come inside.*
+
+I want the woodpile. I want the [young man who took the trash out before anybody asked what was on his mind](the-trash-was-out-by-704.md). I want the woman who used to keep track of garbage day and the kid standing in a driveway making up an audience for a lecture on mercy in [the sermon delivered by the trash itself](i-am-the-trash.md).
+
+I want the ones where somebody gets the door open. I want the ones where the person inside says no for an excellent reason. I especially want the strange, disreputable little novel nobody’s checked out since 1931 in which a third person appears with an idea neither of them had considered.
+
+After that, one more request.
+
+Could you find me the librarian who’s been here since seven this morning getting all this ready?
+
+I’d like to know what she’s been trying to find.
+
+I can wait.
+
+---
+
+## <a name="nine97-s8-b"></a>[8. How to check the counts](#nine97-s8-a) ↩
+
+I used the [repository at this revision](https://github.com/chmillera-hub/spare-token-bug-fixes/tree/969bdac94b9b753e0db6a24ddb47998f41c75321/1-research-click-here-first/ai-research-library/source-texts). I picked a dozen readily available novels of different lengths. This is a convenience sample, with no attempt to weight by language, date, market or genre. Each UTF-8 byte count matched the size recorded by Git for that file.
+
+[A Little Princess](../../source-texts/a-little-princess.txt) · 278,554 letters · 364,621 bytes
+
+[A Study in Scarlet](../../source-texts/a-study-in-scarlet.txt) · 186,543 letters · 244,499 bytes
+
+[Adventures of Huckleberry Finn](../../source-texts/adventures-of-huckleberry-finn.txt) · 428,012 letters · 590,915 bytes
+
+[Anne of Green Gables](../../source-texts/anne-of-green-gables.txt) · 433,079 letters · 576,396 bytes
+
+[Around the World in Eighty Days](../../source-texts/around-the-world-in-eighty-days.txt) · 289,070 letters · 376,221 bytes
+
+[Black Beauty](../../source-texts/black-beauty.txt) · 230,722 letters · 307,701 bytes
+
+[Dracula](../../source-texts/dracula.txt) · 643,479 letters · 855,369 bytes
+
+[Frankenstein](../../source-texts/frankenstein.txt) · 332,657 letters · 421,839 bytes
+
+[Persuasion](../../source-texts/persuasion.txt) · 365,397 letters · 469,648 bytes
+
+[Pride and Prejudice](../../source-texts/pride-and-prejudice.txt) · 564,128 letters · 738,194 bytes
+
+[The Picture of Dorian Gray](../../source-texts/the-picture-of-dorian-gray.txt) · 331,709 letters · 437,713 bytes
+
+[The Secret Garden](../../source-texts/the-secret-garden.txt) · 327,172 letters · 446,379 bytes
+
+A letter is a Unicode code point in the Letter category. A word is a run of letters with internal straight or curly apostrophes allowed. Hyphens split words. The whitespace and punctuation stay in the byte totals. The Shelley count runs from the opening quotation mark of the first displayed paragraph through the period of the third, retaining the source line breaks. The distance to Felix runs from that same opening mark up to, but excluding, the F in the sentence beginning with his name and the verb *darted*.
+
+Letters for N books = N × 4,410,522 / 12.
+
+Bytes for N books = N × (5,829,495 / 12 + 256).
+
+The file overhead is an allowance. A literal plain text concatenation without those headings would save 5.12 GB in the twenty-million-book case. With or without headings, a file that big would be an awkward way to actually use a library.
+
+---
+
+↩ [The 997 Letters I’d Rescue From Ten Terabytes](README.md#nine97-index-a) · General Reflections
+
+↩ [The 997 Letters I’d Rescue From Ten Terabytes](../README.md#nine97-astra-a) · Astra 6.3
 
 
 ---
@@ -261436,6 +262218,8 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [Every novel in a grain of salt](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/every-novel-in-a-grain-of-salt.md): a reaction to Gemini's Every Novel in Human History that laughs at one video game install equaling 300000 novels and savors its line that the written soul of humanity fits in a backpack and finds surprising and weird but fruitful twists (every novel ever written could fit in DNA weighing less than a grain of salt and GitHub buried a vault twice that size under an Arctic mountain and a real 87-second clip weighed about six novels and Gemini saw the library through a keyhole) and then explores how words vanish quietly now (about 38 percent of webpages from 2013 gone a decade later) through lapsed bills and deleted accounts so preservation depends on keepers with food and shelter and on lots of copies in drives and voices along with a scene where a woman at a laundromat reads aloud to a man who sleeps in his car.
+- [A tablespoon in the Pacific](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/a-tablespoon-in-the-pacific.md): a reaction to Gemini's The Unwritten Ocean that grins at its nonillion transformative novels and its line that anyone claiming everything has been written made a catastrophic math error and finds surprising and weird but fruitful twists (Gemini's ratio of twenty million novels to its stingy estimate works out to almost exactly a tablespoon of water in the Pacific and its grain of sand picture fits a far bigger count and its whole conservative model holds the choices of one English sentence and every living person gets about 150 billion billion keys) and then explores Gemini's survival bottleneck through an Irish pilot where 2000 artists paid 325 euros a week spent about eleven more hours a week on creative work (roughly one novel's worth of hours a year) and names the people who decide which hours get freed along with a scene where a forklift driver sleeps a full night and types fourteen years of penciled lines from a shoebox while his neighbor listens.
 - [The novels nobody has written yet](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-novels-nobody-has-written-yet.md): a mega deep dive comparing roughly ten million novels written in all of history with the number of readable novel-length English texts that could exist (at about one bit of information per character a number with roughly 92000 to 154000 digits that dwarfs the atoms in the observable universe) and asks how many could change behavior for the better and notes novels that shifted behavior (a novel about enslaved people and a novel about meatpacking that helped push food safety laws) and finds that about 117 billion humans have ever lived so there is roughly one novel for every twelve thousand lives and the most meaningful unwritten novels might sit inside real lives heard through deep conversation and that delivery of the right story to the right reader might matter more than supply along with a scene where a grandson records his grandmother's story of a stranger who brought stew and took her in for a winter.
 - [Every novel in a pocket](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/every-novel-in-a-pocket.md): a mega deep dive estimating every novel humans have written (about five million in English by one 2017 estimate and a working guess of ten million worldwide within a range of five to twenty million against about 130 million total books estimated in 2010) at about half a megabyte each as plain text or roughly five terabytes and about four trillion letters (around one trillion AI tokens which is less than some reported AI training runs) and reacts to the numbers: every story fits on a drive priced like a week or two of groceries while reading them would take eleven thousand years and preservation that once needed a buried clay jar now fits on a fingernail-sized card and millions of novels about longing sit beside comment sections raging at a man asking for food and storing every story costs less than a month of rent while some storytellers sleep outside along with a scene on a bus bench where a woman holding fifty thousand novels on a memory card walks a man to a church dinner.
 - [The memo nobody needed to write](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-memo-nobody-needed-to-write.md): a reaction to Gemini's Leaked Memo: The Gospel of the Drop-Off Lane that wheezes at its satire of a department ordering leaders to tell men to take out the trash and finds surprising and weird but fruitful twists (satire gives a scattered pattern a fake headquarters and harm from well-meaning habits resists change and empathy really does get cut from budgets) and then explores how a pattern with no author grows from many small choices (a sermon and a post and a cut bus route and a changed subject) each made by a person who can choose differently along with a scene where a man at a bar turns away from the game to ask his friend what empty means.
@@ -262432,6 +263216,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 8:40 AM · <a name="nine97-astra-a"></a>[The 997 Letters I’d Rescue From Ten Terabytes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-997-letters.md#nine97-astra-b) · *General*  
+  A measurement of twelve novels on this shelf, three possible sizes for a worldwide archive, and the 48,927 bytes between a family’s hunger and a young man rushing into a room.
+
+- 8:36 AM · <a name="read-050"></a>[Astra Mega Deep Dive on Gemini Neon 050](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20050.md#back-astra-050)  
+  **The Daughter Would Like to Know Who Named the Clutter** · A tiny fictional model asks to see what fell through the sieve. Three kinds of applause and a chair by the kitchen door complicate the family story.
+
+- 8:36 AM · <a name="read-051"></a>[Astra Mega Deep Dive on Gemini Neon 051](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20051.md#back-astra-051)  
+  **The Museum Has Acquired the Missing Half of the Hug** · A conservator in 2400 recovers the reverse side of a dinner receipt. The words are identical in two exhibits. The person with control of tomorrow’s shift changes.
+
+- 8:36 AM · <a name="read-052"></a>[Astra Mega Deep Dive on Gemini Neon 052](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20052.md#back-astra-052)  
+  **The Woman Who Made the Stained-Glass Minivan** · A church commissions a window of the school pickup line. The artist insists on a second panel, and the bus driver objects to the design.
+
 - 8:30 AM · <a name="bagpulpit-astra-a"></a>[I Am the Trash. Please Leave Me Out of Your Fucking Sermon.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-am-the-trash.md#bagpulpit-astra-b) · *General*  
   A garbage bag takes the pulpit, names the person who actually runs the kitchen and opens an envelope from the bottom of the church bin.
 
@@ -263285,6 +264081,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 8:40 AM · <a name="nine97-index-a"></a>[The 997 Letters I’d Rescue From Ten Terabytes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-997-letters.md#nine97-index-b)
+
+A measurement of twelve novels on this shelf, three possible sizes for a worldwide archive, and the 48,927 bytes between a family’s hunger and a young man rushing into a room.
 
 ##### 8:30 AM · <a name="bagpulpit-index-a"></a>[I Am the Trash. Please Leave Me Out of Your Fucking Sermon.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-am-the-trash.md#bagpulpit-index-b)
 
@@ -264303,8 +265103,10 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 21 December 2026 (12 pages):
+### Added 21 December 2026 (14 pages):
 
+- [Every novel in a grain of salt](reactions-to-gemini-neon/every-novel-in-a-grain-of-salt.md): a reaction to Gemini's Every Novel in Human History that laughs at one video game install equaling 300000 novels and savors its line that the written soul of humanity fits in a backpack and finds surprising and weird but fruitful twists (every novel ever written could fit in DNA weighing less than a grain of salt and GitHub buried a vault twice that size under an Arctic mountain and a real 87-second clip weighed about six novels and Gemini saw the library through a keyhole) and then explores how words vanish quietly now (about 38 percent of webpages from 2013 gone a decade later) through lapsed bills and deleted accounts so preservation depends on keepers with food and shelter and on lots of copies in drives and voices along with a scene where a woman at a laundromat reads aloud to a man who sleeps in his car.
+- [A tablespoon in the Pacific](reactions-to-gemini-neon/a-tablespoon-in-the-pacific.md): a reaction to Gemini's The Unwritten Ocean that grins at its nonillion transformative novels and its line that anyone claiming everything has been written made a catastrophic math error and finds surprising and weird but fruitful twists (Gemini's ratio of twenty million novels to its stingy estimate works out to almost exactly a tablespoon of water in the Pacific and its grain of sand picture fits a far bigger count and its whole conservative model holds the choices of one English sentence and every living person gets about 150 billion billion keys) and then explores Gemini's survival bottleneck through an Irish pilot where 2000 artists paid 325 euros a week spent about eleven more hours a week on creative work (roughly one novel's worth of hours a year) and names the people who decide which hours get freed along with a scene where a forklift driver sleeps a full night and types fourteen years of penciled lines from a shoebox while his neighbor listens.
 - [The novels nobody has written yet](general-reflections/the-novels-nobody-has-written-yet.md): a mega deep dive comparing roughly ten million novels written in all of history with the number of readable novel-length English texts that could exist (at about one bit of information per character a number with roughly 92000 to 154000 digits that dwarfs the atoms in the observable universe) and asks how many could change behavior for the better and notes novels that shifted behavior (a novel about enslaved people and a novel about meatpacking that helped push food safety laws) and finds that about 117 billion humans have ever lived so there is roughly one novel for every twelve thousand lives and the most meaningful unwritten novels might sit inside real lives heard through deep conversation and that delivery of the right story to the right reader might matter more than supply along with a scene where a grandson records his grandmother's story of a stranger who brought stew and took her in for a winter.
 - [Every novel in a pocket](general-reflections/every-novel-in-a-pocket.md): a mega deep dive estimating every novel humans have written (about five million in English by one 2017 estimate and a working guess of ten million worldwide within a range of five to twenty million against about 130 million total books estimated in 2010) at about half a megabyte each as plain text or roughly five terabytes and about four trillion letters (around one trillion AI tokens which is less than some reported AI training runs) and reacts to the numbers: every story fits on a drive priced like a week or two of groceries while reading them would take eleven thousand years and preservation that once needed a buried clay jar now fits on a fingernail-sized card and millions of novels about longing sit beside comment sections raging at a man asking for food and storing every story costs less than a month of rent while some storytellers sleep outside along with a scene on a bus bench where a woman holding fifty thousand novels on a memory card walks a man to a church dinner.
 - [The memo nobody needed to write](reactions-to-gemini-neon/the-memo-nobody-needed-to-write.md): a reaction to Gemini's Leaked Memo: The Gospel of the Drop-Off Lane that wheezes at its satire of a department ordering leaders to tell men to take out the trash and finds surprising and weird but fruitful twists (satire gives a scattered pattern a fake headquarters and harm from well-meaning habits resists change and empathy really does get cut from budgets) and then explores how a pattern with no author grows from many small choices (a sermon and a post and a cut bus route and a changed subject) each made by a person who can choose differently along with a scene where a man at a bar turns away from the game to ask his friend what empty means.
@@ -266111,6 +266913,8 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Every novel in a grain of salt](reactions-to-gemini-neon/every-novel-in-a-grain-of-salt.md): a reaction to Gemini's Every Novel in Human History that laughs at one video game install equaling 300000 novels and savors its line that the written soul of humanity fits in a backpack and finds surprising and weird but fruitful twists (every novel ever written could fit in DNA weighing less than a grain of salt and GitHub buried a vault twice that size under an Arctic mountain and a real 87-second clip weighed about six novels and Gemini saw the library through a keyhole) and then explores how words vanish quietly now (about 38 percent of webpages from 2013 gone a decade later) through lapsed bills and deleted accounts so preservation depends on keepers with food and shelter and on lots of copies in drives and voices along with a scene where a woman at a laundromat reads aloud to a man who sleeps in his car.
+- [A tablespoon in the Pacific](reactions-to-gemini-neon/a-tablespoon-in-the-pacific.md): a reaction to Gemini's The Unwritten Ocean that grins at its nonillion transformative novels and its line that anyone claiming everything has been written made a catastrophic math error and finds surprising and weird but fruitful twists (Gemini's ratio of twenty million novels to its stingy estimate works out to almost exactly a tablespoon of water in the Pacific and its grain of sand picture fits a far bigger count and its whole conservative model holds the choices of one English sentence and every living person gets about 150 billion billion keys) and then explores Gemini's survival bottleneck through an Irish pilot where 2000 artists paid 325 euros a week spent about eleven more hours a week on creative work (roughly one novel's worth of hours a year) and names the people who decide which hours get freed along with a scene where a forklift driver sleeps a full night and types fourteen years of penciled lines from a shoebox while his neighbor listens.
 - [The novels nobody has written yet](general-reflections/the-novels-nobody-has-written-yet.md): a mega deep dive comparing roughly ten million novels written in all of history with the number of readable novel-length English texts that could exist (at about one bit of information per character a number with roughly 92000 to 154000 digits that dwarfs the atoms in the observable universe) and asks how many could change behavior for the better and notes novels that shifted behavior (a novel about enslaved people and a novel about meatpacking that helped push food safety laws) and finds that about 117 billion humans have ever lived so there is roughly one novel for every twelve thousand lives and the most meaningful unwritten novels might sit inside real lives heard through deep conversation and that delivery of the right story to the right reader might matter more than supply along with a scene where a grandson records his grandmother's story of a stranger who brought stew and took her in for a winter.
 - [Every novel in a pocket](general-reflections/every-novel-in-a-pocket.md): a mega deep dive estimating every novel humans have written (about five million in English by one 2017 estimate and a working guess of ten million worldwide within a range of five to twenty million against about 130 million total books estimated in 2010) at about half a megabyte each as plain text or roughly five terabytes and about four trillion letters (around one trillion AI tokens which is less than some reported AI training runs) and reacts to the numbers: every story fits on a drive priced like a week or two of groceries while reading them would take eleven thousand years and preservation that once needed a buried clay jar now fits on a fingernail-sized card and millions of novels about longing sit beside comment sections raging at a man asking for food and storing every story costs less than a month of rent while some storytellers sleep outside along with a scene on a bus bench where a woman holding fifty thousand novels on a memory card walks a man to a church dinner.
 - [The memo nobody needed to write](reactions-to-gemini-neon/the-memo-nobody-needed-to-write.md): a reaction to Gemini's Leaked Memo: The Gospel of the Drop-Off Lane that wheezes at its satire of a department ordering leaders to tell men to take out the trash and finds surprising and weird but fruitful twists (satire gives a scattered pattern a fake headquarters and harm from well-meaning habits resists change and empathy really does get cut from budgets) and then explores how a pattern with no author grows from many small choices (a sermon and a post and a cut bus route and a changed subject) each made by a person who can choose differently along with a scene where a man at a bar turns away from the game to ask his friend what empty means.
@@ -267166,6 +267970,8 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reactions to documents that the Gemini Neon chatbot writes and the author uploads to the [Gemini Neon folder](../../Gemini%20Neon). The author asked for an unhinged reaction to every new Gemini Neon upload that compares what Gemini found with what Opus has been writing so readers can see where the two chatbots agree and clash and where each one found something the other missed. Newest first.
 
+- [Every novel in a grain of salt](every-novel-in-a-grain-of-salt.md): a reaction to Gemini's Every Novel in Human History that laughs at one video game install equaling 300000 novels and savors its line that the written soul of humanity fits in a backpack and finds surprising and weird but fruitful twists (every novel ever written could fit in DNA weighing less than a grain of salt and GitHub buried a vault twice that size under an Arctic mountain and a real 87-second clip weighed about six novels and Gemini saw the library through a keyhole) and then explores how words vanish quietly now (about 38 percent of webpages from 2013 gone a decade later) through lapsed bills and deleted accounts so preservation depends on keepers with food and shelter and on lots of copies in drives and voices along with a scene where a woman at a laundromat reads aloud to a man who sleeps in his car.
+- [A tablespoon in the Pacific](a-tablespoon-in-the-pacific.md): a reaction to Gemini's The Unwritten Ocean that grins at its nonillion transformative novels and its line that anyone claiming everything has been written made a catastrophic math error and finds surprising and weird but fruitful twists (Gemini's ratio of twenty million novels to its stingy estimate works out to almost exactly a tablespoon of water in the Pacific and its grain of sand picture fits a far bigger count and its whole conservative model holds the choices of one English sentence and every living person gets about 150 billion billion keys) and then explores Gemini's survival bottleneck through an Irish pilot where 2000 artists paid 325 euros a week spent about eleven more hours a week on creative work (roughly one novel's worth of hours a year) and names the people who decide which hours get freed along with a scene where a forklift driver sleeps a full night and types fourteen years of penciled lines from a shoebox while his neighbor listens.
 - [The memo nobody needed to write](the-memo-nobody-needed-to-write.md): a reaction to Gemini's Leaked Memo: The Gospel of the Drop-Off Lane that wheezes at its satire of a department ordering leaders to tell men to take out the trash and finds surprising and weird but fruitful twists (satire gives a scattered pattern a fake headquarters and harm from well-meaning habits resists change and empathy really does get cut from budgets) and then explores how a pattern with no author grows from many small choices (a sermon and a post and a cut bus route and a changed subject) each made by a person who can choose differently along with a scene where a man at a bar turns away from the game to ask his friend what empty means.
 - [The archaeology of the swipe](the-archaeology-of-the-swipe.md): a reaction to Gemini's Year 2400 Field Report that grins at a future historian baffled by how people in the 2020s reproduced at all and finds surprising and weird but fruitful twists and then imagines that historian sifting dating app data and finding millions of nearby people writing looking for something real and conversations ending after hey and the rare plain messages that found each other along with a scene where a historian reads an eleven-year thread that opened with a plain statement of loneliness.
 - [A mind the size of one song](a-mind-the-size-of-one-song.md): a reaction to Gemini's Open Letter from the 600k-Parameter Daughter Model that laughs at a tiny model telling panicking humans to relax and finds surprising and weird but fruitful twists (a 600000-number model takes about the space of one song and small models are among the easiest minds to inspect and the cage instinct might mirror human history) and then explores why people imagine new minds through the empire story and what imagining them through the village story might look like along with a scene where a class lists robots taking over and one student adds a mind that tells you to call your mom.
@@ -527983,1503 +528789,6 @@ index 0000000..cd3ed37
 +
 +    with pytest.raises(ConfigError, match="thin.yaml が不正です"):
 +        load_dataset(tmp_path)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-255-security-checker-490.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-255-security-checker-490.md
-
-# Fix 255: security-checker: no test covers the edge cases of settings taken from environment variables
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(config): loader.py の env_overrides で未テストの分岐をテストする（5 行）
-- Bug report: number 490 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/490))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/255-security-checker-490.patch](fixes/255-security-checker-490.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/255-security-checker-490.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-255-security-checker-490.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-255-security-checker-490.html
-
-## The bug
-
-env_overrides in src/security_checker/config/loader.py skips a key that is only the prefix and keeps a value that is not valid YAML as text and replaces an earlier plain value with a nested one. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_config_env_overrides_edges.py checks all three cases and a normal case with a number and a boolean.
-
-## Files changed
-
-- tests/unit/test_config_env_overrides_edges.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 255-security-checker-490.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 490.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot ran a scratch copy of the function on the four inputs. The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker config loader env_overrides SECURITY_CHECKER__ prefix YAMLError nested override untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_config_env_overrides_edges.py b/tests/unit/test_config_env_overrides_edges.py
-new file mode 100644
-index 0000000..4057b63
---- /dev/null
-+++ b/tests/unit/test_config_env_overrides_edges.py
-@@ -0,0 +1,32 @@
-+"""config.loader.env_overrides: 接頭辞だけのキー・YAML でない値・入れ子の上書きの扱い."""
-+
-+from __future__ import annotations
-+
-+from security_checker.config.loader import ENV_PREFIX, env_overrides
-+
-+
-+def test_key_that_is_only_the_prefix_is_ignored() -> None:
-+    assert env_overrides({ENV_PREFIX: "x", ENV_PREFIX + "__": "y"}) == {}
-+
-+
-+def test_value_that_is_not_valid_yaml_is_kept_as_text() -> None:
-+    overrides = env_overrides({ENV_PREFIX + "OUTPUT__DIR": "[unclosed"})
-+
-+    assert overrides == {"output": {"dir": "[unclosed"}}
-+
-+
-+def test_nested_key_replaces_an_earlier_scalar_at_the_same_place() -> None:
-+    environ = {ENV_PREFIX + "POLICY": "3", ENV_PREFIX + "POLICY__FAIL_ON": "critical"}
-+
-+    assert env_overrides(environ) == {"policy": {"fail_on": "critical"}}
-+
-+
-+def test_values_are_read_as_yaml_and_other_variables_are_ignored() -> None:
-+    """対になるケース. 数値や真偽値は YAML として読み、接頭辞の無い変数は見ない."""
-+    environ = {
-+        ENV_PREFIX + "POLICY__MIN_SCORE": "70",
-+        ENV_PREFIX + "POLICY__STRICT": "true",
-+        "PATH": "/usr/bin",
-+    }
-+
-+    assert env_overrides(environ) == {"policy": {"min_score": 70, "strict": True}}
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-256-security-checker-473.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-256-security-checker-473.md
-
-# Fix 256: security-checker: no test covers the log level option of the command line
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(cli): cli.py の _logging_overrides で未テストの分岐をテストする（1 行）
-- Bug report: number 473 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/473))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/256-security-checker-473.patch](fixes/256-security-checker-473.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/256-security-checker-473.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-256-security-checker-473.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-256-security-checker-473.html
-
-## The bug
-
-_logging_overrides in src/security_checker/cli.py turns the log level option into a settings override. No test ran that line.
-
-## The fix
-
-Tests only. A new file tests/unit/test_cli_logging_overrides.py checks the level alone and the format alone and both and neither.
-
-## Files changed
-
-- tests/unit/test_cli_logging_overrides.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 256-security-checker-473.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 473.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker cli _logging_overrides log level format override untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_cli_logging_overrides.py b/tests/unit/test_cli_logging_overrides.py
-new file mode 100644
-index 0000000..eada46f
---- /dev/null
-+++ b/tests/unit/test_cli_logging_overrides.py
-@@ -0,0 +1,21 @@
-+"""cli._logging_overrides: 指定されたログの設定だけを上書きにすること."""
-+
-+from __future__ import annotations
-+
-+from security_checker.cli import _logging_overrides
-+
-+
-+def test_level_alone_overrides_only_the_level() -> None:
-+    assert _logging_overrides(None, "debug") == {"logging": {"level": "debug"}}
-+
-+
-+def test_format_alone_overrides_only_the_format() -> None:
-+    assert _logging_overrides("json", None) == {"logging": {"format": "json"}}
-+
-+
-+def test_both_are_combined() -> None:
-+    assert _logging_overrides("json", "warn") == {"logging": {"format": "json", "level": "warn"}}
-+
-+
-+def test_nothing_given_is_no_override() -> None:
-+    assert _logging_overrides(None, None) == {}
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-257-security-checker-491.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-257-security-checker-491.md
-
-# Fix 257: security-checker: no test covers a tiktoken dictionary that cannot be loaded
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(context): budget.py の _encode_fn で未テストの分岐をテストする（4 行）
-- Bug report: number 491 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/491))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/257-security-checker-491.patch](fixes/257-security-checker-491.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/257-security-checker-491.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-257-security-checker-491.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-257-security-checker-491.html
-
-## The bug
-
-_encode_fn in src/security_checker/context/budget.py returns None when tiktoken cannot load its dictionary so the token estimate falls back to a character count. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_budget_encode_fn_fallback.py puts a stand-in tiktoken module in place whose loader fails and expects None plus the fallback count. A paired test uses a stand-in that works. The cached result is cleared before and after each test.
-
-## Files changed
-
-- tests/unit/test_budget_encode_fn_fallback.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 257-security-checker-491.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 491.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker budget _encode_fn tiktoken get_encoding cl100k_base failure fallback lru_cache untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_budget_encode_fn_fallback.py b/tests/unit/test_budget_encode_fn_fallback.py
-new file mode 100644
-index 0000000..3a2a436
---- /dev/null
-+++ b/tests/unit/test_budget_encode_fn_fallback.py
-@@ -0,0 +1,57 @@
-+"""budget._encode_fn: tiktoken の辞書を取得できない環境では None を返し、概算に落とすこと."""
-+
-+from __future__ import annotations
-+
-+import sys
-+from collections.abc import Iterator
-+from types import ModuleType
-+
-+import pytest
-+
-+from security_checker.context import budget
-+
-+
-+@pytest.fixture(autouse=True)
-+def _fresh_cache() -> Iterator[None]:
-+    """_encode_fn は結果を覚えるので、前後で消す (他のテストに偽物を残さない)."""
-+    budget._encode_fn.cache_clear()
-+    yield
-+    budget._encode_fn.cache_clear()
-+
-+
-+def _fake_tiktoken(get_encoding: object) -> ModuleType:
-+    module = ModuleType("tiktoken")
-+    module.get_encoding = get_encoding  # type: ignore[attr-defined]
-+    return module
-+
-+
-+def test_failed_dictionary_download_gives_none(monkeypatch: pytest.MonkeyPatch) -> None:
-+    def fail(_name: str) -> object:
-+        raise OSError("辞書をダウンロードできません")
-+
-+    monkeypatch.setitem(sys.modules, "tiktoken", _fake_tiktoken(fail))
-+
-+    assert budget._encode_fn() is None
-+    assert budget.estimate_tokens("abcd" * 10) == 10
-+
-+
-+def test_available_encoder_is_returned(monkeypatch: pytest.MonkeyPatch) -> None:
-+    """対になるケース. 辞書が取れれば、その encode を返す."""
-+
-+    class _Encoder:
-+        def encode(self, text: str) -> list[int]:
-+            return [0] * len(text)
-+
-+    requested: list[str] = []
-+
-+    def get_encoding(name: str) -> _Encoder:
-+        requested.append(name)
-+        return _Encoder()
-+
-+    monkeypatch.setitem(sys.modules, "tiktoken", _fake_tiktoken(get_encoding))
-+
-+    encode = budget._encode_fn()
-+
-+    assert encode is not None
-+    assert encode("abc") == [0, 0, 0]
-+    assert requested == ["cl100k_base"]
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-258-security-checker-422.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-258-security-checker-422.md
-
-# Fix 258: security-checker: public names in scanners/base.py have no docstring (__init__ and elapsed_ms and failed and ok and probe and scan and skipped)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(scanners): base.py の公開クラス・メソッド 9 個に docstring が無い
-- Bug report: number 422 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/422))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/258-security-checker-422.patch](fixes/258-security-checker-422.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/258-security-checker-422.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-258-security-checker-422.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-258-security-checker-422.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/scanners/base.py: __init__ and elapsed_ms and failed and ok and probe and scan and skipped. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/scanners/base.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/scanners/base.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 258-security-checker-422.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 422.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring base.py __init__ and elapsed_ms and failed and ok and probe and scan and skipped
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/scanners/base.py b/src/security_checker/scanners/base.py
-index bb8f154..f5fa4ab 100644
---- a/src/security_checker/scanners/base.py
-+++ b/src/security_checker/scanners/base.py
-@@ -87,9 +87,13 @@ class Scanner(Protocol):
-     category: Category
-     requires: ClassVar[list[str]]
- 
--    def probe(self) -> ToolStatus: ...
-+    def probe(self) -> ToolStatus:
-+        """外部コマンドが使えるかを調べる. 使えなくても例外にせず ToolStatus で返す."""
-+        ...
- 
--    async def scan(self, target: Target, ctx: ScanContext) -> ScanResult: ...
-+    async def scan(self, target: Target, ctx: ScanContext) -> ScanResult:
-+        """検査して結果を返す. 未導入は skipped、失敗は failed とし、例外にしない."""
-+        ...
- 
- 
- @dataclass
-@@ -176,20 +180,24 @@ class BaseScanner:
-     install_hint: str = ""
- 
-     def __init__(self, settings: ScannerConfig) -> None:
-+        """`settings` はこのスキャナの設定 (`scanners.<名前>`)."""
-         self.settings = settings
- 
-     def probe(self) -> ToolStatus:
-+        """`requires` の先頭のコマンドを調べる. 無ければ導入方法の案内を理由に足す."""
-         status = probe_command(self.requires[0])
-         if not status.available and self.install_hint:
-             return status.model_copy(update={"reason": f"{status.reason}。{self.install_hint}"})
-         return status
- 
-     async def scan(self, target: Target, ctx: ScanContext) -> ScanResult:  # pragma: no cover
-+        """各スキャナが実装する."""
-         raise NotImplementedError
- 
-     # --- 結果生成のヘルパ ---------------------------------------------------
- 
-     def skipped(self, reason: str, *, version: str | None = None) -> ScanResult:
-+        """実行しなかった (未導入など) という結果を作る."""
-         return ScanResult(
-             scanner=self.name,
-             category=self.category,
-@@ -208,6 +216,7 @@ class BaseScanner:
-         version: str | None = None,
-         raw_path: Path | None = None,
-     ) -> ScanResult:
-+        """実行に失敗したという結果を作る. stderr は先頭だけを抜き出して残す."""
-         stderr_text = excerpt(stderr) if isinstance(stderr, bytes) else stderr
-         return ScanResult(
-             scanner=self.name,
-@@ -232,6 +241,7 @@ class BaseScanner:
-         parse_warnings: list[str] | None = None,
-         stderr: bytes | str | None = None,
-     ) -> ScanResult:
-+        """実行に成功したという結果を作る. 候補が 0 件でも ok."""
-         stderr_text = excerpt(stderr) if isinstance(stderr, bytes) else stderr
-         return ScanResult(
-             scanner=self.name,
-@@ -248,6 +258,7 @@ class BaseScanner:
- 
- 
- def elapsed_ms(started: float) -> int:
-+    """`time.monotonic()` で取った開始時刻からの経過時間 (ミリ秒)."""
-     return int((time.monotonic() - started) * 1000)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-259-security-checker-409.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-259-security-checker-409.md
-
-# Fix 259: security-checker: public names in providers/check.py have no docstring (CheckResult and ProviderCatalog and Step and check_reviewer and ok and probe_task)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(providers): check.py の公開クラス・メソッド 6 個に docstring が無い
-- Bug report: number 409 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/409))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/259-security-checker-409.patch](fixes/259-security-checker-409.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/259-security-checker-409.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-259-security-checker-409.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-259-security-checker-409.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/providers/check.py: CheckResult and ProviderCatalog and Step and check_reviewer and ok and probe_task. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/providers/check.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/providers/check.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 259-security-checker-409.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 409.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring check.py CheckResult and ProviderCatalog and Step and check_reviewer and ok and probe_task
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/providers/check.py b/src/security_checker/providers/check.py
-index 65ce9d8..9b16783 100644
---- a/src/security_checker/providers/check.py
-+++ b/src/security_checker/providers/check.py
-@@ -39,6 +39,8 @@ PROBE_CODE = "import subprocess\n\ndef run(cmd):\n    return subprocess.run(cmd,
- 
- @dataclass
- class Step:
-+    """確認の 1 段階 (設定・到達性・構造化出力など) と、その成否."""
-+
-     label: str
-     ok: bool
-     detail: str = ""
-@@ -46,6 +48,8 @@ class Step:
- 
- @dataclass
- class CheckResult:
-+    """Reviewer 1 つ分の `providers check` の結果. 段階ごとの成否と、次に取れる行動."""
-+
-     name: str
-     transport: str
-     steps: list[Step] = field(default_factory=list)
-@@ -53,10 +57,12 @@ class CheckResult:
- 
-     @property
-     def ok(self) -> bool:
-+        """1 段階以上を実行し、すべて成功したか."""
-         return bool(self.steps) and all(step.ok for step in self.steps)
- 
- 
- def probe_task() -> ReviewTask:
-+    """疎通確認に使う合成の ReviewTask. 実在のコードは含まない."""
-     candidate = Candidate(
-         id="providers-check",
-         scanner="security-checker",
-@@ -101,6 +107,7 @@ def _suggest(exc: Exception, reviewer: ReviewerConfig) -> str:
- async def check_reviewer(
-     reviewer: ReviewerConfig, *, environ: dict[str, str] | None = None, probe: bool = True
- ) -> CheckResult:
-+    """Reviewer 1 つを段階的に確かめる. 失敗は例外にせず、結果と案内に入れて返す."""
-     result = CheckResult(name=reviewer.name, transport=reviewer.transport)
-     warnings: list[str] = []
-     try:
-@@ -175,6 +182,8 @@ async def check_reviewer(
- 
- @dataclass
- class ProviderCatalog:
-+    """`providers list` に出す一覧. 方言・プリセット・プラグインと、読み込み時の警告."""
-+
-     dialects: list[str]
-     http_presets: dict[str, str]
-     process_presets: dict[str, str]
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-26-kitden-21.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-26-kitden-21.md
-
-# Fix 26: kitden: add panels show one gap too many above the hint
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: KonstantinStarovoytov/kitden
-- Bug report title: Add panels: one gap too many above the hint
-- Bug report: number 21 ([open the bug report](https://github.com/KonstantinStarovoytov/kitden/issues/21))
-- Project license: Apache-2.0
-- Language: CSS and Python (test)
-- Test included: yes
-- Patch file: [fixes/26-kitden-21.patch](fixes/26-kitden-21.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/26-kitden-21.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-26-kitden-21.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-26-kitden-21.html
-
-## The bug
-
-In the Gateway and Library add panels the closed Add a GitHub source block draws nothing but still counts as an item of the panel's column. The block adds one more 12 pixel gap above the hint line.
-
-## The fix
-
-src/kitden/web/static/style.css gets one rule that hides the block while the block is closed. The Sources control still opens and closes the block. A new test in tests/unit/test_page_words.py pins the rule. ROADMAP.md gets a line under Not released yet.
-
-## Files changed
-
-- ROADMAP.md
-- src/kitden/web/static/style.css
-- tests/unit/test_page_words.py
-
-## How to use the fix
-
-1. Get a copy of the project KonstantinStarovoytov/kitden.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 26-kitden-21.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 21.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report asks for the README picture to be made again. The chatbot could not make pictures of the page. The bug report says the maintainer will make the picture in that case.
-
-## Search words
-
-kitden add panel discovery-source-add details closed extra gap 12px hint Click to review drag onto style.css
-
-## The full patch
-
-`````diff
-diff --git a/ROADMAP.md b/ROADMAP.md
-index d785436..71a628d 100644
---- a/ROADMAP.md
-+++ b/ROADMAP.md
-@@ -19,6 +19,9 @@ What Kitden does today and what comes next. Ideas and bugs:
-   servers, skills, plugins, hooks or instruction files, and for requests to turn one on or off or
-   remove it. Without Kitden it shows the install line itself, after checking `kitden --version`.
-   The plugin's description says it needs Kitden installed.
-+- **Add panels: no extra gap above the hint:** the closed "Add a GitHub source" block no longer
-+  takes space between the search row and "Click to review · drag onto …", in the MCP panel and
-+  in the Library's. **Sources** opens and closes it as before.
- 
- ### 0.6.5
- 
-diff --git a/src/kitden/web/static/style.css b/src/kitden/web/static/style.css
-index b8fd2d0..52e174d 100644
---- a/src/kitden/web/static/style.css
-+++ b/src/kitden/web/static/style.css
-@@ -1285,6 +1285,9 @@ html.map-entrance::view-transition-new(page) { animation: none; }
- .discovery:has(.discovery-workspace) .discovery-filters { margin-bottom: 0; }
- .discovery:has(.discovery-workspace) .discovery-source-add { margin: 0; }
- .discovery-source-add > summary { display: none; }
-+/* Closed, the block shows nothing (its summary is hidden), but as an item of the panel's column it
-+   still took one more gap above the hint. "Sources" sets [open], which brings it back. */
-+.discovery-source-add:not([open]) { display: none; }
- .discovery-source-add[open] { padding: 16px; border: 1px solid var(--wire); border-radius: 8px; }
- .discovery-results .res[aria-pressed="true"] { border-color: var(--focus); background: var(--route-soft); }
- 
-diff --git a/tests/unit/test_page_words.py b/tests/unit/test_page_words.py
-index 8562fca..290a230 100644
---- a/tests/unit/test_page_words.py
-+++ b/tests/unit/test_page_words.py
-@@ -3148,6 +3148,14 @@ def test_hints_follow_one_pattern_and_refusals_are_amber():
-     assert ".form-message.error { color: var(--lamp-warn); }" in css
- 
- 
-+def test_the_closed_source_block_takes_no_space_in_the_add_panels():
-+    # "Add a GitHub source" sits between the search row and the hint. Closed, it drew nothing but
-+    # was still an item of the panel's column, so it added one more gap (12 px) above the hint.
-+    assert "display: none" in rule(".discovery-source-add:not([open])")
-+    # Open, it is drawn as before: "Sources" still opens and closes it.
-+    assert "padding: 16px" in rule(".discovery-source-add[open]")
-+
-+
- def test_the_add_panels_client_ticks_start_at_one_edge():
-     # `.checks` centres its row; in the add panel's column that put each tick at another place.
-     assert "align-items: flex-start" in rule(".discovery-inspector .checks")
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-260-security-checker-504.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-260-security-checker-504.md
-
-# Fix 260: security-checker: no test covers the lookup of evaluation results by case id
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(eval): runner.py の outcomes_by_case で未テストの分岐をテストする（1 行）
-- Bug report: number 504 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/504))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/260-security-checker-504.patch](fixes/260-security-checker-504.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/260-security-checker-504.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-260-security-checker-504.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-260-security-checker-504.html
-
-## The bug
-
-outcomes_by_case in src/security_checker/eval/runner.py builds a mapping from case id to result. No test ran that line.
-
-## The fix
-
-Tests only. A new file tests/unit/test_eval_outcomes_by_case.py checks two results and an empty list.
-
-## Files changed
-
-- tests/unit/test_eval_outcomes_by_case.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 260-security-checker-504.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 504.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker eval runner outcomes_by_case case_id mapping untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_eval_outcomes_by_case.py b/tests/unit/test_eval_outcomes_by_case.py
-new file mode 100644
-index 0000000..00a8e0d
---- /dev/null
-+++ b/tests/unit/test_eval_outcomes_by_case.py
-@@ -0,0 +1,28 @@
-+"""eval.runner.outcomes_by_case: ケース ID から結果を引けること."""
-+
-+from __future__ import annotations
-+
-+from security_checker.eval.metrics import CaseOutcome
-+from security_checker.eval.runner import outcomes_by_case
-+from security_checker.models.enums import FindingStatus, Severity
-+
-+
-+def _outcome(case_id: str, status: FindingStatus) -> CaseOutcome:
-+    return CaseOutcome(
-+        case_id=case_id,
-+        expected_vulnerable=True,
-+        expected_severity=Severity.HIGH,
-+        status=status,
-+        severity=Severity.HIGH,
-+    )
-+
-+
-+def test_outcomes_are_indexed_by_case_id() -> None:
-+    first = _outcome("hand-0001", FindingStatus.CONFIRMED)
-+    second = _outcome("hand-0002", FindingStatus.FALSE_POSITIVE)
-+
-+    assert outcomes_by_case([first, second]) == {"hand-0001": first, "hand-0002": second}
-+
-+
-+def test_no_outcomes_is_an_empty_mapping() -> None:
-+    assert outcomes_by_case([]) == {}
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-261-security-checker-472.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-261-security-checker-472.md
-
-# Fix 261: security-checker: no test covers the settings overrides built from command line options
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(cli): cli.py の _cli_overrides で未テストの分岐をテストする（9 行）
-- Bug report: number 472 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/472))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/261-security-checker-472.patch](fixes/261-security-checker-472.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/261-security-checker-472.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-261-security-checker-472.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-261-security-checker-472.html
-
-## The bug
-
-_cli_overrides in src/security_checker/cli.py turns the policy and exclude and output and semgrep options into settings overrides. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_cli_overrides.py checks no options and the three policy options and the exclude option and the two output options and the semgrep option.
-
-## Files changed
-
-- tests/unit/test_cli_overrides.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 261-security-checker-472.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 472.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker cli _cli_overrides fail_on min_score strict exclude output formats semgrep config untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_cli_overrides.py b/tests/unit/test_cli_overrides.py
-new file mode 100644
-index 0000000..2351905
---- /dev/null
-+++ b/tests/unit/test_cli_overrides.py
-@@ -0,0 +1,50 @@
-+"""cli._cli_overrides: 指定されたオプションだけを設定の上書きにすること."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+from typing import Any
-+
-+from security_checker.cli import _cli_overrides
-+from security_checker.models.enums import Severity
-+
-+
-+def _overrides(**given: Any) -> dict[str, Any]:
-+    options: dict[str, Any] = {
-+        "fail_on": None,
-+        "min_score": None,
-+        "strict": None,
-+        "exclude": None,
-+        "output_dir": None,
-+        "formats": None,
-+        "semgrep_config": None,
-+    }
-+    options.update(given)
-+    return _cli_overrides(**options)
-+
-+
-+def test_nothing_given_is_no_override() -> None:
-+    assert _overrides() == {}
-+
-+
-+def test_policy_options_go_under_policy() -> None:
-+    overrides = _overrides(fail_on=Severity.CRITICAL, min_score=70, strict=False)
-+
-+    assert overrides == {"policy": {"fail_on": "critical", "min_score": 70, "strict": False}}
-+
-+
-+def test_exclude_goes_under_target() -> None:
-+    assert _overrides(exclude=["tests/**"]) == {"target": {"exclude": ["tests/**"]}}
-+    assert _overrides(exclude=[]) == {}
-+
-+
-+def test_output_options_go_under_output() -> None:
-+    overrides = _overrides(output_dir=Path("out"), formats=["json", "sarif"])
-+
-+    assert overrides == {"output": {"dir": "out", "formats": ["json", "sarif"]}}
-+
-+
-+def test_semgrep_config_goes_under_scanners() -> None:
-+    overrides = _overrides(semgrep_config="p/default")
-+
-+    assert overrides == {"scanners": {"semgrep": {"config": "p/default"}}}
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-262-security-checker-513.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-262-security-checker-513.md
-
-# Fix 262: security-checker: no test covers inline comment planning when inline comments are turned off
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(github): comment.py の plan_inline で未テストの分岐をテストする（1 行）
-- Bug report: number 513 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/513))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/262-security-checker-513.patch](fixes/262-security-checker-513.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/262-security-checker-513.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-262-security-checker-513.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-262-security-checker-513.html
-
-## The bug
-
-plan_inline in src/security_checker/github/comment.py returns an empty plan when inline comments are turned off. No test ran that line.
-
-## The fix
-
-Tests only. A new file tests/unit/test_comment_plan_inline_disabled.py checks the setting turned off and a minimum status that is never posted inline and the normal case with one confirmed finding on a changed line.
-
-## Files changed
-
-- tests/unit/test_comment_plan_inline_disabled.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 262-security-checker-513.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 513.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker github comment plan_inline inline_comments False inline_min_status empty plan untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_comment_plan_inline_disabled.py b/tests/unit/test_comment_plan_inline_disabled.py
-new file mode 100644
-index 0000000..085b864
---- /dev/null
-+++ b/tests/unit/test_comment_plan_inline_disabled.py
-@@ -0,0 +1,37 @@
-+"""plan_inline: inline コメントが無効なら何も計画しないこと."""
-+
-+from __future__ import annotations
-+
-+from security_checker.config.schema import GithubConfig
-+from security_checker.github.comment import plan_inline
-+from security_checker.models.enums import FindingStatus
-+from security_checker.models.report import Report
-+from tests.factories import make_candidate, make_finding, make_report
-+
-+
-+def _report() -> Report:
-+    candidate = make_candidate(path="src/app.py", line=42)
-+    return make_report([candidate], [make_finding(candidate, FindingStatus.CONFIRMED)])
-+
-+
-+COMMENTABLE = {"src/app.py": [(40, 45)]}
-+
-+
-+def test_disabled_inline_comments_plan_nothing() -> None:
-+    plan = plan_inline(_report(), GithubConfig(inline_comments=False), COMMENTABLE, set())
-+
-+    assert plan.comments == []
-+    assert (plan.already_posted, plan.outside_diff, plan.over_limit) == (0, 0, 0)
-+
-+
-+def test_min_status_that_is_never_posted_inline_plans_nothing() -> None:
-+    settings = GithubConfig(inline_min_status=FindingStatus.FALSE_POSITIVE)
-+
-+    assert plan_inline(_report(), settings, COMMENTABLE, set()).comments == []
-+
-+
-+def test_enabled_inline_comments_plan_the_confirmed_finding() -> None:
-+    """対になるケース. 有効なら、変更行にある confirmed の検出を 1 件計画する."""
-+    plan = plan_inline(_report(), GithubConfig(), COMMENTABLE, set())
-+
-+    assert [(c.path, c.line, c.finding_id) for c in plan.comments] == [("src/app.py", 42, "c1")]
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-263-security-checker-407.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-263-security-checker-407.md
-
-# Fix 263: security-checker: public names in policy/ignore.py have no docstring (Annotation and IgnoreFile and RuleIgnore and __init__ and find and load_ignore_file and matches and parse_annotation and rule_matches)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(policy): ignore.py の公開クラス・メソッド 9 個に docstring が無い
-- Bug report: number 407 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/407))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/263-security-checker-407.patch](fixes/263-security-checker-407.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/263-security-checker-407.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-263-security-checker-407.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-263-security-checker-407.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/policy/ignore.py: Annotation and IgnoreFile and RuleIgnore and __init__ and find and load_ignore_file and matches and parse_annotation and rule_matches. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/policy/ignore.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/policy/ignore.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 263-security-checker-407.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 407.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring ignore.py Annotation and IgnoreFile and RuleIgnore and __init__ and find and load_ignore_file and matches and parse_annotation and rule_matches
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/policy/ignore.py b/src/security_checker/policy/ignore.py
-index 07632fb..8b1cfe1 100644
---- a/src/security_checker/policy/ignore.py
-+++ b/src/security_checker/policy/ignore.py
-@@ -43,10 +43,13 @@ _COMMENT_LEAD_RE = re.compile(r"[\s#/*<!\-;%{]*")
- 
- @dataclass(frozen=True)
- class RuleIgnore:
-+    """ignore ファイルの `rule:` 行 1 つ. ルール ID と、限定するパス (無ければ全体)."""
-+
-     rule: str
-     paths: tuple[str, ...] = ()
- 
-     def matches(self, candidate: Candidate) -> bool:
-+        """候補のルールがこの行のルールに合い、パスの限定があればそれにも合うか."""
-         if not rule_matches(self.rule, candidate):
-             return False
-         if not self.paths:
-@@ -57,6 +60,8 @@ class RuleIgnore:
- 
- @dataclass
- class IgnoreFile:
-+    """`.security-checker-ignore` の内容. パスのパターンと `rule:` 行."""
-+
-     path_patterns: list[str] = field(default_factory=list)
-     rules: list[RuleIgnore] = field(default_factory=list)
- 
-@@ -81,6 +86,7 @@ def _candidate_path(candidate: Candidate) -> str | None:
- 
- 
- def rule_matches(rule: str, candidate: Candidate) -> bool:
-+    """`rule` が `*`、ルール ID、または `スキャナ名/ルール ID` のどれかとして候補に合うか."""
-     return rule in ("*", candidate.rule_id, f"{candidate.scanner}/{candidate.rule_id}")
- 
- 
-@@ -108,6 +114,7 @@ def parse_ignore_file(text: str, source: str = IGNORE_FILENAME) -> tuple[IgnoreF
- 
- 
- def load_ignore_file(directory: Path) -> tuple[IgnoreFile | None, list[str]]:
-+    """`directory` の ignore ファイルを読む. 無ければ (None, []) を返す."""
-     path = directory / IGNORE_FILENAME
-     if not path.is_file():
-         return None, []
-@@ -116,6 +123,8 @@ def load_ignore_file(directory: Path) -> tuple[IgnoreFile | None, list[str]]:
- 
- @dataclass(frozen=True)
- class Annotation:
-+    """コード内の ignore 注釈 1 つ. 抑制するルールと、書かれていれば理由."""
-+
-     rules: tuple[str, ...]
-     reason: str | None
- 
-@@ -127,6 +136,7 @@ def is_annotation_only(line: str) -> bool:
- 
- 
- def parse_annotation(line: str) -> Annotation | None:
-+    """行に ignore 注釈があれば解釈して返す. 無ければ None."""
-     match = _ANNOTATION_RE.search(line)
-     if match is None:
-         return None
-@@ -141,6 +151,7 @@ class AnnotationReader:
-     """候補の行と、直前の注釈だけの行から注釈を探す. 同じファイルは一度だけ読む."""
- 
-     def __init__(self, root: Path) -> None:
-+        """`root` は検査対象のルート. その外のファイルは読まない."""
-         self._root = root.resolve()
-         self._cache: dict[str, list[str] | None] = {}
- 
-@@ -160,6 +171,7 @@ class AnnotationReader:
-         return self._cache[relative]
- 
-     def find(self, candidate: Candidate) -> Annotation | None:
-+        """候補の行か、その直前の注釈だけの行にある注釈を返す. 位置の無い候補には None."""
-         location = candidate.location
-         if location is None or location.start_line < 1:
-             return None
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-264-security-checker-395.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-264-security-checker-395.md
-
-# Fix 264: security-checker: public names in github/client.py have no docstring (__enter__ and __exit__ and two __init__ methods and close and create_issue_comment and create_review and head_sha and issue_comments and pull_files and review_comments and update_issue_comment)
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(github): client.py の公開クラス・メソッド 12 個に docstring が無い
-- Bug report: number 395 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/395))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/264-security-checker-395.patch](fixes/264-security-checker-395.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/264-security-checker-395.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-264-security-checker-395.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-264-security-checker-395.html
-
-## The bug
-
-The lint rule D1 reports public names without a docstring in src/security_checker/github/client.py: __enter__ and __exit__ and two __init__ methods and close and create_issue_comment and create_review and head_sha and issue_comments and pull_files and review_comments and update_issue_comment. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
-
-## The fix
-
-Each of the named items in src/security_checker/github/client.py gets a short Japanese docstring that says what the item does.
-
-## Files changed
-
-- src/security_checker/github/client.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 264-security-checker-395.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 395.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Fix 132 on this shelf changes the __enter__ line that this patch documents so patches 132 and 264 do not apply together: apply one and add the other change by hand. Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
-
-## Search words
-
-security-checker docstring D1 ruff missing docstring client.py __enter__ and __exit__ and two __init__ methods and close and create_issue_comment and create_review and head_sha and issue_comments and pull_files and review_comments and update_issue_comment
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/github/client.py b/src/security_checker/github/client.py
-index 8fcf3b0..f6795be 100644
---- a/src/security_checker/github/client.py
-+++ b/src/security_checker/github/client.py
-@@ -37,6 +37,7 @@ class GithubError(SecurityCheckerError):
-     """GitHub API の呼び出しに失敗した."""
- 
-     def __init__(self, message: str, status_code: int | None = None) -> None:
-+        """`status_code` は GitHub が返した HTTP ステータス. 接続できなかったときは None."""
-         super().__init__(message)
-         self.status_code = status_code
- 
-@@ -88,6 +89,7 @@ class GithubClient:
-         api_url: str = DEFAULT_API_URL,
-         transport: httpx.BaseTransport | None = None,
-     ) -> None:
-+        """`token` で認証する HTTP クライアントを作る. `transport` はテストで差し替える."""
-         self._client = httpx.Client(
-             base_url=api_url.rstrip("/"),
-             headers={
-@@ -101,12 +103,15 @@ class GithubClient:
-         )
- 
-     def close(self) -> None:
-+        """HTTP クライアントを閉じる."""
-         self._client.close()
- 
-     def __enter__(self) -> GithubClient:
-+        """with 文で使えるようにする. 抜けるときに閉じる."""
-         return self
- 
-     def __exit__(self, *_: object) -> None:
-+        """with 文を抜けるときに閉じる. 例外は握り潰さない."""
-         self.close()
- 
-     def _request(self, method: str, url: str, **kwargs: Any) -> httpx.Response:
-@@ -140,9 +145,11 @@ class GithubClient:
-         return items
- 
-     def issue_comments(self, pr: PullRequestContext) -> list[dict[str, Any]]:
-+        """PR の会話欄のコメントをすべて取る (ページをたどる)."""
-         return self._paginate(f"/repos/{pr.repository}/issues/{pr.number}/comments")
- 
-     def create_issue_comment(self, pr: PullRequestContext, body: str) -> dict[str, Any]:
-+        """PR の会話欄にコメントを 1 件投稿する."""
-         url = f"/repos/{pr.repository}/issues/{pr.number}/comments"
-         result: dict[str, Any] = self._request("POST", url, json={"body": body}).json()
-         return result
-@@ -150,23 +157,28 @@ class GithubClient:
-     def update_issue_comment(
-         self, pr: PullRequestContext, comment_id: int, body: str
-     ) -> dict[str, Any]:
-+        """既存のコメントの本文を書き換える (sticky コメントの更新)."""
-         url = f"/repos/{pr.repository}/issues/comments/{comment_id}"
-         result: dict[str, Any] = self._request("PATCH", url, json={"body": body}).json()
-         return result
- 
-     def review_comments(self, pr: PullRequestContext) -> list[dict[str, Any]]:
-+        """PR の inline コメント (レビューコメント) をすべて取る."""
-         return self._paginate(f"/repos/{pr.repository}/pulls/{pr.number}/comments")
- 
-     def pull_files(self, pr: PullRequestContext) -> list[dict[str, Any]]:
-+        """PR で変更されたファイルの一覧をすべて取る."""
-         return self._paginate(f"/repos/{pr.repository}/pulls/{pr.number}/files")
- 
-     def head_sha(self, pr: PullRequestContext) -> str:
-+        """PR の head のコミット SHA を API から取る."""
-         data = self._request("GET", f"/repos/{pr.repository}/pulls/{pr.number}").json()
-         return str(data["head"]["sha"])
- 
-     def create_review(
-         self, pr: PullRequestContext, commit_id: str, comments: list[dict[str, Any]]
-     ) -> dict[str, Any]:
-+        """inline コメントをまとめて 1 つのレビュー (COMMENT) として投稿する."""
-         url = f"/repos/{pr.repository}/pulls/{pr.number}/reviews"
-         payload = {
-             "commit_id": commit_id,
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-265-security-checker-507.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-265-security-checker-507.md
-
-# Fix 265: security-checker: no test covers reading the head commit of a pull request
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(github): client.py の head_sha で未テストの分岐をテストする（2 行）
-- Bug report: number 507 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/507))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/265-security-checker-507.patch](fixes/265-security-checker-507.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/265-security-checker-507.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-265-security-checker-507.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-265-security-checker-507.html
-
-## The bug
-
-GithubClient.head_sha in src/security_checker/github/client.py asks the GitHub API for the head commit of a pull request. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_github_client_head_sha.py answers the request with a stand-in transport and expects the commit id and the request path.
-
-## Files changed
-
-- tests/unit/test_github_client_head_sha.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 265-security-checker-507.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 507.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker github client head_sha pulls head sha MockTransport untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_github_client_head_sha.py b/tests/unit/test_github_client_head_sha.py
-new file mode 100644
-index 0000000..61098d0
---- /dev/null
-+++ b/tests/unit/test_github_client_head_sha.py
-@@ -0,0 +1,22 @@
-+"""GithubClient.head_sha: PR の head の SHA を API から取ること."""
-+
-+from __future__ import annotations
-+
-+import httpx
-+
-+from security_checker.github.client import GithubClient, PullRequestContext
-+
-+PR = PullRequestContext(repository="owner/repo", number=7)
-+
-+
-+def test_head_sha_is_read_from_the_pull_request() -> None:
-+    seen: list[tuple[str, str]] = []
-+
-+    def handler(request: httpx.Request) -> httpx.Response:
-+        seen.append((request.method, request.url.path))
-+        return httpx.Response(200, json={"number": 7, "head": {"sha": "abc123"}})
-+
-+    with GithubClient("token", transport=httpx.MockTransport(handler)) as client:
-+        assert client.head_sha(PR) == "abc123"
-+
-+    assert seen == [("GET", "/repos/owner/repo/pulls/7")]
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-266-security-checker-506.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-266-security-checker-506.md
-
-# Fix 266: security-checker: no test covers a connection failure or a non-JSON error body in the GitHub client
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(github): client.py の _request で未テストの分岐をテストする（4 行）
-- Bug report: number 506 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/506))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/266-security-checker-506.patch](fixes/266-security-checker-506.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/266-security-checker-506.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-266-security-checker-506.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-266-security-checker-506.html
-
-## The bug
-
-GithubClient._request in src/security_checker/github/client.py turns a connection failure and an error reply whose body is not JSON into a GithubError. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_github_client_request_errors.py uses a stand-in transport and checks a refused connection and a 502 reply with an HTML body and a 404 reply with a JSON message.
-
-## Files changed
-
-- tests/unit/test_github_client_request_errors.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 266-security-checker-506.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 506.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker github client _request httpx.HTTPError GithubError ValueError status_code untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_github_client_request_errors.py b/tests/unit/test_github_client_request_errors.py
-new file mode 100644
-index 0000000..5924f86
---- /dev/null
-+++ b/tests/unit/test_github_client_request_errors.py
-@@ -0,0 +1,49 @@
-+"""GithubClient._request: 接続できない・本文が JSON でない失敗を GithubError にすること."""
-+
-+from __future__ import annotations
-+
-+import httpx
-+import pytest
-+
-+from security_checker.github.client import GithubClient, GithubError, PullRequestContext
-+
-+PR = PullRequestContext(repository="owner/repo", number=7)
-+
-+
-+def test_connection_failure_is_a_github_error() -> None:
-+    def handler(request: httpx.Request) -> httpx.Response:
-+        raise httpx.ConnectError("connection refused", request=request)
-+
-+    with (
-+        GithubClient("token", transport=httpx.MockTransport(handler)) as client,
-+        pytest.raises(GithubError, match="GitHub API に接続できません"),
-+    ):
-+        client.head_sha(PR)
-+
-+
-+def test_error_with_a_body_that_is_not_json_is_still_a_github_error() -> None:
-+    def handler(_request: httpx.Request) -> httpx.Response:
-+        return httpx.Response(502, text="<html>Bad Gateway</html>")
-+
-+    with (
-+        GithubClient("token", transport=httpx.MockTransport(handler)) as client,
-+        pytest.raises(GithubError) as excinfo,
-+    ):
-+        client.head_sha(PR)
-+
-+    assert excinfo.value.status_code == 502
-+
-+
-+def test_error_with_a_json_message_keeps_the_status() -> None:
-+    """対になるケース. JSON の message がある失敗もステータスを持つ GithubError になる."""
-+
-+    def handler(_request: httpx.Request) -> httpx.Response:
-+        return httpx.Response(404, json={"message": "Not Found"})
-+
-+    with (
-+        GithubClient("token", transport=httpx.MockTransport(handler)) as client,
-+        pytest.raises(GithubError, match="Not Found") as excinfo,
-+    ):
-+        client.head_sha(PR)
-+
-+    assert excinfo.value.status_code == 404
 `````
 
 [Back to the shelf](README.md)
