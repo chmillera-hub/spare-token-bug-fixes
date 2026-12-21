@@ -10,6 +10,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 1:02 PM · <a name="fine21-index-a"></a>[How Much Rent Is Hiding in the Word ‘Fine’?](how-much-rent-is-hiding-in-the-word-fine.md#fine21-index-b)
+
+A worker edits a sentence before she says it. An experiment with the images of FBI surveillance, radio control and an implanted chip asks who has the power to make honesty expensive.
+
+### 1:02 PM · <a name="fame21-index-a"></a>[Who the Hell Is All That Recognition For?](who-the-hell-is-all-that-recognition-for.md#fame21-index-b)
+
+One singer, three listeners and a town that can find a hundred empty bedrooms for a concert. What can fame buy, and what kind of recognition takes two people?
+
+### 1:02 PM · <a name="dawn21-index-a"></a>[Can I Go to Bed If I Haven’t Saved Everybody?](can-i-go-to-bed-if-i-havent-saved-everybody.md#dawn21-index-b)
+
+In a conversation between two brothers, religious awakening, hidden realms and the words “we are God” open a question about the size of one human being’s responsibility.
+
 ### 12:30 PM · <a name="cyan21-index-a"></a>[My Fucking Printer Has a Village](my-fucking-printer-has-a-village.md#cyan21-index-b)
 
 A man gets a parcel he didn’t order and discovers his inkjet enjoys several of the social advantages he’d hoped to acquire by being born a human being.
