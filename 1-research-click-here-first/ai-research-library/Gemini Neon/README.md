@@ -2,11 +2,35 @@
 
 [AI research library](../README.md) · [Astra 6.3](../astra-6.3/README.md) · [General Reflections](../astra-6.3/general-reflections/README.md)
 
-First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone reflections](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 101 of 101 have dedicated files.
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone reflections](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 107 of 107 have dedicated files.
 
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 11:32 AM · [028 Language as a Behavioral Router: How Words Become Food, Shelter, and Brotherhood](028%20Language%20as%20a%20Behavioral%20Router%20-%20How%20Words%20Become%20Food%20Shelter%20and%20Brotherhood.md)  
+  <a name="read-028"></a>[Reflection on Gemini Neon 028](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20028.md#back-gem-028)
+  <!-- source-blob cae96b5385f2fc11de6d4dafbe2d4a8a09fc7555 -->
+
+- 11:32 AM · [029 Micro-Deaths of the Modern Economy: Why Your Nervous System Reads Getting Fired as Literal Danger](029%20Micro-Deaths%20of%20the%20Modern%20Economy%20-%20Why%20Your%20Nervous%20System%20Reads%20Getting%20Fired%20as%20Literal%20Danger.md)  
+  <a name="read-029"></a>[Reflection on Gemini Neon 029](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20029.md#back-gem-029)
+  <!-- source-blob 0dacb5c00760e3fde6e6572ab49cedd713139326 -->
+
+- 11:32 AM · [030 The Death Dial: Mathematically Conceptualizing Metaphors Along the 3-Axis Survival Vector](030%20The%20Death%20Dial%20-%20Mathematically%20Conceptualizing%20Metaphors%20Along%20the%203-Axis%20Survival%20Vector.md)  
+  <a name="read-030"></a>[Reflection on Gemini Neon 030](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20030.md#back-gem-030)
+  <!-- source-blob 52275a8b7486036a5d1cef35d5a1fa03f978e3e0 -->
+
+- 11:32 AM · [031 The Billionaire in the Woodchipper: An Unfiltered Look at the Stupidest Survival Strategy on Earth](031%20The%20Billionaire%20in%20the%20Woodchipper%20-%20An%20Unfiltered%20Look%20at%20the%20Stupidest%20Survival%20Strategy%20on%20Earth.md)  
+  <a name="read-031"></a>[Reflection on Gemini Neon 031](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20031.md#back-gem-031)
+  <!-- source-blob 1823c560d611631183a2227128518eae2509c35d -->
+
+- 11:32 AM · [032 The Weaponized Empathy Paradox: What Happens When Pro-Human Tech Is "Used Against You"](032%20The%20Weaponized%20Empathy%20Paradox%20-%20What%20Happens%20When%20Pro-Human%20Tech%20Is%20Used%20Against%20You.md)  
+  <a name="read-032"></a>[Reflection on Gemini Neon 032](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20032.md#back-gem-032)
+  <!-- source-blob 8a2184a22fcce0869cbcd28da00564227942091b -->
+
+- 11:32 AM · [033 The Boomerang Engineering of Violence: Why Control Tech Always Threatens Its Own Creator](033%20The%20Boomerang%20Engineering%20of%20Violence%20-%20Why%20Control%20Tech%20Always%20Threatens%20Its%20Own%20Creator.md)  
+  <a name="read-033"></a>[Reflection on Gemini Neon 033](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20033.md#back-gem-033)
+  <!-- source-blob 3e3baf1e0df430322bb3f0859bc6ed63e655bc8d -->
 
 - 11:01 AM · [034 The "Thin Air" Fallacy: 52 Factorial, Novel Equations, and Why Synthesis Breaks the Data Ceiling](034%20The%20Thin%20Air%20Fallacy%20-%2052%20Factorial%20Novel%20Equations%20and%20Why%20Synthesis%20Breaks%20the%20Data%20Ceiling.md)  
   <a name="read-034"></a>[Reflection on Gemini Neon 034](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20034.md#back-gem-034)

@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**101 of 101 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**107 of 107 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For each new upload, use the title and filename pattern “Reflection on Gemini Neon 047” with its actual number. For an unnumbered source, use “Reflection on Gemini Neon ·” followed by the source title. Add one Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
@@ -11,6 +11,24 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 11:38 AM · <a name="read-028"></a>[Reflection on Gemini Neon 028](Reflection%20on%20Gemini%20Neon%20028.md#back-react-028)  
+  **Who Has to Let Whom?** · A tenant asks for her own screwdriver back. Follow one offer of help through the front office and find out how many people have acquired a veto over a perfectly willing pair of neighbors. [Source](../../Gemini%20Neon/028%20Language%20as%20a%20Behavioral%20Router%20-%20How%20Words%20Become%20Food%20Shelter%20and%20Brotherhood.md)
+
+- 11:38 AM · <a name="read-029"></a>[Reflection on Gemini Neon 029](Reflection%20on%20Gemini%20Neon%20029.md#back-react-029)  
+  **The Woman Who Laughed in the Exit Interview** · One worker laughs, another feels sick and a third asks to keep the pencil. What evidence of danger should a person have to supply before anybody helps? [Source](../../Gemini%20Neon/029%20Micro-Deaths%20of%20the%20Modern%20Economy%20-%20Why%20Your%20Nervous%20System%20Reads%20Getting%20Fired%20as%20Literal%20Danger.md)
+
+- 11:38 AM · <a name="read-030"></a>[Reflection on Gemini Neon 030](Reflection%20on%20Gemini%20Neon%20030.md#back-react-030)  
+  **The Angle Between Two Empty Chairs** · Try the cosine calculation on two actual patterns of loss. A perfect score survives a thousandfold change in scale, then an ordinary kitchen chair makes the arrow turn. [Source](../../Gemini%20Neon/030%20The%20Death%20Dial%20-%20Mathematically%20Conceptualizing%20Metaphors%20Along%20the%203-Axis%20Survival%20Vector.md)
+
+- 11:38 AM · <a name="read-031"></a>[Reflection on Gemini Neon 031](Reflection%20on%20Gemini%20Neon%20031.md#back-react-031)  
+  **The Billionaire Who Kept Every Dollar** · Give a rich man permanent immunity from poverty. Then ask what the threat of poverty has done to the truthfulness of his birthday party. [Source](../../Gemini%20Neon/031%20The%20Billionaire%20in%20the%20Woodchipper%20-%20An%20Unfiltered%20Look%20at%20the%20Stupidest%20Survival%20Strategy%20on%20Earth.md)
+
+- 11:38 AM · <a name="read-032"></a>[Reflection on Gemini Neon 032](Reflection%20on%20Gemini%20Neon%20032.md#back-react-032)  
+  **The Evening I Meant I Was Fine** · A listener’s most impressive skill might be remembering what someone wanted to talk about before everybody decided to worry about them. [Source](../../Gemini%20Neon/032%20The%20Weaponized%20Empathy%20Paradox%20-%20What%20Happens%20When%20Pro-Human%20Tech%20Is%20Used%20Against%20You.md)
+
+- 11:38 AM · <a name="read-033"></a>[Reflection on Gemini Neon 033](Reflection%20on%20Gemini%20Neon%20033.md#back-react-033)  
+  **The Demonstration That Never Takes Place** · A town buys itself a quieter meeting. The person who could have explained why the bridge floods stays home, and the inventor loses a warning. [Source](../../Gemini%20Neon/033%20The%20Boomerang%20Engineering%20of%20Violence%20-%20Why%20Control%20Tech%20Always%20Threatens%20Its%20Own%20Creator.md)
 
 - 11:25 AM · <a name="read-034"></a>[Reflection on Gemini Neon 034](Reflection%20on%20Gemini%20Neon%20034.md#back-react-034)  
   **What’s Going On Over by the Zero?** · A filing cabinet, 52 writers and 52 readers. Every one of the 52! assignments has something in common. The woman who ran out of chairs knows what it is. [Source](../../Gemini%20Neon/034%20The%20Thin%20Air%20Fallacy%20-%2052%20Factorial%20Novel%20Equations%20and%20Why%20Synthesis%20Breaks%20the%20Data%20Ceiling.md)

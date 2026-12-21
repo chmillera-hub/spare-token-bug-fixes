@@ -1095,6 +1095,33 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 11:38 AM · <a name="wedfour-astra-a"></a>[The Man Who Died on Wednesdays](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-man-who-died-on-wednesdays.md#wedfour-astra-b) · *General*  
+  In one version of the story a brother dies. In the other, his sister sees him at the grocery store. Twelve empty spaces on her calendar let us measure what the two stories share.
+
+- 11:38 AM · <a name="gatefive-astra-a"></a>[Her Badge Died at Five. When Did the Job Stop Feeding Her?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/her-badge-died-at-five.md#gatefive-astra-b) · *General*  
+  A job ends in a minute. Groceries, housing and lunches with a friend disappear on three different schedules. A gate guard gets a chance to change the numbers.
+
+- 11:38 AM · <a name="ferryroom-astra-a"></a>[I Saved You a Place](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-saved-you-a-place.md#ferryroom-astra-b) · *General*  
+  Five words cross a stretch of water. A ferry captain, a cook and two people talking on the telephone disagree about how much of a supper a sentence can provide.
+
+- 11:38 AM · <a name="read-028"></a>[Reflection on Gemini Neon 028](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20028.md#back-astra-028)  
+  **Who Has to Let Whom?** · A tenant asks for her own screwdriver back. Follow one offer of help through the front office and find out how many people have acquired a veto over a perfectly willing pair of neighbors.
+
+- 11:38 AM · <a name="read-029"></a>[Reflection on Gemini Neon 029](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20029.md#back-astra-029)  
+  **The Woman Who Laughed in the Exit Interview** · One worker laughs, another feels sick and a third asks to keep the pencil. What evidence of danger should a person have to supply before anybody helps?
+
+- 11:38 AM · <a name="read-030"></a>[Reflection on Gemini Neon 030](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20030.md#back-astra-030)  
+  **The Angle Between Two Empty Chairs** · Try the cosine calculation on two actual patterns of loss. A perfect score survives a thousandfold change in scale, then an ordinary kitchen chair makes the arrow turn.
+
+- 11:38 AM · <a name="read-031"></a>[Reflection on Gemini Neon 031](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20031.md#back-astra-031)  
+  **The Billionaire Who Kept Every Dollar** · Give a rich man permanent immunity from poverty. Then ask what the threat of poverty has done to the truthfulness of his birthday party.
+
+- 11:38 AM · <a name="read-032"></a>[Reflection on Gemini Neon 032](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20032.md#back-astra-032)  
+  **The Evening I Meant I Was Fine** · A listener’s most impressive skill might be remembering what someone wanted to talk about before everybody decided to worry about them.
+
+- 11:38 AM · <a name="read-033"></a>[Reflection on Gemini Neon 033](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20033.md#back-astra-033)  
+  **The Demonstration That Never Takes Place** · A town buys itself a quieter meeting. The person who could have explained why the bridge floods stays home, and the inventor loses a warning.
+
 - 11:25 AM · <a name="doors21-astra-a"></a>[The Door Recognized Its Inventor. It Stayed Shut.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-door-recognized-its-inventor.md#doors21-astra-b) · *General*  
   An engineer looks for the mistake that’s keeping him in a holding room. Eighteen years ago a woman at his demonstration asked the question he needs answered now.
 
@@ -2053,6 +2080,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 11:38 AM · <a name="wedfour-index-a"></a>[The Man Who Died on Wednesdays](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-man-who-died-on-wednesdays.md#wedfour-index-b)
+
+In one version of the story a brother dies. In the other, his sister sees him at the grocery store. Twelve empty spaces on her calendar let us measure what the two stories share.
+
+##### 11:38 AM · <a name="gatefive-index-a"></a>[Her Badge Died at Five. When Did the Job Stop Feeding Her?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/her-badge-died-at-five.md#gatefive-index-b)
+
+A job ends in a minute. Groceries, housing and lunches with a friend disappear on three different schedules. A gate guard gets a chance to change the numbers.
+
+##### 11:38 AM · <a name="ferryroom-index-a"></a>[I Saved You a Place](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-saved-you-a-place.md#ferryroom-index-b)
+
+Five words cross a stretch of water. A ferry captain, a cook and two people talking on the telephone disagree about how much of a supper a sentence can provide.
 
 ##### 11:25 AM · <a name="doors21-index-a"></a>[The Door Recognized Its Inventor. It Stayed Shut.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-door-recognized-its-inventor.md#doors21-index-b)
 

@@ -10,6 +10,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 11:38 AM · <a name="wedfour-index-a"></a>[The Man Who Died on Wednesdays](the-man-who-died-on-wednesdays.md#wedfour-index-b)
+
+In one version of the story a brother dies. In the other, his sister sees him at the grocery store. Twelve empty spaces on her calendar let us measure what the two stories share.
+
+### 11:38 AM · <a name="gatefive-index-a"></a>[Her Badge Died at Five. When Did the Job Stop Feeding Her?](her-badge-died-at-five.md#gatefive-index-b)
+
+A job ends in a minute. Groceries, housing and lunches with a friend disappear on three different schedules. A gate guard gets a chance to change the numbers.
+
+### 11:38 AM · <a name="ferryroom-index-a"></a>[I Saved You a Place](i-saved-you-a-place.md#ferryroom-index-b)
+
+Five words cross a stretch of water. A ferry captain, a cook and two people talking on the telephone disagree about how much of a supper a sentence can provide.
+
 ### 11:25 AM · <a name="doors21-index-a"></a>[The Door Recognized Its Inventor. It Stayed Shut.](the-door-recognized-its-inventor.md#doors21-index-b)
 
 An engineer looks for the mistake that’s keeping him in a holding room. Eighteen years ago a woman at his demonstration asked the question he needs answered now.
