@@ -1,11 +1,28 @@
 # Everything in one file part 2 of 4
 
-This part joins 85 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 102 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- boring-things/bug-fixes/fix-35-archy-754.md
+- boring-things/bug-fixes/fix-350-coding-agent-skills-2527.md
+- boring-things/bug-fixes/fix-351-coding-agent-skills-2524.md
+- boring-things/bug-fixes/fix-352-loqctl-259.md
+- boring-things/bug-fixes/fix-353-coding-agent-skills-2536.md
+- boring-things/bug-fixes/fix-354-security-checker-691.md
+- boring-things/bug-fixes/fix-355-security-checker-689.md
+- boring-things/bug-fixes/fix-356-security-checker-693.md
+- boring-things/bug-fixes/fix-357-coding-agent-skills-2533.md
+- boring-things/bug-fixes/fix-358-wemod-launcher-337.md
+- boring-things/bug-fixes/fix-359-fitbenchmarking-1804.md
+- boring-things/bug-fixes/fix-36-archy-764.md
+- boring-things/bug-fixes/fix-360-jupyter-builder-201.md
+- boring-things/bug-fixes/fix-361-neuralforecast-1693.md
+- boring-things/bug-fixes/fix-362-aiogzip-176.md
+- boring-things/bug-fixes/fix-363-Vultron-6187.md
+- boring-things/bug-fixes/fix-364-cam-ai-172.md
 - boring-things/bug-fixes/fix-365-evennia-3990.md
 - boring-things/bug-fixes/fix-366-heat-risk-cuda-28.md
 - boring-things/bug-fixes/fix-367-dataloom-626.md
@@ -91,6 +108,1609 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-35-archy-754.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-35-archy-754.md
+
+# Fix 35: Archy: the trend table shows UTC times with no zone so the times read as local time
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: hslee16/Archy
+- Bug report title: fix(trend): the `when` column shows UTC times with the zone stripped, so they read as local time
+- Bug report: number 754 ([open the bug report](https://github.com/hslee16/Archy/issues/754))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/35-archy-754.patch](fixes/35-archy-754.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/35-archy-754.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-35-archy-754.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-35-archy-754.html
+
+## The bug
+
+History rows are stored in UTC. The text trend table and the HTML trend table cut the Z off the time and the column header only said when. A reader takes the times as local time and can look at the wrong session or commit.
+
+## The fix
+
+The column header becomes when (UTC) in src/archy/trend.py and in src/archy/render.py. The text column was already wide enough so the layout does not move. tests/test_trend.py and tests/test_render.py each gain one test with a fixed timestamp.
+
+## Files changed
+
+- src/archy/render.py
+- src/archy/trend.py
+- tests/test_render.py
+- tests/test_trend.py
+
+## How to use the fix
+
+1. Get a copy of the project hslee16/Archy.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 35-archy-754.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 754.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report offers two fixes: label the column or print the Z after each time. The chatbot chose the label. The maintainer may prefer the other one.
+
+## Search words
+
+Archy trend when column UTC zone stripped local time history.jsonl render trend table header
+
+## The full patch
+
+`````diff
+diff --git a/src/archy/render.py b/src/archy/render.py
+index 4e9f23c..983023c 100644
+--- a/src/archy/render.py
++++ b/src/archy/render.py
+@@ -412,7 +412,7 @@ def _chart(label: str, values: list[float | None]) -> str:
+ 
+ def _trend_table(window: list[HistoryRow]) -> str:
+     head = (
+-        "<tr><th>when</th><th>commit</th><th>score</th><th>mod</th><th>acy</th>"
++        "<tr><th>when (UTC)</th><th>commit</th><th>score</th><th>mod</th><th>acy</th>"
+         "<th>dep</th><th>eq</th><th>cpx</th></tr>"
+     )
+     rows: list[str] = []
+diff --git a/src/archy/trend.py b/src/archy/trend.py
+index 1d13f1b..f0a7809 100644
+--- a/src/archy/trend.py
++++ b/src/archy/trend.py
+@@ -26,7 +26,8 @@ def render_text(rows: list[HistoryRow], *, last_n: int) -> str:
+         "",
+         f"score: {spark}  ({window[0].overall:.3f} -> {window[-1].overall:.3f})",
+         "",
+-        f"{'when':<17} {'commit':<8} {'score':>6} "
++        # Rows are stored in UTC; the label says so, the same on every machine.
++        f"{'when (UTC)':<17} {'commit':<8} {'score':>6} "
+         f"{'mod':>5} {'acy':>5} {'dep':>5} {'eq':>5} {'cpx':>5}",
+         f"{'-' * 17} {'-' * 8} {'-' * 6} {'-' * 5} {'-' * 5} {'-' * 5} {'-' * 5} {'-' * 5}",
+     ]
+diff --git a/tests/test_render.py b/tests/test_render.py
+index 3c23025..498c9fc 100644
+--- a/tests/test_render.py
++++ b/tests/test_render.py
+@@ -188,6 +188,13 @@ def test_trend_without_history_explains_how_to_record() -> None:
+     assert "archy score --record" in html
+ 
+ 
++def test_trend_table_says_the_when_column_is_utc() -> None:
++    html = render_trend_html([_row("2026-01-02T03:04:05Z", 0.5)], last_n=10)
++
++    assert "<th>when (UTC)</th>" in html
++    assert "2026-01-02 03:04" in html
++
++
+ def test_trend_plots_every_axis() -> None:
+     rows = [_row("2026-01-01T00:00:00Z", 0.5), _row("2026-01-02T00:00:00Z", 0.6)]
+     html = render_trend_html(rows, last_n=10)
+diff --git a/tests/test_trend.py b/tests/test_trend.py
+index 2133959..f3ed827 100644
+--- a/tests/test_trend.py
++++ b/tests/test_trend.py
+@@ -87,6 +87,16 @@ def test_render_text_includes_table_columns_and_sparkline():
+         assert column in out
+ 
+ 
++def test_render_text_says_the_when_column_is_utc():
++    """Rows are stored in UTC with a Z; the table drops the Z, so the header names the zone."""
++    out = render_text([_row(0.5, when="2026-01-02T03:04:05Z")], last_n=10)
++    header = next(line for line in out.splitlines() if "commit" in line)
++    assert header.startswith("when (UTC)")
++    row = next(line for line in out.splitlines() if line.startswith("2026-01-02 03:04"))
++    # The header and the row still line up on the commit column.
++    assert header.index("commit") == row.index("abc1234")
++
++
+ def test_render_text_truncates_to_last_n():
+     rows = [_row(i / 10) for i in range(20)]
+     out = render_text(rows, last_n=5)
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-350-coding-agent-skills-2527.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-350-coding-agent-skills-2527.md
+
+# Fix 350: coding-agent-skills: the malformed-input corpus feeds parse_codex_catalog lines split by splitlines()
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: EJRyan89/coding-agent-skills
+- Bug report title: malformed-input corpus: parse_codex_catalog is fed splitlines() lines, not the converse stream's
+- Bug report: number 2527 ([open the bug report](https://github.com/EJRyan89/coding-agent-skills/issues/2527))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/350-coding-agent-skills-2527.patch](fixes/350-coding-agent-skills-2527.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/350-coding-agent-skills-2527.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-350-coding-agent-skills-2527.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-350-coding-agent-skills-2527.html
+
+## The bug
+
+_codex_catalog in tests/malformed_input/readers_deployer.py splits the text with str.splitlines() which also breaks on U+0085 and U+2028 and U+2029. The deployer itself splits program output with discovery.output_lines (newline only) so the corpus case reads as several lines a catalog that the deployer reads as one.
+
+## The fix
+
+_codex_catalog now passes discovery.output_lines(text_of(path)) to parse_codex_catalog so the corpus feeds the same lines the deployer would.
+
+## Files changed
+
+- tests/malformed_input/readers_deployer.py
+
+## How to use the fix
+
+1. Get a copy of the project EJRyan89/coding-agent-skills.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 350-coding-agent-skills-2527.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 2527.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- One line of test support code changed and no new test was added. The chatbot did not run the project's tests so nobody has confirmed that every corpus case still gives its recorded result.
+
+## Search words
+
+coding-agent-skills malformed_input readers_deployer parse_codex_catalog splitlines output_lines U+2028
+
+## The full patch
+
+`````diff
+diff --git a/tests/malformed_input/readers_deployer.py b/tests/malformed_input/readers_deployer.py
+index 8d57be6..6cfdae1 100644
+--- a/tests/malformed_input/readers_deployer.py
++++ b/tests/malformed_input/readers_deployer.py
+@@ -174,7 +174,7 @@ def _codex_refusals(path: Path) -> object:
+ 
+ def _codex_catalog(path: Path) -> object:
+     """The catalog as list_skills reads it, from the lines `codex debug prompt-input` prints."""
+-    return discovery.parse_codex_catalog(text_of(path).splitlines())
++    return discovery.parse_codex_catalog(discovery.output_lines(text_of(path)))
+ 
+ 
+ def _adapter_frontmatter(path: Path) -> object:
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-351-coding-agent-skills-2524.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-351-coding-agent-skills-2524.md
+
+# Fix 351: coding-agent-skills: the shepherd script docstring says the tick hands each merge to repo-cleanup
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: EJRyan89/coding-agent-skills
+- Bug report title: shepherd_pull_requests: docstring says the tick hands each merge to repo-cleanup
+- Bug report: number 2524 ([open the bug report](https://github.com/EJRyan89/coding-agent-skills/issues/2524))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/351-coding-agent-skills-2524.patch](fixes/351-coding-agent-skills-2524.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/351-coding-agent-skills-2524.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-351-coding-agent-skills-2524.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-351-coding-agent-skills-2524.html
+
+## The bug
+
+The module docstring of .claude/skills/shepherd-pull-requests/scripts/shepherd_pull_requests.py says the session hands each merge to repo-cleanup. SKILL.md of the same skill forbids the session to start repo-cleanup and tells the session to name the worktree for the user.
+
+## The fix
+
+The docstring now says the session names each merged worktree for the user to retire with /repo-cleanup (the wording the bug report asks for). Only the docstring changed.
+
+## Files changed
+
+- .claude/skills/shepherd-pull-requests/scripts/shepherd_pull_requests.py
+
+## How to use the fix
+
+1. Get a copy of the project EJRyan89/coding-agent-skills.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 351-coding-agent-skills-2524.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 2524.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Only a docstring changed so no test was added. The chatbot read the sentence quoted in the bug report and did not read SKILL.md.
+
+## Search words
+
+coding-agent-skills shepherd_pull_requests docstring repo-cleanup merge worktree user retires
+
+## The full patch
+
+`````diff
+diff --git a/.claude/skills/shepherd-pull-requests/scripts/shepherd_pull_requests.py b/.claude/skills/shepherd-pull-requests/scripts/shepherd_pull_requests.py
+index 139e986..f2e2b9e 100644
+--- a/.claude/skills/shepherd-pull-requests/scripts/shepherd_pull_requests.py
++++ b/.claude/skills/shepherd-pull-requests/scripts/shepherd_pull_requests.py
+@@ -1,5 +1,6 @@
+ """One tick of the merge shepherd over this repository's open pull requests, so the session that runs it only
+-messages the sessions that own them, judges what the script cannot, and hands each merge to repo-cleanup.
++messages the sessions that own them, judges what the script cannot, and names each merged worktree for the
++user to retire with /repo-cleanup.
+ 
+ Run it from the hub on main. One tick:
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-352-loqctl-259.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-352-loqctl-259.md
+
+# Fix 352: loqctl: a power mode change during a fan curve write still reports success
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: liualt/loqctl
+- Bug report title: Fn+Q during a fan curve write still reports success
+- Bug report: number 259 ([open the bug report](https://github.com/liualt/loqctl/issues/259))
+- Project license: GPL-3.0
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/352-loqctl-259.patch](fixes/352-loqctl-259.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/352-loqctl-259.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-352-loqctl-259.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-352-loqctl-259.html
+
+## The bug
+
+Hardware.write_fancurve in loqctl/hardware.py checks the mode once and then writes every point. The firmware can change the mode (Fn+Q) during the write. Points written after the change land in a mode that resets them and loqctl still reports success.
+
+## The fix
+
+write_fancurve now reads the mode again after the write and raises ControlError that names the new mode when the mode is no longer custom. A new block in the existing fan curve test makes read_mode answer custom and then balanced and expects the error.
+
+## Files changed
+
+- loqctl/hardware.py
+- tests/test_fancurve.py
+
+## How to use the fix
+
+1. Get a copy of the project liualt/loqctl.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 352-loqctl-259.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 259.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not run the project's code or tests. The bug report also says active.json should not be updated in that case. The chatbot did not read the callers so nobody has confirmed that every caller skips the update when write_fancurve raises. The bug report says real hardware is needed to see what the firmware does with points written during a mode change.
+
+## Search words
+
+loqctl write_fancurve Fn+Q mode change during write custom mode fan curve success read_mode
+
+## The full patch
+
+`````diff
+diff --git a/loqctl/hardware.py b/loqctl/hardware.py
+index 63a3999..292c1d1 100644
+--- a/loqctl/hardware.py
++++ b/loqctl/hardware.py
+@@ -304,7 +304,12 @@ class Hardware:
+             hwmon = find_legion_hwmon(self.root)
+             if hwmon is None:
+                 raise ControlError("legion_laptop hwmon not found.")
+-            return write_curve(hwmon, points, curve_scale(hwmon))
++            result = write_curve(hwmon, points, curve_scale(hwmon))
++            after = self.read_mode()
++            if after != "custom":
++                raise ControlError(f"The power mode changed to {after} during the fan curve write, "
++                                   "so the curve may not be kept. Select custom and apply again.")
++            return result
+ 
+ 
+ def check_changes(changes):
+diff --git a/tests/test_fancurve.py b/tests/test_fancurve.py
+index 94d862c..7b36d61 100644
+--- a/tests/test_fancurve.py
++++ b/tests/test_fancurve.py
+@@ -441,6 +441,9 @@ class FanCurveSurfaceTests(FanPanelFixture):
+         with self.assertRaisesRegex(m_common.ControlError, "locked in balanced mode"):
+             self.hw.write_fancurve(CURVE)
+         self.set_mode("custom")
++        with patch.object(self.hw, "read_mode", side_effect=["custom", "balanced"]):
++            with self.assertRaisesRegex(m_common.ControlError, "changed to balanced during"):
++                self.hw.write_fancurve(CURVE)
+         self.hw.write_fancurve(edit(CURVE, {(1, "fan1"): 90}))
+         self.assertEqual(self.hw.fancurve()["points"][1]["fan1"], 90)
+         self.assertFalse(m_hardware.Hardware(self.root / "nowhere").fancurve()["available"])
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-353-coding-agent-skills-2536.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-353-coding-agent-skills-2536.md
+
+# Fix 353: coding-agent-skills: two FAILED lines print outside text without flat_text
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: EJRyan89/coding-agent-skills
+- Bug report title: repository skills: FAILED lines print an outside value without flat_text
+- Bug report: number 2536 ([open the bug report](https://github.com/EJRyan89/coding-agent-skills/issues/2536))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/353-coding-agent-skills-2536.patch](fixes/353-coding-agent-skills-2536.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/353-coding-agent-skills-2536.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-353-coding-agent-skills-2536.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-353-coding-agent-skills-2536.html
+
+## The bug
+
+main in .claude/skills/audit-repository/scripts/audit_repository.py and main in .claude/skills/implement-change/scripts/pull_request.py print FAILED followed by the error text as it is. The error can carry an error message from git that spans several lines so the FAILED line is not one line.
+
+## The fix
+
+Both lines now pass the error text through flat_text which both scripts already import. Each FAILED line is one line.
+
+## Files changed
+
+- .claude/skills/audit-repository/scripts/audit_repository.py
+- .claude/skills/implement-change/scripts/pull_request.py
+
+## How to use the fix
+
+1. Get a copy of the project EJRyan89/coding-agent-skills.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 353-coding-agent-skills-2536.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 2536.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- No test was added because the chatbot did not read how the project tests the main functions of these two scripts. The chatbot did not run the project's code or tests. The bug report text the chatbot read was cut off after the first sentence of the expected behaviour.
+
+## Search words
+
+coding-agent-skills FAILED line flat_text audit_repository pull_request outside value one line git error
+
+## The full patch
+
+`````diff
+diff --git a/.claude/skills/audit-repository/scripts/audit_repository.py b/.claude/skills/audit-repository/scripts/audit_repository.py
+index bd40a88..0788852 100644
+--- a/.claude/skills/audit-repository/scripts/audit_repository.py
++++ b/.claude/skills/audit-repository/scripts/audit_repository.py
+@@ -1664,7 +1664,7 @@ def main(
+             else:
+                 lines = duplicates(gh, options.queries)
+     except AuditError as exc:
+-        print(f"FAILED {exc}")
++        print(f"FAILED {flat_text(str(exc))}")
+         return 1
+     print("\n".join(lines))
+     return 0
+diff --git a/.claude/skills/implement-change/scripts/pull_request.py b/.claude/skills/implement-change/scripts/pull_request.py
+index 5bd47c1..a5a21c3 100644
+--- a/.claude/skills/implement-change/scripts/pull_request.py
++++ b/.claude/skills/implement-change/scripts/pull_request.py
+@@ -398,7 +398,7 @@ def main(
+     try:
+         return run(options, git or GitClient(), github)
+     except PullRequestError as exc:
+-        print(f"FAILED {exc}")
++        print(f"FAILED {flat_text(str(exc))}")
+         return 1
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-354-security-checker-691.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-354-security-checker-691.md
+
+# Fix 354: security-checker: two contract tests join two conditions in one assert so a failure does not say which one broke
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: refactor(testing): 契約テストの複合 assert を分ける (PT018)
+- Bug report: number 691 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/691))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/354-security-checker-691.patch](fixes/354-security-checker-691.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/354-security-checker-691.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-354-security-checker-691.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-354-security-checker-691.html
+
+## The bug
+
+test_identity in src/security_checker/testing/provider_contract.py and in src/security_checker/testing/scanner_contract.py use assert a and b. Plugin authors run these contract tests and a failure does not tell them whether the type or the empty value was the problem. The ruff rule PT018 reports both lines.
+
+## The fix
+
+Each joined assert is now two asserts and each one carries a message that states the expected value and shows the actual one.
+
+## Files changed
+
+- src/security_checker/testing/provider_contract.py
+- src/security_checker/testing/scanner_contract.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 354-security-checker-691.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 691.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- After the change the chatbot ran ruff with the rule PT018 and saw no report left under src and ran ruff check and ruff format --check with the settings of the project on the two files and both passed. The chatbot did not run the project's tests. No new test was added because the changed lines are tests themselves.
+
+## Search words
+
+security-checker testing provider_contract scanner_contract PT018 composite assert split message plugin contract test
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/testing/provider_contract.py b/src/security_checker/testing/provider_contract.py
+index 6ccbe96..d854972 100644
+--- a/src/security_checker/testing/provider_contract.py
++++ b/src/security_checker/testing/provider_contract.py
+@@ -91,7 +91,8 @@ class ProviderContractTests:
+     def test_identity_fields(self) -> None:
+         provider = self.make_provider()
+         assert provider.transport in ("http", "process")
+-        assert isinstance(provider.dialect, str) and provider.dialect
++        assert isinstance(provider.dialect, str), f"dialect は str を期待: {provider.dialect!r}"
++        assert provider.dialect, "dialect は空でない文字列を期待"
+ 
+     @pytest.mark.asyncio
+     async def test_complete_returns_response(self) -> None:
+diff --git a/src/security_checker/testing/scanner_contract.py b/src/security_checker/testing/scanner_contract.py
+index 1225faf..c69c0a7 100644
+--- a/src/security_checker/testing/scanner_contract.py
++++ b/src/security_checker/testing/scanner_contract.py
+@@ -52,7 +52,8 @@ class ScannerContractTests:
+ 
+     def test_identity(self) -> None:
+         scanner = self.make_scanner()
+-        assert isinstance(scanner.name, str) and scanner.name
++        assert isinstance(scanner.name, str), f"name は str を期待: {scanner.name!r}"
++        assert scanner.name, "name は空でない文字列を期待"
+         assert isinstance(scanner.category, Category)
+ 
+     def test_probe_does_not_raise(self) -> None:
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-355-security-checker-689.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-355-security-checker-689.md
+
+# Fix 355: security-checker: an import inside a function of the process runner has no stated reason
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: refactor: 関数の中で import している箇所を整理する (PLC0415)
+- Bug report: number 689 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/689))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/355-security-checker-689.patch](fixes/355-security-checker-689.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/355-security-checker-689.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-355-security-checker-689.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-355-security-checker-689.html
+
+## The bug
+
+health_check in src/security_checker/providers/process/runner.py imports command_version inside the function and gives no reason. The ruff rule PLC0415 reports the line. The other reported place (tiktoken in context/budget.py) is an optional dependency and needs the late import.
+
+## The fix
+
+The import of command_version now sits at the top of runner.py with the other imports. The chatbot found no import cycle: providers/detect.py imports only the preset loader and the preset loader imports only the errors module. The tiktoken import keeps its place and its comment now states the reason for the late import in full. The chatbot did not add a noqa marker there because PLC0415 is not switched on in the settings of the project and ruff reports a marker for a rule that is off as unused.
+
+## Files changed
+
+- src/security_checker/context/budget.py
+- src/security_checker/providers/process/runner.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 355-security-checker-689.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 689.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- After the change the chatbot ran ruff with the rule PLC0415 and saw one report left under src (the tiktoken import that carries its reason) and ran ruff check and ruff format --check with the settings of the project on the two files and both passed. The chatbot did not run the project's tests. No test replaces command_version on the detect module as far as a text search of the tests folder shows. No new test was added because behaviour is unchanged.
+
+## Search words
+
+security-checker providers process runner health_check import inside function PLC0415 command_version tiktoken lazy import noqa
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/context/budget.py b/src/security_checker/context/budget.py
+index 9065511..f0d5b1b 100644
+--- a/src/security_checker/context/budget.py
++++ b/src/security_checker/context/budget.py
+@@ -17,7 +17,7 @@ PROMPT_OVERHEAD_TOKENS = 1500
+ @lru_cache(maxsize=1)
+ def _encode_fn() -> Callable[[str], list[int]] | None:
+     """tiktoken があればその encode を返す. なければ None (概算にフォールバック)."""
+-    try:  # tiktoken は任意依存 (extras)
++    try:  # tiktoken は任意依存 (extras) なので、使うときに遅延 import する
+         import tiktoken  # type: ignore[import-not-found]
+     except ImportError:
+         return None
+diff --git a/src/security_checker/providers/process/runner.py b/src/security_checker/providers/process/runner.py
+index 49e2670..da32e6f 100644
+--- a/src/security_checker/providers/process/runner.py
++++ b/src/security_checker/providers/process/runner.py
+@@ -28,6 +28,7 @@ from security_checker.providers.base import (
+     HealthStatus,
+     StructuredMode,
+ )
++from security_checker.providers.detect import command_version
+ from security_checker.providers.errors import (
+     ProviderError,
+     ProviderResponseError,
+@@ -109,8 +110,6 @@ class ProcessProvider:
+ 
+     async def health_check(self) -> HealthStatus:
+         """到達性の確認. 起動対象を実際には走らせず、存在とバージョンだけを見る."""
+-        from security_checker.providers.detect import command_version
+-
+         if not self.command:
+             return HealthStatus(ok=False, detail="command が空です")
+         found = command_version(self.command[0])
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-356-security-checker-693.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-356-security-checker-693.md
+
+# Fix 356: security-checker: the internal function _diff_scope takes a true or false value as a positional argument
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: refactor(cli): 真偽値の位置引数を受け取る関数をキーワード専用にする (FBT001/FBT002)
+- Bug report: number 693 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/693))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/356-security-checker-693.patch](fixes/356-security-checker-693.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/356-security-checker-693.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-356-security-checker-693.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-356-security-checker-693.html
+
+## The bug
+
+_diff_scope in src/security_checker/cli.py takes full as its fourth positional argument. A call such as _diff_scope(loaded root None True) does not show what True means. The ruff rules FBT001 and FBT002 report the argument.
+
+## The fix
+
+full is now a keyword-only argument and both callers pass full=full. In the newest code _diff_scope is the only internal function that ruff reports for these two rules. The other 14 reports are typer command functions which the bug report leaves out.
+
+## Files changed
+
+- src/security_checker/cli.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 356-security-checker-693.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 693.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- After the change the chatbot ran ruff with the rules FBT001 and FBT002 and saw reports only for typer command functions and ran ruff check and ruff format --check with the settings of the project on the file and both passed. The chatbot did not run the project's tests. The bug report also asks to leave the typer commands out through per-file-ignores. This patch does not change the ruff settings because the two rules are not switched on there. No new test was added because behaviour is unchanged.
+
+## Search words
+
+security-checker cli _diff_scope boolean positional argument keyword-only FBT001 FBT002 full flag refactor
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/cli.py b/src/security_checker/cli.py
+index 6f0a497..2c5a21b 100644
+--- a/src/security_checker/cli.py
++++ b/src/security_checker/cli.py
+@@ -186,7 +186,7 @@ def _suppression(loaded: LoadedConfig, root: Path) -> SuppressionRules:
+ 
+ 
+ def _diff_scope(
+-    loaded: LoadedConfig, root: Path, base: str | None, full: bool
++    loaded: LoadedConfig, root: Path, base: str | None, *, full: bool
+ ) -> tuple[DiffScope | None, list[str]]:
+     """target.mode と --base / --full から検査範囲を決める (§7.4)."""
+     mode = "full" if full else loaded.config.target.mode
+@@ -262,7 +262,7 @@ def scan(
+     overrides.update(_logging_overrides(log_format, log_level))
+     loaded = _load(root, config_path, preset, overrides)
+     _configure_logging(loaded)
+-    diff, diff_warnings = _diff_scope(loaded, root, base, full)
++    diff, diff_warnings = _diff_scope(loaded, root, base, full=full)
+ 
+     try:
+         outcome = asyncio.run(
+@@ -345,7 +345,7 @@ def review(
+     overrides.update(_logging_overrides(log_format, log_level))
+     loaded = _load(root, config_path, preset, overrides)
+     _configure_logging(loaded)
+-    diff, diff_warnings = _diff_scope(loaded, root, base, full)
++    diff, diff_warnings = _diff_scope(loaded, root, base, full=full)
+ 
+     price_table = load_price_table(
+         loaded.config_path.parent if loaded.config_path is not None else None
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-357-coding-agent-skills-2533.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-357-coding-agent-skills-2533.md
+
+# Fix 357: coding-agent-skills: the trust-boundary route of review-repository misses the hub guard option suite and its fixture
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: EJRyan89/coding-agent-skills
+- Bug report title: review-repository trust-boundary route misses the hub guard option suite and its fixture
+- Bug report: number 2533 ([open the bug report](https://github.com/EJRyan89/coding-agent-skills/issues/2533))
+- Project license: MIT
+- Language: JSON
+- Test included: no
+- Patch file: [fixes/357-coding-agent-skills-2533.patch](fixes/357-coding-agent-skills-2533.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/357-coding-agent-skills-2533.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-357-coding-agent-skills-2533.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-357-coding-agent-skills-2533.html
+
+## The bug
+
+Two route patterns in .claude/skills/review-repository/references/specialists.json list the hub guard test suites and leave out tests/tools/test_hub_guard_git_options.py. No pattern names tests/fixtures/hub-guard/option-catalogues.json. A change that loosens the option catalogue of the guard goes to no trust-boundary reviewer.
+
+## The fix
+
+Both patterns now include hub_guard_git_options and each is followed by a new pattern for tests/fixtures/hub-guard/option-catalogues.json. The file is still valid JSON.
+
+## Files changed
+
+- .claude/skills/review-repository/references/specialists.json
+
+## How to use the fix
+
+1. Get a copy of the project EJRyan89/coding-agent-skills.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 357-coding-agent-skills-2533.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 2533.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- No test was added because the chatbot did not read how the project tests the routes. The chatbot did not run the project's code or tests. The fixtures folder also holds option-catalogues-uutils.json. The bug report names only option-catalogues.json so the new pattern matches only that file.
+
+## Search words
+
+coding-agent-skills review-repository specialists.json trust-boundary route hub_guard_git_options option-catalogues fixture
+
+## The full patch
+
+`````diff
+diff --git a/.claude/skills/review-repository/references/specialists.json b/.claude/skills/review-repository/references/specialists.json
+index 6a09736..a7950ed 100644
+--- a/.claude/skills/review-repository/references/specialists.json
++++ b/.claude/skills/review-repository/references/specialists.json
+@@ -104,7 +104,8 @@
+         "(?i)^tools/hub_guard-powershell\\.ps1$",
+         "(?i)^\\.claude/settings\\.json$",
+         "(?i)^deployer/platform_support\\.py$",
+-        "(?i)^tests/tools/test_(?:bash_syntax|checkout_trust|hub_guard|hub_guard_bash|hub_guard_pwsh|plugin_canary|prefix_programs|runtime_canary|skill_evals)\\.py$",
++        "(?i)^tests/tools/test_(?:bash_syntax|checkout_trust|hub_guard|hub_guard_bash|hub_guard_git_options|hub_guard_pwsh|plugin_canary|prefix_programs|runtime_canary|skill_evals)\\.py$",
++        "(?i)^tests/fixtures/hub-guard/option-catalogues\\.json$",
+         "(?i)^\\.claude/skills/shepherd-pull-requests/scripts/(?:test_)?shepherd_pull_requests\\.py$",
+         "(?i)^skills/ejryan89-code-review-core/scripts/review_(?:analyzers|batches|canary|dispatch|documents|github|guard|hosts|io|operation|pipeline|process|records|reporting|reviewer_setup|reviewers|run|runtime|snapshot|source|specialists|vocabularies)\\.py$",
+         "(?i)^skills/ejryan89-code-review-core/scripts/test_(?:adversarial_inputs|review_documents|review_guard)\\.py$",
+@@ -174,7 +175,8 @@
+         "(?i)^tools/hub_guard-powershell\\.ps1$",
+         "(?i)^\\.claude/settings\\.json$",
+         "(?i)^deployer/platform_support\\.py$",
+-        "(?i)^tests/tools/test_(?:bash_syntax|checkout_trust|hub_guard|hub_guard_bash|hub_guard_pwsh|plugin_canary|prefix_programs|runtime_canary|skill_evals)\\.py$",
++        "(?i)^tests/tools/test_(?:bash_syntax|checkout_trust|hub_guard|hub_guard_bash|hub_guard_git_options|hub_guard_pwsh|plugin_canary|prefix_programs|runtime_canary|skill_evals)\\.py$",
++        "(?i)^tests/fixtures/hub-guard/option-catalogues\\.json$",
+         "(?i)^\\.claude/skills/shepherd-pull-requests/scripts/(?:test_)?shepherd_pull_requests\\.py$",
+         "(?i)^skills/ejryan89-code-review-core/scripts/review_(?:analyzers|batches|canary|dispatch|documents|github|guard|hosts|io|operation|pipeline|process|records|reporting|reviewer_setup|reviewers|run|runtime|snapshot|source|specialists|vocabularies)\\.py$",
+         "(?i)^skills/ejryan89-code-review-core/scripts/test_(?:adversarial_inputs|review_documents|review_guard)\\.py$",
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-358-wemod-launcher-337.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-358-wemod-launcher-337.md
+
+# Fix 358: wemod-launcher: scanfolderforversions calls os.makedirs with exists_ok and crashes with TypeError
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: DeckCheatz/wemod-launcher
+- Bug report title: scanfolderforversions(): os.makedirs(..., exists_ok=True) typo
+- Bug report: number 337 ([open the bug report](https://github.com/DeckCheatz/wemod-launcher/issues/337))
+- Project license: AGPL-3.0
+- Language: Python
+- Test included: no
+- Patch file: [fixes/358-wemod-launcher-337.patch](fixes/358-wemod-launcher-337.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/358-wemod-launcher-337.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-358-wemod-launcher-337.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-358-wemod-launcher-337.html
+
+## The bug
+
+src/constutils.py calls os.makedirs(prefixesfolder exists_ok=True). The name of the argument is exist_ok so the call raises TypeError as soon as scanfolderforversions finds a GE-Proton 7 prefix with WeMod installed.
+
+## The fix
+
+The argument is now spelled exist_ok.
+
+## Files changed
+
+- src/constutils.py
+
+## How to use the fix
+
+1. Get a copy of the project DeckCheatz/wemod-launcher.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 358-wemod-launcher-337.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 337.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- No test was added for the one-word change. The chatbot did not run the project's code or tests.
+
+## Search words
+
+wemod-launcher scanfolderforversions os.makedirs exists_ok exist_ok TypeError constutils prefix upload
+
+## The full patch
+
+`````diff
+diff --git a/src/constutils.py b/src/constutils.py
+index ec9b535..7529050 100755
+--- a/src/constutils.py
++++ b/src/constutils.py
+@@ -261,7 +261,7 @@ def scanfolderforversions(
+         from mainutils import copy_folder_with_progress
+ 
+         prefixesfolder = os.path.join(SCAN_FOLDER, "prefix")
+-        os.makedirs(prefixesfolder, exists_ok=True)
++        os.makedirs(prefixesfolder, exist_ok=True)
+         protonconfminor = load_conf_setting("ProtonMinorSeven")
+         prefixesfile = os.path.join(
+             prefixesfolder, f"Proton7.{protonconfminor}.zip"
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-359-fitbenchmarking-1804.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-359-fitbenchmarking-1804.md
+
+# Fix 359: fitbenchmarking: typos in three error messages
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: fitbenchmarking/fitbenchmarking
+- Bug report title: Typos in error messages
+- Bug report: number 1804 ([open the bug report](https://github.com/fitbenchmarking/fitbenchmarking/issues/1804))
+- Project license: BSD-3-Clause
+- Language: Python
+- Test included: no
+- Patch file: [fixes/359-fitbenchmarking-1804.patch](fixes/359-fitbenchmarking-1804.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/359-fitbenchmarking-1804.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-359-fitbenchmarking-1804.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-359-fitbenchmarking-1804.html
+
+## The bug
+
+fitbenchmarking/utils/exceptions.py spells occurred as occured in two error messages and says raised and exception where raised an exception is meant.
+
+## The fix
+
+The three messages now read An error occurred while verifying controller and Fitting Problem raised an exception and An error occurred during handling the checkpoint file.
+
+## Files changed
+
+- fitbenchmarking/utils/exceptions.py
+
+## How to use the fix
+
+1. Get a copy of the project fitbenchmarking/fitbenchmarking.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 359-fitbenchmarking-1804.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 1804.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- No test was added because only message texts changed. A text search found neither misspelling in any other Python file under the fitbenchmarking folder. The chatbot did not run the project's tests so nobody has confirmed that no test compares the old texts. The license name on the shelf is the chatbot's reading of LICENSE.txt (redistribution allowed with conditions).
+
+## Search words
+
+fitbenchmarking exceptions typo occured occurred raised and exception error message
+
+## The full patch
+
+`````diff
+diff --git a/fitbenchmarking/utils/exceptions.py b/fitbenchmarking/utils/exceptions.py
+index 9379cb7..95fe1d4 100644
+--- a/fitbenchmarking/utils/exceptions.py
++++ b/fitbenchmarking/utils/exceptions.py
+@@ -36,7 +36,7 @@ class ValidationException(FitBenchmarkException):
+     a combination from running.
+     """
+ 
+-    class_message = "An error occured while verifying controller."
++    class_message = "An error occurred while verifying controller."
+ 
+ 
+ class OptionsError(FitBenchmarkException):
+@@ -120,7 +120,7 @@ class FittingProblemError(FitBenchmarkException):
+     Indicates a problem with the fitting problem.
+     """
+ 
+-    class_message = "Fitting Problem raised and exception."
++    class_message = "Fitting Problem raised an exception."
+     error_code = 10
+ 
+ 
+@@ -306,7 +306,7 @@ class CheckpointError(FitBenchmarkException):
+     Indicates an error occured during checkpointing.
+     """
+ 
+-    class_message = "An error occured during handling the checkpoint file."
++    class_message = "An error occurred during handling the checkpoint file."
+     error_code = 28
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-36-archy-764.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-36-archy-764.md
+
+# Fix 36: Archy: the tree-sitter version floor admits versions that lack QueryCursor so every command crashes at import
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: hslee16/Archy
+- Bug report title: chore(deps): `tree-sitter>=0.23` admits versions without `QueryCursor`, so every command crashes at import on tree-sitter 0.23/0.24
+- Bug report: number 764 ([open the bug report](https://github.com/hslee16/Archy/issues/764))
+- Project license: MIT
+- Language: TOML (packaging)
+- Test included: no
+- Patch file: [fixes/36-archy-764.patch](fixes/36-archy-764.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/36-archy-764.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-36-archy-764.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-36-archy-764.html
+
+## The bug
+
+pyproject.toml allowed tree-sitter 0.23 and 0.24. The parser imports QueryCursor which tree-sitter added in 0.25. With an older tree-sitter already installed every archy command and the MCP server stopped with an ImportError.
+
+## The fix
+
+pyproject.toml now requires tree-sitter>=0.25. The matching specifier line in uv.lock is changed by hand to >=0.25. The locked version stays 0.25.2.
+
+## Files changed
+
+- pyproject.toml
+- uv.lock
+
+## How to use the fix
+
+1. Get a copy of the project hslee16/Archy.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 36-archy-764.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 764.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- No test is included. The bug report says a unit test cannot see this bug and suggests an optional CI job which is not part of this fix. The bug report asks for a re-lock. The chatbot edited the one specifier line in uv.lock by hand and did not run uv lock. Anyone who sends this fix should run uv lock and confirm nothing else changes. The chatbot read the tree-sitter 0.24.0 and 0.25.0 source packages and confirmed QueryCursor is missing from 0.24.0 and present in 0.25.0.
+
+## Search words
+
+Archy tree-sitter>=0.23 QueryCursor ImportError cannot import name floor 0.25 pyproject.toml uv.lock dependency
+
+## The full patch
+
+`````diff
+diff --git a/pyproject.toml b/pyproject.toml
+index 7347bb9..cab7084 100644
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -19,7 +19,7 @@ classifiers = [
+     "Topic :: Software Development :: Quality Assurance",
+ ]
+ dependencies = [
+-    "tree-sitter>=0.23",
++    "tree-sitter>=0.25",
+     "tree-sitter-python>=0.23",
+     "networkx>=3.2",
+     "pyyaml>=6.0",
+diff --git a/uv.lock b/uv.lock
+index 758d8ef..199e544 100644
+--- a/uv.lock
++++ b/uv.lock
+@@ -85,7 +85,7 @@ requires-dist = [
+     { name = "pyyaml", specifier = ">=6.0" },
+     { name = "tomli", marker = "python_full_version < '3.11'", specifier = ">=2.0" },
+     { name = "tomli-w", specifier = ">=1.0" },
+-    { name = "tree-sitter", specifier = ">=0.23" },
++    { name = "tree-sitter", specifier = ">=0.25" },
+     { name = "tree-sitter-python", specifier = ">=0.23" },
+     { name = "watchdog", specifier = ">=4.0" },
+ ]
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-360-jupyter-builder-201.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-360-jupyter-builder-201.md
+
+# Fix 360: jupyter-builder: sharedPackages in metadata_schema.json is never validated because of ref in place of $ref
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: jupyterlab/jupyter-builder
+- Bug report title: Fix schema validation bypass for `sharedPackages` in `metadata_schema.json` (`ref` typo instead of `$ref`)
+- Bug report: number 201 ([open the bug report](https://github.com/jupyterlab/jupyter-builder/issues/201))
+- Project license: BSD-3-Clause
+- Language: JSON
+- Test included: no
+- Patch file: [fixes/360-jupyter-builder-201.patch](fixes/360-jupyter-builder-201.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/360-jupyter-builder-201.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-360-jupyter-builder-201.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-360-jupyter-builder-201.html
+
+## The bug
+
+The sharedPackages property in src/metadata_schema.json uses the key ref where JSON Schema needs $ref. A validator ignores the unknown key so any value passes for sharedPackages.
+
+## The fix
+
+The key is now $ref so sharedPackages is validated against #/definitions/sharedObject which the file defines.
+
+## Files changed
+
+- src/metadata_schema.json
+
+## How to use the fix
+
+1. Get a copy of the project jupyterlab/jupyter-builder.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 360-jupyter-builder-201.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 201.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- No test was added. The chatbot did not run the project's code or tests. An extension whose sharedPackages value does not fit the sharedObject definition passed before and is rejected now.
+
+## Search words
+
+jupyter-builder metadata_schema.json sharedPackages ref $ref sharedObject schema validation bypass
+
+## The full patch
+
+`````diff
+diff --git a/src/metadata_schema.json b/src/metadata_schema.json
+index 2320fca..6fca7b6 100644
+--- a/src/metadata_schema.json
++++ b/src/metadata_schema.json
+@@ -106,7 +106,7 @@
+     },
+     "sharedPackages": {
+       "description": "Modules that should be shared in the share scope. When provided, property names are used to match requested modules in this compilation.",
+-      "ref": "#/definitions/sharedObject"
++      "$ref": "#/definitions/sharedObject"
+     },
+     "discovery": {
+       "title": "Discovery metadata",
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-361-neuralforecast-1693.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-361-neuralforecast-1693.md
+
+# Fix 361: neuralforecast: Tweedie.variance raises AttributeError because of the misspelled torch.ones_line
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Nixtla/neuralforecast
+- Bug report title: Tweedie.variance raises AttributeError (torch.ones_line typo)
+- Bug report: number 1693 ([open the bug report](https://github.com/Nixtla/neuralforecast/issues/1693))
+- Project license: Apache-2.0
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/361-neuralforecast-1693.patch](fixes/361-neuralforecast-1693.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/361-neuralforecast-1693.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-361-neuralforecast-1693.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-361-neuralforecast-1693.html
+
+## The bug
+
+Tweedie.variance in neuralforecast/losses/pytorch.py calls torch.ones_line which does not exist. variance and stddev raise AttributeError every time.
+
+## The fix
+
+variance now returns mean to the power rho which is the formula the bug report gives (sigma2 times mean to the power rho with sigma2 fixed at 1 as the class docstring says). A new file tests/test_losses/test_tweedie_variance.py expects variance 1 and 8 and the matching stddev for means 1 and 4 with rho 1.5.
+
+## Files changed
+
+- neuralforecast/losses/pytorch.py
+- tests/test_losses/test_tweedie_variance.py
+
+## How to use the fix
+
+1. Get a copy of the project Nixtla/neuralforecast.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 361-neuralforecast-1693.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 1693.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not run the project's code or tests. The old line carried a TODO comment that said the value still had to be assigned. The new line follows the formula from the bug report and the chatbot did not check the formula against a statistics reference.
+
+## Search words
+
+neuralforecast Tweedie variance stddev AttributeError torch.ones_line ones_like losses pytorch rho
+
+## The full patch
+
+`````diff
+diff --git a/neuralforecast/losses/pytorch.py b/neuralforecast/losses/pytorch.py
+index f6be248..8247165 100644
+--- a/neuralforecast/losses/pytorch.py
++++ b/neuralforecast/losses/pytorch.py
+@@ -1097,7 +1097,8 @@ class Tweedie(Distribution):
+ 
+     @property
+     def variance(self):
+-        return torch.ones_line(self.log_mu)  # TODO need to be assigned
++        # sigma2 * mean ** rho, with the dispersion sigma2 fixed in 1 (see the class docstring)
++        return self.mean**self.rho
+ 
+     def sample(self, sample_shape=torch.Size()):
+         shape = self._extended_shape(sample_shape)
+diff --git a/tests/test_losses/test_tweedie_variance.py b/tests/test_losses/test_tweedie_variance.py
+new file mode 100644
+index 0000000..e954820
+--- /dev/null
++++ b/tests/test_losses/test_tweedie_variance.py
+@@ -0,0 +1,10 @@
++import torch
++
++from neuralforecast.losses.pytorch import Tweedie
++
++
++def test_variance_is_the_mean_to_the_power_rho():
++    distribution = Tweedie(log_mu=torch.log(torch.tensor([1.0, 4.0])), rho=1.5)
++
++    torch.testing.assert_close(distribution.variance, torch.tensor([1.0, 8.0]))
++    torch.testing.assert_close(distribution.stddev, torch.tensor([1.0, 8.0]).sqrt())
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-362-aiogzip-176.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-362-aiogzip-176.md
+
+# Fix 362: aiogzip: writelines() drops earlier lines of a batch when a later line fails to encode
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: geoff-davis/aiogzip
+- Bug report title: writelines() drops earlier lines in a batch when a later line fails to encode
+- Bug report: number 176 ([open the bug report](https://github.com/geoff-davis/aiogzip/issues/176))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/362-aiogzip-176.patch](fixes/362-aiogzip-176.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/362-aiogzip-176.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-362-aiogzip-176.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-362-aiogzip-176.html
+
+## The bug
+
+writelines in src/aiogzip/_text.py joins lines into batches and encodes each batch once. When one line cannot be encoded the whole batch is rejected so valid lines before the bad line are not written and the error positions refer to the joined batch.
+
+## The fix
+
+A new helper writes a batch and on UnicodeEncodeError falls back to writing the lines of that batch one by one (the fix the bug report suggests). Every line before the bad line is written and the error describes the bad line. The five batch writes in writelines use the helper. The fast path is unchanged. A new file tests/test_writelines_encode_error.py uses the example from the bug report and expects a and b in the file.
+
+## Files changed
+
+- src/aiogzip/_text.py
+- tests/test_writelines_encode_error.py
+
+## How to use the fix
+
+1. Get a copy of the project geoff-davis/aiogzip.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 362-aiogzip-176.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 176.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not run the project's code or tests. The fix assumes that a batch write raises UnicodeEncodeError before writing any part of the batch (the bug report says the whole batch is rejected). The bug report also says docs/api.md does not describe the behaviour. This patch does not change the docs.
+
+## Search words
+
+aiogzip writelines UnicodeEncodeError batch drops earlier lines surrogate encode chunk_size TextIOWrapper
+
+## The full patch
+
+`````diff
+diff --git a/src/aiogzip/_text.py b/src/aiogzip/_text.py
+index 0d0d811..1042965 100644
+--- a/src/aiogzip/_text.py
++++ b/src/aiogzip/_text.py
+@@ -2193,19 +2193,19 @@ class AsyncGzipTextFile:
+                     break
+                 except BaseException:
+                     if pending or pending_empty:
+-                        await self._write_batch_reserved("".join(pending))
++                        await self._write_pending_reserved(pending)
+                     raise
+ 
+                 if not isinstance(line, str):
+                     if pending or pending_empty:
+-                        await self._write_batch_reserved("".join(pending))
++                        await self._write_pending_reserved(pending)
+                     await self._write_batch_reserved(line)
+                     continue
+ 
+                 length = len(line)
+                 if length >= self._chunk_size:
+                     if pending or pending_empty:
+-                        await self._write_batch_reserved("".join(pending))
++                        await self._write_pending_reserved(pending)
+                         pending = []
+                         pending_chars = 0
+                         pending_empty = False
+@@ -2216,7 +2216,7 @@ class AsyncGzipTextFile:
+                     pending_empty = True
+                 else:
+                     if pending and pending_chars + length > self._chunk_size:
+-                        await self._write_batch_reserved("".join(pending))
++                        await self._write_pending_reserved(pending)
+                         pending = []
+                         pending_chars = 0
+                         pending_empty = False
+@@ -2224,7 +2224,21 @@ class AsyncGzipTextFile:
+                     pending_chars += length
+ 
+             if pending or pending_empty:
+-                await self._write_batch_reserved("".join(pending))
++                await self._write_pending_reserved(pending)
++
++    async def _write_pending_reserved(self, pending: List[str]) -> None:
++        """Write a batch of lines, falling back to line by line on an encode error.
++
++        The fallback writes every line before the offending one and raises the
++        error for that line alone, as io.TextIOWrapper does. It runs only on the
++        error path, so the batched fast path is unchanged.
++        """
++        try:
++            await self._write_batch_reserved("".join(pending))
++        except UnicodeEncodeError:
++            for line in pending:
++                await self._write_batch_reserved(line)
++            raise
+ 
+     async def flush(self) -> None:
+         """
+diff --git a/tests/test_writelines_encode_error.py b/tests/test_writelines_encode_error.py
+new file mode 100644
+index 0000000..a08e409
+--- /dev/null
++++ b/tests/test_writelines_encode_error.py
+@@ -0,0 +1,29 @@
++"""writelines() keeps the lines written before one that cannot be encoded."""
++
++import gzip
++
++import pytest
++
++import aiogzip
++
++
++async def test_lines_before_an_unencodable_line_are_written(tmp_path):
++    path = str(tmp_path / "lines.gz")
++
++    async with aiogzip.open(path, "wt") as stream:
++        with pytest.raises(UnicodeEncodeError) as caught:
++            await stream.writelines(["a\n", "b\n", "\ud800", "c\n"])
++
++    with gzip.open(path) as written:
++        assert written.read() == b"a\nb\n"
++    assert caught.value.object == "\ud800"
++
++
++async def test_a_batch_without_a_bad_line_is_written_whole(tmp_path):
++    path = str(tmp_path / "lines.gz")
++
++    async with aiogzip.open(path, "wt") as stream:
++        await stream.writelines(["a\n", "b\n", "c\n"])
++
++    with gzip.open(path) as written:
++        assert written.read() == b"a\nb\nc\n"
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-363-Vultron-6187.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-363-Vultron-6187.md
+
+# Fix 363: Vultron: markdownlint ignores leave out the mkdocs build output so a bare run lints generated files
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: CERTCC/Vultron
+- Bug report title: markdownlint's ignores omit the mkdocs build output, so a bare run lints the built site
+- Bug report: number 6187 ([open the bug report](https://github.com/CERTCC/Vultron/issues/6187))
+- Project license: MIT (SEI)
+- Language: YAML
+- Test included: no
+- Patch file: [fixes/363-Vultron-6187.patch](fixes/363-Vultron-6187.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/363-Vultron-6187.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-363-Vultron-6187.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-363-Vultron-6187.html
+
+## The bug
+
+The ignores list of .markdownlint-cli2.yaml names every other generated or scratch folder and leaves out site (the mkdocs build output which .gitignore lists). After a docs build a bare markdownlint-cli2 run lints the generated markdown under site. The command in mdlint.sh has the same gap.
+
+## The fix
+
+site/** is now in the ignores list of .markdownlint-cli2.yaml and the command in mdlint.sh carries the matching #site/** negation.
+
+## Files changed
+
+- .markdownlint-cli2.yaml
+- mdlint.sh
+
+## How to use the fix
+
+1. Get a copy of the project CERTCC/Vultron.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 363-Vultron-6187.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 6187.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- No test was added because the change is in lint settings. Nobody has run markdownlint with the change. The chatbot read the first part of the bug report and the text was cut off after the evidence section so a requested detail may be missing.
+
+## Search words
+
+Vultron markdownlint-cli2 ignores site mkdocs build output mdlint.sh generated markdown lint
+
+## The full patch
+
+`````diff
+diff --git a/.markdownlint-cli2.yaml b/.markdownlint-cli2.yaml
+index 49a872e..06928b4 100644
+--- a/.markdownlint-cli2.yaml
++++ b/.markdownlint-cli2.yaml
+@@ -61,6 +61,8 @@ ignores:
+   - "wip_outputs/**"
+   # Generated knowledge-graph output; git-ignored, but markdownlint globs it anyway
+   - "graphify-out/**"
++  # mkdocs build output; git-ignored, but markdownlint globs it anyway
++  - "site/**"
+   # Any node_modules, including ui/node_modules after `npm ci` in ui/
+   - "**/node_modules/**"
+   - ".github/**"
+diff --git a/mdlint.sh b/mdlint.sh
+index 869164e..048a0de 100755
+--- a/mdlint.sh
++++ b/mdlint.sh
+@@ -15,4 +15,4 @@
+ # U.S. Patent and Trademark Office by Carnegie Mellon University
+ #
+ 
+-markdownlint-cli2 --fix --config .markdownlint-cli2.yaml "**/*.md" "#node_modules/**" "#.venv/**" "#.git/**" "#wip_notes/**" "#graphify-out/**" "#plan/history/**"
++markdownlint-cli2 --fix --config .markdownlint-cli2.yaml "**/*.md" "#node_modules/**" "#.venv/**" "#.git/**" "#wip_notes/**" "#graphify-out/**" "#site/**" "#plan/history/**"
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-364-cam-ai-172.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-364-cam-ai-172.md
+
+# Fix 364: cam-ai: the eventer keeps the old tag names after the school of the eventer is changed
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: ludgerh/cam-ai
+- Bug report title: Eventer does not pick up a school change (typo taglist vs. tag_list)
+- Bug report: number 172 ([open the bug report](https://github.com/ludgerh/cam-ai/issues/172))
+- Project license: GPL-3.0
+- Language: Python
+- Test included: no
+- Patch file: [fixes/364-cam-ai-172.patch](fixes/364-cam-ai-172.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/364-cam-ai-172.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-364-cam-ai-172.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-364-cam-ai-172.html
+
+## The bug
+
+tags_refresh in eventers/c_eventers.py notices a changed school and stores the new tags in self.taglist. Every reader uses self.tag_list so the eventer keeps showing the old tag names. When the new school has fewer tags the loop over the predictions can raise IndexError and the eventer has to restart.
+
+## The fix
+
+tags_refresh now stores the new tags in self.tag_list which is the name every reader uses.
+
+## Files changed
+
+- eventers/c_eventers.py
+
+## How to use the fix
+
+1. Get a copy of the project ludgerh/cam-ai.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 364-cam-ai-172.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 172.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-12 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-12 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- No test was added because the method runs inside a loop that needs the camera server and Django. Nobody has run the project with the change. The project keeps a file named CLAUDE.md with rules for AI helpers that the chatbot did not read.
+
+## Search words
+
+cam-ai eventer tags_refresh taglist tag_list school change IndexError predictions
+
+## The full patch
+
+`````diff
+diff --git a/eventers/c_eventers.py b/eventers/c_eventers.py
+index 911b132..16b8160 100644
+--- a/eventers/c_eventers.py
++++ b/eventers/c_eventers.py
+@@ -638,7 +638,7 @@ class eve_worker(mp_process):
+         await(a_break_time(60.0))
+         if self.tag_list_active != self.shared_mem.read_1_meta('school'):
+           self.tag_list_active = self.shared_mem.read_1_meta('school')
+-          self.taglist = await database_sync_to_async(get_taglist)(self.tag_list_active)
++          self.tag_list = await database_sync_to_async(get_taglist)(self.tag_list_active)
+     except Exception as fatal:
+       self.logger.error('Error in process: ' 
+         + self.logname
+`````
+
+[Back to the shelf](README.md)
 
 
 ---
