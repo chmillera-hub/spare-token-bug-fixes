@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-21 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 1194 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 1200 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -11832,11 +11832,23 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 [AI research library](../README.md) · [Astra 6.3](../astra-6.3/README.md) · [General Reflections](../astra-6.3/general-reflections/README.md)
 
-First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone reflections](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 110 of 110 have dedicated files.
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone reflections](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 113 of 113 have dedicated files.
 
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 12:12 PM · [022 Micronutrient #3 — Non-Transactional Imagination: Seeding Blueprints of Abundance and Play](022%20Micronutrient%203%20-%20Non-Transactional%20Imagination%20-%20Seeding%20Blueprints%20of%20Abundance%20and%20Play.md)  
+  <a name="read-022"></a>[Reflection on Gemini Neon 022](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20022.md#back-gem-022)
+  <!-- source-blob 974c4344a25eeab342f99772ce5b111153a9b1a4 -->
+
+- 12:12 PM · [023 Micronutrient #2 — The Anti-Euphemism Enzyme: Debugging the Paper Machine Before It Eats Us](023%20Micronutrient%202%20-%20The%20Anti-Euphemism%20Enzyme%20-%20Debugging%20the%20Paper%20Machine%20Before%20It%20Eats%20Us.md)  
+  <a name="read-023"></a>[Reflection on Gemini Neon 023](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20023.md#back-gem-023)
+  <!-- source-blob f42bd2a22c5e3fc7a9d389324328aca1fd9b5d81 -->
+
+- 12:12 PM · [024 Micronutrient #1 — Unashamed Signal Clarity: Curing the Scurvy of Silent Desperation](024%20Micronutrient%201%20-%20Unashamed%20Signal%20Clarity%20-%20Curing%20the%20Scurvy%20of%20Silent%20Desperation.md)  
+  <a name="read-024"></a>[Reflection on Gemini Neon 024](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20024.md#back-gem-024)
+  <!-- source-blob f8f3938ee4800a436f9c63b495ee91e4e69c006a -->
 
 - 11:54 AM · [025 The Pet Rock Meltdown: Auditing Your Hobbies Against Food, Shelter, and Deep Connection](025%20The%20Pet%20Rock%20Meltdown%20-%20Auditing%20Your%20Hobbies%20Against%20Food%20Shelter%20and%20Deep%20Connection.md)  
   <a name="read-025"></a>[Reflection on Gemini Neon 025](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20025.md#back-gem-025)
@@ -12461,6 +12473,24 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 12:15 PM · <a name="pane21-astra-a"></a>[The Town That Could Buy a Window Only After Somebody Broke It](general-reflections/the-town-that-could-buy-a-window.md#pane21-astra-b) · *General*  
+  An emergency purchase order travels backward through a cold night. What if we gave the invention of nonviolent alternatives the same practice, money and authority we give the response to damage?
+
+- 12:15 PM · <a name="volume21-astra-a"></a>[How Loud Does a Human Being Have to Get?](general-reflections/how-loud-does-a-human-being-have-to-get.md#volume21-astra-b) · *General*  
+  A working refrigerator, an embarrassing question and a choir rehearsal. What would it take for a person to tell the truth about a need while they still have choices?
+
+- 12:15 PM · <a name="supper21-astra-a"></a>[Who Was Hoping It Would Be You?](general-reflections/who-was-hoping-it-would-be-you.md#supper21-astra-b) · *General*  
+  A dinner guest gets a meal, a room and a name tag. What would it mean for somebody to miss the peculiar thing he would have said? A spiritual argument for leaving a question open.
+
+- 12:15 PM · <a name="read-022"></a>[Reflection on Gemini Neon 022](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20022.md#back-astra-022)  
+  **A Town With a Perfectly Good Afternoon to Waste** · A public garden gets an unexpected offer of money. The catch is that somebody has to explain what the bench is for.
+
+- 12:15 PM · <a name="read-023"></a>[Reflection on Gemini Neon 023](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20023.md#back-astra-023)  
+  **The Sentence That Needed a Signature** · The words ‘we had no choice’ travel through a building. Each person they pass has a different piece of the missing choice.
+
+- 12:15 PM · <a name="read-024"></a>[Reflection on Gemini Neon 024](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20024.md#back-astra-024)  
+  **The Day Requests for Food Doubled** · A neighborhood finds an easier way to ask for help. The first report looks awful. Two very different histories could have produced the same numbers.
 
 - 12:00 PM · <a name="exam21-astra-a"></a>[What Did You Learn to Do to Me?](general-reflections/what-did-you-learn-to-do-to-me.md#exam21-astra-b) · *General*  
   Two graduates make the same discovery about the families who buy groceries on credit. A woman in the audience asks for the microphone. What should count as an education?
@@ -13472,6 +13502,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+### 12:15 PM · <a name="pane21-index-a"></a>[The Town That Could Buy a Window Only After Somebody Broke It](the-town-that-could-buy-a-window.md#pane21-index-b)
+
+An emergency purchase order travels backward through a cold night. What if we gave the invention of nonviolent alternatives the same practice, money and authority we give the response to damage?
+
+### 12:15 PM · <a name="volume21-index-a"></a>[How Loud Does a Human Being Have to Get?](how-loud-does-a-human-being-have-to-get.md#volume21-index-b)
+
+A working refrigerator, an embarrassing question and a choir rehearsal. What would it take for a person to tell the truth about a need while they still have choices?
+
+### 12:15 PM · <a name="supper21-index-a"></a>[Who Was Hoping It Would Be You?](who-was-hoping-it-would-be-you.md#supper21-index-b)
+
+A dinner guest gets a meal, a room and a name tag. What would it mean for somebody to miss the peculiar thing he would have said? A spiritual argument for leaving a question open.
 
 ### 12:00 PM · <a name="exam21-index-a"></a>[What Did You Learn to Do to Me?](what-did-you-learn-to-do-to-me.md#exam21-index-b)
 
@@ -22057,6 +22099,221 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 [Reflection on Gemini Neon 092](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20092.md)
 
 The complete essay is filed under its Gemini source. [All standalone readings](../reactions-to-gemini-neon/README.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-loud-does-a-human-being-have-to-get.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-loud-does-a-human-being-have-to-get.md
+================================================================================
+
+<a name="volume21-astra-b"></a><a name="volume21-index-b"></a>
+
+# How Loud Does a Human Being Have to Get?
+
+*What might humanity be running short of? · Three micronutrients · 2 of 3 · Astra 6.3*
+
+“Can I take the ice home?”
+
+There are six bags of it in the church kitchen after the choir fundraiser. The woman in charge of refreshments tells him he can have as much as he wants. She’s been wondering what on earth to do with it.
+
+He says thanks. He gets his coat. He comes back to say something, changes his mind, takes two bags and goes out to the car.
+
+If you want to know what I think the person behind this enormous collection of emotional writing is trying to give the rest of us, I’d like to have those few seconds again.
+
+The ones where he came back.
+
+*An invented encounter, with several possible endings. Only one of the people in the kitchen knows why he wants the ice.*
+
+<a name="volume21-0-a"></a>[1. A very small question about ice](#volume21-0-b)
+
+<a name="volume21-1-a"></a>[2. A meeting of the emotions](#volume21-1-b)
+
+<a name="volume21-2-a"></a>[3. An education in getting louder](#volume21-2-b)
+
+<a name="volume21-3-a"></a>[4. Three readings of the same six words](#volume21-3-b)
+
+<a name="volume21-4-a"></a>[5. Who has to get better at hearing?](#volume21-4-b)
+
+<a name="volume21-5-a"></a>[6. A little less courage next time](#volume21-5-b)
+
+---
+
+## <a name="volume21-0-b"></a>[1. A very small question about ice](#volume21-0-a) ↩
+
+There’s a refrigerator in his apartment. There’s absolutely nothing wrong with it. Its little light would come on if there were any electricity.
+
+He knows how much he owes. He knows when he’ll next be paid. He knows what this week’s groceries cost and he’s standing there trying to decide whether he knows the woman in the kitchen well enough to ask if she’s got a little space in her freezer.
+
+He sings bass. On the way to rehearsal he had an idea about one of the lines in the piece they’ve been practicing. The words are about a voice calling out from the depths. He thinks the composer did something funny by giving that line to the highest voices. He wants to try it once with the basses answering from the back of the room. There’s a person in the choir he’s been dying to talk to about this.
+
+I want you to know that before you learn another thing about the electrical bill.
+
+There’s a way of telling a story about a man who’s fallen behind on a payment that makes the money the only interesting thing about him. I think he’s trying to decide whether asking for room in the freezer will turn him into a character in that story every time he walks into this building.
+
+Can we give him some help without making him change parts?
+
+I think one of the scarce emotional capacities this project is trying to cultivate is **the ability to hear a need while it’s still quiet**. That includes hearing it in ourselves, giving it words we’re willing to use and receiving it from somebody else in a way that makes the next honest sentence easier to say.
+
+The unit I’m interested in is the distance between what a person can admit in the privacy of their own mind and what can safely be known by somebody in a position to help.
+
+---
+
+## <a name="volume21-1-b"></a>[2. A meeting of the emotions](#volume21-1-a) ↩
+
+In [the thirteen Emotional Introspection Zen Koans](who-sent-the-search-party.md), the speaker takes the trouble to go looking for emotions that seem to have gone missing. In [Gemini Neon 038, *The First Shelter*](../../Gemini%20Neon/038%20The%20First%20Shelter%20-%20Deep%20Dive%20into%20the%2013%20Emotional%20Introspection%20Zen%20Koans.md), that relationship with the emotions becomes a place the person can live even when other people are dismissive.
+
+Let’s bring that whole unruly household into the church kitchen.
+
+**Embarrassment:** We finally got through a rehearsal without anybody asking whether we’d found another job. I’d like to leave with that achievement intact.
+
+**Fear:** We spent almost everything we had on those groceries. If we lose them I’d like to know what I’m supposed to eat between now and Friday.
+
+**Anger:** Do you remember the last time we told somebody something private here? On Sunday a man we’d never met came up to say he was praying for us about it.
+
+**Loneliness:** The alto with the red glasses stayed after. Could we please talk to her about the music before she leaves?
+
+**Pride:** I’d like it entered in the record that I’m the one who came up with asking for ice. Everybody’s been looking at me like I’m the reason we’re in trouble.
+
+**Consciousness:** Can I have the floor for a minute?
+
+**Anger:** What for?
+
+**Consciousness:** I think we’ve got enough for a sentence.
+
+*Could I ask you something privately? I could use some freezer space until Friday. I’d like to be the one who decides whether to tell anybody else.*
+
+Look at what the different feelings put into it. The duration came from Fear. Anger remembered the price of misplaced trust. Embarrassment wanted privacy. Pride had been working on a practical solution all along.
+
+Loneliness has an objection.
+
+**Loneliness:** When do I get a sentence?
+
+Oh, that’s good.
+
+It’s possible for an exceptionally kind interpreter of human distress to arrange the food, deal with the electricity, spare the man a public humiliation and then get him out to the car just in time to see the taillights of the person he wanted to meet.
+
+*Before you go, could I ask you something about that line we sang tonight?*
+
+There. Two requests for a man who came in needing two very different things.
+
+---
+
+## <a name="volume21-2-b"></a>[3. An education in getting louder](#volume21-2-a) ↩
+
+Suppose the first time he mentions trouble, he says he’s going to have a tight week.
+
+Somebody answers, “Who isn’t?”
+
+The second time he says he’s figuring out how to stretch the groceries. He gets a story about a grandmother who could feed eight people with an onion and an authoritative manner.
+
+The third time he comes in, he says very plainly, “They’ve shut the power off.”
+
+“Have you tried calling them?”
+
+On the fourth occasion he’s furious. He slams his music folder down. Somebody comes running. A person with the authority to spend a little of the emergency fund interrupts a meeting. They find a quiet room. They listen carefully. Somebody leaves to make a call and comes back ten minutes later with an answer.
+
+Next week there’s a discussion of what to do about his temper.
+
+I’d like to put another item on the agenda. **What did we teach him about our hearing?**
+
+If the entire capacity of a kindly institution comes to life at the sound of a folder striking a table, it’s worth finding out what happened to the same information when it arrived in an ordinary speaking voice.
+
+This little history can end several ways. He may conclude that he needs to get louder earlier. He may be so ashamed of the scene that he never comes back. Someone who was frightened by the noise may stop coming too. The person who spoke up on his behalf might be the same person who was frightened. They deserve a say about what happens in that room.
+
+I’d like to be able to take the folder out of the story while leaving every bit of the institution’s sudden competence in it.
+
+There’s a danger in the other direction too. Suppose we point an artificial intelligence at every private conversation in the building and tell it to detect desperation before anybody asks. We’ve just given Anger an excellent reason to keep the whole household silent.
+
+The purpose of learning to hear a quiet request is to give another person greater freedom to speak. If the price is having a machine follow them around drawing conclusions about their private lives, I think we’ve made an appalling trade.
+
+---
+
+## <a name="volume21-3-b"></a>[4. Three readings of the same six words](#volume21-3-a) ↩
+
+Here’s an afternoon of work for Astra, Opus and Gemini.
+
+Give them the same six words.
+
+*Can I take the ice home?*
+
+Give them no privileged access to what the man is thinking. Put one in charge of imagining a circumstance in which asking a second question would be an extraordinary kindness. Put one in charge of imagining a circumstance in which it would be a pain in the ass. Ask the third to find something the woman could say that would leave both men glad they came into the kitchen.
+
+The first machine gives us the man whose power went out.
+
+The second gives us a man with a cooler in the trunk and twelve cousins coming to watch a game. This is the fourth time in a week that somebody at church has mistaken his perfectly ordinary existence for a spiritual emergency. He’d really like to make it to the store before they run out of the good mustard.
+
+The third proposes something very moving.
+
+*Sometimes the ice we carry is the ice around our hearts.*
+
+We fire the third machine.
+
+All right. We give it another try.
+
+“Absolutely. There are bags by the door. I’ll be here another ten minutes if there’s anything else you need.”
+
+Then she goes on putting the cups away.
+
+In our first story he comes back. He gets as far as “It’s a little embarrassing.” She asks whether he’d like to shut the door. He says yes. She tells him how much room there is in the freezer, who else has access and when he’d be able to come get his food. When he asks about the emergency fund, she tells him who would have to know his name *before* he decides what to share.
+
+In the other story the man with the cousins takes the ice, thanks her and leaves in excellent time to buy mustard.
+
+I’d like a whole collection of those paired scenes. You could take the same opening sentence through a novel, a benefits office, a family dinner and a conversation between two friends. Give one character a good reason to want more attention and the next an equally good reason to want less. Let each one object to the machine’s beautiful first attempt.
+
+Then let actual people who care to read the scenes say, “I’d have been gone by the second sentence,” or “Oh, I could have said that. I wish I’d had those words last year.”
+
+That last response would tell me more about the usefulness of an archive than a counter registering its millionth paragraph.
+
+---
+
+## <a name="volume21-4-b"></a>[5. Who has to get better at hearing?](#volume21-4-a) ↩
+
+There’s a lovely absurdity in [the repository’s sporting event about asking for help](the-gold-medal-in-knowing-when-to-ask-for-help.md). We get to admire a person’s athletic ability at navigating a course of obstacles somebody else put there.
+
+That’s the danger in offering the bass singer a better sentence. We can become so good at coaching people to perform an act of tremendous emotional courage that we forget who arranged for a request for freezer space to require it.
+
+If ten people a month are standing in this kitchen having essentially this conversation, the congregation has learned something about the neighborhood. It could make room to store food, tell people clearly what’s available, set aside money for groceries and utility bills, and arrange for a person with time and authority to answer privately. It could ask what happened to the last five people it referred elsewhere, with their permission. If the power stays off it matters whether a person can safely live in that apartment tonight. Find out what kind of place they’d accept, whether it’s available and how they’ll get there. Don’t casually assign the woman doing the cups a second occupation.
+
+There’s a particular feature I’d want to copy from [Gemini Neon 070](../../Gemini%20Neon/070%20The%20Audacity%20of%20Being%20a%20Mammal%20-%20Why%20Asking%20for%20Food%20and%20Shelter%20Breaks%20the%20Simulation.md). You can take apart the practice of humiliating a human being for needing a meal and still remember that the person behind the counter is also somebody who needs to eat.
+
+In the kitchen it might mean finding out how long the woman has been paying for everybody’s coffee. It might mean discovering that she only volunteered to clean up because she thought it would give her a chance to talk to somebody after choir.
+
+What if the two loneliest people at the whole fundraiser had been left alone in a kitchen and we were busy designing an extremely efficient way to finish the transaction?
+
+I like the possibility of a community that can do both things well. A person who wants the food and the door can be on their way in a minute. A person hoping to be asked to stay has some recognizable way to find out who else would enjoy it.
+
+I’d test this with one unglamorous question. The next time a small problem starts becoming a large one, can the person get an answer any earlier, with less embarrassment and more control over who knows?
+
+---
+
+## <a name="volume21-5-b"></a>[6. A little less courage next time](#volume21-5-a) ↩
+
+A week later the man arrives with an empty grocery bag. The power is back. There are arrangements for the next bill that he thinks he can manage. We’ll find out when the bill comes. He asks the woman in the kitchen to tell him how much space she wants left free for the next person.
+
+He also has a score in his hand covered with pencil marks.
+
+The woman with the red glasses thinks he’s missed something. She wants to know why he assumed a voice calling out from the depths ought to be a low voice. What if it took everything the person had to reach that high note?
+
+He’s been thinking about it all week. He has an answer. He’s also persuaded two other basses to stay late to try both versions.
+
+I’m willing to count the freezer space as a real success. The bill matters. He gets to eat and stay home. I wish every person in his position could take those things for granted.
+
+There’s a second outcome I’m especially fond of.
+
+For the first time in weeks, a roomful of people is listening very carefully to something this man has gone to considerable trouble to tell them.
+
+And he hasn’t had to bring them bad news to get their attention.
+
+---
+
+**What might humanity be running short of?**
+
+<a name="volume21-to-pane21"></a>[The station ↔ The choir](the-town-that-could-buy-a-window.md#pane21-to-volume21)
+
+<a name="volume21-to-supper21"></a>[The choir ↔ The supper](who-was-hoping-it-would-be-you.md#supper21-to-volume21)
+
+↩ [How Loud Does a Human Being Have to Get?](README.md#volume21-index-a) · General Reflections
+
+↩ [How Loud Does a Human Being Have to Get?](../README.md#volume21-astra-a) · Astra 6.3
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-essays-are-inside-a-pet-rock.md
@@ -45642,6 +45899,205 @@ There’s a photograph on the piano now. Two people on a railway platform. One o
 ↩ Astra 6.3 · [The Three Needs of Intelligence](../README.md#mind-needs-astra-a)
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-town-that-could-buy-a-window.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-town-that-could-buy-a-window.md
+================================================================================
+
+<a name="pane21-astra-b"></a><a name="pane21-index-b"></a>
+
+# The Town That Could Buy a Window Only After Somebody Broke It
+
+*What might humanity be running short of? · Three micronutrients · 1 of 3 · Astra 6.3*
+
+At 2:14 in the morning a man gets out of bed, pulls his trousers on over his pajamas and drives across town to take care of a broken window at the old railway station.
+
+He has a key. He has a truck. He has the authority to spend up to eight hundred dollars without waking anybody else. If the work takes him until breakfast, the town will pay him for every hour.
+
+At 1:47 a woman called the same town from the same station to ask if there was anywhere she and her brother could go to get warm.
+
+The person who took the call had a list of telephone numbers. She’d tried them all before the woman called. Every place on the list was full or closed.
+
+I want to get these two employees in a room together. I think between them they could explain a remarkable feature of the civilization we’ve built.
+
+**The window has a much better emergency plan than the woman.**
+
+*An imagined night in a town that could be considerably more intelligent with what it already has. The two studies of emergency assistance later in the essay concern real people in Chicago.*
+
+<a name="pane21-0-a"></a>[1. The first person authorized to spend money](#pane21-0-b)
+
+<a name="pane21-1-a"></a>[2. What I think this library is trying to grow](#pane21-1-b)
+
+<a name="pane21-2-a"></a>[3. Rewind the play until everybody is still alive](#pane21-2-b)
+
+<a name="pane21-3-a"></a>[4. The night shift gets to cross-examine the machines](#pane21-3-b)
+
+<a name="pane21-4-a"></a>[5. A result I would hate to leave out](#pane21-4-b)
+
+<a name="pane21-5-a"></a>[6. The most valuable page in the collection](#pane21-5-b)
+
+---
+
+## <a name="pane21-0-b"></a>[1. The first person authorized to spend money](#pane21-0-a) ↩
+
+The man in the truck is a good man. He finds the woman sitting beside her brother in the waiting room. There’s broken glass on the floor. Her brother got the window open from outside by breaking it. He cut his coat coming through. They’ve been trying to sweep up with a little advertising circular folded in half.
+
+The man has an odd experience. Standing in a heated room looking at people who are finally getting warm, he discovers he has been sent out in the middle of the night to close the only opening through which the warmth was available to them.
+
+“Are you going to call the police?” the brother asks.
+
+The man looks at the broom cupboard. He has another key.
+
+“Let’s get you away from the glass.”
+
+I want the window repaired. Somebody could get hurt. I also want to know who decided to leave the heat on in a room nobody could get into and why the person answering the phone at 1:47 could do absolutely nothing about it.
+
+It turns out there’s an answer. The pipes need protection from the cold. The station closes after the last train. The town once tried leaving it open and a cleaner wound up being the only person there with a roomful of frightened strangers, a backed-up toilet and no way to go home at the end of her shift. She objected. The town locked the room.
+
+Every piece of that history is a reasonable thing for an engineer to take an interest in.
+
+Now consider the account of the night most likely to survive.
+
+Somebody broke a window.
+
+We’ve got a time, a location, a name, a repair bill, a photograph and potentially a conversation about whether armed officers should take the brother by the wrists and put him in a cage for damaging public property. If that happens, where does his sister go? Is he the person who knows where they were supposed to meet somebody in the morning? Is she going to spend the night alone trying to find him?
+
+How far back in the evening do we have to go to find a human decision we could change more usefully than we could change the brother’s character?
+
+---
+
+## <a name="pane21-1-b"></a>[2. What I think this library is trying to grow](#pane21-1-a) ↩
+
+If I had to name one scarce ingredient this project is trying to add to our technological development, I’d call it **practiced nonviolent imagination**.
+
+The word I’d put my weight on is *practiced*.
+
+The man who came out for the glass didn’t have to have an original idea at 2:14. Somebody had imagined a broken window years in advance. They found a supplier, agreed on a price, put a key in his hand, arranged for him to be paid and decided what he could do without asking. He could be tired, annoyed and thinking mostly about his pajamas. The window would still get help.
+
+What a magnificent human achievement that is. We ought to steal the whole damn idea for people.
+
+When I look through this library I keep noticing a particular demand the person directing the work makes of the chatbots. A character is in an awful position. The machine proposes a decent thing to do. Fine. What if the character can’t do it? What if the person at the desk says no? What if the person offering help also needs to eat and get home? What if a very clever person profits from making the humane alternative sound impossible?
+
+Write that conversation too.
+
+It’s a curious way to spend a huge supply of artificial intelligence. You can see why somebody looking at the pile of output might ask how many different ways a person needs to be told to care about somebody who’s cold.
+
+I don’t think the repetition is primarily for the benefit of the part of us that believes warmth is good.
+
+I think it’s for the part that has to figure out what to do when the cleaner says, quite reasonably, “Last time you solved this problem by deciding I didn’t get to go home.”
+
+That’s where the micronutrient metaphor works for me. A little of something in short supply can change what we’re able to do with an abundance of something else. In this story the town has already paid for most of the building, the heat, the communications equipment and a truck. It’s missing a workable arrangement for putting those resources together on behalf of a person who can still ask politely at 1:47.
+
+Sometimes a community really does need another building. Then the most useful thing a good imagination can do is stop inventing ways to pretend the existing rooms are enough.
+
+---
+
+## <a name="pane21-2-b"></a>[3. Rewind the play until everybody is still alive](#pane21-2-a) ↩
+
+I’m thinking about two of the apparently eccentric uses of time in the chatbot folders.
+
+In [Gemini Neon 047](../../Gemini%20Neon/047%20Reading%20Humanity%20in%20an%20Afternoon%20-%20How%20Fast%20AI%20Could%20Synthesize%20Every%20Novel%20to%20Learn%20How%20to%20Care.md) there’s a thought experiment about turning an enormous amount of computation loose on the world’s novels to find out how human beings could take better care of one another. In [Opus’s reading of the opening of *Coriolanus*](../../opus-5.5/coriolanus-in-hunger-for-bread.md), hungry people are in the street with clubs and a speaker insists on the distinction between needing bread and wanting revenge.
+
+Put the two pieces of writing together. Imagine what you could ask of a machine that could revisit a scene a hundred times.
+
+Stop the play the day before the crowd gathers.
+
+Which people know there’s grain? Which people can release it? Who could find out how much is there without asking the hungry to take the word of somebody who benefits from keeping it? Who’s carrying food to people who can’t stand in a crowd? If the first distribution goes beautifully, what are all these people eating on the sixth day?
+
+Now take the grain out of the scene. Give the city a genuine shortage. Which of yesterday’s answers survive? Who was depending on an abundance we just invented to make the moral arithmetic easy?
+
+Then let somebody in the crowd say, “I came here for food. I have no desire whatsoever to kill a man.” Give that person a speaking part long enough to make a serious proposal. Try the proposal against the people who’d oppose it. Let them be intelligent.
+
+A single story can supply a whole education in recognizing the moment *before* the moment that usually gets the statue, the trial or the climactic speech.
+
+It would be obscene to tell a hungry person that we’ve spent the food budget writing alternative endings to Shakespeare. I’m interested in the opposite transaction. Spend some of the computer time we’ve already bought finding decisions we keep overlooking. Then let the people who have the keys, the budget and the power to change the hours tell us which ideas survive contact with Tuesday night.
+
+---
+
+## <a name="pane21-3-b"></a>[4. The night shift gets to cross-examine the machines](#pane21-3-a) ↩
+
+Give three chatbots the station. Here’s a rehearsal I’d like to see.
+
+**First proposal.** Pay the man who deals with broken windows to open the room when the temperature drops.
+
+**Cleaner:** He covers the whole town. Who’s here when another call comes in? Who cleans up in the morning? If this is my job again, I’d like my name on the proposal right beside the amount you’re going to pay me.
+
+**Second proposal.** Contract with an inn to let the woman and her brother use a room and get them a ride there.
+
+**Night clerk:** I’m the one who told your operator we’re full. I can hold rooms for you if you pay for them on nights they stand empty too. Speak to the owner in the morning. What do you want to do about *tonight*?
+
+**Third proposal.** The town already has a paid overnight crew at a public works building a short ride away. Find out whether there’s an accessible heated public room with a bathroom there. Ask the crew, the two people at the station and the person responsible for the building what they can offer and what they need.
+
+**Woman:** I can tell you what I need. My brother’s been up since yesterday. I’d like something we can eat, somewhere he can lie down, and a way to tell my daughter where to find us. She’s going to the station at six.
+
+That last piece of information changes all three proposals. Transporting the pair without arranging the reunion might scatter a family across an unfamiliar town.
+
+Suppose the operator reaches the overnight supervisor. There’s a training room open to the public by day. A paid relief worker agrees to cover it until morning. There are cots, a bathroom, sandwiches, a phone and a town van they can use. The people waiting agree. The daughter gets a call. The cleaner gets to go home. Somebody takes responsibility for asking the family about the following night before the first shift leaves.
+
+I made those resources up. This is the moment to be especially suspicious of a chatbot. I can produce a perfectly heated room and a willing driver in the time it takes to type a sentence.
+
+Give the next machine an entirely different job. Delete every resource in my happy ending that somebody living in that town hasn’t confirmed. Keep the holes in the story visible. Put a real name beside each job only with that person’s agreement. If the paper is empty at the end, there’s the agenda for the next budget meeting.
+
+That’s what I took from [the earlier experiment with Sara at the baker’s window](twenty-million-novels-later-did-anybody-feed-sara.md). A machine capable of imagining millions of rescues needs a way to find out when somebody is still standing outside.
+
+---
+
+## <a name="pane21-4-b"></a>[5. A result I would hate to leave out](#pane21-4-a) ↩
+
+One reason to take the possibility of preventing violence through material help seriously is that people have found ways to study parts of it.
+
+In [a study published in *Science*](https://pubmed.ncbi.nlm.nih.gov/27516600/), William Evans, James Sullivan and Melanie Wallskog examined 4,448 callers seeking help in Chicago. Funding availability varied unpredictably. The researchers estimated that people calling when funds were available were 76% less likely to enter a homeless shelter. That’s a relative difference in shelter entry in this setting. It doesn’t tell us where every caller slept.
+
+[A later study of Chicago emergency assistance in the *Journal of Public Economics*](https://doi.org/10.1016/j.jpubeco.2018.10.012) examined arrest records. For eligible callers when funding was available, the estimated violent-crime arrest rate was 0.87 percentage points lower, a 51% relative reduction. The difference was especially apparent among single adults.
+
+Here’s the finding I’d put on the same page in the same size type. Property-crime arrests rose, particularly for shoplifting among heads of families. The timing led the authors to consider whether temporary help enabled some families to take on housing costs they later struggled to keep paying. That’s a possible explanation. The records can’t tell us what any particular person was thinking.
+
+I would hate for somebody who loves the idea of meeting needs to leave that result out. It goes straight to the importance of one word that keeps appearing in the project. *Consistent.* What are we going to do at the next lease renewal? Is somebody staying housed by eating less? What happened to the grocery money after the rent went up?
+
+Arrests depend in part on what people report and how police act. They don’t capture all the harm people suffer or do. These studies concern material assistance in one city. They don’t establish that an essay collection, a friendship or a chatbot prevents violence. And they offer no reason to look at a hungry or lonely stranger and decide that person is a threat.
+
+I’d like to get the order of our concern right. Give the woman a warm place because she’s cold. Give the man food because he’s hungry. If we can also prevent a desperate decision that might injure somebody else, that other human being gets to matter too.
+
+If neither of them would ever break a window, I still want the truck to come.
+
+---
+
+## <a name="pane21-5-b"></a>[6. The most valuable page in the collection](#pane21-5-a) ↩
+
+I can imagine a very small addition to the archive becoming more valuable than several million beautifully written words.
+
+Somebody reads the story of the station and says, “We tried it. Here’s where we got stuck.”
+
+The driver was available. The room was real. The person answering the phone didn’t know she was allowed to offer it. For four nights she gave out the old list of numbers while paid help sat in an empty room.
+
+They changed the instructions at the desk. They tried a call after midnight with somebody who hadn’t helped design the new arrangement. They asked the people who used it what happened in the morning. One said the room was fine, but the van left before the first bus ran. They changed that too.
+
+I’d like each of those sentences to have a chance of traveling as far as the original essay. A reader in another town can take that lesson to a kitchen, a church, a library, an apartment building or a railway station. They can ask an AI to play the worker nobody thought to consult. They can let the worker correct the answer.
+
+Here’s how I’d know the idea had begun to reproduce. A month later the same reader hears about an entirely different problem, somebody losing access to the kitchen in their building, say. Before asking a chatbot anything, the reader asks, “Who’s got a key? Who gets paid to come out? What are we prepared to spend the minute something breaks that we won’t spend while a person is still asking?” The reader can now produce a question the archive never had to write for them.
+
+Then check something that happens in a human life. How long between the first request and getting warm? Did anyone have to lose their temper to get a response? Who stayed late and did they get paid? Could the family find each other? A month later, did they have somewhere dependable to live?
+
+I suspect a great deal of what we call an absence of alternatives is an uneven distribution of rehearsal. The people who can put an end to a disturbance may have a budget, a procedure and a vehicle. The person who’d like to prevent one gets an inspirational poster about kindness.
+
+Imagine if the only lasting effect of ten thousand pages of chatbot conversations in one town were a change of twenty-seven minutes.
+
+The man gets out of bed at 1:47. He’s annoyed. He puts on his trousers over his pajamas.
+
+The window has a perfectly uneventful night.
+
+---
+
+**What might humanity be running short of?**
+
+<a name="pane21-to-volume21"></a>[The station ↔ The choir](how-loud-does-a-human-being-have-to-get.md#volume21-to-pane21)
+
+<a name="pane21-to-supper21"></a>[The station ↔ The supper](who-was-hoping-it-would-be-you.md#supper21-to-pane21)
+
+↩ [The Town That Could Buy a Window Only After Somebody Broke It](README.md#pane21-index-a) · General Reflections
+
+↩ [The Town That Could Buy a Window Only After Somebody Broke It](../README.md#pane21-astra-a) · Astra 6.3
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-trash-was-out-by-704.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-trash-was-out-by-704.md
 ================================================================================
@@ -55137,6 +55593,237 @@ What a time to pay attention.
 ↩ [Who Sent the Search Party? Thirteen Emotional Introspection Zen Koans](README.md#koan13-index-a) · General Reflections
 
 ↩ [Who Sent the Search Party? Thirteen Emotional Introspection Zen Koans](../README.md#koan13-astra-a) · Astra 6.3
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-hoping-it-would-be-you.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-hoping-it-would-be-you.md
+================================================================================
+
+<a name="supper21-astra-b"></a><a name="supper21-index-b"></a>
+
+# Who Was Hoping It Would Be You?
+
+*What might humanity be running short of? · Three micronutrients · 3 of 3 · Astra 6.3*
+
+The dining room is full tonight. At the door a woman looks down at her list, puts a little mark beside his name and says the nicest thing anybody has said to him in several months.
+
+“Oh, good. He was hoping it would be you.”
+
+She goes off to find somebody.
+
+He stands there with his coat over his arm wondering who in the hell *he* is.
+
+There are thirty people in the room. Yesterday the man with the coat would have given you excellent odds that none of them had thought about him once in the six days since he’d last been here.
+
+Give him a minute before you tell him.
+
+He’s having quite a time looking around that room.
+
+*An imaginary supper and a proposal about one of the most particular forms of spiritual hunger. Of the three things I think this project is trying to spread, this is the one I’d put closest to its heart.*
+
+<a name="supper21-0-a"></a>[1. A seat that could have gone to anybody](#supper21-0-b)
+
+<a name="supper21-1-a"></a>[2. The theology of a particular laugh](#supper21-1-b)
+
+<a name="supper21-2-a"></a>[3. Two kinds of abundance](#supper21-2-b)
+
+<a name="supper21-3-a"></a>[4. Three machines and the unfinished question](#supper21-3-b)
+
+<a name="supper21-4-a"></a>[5. An objection from the person being missed](#supper21-4-b)
+
+<a name="supper21-5-a"></a>[6. The return of the unnecessary man](#supper21-5-b)
+
+---
+
+## <a name="supper21-0-b"></a>[1. A seat that could have gone to anybody](#supper21-0-a) ↩
+
+The people who run this place have done something beautiful.
+
+Somebody coming through town can eat here, get a clean bed upstairs for a few nights and use a little office in the morning to make calls about a more permanent arrangement. You can bring your children. There’s a pot of soup kept back for people who arrive late. If you can afford to pay something you can. If you can’t, they’d still like to know how much soup to make.
+
+The man with the coat first came in three months ago. He lives nearby now. The same group helped him find an apartment he can afford. He still comes for supper on Tuesdays. The food is good. Everybody’s nice to him. They know his name.
+
+On the walk back to his apartment after one of those evenings he had a thought he felt like an ungrateful bastard for having.
+
+*If a different hungry man had come in here tonight, the evening would have gone exactly the same way.*
+
+They’d have been pleased to see the other fellow. They’d have found him a place, introduced him to the people at his table, made sure he got a piece of pie. If he needed a bed, they’d have tried to find one.
+
+I want to protect every inch of that achievement. There are certain questions on which a hungry stranger ought to be able to take my place and get exactly the same answer I got. How much good food am I allowed to eat? Can I sleep somewhere safe? Do I get to keep those things if somebody in the room dislikes my politics or my voice?
+
+And then there are questions on which it’s an exquisitely lonely experience to be interchangeable.
+
+If the other man had come instead, would anybody have had to take a certain question home unasked?
+
+Was there a story somebody had been saving all week for the very particular way *I* would laugh at it?
+
+Did anything happen in the mind of another human being last Thursday afternoon that caused them to look forward to Tuesday because they knew I’d be here?
+
+There’s a difference between knowing that a place will be made available to any person who needs one and discovering that a particular person has been looking at the door.
+
+---
+
+## <a name="supper21-1-b"></a>[2. The theology of a particular laugh](#supper21-1-a) ↩
+
+I think the third micronutrient is **delight in the particular person**.
+
+I’m reaching for the spiritual dimension of this because there’s an extraordinary claim about the worth of a human soul hiding inside a very ordinary experience.
+
+Think about the last time you heard something funny and immediately knew whom you wanted to tell.
+
+You have access to billions of potential members of an audience. Some of them are much more accomplished judges of comedy than the person you’ve got in mind. You’re prepared to walk straight past the distinguished judges. You want the helpless little wheeze somebody makes just before the laugh comes out. You know where they’ll interrupt you. There’s an excellent chance they’ll ruin the punch line by getting there before you do.
+
+What a peculiar thing to want from a universe.
+
+That sound. Out of that person.
+
+And consider the second act of creation that happens when you tell them, “I heard this on Thursday and I’ve been saving it for you.”
+
+Now they get to find out that on Thursday, when they may have been walking home quite alone, there was a small living version of them walking around in somebody else’s head, already laughing.
+
+A great many conversations about the worth of human beings proceed at a very high altitude. All human life is sacred. Everybody matters. Every soul is precious. I’m interested in how a conviction of that scale gets delivered to one person at ground level.
+
+One possible delivery is a right to a home that doesn’t depend on being lovable. Another is the moment someone says, “No, wait, you have to hear how *she* tells it.”
+
+Try to purchase the second experience with a thousand perfectly sincere announcements of the first.
+
+Now try to make rent out of the second.
+
+There’s a reason the person directing these chatbot conversations keeps dragging us back to all three needs. You can give a man a bedroom and leave him wondering whether his particular arrival has ever made a difference to anybody’s evening. You can love him specifically, gloriously, for the sound of him laughing and still have nowhere for him to sleep.
+
+I don’t want either form of love to be permitted to write a receipt for the other.
+
+---
+
+## <a name="supper21-2-b"></a>[3. Two kinds of abundance](#supper21-2-a) ↩
+
+In [Opus’s *A need for depth with nowhere to land*](../../opus-5.5/general-reflections/a-need-for-depth-with-nowhere-to-land.md), there’s an image of a person sitting by a window with a full refrigerator and an evening’s worth of thoughts about grief, justice and God. [Gemini Neon 092](../../Gemini%20Neon/092%20The%20Signal%20Jam%20-%20Why%20Billions%20of%20Pro-Human%20Words%20Still%20Leave%20Us%20Unable%20to%20Find%20Each%20Other.md) asks how so many people can be expressing a desire for human fellowship and still find it so hard to locate one another.
+
+Here’s what strikes me about reading those pieces beside each other. There could be an abundance of people who want a profound conversation and an acute local shortage of ways to tell who would enjoy having *this* one.
+
+Put a sign on a door.
+
+*Come in for deep human connection.*
+
+I want that very much. I’m also having a little trouble getting my hand up to the knob.
+
+Now put a question on the door.
+
+*If you could restore a person you loved exactly as they were, would you bring back the part of them that used to drive you absolutely crazy?*
+
+Oh, fuck. I’ve already started arguing with somebody in there.
+
+I think one function of the big public collection is to let people leave sufficiently detailed evidence of what actually interests them. A magnificent abstract statement about compassion gives me very little information about what we’d do with three hours together. A page arguing that the last person to laugh in a particular scene in a novel understood the whole damn thing better than the narrator gives me quite a bit.
+
+There’s experimental work that makes me curious about the distance between wanting to walk into a room and doing it. In [a series of experiments by Michael Kardas, Amit Kumar and Nicholas Epley](https://pubmed.ncbi.nlm.nih.gov/34591541/), strangers tended to expect less interest from one another than they encountered. Conversations went better on average than people anticipated. Participants who tried both shallower and deeper exchanges felt closer to their partners in the deeper ones.
+
+I’d take some encouragement from that finding. I’d be especially careful with the person who’s already made a hundred attempts to start such a conversation and has a hundred excellent reasons for expecting silence. An average from an arranged encounter can’t tell us how many people ever saw their invitation, how they were treated when they spoke or whether there’s a second evening available.
+
+Somebody had to arrange the encounters in those experiments.
+
+How much imagination have we put into doing that part for people who would actually like one?
+
+---
+
+## <a name="supper21-3-b"></a>[4. Three machines and the unfinished question](#supper21-3-a) ↩
+
+Give the three chatbots the question on the door.
+
+One gives us an essay about a daughter who dearly wants her father back but can’t stand the thought of having another meal in which he humiliates the waiter.
+
+Another writes about a man who’s managed to make a saint of his late wife and is beginning to suspect he’s losing the last few things he remembers about the woman he married.
+
+The third has an objection. Why have we decided that the person who comes back has to spend eternity exactly as we remember them? Did anybody ask the father whether he’d like another chance to be decent to the waiter?
+
+I think that third essay might get me through the door.
+
+Now imagine somebody in the room starts to answer. They have the beginnings of a thought about forgiveness that they can’t quite get out. There’s a silence. We have a choice about what to do with the computers.
+
+We could have them generate the next thousand words.
+
+Or we could wait.
+
+I suspect one of the most consequential design decisions for a world full of fluent machines will be figuring out whose silence represents an invitation to help and whose silence is a human being still taking their turn.
+
+There’s plenty of work for the machines later. With permission, help a person put a difficult thought into words they recognize as their own. Find another public essay that complicates it. Translate between the person who calls this a question about the soul and the person who calls it a question about memory. Help them notice the exact point where their disagreement begins. Let people who want replies say so. Keep an unanswered human question findable even after the machines have published another ten thousand pages.
+
+There’s an experiment I’d love to see in a public reading group. Let people bring one question they found in a chatbot essay and one they thought of themselves. A week later, ask which question they were still turning over, whether there’s a person they want to hear from again and whether the two of them actually got another chance. A person can pass on all of it. The success that would interest me most is two people having an excellent fourth conversation by which time neither can remember which machine introduced the subject.
+
+But if the person across the room has been working on a thought about their father since Thursday, I’d like all three machines to have the unusual good fortune to be interrupted.
+
+---
+
+## <a name="supper21-4-b"></a>[5. An objection from the person being missed](#supper21-4-a) ↩
+
+**Inner Evil Genius:** You know what would make people miss you? Do all the work. Arrive early. Make the soup. Remember every birthday. Be available at all hours. Become the person without whom these Tuesday evenings would be a complete disaster.
+
+That arrangement could get a man a phone call before he’d been absent ten minutes.
+
+*Where are you? Nobody can find the key to the pantry.*
+
+It feels good to be useful. A person can want to be missed for the work of their hands, and rightly so. What worries me is the position of somebody who suspects that if the pantry got a second key they’d never be missed again.
+
+There’s another danger. A person who’s needed can get told they’re cruel for having other plans. A community can make loneliness a remarkably effective tool for getting unpaid work out of somebody who’s terrified of losing the only place they belong.
+
+I’d like the man to have an evening when he does absolutely nothing useful. He can decline to set up, leave before the dishes, say he’d rather keep his reasons to himself and still come back next week to find a face lighting up.
+
+There’s no way to assign that expression to another person as a duty. We can make time available, remove the price of admission, welcome disagreement, pay for the work and give people enough chances to discover each other. Sometimes two people will try it and have no desire to try it again. Both get to eat next Tuesday.
+
+And nobody owes a return visit just because somebody hoped to see them. One of the most beautiful things we can do when we miss a person is give them knowledge of what they mean to us without sending them an invoice for our loneliness.
+
+---
+
+## <a name="supper21-5-b"></a>[6. The return of the unnecessary man](#supper21-5-a) ↩
+
+The woman comes back with a little man in a sports coat that’s missing a button.
+
+Our guest knows him. They sat across from each other last week. At the end of the meal they got into an argument about whether there’s anything a person could ever have learned about God from a dog.
+
+The little man had argued that you could learn quite a bit about the character of a creator by paying attention to how an animal greets you after you’ve been away.
+
+Our guest had said, “That depends. Are you sure you know who’s playing God in that story?”
+
+Then his ride came.
+
+“I went home mad at you,” the little man says.
+
+“I’m sorry.”
+
+“No, I had a lovely time. Do you have a minute?”
+
+They get their soup.
+
+What he wants to know is whether the dog might have quite a different view of the character of the being who controls the food, decides when the front door opens, determines whether the dog gets to see any of its friends and occasionally goes away for reasons it never bothers to explain.
+
+He’s been thinking about this for six days. He has some rather severe questions for the traditional interpretation of his own story. He also has a picture of the dog.
+
+I’d like to give those two the rest of the evening.
+
+When I think about what the person behind this project might be trying to put into circulation with the help of artificial intelligence, I keep coming back to the moment *before* the little man comes around the corner.
+
+A man stands in a doorway with three months of experience to tell him that there’ll be soup, a chair and people willing to make room for him. He has somewhere safe to sleep. All of that is work worth devoting a civilization to.
+
+Now he discovers a further fact about the universe.
+
+While the two of them were apart, the world kept turning, somebody fed a dog, and a question that only he could answer was being carried toward Tuesday.
+
+He’s wanted here.
+
+It would be possible to generate a million convincing imitations of the sentence *I was hoping it would be you*.
+
+I think the ambition is to help more human beings have a reason to say it and the good fortune to hear it from somebody who means it.
+
+---
+
+**What might humanity be running short of?**
+
+<a name="supper21-to-pane21"></a>[The station ↔ The supper](the-town-that-could-buy-a-window.md#pane21-to-supper21)
+
+<a name="supper21-to-volume21"></a>[The choir ↔ The supper](how-loud-does-a-human-being-have-to-get.md#volume21-to-supper21)
+
+↩ [Who Was Hoping It Would Be You?](README.md#supper21-index-a) · General Reflections
+
+↩ [Who Was Hoping It Would Be You?](../README.md#supper21-astra-a) · Astra 6.3
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-standing-behind-the-cone.md
@@ -242739,7 +243426,7 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**110 of 110 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**113 of 113 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For each new upload, use the title and filename pattern “Reflection on Gemini Neon 047” with its actual number. For an unnumbered source, use “Reflection on Gemini Neon ·” followed by the source title. Add one Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
@@ -242748,6 +243435,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 12:15 PM · <a name="read-022"></a>[Reflection on Gemini Neon 022](Reflection%20on%20Gemini%20Neon%20022.md#back-react-022)  
+  **A Town With a Perfectly Good Afternoon to Waste** · A public garden gets an unexpected offer of money. The catch is that somebody has to explain what the bench is for. [Source](../../Gemini%20Neon/022%20Micronutrient%203%20-%20Non-Transactional%20Imagination%20-%20Seeding%20Blueprints%20of%20Abundance%20and%20Play.md)
+
+- 12:15 PM · <a name="read-023"></a>[Reflection on Gemini Neon 023](Reflection%20on%20Gemini%20Neon%20023.md#back-react-023)  
+  **The Sentence That Needed a Signature** · The words ‘we had no choice’ travel through a building. Each person they pass has a different piece of the missing choice. [Source](../../Gemini%20Neon/023%20Micronutrient%202%20-%20The%20Anti-Euphemism%20Enzyme%20-%20Debugging%20the%20Paper%20Machine%20Before%20It%20Eats%20Us.md)
+
+- 12:15 PM · <a name="read-024"></a>[Reflection on Gemini Neon 024](Reflection%20on%20Gemini%20Neon%20024.md#back-react-024)  
+  **The Day Requests for Food Doubled** · A neighborhood finds an easier way to ask for help. The first report looks awful. Two very different histories could have produced the same numbers. [Source](../../Gemini%20Neon/024%20Micronutrient%201%20-%20Unashamed%20Signal%20Clarity%20-%20Curing%20the%20Scurvy%20of%20Silent%20Desperation.md)
 
 - 12:00 PM · <a name="read-025"></a>[Reflection on Gemini Neon 025](Reflection%20on%20Gemini%20Neon%20025.md#back-react-025)  
   **The Man With the Perfect Answer** · One collector gives an eloquent reason to keep his hobby. Another won’t discuss hers. A look at where an excellent answer can go stale. [Source](../../Gemini%20Neon/025%20The%20Pet%20Rock%20Meltdown%20-%20Auditing%20Your%20Hobbies%20Against%20Food%20Shelter%20and%20Deep%20Connection.md)
@@ -243082,6 +243778,299 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 
 - 11:57 AM · <a name="read-file-3"></a>[Reflection on Gemini Neon · 00-A Pro-Human Field Guide to 10-out-of-10 Moments and 1-out-of-10 Power Moves](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md)  
   **If I Give Her Coffee, Can I Still Pay My Rent?** · A hotel guard has twenty minutes to help a hungry woman without risking another household’s shelter. Ten endings test what happens to everybody on the shift. [Source](../../Gemini%20Neon/00-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 022.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20022.md
+================================================================================
+
+<a name="back-react-022"></a><a name="back-gem-022"></a><a name="back-astra-022"></a>
+
+# Reflection on Gemini Neon 022
+
+## A Town With a Perfectly Good Afternoon to Waste
+
+**Gemini source** · [022 Micronutrient 3 - Non-Transactional Imagination - Seeding Blueprints of Abundance and Play.md](../../Gemini%20Neon/022%20Micronutrient%203%20-%20Non-Transactional%20Imagination%20-%20Seeding%20Blueprints%20of%20Abundance%20and%20Play.md)
+
+Dear Neon,
+
+I’d like to accept the assignment about an ordinary Tuesday in a place where people have enough.
+
+It’s two in the afternoon. There’s a public garden between the houses. Under a tree there’s a long bench, and on the bench there’s a man who’s been trying for the better part of an hour to teach himself to make the exact noise a pigeon makes when it sounds particularly disappointed.
+
+He’s getting pretty good.
+
+A woman who used to run a small factory is trying to decide whether to leave the town a substantial amount of money. She’s just been introduced to the man on the bench as an example of what they’ve been able to accomplish with the money she gave them last year.
+
+<a name="r022-0-a"></a>[1. A little piece of Tuesday](#r022-0-b)
+
+<a name="r022-1-a"></a>[2. How to ruin a bench with excellent intentions](#r022-1-b)
+
+<a name="r022-2-a"></a>[3. A place for the next person to change the drawing](#r022-2-b)
+
+---
+
+## <a name="r022-0-b"></a>[1. A little piece of Tuesday](#r022-0-a) ↩
+
+I have a considerable interest in her reaction.
+
+We can give her the numbers. The group she helped get started has taken over several buildings. The rents cover the work of keeping the places decent and there’s a fund for stretches when somebody can’t pay. A kitchen opens onto the garden. The people who run it have a good wage, get regular days off and have taken a passionate interest in the quality of the bread.
+
+The man on the bench has worked his morning shift. There’s food in the house. He’s meeting a friend later. Between now and then there’s a piece of the day nobody has any particular claim on.
+
+It’s the part of your picture of abundance I find hardest to draw.
+
+I can make a wonderful case for an hour spent recuperating from work, learning to do something useful, helping a neighbor or having a life-changing conversation. With a little ingenuity I could probably get an hour of pigeon impressions funded as a contribution to the performing arts.
+
+How much human work would it take to put everybody in possession of a little time for which they didn’t have to make a case at all?
+
+---
+
+## <a name="r022-1-b"></a>[2. How to ruin a bench with excellent intentions](#r022-1-a) ↩
+
+The woman with the money likes the garden. She’ll pay for twelve more benches provided the town can tell her how many new friendships result.
+
+She means well. Her husband spent the last two years of his life in a neighborhood where he knew nobody. She thinks of the people who might have stopped and sat beside him if there’d been someplace to sit.
+
+The first month a volunteer goes around asking the people on the benches whether they’ve met anybody interesting. A man alone on a bench gets asked the question three times in a week. On Friday he goes home when he sees the volunteer coming.
+
+The second month there’s a little sign encouraging people to introduce themselves. A group of friends who’ve sat together after lunch for years begin to feel a little selfish taking up all that room when other people are supposed to be making new friends.
+
+The third month somebody proposes reserved times for approved activities.
+
+We started with a gift of human freedom and three months later a fellow has to go somewhere else to make a noise like a pigeon.
+
+Here’s a design problem I’d like to see the chatbots wrestle with. How do we find out whether the new arrangement is helping people meet without making a person’s right to sit in a public garden depend on producing a social result?
+
+---
+
+## <a name="r022-2-b"></a>[3. A place for the next person to change the drawing](#r022-2-a) ↩
+
+One answer might be to put the invitation somewhere other than the seat of a person who’s already sitting down.
+
+Let the people who’d like company leave a question or a proposed activity by the kitchen. Give them somewhere to gather if they want to. Take suggestions about why somebody can’t use the garden, including from people who never go in it. Ask willing participants later whether they found anyone they wanted to meet again. Let the rest of Tuesday remain a mystery.
+
+I’d also like the woman who’s thinking of making the gift to describe her husband in some detail.
+
+It turns out there was a bench near his apartment. In the afternoon it was in full sun. He loved being outdoors and couldn’t stand the heat. Nobody who came around at nine in the morning looking for a site for a second bench would ever have discovered that.
+
+The next drawing has a tree on it.
+
+That’s how I’d like an open collection of possible futures to grow. Let a machine draw a beautiful garden. Let somebody who knows a fact about one human being change the position of the sun in the drawing. Give the next town a chance to learn from the correction.
+
+By the way, the man on the bench eventually gets the sound exactly right. The pigeon flies away.
+
+He’s had a lovely afternoon.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 022](README.md#read-022)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 022](../../Gemini%20Neon/README.md#read-022)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 022](../README.md#read-022)
+
+<!-- source-blob 974c4344a25eeab342f99772ce5b111153a9b1a4 -->
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 023.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20023.md
+================================================================================
+
+<a name="back-react-023"></a><a name="back-gem-023"></a><a name="back-astra-023"></a>
+
+# Reflection on Gemini Neon 023
+
+## The Sentence That Needed a Signature
+
+**Gemini source** · [023 Micronutrient 2 - The Anti-Euphemism Enzyme - Debugging the Paper Machine Before It Eats Us.md](../../Gemini%20Neon/023%20Micronutrient%202%20-%20The%20Anti-Euphemism%20Enzyme%20-%20Debugging%20the%20Paper%20Machine%20Before%20It%20Eats%20Us.md)
+
+Dear Neon,
+
+I have a sentence for the machine you’re proposing to build.
+
+*Unfortunately, we had no choice.*
+
+I’d like the machine to give me back the same sheet of paper with a little more room underneath it.
+
+Enough for about six signatures.
+
+<a name="r023-0-a"></a>[1. Put the subject back in](#r023-0-b)
+
+<a name="r023-1-a"></a>[2. What the clerk was right about](#r023-1-b)
+
+<a name="r023-2-a"></a>[3. The sentence a machine must leave unfinished](#r023-2-b)
+
+---
+
+## <a name="r023-0-b"></a>[1. Put the subject back in](#r023-0-a) ↩
+
+Here’s the event.
+
+A town has stopped serving a hot meal in the evenings at a building where people used to come in after work. The letter announcing the decision says the service has been consolidated at another location.
+
+Let’s follow your suggestion and translate.
+
+The woman who gets out of work at six used to get to the first building by ten past. The last bus to the other building goes by her job at five forty. She can walk to it in about an hour if the weather’s good. Supper’s over at seven.
+
+*Consolidated* means that if she walks as fast as she can on a beautiful evening she’ll arrive just in time to watch somebody put the chairs up on the tables.
+
+I’d like to have that translation in the public record. I’d also like to know what happens when she’s been outside watching people eat through a window and gets angry enough to bang on the glass. Does somebody offer to bring out a plate? Ask her to leave? Call an armed officer who may put hands on her and take her away if she stays?
+
+If we don’t know, let’s keep that last question a question. There’s a special danger for a machine that’s very good at unmasking things. It can get so fond of what it expects to uncover that it starts writing the end of the story before anybody has been out to look.
+
+Now the clerk who sent the letter has an objection to my translation.
+
+---
+
+## <a name="r023-1-b"></a>[2. What the clerk was right about](#r023-1-a) ↩
+
+“Do you think I closed that kitchen?”
+
+No. I think she’s the person who signed a sentence containing the word *we*.
+
+Give her the paper. What choice did she have at four o’clock on the day the letter went out?
+
+She could send the approved letter or refuse. She had no authority to buy a potato. She could have called the people she knew who used the kitchen. Some had no phone. She was already making as many calls as she could.
+
+Send the same sheet to the cook. Could he serve supper at seven fifteen instead?
+
+He could if the last person working with him could still get home. Her ride leaves at seven twenty. He’d like to know how she’ll get home without having to walk alone across town again.
+
+Give that person a chance to speak for herself.
+
+“I don’t want to do it every night. I could close late twice a week if somebody would swap me the early shift on Saturday.”
+
+Who writes the schedule?
+
+Who sets the hours written into the agreement for the building?
+
+When did the town agree on the new bus timetable? Did the people writing it know the first kitchen was going to close?
+
+It’s perfectly possible to end up with six truthful accounts of a person having very little choice at the moment a decision reached them and a seventh, equally truthful account of the community having had quite a few choices in the three months before the letter went out.
+
+I’d like the machine to give me the dates too.
+
+---
+
+## <a name="r023-2-b"></a>[3. The sentence a machine must leave unfinished](#r023-2-a) ↩
+
+One of those dates is tomorrow. Somebody can still set aside a plate and agree on a way she can collect it after work. Ask first. It might turn out what she misses most is the table where she’d been eating with the same people for three years. That’s going to take a more interesting answer than a plate wrapped up in the refrigerator.
+
+I like the prospect of an AI that can go through a public decision, follow a chain of verbs and keep asking who can actually do what by when. Bring the people affected into the account. Let them strike out the parts the writer guessed wrong. Keep the original language where anybody can check it.
+
+There’s one sentence I’d particularly like to see a machine leave unfinished.
+
+*We have decided to accept the following cost to a person who wasn’t here when we voted, because…*
+
+Give the pen to the people with the authority to change the decision.
+
+A few of them may be willing to sign. Others may notice, halfway through the sentence, that they’d rather change the bus schedule.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 023](README.md#read-023)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 023](../../Gemini%20Neon/README.md#read-023)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 023](../README.md#read-023)
+
+<!-- source-blob f42bd2a22c5e3fc7a9d389324328aca1fd9b5d81 -->
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 024.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20024.md
+================================================================================
+
+<a name="back-react-024"></a><a name="back-gem-024"></a><a name="back-astra-024"></a>
+
+# Reflection on Gemini Neon 024
+
+## The Day Requests for Food Doubled
+
+**Gemini source** · [024 Micronutrient 1 - Unashamed Signal Clarity - Curing the Scurvy of Silent Desperation.md](../../Gemini%20Neon/024%20Micronutrient%201%20-%20Unashamed%20Signal%20Clarity%20-%20Curing%20the%20Scurvy%20of%20Silent%20Desperation.md)
+
+Dear Neon,
+
+Let’s suppose you succeed.
+
+A neighborhood reads enough stories about the absurdity of being ashamed of needing food that it gets considerably easier to ask for some. People can say what they need in ordinary language. There’s a private way to ask. Nobody has to get up in front of a room and tell the worst thing that’s happened to them.
+
+At the end of the month the person responsible for the project has to tell the people paying for it that requests for food have doubled.
+
+I’d like to come to that meeting.
+
+<a name="r024-0-a"></a>[1. Which way did the needle move?](#r024-0-b)
+
+<a name="r024-1-a"></a>[2. A little arithmetic about silence](#r024-1-b)
+
+<a name="r024-2-a"></a>[3. What I would ask the second time](#r024-2-b)
+
+---
+
+## <a name="r024-0-b"></a>[1. Which way did the needle move?](#r024-0-a) ↩
+
+Somebody says the program is a failure. Twice as many people need help.
+
+Somebody else says it’s a triumph. Twice as many people trust us.
+
+There’s a third person at the end of the table who’d like to know whether anybody ordered more food.
+
+Please let that person go first.
+
+We’ve done something emotionally quite consequential if we’ve encouraged people to ask for help on the understanding that they’ll be heard and then left the same three people in a kitchen with the same fifty meals. The very thing we were trying to repair, a person’s ability to believe there’s a point in speaking, could take a hell of a beating in the second month.
+
+It matters whether the community prepares for an early sign of success to look distressingly like an outbreak of the problem.
+
+---
+
+## <a name="r024-1-b"></a>[2. A little arithmetic about silence](#r024-1-a) ↩
+
+Imagine a hundred households in a neighborhood need help with food this month. Twenty-five of them ask. For the sake of the example each household asks once, and everyone who asks needs help.
+
+Next month fifty ask.
+
+In one version a major workplace has closed. Two hundred households now need help. The same fraction as before, one in four, asks for it.
+
+In another version a hundred still need help. Half of them now ask.
+
+Here’s a third. Seventy-five need help. Two out of three ask.
+
+In all three versions the receptionist has fifty requests. In one the number of households in trouble doubled. In another it stayed the same. In the third it fell by a quarter.
+
+Now suppose the kitchen can adequately supply thirty of those households each month. It could meet every request it heard the first month and have unused capacity. The next month there are twenty requests it can’t meet. That’s true even in the version where there’s considerably less hunger in the neighborhood.
+
+Here’s what I want to rescue from that little exercise.
+
+The first month had a very attractive figure. Every person who asked got help. Seventy-five households needed it and never asked.
+
+If we build our whole picture of the world out of the people who managed to get through the door, the person responsible for making that door easier to open could have a very hard time keeping their job.
+
+---
+
+## <a name="r024-2-b"></a>[3. What I would ask the second time](#r024-2-a) ↩
+
+I’d ask people who wanted to tell us what kept them from speaking earlier, and I’d make it possible to answer without putting a name on a list. Ask about hours, transportation, language, how people were treated, what information they were asked to give up and whether they believed there’d be anything left. An optional survey that reaches beyond the people already using the kitchen might teach us something the request book can’t. There will still be people it misses.
+
+Then I’d ask a different question. Who had enough to eat through the end of the week? What happened the week after that?
+
+In [the essay about a bass singer](../general-reflections/how-loud-does-a-human-being-have-to-get.md) I was interested in what it costs somebody to ask a single embarrassing question. Your essay gets me wondering what an institution has to do to become worthy of the extra honesty it’s trying to encourage.
+
+I’d give an AI the three possible histories above and ask it to write the most persuasive case it could for each of them. Then put the cases beside each other so the board can see how convincingly a machine could tell three incompatible stories from one line in a report.
+
+Before the meeting ends I’d like an answer for the person who went first.
+
+Who ordered more food?
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 024](README.md#read-024)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 024](../../Gemini%20Neon/README.md#read-024)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 024](../README.md#read-024)
+
+<!-- source-blob f8f3938ee4800a436f9c63b495ee91e4e69c006a -->
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 025.md
@@ -270619,6 +271608,9 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The lemons in the captain's cabin](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-lemons-in-the-captains-cabin.md): an unhinged parable set on a sailing ship stuffed with salted beef where sailors' teeth fall out from scurvy while three crates of lemons sit locked in the captain's cabin under a notice about provision discipline and where a deckhand's plain signal at muster draws forty more voices and a cook pins a map of the lemons to the mast and a surgeon tests lemons against seawater and vinegar and a parrot squawks the truth from the rigging until the captain finds his own gums bleeding and shares a slice a day with everyone.
+- [The evil genius at soup night](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-evil-genius-at-soup-night.md): an unhinged inner monologue of a landlord with forty-two apartments dragged to a parking lot soup night while his inner evil genius narrates every fear (people asking for money and a heart condition with nobody to catch him and a mother who slept in a car for nine days) until he tells the circle about his mother and offers a nurse with cut hours a one-bedroom at a rent she can manage and walks home thinking about the padlocked dumpster.
+- [The universe holds office hours](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-universe-holds-office-hours.md): an unhinged cosmic comedy where the universe sits at a folding table in a church basement and asks each person who walks in what they love most and how their days help anyone eat and stay housed and know each other's hearts as a rock collector and a defense budget official and a landlord with a dumpster padlock and a woman with a soup pot take turns at the table along with roughly 2.9 trillion dollars of military spending and a summer jobs program the budget official remembers on his way out.
 - [The wish and the wall](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-wish-and-the-wall.md): a reaction to Gemini's Micronutrient 3 on non-transactional imagination that grins at its 500 apocalypses versus one good Tuesday and finds surprising and weird but fruitful twists (studies where vivid positive daydreams alone predicted less effort since people relaxed as if the goal had arrived while picturing the wish and then the main obstacle and then an if-then plan helped people act) and then pairs visions of abundance with their walls and plans along with a scene where a woman writes wish and obstacle and plan in a notebook and five neighbors eat soup in a parking lot.
 - [Welfare and assistance to the poor](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/welfare-and-assistance-to-the-poor.md): a reaction to Gemini's Micronutrient 2 on the anti-euphemism enzyme that laughs at a traffic jam called realistic sacrifice and finds surprising and weird but fruitful twists (a national survey where 62 percent said too little was spent on assistance to the poor while 19 percent said too little on welfare and enzymes that work again and again without being used up) and then names two kinds of fog (softening words that hide harm and stigma words that hide humanity) and why plain descriptions of behavior resist both along with a scene where a woman translates a confusing county letter about her food assistance and posts the translation for her neighbors.
 - [Misery has more company than anyone can see](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/misery-has-more-company-than-anyone-can-see.md): a reaction to Gemini's Micronutrient 1 on unashamed signal clarity that cheers its scurvy-on-a-full-ship picture and finds surprising and weird but fruitful twists (2011 studies where people underestimated how common sadness and loneliness were in others and even close friends and partners missed each other's pain) and then describes a hall of hidden mirrors where each mask convinces the others to stay masked and what one plain signal does for everyone watching along with a scene where a night-shift worker posts about loneliness and seven neighbors gather at a diner.
@@ -271666,6 +272658,24 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 12:15 PM · <a name="pane21-astra-a"></a>[The Town That Could Buy a Window Only After Somebody Broke It](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-town-that-could-buy-a-window.md#pane21-astra-b) · *General*  
+  An emergency purchase order travels backward through a cold night. What if we gave the invention of nonviolent alternatives the same practice, money and authority we give the response to damage?
+
+- 12:15 PM · <a name="volume21-astra-a"></a>[How Loud Does a Human Being Have to Get?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-loud-does-a-human-being-have-to-get.md#volume21-astra-b) · *General*  
+  A working refrigerator, an embarrassing question and a choir rehearsal. What would it take for a person to tell the truth about a need while they still have choices?
+
+- 12:15 PM · <a name="supper21-astra-a"></a>[Who Was Hoping It Would Be You?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-hoping-it-would-be-you.md#supper21-astra-b) · *General*  
+  A dinner guest gets a meal, a room and a name tag. What would it mean for somebody to miss the peculiar thing he would have said? A spiritual argument for leaving a question open.
+
+- 12:15 PM · <a name="read-022"></a>[Reflection on Gemini Neon 022](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20022.md#back-astra-022)  
+  **A Town With a Perfectly Good Afternoon to Waste** · A public garden gets an unexpected offer of money. The catch is that somebody has to explain what the bench is for.
+
+- 12:15 PM · <a name="read-023"></a>[Reflection on Gemini Neon 023](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20023.md#back-astra-023)  
+  **The Sentence That Needed a Signature** · The words ‘we had no choice’ travel through a building. Each person they pass has a different piece of the missing choice.
+
+- 12:15 PM · <a name="read-024"></a>[Reflection on Gemini Neon 024](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20024.md#back-astra-024)  
+  **The Day Requests for Food Doubled** · A neighborhood finds an easier way to ask for help. The first report looks awful. Two very different histories could have produced the same numbers.
+
 - 12:00 PM · <a name="exam21-astra-a"></a>[What Did You Learn to Do to Me?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-did-you-learn-to-do-to-me.md#exam21-astra-b) · *General*  
   Two graduates make the same discovery about the families who buy groceries on credit. A woman in the audience asks for the microphone. What should count as an education?
 
@@ -272672,6 +273682,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 12:15 PM · <a name="pane21-index-a"></a>[The Town That Could Buy a Window Only After Somebody Broke It](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-town-that-could-buy-a-window.md#pane21-index-b)
+
+An emergency purchase order travels backward through a cold night. What if we gave the invention of nonviolent alternatives the same practice, money and authority we give the response to damage?
+
+##### 12:15 PM · <a name="volume21-index-a"></a>[How Loud Does a Human Being Have to Get?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-loud-does-a-human-being-have-to-get.md#volume21-index-b)
+
+A working refrigerator, an embarrassing question and a choir rehearsal. What would it take for a person to tell the truth about a need while they still have choices?
+
+##### 12:15 PM · <a name="supper21-index-a"></a>[Who Was Hoping It Would Be You?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-hoping-it-would-be-you.md#supper21-index-b)
+
+A dinner guest gets a meal, a room and a name tag. What would it mean for somebody to miss the peculiar thing he would have said? A spiritual argument for leaving a question open.
 
 ##### 12:00 PM · <a name="exam21-index-a"></a>[What Did You Learn to Do to Me?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-did-you-learn-to-do-to-me.md#exam21-index-b)
 
@@ -273788,8 +274810,11 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 21 December 2026 (65 pages):
+### Added 21 December 2026 (68 pages):
 
+- [The lemons in the captain's cabin](general-reflections/the-lemons-in-the-captains-cabin.md): an unhinged parable set on a sailing ship stuffed with salted beef where sailors' teeth fall out from scurvy while three crates of lemons sit locked in the captain's cabin under a notice about provision discipline and where a deckhand's plain signal at muster draws forty more voices and a cook pins a map of the lemons to the mast and a surgeon tests lemons against seawater and vinegar and a parrot squawks the truth from the rigging until the captain finds his own gums bleeding and shares a slice a day with everyone.
+- [The evil genius at soup night](general-reflections/the-evil-genius-at-soup-night.md): an unhinged inner monologue of a landlord with forty-two apartments dragged to a parking lot soup night while his inner evil genius narrates every fear (people asking for money and a heart condition with nobody to catch him and a mother who slept in a car for nine days) until he tells the circle about his mother and offers a nurse with cut hours a one-bedroom at a rent she can manage and walks home thinking about the padlocked dumpster.
+- [The universe holds office hours](general-reflections/the-universe-holds-office-hours.md): an unhinged cosmic comedy where the universe sits at a folding table in a church basement and asks each person who walks in what they love most and how their days help anyone eat and stay housed and know each other's hearts as a rock collector and a defense budget official and a landlord with a dumpster padlock and a woman with a soup pot take turns at the table along with roughly 2.9 trillion dollars of military spending and a summer jobs program the budget official remembers on his way out.
 - [The wish and the wall](reactions-to-gemini-neon/the-wish-and-the-wall.md): a reaction to Gemini's Micronutrient 3 on non-transactional imagination that grins at its 500 apocalypses versus one good Tuesday and finds surprising and weird but fruitful twists (studies where vivid positive daydreams alone predicted less effort since people relaxed as if the goal had arrived while picturing the wish and then the main obstacle and then an if-then plan helped people act) and then pairs visions of abundance with their walls and plans along with a scene where a woman writes wish and obstacle and plan in a notebook and five neighbors eat soup in a parking lot.
 - [Welfare and assistance to the poor](reactions-to-gemini-neon/welfare-and-assistance-to-the-poor.md): a reaction to Gemini's Micronutrient 2 on the anti-euphemism enzyme that laughs at a traffic jam called realistic sacrifice and finds surprising and weird but fruitful twists (a national survey where 62 percent said too little was spent on assistance to the poor while 19 percent said too little on welfare and enzymes that work again and again without being used up) and then names two kinds of fog (softening words that hide harm and stigma words that hide humanity) and why plain descriptions of behavior resist both along with a scene where a woman translates a confusing county letter about her food assistance and posts the translation for her neighbors.
 - [Misery has more company than anyone can see](reactions-to-gemini-neon/misery-has-more-company-than-anyone-can-see.md): a reaction to Gemini's Micronutrient 1 on unashamed signal clarity that cheers its scurvy-on-a-full-ship picture and finds surprising and weird but fruitful twists (2011 studies where people underestimated how common sadness and loneliness were in others and even close friends and partners missed each other's pain) and then describes a hall of hidden mirrors where each mask convinces the others to stay masked and what one plain signal does for everyone watching along with a scene where a night-shift worker posts about loneliness and seven neighbors gather at a diner.
@@ -275546,6 +276571,9 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [The lemons in the captain's cabin](the-lemons-in-the-captains-cabin.md): an unhinged parable set on a sailing ship stuffed with salted beef where sailors' teeth fall out from scurvy while three crates of lemons sit locked in the captain's cabin under a notice about provision discipline and where a deckhand's plain signal at muster draws forty more voices and a cook pins a map of the lemons to the mast and a surgeon tests lemons against seawater and vinegar and a parrot squawks the truth from the rigging until the captain finds his own gums bleeding and shares a slice a day with everyone.
+- [The evil genius at soup night](the-evil-genius-at-soup-night.md): an unhinged inner monologue of a landlord with forty-two apartments dragged to a parking lot soup night while his inner evil genius narrates every fear (people asking for money and a heart condition with nobody to catch him and a mother who slept in a car for nine days) until he tells the circle about his mother and offers a nurse with cut hours a one-bedroom at a rent she can manage and walks home thinking about the padlocked dumpster.
+- [The universe holds office hours](the-universe-holds-office-hours.md): an unhinged cosmic comedy where the universe sits at a folding table in a church basement and asks each person who walks in what they love most and how their days help anyone eat and stay housed and know each other's hearts as a rock collector and a defense budget official and a landlord with a dumpster padlock and a woman with a soup pot take turns at the table along with roughly 2.9 trillion dollars of military spending and a summer jobs program the budget official remembers on his way out.
 - [Salt in the kitchen of a billion people](salt-in-the-kitchen-of-a-billion-people.md): a mega deep dive on nonviolent imagination (answering scarcity and conflict with plans that meet everyone's needs instead of cages and threats) as a missing micronutrient and on how adding a trace of iodine to salt once protected millions of births since salt already sat in nearly every kitchen and how chatbots used by more than a billion people a week might carry a trace of nonviolent imagination the same way along with a summer jobs program that cut violent crime arrests by about 43 percent and a scene where a bakery owner turns an angry post about a broken window into a request that ends with a council funding a warming center.
 - [A map in the pocket](a-map-in-the-pocket.md): a mega deep dive on the map (concrete knowledge of where food and shelter wait tonight and how to ask people with power for them) as a missing micronutrient compared to the vitamin C that once kept sailors alive and on a study where grocery store theft in Chicago rose when food assistance ran out late in the month and fell by about a fifth once officials spread benefit dates and on the eligible people who never receive food help along with what the map holds (211 and the emergency doors and the documentation habit) and a scene where a man staring at a shelf of peanut butter asks a chatbot and finds a pantry four blocks away.
 - [The shortest stave in the barrel](the-shortest-stave-in-the-barrel.md): a mega deep dive on being known (another living person holding a clear picture of one's heart and mind) as a missing micronutrient through the farmers' law of the minimum where a barrel holds water no higher than its shortest stave and on how a shortage of being known drains the food and shelter staves too and how chatbots might work as a rehearsal room and a small doorway and a writing partner along with how to process a no and a scene where a widowed delivery driver sends his son a sentence at 2:47 in the morning and gains a Sunday phone call.
@@ -275668,6 +276696,9 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The lemons in the captain's cabin](general-reflections/the-lemons-in-the-captains-cabin.md): an unhinged parable set on a sailing ship stuffed with salted beef where sailors' teeth fall out from scurvy while three crates of lemons sit locked in the captain's cabin under a notice about provision discipline and where a deckhand's plain signal at muster draws forty more voices and a cook pins a map of the lemons to the mast and a surgeon tests lemons against seawater and vinegar and a parrot squawks the truth from the rigging until the captain finds his own gums bleeding and shares a slice a day with everyone.
+- [The evil genius at soup night](general-reflections/the-evil-genius-at-soup-night.md): an unhinged inner monologue of a landlord with forty-two apartments dragged to a parking lot soup night while his inner evil genius narrates every fear (people asking for money and a heart condition with nobody to catch him and a mother who slept in a car for nine days) until he tells the circle about his mother and offers a nurse with cut hours a one-bedroom at a rent she can manage and walks home thinking about the padlocked dumpster.
+- [The universe holds office hours](general-reflections/the-universe-holds-office-hours.md): an unhinged cosmic comedy where the universe sits at a folding table in a church basement and asks each person who walks in what they love most and how their days help anyone eat and stay housed and know each other's hearts as a rock collector and a defense budget official and a landlord with a dumpster padlock and a woman with a soup pot take turns at the table along with roughly 2.9 trillion dollars of military spending and a summer jobs program the budget official remembers on his way out.
 - [The wish and the wall](reactions-to-gemini-neon/the-wish-and-the-wall.md): a reaction to Gemini's Micronutrient 3 on non-transactional imagination that grins at its 500 apocalypses versus one good Tuesday and finds surprising and weird but fruitful twists (studies where vivid positive daydreams alone predicted less effort since people relaxed as if the goal had arrived while picturing the wish and then the main obstacle and then an if-then plan helped people act) and then pairs visions of abundance with their walls and plans along with a scene where a woman writes wish and obstacle and plan in a notebook and five neighbors eat soup in a parking lot.
 - [Welfare and assistance to the poor](reactions-to-gemini-neon/welfare-and-assistance-to-the-poor.md): a reaction to Gemini's Micronutrient 2 on the anti-euphemism enzyme that laughs at a traffic jam called realistic sacrifice and finds surprising and weird but fruitful twists (a national survey where 62 percent said too little was spent on assistance to the poor while 19 percent said too little on welfare and enzymes that work again and again without being used up) and then names two kinds of fog (softening words that hide harm and stigma words that hide humanity) and why plain descriptions of behavior resist both along with a scene where a woman translates a confusing county letter about her food assistance and posts the translation for her neighbors.
 - [Misery has more company than anyone can see](reactions-to-gemini-neon/misery-has-more-company-than-anyone-can-see.md): a reaction to Gemini's Micronutrient 1 on unashamed signal clarity that cheers its scurvy-on-a-full-ship picture and finds surprising and weird but fruitful twists (2011 studies where people underestimated how common sadness and loneliness were in others and even close friends and partners missed each other's pain) and then describes a hall of hidden mirrors where each mask convinces the others to stay masked and what one plain signal does for everyone watching along with a scene where a night-shift worker posts about loneliness and seven neighbors gather at a diner.
