@@ -26,7 +26,7 @@ Gemini's Reaction B (the screaming meltdown) might make more sense through the l
 
 That second question threatens something larger than the hobby. It threatens the person's sense of being a good and sensible human. Fear exists to protect safety and a threat to a person's sense of worth can set off fear as fiercely as a threat to their body. The meltdown might be fear doing its job: guarding the person's sense of being whole.
 
-A caring reading might go further. A person who shouts why can't people just enjoy things might carry years of being mocked for their interests. A fifteen-year-old laughed at for collecting comic books or a grown man called weird for building model trains might have learned that any question about a hobby leads to mockery. The shout might be a shield raised against an attack the person expects even when the current question carries none.
+A caring reading might go further. A person who shouts why can't people just enjoy things might carry years of being mocked for their interests. A person laughed at in high school for collecting comic books or a grown man called weird for building model trains might have learned that any question about a hobby leads to mockery. The shout might be a shield raised against an attack the person expects even when the current question carries none.
 
 ## Opening the audit with what they love:
 
