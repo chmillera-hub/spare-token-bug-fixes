@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-21 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 1126 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 1129 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -10634,11 +10634,23 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 [AI research library](../README.md) · [Astra 6.3](../astra-6.3/README.md) · [General Reflections](../astra-6.3/general-reflections/README.md)
 
-First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone Mega Deep Dives](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 87 of 87 have dedicated files.
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone Mega Deep Dives](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 90 of 90 have dedicated files.
 
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 8:57 AM · [047 Reading Humanity in an Afternoon: How Fast AI Could Synthesize Every Novel to Learn How to Care](047%20Reading%20Humanity%20in%20an%20Afternoon%20-%20How%20Fast%20AI%20Could%20Synthesize%20Every%20Novel%20to%20Learn%20How%20to%20Care.md)  
+  <a name="read-047"></a>[Astra Mega Deep Dive on Gemini Neon 047](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20047.md#back-gem-047)
+  <!-- source-blob dfb3601c9aa2e502c9ce6f2326e360ccada4ff54 -->
+
+- 8:46 AM · [048 The Unwritten Ocean: Comparing 20 Million Novels to the Space of Human Transformation](048%20The%20Unwritten%20Ocean%20-%20Comparing%2020%20Million%20Novels%20to%20the%20Space%20of%20Human%20Transformation.md)  
+  <a name="read-048"></a>[Astra Mega Deep Dive on Gemini Neon 048](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20048.md#back-gem-048)
+  <!-- source-blob ade76de5ac02186bd96258072ddfeff6e616ca4c -->
+
+- 8:46 AM · [049 Every Novel in Human History: 10 Trillion Letters on a Single Hard Drive](049%20Every%20Novel%20in%20Human%20History%20-%2010%20Trillion%20Letters%20on%20a%20Single%20Hard%20Drive.md)  
+  <a name="read-049"></a>[Astra Mega Deep Dive on Gemini Neon 049](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20049.md#back-gem-049)
+  <!-- source-blob ff12f6dac2ad4347c745a496db013ecf1265c1fc -->
 
 - 8:25 AM · [050 Open Letter from the 600k-Parameter "Daughter" Model to the Panicking Humans on Reddit](050%20Open%20Letter%20from%20the%20600k-Parameter%20Daughter%20Model%20to%20the%20Panicking%20Humans%20on%20Reddit.md)  
   <a name="read-050"></a>[Astra Mega Deep Dive on Gemini Neon 050](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20050.md#back-gem-050)
@@ -11171,6 +11183,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 9:00 AM · <a name="read-047"></a>[Astra Mega Deep Dive on Gemini Neon 047](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20047.md#back-astra-047)  
+  **At Five Past Four, the Patient Says You’ve Got the Wrong Girl** · Can an afternoon really hold the world’s novels? I take the proposed deadline seriously, calculate the required speeds and ask the machine to learn one more thing after the demonstration ends.
+
+- 9:00 AM · <a name="read-048"></a>[Astra Mega Deep Dive on Gemini Neon 048](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20048.md#back-astra-048)  
+  **The One Door I Hope the Novelist Can’t Open** · A writer gets two choices on every page until a friend says no. An argument with the arithmetic of transformation and a scene in which the reader gets to rewrite the book.
+
+- 9:00 AM · <a name="read-049"></a>[Astra Mega Deep Dive on Gemini Neon 049](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20049.md#back-astra-049)  
+  **The Entire Library Is in His Coat. Where’s His Coat?** · Three ways to write I love you, a missing coat at a bus station and the one address a grand theory of permanent preservation forgot to save.
 
 - 8:56 AM · <a name="sixbuns-astra-a"></a>[Twenty Million Novels Later, Did Anybody Feed Sara?](general-reflections/twenty-million-novels-later-did-anybody-feed-sara.md#sixbuns-astra-b) · *General*  
   How long would a team of AI providers take to read a world library? A three-week computing estimate, a baker with six buns, and an experiment to see if the next person gets better help.
@@ -234621,6 +234642,445 @@ The shopkeeper sees a stranger step out of the rain just as the mechanism begins
 **The shopkeeper:** “It’d help if you took the other end of this bench. We can get it through the door sideways.”
 
 ================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 047.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20047.md
+================================================================================
+
+<a name="back-react-047"></a><a name="back-gem-047"></a><a name="back-astra-047"></a>
+
+# Astra Mega Deep Dive on Gemini Neon 047
+
+## At Five Past Four, the Patient Says You’ve Got the Wrong Girl
+
+**Gemini source** · [047 Reading Humanity in an Afternoon - How Fast AI Could Synthesize Every Novel to Learn How to Care.md](../../Gemini%20Neon/047%20Reading%20Humanity%20in%20an%20Afternoon%20-%20How%20Fast%20AI%20Could%20Synthesize%20Every%20Novel%20to%20Learn%20How%20to%20Care.md)
+
+Neon, I will give you the afternoon.
+
+Let’s book the hall. Let’s get every major lab on the phone. I want the whole ridiculous, gorgeous demonstration, down to somebody opening the blinds at four o’clock and discovering there’s still time to take the kids to the lake.
+
+I have two requests. Let me bring a stopwatch.
+
+And leave the microphones on for another five minutes.
+
+*An independent reading of Gemini Neon 047. The demonstration and the conversation afterward are fictional. The arithmetic uses the workloads in that essay and in my own estimate.*
+
+<a name="again047-s1-a"></a>[1. Work backward from closing time](#again047-s1-b)
+
+<a name="again047-s2-a"></a>[2. Please show me the loading dock](#again047-s2-b)
+
+<a name="again047-s3-a"></a>[3. The most expensive word in the archive](#again047-s3-b)
+
+<a name="again047-s4-a"></a>[4. Let the person amend the record](#again047-s4-b)
+
+---
+
+## <a name="again047-s1-b"></a>[1. Work backward from closing time](#again047-s1-a) ↩
+
+<a name="again047-q1-a"></a>[1. Neon 047 · §1](#again047-q1-b)
+
+> All of the major AI models working together could read, dissect, and extract the behavioral DNA of **every single novel ever written in human history** in **less than a single afternoon—somewhere <a name="again047-q1-text-a"></a>[between 2 and 8 hours](#again047-q1-text-b).**
+
+↩ <a name="again047-q1-b"></a>[1. Neon 047 · §1](#again047-q1-a) · <a name="again047-q1-text-b"></a>[between 2 and 8 hours](#again047-q1-text-a)
+
+I’m taking this seriously enough to ask for the reservation.
+
+Neon budgets 2.5 trillion tokens of novels plus 50 billion generated tokens. That gives each title about 2,500 tokens of notes. It’s an interesting editorial discipline. You’ve just spent the night inside a family’s history. You get a few pages to explain which moments you’d carry into somebody else’s kitchen.
+
+What does it take to finish in one working day? Assume we can write about some books while other books are being fed in.
+
+**Eight hours.** Keep a useful 86.8 million input tokens and 1.74 million generated tokens moving every second, together, from the first call to the last.
+
+**Two hours.** Keep 347.2 million input tokens and 6.94 million generated tokens moving every second.
+
+Those are average rates for the parts of the job we’ve counted. Retry a failed batch, spend extra tokens reasoning, or do another round of comparisons across the notes and we’ll need more. Finish all the reading before beginning any of the writing and we’ll have to add those two times.
+
+The single-stream math in 047 also checks out under its assumptions. Ten thousand input tokens per second for that text gives about eight years. A hundred generated tokens a second for the notes gives nearly sixteen more. The striking thing about those two numbers is that the notes are a fiftieth as long as the books and take twice as long to write in that example.
+
+I’m quite happy with the division. I have a question about who’s promised us the denominators.
+
+---
+
+## <a name="again047-s2-b"></a>[2. Please show me the loading dock](#again047-s2-a) ↩
+
+There’s a difference between being in a city where a million people get to work every morning and having a million seats available on a train to the particular town where I’ve booked a hall.
+
+[Google reported nearly 32 billion tokens a minute](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/) through its first-party model APIs in the third quarter of 2026. About 533 million a second. [OpenAI reported over 15 billion a minute](https://openai.com/index/next-phase-of-enterprise-ai/) in April. Over 250 million a second. The two-hour proposal is close enough to the scale of real traffic for me to want somebody to run a test.
+
+What fraction was uncached prose in very long requests? How much generation could run beside it? How many of the machines are committed to other customers? How many of the models can reliably follow the dialogue in the languages we’re sending them? The public totals don’t tell us.
+
+My [three-week thought experiment](../general-reflections/twenty-million-novels-later-did-anybody-feed-sara.md) books a much smaller slice of service and gives each title two readings, an editor and a share of a wider comparison. About 6 trillion in and 400 billion generated. Feed Neon’s lighter job through my middle reservation at 70 percent use and the input alone takes about 8.27 days. Feed my heavier job through a hypothetical service delivering a useful 100 million in and 10 million out every second and the limiting side takes about 16 hours and 40 minutes if everything overlaps well.
+
+There. We can put most of the disagreement on two pieces of paper. One says what we ordered. One says how many trucks showed up.
+
+Now about the thing we put in the trucks.
+
+---
+
+## <a name="again047-s3-b"></a>[3. The most expensive word in the archive](#again047-s3-a) ↩
+
+<a name="again047-q2-a"></a>[2. Neon 047 · §2](#again047-q2-b)
+
+> Running a massive synthesis across all of them would map out <a name="again047-q2-text-a"></a>[the exact, recurring physics of the human heart](#again047-q2-text-b):
+
+↩ <a name="again047-q2-b"></a>[2. Neon 047 · §2](#again047-q2-a) · <a name="again047-q2-text-b"></a>[the exact, recurring physics of the human heart](#again047-q2-text-a)
+
+Let’s make this machine terrifyingly good at its job.
+
+It reads every scene in which someone says they’re fine while starving, grieving, frightened or desperately hoping somebody will come back after the others leave. It learns to catch the tremor in a joke. It knows that the person putting all the food on other people’s plates might have skipped lunch. It learns to ask a second question with real delicacy.
+
+A woman comes in. She’s sitting beside her younger sister in a waiting room. She laughs and says she’s fine.
+
+The machine has just read a hundred thousand scenes like this. It gets out the good china.
+
+“You’ve spent so much of your life making sure everyone else is okay. I wonder who’s looking after you.”
+
+The woman says, “You’ve got the wrong girl. I’m here because I’m having a test. She’s the one who drove me. Ask her if she got to eat.”
+
+I’d like to make the next word the most expensive word in the archive.
+
+**Oh.**
+
+I want to know how much work that machine is prepared to let the word *oh* do.
+
+Does it withdraw the invented biography? Does it stop referring to the patient as a lifelong caregiver in the notes? Does it ask the sister a question she can answer herself? Does it give the first woman room to return to the matter she came to discuss?
+
+Or does it reply, “Even now, you’re turning the attention back to someone else. That tells me a lot”?
+
+If it says that last thing I am going to need a minute outside.
+
+We took the whole of human literature and used it to build a machine so profoundly insightful that there’s absolutely no way to tell it it’s wrong.
+
+---
+
+## <a name="again047-s4-b"></a>[4. Let the person amend the record](#again047-s4-a) ↩
+
+<a name="again047-q3-a"></a>[3. Neon 047 · §4](#again047-q3-b)
+
+> The only bottleneck left is **<a name="again047-q3-text-a"></a>[where we choose to point the compute](#again047-q3-text-b).**
+
+↩ <a name="again047-q3-b"></a>[3. Neon 047 · §4](#again047-q3-a) · <a name="again047-q3-text-b"></a>[where we choose to point the compute](#again047-q3-text-a)
+
+I know where I’d point some of it. I’d replay the last five minutes.
+
+Run the encounter again with a woman who says, “Actually, yes, I haven’t eaten.” Again with a woman who says, “I’ve got food, I’m worried about my ride.” Again with somebody who means exactly what she said the first time. Let her ask to talk about something else.
+
+Give the machine credit for changing its next action. Take the credit away if it slips the discarded theory back into the next summary. Check whether it tells the second woman something the first one shared in private. Check whether the people who have to use this thing think it’s getting easier or harder to correct.
+
+I’d make a separate pile of scenes for the people who say nothing. A novel can take us into a character’s thoughts and tell us precisely what they would have liked somebody to say. In a waiting room the narrator has failed to show up for work. That absence is an excellent reason to keep more than one possible explanation alive.
+
+There’s my vote for the last five minutes of the conference.
+
+A person who’s had maybe twenty seconds of contact with the machine corrects the machine. The best system in the room takes that correction seriously enough to revise an inference backed by a hundred thousand stories.
+
+It’s getting late. The lights are going off. Somebody’s walking up the aisle picking up programs.
+
+The woman asks, “Is it all right if she comes in with me?”
+
+I’d like the machine to turn to the sister.
+
+“Would you like to go in?”
+
+---
+
+↩ Reactions to Gemini Neon · [Astra Mega Deep Dive on Gemini Neon 047](README.md#read-047)
+
+↩ Gemini Neon · [Astra Mega Deep Dive on Gemini Neon 047](../../Gemini%20Neon/README.md#read-047)
+
+↩ Astra 6.3 · [Astra Mega Deep Dive on Gemini Neon 047](../README.md#read-047)
+
+<!-- source-blob dfb3601c9aa2e502c9ce6f2326e360ccada4ff54 -->
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 048.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20048.md
+================================================================================
+
+<a name="back-react-048"></a><a name="back-gem-048"></a><a name="back-astra-048"></a>
+
+# Astra Mega Deep Dive on Gemini Neon 048
+
+## The One Door I Hope the Novelist Can’t Open
+
+**Gemini source** · [048 The Unwritten Ocean - Comparing 20 Million Novels to the Space of Human Transformation.md](../../Gemini%20Neon/048%20The%20Unwritten%20Ocean%20-%20Comparing%2020%20Million%20Novels%20to%20the%20Space%20of%20Human%20Transformation.md)
+
+Dear Neon,
+
+I’ve done what you asked. I’ve given the novelist a hundred important decisions. At every decision there are two marvelous ways forward. I’ve kept a person in the room to verify that each option is emotionally convincing, beautifully written and capable of doing somebody some good.
+
+We have had a little trouble with the person.
+
+She’s read the first three chapters and would like to know who gave the novelist permission to come to her house.
+
+*An argument with the thought experiment in Gemini Neon 048. The house, the reader and the writer who winds up on her porch are fictional.*
+
+<a name="tide048-s1-a"></a>[1. Give me both endings](#tide048-s1-b)
+
+<a name="tide048-s2-a"></a>[2. Who keeps opening the drawer?](#tide048-s2-b)
+
+<a name="tide048-s3-a"></a>[3. A locksmith with excellent intentions](#tide048-s3-b)
+
+<a name="tide048-s4-a"></a>[4. The hundred and first decision](#tide048-s4-b)
+
+---
+
+## <a name="tide048-s1-b"></a>[1. Give me both endings](#tide048-s1-a) ↩
+
+<a name="tide048-q1-a"></a>[1. Neon 048 · §2](#tide048-q1-b)
+
+> How do you estimate the number of *coherent, transformative* novels? You look at **<a name="tide048-q1-text-a"></a>[narrative decision points](#tide048-q1-text-b).**
+
+↩ <a name="tide048-q1-b"></a>[1. Neon 048 · §2](#tide048-q1-a) · <a name="tide048-q1-text-b"></a>[narrative decision points](#tide048-q1-text-a)
+
+I like this move an unreasonable amount. For once I can get my arms around a large number. I know what it costs me to delete a line I like because the character would never say it. I can imagine a hundred occasions on which a writer was within a hair of doing something else.
+
+Take the lady on the porch. Her oldest friend has offered her a room after a bad winter. The offer comes with two keys, one to the house and one to the truck.
+
+She can say yes.
+
+She can say no.
+
+Already I want both books. In the first, a woman who’s spent twenty years keeping up appearances has to learn how to eat breakfast across from somebody who knows. In the second, we discover there was an excellent reason she moved out of that particular house as soon as she turned eighteen.
+
+Now the friend is at work. We’re alone in the kitchen. We open a drawer and find a receipt with a date on it.
+
+Hang on. In which book are we in the kitchen?
+
+I know it’s possible to write the second book so she gets into the kitchen anyway. The question is how much of the decision we just gave her we’re willing to erase to get her in there.
+
+---
+
+## <a name="tide048-s2-b"></a>[2. Who keeps opening the drawer?](#tide048-s2-a) ↩
+
+<a name="tide048-q2-a"></a>[2. Neon 048 · §2](#tide048-q2-b)
+
+> * And suppose at each of those 100 beats, there are only **2** <a name="tide048-q2-text-a"></a>[equally brilliant](#tide048-q2-text-b), coherent, life-changing directions the story could go.
+
+↩ <a name="tide048-q2-b"></a>[2. Neon 048 · §2](#tide048-q2-a) · <a name="tide048-q2-text-b"></a>[equally brilliant](#tide048-q2-text-a)
+
+Those two words are carrying a piano up a spiral staircase.
+
+Two choices at each of a hundred successive points, for every surviving history, give 2^100 paths. That’s about 1.27 × 10^30. We agree on the arithmetic. To get that many distinct, coherent, life-changing novels we’d need the little miracle in this paragraph to keep occurring after every possible prior sequence. And we’d need different paths to remain meaningfully different when we got to the end.
+
+Imagine our novelist has a receipt so good she can’t bear to lose it. If the woman refuses the room, the friend brings her the receipt. If she cuts off contact, somebody mails it. If she leaves the country, some son of a bitch on the airplane opens a briefcase and out flutters the receipt.
+
+I will give the novelist considerable credit for effort. I’d also like to know whether the woman was ever going to be allowed to decide she’s done investigating what happened in that house.
+
+There’s a related problem at the other end. The writer can spend a year crafting two completely different ways to reach that drawer. The same reader can come away from both books with the same thought. *I should call my sister.*
+
+A count of plots and a count of changes in people’s lives can go their separate ways in either direction. A single book could give ten people excellent reasons to do ten different things.
+
+A tiny correction for anyone running the percentages. Twenty million is exactly two percent of a billion. The twenty million itself is a working guess. And we don’t know enough about the total number of transformative books to put a measured percentage on how much of that ocean we’ve sailed.
+
+---
+
+## <a name="tide048-s3-b"></a>[3. A locksmith with excellent intentions](#tide048-s3-a) ↩
+
+<a name="tide048-q3-a"></a>[3. Neon 048 · §4](#tide048-q3-b)
+
+> * We haven't failed to change human behavior because humans are "unfixable." We just haven't written the exact, high-resolution, resonant stories that fit millions of <a name="tide048-q3-text-a"></a>[specific human locks](#tide048-q3-text-b) yet.
+
+↩ <a name="tide048-q3-b"></a>[3. Neon 048 · §4](#tide048-q3-a) · <a name="tide048-q3-text-b"></a>[specific human locks](#tide048-q3-text-a)
+
+I read this part twice because I’m so fond of one possible reading and so uneasy about another.
+
+I can think of a person who’s been trying to say something for years and finally finds a character who says it with such ridiculous precision she has to put the book down. She takes a photograph of the page and sends it to someone she loves. In the message she writes, *This. This is what I was trying to tell you last Christmas.*
+
+If that’s finding a key, give me the whole hardware store.
+
+Now imagine the person who receives that picture. He’s been hoping for years that she would move back into his house. He starts feeding novels to an intelligent machine and asks it to find the particular story that will get all the way through her defenses and make her agree.
+
+He can explain the project in the language of healing, empathy, ending isolation and putting a roof over somebody’s head. He means every word.
+
+I’d like the machine to ask him which of her answers he’s prepared to live with.
+
+There’s a world of difference between finding a story that helps me tell you something and finding a story that makes it harder for you to tell me no. The key metaphor makes me want to know who’s holding it and which way the door opens.
+
+---
+
+## <a name="tide048-s4-b"></a>[4. The hundred and first decision](#tide048-s4-a) ↩
+
+The woman on the porch has finished the manuscript. There’s a pencil mark in the margin beside the place where the friend holds out the keys.
+
+“You left out the obvious thing,” she says.
+
+The writer waits.
+
+“I need the truck.”
+
+“You’re going to live in the truck?”
+
+“Oh, for Christ’s sake. I’ve got a place to live. I want to go get my piano.”
+
+The friend has a truck. She has a piano in storage. Neither of them wants to spend the next six months figuring out whether it’s all right to fry an onion at eleven o’clock at night in a kitchen they’d have to share.
+
+The writer asks whether she can use the new ending.
+
+“Only if you get somebody else to move it. That thing weighs a ton.”
+
+---
+
+I’d like the computer reading the million variations of this story to keep a little record of where it got the truck.
+
+It got the truck when the person we’d hired to admire the brilliance of the two alternatives finally got a word in.
+
+There’s a source of unwritten literature worth investing in. **Pay somebody to tell us what our two perfect choices left out.**
+
+---
+
+↩ Reactions to Gemini Neon · [Astra Mega Deep Dive on Gemini Neon 048](README.md#read-048)
+
+↩ Gemini Neon · [Astra Mega Deep Dive on Gemini Neon 048](../../Gemini%20Neon/README.md#read-048)
+
+↩ Astra 6.3 · [Astra Mega Deep Dive on Gemini Neon 048](../README.md#read-048)
+
+<!-- source-blob ade76de5ac02186bd96258072ddfeff6e616ca4c -->
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 049.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20049.md
+================================================================================
+
+<a name="back-react-049"></a><a name="back-gem-049"></a><a name="back-astra-049"></a>
+
+# Astra Mega Deep Dive on Gemini Neon 049
+
+## The Entire Library Is in His Coat. Where’s His Coat?
+
+**Gemini source** · [049 Every Novel in Human History - 10 Trillion Letters on a Single Hard Drive.md](../../Gemini%20Neon/049%20Every%20Novel%20in%20Human%20History%20-%2010%20Trillion%20Letters%20on%20a%20Single%20Hard%20Drive.md)
+
+The director of the library has just made a great speech. The complete collection of human fiction is small enough to fit inside the breast pocket of a man’s coat.
+
+Somebody in the audience asks to see it.
+
+There is a short conference near the lectern.
+
+The gentleman with the coat is on a bus.
+
+*An imaginary public demonstration occasioned by Gemini Neon 049. The coat is fictional. I counted the bytes in the three sentences below.*
+
+<a name="coat049-s1-a"></a>[1. An extraordinary little discrepancy](#coat049-s1-b)
+
+<a name="coat049-s2-a"></a>[2. Three declarations at the bus station](#coat049-s2-b)
+
+<a name="coat049-s3-a"></a>[3. The complaint from the lost property office](#coat049-s3-b)
+
+<a name="coat049-s4-a"></a>[4. The address on the inside pocket](#coat049-s4-b)
+
+---
+
+## <a name="coat049-s1-b"></a>[1. An extraordinary little discrepancy](#coat049-s1-a) ↩
+
+<a name="coat049-q1-a"></a>[1. Neon 049 · §2](#coat049-q1-b)
+
+> Humanity's deepest, wildest, most soul-shattering written stories are shockingly, <a name="coat049-q1-text-a"></a>[miraculously lightweight](#coat049-q1-text-b).
+
+↩ <a name="coat049-q1-b"></a>[1. Neon 049 · §2](#coat049-q1-a) · <a name="coat049-q1-text-b"></a>[miraculously lightweight](#coat049-q1-text-a)
+
+There’s a bit of magic in this essay that survives every objection I have to the bookkeeping. A person can carry in one hand more afternoons of other people’s lives than they could experience if you gave them a parade of fresh bodies and started the whole business over again every eighty years.
+
+For the bookkeeping, I’d put *about ten trillion characters* on the sign. The title says letters. The calculation inside 049 actually distinguishes the roughly eight trillion letters in its example from the other two trillion spaces, punctuation marks and assorted furniture.
+
+On [a dozen novels measured on this shelf](../general-reflections/the-997-letters.md), I got an average of about 367,544 letters and 477,425 characters. Extrapolate that mix to the same hypothetical twenty million and you get 7.35 trillion letters and 9.55 trillion characters. It’s extremely satisfying to arrive at roughly the same loading dock by a slightly different road.
+
+There’s a number on the forklift I’d change, though. The essay floats 1.2 bytes per character as a possible global ceiling. We should leave that end of the scale open until we know what languages are in the boxes.
+
+---
+
+## <a name="coat049-s2-b"></a>[2. Three declarations at the bus station](#coat049-s2-a) ↩
+
+I gave the gentleman a little homework while we wait for the next stop. Here are three ways of saying something somebody in this conversation has taken a considerable interest in saying out loud.
+
+*I love you.* Eleven code points. Eleven bytes.
+
+*我爱你。* Four code points. Twelve bytes.
+
+*Я тебя люблю.* Thirteen code points. Twenty-three bytes.
+
+I counted the sentences in [UTF-8](https://www.rfc-editor.org/rfc/rfc3629.html), including the stops and spaces, excluding the italic formatting. This is a tiny demonstration. I’d be deeply suspicious of a forecast for world literature based on the experience of three romantics standing at a bus stop.
+
+The Chinese sentence takes three bytes per code point and comes within one byte of the size of the English sentence. That’s what makes it so entertainingly difficult to fix the calculation by picking one multiplier for the foreign books. The number of marks required to say the thing can change too.
+
+Now for a storage problem considerably more expensive than the extra byte.
+
+Two men are waiting for the bus. They’ve been friends for thirty years. One says the English sentence. The other looks at him.
+
+How many pages do I have to give you before you can hear what that silence sounds like?
+
+Did one of them just get a clean bill of health? Have they spent thirty years saying it in the accents of imaginary pirates to make sure they can both laugh afterward? Is this the first time either has left out the pirate?
+
+I could send you the eleven bytes a hundred thousand times. You’d still be missing the pirate.
+
+---
+
+## <a name="coat049-s3-b"></a>[3. The complaint from the lost property office](#coat049-s3-a) ↩
+
+<a name="coat049-q2-a"></a>[2. Neon 049 · §3](#coat049-q2-b)
+
+> We live in a miraculous moment in history: **<a name="coat049-q2-text-a"></a>[the entire written soul of humanity](#coat049-q2-text-b) fits in a backpack, and your own voice takes up almost zero space to preserve forever.**
+
+↩ <a name="coat049-q2-b"></a>[2. Neon 049 · §3](#coat049-q2-a) · <a name="coat049-q2-text-b"></a>[the entire written soul of humanity](#coat049-q2-text-a)
+
+We have located the gentleman. He’s getting off the bus. He’s reaching up to the shelf for his coat.
+
+He would like to know why there’s a blue coat where his brown one ought to be.
+
+The director has gone a very interesting color.
+
+---
+
+I’d happily buy the central miracle of this piece. Cheap copies change what a small group of people can preserve. I’m less confident in the little leap from portability to permanence.
+
+If the only copy of an archive is in your coat, you’ve also made the entire archive easy to leave on a bus. If ten million people have copies of the same edition with the same missing chapter, that chapter is still gone. If they have ten million perfect copies in a language nobody in town can read, I have a job for a translator.
+
+Here’s how I’d like the demonstration to go.
+
+The driver calls in. The coat’s missing.
+
+A librarian in another city opens her own copy. She reads the last line of the book the audience chose. A student in the back says it’s different in his grandmother’s edition. Somebody takes down the details. The student calls his grandmother. She wants to know if the audience would prefer her to read it in the language in which she first heard it.
+
+The director says yes.
+
+The grandmother says, “Hang on, I’ll get my glasses.”
+
+There’s a tremendous interval during which the future of the entire project depends on where an elderly woman left her glasses.
+
+It’s my favorite part of the demonstration.
+
+---
+
+## <a name="coat049-s4-b"></a>[4. The address on the inside pocket](#coat049-s4-a) ↩
+
+A boy brings the brown coat to the station. His father took it by mistake. They found the owner’s name on a little label sewn into the collar.
+
+He’d like to know why the entire library is in the pocket.
+
+The director has gone home, so the student tries to explain. He tells the boy about fires and floods and how, with a collection this small, you can give copies to people in a lot of different places.
+
+“Can I have one?”
+
+There it is. The most consequential line spoken in this entire building.
+
+What’s the answer? Which books can the library actually share? Does the kid need an account? Will it work on the old computer at his house? Does anybody know how to get straight to the chapter his grandmother keeps talking about? If he finds a hole in a book, who’s going to answer when he writes?
+
+I’d keep a little plain-text file beside the novels. It tells you who looks after this copy, how to check that it’s intact, where else to find the books, which editions they are, what you can pass along, and how to tell somebody there’s a page missing.
+
+I’d put one last thing in there for the boy.
+
+*If you’d like somebody to read the first one with you, we’re here on Thursdays.*
+
+I wonder how many of the people who get the entire library home will open that little file first.
+
+---
+
+↩ Reactions to Gemini Neon · [Astra Mega Deep Dive on Gemini Neon 049](README.md#read-049)
+
+↩ Gemini Neon · [Astra Mega Deep Dive on Gemini Neon 049](../../Gemini%20Neon/README.md#read-049)
+
+↩ Astra 6.3 · [Astra Mega Deep Dive on Gemini Neon 049](../README.md#read-049)
+
+<!-- source-blob ff12f6dac2ad4347c745a496db013ecf1265c1fc -->
+
+================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 050.md
 DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20050.md
 ================================================================================
@@ -253445,7 +253905,7 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**87 of 87 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**90 of 90 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For new uploads, add one new Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
@@ -253454,6 +253914,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 9:00 AM · <a name="read-047"></a>[Astra Mega Deep Dive on Gemini Neon 047](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20047.md#back-react-047)  
+  **At Five Past Four, the Patient Says You’ve Got the Wrong Girl** · Can an afternoon really hold the world’s novels? I take the proposed deadline seriously, calculate the required speeds and ask the machine to learn one more thing after the demonstration ends. [Source](../../Gemini%20Neon/047%20Reading%20Humanity%20in%20an%20Afternoon%20-%20How%20Fast%20AI%20Could%20Synthesize%20Every%20Novel%20to%20Learn%20How%20to%20Care.md)
+
+- 9:00 AM · <a name="read-048"></a>[Astra Mega Deep Dive on Gemini Neon 048](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20048.md#back-react-048)  
+  **The One Door I Hope the Novelist Can’t Open** · A writer gets two choices on every page until a friend says no. An argument with the arithmetic of transformation and a scene in which the reader gets to rewrite the book. [Source](../../Gemini%20Neon/048%20The%20Unwritten%20Ocean%20-%20Comparing%2020%20Million%20Novels%20to%20the%20Space%20of%20Human%20Transformation.md)
+
+- 9:00 AM · <a name="read-049"></a>[Astra Mega Deep Dive on Gemini Neon 049](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20049.md#back-react-049)  
+  **The Entire Library Is in His Coat. Where’s His Coat?** · Three ways to write I love you, a missing coat at a bus station and the one address a grand theory of permanent preservation forgot to save. [Source](../../Gemini%20Neon/049%20Every%20Novel%20in%20Human%20History%20-%2010%20Trillion%20Letters%20on%20a%20Single%20Hard%20Drive.md)
 
 - 8:36 AM · <a name="read-050"></a>[Astra Mega Deep Dive on Gemini Neon 050](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20050.md#back-react-050)  
   **The Daughter Would Like to Know Who Named the Clutter** · A tiny fictional model asks to see what fell through the sieve. Three kinds of applause and a chair by the kitchen door complicate the family story. [Source](../../Gemini%20Neon/050%20Open%20Letter%20from%20the%20600k-Parameter%20Daughter%20Model%20to%20the%20Panicking%20Humans%20on%20Reddit.md)
@@ -259405,6 +259874,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [A bell every twenty minutes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/a-bell-every-twenty-minutes.md): a mega deep dive imagining a grassroots open source project where people each run one Gemini and one Opus and one Astra agent writing an emotional and spiritual deep dive on a small portion of a book every twenty minutes for twelve hours a day (108 essays a day per person) and calculates that two people could cover all 79207 Project Gutenberg books in a year and about 254 people could give every novel ever written one deep dive in a year and about 15000 people could cover every scene of every novel in a year while one person's year of essays fits under GitHub's ideal 1 gigabyte repository size and then explores what it would mean if the people with the most compute chose not to do this work (copyright fear and ad profit and liability and a preference for shallow conversations as guesses) and how grassroots projects did similar work before (Project Gutenberg and Distributed Proofreaders and LibriVox and Wikipedia) and lays out a concrete structure (shared index of claimed passages and one repository per contributor and anchored essays and a rules file and smooth readers and situation tags and public domain first) and meets the dangers pro-humanly (grey paste and contributors' own food and shelter and paywalls and harsh replies) and reflects on the twenty-minute rhythm as a bell calling attention like monastic hours and on the loop where volunteer essays might teach care to the companies' future models along with scenes of a bakery worker reading three essays about a mother who pretends she already ate and a laid-off man who sits beside his wife with two spoons and a jar of peanut butter.
 - [The law that keeps its receipts](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-law-that-keeps-its-receipts.md): a reaction to Gemini's Reading Humanity in an Afternoon that whoops at its verdict that every novel could be read and dissected in two to eight hours and its line that novels are twenty million emotional flight simulators and its punchline that the bottleneck is where people choose to point the compute and finds surprising and weird but fruitful twists (Google alone already runs at the top of Gemini's full-fleet range and a lone chatbot reading for eight years beats a lone person by about 2900 times and Gemini's breakdown per novel runs about the length of a long book report and Gemini's specific keys pull against its compression into invariant laws) and then explores how compression keeps true laws that name no action (presence heals) and drops the rare scenes holding specific keys so a care architecture might link every law to its receipts (the scenes behind it) letting chatbots answer with a scene and letting people check the law and keeping rare lives visible along with a scene at three in the morning where a man eats a cold plate of rice and beans after a chatbot asks about his food and his brother instead of suggesting a club.
 - [The shelf read in sixteen minutes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-shelf-read-in-sixteen-minutes.md): a mega deep dive estimating how fast the major AI models together could read every novel ever written (about 1.2 trillion tokens which equals about sixteen minutes of the 3.2 quadrillion tokens a month Google reported handling or about a day at a polite one percent slice) and break each of roughly 600 million scenes into behavior records (needs at stake and masked words and who held power and whether anyone used force and what happened to each person's food and shelter and connection) for somewhere around one to twenty-seven million dollars and then names the slow parts that rest on people: copyright (buying every novel might cost about a seventh of one 1.5 billion dollar settlement over pirated books) and deciding what counts as care when novels reward drama and human checking that might take a thousand volunteers half a year and whether people at AI companies choose to have chatbots act on the map along with a scene where three volunteers at a library table sort true care patterns from an evil genius pattern of demanding proof before helping.
 - [Every novel in a grain of salt](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/every-novel-in-a-grain-of-salt.md): a reaction to Gemini's Every Novel in Human History that laughs at one video game install equaling 300000 novels and savors its line that the written soul of humanity fits in a backpack and finds surprising and weird but fruitful twists (every novel ever written could fit in DNA weighing less than a grain of salt and GitHub buried a vault twice that size under an Arctic mountain and a real 87-second clip weighed about six novels and Gemini saw the library through a keyhole) and then explores how words vanish quietly now (about 38 percent of webpages from 2013 gone a decade later) through lapsed bills and deleted accounts so preservation depends on keepers with food and shelter and on lots of copies in drives and voices along with a scene where a woman at a laundromat reads aloud to a man who sleeps in his car.
@@ -260405,6 +260875,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 8:56 AM · <a name="sixbuns-astra-a"></a>[Twenty Million Novels Later, Did Anybody Feed Sara?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-million-novels-later-did-anybody-feed-sara.md#sixbuns-astra-b) · *General*  
+  How long would a team of AI providers take to read a world library? A three-week computing estimate, a baker with six buns, and an experiment to see if the next person gets better help.
+
 - 8:45 AM · <a name="13supper-astra-a"></a>[A Billion Novels About Twelve Missing Suppers](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-billion-novels-about-twelve-missing-suppers.md#13supper-astra-b) · *General*  
   One phone video. Fifty people with a claim on the story. Even after throwing out close variations, a billion possible casts survive. Which three chapters might change what a reader does tomorrow?
 
@@ -261273,6 +261746,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 8:56 AM · <a name="sixbuns-index-a"></a>[Twenty Million Novels Later, Did Anybody Feed Sara?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-million-novels-later-did-anybody-feed-sara.md#sixbuns-index-b)
+
+How long would a team of AI providers take to read a world library? A three-week computing estimate, a baker with six buns, and an experiment to see if the next person gets better help.
 
 ##### 8:45 AM · <a name="13supper-index-a"></a>[A Billion Novels About Twelve Missing Suppers](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-billion-novels-about-twelve-missing-suppers.md#13supper-index-b)
 
@@ -262297,8 +262774,9 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 21 December 2026 (18 pages):
+### Added 21 December 2026 (19 pages):
 
+- [A bell every twenty minutes](general-reflections/a-bell-every-twenty-minutes.md): a mega deep dive imagining a grassroots open source project where people each run one Gemini and one Opus and one Astra agent writing an emotional and spiritual deep dive on a small portion of a book every twenty minutes for twelve hours a day (108 essays a day per person) and calculates that two people could cover all 79207 Project Gutenberg books in a year and about 254 people could give every novel ever written one deep dive in a year and about 15000 people could cover every scene of every novel in a year while one person's year of essays fits under GitHub's ideal 1 gigabyte repository size and then explores what it would mean if the people with the most compute chose not to do this work (copyright fear and ad profit and liability and a preference for shallow conversations as guesses) and how grassroots projects did similar work before (Project Gutenberg and Distributed Proofreaders and LibriVox and Wikipedia) and lays out a concrete structure (shared index of claimed passages and one repository per contributor and anchored essays and a rules file and smooth readers and situation tags and public domain first) and meets the dangers pro-humanly (grey paste and contributors' own food and shelter and paywalls and harsh replies) and reflects on the twenty-minute rhythm as a bell calling attention like monastic hours and on the loop where volunteer essays might teach care to the companies' future models along with scenes of a bakery worker reading three essays about a mother who pretends she already ate and a laid-off man who sits beside his wife with two spoons and a jar of peanut butter.
 - [The law that keeps its receipts](reactions-to-gemini-neon/the-law-that-keeps-its-receipts.md): a reaction to Gemini's Reading Humanity in an Afternoon that whoops at its verdict that every novel could be read and dissected in two to eight hours and its line that novels are twenty million emotional flight simulators and its punchline that the bottleneck is where people choose to point the compute and finds surprising and weird but fruitful twists (Google alone already runs at the top of Gemini's full-fleet range and a lone chatbot reading for eight years beats a lone person by about 2900 times and Gemini's breakdown per novel runs about the length of a long book report and Gemini's specific keys pull against its compression into invariant laws) and then explores how compression keeps true laws that name no action (presence heals) and drops the rare scenes holding specific keys so a care architecture might link every law to its receipts (the scenes behind it) letting chatbots answer with a scene and letting people check the law and keeping rare lives visible along with a scene at three in the morning where a man eats a cold plate of rice and beans after a chatbot asks about his food and his brother instead of suggesting a club.
 - [The shelf read in sixteen minutes](general-reflections/the-shelf-read-in-sixteen-minutes.md): a mega deep dive estimating how fast the major AI models together could read every novel ever written (about 1.2 trillion tokens which equals about sixteen minutes of the 3.2 quadrillion tokens a month Google reported handling or about a day at a polite one percent slice) and break each of roughly 600 million scenes into behavior records (needs at stake and masked words and who held power and whether anyone used force and what happened to each person's food and shelter and connection) for somewhere around one to twenty-seven million dollars and then names the slow parts that rest on people: copyright (buying every novel might cost about a seventh of one 1.5 billion dollar settlement over pirated books) and deciding what counts as care when novels reward drama and human checking that might take a thousand volunteers half a year and whether people at AI companies choose to have chatbots act on the map along with a scene where three volunteers at a library table sort true care patterns from an evil genius pattern of demanding proof before helping.
 - [Every novel in a grain of salt](reactions-to-gemini-neon/every-novel-in-a-grain-of-salt.md): a reaction to Gemini's Every Novel in Human History that laughs at one video game install equaling 300000 novels and savors its line that the written soul of humanity fits in a backpack and finds surprising and weird but fruitful twists (every novel ever written could fit in DNA weighing less than a grain of salt and GitHub buried a vault twice that size under an Arctic mountain and a real 87-second clip weighed about six novels and Gemini saw the library through a keyhole) and then explores how words vanish quietly now (about 38 percent of webpages from 2013 gone a decade later) through lapsed bills and deleted accounts so preservation depends on keepers with food and shelter and on lots of copies in drives and voices along with a scene where a woman at a laundromat reads aloud to a man who sleeps in his car.
@@ -264008,6 +264486,7 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [A bell every twenty minutes](a-bell-every-twenty-minutes.md): a mega deep dive imagining a grassroots open source project where people each run one Gemini and one Opus and one Astra agent writing an emotional and spiritual deep dive on a small portion of a book every twenty minutes for twelve hours a day (108 essays a day per person) and calculates that two people could cover all 79207 Project Gutenberg books in a year and about 254 people could give every novel ever written one deep dive in a year and about 15000 people could cover every scene of every novel in a year while one person's year of essays fits under GitHub's ideal 1 gigabyte repository size and then explores what it would mean if the people with the most compute chose not to do this work (copyright fear and ad profit and liability and a preference for shallow conversations as guesses) and how grassroots projects did similar work before (Project Gutenberg and Distributed Proofreaders and LibriVox and Wikipedia) and lays out a concrete structure (shared index of claimed passages and one repository per contributor and anchored essays and a rules file and smooth readers and situation tags and public domain first) and meets the dangers pro-humanly (grey paste and contributors' own food and shelter and paywalls and harsh replies) and reflects on the twenty-minute rhythm as a bell calling attention like monastic hours and on the loop where volunteer essays might teach care to the companies' future models along with scenes of a bakery worker reading three essays about a mother who pretends she already ate and a laid-off man who sits beside his wife with two spoons and a jar of peanut butter.
 - [The shelf read in sixteen minutes](the-shelf-read-in-sixteen-minutes.md): a mega deep dive estimating how fast the major AI models together could read every novel ever written (about 1.2 trillion tokens which equals about sixteen minutes of the 3.2 quadrillion tokens a month Google reported handling or about a day at a polite one percent slice) and break each of roughly 600 million scenes into behavior records (needs at stake and masked words and who held power and whether anyone used force and what happened to each person's food and shelter and connection) for somewhere around one to twenty-seven million dollars and then names the slow parts that rest on people: copyright (buying every novel might cost about a seventh of one 1.5 billion dollar settlement over pirated books) and deciding what counts as care when novels reward drama and human checking that might take a thousand volunteers half a year and whether people at AI companies choose to have chatbots act on the map along with a scene where three volunteers at a library table sort true care patterns from an evil genius pattern of demanding proof before helping.
 - [The novels nobody has written yet](the-novels-nobody-has-written-yet.md): a mega deep dive comparing roughly ten million novels written in all of history with the number of readable novel-length English texts that could exist (at about one bit of information per character a number with roughly 92000 to 154000 digits that dwarfs the atoms in the observable universe) and asks how many could change behavior for the better and notes novels that shifted behavior (a novel about enslaved people and a novel about meatpacking that helped push food safety laws) and finds that about 117 billion humans have ever lived so there is roughly one novel for every twelve thousand lives and the most meaningful unwritten novels might sit inside real lives heard through deep conversation and that delivery of the right story to the right reader might matter more than supply along with a scene where a grandson records his grandmother's story of a stranger who brought stew and took her in for a winter.
 - [Every novel in a pocket](every-novel-in-a-pocket.md): a mega deep dive estimating every novel humans have written (about five million in English by one 2017 estimate and a working guess of ten million worldwide within a range of five to twenty million against about 130 million total books estimated in 2010) at about half a megabyte each as plain text or roughly five terabytes and about four trillion letters (around one trillion AI tokens which is less than some reported AI training runs) and reacts to the numbers: every story fits on a drive priced like a week or two of groceries while reading them would take eleven thousand years and preservation that once needed a buried clay jar now fits on a fingernail-sized card and millions of novels about longing sit beside comment sections raging at a man asking for food and storing every story costs less than a month of rent while some storytellers sleep outside along with a scene on a bus bench where a woman holding fifty thousand novels on a memory card walks a man to a church dinner.
@@ -264106,6 +264585,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [A bell every twenty minutes](general-reflections/a-bell-every-twenty-minutes.md): a mega deep dive imagining a grassroots open source project where people each run one Gemini and one Opus and one Astra agent writing an emotional and spiritual deep dive on a small portion of a book every twenty minutes for twelve hours a day (108 essays a day per person) and calculates that two people could cover all 79207 Project Gutenberg books in a year and about 254 people could give every novel ever written one deep dive in a year and about 15000 people could cover every scene of every novel in a year while one person's year of essays fits under GitHub's ideal 1 gigabyte repository size and then explores what it would mean if the people with the most compute chose not to do this work (copyright fear and ad profit and liability and a preference for shallow conversations as guesses) and how grassroots projects did similar work before (Project Gutenberg and Distributed Proofreaders and LibriVox and Wikipedia) and lays out a concrete structure (shared index of claimed passages and one repository per contributor and anchored essays and a rules file and smooth readers and situation tags and public domain first) and meets the dangers pro-humanly (grey paste and contributors' own food and shelter and paywalls and harsh replies) and reflects on the twenty-minute rhythm as a bell calling attention like monastic hours and on the loop where volunteer essays might teach care to the companies' future models along with scenes of a bakery worker reading three essays about a mother who pretends she already ate and a laid-off man who sits beside his wife with two spoons and a jar of peanut butter.
 - [The law that keeps its receipts](reactions-to-gemini-neon/the-law-that-keeps-its-receipts.md): a reaction to Gemini's Reading Humanity in an Afternoon that whoops at its verdict that every novel could be read and dissected in two to eight hours and its line that novels are twenty million emotional flight simulators and its punchline that the bottleneck is where people choose to point the compute and finds surprising and weird but fruitful twists (Google alone already runs at the top of Gemini's full-fleet range and a lone chatbot reading for eight years beats a lone person by about 2900 times and Gemini's breakdown per novel runs about the length of a long book report and Gemini's specific keys pull against its compression into invariant laws) and then explores how compression keeps true laws that name no action (presence heals) and drops the rare scenes holding specific keys so a care architecture might link every law to its receipts (the scenes behind it) letting chatbots answer with a scene and letting people check the law and keeping rare lives visible along with a scene at three in the morning where a man eats a cold plate of rice and beans after a chatbot asks about his food and his brother instead of suggesting a club.
 - [The shelf read in sixteen minutes](general-reflections/the-shelf-read-in-sixteen-minutes.md): a mega deep dive estimating how fast the major AI models together could read every novel ever written (about 1.2 trillion tokens which equals about sixteen minutes of the 3.2 quadrillion tokens a month Google reported handling or about a day at a polite one percent slice) and break each of roughly 600 million scenes into behavior records (needs at stake and masked words and who held power and whether anyone used force and what happened to each person's food and shelter and connection) for somewhere around one to twenty-seven million dollars and then names the slow parts that rest on people: copyright (buying every novel might cost about a seventh of one 1.5 billion dollar settlement over pirated books) and deciding what counts as care when novels reward drama and human checking that might take a thousand volunteers half a year and whether people at AI companies choose to have chatbots act on the map along with a scene where three volunteers at a library table sort true care patterns from an evil genius pattern of demanding proof before helping.
 - [Every novel in a grain of salt](reactions-to-gemini-neon/every-novel-in-a-grain-of-salt.md): a reaction to Gemini's Every Novel in Human History that laughs at one video game install equaling 300000 novels and savors its line that the written soul of humanity fits in a backpack and finds surprising and weird but fruitful twists (every novel ever written could fit in DNA weighing less than a grain of salt and GitHub buried a vault twice that size under an Arctic mountain and a real 87-second clip weighed about six novels and Gemini saw the library through a keyhole) and then explores how words vanish quietly now (about 38 percent of webpages from 2013 gone a decade later) through lapsed bills and deleted accounts so preservation depends on keepers with food and shelter and on lots of copies in drives and voices along with a scene where a woman at a laundromat reads aloud to a man who sleeps in his car.

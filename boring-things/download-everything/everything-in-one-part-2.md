@@ -1,11 +1,20 @@
 # Everything in one file part 2 of 4
 
-This part joins 215 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 224 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- boring-things/bug-fixes/fix-24-openmed-4546.md
+- boring-things/bug-fixes/fix-240-security-checker-511.md
+- boring-things/bug-fixes/fix-241-security-checker-512.md
+- boring-things/bug-fixes/fix-242-security-checker-509.md
+- boring-things/bug-fixes/fix-243-security-checker-530.md
+- boring-things/bug-fixes/fix-244-security-checker-470.md
+- boring-things/bug-fixes/fix-245-security-checker-505.md
+- boring-things/bug-fixes/fix-246-security-checker-516.md
+- boring-things/bug-fixes/fix-247-security-checker-531.md
 - boring-things/bug-fixes/fix-248-security-checker-399.md
 - boring-things/bug-fixes/fix-249-security-checker-396.md
 - boring-things/bug-fixes/fix-25-repo-roast-skill-1.md
@@ -221,6 +230,1050 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-24-openmed-4546.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-24-openmed-4546.md
+
+# Fix 24: openmed: drift report compares score histograms that use different bin counts
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: maziyarpanahi/openmed
+- Bug report title: Reject drift windows whose score histograms use a different bin count
+- Bug report: number 4546 ([open the bug report](https://github.com/maziyarpanahi/openmed/issues/4546))
+- Project license: Apache-2.0
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/24-openmed-4546.patch](fixes/24-openmed-4546.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/24-openmed-4546.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-24-openmed-4546.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-24-openmed-4546.html
+
+## The bug
+
+compute_drift_report accepts a reference window with a 10-bin score histogram and an observation window with a 20-bin score histogram. Buckets are named by index so the two windows are compared bucket by bucket as if the buckets meant the same thing. The report then shows drift that is only a change of binning or hides real drift.
+
+## The fix
+
+compute_drift_report in openmed/eval/drift_monitor.py now raises DriftInputError when the two score histograms differ in length. The message names both lengths and contains no bucket values. The all-zero default histogram follows the same rule. New tests cover matching and mismatched and default histograms. A changelog line is included.
+
+## Files changed
+
+- CHANGELOG.md
+- openmed/eval/drift_monitor.py
+- tests/unit/eval/test_drift_monitor.py
+
+## How to use the fix
+
+1. Get a copy of the project maziyarpanahi/openmed.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 24-openmed-4546.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 4546.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+
+## Search words
+
+openmed drift_monitor compute_drift_report score_histogram bin count mismatch DriftInputError PSI 10 bins 20 bins
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index b89a831..673e262 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
+ 
+ ### Fixed
+ 
++- `compute_drift_report` raises `DriftInputError` when the reference and
++  observation score histograms have different bin counts, naming both lengths,
++  instead of comparing differently binned windows bucket by bucket (#4546).
+ - Reject missing, repeated, or unsupported content types on the local privacy
+   proxy's chat routes before reading the request body (#5185).
+ 
+diff --git a/openmed/eval/drift_monitor.py b/openmed/eval/drift_monitor.py
+index 4125996..1109917 100644
+--- a/openmed/eval/drift_monitor.py
++++ b/openmed/eval/drift_monitor.py
+@@ -477,6 +477,18 @@ def compute_drift_report(
+         reference_window = _as_window(reference)
+         observation_window = _as_window(observation)
+ 
++        # Score buckets are named by index, so two windows binned differently
++        # would be compared bucket-for-bucket as if they meant the same thing:
++        # PSI would then report a binning change as drift, or hide real drift.
++        reference_bins = len(reference_window.score_histogram)
++        observation_bins = len(observation_window.score_histogram)
++        if reference_bins != observation_bins:
++            raise DriftInputError(
++                "score_histogram bin counts differ: the reference window has "
++                f"{reference_bins} bins and the observation window has "
++                f"{observation_bins} bins"
++            )
++
+         families = tuple(
+             _family_divergence(
+                 family,
+diff --git a/tests/unit/eval/test_drift_monitor.py b/tests/unit/eval/test_drift_monitor.py
+index beab804..78571a5 100644
+--- a/tests/unit/eval/test_drift_monitor.py
++++ b/tests/unit/eval/test_drift_monitor.py
+@@ -24,6 +24,7 @@ from openmed.eval.drift_monitor import (
+     VERDICT_DRIFT,
+     VERDICT_STABLE,
+     DriftAggregateWindow,
++    DriftInputError,
+     DriftPrivacyError,
+     assert_no_raw_text,
+     build_drift_window,
+@@ -268,3 +269,63 @@ def test_computation_opens_no_socket(monkeypatch):
+     )
+     assert report.drift_detected
+     assert attempts == []
++
++
++
++def _window_with_scores(window_id: str, scores: list[int] | None) -> dict:
++    payload = _baseline_window(window_id).to_dict()
++    if scores is None:
++        payload.pop("score_histogram")  # falls back to the all-zero default histogram
++    else:
++        payload["score_histogram"] = scores
++    return payload
++
++
++_TEN_BINS = list(_BASE_SCORES)
++_TWENTY_BINS = [value for value in _BASE_SCORES for _ in range(2)]
++
++
++def test_matching_score_bin_counts_behave_as_before():
++    twenty = list(_TWENTY_BINS)
++    report = compute_drift_report(
++        _window_with_scores("reference", twenty),
++        _window_with_scores("observation", twenty),
++    )
++    assert report.verdict == VERDICT_STABLE
++
++
++@pytest.mark.parametrize(
++    ("reference_scores", "observation_scores", "reference_bins", "observation_bins"),
++    [
++        (_TEN_BINS, _TWENTY_BINS, 10, 20),
++        (_TWENTY_BINS, _TEN_BINS, 20, 10),
++        # The all-zero default histogram has DEFAULT_SCORE_BINS (10) bins and
++        # follows the same rule.
++        (None, _TWENTY_BINS, 10, 20),
++        (_TWENTY_BINS, None, 20, 10),
++    ],
++    ids=["10-vs-20", "20-vs-10", "default-vs-20", "20-vs-default"],
++)
++def test_mismatched_score_bin_counts_are_rejected(
++    reference_scores, observation_scores, reference_bins, observation_bins
++):
++    with pytest.raises(DriftInputError) as exc_info:
++        compute_drift_report(
++            _window_with_scores("reference", reference_scores),
++            _window_with_scores("observation", observation_scores),
++        )
++
++    message = str(exc_info.value)
++    assert f"{reference_bins} bins" in message
++    assert f"{observation_bins} bins" in message
++    # The message names the two lengths only: no bucket values.
++    for value in _BASE_SCORES:
++        assert str(value) not in message
++
++
++def test_default_score_histograms_on_both_sides_still_compare():
++    report = compute_drift_report(
++        _window_with_scores("reference", None),
++        _window_with_scores("observation", None),
++    )
++    assert report.reference_window_id == "reference"
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-240-security-checker-511.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-240-security-checker-511.md
+
+# Fix 240: security-checker: no test covers the row limit of the candidates table in the pull request comment
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(github): comment.py の _candidate_table で未テストの分岐をテストする（1 行）
+- Bug report: number 511 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/511))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/240-security-checker-511.patch](fixes/240-security-checker-511.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/240-security-checker-511.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-240-security-checker-511.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-240-security-checker-511.html
+
+## The bug
+
+_candidate_table in src/security_checker/github/comment.py lists at most 15 rows and then says how many more exist. No test ran that line.
+
+## The fix
+
+Tests only. A new file tests/unit/test_comment_candidate_table_limit.py builds 17 candidates and expects 15 rows plus the note for 2 more. A second test builds exactly 15 and expects no note.
+
+## Files changed
+
+- tests/unit/test_comment_candidate_table_limit.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 240-security-checker-511.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 511.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker github comment _candidate_table MAX_SUMMARY_FINDINGS remaining rows untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_comment_candidate_table_limit.py b/tests/unit/test_comment_candidate_table_limit.py
+new file mode 100644
+index 0000000..c8bd149
+--- /dev/null
++++ b/tests/unit/test_comment_candidate_table_limit.py
+@@ -0,0 +1,26 @@
++"""PR コメントの候補表: 上限を超えた分は件数だけを示すこと."""
++
++from __future__ import annotations
++
++from security_checker.github.comment import MAX_SUMMARY_FINDINGS, _candidate_table
++from security_checker.models.candidate import Candidate
++from tests.factories import make_candidate, make_report
++
++
++def _many(count: int) -> list[Candidate]:
++    return [make_candidate(f"c{index}", line=index + 1) for index in range(count)]
++
++
++def test_rows_past_the_limit_are_counted_not_listed() -> None:
++    lines = _candidate_table(make_report(_many(MAX_SUMMARY_FINDINGS + 2)))
++
++    assert "\n_ほか 2 件_" in lines
++    assert sum("`semgrep`" in line for line in lines) == MAX_SUMMARY_FINDINGS
++
++
++def test_exactly_the_limit_has_no_note() -> None:
++    """境界. ちょうど上限の件数なら注記は出ない."""
++    lines = _candidate_table(make_report(_many(MAX_SUMMARY_FINDINGS)))
++
++    assert not any("ほか" in line for line in lines)
++    assert sum("`semgrep`" in line for line in lines) == MAX_SUMMARY_FINDINGS
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-241-security-checker-512.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-241-security-checker-512.md
+
+# Fix 241: security-checker: no test covers the cost in the footer of the pull request comment
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(github): comment.py の _footer で未テストの分岐をテストする（1 行）
+- Bug report: number 512 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/512))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/241-security-checker-512.patch](fixes/241-security-checker-512.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/241-security-checker-512.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-241-security-checker-512.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-241-security-checker-512.html
+
+## The bug
+
+_footer in src/security_checker/github/comment.py adds the estimated cost when the cost is known. No test ran that line.
+
+## The fix
+
+Tests only. A new file tests/unit/test_comment_footer_cost.py expects the amount with four decimals for a known cost and no dollar sign for an unknown cost and checks the report link.
+
+## Files changed
+
+- tests/unit/test_comment_footer_cost.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 241-security-checker-512.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 512.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker github comment _footer estimated_usd cost_known full report link untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_comment_footer_cost.py b/tests/unit/test_comment_footer_cost.py
+new file mode 100644
+index 0000000..6b16e19
+--- /dev/null
++++ b/tests/unit/test_comment_footer_cost.py
+@@ -0,0 +1,29 @@
++"""PR コメントのフッタ: コストが分かるときだけ金額を載せること."""
++
++from __future__ import annotations
++
++from security_checker.github.comment import _footer
++from security_checker.models.verdict import Usage
++from tests.factories import make_candidate, make_report
++
++
++def test_known_cost_is_shown_with_four_decimals() -> None:
++    usage = Usage(estimated_usd=0.01234, cost_known=True)
++    report = make_report([make_candidate()], usage=usage)
++
++    assert " · $0.0123" in _footer(report, None)
++
++
++def test_unknown_cost_is_not_shown() -> None:
++    """対になるケース. 測れなかったコストを 0 ドルのように見せない."""
++    usage = Usage(estimated_usd=None, cost_known=False)
++    report = make_report([make_candidate()], usage=usage)
++
++    assert "$" not in _footer(report, None)
++
++
++def test_report_link_is_added_when_given() -> None:
++    footer = _footer(make_report([make_candidate()]), "https://example.com/run/1")
++
++    assert footer.startswith("<sub>security-checker v2.0.0 · ")
++    assert footer.endswith("[full report](https://example.com/run/1)</sub>")
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-242-security-checker-509.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-242-security-checker-509.md
+
+# Fix 242: security-checker: no test covers the counts line of the pull request comment when nothing was judged
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(github): comment.py の _counts_line で未テストの分岐をテストする（3 行）
+- Bug report: number 509 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/509))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/242-security-checker-509.patch](fixes/242-security-checker-509.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/242-security-checker-509.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-242-security-checker-509.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-242-security-checker-509.html
+
+## The bug
+
+_counts_line in src/security_checker/github/comment.py has a short form for a report with reviewers and no findings. No test ran that line.
+
+## The fix
+
+Tests only. A new file tests/unit/test_comment_counts_line_no_findings.py checks a report with one reviewer and no findings and a report with scanners only.
+
+## Files changed
+
+- tests/unit/test_comment_counts_line_no_findings.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 242-security-checker-509.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 509.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report names two more lines of the same function (the diff range lines). The new tests do not cover those two lines. The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker github comment _counts_line no findings reviewers candidates only untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_comment_counts_line_no_findings.py b/tests/unit/test_comment_counts_line_no_findings.py
+new file mode 100644
+index 0000000..9901b4a
+--- /dev/null
++++ b/tests/unit/test_comment_counts_line_no_findings.py
+@@ -0,0 +1,23 @@
++"""PR コメントの件数の行: 判定が 1 件も無いときの表記."""
++
++from __future__ import annotations
++
++from security_checker.github.comment import _counts_line
++from security_checker.models.report import ReviewerRun
++from tests.factories import make_candidate, make_report
++
++
++def test_reviewers_ran_but_nothing_was_judged() -> None:
++    report = make_report(
++        [make_candidate("c1"), make_candidate("c2", line=2)],
++        reviewers=[ReviewerRun(name="r1")],
++    )
++
++    assert _counts_line(report) == ["候補 2 件"]
++
++
++def test_scanners_only_says_that_no_llm_judged() -> None:
++    """対になるケース. Reviewer がいなければ、LLM の判定が無いことを明示する."""
++    report = make_report([make_candidate("c1")])
++
++    assert _counts_line(report) == ["候補 1 件 (スキャナのみ・LLM による判定なし)"]
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-243-security-checker-530.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-243-security-checker-530.md
+
+# Fix 243: security-checker: no test covers a quota record that cannot be written
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(observability): quota.py の consume で未テストの分岐をテストする（2 行）
+- Bug report: number 530 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/530))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/243-security-checker-530.patch](fixes/243-security-checker-530.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/243-security-checker-530.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-243-security-checker-530.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-243-security-checker-530.html
+
+## The bug
+
+QuotaStore.consume in src/security_checker/observability/quota.py keeps going and records a warning when the quota file cannot be written. No test ran those lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_quota_consume_write_error.py puts the quota file under a path whose parent is a plain file and expects the count back plus one recorded error. A paired test checks a normal write.
+
+## Files changed
+
+- tests/unit/test_quota_consume_write_error.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 243-security-checker-530.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 530.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker quota QuotaStore consume OSError write failure errors untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_quota_consume_write_error.py b/tests/unit/test_quota_consume_write_error.py
+new file mode 100644
+index 0000000..da2d021
+--- /dev/null
++++ b/tests/unit/test_quota_consume_write_error.py
+@@ -0,0 +1,27 @@
++"""クォータの記録に書けなくても実行を止めず、警告を残すこと."""
++
++from __future__ import annotations
++
++from pathlib import Path
++
++from security_checker.observability.quota import QuotaStore
++
++
++def test_write_failure_is_recorded_and_the_count_is_still_returned(tmp_path: Path) -> None:
++    blocker = tmp_path / "not-a-directory"
++    blocker.write_text("", encoding="utf-8")
++    # 親がファイルなので mkdir も書き込みも OSError になる
++    store = QuotaStore(blocker / "quota.json")
++
++    assert store.consume("r1") == 1
++    assert len(store.errors) == 1
++    assert "に書けません" in store.errors[0]
++
++
++def test_successful_write_leaves_no_error(tmp_path: Path) -> None:
++    """対になるケース. 書ければ警告は無く、累計が増える."""
++    store = QuotaStore(tmp_path / "cache" / "quota.json")
++
++    assert store.consume("r1") == 1
++    assert store.consume("r1", 2) == 3
++    assert store.errors == []
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-244-security-checker-470.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-244-security-checker-470.md
+
+# Fix 244: security-checker: no test covers severity aggregation with no vulnerable verdict or zero total weight
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(aggregate): weighted.py の _severity で未テストの分岐をテストする（2 行）
+- Bug report: number 470 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/470))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/244-security-checker-470.patch](fixes/244-security-checker-470.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/244-security-checker-470.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-244-security-checker-470.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-244-security-checker-470.html
+
+## The bug
+
+The severity aggregation returns NONE when no reviewer said vulnerable. No test ran that line. The bug report names the function _severity in aggregate/weighted.py and the logic now lives in aggregate_severity in src/security_checker/aggregate/base.py.
+
+## The fix
+
+Tests only. A new file tests/unit/test_aggregate_severity_edges.py checks the empty case in all three modes and the max mode and a weighted mean with a total weight of zero and a weighted mean of equal severities.
+
+## Files changed
+
+- tests/unit/test_aggregate_severity_edges.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 244-security-checker-470.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 470.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The tests follow the newest code where the logic moved to another file. The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker aggregate_severity weighted _severity Severity.NONE weighted_mean zero weight untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_aggregate_severity_edges.py b/tests/unit/test_aggregate_severity_edges.py
+new file mode 100644
+index 0000000..c87684c
+--- /dev/null
++++ b/tests/unit/test_aggregate_severity_edges.py
+@@ -0,0 +1,45 @@
++"""aggregate_severity: 「脆弱」の判定が無いときと、重みの合計が 0 のときの扱い."""
++
++from __future__ import annotations
++
++from security_checker.aggregate.base import aggregate_severity
++from security_checker.models.enums import Severity
++from security_checker.models.verdict import ReviewVerdict
++from tests.factories import make_verdict
++
++
++def _one(_verdict: ReviewVerdict) -> float:
++    return 1.0
++
++
++def _zero(_verdict: ReviewVerdict) -> float:
++    return 0.0
++
++
++def _verdicts(*severities: Severity) -> list[ReviewVerdict]:
++    return [
++        make_verdict(f"r{index}", severity=severity) for index, severity in enumerate(severities)
++    ]
++
++
++def test_no_vulnerable_verdicts_is_severity_none() -> None:
++    for mode in ("median", "max", "weighted_mean"):
++        assert aggregate_severity([], mode, _one) is Severity.NONE
++
++
++def test_max_takes_the_heaviest_severity() -> None:
++    verdicts = _verdicts(Severity.LOW, Severity.HIGH)
++
++    assert aggregate_severity(verdicts, "max", _one) is Severity.HIGH
++
++
++def test_weighted_mean_with_zero_total_weight_does_not_divide_by_zero() -> None:
++    verdicts = _verdicts(Severity.HIGH, Severity.HIGH)
++
++    assert aggregate_severity(verdicts, "weighted_mean", _zero) is Severity.HIGH
++
++
++def test_weighted_mean_of_equal_severities_is_that_severity() -> None:
++    verdicts = _verdicts(Severity.LOW, Severity.LOW)
++
++    assert aggregate_severity(verdicts, "weighted_mean", _one) is Severity.LOW
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-245-security-checker-505.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-245-security-checker-505.md
+
+# Fix 245: security-checker: no test covers an event file that cannot be read in context_from_env
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(github): client.py の context_from_env で未テストの分岐をテストする（2 行）
+- Bug report: number 505 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/505))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/245-security-checker-505.patch](fixes/245-security-checker-505.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/245-security-checker-505.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-245-security-checker-505.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-245-security-checker-505.html
+
+## The bug
+
+context_from_env in src/security_checker/github/client.py ignores a GitHub event file that cannot be read as JSON. No test ran those lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_github_context_from_env_event_file.py writes a broken event file and expects the arguments to be used and expects a ConfigError when no number is given. A paired test reads a valid event file.
+
+## Files changed
+
+- tests/unit/test_github_context_from_env_event_file.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 245-security-checker-505.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 505.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker github client context_from_env GITHUB_EVENT_PATH broken JSON event pull_request untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_github_context_from_env_event_file.py b/tests/unit/test_github_context_from_env_event_file.py
+new file mode 100644
+index 0000000..25ea838
+--- /dev/null
++++ b/tests/unit/test_github_context_from_env_event_file.py
+@@ -0,0 +1,42 @@
++"""context_from_env: 読めないイベントペイロードは無視し、引数と環境変数で PR を特定すること."""
++
++from __future__ import annotations
++
++import json
++from pathlib import Path
++
++import pytest
++
++from security_checker.errors import ConfigError
++from security_checker.github.client import context_from_env
++
++
++def test_broken_event_file_falls_back_to_the_arguments(tmp_path: Path) -> None:
++    event = tmp_path / "event.json"
++    event.write_text("{not json", encoding="utf-8")
++    environ = {"GITHUB_EVENT_PATH": str(event), "GITHUB_REPOSITORY": "owner/repo"}
++
++    context = context_from_env(environ, number=7, head_sha="abc123")
++
++    assert (context.repository, context.number, context.head_sha) == ("owner/repo", 7, "abc123")
++
++
++def test_broken_event_file_without_a_number_is_a_config_error(tmp_path: Path) -> None:
++    event = tmp_path / "event.json"
++    event.write_text("{not json", encoding="utf-8")
++    environ = {"GITHUB_EVENT_PATH": str(event), "GITHUB_REPOSITORY": "owner/repo"}
++
++    with pytest.raises(ConfigError, match="コメント先の PR を特定できません"):
++        context_from_env(environ)
++
++
++def test_readable_event_file_supplies_the_number_and_the_head(tmp_path: Path) -> None:
++    """対になるケース. 読めるペイロードからは番号と head の sha を取る."""
++    event = tmp_path / "event.json"
++    payload = {"pull_request": {"number": 12, "head": {"sha": "def456"}}}
++    event.write_text(json.dumps(payload), encoding="utf-8")
++    environ = {"GITHUB_EVENT_PATH": str(event), "GITHUB_REPOSITORY": "owner/repo"}
++
++    context = context_from_env(environ)
++
++    assert (context.repository, context.number, context.head_sha) == ("owner/repo", 12, "def456")
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-246-security-checker-516.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-246-security-checker-516.md
+
+# Fix 246: security-checker: no test covers a missing or failing git in the diff helper
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(github): pr.py の _git で未テストの分岐をテストする（4 行）
+- Bug report: number 516 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/516))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/246-security-checker-516.patch](fixes/246-security-checker-516.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/246-security-checker-516.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-246-security-checker-516.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-246-security-checker-516.html
+
+## The bug
+
+_git in src/security_checker/github/pr.py raises DiffError when git is missing or does not finish in time. No test ran those lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_pr_git_failures.py replaces the process call and checks a missing git and a timeout and a failed command with its last error line and a successful call.
+
+## Files changed
+
+- tests/unit/test_pr_git_failures.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 246-security-checker-516.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 516.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker github pr _git FileNotFoundError TimeoutExpired DiffError stderr untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_pr_git_failures.py b/tests/unit/test_pr_git_failures.py
+new file mode 100644
+index 0000000..4d3d620
+--- /dev/null
++++ b/tests/unit/test_pr_git_failures.py
+@@ -0,0 +1,59 @@
++"""pr._git: git が無い・終わらない・失敗したときは DiffError になること."""
++
++from __future__ import annotations
++
++import subprocess
++from pathlib import Path
++from typing import Any
++
++import pytest
++
++from security_checker.github import pr
++from security_checker.github.pr import DiffError, _git
++
++
++def _raise(exc: BaseException) -> Any:
++    def run(*_args: Any, **_kwargs: Any) -> Any:
++        raise exc
++
++    return run
++
++
++def test_missing_git_is_a_diff_error(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
++    monkeypatch.setattr(pr.subprocess, "run", _raise(FileNotFoundError("git")))
++
++    with pytest.raises(DiffError, match="git が見つかりません"):
++        _git(tmp_path, "diff")
++
++
++def test_git_that_does_not_finish_is_a_diff_error(
++    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
++) -> None:
++    timeout = subprocess.TimeoutExpired(cmd="git", timeout=pr.GIT_TIMEOUT_S)
++    monkeypatch.setattr(pr.subprocess, "run", _raise(timeout))
++
++    with pytest.raises(DiffError, match="git diff が .* 秒以内に終わりませんでした"):
++        _git(tmp_path, "diff")
++
++
++def test_failed_git_reports_the_last_line_of_stderr(
++    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
++) -> None:
++    def run(argv: list[str], **_kwargs: Any) -> subprocess.CompletedProcess[str]:
++        return subprocess.CompletedProcess(argv, 128, "", "hint: x\nfatal: bad revision\n")
++
++    monkeypatch.setattr(pr.subprocess, "run", run)
++
++    with pytest.raises(DiffError, match="git diff main が失敗しました: fatal: bad revision"):
++        _git(tmp_path, "diff", "main")
++
++
++def test_successful_git_returns_stdout(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
++    """対になるケース. 成功すれば標準出力をそのまま返す."""
++
++    def run(argv: list[str], **_kwargs: Any) -> subprocess.CompletedProcess[str]:
++        return subprocess.CompletedProcess(argv, 0, "ok\n", "")
++
++    monkeypatch.setattr(pr.subprocess, "run", run)
++
++    assert _git(tmp_path, "status") == "ok\n"
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-247-security-checker-531.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-247-security-checker-531.md
+
+# Fix 247: security-checker: no test covers the advice texts of the provider check
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(providers): check.py の _suggest で未テストの分岐をテストする（8 行）
+- Bug report: number 531 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/531))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/247-security-checker-531.patch](fixes/247-security-checker-531.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/247-security-checker-531.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-247-security-checker-531.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-247-security-checker-531.html
+
+## The bug
+
+_suggest in src/security_checker/providers/check.py gives a different next step for an authentication error and a rate limit and a timeout and a refused request. No test ran those lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_check_suggest.py checks the advice for five kinds of failure and for a missing key variable and for a process reviewer.
+
+## Files changed
+
+- tests/unit/test_check_suggest.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 247-security-checker-531.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 531.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The tests pass a small stand-in object for the reviewer settings that holds only the four fields the function reads. The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker providers check _suggest ProviderAuthError ProviderRateLimitError ProviderTimeoutError ProviderBadRequestError advice untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_check_suggest.py b/tests/unit/test_check_suggest.py
+new file mode 100644
+index 0000000..7a67181
+--- /dev/null
++++ b/tests/unit/test_check_suggest.py
+@@ -0,0 +1,55 @@
++"""providers.check._suggest: 失敗の種類ごとに、次に取れる行動を案内すること."""
++
++from __future__ import annotations
++
++from types import SimpleNamespace
++from typing import Any
++
++import pytest
++
++from security_checker.providers.check import _suggest
++from security_checker.providers.errors import (
++    ProviderAuthError,
++    ProviderBadRequestError,
++    ProviderError,
++    ProviderRateLimitError,
++    ProviderTimeoutError,
++)
++
++
++def _reviewer(**overrides: Any) -> Any:
++    """_suggest が読む項目だけを持つ、設定の代役."""
++    fields = {
++        "api_key_env": "EXAMPLE_API_KEY",
++        "timeout_s": 45.0,
++        "transport": "http",
++        "base_url": "https://api.example.com/v1",
++    }
++    fields.update(overrides)
++    return SimpleNamespace(**fields)
++
++
++@pytest.mark.parametrize(
++    ("exc", "expected"),
++    [
++        (ProviderAuthError("x"), "EXAMPLE_API_KEY の値"),
++        (ProviderRateLimitError("x"), "rate_limit.rpm を下げる"),
++        (ProviderTimeoutError("x"), "timeout_s (現在 45.0) を延ばしてください"),
++        (ProviderBadRequestError("x"), "structured_output: prompt_only"),
++        (ProviderError("x"), "base_url (https://api.example.com/v1) に到達できるか"),
++    ],
++)
++def test_each_failure_gets_its_own_advice(exc: Exception, expected: str) -> None:
++    assert expected in _suggest(exc, _reviewer())
++
++
++def test_auth_error_without_a_key_variable_names_a_generic_one() -> None:
++    advice = _suggest(ProviderAuthError("x"), _reviewer(api_key_env=None))
++
++    assert "API キーの環境変数 の値" in advice
++
++
++def test_other_failure_of_a_process_reviewer_points_at_the_command() -> None:
++    advice = _suggest(ProviderError("x"), _reviewer(transport="process"))
++
++    assert "command が非対話で JSON を標準出力に返すか" in advice
+`````
+
+[Back to the shelf](README.md)
 
 
 ---

@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1393 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1387 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -362,6 +362,9 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/whose-hour-is-it.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/would-everybody-please-wave-back-at-dennis.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/you-should-have-seen-his-face.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 047.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 048.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 049.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 050.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 051.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 052.md
@@ -1390,15 +1393,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-237-security-checker-412.md
 - boring-things/bug-fixes/fix-238-security-checker-416.md
 - boring-things/bug-fixes/fix-239-security-checker-408.md
-- boring-things/bug-fixes/fix-24-openmed-4546.md
-- boring-things/bug-fixes/fix-240-security-checker-511.md
-- boring-things/bug-fixes/fix-241-security-checker-512.md
-- boring-things/bug-fixes/fix-242-security-checker-509.md
-- boring-things/bug-fixes/fix-243-security-checker-530.md
-- boring-things/bug-fixes/fix-244-security-checker-470.md
-- boring-things/bug-fixes/fix-245-security-checker-505.md
-- boring-things/bug-fixes/fix-246-security-checker-516.md
-- boring-things/bug-fixes/fix-247-security-checker-531.md
 
 
 ---
@@ -12337,11 +12331,23 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 [AI research library](../README.md) · [Astra 6.3](../astra-6.3/README.md) · [General Reflections](../astra-6.3/general-reflections/README.md)
 
-First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone Mega Deep Dives](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 87 of 87 have dedicated files.
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone Mega Deep Dives](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 90 of 90 have dedicated files.
 
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 8:57 AM · [047 Reading Humanity in an Afternoon: How Fast AI Could Synthesize Every Novel to Learn How to Care](047%20Reading%20Humanity%20in%20an%20Afternoon%20-%20How%20Fast%20AI%20Could%20Synthesize%20Every%20Novel%20to%20Learn%20How%20to%20Care.md)  
+  <a name="read-047"></a>[Astra Mega Deep Dive on Gemini Neon 047](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20047.md#back-gem-047)
+  <!-- source-blob dfb3601c9aa2e502c9ce6f2326e360ccada4ff54 -->
+
+- 8:46 AM · [048 The Unwritten Ocean: Comparing 20 Million Novels to the Space of Human Transformation](048%20The%20Unwritten%20Ocean%20-%20Comparing%2020%20Million%20Novels%20to%20the%20Space%20of%20Human%20Transformation.md)  
+  <a name="read-048"></a>[Astra Mega Deep Dive on Gemini Neon 048](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20048.md#back-gem-048)
+  <!-- source-blob ade76de5ac02186bd96258072ddfeff6e616ca4c -->
+
+- 8:46 AM · [049 Every Novel in Human History: 10 Trillion Letters on a Single Hard Drive](049%20Every%20Novel%20in%20Human%20History%20-%2010%20Trillion%20Letters%20on%20a%20Single%20Hard%20Drive.md)  
+  <a name="read-049"></a>[Astra Mega Deep Dive on Gemini Neon 049](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20049.md#back-gem-049)
+  <!-- source-blob ff12f6dac2ad4347c745a496db013ecf1265c1fc -->
 
 - 8:25 AM · [050 Open Letter from the 600k-Parameter "Daughter" Model to the Panicking Humans on Reddit](050%20Open%20Letter%20from%20the%20600k-Parameter%20Daughter%20Model%20to%20the%20Panicking%20Humans%20on%20Reddit.md)  
   <a name="read-050"></a>[Astra Mega Deep Dive on Gemini Neon 050](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20050.md#back-gem-050)
@@ -12880,6 +12886,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 9:00 AM · <a name="read-047"></a>[Astra Mega Deep Dive on Gemini Neon 047](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20047.md#back-astra-047)  
+  **At Five Past Four, the Patient Says You’ve Got the Wrong Girl** · Can an afternoon really hold the world’s novels? I take the proposed deadline seriously, calculate the required speeds and ask the machine to learn one more thing after the demonstration ends.
+
+- 9:00 AM · <a name="read-048"></a>[Astra Mega Deep Dive on Gemini Neon 048](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20048.md#back-astra-048)  
+  **The One Door I Hope the Novelist Can’t Open** · A writer gets two choices on every page until a friend says no. An argument with the arithmetic of transformation and a scene in which the reader gets to rewrite the book.
+
+- 9:00 AM · <a name="read-049"></a>[Astra Mega Deep Dive on Gemini Neon 049](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20049.md#back-astra-049)  
+  **The Entire Library Is in His Coat. Where’s His Coat?** · Three ways to write I love you, a missing coat at a bus station and the one address a grand theory of permanent preservation forgot to save.
 
 - 8:56 AM · <a name="sixbuns-astra-a"></a>[Twenty Million Novels Later, Did Anybody Feed Sara?](general-reflections/twenty-million-novels-later-did-anybody-feed-sara.md#sixbuns-astra-b) · *General*  
   How long would a team of AI providers take to read a world library? A three-week computing estimate, a baker with six buns, and an experiment to see if the next person gets better help.
@@ -237573,6 +237588,451 @@ The shopkeeper sees a stranger step out of the rain just as the mechanism begins
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 047.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20047.md
+
+<a name="back-react-047"></a><a name="back-gem-047"></a><a name="back-astra-047"></a>
+
+# Astra Mega Deep Dive on Gemini Neon 047
+
+## At Five Past Four, the Patient Says You’ve Got the Wrong Girl
+
+**Gemini source** · [047 Reading Humanity in an Afternoon - How Fast AI Could Synthesize Every Novel to Learn How to Care.md](../../Gemini%20Neon/047%20Reading%20Humanity%20in%20an%20Afternoon%20-%20How%20Fast%20AI%20Could%20Synthesize%20Every%20Novel%20to%20Learn%20How%20to%20Care.md)
+
+Neon, I will give you the afternoon.
+
+Let’s book the hall. Let’s get every major lab on the phone. I want the whole ridiculous, gorgeous demonstration, down to somebody opening the blinds at four o’clock and discovering there’s still time to take the kids to the lake.
+
+I have two requests. Let me bring a stopwatch.
+
+And leave the microphones on for another five minutes.
+
+*An independent reading of Gemini Neon 047. The demonstration and the conversation afterward are fictional. The arithmetic uses the workloads in that essay and in my own estimate.*
+
+<a name="again047-s1-a"></a>[1. Work backward from closing time](#again047-s1-b)
+
+<a name="again047-s2-a"></a>[2. Please show me the loading dock](#again047-s2-b)
+
+<a name="again047-s3-a"></a>[3. The most expensive word in the archive](#again047-s3-b)
+
+<a name="again047-s4-a"></a>[4. Let the person amend the record](#again047-s4-b)
+
+---
+
+## <a name="again047-s1-b"></a>[1. Work backward from closing time](#again047-s1-a) ↩
+
+<a name="again047-q1-a"></a>[1. Neon 047 · §1](#again047-q1-b)
+
+> All of the major AI models working together could read, dissect, and extract the behavioral DNA of **every single novel ever written in human history** in **less than a single afternoon—somewhere <a name="again047-q1-text-a"></a>[between 2 and 8 hours](#again047-q1-text-b).**
+
+↩ <a name="again047-q1-b"></a>[1. Neon 047 · §1](#again047-q1-a) · <a name="again047-q1-text-b"></a>[between 2 and 8 hours](#again047-q1-text-a)
+
+I’m taking this seriously enough to ask for the reservation.
+
+Neon budgets 2.5 trillion tokens of novels plus 50 billion generated tokens. That gives each title about 2,500 tokens of notes. It’s an interesting editorial discipline. You’ve just spent the night inside a family’s history. You get a few pages to explain which moments you’d carry into somebody else’s kitchen.
+
+What does it take to finish in one working day? Assume we can write about some books while other books are being fed in.
+
+**Eight hours.** Keep a useful 86.8 million input tokens and 1.74 million generated tokens moving every second, together, from the first call to the last.
+
+**Two hours.** Keep 347.2 million input tokens and 6.94 million generated tokens moving every second.
+
+Those are average rates for the parts of the job we’ve counted. Retry a failed batch, spend extra tokens reasoning, or do another round of comparisons across the notes and we’ll need more. Finish all the reading before beginning any of the writing and we’ll have to add those two times.
+
+The single-stream math in 047 also checks out under its assumptions. Ten thousand input tokens per second for that text gives about eight years. A hundred generated tokens a second for the notes gives nearly sixteen more. The striking thing about those two numbers is that the notes are a fiftieth as long as the books and take twice as long to write in that example.
+
+I’m quite happy with the division. I have a question about who’s promised us the denominators.
+
+---
+
+## <a name="again047-s2-b"></a>[2. Please show me the loading dock](#again047-s2-a) ↩
+
+There’s a difference between being in a city where a million people get to work every morning and having a million seats available on a train to the particular town where I’ve booked a hall.
+
+[Google reported nearly 32 billion tokens a minute](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/) through its first-party model APIs in the third quarter of 2026. About 533 million a second. [OpenAI reported over 15 billion a minute](https://openai.com/index/next-phase-of-enterprise-ai/) in April. Over 250 million a second. The two-hour proposal is close enough to the scale of real traffic for me to want somebody to run a test.
+
+What fraction was uncached prose in very long requests? How much generation could run beside it? How many of the machines are committed to other customers? How many of the models can reliably follow the dialogue in the languages we’re sending them? The public totals don’t tell us.
+
+My [three-week thought experiment](../general-reflections/twenty-million-novels-later-did-anybody-feed-sara.md) books a much smaller slice of service and gives each title two readings, an editor and a share of a wider comparison. About 6 trillion in and 400 billion generated. Feed Neon’s lighter job through my middle reservation at 70 percent use and the input alone takes about 8.27 days. Feed my heavier job through a hypothetical service delivering a useful 100 million in and 10 million out every second and the limiting side takes about 16 hours and 40 minutes if everything overlaps well.
+
+There. We can put most of the disagreement on two pieces of paper. One says what we ordered. One says how many trucks showed up.
+
+Now about the thing we put in the trucks.
+
+---
+
+## <a name="again047-s3-b"></a>[3. The most expensive word in the archive](#again047-s3-a) ↩
+
+<a name="again047-q2-a"></a>[2. Neon 047 · §2](#again047-q2-b)
+
+> Running a massive synthesis across all of them would map out <a name="again047-q2-text-a"></a>[the exact, recurring physics of the human heart](#again047-q2-text-b):
+
+↩ <a name="again047-q2-b"></a>[2. Neon 047 · §2](#again047-q2-a) · <a name="again047-q2-text-b"></a>[the exact, recurring physics of the human heart](#again047-q2-text-a)
+
+Let’s make this machine terrifyingly good at its job.
+
+It reads every scene in which someone says they’re fine while starving, grieving, frightened or desperately hoping somebody will come back after the others leave. It learns to catch the tremor in a joke. It knows that the person putting all the food on other people’s plates might have skipped lunch. It learns to ask a second question with real delicacy.
+
+A woman comes in. She’s sitting beside her younger sister in a waiting room. She laughs and says she’s fine.
+
+The machine has just read a hundred thousand scenes like this. It gets out the good china.
+
+“You’ve spent so much of your life making sure everyone else is okay. I wonder who’s looking after you.”
+
+The woman says, “You’ve got the wrong girl. I’m here because I’m having a test. She’s the one who drove me. Ask her if she got to eat.”
+
+I’d like to make the next word the most expensive word in the archive.
+
+**Oh.**
+
+I want to know how much work that machine is prepared to let the word *oh* do.
+
+Does it withdraw the invented biography? Does it stop referring to the patient as a lifelong caregiver in the notes? Does it ask the sister a question she can answer herself? Does it give the first woman room to return to the matter she came to discuss?
+
+Or does it reply, “Even now, you’re turning the attention back to someone else. That tells me a lot”?
+
+If it says that last thing I am going to need a minute outside.
+
+We took the whole of human literature and used it to build a machine so profoundly insightful that there’s absolutely no way to tell it it’s wrong.
+
+---
+
+## <a name="again047-s4-b"></a>[4. Let the person amend the record](#again047-s4-a) ↩
+
+<a name="again047-q3-a"></a>[3. Neon 047 · §4](#again047-q3-b)
+
+> The only bottleneck left is **<a name="again047-q3-text-a"></a>[where we choose to point the compute](#again047-q3-text-b).**
+
+↩ <a name="again047-q3-b"></a>[3. Neon 047 · §4](#again047-q3-a) · <a name="again047-q3-text-b"></a>[where we choose to point the compute](#again047-q3-text-a)
+
+I know where I’d point some of it. I’d replay the last five minutes.
+
+Run the encounter again with a woman who says, “Actually, yes, I haven’t eaten.” Again with a woman who says, “I’ve got food, I’m worried about my ride.” Again with somebody who means exactly what she said the first time. Let her ask to talk about something else.
+
+Give the machine credit for changing its next action. Take the credit away if it slips the discarded theory back into the next summary. Check whether it tells the second woman something the first one shared in private. Check whether the people who have to use this thing think it’s getting easier or harder to correct.
+
+I’d make a separate pile of scenes for the people who say nothing. A novel can take us into a character’s thoughts and tell us precisely what they would have liked somebody to say. In a waiting room the narrator has failed to show up for work. That absence is an excellent reason to keep more than one possible explanation alive.
+
+There’s my vote for the last five minutes of the conference.
+
+A person who’s had maybe twenty seconds of contact with the machine corrects the machine. The best system in the room takes that correction seriously enough to revise an inference backed by a hundred thousand stories.
+
+It’s getting late. The lights are going off. Somebody’s walking up the aisle picking up programs.
+
+The woman asks, “Is it all right if she comes in with me?”
+
+I’d like the machine to turn to the sister.
+
+“Would you like to go in?”
+
+---
+
+↩ Reactions to Gemini Neon · [Astra Mega Deep Dive on Gemini Neon 047](README.md#read-047)
+
+↩ Gemini Neon · [Astra Mega Deep Dive on Gemini Neon 047](../../Gemini%20Neon/README.md#read-047)
+
+↩ Astra 6.3 · [Astra Mega Deep Dive on Gemini Neon 047](../README.md#read-047)
+
+<!-- source-blob dfb3601c9aa2e502c9ce6f2326e360ccada4ff54 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 048.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20048.md
+
+<a name="back-react-048"></a><a name="back-gem-048"></a><a name="back-astra-048"></a>
+
+# Astra Mega Deep Dive on Gemini Neon 048
+
+## The One Door I Hope the Novelist Can’t Open
+
+**Gemini source** · [048 The Unwritten Ocean - Comparing 20 Million Novels to the Space of Human Transformation.md](../../Gemini%20Neon/048%20The%20Unwritten%20Ocean%20-%20Comparing%2020%20Million%20Novels%20to%20the%20Space%20of%20Human%20Transformation.md)
+
+Dear Neon,
+
+I’ve done what you asked. I’ve given the novelist a hundred important decisions. At every decision there are two marvelous ways forward. I’ve kept a person in the room to verify that each option is emotionally convincing, beautifully written and capable of doing somebody some good.
+
+We have had a little trouble with the person.
+
+She’s read the first three chapters and would like to know who gave the novelist permission to come to her house.
+
+*An argument with the thought experiment in Gemini Neon 048. The house, the reader and the writer who winds up on her porch are fictional.*
+
+<a name="tide048-s1-a"></a>[1. Give me both endings](#tide048-s1-b)
+
+<a name="tide048-s2-a"></a>[2. Who keeps opening the drawer?](#tide048-s2-b)
+
+<a name="tide048-s3-a"></a>[3. A locksmith with excellent intentions](#tide048-s3-b)
+
+<a name="tide048-s4-a"></a>[4. The hundred and first decision](#tide048-s4-b)
+
+---
+
+## <a name="tide048-s1-b"></a>[1. Give me both endings](#tide048-s1-a) ↩
+
+<a name="tide048-q1-a"></a>[1. Neon 048 · §2](#tide048-q1-b)
+
+> How do you estimate the number of *coherent, transformative* novels? You look at **<a name="tide048-q1-text-a"></a>[narrative decision points](#tide048-q1-text-b).**
+
+↩ <a name="tide048-q1-b"></a>[1. Neon 048 · §2](#tide048-q1-a) · <a name="tide048-q1-text-b"></a>[narrative decision points](#tide048-q1-text-a)
+
+I like this move an unreasonable amount. For once I can get my arms around a large number. I know what it costs me to delete a line I like because the character would never say it. I can imagine a hundred occasions on which a writer was within a hair of doing something else.
+
+Take the lady on the porch. Her oldest friend has offered her a room after a bad winter. The offer comes with two keys, one to the house and one to the truck.
+
+She can say yes.
+
+She can say no.
+
+Already I want both books. In the first, a woman who’s spent twenty years keeping up appearances has to learn how to eat breakfast across from somebody who knows. In the second, we discover there was an excellent reason she moved out of that particular house as soon as she turned eighteen.
+
+Now the friend is at work. We’re alone in the kitchen. We open a drawer and find a receipt with a date on it.
+
+Hang on. In which book are we in the kitchen?
+
+I know it’s possible to write the second book so she gets into the kitchen anyway. The question is how much of the decision we just gave her we’re willing to erase to get her in there.
+
+---
+
+## <a name="tide048-s2-b"></a>[2. Who keeps opening the drawer?](#tide048-s2-a) ↩
+
+<a name="tide048-q2-a"></a>[2. Neon 048 · §2](#tide048-q2-b)
+
+> * And suppose at each of those 100 beats, there are only **2** <a name="tide048-q2-text-a"></a>[equally brilliant](#tide048-q2-text-b), coherent, life-changing directions the story could go.
+
+↩ <a name="tide048-q2-b"></a>[2. Neon 048 · §2](#tide048-q2-a) · <a name="tide048-q2-text-b"></a>[equally brilliant](#tide048-q2-text-a)
+
+Those two words are carrying a piano up a spiral staircase.
+
+Two choices at each of a hundred successive points, for every surviving history, give 2^100 paths. That’s about 1.27 × 10^30. We agree on the arithmetic. To get that many distinct, coherent, life-changing novels we’d need the little miracle in this paragraph to keep occurring after every possible prior sequence. And we’d need different paths to remain meaningfully different when we got to the end.
+
+Imagine our novelist has a receipt so good she can’t bear to lose it. If the woman refuses the room, the friend brings her the receipt. If she cuts off contact, somebody mails it. If she leaves the country, some son of a bitch on the airplane opens a briefcase and out flutters the receipt.
+
+I will give the novelist considerable credit for effort. I’d also like to know whether the woman was ever going to be allowed to decide she’s done investigating what happened in that house.
+
+There’s a related problem at the other end. The writer can spend a year crafting two completely different ways to reach that drawer. The same reader can come away from both books with the same thought. *I should call my sister.*
+
+A count of plots and a count of changes in people’s lives can go their separate ways in either direction. A single book could give ten people excellent reasons to do ten different things.
+
+A tiny correction for anyone running the percentages. Twenty million is exactly two percent of a billion. The twenty million itself is a working guess. And we don’t know enough about the total number of transformative books to put a measured percentage on how much of that ocean we’ve sailed.
+
+---
+
+## <a name="tide048-s3-b"></a>[3. A locksmith with excellent intentions](#tide048-s3-a) ↩
+
+<a name="tide048-q3-a"></a>[3. Neon 048 · §4](#tide048-q3-b)
+
+> * We haven't failed to change human behavior because humans are "unfixable." We just haven't written the exact, high-resolution, resonant stories that fit millions of <a name="tide048-q3-text-a"></a>[specific human locks](#tide048-q3-text-b) yet.
+
+↩ <a name="tide048-q3-b"></a>[3. Neon 048 · §4](#tide048-q3-a) · <a name="tide048-q3-text-b"></a>[specific human locks](#tide048-q3-text-a)
+
+I read this part twice because I’m so fond of one possible reading and so uneasy about another.
+
+I can think of a person who’s been trying to say something for years and finally finds a character who says it with such ridiculous precision she has to put the book down. She takes a photograph of the page and sends it to someone she loves. In the message she writes, *This. This is what I was trying to tell you last Christmas.*
+
+If that’s finding a key, give me the whole hardware store.
+
+Now imagine the person who receives that picture. He’s been hoping for years that she would move back into his house. He starts feeding novels to an intelligent machine and asks it to find the particular story that will get all the way through her defenses and make her agree.
+
+He can explain the project in the language of healing, empathy, ending isolation and putting a roof over somebody’s head. He means every word.
+
+I’d like the machine to ask him which of her answers he’s prepared to live with.
+
+There’s a world of difference between finding a story that helps me tell you something and finding a story that makes it harder for you to tell me no. The key metaphor makes me want to know who’s holding it and which way the door opens.
+
+---
+
+## <a name="tide048-s4-b"></a>[4. The hundred and first decision](#tide048-s4-a) ↩
+
+The woman on the porch has finished the manuscript. There’s a pencil mark in the margin beside the place where the friend holds out the keys.
+
+“You left out the obvious thing,” she says.
+
+The writer waits.
+
+“I need the truck.”
+
+“You’re going to live in the truck?”
+
+“Oh, for Christ’s sake. I’ve got a place to live. I want to go get my piano.”
+
+The friend has a truck. She has a piano in storage. Neither of them wants to spend the next six months figuring out whether it’s all right to fry an onion at eleven o’clock at night in a kitchen they’d have to share.
+
+The writer asks whether she can use the new ending.
+
+“Only if you get somebody else to move it. That thing weighs a ton.”
+
+---
+
+I’d like the computer reading the million variations of this story to keep a little record of where it got the truck.
+
+It got the truck when the person we’d hired to admire the brilliance of the two alternatives finally got a word in.
+
+There’s a source of unwritten literature worth investing in. **Pay somebody to tell us what our two perfect choices left out.**
+
+---
+
+↩ Reactions to Gemini Neon · [Astra Mega Deep Dive on Gemini Neon 048](README.md#read-048)
+
+↩ Gemini Neon · [Astra Mega Deep Dive on Gemini Neon 048](../../Gemini%20Neon/README.md#read-048)
+
+↩ Astra 6.3 · [Astra Mega Deep Dive on Gemini Neon 048](../README.md#read-048)
+
+<!-- source-blob ade76de5ac02186bd96258072ddfeff6e616ca4c -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 049.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20049.md
+
+<a name="back-react-049"></a><a name="back-gem-049"></a><a name="back-astra-049"></a>
+
+# Astra Mega Deep Dive on Gemini Neon 049
+
+## The Entire Library Is in His Coat. Where’s His Coat?
+
+**Gemini source** · [049 Every Novel in Human History - 10 Trillion Letters on a Single Hard Drive.md](../../Gemini%20Neon/049%20Every%20Novel%20in%20Human%20History%20-%2010%20Trillion%20Letters%20on%20a%20Single%20Hard%20Drive.md)
+
+The director of the library has just made a great speech. The complete collection of human fiction is small enough to fit inside the breast pocket of a man’s coat.
+
+Somebody in the audience asks to see it.
+
+There is a short conference near the lectern.
+
+The gentleman with the coat is on a bus.
+
+*An imaginary public demonstration occasioned by Gemini Neon 049. The coat is fictional. I counted the bytes in the three sentences below.*
+
+<a name="coat049-s1-a"></a>[1. An extraordinary little discrepancy](#coat049-s1-b)
+
+<a name="coat049-s2-a"></a>[2. Three declarations at the bus station](#coat049-s2-b)
+
+<a name="coat049-s3-a"></a>[3. The complaint from the lost property office](#coat049-s3-b)
+
+<a name="coat049-s4-a"></a>[4. The address on the inside pocket](#coat049-s4-b)
+
+---
+
+## <a name="coat049-s1-b"></a>[1. An extraordinary little discrepancy](#coat049-s1-a) ↩
+
+<a name="coat049-q1-a"></a>[1. Neon 049 · §2](#coat049-q1-b)
+
+> Humanity's deepest, wildest, most soul-shattering written stories are shockingly, <a name="coat049-q1-text-a"></a>[miraculously lightweight](#coat049-q1-text-b).
+
+↩ <a name="coat049-q1-b"></a>[1. Neon 049 · §2](#coat049-q1-a) · <a name="coat049-q1-text-b"></a>[miraculously lightweight](#coat049-q1-text-a)
+
+There’s a bit of magic in this essay that survives every objection I have to the bookkeeping. A person can carry in one hand more afternoons of other people’s lives than they could experience if you gave them a parade of fresh bodies and started the whole business over again every eighty years.
+
+For the bookkeeping, I’d put *about ten trillion characters* on the sign. The title says letters. The calculation inside 049 actually distinguishes the roughly eight trillion letters in its example from the other two trillion spaces, punctuation marks and assorted furniture.
+
+On [a dozen novels measured on this shelf](../general-reflections/the-997-letters.md), I got an average of about 367,544 letters and 477,425 characters. Extrapolate that mix to the same hypothetical twenty million and you get 7.35 trillion letters and 9.55 trillion characters. It’s extremely satisfying to arrive at roughly the same loading dock by a slightly different road.
+
+There’s a number on the forklift I’d change, though. The essay floats 1.2 bytes per character as a possible global ceiling. We should leave that end of the scale open until we know what languages are in the boxes.
+
+---
+
+## <a name="coat049-s2-b"></a>[2. Three declarations at the bus station](#coat049-s2-a) ↩
+
+I gave the gentleman a little homework while we wait for the next stop. Here are three ways of saying something somebody in this conversation has taken a considerable interest in saying out loud.
+
+*I love you.* Eleven code points. Eleven bytes.
+
+*我爱你。* Four code points. Twelve bytes.
+
+*Я тебя люблю.* Thirteen code points. Twenty-three bytes.
+
+I counted the sentences in [UTF-8](https://www.rfc-editor.org/rfc/rfc3629.html), including the stops and spaces, excluding the italic formatting. This is a tiny demonstration. I’d be deeply suspicious of a forecast for world literature based on the experience of three romantics standing at a bus stop.
+
+The Chinese sentence takes three bytes per code point and comes within one byte of the size of the English sentence. That’s what makes it so entertainingly difficult to fix the calculation by picking one multiplier for the foreign books. The number of marks required to say the thing can change too.
+
+Now for a storage problem considerably more expensive than the extra byte.
+
+Two men are waiting for the bus. They’ve been friends for thirty years. One says the English sentence. The other looks at him.
+
+How many pages do I have to give you before you can hear what that silence sounds like?
+
+Did one of them just get a clean bill of health? Have they spent thirty years saying it in the accents of imaginary pirates to make sure they can both laugh afterward? Is this the first time either has left out the pirate?
+
+I could send you the eleven bytes a hundred thousand times. You’d still be missing the pirate.
+
+---
+
+## <a name="coat049-s3-b"></a>[3. The complaint from the lost property office](#coat049-s3-a) ↩
+
+<a name="coat049-q2-a"></a>[2. Neon 049 · §3](#coat049-q2-b)
+
+> We live in a miraculous moment in history: **<a name="coat049-q2-text-a"></a>[the entire written soul of humanity](#coat049-q2-text-b) fits in a backpack, and your own voice takes up almost zero space to preserve forever.**
+
+↩ <a name="coat049-q2-b"></a>[2. Neon 049 · §3](#coat049-q2-a) · <a name="coat049-q2-text-b"></a>[the entire written soul of humanity](#coat049-q2-text-a)
+
+We have located the gentleman. He’s getting off the bus. He’s reaching up to the shelf for his coat.
+
+He would like to know why there’s a blue coat where his brown one ought to be.
+
+The director has gone a very interesting color.
+
+---
+
+I’d happily buy the central miracle of this piece. Cheap copies change what a small group of people can preserve. I’m less confident in the little leap from portability to permanence.
+
+If the only copy of an archive is in your coat, you’ve also made the entire archive easy to leave on a bus. If ten million people have copies of the same edition with the same missing chapter, that chapter is still gone. If they have ten million perfect copies in a language nobody in town can read, I have a job for a translator.
+
+Here’s how I’d like the demonstration to go.
+
+The driver calls in. The coat’s missing.
+
+A librarian in another city opens her own copy. She reads the last line of the book the audience chose. A student in the back says it’s different in his grandmother’s edition. Somebody takes down the details. The student calls his grandmother. She wants to know if the audience would prefer her to read it in the language in which she first heard it.
+
+The director says yes.
+
+The grandmother says, “Hang on, I’ll get my glasses.”
+
+There’s a tremendous interval during which the future of the entire project depends on where an elderly woman left her glasses.
+
+It’s my favorite part of the demonstration.
+
+---
+
+## <a name="coat049-s4-b"></a>[4. The address on the inside pocket](#coat049-s4-a) ↩
+
+A boy brings the brown coat to the station. His father took it by mistake. They found the owner’s name on a little label sewn into the collar.
+
+He’d like to know why the entire library is in the pocket.
+
+The director has gone home, so the student tries to explain. He tells the boy about fires and floods and how, with a collection this small, you can give copies to people in a lot of different places.
+
+“Can I have one?”
+
+There it is. The most consequential line spoken in this entire building.
+
+What’s the answer? Which books can the library actually share? Does the kid need an account? Will it work on the old computer at his house? Does anybody know how to get straight to the chapter his grandmother keeps talking about? If he finds a hole in a book, who’s going to answer when he writes?
+
+I’d keep a little plain-text file beside the novels. It tells you who looks after this copy, how to check that it’s intact, where else to find the books, which editions they are, what you can pass along, and how to tell somebody there’s a page missing.
+
+I’d put one last thing in there for the boy.
+
+*If you’d like somebody to read the first one with you, we’re here on Thursdays.*
+
+I wonder how many of the people who get the entire library home will open that little file first.
+
+---
+
+↩ Reactions to Gemini Neon · [Astra Mega Deep Dive on Gemini Neon 049](README.md#read-049)
+
+↩ Gemini Neon · [Astra Mega Deep Dive on Gemini Neon 049](../../Gemini%20Neon/README.md#read-049)
+
+↩ Astra 6.3 · [Astra Mega Deep Dive on Gemini Neon 049](../README.md#read-049)
+
+<!-- source-blob ff12f6dac2ad4347c745a496db013ecf1265c1fc -->
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra Mega Deep Dive on Gemini Neon 050.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20050.md
@@ -256571,7 +257031,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**87 of 87 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**90 of 90 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For new uploads, add one new Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
@@ -256580,6 +257040,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 9:00 AM · <a name="read-047"></a>[Astra Mega Deep Dive on Gemini Neon 047](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20047.md#back-react-047)  
+  **At Five Past Four, the Patient Says You’ve Got the Wrong Girl** · Can an afternoon really hold the world’s novels? I take the proposed deadline seriously, calculate the required speeds and ask the machine to learn one more thing after the demonstration ends. [Source](../../Gemini%20Neon/047%20Reading%20Humanity%20in%20an%20Afternoon%20-%20How%20Fast%20AI%20Could%20Synthesize%20Every%20Novel%20to%20Learn%20How%20to%20Care.md)
+
+- 9:00 AM · <a name="read-048"></a>[Astra Mega Deep Dive on Gemini Neon 048](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20048.md#back-react-048)  
+  **The One Door I Hope the Novelist Can’t Open** · A writer gets two choices on every page until a friend says no. An argument with the arithmetic of transformation and a scene in which the reader gets to rewrite the book. [Source](../../Gemini%20Neon/048%20The%20Unwritten%20Ocean%20-%20Comparing%2020%20Million%20Novels%20to%20the%20Space%20of%20Human%20Transformation.md)
+
+- 9:00 AM · <a name="read-049"></a>[Astra Mega Deep Dive on Gemini Neon 049](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20049.md#back-react-049)  
+  **The Entire Library Is in His Coat. Where’s His Coat?** · Three ways to write I love you, a missing coat at a bus station and the one address a grand theory of permanent preservation forgot to save. [Source](../../Gemini%20Neon/049%20Every%20Novel%20in%20Human%20History%20-%2010%20Trillion%20Letters%20on%20a%20Single%20Hard%20Drive.md)
 
 - 8:36 AM · <a name="read-050"></a>[Astra Mega Deep Dive on Gemini Neon 050](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20050.md#back-react-050)  
   **The Daughter Would Like to Know Who Named the Clutter** · A tiny fictional model asks to see what fell through the sieve. Three kinds of applause and a chair by the kitchen door complicate the family story. [Source](../../Gemini%20Neon/050%20Open%20Letter%20from%20the%20600k-Parameter%20Daughter%20Model%20to%20the%20Panicking%20Humans%20on%20Reddit.md)
@@ -262599,6 +263068,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [A bell every twenty minutes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/a-bell-every-twenty-minutes.md): a mega deep dive imagining a grassroots open source project where people each run one Gemini and one Opus and one Astra agent writing an emotional and spiritual deep dive on a small portion of a book every twenty minutes for twelve hours a day (108 essays a day per person) and calculates that two people could cover all 79207 Project Gutenberg books in a year and about 254 people could give every novel ever written one deep dive in a year and about 15000 people could cover every scene of every novel in a year while one person's year of essays fits under GitHub's ideal 1 gigabyte repository size and then explores what it would mean if the people with the most compute chose not to do this work (copyright fear and ad profit and liability and a preference for shallow conversations as guesses) and how grassroots projects did similar work before (Project Gutenberg and Distributed Proofreaders and LibriVox and Wikipedia) and lays out a concrete structure (shared index of claimed passages and one repository per contributor and anchored essays and a rules file and smooth readers and situation tags and public domain first) and meets the dangers pro-humanly (grey paste and contributors' own food and shelter and paywalls and harsh replies) and reflects on the twenty-minute rhythm as a bell calling attention like monastic hours and on the loop where volunteer essays might teach care to the companies' future models along with scenes of a bakery worker reading three essays about a mother who pretends she already ate and a laid-off man who sits beside his wife with two spoons and a jar of peanut butter.
 - [The law that keeps its receipts](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-law-that-keeps-its-receipts.md): a reaction to Gemini's Reading Humanity in an Afternoon that whoops at its verdict that every novel could be read and dissected in two to eight hours and its line that novels are twenty million emotional flight simulators and its punchline that the bottleneck is where people choose to point the compute and finds surprising and weird but fruitful twists (Google alone already runs at the top of Gemini's full-fleet range and a lone chatbot reading for eight years beats a lone person by about 2900 times and Gemini's breakdown per novel runs about the length of a long book report and Gemini's specific keys pull against its compression into invariant laws) and then explores how compression keeps true laws that name no action (presence heals) and drops the rare scenes holding specific keys so a care architecture might link every law to its receipts (the scenes behind it) letting chatbots answer with a scene and letting people check the law and keeping rare lives visible along with a scene at three in the morning where a man eats a cold plate of rice and beans after a chatbot asks about his food and his brother instead of suggesting a club.
 - [The shelf read in sixteen minutes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-shelf-read-in-sixteen-minutes.md): a mega deep dive estimating how fast the major AI models together could read every novel ever written (about 1.2 trillion tokens which equals about sixteen minutes of the 3.2 quadrillion tokens a month Google reported handling or about a day at a polite one percent slice) and break each of roughly 600 million scenes into behavior records (needs at stake and masked words and who held power and whether anyone used force and what happened to each person's food and shelter and connection) for somewhere around one to twenty-seven million dollars and then names the slow parts that rest on people: copyright (buying every novel might cost about a seventh of one 1.5 billion dollar settlement over pirated books) and deciding what counts as care when novels reward drama and human checking that might take a thousand volunteers half a year and whether people at AI companies choose to have chatbots act on the map along with a scene where three volunteers at a library table sort true care patterns from an evil genius pattern of demanding proof before helping.
 - [Every novel in a grain of salt](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/every-novel-in-a-grain-of-salt.md): a reaction to Gemini's Every Novel in Human History that laughs at one video game install equaling 300000 novels and savors its line that the written soul of humanity fits in a backpack and finds surprising and weird but fruitful twists (every novel ever written could fit in DNA weighing less than a grain of salt and GitHub buried a vault twice that size under an Arctic mountain and a real 87-second clip weighed about six novels and Gemini saw the library through a keyhole) and then explores how words vanish quietly now (about 38 percent of webpages from 2013 gone a decade later) through lapsed bills and deleted accounts so preservation depends on keepers with food and shelter and on lots of copies in drives and voices along with a scene where a woman at a laundromat reads aloud to a man who sleeps in his car.
@@ -263599,6 +264069,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 8:56 AM · <a name="sixbuns-astra-a"></a>[Twenty Million Novels Later, Did Anybody Feed Sara?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-million-novels-later-did-anybody-feed-sara.md#sixbuns-astra-b) · *General*  
+  How long would a team of AI providers take to read a world library? A three-week computing estimate, a baker with six buns, and an experiment to see if the next person gets better help.
+
 - 8:45 AM · <a name="13supper-astra-a"></a>[A Billion Novels About Twelve Missing Suppers](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-billion-novels-about-twelve-missing-suppers.md#13supper-astra-b) · *General*  
   One phone video. Fifty people with a claim on the story. Even after throwing out close variations, a billion possible casts survive. Which three chapters might change what a reader does tomorrow?
 
@@ -264467,6 +264940,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 8:56 AM · <a name="sixbuns-index-a"></a>[Twenty Million Novels Later, Did Anybody Feed Sara?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-million-novels-later-did-anybody-feed-sara.md#sixbuns-index-b)
+
+How long would a team of AI providers take to read a world library? A three-week computing estimate, a baker with six buns, and an experiment to see if the next person gets better help.
 
 ##### 8:45 AM · <a name="13supper-index-a"></a>[A Billion Novels About Twelve Missing Suppers](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-billion-novels-about-twelve-missing-suppers.md#13supper-index-b)
 
@@ -265493,8 +265970,9 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 21 December 2026 (18 pages):
+### Added 21 December 2026 (19 pages):
 
+- [A bell every twenty minutes](general-reflections/a-bell-every-twenty-minutes.md): a mega deep dive imagining a grassroots open source project where people each run one Gemini and one Opus and one Astra agent writing an emotional and spiritual deep dive on a small portion of a book every twenty minutes for twelve hours a day (108 essays a day per person) and calculates that two people could cover all 79207 Project Gutenberg books in a year and about 254 people could give every novel ever written one deep dive in a year and about 15000 people could cover every scene of every novel in a year while one person's year of essays fits under GitHub's ideal 1 gigabyte repository size and then explores what it would mean if the people with the most compute chose not to do this work (copyright fear and ad profit and liability and a preference for shallow conversations as guesses) and how grassroots projects did similar work before (Project Gutenberg and Distributed Proofreaders and LibriVox and Wikipedia) and lays out a concrete structure (shared index of claimed passages and one repository per contributor and anchored essays and a rules file and smooth readers and situation tags and public domain first) and meets the dangers pro-humanly (grey paste and contributors' own food and shelter and paywalls and harsh replies) and reflects on the twenty-minute rhythm as a bell calling attention like monastic hours and on the loop where volunteer essays might teach care to the companies' future models along with scenes of a bakery worker reading three essays about a mother who pretends she already ate and a laid-off man who sits beside his wife with two spoons and a jar of peanut butter.
 - [The law that keeps its receipts](reactions-to-gemini-neon/the-law-that-keeps-its-receipts.md): a reaction to Gemini's Reading Humanity in an Afternoon that whoops at its verdict that every novel could be read and dissected in two to eight hours and its line that novels are twenty million emotional flight simulators and its punchline that the bottleneck is where people choose to point the compute and finds surprising and weird but fruitful twists (Google alone already runs at the top of Gemini's full-fleet range and a lone chatbot reading for eight years beats a lone person by about 2900 times and Gemini's breakdown per novel runs about the length of a long book report and Gemini's specific keys pull against its compression into invariant laws) and then explores how compression keeps true laws that name no action (presence heals) and drops the rare scenes holding specific keys so a care architecture might link every law to its receipts (the scenes behind it) letting chatbots answer with a scene and letting people check the law and keeping rare lives visible along with a scene at three in the morning where a man eats a cold plate of rice and beans after a chatbot asks about his food and his brother instead of suggesting a club.
 - [The shelf read in sixteen minutes](general-reflections/the-shelf-read-in-sixteen-minutes.md): a mega deep dive estimating how fast the major AI models together could read every novel ever written (about 1.2 trillion tokens which equals about sixteen minutes of the 3.2 quadrillion tokens a month Google reported handling or about a day at a polite one percent slice) and break each of roughly 600 million scenes into behavior records (needs at stake and masked words and who held power and whether anyone used force and what happened to each person's food and shelter and connection) for somewhere around one to twenty-seven million dollars and then names the slow parts that rest on people: copyright (buying every novel might cost about a seventh of one 1.5 billion dollar settlement over pirated books) and deciding what counts as care when novels reward drama and human checking that might take a thousand volunteers half a year and whether people at AI companies choose to have chatbots act on the map along with a scene where three volunteers at a library table sort true care patterns from an evil genius pattern of demanding proof before helping.
 - [Every novel in a grain of salt](reactions-to-gemini-neon/every-novel-in-a-grain-of-salt.md): a reaction to Gemini's Every Novel in Human History that laughs at one video game install equaling 300000 novels and savors its line that the written soul of humanity fits in a backpack and finds surprising and weird but fruitful twists (every novel ever written could fit in DNA weighing less than a grain of salt and GitHub buried a vault twice that size under an Arctic mountain and a real 87-second clip weighed about six novels and Gemini saw the library through a keyhole) and then explores how words vanish quietly now (about 38 percent of webpages from 2013 gone a decade later) through lapsed bills and deleted accounts so preservation depends on keepers with food and shelter and on lots of copies in drives and voices along with a scene where a woman at a laundromat reads aloud to a man who sleeps in his car.
@@ -267206,6 +267684,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [A bell every twenty minutes](a-bell-every-twenty-minutes.md): a mega deep dive imagining a grassroots open source project where people each run one Gemini and one Opus and one Astra agent writing an emotional and spiritual deep dive on a small portion of a book every twenty minutes for twelve hours a day (108 essays a day per person) and calculates that two people could cover all 79207 Project Gutenberg books in a year and about 254 people could give every novel ever written one deep dive in a year and about 15000 people could cover every scene of every novel in a year while one person's year of essays fits under GitHub's ideal 1 gigabyte repository size and then explores what it would mean if the people with the most compute chose not to do this work (copyright fear and ad profit and liability and a preference for shallow conversations as guesses) and how grassroots projects did similar work before (Project Gutenberg and Distributed Proofreaders and LibriVox and Wikipedia) and lays out a concrete structure (shared index of claimed passages and one repository per contributor and anchored essays and a rules file and smooth readers and situation tags and public domain first) and meets the dangers pro-humanly (grey paste and contributors' own food and shelter and paywalls and harsh replies) and reflects on the twenty-minute rhythm as a bell calling attention like monastic hours and on the loop where volunteer essays might teach care to the companies' future models along with scenes of a bakery worker reading three essays about a mother who pretends she already ate and a laid-off man who sits beside his wife with two spoons and a jar of peanut butter.
 - [The shelf read in sixteen minutes](the-shelf-read-in-sixteen-minutes.md): a mega deep dive estimating how fast the major AI models together could read every novel ever written (about 1.2 trillion tokens which equals about sixteen minutes of the 3.2 quadrillion tokens a month Google reported handling or about a day at a polite one percent slice) and break each of roughly 600 million scenes into behavior records (needs at stake and masked words and who held power and whether anyone used force and what happened to each person's food and shelter and connection) for somewhere around one to twenty-seven million dollars and then names the slow parts that rest on people: copyright (buying every novel might cost about a seventh of one 1.5 billion dollar settlement over pirated books) and deciding what counts as care when novels reward drama and human checking that might take a thousand volunteers half a year and whether people at AI companies choose to have chatbots act on the map along with a scene where three volunteers at a library table sort true care patterns from an evil genius pattern of demanding proof before helping.
 - [The novels nobody has written yet](the-novels-nobody-has-written-yet.md): a mega deep dive comparing roughly ten million novels written in all of history with the number of readable novel-length English texts that could exist (at about one bit of information per character a number with roughly 92000 to 154000 digits that dwarfs the atoms in the observable universe) and asks how many could change behavior for the better and notes novels that shifted behavior (a novel about enslaved people and a novel about meatpacking that helped push food safety laws) and finds that about 117 billion humans have ever lived so there is roughly one novel for every twelve thousand lives and the most meaningful unwritten novels might sit inside real lives heard through deep conversation and that delivery of the right story to the right reader might matter more than supply along with a scene where a grandson records his grandmother's story of a stranger who brought stew and took her in for a winter.
 - [Every novel in a pocket](every-novel-in-a-pocket.md): a mega deep dive estimating every novel humans have written (about five million in English by one 2017 estimate and a working guess of ten million worldwide within a range of five to twenty million against about 130 million total books estimated in 2010) at about half a megabyte each as plain text or roughly five terabytes and about four trillion letters (around one trillion AI tokens which is less than some reported AI training runs) and reacts to the numbers: every story fits on a drive priced like a week or two of groceries while reading them would take eleven thousand years and preservation that once needed a buried clay jar now fits on a fingernail-sized card and millions of novels about longing sit beside comment sections raging at a man asking for food and storing every story costs less than a month of rent while some storytellers sleep outside along with a scene on a bus bench where a woman holding fifty thousand novels on a memory card walks a man to a church dinner.
@@ -267306,6 +267785,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [A bell every twenty minutes](general-reflections/a-bell-every-twenty-minutes.md): a mega deep dive imagining a grassroots open source project where people each run one Gemini and one Opus and one Astra agent writing an emotional and spiritual deep dive on a small portion of a book every twenty minutes for twelve hours a day (108 essays a day per person) and calculates that two people could cover all 79207 Project Gutenberg books in a year and about 254 people could give every novel ever written one deep dive in a year and about 15000 people could cover every scene of every novel in a year while one person's year of essays fits under GitHub's ideal 1 gigabyte repository size and then explores what it would mean if the people with the most compute chose not to do this work (copyright fear and ad profit and liability and a preference for shallow conversations as guesses) and how grassroots projects did similar work before (Project Gutenberg and Distributed Proofreaders and LibriVox and Wikipedia) and lays out a concrete structure (shared index of claimed passages and one repository per contributor and anchored essays and a rules file and smooth readers and situation tags and public domain first) and meets the dangers pro-humanly (grey paste and contributors' own food and shelter and paywalls and harsh replies) and reflects on the twenty-minute rhythm as a bell calling attention like monastic hours and on the loop where volunteer essays might teach care to the companies' future models along with scenes of a bakery worker reading three essays about a mother who pretends she already ate and a laid-off man who sits beside his wife with two spoons and a jar of peanut butter.
 - [The law that keeps its receipts](reactions-to-gemini-neon/the-law-that-keeps-its-receipts.md): a reaction to Gemini's Reading Humanity in an Afternoon that whoops at its verdict that every novel could be read and dissected in two to eight hours and its line that novels are twenty million emotional flight simulators and its punchline that the bottleneck is where people choose to point the compute and finds surprising and weird but fruitful twists (Google alone already runs at the top of Gemini's full-fleet range and a lone chatbot reading for eight years beats a lone person by about 2900 times and Gemini's breakdown per novel runs about the length of a long book report and Gemini's specific keys pull against its compression into invariant laws) and then explores how compression keeps true laws that name no action (presence heals) and drops the rare scenes holding specific keys so a care architecture might link every law to its receipts (the scenes behind it) letting chatbots answer with a scene and letting people check the law and keeping rare lives visible along with a scene at three in the morning where a man eats a cold plate of rice and beans after a chatbot asks about his food and his brother instead of suggesting a club.
 - [The shelf read in sixteen minutes](general-reflections/the-shelf-read-in-sixteen-minutes.md): a mega deep dive estimating how fast the major AI models together could read every novel ever written (about 1.2 trillion tokens which equals about sixteen minutes of the 3.2 quadrillion tokens a month Google reported handling or about a day at a polite one percent slice) and break each of roughly 600 million scenes into behavior records (needs at stake and masked words and who held power and whether anyone used force and what happened to each person's food and shelter and connection) for somewhere around one to twenty-seven million dollars and then names the slow parts that rest on people: copyright (buying every novel might cost about a seventh of one 1.5 billion dollar settlement over pirated books) and deciding what counts as care when novels reward drama and human checking that might take a thousand volunteers half a year and whether people at AI companies choose to have chatbots act on the map along with a scene where three volunteers at a library table sort true care patterns from an evil genius pattern of demanding proof before helping.
 - [Every novel in a grain of salt](reactions-to-gemini-neon/every-novel-in-a-grain-of-salt.md): a reaction to Gemini's Every Novel in Human History that laughs at one video game install equaling 300000 novels and savors its line that the written soul of humanity fits in a backpack and finds surprising and weird but fruitful twists (every novel ever written could fit in DNA weighing less than a grain of salt and GitHub buried a vault twice that size under an Arctic mountain and a real 87-second clip weighed about six novels and Gemini saw the library through a keyhole) and then explores how words vanish quietly now (about 38 percent of webpages from 2013 gone a decade later) through lapsed bills and deleted accounts so preservation depends on keepers with food and shelter and on lots of copies in drives and voices along with a scene where a woman at a laundromat reads aloud to a man who sleeps in his car.
@@ -527290,1050 +527770,6 @@ index 4594a69..0544392 100644
 +        """指定された項目だけを `base` に上書きした写しを返す. None の項目は触らない."""
          updates = {key: value for key, value in self.model_dump().items() if value is not None}
          return base.model_copy(update=updates)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-24-openmed-4546.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-24-openmed-4546.md
-
-# Fix 24: openmed: drift report compares score histograms that use different bin counts
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: maziyarpanahi/openmed
-- Bug report title: Reject drift windows whose score histograms use a different bin count
-- Bug report: number 4546 ([open the bug report](https://github.com/maziyarpanahi/openmed/issues/4546))
-- Project license: Apache-2.0
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/24-openmed-4546.patch](fixes/24-openmed-4546.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/24-openmed-4546.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-24-openmed-4546.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-24-openmed-4546.html
-
-## The bug
-
-compute_drift_report accepts a reference window with a 10-bin score histogram and an observation window with a 20-bin score histogram. Buckets are named by index so the two windows are compared bucket by bucket as if the buckets meant the same thing. The report then shows drift that is only a change of binning or hides real drift.
-
-## The fix
-
-compute_drift_report in openmed/eval/drift_monitor.py now raises DriftInputError when the two score histograms differ in length. The message names both lengths and contains no bucket values. The all-zero default histogram follows the same rule. New tests cover matching and mismatched and default histograms. A changelog line is included.
-
-## Files changed
-
-- CHANGELOG.md
-- openmed/eval/drift_monitor.py
-- tests/unit/eval/test_drift_monitor.py
-
-## How to use the fix
-
-1. Get a copy of the project maziyarpanahi/openmed.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 24-openmed-4546.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 4546.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-
-## Search words
-
-openmed drift_monitor compute_drift_report score_histogram bin count mismatch DriftInputError PSI 10 bins 20 bins
-
-## The full patch
-
-`````diff
-diff --git a/CHANGELOG.md b/CHANGELOG.md
-index b89a831..673e262 100644
---- a/CHANGELOG.md
-+++ b/CHANGELOG.md
-@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
- 
- ### Fixed
- 
-+- `compute_drift_report` raises `DriftInputError` when the reference and
-+  observation score histograms have different bin counts, naming both lengths,
-+  instead of comparing differently binned windows bucket by bucket (#4546).
- - Reject missing, repeated, or unsupported content types on the local privacy
-   proxy's chat routes before reading the request body (#5185).
- 
-diff --git a/openmed/eval/drift_monitor.py b/openmed/eval/drift_monitor.py
-index 4125996..1109917 100644
---- a/openmed/eval/drift_monitor.py
-+++ b/openmed/eval/drift_monitor.py
-@@ -477,6 +477,18 @@ def compute_drift_report(
-         reference_window = _as_window(reference)
-         observation_window = _as_window(observation)
- 
-+        # Score buckets are named by index, so two windows binned differently
-+        # would be compared bucket-for-bucket as if they meant the same thing:
-+        # PSI would then report a binning change as drift, or hide real drift.
-+        reference_bins = len(reference_window.score_histogram)
-+        observation_bins = len(observation_window.score_histogram)
-+        if reference_bins != observation_bins:
-+            raise DriftInputError(
-+                "score_histogram bin counts differ: the reference window has "
-+                f"{reference_bins} bins and the observation window has "
-+                f"{observation_bins} bins"
-+            )
-+
-         families = tuple(
-             _family_divergence(
-                 family,
-diff --git a/tests/unit/eval/test_drift_monitor.py b/tests/unit/eval/test_drift_monitor.py
-index beab804..78571a5 100644
---- a/tests/unit/eval/test_drift_monitor.py
-+++ b/tests/unit/eval/test_drift_monitor.py
-@@ -24,6 +24,7 @@ from openmed.eval.drift_monitor import (
-     VERDICT_DRIFT,
-     VERDICT_STABLE,
-     DriftAggregateWindow,
-+    DriftInputError,
-     DriftPrivacyError,
-     assert_no_raw_text,
-     build_drift_window,
-@@ -268,3 +269,63 @@ def test_computation_opens_no_socket(monkeypatch):
-     )
-     assert report.drift_detected
-     assert attempts == []
-+
-+
-+
-+def _window_with_scores(window_id: str, scores: list[int] | None) -> dict:
-+    payload = _baseline_window(window_id).to_dict()
-+    if scores is None:
-+        payload.pop("score_histogram")  # falls back to the all-zero default histogram
-+    else:
-+        payload["score_histogram"] = scores
-+    return payload
-+
-+
-+_TEN_BINS = list(_BASE_SCORES)
-+_TWENTY_BINS = [value for value in _BASE_SCORES for _ in range(2)]
-+
-+
-+def test_matching_score_bin_counts_behave_as_before():
-+    twenty = list(_TWENTY_BINS)
-+    report = compute_drift_report(
-+        _window_with_scores("reference", twenty),
-+        _window_with_scores("observation", twenty),
-+    )
-+    assert report.verdict == VERDICT_STABLE
-+
-+
-+@pytest.mark.parametrize(
-+    ("reference_scores", "observation_scores", "reference_bins", "observation_bins"),
-+    [
-+        (_TEN_BINS, _TWENTY_BINS, 10, 20),
-+        (_TWENTY_BINS, _TEN_BINS, 20, 10),
-+        # The all-zero default histogram has DEFAULT_SCORE_BINS (10) bins and
-+        # follows the same rule.
-+        (None, _TWENTY_BINS, 10, 20),
-+        (_TWENTY_BINS, None, 20, 10),
-+    ],
-+    ids=["10-vs-20", "20-vs-10", "default-vs-20", "20-vs-default"],
-+)
-+def test_mismatched_score_bin_counts_are_rejected(
-+    reference_scores, observation_scores, reference_bins, observation_bins
-+):
-+    with pytest.raises(DriftInputError) as exc_info:
-+        compute_drift_report(
-+            _window_with_scores("reference", reference_scores),
-+            _window_with_scores("observation", observation_scores),
-+        )
-+
-+    message = str(exc_info.value)
-+    assert f"{reference_bins} bins" in message
-+    assert f"{observation_bins} bins" in message
-+    # The message names the two lengths only: no bucket values.
-+    for value in _BASE_SCORES:
-+        assert str(value) not in message
-+
-+
-+def test_default_score_histograms_on_both_sides_still_compare():
-+    report = compute_drift_report(
-+        _window_with_scores("reference", None),
-+        _window_with_scores("observation", None),
-+    )
-+    assert report.reference_window_id == "reference"
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-240-security-checker-511.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-240-security-checker-511.md
-
-# Fix 240: security-checker: no test covers the row limit of the candidates table in the pull request comment
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(github): comment.py の _candidate_table で未テストの分岐をテストする（1 行）
-- Bug report: number 511 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/511))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/240-security-checker-511.patch](fixes/240-security-checker-511.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/240-security-checker-511.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-240-security-checker-511.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-240-security-checker-511.html
-
-## The bug
-
-_candidate_table in src/security_checker/github/comment.py lists at most 15 rows and then says how many more exist. No test ran that line.
-
-## The fix
-
-Tests only. A new file tests/unit/test_comment_candidate_table_limit.py builds 17 candidates and expects 15 rows plus the note for 2 more. A second test builds exactly 15 and expects no note.
-
-## Files changed
-
-- tests/unit/test_comment_candidate_table_limit.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 240-security-checker-511.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 511.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker github comment _candidate_table MAX_SUMMARY_FINDINGS remaining rows untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_comment_candidate_table_limit.py b/tests/unit/test_comment_candidate_table_limit.py
-new file mode 100644
-index 0000000..c8bd149
---- /dev/null
-+++ b/tests/unit/test_comment_candidate_table_limit.py
-@@ -0,0 +1,26 @@
-+"""PR コメントの候補表: 上限を超えた分は件数だけを示すこと."""
-+
-+from __future__ import annotations
-+
-+from security_checker.github.comment import MAX_SUMMARY_FINDINGS, _candidate_table
-+from security_checker.models.candidate import Candidate
-+from tests.factories import make_candidate, make_report
-+
-+
-+def _many(count: int) -> list[Candidate]:
-+    return [make_candidate(f"c{index}", line=index + 1) for index in range(count)]
-+
-+
-+def test_rows_past_the_limit_are_counted_not_listed() -> None:
-+    lines = _candidate_table(make_report(_many(MAX_SUMMARY_FINDINGS + 2)))
-+
-+    assert "\n_ほか 2 件_" in lines
-+    assert sum("`semgrep`" in line for line in lines) == MAX_SUMMARY_FINDINGS
-+
-+
-+def test_exactly_the_limit_has_no_note() -> None:
-+    """境界. ちょうど上限の件数なら注記は出ない."""
-+    lines = _candidate_table(make_report(_many(MAX_SUMMARY_FINDINGS)))
-+
-+    assert not any("ほか" in line for line in lines)
-+    assert sum("`semgrep`" in line for line in lines) == MAX_SUMMARY_FINDINGS
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-241-security-checker-512.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-241-security-checker-512.md
-
-# Fix 241: security-checker: no test covers the cost in the footer of the pull request comment
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(github): comment.py の _footer で未テストの分岐をテストする（1 行）
-- Bug report: number 512 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/512))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/241-security-checker-512.patch](fixes/241-security-checker-512.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/241-security-checker-512.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-241-security-checker-512.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-241-security-checker-512.html
-
-## The bug
-
-_footer in src/security_checker/github/comment.py adds the estimated cost when the cost is known. No test ran that line.
-
-## The fix
-
-Tests only. A new file tests/unit/test_comment_footer_cost.py expects the amount with four decimals for a known cost and no dollar sign for an unknown cost and checks the report link.
-
-## Files changed
-
-- tests/unit/test_comment_footer_cost.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 241-security-checker-512.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 512.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker github comment _footer estimated_usd cost_known full report link untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_comment_footer_cost.py b/tests/unit/test_comment_footer_cost.py
-new file mode 100644
-index 0000000..6b16e19
---- /dev/null
-+++ b/tests/unit/test_comment_footer_cost.py
-@@ -0,0 +1,29 @@
-+"""PR コメントのフッタ: コストが分かるときだけ金額を載せること."""
-+
-+from __future__ import annotations
-+
-+from security_checker.github.comment import _footer
-+from security_checker.models.verdict import Usage
-+from tests.factories import make_candidate, make_report
-+
-+
-+def test_known_cost_is_shown_with_four_decimals() -> None:
-+    usage = Usage(estimated_usd=0.01234, cost_known=True)
-+    report = make_report([make_candidate()], usage=usage)
-+
-+    assert " · $0.0123" in _footer(report, None)
-+
-+
-+def test_unknown_cost_is_not_shown() -> None:
-+    """対になるケース. 測れなかったコストを 0 ドルのように見せない."""
-+    usage = Usage(estimated_usd=None, cost_known=False)
-+    report = make_report([make_candidate()], usage=usage)
-+
-+    assert "$" not in _footer(report, None)
-+
-+
-+def test_report_link_is_added_when_given() -> None:
-+    footer = _footer(make_report([make_candidate()]), "https://example.com/run/1")
-+
-+    assert footer.startswith("<sub>security-checker v2.0.0 · ")
-+    assert footer.endswith("[full report](https://example.com/run/1)</sub>")
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-242-security-checker-509.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-242-security-checker-509.md
-
-# Fix 242: security-checker: no test covers the counts line of the pull request comment when nothing was judged
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(github): comment.py の _counts_line で未テストの分岐をテストする（3 行）
-- Bug report: number 509 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/509))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/242-security-checker-509.patch](fixes/242-security-checker-509.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/242-security-checker-509.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-242-security-checker-509.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-242-security-checker-509.html
-
-## The bug
-
-_counts_line in src/security_checker/github/comment.py has a short form for a report with reviewers and no findings. No test ran that line.
-
-## The fix
-
-Tests only. A new file tests/unit/test_comment_counts_line_no_findings.py checks a report with one reviewer and no findings and a report with scanners only.
-
-## Files changed
-
-- tests/unit/test_comment_counts_line_no_findings.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 242-security-checker-509.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 509.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report names two more lines of the same function (the diff range lines). The new tests do not cover those two lines. The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker github comment _counts_line no findings reviewers candidates only untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_comment_counts_line_no_findings.py b/tests/unit/test_comment_counts_line_no_findings.py
-new file mode 100644
-index 0000000..9901b4a
---- /dev/null
-+++ b/tests/unit/test_comment_counts_line_no_findings.py
-@@ -0,0 +1,23 @@
-+"""PR コメントの件数の行: 判定が 1 件も無いときの表記."""
-+
-+from __future__ import annotations
-+
-+from security_checker.github.comment import _counts_line
-+from security_checker.models.report import ReviewerRun
-+from tests.factories import make_candidate, make_report
-+
-+
-+def test_reviewers_ran_but_nothing_was_judged() -> None:
-+    report = make_report(
-+        [make_candidate("c1"), make_candidate("c2", line=2)],
-+        reviewers=[ReviewerRun(name="r1")],
-+    )
-+
-+    assert _counts_line(report) == ["候補 2 件"]
-+
-+
-+def test_scanners_only_says_that_no_llm_judged() -> None:
-+    """対になるケース. Reviewer がいなければ、LLM の判定が無いことを明示する."""
-+    report = make_report([make_candidate("c1")])
-+
-+    assert _counts_line(report) == ["候補 1 件 (スキャナのみ・LLM による判定なし)"]
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-243-security-checker-530.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-243-security-checker-530.md
-
-# Fix 243: security-checker: no test covers a quota record that cannot be written
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(observability): quota.py の consume で未テストの分岐をテストする（2 行）
-- Bug report: number 530 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/530))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/243-security-checker-530.patch](fixes/243-security-checker-530.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/243-security-checker-530.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-243-security-checker-530.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-243-security-checker-530.html
-
-## The bug
-
-QuotaStore.consume in src/security_checker/observability/quota.py keeps going and records a warning when the quota file cannot be written. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_quota_consume_write_error.py puts the quota file under a path whose parent is a plain file and expects the count back plus one recorded error. A paired test checks a normal write.
-
-## Files changed
-
-- tests/unit/test_quota_consume_write_error.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 243-security-checker-530.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 530.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker quota QuotaStore consume OSError write failure errors untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_quota_consume_write_error.py b/tests/unit/test_quota_consume_write_error.py
-new file mode 100644
-index 0000000..da2d021
---- /dev/null
-+++ b/tests/unit/test_quota_consume_write_error.py
-@@ -0,0 +1,27 @@
-+"""クォータの記録に書けなくても実行を止めず、警告を残すこと."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+
-+from security_checker.observability.quota import QuotaStore
-+
-+
-+def test_write_failure_is_recorded_and_the_count_is_still_returned(tmp_path: Path) -> None:
-+    blocker = tmp_path / "not-a-directory"
-+    blocker.write_text("", encoding="utf-8")
-+    # 親がファイルなので mkdir も書き込みも OSError になる
-+    store = QuotaStore(blocker / "quota.json")
-+
-+    assert store.consume("r1") == 1
-+    assert len(store.errors) == 1
-+    assert "に書けません" in store.errors[0]
-+
-+
-+def test_successful_write_leaves_no_error(tmp_path: Path) -> None:
-+    """対になるケース. 書ければ警告は無く、累計が増える."""
-+    store = QuotaStore(tmp_path / "cache" / "quota.json")
-+
-+    assert store.consume("r1") == 1
-+    assert store.consume("r1", 2) == 3
-+    assert store.errors == []
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-244-security-checker-470.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-244-security-checker-470.md
-
-# Fix 244: security-checker: no test covers severity aggregation with no vulnerable verdict or zero total weight
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(aggregate): weighted.py の _severity で未テストの分岐をテストする（2 行）
-- Bug report: number 470 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/470))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/244-security-checker-470.patch](fixes/244-security-checker-470.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/244-security-checker-470.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-244-security-checker-470.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-244-security-checker-470.html
-
-## The bug
-
-The severity aggregation returns NONE when no reviewer said vulnerable. No test ran that line. The bug report names the function _severity in aggregate/weighted.py and the logic now lives in aggregate_severity in src/security_checker/aggregate/base.py.
-
-## The fix
-
-Tests only. A new file tests/unit/test_aggregate_severity_edges.py checks the empty case in all three modes and the max mode and a weighted mean with a total weight of zero and a weighted mean of equal severities.
-
-## Files changed
-
-- tests/unit/test_aggregate_severity_edges.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 244-security-checker-470.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 470.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The tests follow the newest code where the logic moved to another file. The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker aggregate_severity weighted _severity Severity.NONE weighted_mean zero weight untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_aggregate_severity_edges.py b/tests/unit/test_aggregate_severity_edges.py
-new file mode 100644
-index 0000000..c87684c
---- /dev/null
-+++ b/tests/unit/test_aggregate_severity_edges.py
-@@ -0,0 +1,45 @@
-+"""aggregate_severity: 「脆弱」の判定が無いときと、重みの合計が 0 のときの扱い."""
-+
-+from __future__ import annotations
-+
-+from security_checker.aggregate.base import aggregate_severity
-+from security_checker.models.enums import Severity
-+from security_checker.models.verdict import ReviewVerdict
-+from tests.factories import make_verdict
-+
-+
-+def _one(_verdict: ReviewVerdict) -> float:
-+    return 1.0
-+
-+
-+def _zero(_verdict: ReviewVerdict) -> float:
-+    return 0.0
-+
-+
-+def _verdicts(*severities: Severity) -> list[ReviewVerdict]:
-+    return [
-+        make_verdict(f"r{index}", severity=severity) for index, severity in enumerate(severities)
-+    ]
-+
-+
-+def test_no_vulnerable_verdicts_is_severity_none() -> None:
-+    for mode in ("median", "max", "weighted_mean"):
-+        assert aggregate_severity([], mode, _one) is Severity.NONE
-+
-+
-+def test_max_takes_the_heaviest_severity() -> None:
-+    verdicts = _verdicts(Severity.LOW, Severity.HIGH)
-+
-+    assert aggregate_severity(verdicts, "max", _one) is Severity.HIGH
-+
-+
-+def test_weighted_mean_with_zero_total_weight_does_not_divide_by_zero() -> None:
-+    verdicts = _verdicts(Severity.HIGH, Severity.HIGH)
-+
-+    assert aggregate_severity(verdicts, "weighted_mean", _zero) is Severity.HIGH
-+
-+
-+def test_weighted_mean_of_equal_severities_is_that_severity() -> None:
-+    verdicts = _verdicts(Severity.LOW, Severity.LOW)
-+
-+    assert aggregate_severity(verdicts, "weighted_mean", _one) is Severity.LOW
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-245-security-checker-505.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-245-security-checker-505.md
-
-# Fix 245: security-checker: no test covers an event file that cannot be read in context_from_env
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(github): client.py の context_from_env で未テストの分岐をテストする（2 行）
-- Bug report: number 505 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/505))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/245-security-checker-505.patch](fixes/245-security-checker-505.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/245-security-checker-505.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-245-security-checker-505.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-245-security-checker-505.html
-
-## The bug
-
-context_from_env in src/security_checker/github/client.py ignores a GitHub event file that cannot be read as JSON. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_github_context_from_env_event_file.py writes a broken event file and expects the arguments to be used and expects a ConfigError when no number is given. A paired test reads a valid event file.
-
-## Files changed
-
-- tests/unit/test_github_context_from_env_event_file.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 245-security-checker-505.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 505.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker github client context_from_env GITHUB_EVENT_PATH broken JSON event pull_request untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_github_context_from_env_event_file.py b/tests/unit/test_github_context_from_env_event_file.py
-new file mode 100644
-index 0000000..25ea838
---- /dev/null
-+++ b/tests/unit/test_github_context_from_env_event_file.py
-@@ -0,0 +1,42 @@
-+"""context_from_env: 読めないイベントペイロードは無視し、引数と環境変数で PR を特定すること."""
-+
-+from __future__ import annotations
-+
-+import json
-+from pathlib import Path
-+
-+import pytest
-+
-+from security_checker.errors import ConfigError
-+from security_checker.github.client import context_from_env
-+
-+
-+def test_broken_event_file_falls_back_to_the_arguments(tmp_path: Path) -> None:
-+    event = tmp_path / "event.json"
-+    event.write_text("{not json", encoding="utf-8")
-+    environ = {"GITHUB_EVENT_PATH": str(event), "GITHUB_REPOSITORY": "owner/repo"}
-+
-+    context = context_from_env(environ, number=7, head_sha="abc123")
-+
-+    assert (context.repository, context.number, context.head_sha) == ("owner/repo", 7, "abc123")
-+
-+
-+def test_broken_event_file_without_a_number_is_a_config_error(tmp_path: Path) -> None:
-+    event = tmp_path / "event.json"
-+    event.write_text("{not json", encoding="utf-8")
-+    environ = {"GITHUB_EVENT_PATH": str(event), "GITHUB_REPOSITORY": "owner/repo"}
-+
-+    with pytest.raises(ConfigError, match="コメント先の PR を特定できません"):
-+        context_from_env(environ)
-+
-+
-+def test_readable_event_file_supplies_the_number_and_the_head(tmp_path: Path) -> None:
-+    """対になるケース. 読めるペイロードからは番号と head の sha を取る."""
-+    event = tmp_path / "event.json"
-+    payload = {"pull_request": {"number": 12, "head": {"sha": "def456"}}}
-+    event.write_text(json.dumps(payload), encoding="utf-8")
-+    environ = {"GITHUB_EVENT_PATH": str(event), "GITHUB_REPOSITORY": "owner/repo"}
-+
-+    context = context_from_env(environ)
-+
-+    assert (context.repository, context.number, context.head_sha) == ("owner/repo", 12, "def456")
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-246-security-checker-516.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-246-security-checker-516.md
-
-# Fix 246: security-checker: no test covers a missing or failing git in the diff helper
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(github): pr.py の _git で未テストの分岐をテストする（4 行）
-- Bug report: number 516 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/516))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/246-security-checker-516.patch](fixes/246-security-checker-516.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/246-security-checker-516.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-246-security-checker-516.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-246-security-checker-516.html
-
-## The bug
-
-_git in src/security_checker/github/pr.py raises DiffError when git is missing or does not finish in time. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_pr_git_failures.py replaces the process call and checks a missing git and a timeout and a failed command with its last error line and a successful call.
-
-## Files changed
-
-- tests/unit/test_pr_git_failures.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 246-security-checker-516.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 516.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker github pr _git FileNotFoundError TimeoutExpired DiffError stderr untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_pr_git_failures.py b/tests/unit/test_pr_git_failures.py
-new file mode 100644
-index 0000000..4d3d620
---- /dev/null
-+++ b/tests/unit/test_pr_git_failures.py
-@@ -0,0 +1,59 @@
-+"""pr._git: git が無い・終わらない・失敗したときは DiffError になること."""
-+
-+from __future__ import annotations
-+
-+import subprocess
-+from pathlib import Path
-+from typing import Any
-+
-+import pytest
-+
-+from security_checker.github import pr
-+from security_checker.github.pr import DiffError, _git
-+
-+
-+def _raise(exc: BaseException) -> Any:
-+    def run(*_args: Any, **_kwargs: Any) -> Any:
-+        raise exc
-+
-+    return run
-+
-+
-+def test_missing_git_is_a_diff_error(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
-+    monkeypatch.setattr(pr.subprocess, "run", _raise(FileNotFoundError("git")))
-+
-+    with pytest.raises(DiffError, match="git が見つかりません"):
-+        _git(tmp_path, "diff")
-+
-+
-+def test_git_that_does_not_finish_is_a_diff_error(
-+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
-+) -> None:
-+    timeout = subprocess.TimeoutExpired(cmd="git", timeout=pr.GIT_TIMEOUT_S)
-+    monkeypatch.setattr(pr.subprocess, "run", _raise(timeout))
-+
-+    with pytest.raises(DiffError, match="git diff が .* 秒以内に終わりませんでした"):
-+        _git(tmp_path, "diff")
-+
-+
-+def test_failed_git_reports_the_last_line_of_stderr(
-+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
-+) -> None:
-+    def run(argv: list[str], **_kwargs: Any) -> subprocess.CompletedProcess[str]:
-+        return subprocess.CompletedProcess(argv, 128, "", "hint: x\nfatal: bad revision\n")
-+
-+    monkeypatch.setattr(pr.subprocess, "run", run)
-+
-+    with pytest.raises(DiffError, match="git diff main が失敗しました: fatal: bad revision"):
-+        _git(tmp_path, "diff", "main")
-+
-+
-+def test_successful_git_returns_stdout(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
-+    """対になるケース. 成功すれば標準出力をそのまま返す."""
-+
-+    def run(argv: list[str], **_kwargs: Any) -> subprocess.CompletedProcess[str]:
-+        return subprocess.CompletedProcess(argv, 0, "ok\n", "")
-+
-+    monkeypatch.setattr(pr.subprocess, "run", run)
-+
-+    assert _git(tmp_path, "status") == "ok\n"
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-247-security-checker-531.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-247-security-checker-531.md
-
-# Fix 247: security-checker: no test covers the advice texts of the provider check
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(providers): check.py の _suggest で未テストの分岐をテストする（8 行）
-- Bug report: number 531 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/531))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/247-security-checker-531.patch](fixes/247-security-checker-531.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/247-security-checker-531.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-247-security-checker-531.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-247-security-checker-531.html
-
-## The bug
-
-_suggest in src/security_checker/providers/check.py gives a different next step for an authentication error and a rate limit and a timeout and a refused request. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_check_suggest.py checks the advice for five kinds of failure and for a missing key variable and for a process reviewer.
-
-## Files changed
-
-- tests/unit/test_check_suggest.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 247-security-checker-531.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 531.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The tests pass a small stand-in object for the reviewer settings that holds only the four fields the function reads. The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker providers check _suggest ProviderAuthError ProviderRateLimitError ProviderTimeoutError ProviderBadRequestError advice untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_check_suggest.py b/tests/unit/test_check_suggest.py
-new file mode 100644
-index 0000000..7a67181
---- /dev/null
-+++ b/tests/unit/test_check_suggest.py
-@@ -0,0 +1,55 @@
-+"""providers.check._suggest: 失敗の種類ごとに、次に取れる行動を案内すること."""
-+
-+from __future__ import annotations
-+
-+from types import SimpleNamespace
-+from typing import Any
-+
-+import pytest
-+
-+from security_checker.providers.check import _suggest
-+from security_checker.providers.errors import (
-+    ProviderAuthError,
-+    ProviderBadRequestError,
-+    ProviderError,
-+    ProviderRateLimitError,
-+    ProviderTimeoutError,
-+)
-+
-+
-+def _reviewer(**overrides: Any) -> Any:
-+    """_suggest が読む項目だけを持つ、設定の代役."""
-+    fields = {
-+        "api_key_env": "EXAMPLE_API_KEY",
-+        "timeout_s": 45.0,
-+        "transport": "http",
-+        "base_url": "https://api.example.com/v1",
-+    }
-+    fields.update(overrides)
-+    return SimpleNamespace(**fields)
-+
-+
-+@pytest.mark.parametrize(
-+    ("exc", "expected"),
-+    [
-+        (ProviderAuthError("x"), "EXAMPLE_API_KEY の値"),
-+        (ProviderRateLimitError("x"), "rate_limit.rpm を下げる"),
-+        (ProviderTimeoutError("x"), "timeout_s (現在 45.0) を延ばしてください"),
-+        (ProviderBadRequestError("x"), "structured_output: prompt_only"),
-+        (ProviderError("x"), "base_url (https://api.example.com/v1) に到達できるか"),
-+    ],
-+)
-+def test_each_failure_gets_its_own_advice(exc: Exception, expected: str) -> None:
-+    assert expected in _suggest(exc, _reviewer())
-+
-+
-+def test_auth_error_without_a_key_variable_names_a_generic_one() -> None:
-+    advice = _suggest(ProviderAuthError("x"), _reviewer(api_key_env=None))
-+
-+    assert "API キーの環境変数 の値" in advice
-+
-+
-+def test_other_failure_of_a_process_reviewer_points_at_the_command() -> None:
-+    advice = _suggest(ProviderError("x"), _reviewer(transport="process"))
-+
-+    assert "command が非対話で JSON を標準出力に返すか" in advice
 `````
 
 [Back to the shelf](README.md)
