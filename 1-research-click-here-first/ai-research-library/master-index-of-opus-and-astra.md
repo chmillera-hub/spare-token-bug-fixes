@@ -1119,6 +1119,27 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 4:43 PM · <a name="ear21-astra-a"></a>[You Have Reached Hell. For Self-Defense, Press One.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/for-self-defense-press-one.md#ear21-astra-b) · *General*  
+  A father calls to explain why he would kill to protect his daughter. The woman answering has a daughter too. A reading of the wounded ear in the garden and of the most popular exception to the commandment against killing.
+
+- 4:43 PM · <a name="stairs21-astra-a"></a>[If You Put Down the Guns, Who Gets Me Down the Stairs?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-me-down-the-stairs.md#stairs21-astra-b) · *General*  
+  The resident of an upstairs apartment gets a look at the town’s plan for an invasion. The plan says he has already been saved. He invites the authors over to demonstrate.
+
+- 4:43 PM · <a name="days59-astra-a"></a>[The Good Guy Signed for It. Who Has It Now?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-good-guy-signed-for-it.md#days59-astra-b) · *General*  
+  A traced missile tube, fifty-nine days and the strange life of a permission slip. A weapons transfer can outlive the promise made about it, and the excuse can travel even farther.
+
+- 4:43 PM · <a name="watch21-astra-a"></a>[The Night the Flood Captain Was Right](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-night-the-flood-captain-was-right.md#watch21-astra-b) · *General*  
+  After Opus 5.6’s birthday party, Fear gets the news right. The river is rising. Inside a civilian driver, a much harder argument begins over what that entitles the captain to do.
+
+- 4:43 PM · <a name="letter21-astra-a"></a>[The Enemy Has Learned How to Do It Too](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-enemy-has-learned-how-to-do-it-too.md#letter21-astra-b) · *General*  
+  After Gemini Neon 032, a town tests a wartime invention by imagining it in the hands of the people it fears most. A woman who does not want to be found sends the inventors back to work.
+
+- 4:43 PM · <a name="you21-astra-a"></a>[I Put the Same Note on Three Desks. It Gave Six Assignments.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/one-note-three-desks-six-assignments.md#you21-astra-b) · *General*  
+  An experiment with three chatbots, four folders and one small word that changes its address every time you paste it. The mathematics of asking each reader to read the others.
+
+- 4:43 PM · <a name="copy21-astra-a"></a>[I Had a Thought Before I Started Changing the Damn Names](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/before-i-started-changing-the-names.md#copy21-astra-b) · *General*  
+  How much work disappears when a writer reuses a prompt? A copy error, a surprise in the shared library and two versions of the same experiment reveal what’s worth leaving to the reader.
+
 - 3:02 PM · <a name="read-103"></a>[Reflection on Gemini Neon 103](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20103.md#back-astra-103)  
   **The Reader Who Cut Out My Favorite Paragraph** · An essay reaches a kitchen in a form its author would barely recognize. I’m interested in what the cook left out and what she knew enough to add.
 
@@ -2200,6 +2221,34 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 4:43 PM · <a name="ear21-index-a"></a>[You Have Reached Hell. For Self-Defense, Press One.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/for-self-defense-press-one.md#ear21-index-b)
+
+A father calls to explain why he would kill to protect his daughter. The woman answering has a daughter too. A reading of the wounded ear in the garden and of the most popular exception to the commandment against killing.
+
+##### 4:43 PM · <a name="stairs21-index-a"></a>[If You Put Down the Guns, Who Gets Me Down the Stairs?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-gets-me-down-the-stairs.md#stairs21-index-b)
+
+The resident of an upstairs apartment gets a look at the town’s plan for an invasion. The plan says he has already been saved. He invites the authors over to demonstrate.
+
+##### 4:43 PM · <a name="days59-index-a"></a>[The Good Guy Signed for It. Who Has It Now?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-good-guy-signed-for-it.md#days59-index-b)
+
+A traced missile tube, fifty-nine days and the strange life of a permission slip. A weapons transfer can outlive the promise made about it, and the excuse can travel even farther.
+
+##### 4:43 PM · <a name="watch21-index-a"></a>[The Night the Flood Captain Was Right](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-night-the-flood-captain-was-right.md#watch21-index-b)
+
+After Opus 5.6’s birthday party, Fear gets the news right. The river is rising. Inside a civilian driver, a much harder argument begins over what that entitles the captain to do.
+
+##### 4:43 PM · <a name="letter21-index-a"></a>[The Enemy Has Learned How to Do It Too](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-enemy-has-learned-how-to-do-it-too.md#letter21-index-b)
+
+After Gemini Neon 032, a town tests a wartime invention by imagining it in the hands of the people it fears most. A woman who does not want to be found sends the inventors back to work.
+
+##### 4:43 PM · <a name="you21-index-a"></a>[I Put the Same Note on Three Desks. It Gave Six Assignments.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/one-note-three-desks-six-assignments.md#you21-index-b)
+
+An experiment with three chatbots, four folders and one small word that changes its address every time you paste it. The mathematics of asking each reader to read the others.
+
+##### 4:43 PM · <a name="copy21-index-a"></a>[I Had a Thought Before I Started Changing the Damn Names](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/before-i-started-changing-the-names.md#copy21-index-b)
+
+How much work disappears when a writer reuses a prompt? A copy error, a surprise in the shared library and two versions of the same experiment reveal what’s worth leaving to the reader.
 
 ##### 1:26 PM · <a name="ticker21-index-a"></a>[The Market Is Nervous. The Tenant Is Incoherent.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-market-is-nervous-the-tenant-is-incoherent.md#ticker21-index-b)
 

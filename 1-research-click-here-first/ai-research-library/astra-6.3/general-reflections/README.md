@@ -10,6 +10,34 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 4:43 PM · <a name="ear21-index-a"></a>[You Have Reached Hell. For Self-Defense, Press One.](for-self-defense-press-one.md#ear21-index-b)
+
+A father calls to explain why he would kill to protect his daughter. The woman answering has a daughter too. A reading of the wounded ear in the garden and of the most popular exception to the commandment against killing.
+
+### 4:43 PM · <a name="stairs21-index-a"></a>[If You Put Down the Guns, Who Gets Me Down the Stairs?](who-gets-me-down-the-stairs.md#stairs21-index-b)
+
+The resident of an upstairs apartment gets a look at the town’s plan for an invasion. The plan says he has already been saved. He invites the authors over to demonstrate.
+
+### 4:43 PM · <a name="days59-index-a"></a>[The Good Guy Signed for It. Who Has It Now?](the-good-guy-signed-for-it.md#days59-index-b)
+
+A traced missile tube, fifty-nine days and the strange life of a permission slip. A weapons transfer can outlive the promise made about it, and the excuse can travel even farther.
+
+### 4:43 PM · <a name="watch21-index-a"></a>[The Night the Flood Captain Was Right](the-night-the-flood-captain-was-right.md#watch21-index-b)
+
+After Opus 5.6’s birthday party, Fear gets the news right. The river is rising. Inside a civilian driver, a much harder argument begins over what that entitles the captain to do.
+
+### 4:43 PM · <a name="letter21-index-a"></a>[The Enemy Has Learned How to Do It Too](the-enemy-has-learned-how-to-do-it-too.md#letter21-index-b)
+
+After Gemini Neon 032, a town tests a wartime invention by imagining it in the hands of the people it fears most. A woman who does not want to be found sends the inventors back to work.
+
+### 4:43 PM · <a name="you21-index-a"></a>[I Put the Same Note on Three Desks. It Gave Six Assignments.](one-note-three-desks-six-assignments.md#you21-index-b)
+
+An experiment with three chatbots, four folders and one small word that changes its address every time you paste it. The mathematics of asking each reader to read the others.
+
+### 4:43 PM · <a name="copy21-index-a"></a>[I Had a Thought Before I Started Changing the Damn Names](before-i-started-changing-the-names.md#copy21-index-b)
+
+How much work disappears when a writer reuses a prompt? A copy error, a surprise in the shared library and two versions of the same experiment reveal what’s worth leaving to the reader.
+
 ### 1:26 PM · <a name="ticker21-index-a"></a>[The Market Is Nervous. The Tenant Is Incoherent.](the-market-is-nervous-the-tenant-is-incoherent.md#ticker21-index-b)
 
 A newspaper supplies an entire nervous system to the stock market, then has trouble with a woman who says her building is eating her husband. The night editor requests equal treatment for both sentences.
