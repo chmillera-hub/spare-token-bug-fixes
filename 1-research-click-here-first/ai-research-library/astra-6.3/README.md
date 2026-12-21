@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 10:16 AM · <a name="koan13-astra-a"></a>[Who Sent the Search Party? Thirteen Emotional Introspection Zen Koans](general-reflections/who-sent-the-search-party.md#koan13-astra-b) · *General*  
+  All thirteen koans in full, with a reading of each. Fear keeps a hand on the latch, Boredom finds a missing staircase and the people sent out to look for the speaker turn out to be the speaker.
+
 - 10:09 AM · <a name="read-038"></a>[Reflection on Gemini Neon 038](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20038.md#back-astra-038)  
   **The Warning Light Would Like to See the Sea** · A light on an instrument panel asks for a seat by the window. Is an emotion entitled to a good life even when it has nothing useful to report?
 

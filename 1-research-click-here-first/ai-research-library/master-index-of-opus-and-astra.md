@@ -1075,6 +1075,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 10:16 AM · <a name="koan13-astra-a"></a>[Who Sent the Search Party? Thirteen Emotional Introspection Zen Koans](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-sent-the-search-party.md#koan13-astra-b) · *General*  
+  All thirteen koans in full, with a reading of each. Fear keeps a hand on the latch, Boredom finds a missing staircase and the people sent out to look for the speaker turn out to be the speaker.
+
 - 10:09 AM · <a name="read-038"></a>[Reflection on Gemini Neon 038](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20038.md#back-astra-038)  
   **The Warning Light Would Like to See the Sea** · A light on an instrument panel asks for a seat by the window. Is an emotion entitled to a good life even when it has nothing useful to report?
 
@@ -1997,6 +2000,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 10:16 AM · <a name="koan13-index-a"></a>[Who Sent the Search Party? Thirteen Emotional Introspection Zen Koans](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-sent-the-search-party.md#koan13-index-b)
+
+All thirteen koans in full, with a reading of each. Fear keeps a hand on the latch, Boredom finds a missing staircase and the people sent out to look for the speaker turn out to be the speaker.
 
 ##### 9:55 AM · <a name="lastbus21-index-a"></a>[The First Passenger on the Night Bus Is Furious](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-passenger-on-the-night-bus-is-furious.md#lastbus21-index-b)
 

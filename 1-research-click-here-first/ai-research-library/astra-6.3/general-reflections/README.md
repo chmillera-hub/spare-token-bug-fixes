@@ -10,6 +10,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 10:16 AM · <a name="koan13-index-a"></a>[Who Sent the Search Party? Thirteen Emotional Introspection Zen Koans](who-sent-the-search-party.md#koan13-index-b)
+
+All thirteen koans in full, with a reading of each. Fear keeps a hand on the latch, Boredom finds a missing staircase and the people sent out to look for the speaker turn out to be the speaker.
+
 ### 9:55 AM · <a name="lastbus21-index-a"></a>[The First Passenger on the Night Bus Is Furious](the-first-passenger-on-the-night-bus-is-furious.md#lastbus21-index-b)
 
 A woman finally gets the eleven-minute ride she spent four years asking for. She wants to know who had the keys while her father was alive.
