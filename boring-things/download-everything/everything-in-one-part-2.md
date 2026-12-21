@@ -1,11 +1,29 @@
 # Everything in one file part 2 of 4
 
-This part joins 301 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 319 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- boring-things/bug-fixes/fix-154-security-checker-543.md
+- boring-things/bug-fixes/fix-155-security-checker-550.md
+- boring-things/bug-fixes/fix-156-security-checker-545.md
+- boring-things/bug-fixes/fix-157-security-checker-546.md
+- boring-things/bug-fixes/fix-158-security-checker-538.md
+- boring-things/bug-fixes/fix-159-security-checker-544.md
+- boring-things/bug-fixes/fix-16-audiobard-130.md
+- boring-things/bug-fixes/fix-160-security-checker-539.md
+- boring-things/bug-fixes/fix-161-security-checker-551.md
+- boring-things/bug-fixes/fix-162-security-checker-552.md
+- boring-things/bug-fixes/fix-163-security-checker-594.md
+- boring-things/bug-fixes/fix-164-security-checker-595.md
+- boring-things/bug-fixes/fix-165-security-checker-596.md
+- boring-things/bug-fixes/fix-166-security-checker-577.md
+- boring-things/bug-fixes/fix-167-security-checker-581.md
+- boring-things/bug-fixes/fix-168-security-checker-562.md
+- boring-things/bug-fixes/fix-169-security-checker-561.md
+- boring-things/bug-fixes/fix-17-spatialmath-287.md
 - boring-things/bug-fixes/fix-170-security-checker-590.md
 - boring-things/bug-fixes/fix-171-security-checker-589.md
 - boring-things/bug-fixes/fix-172-security-checker-378.md
@@ -307,6 +325,1919 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-154-security-checker-543.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-154-security-checker-543.md
+
+# Fix 154: security-checker: no test covers a type list of only null in the Gemini conversion
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(providers): gemini_generate.py の _convert_type で未テストの分岐をテストする（1 行）
+- Bug report: number 543 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/543))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/154-security-checker-543.patch](fixes/154-security-checker-543.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/154-security-checker-543.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-154-security-checker-543.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-154-security-checker-543.html
+
+## The bug
+
+_convert_type in src/security_checker/providers/http/dialects/gemini_generate.py turns a type list that holds only null into a nullable string. No test ran that line.
+
+## The fix
+
+Tests only. A new file tests/unit/test_gemini_convert_type_null_only.py expects a nullable STRING for [null] and for an empty list and checks that a concrete type in the list is kept.
+
+## Files changed
+
+- tests/unit/test_gemini_convert_type_null_only.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 154-security-checker-543.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 543.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker gemini_generate _convert_type type list null only nullable STRING untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_gemini_convert_type_null_only.py b/tests/unit/test_gemini_convert_type_null_only.py
+new file mode 100644
+index 0000000..5ffab13
+--- /dev/null
++++ b/tests/unit/test_gemini_convert_type_null_only.py
+@@ -0,0 +1,19 @@
++"""gemini_generate._convert_type: 型の配列が null だけのときは nullable な STRING になること."""
++
++from __future__ import annotations
++
++from security_checker.providers.http.dialects.gemini_generate import _convert_type
++
++
++def test_type_list_of_null_only_becomes_a_nullable_string() -> None:
++    assert _convert_type(["null"]) == {"type": "STRING", "nullable": True}
++
++
++def test_empty_type_list_becomes_a_nullable_string() -> None:
++    assert _convert_type([]) == {"type": "STRING", "nullable": True}
++
++
++def test_type_list_with_a_concrete_type_keeps_that_type() -> None:
++    """対になるケース. 具体的な型があればそれを大文字にして使う."""
++    assert _convert_type(["integer", "null"]) == {"type": "INTEGER", "nullable": True}
++    assert _convert_type(["integer"]) == {"type": "INTEGER", "nullable": False}
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-155-security-checker-550.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-155-security-checker-550.md
+
+# Fix 155: security-checker: no test covers a preset whose model pattern does not match
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(providers): loader.py の matches で未テストの分岐をテストする（1 行）
+- Bug report: number 550 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/550))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/155-security-checker-550.patch](fixes/155-security-checker-550.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/155-security-checker-550.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-155-security-checker-550.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-155-security-checker-550.html
+
+## The bug
+
+PresetMatch.matches in src/security_checker/providers/presets/loader.py returns False when the model pattern does not match. No test ran that line so a preset could apply to the wrong model unnoticed.
+
+## The fix
+
+Tests only. A new file tests/unit/test_preset_match_mismatch.py checks a model mismatch and a host match with a model mismatch and a host mismatch and a full match and a match with no condition.
+
+## Files changed
+
+- tests/unit/test_preset_match_mismatch.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 155-security-checker-550.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 550.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker presets loader PresetMatch matches host model regex mismatch False untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_preset_match_mismatch.py b/tests/unit/test_preset_match_mismatch.py
+new file mode 100644
+index 0000000..5798d57
+--- /dev/null
++++ b/tests/unit/test_preset_match_mismatch.py
+@@ -0,0 +1,32 @@
++"""PresetMatch.matches: host や model が合わないプリセットは適用されないこと."""
++
++from __future__ import annotations
++
++from security_checker.providers.presets.loader import PresetMatch
++
++BASE_URL = "https://api.example.com/v1"
++
++
++def test_model_pattern_that_does_not_match_is_rejected() -> None:
++    assert PresetMatch(model="^gpt-").matches(BASE_URL, "claude-x") is False
++
++
++def test_matching_host_with_a_model_that_does_not_match_is_rejected() -> None:
++    match = PresetMatch(host="api.example.com", model="^gpt-")
++
++    assert match.matches(BASE_URL, "claude-x") is False
++
++
++def test_different_host_is_rejected() -> None:
++    assert PresetMatch(host="other.example.com").matches(BASE_URL, "gpt-x") is False
++
++
++def test_matching_host_and_model_is_accepted() -> None:
++    """対になるケース. 両方合えば適用される."""
++    match = PresetMatch(host="api.example.com", model="^gpt-")
++
++    assert match.matches(BASE_URL, "gpt-x") is True
++
++
++def test_match_without_any_condition_never_applies() -> None:
++    assert PresetMatch().matches(BASE_URL, "gpt-x") is False
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-156-security-checker-545.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-156-security-checker-545.md
+
+# Fix 156: security-checker: no test covers a missing or non-text message content in the Ollama reply parser
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(providers): ollama_chat.py の parse_response で未テストの分岐をテストする（2 行）
+- Bug report: number 545 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/545))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/156-security-checker-545.patch](fixes/156-security-checker-545.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/156-security-checker-545.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-156-security-checker-545.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-156-security-checker-545.html
+
+## The bug
+
+parse_response in src/security_checker/providers/http/dialects/ollama_chat.py reads a missing content as empty text and raises an error for content that is not text. No test ran those two lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_ollama_chat_parse_response_content.py expects empty text for a null content and for a missing content and expects ProviderResponseError for a list and a dictionary and a number.
+
+## Files changed
+
+- tests/unit/test_ollama_chat_parse_response_content.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 156-security-checker-545.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 545.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker ollama_chat parse_response message.content None not a string ProviderResponseError untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_ollama_chat_parse_response_content.py b/tests/unit/test_ollama_chat_parse_response_content.py
+new file mode 100644
+index 0000000..aba235c
+--- /dev/null
++++ b/tests/unit/test_ollama_chat_parse_response_content.py
+@@ -0,0 +1,26 @@
++"""ollama_chat.parse_response: message.content が無い・文字列でないときの振る舞い."""
++
++from __future__ import annotations
++
++import pytest
++
++from security_checker.providers.errors import ProviderResponseError
++from security_checker.providers.http.dialects.ollama_chat import OllamaChatDialect
++
++
++def test_null_content_is_read_as_empty_text() -> None:
++    response = OllamaChatDialect().parse_response({"message": {"content": None}})
++
++    assert response.text == ""
++
++
++def test_missing_content_is_read_as_empty_text() -> None:
++    response = OllamaChatDialect().parse_response({"message": {"role": "assistant"}})
++
++    assert response.text == ""
++
++
++@pytest.mark.parametrize("content", [["a", "b"], {"text": "a"}, 3])
++def test_content_that_is_not_a_string_is_a_response_error(content: object) -> None:
++    with pytest.raises(ProviderResponseError, match=r"message\.content"):
++        OllamaChatDialect().parse_response({"message": {"content": content}})
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-157-security-checker-546.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-157-security-checker-546.md
+
+# Fix 157: security-checker: no test covers the health check payload of the Ollama dialect
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(providers): ollama_chat.py の health_payload で未テストの分岐をテストする（1 行）
+- Bug report: number 546 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/546))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/157-security-checker-546.patch](fixes/157-security-checker-546.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/157-security-checker-546.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-157-security-checker-546.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-157-security-checker-546.html
+
+## The bug
+
+health_payload in src/security_checker/providers/http/dialects/ollama_chat.py builds the small request used to check that an endpoint answers. No test ran that function.
+
+## The fix
+
+Tests only. A new file tests/unit/test_ollama_chat_health_payload.py expects the exact payload (a ping message with num_predict 1 and the default num_ctx) and expects a configured num_ctx to be used.
+
+## Files changed
+
+- tests/unit/test_ollama_chat_health_payload.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 157-security-checker-546.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 546.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker ollama_chat health_payload ping num_ctx num_predict untested
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_ollama_chat_health_payload.py b/tests/unit/test_ollama_chat_health_payload.py
+new file mode 100644
+index 0000000..3d5e058
+--- /dev/null
++++ b/tests/unit/test_ollama_chat_health_payload.py
+@@ -0,0 +1,27 @@
++"""ollama_chat.health_payload: 疎通確認でも num_ctx を明示し、出力は 1 トークンに抑えること."""
++
++from __future__ import annotations
++
++from security_checker.providers.base import Capabilities
++from security_checker.providers.http.dialects.base import DialectOptions
++from security_checker.providers.http.dialects.ollama_chat import (
++    DEFAULT_NUM_CTX,
++    OllamaChatDialect,
++)
++
++
++def test_health_payload_is_a_one_token_ping() -> None:
++    payload = OllamaChatDialect().health_payload("m", Capabilities())
++
++    assert payload == {
++        "model": "m",
++        "messages": [{"role": "user", "content": "ping"}],
++        "stream": False,
++        "options": {"num_ctx": DEFAULT_NUM_CTX, "num_predict": 1},
++    }
++
++
++def test_health_payload_uses_the_configured_num_ctx() -> None:
++    dialect = OllamaChatDialect(DialectOptions(num_ctx=2048))
++
++    assert dialect.health_payload("m", Capabilities())["options"]["num_ctx"] == 2048
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-158-security-checker-538.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-158-security-checker-538.md
+
+# Fix 158: security-checker: no test covers a first candidate that is not an object in the Gemini reply parser
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(providers): gemini_generate.py の parse_response で未テストの分岐をテストする（1 行）
+- Bug report: number 538 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/538))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/158-security-checker-538.patch](fixes/158-security-checker-538.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/158-security-checker-538.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-158-security-checker-538.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-158-security-checker-538.html
+
+## The bug
+
+parse_response in src/security_checker/providers/http/dialects/gemini_generate.py raises an error when candidates[0] is not an object. No test ran that line.
+
+## The fix
+
+Tests only. A new file tests/unit/test_gemini_parse_response_first_candidate.py expects ProviderResponseError for a string and a number and null and a list as the first candidate. A paired test expects an empty object to give empty text without an error.
+
+## Files changed
+
+- tests/unit/test_gemini_parse_response_first_candidate.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 158-security-checker-538.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 538.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker gemini_generate parse_response candidates[0] not an object ProviderResponseError untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_gemini_parse_response_first_candidate.py b/tests/unit/test_gemini_parse_response_first_candidate.py
+new file mode 100644
+index 0000000..c118c91
+--- /dev/null
++++ b/tests/unit/test_gemini_parse_response_first_candidate.py
+@@ -0,0 +1,22 @@
++"""gemini_generate.parse_response: candidates[0] がオブジェクトでない応答はエラーになること."""
++
++from __future__ import annotations
++
++import pytest
++
++from security_checker.providers.errors import ProviderResponseError
++from security_checker.providers.http.dialects.gemini_generate import GeminiGenerateDialect
++
++
++@pytest.mark.parametrize("first", ["text", 3, None, ["a"]])
++def test_first_candidate_that_is_not_an_object_is_a_response_error(first: object) -> None:
++    with pytest.raises(ProviderResponseError, match=r"candidates\[0\]"):
++        GeminiGenerateDialect().parse_response({"candidates": [first]})
++
++
++def test_first_candidate_without_content_is_read_as_empty_text() -> None:
++    """対になるケース. オブジェクトであれば、本文が無くてもエラーにはしない."""
++    response = GeminiGenerateDialect().parse_response({"candidates": [{}]})
++
++    assert response.text == ""
++    assert response.finish_reason == "stop"
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-159-security-checker-544.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-159-security-checker-544.md
+
+# Fix 159: security-checker: no test covers the plain reason for a Gemini reply with no candidates
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(providers): gemini_generate.py の _no_candidates_reason で未テストの分岐をテストする（1 行）
+- Bug report: number 544 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/544))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/159-security-checker-544.patch](fixes/159-security-checker-544.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/159-security-checker-544.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-159-security-checker-544.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-159-security-checker-544.html
+
+## The bug
+
+_no_candidates_reason in src/security_checker/providers/http/dialects/gemini_generate.py returns a plain message when the reply has no candidates and no block reason. No test ran that line.
+
+## The fix
+
+Tests only. A new file tests/unit/test_gemini_no_candidates_reason.py expects the plain message for four shapes without a block reason and expects a reply with a block reason to name the reason and expects parse_response to raise with the plain message.
+
+## Files changed
+
+- tests/unit/test_gemini_no_candidates_reason.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 159-security-checker-544.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 544.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker gemini_generate _no_candidates_reason promptFeedback blockReason candidates missing untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_gemini_no_candidates_reason.py b/tests/unit/test_gemini_no_candidates_reason.py
+new file mode 100644
+index 0000000..fd29a2f
+--- /dev/null
++++ b/tests/unit/test_gemini_no_candidates_reason.py
+@@ -0,0 +1,37 @@
++"""gemini_generate._no_candidates_reason: 応答が空の理由を伝えること."""
++
++from __future__ import annotations
++
++import pytest
++
++from security_checker.providers.errors import ProviderResponseError
++from security_checker.providers.http.dialects.gemini_generate import (
++    GeminiGenerateDialect,
++    _no_candidates_reason,
++)
++
++
++@pytest.mark.parametrize(
++    "payload",
++    [
++        {},
++        {"promptFeedback": {}},
++        {"promptFeedback": "blocked"},
++        {"promptFeedback": {"blockReason": ""}},
++    ],
++)
++def test_reason_without_a_block_reason_is_the_plain_message(payload: dict[str, object]) -> None:
++    assert _no_candidates_reason(payload) == "応答に candidates がありません"
++
++
++def test_reason_with_a_block_reason_names_it() -> None:
++    """対になるケース. 拒否された理由があればそれを伝える."""
++    reason = _no_candidates_reason({"promptFeedback": {"blockReason": "SAFETY"}})
++
++    assert "blockReason: SAFETY" in reason
++
++
++@pytest.mark.parametrize("candidates", [None, [], "none"])
++def test_parse_response_raises_the_plain_message(candidates: object) -> None:
++    with pytest.raises(ProviderResponseError, match="応答に candidates がありません"):
++        GeminiGenerateDialect().parse_response({"candidates": candidates})
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-16-audiobard-130.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-16-audiobard-130.md
+
+# Fix 16: audiobard: the Spanish title don matches inside the English contraction don't
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: oscarbol09/audiobard
+- Bug report title: [BUG] Word-boundary contraction bug in VoiceMapper matches 'don' inside 'don't'
+- Bug report: number 130 ([open the bug report](https://github.com/oscarbol09/audiobard/issues/130))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/16-audiobard-130.patch](fixes/16-audiobard-130.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/16-audiobard-130.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-16-audiobard-130.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-16-audiobard-130.html
+
+## The bug
+
+VoiceMapper guesses the gender of a neutral character from clue words in names and aliases. The male clue list holds the Spanish title don. An apostrophe counts as a word break so the clue also matches inside don't. An alias such as "The girl who don't talk" gets a male voice.
+
+## The fix
+
+_has_whole_word_clue in src/audiobard/tts/voice_mapper.py no longer counts a clue that is directly followed by an apostrophe and the letter t. Both the plain apostrophe and the curly apostrophe are covered. Other forms such as he's still count. New tests cover the helper and a full voice assignment. A changelog line is included. The chatbot checked the pattern with a separate script on twelve phrases.
+
+## Files changed
+
+- CHANGELOG.md
+- src/audiobard/tts/voice_mapper.py
+- tests/test_voice_mapper.py
+
+## How to use the fix
+
+1. Get a copy of the project oscarbol09/audiobard.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 16-audiobard-130.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 130.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Fix 15 and fix 16 both add text at the same spot in CHANGELOG.md. Applying both needs a small manual merge of CHANGELOG.md.
+
+## Search words
+
+audiobard VoiceMapper gender clue don don't contraction word boundary apostrophe GenderHint MALE wrong voice
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 3ae0b55..680ac00 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -11,6 +11,9 @@ adds an entry under the relevant section, in the same commit as the change.
+ 
+ ### Fixed
+ 
++- The Spanish title "don" no longer matches inside the English contraction "don't" when
++  guessing a neutral character's gender, so an alias such as "The girl who don't talk" is
++  no longer given a male voice (#130).
+ - Restrict secret-scan exemptions to exact repository-relative files and explicitly listed
+   directories, so similarly named files and nested copies are still scanned (#132).
+ - Allow only catalog JSON files and the exact `.gitkeep` filename under `data/voices/`,
+diff --git a/src/audiobard/tts/voice_mapper.py b/src/audiobard/tts/voice_mapper.py
+index 44bd3c4..7697830 100644
+--- a/src/audiobard/tts/voice_mapper.py
++++ b/src/audiobard/tts/voice_mapper.py
+@@ -72,8 +72,15 @@ _FEMALE_GENDER_CLUES: tuple[str, ...] = (
+ 
+ 
+ def _has_whole_word_clue(text: str, clues: tuple[str, ...]) -> bool:
+-    """True if any clue appears as a whole word in *text* (case-insensitive)."""
+-    return any(re.search(rf"\b{re.escape(w)}\b", text, flags=re.IGNORECASE) for w in clues)
++    """True if any clue appears as a whole word in *text* (case-insensitive).
++
++    An apostrophe is a non-word character, so ``\\bdon\\b`` also matches inside the
++    English contraction "don't". A clue directly followed by ``'t`` is therefore not a
++    whole word (issue #130). Other apostrophe forms such as "he's" still count.
++    """
++    return any(
++        re.search(rf"\b{re.escape(w)}\b(?!['\u2019]t)", text, flags=re.IGNORECASE) for w in clues
++    )
+ 
+ 
+ # ---------------------------------------------------------------------------
+diff --git a/tests/test_voice_mapper.py b/tests/test_voice_mapper.py
+index b183af1..2557c6e 100644
+--- a/tests/test_voice_mapper.py
++++ b/tests/test_voice_mapper.py
+@@ -193,6 +193,20 @@ def test_neutral_with_whole_word_female_clue_gets_female_voice(mapper: VoiceMapp
+     assert "female" in result.voice_id
+ 
+ 
++def test_contraction_dont_is_not_a_male_clue(mapper: VoiceMapper) -> None:
++    """ "don't" must not match the Spanish title "don" and flip a female alias to male."""
++    char = Character(
++        canonical_id="Character_A",
++        name="Alex",
++        aliases=["The girl who don't talk"],
++        gender_hint=GenderHint.NEUTRAL,
++        age_hint=AgeHint.ADULT,
++        tone=Tone.NEUTRAL,
++    )
++    result = mapper.assign(char)
++    assert "female" in result.voice_id
++
++
+ def test_has_whole_word_clue_helper() -> None:
+     from audiobard.tts.voice_mapper import _has_whole_word_clue
+ 
+@@ -202,6 +216,13 @@ def test_has_whole_word_clue_helper() -> None:
+     assert _has_whole_word_clue("he said", ("he",)) is True
+     assert _has_whole_word_clue("humana", ("man",)) is False
+     assert _has_whole_word_clue("Mr. Darcy", ("mr",)) is True
++    # "don" is a Spanish title, not the start of the contraction "don't" (#130).
++    assert _has_whole_word_clue("The girl who don't talk", ("don",)) is False
++    assert _has_whole_word_clue("The girl who don\u2019t talk", ("don",)) is False
++    assert _has_whole_word_clue("DON'T ASK", ("don",)) is False
++    assert _has_whole_word_clue("Don Quixote", ("don",)) is True
++    assert _has_whole_word_clue("the don", ("don",)) is True
++    assert _has_whole_word_clue("he's late", ("he",)) is True
+ 
+ 
+ # ---------------------------------------------------------------------------
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-160-security-checker-539.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-160-security-checker-539.md
+
+# Fix 160: security-checker: no test covers the health check payload of the Gemini dialect
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(providers): gemini_generate.py の health_payload で未テストの分岐をテストする（1 行）
+- Bug report: number 539 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/539))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/160-security-checker-539.patch](fixes/160-security-checker-539.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/160-security-checker-539.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-160-security-checker-539.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-160-security-checker-539.html
+
+## The bug
+
+health_payload in src/security_checker/providers/http/dialects/gemini_generate.py builds the small request used to check that an endpoint answers. No test ran that function.
+
+## The fix
+
+Tests only. A new file tests/unit/test_gemini_health_payload.py expects the exact payload (a ping message with maxOutputTokens 1).
+
+## Files changed
+
+- tests/unit/test_gemini_health_payload.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 160-security-checker-539.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 539.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker gemini_generate health_payload ping maxOutputTokens untested
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_gemini_health_payload.py b/tests/unit/test_gemini_health_payload.py
+new file mode 100644
+index 0000000..20af283
+--- /dev/null
++++ b/tests/unit/test_gemini_health_payload.py
+@@ -0,0 +1,15 @@
++"""gemini_generate.health_payload: 疎通確認は 1 トークンの ping であること."""
++
++from __future__ import annotations
++
++from security_checker.providers.base import Capabilities
++from security_checker.providers.http.dialects.gemini_generate import GeminiGenerateDialect
++
++
++def test_health_payload_is_a_one_token_ping() -> None:
++    payload = GeminiGenerateDialect().health_payload("gemini-x", Capabilities())
++
++    assert payload == {
++        "contents": [{"role": "user", "parts": [{"text": "ping"}]}],
++        "generationConfig": {"maxOutputTokens": 1},
++    }
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-161-security-checker-551.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-161-security-checker-551.md
+
+# Fix 161: security-checker: no test covers a preset file that cannot be read or has the wrong shape
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(providers): loader.py の _read_presets で未テストの分岐をテストする（3 行）
+- Bug report: number 551 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/551))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/161-security-checker-551.patch](fixes/161-security-checker-551.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/161-security-checker-551.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-161-security-checker-551.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-161-security-checker-551.html
+
+## The bug
+
+_read_presets in src/security_checker/providers/presets/loader.py raises ConfigError for a preset file that is not valid YAML or cannot be read or whose top level is not a mapping. No test ran those three lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_presets_read_errors.py checks broken YAML and an unreadable entry (a folder named like a .yml file) and three top levels that are not mappings and a missing folder.
+
+## Files changed
+
+- tests/unit/test_presets_read_errors.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 161-security-checker-551.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 551.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- A scratch script confirmed how the YAML library reads the four small texts. The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker presets loader _read_presets YAML error OSError top level mapping ConfigError untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_presets_read_errors.py b/tests/unit/test_presets_read_errors.py
+new file mode 100644
+index 0000000..0fe3019
+--- /dev/null
++++ b/tests/unit/test_presets_read_errors.py
+@@ -0,0 +1,38 @@
++"""_read_presets: 読めない・形の違うプリセットファイルは ConfigError になること."""
++
++from __future__ import annotations
++
++from pathlib import Path
++
++import pytest
++
++from security_checker.errors import ConfigError
++from security_checker.providers.presets.loader import HttpPreset, _read_presets
++
++
++def test_invalid_yaml_is_a_config_error_that_names_the_file(tmp_path: Path) -> None:
++    path = tmp_path / "broken.yml"
++    path.write_text("dialect: [unclosed\n", encoding="utf-8")
++
++    with pytest.raises(ConfigError, match="broken.yml"):
++        _read_presets(tmp_path, "user", HttpPreset)
++
++
++def test_unreadable_file_is_a_config_error(tmp_path: Path) -> None:
++    # ディレクトリを *.yml の名前で置くと read_text が OSError になる
++    (tmp_path / "folder.yml").mkdir()
++
++    with pytest.raises(ConfigError, match="folder.yml"):
++        _read_presets(tmp_path, "user", HttpPreset)
++
++
++@pytest.mark.parametrize("text", ["- a\n- b\n", "just text\n", "3\n"])
++def test_top_level_that_is_not_a_mapping_is_a_config_error(tmp_path: Path, text: str) -> None:
++    (tmp_path / "shape.yml").write_text(text, encoding="utf-8")
++
++    with pytest.raises(ConfigError, match="マッピング"):
++        _read_presets(tmp_path, "user", HttpPreset)
++
++
++def test_missing_directory_gives_no_presets(tmp_path: Path) -> None:
++    assert _read_presets(tmp_path / "absent", "user", HttpPreset) == {}
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-162-security-checker-552.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-162-security-checker-552.md
+
+# Fix 162: security-checker: no test covers resolve_http_preset when nothing matches
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(providers): loader.py の resolve_http_preset で未テストの分岐をテストする（1 行）
+- Bug report: number 552 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/552))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/162-security-checker-552.patch](fixes/162-security-checker-552.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/162-security-checker-552.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-162-security-checker-552.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-162-security-checker-552.html
+
+## The bug
+
+resolve_http_preset in src/security_checker/providers/presets/loader.py returns None when no name is given and no pattern matches. No test ran that line.
+
+## The fix
+
+Tests only. A new file tests/unit/test_presets_resolve_no_match.py expects None when no pattern matches and when the base address or the model is missing and checks that a preset is still found by name.
+
+## Files changed
+
+- tests/unit/test_presets_resolve_no_match.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 162-security-checker-552.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 552.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker presets loader resolve_http_preset no match None base_url model untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_presets_resolve_no_match.py b/tests/unit/test_presets_resolve_no_match.py
+new file mode 100644
+index 0000000..a54940d
+--- /dev/null
++++ b/tests/unit/test_presets_resolve_no_match.py
+@@ -0,0 +1,29 @@
++"""resolve_http_preset: 名前も一致するパターンも無ければ None を返すこと."""
++
++from __future__ import annotations
++
++from security_checker.providers.presets.loader import HttpPreset, resolve_http_preset
++
++PRESETS = {
++    "local": HttpPreset(name="local", dialect="ollama_chat", base_url="http://localhost:11434"),
++}
++
++
++def test_no_preset_when_no_pattern_matches() -> None:
++    resolved = resolve_http_preset(
++        PRESETS, name=None, base_url="https://api.example.com/v1", model="gpt-x"
++    )
++
++    assert resolved is None
++
++
++def test_no_preset_without_a_base_url_or_a_model() -> None:
++    assert resolve_http_preset(PRESETS, name=None, base_url=None, model="gpt-x") is None
++    assert resolve_http_preset(PRESETS, name=None, base_url="https://x.test", model=None) is None
++
++
++def test_named_preset_is_still_found() -> None:
++    """対になるケース. 名前で指定すればパターンに関係なく返る."""
++    resolved = resolve_http_preset(PRESETS, name="local", base_url=None, model=None)
++
++    assert resolved is PRESETS["local"]
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-163-security-checker-594.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-163-security-checker-594.md
+
+# Fix 163: security-checker: no test covers a cassette file with another version
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(testing): cassette.py の _load で未テストの分岐をテストする（1 行）
+- Bug report: number 594 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/594))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/163-security-checker-594.patch](fixes/163-security-checker-594.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/163-security-checker-594.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-163-security-checker-594.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-163-security-checker-594.html
+
+## The bug
+
+CassetteProvider._load in src/security_checker/testing/cassette.py raises an error for a cassette file whose version differs. No test ran that line.
+
+## The fix
+
+Tests only. A new file tests/unit/test_cassette_load_version.py expects ValueError for another version and for a missing version and expects a file with the current version to load.
+
+## Files changed
+
+- tests/unit/test_cassette_load_version.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 163-security-checker-594.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 594.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker testing cassette CassetteProvider _load version mismatch ValueError untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_cassette_load_version.py b/tests/unit/test_cassette_load_version.py
+new file mode 100644
+index 0000000..18b5168
+--- /dev/null
++++ b/tests/unit/test_cassette_load_version.py
+@@ -0,0 +1,34 @@
++"""CassetteProvider._load: 版の違うカセットは読み込まずにエラーにすること."""
++
++from __future__ import annotations
++
++import json
++from pathlib import Path
++
++import pytest
++
++from security_checker.testing.cassette import CASSETTE_VERSION, CassetteProvider
++
++
++def test_cassette_with_another_version_is_rejected(tmp_path: Path) -> None:
++    path = tmp_path / "cassette.json"
++    path.write_text(json.dumps({"version": "not-a-version", "entries": {}}), encoding="utf-8")
++
++    with pytest.raises(ValueError, match="カセットの版が違います"):
++        CassetteProvider(path)
++
++
++def test_cassette_without_a_version_is_rejected(tmp_path: Path) -> None:
++    path = tmp_path / "cassette.json"
++    path.write_text(json.dumps({"entries": {}}), encoding="utf-8")
++
++    with pytest.raises(ValueError, match="cassette.json"):
++        CassetteProvider(path)
++
++
++def test_cassette_with_the_current_version_loads(tmp_path: Path) -> None:
++    """対になるケース. 版が合えばエラーにならない."""
++    path = tmp_path / "cassette.json"
++    path.write_text(json.dumps({"version": CASSETTE_VERSION, "entries": {}}), encoding="utf-8")
++
++    assert CassetteProvider(path).path == path
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-164-security-checker-595.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-164-security-checker-595.md
+
+# Fix 164: security-checker: no test covers the health check of the cassette provider
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(testing): cassette.py の health_check で未テストの分岐をテストする（3 行）
+- Bug report: number 595 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/595))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/164-security-checker-595.patch](fixes/164-security-checker-595.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/164-security-checker-595.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-164-security-checker-595.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-164-security-checker-595.html
+
+## The bug
+
+CassetteProvider.health_check in src/security_checker/testing/cassette.py asks the real provider only in record mode and otherwise answers ok. No test ran those lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_cassette_health_check.py uses a tiny stand-in provider that counts calls and checks record mode and replay mode with and without an inner provider.
+
+## Files changed
+
+- tests/unit/test_cassette_health_check.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 164-security-checker-595.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 595.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The stand-in provider is not a full provider so two lines carry a type: ignore comment for the type checker. The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker testing cassette CassetteProvider health_check record replay inner untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_cassette_health_check.py b/tests/unit/test_cassette_health_check.py
+new file mode 100644
+index 0000000..e0673f5
+--- /dev/null
++++ b/tests/unit/test_cassette_health_check.py
+@@ -0,0 +1,51 @@
++"""CassetteProvider.health_check: 記録モードだけ inner に問い合わせること."""
++
++from __future__ import annotations
++
++from pathlib import Path
++
++from security_checker.providers.base import HealthStatus
++from security_checker.testing.cassette import CassetteProvider
++
++
++class _Inner:
++    """health_check が呼ばれた回数だけを数える最小の Provider."""
++
++    model = "inner-model"
++    name = "inner"
++
++    def __init__(self) -> None:
++        self.health_checks = 0
++
++    async def health_check(self) -> HealthStatus:
++        self.health_checks += 1
++        return HealthStatus(ok=False, detail="inner says no")
++
++
++async def test_record_mode_asks_the_inner_provider(tmp_path: Path) -> None:
++    inner = _Inner()
++    provider = CassetteProvider(tmp_path / "c.json", inner=inner, record=True)  # type: ignore[arg-type]
++
++    status = await provider.health_check()
++
++    assert inner.health_checks == 1
++    assert status.ok is False
++    assert status.detail == "inner says no"
++
++
++async def test_replay_mode_with_an_inner_provider_does_not_ask_it(tmp_path: Path) -> None:
++    inner = _Inner()
++    provider = CassetteProvider(tmp_path / "c.json", inner=inner)  # type: ignore[arg-type]
++
++    status = await provider.health_check()
++
++    assert inner.health_checks == 0
++    assert status.ok is True
++    assert status.detail == "cassette"
++
++
++async def test_replay_mode_without_an_inner_provider_is_ok(tmp_path: Path) -> None:
++    status = await CassetteProvider(tmp_path / "c.json").health_check()
++
++    assert status.ok is True
++    assert status.detail == "cassette"
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-165-security-checker-596.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-165-security-checker-596.md
+
+# Fix 165: security-checker: no test covers closing the cassette provider
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(testing): cassette.py の aclose で未テストの分岐をテストする（2 行）
+- Bug report: number 596 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/596))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/165-security-checker-596.patch](fixes/165-security-checker-596.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/165-security-checker-596.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-165-security-checker-596.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-165-security-checker-596.html
+
+## The bug
+
+CassetteProvider.aclose in src/security_checker/testing/cassette.py closes the inner provider when one exists. No test ran those lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_cassette_aclose.py uses a tiny stand-in provider that counts calls and expects one close call and expects aclose without an inner provider to do nothing.
+
+## Files changed
+
+- tests/unit/test_cassette_aclose.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 165-security-checker-596.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 596.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report has one comment the chatbot could not read. The stand-in provider is not a full provider so one line carries a type: ignore comment for the type checker. The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker testing cassette CassetteProvider aclose inner provider closed untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_cassette_aclose.py b/tests/unit/test_cassette_aclose.py
+new file mode 100644
+index 0000000..0e72f82
+--- /dev/null
++++ b/tests/unit/test_cassette_aclose.py
+@@ -0,0 +1,33 @@
++"""CassetteProvider.aclose: inner があれば閉じ、無ければ何もしないこと."""
++
++from __future__ import annotations
++
++from pathlib import Path
++
++from security_checker.testing.cassette import CassetteProvider
++
++
++class _Inner:
++    """aclose が呼ばれた回数だけを数える最小の Provider."""
++
++    model = "inner-model"
++    name = "inner"
++
++    def __init__(self) -> None:
++        self.closed = 0
++
++    async def aclose(self) -> None:
++        self.closed += 1
++
++
++async def test_aclose_closes_the_inner_provider(tmp_path: Path) -> None:
++    inner = _Inner()
++    provider = CassetteProvider(tmp_path / "c.json", inner=inner)  # type: ignore[arg-type]
++
++    await provider.aclose()
++
++    assert inner.closed == 1
++
++
++async def test_aclose_without_an_inner_provider_does_nothing(tmp_path: Path) -> None:
++    await CassetteProvider(tmp_path / "c.json").aclose()
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-166-security-checker-577.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-166-security-checker-577.md
+
+# Fix 166: security-checker: no test covers a version check that fails in probe_command
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(scanners): base.py の probe_command で未テストの分岐をテストする（2 行）
+- Bug report: number 577 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/577))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/166-security-checker-577.patch](fixes/166-security-checker-577.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/166-security-checker-577.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-166-security-checker-577.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-166-security-checker-577.html
+
+## The bug
+
+probe_command in src/security_checker/scanners/base.py reports a tool as available with a reason when the version call fails. No test ran those lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_scanner_base_probe_command_failure.py replaces the command lookup and the process call and expects available true with the failure reason for a permission error and for a timeout. A paired test expects available false for a missing command.
+
+## Files changed
+
+- tests/unit/test_scanner_base_probe_command_failure.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 166-security-checker-577.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 577.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker scanners base probe_command version OSError TimeoutExpired ToolStatus available reason untested
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_scanner_base_probe_command_failure.py b/tests/unit/test_scanner_base_probe_command_failure.py
+new file mode 100644
+index 0000000..0d5debe
+--- /dev/null
++++ b/tests/unit/test_scanner_base_probe_command_failure.py
+@@ -0,0 +1,49 @@
++"""probe_command: バージョン取得に失敗しても「導入済み」として理由を返すこと."""
++
++from __future__ import annotations
++
++import subprocess
++from typing import Any
++
++import pytest
++
++from security_checker.scanners import base
++from security_checker.scanners.base import probe_command
++
++
++def _raise(exc: BaseException) -> Any:
++    def run(*_args: Any, **_kwargs: Any) -> Any:
++        raise exc
++
++    return run
++
++
++@pytest.mark.parametrize(
++    "exc",
++    [
++        PermissionError("実行できません"),
++        subprocess.TimeoutExpired(cmd="tool", timeout=15),
++    ],
++)
++def test_failed_version_call_keeps_the_tool_available(
++    monkeypatch: pytest.MonkeyPatch, exc: BaseException
++) -> None:
++    monkeypatch.setattr(base.shutil, "which", lambda _command: "/fake/bin/tool")
++    monkeypatch.setattr(base.subprocess, "run", _raise(exc))
++
++    status = probe_command("tool")
++
++    assert status.available is True
++    assert status.version is None
++    assert status.reason is not None
++    assert status.reason.startswith("バージョン取得に失敗しました")
++
++
++def test_missing_command_is_not_available(monkeypatch: pytest.MonkeyPatch) -> None:
++    """対になるケース. コマンド自体が無ければ available は False."""
++    monkeypatch.setattr(base.shutil, "which", lambda _command: None)
++
++    status = probe_command("tool")
++
++    assert status.available is False
++    assert status.reason == "tool が見つかりません"
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-167-security-checker-581.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-167-security-checker-581.md
+
+# Fix 167: security-checker: no test covers a missing or failing gitleaks in the dir subcommand check
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(scanners): gitleaks.py の _supports_dir_subcommand で未テストの分岐をテストする（3 行）
+- Bug report: number 581 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/581))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/167-security-checker-581.patch](fixes/167-security-checker-581.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/167-security-checker-581.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-167-security-checker-581.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-167-security-checker-581.html
+
+## The bug
+
+GitleaksScanner._supports_dir_subcommand in src/security_checker/scanners/gitleaks.py returns False when gitleaks is missing or the help call fails. No test ran those lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_gitleaks_supports_dir_subcommand.py replaces the command lookup and the process call and checks a missing gitleaks and a permission error and a timeout and both exit codes of the help call.
+
+## Files changed
+
+- tests/unit/test_gitleaks_supports_dir_subcommand.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 167-security-checker-581.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 581.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker gitleaks _supports_dir_subcommand shutil.which subprocess OSError dir detect untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_gitleaks_supports_dir_subcommand.py b/tests/unit/test_gitleaks_supports_dir_subcommand.py
+new file mode 100644
+index 0000000..5a4944e
+--- /dev/null
++++ b/tests/unit/test_gitleaks_supports_dir_subcommand.py
+@@ -0,0 +1,58 @@
++"""GitleaksScanner._supports_dir_subcommand: gitleaks が無い・呼べないときは旧形式を使うこと."""
++
++from __future__ import annotations
++
++import subprocess
++from typing import Any
++
++import pytest
++
++from security_checker.scanners import gitleaks
++from security_checker.scanners.gitleaks import GitleaksScanner
++
++
++def _completed(returncode: int) -> Any:
++    def run(argv: list[str], **_kwargs: Any) -> subprocess.CompletedProcess[bytes]:
++        return subprocess.CompletedProcess(argv, returncode, b"", b"")
++
++    return run
++
++
++def _raise(exc: BaseException) -> Any:
++    def run(*_args: Any, **_kwargs: Any) -> Any:
++        raise exc
++
++    return run
++
++
++def test_missing_gitleaks_does_not_support_dir(monkeypatch: pytest.MonkeyPatch) -> None:
++    monkeypatch.setattr(gitleaks.shutil, "which", lambda _command: None)
++
++    assert GitleaksScanner._supports_dir_subcommand() is False
++
++
++@pytest.mark.parametrize(
++    "exc",
++    [
++        PermissionError("実行できません"),
++        subprocess.TimeoutExpired(cmd="gitleaks", timeout=15),
++    ],
++)
++def test_failed_help_call_does_not_support_dir(
++    monkeypatch: pytest.MonkeyPatch, exc: BaseException
++) -> None:
++    monkeypatch.setattr(gitleaks.shutil, "which", lambda _command: "/fake/bin/gitleaks")
++    monkeypatch.setattr(gitleaks.subprocess, "run", _raise(exc))
++
++    assert GitleaksScanner._supports_dir_subcommand() is False
++
++
++@pytest.mark.parametrize(("returncode", "expected"), [(0, True), (1, False)])
++def test_exit_code_of_the_help_call_decides(
++    monkeypatch: pytest.MonkeyPatch, returncode: int, expected: bool
++) -> None:
++    """対になるケース. `gitleaks dir --help` が 0 で終われば dir を使う."""
++    monkeypatch.setattr(gitleaks.shutil, "which", lambda _command: "/fake/bin/gitleaks")
++    monkeypatch.setattr(gitleaks.subprocess, "run", _completed(returncode))
++
++    assert GitleaksScanner._supports_dir_subcommand() is expected
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-168-security-checker-562.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-168-security-checker-562.md
+
+# Fix 168: security-checker: no test covers the stop reason and the trace folder in the report footer
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(report): markdown.py の _footer で未テストの分岐をテストする（2 行）
+- Bug report: number 562 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/562))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/168-security-checker-562.patch](fixes/168-security-checker-562.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/168-security-checker-562.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-168-security-checker-562.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-168-security-checker-562.html
+
+## The bug
+
+_footer in src/security_checker/report/markdown.py adds one line when the run stopped early and one line with the trace folder. No test ran those two lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_markdown_footer_notes.py expects the stop reason line and the trace folder line and expects neither line for an ordinary run.
+
+## Files changed
+
+- tests/unit/test_markdown_footer_notes.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 168-security-checker-562.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 562.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker report markdown _footer stopped_reason trace_dir untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_markdown_footer_notes.py b/tests/unit/test_markdown_footer_notes.py
+new file mode 100644
+index 0000000..3a8f58f
+--- /dev/null
++++ b/tests/unit/test_markdown_footer_notes.py
+@@ -0,0 +1,27 @@
++"""report.md のフッタ: 途中停止の理由と監査証跡の場所を載せること."""
++
++from __future__ import annotations
++
++from security_checker.report.markdown import _footer
++from tests.factories import make_candidate, make_report
++
++
++def test_footer_shows_why_the_run_stopped() -> None:
++    report = make_report([make_candidate()], stopped_reason="予算の上限に達しました")
++
++    assert "⚠️ 途中で停止しました: 予算の上限に達しました" in _footer(report)
++
++
++def test_footer_shows_the_trace_directory() -> None:
++    report = make_report([make_candidate()], trace_dir=".security-checker/trace/R1")
++
++    assert "監査証跡: `.security-checker/trace/R1`" in _footer(report)
++
++
++def test_footer_has_neither_line_for_an_ordinary_run() -> None:
++    """対になるケース. 停止も証跡も無ければどちらの行も出ない."""
++    text = "\n".join(_footer(make_report([make_candidate()])))
++
++    assert "途中で停止しました" not in text
++    assert "監査証跡" not in text
++    assert "run `R1`" in text
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-169-security-checker-561.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-169-security-checker-561.md
+
+# Fix 169: security-checker: no test covers the row limit of the candidates table in the report
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(report): markdown.py の _candidates で未テストの分岐をテストする（2 行）
+- Bug report: number 561 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/561))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/169-security-checker-561.patch](fixes/169-security-checker-561.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/169-security-checker-561.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-169-security-checker-561.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-169-security-checker-561.html
+
+## The bug
+
+_candidates in src/security_checker/report/markdown.py lists at most 50 rows and then says how many more are in report.json. No test ran those two lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_markdown_candidates_row_limit.py builds 53 candidates and expects 50 rows plus the note for 3 more. A second test builds exactly 50 and expects no note.
+
+## Files changed
+
+- tests/unit/test_markdown_candidates_row_limit.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 169-security-checker-561.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 561.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker report markdown _candidates MAX_CANDIDATE_ROWS remaining rows report.json untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_markdown_candidates_row_limit.py b/tests/unit/test_markdown_candidates_row_limit.py
+new file mode 100644
+index 0000000..85e7c7c
+--- /dev/null
++++ b/tests/unit/test_markdown_candidates_row_limit.py
+@@ -0,0 +1,31 @@
++"""report.md の候補表: 行数の上限を超えた分は件数だけを示すこと."""
++
++from __future__ import annotations
++
++from security_checker.models.candidate import Candidate
++from security_checker.report.markdown import MAX_CANDIDATE_ROWS, _candidates
++from tests.factories import make_candidate, make_report
++
++
++def _many(count: int) -> list[Candidate]:
++    return [make_candidate(f"c{index}", line=index + 1) for index in range(count)]
++
++
++def _rows(lines: list[str]) -> list[str]:
++    """表の本体の行 (見出しと区切りを除く)."""
++    return [line for line in lines if line.startswith("| ") and "重大度" not in line]
++
++
++def test_rows_past_the_limit_are_counted_not_listed() -> None:
++    lines = _candidates(make_report(_many(MAX_CANDIDATE_ROWS + 3)))
++
++    assert len(_rows(lines)) == MAX_CANDIDATE_ROWS
++    assert "_ほか 3 件は `report.json` を参照_" in lines
++
++
++def test_exactly_the_limit_lists_every_row_without_the_note() -> None:
++    """境界. ちょうど上限の件数なら注記は出ない."""
++    lines = _candidates(make_report(_many(MAX_CANDIDATE_ROWS)))
++
++    assert len(_rows(lines)) == MAX_CANDIDATE_ROWS
++    assert not any("report.json" in line for line in lines)
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-17-spatialmath-287.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-17-spatialmath-287.md
+
+# Fix 17: spatialmath-python: InterpSplineSE3 rejects negative start times and mishandles a zero time span
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: rai-opensource/spatialmath-python
+- Bug report title: InterpSplineSE3 rejects negative start times and mishandles a zero time span
+- Bug report: number 287 ([open the bug report](https://github.com/rai-opensource/spatialmath-python/issues/287))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/17-spatialmath-287.patch](fixes/17-spatialmath-287.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/17-spatialmath-287.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-17-spatialmath-287.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-17-spatialmath-287.html
+
+## The bug
+
+InterpSplineSE3([-5, -3, -1], poses) raises ValueError because the constructor tests the last time point instead of the span between the first and the last. A span of zero is not caught and fails later with an unrelated SciPy error when normalize_time is on. The error message prints {self._e} literally because the f prefix is missing.
+
+## The fix
+
+The constructor in spatialmath/spline.py now checks the last time minus the first time and the message is a real f-string. The two length checks now run before the span check so a single time point still gets the message about needing two data points. New tests cover negative and offset start times with and without normalize_time and a zero span.
+
+## Files changed
+
+- spatialmath/spline.py
+- tests/test_spline.py
+
+## How to use the fix
+
+1. Get a copy of the project rai-opensource/spatialmath-python.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 17-spatialmath-287.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 287.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report had one comment on 9 November 2026 and the chatbot could not read comments.
+
+## Search words
+
+spatialmath InterpSplineSE3 negative timepoints ValueError Difference between start and end timepoints is less than {self._e} zero time span normalize_time
+
+## The full patch
+
+`````diff
+diff --git a/spatialmath/spline.py b/spatialmath/spline.py
+index c0a99ca..5345c72 100644
+--- a/spatialmath/spline.py
++++ b/spatialmath/spline.py
+@@ -105,17 +105,19 @@ class InterpSplineSE3(SplineSE3):
+         self.control_poses = control_poses
+         self.timepoints = np.array(timepoints)
+ 
+-        if self.timepoints[-1] < self._e:
+-            raise ValueError(
+-                "Difference between start and end timepoints is less than {self._e}"
+-            )
+-
+         if len(self.control_poses) != len(self.timepoints):
+             raise ValueError("Length of control_poses and timepoints must be equal.")
+ 
+         if len(self.timepoints) < 2:
+             raise ValueError("Need at least 2 data points to make a trajectory.")
+ 
++        # Check the span between the first and last time, not the last time itself:
++        # a trajectory may start at a negative or offset time.
++        if self.timepoints[-1] - self.timepoints[0] < self._e:
++            raise ValueError(
++                f"Difference between start and end timepoints is less than {self._e}"
++            )
++
+         if normalize_time:
+             self.timepoints = self.timepoints - self.timepoints[0]
+             self.timepoints = self.timepoints / self.timepoints[-1]
+diff --git a/tests/test_spline.py b/tests/test_spline.py
+index e1fb56c..05f426a 100644
+--- a/tests/test_spline.py
++++ b/tests/test_spline.py
+@@ -73,6 +73,25 @@ class TestInterpSplineSE3:
+             np.linspace(0, InterpSplineSE3._e, len(self.waypoints)), self.waypoints
+         )
+ 
++    @pytest.mark.parametrize("start, end", [(-10.0, -1.0), (-5.0, 5.0), (100.0, 110.0)])
++    @pytest.mark.parametrize("normalize_time", [False, True])
++    def test_negative_and_offset_start_times(self, start, end, normalize_time):
++        times = np.linspace(start, end, len(self.waypoints))
++        spline = InterpSplineSE3(times, self.waypoints, normalize_time=normalize_time)
++        if normalize_time:
++            nt.assert_almost_equal(spline.timepoints[0], 0.0)
++            nt.assert_almost_equal(spline.timepoints[-1], 1.0)
++        for time, pose in zip(spline.timepoints, self.waypoints):
++            nt.assert_almost_equal(spline(time).angdist(pose), 0.0)
++            nt.assert_almost_equal(np.linalg.norm(spline(time).t - pose.t), 0.0)
++
++    @pytest.mark.parametrize("time", [0.0, 3.0, -3.0])
++    @pytest.mark.parametrize("normalize_time", [False, True])
++    def test_zero_time_span_is_rejected(self, time, normalize_time):
++        times = np.full(len(self.waypoints), time)
++        with pytest.raises(ValueError, match=f"less than {InterpSplineSE3._e}"):
++            InterpSplineSE3(times, self.waypoints, normalize_time=normalize_time)
++
+     @pytest.mark.skipif(
+         plt.get_backend().lower() == "agg" or os.environ.get("CI") == "true",
+         reason="animate=True busy-waits on a timer callback that never "
+`````
+
+[Back to the shelf](README.md)
 
 
 ---
