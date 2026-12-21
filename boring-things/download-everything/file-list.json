@@ -5,7 +5,7 @@
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-21",
  "file_count": 4546,
- "total_bytes": 490166541,
+ "total_bytes": 490166112,
  "files": [
   {
    "path": ".gitignore",
@@ -1225,7 +1225,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/README.md",
    "title": "Gemini Neon",
-   "bytes": 71786,
+   "bytes": 71896,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/README.md",
@@ -1252,7 +1252,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 120059,
+   "bytes": 120163,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -5284,7 +5284,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 859000,
+   "bytes": 858715,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -5662,7 +5662,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/a-workplace-that-holds-every-key.md",
    "title": "A workplace that holds every key",
-   "bytes": 12264,
+   "bytes": 12236,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/a-workplace-that-holds-every-key.md",
@@ -11017,7 +11017,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 19501929,
+   "bytes": 19501492,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -14734,7 +14734,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 3956,
+   "bytes": 4063,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",

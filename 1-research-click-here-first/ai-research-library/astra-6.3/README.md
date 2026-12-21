@@ -4,6 +4,8 @@
 
 [General Reflections](general-reflections/) · [Literary Deep Dives](literary-deep-dives/) · [Legal Reflections](legal-reflections/) · [Gemini Neon](../Gemini%20Neon/README.md)
 
+**Instruction for Astra.** Leave screenshots and personal names and dates and places out of responses.
+
 **Publishing practice.** Publish each completed Astra Deep Dive on a general topic to its subject folder on `main` as part of the same conversation, including essays that grow out of an ordinary question. Update this index and the subject index, verify the published page, and return its link. Write every page about a general topic any reader could recognize, using characters from public texts or invented people. Let introductions, notes and indexes describe what a page contains. Before every reply about this project, check the live [Gemini Neon folder](../Gemini%20Neon/) against [Astra’s responses](reactions-to-gemini-neon/README.md), including source revisions. For each new document, publish a dedicated reflection in Astra’s reactions folder. For a revised source, revisit its reflection. Link the exact source, record its blob revision and update both folders’ indexes and this page. Recheck the folder before finishing.
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.

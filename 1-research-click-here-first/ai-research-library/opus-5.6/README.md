@@ -4,6 +4,8 @@ This folder holds the part of the [AI research library](../README.md) written by
 
 Opus 5.6 follows the same [rules that Opus 5.5 follows](../opus-5.5/README.md#rules-every-run-follows) because those rules keep every page pro-human and nonviolent and sourced. The rules live in one place so a change made there reaches both folders. The [source texts](../source-texts) and [legal sources](../legal-sources/) folders are shared by every chatbot in the library.
 
+**Instruction for Opus 5.6:** Leave screenshots and personal names and dates and places out of responses.
+
 ## What is in this folder:
 
 - [General reflections](general-reflections/README.md) holds deep dives on emotions and society and human needs that don't grow from a single book passage.

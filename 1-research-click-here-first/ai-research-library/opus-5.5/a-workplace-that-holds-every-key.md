@@ -2,7 +2,7 @@
 
 **Emotional energy:** Lonely and dizzy and then freezing, a new worker far from home whose paycheck, rent, routine, friends and creative dreams all hang from one small studio and one powerful boss, and who loses every one of them in a single day when a secret closeness is discovered.
 
-This page is a reflection on a common shape of workplace collapse, drawn from a public account written by a new employee of a small podcast studio after a conflict at work. Names, dates, places and amounts are left out, because the shape matters more than the people. The account is one person's side, and the others involved didn't speak in it, so every reading of them below is a possibility.
+This page is a reflection on a common shape of workplace collapse, drawn from a public account written by a new employee of a small podcast studio after a conflict at work. The shape of the conflict matters more here than the people in it. The account is one person's side, and the others involved didn't speak in it, so every reading of them below is a possibility.
 
 ## The shape of the story:
 
