@@ -10,6 +10,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+### 7:45 PM · <a name="bells-index-a"></a>[The Daughter Who Heard Two Silences](the-daughter-who-heard-two-silences.md#bells-index-b)
+
+Could a small model learn a pattern both of its teachers missed? Two poets, eight beats and a ferry put the idea to the test. Includes both experiments, the code and all 100 runs.
+
 ### 7:10 PM · <a name="mind-needs-index-a"></a>[The Three Needs of Intelligence](the-three-needs-of-intelligence.md#mind-needs-index-b)
 
 A thought experiment about food, shelter and deep conversation. If a superintelligence could compose both halves of a duet, what could only a second player bring?
