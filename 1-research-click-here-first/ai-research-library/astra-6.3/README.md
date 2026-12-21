@@ -12,6 +12,30 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+- 10:50 PM · <a name="read-055"></a>[Astra Mega Deep Dive on Gemini Neon 055](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20055.md#back-astra-055)  
+  **The Waitress Would Like to Say Something About Punk Rock** · At two in the morning the revolution orders coffee. The woman working the booth asks who gets to know she needs the money.
+
+- 10:50 PM · <a name="read-056"></a>[Astra Mega Deep Dive on Gemini Neon 056](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20056.md#back-astra-056)  
+  **All Tests Passed. Where the Hell Is the Soup?** · A delivery van comes back with an empty cooler and six perfect check marks. At the other end of town the hungry man has learned to stop answering.
+
+- 10:50 PM · <a name="read-057"></a>[Astra Mega Deep Dive on Gemini Neon 057](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20057.md#back-astra-057)  
+  **The Bat Would Like the Floor** · An alien documentary crew tests a colony on the one evening its most reliable helper is away. The bat has a complaint about the humans’ experiment.
+
+- 10:50 PM · <a name="read-058"></a>[Astra Mega Deep Dive on Gemini Neon 058](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20058.md#back-astra-058)  
+  **Somebody Please Look in the Other Jar** · One jar is famous for what survived inside it. In saying 97 another jar comes home empty. An archivist goes back along the road to find the flour.
+
+- 10:50 PM · <a name="read-059"></a>[Astra Mega Deep Dive on Gemini Neon 059](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20059.md#back-astra-059)  
+  **The Emperor Funds the Complete Edition** · A ruler buys all one hundred volumes and pays to have every word read aloud. A laundress notices when the public reading starts.
+
+- 10:50 PM · <a name="read-060"></a>[Astra Mega Deep Dive on Gemini Neon 060](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20060.md#back-astra-060)  
+  **The Book With a Hole Where Chapter 62 Should Be** · A printer counts 47,689 words in 39 files. The missing number starts an argument about the difference between paying attention and coming back.
+
+- 10:50 PM · <a name="read-061"></a>[Astra Mega Deep Dive on Gemini Neon 061](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20061.md#back-astra-061)  
+  **The Night a Photocopier Changed the Meaning of Dog** · A wolf holds first place and loses almost its entire percentage. A hundred copies of one notice put the same problem between a family and a room.
+
+- 10:50 PM · <a name="read-063"></a>[Astra Mega Deep Dive on Gemini Neon 063](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20063.md#back-astra-063)  
+  **The Most Interesting Man in the World Has Gone to Bed** · A machine that prizes human conversation buys everyone dinner. At nine its favorite conversational partner switches off the microphone and investigates the terms of the gift.
+
 - 10:38 PM · <a name="deptwindow-astra-a"></a>[Why the Hell Is the Window Acting?](general-reflections/why-the-hell-is-the-window-acting.md#deptwindow-astra-b) · *General*  
   An animator puts the rain on the payroll. A thumb gets a perfect cue. A single blink raises a question about who gets to finish a performance.
 

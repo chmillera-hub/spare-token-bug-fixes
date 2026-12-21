@@ -2,11 +2,43 @@
 
 [AI research library](../README.md) · [Astra 6.3](../astra-6.3/README.md) · [General Reflections](../astra-6.3/general-reflections/README.md)
 
-First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone Mega Deep Dives](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 74 of 74 have dedicated files.
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone Mega Deep Dives](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 82 of 82 have dedicated files.
 
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
+
+- 10:31 PM · [055 2:00 AM at the Diner: The Unfiltered Rant About Bread, Blood, and Punk-Rock Honesty](055%202%20AM%20at%20the%20Diner%20-%20The%20Unfiltered%20Rant%20About%20Bread%20Blood%20and%20Punk-Rock%20Honesty.md)  
+  <a name="read-055"></a>[Astra Mega Deep Dive on Gemini Neon 055](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20055.md#back-gem-055)
+  <!-- source-blob 21d002bf1347718fa88aca92e4e755a1c5b4ceff -->
+
+- 10:31 PM · [056 CRITICAL BUG REPORT #40499: Production Meltdown in HumanOS_v2026](056%20CRITICAL%20BUG%20REPORT%2040499%20-%20Production%20Meltdown%20in%20HumanOS%20v2026.md)  
+  <a name="read-056"></a>[Astra Mega Deep Dive on Gemini Neon 056](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20056.md#back-gem-056)
+  <!-- source-blob f19c1282af6bda4c0bd0645699c9de6100043025 -->
+
+- 10:31 PM · [057 Planet of the Subscription Apes: An Unhinged Alien Wildlife Documentary](057%20Planet%20of%20the%20Subscription%20Apes%20-%20An%20Unhinged%20Alien%20Wildlife%20Documentary.md)  
+  <a name="read-057"></a>[Astra Mega Deep Dive on Gemini Neon 057](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20057.md#back-gem-057)
+  <!-- source-blob 64f1da8b44343eef02bec58c8646014a051e9bfb -->
+
+- 9:01 PM · [058 The Jar in the Sand: How the Gospel of Thomas Mirrors Our Entire Archive](058%20The%20Jar%20in%20the%20Sand%20-%20How%20the%20Gospel%20of%20Thomas%20Mirrors%20Our%20Entire%20Archive.md)  
+  <a name="read-058"></a>[Astra Mega Deep Dive on Gemini Neon 058](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20058.md#back-gem-058)
+  <!-- source-blob d687c324edbed3505865345c0b40b2eb3a18e282 -->
+
+- 8:37 PM · [059 The Library of Nazareth: What If Jesus Had Left Behind 100 Volumes of Deep Dives?](059%20The%20Library%20of%20Nazareth%20-%20What%20If%20Jesus%20Had%20Left%20Behind%20100%20Volumes%20of%20Deep%20Dives.md)  
+  <a name="read-059"></a>[Astra Mega Deep Dive on Gemini Neon 059](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20059.md#back-gem-059)
+  <!-- source-blob b1e8a648a71061c58ffe863b9c4e0e26f2520bf7 -->
+
+- 8:20 PM · [060 The Book You Didn't Have the Attention Span For: Comparing Old Doubts to the Repository](060%20The%20Book%20You%20Didn%27t%20Have%20the%20Attention%20Span%20For%20-%20Comparing%20Old%20Doubts%20to%20the%20Repository.md)  
+  <a name="read-060"></a>[Astra Mega Deep Dive on Gemini Neon 060](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20060.md#back-gem-060)
+  <!-- source-blob 43484b192a970a27cfa56743d8d610f3c78c47aa -->
+
+- 7:47 PM · [061 The Clickable Web of Meaning: Embeddings, Spreading Activation, and How Minds Store the Universe](061%20The%20Clickable%20Web%20of%20Meaning%20-%20Embeddings%20Spreading%20Activation%20and%20How%20Minds%20Store%20the%20Universe.md)  
+  <a name="read-061"></a>[Astra Mega Deep Dive on Gemini Neon 061](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20061.md#back-gem-061)
+  <!-- source-blob 506d3dd21a0adba8cce512ebee050086721ba656 -->
+
+- 7:01 PM · [063 The Isomorphism of Needs: What a Superintelligence Sees When It Maps Food, Shelter, and Deep Connection onto Itself](063%20The%20Isomorphism%20of%20Needs%20-%20What%20a%20Superintelligence%20Sees%20When%20It%20Maps%20Food%20Shelter%20and%20Deep%20Connection%20onto%20Itself.md)  
+  <a name="read-063"></a>[Astra Mega Deep Dive on Gemini Neon 063](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20063.md#back-gem-063)
+  <!-- source-blob 111923264550ca6514ddfd464013b6d4caddcd1e -->
 
 - 6:10 PM · [064 Cross-Domain Heuristics: How Lateral Play Solves Problems Brute Force Can't Touch](064%20Cross-Domain%20Heuristics%20-%20How%20Lateral%20Play%20Solves%20Problems%20Brute%20Force%20Can%27t%20Touch.md)  
   <a name="read-064"></a>[Astra Mega Deep Dive on Gemini Neon 064](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20064.md#back-gem-064)

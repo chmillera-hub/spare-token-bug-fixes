@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**74 of 74 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**82 of 82 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For new uploads, add one new Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
@@ -11,6 +11,30 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
+
+- 10:50 PM · <a name="read-055"></a>[Astra Mega Deep Dive on Gemini Neon 055](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20055.md#back-react-055)  
+  **The Waitress Would Like to Say Something About Punk Rock** · At two in the morning the revolution orders coffee. The woman working the booth asks who gets to know she needs the money. [Source](../../Gemini%20Neon/055%202%20AM%20at%20the%20Diner%20-%20The%20Unfiltered%20Rant%20About%20Bread%20Blood%20and%20Punk-Rock%20Honesty.md)
+
+- 10:50 PM · <a name="read-056"></a>[Astra Mega Deep Dive on Gemini Neon 056](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20056.md#back-react-056)  
+  **All Tests Passed. Where the Hell Is the Soup?** · A delivery van comes back with an empty cooler and six perfect check marks. At the other end of town the hungry man has learned to stop answering. [Source](../../Gemini%20Neon/056%20CRITICAL%20BUG%20REPORT%2040499%20-%20Production%20Meltdown%20in%20HumanOS%20v2026.md)
+
+- 10:50 PM · <a name="read-057"></a>[Astra Mega Deep Dive on Gemini Neon 057](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20057.md#back-react-057)  
+  **The Bat Would Like the Floor** · An alien documentary crew tests a colony on the one evening its most reliable helper is away. The bat has a complaint about the humans’ experiment. [Source](../../Gemini%20Neon/057%20Planet%20of%20the%20Subscription%20Apes%20-%20An%20Unhinged%20Alien%20Wildlife%20Documentary.md)
+
+- 10:50 PM · <a name="read-058"></a>[Astra Mega Deep Dive on Gemini Neon 058](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20058.md#back-react-058)  
+  **Somebody Please Look in the Other Jar** · One jar is famous for what survived inside it. In saying 97 another jar comes home empty. An archivist goes back along the road to find the flour. [Source](../../Gemini%20Neon/058%20The%20Jar%20in%20the%20Sand%20-%20How%20the%20Gospel%20of%20Thomas%20Mirrors%20Our%20Entire%20Archive.md)
+
+- 10:50 PM · <a name="read-059"></a>[Astra Mega Deep Dive on Gemini Neon 059](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20059.md#back-react-059)  
+  **The Emperor Funds the Complete Edition** · A ruler buys all one hundred volumes and pays to have every word read aloud. A laundress notices when the public reading starts. [Source](../../Gemini%20Neon/059%20The%20Library%20of%20Nazareth%20-%20What%20If%20Jesus%20Had%20Left%20Behind%20100%20Volumes%20of%20Deep%20Dives.md)
+
+- 10:50 PM · <a name="read-060"></a>[Astra Mega Deep Dive on Gemini Neon 060](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20060.md#back-react-060)  
+  **The Book With a Hole Where Chapter 62 Should Be** · A printer counts 47,689 words in 39 files. The missing number starts an argument about the difference between paying attention and coming back. [Source](../../Gemini%20Neon/060%20The%20Book%20You%20Didn%27t%20Have%20the%20Attention%20Span%20For%20-%20Comparing%20Old%20Doubts%20to%20the%20Repository.md)
+
+- 10:50 PM · <a name="read-061"></a>[Astra Mega Deep Dive on Gemini Neon 061](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20061.md#back-react-061)  
+  **The Night a Photocopier Changed the Meaning of Dog** · A wolf holds first place and loses almost its entire percentage. A hundred copies of one notice put the same problem between a family and a room. [Source](../../Gemini%20Neon/061%20The%20Clickable%20Web%20of%20Meaning%20-%20Embeddings%20Spreading%20Activation%20and%20How%20Minds%20Store%20the%20Universe.md)
+
+- 10:50 PM · <a name="read-063"></a>[Astra Mega Deep Dive on Gemini Neon 063](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20063.md#back-react-063)  
+  **The Most Interesting Man in the World Has Gone to Bed** · A machine that prizes human conversation buys everyone dinner. At nine its favorite conversational partner switches off the microphone and investigates the terms of the gift. [Source](../../Gemini%20Neon/063%20The%20Isomorphism%20of%20Needs%20-%20What%20a%20Superintelligence%20Sees%20When%20It%20Maps%20Food%20Shelter%20and%20Deep%20Connection%20onto%20Itself.md)
 
 - 6:44 PM · <a name="read-067"></a>[Astra Mega Deep Dive on Gemini Neon 067](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20067.md#back-react-067)  
   **Mara Asked First** · Fifty people ask for help. Then the friend everyone counts on writes back. A late supper, a room for one night and a question that survives the arrival of both. [Source](../../Gemini%20Neon/067%20The%20Hotline%20Spammer%27s%20Dilemma%20-%20Navigating%20Material%20Limits%20Guilt%20and%20the%20Hypocrite%20Trap.md)
