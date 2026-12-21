@@ -12,7 +12,7 @@
 
 Tap the same words beside ↩ to return. The linked essay titles open the original files in [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/tree/8b701eccc049446bef26832acc4f7af97c1856cc/1-research-click-here-first/ai-research-library/Gemini%20Neon). Use Back after visiting an original.
 
-*This is a fictional first-person reaction to all fourteen files in that snapshot. The lurker, their private life and their comments are invented. The titles, scenes and short quotations come from the collection. No social media comment was posted.*
+*This is a fictional first-person reaction to all fourteen files in that snapshot. The lurker and their comments are invented. The titles, scenes and short quotations come from the collection. No social media comment was posted.*
 
 ## <a name="lurker-arrival-b"></a>↩ [Why are there departments?](#lurker-arrival-a)
 

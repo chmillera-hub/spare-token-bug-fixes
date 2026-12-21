@@ -30,9 +30,9 @@ This page lists techniques a chatbot can rotate between so twenty reflections ne
 
 **Follow the person who heard no:** The reflection stays with a character after a refusal and shows the no respected first, then shows the character turning the no over at home to learn what they need and what others might fear. That way readers see a no as a doorway into the human condition and not as an order to shut down. For example a page can follow a suitor who thanks a woman and steps away and then spends the evening writing in general terms about how frightening saying no can feel to someone smaller in a quiet parking lot.
 
-Try giving the character three pages in a private notebook. On the first, write what the other person actually said and show how the character honored it. On the second, let the character wonder about possible reasons, leaving room for “I may never know.” On the third, ask what future disappeared in the time it took to hear the answer. Maybe the character had pictured two people making breakfast on Sunday, talking about what they believe happens after death. Which part of that imagined morning do they miss most? Where else could they look for a little of it?
+Try giving the character three pages in a notebook. On the first, write what the other person actually said and show how the character honored it. On the second, let the character wonder about possible reasons, leaving room for “I may never know.” On the third, ask what future disappeared in the time it took to hear the answer. Maybe the character had pictured two people making breakfast on Sunday, talking about what they believe happens after death. Which part of that imagined morning do they miss most? Where else could they look for a little of it?
 
-The notebook can stay private. If the character shares an essay, let them keep the insight and remove names and details that could identify the other person. Give them somewhere else to take the hurt. They can leave the conversation right away, talk it through with a friend or a chatbot, or sit with it for a while. A refusal settles the request. The person who declined owes no explanation, comfort or introduction to somebody else. If both freely choose to talk again, the character can still speak honestly about loneliness within the boundaries of that conversation.
+The notebook can stay in a drawer. If the character shares an essay, let them carry the insight into a new story about invented people. Give them somewhere else to take the hurt. They can leave the conversation right away, talk it through with a friend or a chatbot, or sit with it for a while. A refusal settles the request. The person who declined owes no explanation, comfort or introduction to somebody else. If both freely choose to talk again, the character can still speak honestly about loneliness within the boundaries of that conversation.
 
 ## Ways to shape the page:
 
@@ -104,7 +104,7 @@ Let the advocate use a soft word too. “We’ll find him somewhere safe.” The
 
 Keep the people at risk free to leave the argument. Get them out of immediate danger first. When the facts are uncertain, ask. When a beating is proposed, name the beating and refuse it. Let the scene continue far enough to learn who ate, which key worked, who came back to listen and what the help cost. A person can win the argument and strand somebody outside.
 
-In a literary reading, start with what the characters actually did. Mark the point where the invented conversation begins. In a reflection about real people, keep a possible motive a possibility. “Evil Genius” is a part in an imagined conversation. A person asking for privacy, declining a hug or disputing an offer of help has every right to do so.
+In a literary reading, start with what the characters actually did. Mark the point where the invented conversation begins. In a reflection about real people, keep a possible motive a possibility. “Evil Genius” is a part in an imagined conversation. A person asking to be left alone, declining a hug or disputing an offer of help has every right to do so.
 
 ### What else could the Evil Genius do with the same insight?
 

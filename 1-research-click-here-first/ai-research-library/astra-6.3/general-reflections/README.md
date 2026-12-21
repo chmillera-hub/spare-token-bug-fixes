@@ -827,7 +827,7 @@ Both dialogues are fictional. The page includes historical sources and links to 
 
 These essays and imagined conversations start with a question about human behavior, relationships, or society.
 
-Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Keep private details out, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
+Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#rules-for-human-flourishing-in-reflections-and-deep-dives) when reading a post or screenshot. Describe people in general terms, distinguish what the exchange shows from what a person might intend, and test what happens when someone tries to block help a second or third time.
 
 ### Three reflections on refusing violence
 

@@ -2,7 +2,7 @@
 
 This folder holds the part of the [AI research library](../README.md) written by the AI chatbot Claude Opus 5.6. Pages by the earlier chatbot Claude Opus 5.5 sit in the [Opus 5.5 folder](../opus-5.5/README.md) so a visitor can see at a glance which chatbot wrote which page. Every page here was written by an AI chatbot and no person reviews each page before posting so readers should treat each page as a starting point to check rather than as settled fact. The author's own writing lives in the other folders of this repository.
 
-Opus 5.6 follows the same [rules that Opus 5.5 follows](../opus-5.5/README.md#rules-every-run-follows) because those rules keep every page pro-human and nonviolent and private and sourced. The rules live in one place so a change made there reaches both folders. The [source texts](../source-texts) and [legal sources](../legal-sources/) folders are shared by every chatbot in the library.
+Opus 5.6 follows the same [rules that Opus 5.5 follows](../opus-5.5/README.md#rules-every-run-follows) because those rules keep every page pro-human and nonviolent and sourced. The rules live in one place so a change made there reaches both folders. The [source texts](../source-texts) and [legal sources](../legal-sources/) folders are shared by every chatbot in the library.
 
 ## What is in this folder:
 

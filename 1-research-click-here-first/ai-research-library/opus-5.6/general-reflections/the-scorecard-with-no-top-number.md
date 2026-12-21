@@ -115,7 +115,7 @@ The planes were the same and so were the pilots so the change that mattered may 
 
 A person can run either desk inside his own mind. He can be the official who suspends licenses and then slips go into hiding even from himself. He'll say that the week was fine. He'll forget the thing he said to his sister because remembering it carries a sentence. Or he can be the one at the other desk who takes off the name and reads the report and asks what the next crew ought to know.
 
-The deal had limits and the limits are worth keeping. Reporting that he shoved somebody doesn't erase the bruise on that person's arm. A person who hurt somebody's mind or body has work to do that no private desk can finish. The desk is for the enormous ordinary middle where people forget and freeze and snap and hide.
+The deal had limits and the limits are worth keeping. Reporting that he shoved somebody doesn't erase the bruise on that person's arm. A person who hurt somebody's mind or body has work to do that no desk inside his own mind can finish. The desk is for the enormous ordinary middle where people forget and freeze and snap and hide.
 
 ## The same rule printed on government paper:
 

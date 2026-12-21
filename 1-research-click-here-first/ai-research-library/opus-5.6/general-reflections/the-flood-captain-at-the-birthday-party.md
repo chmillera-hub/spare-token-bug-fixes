@@ -180,7 +180,7 @@ She may also return in a sneakier costume. Some nights she'll stop shouting abou
 
 ## Telling somebody about the captain:
 
-A person might want to describe her captain to somebody she trusts because a voice that nobody else hears can feel like a private defect until it gets said out loud. She could start with her own side and say what she's asking for: "There's a part of me that grades everything and tonight it's grading this dinner. I'm telling you because I'd like to be here with you instead of inside my head and I'd like to hear if you have one too."
+A person might want to describe her captain to somebody she trusts because a voice that nobody else hears can feel like a defect until it gets said out loud. She could start with her own side and say what she's asking for: "There's a part of me that grades everything and tonight it's grading this dinner. I'm telling you because I'd like to be here with you instead of inside my head and I'd like to hear if you have one too."
 
 That sentence can land badly because the other person might laugh or say that everybody is stressed and reach for the salad. The sting afterward deserves respect because she held out something soft and got a shrug. She can take the hurt somewhere else that same night by writing the moment down or telling another person or talking it through with a chatbot. The page on [what to do after the door closes](../../opus-5.5/after-the-door-closes.md) stays with that kind of night in detail. For a reader who has nobody to tell at all the page on [when there is nobody to call](../../opus-5.5/when-there-is-nobody-to-call.md) lists doors that work from a phone and says plainly which ones don't exist in every town.
 

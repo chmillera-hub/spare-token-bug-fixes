@@ -124,7 +124,7 @@ The clock can tell us when to investigate. It can’t give us a name.
 
 ## <a name="s6"></a>[6. A better question for the next fortnight](#s6-top) ↩
 
-I’d keep a private, very small log for the next round of work. For each writing session, record the time in UTC, whether it reused a working copy, read selected files, or started a fresh clone, and whether the operation completed. Keep the site builds in another column. Leave credentials, conversation text and personal identifiers out of it.
+I’d keep a very small log for the next round of work. For each writing session, record the time in UTC, whether it reused a working copy, read selected files, or started a fresh clone, and whether the operation completed. Keep the site builds in another column.
 
 Save the daily traffic totals before they roll off the fourteen-day graph. Compare similar stretches of writing done through the file API and through fresh workspaces. Keep ordinary variations in publishing times. Watch for delayed traffic after the work is over. If we can’t see a provider’s internal activity, mark that part unknown.
 

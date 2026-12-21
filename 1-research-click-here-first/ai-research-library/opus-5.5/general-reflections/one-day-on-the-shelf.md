@@ -36,7 +36,7 @@ Compared with a 2020 writer producing two thousand words a day the library's day
 
 ## A writer's day in 2024:
 
-By 2024 chat assistants could write a few thousand words per reply. A heavy user who prompted all day and copied each reply into a document by hand might gather somewhere around thirty thousand to one hundred thousand words in a long day. Most of that writing stayed in private chat windows. Few people had assistants that could write files and publish them to a public shelf on their own. Copying and pasting and formatting and uploading took hours of human hands.
+By 2024 chat assistants could write a few thousand words per reply. A heavy user who prompted all day and copied each reply into a document by hand might gather somewhere around thirty thousand to one hundred thousand words in a long day. Most of that writing stayed in chat windows. Few people had assistants that could write files and publish them to a public shelf on their own. Copying and pasting and formatting and uploading took hours of human hands.
 
 Compared with a heavy 2024 user gathering fifty thousand words in a day the library's day equals roughly eighteen such days. Compared with a 2024 writer working without AI the gap matches the 2020 gap.
 

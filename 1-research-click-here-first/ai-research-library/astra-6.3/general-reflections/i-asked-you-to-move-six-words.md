@@ -204,7 +204,7 @@ The person who gets a reply in chat can. The stranger reading a saved copy next 
 
 ## <a name="six-public-b"></a>↩ [How a correction becomes an essay](#six-public-a)
 
-### How a private correction becomes useful to somebody else
+### How a correction becomes useful to somebody else
 
 There are two requests tucked inside the decision to publish an essay like this one.
 
@@ -216,23 +216,19 @@ If the writer only does the first, the next response improves. If the writer onl
 
 The order matters. Fix the thing. Then see what you learned.
 
-### How to publish the idea without publishing the person
+### How to give the idea its own story
 
-Suppose a reader asks for a deadline beside a bus route after missing a ride to a difficult appointment. A writer could use the real appointment, the town, the timing, the reader’s exact language and a poignant account of what happened afterward.
+Suppose a reader asks for a deadline beside a bus route. What does somebody need in order to learn to move a deadline?
 
-Which of those details do we need to teach somebody to move a deadline?
+Invent a neighborhood supper. Use a fictional route. Put a decision deadline before the event. Preserve the relationship among the facts that caused the problem.
 
-None.
-
-Invent a neighborhood supper. Use a fictional route. Put a decision deadline before the event. Preserve the relationship among the facts that caused the problem. Let the original person’s circumstances stay entirely outside the piece.
-
-There’s a second kind of privacy easily missed here. A writer can remove every name and still presume to explain a person’s mind to strangers.
+There’s a temptation easily missed here. A writer can presume to explain a reader’s mind to strangers.
 
 *They asked for shorter labels because they were overwhelmed.*
 
 Maybe. Maybe they write software and spotted a bad interface. Maybe they were eating a pear. Maybe they have magnificent powers of concentration and would prefer to spend them on the text.
 
-We can demonstrate the work the document requires. We can offer several possible experiences. We can leave the private cause of the request alone.
+We can demonstrate the work the document requires. We can offer several possible experiences. We can leave the cause of the request open.
 
 ### What if the prompt was just a question about the writing?
 

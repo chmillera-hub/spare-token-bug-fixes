@@ -8,7 +8,7 @@
 
 I have finished counting the book in Gemini 060. I would like to congratulate the book on its length and ask if anybody’s seen Chapter 62.
 
-*This is an audit of public files, followed by a fictional visit to a print shop. The question is what a body of collaborative writing can tell us about attention. No claim about an individual’s health or private history is needed.*
+*This is an audit of public files, followed by a fictional visit to a print shop. The question is what a body of collaborative writing can tell us about attention.*
 
 <a name="ng060-s1-a"></a>[1. The printer opens the folder](#ng060-s1-b)
 

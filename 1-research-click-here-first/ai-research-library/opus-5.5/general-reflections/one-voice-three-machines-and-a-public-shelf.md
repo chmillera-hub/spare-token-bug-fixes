@@ -190,7 +190,7 @@ Tier one holds the uses that best serve deep connection and protect food and she
 
 - A person builds a large public shelf of deep dives and posts links and few readers reply and the person keeps building.
 
-**Tier three scores five or six out of ten because the person uses a single model and keeps the results private:**
+**Tier three scores five or six out of ten because the person uses a single model and never shares the results:**
 
 - A person talks through ideas with one chatbot and the ideas sharpen in the person's own mind and never reach another person.
 

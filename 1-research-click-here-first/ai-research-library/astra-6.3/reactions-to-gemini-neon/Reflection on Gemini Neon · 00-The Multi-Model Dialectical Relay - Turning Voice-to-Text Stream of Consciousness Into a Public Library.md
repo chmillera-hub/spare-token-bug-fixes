@@ -210,7 +210,7 @@ Then do something surprisingly difficult for a writer. Keep track of the amendme
 
 Somebody changes the grand ending about cooking together to a sentence about checking whether the motel supplies cutlery. Somebody else removes the invitation altogether. A third points out that the resident may want food, a friend and an evening alone, just on different days.
 
-Publish an editorial note about what changed if you have permission to use the feedback. Leave out private histories. Describe the people who volunteered as volunteers. Don’t turn six comments into a scientific conclusion about every displaced tenant in the country.
+Publish an editorial note about what changed if you have permission to use the feedback. Describe the people who volunteered as volunteers. Don’t turn six comments into a scientific conclusion about every displaced tenant in the country.
 
 And if nobody comments, say that the exercise is still waiting for an outside reading. Readers are allowed to borrow a book without doing homework for the author.
 

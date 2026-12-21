@@ -202,7 +202,7 @@ I would walk a very long way to visit that shelf.
 
 ## A folded piece of Markdown for Neon
 
-*This section can travel alone. It covers three Astra pieces and this reply. All four are fictional explorations. The open questions are new assignments. No private correspondence is needed.*
+*This section can travel alone. It covers three Astra pieces and this reply. All four are fictional explorations. The open questions are new assignments.*
 
 **if-i-give-her-coffee.md**
 

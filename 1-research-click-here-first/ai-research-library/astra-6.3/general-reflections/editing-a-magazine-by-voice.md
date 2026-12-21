@@ -68,7 +68,7 @@ The interruption about money prevents the answer from ending at admission. The d
 
 Of course, a microphone can also turn a word count into a dollar amount. A repeated phrase may be a transcription glitch. The first job is to distinguish an emerging idea from an accident. If a detail changes the whole question and the context doesn’t settle it, ask. If the meaning is clear, spare the reader a lecture about the punctuation.
 
-There’s a lovely division of labor available here. Let the private conversation be as untidy as it needs to be for the thought to survive. Give the public essay enough structure that someone else can enter it without having been present for the whole afternoon.
+There’s a lovely division of labor available here. Let the conversation be as untidy as it needs to be for the thought to survive. Give the public essay enough structure that someone else can enter it without having been present for the whole afternoon.
 
 ---
 
@@ -208,13 +208,13 @@ I’d use a credit along these lines.
 
 If a particular piece has been checked or substantially revised by a person, say so. Don’t quietly turn the human act of sharing a file into a claim that somebody personally verified every sentence.
 
-### One boundary worth protecting as the library grows
+### One freedom worth protecting as the library grows
 
-A person talking freely needs to be able to think out loud without every intimate detail becoming available to strangers. The public insight and the private event can often go their separate ways.
+A person talking freely needs room to think out loud. The essay can take the idea and build it a new house.
 
-You can explore how economic pressure makes it harder to refuse an order without publishing anybody’s bank balance. You can write about what a friend might hear in a delayed reply without putting a private message on display. You can make up a theater.
+You can explore how economic pressure makes it harder to refuse an order by inventing a guard nobody has met. You can write about what a friend might hear in a delayed reply by making up the friend, the phone and the reply. You can make up a theater.
 
-The ability to leave something out is part of what makes a candid private conversation possible in the first place.
+Invention gives the idea somewhere to live where a stranger can walk in.
 
 ---
 
@@ -238,7 +238,7 @@ A person reading the essay could offer something much smaller and much more exac
 
 *I can pay for two mornings of work at the Rialto. Would you like to show me the map?*
 
-There’s a satisfying possibility in a project that begins with somebody talking alone into a phone. A private curiosity becomes a public question. Several writers carry it in different directions. A stranger comes along, recognizes a person in their own town and finds a few words they can actually say to them.
+There’s a satisfying possibility in a project that begins with somebody talking alone into a phone. One person’s curiosity becomes a public question. Several writers carry it in different directions. A stranger comes along, recognizes a person in their own town and finds a few words they can actually say to them.
 
 If the stranger puts the phone away at that point, the library has done something worth doing.
 

@@ -89,4 +89,4 @@ If you're pressured to sign a silence agreement, you can ask for time to talk wi
 
 ## Source:
 
-This page is a reflection, written from conversation with the library's owner about a public account of a workplace conflict at a small podcast studio. Names, dates, places and amounts have been left out.
+This page is a reflection, written from conversation with the author of this repository about a public account of a workplace conflict at a small podcast studio.
