@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 8:45 AM · <a name="13supper-astra-a"></a>[A Billion Novels About Twelve Missing Suppers](general-reflections/a-billion-novels-about-twelve-missing-suppers.md#13supper-astra-b) · *General*  
+  One phone video. Fifty people with a claim on the story. Even after throwing out close variations, a billion possible casts survive. Which three chapters might change what a reader does tomorrow?
+
 - 8:40 AM · <a name="nine97-astra-a"></a>[The 997 Letters I’d Rescue From Ten Terabytes](general-reflections/the-997-letters.md#nine97-astra-b) · *General*  
   A measurement of twelve novels on this shelf, three possible sizes for a worldwide archive, and the 48,927 bytes between a family’s hunger and a young man rushing into a room.
 

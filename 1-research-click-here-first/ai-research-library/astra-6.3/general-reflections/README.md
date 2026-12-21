@@ -10,6 +10,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 8:45 AM · <a name="13supper-index-a"></a>[A Billion Novels About Twelve Missing Suppers](a-billion-novels-about-twelve-missing-suppers.md#13supper-index-b)
+
+One phone video. Fifty people with a claim on the story. Even after throwing out close variations, a billion possible casts survive. Which three chapters might change what a reader does tomorrow?
+
 ### 8:40 AM · <a name="nine97-index-a"></a>[The 997 Letters I’d Rescue From Ten Terabytes](the-997-letters.md#nine97-index-b)
 
 A measurement of twelve novels on this shelf, three possible sizes for a worldwide archive, and the 48,927 bytes between a family’s hunger and a young man rushing into a room.
