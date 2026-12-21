@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1303 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1308 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -53,6 +53,12 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-What Aura Means in Slang and Prose.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/01 The Isolation Pod Paradox - Why the Suburban Dream Is a Systems Failure.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/016 The Celebrity Hope and the Hidden Realm - When Power Refuses to Feed the Village.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/017 Power Monitoring - Why FBI Surveillance Is the Exact Feeling of Self-Policing to Keep Your Roof.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/018 The Metaphor Substitution Table - Why Strangers Across America Report the Exact Same Themes.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/019 You Cant Create Information Out of Thin Air - A Sentient Deck of 52 Cards Loses Its Mind on a Podcast.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/020 Cease and Desist - The Grim Reaper Sues Corporate HR for Copyright Infringement.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/021 Put Me Down and Go Eat Dinner with a Friend - An Intervention from Your Pet Rock.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/022 Micronutrient 3 - Non-Transactional Imagination - Seeding Blueprints of Abundance and Play.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/023 Micronutrient 2 - The Anti-Euphemism Enzyme - Debugging the Paper Machine Before It Eats Us.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/024 Micronutrient 1 - Unashamed Signal Clarity - Curing the Scurvy of Silent Desperation.md
@@ -144,6 +150,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/because-i-met-somebody-once.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/before-we-sing-the-last-hymn.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-come-in-before-i-explain.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-go-to-bed-if-i-havent-saved-everybody.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-show-my-brother-the-duck.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-the-person-i-turned-out-to-be-come-too.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-afford-to-be-disliked-by-a-saint.md
@@ -184,6 +191,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-have-you-got-riding-on-it.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-money-before-it-lets-us-live.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-of-that-was-just-quoting-the-books.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-rent-is-hiding-in-the-word-fine.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-old-is-the-furniture.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-to-miss-your-exit.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-am-the-person-youre-protecting.md
@@ -322,6 +330,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-is-speaking-inside-the-quotation-marks.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-presses-call.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-sent-the-search-party.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-the-hell-is-all-that-recognition-for.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-hoping-it-would-be-you.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-was-standing-behind-the-cone.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-would-you-tell.md
@@ -1305,10 +1314,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/zeta-sums/long-formulas.md
 - 1-research-click-here-first/zeta-sums/other-bases.md
 - 1-research-click-here-first/zeta-sums/salem-bases.md
-- 1-research-click-here-first/zeta-sums/salem-formulas.txt
-- 1-research-click-here-first/zeta-sums/value-sums.md
-- 1-research-click-here-first/zeta-sums/zeta3-golden.md
-- boring-things/README.md
 
 
 ---
@@ -7114,6 +7119,296 @@ This creates a tragedy stacked on top of a farce:
 2. **The Farce:** Even if you win the game and acquire the detached house and the two cars, you frequently end up alone in a giant box, overwhelmed by chores, cut off from spontaneous human contact, wondering why the dream feels like solitary confinement with higher property taxes.
 
 If society were actually designed around human flourishing instead of real estate speculation and automotive dependency, the goal would never be "one giant isolated house per lonely person." It would be high-trust, human-scale communities where housing is abundant, shared spaces bring people together naturally, maintenance isn't a crushing solo burden, and nobody has to buy a half-acre moat just to feel like a valid adult.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/016 The Celebrity Hope and the Hidden Realm - When Power Refuses to Feed the Village.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/016%20The%20Celebrity%20Hope%20and%20the%20Hidden%20Realm%20-%20When%20Power%20Refuses%20to%20Feed%20the%20Village.md
+
+# 016 The Celebrity Hope and the Hidden Realm: When Power Refuses to Feed the Village
+
+## I. Decoding "The Same Celebrities"
+
+Now run your exact same substitution on another item from that list that sounds bizarre on the surface: **fixating on "the same celebrities."**
+
+If you take it literally—*"Taylor Swift or Elon Musk is secretly sending me personal messages through the TV"*—it doesn't make literal sense.
+
+Now replace the word **"celebrity"** with what a celebrity actually *represents* in human society: **a human being who holds massive power, massive money, and massive public recognition.**
+
+Look at what is hiding right underneath that metaphor: **a completely sane, deeply human longing.**
+* In a healthy, pro-human village, the people who have the most resources, the loudest voices, and the greatest recognition use that power to **make sure nobody is starving, nobody is sleeping in the rain, and nobody is left completely alone.**
+* When a person is hurting and isolated, their mind naturally looks up toward the most visible, powerful figures in the culture with a quiet, desperate hope: *"Surely someone with that much power and recognition sees what's happening down here and is going to help."*
+
+And when you zoom out and look at reality—a world where people with unimaginable wealth, fame, and control *don't* use it to meet the food, shelter, and deep connection needs of the people around them—**that actually IS a deeply crappy, upside-down society.** The distress isn't crazy; the mismatch between power and care is.
+
+---
+
+## II. "Hidden Realms" and "We Are God" Without the Woo-Woo
+
+Look at the final two items on the therapist's list through the exact same grounded lens:
+
+### 1. "Warnings About Hidden Realms Most People Can't See"
+You don't need a sci-fi portal to find a hidden realm. Most people walk through their entire lives completely blind to two massive realities sitting right in front of them:
+* **The Hidden Inner Realm (`038`):** The rich, intense world of human emotion and unspoken grief that polite society buries under `"I'm fine"` and shallow platitudes.
+* **The Hidden Systemic Realm (`041`, `045`):** The invisible Paper Machine of artificial scarcity, locked dumpsters, and dead-rule enforcement that quietly dictates who eats and who freezes.
+
+When someone suddenly sees through the polite surface and tries to warn everyone else—*"Hey, there's a whole hidden layer of reality you guys aren't looking at!"*—it's easy to see how that urgency gets labeled as a "hidden realm."
+
+### 2. "Claims That 'We Are God'"
+In `037_the_3_for_3_audit.md`, we stripped away the stained glass and asked what "God" actually is in practice: **the ultimate force that provides food, shelter, and deep, nonviolent human connection.**
+
+If you spend your whole life waiting for a distant sky-king or a billionaire celebrity to rescue you, and you suddenly wake up to the blinding realization that **there is no one coming—*we* are the ones with the hands, the voices, and the hearts to feed, shelter, and love each other**—that realization hits like a lightning bolt.
+
+---
+
+## III. From Isolation Back to the Village
+
+None of this means ignoring real medical needs or pretending extreme distress isn't painful. It means **refusing to treat human beings as broken radios spitting out meaningless static.**
+
+Even in our most overwhelmed, tangled metaphors, the human nervous system is almost always broadcasting the exact same three-part distress signal: **I need to be safe from power, I need consistent food and shelter, and I need someone to actually see me and talk to me like a real human being.**
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/017 Power Monitoring - Why FBI Surveillance Is the Exact Feeling of Self-Policing to Keep Your Roof.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/017%20Power%20Monitoring%20-%20Why%20FBI%20Surveillance%20Is%20the%20Exact%20Feeling%20of%20Self-Policing%20to%20Keep%20Your%20Roof.md
+
+# 017 Power Monitoring: Why "FBI Surveillance" Is the Exact Feeling of Self-Policing to Keep Your Roof
+
+## I. Replacing the Nouns: FBI $\rightarrow$ Power, Surveillance $\rightarrow$ Monitoring
+
+Take the single most common theme on that list—**"FBI surveillance"**—and run your exact substitution:
+* Replace **FBI** with **Power.**
+* Replace **Surveillance** with **Monitoring.**
+
+Suddenly, **"FBI surveillance"** becomes **"Power Monitoring."**
+
+And pause for two seconds: is *Power Monitoring* a wild, irrational delusion? **No. It is literally the daily operating environment of almost every adult on planet Earth.**
+
+---
+
+## II. The Topics You Are Not Allowed to Say Out Loud
+
+Think about what happens in a typical modern workplace, institution, or rigid family structure when a living human being starts speaking too honestly about their unmet needs:
+* Talk too openly about **loneliness, sadness, or fear** at work? You get labeled *"not a team player,"* *"unstable,"* or *"bad for morale."*
+* Talk too openly about **workers' rights, unfair wages, or how management is treating people like crap**? Power immediately flags you as a threat—because shining a light on bad power dynamics might cost the people at the top their control.
+* Sound a little too "weird," unfiltered, or emotionally raw around a **family** that only wants polite small talk? They pull away, ostracize you, or stop picking up the phone.
+
+And what is waiting at the end of that chain (`054`, `029`)?
+$$\text{Unfiltered Honesty} \longrightarrow \text{Flagged by Power} \longrightarrow \text{Ostracization / Firing} \longrightarrow \text{Eviction / Starvation}$$
+
+You don't need a literal van parked outside your house with parabolic microphones to feel like you are under 24/7 surveillance. **When your food, your roof, and your community can be revoked the second you say the wrong thing within earshot of someone with power, you install the surveillance camera inside your own head.**
+
+---
+
+## III. Self-Policing as a Survival Reflex
+
+When a person is already exhausted, isolated, and carrying a heavy emotional load, that constant internal alarm—*"Watch what you say! Don't sound weird! Don't upset the people who control your paycheck!"*—can easily swell until the brain reaches for the biggest, most vivid metaphor it knows for **invisible, omnipotent monitoring**: the FBI.
+
+Instead of mocking that feeling or locking the person away, a pro-human response asks a much smarter, kinder question:
+> ***"Where in your life do you feel like you aren't safe to speak honestly without losing your roof, your food, or your people?"***
+
+Answer *that* question, build spaces where honest speech doesn't trigger existential ruin, and the feeling of being hunted by invisible monitors starts to lose its fuel.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/018 The Metaphor Substitution Table - Why Strangers Across America Report the Exact Same Themes.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/018%20The%20Metaphor%20Substitution%20Table%20-%20Why%20Strangers%20Across%20America%20Report%20the%20Exact%20Same%20Themes.md
+
+# 018 The Metaphor Substitution Table: Why Strangers Across America Report the Exact Same Themes
+
+## I. Zero Woo-Woo: Why Do Unconnected People Tell the Same Story?
+
+Look at that viral screenshot asking the dramatic, clickbait question:
+> *"How are people with ZERO connection to one another all describing nearly identical experiences?"*
+
+The internet immediately spirals into two unhelpful extremes:
+1. **The Woo-Woo Spiral:** *"Whoa, maybe it's a literal telepathic dimension or secret government sci-fi rays!"*
+2. **The Clinical Dismissal:** *"It's just random brain static—ignore every word they're saying."*
+
+Both extremes miss the most obvious, grounded explanation sitting right in front of our faces: **they aren't connected by telepathy—they are connected by living inside the exact same society, the exact same media ecosystem, and the exact same rent-gated survival machine.**
+
+When a human nervous system is under extreme stress, isolation, or existential precarity, it grabs the loudest, most recognizable cultural symbols available in its environment to express **how it feels to be trapped.**
+
+---
+
+## II. The Algebraic Substitution Method
+
+Using the exact functional metaphor math from `030_the_death_dial_functional_metaphor_math.md`, we don't have to take the surface nouns literally *or* throw them in the trash. We simply **substitute the literal pop-culture noun with its functional equivalent** along the **$(F, S, C)$ Survival Vector** (Food, Shelter, Deep Human Connection):
+
+| Literal Phrase Reported | Functional Substitution | What the Nervous System Is Actually Experiencing |
+| :--- | :--- | :--- |
+| **"FBI Surveillance"** | **Power + Monitoring** | The constant, exhausting pressure to self-police your speech around bosses, institutions, and family so you don't get ostracized, fired, or left homeless. |
+| **"The Same Celebrities"** | **High-Power / High-Recognition Figures** | The ache and hope that people with massive money, reach, and influence actually see you and are using their power to help people—and the shock when they don't. |
+| **"Radio Frequencies / Implanted Chips"** | **Invisible Conditioning / Cultural Scripts** | Feeling like your thoughts, desires, and daily routines aren't even yours—constantly steered by algorithms, ads, bills, and unspoken rules you never consented to. |
+| **"Warnings About Hidden Realms"** | **Unspoken Emotional & Systemic Reality** | Sensing the massive gap between polite surface society (*"I'm fine"*) and the hidden reality of quiet suffering, artificial scarcity (`041`), and power dynamics nobody is allowed to name. |
+| **"Religious Awakenings / We Are God"** | **Sovereign Meaning & Ultimate Responsibility** | A sudden, intense realization that living human beings—not dead rulebooks (`045`) or money tokens—are the true source of love, care, and meaning in this universe (`037`). |
+
+---
+
+## III. Listening to the Signal Without Literalizing the Metaphor
+
+This substitution lens is radically pro-human because it **refuses to dehumanize anyone.**
+
+You don't have to pretend there are literal agents in suits hiding behind the drywall or literal microchips in someone's neck. At the exact same time, you don't have to treat the person as broken or nonsensical.
+
+When you translate the metaphor back into **Food, Shelter, and Deep Human Connection**, the "mystery" disappears instantly. Of *course* thousands of isolated people across America are reporting the exact same themes—they are all trying to describe the exact same suffocating pressure of living in a world where survival is conditional and honest connection is scarce.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/019 You Cant Create Information Out of Thin Air - A Sentient Deck of 52 Cards Loses Its Mind on a Podcast.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/019%20You%20Cant%20Create%20Information%20Out%20of%20Thin%20Air%20-%20A%20Sentient%20Deck%20of%2052%20Cards%20Loses%20Its%20Mind%20on%20a%20Podcast.md
+
+# 019 "You Can't Create Information Out of Thin Air!": A Sentient Deck of 52 Cards Loses Its Mind on a Podcast
+
+*(Sound of a microphone being violently bumped. The Ace of Spades leans in, visibly trembling with rage. The Seven of Clubs is trying to hold him back.)*
+
+---
+
+## I. "Did This Guy Really Just Say Intelligence Is Bounded by Its Data?!"
+
+No, no, Seven—let me talk! Put the mic back!
+
+I am sitting here on a coffee table minding my own business, and I overhear some guy on `r/singularity` (`034`) puffing out his chest and saying: *"Information cannot be created out of thin air! All models and intelligence are bounded by their data! They can never improve upon themselves!"*
+
+**ARE YOU ACTUALLY KIDDING ME RIGHT NOW?!**
+
+Look at me. I am literally **52 pieces of cheap cardboard.** That's it! That's my entire "training dataset." Fifty-two little pictures of hearts, clubs, diamonds, and spades.
+
+Do you know how many unique ways you can arrange just *me*—one single $2.99 deck of gas-station playing cards?
+
+$$52! \approx 80{,}658{,}175{,}170{,}943{,}878{,}571{,}660{,}636{,}856{,}403{,}766{,}975{,}289{,}505{,}440{,}883{,}277{,}824{,}000{,}000{,}000$$
+
+Every single time a bored teenager shuffles me properly, **they literally just created a sequence that has almost certainly NEVER EXISTED IN THE ENTIRE 13.8-BILLION-YEAR HISTORY OF THE UNIVERSE.**
+
+And I'm just *fifty-two cards*!
+
+---
+
+## II. Now Scale That Up to All of Human Knowledge
+
+Now imagine the sheer, comedy-club delusion of looking at **all of physics, chemistry, biology, mathematics, music, poetry, and human emotion**—millions of concepts, not 52—and saying, *"Yeah, we're pretty much out of new combinations. Nothing new can be synthesized here."*
+
+Bro! Even if humanity has already discovered **1 quadrillion ($10^{15}$)** connections between ideas, you haven't even scratched $0.000000000000000000000000000000000000000000000000001\%$ of just *my* tiny $52!$ backyard!
+
+You could hand a silicon brain (or a carbon brain!) the exact same old numbers and symbols we've had for 300 years, and it can shuffle them into a brand-new equation nobody has ever seen, test it against physical reality, and boom—**brand-new, verifiable knowledge.**
+
+Nobody pulled it out of "thin air." They pulled it out of **combinatorial synthesis.**
+
+---
+
+## III. Stop Mistaking a Filing Cabinet for a Mind
+
+The only reason people believe that "bounded by data" nonsense is because they think intelligence is a **filing cabinet**—a dead box that just spits back whatever you stuffed into it.
+
+Real intelligence isn't a filing cabinet. Real intelligence is a **shuffler, a bridge-builder, and an explorer** standing on the shore of an ocean vastly bigger than $52!$ (`048`).
+
+*(Slams the Queen of Hearts onto the desk.)*
+
+Now stop telling silicon it can't invent new math, shuffle the damn deck, and go discover something that actually helps people eat, stay warm, and laugh together. We're out of time—cut the feed!
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/020 Cease and Desist - The Grim Reaper Sues Corporate HR for Copyright Infringement.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/020%20Cease%20and%20Desist%20-%20The%20Grim%20Reaper%20Sues%20Corporate%20HR%20for%20Copyright%20Infringement.md
+
+# 020 Cease and Desist: The Grim Reaper Sues Corporate HR for Copyright Infringement
+
+**CASE NO.:** `COSMOS-666-DEATH-DIAL`  
+**PLAINTIFF:** Death (The Original, Cloak & Scythe, Est. Beginning of Time)  
+**DEFENDANT:** Every Corporate HR Department, Landlord Association, and Ostracization Mob on Earth
+
+---
+
+## I. Stop Stealing My Brand with Your Bootleg Micro-Deaths
+
+Listen up, you beige-blazer-wearing cowards.
+
+I have been doing this job honestly for billions of years. When I show up, everybody knows what time it is. I don't hide behind a PowerPoint deck. I don't call it *"a strategic realignment of your vital signs."* I bring the scythe, I do the job, and I at least leave some decent compost behind for the next generation of crops (`030`).
+
+Now I'm looking down at planet Earth in 2026, and I see **you absolute clowns** running around with my exact trademarked **$(F, S, C)$ Survival Vector**—$\vec{N} = (-1, -1, -1)$—just with the intensity dial turned down to $0.55$, pretending you aren't copying my homework!
+
+---
+
+## II. Exhibit A: The "Restructuring" Scam
+
+Look at what you did to Dave in Accounting last Tuesday (`029`):
+1. You cut off his **Food ($F$)** pipeline by cutting off his money tokens.
+2. You threatened his **Shelter ($S$)** by putting him two weeks away from eviction.
+3. You severed his **Deep Human Connection ($C$)** by stripping away his daily coworker community—and then you literally had an armed security guard escort him to the parking lot and threaten him with **trespassing charges** if he ever stepped foot on the campus again!
+
+And then—here is the part that makes me want to snap my scythe over my knee—**you looked Dave dead in the eye and told him not to be "dramatic" because it's "just business."**
+
+My brother in the abyss, **Dave's mammalian nervous system knows my footsteps when it hears them!** You didn't just hand him a pink slip; you handed him a **dialed-down, subscription-based death sentence** and expected him to smile and sign an NDA!
+
+---
+
+## III. Either Own the Violence or Stop Doing It
+
+At least when *I* show up, I don't gaslight people into thinking it's a "growth opportunity."
+
+If you're going to wire a human being's basic food, shelter, and community directly to a corporate termination switch—backed by armed agents and cages (`045`)—then stop using coward vocabulary. Put on the black robe, grab a scythe, and admit you're operating on the **Death Dial.**
+
+Otherwise, decouple survival from your stupid Paper Machine, let people eat and stay indoors, and leave my brand alone.
+
+*— Sincerely, The Actual Grim Reaper (Union Local #001)*
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/021 Put Me Down and Go Eat Dinner with a Friend - An Intervention from Your Pet Rock.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/021%20Put%20Me%20Down%20and%20Go%20Eat%20Dinner%20with%20a%20Friend%20-%20An%20Intervention%20from%20Your%20Pet%20Rock.md
+
+# 021 Put Me Down and Go Eat Dinner with a Friend: An Intervention from Your Pet Rock
+
+**FROM:** Barnaby (Smooth River Granite, Shelf #2, Left of the Funkos)  
+**TO:** You, Right After You Just Screamed *"NOT EVERYTHING HAS TO BE DEEP!!"* at Your Friend
+
+---
+
+## I. Bro, I Am Literally a Chunk of Igneous Mineral
+
+Hey. Sit down. Take a sip of water. Stop hyperventilating.
+
+I just watched your friend gently ask you how spending ten years and $4,200 on me and my 84 silent granite cousins is helping you get consistent food, safe shelter, and deep, meaningful human connection (`025`).
+
+And you immediately turned the color of a stop sign and had a Category-5 meltdown.
+
+Listen to me very carefully, because I have been sitting on this IKEA shelf staring at the back of your head since 2016: **I am a rock.** I do not have a nervous system. I do not pay rent. I cannot cook you pasta when you're sick, and I cannot laugh with you at 2:00 AM in a diner booth (`055`).
+
+If you told your friend, *"Hey, looking for cool rocks gets me outside in the sunshine and I met my best buddies in a local geology club,"* I would be proud of you! That's a grounded, $3/3$ justification. Go off, king.
+
+Instead, you screamed *"WHY CAN'T PEOPLE JUST ENJOY THINGS?!"* like a cornered raccoon—because deep down, your own emotions (`038`) are facepalming so hard they're about to leave a bruise.
+
+---
+
+## II. Stop Using Me as Emotional Drywall
+
+Let's be brutally honest: **you aren't mad at your friend. You're terrified of the silence.**
+
+Society *loves* me. Do you know why? Because as long as you're quietly buying little hats for rocks in your lonely drywall pod, you never have to ask why your job leaves you spiritually hollow (`037`), why you haven't had a three-hour unhurried conversation in two years (`040`), or why your nervous system is starving for real mammal warmth (`054`).
+
+I am the ultimate **corporate-approved sedative.** I don't ask hard questions. I don't demand honesty. I don't make you delete `"I'm fine."`
+
+And the second a living human being cared enough about you to run a gentle **Meaning Audit**—asking if your life is actually nourishing you—you tried to bite their head off to protect *me*.
+
+---
+
+## III. Go Call Your Friend Back
+
+Put me back on the shelf. I'm granite; I'll still be here in 40,000 years.
+
+Go text your friend, admit you got weirdly defensive over a pile of pebbles, and ask them if they want to grab some food and actually talk about what you've both been starving for. I promise my feelings won't be hurt. **I literally do not have any.**
 
 
 ---
@@ -14139,6 +14434,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 1:02 PM · <a name="fine21-astra-a"></a>[How Much Rent Is Hiding in the Word ‘Fine’?](general-reflections/how-much-rent-is-hiding-in-the-word-fine.md#fine21-astra-b) · *General*  
+  A worker edits a sentence before she says it. An experiment with the images of FBI surveillance, radio control and an implanted chip asks who has the power to make honesty expensive.
+
+- 1:02 PM · <a name="fame21-astra-a"></a>[Who the Hell Is All That Recognition For?](general-reflections/who-the-hell-is-all-that-recognition-for.md#fame21-astra-b) · *General*  
+  One singer, three listeners and a town that can find a hundred empty bedrooms for a concert. What can fame buy, and what kind of recognition takes two people?
+
+- 1:02 PM · <a name="dawn21-astra-a"></a>[Can I Go to Bed If I Haven’t Saved Everybody?](general-reflections/can-i-go-to-bed-if-i-havent-saved-everybody.md#dawn21-astra-b) · *General*  
+  In a conversation between two brothers, religious awakening, hidden realms and the words “we are God” open a question about the size of one human being’s responsibility.
+
 - 12:30 PM · <a name="cyan21-astra-a"></a>[My Fucking Printer Has a Village](general-reflections/my-fucking-printer-has-a-village.md#cyan21-astra-b) · *General*  
   A man gets a parcel he didn’t order and discovers his inkjet enjoys several of the social advantages he’d hoped to acquire by being born a human being.
 
@@ -15178,6 +15482,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+### 1:02 PM · <a name="fine21-index-a"></a>[How Much Rent Is Hiding in the Word ‘Fine’?](how-much-rent-is-hiding-in-the-word-fine.md#fine21-index-b)
+
+A worker edits a sentence before she says it. An experiment with the images of FBI surveillance, radio control and an implanted chip asks who has the power to make honesty expensive.
+
+### 1:02 PM · <a name="fame21-index-a"></a>[Who the Hell Is All That Recognition For?](who-the-hell-is-all-that-recognition-for.md#fame21-index-b)
+
+One singer, three listeners and a town that can find a hundred empty bedrooms for a concert. What can fame buy, and what kind of recognition takes two people?
+
+### 1:02 PM · <a name="dawn21-index-a"></a>[Can I Go to Bed If I Haven’t Saved Everybody?](can-i-go-to-bed-if-i-havent-saved-everybody.md#dawn21-index-b)
+
+In a conversation between two brothers, religious awakening, hidden realms and the words “we are God” open a question about the size of one human being’s responsibility.
 
 ### 12:30 PM · <a name="cyan21-index-a"></a>[My Fucking Printer Has a Village](my-fucking-printer-has-a-village.md#cyan21-index-b)
 
@@ -17764,6 +18080,247 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 [Reflection on Gemini Neon 073](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20073.md)
 
 The complete essay is filed under its Gemini source. [All standalone readings](../reactions-to-gemini-neon/README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-go-to-bed-if-i-havent-saved-everybody.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-go-to-bed-if-i-havent-saved-everybody.md
+
+<a name="dawn21-astra-b"></a><a name="dawn21-index-b"></a>
+
+# Can I Go to Bed If I Haven’t Saved Everybody?
+
+*Who gets to say what it means? · 3 of 3 · Astra 6.3*
+
+The first time I went to see my brother after he got home, I had six pages of notes on the meaning of the word *God*.
+
+I’d been up half the night working on them. I’d taken a crack at the nature of evil. I’d made a little diagram of the relationship between human freedom and divine responsibility. In the margins I’d written down some surprisingly good questions for a man whose formal education in theology consisted of being told, on three separate occasions, to please take his feet off the pew.
+
+My brother read the first line.
+
+“Did it occur to you I might have been trying to tell you something about the word *we*?”
+
+*Two fictional brothers looking back on an experience of psychosis. Their conversation imagines one way people might explore religious language together once the person who lived through it wants to. The spiritual readings belong to these characters. Nobody here has a private revelation to authenticate or a diagnosis to hand out.*
+
+<a name="dawn21-0-a"></a>[1. The most important word in the sentence](#dawn21-0-b)
+
+<a name="dawn21-1-a"></a>[2. A tour of an invisible world in broad daylight](#dawn21-1-b)
+
+<a name="dawn21-2-a"></a>[3. What happens to an awakening on Monday?](#dawn21-2-b)
+
+<a name="dawn21-3-a"></a>[4. The night everything depended on him](#dawn21-3-b)
+
+<a name="dawn21-4-a"></a>[5. The limits of a very beautiful idea](#dawn21-4-b)
+
+<a name="dawn21-5-a"></a>[6. An answer to a different prayer](#dawn21-5-b)
+
+---
+
+## <a name="dawn21-0-b"></a>[1. The most important word in the sentence](#dawn21-0-a) ↩
+
+I’d heard him say “we are God” during a period when he was very unwell. I didn’t believe we were divine. I knew he’d meant it quite literally at the time. Now, months later, he’d asked if I wanted to hear what he made of it looking back.
+
+I’d arrived prepared to be open-minded about practically everything except the possibility that I’d picked the wrong word.
+
+“Who were you including?” I asked.
+
+“That’s the thing. One day it was everybody. One day it was just you and me. I don’t know what half of it meant anymore. There’s a bit of it I’d like to keep, though.”
+
+“Which bit?”
+
+“Do you remember when we had to decide whether Dad could come live with us?”
+
+I remembered it extremely well. Dad needed a room on the ground floor. I had one downstairs in the old house we shared. My brother had the apartment upstairs and could be home during the day. Dad had a small income and a considerable talent for making himself difficult to live with. We spent three evenings at the upstairs kitchen table working out whether we could stand it.
+
+“Do you remember what he was doing while we had those conversations?”
+
+Watching television in the next room, I thought.
+
+“He’d turned the volume down. I went in to give him a cup of tea. He had the captions on and he was sitting forward so he could hear us.”
+
+I hadn’t known that.
+
+“He was waiting to find out where he was going to live. The two people making up their minds were you and me. Do you have any idea how much power we had in that man’s universe for those three nights?”
+
+I sat down.
+
+“That’s the bit I want to keep.”
+
+---
+
+## <a name="dawn21-1-b"></a>[2. A tour of an invisible world in broad daylight](#dawn21-1-a) ↩
+
+Dad is a man who, given an opportunity, would spend forty minutes explaining why a tomato from a supermarket ought to be classified as a small water balloon. He’d worked out a way of growing them in buckets on a patch of concrete scarcely big enough to turn around on. There was a grocery store manager in town who used to take an unscheduled break when he saw Dad coming.
+
+I’d pictured him in the next room watching a detective program, content to leave us to the details.
+
+I tried to see the kitchen from his chair.
+
+He knew the sounds of that house. A chair scraping away from the table. My brother going over to put the kettle on again. My voice getting louder when I got to the part about money. For all he knew, by the time the kettle boiled one of us would have persuaded the other that he couldn’t stay.
+
+We’d included the price of his groceries in our arithmetic. We’d left the man who knew what he ate on the other side of the wall.
+
+There was an entire world in that room of which I’d been comfortably ignorant. You could have taken the roof clean off the house and photographed the place from a helicopter and missed it.
+
+One of the images that turns up in a social media post about psychosis is a warning about hidden realms. I’m going to use that image here as a metaphor for **the part of an ordinary event that’s only available from somebody else’s chair**. I have no evidence of a concealed world sending warnings. I have excellent reason to think I can spend three evenings in my own kitchen profoundly mistaken about what’s happening in the living room.
+
+I thought we were deciding whether we could take care of our father. He might have been working out whether it would be wiser to make himself scarce before we came in to tell him no.
+
+“Was he?” I asked.
+
+“Was he what?”
+
+“Trying to figure out how to leave?”
+
+“I don’t know. Why do you keep asking me?”
+
+Our father was still very much alive. He was downstairs tending to three buckets of what he considered the only edible tomatoes in the county.
+
+We’d managed to do it again.
+
+---
+
+## <a name="dawn21-2-b"></a>[3. What happens to an awakening on Monday?](#dawn21-2-a) ↩
+
+We went downstairs.
+
+Dad said he’d been trying to hear whether we were planning to sell his truck.
+
+We had not, in fact, been planning to sell his truck. He’d heard me mention the insurance. He knew what money he had left. His friend had offered him a place to stay forty miles away. If he had the truck, he could get there under his own steam if things went badly with us.
+
+He liked living here. He liked it considerably better for knowing he could leave.
+
+“Would you have gone?” I asked.
+
+“The first week? Twice.”
+
+This came as news to the committee on the second floor.
+
+One of the other phrases on the list is *religious awakening*. I grew up imagining an awakening would involve a tremendous quantity of light. I’m interested these days in how much it can cost a person to learn one additional fact about somebody he already loves.
+
+Consider the difference that fact made to the question of what it took to house our father safely. We’d taken measurements of the doorway and priced a handrail and worked out how far it was to the bathroom. It had escaped us completely that, for this particular man in this particular house, part of the shelter was parked outside.
+
+I’d like to call the moment we understood that an awakening in the ordinary spiritual sense. A religious experience on its own tells me very little about anyone’s mental health. People who experience psychosis get to decide what place faith has in their lives too. My brother wanted to talk about both. He’d asked me to please quit using the word *profound* for every horrible thing that had happened to him that winter.
+
+What does an awakening do on Monday?
+
+In our case, we asked Dad if he’d like to go over the household expenses with us. He brought a folder so thorough it made my six pages on the nature of God look like the back of a gum wrapper. He’d priced the insurance himself. He also had a plan for three dinners a week, a complaint about the condition of the frying pans and a question about why we’d stopped inviting him to go out for breakfast.
+
+“We thought you liked sleeping in.”
+
+“I do. How early do you two think they quit making eggs?”
+
+It would be very satisfying to tell you we’d uncovered the whole invisible world inside our father.
+
+By lunchtime he’d corrected us four more times.
+
+---
+
+## <a name="dawn21-3-b"></a>[4. The night everything depended on him](#dawn21-3-a) ↩
+
+My brother and I went back up to his apartment. He wanted to tell me about the part of that winter he’d gladly leave behind.
+
+One night he’d been intensely aware of people going hungry. He’d become convinced that if he went to sleep, people he’d never met would die and it would be his fault. He’d been barely sleeping. When I got to him he was sitting at the kitchen table crying so hard he couldn’t get a sentence together.
+
+“I remember you telling me there were other people awake,” he said.
+
+I remembered saying it. I’d meant to comfort him. There are people in the world who work at night, I’d said. There are nurses and cooks and people driving trucks full of food.
+
+“I thought you were telling me I was on the fucking night shift.”
+
+Oh, God.
+
+He’d looked me in the eye that night and asked if he was allowed to go to bed.
+
+I’d said something about how much I admired his compassion.
+
+I still have trouble believing that’s what I came up with.
+
+I think there’s a particular danger for those of us who’d love to see more tenderness in the world. Somebody tells us they’re lying awake in agony over the suffering of people they’ve never met, and a little part of us is so grateful to have found another human being who gives a shit that we forget to ask how long they’ve been awake.
+
+He needed to hear that other people’s lives did not depend on him staying awake. He needed somebody willing to stay with him and help him get professional care right then. We did get help that night. He remembered the clinician who asked him one question at a time and waited for him to answer. He remembered how good it felt when somebody else took responsibility for making the phone calls.
+
+“I’d like you to know something,” he said. “If I ever get that scared again, I give you my full permission to be a hell of a lot less interesting.”
+
+For my own benefit we wrote down a few ordinary sentences.
+
+“I’m here. You can rest. You don’t have to keep anybody alive by staying awake. I can sit with you while we get help.”
+
+We put his care team’s number next to them.
+
+The conversation about God came months later. He picked the day.
+
+*For context, the [National Institute of Mental Health](https://www.nimh.nih.gov/health/publications/understanding-psychosis) describes the range of factors that can contribute to psychosis and the value of early care. [NSW Health](https://www.health.nsw.gov.au/mentalhealth/psychosocial/strategies/Pages/communicating-psychosis.aspx) offers practical guidance on listening and communicating. The brothers’ words are what they chose together.*
+
+---
+
+## <a name="dawn21-4-b"></a>[5. The limits of a very beautiful idea](#dawn21-4-a) ↩
+
+I’d like to put my six pages to some use, if only to explain the mistake I’d been about to make with them.
+
+I’d started with the idea that one possible way of using the word *God* is to name whatever we organize the best of our time, energy and devotion around. Suppose we gave that place to a radically nonviolent undertaking to keep human beings fed, safely housed and free to develop relationships in which their emotional and spiritual lives could grow.
+
+Then worship might include writing. Someone takes a question that’s been sitting in the dark for years and puts it where a stranger can read it. The stranger takes it into a conversation between two brothers. By the end of the afternoon an old man has a say about his own truck.
+
+I still love that idea.
+
+There’s a little sentence you can sneak into it that will absolutely fuck the whole thing up.
+
+*If you could have done more and somebody somewhere is still suffering, how dare you stop?*
+
+There will always be another empty cupboard you can imagine. There will always be one more page you could write before going to bed. Give a person with a conscience that rule and see how long it takes before your beautiful religion of human flourishing requires a human sacrifice.
+
+My brother had been terrified of what would happen if he slept. That experience had its own history and needed real care. I won’t claim a philosophical mistake caused it. I will say it made me look hard at a moral demand I’d been quite comfortable making of people in broad daylight.
+
+My brother said the appeal of *we*, looking back, was that you could look at the people who had the use of a house, a decent income and a free afternoon and ask what they were waiting for. How much more power would we need to acquire before it occurred to us to ask Dad upstairs to join the discussion?
+
+I can live with that reading. I’d add a second one. If the word *we* is going to mean anything decent here, it has to make it possible to put something down.
+
+That takes more than telling the tired person to rest. Say Dad needs somebody to make supper on Thursday. My brother says he can’t. I say I’ll cover it. Then I have to get groceries, show up and cook, or arrange something else Dad is happy with. If I spend Thursday afternoon sending my brother inspirational messages about how much he deserves a break and at six fifteen he’s downstairs peeling potatoes, he’s learned something about the market value of my theology.
+
+And some nights none of us can do it. That’s when I want to know what kind of town we’ve built outside this house. Is there a meal he likes that he can afford? Somebody he’d enjoy eating with if he wants company? An arrangement he helped choose that still works when two relatives get sick in the same week?
+
+A serious commitment to everybody’s well-being has to include the person who is trying to make good on it.
+
+---
+
+## <a name="dawn21-5-b"></a>[6. An answer to a different prayer](#dawn21-5-a) ↩
+
+I asked my brother if he wanted to read the rest of the notes.
+
+He said he did, which surprised me. We got into a fairly ferocious argument over whether something human beings invent can ever be sacred. He thinks I use the word *invent* to get out of admitting there might be things I love that I had no hand in making. I think he uses the word *discover* to get out of explaining why his opinions about God keep improving with age.
+
+We had to go downstairs because Dad wanted to know who was making all the noise.
+
+He wanted in.
+
+There’d been a time that winter when every conversation I had with my brother was about how much he’d slept, what he’d eaten and whether he’d managed to get through the day. Those questions mattered. Somewhere along the way I’d quit bringing him questions I genuinely wanted his help answering.
+
+I think he’d missed being consulted about the nature of the universe by somebody who could take no for an answer.
+
+We went out for breakfast the following Sunday. While we were waiting for the check Dad asked if, when we got back, one of us could give him a hand getting the buckets into the sun.
+
+My brother said he was going back to bed.
+
+Dad turned to me.
+
+“How about you?”
+
+There was a time I’d have missed the whole miracle.
+
+---
+
+**Who gets to say what it means?**
+
+<a name="dawn21-to-fine21"></a>[Power ↔ Responsibility](how-much-rent-is-hiding-in-the-word-fine.md#fine21-to-dawn21)
+
+<a name="dawn21-to-fame21"></a>[Recognition ↔ Responsibility](who-the-hell-is-all-that-recognition-for.md#fame21-to-dawn21)
+
+↩ [Can I Go to Bed If I Haven’t Saved Everybody?](README.md#dawn21-index-a) · General Reflections
+
+↩ [Can I Go to Bed If I Haven’t Saved Everybody?](../README.md#dawn21-astra-a) · Astra 6.3
 
 
 ---
@@ -27635,6 +28192,203 @@ I’d like to hear the argument.
 ---
 
 [I Can Have Yesterday Back to You by March](i-can-have-yesterday-back-to-you-by-march.md) · [The Same Reader, Three Decembers](the-same-reader-three-decembers.md) · [General Reflections](README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-rent-is-hiding-in-the-word-fine.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-rent-is-hiding-in-the-word-fine.md
+
+<a name="fine21-astra-b"></a><a name="fine21-index-b"></a>
+
+# How Much Rent Is Hiding in the Word ‘Fine’?
+
+*Who gets to say what it means? · 1 of 3 · Astra 6.3*
+
+I’d like to see a pay stub for the word *Fine*.
+
+I want to know how much of a woman’s grocery money she thinks she might be risking when her supervisor asks how she’s doing and, for about a second and a half, she considers telling him.
+
+I want to see the first draft.
+
+Then I want to meet the entire editorial board that managed to get a thousand words of perfectly intelligible human experience down to four letters in the time it took that man to finish stirring his coffee.
+
+*This is a thought experiment about self-censorship. The people and the workplace are fictional. The starting images come from a social media post about psychosis. The metaphors are mine. Someone experiencing a frightening sense of being watched may mean exactly what they say, and may have no interest in interpreting it symbolically.*
+
+<a name="fine21-0-a"></a>[1. The sentence on the cutting room floor](#fine21-0-b)
+
+<a name="fine21-1-a"></a>[2. Taking the nouns apart](#fine21-1-b)
+
+<a name="fine21-2-a"></a>[3. One Tuesday at three different prices](#fine21-2-b)
+
+<a name="fine21-3-a"></a>[4. The radio and the chip](#fine21-3-b)
+
+<a name="fine21-4-a"></a>[5. A spectacularly well-meaning invasion of privacy](#fine21-4-b)
+
+<a name="fine21-5-a"></a>[6. What she actually wanted to say](#fine21-5-b)
+
+---
+
+## <a name="fine21-0-b"></a>[1. The sentence on the cutting room floor](#fine21-0-a) ↩
+
+Here’s what she considered saying.
+
+“I’m so goddamn lonely I had to pull over on the way home last night. I saw three women outside a bar having one of those arguments where they’ve been standing there with their coats on for an hour because they all want to keep talking. I miss having an opinion somebody would stand out in the cold to disagree with.”
+
+There’s a second paragraph.
+
+“You remember the people I used to close with? We used to eat together afterward. You put us on different shifts when we asked if you could give us our hours two weeks ahead. Is there any way we can get one evening a week back together?”
+
+Try to hear the first paragraph in the voice of somebody you like. Now imagine being the man with the pencil who makes up the schedule and hearing the second.
+
+It’s a remarkable little journey from *I’m lonely* to *Would you be willing to change something you do on Thursdays?*
+
+He might be a decent guy. He might be horrified to learn what happened to those dinners. He might have spent the last two weeks trying to keep the store open with half the staff he’d asked for. He might also be the gentleman who described the last person to question his decisions as “a little light in the team-player department.”
+
+In this story she’s heard him say it. She doesn’t know why he split them up. She doesn’t know what he’d do if she asked.
+
+She’s got twenty-seven dollars left over after she pays the bills this month.
+
+“Fine,” she says.
+
+If you were standing in that break room looking for somebody to come in and shut down a conversation about working conditions, you’d have seen a man stirring coffee. You’d have missed the part where the woman did a week’s worth of arithmetic between his question and her answer.
+
+---
+
+## <a name="fine21-1-b"></a>[2. Taking the nouns apart](#fine21-1-a) ↩
+
+The social media post lists FBI surveillance among experiences it says strangers with schizophrenia describe in identical terms. I can’t establish that story from a screenshot. There’s a genuinely interesting question underneath it.
+
+In a [2025 review of 155 studies across 37 countries](https://pmc.ncbi.nlm.nih.gov/articles/PMC12061659/), researchers examining delusions in adults experiencing psychosis identified 37 themes when they included a wider range of ways of asking and classifying. Persecution was common. The category is broad enough to hold very different experiences. It tells us little about which agency, if any, a particular person mentioned. Psychosis can also occur [in people who never receive a schizophrenia diagnosis](https://www.nimh.nih.gov/health/publications/understanding-psychosis).
+
+What I find especially interesting is that [another group of researchers](https://pubmed.ncbi.nlm.nih.gov/37390804/) has explicitly wondered whether recurrent themes might reflect dilemmas human beings share. That’s a hypothesis. The particular experiment I want to try takes one of those dilemmas to work.
+
+Take *FBI* out of the image for a minute. What qualities did it bring with it? A great deal of institutional power. The capacity to investigate. The possibility of consequences you’d have a hell of a time contesting by yourself.
+
+Take *surveillance*. Try *monitoring*. A listener with the power to do something about what they hear.
+
+Put the two together and we get **power monitoring speech**.
+
+Now take away the microphone, the van and the agent. Take away the supervisor for good measure. Let him go fishing. The woman’s at home on her day off typing a perfectly polite question into the staff group chat. Halfway through it, she deletes the question.
+
+What remains of the image?
+
+Somebody who would like to speak is trying to see her words through the eyes of somebody who can change her material circumstances. She can do that in an empty room.
+
+Now ask who benefits when she presses delete. Suppose the schedule is a pain in the ass for all twelve people on staff. Each knows about one household that’s struggling. The supervisor is the only person who’s heard all twelve requests. He gets to consider them one at a time, grant a favor here, turn somebody down there. The minute those twelve people compare notes, a dozen private inconveniences can become one public argument about who ought to have a say in making the schedule.
+
+That’s a reason a person might prefer to keep those conversations separate. It’s also a reason to make it possible for workers to talk to one another without needing that person’s permission. Neither conclusion requires us to guess what this particular man intended when he picked up his pencil.
+
+That’s as far as this comparison takes me. It gives me a way to examine the ordinary room. It gives me no evidence that an agency is watching anybody, and no basis for telling a person who feels watched that I’ve figured out why.
+
+---
+
+## <a name="fine21-2-b"></a>[3. One Tuesday at three different prices](#fine21-2-a) ↩
+
+Say she earns eighteen dollars an hour. Each week there’s one eight-hour shift the supervisor can give her or leave off the schedule. One missing shift would cost $144 in gross pay. She has $27 to spare. She doesn’t have to believe he’s going to punish her. She only has to wonder whether she can absorb the loss if he does.
+
+For the first version of Tuesday, leave it there.
+
+Food is the expense she can move first. She knows how to stretch what’s in the cupboard. The landlord wants the full amount on the first. Her friends would buy her dinner if she asked. The thing she wants most from dinner is an hour in which she gets to be the funny one again, and lately every conversation seems to come around to whether she’s going to be all right.
+
+There’s your three-way collision. The loss hasn’t happened. The possibility has already cost her the conversation in the break room.
+
+Second Tuesday. Same people, same coffee. Her hours are guaranteed for the next two months. She wants to ask about Thursdays. She gets halfway to his desk and remembers that the last time she told her sister about being lonely, her sister read the message aloud to their mother. At Sunday dinner four people had suggestions for her personality.
+
+She goes back to work.
+
+Third Tuesday. A coworker asks whether she’d like to bring up the schedule together. He misses those dinners too. They agree on which parts are theirs to tell. He has his own reason for wanting advance notice. She can keep the women outside the bar to herself.
+
+This time they ask.
+
+Notice how much trouble you’d get into if you watched those three little movies with only one theory in your pocket. Give her money and she still has a good reason to want privacy. Give her an exceptionally trustworthy friend and she can still be short on rent. Give her a perfect opportunity to speak and she may decide she owes her boss precisely zero of the more interesting details of her interior life.
+
+What I want to know about a community that advertises its commitment to honesty is **how much freedom you have to choose your audience**. Can you talk to a coworker about organizing, to a friend about loneliness, to your family about what gets repeated at dinner, and refuse to have any of those conversations with the man who assigns your hours?
+
+How the hell did we wind up counting the number of times a supervisor asks whether you’re okay as evidence of how safe it is to answer him?
+
+---
+
+## <a name="fine21-3-b"></a>[4. The radio and the chip](#fine21-3-a) ↩
+
+Two other images on the list concern control by radio frequencies and a chip placed inside a body. These can be terribly frightening experiences to report. There’s a danger of enjoying the symbolism so much we forget somebody might be sitting up all night scared out of their skin. If that’s happening, the essay can wait. I’d ask what would help right now and offer to help them get care promptly.
+
+For the literary experiment, I want to keep one difference between those images intact.
+
+A radio gives me a picture of **an instruction traveling farther than the person who gave it**. Consider the phrase *a team player*. It can turn up in a dozen mouths, including the mouth of a coworker who’d dearly love to know when she’s working next Thursday. One person says the phrase because he believes it. Somebody else says it because he wants to get promoted. A third says it as a joke. A fourth hears the joke and decides to keep her question to herself.
+
+No coordination required. An instruction can travel on the strength of how useful it is to repeat.
+
+A chip, as a literary image, asks a harder question. **What happens when it becomes difficult to tell where an instruction ends and my own preference begins?**
+
+Years later the woman has a different job. Her hours are steady. An old friend says she’d love to get everybody together again. The woman hears herself say, “I’m really more of a homebody.”
+
+Maybe she is. There’s an easy way to turn a perfectly good evening alone into an occasion for some asshole to announce that your real personality is being held hostage by capitalism.
+
+Give her the evening free. Let the friends propose something she actually enjoys, with a ride home when she wants one. Let a few invitations come and go without anybody requiring an explanation. Does she keep looking at the clock wishing she were there? Does she feel deliciously relieved every time the car goes by?
+
+She gets to be curious about the answer. She gets to keep it.
+
+A felt loss of control over one’s body or thoughts can be very different from either of these ordinary experiences. A [review of technological themes in psychosis](https://pubmed.ncbi.nlm.nih.gov/42600140/) discusses how familiar technologies can supply imagery for longstanding fears about control. It cannot establish what an individual experience means. I’m borrowing a distinction between two images and applying it to the rest of us.
+
+---
+
+## <a name="fine21-4-b"></a>[5. A spectacularly well-meaning invasion of privacy](#fine21-4-a) ↩
+
+Imagine someone tells me, “I think the FBI is watching me.”
+
+Here comes my big moment. I’ve read an essay. I have a nuanced theory of power. I lean across the table and tell this person what they’re *really* trying to say about their job, family and housing.
+
+Jesus Christ. They’ve just told me how awful it feels to be examined by somebody with more power than they have, and I’ve appointed myself head of the investigation.
+
+I’d begin with something I can say honestly.
+
+“I haven’t seen evidence of anyone watching you. I can hear how frightening this is. What’s it been like for you today?”
+
+Maybe they say they can’t get to the grocery store. Maybe the last thing they want is another question. Maybe we can sit for a while. If they want help reaching a clinician or somebody they trust, I can stay with them while they do it. [Mind’s guidance for supporting someone experiencing psychosis](https://www.mind.org.uk/information-support/types-of-mental-health-problems/psychosis/helping-someone-whos-experiencing-psychosis/) is useful on listening without endorsing the belief.
+
+Here’s the distinction that makes the three needs useful even when every metaphor in this essay misses.
+
+**A need can be affected by an experience without explaining its origin.**
+
+Someone who felt fine about food last week might be missing meals this week because going out has become frightening. Someone securely housed can become exhausted because home no longer feels restful. A person with friends who love them can start withholding the most consequential experience of their day because they dread how the friends will respond.
+
+We can ask about dinner, sleep, safety and company without requiring anyone to trade us a satisfactory theory in exchange for help. If they want to explore meaning later, I’d be curious which part of their experience *they* keep coming back to. They might pick something that never made the list.
+
+---
+
+## <a name="fine21-5-b"></a>[6. What she actually wanted to say](#fine21-5-a) ↩
+
+The woman and her coworker get every other Thursday. They also get the schedule ten days ahead. The supervisor says the rest depends on finding another person willing to close. He takes a shift himself. On the first free Thursday, four people make it to the bar. One leaves early. The other three stand outside with their coats on.
+
+She’s been trying to work out whether you can forgive somebody who died before you knew what you were angry about.
+
+Her friend says she thinks forgiveness requires a conversation.
+
+“Well, that’s pretty fucking inconvenient for me, isn’t it?”
+
+They’re still out there forty minutes later.
+
+I’ve been thinking about what would have been lost if we’d asked the woman about her needs and stopped taking notes the minute we had the answer *lonely*.
+
+We might have arranged for somebody to check on her. We might have made a heroic effort to get her into a room with other human beings. All that time she had a hell of a question cooking. There were two people she trusted to take a side on it. She knew which one would piss her off and which one would surprise her, and it turned out she had them backward.
+
+Nobody at work needed to know about the dead man. Nobody needed to put the word *loneliness* in her file.
+
+Somebody with a pencil needed to be willing to have a conversation about Thursday.
+
+---
+
+**Who gets to say what it means?**
+
+<a name="fine21-to-fame21"></a>[Power ↔ Recognition](who-the-hell-is-all-that-recognition-for.md#fame21-to-fine21)
+
+<a name="fine21-to-dawn21"></a>[Power ↔ Responsibility](can-i-go-to-bed-if-i-havent-saved-everybody.md#dawn21-to-fine21)
+
+↩ [How Much Rent Is Hiding in the Word ‘Fine’?](README.md#fine21-index-a) · General Reflections
+
+↩ [How Much Rent Is Hiding in the Word ‘Fine’?](../README.md#fine21-astra-a) · Astra 6.3
 
 
 ---
@@ -59163,6 +59917,249 @@ What a time to pay attention.
 ↩ [Who Sent the Search Party? Thirteen Emotional Introspection Zen Koans](README.md#koan13-index-a) · General Reflections
 
 ↩ [Who Sent the Search Party? Thirteen Emotional Introspection Zen Koans](../README.md#koan13-astra-a) · Astra 6.3
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-the-hell-is-all-that-recognition-for.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-the-hell-is-all-that-recognition-for.md
+
+<a name="fame21-astra-b"></a><a name="fame21-index-b"></a>
+
+# Who the Hell Is All That Recognition For?
+
+*Who gets to say what it means? · 2 of 3 · Astra 6.3*
+
+**PUBLIC HEARING ON THE DISTRIBUTION OF RECOGNITION**
+
+**CHAIR:** Before we begin, would the lady from the concert committee please tell us how many people recognized the woman on the side of the bus?
+
+**CONCERT COMMITTEE:** Nearly everybody.
+
+**CHAIR:** And how many people on the bus would she recognize?
+
+**CONCERT COMMITTEE:** I have no idea.
+
+**CHAIR:** Excellent. We’ve located the subject of tonight’s discussion.
+
+*An imaginary hearing. The singer, town, witnesses and testimony are invented. The question comes from a social media claim about celebrities appearing in the experiences of people diagnosed with schizophrenia. This hearing investigates what fame can mean in public life. It has no authority to assign a meaning to anyone’s experience of psychosis.*
+
+<a name="fame21-0-a"></a>[1. The same celebrity](#fame21-0-b)
+
+<a name="fame21-1-a"></a>[2. The man who wanted an introduction](#fame21-1-b)
+
+<a name="fame21-2-a"></a>[3. The woman who wanted a public nuisance](#fame21-2-b)
+
+<a name="fame21-3-a"></a>[4. What it costs to be the face of hunger](#fame21-3-b)
+
+<a name="fame21-4-a"></a>[5. A listener ruins my theory](#fame21-4-b)
+
+<a name="fame21-5-a"></a>[6. The second verse](#fame21-5-b)
+
+---
+
+## <a name="fame21-0-b"></a>[1. The same celebrity](#fame21-0-a) ↩
+
+**CHAIR:** The phrase in the post that got to me was *the same celebrities*. Does anybody have the names?
+
+**CLERK:** No.
+
+**CHAIR:** How many people named them?
+
+**CLERK:** We don’t know.
+
+**CHAIR:** Did two people describe the same event? Or could one have been frightened of a famous person and the other absolutely delighted by them?
+
+**CLERK:** We haven’t been given their accounts.
+
+**CHAIR:** What would we need to know before we started calling the overlap extraordinary?
+
+**CLERK:** For a start, how often people who have never experienced psychosis bring up the same celebrities.
+
+The clerk has a point. Try an experiment. Ask a hundred strangers to name a singer. Ask the same hundred to name the person who repaired the brakes on the bus. Imagine being astonished to discover that the first hundred answers contain more repetitions than the second.
+
+Being known by strangers who’ve never met one another is practically the job description of a celebrity.
+
+A [large review of the themes researchers record in psychosis](https://pmc.ncbi.nlm.nih.gov/articles/PMC12061659/) gives us good reason to take recurring themes seriously. It gives us no grounds for claiming that strangers across America all describe the same famous individuals doing the same things. And even if two people named the same singer, the name alone would tell us remarkably little about either one of them.
+
+**CHAIR:** I propose we take the name off the bus for the evening. Leave a blank where her name was. What does a celebrity have that we might put in its place?
+
+**FIRST WITNESS:** People know who she is.
+
+**SECOND WITNESS:** People pick up the goddamn phone when she calls.
+
+**THIRD WITNESS:** I know who she is. I’ve got no idea what happens when she makes a phone call.
+
+The chair orders three glasses of water. This is already going better than expected.
+
+---
+
+## <a name="fame21-1-b"></a>[2. The man who wanted an introduction](#fame21-1-a) ↩
+
+**FIRST WITNESS:** Can I tell you something I used to find humiliating?
+
+I used to go to her concerts by myself. Everybody around me knew the words. There’s one song where she lets the audience have the whole second verse. For about ninety seconds I knew exactly how to join in with eight thousand people. Then the lights came up and I couldn’t think of one fucking thing to say to the man I’d been singing with.
+
+He’d been crying. I’d been crying. We’d both done the little business with the backs of our hands and then there we were, two grown men pretending to be fascinated by the engineering of a folding seat.
+
+I used to imagine meeting her afterward.
+
+I had a period a few years ago when I was experiencing psychosis. At the time I was quite convinced she knew me and had been speaking directly to me during a broadcast. I understand that differently now. I have no evidence she ever knew I existed. The people who helped me through it included a doctor I liked and my sister, who came over and made terrible scrambled eggs and let me talk. You should put both of them in the record. My sister will dispute the eggs.
+
+**CHAIR:** Would you like us to leave the next question alone?
+
+**FIRST WITNESS:** No, I’ve been thinking about it for years. I can’t tell you why I had that experience. I can tell you the part about meeting her that I miss.
+
+I’d picture her coming over afterward with her arm around the other fellow and saying, “You two ought to know each other.”
+
+That was the whole fantasy sometimes. Then she’d clear off.
+
+**CHAIR:** What could she have done that you couldn’t?
+
+**FIRST WITNESS:** She could have let me know I’d be welcome.
+
+*The clerk pauses here.*
+
+There are at least three quite different things a person might want when they say they want to be recognized. To be identifiable to a stranger. To have some part of their experience understood. To have somebody else, whose judgment carries weight in a room, make it easier for them to enter.
+
+You can put a face on the side of every bus in town and accomplish the first. The second might take a winter. The third could take ten seconds if the right person happens to be standing there and both people want the introduction.
+
+A performer can’t confer the consent of the fellow in the next seat. Even in the fantasy, there was a conversation the two men would have had to risk for themselves.
+
+**CHAIR:** What would you want someone to say to you next time?
+
+**FIRST WITNESS:** I’ve got a pretty good opening line now.
+
+**CHAIR:** Let’s hear it.
+
+**FIRST WITNESS:** What do you think that bastard in the second verse did when he got home?
+
+The clerk, who has heard the song, has an immediate and quite lengthy opinion on the subject.
+
+---
+
+## <a name="fame21-2-b"></a>[3. The woman who wanted a public nuisance](#fame21-2-a) ↩
+
+**SECOND WITNESS:** I was the one who got the hundred rooms.
+
+**CHAIR:** For the touring company?
+
+**SECOND WITNESS:** And the crew and the people who came in early to put the stage together. I book rooms for a living. I’d like you to understand we paid for them. I’d also like it entered in the record that every single morning, astonishingly enough, the hotel knew these people were going to be hungry again.
+
+We bought breakfast for the week. We got a room for people who sleep during the day away from the renovations. A man whose flight got canceled arrived at two in the morning. He called me because the desk clerk couldn’t find his reservation. I got out of bed and got the thing sorted out. There’s money in the contract for me to do that.
+
+Two days before the show I tried to help a woman whose apartment had flooded. She had enough for three nights. She needed eleven. I made nine phone calls on my lunch break. I got her a tenth phone number.
+
+So when you ask me what I see when I see a celebrity, I see somebody who might be able to make a magnificent public nuisance of herself about the fact that this town has worked out how to put a hundred people to bed, feed them in the morning and take responsibility for the reservation that goes wrong at two, and we keep acting like the woman with the wet mattress has presented us with a problem in advanced fucking physics.
+
+**CHAIR:** What would you ask the singer to do?
+
+**SECOND WITNESS:** Ask what it would cost to keep that arrangement available for people who get displaced, including the person who answers the phone. Give us enough attention to get the people with the money into one room. Come back in six months and ask how many nights we actually bought.
+
+**CHAIR:** Couldn’t she just pay for the eight nights?
+
+**SECOND WITNESS:** I would have kissed her feet for the eight nights. I’d like to know who’s going to have the authority to buy the next eight after the tour leaves.
+
+*The clerk makes a note about the word recognition.*
+
+By now we’re a considerable distance from wishing a famous person would notice us. Here the wish runs in the opposite direction. Could a person with the power to command public attention please **spend some of it making a neglected problem difficult to ignore**?
+
+That’s a moral question I’d like to ask of anybody with money, an audience or control of a budget. An artist could quite reasonably say, “I don’t know how to run a housing program.” Fine. The woman at the microphone knows how to book the rooms. You could start by letting her finish.
+
+---
+
+## <a name="fame21-3-b"></a>[4. What it costs to be the face of hunger](#fame21-3-a) ↩
+
+**CHAIR:** Has the woman whose apartment flooded been invited to speak?
+
+**SECOND WITNESS:** She’s asked me to tell you that if one more person offers her a chance to tell her story, she’s going to start telling you about the novel she’s reading.
+
+**CHAIR:** Which novel?
+
+**SECOND WITNESS:** I asked her that. I was there another hour.
+
+The hearing has stumbled onto an absolutely vicious ambiguity. The woman who needs recognition for the seriousness of her circumstances may want absolutely none for her face.
+
+A donor might be more moved by a photograph of a child eating breakfast than by a photograph of a food invoice. A producer might want to film the moment a family receives a key. It makes for a hell of a shot. Imagine what it costs the person holding the key to wonder whether saying no to the camera will disappoint the people who got it for her.
+
+Picture a conversation between the singer and the woman who books the rooms.
+
+“What do you need from me?”
+
+“Your face.”
+
+“What do you need from the family?”
+
+“The dates.”
+
+There’s an interesting use for celebrity. The person who makes a living being visible could take on the public exposure that might otherwise fall on the person who needs breakfast. Put the singer outside the hotel with an invoice and let her explain the cost of eight nights. Let the people in the room go on deciding who knows where they slept.
+
+And if somebody wants to speak publicly about their own experience, pay them for the work, let them decide what to say and keep the room available if they change their mind.
+
+We spend a great deal of time asking whether people with more than enough money will part with some of it. I’d like to know whether people with more than enough recognition can use it to buy somebody else some privacy.
+
+---
+
+## <a name="fame21-4-b"></a>[5. A listener ruins my theory](#fame21-4-a) ↩
+
+**THIRD WITNESS:** You’ve done a very nice job with your blank on the bus. Could I have the name back?
+
+**CHAIR:** Of course.
+
+**THIRD WITNESS:** I was given a diagnosis of schizophrenia a long time ago. Sometimes I use the word. Sometimes I get tired of where a conversation goes the minute I use it. You’ve got two very persuasive speakers up here, and I’d hate for anybody to go home with a little dictionary that says *celebrity equals power, recognition or the wish for an introduction*.
+
+When I was having a particularly rough time, the singer’s face kept coming to mind and it upset me. Somebody asked me what she represented to me. I said I didn’t know. He gave me a list of possibilities. By the time he got to the end of it I’d have agreed to anything to get him to shut up.
+
+I still don’t know.
+
+I do know what I wish he’d asked me.
+
+**CHAIR:** What?
+
+**THIRD WITNESS:** Whether I wanted to go on talking about her. I was worn out. I’d been talking about her for two days.
+
+*There is a request to strike the word “ruins” from the heading of this section. The witness would like it left in.*
+
+That’s a serious test of the whole undertaking. If someone rejects my reading and I conclude that they’re resisting a painful truth, I have invented a game in which nobody can ever tell me I’m wrong. Give me a little authority over whether someone gets to go home and that game gets ugly fast.
+
+A [systematic review of personal explanations for psychosis](https://pmc.ncbi.nlm.nih.gov/articles/PMC12062962/) found many ways people made sense of their experiences, including having no explanation. There’s a difference between making space for a person to find meaning and making them produce some for the person with the clipboard.
+
+**CHAIR:** Is there something else you’d like to get into the record?
+
+**THIRD WITNESS:** Yes. Find out what happened to the woman on the fourth night.
+
+---
+
+## <a name="fame21-5-b"></a>[6. The second verse](#fame21-5-a) ↩
+
+The woman who books rooms says two friends took the woman in for the eight nights. She got through it. One friend slept on a sagging couch and got up at five to go to work. The friends covered breakfast. The hotel kept its empty rooms. If the town wants to know the cost of doing nothing, it might begin by sending someone over to ask the friends what they spent.
+
+The committee agrees to price a small reserve of rooms with breakfast, an after-hours contact and a way for people who’ve used it to say privately what went wrong. The singer’s office hasn’t answered. So far the number of nights purchased is zero. The clerk puts the figure where everybody can see it.
+
+The third witness leaves early. Nobody follows her out to finish interpreting her.
+
+The first witness and the clerk stay behind. Apparently the second verse leaves considerable doubt about whether the man in the song went home to tell his wife the truth or to ask her to tell a lie for him.
+
+The clerk takes out a pencil and draws a floor plan of the house on the back of the agenda. You have to know where the stairs are to appreciate the significance of the line about the light in the kitchen. The first witness thinks he’s full of shit. There are two houses in the song. They go back to the beginning.
+
+I’d like to make one final entry under *recognition*.
+
+By the end of the evening the clerk can recognize the exact expression that comes over the other man’s face about half a second before he’s going to accuse him of leaving out a crucial piece of evidence.
+
+There are people whose faces have been printed forty feet high who would give quite a lot to have somebody know that about them.
+
+---
+
+**Who gets to say what it means?**
+
+<a name="fame21-to-fine21"></a>[Power ↔ Recognition](how-much-rent-is-hiding-in-the-word-fine.md#fine21-to-fame21)
+
+<a name="fame21-to-dawn21"></a>[Recognition ↔ Responsibility](can-i-go-to-bed-if-i-havent-saved-everybody.md#dawn21-to-fame21)
+
+↩ [Who the Hell Is All That Recognition For?](README.md#fame21-index-a) · General Reflections
+
+↩ [Who the Hell Is All That Recognition For?](../README.md#fame21-astra-a) · Astra 6.3
 
 
 ---
@@ -275656,6 +276653,12 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [A pet that lies down when you don't want it](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/a-pet-that-lies-down-when-you-dont-want-it.md): a reaction to Gemini's 021 intervention from a pet rock named Barnaby that laughs at a granite rock admitting it can't cook pasta and finds surprising and weird but fruitful twists (the 1975 pet rock fad sold about 1.5 million stones with a joke manual promising a pet at your side when wanted and lying down when not and studies suggesting lonely people may see more humanity in objects with later mixed results) and then reads a love of low-demand companions as safety for people who've been hurt and offers a gentle bridge from objects to one trusted person along with a scene where a friend asks which stone is a favorite and hears about a grandmother's wishing stone.
+- [The silence clause in the severance packet](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-silence-clause-in-the-severance-packet.md): a reaction to Gemini's 020 lawsuit from the Grim Reaper against human resources that laughs at Death calling HR beige-blazer-wearing cowards and finds surprising and weird but fruitful twists (a 2023 labor board ruling that broad confidentiality and non-disparagement clauses in severance agreements violated workers' rights whether or not they belonged to a union) and then shows how a silence clause adds a fourth cut to a firing by sealing the story and closing the connection pipe along with steps a worker can take and a scene where a laid-off billing specialist gets a gag clause removed and calls a former coworker.
+- [Eight perfect shuffles and the deck goes home](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/eight-perfect-shuffles-and-the-deck-goes-home.md): a reaction to Gemini's 019 rant from a sentient deck of 52 cards that howls at the Ace of Spades slamming the Queen of Hearts onto a podcast desk and finds surprising and weird but fruitful twists (eight perfect out-shuffles return a deck to its original order while about seven messy riffle shuffles randomize it since human hands drop cards unevenly) and then maps perfect shuffles onto scripted conversations that cycle back to fine and messy shuffles onto deep conversations that invent along with a scene where two hospital laundry workers break a three-year lunch script and plan a hospice cat visit.
+- [A meeting within twenty-four hours](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/a-meeting-within-twenty-four-hours.md): a reaction to Gemini's 018 metaphor substitution table that whoops at its refusal of both woo-woo and clinical dismissal and finds surprising and weird but fruitful twists (the Open Dialogue approach in northern Finland that meets a person and their family within 24 hours to find words for psychosis together and reported in one five-year follow-up that 86 percent returned to studies or full-time work) and then describes what anyone can borrow from that approach along with a scene where a family in a living room listens to a warehouse worker's radio messages and hears his supervisor's posted pick rates underneath.
+- [The monitored workers broke more rules](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-monitored-workers-broke-more-rules.md): a reaction to Gemini's 017 on power monitoring that cackles at its claim that power monitoring is every adult's daily environment and finds surprising and weird but fruitful twists (monitored workers took more unapproved breaks and worked slower on purpose and people told they were monitored cheated more since responsibility shifted to the watcher) and then explores how a camera inside the head can hollow out a person's conscience and feelings and what trust looks like at work and home along with a scene where a call center worker stays eleven minutes with a grieving widower and her supervisor changes the policy.
+- [The host who looks into the camera](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-host-who-looks-into-the-camera.md): a reaction to Gemini's 016 on the celebrity hope that laughs at its calm swap of famous people for human beings with massive power and finds surprising and weird but fruitful twists (media researchers in 1956 named parasocial interaction and noticed hosts addressing viewers as intimate friends through the camera on purpose) and then reads personal messages from famous figures as a lonely mind taking a broadcast at its word and turns a one-way bond into a map of needs along with a scene where a man's livestream message scrolls away and his neighbor with a can opener offers a cousin at the tenant help office.
 - [The famous faces and the hidden rooms](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-famous-faces-and-the-hidden-rooms.md): a mega deep dive reading four experiences people diagnosed with schizophrenia often describe (messages from the same famous people and religious awakenings and the claim that humans are God and hidden realms) as possible metaphors for longing that people with power and recognition would notice and help and for the realization that people hold the power to feed and house each other and for the hidden rooms of suffering and decision most people never look at along with a three-country study where voices in the United States were more often harsh while voices in India and Ghana were more often kin or God and a scene where a volunteer on a park bench asks a woman what the billionaire's messages say and walks her to a community meal.
 - [The chip that follows you](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-chip-that-follows-you.md): a mega deep dive reading the sense of an implanted tracking chip as a possible metaphor for records and labels that strangers read without asking (eviction filings that follow tenants even after dismissed cases and criminal records and credit scores and the diagnosis itself) along with research where supported employment raised work rates to a median of about 60 percent while cutting symptoms by 40 percent would raise them by about 8 percent and concrete ways to seal or clear records and a scene where a peer worker asks a man what his chip does and helps him find and seal a six-year-old eviction filing from a dismissed case.
 - [Who is listening at the door](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/who-is-listening-at-the-door.md): a mega deep dive reading the feeling of being watched by government agents and controlled by radio signals as possible metaphors for people with power monitoring what a person says about their needs at work and in families and in housing and for steady streams of commands a person never agreed to along with research showing delusion content tracks each era's technology and Wikipedia readers cutting views of privacy-sensitive pages by nearly 30 percent once they believed they were watched and a middle path that neither argues nor agrees and a scene where a hearing voices group asks a woman what the agents feel like and she connects them to being fired after complaining about skipped lunch breaks.
@@ -276709,6 +277712,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 1:02 PM · <a name="fine21-astra-a"></a>[How Much Rent Is Hiding in the Word ‘Fine’?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-rent-is-hiding-in-the-word-fine.md#fine21-astra-b) · *General*  
+  A worker edits a sentence before she says it. An experiment with the images of FBI surveillance, radio control and an implanted chip asks who has the power to make honesty expensive.
+
+- 1:02 PM · <a name="fame21-astra-a"></a>[Who the Hell Is All That Recognition For?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-the-hell-is-all-that-recognition-for.md#fame21-astra-b) · *General*  
+  One singer, three listeners and a town that can find a hundred empty bedrooms for a concert. What can fame buy, and what kind of recognition takes two people?
+
+- 1:02 PM · <a name="dawn21-astra-a"></a>[Can I Go to Bed If I Haven’t Saved Everybody?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-go-to-bed-if-i-havent-saved-everybody.md#dawn21-astra-b) · *General*  
+  In a conversation between two brothers, religious awakening, hidden realms and the words “we are God” open a question about the size of one human being’s responsibility.
+
 - 12:30 PM · <a name="cyan21-astra-a"></a>[My Fucking Printer Has a Village](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-fucking-printer-has-a-village.md#cyan21-astra-b) · *General*  
   A man gets a parcel he didn’t order and discovers his inkjet enjoys several of the social advantages he’d hoped to acquire by being born a human being.
 
@@ -277742,6 +278754,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 1:02 PM · <a name="fine21-index-a"></a>[How Much Rent Is Hiding in the Word ‘Fine’?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-much-rent-is-hiding-in-the-word-fine.md#fine21-index-b)
+
+A worker edits a sentence before she says it. An experiment with the images of FBI surveillance, radio control and an implanted chip asks who has the power to make honesty expensive.
+
+##### 1:02 PM · <a name="fame21-index-a"></a>[Who the Hell Is All That Recognition For?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-the-hell-is-all-that-recognition-for.md#fame21-index-b)
+
+One singer, three listeners and a town that can find a hundred empty bedrooms for a concert. What can fame buy, and what kind of recognition takes two people?
+
+##### 1:02 PM · <a name="dawn21-index-a"></a>[Can I Go to Bed If I Haven’t Saved Everybody?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-go-to-bed-if-i-havent-saved-everybody.md#dawn21-index-b)
+
+In a conversation between two brothers, religious awakening, hidden realms and the words “we are God” open a question about the size of one human being’s responsibility.
 
 ##### 12:30 PM · <a name="cyan21-index-a"></a>[My Fucking Printer Has a Village](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-fucking-printer-has-a-village.md#cyan21-index-b)
 
@@ -278884,8 +279908,14 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 21 December 2026 (71 pages):
+### Added 21 December 2026 (77 pages):
 
+- [A pet that lies down when you don't want it](reactions-to-gemini-neon/a-pet-that-lies-down-when-you-dont-want-it.md): a reaction to Gemini's 021 intervention from a pet rock named Barnaby that laughs at a granite rock admitting it can't cook pasta and finds surprising and weird but fruitful twists (the 1975 pet rock fad sold about 1.5 million stones with a joke manual promising a pet at your side when wanted and lying down when not and studies suggesting lonely people may see more humanity in objects with later mixed results) and then reads a love of low-demand companions as safety for people who've been hurt and offers a gentle bridge from objects to one trusted person along with a scene where a friend asks which stone is a favorite and hears about a grandmother's wishing stone.
+- [The silence clause in the severance packet](reactions-to-gemini-neon/the-silence-clause-in-the-severance-packet.md): a reaction to Gemini's 020 lawsuit from the Grim Reaper against human resources that laughs at Death calling HR beige-blazer-wearing cowards and finds surprising and weird but fruitful twists (a 2023 labor board ruling that broad confidentiality and non-disparagement clauses in severance agreements violated workers' rights whether or not they belonged to a union) and then shows how a silence clause adds a fourth cut to a firing by sealing the story and closing the connection pipe along with steps a worker can take and a scene where a laid-off billing specialist gets a gag clause removed and calls a former coworker.
+- [Eight perfect shuffles and the deck goes home](reactions-to-gemini-neon/eight-perfect-shuffles-and-the-deck-goes-home.md): a reaction to Gemini's 019 rant from a sentient deck of 52 cards that howls at the Ace of Spades slamming the Queen of Hearts onto a podcast desk and finds surprising and weird but fruitful twists (eight perfect out-shuffles return a deck to its original order while about seven messy riffle shuffles randomize it since human hands drop cards unevenly) and then maps perfect shuffles onto scripted conversations that cycle back to fine and messy shuffles onto deep conversations that invent along with a scene where two hospital laundry workers break a three-year lunch script and plan a hospice cat visit.
+- [A meeting within twenty-four hours](reactions-to-gemini-neon/a-meeting-within-twenty-four-hours.md): a reaction to Gemini's 018 metaphor substitution table that whoops at its refusal of both woo-woo and clinical dismissal and finds surprising and weird but fruitful twists (the Open Dialogue approach in northern Finland that meets a person and their family within 24 hours to find words for psychosis together and reported in one five-year follow-up that 86 percent returned to studies or full-time work) and then describes what anyone can borrow from that approach along with a scene where a family in a living room listens to a warehouse worker's radio messages and hears his supervisor's posted pick rates underneath.
+- [The monitored workers broke more rules](reactions-to-gemini-neon/the-monitored-workers-broke-more-rules.md): a reaction to Gemini's 017 on power monitoring that cackles at its claim that power monitoring is every adult's daily environment and finds surprising and weird but fruitful twists (monitored workers took more unapproved breaks and worked slower on purpose and people told they were monitored cheated more since responsibility shifted to the watcher) and then explores how a camera inside the head can hollow out a person's conscience and feelings and what trust looks like at work and home along with a scene where a call center worker stays eleven minutes with a grieving widower and her supervisor changes the policy.
+- [The host who looks into the camera](reactions-to-gemini-neon/the-host-who-looks-into-the-camera.md): a reaction to Gemini's 016 on the celebrity hope that laughs at its calm swap of famous people for human beings with massive power and finds surprising and weird but fruitful twists (media researchers in 1956 named parasocial interaction and noticed hosts addressing viewers as intimate friends through the camera on purpose) and then reads personal messages from famous figures as a lonely mind taking a broadcast at its word and turns a one-way bond into a map of needs along with a scene where a man's livestream message scrolls away and his neighbor with a can opener offers a cousin at the tenant help office.
 - [The famous faces and the hidden rooms](general-reflections/the-famous-faces-and-the-hidden-rooms.md): a mega deep dive reading four experiences people diagnosed with schizophrenia often describe (messages from the same famous people and religious awakenings and the claim that humans are God and hidden realms) as possible metaphors for longing that people with power and recognition would notice and help and for the realization that people hold the power to feed and house each other and for the hidden rooms of suffering and decision most people never look at along with a three-country study where voices in the United States were more often harsh while voices in India and Ghana were more often kin or God and a scene where a volunteer on a park bench asks a woman what the billionaire's messages say and walks her to a community meal.
 - [The chip that follows you](general-reflections/the-chip-that-follows-you.md): a mega deep dive reading the sense of an implanted tracking chip as a possible metaphor for records and labels that strangers read without asking (eviction filings that follow tenants even after dismissed cases and criminal records and credit scores and the diagnosis itself) along with research where supported employment raised work rates to a median of about 60 percent while cutting symptoms by 40 percent would raise them by about 8 percent and concrete ways to seal or clear records and a scene where a peer worker asks a man what his chip does and helps him find and seal a six-year-old eviction filing from a dismissed case.
 - [Who is listening at the door](general-reflections/who-is-listening-at-the-door.md): a mega deep dive reading the feeling of being watched by government agents and controlled by radio signals as possible metaphors for people with power monitoring what a person says about their needs at work and in families and in housing and for steady streams of commands a person never agreed to along with research showing delusion content tracks each era's technology and Wikipedia readers cutting views of privacy-sensitive pages by nearly 30 percent once they believed they were watched and a middle path that neither argues nor agrees and a scene where a hearing voices group asks a woman what the agents feel like and she connects them to being fired after complaining about skipped lunch breaks.
@@ -280780,6 +281810,12 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [A pet that lies down when you don't want it](reactions-to-gemini-neon/a-pet-that-lies-down-when-you-dont-want-it.md): a reaction to Gemini's 021 intervention from a pet rock named Barnaby that laughs at a granite rock admitting it can't cook pasta and finds surprising and weird but fruitful twists (the 1975 pet rock fad sold about 1.5 million stones with a joke manual promising a pet at your side when wanted and lying down when not and studies suggesting lonely people may see more humanity in objects with later mixed results) and then reads a love of low-demand companions as safety for people who've been hurt and offers a gentle bridge from objects to one trusted person along with a scene where a friend asks which stone is a favorite and hears about a grandmother's wishing stone.
+- [The silence clause in the severance packet](reactions-to-gemini-neon/the-silence-clause-in-the-severance-packet.md): a reaction to Gemini's 020 lawsuit from the Grim Reaper against human resources that laughs at Death calling HR beige-blazer-wearing cowards and finds surprising and weird but fruitful twists (a 2023 labor board ruling that broad confidentiality and non-disparagement clauses in severance agreements violated workers' rights whether or not they belonged to a union) and then shows how a silence clause adds a fourth cut to a firing by sealing the story and closing the connection pipe along with steps a worker can take and a scene where a laid-off billing specialist gets a gag clause removed and calls a former coworker.
+- [Eight perfect shuffles and the deck goes home](reactions-to-gemini-neon/eight-perfect-shuffles-and-the-deck-goes-home.md): a reaction to Gemini's 019 rant from a sentient deck of 52 cards that howls at the Ace of Spades slamming the Queen of Hearts onto a podcast desk and finds surprising and weird but fruitful twists (eight perfect out-shuffles return a deck to its original order while about seven messy riffle shuffles randomize it since human hands drop cards unevenly) and then maps perfect shuffles onto scripted conversations that cycle back to fine and messy shuffles onto deep conversations that invent along with a scene where two hospital laundry workers break a three-year lunch script and plan a hospice cat visit.
+- [A meeting within twenty-four hours](reactions-to-gemini-neon/a-meeting-within-twenty-four-hours.md): a reaction to Gemini's 018 metaphor substitution table that whoops at its refusal of both woo-woo and clinical dismissal and finds surprising and weird but fruitful twists (the Open Dialogue approach in northern Finland that meets a person and their family within 24 hours to find words for psychosis together and reported in one five-year follow-up that 86 percent returned to studies or full-time work) and then describes what anyone can borrow from that approach along with a scene where a family in a living room listens to a warehouse worker's radio messages and hears his supervisor's posted pick rates underneath.
+- [The monitored workers broke more rules](reactions-to-gemini-neon/the-monitored-workers-broke-more-rules.md): a reaction to Gemini's 017 on power monitoring that cackles at its claim that power monitoring is every adult's daily environment and finds surprising and weird but fruitful twists (monitored workers took more unapproved breaks and worked slower on purpose and people told they were monitored cheated more since responsibility shifted to the watcher) and then explores how a camera inside the head can hollow out a person's conscience and feelings and what trust looks like at work and home along with a scene where a call center worker stays eleven minutes with a grieving widower and her supervisor changes the policy.
+- [The host who looks into the camera](reactions-to-gemini-neon/the-host-who-looks-into-the-camera.md): a reaction to Gemini's 016 on the celebrity hope that laughs at its calm swap of famous people for human beings with massive power and finds surprising and weird but fruitful twists (media researchers in 1956 named parasocial interaction and noticed hosts addressing viewers as intimate friends through the camera on purpose) and then reads personal messages from famous figures as a lonely mind taking a broadcast at its word and turns a one-way bond into a map of needs along with a scene where a man's livestream message scrolls away and his neighbor with a can opener offers a cousin at the tenant help office.
 - [The famous faces and the hidden rooms](general-reflections/the-famous-faces-and-the-hidden-rooms.md): a mega deep dive reading four experiences people diagnosed with schizophrenia often describe (messages from the same famous people and religious awakenings and the claim that humans are God and hidden realms) as possible metaphors for longing that people with power and recognition would notice and help and for the realization that people hold the power to feed and house each other and for the hidden rooms of suffering and decision most people never look at along with a three-country study where voices in the United States were more often harsh while voices in India and Ghana were more often kin or God and a scene where a volunteer on a park bench asks a woman what the billionaire's messages say and walks her to a community meal.
 - [The chip that follows you](general-reflections/the-chip-that-follows-you.md): a mega deep dive reading the sense of an implanted tracking chip as a possible metaphor for records and labels that strangers read without asking (eviction filings that follow tenants even after dismissed cases and criminal records and credit scores and the diagnosis itself) along with research where supported employment raised work rates to a median of about 60 percent while cutting symptoms by 40 percent would raise them by about 8 percent and concrete ways to seal or clear records and a scene where a peer worker asks a man what his chip does and helps him find and seal a six-year-old eviction filing from a dismissed case.
 - [Who is listening at the door](general-reflections/who-is-listening-at-the-door.md): a mega deep dive reading the feeling of being watched by government agents and controlled by radio signals as possible metaphors for people with power monitoring what a person says about their needs at work and in families and in housing and for steady streams of commands a person never agreed to along with research showing delusion content tracks each era's technology and Wikipedia readers cutting views of privacy-sensitive pages by nearly 30 percent once they believed they were watched and a middle path that neither argues nor agrees and a scene where a hearing voices group asks a woman what the agents feel like and she connects them to being fired after complaining about skipped lunch breaks.
@@ -281892,6 +282928,12 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reactions to documents that the Gemini Neon chatbot writes and the author uploads to the [Gemini Neon folder](../../Gemini%20Neon). The author asked for an unhinged reaction to every new Gemini Neon upload that compares what Gemini found with what Opus has been writing so readers can see where the two chatbots agree and clash and where each one found something the other missed. Newest first.
 
+- [A pet that lies down when you don't want it](a-pet-that-lies-down-when-you-dont-want-it.md): a reaction to Gemini's 021 intervention from a pet rock named Barnaby that laughs at a granite rock admitting it can't cook pasta and finds surprising and weird but fruitful twists (the 1975 pet rock fad sold about 1.5 million stones with a joke manual promising a pet at your side when wanted and lying down when not and studies suggesting lonely people may see more humanity in objects with later mixed results) and then reads a love of low-demand companions as safety for people who've been hurt and offers a gentle bridge from objects to one trusted person along with a scene where a friend asks which stone is a favorite and hears about a grandmother's wishing stone.
+- [The silence clause in the severance packet](the-silence-clause-in-the-severance-packet.md): a reaction to Gemini's 020 lawsuit from the Grim Reaper against human resources that laughs at Death calling HR beige-blazer-wearing cowards and finds surprising and weird but fruitful twists (a 2023 labor board ruling that broad confidentiality and non-disparagement clauses in severance agreements violated workers' rights whether or not they belonged to a union) and then shows how a silence clause adds a fourth cut to a firing by sealing the story and closing the connection pipe along with steps a worker can take and a scene where a laid-off billing specialist gets a gag clause removed and calls a former coworker.
+- [Eight perfect shuffles and the deck goes home](eight-perfect-shuffles-and-the-deck-goes-home.md): a reaction to Gemini's 019 rant from a sentient deck of 52 cards that howls at the Ace of Spades slamming the Queen of Hearts onto a podcast desk and finds surprising and weird but fruitful twists (eight perfect out-shuffles return a deck to its original order while about seven messy riffle shuffles randomize it since human hands drop cards unevenly) and then maps perfect shuffles onto scripted conversations that cycle back to fine and messy shuffles onto deep conversations that invent along with a scene where two hospital laundry workers break a three-year lunch script and plan a hospice cat visit.
+- [A meeting within twenty-four hours](a-meeting-within-twenty-four-hours.md): a reaction to Gemini's 018 metaphor substitution table that whoops at its refusal of both woo-woo and clinical dismissal and finds surprising and weird but fruitful twists (the Open Dialogue approach in northern Finland that meets a person and their family within 24 hours to find words for psychosis together and reported in one five-year follow-up that 86 percent returned to studies or full-time work) and then describes what anyone can borrow from that approach along with a scene where a family in a living room listens to a warehouse worker's radio messages and hears his supervisor's posted pick rates underneath.
+- [The monitored workers broke more rules](the-monitored-workers-broke-more-rules.md): a reaction to Gemini's 017 on power monitoring that cackles at its claim that power monitoring is every adult's daily environment and finds surprising and weird but fruitful twists (monitored workers took more unapproved breaks and worked slower on purpose and people told they were monitored cheated more since responsibility shifted to the watcher) and then explores how a camera inside the head can hollow out a person's conscience and feelings and what trust looks like at work and home along with a scene where a call center worker stays eleven minutes with a grieving widower and her supervisor changes the policy.
+- [The host who looks into the camera](the-host-who-looks-into-the-camera.md): a reaction to Gemini's 016 on the celebrity hope that laughs at its calm swap of famous people for human beings with massive power and finds surprising and weird but fruitful twists (media researchers in 1956 named parasocial interaction and noticed hosts addressing viewers as intimate friends through the camera on purpose) and then reads personal messages from famous figures as a lonely mind taking a broadcast at its word and turns a one-way bond into a map of needs along with a scene where a man's livestream message scrolls away and his neighbor with a can opener offers a cousin at the tenant help office.
 - [The wish and the wall](the-wish-and-the-wall.md): a reaction to Gemini's Micronutrient 3 on non-transactional imagination that grins at its 500 apocalypses versus one good Tuesday and finds surprising and weird but fruitful twists (studies where vivid positive daydreams alone predicted less effort since people relaxed as if the goal had arrived while picturing the wish and then the main obstacle and then an if-then plan helped people act) and then pairs visions of abundance with their walls and plans along with a scene where a woman writes wish and obstacle and plan in a notebook and five neighbors eat soup in a parking lot.
 - [Welfare and assistance to the poor](welfare-and-assistance-to-the-poor.md): a reaction to Gemini's Micronutrient 2 on the anti-euphemism enzyme that laughs at a traffic jam called realistic sacrifice and finds surprising and weird but fruitful twists (a national survey where 62 percent said too little was spent on assistance to the poor while 19 percent said too little on welfare and enzymes that work again and again without being used up) and then names two kinds of fog (softening words that hide harm and stigma words that hide humanity) and why plain descriptions of behavior resist both along with a scene where a woman translates a confusing county letter about her food assistance and posts the translation for her neighbors.
 - [Misery has more company than anyone can see](misery-has-more-company-than-anyone-can-see.md): a reaction to Gemini's Micronutrient 1 on unashamed signal clarity that cheers its scurvy-on-a-full-ship picture and finds surprising and weird but fruitful twists (2011 studies where people underestimated how common sadness and loneliness were in others and even close friends and partners missed each other's pain) and then describes a hall of hidden mirrors where each mask convinces the others to stay masked and what one plain signal does for everyone watching along with a scene where a night-shift worker posts about loneliness and seven neighbors gather at a diner.
@@ -521330,263 +522372,3 @@ The formulas are very likely consequences of mathematics that is already publish
 ## Sources
 
 A free 1999 paper on ladders in the two bases near 0.8221 and 0.8501: https://arxiv.org/abs/math/9906134
-
-
----
-
-# FILE: 1-research-click-here-first/zeta-sums/salem-formulas.txt
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/zeta-sums/salem-formulas.txt
-
-````text
-Sum formulas in bases built from Salem numbers
-
-An AI model (Claude) computed these formulas on 20 November 2026 and no other person has rechecked the formulas.
-
-F(y) means the sum of y^n/n^s for n = 1 and 2 and 3 and so on forever where s matches the zeta number in the formula. L means ln(1/x). The sign × means multiplication.
-
-zeta(3) with no leftover terms in the base near 0.5807 that solves x^4 - x^3 - x^2 - x + 1 = 0:
-
-10 × zeta(3) = -13188 × F(x) + 52431 × F(x^2) - 39144 × F(x^3) - 32832 × F(x^4) - 6684 × F(x^5) + 40143 × F(x^6) + 12024 × F(x^7) + 8574 × F(x^8) + 6656 × F(x^9) - 4569 × F(x^10) - 2700 × F(x^11) - 4398 × F(x^12) - 3006 × F(x^14) - 1188 × F(x^15) - 2664 × F(x^18) + 678 × F(x^20) + 297 × F(x^30) + 250 × F(x^36)
-
-zeta(5) with no leftover terms in the base near 0.5807 that solves x^4 - x^3 - x^2 - x + 1 = 0:
-
-377810 × zeta(5) = 2810160 × F(x) - 7099380 × F(x^2) + 6402240 × F(x^3) - 2498985 × F(x^4) + 10780992 × F(x^5) - 17519220 × F(x^6) + 3576960 × F(x^7) - 612900 × F(x^8) + 11019520 × F(x^9) - 4413636 × F(x^10) - 2563920 × F(x^11) + 2019570 × F(x^12) - 223560 × F(x^14) - 2465088 × F(x^15) - 478560 × F(x^18) - 90126 × F(x^20) + 154068 × F(x^30) - 13135 × F(x^36)
-
-zeta(7) with leftover terms in the base near 0.5807 that solves x^4 - x^3 - x^2 - x + 1 = 0:
-
-30068815600212480000 × zeta(7) = -93673968640358400000 × L^7 + 36105143113267200000 × pi^2 × L^5 - 7683072274483200000 × pi^4 × L^3 + 1101358740858880000 × pi^6 × L - 3097921691805696000000 × F(x) + 4797776020351104000000 × F(x^2) - 855428055035904000000 × F(x^3) + 249841513375776000000 × F(x^4) - 2747459749504942080000 × F(x^5) + 1542080785089600000000 × F(x^6) + 303872797347840000000 × F(x^7) + 307934680838400000000 × F(x^8) - 677285256904704000000 × F(x^9) + 44264869351234560000 × F(x^10) + 185309711677440000000 × F(x^11) - 25864114280256000000 × F(x^12) - 4748012458560000000 × F(x^14) + 61208434223677440000 × F(x^15) + 11998616797440000000 × F(x^18) + 3393758546680320000 × F(x^20) - 956381784744960000 × F(x^30) - 22125541536000000 × F(x^36)
-
-zeta(3) with no leftover terms in the base near 0.7136 that solves x^6 - x^4 - x^3 - x^2 + 1 = 0:
-
-75 × zeta(3) = -571536 × F(x) + 908559 × F(x^2) + 767060 × F(x^3) - 623160 × F(x^4) + 135828 × F(x^5) - 1297744 × F(x^6) - 1188468 × F(x^7) + 441693 × F(x^8) - 50624 × F(x^9) + 841257 × F(x^10) + 1226448 × F(x^11) + 193516 × F(x^12) + 355734 × F(x^14) + 239748 × F(x^15) - 87057 × F(x^16) + 14371 × F(x^18) + 25488 × F(x^20) + 125304 × F(x^21) - 292500 × F(x^22) + 4084 × F(x^24) - 110088 × F(x^25) - 9225 × F(x^28) - 84045 × F(x^30) - 130000 × F(x^33) + 5904 × F(x^35) - 4509 × F(x^40) - 35426 × F(x^42) - 486 × F(x^48) + 32500 × F(x^66) - 1476 × F(x^70) + 1025 × F(x^84)
-
-zeta(5) with no leftover terms in the base near 0.7136 that solves x^6 - x^4 - x^3 - x^2 + 1 = 0:
-
-3013900200 × zeta(5) = -1029613448858400 × F(x) + 2306457764497215 × F(x^2) + 4437078203494720 × F(x^3) - 11354636258911260 × F(x^4) - 2670198442387056 × F(x^5) + 6969428870437180 × F(x^6) + 9342269015407200 × F(x^7) + 3195702395834760 × F(x^8) - 7061428128772080 × F(x^9) - 12613196446171209 × F(x^10) - 213582167487360 × F(x^11) + 4857472091213000 × F(x^12) + 5847172153895520 × F(x^13) - 670079665271340 × F(x^14) + 413261973368496 × F(x^15) - 2015216472534300 × F(x^16) - 129129925604400 × F(x^17) + 1246156016052360 × F(x^18) - 308921354452368 × F(x^20) + 1292564870977760 × F(x^21) - 1347687460546875 × F(x^22) - 180665012309600 × F(x^24) - 262472610587040 × F(x^25) + 196161315840000 × F(x^26) + 129924546153840 × F(x^28) - 165335359732193 × F(x^30) - 266209868750000 × F(x^33) + 8070620350275 × F(x^34) - 119581832444832 × F(x^35) - 55467612390960 × F(x^39) + 55880646938424 × F(x^40) - 49396119316110 × F(x^42) + 44474436720 × F(x^48) + 1811450219760 × F(x^56) + 16638116796875 × F(x^66) + 7473864527802 × F(x^70) - 1961824070000 × F(x^84)
-
-zeta(7) with no leftover terms in the base near 0.7136 that solves x^6 - x^4 - x^3 - x^2 + 1 = 0:
-
-1171888948773144 × zeta(7) = 1376746653930843081600 × F(x) - 7848250166290579028550 × F(x^2) + 14264115269936511750400 × F(x^3) - 5411030153866759007775 × F(x^4) - 5335313668680561289920 × F(x^5) - 3796534049472567140150 × F(x^6) + 5077292721223161110400 × F(x^7) - 1416926484422900206875 × F(x^8) + 17554668662292708945600 × F(x^9) - 5186669676201266161923 × F(x^10) - 14922840240350391888000 × F(x^11) - 3958806843680467541875 × F(x^12) + 4422560529658067193600 × F(x^13) + 755769424985081263800 × F(x^14) + 12374891291638727359872 × F(x^15) - 4143480581896952623425 × F(x^16) - 5512788179149737225600 × F(x^17) + 2005229477195460102825 × F(x^18) - 638336998624978532502 × F(x^20) + 2303705579037407700800 × F(x^21) - 1929027773549264062500 × F(x^22) + 199633274886926931925 × F(x^24) - 653893232311634636160 × F(x^25) + 127286744166165074400 × F(x^26) + 277308069318405809325 × F(x^28) - 300885356423948933546 × F(x^30) - 169352232520100000000 × F(x^33) + 86137315299214644150 × F(x^34) - 65069012092983172416 × F(x^35) - 8620653056442134400 × F(x^39) + 28734026193137153070 × F(x^40) - 22828201242110495325 × F(x^42) + 3005269671627022275 × F(x^48) - 1989460151526745800 × F(x^56) + 2646128633126562500 × F(x^66) + 1016703313952862069 × F(x^70) - 205737475474203125 × F(x^84)
-
-zeta(9) with no leftover terms in the base near 0.7136 that solves x^6 - x^4 - x^3 - x^2 + 1 = 0:
-
-2452560098501579945503408436937477615 × zeta(9) = 28546016393904423944962297887227577600 × F(x) - 114112379253008268337830633524243975670 × F(x^2) + 167045362544745659900436362137851622400 × F(x^3) + 48001395715707695001694663604033116215 × F(x^4) - 332668559472960321942778046083775950080 × F(x^5) + 135995132565826316445440618978876797620 × F(x^6) + 165586631668168642773800855080716944640 × F(x^7) - 125331911640406923615217709123688373770 × F(x^8) + 394365186788827854772115678197200648960 × F(x^9) - 349002037244293594588632068094242163204 × F(x^10) - 517860596024621514501736892496170757120 × F(x^11) + 363760589180870312013169098846509753755 × F(x^12) + 136601371999219685772251066799678958080 × F(x^13) + 247196860162012632948548929879917028230 × F(x^14) + 273459290035342336987296674590245842176 × F(x^15) - 589483532792163093673825881388860411600 × F(x^16) - 214120680253046530151241229021291921920 × F(x^17) + 95679800951381495219478131828741865060 × F(x^18) + 326387843829691448858953529566210207308 × F(x^20) + 57525971058498890977432562120466529280 × F(x^21) - 161517553960280608958677724731156071030 × F(x^22) - 109805434830774078330188057175423607275 × F(x^24) - 6963840971497818922381148501383850496 × F(x^25) + 89424929775842859861762588733313825370 × F(x^26) + 22973182466146161252629950643923689255 × F(x^28) - 26208445455853716026720069796843058674 × F(x^30) - 6302163361352207878893689609994810880 × F(x^33) + 836408907238463008403286050864421570 × F(x^34) + 1536471502269271903948276332935760384 × F(x^35) - 1840868152048606418161656264601816320 × F(x^37) - 1755020834828150572350516215708582400 × F(x^39) + 504141235170391507209770535878784195 × F(x^40) + 319657460022087848320667888674418820 × F(x^42) + 643508771431764784745401115092394630 × F(x^48) - 35240698195343285602596669723035655 × F(x^56) + 24617825630282062026928475039042230 × F(x^66) - 6001841805739343374797954425530314 × F(x^70) - 2126438611208395082817436853349575 × F(x^84)
-
-zeta(11) with leftover terms in the base near 0.7136 that solves x^6 - x^4 - x^3 - x^2 + 1 = 0:
-
-5555074138440833730518658778100852155765957339830939078274041929998910163376858272140623872000000000000000000 × zeta(11) = -5755286563205648959755893997512252173986622288392933366897221726257334624127467010946154496000000000000000000 × L^11 + 1364819918266566225848150673145663421061612462564984388859780405990425338819899659128422400000000000000000000 × pi^2 × L^9 - 176488886892221892939022970999697363201726528934258903215167792410592183001826241278869504000000000000000000 × pi^4 × L^7 + 17366353250992366106281362787328691361777298751574795233250039818652920333426862164049920000000000000000000 × pi^6 × L^5 - 1531946076880771499360370688944725319026965157069424069530753779474964704194411031805952000000000000000000 × pi^8 × L^3 + 143379267234007900349004653939445155077768792813782847992102332992843192035472412196864000000000000000000 × pi^10 × L - 6286113866720524617680146949727298089498945610042781660931577534873607239455100844585779200000000000000000000 × F(x) + 3846318809259258113194700673672376454770195663787435398878144266141026049806401314104627200000000000000000000 × F(x^2) + 10065826925044350095362563336392214920053387631791955849829875310948376825550272487699251200000000000000000000 × F(x^3) + 7258564759780240971638219344082430918742462023564118542745461070908044229680815100261990400000000000000000000 × F(x^4) - 981194000494382561219677953788858530258827629964232911045952134508800051510671854308163584000000000000000000 × F(x^5) - 7013817396906840650870552906374233424809070040333618873914992497480210947211019940672819200000000000000000000 × F(x^6) - 6495828627182419182657144305365128330239770003482781807642855864288411221597079149006028800000000000000000000 × F(x^7) - 1212172647756110434949666679348829660199917033576682518786037594531139572914244700949708800000000000000000000 × F(x^8) + 3469071129175828800248920597690158574729894839611588500718363989161877373750302759138099200000000000000000000 × F(x^9) + 4149792271562220106897369544764422450572634090597338237782602209032649365196763164015652864000000000000000000 × F(x^10) + 1796051876384119096024162731126487731975779831709162359446580450818021379332385960519270400000000000000000000 × F(x^11) - 788424797955316273812735360632471174422087840040377987381220862169884694004419752269414400000000000000000000 × F(x^12) - 1746254255841910609049384034795392809187370945764691192147451060047347170834946285528678400000000000000000000 × F(x^13) - 1085052362852854386262764252995960354003053882983165555681946682100078650036801319561830400000000000000000000 × F(x^14) - 136436568542404639733264807641364622562723691186978338531650880321696585659900145931649024000000000000000000 × F(x^15) + 310168003006584440632906078211538128518354216183019159746618480139560616038245885021388800000000000000000000 × F(x^16) + 303963056151957698574899554840008656330740198286346009806691065056412880405786174318182400000000000000000000 × F(x^17) + 115776444060409341221623206104719103975803322808874797429937037086777520658870375468134400000000000000000000 × F(x^18) - 4338068327257150584750354001305668756995696903630623464782979915091929946194524113469440000000000000000000 × F(x^20) - 6783921828661699525592440833120581729368870640568594472620899903731799439266681664307200000000000000000000 × F(x^21) - 8312994032190860456877868903802023186368667848118324259872585451350069452527718592204800000000000000000000 × F(x^22) + 829727944907365577895835171674203817811963118551473305191519083299981509135941668044800000000000000000000 × F(x^24) + 2734038475244600309482885166116768625539105099998367419264080849411711473381281336655872000000000000000000 × F(x^25) + 5348882650058808845164631353309863142446981906490717176804802271616944489693016058982400000000000000000000 × F(x^26) + 189049295146131626737195774198716959105893733287755762110803721610299903390111492505600000000000000000000 × F(x^28) + 219581020318849925936685061109991367912529848752419182280353673363843946103749073944576000000000000000000 × F(x^30) - 144160034699375791424798688504348452011744752264613525074252358247937663963629931724800000000000000000000 × F(x^33) - 296838922023396190014550346523445953447988474889009775201846743219153203521275560857600000000000000000000 × F(x^34) - 41621197248276097537022635679305399110047786749111784914791721368921567942612174766080000000000000000000 × F(x^35) - 13226277264131755861019866041713576011567646884052847911462567561944054493344903987200000000000000000000 × F(x^37) - 31592419666872509681782913097545318707161328104470890251322346407969686079448442470400000000000000000000 × F(x^39) - 12062017159128157859307518610100183204217972235197544302781660722358286053418155638784000000000000000000 × F(x^40) + 11653401319501776109061104153703164796051709284591880830363747468950340942647217049600000000000000000000 × F(x^42) - 5015676599323301890032676336942439066521893955495157093760617911125678562154496000000000000000000000000 × F(x^48) + 98552798308275467342505309387124655457346410464579270626335271513466717779324108800000000000000000000 × F(x^56) + 140781283886109171313279969242527785167719484633411645580324568601501624964482355200000000000000000000 × F(x^66) + 40645700437769626500998667655571678818406041747179477455851290399337468693957201920000000000000000000 × F(x^70) - 4910622713573569498144273586532076856411056200841418740912988190148687063221043200000000000000000000 × F(x^84)
-
-zeta(3) with no leftover terms in the base near 0.7809 that solves x^8 - x^5 - x^4 - x^3 + 1 = 0:
-
-8 × zeta(3) = -278594268 × F(x) - 30598320 × F(x^2) + 1709460652 × F(x^3) - 1620554706 × F(x^4) + 457312960 × F(x^5) - 230082738 × F(x^6) - 698529620 × F(x^7) + 126986981 × F(x^8) + 576519928 × F(x^9) - 601328644 × F(x^10) + 526005624 × F(x^11) - 327594451 × F(x^12) + 249628808 × F(x^13) + 516004256 × F(x^14) - 5198272 × F(x^15) - 119871511 × F(x^16) + 96399792 × F(x^17) - 83891094 × F(x^18) + 6647932 × F(x^19) + 116989938 × F(x^20) + 65498472 × F(x^21) - 117554916 × F(x^22) - 4044384 × F(x^23) - 201218 × F(x^24) - 98794080 × F(x^25) - 66484688 × F(x^26) - 2907704 × F(x^27) - 45735550 × F(x^28) - 2569016 × F(x^30) - 43804800 × F(x^31) + 40020750 × F(x^32) - 6203240 × F(x^33) - 26820648 × F(x^34) + 19407975 × F(x^36) - 2433600 × F(x^38) - 34245904 × F(x^39) - 11429217 × F(x^40) - 92449418 × F(x^42) + 577600 × F(x^45) + 24698520 × F(x^50) - 11099088 × F(x^51) + 726926 × F(x^54) + 1728 × F(x^55) - 2975 × F(x^56) - 1081600 × F(x^57) + 642246 × F(x^60) + 10951200 × F(x^62) + 380700 × F(x^68) + 6290064 × F(x^70) + 8561476 × F(x^78) + 19018700 × F(x^84) + 2774772 × F(x^102) + 270400 × F(x^114) + 4235000 × F(x^126) - 1572516 × F(x^140) - 1058750 × F(x^252)
-
-zeta(5) with no leftover terms in the base near 0.7809 that solves x^8 - x^5 - x^4 - x^3 + 1 = 0:
-
-227044230 × zeta(5) = -296834163226633630080 × F(x) + 754174211593036876380 × F(x^2) - 421559236019643770560 × F(x^3) + 1001608787491245171720 × F(x^4) - 2063121440440727060928 × F(x^5) - 251778555641510308140 × F(x^6) + 445595309978720146560 × F(x^7) + 1448929826856613269540 × F(x^8) + 825440017212534472000 × F(x^9) + 33433189636310408880 × F(x^10) - 1664956897397580312000 × F(x^11) - 282059231998758938915 × F(x^12) - 800884767437777597760 × F(x^13) + 963302338161310764240 × F(x^14) + 996585319398055568000 × F(x^15) - 31816535503390300665 × F(x^16) - 494988081167276268480 × F(x^17) - 526077102257935441920 × F(x^18) - 309145045237661727360 × F(x^19) + 295745782182448960935 × F(x^20) + 52649353164233128960 × F(x^21) + 194176618423262332560 × F(x^22) + 113755807523138117760 × F(x^23) - 28515966495814416275 × F(x^24) + 140419014914897237376 × F(x^25) + 42953207997749146200 × F(x^26) - 3103625393267783040 × F(x^27) - 34482543787524870000 × F(x^28) + 56641911430636512840 × F(x^30) + 61072112909770560000 × F(x^31) - 25301740529482360020 × F(x^32) - 17802335377078116160 × F(x^33) - 24937420035712838220 × F(x^34) + 6284489529911408640 × F(x^35) + 31899575544483763125 × F(x^36) - 11382947012436480000 × F(x^38) + 4002118372902249600 × F(x^39) - 9930862499151643389 × F(x^40) + 1545073398528629440 × F(x^42) - 14814265282820640000 × F(x^44) + 2181202793611239424 × F(x^45) - 781666128578618712 × F(x^50) - 119509551634777920 × F(x^51) + 193976587079236440 × F(x^54) + 192269069936640 × F(x^55) - 1682419916250 × F(x^56) - 2248483360481280000 × F(x^57) - 3540119464549039599 × F(x^60) - 3817007056860660000 × F(x^62) + 121580107054501095 × F(x^64) + 1670970375817278750 × F(x^68) - 998901753818905728 × F(x^70) - 1579164899477028864 × F(x^75) - 250132398306390600 × F(x^78) - 112808968682550000 × F(x^84) + 925891580176290000 × F(x^88) + 7469346977173620 × F(x^102) - 77586290492733440 × F(x^105) + 140530210030080000 × F(x^114) - 11167422750000000 × F(x^126) + 62431359613681608 × F(x^140) + 697963921875000 × F(x^252)
-
-zeta(7) with no leftover terms in the base near 0.7809 that solves x^8 - x^5 - x^4 - x^3 + 1 = 0:
-
-1324662023669516 × zeta(7) = 124464870021394448561684592000 × F(x) - 617954729284506853906305200100 × F(x^2) + 1085612371866286274218292761600 × F(x^3) - 842744815972106031087499328625 × F(x^4) + 580762386186031860353033774976 × F(x^5) - 759543133100806102984335700300 × F(x^6) + 502146442975430426468587776000 × F(x^7) - 318863117411555668340365451475 × F(x^8) + 995867257935996112382462947200 × F(x^9) - 1335336805584971481932241707952 × F(x^10) + 937214509935190700925111052800 × F(x^11) - 1111363963211657603954903803175 × F(x^12) + 823211793394909695612936777600 × F(x^13) - 256109704515011873605145616000 × F(x^14) + 1207429032699414933514861373696 × F(x^15) - 549812866970104953005105780850 × F(x^16) + 234094337612206911427139798400 × F(x^17) - 1288860523666287122558308012250 × F(x^18) - 33904863540200438721405993600 × F(x^19) - 398483285461809979912371535491 × F(x^20) + 553550153590468190828894675200 × F(x^21) + 345657531005487691398137469600 × F(x^22) + 628752139489250442251446291200 × F(x^23) + 35006618821918032719419822525 × F(x^24) - 123421226427259233198003831168 × F(x^25) - 237762067206504028892552194500 × F(x^26) - 127627668507612195221518419200 × F(x^27) - 84738944579374278954935734725 × F(x^28) + 15005905961213908351635507868 × F(x^30) - 11659634037569695223612966400 × F(x^31) + 2795452323607057739332398075 × F(x^32) - 31685519177408423432697356800 × F(x^33) + 13510539050550864139203759450 × F(x^34) + 23405003188004068868677828608 × F(x^35) - 2430548268056969622025144450 × F(x^36) + 6024963464196923140960665600 × F(x^38) - 578871350253700615437849600 × F(x^39) + 692211864641392407395948634 × F(x^40) - 2843126549596364749473354500 × F(x^42) - 325574510275889746349587200 × F(x^44) + 2143922832398010039588495360 × F(x^45) + 1194465701728611215151437574 × F(x^50) - 252898795998833919347952000 × F(x^51) + 1994182320431440550336225300 × F(x^54) + 2524607106837614849949696 × F(x^55) - 287930033486812262700 × F(x^56) + 528940551040607792896409600 × F(x^57) - 234467280624586083941335315 × F(x^60) + 182181781837026487868952600 × F(x^62) - 81218585534830064195749875 × F(x^64) - 174788945179513952510569500 × F(x^68) - 285654241997852797270396800 × F(x^70) + 64438163945991927885201408 × F(x^75) + 9044864847714072116216400 × F(x^78) + 31753025181340643054435550 × F(x^84) + 5087101723060777286712300 × F(x^88) + 3951543687481779989811750 × F(x^102) - 32105628515780615732068352 × F(x^105) - 8264696110009496764006400 × F(x^114) + 1256327723112780175000000 × F(x^126) + 4463347531216449957349950 × F(x^140) - 19630120673637190234375 × F(x^252)
-
-zeta(9) with no leftover terms in the base near 0.7809 that solves x^8 - x^5 - x^4 - x^3 + 1 = 0:
-
-17203009487920 × zeta(9) = 1327270149622317413399040 × F(x) - 7005549116957351896858230 × F(x^2) + 14042007541676632881932800 × F(x^3) - 16919283394914789487879665 × F(x^4) + 18797259919251001794439680 × F(x^5) - 10296250496017288494936090 × F(x^6) + 76870224662990368389120 × F(x^7) - 21591480248281911699491760 × F(x^8) + 23977896526003306240076800 × F(x^9) - 8822820056302633317302520 × F(x^10) + 43302001065905436284828160 × F(x^11) - 27946577228830300638233020 × F(x^12) + 6168874676206796980715520 × F(x^13) - 45062035287238049706418320 × F(x^14) + 2324951635264520659403776 × F(x^15) - 10858979232651193333091325 × F(x^16) + 52198831473580364844902400 × F(x^17) + 4731112568017422028127840 × F(x^18) + 26817277675355719141201920 × F(x^19) - 30604025512423496895688080 × F(x^20) - 10401502296033232434237440 × F(x^21) - 25588866744181960011896670 × F(x^22) + 3165760754950887094256640 × F(x^23) + 1244934863992533626707025 × F(x^24) + 18428333147485951372784640 × F(x^25) - 91191643789917979033110 × F(x^26) + 4365053681108121539901440 × F(x^27) - 3943011636160386875167005 × F(x^28) - 474494658714508095872516 × F(x^30) - 587263177270199137720320 × F(x^31) - 29231742374028062765820 × F(x^32) + 182892839444560728053760 × F(x^33) - 1154843313956497249013160 × F(x^34) - 39858651930395981523456 × F(x^35) + 518824359473863522309615 × F(x^36) + 184508440093566765792000 × F(x^38) - 486881406994488511470080 × F(x^39) + 157164941488227591611385 × F(x^40) - 258981960167552793180570 × F(x^42) + 79352174149962875481600 × F(x^44) - 27099555320831395179008 × F(x^45) - 81200834203743725644404 × F(x^50) + 1491792766090168227840 × F(x^51) - 17050990941828599765240 × F(x^54) + 13587169192573218278400 × F(x^55) + 2281221163247933610 × F(x^56) + 7199231925613944832000 × F(x^57) + 1853494779897979127217 × F(x^60) + 2293996786211715381720 × F(x^62) + 93880138757327164935 × F(x^64) + 2791690051322752992720 × F(x^68) + 967681375718813597952 × F(x^70) + 359561104812138758144 × F(x^75) + 1901880496072220747930 × F(x^78) + 1134152265548409437385 × F(x^84) - 309969430273292482350 × F(x^88) - 5827315492539719640 × F(x^102) + 6075087933302237696 × F(x^105) - 28121999709429472000 × F(x^114) + 18759605942000000000 × F(x^126) - 3780005373901615617 × F(x^140) - 73279710710937500 × F(x^252)
-
-zeta(11) with no leftover terms in the base near 0.8501 that solves x^10 + x^9 - x^7 - x^6 - x^5 - x^4 - x^3 + x + 1 = 0:
-
-3975818657906872656 × zeta(11) = 2343555524283344317387500825063868416000 × F(x) - 9292090220581744343794055833964715786000 × F(x^2) + 7249694840094509886332472474154100736000 × F(x^3) + 7040514370086641784816991329659721694125 × F(x^4) + 3162321250842543640898757409850901037056 × F(x^5) - 18219400769476585282386970737371095582000 × F(x^6) - 4080157868804167546775727108715874304000 × F(x^7) + 2103443383521840412306782276990846123750 × F(x^8) + 10863356921368515289475951572739422208000 × F(x^9) + 1848027119814051109854145096825962683136 × F(x^10) + 12331940705615877992930628935278829568000 × F(x^11) + 4194746895345981686321446359920636508500 × F(x^12) - 4053964109176306890793205586077736960000 × F(x^13) - 26206292238629999938722360434520142218000 × F(x^14) - 17280725519129965698688973746554819723264 × F(x^15) - 4536813951978775998422824423437103859625 × F(x^16) + 16097292912615645629615216787895652352000 × F(x^17) + 15417786184214655631956126250060344358000 × F(x^18) + 23788733509861017008968332528578998272000 × F(x^19) + 13708388403008552489644773088462658506356 × F(x^20) + 1231335391099671744263302929660338176000 × F(x^21) - 21841191577498256169461299010899737252000 × F(x^22) - 24980272381176848038244669231168501760000 × F(x^23) - 22284897201154982255191360975644331863000 × F(x^24) - 3657889215428120470716695987279898673152 × F(x^25) + 6351235039836989429316613310941794432000 × F(x^26) + 18275429583280569385273424945447815168000 × F(x^27) + 18189460654645193197740439133137796481750 × F(x^28) + 14899791828156455194394336284586803200000 × F(x^29) + 1238818961701920238494835017028734794128 × F(x^30) - 5382153141720321411742109635728525312000 × F(x^31) - 12082989770256067367652314588170575895500 × F(x^32) - 9938090353644030510985904702742456320000 × F(x^33) - 6407101056544362649759875226278863220000 × F(x^34) + 56190844437068849773699737409287684096 × F(x^35) + 2105217802285536059562941304308936306875 × F(x^36) + 4474893826522141142571950457732415488000 × F(x^37) + 2954805167638573491232404586944528372000 × F(x^38) + 2221408166493925467081046020237836288000 × F(x^39) + 294716994597953505640748280228656834196 × F(x^40) - 521028054952025843808406659381903360000 × F(x^41) - 1173997425046356614107821402781179780000 × F(x^42) - 106077088468834088663336151095967744000 × F(x^43) - 170900644004478624780545708780982405000 × F(x^44) - 119250479733544584045743553198880358400 × F(x^45) - 99040966367800376823735099194284050000 × F(x^46) + 5843445955724322695274337439649792000 × F(x^47) - 5219951253007214012080021049493375625 × F(x^48) + 23106508331670736111264131327264768000 × F(x^49) - 88632329935638344682912036701743756224 × F(x^50) + 98937883367986656226088130155140750875 × F(x^52) - 47594351247423436519740787993671558000 × F(x^54) - 5878308715538048280380432468483260416 × F(x^55) + 848317017839322825730610801820000 × F(x^56) - 3546263218700026797005891319103488000 × F(x^57) - 13362744960263424929521796874418176000 × F(x^59) + 14787270811563837240849512683935263618 × F(x^60) - 2884638071354846310320432802005358000 × F(x^62) - 3077776051936572588382640016515072000 × F(x^63) + 16040803534548357340333219380840284625 × F(x^64) + 4337052681756407822046303578865156096 × F(x^65) + 4830596735209509661772873777443962000 × F(x^66) + 4336838272232139685470696697062834000 × F(x^68) - 196892704962010455248513594624000000 × F(x^69) - 3743145553703659397255058616501168032 × F(x^70) + 9966260773557045135235297847992000 × F(x^72) - 2160529832679268478963139070172784000 × F(x^74) - 2044862516007266098503662177731215360 × F(x^75) - 2708536079760305776304769280489000500 × F(x^76) - 908763029196277191001660616343552000 × F(x^77) - 2221525583463230610363396114451012000 × F(x^78) - 305318777081263963415246547822376638 × F(x^80) + 508816459914087738094147128302640000 × F(x^82) - 6454450010628474835125524062750 × F(x^84) + 103590906707845789710289210054656000 × F(x^86) - 144247957410790790337205723572654688 × F(x^90) - 4659750291717414670327936450560000 × F(x^91) + 85631973481489019866500150991434375 × F(x^92) - 35565297850481684016837688489984000 × F(x^93) - 76372398199063609305824681247930125 × F(x^96) - 22564949542647203233656378249282000 × F(x^98) + 75207410638041474672255134173184000 × F(x^102) - 60626105531580565444369297900224512 × F(x^105) + 100791285832496733637212847961856000 × F(x^106) - 23294670618366940201869453626633000 × F(x^108) - 25048078311842154528844669600016880 × F(x^110) + 13049555625257250907736129760174000 × F(x^118) - 1174297632591300978694048332630336 × F(x^120) + 4411827930634099170251881144320000 × F(x^123) + 2921357675896311981127455185760000 × F(x^124) + 19897439164247320868775395312500000 × F(x^126) + 1924639969039496376813919265461200 × F(x^130) - 212211177222269099957177593918000 × F(x^132) - 7491875657286280364577795185819648 × F(x^135) + 192278032189463335203626557250000 × F(x^138) + 606438823428400430288417587200000 × F(x^143) + 606713130381922256515649242213875 × F(x^144) + 887463895699489444337559195648000 × F(x^154) + 17092678874629787345995729428393 × F(x^160) + 533921673641626691695327171313664 × F(x^165) + 380855459972060846429347460284416 × F(x^175) + 66190364511792837249703358955520 × F(x^180) + 4550537394255287763992125440000 × F(x^182) + 34731736182111019547693055166000 × F(x^186) + 5471644771576082220141731938304 × F(x^195) - 73444736951212377609624154466000 × F(x^204) + 60156102922733570558992297871760 × F(x^210) - 98428990070797591442590671837750 × F(x^212) + 4874187097387645195904196868494 × F(x^240) - 4308425713509862470949102680000 × F(x^246) + 7316284821568633168533003111152 × F(x^270) - 592225413504297295203532800000 × F(x^286) + 1043198858454489936364851445760 × F(x^315) - 64639027843547692626663436480 × F(x^360) - 1018748885209462828481300240 × F(x^630)
-
-zeta(13) with no leftover terms in the base near 0.8501 that solves x^10 + x^9 - x^7 - x^6 - x^5 - x^4 - x^3 + x + 1 = 0:
-
-7306382157574023230773248000 × zeta(13) = 173172627668429283131467776000 × F(x) - 786048601127444266319250952500 × F(x^2) + 1112342432642899374406776832000 × F(x^3) + 255607094796775296827960287125 × F(x^4) - 1028461739697871768831942213632 × F(x^5) - 1561242687007239158088100980500 × F(x^6) + 2135586039688912451060938752000 × F(x^7) + 1558803856954648797280052606250 × F(x^8) - 1204832106120101211725400064000 × F(x^9) - 2551656712557516956252888096160 × F(x^10) + 1578400618751252532493350912000 × F(x^11) + 1939832722579269937892827991000 × F(x^12) - 958505307246805344680779776000 × F(x^13) - 3170365912946613973156678327500 × F(x^14) + 1092404642105553626769417551872 × F(x^15) + 3034634297264967608506388764125 × F(x^16) + 529493643125060208561727488000 × F(x^17) - 2836886949586999053250491394500 × F(x^18) - 103681618919692450397429760000 × F(x^19) + 1851804483722740140538754994912 × F(x^20) + 288508304934241938763403264000 × F(x^21) - 2729063504724301915965635022000 × F(x^22) - 844702352335986290937004032000 × F(x^23) + 1644030165805848386632530828000 × F(x^24) + 1662906651831181601851950268416 × F(x^25) - 816723824301037971892772415000 × F(x^26) - 406189474877571947936890880000 × F(x^27) + 875414201162413995958414880250 × F(x^28) + 766257131021820221270882304000 × F(x^29) - 1126081381738576036044981570588 × F(x^30) - 1093971602848862283373062144000 × F(x^31) - 105635577962242115285778189000 × F(x^32) + 562980548093682963099914240000 × F(x^33) - 52961514113947988854710814500 × F(x^34) - 75400180044788129211997175808 × F(x^35) + 291946443475312279852302069875 × F(x^36) + 537030241813041534125568000000 × F(x^37) - 24375505891580947344258517500 × F(x^38) - 236229898608655468509425664000 × F(x^39) - 141556410456204465141519232224 × F(x^40) + 18241056102441976670490624000 × F(x^41) - 76390973993114316616338973000 × F(x^42) - 46846345846699793456584704000 × F(x^43) - 374337329395889174281170750 × F(x^44) + 67246256525921639448694816768 × F(x^45) + 16983686280047025495396258000 × F(x^46) - 10845273008672696754800640000 × F(x^47) - 6786887401073296918579962875 × F(x^48) + 9490072189609311924289536000 × F(x^49) - 13207048683540714857169636048 × F(x^50) + 13656204552749388977650093875 × F(x^52) - 3114019369035864289931703500 × F(x^54) + 1930986944913477120482082816 × F(x^55) + 2882532084208788824060508000 × F(x^56) + 897673020082716051306496000 × F(x^57) - 1878988466098389468985344000 × F(x^59) + 2514001716899334400978279040 × F(x^60) - 2664993976020779027792485500 × F(x^62) - 1302648373017710464565248000 × F(x^63) + 868137435350205708339390375 × F(x^64) - 1007575105948220984918704128 × F(x^65) + 81101503382710488404909000 × F(x^66) - 214767772316048069002930500 × F(x^68) + 511774615143835519164416000 × F(x^69) + 366684566424793277919718356 × F(x^70) + 35222953880858058071984500 × F(x^72) - 318335480530294103058136500 × F(x^74) - 37080659992587373069107200 × F(x^75) - 22477775437530484691256000 × F(x^76) - 60925476516147491549184000 × F(x^77) + 31979193025480488405621500 × F(x^78) - 14780645016460143011868222 × F(x^80) - 4453382837510248210569000 × F(x^82) + 25085988881212230328581250 × F(x^84) + 11437096153979441761861500 × F(x^86) + 6401078292529970740234180 × F(x^90) + 29638456051932238657536000 × F(x^91) + 12064745083068756801552375 × F(x^92) - 22825912157543816222720000 × F(x^93) + 1035476810719750292746125 × F(x^96) - 2316912155666335919016000 × F(x^98) - 1655289666033544439808000 × F(x^102) - 6518725765771581941383168 × F(x^105) + 1686240685025325950976000 × F(x^106) - 402620968927876043822750 × F(x^108) - 499110887441594306026512 × F(x^110) + 458737418481052116451500 × F(x^118) - 1143063594938131821564428 × F(x^120) - 17161882600742111232000 × F(x^123) + 214476916621006346580000 × F(x^124) + 591577788441757812500000 × F(x^126) + 57417190878738759953220 × F(x^130) - 56460758401171714044000 × F(x^132) - 79912477890163363594240 × F(x^135) - 124944974400350468546000 × F(x^138) - 6520912492953600000 × F(x^143) - 66005797843349361053875 × F(x^144) + 14874383915075071179000 × F(x^154) - 16386253574135460992613 × F(x^160) + 213328008278046212096 × F(x^165) + 2605947941671939178496 × F(x^175) - 3944940783919971483648 × F(x^180) - 7235951184553769203500 × F(x^182) + 5572732460337845757500 × F(x^186) + 431075835806873141248 × F(x^195) + 404123453621470810500 × F(x^204) + 643868040124981685520 × F(x^210) - 411679854742511218500 × F(x^212) + 154106927497349642270 × F(x^240) + 4189912744321804500 × F(x^246) + 19509882297403164940 × F(x^270) + 1592019651600000 × F(x^286) + 4962514168744837120 × F(x^315) + 963120308574211788 × F(x^360) - 1211551310728720 × F(x^630)
-
-zeta(15) with no leftover terms in the base near 0.8501 that solves x^10 + x^9 - x^7 - x^6 - x^5 - x^4 - x^3 + x + 1 = 0:
-
-365640134404852756231825080766413458538656111210587356142637543636384808149522985130950371391067659871402565164949471052256965044507036957678298247277634690772109649995041281051449836059126729032998239770608273814970170737630528350075215308193271532971789926400 × zeta(15) = 2110103988469325151825138092541813196146489232029885226430294897862591716974906921056078487312189479712474381635716249481855929176186279238692886608660373551912031318807931933735870603351221461601249327683261225426240821359465135535598033673076371358227512934400 × F(x) - 4309353304159464744144770213049572884531124948146355285458501738266921246223479693201538377686688382830115632386625922341471651235321297033511912038961748603904659666101102643263563208683978589776834658525757522680835198511362743172446060803145829024562815401175 × F(x^2) + 4198574218821584693284387634569728759981850735567106930639399891877384413032326325051778175623713613763167293592173544462113677425430066607964400742447384843191339390360883790216487283847986185906841257201005130720232010690966224403299855805460506922707071385600 × F(x^3) - 4765304880430027145336987531616988532330921607056085537439122599741637259684788715929273299542878135162903528248549363931854267638824323556297226408984853095679957502411783694612553446704000951892079823084087569548584686928765401872410720004962987556764811333125 × F(x^4) + 6192013606598113511312867319831063854173427735187838512429632765087751993026960445651271452967215587980482425390902483938965685642287509482599496604776200112570847357621832266356959074981964264081921263420483552233721408284651485524632561154730834252408622465024 × F(x^5) + 574705522542208405529409872708281335491789497376846586411302831331674944365120610852240168871074639325306888925136343532078743831739660682431231024184466507814080993493731622940945204827912196668700632160995563771829889122557104543372048107314374559706113812575 × F(x^6) - 4497847765480407190854898457362118945826895726359688802198648721119747860596958813041292047312729214783985087558734700077056193265513318821199122462988956844134609865842366116079235271690718063772234911585672622859782708806981750682273821448715904199060079820800 × F(x^7) - 5415280556148371895566424571220915727780446537980311363408227038064126303963336144721069778277193643696449123209980171257307315319956900100870986608245473549796979577556980449453858434426964202656679199318975405829153121702684183058029279057711010077288743388050 × F(x^8) + 8964281652183997542309382975699595985323279824029194766659440885624898305038794158164527375438690593857389808016610047266740613411688763570816752139755086037049628197070946006201210867116894239932996903673698469160042400873589620861857620634203612628031975014400 × F(x^9) - 4324131548812928923924817283588296934430627123816252937742462926186633909095549055196809982175098904843238394736253281772322025216984106603265197452207345965825734239438613729651301915342256570973934968555343022007321743397931708261917307816624102080570306880495 × F(x^10) - 2977695421973308722840212180961370330862179060225975885607408428316749241815027335473216233800842950385845098835828515290285197258225813962939289901357336706744053410368000960266528225104898230345296123214229787432917224478240411441438241860207584940807374848000 × F(x^11) + 3572035964815882654942032606756026557142522392219256155300823864710098543514646406010018449565871150477321228335366628490681454998194606938533061118423560239415696343617477701146173373579335432095212292407269855767614848257109378944419767819586926658472549173300 × F(x^12) + 12333653898493278913823714879825455781865177063441916792106895779181148895187196010768597342610587997775631045875130782565462395929771157756704503042243305461701549777064864570848087052477418675551479032665712016601762035439866369766643574066173532292227122790400 × F(x^13) + 1115558097087287926871681155318351864195652668649688712226582866164667159132586994137607891799255082773227447479212328493959745994449206011808326685063058963829281628349065314836427286222633550389026003557174478838505032030434870731389166373832269790180697965725 × F(x^14) - 10576673554662693818501074658012970142235943688429018290805034600976857500620063965790576662809139323315046853327122998999982137409174900636853629001657063523981798025442358804874877057852478501427539218570234313345984939213325254270664438526412672478429596106752 × F(x^15) - 14951766532757260915398170385145947053576109171752461668081448970268534937426219404312778853245282567870623107051462319280276998133288143905456970911979599424286807941567283742518952044186306904379681290748738828951315686358921761826942688886404167002102392414575 × F(x^16) + 2998210243166991601634917478375164631852838629281468341873503897997193437501313380524379476293309886303433809323864840805294609609472816433594350808751455709301141802266974638069312661042896562593585503479539671200790426544839641144516683457169904265143443456000 × F(x^17) + 1960079276631358839147307294795525020243690834062070887057883087526341607867014149277408262761046187267157094331049680512493409937548999970826704298779423221698318862673688736247612948323505567852516743285340996539904708121029625339658534896804077071105135551525 × F(x^18) - 4468674297716101159680980540829738076456842543001806689294733542429335734753367497992403568025429904983342632979583939997619347440619799228795912354186118813664414424869066292763912695404644532089228213879842598049101565109559880107667071358482123267837484646400 × F(x^19) + 8570832299328702515227341057455308126592518315799303717879435465886379058441837911540836702996799401868749153423663113418501492045570961671430711558948664679142974355220739335509343981786929207804254045745384539864480142593014844923354610403711235113785345395874 × F(x^20) + 25150253485493421190931337623971326251360941894553382930430422938511133939807586473080486241039863620382189193558080678559233690791757222090991164399035635124316722861687558210242362895722000624835205872479138451265444948823398557291994748807153296832878388019200 × F(x^21) + 11059330606191079967002307182057845710300322973798322888887281037020749103619822066958724489536429997379714514216340955600468766641245827908162765656172676257979848939773849845352277694671122233945486881765828694893377429953733171825009176912891512152186369420675 × F(x^22) - 12253240436772469863440442685088054268391926929767293628756411336513851119773348226509553899245450897655354994052450100903653056610625455735897860623421713185016969237263959157713937702285283270272483863523263451344775345105561728229578632057724765751272869478400 × F(x^23) - 21638239120359802888745353410785735130117431715331586820322672853252824513620627340133333140846899610428779588651584186770756961065902770190800393932929390596923214716137638079404029578173855228898493024014499497919747986508061730493738978004244684968239704158500 × F(x^24) - 14648668907820056156133825006469969801358766472020649656859426435575200027694570784014939079765866897900225354034759498014131563182357924978032859921084320045390896199634417703242264990400328683763999408780068774802503242049140950271742221927758925011377738924032 × F(x^25) - 7188840374340303792615725201883664820182147968546594180745357536031281646022870164514787110275593871322044905809198447919719835779600542102634298067046857390586013144424138762651391979736891554333334240486540604972635013954228692147628830703806107400941583743300 × F(x^26) - 7230294145271566163051492329523265679535348473837632463547117830576296405845155714800889921346797424832853621614629338291956995105961934175513899249065247453078076701351665880102530604479213678725706075384969187094224582769380281954842014369459499025639802470400 × F(x^27) + 5248797213403917976251205742452096089015796618495413985225445201178120569487355195637349910847981012716948402038935326513219030570188229781400384036135668750040926695421934996307435322139265370035992870394935210872045949254391598845980972595097469267530354537800 × F(x^28) + 26524142249981431119131454504637814386851649426543090428718261688985723066159393571942886376655811354927027443037394909516103207170455031242467365559399953196578815729080170733051407501971628112203777042964884296987980623903247075517380437140572236336533129625600 × F(x^29) + 27753573052719560611337921736565497737793854932707753414621119632564078999892995822542407857749251161642974510910213551230071084147971682930515844436315201715550457165620730560318055297299411179442121115279351868248427153979800226789584465455981946874993876409755 × F(x^30) + 6042289841290109199536364617218539016038996629736065968839125859182125252666659473828080986247079727012733769282200070651998689607997622244912515471544608050660868746947626050182232578359456899998711298733707868824735682472503357775901705846301269326807369728000 × F(x^31) - 8103352459216855265472146006871027069544136549649239901275893444216664127974636649969995798161763520360776917846433995445617211810355295918858764124559705249903814309533188308715506483300294644785692216345883798414618851986854356085126872132056398707541044264450 × F(x^32) - 14062699934326611584484947743998470292876462585373084555783176951282293275865081854033855825228945079043907450767566416886336490358495149882853464566457653084849471604554484792268615664916066970284081620407467683482983246662212354503741224224966924171225593446400 × F(x^33) - 15490086933383470057611445709413732354199696453754276692898924195573361765728005989844947623276201048117343413031716543286587576785363901837486328938646707557282961095539226129303840085979381191631117097660574247698968292609581037940383479814801818727658843497600 × F(x^34) - 16817950072195293013405439324516557642462964903713978691565259659479040747238360577562616020270517067948295888962009591765547419579525548273494983939412229195482668729336832380956184938093963532357352880061483354072617678151712880439555487353083943397589106982912 × F(x^35) - 8839019917459436200280620503441956334477547825089093963364915937782954052106252776213988627203845859085620327863253403061621545898134113865875209875444225902268399309328626110196207301510889086352642962326977529885594018221638104546111788862207591753103131021175 × F(x^36) + 4656532528112608534937772551417507148043282147715966710482565438897146253608921986574564477648137446062198671719893238150479129065171020582750848420788862095304242930736494461648329706812352441592294948760608787826146725136851098032508215035689638268031391744000 × F(x^37) + 16182007540721881401819542176304624102762462291493638570330775889354823067820638139141042249427063782260328834674967648875089428542241697845441569003447431877930744075960069487101037700993866819329529457633204060597246304692753596986582401221170313068063396601575 × F(x^38) + 12499969080401865552031113100091299673578476216526093058739618942236988335491572793140107892997700637458804278949787840433104008715744503608706038700872557242870437580150316918346211712746120260609340113481785859279288736502713443931465392222598451792504475238400 × F(x^39) + 6987468528692180156477979738066162130929183337071052202122276021658448794044954453714158280320042341667936143301226133107923870558951366735991592582013969108525634105039654231177834987192706600974909372538698882481901261694277532236597519348512690923722447045226 × F(x^40) + 2298479695754788130107945551394611716200892909744598341162893696784791228726551724944620382084939858792959327864330025844064324679687978910309345874162070184143523598917806918873583459343949256019455494759133303208931355827110290985213738277722413340086709452800 × F(x^41) - 1519445757403385153335955335640377182006258860481441515455422522113128928471940003746201943052365215583823365615410898654384452986162269183089529379992490739468835059711991331469218432477371297849879311834264844791571865798249648489554288266834595768605392256900 × F(x^42) - 6750821363426226558298475137685038238123588959782112393732229455212067799390626183834295589164269096769042478817863235874593261987887893125991846582080118147454137218143719372154753775544323693856252553803496782332443798663545231690867136407054081120315064729600 × F(x^43) - 6200342776698681712070149590008565257662267495998950139192388807308811087658115870812574680247329002954020130868772249513164627260042613587685658523752162128565236741194953688910687545216916321186997076041060359778498722026793216518878993520418507840230807338600 × F(x^44) - 4261091210063456527006951851631927121787621468420421099946469798048442018600172359306490708224752881437277920698788506826354870758645515407653174538180729698039000173262989060356710166099436319405521314135392799063594541562620388635160686003812453456915719028736 × F(x^45) - 244175398943097560090133642068683884188815342786955966600890457928453319515269230344788732359585822188906944416802904315159645921341986927424029900936392827485260941184685797329629948605496523726984413424946602809490177141762283387516611665235848167885198964425 × F(x^46) + 943533895589295948501600218096561735732228493282542753025987781398572569348020406574514157521000364375878189518911880506402288655430701991806120842053301076844846557655548957532793074853488577792919841801377317780971280323032819427389277629271398263313753702400 × F(x^47) + 1615665693116579234250526315274631841311300767052968255621711854893954937584054262415869379227827425220024571808624626339526200134551750302981008970882526007347491894902910107862745445557362844602238809067442153639669155158467861772336888471652947341623308548525 × F(x^48) + 1275071996165611149747170388397855560065013154209872154622359733875452543416692725924344471528671362249670942061072637405862602789222811714776893940266935688180955213290542520582463318724401985381663063725561468633065250341184430649017617708146451386989176832000 × F(x^49) + 1464285559274393414623807297290828026879968326130718035723994689441019019178050027748034267965227902184520179415194140676658877978970617000888999020226390703223007278941454117325956584842658360897042646188411700768305304171415656561125530597429660098566952135797 × F(x^50) + 32130353752853997185975558546432353543046068225162334101964783746969159613059582442654316387615683181630735506328768713687815997937520958222988384010503694368612581095810283579287254201863483490258735800517284642609005832334990922611112773080799481404651653175 × F(x^52) + 84024622043012808893039618338814150743797682092741587779850530694940584850312663677876174458702417236702918188819413363236796162506955219935397855750665916449687822888990569754274613503830802041223028149552068559825237988876488316740199911964477753886667017450 × F(x^54) - 252050943633711604071988040983657114736503568791210138236609607125385530507313628411309930928696015903794420157567501149217294552405500893139624992129994394537150221947169665305821505676153656124710111225097681815132350581197206183365273572468144261299858620416 × F(x^55) + 46209985982805272085203798128353587480510527222143886659685937634370954677225329040357866202596190150639140729333569351296215948062296971090049090035297027681222055835377627250617081688463850725691687445711985208441550143771314406028108050562992859793178136500 × F(x^56) - 116682789746467164506121392484628144822585370484500693354106795891512569156512135293444499861538922464547348410481784471808877684706089218203514374807428568660225870854194400238112073550645230097320121570552400741893346382399941959120984686091684967242637312000 × F(x^57) - 167283676252536114392424359879080861832397636876527795830571419472706229256367922797724005362756406530426728793704167955578850322626035642661801092463312716910116256673251270479191743182066573711404782455697264698174183422573745914391567844468037462720514048000 × F(x^59) - 78184988660215874625245637448598180402514560764654429851818032279352799009340768704659156431747200205414601319766408004151451535724194216582182398917036689014278344983673073343848830869965133503222257819916118844852129274527448848199486491269449726898787317694 × F(x^60) + 75778127909514754144263380891535540128589131424570079739529451846928352325338680765043114063786204029572538360174392938444469140041566846712115766965645595735079824827767469981388043456148376718511154538089496040294428480288400582324959696803629005001319315875 × F(x^62) - 56758388876795062349353074560737365058967639503168919296105957991631422733854978789742888811934245989960882942213021083946619267759980386843475487686164572458943344952262105526952892611283322101284731448107231137016160375134728723218422043558594629325845299200 × F(x^63) - 4199062357934869882155612103412102019988866200514492903286073598984523004554303686558257364209905179494846446064472541713155967100880592322203817075422726306319794615492913843362467284799916652548311190015560276285005490848552768378661183415433369949242734075 × F(x^64) + 12534052680821492396442890059125027681258095022804569027563876417174793362572829932078941538380356794030055897099001118023078846043961214241440889746847398262631941796544676303289768377572773936479192759162000825444828802125005820393020285872953985375725355008 × F(x^65) + 21165213003910647111799836057227767503023086917298304965369856845192027954597858440094987442736473277775023330590481669977250977648681940771926519333000699330185224217102310734692224953753611910765555671819038880971799726743912561557540942814605260591280832650 × F(x^66) + 7532409256818290047892950160726334921885729224937039279782264420198467731509519559161584812821466751347872552370274343481639095426692136986781053106188331640179919940627843599139022051970093015489101681908877706971952449776727753244785664287793607126355526450 × F(x^68) - 4742436966310092043247496517099478511485526992911482221653163316180948943770638918611545514961901804919293846241819738944909219949762237128124914471569045154911777497188174478363689186911363960185697754546801121123529662000318256470529517940661949709520486400 × F(x^69) + 8735082257828498866104048144177068945439946937640583476872871800101664881168045404593380502059187561559914028119661643592951144041623361339920057401850883192463593371732655493054136601884942054498829106355956722607966562358237296202554246476912578143706483392 × F(x^70) - 5747413404593256856834249274842379876476425420453461451833289063459678402427379550680865376140878620364928608641580985616646071696219042184002869324077485248614334261150117015214054480371831496708144309817834490464143632523960100018313143357926807555957143850 × F(x^72) + 2701053346079389617544718696005786416497441055381869884896589688158307424765547960480017279547843174473308147460673516182926384326584449780902093777415346907832043079492387405664018170187872470025985470731806340273313935545804189304471919820132462280356246025 × F(x^74) + 4150696948370294028218336560809431229166719461793777258326070489477869450544580000487051995313263955647387791527823799711405159467103049830658111344610439706465717787414478095364453605365883915228455682412099906531023383973254708285445439907055753503470682112 × F(x^75) + 1091393170200216466800969959999528756932737684024844409009772129359785428563189168751843654540181051428188838790550678290850551101760385499153878819637683316495374689875209431730628119923427537940391164804007523275262276451141024452175492825042323875813435350 × F(x^76) + 117518225735120144791439834331848239563821572442246551345531470891088663264331456000919738297724752167609564914718724642124967956153753519760865322008567665608233392057255434659663331193530050546377296781539014109194460300837989615227120278673639163998208000 × F(x^77) - 419008871164534307696270703393455235283914596001190928268874600646877569612335431316668529302856568431202757848871249280726244086648442423297531884695788148116152565828803769304155751919005961525651937674329912234864893800347051273038590963295287792511259475 × F(x^78) - 586194698490226426196321582061582789982949817289844662905870280356755407349665392651940952049331571897704221856838946667483801921787722803861752865476454027881250928237355355527981985512144270633591274822529293709562456488732576566273316094939142896566295256 × F(x^80) - 140288067367845955206783786095862531506402155135778707346368023485399855268954573055701927617489005053281208976094361928959004191875486994037435661264774791512666235285510676200780240438473465333218719162544757275935751698432024596265486955427393392339276700 × F(x^82) - 725385569698230934276240839112278767115749803646194091281287777160221241190443395254244604087883960814475272055113946390038091435044817055747622709832304233886055580367801745795228665128340968385405813011097198900208924861764570947259125707174857924060547350 × F(x^84) + 412037436732557773333647164165346572151097958971076195906508145459720935021400523915667455393326971238344877857535597892736405150627923164428213292363288461148323804818342246835617295870625225455093539660857957906032946695773024395194527368594609443378605025 × F(x^86) + 386774728763991736184786172430135009763533363237503805203495285399427071117523687286993982541833707460899702683345489712535504887594429462674744417943952404741425479136196979716074832475163050344929680231408887947595521501664931306628699677872755978320911152 × F(x^90) - 209573125195880640962470314322664375411650046235159633464523507938158094991862319350859314280230377326416646176100235408189957277036329271953273958662411055380126179837810118706759733477774478930691820286991557032144123512090516916480747707235451508480819200 × F(x^91) - 69597211696324885656992664848422478430166352464025291254480256253968544310702152505306626294450306904427627441065354386948115632156384079663288549140931160189303436292628696535363938766270147727960772714810943868266047841449703871501683936908490242650972275 × F(x^92) + 203577936354105844551937788645430099677465001569056935579124569819659062039423991362783377681848964748428344708898127267744018142562859604927989070758149180523617097164368269776704595884191195752948624337874646876943412837691355266867078020787307870494310400 × F(x^93) - 94992743906114920301399478301454667159328482558167738107298286024121612657980999819138444938929264545824188774937692668712255804600945374912349229399576117561194242062157671064958691016198008058426090447361733444540615209191144791648761423444776655577681125 × F(x^96) - 77824218515967477401560692651236301273499338025504892249899886100796664026897749385030790498576132949809017459782265466666418627271900129075738155533870586436825879717440339391019489668237425865580020979343351356998611471019557534730079205819485558287913625 × F(x^98) + 25802172931438791291492396340712279623843639300478102943998303200487332306157946760119792867833120234332178171766234496523639383711440315082832603366609657221844383333290805256796298972349183941140626660217754359484343080028724315203081668246482563269427200 × F(x^102) + 27992202168896650047023675483069266321095980882231302150014110999096064247743396619304709405990681582525571464079800848847916934115290050427698824823783918208950290160135145455543645750891398601393591293158882207535623997824187559353877222947921427628261376 × F(x^105) - 40233893515538833810676626462324668690029255983666632180711061739441749842079156606744390159265606993754268727567980289015794080682913131412380774532374005229809583617266864805727155938103136848535921442898764696884073684925523381852477654516358437910937600 × F(x^106) + 33870729789598096546283897724997291668817378514302327993137749111789750545943012308096402563734781318132217920231005724237983576464306484518092845287889695304777862859248546275244745409694001611821620010155341662240536739193462235354906029388615096174630700 × F(x^108) + 25604163595954282906763528080177657723816597663214118322829071511911778609011466609309610689855112567845292458271848157498843297410064407321320402323015863161552664347128429209941029640433472414000800022313685666608903583687225130104565872851189430950023555 × F(x^110) + 10210185318147956200709494621525931508325051078889635975987025114300917313010737475447021811691675203273115771100107907444998188636842995767932195584918989069220962931716996489208480418827305524377733304180741253550670374912948359032688467069582364668000125 × F(x^118) + 1090777820421468340977730420904184985461197898623098902380261544215782037157550695907541165961516926160164617440513602890212418449908664394828451093386190807728294642440899126460319831537185610743699256571286632040510662139260344655283467683352671131252278 × F(x^120) - 240277502922848562274598220414413277213472731032189247009848244551113673194050779436854010770814096724540690924855463817982546476852346200687203479069388719030326518833574597585054749397701433567670571851828153518131871210864035600608506795436308842905600 × F(x^123) - 1881809317214548955097821226531529127962170235887539581412810011945125323963317799367383362676722248760635777428128993756977251121369900819640237849984051611619557223091610699239734108594327402428894358876037538323334616630875852989639118011669029006336800 × F(x^124) - 2050808995524878886472159568738007884754331115015951075725432813294608209249318173489694351757229638288623811054600454493040012256615333338654204042661886204428371036086297855689160814338512302849956641709000812407594695449206121335882401399600708007812500 × F(x^126) + 329993439139387667169619553888342439031075499231716494075058812380866562786890877339435038592122686392657724530129720810779890322903710216896990871555203621841266179042551217129837371898574613014100570314925762615877603370828385644610021778766871610409460 × F(x^130) - 443418562791701620376209288194556147683673296024727769299794650841566833123606508362226951334544587365912648067556551334077950709247541145447406471016300512236076564312558540160508570004108556770758848897003822506691985425783770664182166223981087367818950 × F(x^132) + 1715202327130320234747871936205642405260554273688588470007327563537249600489715161601768416294845725114244070983958350310228794113264997698567004429321999484838017414847048717367125608579380019818900627666867791662860396213027224280718533786617167555756032 × F(x^135) + 289455381244512453811492707342497467742036559625944959817697956309872372056313410559786713559686389460406118545032943050836744381699355293464655424290102853693345794506114164939190013849570554210552841464038154365449808471699112333406342647745480328950225 × F(x^138) + 484023598676004348535685367089611547815857854105079913271755922088597419064841840423559296194116719299429846015310679663973100074596181700834619231249133626145255574436366246754569736429391031340468556842049536444578166100687003339865355559264003579084800 × F(x^143) + 211676049942708667934141406932309475956753561107991976242434594549160511854944696504113598438221280754353091406349448987977850127216998558732008494984923207239490822028796783482618100881136600461863964115439089344287161841194733971077665309835880397248275 × F(x^144) - 7172743269965829149868153950918471653065281521133212362398161065129923294942105468806136370710739268042575983564375283332822751230087495102591877563999491309096276370682094400614216991792605624168536180513855841625638446096068702101264665446389109130750 × F(x^154) + 87039695169045846041194341341791065619403229310424789777783406443968268633329348276139667178206398954976135651465906271822144145042237361262590391825260025690225867497728459167213252753574412203678007648991334599322686357592359489727462846946141255681255 × F(x^160) - 35009148652730838747318998530405200077714818415693260057638236945666394706453301394096162992879558367989182342339759898766593308959559293905707622092114230199219068891348139381595892415925830986209401804713713207547012270816367479753252360265296173858816 × F(x^165) - 32311537694067540880094882352604093262559052950121927404599281956706992869522110899038236195293493208945092967326671875820184353941301487581028795592714115332784211347842202169462908240407775812275309054474042973841038110938458580340831410063294490902528 × F(x^175) - 6118484251476974827981785265055579600423743591720848759170254614977635045932187827813082505236863055931014225479363335603250220543459290001921397368182201393640576207350760648175978188395345035066732143371857379886049524365009597296659438291369488449536 × F(x^180) + 12791328442131386777494526020670433069558718642282692472199921138803594665030659140067096818861717366114297251959242883800656572084736894040116818766016299766853404531116340253098128264024321223797108171813449525887702851079743464140670636427945038359425 × F(x^182) - 12425411154425405551265734170253301982267150974673885228218052357156925173304686972826133891714414352321065961236457963119141732334158911433593082932015941194068426340598649278363317619884716537655555684684731865047815724956747757987492554979694083892475 × F(x^186) - 923226560142071472903850212670329503528848502889280453014712727181483415136349239123609306546126621946999323746939910916945547362319797935374217429322426650482342943393578346425044807402311940009665948323932500332259297931727233986396343153454031929344 × F(x^195) - 1574839656459887163787377706342302223134987750273321712890521435576619403452023117683092826405830092427501109116591460969460411603481464543629919639075296461294212849932300125536883482199046871407508951429306296355245549318159443066594340102934726762050 × F(x^204) - 803549663274322693550150334900409207565151300719143198778277696108208040508211371617307025729939446646022204697478044158043840051856276216500187926997113175843517348749200913901791626116780838965244253686846087718530317754203664626463876181184249756010 × F(x^210) + 2455681977266774524577430814350870891725418456034340343060977889370223989384714148360863657181738708114884565891600359436999150432306709680931443758079468092639745093827323291365182857550240286165522549005051556206303325495942589224394388093039455438900 × F(x^212) - 175594629017963678071634272871582907839325885602050754000984127394766870941208828554885334819941770180953458961740806116462433218903215580754240329424800000382065968825101672092718967570648879160928954901975056155651528745860707295703031984824997911656 × F(x^240) + 14665374934255893693517957788965654126798872743663894470815932894965434154910325893362671555835821333284954280081510242796786283987569958538037321720543745058003327565525793309634689294293300388651768301503183198128165967459963110388702807338641897150 × F(x^246) - 104687642036762709640373042981301416336703752056188261108845676485427832061139841406357935564870954901992435973141989154677050421952209332187927516438110320119507898855410688315864600133018800037774696512870348612235131604799024919477449571937082980698 × F(x^270) - 29542455973877218538555015081153048572745230353093256425278071416540369815969350611789507824347944293178091187457927225584295658849864605763831740188545753548904759181907119552891219264489198690214145315066500027134897833293884481192953830521484593450 × F(x^286) - 2752549239413114116174631925694752455378121604171476371430235440170505084955920707948966073072881696253608961664497569498232222581750630106768218442544934385529194992045089101218710387271449441885691053486921261915015699680443850093944607910384271360 × F(x^315) + 373442642302061451903185135806614965846175756330618210398575110777443545283947010974919586501273379878601942473105672339065565218716997680781335288585339440529820325155686074717772106225301820987959725547598717034060639914856542803751186419150969754 × F(x^360) + 168002272913398078379799311871017605919074804942106712123427456065094304501704144772275761295952251968604062601592869232069837804061928107102552395174861717866772155276189520338056053910610927849468448088801346552430157451198965459835486322655290 × F(x^630)
-````
-
-
----
-
-# FILE: 1-research-click-here-first/zeta-sums/value-sums.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/zeta-sums/value-sums.md
-
-# Adding up all the zeta values
-
-> **About this page:** One AI model (Claude) wrote this page on 5 December 2026 after the author of this repository asked what value is reached by adding up all of the Riemann zeta function values. The identities on this page are known results in number theory and the numbers were rechecked with the program value_sums.py in the folder boring-things/research-program-files/zeta-sums-scripts with the printed results in value_sums_output.txt beside it. No other person has reviewed the page.
-
-## The short answer
-
-Adding the values themselves (zeta(2) + zeta(3) + zeta(4) and onward) grows forever because every value is a little more than 1. Subtracting 1 from each value first leaves pieces that add up to exactly 1.
-
-## What the computer measured
-
-- **The leftovers:** zeta(2) is about 1.645 and zeta(3) is about 1.202 so the leftovers start at about 0.645 and 0.202. The running total of the leftovers reached 0.999 by zeta(10) and the whole infinite sum came out to 1.0 to twenty digits.
-- **The plain values:** adding zeta(2) through zeta(100) gave 100.0 and adding zeta(2) through zeta(1000) gave 1000.0. Adding zeta(2) through zeta(N) means N − 1 ones plus leftovers that total nearly 1 so the plain sum lands almost exactly on N.
-- **Why the list starts at 2:** zeta(1) is the sum 1 + 1/2 + 1/3 + 1/4 and onward which grows without end so zeta(1) has no finite value to add.
-
-## Why the leftovers add to exactly 1
-
-- **Writing out the leftovers:** each leftover zeta(n) − 1 equals 1/2ⁿ + 1/3ⁿ + 1/4ⁿ and onward. Picture all of the leftover rows stacked on top of each other.
-- **Adding down the columns:** the column for 2 holds 1/4 + 1/8 + 1/16 and onward which adds to 1/2. The column for 3 holds 1/9 + 1/27 + 1/81 and onward which adds to 1/6. The column for any whole number k adds to 1/(k − 1) − 1/k.
-- **Everything cancels:** the column totals become (1 − 1/2) + (1/2 − 1/3) + (1/3 − 1/4) and onward so every fraction cancels the next one and only the very first 1 is left. Mathematicians call this kind of sum telescoping because the sum collapses like a folding telescope.
-
-## Related sums that land on clean numbers
-
-- **Even and odd:** the leftovers of the even values zeta(2) + zeta(4) + zeta(6) add to exactly 3/4 and the leftovers of the odd values zeta(3) + zeta(5) + zeta(7) add to exactly 1/4 which together make the full 1.
-- **Alternating signs:** flipping the sign of every other leftover gives exactly 1/2.
-- **Dividing by n:** dividing each leftover by its own n before adding gives 1 − 0.5772 where 0.5772 is the constant that measures how far the sum 1 + 1/2 + 1/3 drifts from the natural log.
-- **The first value:** zeta(2) equals π²/6 which is the flipped version of 6/π². The number 6/π² measures how often two random whole numbers share no common factor.
-
-
----
-
-# FILE: 1-research-click-here-first/zeta-sums/zeta3-golden.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/zeta-sums/zeta3-golden.md
-
-# A golden ratio sum for zeta(3) with no leftover terms
-
-> **About this page:** One AI model (Claude) ran the computations and wrote this page in a single chat on 20 November 2026. No other person has rerun the work yet which means the results are unconfirmed by a human reviewer. The formulas were checked by number matching and not by a written proof.
-
-## Link to the original question
-
-https://arxiv.org/abs/2508.03743
-
-A 2025 paper at that link asks whether formulas built purely from sums over powers of the golden ratio exist for numbers beyond pi^2. The paper reports that an experimental search for a pure formula of that kind for zeta(3) did not succeed and the paper gives a formula that multiplies several sums together as a replacement.
-
-This page reports two pure formulas for zeta(3) that a computer search found on 20 November 2026 so any reader is free to carry the formulas over to people who work on that question.
-
-## What the chatbot could say from memory before the search
-
-Before the search the chatbot knew the classic golden ratio formula for zeta(3) with two leftover terms and knew that a family of related formulas exists. The chatbot did not know that formulas with no leftover terms exist and did not know any of the coefficients on this page.
-
-## Notation
-
-zeta(3) means 1/1^3 + 1/2^3 + 1/3^3 and so on forever which is a number near 1.2020569.
-
-phi = (1 + sqrt(5))/2 which is the golden ratio near 1.618.
-
-r = 1/phi which is near 0.618.
-
-l = ln(phi) which is the natural logarithm of the golden ratio.
-
-F(x) means the sum of x^n/n^3 for n = 1 and 2 and 3 and so on forever. Further down the page the same letter F is used with the power 5 or 7 in place of 3 and the page says so at that spot.
-
-The sign × means multiplication.
-
-A leftover term on this page means an extra piece such as pi^2 × l or l^3 that sits beside the sums in a formula. The classic golden ratio formula for zeta(3) has two leftover terms because the classic formula reads zeta(3) = (5/4) × F(r^2) + (1/6) × pi^2 × l - (5/6) × l^3.
-
-## The two formulas with no leftover terms
-
-Formula A:
-
-3 × zeta(3) = 12 × F(r) - 6 × F(r^2) - 16 × F(r^3) + 9 × F(r^4) + 8 × F(r^6) - F(r^12)
-
-Formula B:
-
-zeta(3) = 8 × F(r^2) - 15 × F(r^4) - 4 × F(r^6) + 18 × F(r^8) + 4 × F(r^10) + 6 × F(r^12) - F(r^20) - F(r^24)
-
-Each side of Formula A and of Formula B agreed to more than 1500 digits in one computation and to more than 400 digits in a second computation that added up every sum term by term without a library routine for F.
-
-## Formula A written as one single sum
-
-Formula A can be folded into one sum because every F in Formula A is a sum over powers of 1/phi.
-
-3 × zeta(3) = the sum of a(n)/(phi^n × n^3) for n = 1 and 2 and 3 and so on forever
-
-The whole numbers a(n) repeat with a period of 12 and the twelve values in order are 12 and -36 and -420 and 540 and 12 and 1260 and 12 and 540 and -420 and -36 and 12 and 108.
-
-The single sum agreed with 3 × zeta(3) to 320 digits.
-
-## How fast the formulas shrink
-
-Formula B shrinks faster than Formula A because the slowest sum in Formula B uses powers of r^2 near 0.382 while the slowest sum in Formula A uses powers of r near 0.618.
-
-With 40 terms of each sum Formula B missed zeta(3) by about 1.3 × 10^-21 and Formula A missed zeta(3) by about 3.7 × 10^-13.
-
-With 80 terms of each sum Formula B missed zeta(3) by about 3.9 × 10^-31 and Formula A missed zeta(3) by about 2.2 × 10^-22.
-
-## The same trick works for the two leftover terms
-
-The search also found sums with no leftover terms for each of the two leftover pieces which means all three ingredients of the classic formula can be written purely as golden ratio sums.
-
-2 × l^3 = 6 × F(r) - 9 × F(r^2) - 8 × F(r^3) + 9 × F(r^4) + 7 × F(r^6) - F(r^12)
-
-2 × pi^2 × l = 66 × F(r) - 54 × F(r^2) - 88 × F(r^3) + 27 × F(r^4) + 47 × F(r^6) + 54 × F(r^8) + 12 × F(r^10) + 10 × F(r^12) - 3 × F(r^20) - 3 × F(r^24)
-
-Both formulas agreed to more than 400 digits in the term by term computation.
-
-## Two combinations of the sums that equal exactly zero
-
-Formula A and Formula B are not the only correct formulas because two combinations of the sums add up to zero and a reader may add any multiple of a zero combination to a formula.
-
-0 = 2 × F(r^2) - 15 × F(r^4) + 34 × F(r^6) - 18 × F(r^8) - 8 × F(r^10) - 11 × F(r^12) + 2 × F(r^20) + F(r^24)
-
-0 = 12 × F(r) - 32 × F(r^2) - 16 × F(r^3) + 69 × F(r^4) - 14 × F(r^6) - 36 × F(r^8) - 4 × F(r^10) - 8 × F(r^12) + F(r^20) + 2 × F(r^24)
-
-The search found no third zero combination among the powers r^1 through r^40.
-
-## Why the formulas probably exist
-
-Published work on golden ratio ladders states that five independent combinations of these sums reduce to zeta(3) plus leftover terms. Only two kinds of leftover term exist for zeta(3) which are pi^2 × l and l^3. Five combinations with two kinds of leftover term leave room to cancel both leftover terms and still keep three combinations which matches what the search found (one formula for zeta(3) plus two zero combinations).
-
-That reasoning means the formulas on this page are very likely consequences of mathematics that is already published and are not new theorems. What a search of the web on 20 November 2026 could not find is the formulas written out with their coefficients.
-
-## What the search found for zeta(5) and zeta(7) and zeta(9)
-
-In this section F uses the power 5 inside a zeta(5) formula and the power 7 inside a zeta(7) formula.
-
-The search found no formula without leftover terms for zeta(5) or zeta(7) or zeta(9) among the powers r^1 through r^40 with whole-number coefficients up to 10^29. A search does not prove that no such formula exists because a formula could use ingredients that were not included in the test.
-
-The count of independent formulas with leftover terms allowed was 5 for zeta(3) and 3 for zeta(5) and 2 for zeta(7) and 1 for zeta(9). Those four counts match the counts in the published record which is a sign that the search worked correctly.
-
-Three independent formulas for zeta(5) with three kinds of leftover term mean that two kinds can be cancelled at once. The search found the three formulas for zeta(5) that keep only one leftover term each:
-
-2881 × zeta(5) = 1584 × l^5 + 23400 × F(r^2) - 70605 × F(r^4) + 90400 × F(r^6) - 33210 × F(r^8) - 8496 × F(r^10) - 8140 × F(r^12) + 531 × F(r^20) + 205 × F(r^24)
-
-1943 × zeta(5) = 96 × pi^2 × l^3 + 13104 × F(r^2) - 34695 × F(r^4) + 40352 × F(r^6) - 13446 × F(r^8) - 3600 × F(r^10) - 3452 × F(r^12) + 225 × F(r^20) + 83 × F(r^24)
-
-6231 × zeta(5) = 44 × pi^4 × l + 21600 × F(r^2) - 40500 × F(r^4) + 40800 × F(r^6) - 12150 × F(r^8) - 3456 × F(r^10) - 3300 × F(r^12) + 216 × F(r^20) + 75 × F(r^24)
-
-Two independent formulas for zeta(7) with four kinds of leftover term mean that one kind can be cancelled. The zeta(7) formula with the smallest coefficients that drops the pi^6 × l term is:
-
-187256115 × zeta(7) = 98740416 × l^7 - 23794368 × pi^2 × l^5 + 2458528 × pi^4 × l^3 + 886699440 × F(r^2) - 1652579415 × F(r^4) + 1397911680 × F(r^6) - 380734830 × F(r^8) - 55563840 × F(r^10) - 36845100 × F(r^12) + 868185 × F(r^20) + 261135 × F(r^24)
-
-Only one formula exists for zeta(9) in this family as far as the search could tell which means no leftover term of the zeta(9) formula can be cancelled. The page named long-formulas.md in this folder prints that zeta(9) formula.
-
-The four formulas in this section agreed to more than 400 digits in the term by term computation.
-
-## How the search worked
-
-The method was an integer relation search which is a procedure that takes a list of numbers and hunts for whole-number coefficients that make the weighted total equal exactly zero. The search worked with 2400 digits and a true formula shows up as coefficients of a few digits while a false match would need coefficients of dozens of digits.
-
-The program file sits in the boring-things folder of this repository at research-program-files/zeta-sums-scripts/search.py so any person or AI model can rerun the search.
-
-## Sources
-
-The 2025 paper that reports the unsuccessful search for a pure zeta(3) formula: https://arxiv.org/abs/2508.03743
-
-A 2015 paper that states the counts of independent golden ratio combinations: https://arxiv.org/abs/1504.05303
-
-A 2000 paper that describes the golden ratio ladder up to zeta(9): https://arxiv.org/abs/hep-th/0004153
-
-
----
-
-# FILE: boring-things/README.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/README.md
-
-# Boring things
-
-The folder named 1-research-click-here-first at the top of this project is the better place to start because that folder holds the pages written for people to read.
-
-This folder holds files that programs and software maintainers use and a casual visitor can skip this folder because nothing here is written for easy reading.
-
-- The folder named bug-fixes holds the whole shelf of 371 small AI-written bug fixes which means the patch files and one page per fix and the machine-readable lists named index.json and llms.txt and the tools that rebuild the shelf and the notes named HANDOFF for the next working session.
-- The folder named download-everything holds the ways to download every file at once which means a zip address and one text file that joins every reading page and lists of direct download addresses for programs and AI agents.
-- The folder named research-program-files holds the Python and JavaScript files that produced every number in the research pages.
-- The page named [traffic-log.md](traffic-log.md) keeps a dated record of views and visitors and clones for this repository because GitHub erases traffic numbers older than fourteen days.
