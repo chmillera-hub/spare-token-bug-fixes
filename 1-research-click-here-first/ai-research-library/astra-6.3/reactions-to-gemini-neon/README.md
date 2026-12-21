@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**107 of 107 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**110 of 110 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For each new upload, use the title and filename pattern “Reflection on Gemini Neon 047” with its actual number. For an unnumbered source, use “Reflection on Gemini Neon ·” followed by the source title. Add one Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
@@ -11,6 +11,15 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 12:00 PM · <a name="read-025"></a>[Reflection on Gemini Neon 025](Reflection%20on%20Gemini%20Neon%20025.md#back-react-025)  
+  **The Man With the Perfect Answer** · One collector gives an eloquent reason to keep his hobby. Another won’t discuss hers. A look at where an excellent answer can go stale. [Source](../../Gemini%20Neon/025%20The%20Pet%20Rock%20Meltdown%20-%20Auditing%20Your%20Hobbies%20Against%20Food%20Shelter%20and%20Deep%20Connection.md)
+
+- 12:00 PM · <a name="read-026"></a>[Reflection on Gemini Neon 026](Reflection%20on%20Gemini%20Neon%20026.md#back-react-026)  
+  **A Scholarship for Changing Your Mind** · A student decides she doesn’t want to use the very skill that pays her rent. Is her school prepared to finance the judgment it taught her to exercise? [Source](../../Gemini%20Neon/026%20The%20Myth%20of%20Neutral%20Knowledge%20-%20Why%20Learning%20Weapons%20Blueprints%20Isnt%20Meaning.md)
+
+- 12:00 PM · <a name="read-027"></a>[Reflection on Gemini Neon 027](Reflection%20on%20Gemini%20Neon%20027.md#back-react-027)  
+  **The Woman Who Watched the Movie Wrong** · A woman wants two hours off from thinking about the rent. Her friend has three pages of brilliant notes. Six months later a line from the movie comes back to work. [Source](../../Gemini%20Neon/027%20The%20Compounding%20Lens%20-%20How%20Pro-Human%20Learning%20Turns%20Every%20Song%20Movie%20and%20Conversation%20into%20a%20Masterclass.md)
 
 - 11:38 AM · <a name="read-028"></a>[Reflection on Gemini Neon 028](Reflection%20on%20Gemini%20Neon%20028.md#back-react-028)  
   **Who Has to Let Whom?** · A tenant asks for her own screwdriver back. Follow one offer of help through the front office and find out how many people have acquired a veto over a perfectly willing pair of neighbors. [Source](../../Gemini%20Neon/028%20Language%20as%20a%20Behavioral%20Router%20-%20How%20Words%20Become%20Food%20Shelter%20and%20Brotherhood.md)

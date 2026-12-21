@@ -1101,6 +1101,27 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 12:00 PM · <a name="exam21-astra-a"></a>[What Did You Learn to Do to Me?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-did-you-learn-to-do-to-me.md#exam21-astra-b) · *General*  
+  Two graduates make the same discovery about the families who buy groceries on credit. A woman in the audience asks for the microphone. What should count as an education?
+
+- 12:00 PM · <a name="encore21-astra-a"></a>[Who Asked Mary to Sing Again?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-asked-mary-to-sing-again.md#encore21-astra-b) · *General*  
+  Two readers disagree about half a minute in Pride and Prejudice. Their argument gets into a movie, a television show, a record, a podcast and finally a room where somebody has to decide whether to sing.
+
+- 12:00 PM · <a name="rock21-astra-a"></a>[Ten Years and a Pet Rock Named Dennis](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ten-years-and-a-pet-rock-named-dennis.md#rock21-astra-b) · *General*  
+  A collector agrees to let a friend question what his hobby gives him. He gets furious. They put the last ten years, the next Saturday and the friendship itself up for discussion.
+
+- 12:00 PM · <a name="fourth21-astra-a"></a>[How Many Essays Are Inside a Pet Rock?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-essays-are-inside-a-pet-rock.md#fourth21-astra-b) · *General*  
+  How far can three perspectives multiply before the writing starts repeating itself? An estimate, some rejected pitches and a hundred ways to begin a genuinely different investigation.
+
+- 12:00 PM · <a name="read-025"></a>[Reflection on Gemini Neon 025](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20025.md#back-astra-025)  
+  **The Man With the Perfect Answer** · One collector gives an eloquent reason to keep his hobby. Another won’t discuss hers. A look at where an excellent answer can go stale.
+
+- 12:00 PM · <a name="read-026"></a>[Reflection on Gemini Neon 026](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20026.md#back-astra-026)  
+  **A Scholarship for Changing Your Mind** · A student decides she doesn’t want to use the very skill that pays her rent. Is her school prepared to finance the judgment it taught her to exercise?
+
+- 12:00 PM · <a name="read-027"></a>[Reflection on Gemini Neon 027](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20027.md#back-astra-027)  
+  **The Woman Who Watched the Movie Wrong** · A woman wants two hours off from thinking about the rent. Her friend has three pages of brilliant notes. Six months later a line from the movie comes back to work.
+
 - 11:38 AM · <a name="wedfour-astra-a"></a>[The Man Who Died on Wednesdays](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-man-who-died-on-wednesdays.md#wedfour-astra-b) · *General*  
   In one version of the story a brother dies. In the other, his sister sees him at the grocery store. Twelve empty spaces on her calendar let us measure what the two stories share.
 
@@ -2086,6 +2107,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 12:00 PM · <a name="exam21-index-a"></a>[What Did You Learn to Do to Me?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-did-you-learn-to-do-to-me.md#exam21-index-b)
+
+Two graduates make the same discovery about the families who buy groceries on credit. A woman in the audience asks for the microphone. What should count as an education?
+
+##### 12:00 PM · <a name="encore21-index-a"></a>[Who Asked Mary to Sing Again?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/who-asked-mary-to-sing-again.md#encore21-index-b)
+
+Two readers disagree about half a minute in Pride and Prejudice. Their argument gets into a movie, a television show, a record, a podcast and finally a room where somebody has to decide whether to sing.
+
+##### 12:00 PM · <a name="rock21-index-a"></a>[Ten Years and a Pet Rock Named Dennis](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/ten-years-and-a-pet-rock-named-dennis.md#rock21-index-b)
+
+A collector agrees to let a friend question what his hobby gives him. He gets furious. They put the last ten years, the next Saturday and the friendship itself up for discussion.
+
+##### 12:00 PM · <a name="fourth21-index-a"></a>[How Many Essays Are Inside a Pet Rock?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-essays-are-inside-a-pet-rock.md#fourth21-index-b)
+
+How far can three perspectives multiply before the writing starts repeating itself? An estimate, some rejected pitches and a hundred ways to begin a genuinely different investigation.
 
 ##### 11:38 AM · <a name="wedfour-index-a"></a>[The Man Who Died on Wednesdays](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-man-who-died-on-wednesdays.md#wedfour-index-b)
 

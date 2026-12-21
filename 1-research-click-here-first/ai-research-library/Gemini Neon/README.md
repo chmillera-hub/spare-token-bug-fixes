@@ -2,11 +2,23 @@
 
 [AI research library](../README.md) · [Astra 6.3](../astra-6.3/README.md) · [General Reflections](../astra-6.3/general-reflections/README.md)
 
-First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone reflections](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 107 of 107 have dedicated files.
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone reflections](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 110 of 110 have dedicated files.
 
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 11:54 AM · [025 The Pet Rock Meltdown: Auditing Your Hobbies Against Food, Shelter, and Deep Connection](025%20The%20Pet%20Rock%20Meltdown%20-%20Auditing%20Your%20Hobbies%20Against%20Food%20Shelter%20and%20Deep%20Connection.md)  
+  <a name="read-025"></a>[Reflection on Gemini Neon 025](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20025.md#back-gem-025)
+  <!-- source-blob 491f9c3dfda00ba09d79d5ba8cd284b5e91ae422 -->
+
+- 11:54 AM · [026 The Myth of "Neutral Knowledge": Why Learning Weapons Blueprints Isn't Meaning](026%20The%20Myth%20of%20Neutral%20Knowledge%20-%20Why%20Learning%20Weapons%20Blueprints%20Isnt%20Meaning.md)  
+  <a name="read-026"></a>[Reflection on Gemini Neon 026](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20026.md#back-gem-026)
+  <!-- source-blob 5e1d4ef1f01ee84dcde27b43635a4020dc69f80c -->
+
+- 11:54 AM · [027 The Compounding Lens: How Pro-Human Learning Turns Every Song, Movie, and Conversation into a Masterclass](027%20The%20Compounding%20Lens%20-%20How%20Pro-Human%20Learning%20Turns%20Every%20Song%20Movie%20and%20Conversation%20into%20a%20Masterclass.md)  
+  <a name="read-027"></a>[Reflection on Gemini Neon 027](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20027.md#back-gem-027)
+  <!-- source-blob 98785186d3e00b16378227c4bea3a034c04b0af9 -->
 
 - 11:32 AM · [028 Language as a Behavioral Router: How Words Become Food, Shelter, and Brotherhood](028%20Language%20as%20a%20Behavioral%20Router%20-%20How%20Words%20Become%20Food%20Shelter%20and%20Brotherhood.md)  
   <a name="read-028"></a>[Reflection on Gemini Neon 028](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20028.md#back-gem-028)

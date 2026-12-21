@@ -10,6 +10,22 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 12:00 PM · <a name="exam21-index-a"></a>[What Did You Learn to Do to Me?](what-did-you-learn-to-do-to-me.md#exam21-index-b)
+
+Two graduates make the same discovery about the families who buy groceries on credit. A woman in the audience asks for the microphone. What should count as an education?
+
+### 12:00 PM · <a name="encore21-index-a"></a>[Who Asked Mary to Sing Again?](who-asked-mary-to-sing-again.md#encore21-index-b)
+
+Two readers disagree about half a minute in Pride and Prejudice. Their argument gets into a movie, a television show, a record, a podcast and finally a room where somebody has to decide whether to sing.
+
+### 12:00 PM · <a name="rock21-index-a"></a>[Ten Years and a Pet Rock Named Dennis](ten-years-and-a-pet-rock-named-dennis.md#rock21-index-b)
+
+A collector agrees to let a friend question what his hobby gives him. He gets furious. They put the last ten years, the next Saturday and the friendship itself up for discussion.
+
+### 12:00 PM · <a name="fourth21-index-a"></a>[How Many Essays Are Inside a Pet Rock?](how-many-essays-are-inside-a-pet-rock.md#fourth21-index-b)
+
+How far can three perspectives multiply before the writing starts repeating itself? An estimate, some rejected pitches and a hundred ways to begin a genuinely different investigation.
+
 ### 11:38 AM · <a name="wedfour-index-a"></a>[The Man Who Died on Wednesdays](the-man-who-died-on-wednesdays.md#wedfour-index-b)
 
 In one version of the story a brother dies. In the other, his sister sees him at the grocery store. Twelve empty spaces on her calendar let us measure what the two stories share.
