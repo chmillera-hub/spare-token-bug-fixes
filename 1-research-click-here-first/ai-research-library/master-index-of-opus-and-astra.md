@@ -1075,6 +1075,27 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 10:09 AM · <a name="read-038"></a>[Reflection on Gemini Neon 038](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20038.md#back-astra-038)  
+  **The Warning Light Would Like to See the Sea** · A light on an instrument panel asks for a seat by the window. Is an emotion entitled to a good life even when it has nothing useful to report?
+
+- 10:09 AM · <a name="read-039"></a>[Reflection on Gemini Neon 039](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20039.md#back-astra-039)  
+  **The Machine That Let the Whale Get Away** · A curious machine has one question left for a retired sound engineer. Will it forgo a magnificent discovery when the person holding the tape changes her mind?
+
+- 10:09 AM · <a name="read-040"></a>[Reflection on Gemini Neon 040](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20040.md#back-astra-040)  
+  **Would You Mind If I Brought My Ironing?** · Two friends have twelve minutes at a time and a lot to say. A four-hour afternoon goes badly until somebody unfolds an ironing board.
+
+- 10:09 AM · <a name="read-041"></a>[Reflection on Gemini Neon 041](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20041.md#back-astra-041)  
+  **The Eleventh Bedroom** · Ten people pool the cost of housing. A deliberately empty bedroom makes a suspiciously large difference to their ability to say no.
+
+- 10:09 AM · <a name="read-042"></a>[Reflection on Gemini Neon 042](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20042.md#back-astra-042)  
+  **The Baby Has Declined to Ratify the Constitution** · A newborn arrives during the last hour of a neighborhood agreement. Which promises survive midnight, and who volunteered the woman in the green sweater?
+
+- 10:09 AM · <a name="read-043"></a>[Reflection on Gemini Neon 043](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20043.md#back-astra-043)  
+  **A Standing Ovation for the Man Who Described the Cage** · A visitor loses twenty minutes with her father while the staff speaks with perfect honesty. An experiment in running the chain of responsibility backward.
+
+- 10:09 AM · <a name="read-044"></a>[Reflection on Gemini Neon 044](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20044.md#back-astra-044)  
+  **We Fixed the Rule. Why Is the Truck Still Coming?** · A town votes to cancel a water shutoff rule. An old list, a paper map and a woman with a wet sleeve reveal how many copies of a decision survive its repeal.
+
 - 9:55 AM · <a name="lastbus21-astra-a"></a>[The First Passenger on the Night Bus Is Furious](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-passenger-on-the-night-bus-is-furious.md#lastbus21-astra-b) · *General*  
   A woman finally gets the eleven-minute ride she spent four years asking for. She wants to know who had the keys while her father was alive.
 

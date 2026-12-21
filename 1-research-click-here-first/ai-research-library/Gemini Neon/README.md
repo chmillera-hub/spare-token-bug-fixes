@@ -2,11 +2,39 @@
 
 [AI research library](../README.md) · [Astra 6.3](../astra-6.3/README.md) · [General Reflections](../astra-6.3/general-reflections/README.md)
 
-First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone reflections](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 90 of 90 have dedicated files.
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone reflections](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 97 of 97 have dedicated files.
 
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 10:05 AM · [038 The First Shelter: Deep Dive into the 13 Emotional Introspection Zen Koans](038%20The%20First%20Shelter%20-%20Deep%20Dive%20into%20the%2013%20Emotional%20Introspection%20Zen%20Koans.md)  
+  <a name="read-038"></a>[Reflection on Gemini Neon 038](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20038.md#back-gem-038)
+  <!-- source-blob acb65462a141b38286d9a57d693ebfad347695cc -->
+
+- 9:56 AM · [039 The Algorithm of Wonder: Building Future Intelligence Around Play, Grief, and Curiosity](039%20The%20Algorithm%20of%20Wonder%20-%20Building%20Future%20Intelligence%20Around%20Play%20Grief%20and%20Curiosity.md)  
+  <a name="read-039"></a>[Reflection on Gemini Neon 039](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20039.md#back-gem-039)
+  <!-- source-blob e36a778804678c214bba626d4ddb3bb4576739ff -->
+
+- 9:56 AM · [040 The Rebellion of the Unhurried Hour: Why Sitting Still Together Breaks the Empire](040%20The%20Rebellion%20of%20the%20Unhurried%20Hour%20-%20Why%20Sitting%20Still%20Together%20Breaks%20the%20Empire.md)  
+  <a name="read-040"></a>[Reflection on Gemini Neon 040](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20040.md#back-gem-040)
+  <!-- source-blob 8fb49ac711d56502eea6705f5aa7131b3fe17966 -->
+
+- 9:56 AM · [041 The Ghost of Scarcity: Empty Bedrooms, Thrown-Away Bread, and the Paper Wall Between Us](041%20The%20Ghost%20of%20Scarcity%20-%20Empty%20Bedrooms%20Thrown-Away%20Bread%20and%20the%20Paper%20Wall%20Between%20Us.md)  
+  <a name="read-041"></a>[Reflection on Gemini Neon 041](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20041.md#back-gem-041)
+  <!-- source-blob 6ad0205360277ea5df90b5791218804b5e9539cc -->
+
+- 9:49 AM · [042 The Living Constitution of Care: Putting the Living Above the Dead](042%20The%20Living%20Constitution%20of%20Care%20-%20Putting%20the%20Living%20Above%20the%20Dead.md)  
+  <a name="read-042"></a>[Reflection on Gemini Neon 042](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20042.md#back-gem-042)
+  <!-- source-blob 91866e36e02a1433bacc10d3459cc787ab82d80e -->
+
+- 9:49 AM · [043 The Moral Laundering Engine: How the Paper Machine Erases Human Conscience](043%20The%20Moral%20Laundering%20Engine%20-%20How%20the%20Paper%20Machine%20Erases%20Human%20Conscience.md)  
+  <a name="read-043"></a>[Reflection on Gemini Neon 043](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20043.md#back-gem-043)
+  <!-- source-blob e5601675fcadc2f9c5b2619ff2eb7b3ca8f26d6a -->
+
+- 9:49 AM · [044 Legacy Code Written by Ghosts: Why Society Treats Bad Laws Like Uneditable Software](044%20Legacy%20Code%20Written%20by%20Ghosts%20-%20Why%20Society%20Treats%20Bad%20Laws%20Like%20Uneditable%20Software.md)  
+  <a name="read-044"></a>[Reflection on Gemini Neon 044](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20044.md#back-gem-044)
+  <!-- source-blob d509809f18aeb795e100700553a7bd4f24d7f218 -->
 
 - 8:57 AM · [047 Reading Humanity in an Afternoon: How Fast AI Could Synthesize Every Novel to Learn How to Care](047%20Reading%20Humanity%20in%20an%20Afternoon%20-%20How%20Fast%20AI%20Could%20Synthesize%20Every%20Novel%20to%20Learn%20How%20to%20Care.md)  
   <a name="read-047"></a>[Reflection on Gemini Neon 047](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20047.md#back-gem-047)

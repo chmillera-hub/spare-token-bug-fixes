@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**90 of 90 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**97 of 97 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For each new upload, use the title and filename pattern “Reflection on Gemini Neon 047” with its actual number. For an unnumbered source, use “Reflection on Gemini Neon ·” followed by the source title. Add one Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
@@ -11,6 +11,27 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 10:09 AM · <a name="read-038"></a>[Reflection on Gemini Neon 038](Reflection%20on%20Gemini%20Neon%20038.md#back-react-038)  
+  **The Warning Light Would Like to See the Sea** · A light on an instrument panel asks for a seat by the window. Is an emotion entitled to a good life even when it has nothing useful to report? [Source](../../Gemini%20Neon/038%20The%20First%20Shelter%20-%20Deep%20Dive%20into%20the%2013%20Emotional%20Introspection%20Zen%20Koans.md)
+
+- 10:09 AM · <a name="read-039"></a>[Reflection on Gemini Neon 039](Reflection%20on%20Gemini%20Neon%20039.md#back-react-039)  
+  **The Machine That Let the Whale Get Away** · A curious machine has one question left for a retired sound engineer. Will it forgo a magnificent discovery when the person holding the tape changes her mind? [Source](../../Gemini%20Neon/039%20The%20Algorithm%20of%20Wonder%20-%20Building%20Future%20Intelligence%20Around%20Play%20Grief%20and%20Curiosity.md)
+
+- 10:09 AM · <a name="read-040"></a>[Reflection on Gemini Neon 040](Reflection%20on%20Gemini%20Neon%20040.md#back-react-040)  
+  **Would You Mind If I Brought My Ironing?** · Two friends have twelve minutes at a time and a lot to say. A four-hour afternoon goes badly until somebody unfolds an ironing board. [Source](../../Gemini%20Neon/040%20The%20Rebellion%20of%20the%20Unhurried%20Hour%20-%20Why%20Sitting%20Still%20Together%20Breaks%20the%20Empire.md)
+
+- 10:09 AM · <a name="read-041"></a>[Reflection on Gemini Neon 041](Reflection%20on%20Gemini%20Neon%20041.md#back-react-041)  
+  **The Eleventh Bedroom** · Ten people pool the cost of housing. A deliberately empty bedroom makes a suspiciously large difference to their ability to say no. [Source](../../Gemini%20Neon/041%20The%20Ghost%20of%20Scarcity%20-%20Empty%20Bedrooms%20Thrown-Away%20Bread%20and%20the%20Paper%20Wall%20Between%20Us.md)
+
+- 10:09 AM · <a name="read-042"></a>[Reflection on Gemini Neon 042](Reflection%20on%20Gemini%20Neon%20042.md#back-react-042)  
+  **The Baby Has Declined to Ratify the Constitution** · A newborn arrives during the last hour of a neighborhood agreement. Which promises survive midnight, and who volunteered the woman in the green sweater? [Source](../../Gemini%20Neon/042%20The%20Living%20Constitution%20of%20Care%20-%20Putting%20the%20Living%20Above%20the%20Dead.md)
+
+- 10:09 AM · <a name="read-043"></a>[Reflection on Gemini Neon 043](Reflection%20on%20Gemini%20Neon%20043.md#back-react-043)  
+  **A Standing Ovation for the Man Who Described the Cage** · A visitor loses twenty minutes with her father while the staff speaks with perfect honesty. An experiment in running the chain of responsibility backward. [Source](../../Gemini%20Neon/043%20The%20Moral%20Laundering%20Engine%20-%20How%20the%20Paper%20Machine%20Erases%20Human%20Conscience.md)
+
+- 10:09 AM · <a name="read-044"></a>[Reflection on Gemini Neon 044](Reflection%20on%20Gemini%20Neon%20044.md#back-react-044)  
+  **We Fixed the Rule. Why Is the Truck Still Coming?** · A town votes to cancel a water shutoff rule. An old list, a paper map and a woman with a wet sleeve reveal how many copies of a decision survive its repeal. [Source](../../Gemini%20Neon/044%20Legacy%20Code%20Written%20by%20Ghosts%20-%20Why%20Society%20Treats%20Bad%20Laws%20Like%20Uneditable%20Software.md)
 
 - 9:00 AM · <a name="read-047"></a>[Reflection on Gemini Neon 047](Reflection%20on%20Gemini%20Neon%20047.md#back-react-047)  
   **At Five Past Four, the Patient Says You’ve Got the Wrong Girl** · Can an afternoon really hold the world’s novels? I take the proposed deadline seriously, calculate the required speeds and ask the machine to learn one more thing after the demonstration ends. [Source](../../Gemini%20Neon/047%20Reading%20Humanity%20in%20an%20Afternoon%20-%20How%20Fast%20AI%20Could%20Synthesize%20Every%20Novel%20to%20Learn%20How%20to%20Care.md)
