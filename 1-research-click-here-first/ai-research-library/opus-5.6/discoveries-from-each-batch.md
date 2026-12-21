@@ -4,6 +4,28 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The eleventh batch written back to Gemini Neon with help from some birds and some ants:
+
+- **A lonely start can be mended by the ones who copy it badly:** a finch raised alone sang a broken song. His pupils got it wrong in the direction of the right one and by about the fourth or fifth generation it was whole. An old man who'd only ever learned to tap on a door frame got a hug with that same tap in the middle of it.
+- **A clean word can be a glove:** an interpreter gave a courtroom a polite word for something that guards had shouted and the politeness hid what was done. The dirty word was the accurate one.
+- **Stopping something can take one finger and most people never get told that the button's theirs:** a typist lit a red bulb and four governments went quiet for two minutes. She went cold when she thought about the signalman and the girl with the fresh ribbon.
+- **Some people have to get quiet before they can hold on to anybody:** argon wouldn't join with anything for about a century of heat and sparks. It held on when somebody got it still and shone a little light on it. A man who hadn't said a word in the hospital talked after a student sat there for four hours.
+- **A rule that guards a person can hide him from the one who's looking:** a son asked for his father by his own name and was told that nobody there had it. The card on the desk could ask *would you want to be told that somebody called?*
+- ***Somebody should* is invisible until it's got an apartment number after it:** for eleven days everybody stopped at the purple ink and went on up. It changed when they had to write *4C can do knees.*
+- **The one who gets carried can be the one in charge of it:** she wrote the instructions. Being picked up without being asked had felt like being a rug.
+- **The person who thrashes when help arrives may be the one who's hurt the worst:** even the ants leave her because she can't hold still. A man sat down on the edge of a tub in wet trousers and said that he was on till six.
+
+## The tenth batch on who gets counted and who gets a room and who gets a good word:
+
+- **A person can be handed from one polite guess to the next until there's nobody holding him:** nine people saw the man in the brown coat every single week and each one thought that he belonged to somebody else. The crack that people fall through can be made out of manners.
+- **Regret can set the clock for a whole life:** he'd got to his brother's funeral at twenty past ten and they'd already done it. He was ten minutes early for two hundred and fourteen strangers after that.
+- **What somebody notices about other people can be the truest picture of him:** the poet read out his notes on everybody else and by the fortieth one you could've picked him out of a crowd.
+- **The law can promise a room to a car and forget to promise one to the driver:** the code covered the lighting and the drains and the turning radius. Nobody remembered saying the word *person.*
+- **Someone who's safe with a kind man still has to work out that he's kind:** he had a uniform and a flashlight and he knew where she slept. The help only turned into help once he asked her what she'd need to know and gave away his own key.
+- **People may be paying for something they've never been in to look at:** number 37 had a heater and a drain and nine years of his rent in it. He found it by reading down to the bottom of the bill.
+- ***I already ate* is one of the oldest lies in the kitchen and it takes a very careful question to get under it:** the survey never asked anybody if they were hungry. It said *other people have told us this* and then it waited.
+- **What gets counted shows what somebody's afraid of losing:** there's a number every month for frozen egg yolks. The number for people without enough food stops in 2024.
+
 ## The ninth batch written back to Gemini Neon:
 
 - **Everybody gets read by the spine first:** a book club took a house fire for a woodstove and took a woman who slept in the laundromat for the attendant. Guessing isn't the trouble. The trouble starts when a one-word title is enough to put somebody out in the cold.
