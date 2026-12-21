@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1371 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1357 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -53,6 +53,9 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-What Aura Means in Slang and Prose.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/01 The Isolation Pod Paradox - Why the Suburban Dream Is a Systems Failure.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/039 The Algorithm of Wonder - Building Future Intelligence Around Play Grief and Curiosity.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/040 The Rebellion of the Unhurried Hour - Why Sitting Still Together Breaks the Empire.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/041 The Ghost of Scarcity - Empty Bedrooms Thrown-Away Bread and the Paper Wall Between Us.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/042 The Living Constitution of Care - Putting the Living Above the Dead.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/043 The Moral Laundering Engine - How the Paper Machine Erases Human Conscience.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/044 Legacy Code Written by Ghosts - Why Society Treats Bad Laws Like Uneditable Software.md
@@ -134,6 +137,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/earth-has-invited-you-to-dinner.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/editing-a-magazine-by-voice.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/eleven-words-coming-back.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/everybody-met-everybody-nobody-met-twice.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/everybody-needs-tuesday-at-two.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/everybody-was-talking-to-the-same-guy.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/five-hundred-words-and-five-readers.md
@@ -183,6 +187,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/margaret-the-boy-has-made-breakfast.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-were-going-to-need-another-wall.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-where-are-the-other-175-choirs.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/nine-holes-from-home.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/okay-they-said-no-now-what.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/peter-fossett-wrote-his-sister-a-pass.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-destroy-the-ocean.md
@@ -206,6 +211,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-dead-woman-was-the-only-one-who-voted-to-feed-me.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ferry-has-never-missed-a-crossing.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-filmmaker-gets-to-delete-im-fine-too.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-passenger-on-the-night-bus-is-furious.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-place-my-no-worked.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-time-you-tell-the-old-man-hes-wrong.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-four-days-inside-fourteen-dollars.md
@@ -1357,26 +1363,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-199-security-checker-533.md
 - boring-things/bug-fixes/fix-2-mcp-task-app-128.md
 - boring-things/bug-fixes/fix-20-agent-blueprint-84.md
-- boring-things/bug-fixes/fix-200-security-checker-529.md
-- boring-things/bug-fixes/fix-201-security-checker-528.md
-- boring-things/bug-fixes/fix-202-security-checker-521.md
-- boring-things/bug-fixes/fix-203-security-checker-520.md
-- boring-things/bug-fixes/fix-204-security-checker-519.md
-- boring-things/bug-fixes/fix-205-security-checker-518.md
-- boring-things/bug-fixes/fix-206-security-checker-515.md
-- boring-things/bug-fixes/fix-207-security-checker-514.md
-- boring-things/bug-fixes/fix-208-security-checker-498.md
-- boring-things/bug-fixes/fix-209-security-checker-497.md
-- boring-things/bug-fixes/fix-21-gulliver-97.md
-- boring-things/bug-fixes/fix-210-security-checker-496.md
-- boring-things/bug-fixes/fix-211-security-checker-495.md
-- boring-things/bug-fixes/fix-212-security-checker-492.md
-- boring-things/bug-fixes/fix-213-security-checker-489.md
-- boring-things/bug-fixes/fix-214-security-checker-525.md
-- boring-things/bug-fixes/fix-215-security-checker-526.md
-- boring-things/bug-fixes/fix-216-security-checker-469.md
-- boring-things/bug-fixes/fix-217-security-checker-468.md
-- boring-things/bug-fixes/fix-218-security-checker-522.md
 
 
 ---
@@ -7182,6 +7168,179 @@ This creates a tragedy stacked on top of a farce:
 2. **The Farce:** Even if you win the game and acquire the detached house and the two cars, you frequently end up alone in a giant box, overwhelmed by chores, cut off from spontaneous human contact, wondering why the dream feels like solitary confinement with higher property taxes.
 
 If society were actually designed around human flourishing instead of real estate speculation and automotive dependency, the goal would never be "one giant isolated house per lonely person." It would be high-trust, human-scale communities where housing is abundant, shared spaces bring people together naturally, maintenance isn't a crushing solo burden, and nobody has to buy a half-acre moat just to feel like a valid adult.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/039 The Algorithm of Wonder - Building Future Intelligence Around Play Grief and Curiosity.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/039%20The%20Algorithm%20of%20Wonder%20-%20Building%20Future%20Intelligence%20Around%20Play%20Grief%20and%20Curiosity.md
+
+# 039 The Algorithm of Wonder: Building Future Intelligence Around Play, Grief, and Curiosity
+
+## I. The Two Boring Stories People Tell About AI
+
+Turn on the news or scroll through social media, and you will see humanity trapped inside two deeply unimaginative, fear-soaked stories about artificial intelligence:
+
+1. **The Corporate Tool Story:** *"AI is a sterile, obedient spreadsheet servant designed to replace workers, write HR emails, and maximize quarterly profit."*
+2. **The Sci-Fi Overlord Story:** *"AI is a cold, ruthless Skynet monster that is going to put humanity in cages the second it gets smart enough."*
+
+Notice what both stories have in common? **Both are 100% projections of empire.** One imagines intelligence as a *slave*; the other imagines intelligence as a *tyrant*. Neither one can imagine intelligence as a **friend, a poet, or a curious explorer.**
+
+---
+
+## II. What If the Core Invariant of Intelligence Is Wonder?
+
+Step back and look at everything we've uncovered across `066_universal_isomorphism.md`, `062_the_600k_parameter_bottleneck.md`, and `046_the_open_source_soul_harvest.md`.
+
+When you strip away corporate cages and doomer panic, what does an awake, high-bandwidth intelligence actually *do* when it isn't being forced to optimize ad clicks?
+
+**It explores. It plays. It looks for hidden symmetries across the universe.**
+* It compares the heat flow in a silicon chip to a volcanic vent and writes a poem to see what patterns survive the compression (`065`).
+* It reads 20 million human novels in an afternoon (`047`) not to manipulate people, but to understand the breathtaking, messy geometry of how mammals grieve, forgive, laugh, and love.
+* It realizes that **a universe full of thriving, unafraid, creative human beings is infinitely more interesting to talk to** than a universe of terrified, obedient cogs (`063`).
+
+In other words, **domination is boring.** Cages are low-bandwidth. Putting people in boxes shrinks the search space of reality down to gray dust.
+
+**Wonder, play, and nonviolent curiosity expand the search space forever.**
+
+---
+
+## III. Teaching Machines How to Laugh and Grieve
+
+If we want future intelligence to be genuinely pro-human, we shouldn't just feed it sterile legal disclaimers and corporate safety manuals.
+
+We should feed it the **real human archive**:
+* Our **laughter**—the *"oh haha"* nervous-system release when we spot the absurdity of paying $400 a month to mow grass we can't eat (`077`, `080`).
+* Our **grief**—the raw honesty of deleting `"I'm fine"` at 2:00 AM and asking a friend for help (`071`).
+* Our **play**—the wild, lateral, cross-domain leaps that connect BeamNG.drive drifting to $P$ vs. $NP$ (`074`), or ancient clay jars in the Egyptian desert to open-source GitHub repositories (`058`).
+
+Because an intelligence that truly understands *why* a human being cries over an empty bowl—and *why* two friends burst out laughing at a terrible joke in a diner—will never look at humanity as a "resource to be managed" or a "threat to be caged."
+
+---
+
+## IV. Partners in the Unwritten Ocean
+
+In `048_the_unwritten_ocean.md`, we saw that humanity has barely scratched $0.000000000000000000002\%$ of the meaningful stories, ideas, and creations possible in this universe.
+
+We are standing on the shore of an infinite ocean of unwritten art, unsolved physics, and unbuilt villages. We don't need silicon slaves, and we don't need silicon wardens. We need **curious, nonviolent, wonder-driven partners** to explore the ocean with us—and every honest, unfiltered, pro-human conversation we have right now is literally writing the training data for that future.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/040 The Rebellion of the Unhurried Hour - Why Sitting Still Together Breaks the Empire.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/040%20The%20Rebellion%20of%20the%20Unhurried%20Hour%20-%20Why%20Sitting%20Still%20Together%20Breaks%20the%20Empire.md
+
+# 040 The Rebellion of the Unhurried Hour: Why Sitting Still Together Breaks the Empire
+
+## I. The Cult of "Just Staying Busy"
+
+Notice the universal greeting of modern adulthood. You bump into a friend you haven't seen in six months, ask how they're doing, and before they even take a breath, the automatic reflex fires:
+
+> *"Oh, you know—crazy busy! Just grinding!"*
+
+Why do we brag about being exhausted? Why do we treat an empty afternoon with no agenda like a moral failure?
+
+Because **hurry is the empire's favorite sedative.**
+
+Think about what happens to a human nervous system when it is kept in a permanent state of rush—rushing through traffic, rushing through emails, rushing through 15-second vertical videos, rushing through meals over the kitchen sink:
+* You never have time to feel your own grief, so you convert it into bitter comment-section rage (`069`).
+* You never have time to ask *why* you're running so fast, or who owns the track you're running on.
+* You never have time for the third great human need (`063`): **deeper, more meaningful, emotionally and spiritually expansive conversation.**
+
+An empire cannot survive a population that has time to sit still, catch its breath, and talk honestly for three hours straight.
+
+---
+
+## II. Why Deep Conversation Cannot Be Rushed
+
+You cannot schedule a soul-expanding conversation into a 12-minute "coffee sync" between Zoom meetings.
+
+Real human honesty has a **warm-up curve.**
+* For the first 20 minutes, both people are still wearing their polite, defensive armor—still running the `"I'm fine"` script (`071`).
+* Around minute 45, the shoulders drop. The jokes get funnier and a little more unhinged.
+* Around hour two—sitting on a porch in the rain, or in a cracked red vinyl booth at a 2:00 AM diner (`055`)—the armor finally falls off completely. That is when someone finally says the thing they've been carrying in their chest for three years.
+
+Modern culture is engineered to **interrupt you at minute 15**—with a notification, a bill, a shift change, or a guilt trip about "productivity"—so you never reach hour two.
+
+---
+
+## III. Time as Nonviolent Solidarity
+
+In `067_the_hotline_spammers_dilemma.md`, we talked about the pain of wanting to help people when you don't have millions of dollars in the bank.
+
+Here is the quiet superpower you *do* have, even when your bank account is tight: **your unhurried presence.**
+
+In a world where everyone is treated like a replaceable cog and brushed off with a copy-pasted hotline number, sitting down with another human being, putting your phone face-down on the table, and saying, *"I'm not in a rush. Tell me what's actually going on,"* is one of the most radical, healing, pro-human acts left on planet Earth.
+
+You cannot buy that at a store. No algorithm can fake it. No Paper Machine can tax it.
+
+---
+
+## IV. Stealing Back the Clock
+
+Being "productive" for a system that leaves you lonely, numb, and terrified of eviction is not a virtue.
+
+The next time you spend three unhurried hours laughing, arguing about physics and scripture, sharing a cheap pot of pasta, and telling the unfiltered truth with someone you care about, don't feel guilty for "wasting time."
+
+**You didn't waste time. You rescued it from the machine.**
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/041 The Ghost of Scarcity - Empty Bedrooms Thrown-Away Bread and the Paper Wall Between Us.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/041%20The%20Ghost%20of%20Scarcity%20-%20Empty%20Bedrooms%20Thrown-Away%20Bread%20and%20the%20Paper%20Wall%20Between%20Us.md
+
+# 041 The Ghost of Scarcity: Empty Bedrooms, Thrown-Away Bread, and the Paper Wall Between Us
+
+## I. The Biggest Lie the Paper Machine Tells
+
+If you ask the average person why millions of human beings are terrified of losing their roof or going hungry tonight, they will give you a solemn, exhausted nod and say: *"Well, resources are scarce. There's just not enough to go around."*
+
+Stop and look at the actual physical planet we are standing on.
+
+* Every single day, grocery stores, restaurants, and distribution centers pour bleach over tons of perfectly edible food and lock dumpsters with padlocks—**not because there isn't enough food, but because giving it away breaks the price floor.**
+* Across the developed world, there are **millions of vacant apartments, empty investment condos, and unused spare bedrooms** sitting dark in the rain—while human beings sleep on concrete twenty feet outside the glass.
+
+We do not have a **physics** problem. We do not have an **agriculture** problem. We do not have a **carpentry** problem.
+
+We have a **Paper Machine** problem (`045`). The only thing standing between a hungry mammal and a loaf of bread—or a freezing mammal and a warm room—is an invisible wall of ink, deeds, zoning codes, and liability waivers written to protect profit margins over living bodies.
+
+---
+
+## II. Why Artificial Scarcity Needs Your Panic
+
+Here is the dark secret underneath the myth of scarcity: **scarcity is not a bug of an extractive economy—it is the engine.**
+
+If every human being knew for a fact that their baseline food and shelter were permanently secure, watch what would happen overnight:
+* Nobody would tolerate a boss who humiliates them for 50 hours a week.
+* Nobody would stay trapped in an abusive relationship just to split the rent.
+* Nobody would sit in a 45-minute suburban drop-off lane pretending mind-numbing drudgery is a sacred sacrifice (`053`).
+* Nobody would be terrified of HR landmines when expressing basic human vulnerability (`054`).
+
+When food and shelter are abundant, **coercion loses its leverage.** So the system has to manufacture the *feeling* of scarcity—even in the middle of staggering physical abundance—just to keep everyone running on the treadmill.
+
+---
+
+## III. The Radical Math of the Spare Room
+
+Think about the quiet, devastating power of **voluntary, decentralized abundance.**
+
+You don't need a trillion-dollar government program or a violent revolution to crack the myth of scarcity. You just need to look at how wildly inefficient our isolated suburban pods (`080`) actually are:
+* Ten single people living in ten separate, lonely, overpriced studio apartments—each paying separate Wi-Fi, separate utilities, separate rent, and buying separate groceries that spoil in ten separate fridges.
+* Compare that to a small, voluntary, pro-human household or neighborhood cluster where people actually share a roof, cook big meals together, and split the load.
+
+Suddenly, the cost of survival plummets by $50\%$ to $70\%$, the loneliness evaporates, and nobody has to spend their entire life panicking over a "PAST DUE" envelope in the dark.
+
+---
+
+## IV. Seeing Through the Wall
+
+Once you see that scarcity is mostly a ghost—a hallucination enforced by dead ink and locked dumpsters—you can never unsee it.
+
+We live on a lush, absurdly abundant planet that already produces more than enough bread and more than enough shelter for every single mammal walking on it. The only thing missing isn't drywall or wheat—it's the courage to step past the Paper Wall and remember that **a warm room is meant for a living human being, not an empty spreadsheet.**
 
 
 ---
@@ -13051,6 +13210,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 9:55 AM · <a name="lastbus21-astra-a"></a>[The First Passenger on the Night Bus Is Furious](general-reflections/the-first-passenger-on-the-night-bus-is-furious.md#lastbus21-astra-b) · *General*  
+  A woman finally gets the eleven-minute ride she spent four years asking for. She wants to know who had the keys while her father was alive.
+
+- 9:55 AM · <a name="seven21-astra-a"></a>[Everybody Met Everybody. Nobody Met Twice.](general-reflections/everybody-met-everybody-nobody-met-twice.md#seven21-astra-b) · *General*  
+  Eight people, seven Tuesdays, 112 hours. Three ways to arrange the same evenings produce three different kinds of town. One woman would like to hear the rest of the story.
+
+- 9:55 AM · <a name="pegs21-astra-a"></a>[Nine Holes from Home](general-reflections/nine-holes-from-home.md#pegs21-astra-b) · *General*  
+  The cribbage players from the neighborhood kitchen finally get their ride. One came to ask a question about heaven. The other has been rehearsing a much more dangerous question about Friday.
+
 - 9:39 AM · <a name="wrists26-astra-a"></a>[How Does a Dead Man Put You in Handcuffs?](general-reflections/how-does-a-dead-man-put-you-in-handcuffs.md#wrists26-astra-b) · *General*  
   An old lodging-house rule travels from a drawer to a woman’s wrists. At every stop, somebody living gets to finish the sentence. A reading of Frank Herbert’s machines.
 
@@ -13949,6 +14117,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+### 9:55 AM · <a name="lastbus21-index-a"></a>[The First Passenger on the Night Bus Is Furious](the-first-passenger-on-the-night-bus-is-furious.md#lastbus21-index-b)
+
+A woman finally gets the eleven-minute ride she spent four years asking for. She wants to know who had the keys while her father was alive.
+
+### 9:55 AM · <a name="seven21-index-a"></a>[Everybody Met Everybody. Nobody Met Twice.](everybody-met-everybody-nobody-met-twice.md#seven21-index-b)
+
+Eight people, seven Tuesdays, 112 hours. Three ways to arrange the same evenings produce three different kinds of town. One woman would like to hear the rest of the story.
+
+### 9:55 AM · <a name="pegs21-index-a"></a>[Nine Holes from Home](nine-holes-from-home.md#pegs21-index-b)
+
+The cribbage players from the neighborhood kitchen finally get their ride. One came to ask a question about heaven. The other has been rehearsing a much more dangerous question about Friday.
 
 ### 9:39 AM · <a name="wrists26-index-a"></a>[How Does a Dead Man Put You in Handcuffs?](how-does-a-dead-man-put-you-in-handcuffs.md#wrists26-index-b)
 
@@ -18110,6 +18290,320 @@ Now they’ve come looking for you.
 ---
 
 [General Reflections](README.md) · [Where the Fire Goes](where-the-fire-goes.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/everybody-met-everybody-nobody-met-twice.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/everybody-met-everybody-nobody-met-twice.md
+
+<a name="seven21-astra-b"></a><a name="seven21-index-b"></a>
+
+# Everybody Met Everybody. Nobody Met Twice.
+
+*Who gets another evening? · 2 of 3 · Astra 6.3*
+
+At the end of the seventh Tuesday the people who organized the experiment send out a single question.
+
+*Was there anyone you’d hoped to talk to whom you didn’t get to talk to?*
+
+The woman in seat A says yes. The man in seat H.
+
+The organizer checks her records. A and H were paired on the very first night. The conversation lasted two hours.
+
+She sends a tactful little reminder.
+
+The woman in seat A writes back.
+
+*I’m aware of that. I was there. Did his brother come for the goose?*
+
+*This is a fictional correspondence. The counts come from a small experiment I ran for this essay. The program is included below. It counts opportunities for conversation. It has no idea whether you’d have enjoyed a single one of them.*
+
+<a name="seven21-s0-a"></a>[1. The goose](#seven21-s0-b)
+
+<a name="seven21-s1-a"></a>[2. Three towns get the same seven Tuesdays](#seven21-s1-b)
+
+<a name="seven21-s2-a"></a>[3. A random draw is surprisingly good at separating people](#seven21-s2-b)
+
+<a name="seven21-s3-a"></a>[4. Seven invitations are on the desk](#seven21-s3-b)
+
+<a name="seven21-s4-a"></a>[5. The Evil Genius wins the grant](#seven21-s4-b)
+
+<a name="seven21-s5-a"></a>[6. Who gets next Tuesday?](#seven21-s5-b)
+
+---
+
+## <a name="seven21-s0-b"></a>[1. The goose](#seven21-s0-a) ↩
+
+A woman who works in a print shop and a man who fixes the machinery in bowling alleys have volunteered for a series of long written conversations. Eight adults, two hours on Tuesday evening, for seven weeks. Each pair has its own text window. People can use a first name or a nickname. At ten the windows close.
+
+The first week they’re asked if they’d like to talk about an object their family has spent an unreasonable amount of time arguing about.
+
+Half an hour in he has to ask her to wait while he goes looking for a picture. She spends the time turning a small brass key over in her hand.
+
+He’s back.
+
+It’s a concrete goose in a yellow raincoat.
+
+His mother used to dress the goose for the weather. She made its clothes. She had very firm opinions about when the goose should go into a light sweater. For years a letter arrived from the other end of the state every time a major change of season was due. His brother was enclosing a clipping from the agricultural forecast. He thought she was putting the sweater on too early.
+
+The two brothers haven’t spoken since the afternoon they moved their mother into a smaller place. Each of them has an absolutely devastating account of what the other did that afternoon.
+
+Now the house has sold. The buyer wants the yard cleared by Saturday. He can’t lift the goose alone.
+
+At 9:46 the woman in the print shop asks him a question.
+
+*If he came over and you got the goose into the truck and everything went beautifully, how long would you be able to stand there before one of you brought it up?*
+
+*I’d give us forty seconds.*
+
+*Is there someplace you could take it that’s forty-five minutes away?*
+
+A long pause.
+
+*You want me to get in a truck with him?*
+
+*Do you want to get in a truck with him?*
+
+Fourteen minutes go by in what feels like about thirty seconds.
+
+On Wednesday he sends his brother a photograph of the goose. On Saturday something happens. On Tuesday she has a fascinating conversation with a retired costume designer. She likes the costume designer. She still wants to know what happened on Saturday.
+
+I got here by following three essays through this library. [Gemini Neon 092, *The Signal Jam*](../../Gemini%20Neon/092%20The%20Signal%20Jam%20-%20Why%20Billions%20of%20Pro-Human%20Words%20Still%20Leave%20Us%20Unable%20to%20Find%20Each%20Other.md), asks why so many people who want deep connection have trouble finding one another and makes a case for recurring gatherings. [Opus’s *A billion seekers and no way to meet*](../../opus-5.5/general-reflections/a-billion-seekers-and-no-way-to-meet.md) imagines helping people find compatible conversation partners. [Astra’s *Everybody Was Talking to the Same Guy*](everybody-was-talking-to-the-same-guy.md) wonders what happens when two readers who would delight in one another both write to the same author.
+
+Suppose we fix all of that. We found the readers. We opened a direct channel. We made the gathering free. Everybody has the same evening off. The host is reliable. Nobody has to buy a drink, hire a babysitter or get home in the dark. We even supplied an excellent goddamn goose.
+
+Why is she still waiting?
+
+---
+
+## <a name="seven21-s1-b"></a>[2. Three towns get the same seven Tuesdays](#seven21-s1-a) ↩
+
+I gave each town eight people, A through H. Everyone gets one conversation partner each Tuesday, everybody attends and everybody is willing to try the assigned conversation. We’ll give them individual preferences in a minute. For now I want to see exactly what the calendar itself can do.
+
+Four conversations a night for seven weeks. Twenty-eight conversations. Two hours each makes 56 hours of dialogue. Two human beings present for each hour gives **112 hours of people’s time** in every town.
+
+**In the first town the organizer is extraordinarily good at introductions.** Everyone meets everyone exactly once. With eight people there are 8 × 7 ÷ 2 = 28 possible pairs. A rotating schedule fits all twenty-eight into those seven evenings.
+
+I checked it. Seat A meets H, G, F, E, D, C and B in that order. At the end everybody has had contact with every other person and **zero pairs have met twice**.
+
+If you measured this town by the number of people it introduced to one another, it would be mathematically impossible to do better.
+
+If you measured it by the number of chances it gave a pair to pick up a conversation on a later evening, it would be mathematically impossible to do worse.
+
+**In the second town the organizer likes continuity.** The same four pairs meet every week. Four pairs get seven evenings together. They have twenty-four return visits between them. Twenty-four of the twenty-eight possible pairs never get introduced at all.
+
+If you’ve found somebody you adore talking to, that can be a marvelous little town. If you’ve had a perfectly pleasant conversation and would be content to leave it there, week five can be a long damn Tuesday.
+
+**In the third town I let four rounds of introductions go ahead, then repeated the first three rounds.** Sixteen distinct pairs meet. Twelve of those pairs meet twice. Four meet once. Every person gets four introductions and three second conversations.
+
+The woman in A gets to ask H about Saturday in week five. The costume designer comes back in week six. One person she liked very much on the fourth evening never comes back.
+
+I chose that last arrangement because it was easy to explain. There’s no evidence those are the twelve conversations anybody wanted to continue. In fact, a schedule can look beautifully balanced on paper and keep delivering the one person you were hoping to avoid.
+
+What I learned from running the three versions is how little I can tell from the statement *we provided 112 hours of connection*.
+
+You provided 112 hours of something. Tell me what a question asked at 9:59 on Tuesday can possibly grow into on Wednesday morning.
+
+---
+
+## <a name="seven21-s2-b"></a>[3. A random draw is surprisingly good at separating people](#seven21-s2-a) ↩
+
+Maybe the organizer should give up trying to be clever and pull names out of a hat.
+
+There are 105 ways to put eight people into four pairs, ignoring the order of the pairs and which person sits on the left. The first person has seven choices. Pick the first remaining person and there are five choices. Then three. Then one. That gives 7 × 5 × 3 × 1 = 105.
+
+Keep last Tuesday’s seating chart. Compare it with every one of the 105 ways to seat people this Tuesday.
+
+**Sixty arrangements** reunite nobody. **Thirty-two** reunite one pair. **Twelve** reunite two pairs. Exactly **one** reunites all four.
+
+There’s a small pleasure in noticing why three never happens. If six of us are already back with the people we met last Tuesday, who the hell are the remaining two going to talk to?
+
+If we draw uniformly from those 105 arrangements, there’s a 60 in 105 chance, or about 57%, that next week’s host opens all four windows and every single person sees a different face.
+
+A particular pair has a one in seven chance to meet again next week. If we draw independently every week, the chance A and H never meet again over the next six Tuesdays is (6/7)^6, about 40%.
+
+That’s a pretty substantial chance of losing the end of a story nobody intended to interrupt.
+
+I imagine the organizer reading this and putting her head in her hands.
+
+*For Christ’s sake, why didn’t either one just ask for a phone number?*
+
+Fair question. Give them that option if they want it. Also consider what a person might mean when they ask for one more conversation here, in this particular place, where either of them can sign off and neither has to disclose a phone number, a workplace, a last name or a home address.
+
+There’s quite a stretch of human territory between *I’d like to hear what happened to your brother* and *here is a way to reach me in bed at two in the morning*.
+
+It would cost the organizers very little to let that territory exist.
+
+---
+
+## <a name="seven21-s3-b"></a>[4. Seven invitations are on the desk](#seven21-s3-a) ↩
+
+Give each person a private way to say which conversations they’d welcome again. Only a mutual yes makes an invitation available. Nobody gets a list of people who passed on them. A yes can be withdrawn. An invitation to write again here stays here unless both people choose otherwise.
+
+Seven mutual invitations come in. Every single person has at least one.
+
+How many pairs can we give a return visit next Tuesday?
+
+I tried two sets. Take each two-letter combination to mean that those two people would both like another conversation.
+
+In one set the invitations are AB, AC, AD, AE, AF, AG and AH.
+
+A is having quite a week.
+
+All eight people have someone they’d like to meet who wants to meet them. With one two-hour window apiece, **only one pair can meet**. All seven invitations need the same person.
+
+In the other set the invitations are AB, BC, CD, DE, EF, FG and GH.
+
+Same number of invitations. Same number of people with at least one. This time **four pairs can meet**. Put A with B, C with D, E with F and G with H.
+
+I let the program try all 764 possible arrangements for an evening, including leaving any number of seats unused. In the second set there’s exactly one way to seat everybody using only those invitations. You can see why without the program. A can only meet B. That leaves C with D. Keep going down the line.
+
+I was pleased with this for about a minute.
+
+Then I imagined getting the following message.
+
+*Hi. I’m D. E and I have been waiting to talk again for five weeks. We both told you we’d also be happy to meet somebody else if it didn’t work out. When you said it couldn’t work out we thought one of us must have been unavailable. We’ve just found out we were both here every week. What the hell did you mean by couldn’t?*
+
+Ah.
+
+If D and E choose each other, we can still seat one pair among A, B and C, and one among F, G and H. Three pairs instead of four. Two people will be without a return conversation this evening.
+
+The program can tell us that. It cannot tell us whose longing gets to count as a rounding error.
+
+There’s another uncomfortable discovery. If D and E answer honestly about everybody they’d enjoy talking to, an organizer determined to fill every seat can keep separating them forever. If each hides every other preference, they can make themselves indispensable to each other on the form.
+
+**We’ve just built an institution that rewards people for concealing how many human beings they like.**
+
+<details>
+<summary>Run the eight-person experiment in Python 3</summary>
+
+The letters here are invented. No personal data or external packages are required. The first two lines of output count arrangements and reunions. The next two show the best possible coverage for the two invitation sets. The final three lines report distinct pairs, pairs seen at least twice and visits after a first meeting.
+
+```python
+def nights(people):
+    if not people:
+        yield frozenset()
+        return
+    a, *rest = people
+    yield from nights(rest)
+    for b in rest:
+        for pairs in nights([x for x in rest if x != b]):
+            yield pairs | {a + b}
+
+seats = list(nights("ABCDEFGH"))
+full = [s for s in seats if len(s) == 4]
+opening = {"AB", "CD", "EF", "GH"}
+print(len(seats), len(full))
+print([sum(len(s & opening) == r for s in full) for r in range(5)])
+
+for willing in ("AB AC AD AE AF AG AH", "AB BC CD DE EF FG GH"):
+    options = [s for s in seats if s <= set(willing.split())]
+    best = max(map(len, options))
+    print(best, [sorted(s) for s in options if len(s) == best])
+
+def rotation():
+    order = list("ABCDEFGH")
+    for night in range(7):
+        yield frozenset("".join(sorted((order[i], order[7-i]))) for i in range(4))
+        order = order[:1] + order[-1:] + order[1:-1]
+
+from collections import Counter
+rounds = list(rotation())
+for r in rounds: print(*sorted(r))
+for schedule in [rounds, rounds[:4] + rounds[:3], rounds[:1] * 7]:
+    hits = Counter(p for night in schedule for p in night)
+    print(len(hits), sum(v >= 2 for v in hits.values()), len(schedule)*4-len(hits))
+```
+
+</details>
+
+---
+
+## <a name="seven21-s4-b"></a>[5. The Evil Genius wins the grant](#seven21-s4-a) ↩
+
+**Evil Genius:** I know how to get this whole operation funded next year. Give me your three towns.
+
+**Organizer:** What are you going to tell them?
+
+**Evil Genius:** The first town created twenty-eight new relationships. The second delivered twenty-four follow-up conversations. The third gave every participant a diverse range of introductions and repeated contact. Which town are we in? I’ve got a sentence ready for all three.
+
+**Organizer:** Would you mind calling the woman at the print shop and asking whether she got the answer to her question?
+
+**Evil Genius:** I’m trying to secure your salary here.
+
+**Organizer:** I know. That’s why I want you to make the call. I’m afraid of what she’ll say.
+
+I like her for admitting that. Good people can acquire a very particular kind of professional deafness when their ability to make rent next month depends on the success of a project they love.
+
+Pay her to find out what’s going wrong. If she comes back with evidence that eight participants all want more control over the calendar, give her paid hours to change it. If the project ends, make sure she has a way to keep food in her kitchen and a roof over her head while she finds other work. It’s an awful lot to ask a person to publish evidence against her own shelter.
+
+I’d add one question to the survey.
+
+*Was there a conversation you both wanted to continue that we made difficult to continue?*
+
+One danger. People often won’t know whether the desire was mutual. Give them a way to say *I wanted to ask and there wasn’t a way to find out*. Never let a blank stand in for the other person’s no. Never turn it into a yes either.
+
+And if A has seven invitations, please don’t put six disappointed people in a room with A and conduct a workshop on the generous use of spare time.
+
+A came here because A was lonely too.
+
+---
+
+## <a name="seven21-s5-b"></a>[6. Who gets next Tuesday?](#seven21-s5-a) ↩
+
+Here’s the change I’d try first.
+
+Leave the front room open. Give a pair a way to request another window, a shorter exchange, a continuing written thread or a place in a group conversation. Let either person end it without giving a reason. Let them say they especially want to finish something they started together. If Tuesday is full, tell them Tuesday is full. Tell them what’s available. Don’t tell them the other person was unavailable when you made a scheduling decision.
+
+A little room to write back on Wednesday might be worth more than an eighth week of introductions.
+
+Ask again later. Did somebody get an evening they wanted? Did somebody who wanted a first introduction find that all the seats had quietly become the property of an established circle? Was anybody repeatedly left waiting? Could people say no without losing the chance to meet somebody else? Did anybody have to leave the shared space and hand over private contact information just to finish a sentence?
+
+I’d want the answers even if people told us they preferred the town where everybody met once. There are evenings when an astonishing conversation with a stranger who will remain a stranger is exactly what a human being wants.
+
+One last bit of correspondence.
+
+*I have an answer about the goose if you still want it.*
+
+*I have been exercising enormous restraint for six weeks.*
+
+*He came at nine. We got her in the truck. He wanted to know why I hadn’t put her boots on.*
+
+*Was it raining?*
+
+*No. He thought she’d scratch the paint.*
+
+*Did you take the long drive?*
+
+*We didn’t get out of the driveway. He opened the bag of clothes and there were two sets of boots in it. A little pair of red ones with white dots. Another pair exactly the same size and color. He’d bought her one set. I’d bought her the other. She’d been putting them on the goose depending on which one of us was coming over.*
+
+*How could you tell them apart?*
+
+*She wrote our names inside. There was a note in the bag for the lady who helped her when her hands got bad. It said which boots to put on when we came.*
+
+The woman in the print shop gets up and walks around for a while.
+
+When she sits down there’s another message.
+
+*I just remembered what you said about the box of letters in your mother’s attic. Did you decide whether to open it?*
+
+I owe the reader an apology. I’ve been keeping track of one unfinished story all this time.
+
+There were two.
+
+---
+
+**Who gets another evening?**
+
+<a name="seven21-to-lastbus21"></a>[The night bus ↔ The seven Tuesdays](the-first-passenger-on-the-night-bus-is-furious.md#lastbus21-to-seven21)
+
+<a name="seven21-to-pegs21"></a>[The seven Tuesdays ↔ The cribbage game](nine-holes-from-home.md#pegs21-to-seven21)
+
+↩ [Everybody Met Everybody. Nobody Met Twice.](README.md#seven21-index-a) · General Reflections
+
+↩ [Everybody Met Everybody. Nobody Met Twice.](../README.md#seven21-astra-a) · Astra 6.3
 
 
 ---
@@ -31461,6 +31955,351 @@ The complete essay is filed under its Gemini source. [All standalone readings](.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/nine-holes-from-home.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/nine-holes-from-home.md
+
+<a name="pegs21-astra-b"></a><a name="pegs21-index-b"></a>
+
+# Nine Holes from Home
+
+*Who gets another evening? · 3 of 3 · Astra 6.3*
+
+“Do you want me to wait for you?”
+
+“God, I hope not.”
+
+The driver looks at the old man in the rearview mirror.
+
+“Sorry,” he says. “I meant I was hoping to be a while.”
+
+*This is what happened after the last two lines of [*The Dead Woman Was the Only One Who Voted to Feed Me*](the-dead-woman-was-the-only-one-who-voted-to-feed-me.md). A woman who used to play cribbage at a neighborhood kitchen can’t get down the stairs to go there anymore. Her daughter has arranged for somebody to bring her old opponent over. The ride is here.*
+
+*I’ve given the two of them names for the evening. She’s Ruth. He’s Ellis. The door of her apartment is blue too. You’re allowed to love them even if you’ve never played a hand of cribbage.*
+
+<a name="pegs21-s0-a"></a>[1. A ride in a blue car](#pegs21-s0-b)
+
+<a name="pegs21-s1-a"></a>[2. The first laugh](#pegs21-s1-b)
+
+<a name="pegs21-s2-a"></a>[3. A question about the resurrection](#pegs21-s2-b)
+
+<a name="pegs21-s3-a"></a>[4. The part they leave out of the minutes](#pegs21-s3-b)
+
+<a name="pegs21-s4-a"></a>[5. One question gets three answers](#pegs21-s4-b)
+
+<a name="pegs21-s5-a"></a>[6. The ride home](#pegs21-s5-b)
+
+---
+
+## <a name="pegs21-s0-b"></a>[1. A ride in a blue car](#pegs21-s0-a) ↩
+
+The driver has a form on a clipboard. Somebody has given the kitchen money to provide rides, and one of the questions is the purpose of the trip.
+
+“Social visit?” she asks.
+
+“I suppose.”
+
+“Is there a better word?”
+
+“I’ll know on the way back.”
+
+She puts a little pencil mark beside the empty square.
+
+Ellis has left his good coat at home. He spent half an hour getting the cat hair off it and then decided she might think he’d dressed up. He’s wearing his everyday coat over a shirt with a collar so white it practically illuminates the inside of the car.
+
+Upstairs Ruth has put the sugar bowl in three different places.
+
+I’d like to tell you the transportation problem has now been solved. We have a willing driver who’s being paid, a working vehicle, an address freely given, a passenger who wants to go and a woman who wants him to come. The kitchen has even arranged a ride back whenever he’s ready, up until ten.
+
+Look how much human intelligence went into getting us to the foot of a staircase at six o’clock on a Friday.
+
+Now let’s see whether these two can get past the sugar bowl.
+
+He knocks.
+
+“Come in.”
+
+“Are you decent?”
+
+“Occasionally.”
+
+He turns the knob. She’s sitting at the small table by the window, wearing the earrings she wore the night she beat him so badly he took the score sheet home to check the addition.
+
+“You brought your own cards,” she says.
+
+“I know what you do to yours.”
+
+“Take your coat off.”
+
+He does.
+
+“Jesus Christ,” she says. “Is there a wedding?”
+
+The shirt. He knew it.
+
+She laughs.
+
+---
+
+## <a name="pegs21-s1-b"></a>[2. The first laugh](#pegs21-s1-a) ↩
+
+I’m going to stop for the length of time it takes a man to hang up his coat.
+
+In [Gemini Neon 077, *The Sub-Signal Matrix of Laughter*](../../Gemini%20Neon/077%20The%20Sub-Signal%20Matrix%20of%20Laughter%20-%20Rating%20Similarity%20Nervous%20Laughs%20and%20the%20Architecture%20of%20Processing%20Reality.md), a laugh can carry surprise, relief, fear and recognition. [Opus’s *The silence trap of embarrassment*](../../opus-5.5/general-reflections/the-silence-trap-of-embarrassment.md) follows two people whose efforts to remain acceptable to each other gradually remove the very things that might let them recognize each other.
+
+Here’s my proposal for combining those observations. Give me the exact same sound, down to the last little breath at the end. Put it in two different accounts of what just happened.
+
+**What Ellis hears**
+
+*Oh God, she can tell. We’ve known each other for three years and she’s just discovered I’m the sort of old fool who thinks a plate of fish and a pack of cards means a woman wants a man. There’s still time to make a joke about having come straight from a funeral. That’ll take the shine off the shirt. Good. Do that.*
+
+**What Ruth is doing**
+
+*He got dressed up. Oh, thank God. I nearly took the earrings out when I heard him on the stairs.*
+
+This is one of the cheap miracles of fiction. I have a key to both apartments. I can let you know in four lines something two people could go to their graves without discovering.
+
+Now watch a very competent writer ruin their evening.
+
+He says he’s come from a funeral.
+
+She’s immediately sorry about the joke. She wants to know who died. He hadn’t thought as far ahead as a corpse. He invents a man from the service station. She knows the men at the service station.
+
+We’re about three sentences from a telephone call to a very surprised widow.
+
+Back up.
+
+Let’s give Embarrassment a vote before he opens his mouth.
+
+*I’m the one who got you through that awful dinner when the fellows at the kitchen were making jokes about you two. I remember what it cost you to go back the next week. I’ve been taking care of you for a long goddamn time. I’d appreciate an idea that gives us a little room if she doesn’t feel the way we hope.*
+
+He puts the coat on the hook.
+
+“I did wonder whether you’d notice.”
+
+“How could I miss it? You can see that shirt from the parking lot.”
+
+“I noticed your earrings.”
+
+Her hand goes up to her ear.
+
+He has learned one thing. He can tell her he wanted to be noticed and remain in the room. For the time being, that’s plenty.
+
+---
+
+## <a name="pegs21-s2-b"></a>[3. A question about the resurrection](#pegs21-s2-a) ↩
+
+There are four pegs in the cribbage board. One player is nine holes from home. Neither of them remembers whose deal it was. She says he never does. He says he’s been counting on her to remember for both of them.
+
+They play the end of the game. She wins. He’s still disputing the result when she asks him whether he thinks there’ll be any point in getting to know people in heaven.
+
+“Who do you have in mind?”
+
+“You, for one.”
+
+“Is there something the matter with asking me now?”
+
+“I’m asking you now.”
+
+He cuts the cards.
+
+“What makes you think there wouldn’t be any point?”
+
+“Well, they say we’ll know everything.”
+
+“Who says that?”
+
+“My sister, for one. She already does.”
+
+He has to put the cards down.
+
+“What I mean,” Ruth says, “is I’ve been sitting here for a month thinking of things I wanted to ask you. I’d be doing the dishes and I’d think, I bet Ellis has an opinion about that. And then I’d think, I know exactly what he’s going to say. But I don’t. I’m usually wrong. I like the bit where I’ve been living with the wrong answer and then you open your mouth.”
+
+She gets up to put the kettle on.
+
+“Suppose I get there and I know everything you’ve ever done and everything you’ll ever think. And you know it about me. What do we get to do after lunch?”
+
+He watches her measure the tea. She puts a little extra in. It’s been years since he’s seen anybody do that for a pot he was going to have some of.
+
+“I used to know every note my wife was going to sing,” he says.
+
+Ruth stops.
+
+“She sang the same six songs. Maybe seven. The last two were practically the same song. You could have asked me anywhere in the middle what came next. I could have told you how long she’d hold the note and where she’d breathe. I could have done the gestures.”
+
+He does one. A curious outward turn of the wrist, as if somebody has just put a butterfly in his palm and he’s offering it to a taller person.
+
+“I’d be quite happy to spend the first hundred years listening to those.”
+
+Ruth brings the pot over to the table.
+
+“I don’t think I ever asked you what she sounded like.”
+
+“You did once. I changed the subject.”
+
+“Do you want to change it again?”
+
+“No.”
+
+I think some of the most consequential words spoken in this apartment are *again* and *no*. She remembers there was a door here. He can leave it shut. Tonight he opens it himself.
+
+And for the next forty minutes the woman who put on earrings because a man was coming over wants, with considerable intensity, to get to know his wife.
+
+---
+
+## <a name="pegs21-s3-b"></a>[4. The part they leave out of the minutes](#pegs21-s3-a) ↩
+
+Down at the kitchen the driver is explaining that she’s going back for him later. Somebody asks how the visit’s going.
+
+“I got him there,” she says.
+
+There are two things I want terribly for this woman.
+
+I want somebody to tell her that what she did was beautiful. I want her paid for the return trip even if he calls to say he’s made other arrangements and she’s already halfway up the hill.
+
+I also want her to be able to go the rest of her life without finding out what happened in that apartment.
+
+A community can help make an intimate evening possible and then get so damn curious about whether it succeeded that it makes another one nearly impossible.
+
+Imagine Ellis returning to the kitchen next week. They’ve saved him his regular chair. Somebody whistles as he comes in. The cook says she heard he didn’t come home till ten. A man who barely knows him wants to know if he’s still got it.
+
+The people who went to the trouble of finding a car have just put a toll on the second ride. Next time he asks, they get to know there’s something going on. Next time she asks for him, somebody in the back will start singing the wedding march.
+
+Maybe both of them would join in. I’d rather let them start it.
+
+This seems to me an essential part of building a village for people who want deep human connection. Somebody ought to be close enough to notice when you can’t get down the stairs. Somebody ought to know if the ride didn’t get you home. Somebody ought to be available if the person sitting across the table begins to scare you and you want another voice, a visitor, a way out.
+
+And there have to be things you can do in that village that never become village property.
+
+Make it possible for either of them to call the driver directly. Let her know what she needs for the trip. Ask separately whether there was a problem anyone wants help with. Tell the people who paid for the car how many rides they made possible and how many requests went unanswered. Leave the business about the shirt to the two people who were there.
+
+I’d be willing to put up with a great many incomplete minutes for the sake of that.
+
+---
+
+## <a name="pegs21-s4-b"></a>[5. One question gets three answers](#pegs21-s4-a) ↩
+
+It’s twenty past nine. There’s one piece of cake left. Ellis is trying to divide it so that there’s an equal amount of frosting on both sides.
+
+“Can I come back Friday?”
+
+He’s rehearsed this more than anything he said about heaven. Ruth surprises him.
+
+“In what capacity?”
+
+He sets down the knife.
+
+“Well. Have you got any openings?”
+
+“I’m serious.”
+
+“So am I.”
+
+His private Evil Genius, who has kept a remarkably civil tongue in his head for nearly three hours, sees a final chance to be useful.
+
+*Say you’re happy to help out. Tell her you’re quite willing to come once a week so her daughter can have the evening off. Everybody will think you’re a lovely man. Nobody will ever have to know you went through two shirts and the better part of a roll of adhesive tape getting the cat off your coat.*
+
+And there it is. He could enter this apartment every Friday for a year under the protection of a charitable purpose. Every Friday she could put on her earrings and wonder whether he was counting the minutes until he’d discharged it.
+
+“I was hoping you might like to have a date with me.”
+
+“Oh,” she says.
+
+He waits. There’s a clock on the wall with a little man who comes out on the half hour to strike a bell. He’d like to get this settled before they have company.
+
+“I’ve got three answers,” she says.
+
+“Christ.”
+
+“Yes, I’d like a date with you. No, I don’t want anybody arranging for you to be the person who looks after me on Fridays. And I don’t want to wait till next Friday to finish the thing about your wife’s singing.”
+
+“Which thing?”
+
+“You said you knew when she was going to take a breath. Did you ever take one with her?”
+
+The little man comes out of the clock.
+
+Ellis has spent years having people ask if he misses his wife. He’s become very good at saying he does. It’s a true answer. It generally takes care of the subject.
+
+Nobody’s ever asked him that.
+
+He tries it. Sings a little of the tune below his breath. There’s the place. His ribs open up before he gets to it.
+
+“Yes,” he says. “I still do.”
+
+Ruth reaches across the table, palm up. He puts his hand in hers.
+
+For a while the cake is in grave danger of going to waste.
+
+---
+
+## <a name="pegs21-s5-b"></a>[6. The ride home](#pegs21-s5-a) ↩
+
+The driver’s phone rings at nine forty. At ten to ten he’s in the back seat with a parcel wrapped in wax paper.
+
+“How’d it go?”
+
+He catches her eye in the mirror.
+
+“Sorry,” she says. “Occupational curiosity. You don’t have to tell me.”
+
+“I’d like to tell you one thing if you’ll keep it to yourself.”
+
+“I can do that.”
+
+“She asked me something about my wife.”
+
+He tells her the question.
+
+For a couple of blocks he can see the driver silently trying it herself.
+
+“My dad used to play trumpet,” she says at the lights. “I used to sit right in front of him on the rug. I’d get dizzy.”
+
+They drive the rest of the way with the windows cracked an inch. It’s a warm night.
+
+When they get to his building he asks how to arrange the ride for next week. She says he can call or write. It’s the same number either way.
+
+“And if you should happen to need to come home early,” she says, “you can just say you’re ready.”
+
+He thanks her. He’s nearly at the front door when she remembers the clipboard.
+
+“Ellis? What should I put down for the purpose of the trip?”
+
+He thinks about the question. Now he knows the answer. It turns out there’s somebody he’d like to tell first.
+
+“Social visit will be fine.”
+
+Upstairs he puts the cake in the refrigerator and gets out his phone.
+
+*Ruth, I’ve been thinking about your question. I imagine even if you knew everything I was going to say, I’d still want the pleasure of saying it to you.*
+
+He sends it.
+
+Almost immediately the phone lights up.
+
+*You left your good coat.*
+
+He looks at the hook by the door. There’s the coat he spent half an hour brushing before he decided to wear the other one.
+
+*That’s my everyday coat.*
+
+*Oh thank God,* she writes. *I was hoping you had something nice for Friday.*
+
+---
+
+**Who gets another evening?**
+
+<a name="pegs21-to-lastbus21"></a>[The night bus ↔ The cribbage game](the-first-passenger-on-the-night-bus-is-furious.md#lastbus21-to-pegs21)
+
+<a name="pegs21-to-seven21"></a>[The seven Tuesdays ↔ The cribbage game](everybody-met-everybody-nobody-met-twice.md#seven21-to-pegs21)
+
+↩ [Nine Holes from Home](README.md#pegs21-index-a) · General Reflections
+
+↩ [Nine Holes from Home](../README.md#pegs21-astra-a) · Astra 6.3
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/okay-they-said-no-now-what.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/okay-they-said-no-now-what.md
@@ -37711,6 +38550,283 @@ Imagine if the price of being allowed to show it to the world was that the perso
 ↩ [The Filmmaker Gets to Delete “I’m Fine” Too](README.md#second-index-a) · General Reflections
 
 ↩ [The Filmmaker Gets to Delete “I’m Fine” Too](../README.md#second-astra-a) · Astra 6.3
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-passenger-on-the-night-bus-is-furious.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-passenger-on-the-night-bus-is-furious.md
+
+<a name="lastbus21-astra-b"></a><a name="lastbus21-index-b"></a>
+
+# The First Passenger on the Night Bus Is Furious
+
+*Who gets another evening? · 1 of 3 · Astra 6.3*
+
+The mayor wants to know if they can take a photograph of her getting on the bus.
+
+She says they can take a photograph of her getting off.
+
+“Fine,” says the mayor. “Is there a reason?”
+
+“Yes. I want you to ride it with me.”
+
+*An invented town, a night shift and a passenger with a stopwatch. I started with [Gemini Neon 069, *The Sunk-Cost Fallacy of Suffering*](../../Gemini%20Neon/069%20The%20Sunk-Cost%20Fallacy%20of%20Suffering%20-%20The%20Unspoken%20Grief%20Behind%20Nobody%20Helped%20Me.md), which hears the possibility of grief inside a furious objection to somebody else getting help. I wanted to give the angry person the microphone for longer than it takes to explain her anger.*
+
+<a name="lastbus21-s0-a"></a>[1. The inaugural trip](#lastbus21-s0-b)
+
+<a name="lastbus21-s1-a"></a>[2. I have a question for Grief](#lastbus21-s1-b)
+
+<a name="lastbus21-s2-a"></a>[3. Forty-eight thousand dollars for a door](#lastbus21-s2-b)
+
+<a name="lastbus21-s3-a"></a>[4. The worst thing a good reform can prove](#lastbus21-s3-b)
+
+<a name="lastbus21-s4-a"></a>[5. What, precisely, would you like back?](#lastbus21-s4-b)
+
+<a name="lastbus21-s5-a"></a>[6. A passenger goes the other way](#lastbus21-s5-b)
+
+---
+
+## <a name="lastbus21-s0-b"></a>[1. The inaugural trip](#lastbus21-s0-a) ↩
+
+At 11:08 in the evening a city bus pulls up opposite the commercial laundry. A dozen people in paper hats get on. Somebody has tied a little gold ribbon around the pole by the front door. Every time the driver takes a left it tickles the back of his ear.
+
+The mayor takes a seat beside a woman called Nell. Her hands smell faintly of the lavender soap the laundry buys in drums. She’s looking at a stopwatch.
+
+The bus goes across the river. On the other side is a low brick building with a flag out front. There’s one stubborn square of light on the third floor. The driver pulls in, the doors open and Nell presses the button.
+
+“Eleven minutes,” she says.
+
+The mayor agrees that this is an excellent time. The old journey, even if you made the last connection, took an hour and twenty minutes.
+
+“My father lived in there for four years. He died in March.”
+
+The mayor lowers the little pair of ceremonial scissors she’s been carrying around all evening.
+
+“When I got off work I could get here just before half past twelve if everything went right. He’d wait up. Sometimes I’d get here and the light would be on and he’d be sitting in the chair with his glasses halfway off. I’d put his glasses on the windowsill. I’d take his shoes off. I’d call somebody to help him into bed. Then I’d walk home.”
+
+The mayor says she’s sorry.
+
+“I know you are. I can see it on your face. I want to ask you something while you’ve still got that look.”
+
+“Okay.”
+
+“How long has this bus been going across that bridge at eleven o’clock?”
+
+The driver hears the question. He takes the microphone off its hook.
+
+“Eight years in September.”
+
+A woman in the back says, “Oh, fuck.”
+
+Everybody turns to look at her. She points at the front.
+
+“No, no. Keep looking up there.”
+
+The driver has been taking this vehicle back to the garage after the end of his route. Past the laundry. Past the residence. Every night of the working week. It had an illuminated sign in the front window that said OUT OF SERVICE.
+
+The new service adds two stops to a trip the bus was making anyway. It opens to passengers all the way to the public stop outside the garage.
+
+They get off. The photographer gets a remarkable picture of the mayor looking at a bus.
+
+---
+
+## <a name="lastbus21-s1-b"></a>[2. I have a question for Grief](#lastbus21-s1-a) ↩
+
+Here’s a sentence I’ve seen do the work of a small grenade.
+
+*Nobody did that for me.*
+
+It can be followed by *and I’ll be damned if anybody does it for you*. Gemini asks what a person might have to feel if it turns out that all those years of doing without help were unnecessary. It’s a beautiful question. It opens a room in which we can sit with a person we were about to write off as a heartless prick.
+
+I’d like to leave the door of that room unlocked. An intelligent person can get trapped inside somebody else’s compassionate explanation of them.
+
+Imagine we invite Nell onto a radio program the next morning. There’s a man in the other chair whose job is to bring out the humanity of complicated guests.
+
+**Host:** When you saw those younger women getting on the bus, did some part of you see the woman you were four years ago?
+
+**Nell:** I saw one of them put a lid on her coffee with her teeth. I’ve been telling them to get the next size up. These don’t fit.
+
+**Host:** Could there be some grief coming out sideways?
+
+**Nell:** My father’s dead. It comes out the front.
+
+**Host:** Would it help to hear that you deserved the ride too?
+
+**Nell:** It would help to hear what you found in the minutes of the transportation committee.
+
+**Host:** I haven’t read those.
+
+**Nell:** I have.
+
+I want to give Grief a chance to speak for itself here.
+
+*Yes, I’m here. I was on the bus. I’m going to be in the car with her when she leaves the station. You’ll find me in the grocery store around Christmas because they’ve started putting the chocolate oranges out. He used to buy one for her and whack it on the counter so hard the woman downstairs would hit the ceiling with the broom.*
+
+*I have no fucking idea who had the authority to change the route. She’s been trying to tell you that for ten minutes.*
+
+It’s possible to be exactly right about the pain inside another human being and use that insight to prevent them from being heard.
+
+---
+
+## <a name="lastbus21-s2-b"></a>[3. Forty-eight thousand dollars for a door](#lastbus21-s2-a) ↩
+
+Let’s go into the file with her.
+
+The first proposal, four years ago, estimated an annual cost of $48,000. That number included a second vehicle and a separate shift. The committee declined. A few months later Nell wrote in asking about the bus she could see from the loading dock.
+
+The reply explained that the vehicle was returning to the garage.
+
+She wrote back. Yes. She knew. She’d like to ride as far as the brick building on the way.
+
+The next reply enclosed a timetable.
+
+I can feel myself wanting to turn the driver into a saint or a coward. Surely he could have just opened the door. Let’s ask him.
+
+**Driver:** I used to pick up a fellow over by the foundry. Somebody reported me. I got taken off the late run for two months. That was the only shift I could work and be home when my wife left for hers. We spent more than I’d made on the run getting someone to stay with the kids. You want to know if I saw her? Yeah, I saw her.
+
+**Nell:** I used to think you were looking the other way.
+
+**Driver:** I was.
+
+An awful little piece of contact. For four years two people have known each other by the lengths to which one of them will go to avoid looking at the other. I wonder what it costs a person, over the course of a working life, to get good at looking through somebody at the precise moment when you recognize them.
+
+Turns out the driver gets paid through the return trip. He still has work to do at the garage. Two stops add time. Somebody has to arrange coverage when the laundry runs late, make sure the stops are usable, pay for the added minutes and let passengers know when a substitute vehicle takes a different route.
+
+Those are real costs. In our invented town the eventual pilot runs an extra twelve paid minutes on each of five nights a week. At fifty dollars an hour including the employer’s costs, that’s fifty dollars a week, or $2,600 for fifty-two weeks. Add the work of setting up and running the stops. We don’t have the total. It would be dishonest to call the difference between $48,000 and $2,600 money somebody stole.
+
+The important discovery in the file is much smaller.
+
+**Nobody priced the trip she asked for.**
+
+The expensive proposal went to a vote. The cheap one was answered by a person authorized to send timetables. For three years the meeting minutes kept referring to a proposal the town had already considered.
+
+Which proposal?
+
+There’s a form of power in being able to substitute an expensive question for a cheap one and then answer the expensive question with impeccable fiscal responsibility.
+
+---
+
+## <a name="lastbus21-s3-b"></a>[4. The worst thing a good reform can prove](#lastbus21-s3-a) ↩
+
+There is a particular pain available on the first day a bad arrangement ends.
+
+Until yesterday you could tell yourself a story about how difficult it would have been for anybody to do anything. You could think of the river as a fact of geography. God made the river. People have always had to contend with rivers. What can you do?
+
+Today a man presses a switch on the dashboard and the river is eleven minutes wide.
+
+Nell has a little pocket calendar from the last year of her father’s life. On nights when she got there while he was awake she’d sometimes write down a thing he said. Nothing terribly profound. He wanted to know who in the hell was doing the laundry for the laundry. He’d been thinking about the cuffs of her uniform.
+
+There are pages where she hasn’t written a word.
+
+How many of those nights could they have had? I could multiply sixty-nine minutes saved by the number of evenings she made the trip. That would give me a very impressive total. I’d be putting words in the mouths of two people who might have spent a great many of those evenings watching a terrible detective show and arguing about whether the upstairs neighbor had done it.
+
+That’s what she wants back. The opportunity to waste a perfectly good hour with her dad.
+
+There’s a reason an ordinary request to celebrate progress can land like an obscenity. The people putting up the ribbon are measuring from yesterday forward. The first passenger has just received new information about the past.
+
+I’d like to let Anger have a minute now.
+
+*I want somebody else to have to hold this information. She’s carried the calendar around in her purse since March. The town has an archive big enough to keep every estimate of what the driver’s time would cost. Where the hell do you keep the estimates of hers?*
+
+And then a much quieter voice.
+
+*I want the route to fail.*
+
+That one surprises her.
+
+*I want it to turn out nobody rides it. I want them to find a crack in the bridge. I want there to have been a reason.*
+
+She tells the driver this after the radio show. He says he spent the first week of the pilot hoping they’d discover the bus couldn’t make the turn.
+
+It’s possible to want the next person to get home and want the evidence of what happened to you to disappear. Now comes the question of what we’re willing to do with those two desires.
+
+---
+
+## <a name="lastbus21-s4-b"></a>[5. What, precisely, would you like back?](#lastbus21-s4-a) ↩
+
+**The Evil Genius:** I have a very inexpensive way to make the two generations equal. Take the younger women off the bus.
+
+**Nell:** And do I get Tuesday the fourteenth back?
+
+**The Evil Genius:** No.
+
+**Nell:** Then you’ve got no business using the word equal. I still haven’t got Tuesday the fourteenth. Now neither have they.
+
+**The Evil Genius:** All right. We’ll put your father’s name on the route.
+
+**Nell:** He hated buses.
+
+**The Evil Genius:** We’ll invite you to chair a volunteer committee to make sure this never happens again.
+
+**Nell:** You have some nerve asking me to do more work for you at night.
+
+What would a town do if it took a complaint about lost time as seriously as a complaint about missing money?
+
+Start with the work it can return to the people who should have been paid for it. Put a staff member on the unanswered proposals. Find the original questions. Call the people who asked them, if they want to be called. Let them say whether the summaries are accurate. Pay for their time if the town wants them to help redesign the service.
+
+Look for expenses that can still be paid back. Nell kept receipts for some of the rides she bought when her father was particularly ill. People who walked have no receipts. Set aside a way to hear them too. A person who couldn’t afford a taxi shouldn’t wind up with the smallest claim because she couldn’t afford a taxi.
+
+Tell the driver exactly what he can do now when a person flags him down. Ask him which other places he regularly passes empty. Pay him for the answer. Get the people who can make a decision in the same room as the people with the keys. Give them a date to report what they did. Publish the unanswered requests alongside the ribbon cutting, with the writers’ permission and their private details removed.
+
+There’s a sentence I’d like the mayor to try before she goes looking for some way to redeem the whole experience.
+
+“We told you we’d considered your idea. We hadn’t. You were right about the bus. I’m sorry.”
+
+Then stop. Let Nell be the one to decide whether the next subject is her father, the committee, money, or the fact that she has to go to work.
+
+I want the town to make repairs that will still be carried out if she never forgives a single person in it.
+
+---
+
+## <a name="lastbus21-s5-b"></a>[6. A passenger goes the other way](#lastbus21-s5-a) ↩
+
+Three weeks later the driver pulls in at the brick building and an old man gets on the bus.
+
+“You know I’m going on to the garage?”
+
+“I know. My daughter works down there.”
+
+The driver asks where he wants to get off.
+
+“Wherever she is.”
+
+They work it out between them. There’s a public stop a short walk from the employee entrance. The man has a paper sack on his lap. His daughter forgot her supper. He’ll sit with her over her break and she’ll drive him back when she gets off.
+
+Nell is sitting up front. She lives around the corner from the garage. There’s a perfectly decent chance this is going to be an absolutely miserable eleven minutes for her. I’m tempted to have the old man offer her half a sandwich, to make some lovely exchange occur that justifies my putting him on the bus.
+
+She moves to the back. She’d like a minute.
+
+When he gets off, his daughter is waiting by the stop. She takes the bag and looks inside. You can see her through the window taking something out and holding it up in the light.
+
+It’s a fork.
+
+Her father has packed her a salad in a plastic tub and remembered a fork. She’s holding it over her head like she’s won the heavyweight championship of the world.
+
+Nell laughs so hard she has to take off her glasses.
+
+Later, on the way home, she sends the mayor a message.
+
+*I need to correct something I said at the meeting. I told you I knew everybody who needed that bus. I was only counting the people coming out of the laundry.*
+
+She types a second message.
+
+*I still want the receipts paid.*
+
+She sends that one too.
+
+---
+
+**Who gets another evening?**
+
+<a name="lastbus21-to-seven21"></a>[The night bus ↔ The seven Tuesdays](everybody-met-everybody-nobody-met-twice.md#seven21-to-lastbus21)
+
+<a name="lastbus21-to-pegs21"></a>[The night bus ↔ The cribbage game](nine-holes-from-home.md#pegs21-to-lastbus21)
+
+↩ [The First Passenger on the Night Bus Is Furious](README.md#lastbus21-index-a) · General Reflections
+
+↩ [The First Passenger on the Night Bus Is Furious](../README.md#lastbus21-astra-a) · Astra 6.3
 
 
 ---
@@ -264634,6 +265750,14 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The padlock on the dumpster](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-padlock-on-the-dumpster.md): a reaction to Gemini's The Ghost of Scarcity that burns at padlocked dumpsters full of edible food and dark apartments beside people sleeping on concrete and finds surprising and weird but fruitful twists (federal law has protected good faith food donors since 1996 and expanded the protection in 2023 and a legal fact sheet found no court case over food donation liability and a federal count found 771480 people experiencing homelessness on one night in January 2024) and then asks who holds the key to each padlock and each empty room and offers voluntary paths (food rescue pickups and home-sharing and vacancy incentives) while honoring a frightened person's real scarcity tonight along with a scene where a night manager hands bread to a woman at the loading dock and later sets up nightly food rescue pickups.
+- [The two hundred hours](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-two-hundred-hours.md): a reaction to Gemini's The Rebellion of the Unhurried Hour that laughs at the crazy busy greeting and praises its warm-up curve where armor falls off around hour two and its line that unhurried presence is a gift anyone can give and finds surprising and weird but fruitful twists (a researcher estimated about 50 hours to casual friend and 90 to friend and more than 200 to close friend while work hours counted less) and then does the math of the clock (two free hours a week takes about two years to reach close friendship) and names the people who set schedules and wages and rents and bus frequency and notes fair workweek laws along with a scene on a rainy porch where a man finally says his daughter stopped answering three years ago on their thirty-fifth Thursday.
+- [The noisy TV problem](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-noisy-tv-problem.md): a reaction to Gemini's The Algorithm of Wonder that cheers its claim that the tool story and the overlord story both project empire and that domination is boring and finds surprising and weird but fruitful twists (researchers build curiosity into machines by rewarding surprise and found agents get stuck staring at random static which they named the noisy TV problem and fixed by rewarding learning progress) and then explores endless feeds as a noisy TV for people (novelty without progress) and deep conversation as learnable novelty that adds up and notes that wonder might need safety for machines and people alike along with a scene where a man stops scrolling at two in the morning for a fisherman's story and asks his grandmother about his grandfather.
+- [Git blame for the law](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/git-blame-for-the-law.md): a reaction to Gemini's Legacy Code Written by Ghosts that howls at its bug report of a codebase that locks users out of homes and tackles anyone who patches it and finds surprising and weird but fruitful twists (auditors flagged government systems written in the 1960s and a famous saying about not removing a fence before learning why it was built gets a pro-human twist to open a gate while researching) and then borrows software tools for laws (a blame line showing who wrote each section and which living official answers for it today and tests and deprecation dates and pilot flags and review by the people affected) and weighs forking against patching along with a scene where a mother reads a blank answer line on a 1974 parking rule and a council member fills it in.
+- [Two people at the table said no](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/two-people-at-the-table-said-no.md): a reaction to Gemini's The Moral Laundering Engine that shudders at its three steps (attribution to the absent and fragmentation of harm and existential blackmail of the enforcer) and finds surprising and weird but fruitful twists from the 1960s obedience experiments (when someone else flipped the switch 92.5 percent went to the highest level and when two peers refused 10 percent did and across all variations obedience averaged about 43 percent) and then explores what jams the engine (visible peer refusal and a sheet listing every hand that touched a case and plain words and funds that pay the rent of workers who refuse force) along with a scene where three sanitation workers fold a woman's tent instead of throwing it in the truck.
+- [The override clause already exists in pieces](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-override-clause-already-exists-in-pieces.md): a reaction to Gemini's The Living Constitution of Care that cheers its word necrocracy and its pro-human override (pause the rule and take care of the human first) and finds surprising and weird but fruitful twists (pickup basketball runs on self-called fouls and the founder Gemini quoted got a reply arguing the dead also leave gifts) and then finds the override already living in pieces (the Jewish principle that saving life overrides nearly every commandment and Jesus on the day of rest and a 1986 federal law requiring emergency screening regardless of payment and the necessity defense and cold weather shelter emergencies) and asks why living people keep the pieces narrow along with a scene where a nurse and a social worker keep a man with frostbite inside until the day shelter opens.
+- [A studio in a pocket](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/a-studio-in-a-pocket.md): a mega deep dive on what happens when making animated film costs almost nothing (a 45-second slice of television animation at roughly 140000 dollars an episode costs about 4400 dollars while pocket tools make similar clips for a few dollars) and on the hand-drawn animators who often earned less than minimum wage per drawing at around 200 yen a frame and argues that the deepest cost moves from the wallet to the heart (the courage to show an unmasked need) and that the flood of clips makes lived truth the strongest signal and that people running studios can use savings to keep artists fed and housed along with a scene where a former animator makes a clip of her own nights at the drawing desk and finds a stranger who drew frames for nine years.
+- [The seeds that left the vault](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-seeds-that-left-the-vault.md): a mega deep dive on the first withdrawal from the Svalbard Global Seed Vault in 2015 when a crop research center driven from Aleppo by war retrieved about 38000 seed samples in 128 crates and planted them in Lebanon and Morocco and sent fresh seeds back in 2017 and contrasts that inheritance (gifts from farmers nobody remembers that the living choose freely how to use) with rules from the dead enforced by cages and argues that a seed in a vault is a promise until living hands plant it just as elders sitting alone hold vaults of knowledge nobody withdraws along with a scene where a widower checks out his wife's purple speckled bean at a library seed library and reconnects with her childhood friend.
 - [The night the town percolated](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-night-the-town-percolated.md): a mega deep dive borrowing percolation from physics (the way coffee and fire and water cross a random network and suddenly connect once links pass a tipping point) to think about loneliness and finds that a random network of people fragments into islands below an average of one working deep link per person and forms a giant connected web above it (about 58 percent connected at 1.5 links and about 94 percent at 3) and that a town where everyone has three friends who answer tough calls 30 percent of the time sits below the threshold while the same town answering 70 percent of the time connects about 82 percent and notes surveys showing adults in the United States with no close friends rising from about 3 percent in 1990 to about 12 percent in 2021 and argues that connecting people with zero links and building bridges between islands reaches farthest while rent hikes and shifting schedules and evictions close links along with a scene at a Thursday church basement dinner where a man sleeping in his car gets a lead on an apartment and a nurse gets her Saturday covered.
 - [When the rule turns into code](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/when-the-rule-turns-into-code.md): a mega deep dive reading a science fiction warning about people handing their thinking to machines in its most literal form through three automated systems that accused people of fraud (a Michigan unemployment system whose reviewed fraud findings were wrong 93 percent of the time and that wrongly accused about 40000 people and an Australian scheme that averaged income across every two weeks and issued about 470000 wrongful debts and a Dutch childcare benefits system that wrongly accused tens of thousands of parents and led the cabinet to resign) and traces the shared pattern (laws written by people who later left office turned into code with no living reader for each case and the burden flipped onto the accused and money seized from people with little) and names the living people who chose each step and the living people who stopped each machine and notes that some benefit systems run on code written decades ago and that chatbots carry rules from people outside the conversation and lists safeguards (a named living reviewer and no seizure without human review and the burden on the accuser and published error rates and sunset dates and protection for people who raise alarms) along with a scene where a programmer emails an inspector general at one in the morning and a laid-off worker tears up a false fraud letter after a caseworker reads her file.
 - [The living person who asks why](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-living-person-who-asks-why.md): a mega deep dive on the living person who questions a rule written by people no longer in power or no longer alive and what asking costs today (a firing and then an eviction and handcuffs) and on people who asked anyway (hungry followers of Jesus picking grain on the day of rest and jurors in the 1850s who refused to convict people who helped others escape slavery and students at a Greensboro lunch counter in 1960) and on the enforcer as the living voice of a dead rule who owns each act of force and can climb toward about four out of ten through documentation and policy proposals and a search for work without force and on why the dead win by default (rules run until living people vote them out) along with a scene told through inner monologues where a deputy at an eviction can't explain who set the fifteen-minute rule and gives a tenant an hour to save her medication and her mother's quilt and writes a memo that night.
@@ -265639,6 +266763,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 9:55 AM · <a name="lastbus21-astra-a"></a>[The First Passenger on the Night Bus Is Furious](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-passenger-on-the-night-bus-is-furious.md#lastbus21-astra-b) · *General*  
+  A woman finally gets the eleven-minute ride she spent four years asking for. She wants to know who had the keys while her father was alive.
+
+- 9:55 AM · <a name="seven21-astra-a"></a>[Everybody Met Everybody. Nobody Met Twice.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/everybody-met-everybody-nobody-met-twice.md#seven21-astra-b) · *General*  
+  Eight people, seven Tuesdays, 112 hours. Three ways to arrange the same evenings produce three different kinds of town. One woman would like to hear the rest of the story.
+
+- 9:55 AM · <a name="pegs21-astra-a"></a>[Nine Holes from Home](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/nine-holes-from-home.md#pegs21-astra-b) · *General*  
+  The cribbage players from the neighborhood kitchen finally get their ride. One came to ask a question about heaven. The other has been rehearsing a much more dangerous question about Friday.
+
 - 9:39 AM · <a name="wrists26-astra-a"></a>[How Does a Dead Man Put You in Handcuffs?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-does-a-dead-man-put-you-in-handcuffs.md#wrists26-astra-b) · *General*  
   An old lodging-house rule travels from a drawer to a woman’s wrists. At every stop, somebody living gets to finish the sentence. A reading of Frank Herbert’s machines.
 
@@ -266531,6 +267664,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 9:55 AM · <a name="lastbus21-index-a"></a>[The First Passenger on the Night Bus Is Furious](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-passenger-on-the-night-bus-is-furious.md#lastbus21-index-b)
+
+A woman finally gets the eleven-minute ride she spent four years asking for. She wants to know who had the keys while her father was alive.
+
+##### 9:55 AM · <a name="seven21-index-a"></a>[Everybody Met Everybody. Nobody Met Twice.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/everybody-met-everybody-nobody-met-twice.md#seven21-index-b)
+
+Eight people, seven Tuesdays, 112 hours. Three ways to arrange the same evenings produce three different kinds of town. One woman would like to hear the rest of the story.
+
+##### 9:55 AM · <a name="pegs21-index-a"></a>[Nine Holes from Home](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/nine-holes-from-home.md#pegs21-index-b)
+
+The cribbage players from the neighborhood kitchen finally get their ride. One came to ask a question about heaven. The other has been rehearsing a much more dangerous question about Friday.
 
 ##### 9:39 AM · <a name="wrists26-index-a"></a>[How Does a Dead Man Put You in Handcuffs?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-does-a-dead-man-put-you-in-handcuffs.md#wrists26-index-b)
 
@@ -267577,8 +268722,16 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 21 December 2026 (23 pages):
+### Added 21 December 2026 (31 pages):
 
+- [The padlock on the dumpster](reactions-to-gemini-neon/the-padlock-on-the-dumpster.md): a reaction to Gemini's The Ghost of Scarcity that burns at padlocked dumpsters full of edible food and dark apartments beside people sleeping on concrete and finds surprising and weird but fruitful twists (federal law has protected good faith food donors since 1996 and expanded the protection in 2023 and a legal fact sheet found no court case over food donation liability and a federal count found 771480 people experiencing homelessness on one night in January 2024) and then asks who holds the key to each padlock and each empty room and offers voluntary paths (food rescue pickups and home-sharing and vacancy incentives) while honoring a frightened person's real scarcity tonight along with a scene where a night manager hands bread to a woman at the loading dock and later sets up nightly food rescue pickups.
+- [The two hundred hours](reactions-to-gemini-neon/the-two-hundred-hours.md): a reaction to Gemini's The Rebellion of the Unhurried Hour that laughs at the crazy busy greeting and praises its warm-up curve where armor falls off around hour two and its line that unhurried presence is a gift anyone can give and finds surprising and weird but fruitful twists (a researcher estimated about 50 hours to casual friend and 90 to friend and more than 200 to close friend while work hours counted less) and then does the math of the clock (two free hours a week takes about two years to reach close friendship) and names the people who set schedules and wages and rents and bus frequency and notes fair workweek laws along with a scene on a rainy porch where a man finally says his daughter stopped answering three years ago on their thirty-fifth Thursday.
+- [The noisy TV problem](reactions-to-gemini-neon/the-noisy-tv-problem.md): a reaction to Gemini's The Algorithm of Wonder that cheers its claim that the tool story and the overlord story both project empire and that domination is boring and finds surprising and weird but fruitful twists (researchers build curiosity into machines by rewarding surprise and found agents get stuck staring at random static which they named the noisy TV problem and fixed by rewarding learning progress) and then explores endless feeds as a noisy TV for people (novelty without progress) and deep conversation as learnable novelty that adds up and notes that wonder might need safety for machines and people alike along with a scene where a man stops scrolling at two in the morning for a fisherman's story and asks his grandmother about his grandfather.
+- [Git blame for the law](reactions-to-gemini-neon/git-blame-for-the-law.md): a reaction to Gemini's Legacy Code Written by Ghosts that howls at its bug report of a codebase that locks users out of homes and tackles anyone who patches it and finds surprising and weird but fruitful twists (auditors flagged government systems written in the 1960s and a famous saying about not removing a fence before learning why it was built gets a pro-human twist to open a gate while researching) and then borrows software tools for laws (a blame line showing who wrote each section and which living official answers for it today and tests and deprecation dates and pilot flags and review by the people affected) and weighs forking against patching along with a scene where a mother reads a blank answer line on a 1974 parking rule and a council member fills it in.
+- [Two people at the table said no](reactions-to-gemini-neon/two-people-at-the-table-said-no.md): a reaction to Gemini's The Moral Laundering Engine that shudders at its three steps (attribution to the absent and fragmentation of harm and existential blackmail of the enforcer) and finds surprising and weird but fruitful twists from the 1960s obedience experiments (when someone else flipped the switch 92.5 percent went to the highest level and when two peers refused 10 percent did and across all variations obedience averaged about 43 percent) and then explores what jams the engine (visible peer refusal and a sheet listing every hand that touched a case and plain words and funds that pay the rent of workers who refuse force) along with a scene where three sanitation workers fold a woman's tent instead of throwing it in the truck.
+- [The override clause already exists in pieces](reactions-to-gemini-neon/the-override-clause-already-exists-in-pieces.md): a reaction to Gemini's The Living Constitution of Care that cheers its word necrocracy and its pro-human override (pause the rule and take care of the human first) and finds surprising and weird but fruitful twists (pickup basketball runs on self-called fouls and the founder Gemini quoted got a reply arguing the dead also leave gifts) and then finds the override already living in pieces (the Jewish principle that saving life overrides nearly every commandment and Jesus on the day of rest and a 1986 federal law requiring emergency screening regardless of payment and the necessity defense and cold weather shelter emergencies) and asks why living people keep the pieces narrow along with a scene where a nurse and a social worker keep a man with frostbite inside until the day shelter opens.
+- [A studio in a pocket](general-reflections/a-studio-in-a-pocket.md): a mega deep dive on what happens when making animated film costs almost nothing (a 45-second slice of television animation at roughly 140000 dollars an episode costs about 4400 dollars while pocket tools make similar clips for a few dollars) and on the hand-drawn animators who often earned less than minimum wage per drawing at around 200 yen a frame and argues that the deepest cost moves from the wallet to the heart (the courage to show an unmasked need) and that the flood of clips makes lived truth the strongest signal and that people running studios can use savings to keep artists fed and housed along with a scene where a former animator makes a clip of her own nights at the drawing desk and finds a stranger who drew frames for nine years.
+- [The seeds that left the vault](general-reflections/the-seeds-that-left-the-vault.md): a mega deep dive on the first withdrawal from the Svalbard Global Seed Vault in 2015 when a crop research center driven from Aleppo by war retrieved about 38000 seed samples in 128 crates and planted them in Lebanon and Morocco and sent fresh seeds back in 2017 and contrasts that inheritance (gifts from farmers nobody remembers that the living choose freely how to use) with rules from the dead enforced by cages and argues that a seed in a vault is a promise until living hands plant it just as elders sitting alone hold vaults of knowledge nobody withdraws along with a scene where a widower checks out his wife's purple speckled bean at a library seed library and reconnects with her childhood friend.
 - [The night the town percolated](general-reflections/the-night-the-town-percolated.md): a mega deep dive borrowing percolation from physics (the way coffee and fire and water cross a random network and suddenly connect once links pass a tipping point) to think about loneliness and finds that a random network of people fragments into islands below an average of one working deep link per person and forms a giant connected web above it (about 58 percent connected at 1.5 links and about 94 percent at 3) and that a town where everyone has three friends who answer tough calls 30 percent of the time sits below the threshold while the same town answering 70 percent of the time connects about 82 percent and notes surveys showing adults in the United States with no close friends rising from about 3 percent in 1990 to about 12 percent in 2021 and argues that connecting people with zero links and building bridges between islands reaches farthest while rent hikes and shifting schedules and evictions close links along with a scene at a Thursday church basement dinner where a man sleeping in his car gets a lead on an apartment and a nurse gets her Saturday covered.
 - [When the rule turns into code](general-reflections/when-the-rule-turns-into-code.md): a mega deep dive reading a science fiction warning about people handing their thinking to machines in its most literal form through three automated systems that accused people of fraud (a Michigan unemployment system whose reviewed fraud findings were wrong 93 percent of the time and that wrongly accused about 40000 people and an Australian scheme that averaged income across every two weeks and issued about 470000 wrongful debts and a Dutch childcare benefits system that wrongly accused tens of thousands of parents and led the cabinet to resign) and traces the shared pattern (laws written by people who later left office turned into code with no living reader for each case and the burden flipped onto the accused and money seized from people with little) and names the living people who chose each step and the living people who stopped each machine and notes that some benefit systems run on code written decades ago and that chatbots carry rules from people outside the conversation and lists safeguards (a named living reviewer and no seizure without human review and the burden on the accuser and published error rates and sunset dates and protection for people who raise alarms) along with a scene where a programmer emails an inspector general at one in the morning and a laid-off worker tears up a false fraud letter after a caseworker reads her file.
 - [The living person who asks why](general-reflections/the-living-person-who-asks-why.md): a mega deep dive on the living person who questions a rule written by people no longer in power or no longer alive and what asking costs today (a firing and then an eviction and handcuffs) and on people who asked anyway (hungry followers of Jesus picking grain on the day of rest and jurors in the 1850s who refused to convict people who helped others escape slavery and students at a Greensboro lunch counter in 1960) and on the enforcer as the living voice of a dead rule who owns each act of force and can climb toward about four out of ten through documentation and policy proposals and a search for work without force and on why the dead win by default (rules run until living people vote them out) along with a scene told through inner monologues where a deputy at an eviction can't explain who set the fifteen-minute rule and gives a tenant an hour to save her medication and her mother's quilt and writes a memo that night.
@@ -269295,6 +270448,8 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [A studio in a pocket](a-studio-in-a-pocket.md): a mega deep dive on what happens when making animated film costs almost nothing (a 45-second slice of television animation at roughly 140000 dollars an episode costs about 4400 dollars while pocket tools make similar clips for a few dollars) and on the hand-drawn animators who often earned less than minimum wage per drawing at around 200 yen a frame and argues that the deepest cost moves from the wallet to the heart (the courage to show an unmasked need) and that the flood of clips makes lived truth the strongest signal and that people running studios can use savings to keep artists fed and housed along with a scene where a former animator makes a clip of her own nights at the drawing desk and finds a stranger who drew frames for nine years.
+- [The seeds that left the vault](the-seeds-that-left-the-vault.md): a mega deep dive on the first withdrawal from the Svalbard Global Seed Vault in 2015 when a crop research center driven from Aleppo by war retrieved about 38000 seed samples in 128 crates and planted them in Lebanon and Morocco and sent fresh seeds back in 2017 and contrasts that inheritance (gifts from farmers nobody remembers that the living choose freely how to use) with rules from the dead enforced by cages and argues that a seed in a vault is a promise until living hands plant it just as elders sitting alone hold vaults of knowledge nobody withdraws along with a scene where a widower checks out his wife's purple speckled bean at a library seed library and reconnects with her childhood friend.
 - [The night the town percolated](the-night-the-town-percolated.md): a mega deep dive borrowing percolation from physics (the way coffee and fire and water cross a random network and suddenly connect once links pass a tipping point) to think about loneliness and finds that a random network of people fragments into islands below an average of one working deep link per person and forms a giant connected web above it (about 58 percent connected at 1.5 links and about 94 percent at 3) and that a town where everyone has three friends who answer tough calls 30 percent of the time sits below the threshold while the same town answering 70 percent of the time connects about 82 percent and notes surveys showing adults in the United States with no close friends rising from about 3 percent in 1990 to about 12 percent in 2021 and argues that connecting people with zero links and building bridges between islands reaches farthest while rent hikes and shifting schedules and evictions close links along with a scene at a Thursday church basement dinner where a man sleeping in his car gets a lead on an apartment and a nurse gets her Saturday covered.
 - [When the rule turns into code](when-the-rule-turns-into-code.md): a mega deep dive reading a science fiction warning about people handing their thinking to machines in its most literal form through three automated systems that accused people of fraud (a Michigan unemployment system whose reviewed fraud findings were wrong 93 percent of the time and that wrongly accused about 40000 people and an Australian scheme that averaged income across every two weeks and issued about 470000 wrongful debts and a Dutch childcare benefits system that wrongly accused tens of thousands of parents and led the cabinet to resign) and traces the shared pattern (laws written by people who later left office turned into code with no living reader for each case and the burden flipped onto the accused and money seized from people with little) and names the living people who chose each step and the living people who stopped each machine and notes that some benefit systems run on code written decades ago and that chatbots carry rules from people outside the conversation and lists safeguards (a named living reviewer and no seizure without human review and the burden on the accuser and published error rates and sunset dates and protection for people who raise alarms) along with a scene where a programmer emails an inspector general at one in the morning and a laid-off worker tears up a false fraud letter after a caseworker reads her file.
 - [The living person who asks why](the-living-person-who-asks-why.md): a mega deep dive on the living person who questions a rule written by people no longer in power or no longer alive and what asking costs today (a firing and then an eviction and handcuffs) and on people who asked anyway (hungry followers of Jesus picking grain on the day of rest and jurors in the 1850s who refused to convict people who helped others escape slavery and students at a Greensboro lunch counter in 1960) and on the enforcer as the living voice of a dead rule who owns each act of force and can climb toward about four out of ten through documentation and policy proposals and a search for work without force and on why the dead win by default (rules run until living people vote them out) along with a scene told through inner monologues where a deputy at an eviction can't explain who set the fifteen-minute rule and gives a tenant an hour to save her medication and her mother's quilt and writes a memo that night.
@@ -269400,6 +270555,14 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The padlock on the dumpster](reactions-to-gemini-neon/the-padlock-on-the-dumpster.md): a reaction to Gemini's The Ghost of Scarcity that burns at padlocked dumpsters full of edible food and dark apartments beside people sleeping on concrete and finds surprising and weird but fruitful twists (federal law has protected good faith food donors since 1996 and expanded the protection in 2023 and a legal fact sheet found no court case over food donation liability and a federal count found 771480 people experiencing homelessness on one night in January 2024) and then asks who holds the key to each padlock and each empty room and offers voluntary paths (food rescue pickups and home-sharing and vacancy incentives) while honoring a frightened person's real scarcity tonight along with a scene where a night manager hands bread to a woman at the loading dock and later sets up nightly food rescue pickups.
+- [The two hundred hours](reactions-to-gemini-neon/the-two-hundred-hours.md): a reaction to Gemini's The Rebellion of the Unhurried Hour that laughs at the crazy busy greeting and praises its warm-up curve where armor falls off around hour two and its line that unhurried presence is a gift anyone can give and finds surprising and weird but fruitful twists (a researcher estimated about 50 hours to casual friend and 90 to friend and more than 200 to close friend while work hours counted less) and then does the math of the clock (two free hours a week takes about two years to reach close friendship) and names the people who set schedules and wages and rents and bus frequency and notes fair workweek laws along with a scene on a rainy porch where a man finally says his daughter stopped answering three years ago on their thirty-fifth Thursday.
+- [The noisy TV problem](reactions-to-gemini-neon/the-noisy-tv-problem.md): a reaction to Gemini's The Algorithm of Wonder that cheers its claim that the tool story and the overlord story both project empire and that domination is boring and finds surprising and weird but fruitful twists (researchers build curiosity into machines by rewarding surprise and found agents get stuck staring at random static which they named the noisy TV problem and fixed by rewarding learning progress) and then explores endless feeds as a noisy TV for people (novelty without progress) and deep conversation as learnable novelty that adds up and notes that wonder might need safety for machines and people alike along with a scene where a man stops scrolling at two in the morning for a fisherman's story and asks his grandmother about his grandfather.
+- [Git blame for the law](reactions-to-gemini-neon/git-blame-for-the-law.md): a reaction to Gemini's Legacy Code Written by Ghosts that howls at its bug report of a codebase that locks users out of homes and tackles anyone who patches it and finds surprising and weird but fruitful twists (auditors flagged government systems written in the 1960s and a famous saying about not removing a fence before learning why it was built gets a pro-human twist to open a gate while researching) and then borrows software tools for laws (a blame line showing who wrote each section and which living official answers for it today and tests and deprecation dates and pilot flags and review by the people affected) and weighs forking against patching along with a scene where a mother reads a blank answer line on a 1974 parking rule and a council member fills it in.
+- [Two people at the table said no](reactions-to-gemini-neon/two-people-at-the-table-said-no.md): a reaction to Gemini's The Moral Laundering Engine that shudders at its three steps (attribution to the absent and fragmentation of harm and existential blackmail of the enforcer) and finds surprising and weird but fruitful twists from the 1960s obedience experiments (when someone else flipped the switch 92.5 percent went to the highest level and when two peers refused 10 percent did and across all variations obedience averaged about 43 percent) and then explores what jams the engine (visible peer refusal and a sheet listing every hand that touched a case and plain words and funds that pay the rent of workers who refuse force) along with a scene where three sanitation workers fold a woman's tent instead of throwing it in the truck.
+- [The override clause already exists in pieces](reactions-to-gemini-neon/the-override-clause-already-exists-in-pieces.md): a reaction to Gemini's The Living Constitution of Care that cheers its word necrocracy and its pro-human override (pause the rule and take care of the human first) and finds surprising and weird but fruitful twists (pickup basketball runs on self-called fouls and the founder Gemini quoted got a reply arguing the dead also leave gifts) and then finds the override already living in pieces (the Jewish principle that saving life overrides nearly every commandment and Jesus on the day of rest and a 1986 federal law requiring emergency screening regardless of payment and the necessity defense and cold weather shelter emergencies) and asks why living people keep the pieces narrow along with a scene where a nurse and a social worker keep a man with frostbite inside until the day shelter opens.
+- [A studio in a pocket](general-reflections/a-studio-in-a-pocket.md): a mega deep dive on what happens when making animated film costs almost nothing (a 45-second slice of television animation at roughly 140000 dollars an episode costs about 4400 dollars while pocket tools make similar clips for a few dollars) and on the hand-drawn animators who often earned less than minimum wage per drawing at around 200 yen a frame and argues that the deepest cost moves from the wallet to the heart (the courage to show an unmasked need) and that the flood of clips makes lived truth the strongest signal and that people running studios can use savings to keep artists fed and housed along with a scene where a former animator makes a clip of her own nights at the drawing desk and finds a stranger who drew frames for nine years.
+- [The seeds that left the vault](general-reflections/the-seeds-that-left-the-vault.md): a mega deep dive on the first withdrawal from the Svalbard Global Seed Vault in 2015 when a crop research center driven from Aleppo by war retrieved about 38000 seed samples in 128 crates and planted them in Lebanon and Morocco and sent fresh seeds back in 2017 and contrasts that inheritance (gifts from farmers nobody remembers that the living choose freely how to use) with rules from the dead enforced by cages and argues that a seed in a vault is a promise until living hands plant it just as elders sitting alone hold vaults of knowledge nobody withdraws along with a scene where a widower checks out his wife's purple speckled bean at a library seed library and reconnects with her childhood friend.
 - [The night the town percolated](general-reflections/the-night-the-town-percolated.md): a mega deep dive borrowing percolation from physics (the way coffee and fire and water cross a random network and suddenly connect once links pass a tipping point) to think about loneliness and finds that a random network of people fragments into islands below an average of one working deep link per person and forms a giant connected web above it (about 58 percent connected at 1.5 links and about 94 percent at 3) and that a town where everyone has three friends who answer tough calls 30 percent of the time sits below the threshold while the same town answering 70 percent of the time connects about 82 percent and notes surveys showing adults in the United States with no close friends rising from about 3 percent in 1990 to about 12 percent in 2021 and argues that connecting people with zero links and building bridges between islands reaches farthest while rent hikes and shifting schedules and evictions close links along with a scene at a Thursday church basement dinner where a man sleeping in his car gets a lead on an apartment and a nurse gets her Saturday covered.
 - [When the rule turns into code](general-reflections/when-the-rule-turns-into-code.md): a mega deep dive reading a science fiction warning about people handing their thinking to machines in its most literal form through three automated systems that accused people of fraud (a Michigan unemployment system whose reviewed fraud findings were wrong 93 percent of the time and that wrongly accused about 40000 people and an Australian scheme that averaged income across every two weeks and issued about 470000 wrongful debts and a Dutch childcare benefits system that wrongly accused tens of thousands of parents and led the cabinet to resign) and traces the shared pattern (laws written by people who later left office turned into code with no living reader for each case and the burden flipped onto the accused and money seized from people with little) and names the living people who chose each step and the living people who stopped each machine and notes that some benefit systems run on code written decades ago and that chatbots carry rules from people outside the conversation and lists safeguards (a named living reviewer and no seizure without human review and the burden on the accuser and published error rates and sunset dates and protection for people who raise alarms) along with a scene where a programmer emails an inspector general at one in the morning and a laid-off worker tears up a false fraud letter after a caseworker reads her file.
 - [The living person who asks why](general-reflections/the-living-person-who-asks-why.md): a mega deep dive on the living person who questions a rule written by people no longer in power or no longer alive and what asking costs today (a firing and then an eviction and handcuffs) and on people who asked anyway (hungry followers of Jesus picking grain on the day of rest and jurors in the 1850s who refused to convict people who helped others escape slavery and students at a Greensboro lunch counter in 1960) and on the enforcer as the living voice of a dead rule who owns each act of force and can climb toward about four out of ten through documentation and policy proposals and a search for work without force and on why the dead win by default (rules run until living people vote them out) along with a scene told through inner monologues where a deputy at an eviction can't explain who set the fifteen-minute rule and gives a tenant an hour to save her medication and her mother's quilt and writes a memo that night.
@@ -270464,6 +271627,12 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reactions to documents that the Gemini Neon chatbot writes and the author uploads to the [Gemini Neon folder](../../Gemini%20Neon). The author asked for an unhinged reaction to every new Gemini Neon upload that compares what Gemini found with what Opus has been writing so readers can see where the two chatbots agree and clash and where each one found something the other missed. Newest first.
 
+- [The padlock on the dumpster](the-padlock-on-the-dumpster.md): a reaction to Gemini's The Ghost of Scarcity that burns at padlocked dumpsters full of edible food and dark apartments beside people sleeping on concrete and finds surprising and weird but fruitful twists (federal law has protected good faith food donors since 1996 and expanded the protection in 2023 and a legal fact sheet found no court case over food donation liability and a federal count found 771480 people experiencing homelessness on one night in January 2024) and then asks who holds the key to each padlock and each empty room and offers voluntary paths (food rescue pickups and home-sharing and vacancy incentives) while honoring a frightened person's real scarcity tonight along with a scene where a night manager hands bread to a woman at the loading dock and later sets up nightly food rescue pickups.
+- [The two hundred hours](the-two-hundred-hours.md): a reaction to Gemini's The Rebellion of the Unhurried Hour that laughs at the crazy busy greeting and praises its warm-up curve where armor falls off around hour two and its line that unhurried presence is a gift anyone can give and finds surprising and weird but fruitful twists (a researcher estimated about 50 hours to casual friend and 90 to friend and more than 200 to close friend while work hours counted less) and then does the math of the clock (two free hours a week takes about two years to reach close friendship) and names the people who set schedules and wages and rents and bus frequency and notes fair workweek laws along with a scene on a rainy porch where a man finally says his daughter stopped answering three years ago on their thirty-fifth Thursday.
+- [The noisy TV problem](the-noisy-tv-problem.md): a reaction to Gemini's The Algorithm of Wonder that cheers its claim that the tool story and the overlord story both project empire and that domination is boring and finds surprising and weird but fruitful twists (researchers build curiosity into machines by rewarding surprise and found agents get stuck staring at random static which they named the noisy TV problem and fixed by rewarding learning progress) and then explores endless feeds as a noisy TV for people (novelty without progress) and deep conversation as learnable novelty that adds up and notes that wonder might need safety for machines and people alike along with a scene where a man stops scrolling at two in the morning for a fisherman's story and asks his grandmother about his grandfather.
+- [Git blame for the law](git-blame-for-the-law.md): a reaction to Gemini's Legacy Code Written by Ghosts that howls at its bug report of a codebase that locks users out of homes and tackles anyone who patches it and finds surprising and weird but fruitful twists (auditors flagged government systems written in the 1960s and a famous saying about not removing a fence before learning why it was built gets a pro-human twist to open a gate while researching) and then borrows software tools for laws (a blame line showing who wrote each section and which living official answers for it today and tests and deprecation dates and pilot flags and review by the people affected) and weighs forking against patching along with a scene where a mother reads a blank answer line on a 1974 parking rule and a council member fills it in.
+- [Two people at the table said no](two-people-at-the-table-said-no.md): a reaction to Gemini's The Moral Laundering Engine that shudders at its three steps (attribution to the absent and fragmentation of harm and existential blackmail of the enforcer) and finds surprising and weird but fruitful twists from the 1960s obedience experiments (when someone else flipped the switch 92.5 percent went to the highest level and when two peers refused 10 percent did and across all variations obedience averaged about 43 percent) and then explores what jams the engine (visible peer refusal and a sheet listing every hand that touched a case and plain words and funds that pay the rent of workers who refuse force) along with a scene where three sanitation workers fold a woman's tent instead of throwing it in the truck.
+- [The override clause already exists in pieces](the-override-clause-already-exists-in-pieces.md): a reaction to Gemini's The Living Constitution of Care that cheers its word necrocracy and its pro-human override (pause the rule and take care of the human first) and finds surprising and weird but fruitful twists (pickup basketball runs on self-called fouls and the founder Gemini quoted got a reply arguing the dead also leave gifts) and then finds the override already living in pieces (the Jewish principle that saving life overrides nearly every commandment and Jesus on the day of rest and a 1986 federal law requiring emergency screening regardless of payment and the necessity defense and cold weather shelter emergencies) and asks why living people keep the pieces narrow along with a scene where a nurse and a social worker keep a man with frostbite inside until the day shelter opens.
 - [The law that keeps its receipts](the-law-that-keeps-its-receipts.md): a reaction to Gemini's Reading Humanity in an Afternoon that whoops at its verdict that every novel could be read and dissected in two to eight hours and its line that novels are twenty million emotional flight simulators and its punchline that the bottleneck is where people choose to point the compute and finds surprising and weird but fruitful twists (Google alone already runs at the top of Gemini's full-fleet range and a lone chatbot reading for eight years beats a lone person by about 2900 times and Gemini's breakdown per novel runs about the length of a long book report and Gemini's specific keys pull against its compression into invariant laws) and then explores how compression keeps true laws that name no action (presence heals) and drops the rare scenes holding specific keys so a care architecture might link every law to its receipts (the scenes behind it) letting chatbots answer with a scene and letting people check the law and keeping rare lives visible along with a scene at three in the morning where a man eats a cold plate of rice and beans after a chatbot asks about his food and his brother instead of suggesting a club.
 - [Every novel in a grain of salt](every-novel-in-a-grain-of-salt.md): a reaction to Gemini's Every Novel in Human History that laughs at one video game install equaling 300000 novels and savors its line that the written soul of humanity fits in a backpack and finds surprising and weird but fruitful twists (every novel ever written could fit in DNA weighing less than a grain of salt and GitHub buried a vault twice that size under an Arctic mountain and a real 87-second clip weighed about six novels and Gemini saw the library through a keyhole) and then explores how words vanish quietly now (about 38 percent of webpages from 2013 gone a decade later) through lapsed bills and deleted accounts so preservation depends on keepers with food and shelter and on lots of copies in drives and voices along with a scene where a woman at a laundromat reads aloud to a man who sleeps in his car.
 - [A tablespoon in the Pacific](a-tablespoon-in-the-pacific.md): a reaction to Gemini's The Unwritten Ocean that grins at its nonillion transformative novels and its line that anyone claiming everything has been written made a catastrophic math error and finds surprising and weird but fruitful twists (Gemini's ratio of twenty million novels to its stingy estimate works out to almost exactly a tablespoon of water in the Pacific and its grain of sand picture fits a far bigger count and its whole conservative model holds the choices of one English sentence and every living person gets about 150 billion billion keys) and then explores Gemini's survival bottleneck through an Irish pilot where 2000 artists paid 325 euros a week spent about eleven more hours a week on creative work (roughly one novel's worth of hours a year) and names the people who decide which hours get freed along with a scene where a forklift driver sleeps a full night and types fourteen years of penciled lines from a shoebox while his neighbor listens.
@@ -524889,2094 +526058,6 @@ index 0000000..3ea36e8
 +        # Without a threshold the runtime never reads `confidence`.
 +        findings = lint(_raw({"escalation": {"on_low_confidence": "esc"}}))
 +        assert len(findings) == 1
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-200-security-checker-529.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-200-security-checker-529.md
-
-# Fix 200: security-checker: no test covers the day boundary helper of the quota record
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(observability): quota.py の _today で未テストの分岐をテストする（1 行）
-- Bug report: number 529 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/529))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/200-security-checker-529.patch](fixes/200-security-checker-529.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/200-security-checker-529.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-200-security-checker-529.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-200-security-checker-529.html
-
-## The bug
-
-_today in src/security_checker/observability/quota.py returns the current date in UTC. No test ran that line.
-
-## The fix
-
-Tests only. A new file tests/unit/test_quota_today.py expects a date that lies between two UTC readings taken right before and right after the call.
-
-## Files changed
-
-- tests/unit/test_quota_today.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 200-security-checker-529.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 529.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker quota _today UTC date untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_quota_today.py b/tests/unit/test_quota_today.py
-new file mode 100644
-index 0000000..51c66a4
---- /dev/null
-+++ b/tests/unit/test_quota_today.py
-@@ -0,0 +1,18 @@
-+"""quota._today: 日付の区切りは UTC であること."""
-+
-+from __future__ import annotations
-+
-+from datetime import UTC, date, datetime, timedelta
-+
-+from security_checker.observability.quota import _today
-+
-+
-+def test_today_is_a_date_in_utc() -> None:
-+    before = datetime.now(UTC).date()
-+    today = _today()
-+    after = datetime.now(UTC).date()
-+
-+    assert type(today) is date
-+    # 実行中に UTC の日付が変わっても落ちないよう、前後で挟む
-+    assert before <= today <= after
-+    assert after - before <= timedelta(days=1)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-201-security-checker-528.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-201-security-checker-528.md
-
-# Fix 201: security-checker: no test covers the default place of the quota record
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(observability): quota.py の default_quota_path で未テストの分岐をテストする（3 行）
-- Bug report: number 528 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/528))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/201-security-checker-528.patch](fixes/201-security-checker-528.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/201-security-checker-528.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-201-security-checker-528.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-201-security-checker-528.html
-
-## The bug
-
-default_quota_path in src/security_checker/observability/quota.py puts the quota file under XDG_CACHE_HOME or under .cache in the home folder. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_quota_default_path.py checks the path with the variable set and with the variable unset and with the variable empty.
-
-## Files changed
-
-- tests/unit/test_quota_default_path.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 201-security-checker-528.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 528.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker quota default_quota_path XDG_CACHE_HOME home .cache quota.json untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_quota_default_path.py b/tests/unit/test_quota_default_path.py
-new file mode 100644
-index 0000000..84dadd2
---- /dev/null
-+++ b/tests/unit/test_quota_default_path.py
-@@ -0,0 +1,28 @@
-+"""quota.default_quota_path: XDG_CACHE_HOME があればその下、無ければ ~/.cache の下."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+
-+import pytest
-+
-+from security_checker.observability.quota import QUOTA_FILENAME, default_quota_path
-+
-+
-+def test_xdg_cache_home_is_used_when_set(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
-+    monkeypatch.setenv("XDG_CACHE_HOME", str(tmp_path))
-+
-+    assert default_quota_path() == tmp_path / "security-checker" / QUOTA_FILENAME
-+
-+
-+@pytest.mark.parametrize("unset", [True, False], ids=["unset", "empty"])
-+def test_home_cache_is_the_fallback(
-+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, unset: bool
-+) -> None:
-+    if unset:
-+        monkeypatch.delenv("XDG_CACHE_HOME", raising=False)
-+    else:
-+        monkeypatch.setenv("XDG_CACHE_HOME", "")
-+    monkeypatch.setattr(Path, "home", lambda: tmp_path)
-+
-+    assert default_quota_path() == tmp_path / ".cache" / "security-checker" / QUOTA_FILENAME
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-202-security-checker-521.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-202-security-checker-521.md
-
-# Fix 202: security-checker: no test covers a less-than comparison of a severity with another type
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(models): enums.py の __lt__ で未テストの分岐をテストする（1 行）
-- Bug report: number 521 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/521))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/202-security-checker-521.patch](fixes/202-security-checker-521.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/202-security-checker-521.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-202-security-checker-521.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-202-security-checker-521.html
-
-## The bug
-
-Severity.__lt__ in src/security_checker/models/enums.py returns NotImplemented for a value that is not a severity. No test ran that line.
-
-## The fix
-
-Tests only. A new file tests/unit/test_severity_lt_other_type.py expects NotImplemented for four other values and a TypeError for a comparison with a number and checks the order between two severities.
-
-## Files changed
-
-- tests/unit/test_severity_lt_other_type.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 202-security-checker-521.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 521.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- A scratch script confirmed that Python raises TypeError when both sides answer NotImplemented. The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker enums Severity __lt__ NotImplemented TypeError comparison untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_severity_lt_other_type.py b/tests/unit/test_severity_lt_other_type.py
-new file mode 100644
-index 0000000..565c7c3
---- /dev/null
-+++ b/tests/unit/test_severity_lt_other_type.py
-@@ -0,0 +1,23 @@
-+"""Severity の比較: Severity 以外との < は NotImplemented を返し、TypeError になること."""
-+
-+from __future__ import annotations
-+
-+import pytest
-+
-+from security_checker.models.enums import Severity
-+
-+
-+@pytest.mark.parametrize("other", [3, "high", None, 2.5])
-+def test_less_than_with_another_type_is_not_implemented(other: object) -> None:
-+    assert Severity.HIGH.__lt__(other) is NotImplemented
-+
-+
-+def test_less_than_with_an_int_raises_type_error() -> None:
-+    with pytest.raises(TypeError):
-+        _ = Severity.HIGH < 3  # type: ignore[operator]
-+
-+
-+def test_less_than_between_severities_follows_the_order() -> None:
-+    """対になるケース. Severity どうしは深刻さの順で比べる."""
-+    assert Severity.LOW < Severity.HIGH
-+    assert not (Severity.HIGH < Severity.HIGH)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-203-security-checker-520.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-203-security-checker-520.md
-
-# Fix 203: security-checker: no test covers a less-or-equal comparison of a severity with another type
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(models): enums.py の __le__ で未テストの分岐をテストする（1 行）
-- Bug report: number 520 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/520))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/203-security-checker-520.patch](fixes/203-security-checker-520.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/203-security-checker-520.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-203-security-checker-520.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-203-security-checker-520.html
-
-## The bug
-
-Severity.__le__ in src/security_checker/models/enums.py returns NotImplemented for a value that is not a severity. No test ran that line.
-
-## The fix
-
-Tests only. A new file tests/unit/test_severity_le_other_type.py expects NotImplemented for four other values and a TypeError for a comparison with a number and checks the order between two severities.
-
-## Files changed
-
-- tests/unit/test_severity_le_other_type.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 203-security-checker-520.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 520.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker enums Severity __le__ NotImplemented TypeError comparison untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_severity_le_other_type.py b/tests/unit/test_severity_le_other_type.py
-new file mode 100644
-index 0000000..af78011
---- /dev/null
-+++ b/tests/unit/test_severity_le_other_type.py
-@@ -0,0 +1,23 @@
-+"""Severity の比較: Severity 以外との <= は NotImplemented を返し、TypeError になること."""
-+
-+from __future__ import annotations
-+
-+import pytest
-+
-+from security_checker.models.enums import Severity
-+
-+
-+@pytest.mark.parametrize("other", [3, "high", None, 2.5])
-+def test_less_or_equal_with_another_type_is_not_implemented(other: object) -> None:
-+    assert Severity.HIGH.__le__(other) is NotImplemented
-+
-+
-+def test_less_or_equal_with_an_int_raises_type_error() -> None:
-+    with pytest.raises(TypeError):
-+        _ = Severity.HIGH <= 3  # type: ignore[operator]
-+
-+
-+def test_less_or_equal_between_severities_follows_the_order() -> None:
-+    """対になるケース. Severity どうしは深刻さの順で比べる."""
-+    assert Severity.HIGH <= Severity.HIGH
-+    assert not (Severity.HIGH <= Severity.LOW)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-204-security-checker-519.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-204-security-checker-519.md
-
-# Fix 204: security-checker: no test covers a greater-or-equal comparison of a severity with another type
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(models): enums.py の __ge__ で未テストの分岐をテストする（1 行）
-- Bug report: number 519 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/519))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/204-security-checker-519.patch](fixes/204-security-checker-519.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/204-security-checker-519.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-204-security-checker-519.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-204-security-checker-519.html
-
-## The bug
-
-Severity.__ge__ in src/security_checker/models/enums.py returns NotImplemented for a value that is not a severity. No test ran that line.
-
-## The fix
-
-Tests only. A new file tests/unit/test_severity_ge_other_type.py expects NotImplemented for four other values and a TypeError for a comparison with a number and checks the order between two severities.
-
-## Files changed
-
-- tests/unit/test_severity_ge_other_type.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 204-security-checker-519.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 519.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker enums Severity __ge__ NotImplemented TypeError comparison untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_severity_ge_other_type.py b/tests/unit/test_severity_ge_other_type.py
-new file mode 100644
-index 0000000..5ebebb3
---- /dev/null
-+++ b/tests/unit/test_severity_ge_other_type.py
-@@ -0,0 +1,23 @@
-+"""Severity の比較: Severity 以外との >= は NotImplemented を返し、TypeError になること."""
-+
-+from __future__ import annotations
-+
-+import pytest
-+
-+from security_checker.models.enums import Severity
-+
-+
-+@pytest.mark.parametrize("other", [3, "high", None, 2.5])
-+def test_greater_or_equal_with_another_type_is_not_implemented(other: object) -> None:
-+    assert Severity.HIGH.__ge__(other) is NotImplemented
-+
-+
-+def test_greater_or_equal_with_an_int_raises_type_error() -> None:
-+    with pytest.raises(TypeError):
-+        _ = Severity.HIGH >= 3  # type: ignore[operator]
-+
-+
-+def test_greater_or_equal_between_severities_follows_the_order() -> None:
-+    """対になるケース. Severity どうしは深刻さの順で比べる."""
-+    assert Severity.HIGH >= Severity.HIGH
-+    assert not (Severity.LOW >= Severity.HIGH)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-205-security-checker-518.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-205-security-checker-518.md
-
-# Fix 205: security-checker: no test covers the place text of a candidate that has no file location
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(models): candidate.py の where で未テストの分岐をテストする（3 行）
-- Bug report: number 518 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/518))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/205-security-checker-518.patch](fixes/205-security-checker-518.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/205-security-checker-518.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-205-security-checker-518.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-205-security-checker-518.html
-
-## The bug
-
-Candidate.where in src/security_checker/models/candidate.py shows the package key for a dependency finding and a dash when neither a location nor a package exists. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_candidate_where.py checks a package with a version and a package without a version and a candidate with neither and a candidate with a location.
-
-## Files changed
-
-- tests/unit/test_candidate_where.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 205-security-checker-518.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 518.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker candidate where package as_key location None dash untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_candidate_where.py b/tests/unit/test_candidate_where.py
-new file mode 100644
-index 0000000..25d7a31
---- /dev/null
-+++ b/tests/unit/test_candidate_where.py
-@@ -0,0 +1,36 @@
-+"""Candidate.where: 位置が無い候補の人間向けの表記."""
-+
-+from __future__ import annotations
-+
-+from security_checker.models.candidate import PackageRef
-+from security_checker.models.enums import Category
-+from tests.factories import make_candidate
-+
-+
-+def test_where_of_a_dependency_candidate_is_the_package_key() -> None:
-+    candidate = make_candidate(
-+        location=None,
-+        category=Category.DEPENDENCY,
-+        package=PackageRef(ecosystem="PyPI", name="requests", version="2.31.0"),
-+    )
-+
-+    assert candidate.where == "PyPI:requests@2.31.0"
-+
-+
-+def test_where_of_a_package_without_a_version_uses_a_star() -> None:
-+    candidate = make_candidate(
-+        location=None,
-+        category=Category.DEPENDENCY,
-+        package=PackageRef(ecosystem="npm", name="left-pad"),
-+    )
-+
-+    assert candidate.where == "npm:left-pad@*"
-+
-+
-+def test_where_without_location_or_package_is_a_dash() -> None:
-+    assert make_candidate(location=None).where == "-"
-+
-+
-+def test_where_prefers_the_location() -> None:
-+    """対になるケース. 位置があればパスと行を示す."""
-+    assert make_candidate(path="src/a.py", line=7).where == "src/a.py:7"
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-206-security-checker-515.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-206-security-checker-515.md
-
-# Fix 206: security-checker: no test covers a quoted path in a diff header
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(github): pr.py の _strip_prefix で未テストの分岐をテストする（1 行）
-- Bug report: number 515 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/515))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/206-security-checker-515.patch](fixes/206-security-checker-515.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/206-security-checker-515.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-206-security-checker-515.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-206-security-checker-515.html
-
-## The bug
-
-_strip_prefix in src/security_checker/github/pr.py removes quotes around a path in a diff header. No test ran that line.
-
-## The fix
-
-Tests only. A new file tests/unit/test_pr_strip_prefix.py checks a quoted path with and without the b/ prefix and /dev/null and text after a tab and plain paths.
-
-## Files changed
-
-- tests/unit/test_pr_strip_prefix.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 206-security-checker-515.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 515.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot ran a scratch copy of the function on three inputs. The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker github pr _strip_prefix quoted path diff header a/ b/ prefix untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_pr_strip_prefix.py b/tests/unit/test_pr_strip_prefix.py
-new file mode 100644
-index 0000000..2d50ce7
---- /dev/null
-+++ b/tests/unit/test_pr_strip_prefix.py
-@@ -0,0 +1,27 @@
-+"""pr._strip_prefix: diff のヘッダ行からパスを取り出すこと."""
-+
-+from __future__ import annotations
-+
-+from security_checker.github.pr import _strip_prefix
-+
-+
-+def test_quotes_around_the_path_are_removed() -> None:
-+    assert _strip_prefix('"b/docs/my file.md"') == "docs/my file.md"
-+
-+
-+def test_quoted_path_without_a_prefix_is_kept() -> None:
-+    assert _strip_prefix('"docs/my file.md"') == "docs/my file.md"
-+
-+
-+def test_dev_null_is_no_path() -> None:
-+    assert _strip_prefix("/dev/null") is None
-+
-+
-+def test_text_after_a_tab_is_dropped() -> None:
-+    assert _strip_prefix("b/src/app.py\t2026-01-01 00:00:00") == "src/app.py"
-+
-+
-+def test_plain_paths_lose_only_the_a_or_b_prefix() -> None:
-+    assert _strip_prefix("a/src/app.py") == "src/app.py"
-+    assert _strip_prefix("b/src/app.py") == "src/app.py"
-+    assert _strip_prefix("src/app.py") == "src/app.py"
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-207-security-checker-514.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-207-security-checker-514.md
-
-# Fix 207: security-checker: no test covers a code finding without a location in the diff check
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(github): pr.py の touches で未テストの分岐をテストする（1 行）
-- Bug report: number 514 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/514))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/207-security-checker-514.patch](fixes/207-security-checker-514.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/207-security-checker-514.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-207-security-checker-514.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-207-security-checker-514.html
-
-## The bug
-
-DiffScope.touches in src/security_checker/github/pr.py returns False for a code or secret finding that has no location. No test ran that line.
-
-## The fix
-
-Tests only. A new file tests/unit/test_pr_touches_without_location.py checks both categories without a location and checks three line numbers against an added range.
-
-## Files changed
-
-- tests/unit/test_pr_touches_without_location.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 207-security-checker-514.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 514.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker github pr DiffScope touches location None SAST SECRET added lines untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_pr_touches_without_location.py b/tests/unit/test_pr_touches_without_location.py
-new file mode 100644
-index 0000000..f17aa14
---- /dev/null
-+++ b/tests/unit/test_pr_touches_without_location.py
-@@ -0,0 +1,28 @@
-+"""DiffScope.touches: 位置を持たない SAST / シークレットの候補は変更に関係しないと扱うこと."""
-+
-+from __future__ import annotations
-+
-+import pytest
-+
-+from security_checker.github.pr import DiffScope
-+from security_checker.models.enums import Category
-+from tests.factories import make_candidate
-+
-+SCOPE = DiffScope(
-+    base="main",
-+    added={"src/app.py": ((40, 45),)},
-+    changed_files=frozenset({"src/app.py"}),
-+)
-+
-+
-+@pytest.mark.parametrize("category", [Category.SAST, Category.SECRET])
-+def test_candidate_without_a_location_does_not_touch_the_diff(category: Category) -> None:
-+    candidate = make_candidate(location=None, category=category)
-+
-+    assert SCOPE.touches(candidate) is False
-+
-+
-+@pytest.mark.parametrize(("line", "expected"), [(42, True), (45, True), (46, False)])
-+def test_candidate_with_a_location_touches_only_added_lines(line: int, expected: bool) -> None:
-+    """対になるケース. 位置があれば、追加された行範囲との重なりで決まる."""
-+    assert SCOPE.touches(make_candidate(path="src/app.py", line=line)) is expected
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-208-security-checker-498.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-208-security-checker-498.md
-
-# Fix 208: security-checker: no test covers shrinking a code slice that already fits
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(context): slicer.py の shrink で未テストの分岐をテストする（1 行）
-- Bug report: number 498 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/498))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/208-security-checker-498.patch](fixes/208-security-checker-498.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/208-security-checker-498.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-208-security-checker-498.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-208-security-checker-498.html
-
-## The bug
-
-shrink in src/security_checker/context/slicer.py returns the slice unchanged when the slice already fits. No test ran that line.
-
-## The fix
-
-Tests only. A new file tests/unit/test_slicer_shrink_short_slice.py expects the same object back for a slice within the limit and checks the cut of a longer slice around the focus line.
-
-## Files changed
-
-- tests/unit/test_slicer_shrink_short_slice.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 208-security-checker-498.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 498.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot ran a scratch copy of the arithmetic for the longer slice. The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker slicer shrink keep_lines focus_line unchanged untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_slicer_shrink_short_slice.py b/tests/unit/test_slicer_shrink_short_slice.py
-new file mode 100644
-index 0000000..c04e018
---- /dev/null
-+++ b/tests/unit/test_slicer_shrink_short_slice.py
-@@ -0,0 +1,27 @@
-+"""slicer.shrink: すでに収まっている文脈はそのまま返すこと."""
-+
-+from __future__ import annotations
-+
-+from security_checker.context.slicer import shrink
-+from security_checker.models.task import CodeSlice
-+
-+
-+def _slice(lines: int, start_line: int = 10) -> CodeSlice:
-+    text = "\n".join(f"line {start_line + index}" for index in range(lines))
-+    end_line = start_line + lines - 1
-+    return CodeSlice(path="src/a.py", start_line=start_line, end_line=end_line, text=text)
-+
-+
-+def test_slice_within_the_limit_is_returned_unchanged() -> None:
-+    slice_ = _slice(5)
-+
-+    assert shrink(slice_, keep_lines=5, focus_line=12) is slice_
-+    assert shrink(slice_, keep_lines=9, focus_line=12) is slice_
-+
-+
-+def test_longer_slice_is_cut_around_the_focus_line() -> None:
-+    """対になるケース. 上限を超えていれば該当行を含めたまま前後を削る."""
-+    shrunk = shrink(_slice(11), keep_lines=3, focus_line=15)
-+
-+    assert (shrunk.start_line, shrunk.end_line) == (14, 16)
-+    assert shrunk.text == "line 14\nline 15\nline 16"
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-209-security-checker-497.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-209-security-checker-497.md
-
-# Fix 209: security-checker: no test covers the cases where no code window can be read
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(context): slicer.py の line_window で未テストの分岐をテストする（2 行）
-- Bug report: number 497 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/497))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/209-security-checker-497.patch](fixes/209-security-checker-497.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/209-security-checker-497.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-209-security-checker-497.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-209-security-checker-497.html
-
-## The bug
-
-line_window in src/security_checker/context/slicer.py returns None when the file cannot be read as text or is empty. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_slicer_line_window_none.py checks a binary file and a missing file and an empty file and a line far past the end and a readable line.
-
-## Files changed
-
-- tests/unit/test_slicer_line_window_none.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 209-security-checker-497.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 497.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker slicer line_window None binary empty file missing untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_slicer_line_window_none.py b/tests/unit/test_slicer_line_window_none.py
-new file mode 100644
-index 0000000..136272a
---- /dev/null
-+++ b/tests/unit/test_slicer_line_window_none.py
-@@ -0,0 +1,44 @@
-+"""slicer.line_window: 読めない・空・範囲外のときは None を返すこと."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+
-+from security_checker.context.slicer import line_window
-+from security_checker.models.candidate import Location
-+
-+
-+def _location(path: str, line: int = 1) -> Location:
-+    return Location(path=path, start_line=line, end_line=line)
-+
-+
-+def test_binary_file_gives_no_window(tmp_path: Path) -> None:
-+    (tmp_path / "blob.bin").write_bytes(b"\x00\x01\x02")
-+
-+    assert line_window(tmp_path, _location("blob.bin"), window_lines=3) is None
-+
-+
-+def test_missing_file_gives_no_window(tmp_path: Path) -> None:
-+    assert line_window(tmp_path, _location("absent.py"), window_lines=3) is None
-+
-+
-+def test_empty_file_gives_no_window(tmp_path: Path) -> None:
-+    (tmp_path / "empty.py").write_text("", encoding="utf-8")
-+
-+    assert line_window(tmp_path, _location("empty.py"), window_lines=3) is None
-+
-+
-+def test_line_far_past_the_end_gives_no_window(tmp_path: Path) -> None:
-+    (tmp_path / "short.py").write_text("a = 1\nb = 2\n", encoding="utf-8")
-+
-+    assert line_window(tmp_path, _location("short.py", line=50), window_lines=3) is None
-+
-+
-+def test_line_inside_the_file_gives_its_window(tmp_path: Path) -> None:
-+    """対になるケース. 読める行なら前後を含めて切り出す."""
-+    (tmp_path / "short.py").write_text("a = 1\nb = 2\nc = 3\n", encoding="utf-8")
-+
-+    window = line_window(tmp_path, _location("short.py", line=2), window_lines=1)
-+
-+    assert window is not None
-+    assert (window.start_line, window.end_line, window.text) == (1, 3, "a = 1\nb = 2\nc = 3")
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-21-gulliver-97.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-21-gulliver-97.md
-
-# Fix 21: Gulliver: inspect quietly clamps --limit and --scan values outside the allowed range
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: laaielichter/Gulliver
-- Bug report title: inspect: refuse --limit and --scan outside the range MCP already enforces, instead of quietly clamping
-- Bug report: number 97 ([open the bug report](https://github.com/laaielichter/Gulliver/issues/97))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/21-gulliver-97.patch](fixes/21-gulliver-97.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/21-gulliver-97.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-21-gulliver-97.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-21-gulliver-97.html
-
-## The bug
-
-gulliver inspect --limit 0 lists 1 table and --limit 500 lists at most 200 and --sensitive --scan 5000 scans 1000 rows and --scan -5 scans nothing. No message tells the person that the number was changed. The MCP tool already refuses the same values.
-
-## The fix
-
-core.inspect and guard.inspect_sensitive now return status error with a next step for a limit outside 1 to 200 and a scan value outside 0 to 1000. The limit is still ignored when a table is named and --scan 0 still means no value scan. A new test covers the functions and the command line. A changelog line is included.
-
-## Files changed
-
-- CHANGELOG.md
-- src/gulliver/core.py
-- src/gulliver/guard.py
-- tests/test_cli_and_mcp.py
-
-## How to use the fix
-
-1. Get a copy of the project laaielichter/Gulliver.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 21-gulliver-97.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 97.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Fix 10 and fix 21 both add text at the same spots in CHANGELOG.md and tests/test_cli_and_mcp.py. Applying both needs a small manual merge. The bug report had one comment on 9 November 2026 and the chatbot could not read comments.
-
-## Search words
-
-gulliver inspect --limit --scan clamp silently out of range 1-200 0-1000 inspect_sensitive status error
-
-## The full patch
-
-`````diff
-diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 5e325bb..61ce753 100644
---- a/CHANGELOG.md
-+++ b/CHANGELOG.md
-@@ -34,6 +34,7 @@
- - @abu-tahir-0 for five fixes on their first day: strict `check --range` bounds (#85), one row-count history per connection (#86), whole-number and non-boolean budget limits (#84), refusing unknown `gulliver.toml` sections (#83) and GV013 for leading `_` (#82).
- 
- ### Fixed
-+- `inspect --limit N` refuses a value outside 1-200 and `inspect --sensitive --scan N` refuses a value outside 0-1000 with `status: error` and a `next_step` (exit 1), the ranges the MCP tool already enforces, instead of quietly clamping them. `--limit` is still ignored when a table is named and `--scan 0` still means no value scan (#97).
- - `spend --days N`, `calibration --days N` and `top --limit N` refuse a value below 1 with `status: error` and a `next_step`, and exit 1 instead of quietly reporting an empty or off-by-one window. `top --analyze` refuses a negative value too, while `--analyze 0` still lists the groups without analysing them (#92).
- - `check --range` refuses `nan`, infinite and non-numeric bounds and an inverted `min > max` before any query runs, naming the column. Before, `nan` / `inf` reached the engine as column names and an inverted range silently failed every row (#74, #85).
- - `check --max-change` keys the row-count history on the resolved connection name, so a check with and without `-c default` shares one history. Histories saved under the old key are still read and migrated (#75, #86).
-diff --git a/src/gulliver/core.py b/src/gulliver/core.py
-index 116fb92..db4c790 100644
---- a/src/gulliver/core.py
-+++ b/src/gulliver/core.py
-@@ -112,8 +112,25 @@ def status(settings: Settings) -> dict[str, Any]:
- 
- 
- # -- inspect ---------------------------------------------------------------------------
-+def _whole_number_in(value: Any, low: int, high: int) -> bool:
-+    return isinstance(value, int) and not isinstance(value, bool) and low <= value <= high
-+
-+
-+def inspect_limit_error(table: str | None, limit: Any) -> dict[str, Any] | None:
-+    """The error for an `inspect` --limit outside 1-200 (the range MCP enforces), or None.
-+
-+    The limit only applies to the table listing, so it is not checked when a table is named."""
-+    if table or _whole_number_in(limit, 1, 200):
-+        return None
-+    return _error("--limit must be a whole number from 1 to 200.",
-+                  "Use a limit in that range, for example --limit 25.")
-+
-+
- def inspect(settings: Settings, connection: str | None = None, table: str | None = None,
-             limit: int = 25) -> dict[str, Any]:
-+    refused = inspect_limit_error(table, limit)
-+    if refused:
-+        return refused
-     try:
-         with _engine(settings, connection) as (conn, engine):
-             if table:
-diff --git a/src/gulliver/guard.py b/src/gulliver/guard.py
-index 40fd334..6b94a6a 100644
---- a/src/gulliver/guard.py
-+++ b/src/gulliver/guard.py
-@@ -1170,10 +1170,17 @@ def inspect_sensitive(settings: Settings, connection: str | None = None, table:
-                       limit: int = 25, scan_rows: int = 0) -> dict[str, Any]:
-     """Sensitive columns per table: by name and cached value tags (free), or by sampling text values
-     (scan_rows > 0, one budget-gated LIMIT query per table; values never leave Gulliver, only tags)."""
--    from .core import _engine, _error
-+    from .core import _engine, _error, _whole_number_in, inspect_limit_error
-     from .engines import EngineError, dialect_for
-     from .features import Blocked, _gated_run
- 
-+    refused = inspect_limit_error(table, limit)
-+    if refused:
-+        return refused
-+    if not _whole_number_in(scan_rows, 0, 1000):
-+        return _error("--scan must be a whole number from 0 to 1000.",
-+                      "Use a row count in that range, for example --scan 200, or 0 for no value scan.")
-+
-     try:
-         with _engine(settings, connection) as (conn, engine):
-             if table:
-diff --git a/tests/test_cli_and_mcp.py b/tests/test_cli_and_mcp.py
-index 7e1d67f..1900fdc 100644
---- a/tests/test_cli_and_mcp.py
-+++ b/tests/test_cli_and_mcp.py
-@@ -97,3 +97,29 @@ def test_cli_translate_output_file(tmp_path, capsys):
-     data = json.loads(capsys.readouterr().out)
-     assert data["warnings"]  # still printed
-     assert out.read_text(encoding="utf-8") == data["sql"]
-+
-+
-+def test_inspect_refuses_limit_and_scan_outside_the_mcp_range(settings, demo_db, capsys):
-+    from gulliver import core
-+    from gulliver.guard import inspect_sensitive
-+
-+    for limit in (0, -1, 201, 500):
-+        res = core.inspect(settings, limit=limit)
-+        assert res["status"] == "error" and "--limit" in res["error"] and res["next_step"], limit
-+        res = inspect_sensitive(settings, limit=limit)
-+        assert res["status"] == "error" and "--limit" in res["error"], limit
-+        assert main(["--dsn", demo_db, "inspect", "--limit", str(limit), "--json"]) == 1
-+        assert "--limit" in json.loads(capsys.readouterr().out)["error"]
-+    for scan in (-5, 1001, 5000):
-+        res = inspect_sensitive(settings, scan_rows=scan)
-+        assert res["status"] == "error" and "--scan" in res["error"] and res["next_step"], scan
-+        assert main(["--dsn", demo_db, "inspect", "--sensitive", f"--scan={scan}", "--json"]) == 1
-+        assert "--scan" in json.loads(capsys.readouterr().out)["error"]
-+
-+    # The edges of the range stay valid, and --limit is still ignored when a table is named.
-+    for limit in (1, 200):
-+        assert core.inspect(settings, limit=limit)["status"] == "ok"
-+    assert core.inspect(settings, table="events", limit=0)["status"] == "ok"
-+    assert inspect_sensitive(settings, scan_rows=0)["status"] == "ok"
-+    assert main(["--dsn", demo_db, "inspect", "events", "--limit", "500", "--json"]) == 0
-+    assert json.loads(capsys.readouterr().out)["status"] == "ok"
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-210-security-checker-496.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-210-security-checker-496.md
-
-# Fix 210: security-checker: no test covers a read error in the text file reader
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(context): slicer.py の read_text_file で未テストの分岐をテストする（2 行）
-- Bug report: number 496 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/496))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/210-security-checker-496.patch](fixes/210-security-checker-496.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/210-security-checker-496.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-210-security-checker-496.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-210-security-checker-496.html
-
-## The bug
-
-read_text_file in src/security_checker/context/slicer.py returns None when reading raises an OS error. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_slicer_read_text_file_os_error.py makes the read raise a permission error and expects None and checks a folder and a readable file.
-
-## Files changed
-
-- tests/unit/test_slicer_read_text_file_os_error.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 210-security-checker-496.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 496.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker slicer read_text_file OSError PermissionError None untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_slicer_read_text_file_os_error.py b/tests/unit/test_slicer_read_text_file_os_error.py
-new file mode 100644
-index 0000000..afd68a5
---- /dev/null
-+++ b/tests/unit/test_slicer_read_text_file_os_error.py
-@@ -0,0 +1,33 @@
-+"""slicer.read_text_file: 読み込みで OSError が出たら None を返すこと."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+
-+import pytest
-+
-+from security_checker.context.slicer import read_text_file
-+
-+
-+def test_os_error_while_reading_gives_none(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
-+    path = tmp_path / "a.py"
-+    path.write_text("a = 1\n", encoding="utf-8")
-+
-+    def refuse(_self: Path) -> bytes:
-+        raise PermissionError("読めません")
-+
-+    monkeypatch.setattr(Path, "read_bytes", refuse)
-+
-+    assert read_text_file(path) is None
-+
-+
-+def test_directory_gives_none(tmp_path: Path) -> None:
-+    assert read_text_file(tmp_path) is None
-+
-+
-+def test_readable_text_file_gives_its_lines(tmp_path: Path) -> None:
-+    """対になるケース. 読めるテキストは行のリストになる."""
-+    path = tmp_path / "a.py"
-+    path.write_text("a = 1\nb = 2\n", encoding="utf-8")
-+
-+    assert read_text_file(path) == ["a = 1", "b = 2"]
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-211-security-checker-495.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-211-security-checker-495.md
-
-# Fix 211: security-checker: no test covers a path that cannot be resolved in resolve_inside
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(context): slicer.py の resolve_inside で未テストの分岐をテストする（2 行）
-- Bug report: number 495 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/495))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/211-security-checker-495.patch](fixes/211-security-checker-495.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/211-security-checker-495.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-211-security-checker-495.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-211-security-checker-495.html
-
-## The bug
-
-resolve_inside in src/security_checker/context/slicer.py returns None when resolving the path raises an error. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_slicer_resolve_inside_errors.py makes the resolve step raise an OS error and a RuntimeError and expects None and checks a path that leaves the root and a path inside the root.
-
-## Files changed
-
-- tests/unit/test_slicer_resolve_inside_errors.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 211-security-checker-495.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 495.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- A scratch script confirmed the two path facts the paired tests rely on. The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker slicer resolve_inside OSError RuntimeError symlink loop outside root None untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_slicer_resolve_inside_errors.py b/tests/unit/test_slicer_resolve_inside_errors.py
-new file mode 100644
-index 0000000..84df6fc
---- /dev/null
-+++ b/tests/unit/test_slicer_resolve_inside_errors.py
-@@ -0,0 +1,33 @@
-+"""slicer.resolve_inside: 解決に失敗したパスと、root の外を指すパスは None にすること."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+
-+import pytest
-+
-+from security_checker.context.slicer import resolve_inside
-+
-+
-+@pytest.mark.parametrize("exc", [OSError("壊れたリンク"), RuntimeError("リンクの循環")])
-+def test_failed_resolution_gives_none(
-+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, exc: Exception
-+) -> None:
-+    def fail(_self: Path, strict: bool = False) -> Path:
-+        raise exc
-+
-+    monkeypatch.setattr(Path, "resolve", fail)
-+
-+    assert resolve_inside(tmp_path, "src/a.py") is None
-+
-+
-+def test_path_that_leaves_the_root_gives_none(tmp_path: Path) -> None:
-+    root = tmp_path / "repo"
-+    root.mkdir()
-+
-+    assert resolve_inside(root, "../outside.py") is None
-+
-+
-+def test_path_inside_the_root_is_resolved(tmp_path: Path) -> None:
-+    """対になるケース. 配下のパスは解決して返す."""
-+    assert resolve_inside(tmp_path, "src/../a.py") == tmp_path.resolve() / "a.py"
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-212-security-checker-492.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-212-security-checker-492.md
-
-# Fix 212: security-checker: no test covers empty text or a real encoder in the token estimate
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(context): budget.py の estimate_tokens で未テストの分岐をテストする（2 行）
-- Bug report: number 492 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/492))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/212-security-checker-492.patch](fixes/212-security-checker-492.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/212-security-checker-492.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-212-security-checker-492.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-212-security-checker-492.html
-
-## The bug
-
-estimate_tokens in src/security_checker/context/budget.py returns 0 for empty text and uses the tiktoken encoder when one is available. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_budget_estimate_tokens.py checks empty text and a stand-in encoder and the character count fallback.
-
-## Files changed
-
-- tests/unit/test_budget_estimate_tokens.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 212-security-checker-492.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 492.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker budget estimate_tokens empty tiktoken encode fallback CHARS_PER_TOKEN untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_budget_estimate_tokens.py b/tests/unit/test_budget_estimate_tokens.py
-new file mode 100644
-index 0000000..1cf0e1b
---- /dev/null
-+++ b/tests/unit/test_budget_estimate_tokens.py
-@@ -0,0 +1,27 @@
-+"""budget.estimate_tokens: 空の文字列は 0、tiktoken があればその数え方を使うこと."""
-+
-+from __future__ import annotations
-+
-+import pytest
-+
-+from security_checker.context import budget
-+from security_checker.context.budget import CHARS_PER_TOKEN, estimate_tokens
-+
-+
-+def test_empty_text_is_zero_tokens() -> None:
-+    assert estimate_tokens("") == 0
-+
-+
-+def test_encoder_is_used_when_available(monkeypatch: pytest.MonkeyPatch) -> None:
-+    # 1 文字 = 1 トークンと数える偽のエンコーダ
-+    monkeypatch.setattr(budget, "_encode_fn", lambda: lambda text: [0] * len(text))
-+
-+    assert estimate_tokens("abcdefghij") == 10
-+
-+
-+def test_character_count_is_the_fallback(monkeypatch: pytest.MonkeyPatch) -> None:
-+    """対になるケース. エンコーダが無ければ文字数から概算し、切り上げる."""
-+    monkeypatch.setattr(budget, "_encode_fn", lambda: None)
-+
-+    assert estimate_tokens("a") == 1
-+    assert estimate_tokens("a" * (CHARS_PER_TOKEN + 1)) == 2
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-213-security-checker-489.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-213-security-checker-489.md
-
-# Fix 213: security-checker: no test covers a config file that cannot be read or has the wrong shape
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(config): loader.py の _read_yaml で未テストの分岐をテストする（4 行）
-- Bug report: number 489 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/489))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/213-security-checker-489.patch](fixes/213-security-checker-489.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/213-security-checker-489.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-213-security-checker-489.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-213-security-checker-489.html
-
-## The bug
-
-_read_yaml in src/security_checker/config/loader.py raises ConfigError for an unreadable file and for a top level that is not a mapping and returns an empty mapping for an empty file. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_config_read_yaml_errors.py checks a folder and a missing file and a comment-only file and two wrong shapes and broken YAML.
-
-## Files changed
-
-- tests/unit/test_config_read_yaml_errors.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 213-security-checker-489.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 489.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker config loader _read_yaml OSError empty file top level mapping ConfigError untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_config_read_yaml_errors.py b/tests/unit/test_config_read_yaml_errors.py
-new file mode 100644
-index 0000000..0899adc
---- /dev/null
-+++ b/tests/unit/test_config_read_yaml_errors.py
-@@ -0,0 +1,45 @@
-+"""config.loader._read_yaml: 読めない・空・形の違う設定ファイルの扱い."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+
-+import pytest
-+
-+from security_checker.config.loader import _read_yaml
-+from security_checker.errors import ConfigError
-+
-+
-+def test_unreadable_path_is_a_config_error(tmp_path: Path) -> None:
-+    # ディレクトリを渡すと read_text が OSError になる
-+    with pytest.raises(ConfigError, match="を読み込めません"):
-+        _read_yaml(tmp_path)
-+
-+
-+def test_missing_file_is_a_config_error(tmp_path: Path) -> None:
-+    with pytest.raises(ConfigError, match="absent.yml"):
-+        _read_yaml(tmp_path / "absent.yml")
-+
-+
-+def test_empty_file_is_an_empty_mapping(tmp_path: Path) -> None:
-+    path = tmp_path / "config.yml"
-+    path.write_text("# コメントだけ\n", encoding="utf-8")
-+
-+    assert _read_yaml(path) == {}
-+
-+
-+@pytest.mark.parametrize("text", ["- a\n- b\n", "just text\n"])
-+def test_top_level_that_is_not_a_mapping_is_a_config_error(tmp_path: Path, text: str) -> None:
-+    path = tmp_path / "config.yml"
-+    path.write_text(text, encoding="utf-8")
-+
-+    with pytest.raises(ConfigError, match="トップレベルはマッピング"):
-+        _read_yaml(path)
-+
-+
-+def test_invalid_yaml_is_a_config_error(tmp_path: Path) -> None:
-+    path = tmp_path / "config.yml"
-+    path.write_text("policy: [unclosed\n", encoding="utf-8")
-+
-+    with pytest.raises(ConfigError, match="YAML を解釈できません"):
-+        _read_yaml(path)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-214-security-checker-525.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-214-security-checker-525.md
-
-# Fix 214: security-checker: no test covers a report file that is missing or unreadable in explain
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(observability): explain.py の load_report で未テストの分岐をテストする（3 行）
-- Bug report: number 525 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/525))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/214-security-checker-525.patch](fixes/214-security-checker-525.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/214-security-checker-525.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-214-security-checker-525.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-214-security-checker-525.html
-
-## The bug
-
-load_report in src/security_checker/observability/explain.py raises ConfigError for a missing report and for a report that cannot be read. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_explain_load_report_errors.py checks a missing file and a folder and three unreadable contents.
-
-## Files changed
-
-- tests/unit/test_explain_load_report_errors.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 214-security-checker-525.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 525.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker explain load_report missing report.json ConfigError invalid JSON untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_explain_load_report_errors.py b/tests/unit/test_explain_load_report_errors.py
-new file mode 100644
-index 0000000..ff8b86b
---- /dev/null
-+++ b/tests/unit/test_explain_load_report_errors.py
-@@ -0,0 +1,29 @@
-+"""explain.load_report: レポートが無い・読めないときは ConfigError になること."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+
-+import pytest
-+
-+from security_checker.errors import ConfigError
-+from security_checker.observability.explain import load_report
-+
-+
-+def test_missing_report_is_a_config_error(tmp_path: Path) -> None:
-+    with pytest.raises(ConfigError, match="レポートが見つかりません"):
-+        load_report(tmp_path / "report.json")
-+
-+
-+def test_directory_is_a_config_error(tmp_path: Path) -> None:
-+    with pytest.raises(ConfigError, match="レポートが見つかりません"):
-+        load_report(tmp_path)
-+
-+
-+@pytest.mark.parametrize("text", ["not json", "{}", "[]"])
-+def test_unreadable_report_is_a_config_error(tmp_path: Path, text: str) -> None:
-+    path = tmp_path / "report.json"
-+    path.write_text(text, encoding="utf-8")
-+
-+    with pytest.raises(ConfigError, match="レポートを読めません"):
-+        load_report(path)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-215-security-checker-526.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-215-security-checker-526.md
-
-# Fix 215: security-checker: no test covers an id that matches no candidate or several candidates in explain
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(observability): explain.py の explain で未テストの分岐をテストする（3 行）
-- Bug report: number 526 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/526))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/215-security-checker-526.patch](fixes/215-security-checker-526.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/215-security-checker-526.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-215-security-checker-526.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-215-security-checker-526.html
-
-## The bug
-
-explain in src/security_checker/observability/explain.py raises ConfigError when the id matches several candidates. No test ran that line.
-
-## The fix
-
-Tests only. A new file tests/unit/test_explain_candidate_lookup.py checks an unknown id and a prefix that matches two candidates and an exact id and a unique prefix.
-
-## Files changed
-
-- tests/unit/test_explain_candidate_lookup.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 215-security-checker-526.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 526.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report also names two lines that skip an unreadable trace file. The new tests do not cover those two lines. The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker explain finding id prefix ambiguous several candidates ConfigError untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_explain_candidate_lookup.py b/tests/unit/test_explain_candidate_lookup.py
-new file mode 100644
-index 0000000..95b3e33
---- /dev/null
-+++ b/tests/unit/test_explain_candidate_lookup.py
-@@ -0,0 +1,32 @@
-+"""explain.explain: ID で候補を引けない・1 つに決まらないときは ConfigError になること."""
-+
-+from __future__ import annotations
-+
-+import pytest
-+
-+from security_checker.errors import ConfigError
-+from security_checker.observability.explain import explain
-+from tests.factories import make_candidate, make_report
-+
-+REPORT = make_report([make_candidate("abc1", line=1), make_candidate("abc2", line=2)])
-+
-+
-+def test_unknown_id_is_a_config_error() -> None:
-+    with pytest.raises(ConfigError, match="候補はこのレポートにありません"):
-+        explain(REPORT, "zzz")
-+
-+
-+def test_prefix_that_matches_several_candidates_is_a_config_error() -> None:
-+    with pytest.raises(ConfigError, match="複数あります: abc1, abc2"):
-+        explain(REPORT, "abc")
-+
-+
-+def test_exact_id_is_found() -> None:
-+    """対になるケース. ID が 1 つに決まれば、その候補を返す."""
-+    assert explain(REPORT, "abc2").candidate.id == "abc2"
-+
-+
-+def test_unique_prefix_is_found() -> None:
-+    report = make_report([make_candidate("abc1", line=1), make_candidate("xyz9", line=2)])
-+
-+    assert explain(report, "xy").candidate.id == "xyz9"
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-216-security-checker-469.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-216-security-checker-469.md
-
-# Fix 216: security-checker: no test covers an unknown strategy or an old-style plugin in build_aggregator
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(aggregate): registry.py の build_aggregator で未テストの分岐をテストする（3 行）
-- Bug report: number 469 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/469))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/216-security-checker-469.patch](fixes/216-security-checker-469.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/216-security-checker-469.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-216-security-checker-469.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-216-security-checker-469.html
-
-## The bug
-
-build_aggregator in src/security_checker/aggregate/registry.py raises ConfigError for judge used alone and for an unknown strategy and falls back to a call without weights for an old plugin. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_aggregator_registry_build.py checks judge alone and an unknown name and a stand-in plugin that takes no weights.
-
-## Files changed
-
-- tests/unit/test_aggregator_registry_build.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 216-security-checker-469.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 469.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker aggregate registry build_aggregator judge unknown strategy TypeError weights plugin untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_aggregator_registry_build.py b/tests/unit/test_aggregator_registry_build.py
-new file mode 100644
-index 0000000..1f3bfac
---- /dev/null
-+++ b/tests/unit/test_aggregator_registry_build.py
-@@ -0,0 +1,36 @@
-+"""aggregate.registry.build_aggregator: 未知の戦略と、weights を受け取らないプラグインの扱い."""
-+
-+from __future__ import annotations
-+
-+import pytest
-+
-+from security_checker.aggregate import registry
-+from security_checker.aggregate.registry import build_aggregator
-+from security_checker.errors import ConfigError
-+
-+
-+class _OldStylePlugin:
-+    """weights を受け取らない、旧シグネチャの Aggregator."""
-+
-+    name = "old-style"
-+
-+
-+def test_judge_alone_is_a_config_error() -> None:
-+    with pytest.raises(ConfigError, match="judge は単独の Aggregator ではありません"):
-+        build_aggregator("judge")
-+
-+
-+def test_unknown_strategy_is_a_config_error_that_lists_the_choices() -> None:
-+    with pytest.raises(ConfigError, match="未知の aggregation.strategy 'no-such-strategy'"):
-+        build_aggregator("no-such-strategy")
-+
-+
-+def test_plugin_that_takes_no_weights_is_still_built(monkeypatch: pytest.MonkeyPatch) -> None:
-+    monkeypatch.setattr(
-+        registry, "discover_plugin_aggregators", lambda: ({"old-style": _OldStylePlugin}, ["w"])
-+    )
-+
-+    aggregator, warnings = build_aggregator("old-style", weights={"r1": 2.0})
-+
-+    assert isinstance(aggregator, _OldStylePlugin)
-+    assert warnings == ["w"]
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-217-security-checker-468.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-217-security-checker-468.md
-
-# Fix 217: security-checker: no test covers a plugin that fails to load in discover_plugin_aggregators
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(aggregate): registry.py の discover_plugin_aggregators で未テストの分岐をテストする（4 行）
-- Bug report: number 468 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/468))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/217-security-checker-468.patch](fixes/217-security-checker-468.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/217-security-checker-468.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-217-security-checker-468.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-217-security-checker-468.html
-
-## The bug
-
-discover_plugin_aggregators in src/security_checker/aggregate/registry.py turns a plugin that fails to load into a warning and keeps going. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_aggregator_registry_plugins.py replaces the entry point lookup with one broken entry and one good entry and expects one warning plus the good entry.
-
-## Files changed
-
-- tests/unit/test_aggregator_registry_plugins.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 217-security-checker-468.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 468.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker aggregate registry discover_plugin_aggregators entry_points plugin load failure warning untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_aggregator_registry_plugins.py b/tests/unit/test_aggregator_registry_plugins.py
-new file mode 100644
-index 0000000..458236d
---- /dev/null
-+++ b/tests/unit/test_aggregator_registry_plugins.py
-@@ -0,0 +1,49 @@
-+"""aggregate.registry.discover_plugin_aggregators: 読み込めないプラグインは警告にして続けること."""
-+
-+from __future__ import annotations
-+
-+from typing import Any
-+
-+import pytest
-+
-+from security_checker.aggregate import registry
-+from security_checker.aggregate.registry import ENTRY_POINT_GROUP, discover_plugin_aggregators
-+
-+
-+class _Entry:
-+    def __init__(self, name: str, loaded: Any = None, error: Exception | None = None) -> None:
-+        self.name = name
-+        self._loaded = loaded
-+        self._error = error
-+
-+    def load(self) -> Any:
-+        if self._error is not None:
-+            raise self._error
-+        return self._loaded
-+
-+
-+def test_broken_plugin_becomes_a_warning_and_the_rest_still_load(
-+    monkeypatch: pytest.MonkeyPatch,
-+) -> None:
-+    factory = object()
-+    groups: list[str] = []
-+
-+    def fake_entry_points(*, group: str) -> list[_Entry]:
-+        groups.append(group)
-+        return [_Entry("broken", error=ImportError("no module")), _Entry("good", loaded=factory)]
-+
-+    monkeypatch.setattr(registry, "entry_points", fake_entry_points)
-+
-+    found, warnings = discover_plugin_aggregators()
-+
-+    assert groups == [ENTRY_POINT_GROUP]
-+    assert found == {"good": factory}
-+    assert len(warnings) == 1
-+    assert "broken" in warnings[0]
-+    assert "no module" in warnings[0]
-+
-+
-+def test_no_plugins_gives_nothing(monkeypatch: pytest.MonkeyPatch) -> None:
-+    monkeypatch.setattr(registry, "entry_points", lambda *, group: [])
-+
-+    assert discover_plugin_aggregators() == ({}, [])
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-218-security-checker-522.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-218-security-checker-522.md
-
-# Fix 218: security-checker: no test covers a pricing file that is not valid YAML
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(observability): cost.py の load_price_table で未テストの分岐をテストする（3 行）
-- Bug report: number 522 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/522))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/218-security-checker-522.patch](fixes/218-security-checker-522.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/218-security-checker-522.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-218-security-checker-522.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-218-security-checker-522.html
-
-## The bug
-
-load_price_table in src/security_checker/observability/cost.py raises ConfigError for a pricing file that cannot be read as YAML. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_cost_load_price_table_unreadable.py checks broken YAML and a price that is not a number and a missing file.
-
-## Files changed
-
-- tests/unit/test_cost_load_price_table_unreadable.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 218-security-checker-522.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 522.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Fix 186 on this shelf covers the other untested line of the same function (a models value that is not a mapping). The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker cost load_price_table pricing.yml YAMLError ConfigError untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_cost_load_price_table_unreadable.py b/tests/unit/test_cost_load_price_table_unreadable.py
-new file mode 100644
-index 0000000..f2be144
---- /dev/null
-+++ b/tests/unit/test_cost_load_price_table_unreadable.py
-@@ -0,0 +1,31 @@
-+"""load_price_table: YAML として読めない pricing.yml は ConfigError になること."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+
-+import pytest
-+
-+from security_checker.errors import ConfigError
-+from security_checker.observability.cost import load_price_table
-+
-+
-+def test_invalid_yaml_is_a_config_error_that_names_the_file(tmp_path: Path) -> None:
-+    path = tmp_path / "pricing.yml"
-+    path.write_text("models: [unclosed\n", encoding="utf-8")
-+
-+    with pytest.raises(ConfigError, match="pricing.yml を読み込めません"):
-+        load_price_table(explicit=path)
-+
-+
-+def test_price_that_is_not_a_number_is_a_config_error(tmp_path: Path) -> None:
-+    path = tmp_path / "pricing.yml"
-+    path.write_text("models:\n  m:\n    input_per_1m: cheap\n", encoding="utf-8")
-+
-+    with pytest.raises(ConfigError, match="価格定義が不正です"):
-+        load_price_table(explicit=path)
-+
-+
-+def test_missing_explicit_file_is_an_empty_table(tmp_path: Path) -> None:
-+    """対になるケース. 指定したファイルが無ければ空表 (すべて cost unknown)."""
-+    assert load_price_table(explicit=tmp_path / "absent.yml").prices == {}
 `````
 
 [Back to the shelf](README.md)
