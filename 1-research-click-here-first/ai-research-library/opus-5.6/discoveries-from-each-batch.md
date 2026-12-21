@@ -4,6 +4,18 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The fourth batch on weapons and the good guys who carry them:
+
+- **Every weapon on a long enough trip has been held by the good guy:** a rifle's work history reads *defense* on every line and each line was hired to stop the next one. The word stays the same while the hands change.
+- **Training people to take walls while living inside a wall is a plan with one ending:** the commander who walked into Rome had learned his trade in its army and had asked for a home for his people first.
+- **A question about a terrible night deserves to be asked about the two years before it:** a woman with a gun in her kitchen had called eleven people. Any one of them could've ended it with a car and a spare bed.
+- **Violence goes in through the love:** a father in a doorway makes a better host for it than a cruel man does because he'd do anything for the people behind him.
+- **Two people on opposite sides can be holding the same card:** *they were coming for my family* was printed in one handwriting. It took somebody turning a card over to find out.
+- **Being on time might look like a dockworker and not like a tank:** the man who opened the gate still wonders about the harbor where the ships were turned around twelve years earlier.
+- **An occupation runs on names and bread and signatures:** a town that has practiced being slow and sorry can leave an army standing in a square with nobody to give orders to.
+- **Refusing to kill and refusing to be ready are different:** the survivor in the boathouse doesn't ask whether nonviolence is beautiful. She asks how many boats there are and how long it takes to wake a baby.
+- **Forgiveness can be left open and kindness can still set out a second cup:** the bell ringer's widow says that she doesn't forgive him and the coffee is on the top step anyway.
+
 ## The third batch on sunken fortunes and frozen turns and missing hands:
 
 - **The bottom of the sea was never short of life and was short of something landing:** one whale brings a patch of sea floor about two thousand years of drifting crumbs at once and creatures nobody had ever seen show up on the bones. There may be callings nobody has ever met because the thing they'd live on is being held at the surface.

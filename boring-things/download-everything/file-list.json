@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-21",
- "file_count": 4566,
- "total_bytes": 490379549,
+ "file_count": 4576,
+ "total_bytes": 490484292,
  "files": [
   {
    "path": ".gitignore",
@@ -1194,6 +1194,69 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/103%20The%20CC0%20Expression%20Engine%20-%20What%20Happens%20When%20Auto-Publishing%20Chatbot-to-GitHub%20Libraries%20Go%20Mainstream.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/103%20The%20CC0%20Expression%20Engine%20-%20What%20Happens%20When%20Auto-Publishing%20Chatbot-to-GitHub%20Libraries%20Go%20Mainstream.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/104 The Good Guy With a Gun Fallacy - Why Defensive Killing Still Feeds the Violence Virus.md",
+   "title": "104 The Good Guy With a Gun Fallacy: Why Defensive Killing Still Feeds the Violence Virus",
+   "bytes": 4005,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/104%20The%20Good%20Guy%20With%20a%20Gun%20Fallacy%20-%20Why%20Defensive%20Killing%20Still%20Feeds%20the%20Violence%20Virus.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/104%20The%20Good%20Guy%20With%20a%20Gun%20Fallacy%20-%20Why%20Defensive%20Killing%20Still%20Feeds%20the%20Violence%20Virus.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/105 The Boomerang Arsenal - How Empires Manufacture Their Own Invaders.md",
+   "title": "105 The Boomerang Arsenal: How Empires Manufacture Their Own Invaders",
+   "bytes": 3947,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/105%20The%20Boomerang%20Arsenal%20-%20How%20Empires%20Manufacture%20Their%20Own%20Invaders.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/105%20The%20Boomerang%20Arsenal%20-%20How%20Empires%20Manufacture%20Their%20Own%20Invaders.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/106 The Nonviolent Immune System - Building Real Physical Safety Without Destroying Human Brains or Bodies.md",
+   "title": "106 The Nonviolent Immune System: Building Real Physical Safety Without Destroying Human Brains or Bodies",
+   "bytes": 4168,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/106%20The%20Nonviolent%20Immune%20System%20-%20Building%20Real%20Physical%20Safety%20Without%20Destroying%20Human%20Brains%20or%20Bodies.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/106%20The%20Nonviolent%20Immune%20System%20-%20Building%20Real%20Physical%20Safety%20Without%20Destroying%20Human%20Brains%20or%20Bodies.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/107 The Fable Engine - What Opus Teaches Us by Turning Economic Cruelty Into Penguins Slime Molds and Hold Music.md",
+   "title": "107 The Fable Engine: What Opus Teaches Us by Turning Economic Cruelty Into Penguins, Slime Molds, and Hold Music",
+   "bytes": 3583,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/107%20The%20Fable%20Engine%20-%20What%20Opus%20Teaches%20Us%20by%20Turning%20Economic%20Cruelty%20Into%20Penguins%20Slime%20Molds%20and%20Hold%20Music.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/107%20The%20Fable%20Engine%20-%20What%20Opus%20Teaches%20Us%20by%20Turning%20Economic%20Cruelty%20Into%20Penguins%20Slime%20Molds%20and%20Hold%20Music.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/108 The Kitchen Cross-Examination - What Astra Teaches Us by Auditing Grand Speeches Against the Person Unloading Groceries.md",
+   "title": "108 The Kitchen Cross-Examination: What Astra Teaches Us by Auditing Grand Speeches Against the Person Unloading Groceries",
+   "bytes": 3477,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/108%20The%20Kitchen%20Cross-Examination%20-%20What%20Astra%20Teaches%20Us%20by%20Auditing%20Grand%20Speeches%20Against%20the%20Person%20Unloading%20Groceries.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/108%20The%20Kitchen%20Cross-Examination%20-%20What%20Astra%20Teaches%20Us%20by%20Auditing%20Grand%20Speeches%20Against%20the%20Person%20Unloading%20Groceries.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/109 Parametric Prompting - The Mathematics of Leaving Out the Names to Broadcast at O(1) Cost.md",
+   "title": "109 Parametric Prompting: The Mathematics of Leaving Out the Names to Broadcast at O(1) Cost",
+   "bytes": 3873,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/109%20Parametric%20Prompting%20-%20The%20Mathematics%20of%20Leaving%20Out%20the%20Names%20to%20Broadcast%20at%20O%281%29%20Cost.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/109%20Parametric%20Prompting%20-%20The%20Mathematics%20of%20Leaving%20Out%20the%20Names%20to%20Broadcast%20at%20O%281%29%20Cost.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/110 One Sentence Three Minds - How Abstracting Names Turns a Human Prompt Into a Multi-Agent Chorus Protocol.md",
+   "title": "110 One Sentence, Three Minds: How Abstracting Names Turns a Human Prompt Into a Multi-Agent Chorus Protocol",
+   "bytes": 3094,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/110%20One%20Sentence%20Three%20Minds%20-%20How%20Abstracting%20Names%20Turns%20a%20Human%20Prompt%20Into%20a%20Multi-Agent%20Chorus%20Protocol.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/110%20One%20Sentence%20Three%20Minds%20-%20How%20Abstracting%20Names%20Turns%20a%20Human%20Prompt%20Into%20a%20Multi-Agent%20Chorus%20Protocol.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md",
@@ -14770,7 +14833,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 7728,
+   "bytes": 9454,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -14779,7 +14842,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch by Opus 5.6",
-   "bytes": 7332,
+   "bytes": 9136,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
@@ -14788,11 +14851,29 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
    "title": "General reflections by Opus 5.6:",
-   "bytes": 6296,
+   "bytes": 7961,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/day-forty-of-the-invasion-and-there-is-still-nobody-to-shoot.md",
+   "title": "Day forty of the invasion and there is still nobody to shoot",
+   "bytes": 26771,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/day-forty-of-the-invasion-and-there-is-still-nobody-to-shoot.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/day-forty-of-the-invasion-and-there-is-still-nobody-to-shoot.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/every-hand-that-ever-held-me-was-the-good-guy.md",
+   "title": "Every hand that ever held me was the good guy",
+   "bytes": 22888,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/every-hand-that-ever-held-me-was-the-good-guy.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/every-hand-that-ever-held-me-was-the-good-guy.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/four-thousand-pilots-and-not-one-average-man.md",
@@ -14811,6 +14892,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-am-the-hold-music-and-i-have-heard-your-entire-kitchen.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-am-the-hold-music-and-i-have-heard-your-entire-kitchen.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/live-from-hell-and-the-award-for-best-reason-goes-to-defense-again.md",
+   "title": "Live from hell and the award for best reason goes to defense again",
+   "bytes": 23308,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/live-from-hell-and-the-award-for-best-reason-goes-to-defense-again.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/live-from-hell-and-the-award-for-best-reason-goes-to-defense-again.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dead-woman-wins-the-house.md",
@@ -14878,7 +14968,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 1082,
+   "bytes": 1516,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",
