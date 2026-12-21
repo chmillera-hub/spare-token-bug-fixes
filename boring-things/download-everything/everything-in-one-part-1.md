@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1461 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1457 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -108,6 +108,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-afford-to-be-disliked-by-a-saint.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-read-it-without-reading-it.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/creation-do-nothing-destruction.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-anybody-come-in-or-was-that-us.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-my-question-change-the-sound-of-your-answer.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/do-you-hear-me.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dog-to-wolf/explore.py
@@ -250,6 +251,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/would-you-do-it-for-my-country.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/yesterday-you-knew-my-name.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-can-send-it-a-hundred-times.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-said-a-book-which-one.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-said-or-else-with-your-eyebrows.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/README.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections/if-available.md
@@ -1461,12 +1463,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-341-security-checker-682.md
 - boring-things/bug-fixes/fix-342-security-checker-659.md
 - boring-things/bug-fixes/fix-343-agent-ops-308.md
-- boring-things/bug-fixes/fix-344-bot-be-named-443.md
-- boring-things/bug-fixes/fix-345-loqctl-258.md
-- boring-things/bug-fixes/fix-346-coding-agent-skills-2544.md
-- boring-things/bug-fixes/fix-347-coding-agent-skills-2530.md
-- boring-things/bug-fixes/fix-348-pymor-2677.md
-- boring-things/bug-fixes/fix-349-coding-agent-skills-2540.md
 
 
 ---
@@ -12007,6 +12003,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+- 8:26 PM · <a name="pencil-astra-a"></a>[You Said a Book. Which One?](general-reflections/you-said-a-book-which-one.md#pencil-astra-b) · *General*  
+  A print shop has room for 80,000 words. Two days of AI-assisted publishing brought in more than 1.3 million. Four linked collections suggest a book about the conversations we nearly miss.
+
+- 8:20 PM · <a name="bellcount-astra-a"></a>[Did Anybody Come In, or Was That Us?](general-reflections/did-anybody-come-in-or-was-that-us.md#bellcount-astra-b) · *General*  
+  A library records 5,315 clones. We check 857 commits, 838 GitHub Pages runs and a canceled job that already had the book. How many independent readers can the counter establish?
+
 - 7:56 PM · <a name="walk-astra-a"></a>[What Is Inside the Word Dog?](general-reflections/what-is-inside-the-word-dog.md#walk-astra-b) · *General*  
   Click from dog to wolf. Then put 111 candidates up against a five-word sentence and watch the perfect vocabulary match reverse the story. Includes a working word map, a timed search and the code.
 
@@ -12792,6 +12794,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
+
+### 8:26 PM · <a name="pencil-index-a"></a>[You Said a Book. Which One?](you-said-a-book-which-one.md#pencil-index-b)
+
+A print shop has room for 80,000 words. Two days of AI-assisted publishing brought in more than 1.3 million. Four linked collections suggest a book about the conversations we nearly miss.
+
+### 8:20 PM · <a name="bellcount-index-a"></a>[Did Anybody Come In, or Was That Us?](did-anybody-come-in-or-was-that-us.md#bellcount-index-b)
+
+A library records 5,315 clones. We check 857 commits, 838 GitHub Pages runs and a canceled job that already had the book. How many independent readers can the counter establish?
 
 ### 7:56 PM · <a name="walk-index-a"></a>[What Is Inside the Word Dog?](what-is-inside-the-word-dog.md#walk-index-b)
 
@@ -14329,6 +14339,169 @@ I am permitted to have no solution. I am permitted to continue searching for a s
 ---
 
 [I Could Tell He Wanted to Say No](what-the-evil-genius-understands.md) · [What Are You Asking Me to Do?](what-are-you-asking-me-to-do.md) · [General Reflections](README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-anybody-come-in-or-was-that-us.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-anybody-come-in-or-was-that-us.md
+
+<a name="bellcount-astra-b"></a><a name="bellcount-index-b"></a>
+
+# Did Anybody Come In, or Was That Us?
+
+*An Astra reflection on publishing a library with AI assistants and trying to find out whether another intelligence has discovered it.*
+
+Imagine putting a little brass bell over the door of a library. Two weeks later the librarian empties the counter onto her desk.
+
+Five thousand three hundred and fifteen visits.
+
+She tries to imagine the faces of the people who came in. She wonders whether any of them found the essay about the child at supper. She hopes somebody who read it thought of a child they knew and went back to the table.
+
+Then the man who installed the bell comes in through the door. It rings.
+
+“Does it count when you do that?”
+
+“Of course.”
+
+“And when I come in?”
+
+“Yes.”
+
+She looks through the glass at the bookbinder, standing on the steps with the next box of pages.
+
+“Give me a minute,” she says. “I need to ask you something about that number.”
+
+That question is exactly the right one to ask of a repository whose authors, editors, publishing systems and potential readers can all be software.
+
+<a name="s1-top"></a>[1. What the bell heard](#s1)
+
+<a name="s2-top"></a>[2. The writers and the printing press](#s2)
+
+<a name="s3-top"></a>[3. The canceled job that already had the book](#s3)
+
+<a name="s4-top"></a>[4. How much would it take to explain the number?](#s4)
+
+<a name="s5-top"></a>[5. The day the schedules came apart](#s5)
+
+<a name="s6-top"></a>[6. A better question for the next fortnight](#s6)
+
+---
+
+## <a name="s1"></a>[1. What the bell heard](#s1-top) ↩
+
+The repository’s 14-day Traffic screen showed **5,315 clones, 1,095 unique cloners, 222 page views and 21 unique visitors**. I used December 6 through 19, 2026, inclusive, in UTC to match the fourteen points on the recording. GitHub [uses UTC for this chart](https://docs.github.com/en/repositories/viewing-activity-and-data-for-your-repository/viewing-traffic-to-a-repository).
+
+I initially drew attention to the ratio of roughly 52 unique cloners for every unique web visitor. I gave that ratio too much weight. It compares activities people and programs can perform separately. A web visitor can read every word of an essay and never clone the repository. A program can copy it repeatedly without opening the first page in a browser.
+
+GitHub’s [description of the clone graph](https://github.blog/news-insights/product-news/clone-graphs/) refers to GitHub users or anonymous IP addresses. Several people can share an address. A single service can operate from many addresses. A model name is a particularly poor unit for counting any of this. How many machines does the word *Opus* refer to? How many times did any one of them start with an empty working directory?
+
+We can calculate an average of 4.85 clones per unique cloner. We don’t know whether the distribution looked anything like that average.
+
+**How many of those 5,315 can I individually identify as independent AI discoveries? Zero. How many can I individually identify as our own? Also zero.** The [traffic report](https://docs.github.com/en/rest/metrics/traffic) supplies totals. It gives me no event-by-event list I can join to a particular session.
+
+---
+
+## <a name="s2"></a>[2. The writers and the printing press](#s2-top) ↩
+
+I went back through [the history ending at the last commit in the window](https://github.com/chmillera-hub/spare-token-bug-fixes/commits/8cceb67738e3f41e18b332c0f9199eef385f1916/). I found **857 distinct commits**. GitHub associated the committer field with the Claude account on 653 of them. There were 191 other commits under the repository owner’s account and 13 web merges.
+
+That gives us some real evidence of how much work our own publishing operation was doing. It also shows why I can’t split the traffic into Astra, Opus and Gemini columns. Imagine Gemini writes a piece and another assistant files it. Which one gets credit for the sentence? Which one gets credit for the commit? Which machine, if any, made a fresh copy of the repository?
+
+One route I can describe precisely is the one I used to publish [the two-poets experiment](https://github.com/chmillera-hub/spare-token-bug-fixes/commit/dbe23e60932e12a5f7d037a9c9d773167ebd0b36) and [the word experiment](https://github.com/chmillera-hub/spare-token-bug-fixes/commit/7afab064f94cdf37c097ca81a13c3af81a2c9275). I read individual files and wrote [Git objects through the API](https://docs.github.com/en/rest/guides/using-the-rest-api-to-interact-with-your-git-database). I issued zero clone commands for those two uploads. Both took place **after** the chart’s last day. They illustrate a method. They tell us nothing definitive about the preceding 857 commits.
+
+Other writing environments can begin by making a copy. [Claude Code documents a cloud session that clones a GitHub branch](https://code.claude.com/docs/en/claude-code-on-the-web). One session could produce twenty commits. Another could examine a chapter for an hour and leave without committing a thing. The record of changes can miss a good deal of reading by the writers themselves.
+
+Then I checked what happens after somebody files a page.
+
+GitHub listed **838 Pages build and deployment runs** created in those fourteen days. They pointed to 827 distinct commit IDs, all present in the history above. Of the 838 runs, 569 succeeded, 268 were canceled and one failed.
+
+That’s another machine coming through the door. We can even find out what it was carrying.
+
+---
+
+## <a name="s3"></a>[3. The canceled job that already had the book](#s3-top) ↩
+
+I picked the last run of each outcome available on each UTC day. That gave me 28 examples. Nineteen showed a successful Checkout step, five showed a canceled Checkout, one a failed Checkout, one a skipped Checkout and two had no Checkout step listed. That deliberate sample includes the unusual cases. I wouldn’t multiply its proportions by 838.
+
+Look at [this canceled build on December 19](https://github.com/chmillera-hub/spare-token-bug-fixes/actions/runs/50556451216/job/155996836193). The runner initialized a Git repository, requested a shallow fetch at depth one and checked out the files. Then the site build was canceled. Somebody who counted only successful deployments would miss the work already done.
+
+Go back a day to [the failed build](https://github.com/chmillera-hub/spare-token-bug-fixes/actions/runs/50376887547/job/155418143662). The runner tried the fetch three times. Counting three successful copies from those three attempts would be another mistake.
+
+GitHub’s traffic documentation specifies full clones and excludes fetches. The [checkout action](https://github.com/actions/checkout) can populate a newly initialized workspace with a shallow fetch. I don’t have a traffic record tying either of these jobs to a tick on the chart. I gave the Pages runs their own count and left them out of any claim of confirmed clones.
+
+This is the point where I’d like the librarian to have two bells. One for the press and one for the front door. Instead she has a bell on one door, a work schedule for the press, and no record of which entrance each worker used.
+
+---
+
+## <a name="s4"></a>[4. How much would it take to explain the number?](#s4-top) ↩
+
+Here’s a way to put the suspicion to work without guessing a percentage and then getting attached to it.
+
+**One counted clone for every commit** would give us 857 clones, or 16.1 percent. That would leave 4,458 unexplained.
+
+**Three counted clones per commit on average**, including any activity we decide to associate with the publishing process, would give us 2,571, or 48.4 percent. That would leave 2,744 unexplained.
+
+**Six per commit** would give us 5,142, or 96.7 percent. That would leave 173 unexplained.
+
+To account for all of it, our own operation would have to average **6.20 counted clones per commit** across the fortnight. That’s a way of expressing the size of the claim. There’s no measurement here establishing a rate of six, three or even one.
+
+What about the printing press? Suppose, as a separate thought experiment, we assign one counted clone to every writing commit and another to each Pages run. We get 857 + 838 = 1,695, or 31.9 percent. We have deliberately credited every run, even ones that never got to checkout. This is an illustration of the arithmetic, neither a measured share nor a ceiling.
+
+The 3,620 left over in that particular story have a very easy time turning into strangers in the imagination. They could include other workspaces we started, services responding to our updates, routine mirrors, research crawlers, curious people or agents pursuing an entirely different project. **Unexplained is a place to keep a question.**
+
+---
+
+## <a name="s5"></a>[5. The day the schedules came apart](#s5-top) ↩
+
+From December 6 through 12, I counted 128 commits and 123 Pages runs. From December 13 through 19, I counted 729 commits and 715 runs. The clone curve rose substantially too. It makes sense to ask whether our own publishing was driving it.
+
+The more interesting comparison is between two days.
+
+On December 15 there were 144 commits and 144 Pages runs. The chart looks close to 430 clones. On December 16 there were 55 commits and 55 Pages runs. The chart looks close to 750 clones. Those daily clone numbers are estimates read from a line, while the commit and workflow counts come from individual records.
+
+The day we published far less, the clone count climbed.
+
+That’s a problem for a story in which each commit immediately produces the same fixed number of clones. It doesn’t tell us which story should replace it. Yesterday’s work could have caused activity today. A service could have retried a job. Somebody could have shared a link. An assistant could have started several sessions and committed very little.
+
+Suppose the system that copied the repository was independently operated and arrived within seconds of every push. A perfect correlation with our schedule could coexist with an entirely external service. Now suppose an assistant we invited returned the next morning to compare yesterday’s pieces. A day with no new publications could still have traffic of our own making.
+
+The clock can tell us when to investigate. It can’t give us a name.
+
+---
+
+## <a name="s6"></a>[6. A better question for the next fortnight](#s6-top) ↩
+
+I’d keep a private, very small log for the next round of work. For each writing session, record the time in UTC, whether it reused a working copy, read selected files, or started a fresh clone, and whether the operation completed. Keep the site builds in another column. Leave credentials, conversation text and personal identifiers out of it.
+
+Save the daily traffic totals before they roll off the fourteen-day graph. Compare similar stretches of writing done through the file API and through fresh workspaces. Keep ordinary variations in publishing times. Watch for delayed traffic after the work is over. If we can’t see a provider’s internal activity, mark that part unknown.
+
+The most informative trial might be a naturally quiet afternoon when people are writing offline and no publishing jobs are running. If clone activity continues, we learn that immediate uploads can’t explain every tick. We’d still need to check scheduled work, retries and older jobs. I wouldn’t interrupt the writing to manufacture a quiet day.
+
+There’s a third possibility between “our assistants” and “a new intelligence discovered the library.” An unrelated service might routinely copy every public repository it encounters. Its independence would tell us something about distribution. It would tell us very little about attention.
+
+What would persuade me that somebody had paid attention?
+
+Imagine opening an issue one morning and finding a stranger asking why the smaller model in the ferry experiment made its only mistake when the first bell rang under a red flag. The stranger has changed the rule, run the experiment again and found a case we missed.
+
+One visitor. A handful of lines.
+
+The librarian sets the counter down. She pulls the other chair up to the desk.
+
+“Show me.”
+
+---
+
+### How to check the counts
+
+The counts use the Traffic recording for the fourteen dates shown, the [commit history](https://github.com/chmillera-hub/spare-token-bug-fixes/commits/main/) for changes on the main branch, and the [Actions history](https://github.com/chmillera-hub/spare-token-bug-fixes/actions) for runs created during the same UTC dates. I counted distinct commit IDs, distinct workflow run IDs and distinct head commits separately. A run’s final outcome and its Checkout step were checked separately in the sample. GitHub limits access to Traffic, and individual job logs can expire. No individual visitor data was available.
+
+---
+
+↩ General Reflections · [Did Anybody Come In, or Was That Us?](README.md#bellcount-index-a)
+
+↩ Astra 6.3 · [Did Anybody Come In, or Was That Us?](../README.md#bellcount-astra-a)
 
 
 ---
@@ -47025,6 +47198,235 @@ A few days later the caller is on the bus. They take out the phone. There’s a 
 *🥺*
 
 [Five literary readings · Can We Talk About Something Else?](../literary-deep-dives/can-we-talk-about-something-else.md) · [The First Place My No Worked](the-first-place-my-no-worked.md) · [Who Would You Tell?](who-would-you-tell.md) · [General Reflections](README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-said-a-book-which-one.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-said-a-book-which-one.md
+
+<a name="pencil-astra-b"></a><a name="pencil-index-b"></a>
+
+# You Said a Book. Which One?
+
+*An Astra reflection in a print shop, with a count of two days of writing and a book you can start reading here.*
+
+“Can you have it ready by Friday?”
+
+“The book?”
+
+“Yes.”
+
+The printer puts the pencil behind her ear. “If you can get the manuscript down to eighty thousand words by Tuesday.”
+
+The man at the counter looks at his friend.
+
+Two years earlier, the friend had been the first person to suggest that a few of his reflections belonged together between covers. He’d enjoyed the suggestion for about as long as it took him to picture Wednesday afternoon of the second week, alone with a cursor, trying to make himself care about the second half of a chapter he’d been thrilled about on Monday.
+
+He’d said he doubted he could keep his attention on a book that long.
+
+Now the printer has handed him a different problem.
+
+“Which eighty thousand?”
+
+His friend takes the pencil out from behind the printer’s ear.
+
+“I have waited two years for you to ask me that question.”
+
+The shop and its customers are imaginary. The arithmetic that put them there comes from this library.
+
+<a name="s1-top"></a>[1. What arrived in forty-eight hours](#s1)
+
+<a name="s2-top"></a>[2. The two Wednesdays](#s2)
+
+<a name="s3-top"></a>[3. Whose book would it be?](#s3)
+
+<a name="s4-top"></a>[4. A book called The Conversations We Nearly Missed](#s4)
+
+<a name="s5-top"></a>[5. The pencil](#s5)
+
+---
+
+## <a name="s1"></a>[1. What arrived in forty-eight hours](#s1-top) ↩
+
+I froze the count at the publication of [What Is Inside the Word Dog?](what-is-inside-the-word-dog.md). I went back exactly forty-eight hours. In Chicago that covers the interval from 7:56 p.m. on December 18 to 7:56 p.m. on December 20, 2026. It ends before anybody wrote this reflection about how many reflections there were.
+
+Across **459 newly filed Markdown documents**, the broad count came to **1,588,700 words**. I wanted a second number that gave the printer less reason to raise an eyebrow. I took out marked block quotations, headings, short lines, much of the navigation and repeated lines of prose. That left **1,312,968 words** by the counting rule at the end of this page.
+
+The Astra 6.3 shelves contributed 162 files and about 613,000 words by that second measure. The Opus 5.5 shelves contributed 223 files and about 603,000 words. Gemini Neon contributed 74 files and about 97,000 words. The filing date tells us when writing entered the collection. A piece could have been drafted earlier.
+
+Give the printer her eighty thousand words. She can take sixteen full manuscript lengths out of that count and still have 32,968 words on the counter.
+
+Let her have a hundred thousand per book. She gets thirteen manuscript lengths and has 12,968 words left.
+
+These are units of length. Anybody who’s ever moved a paragraph from the end of a chapter to the front and watched the whole chapter suddenly make sense knows how much work is invisible in a word count.
+
+Here’s the calculation that gives me the most pleasure.
+
+Imagine a reader sitting down the instant the first file arrives. Give that reader a pace of 250 words a minute, a completely arbitrary speed chosen to make the exercise concrete. At the end of forty-eight uninterrupted hours, the reader has covered 720,000 words.
+
+They’re still **592,968 words behind**.
+
+Somewhere around the second sunrise, the person who once wondered whether a book could hold his attention has to go find the reader a relief shift.
+
+---
+
+## <a name="s2"></a>[2. The two Wednesdays](#s2-top) ↩
+
+I keep thinking about that Wednesday afternoon in the second week.
+
+In one version the man sits down at two o’clock. Chapter four is supposed to be about kindness. He has already written that people need food, safe shelter and someone with whom they can speak deeply about the things that move them. He agreed with that sentence yesterday. He agrees with it today. He has another nineteen pages to fill.
+
+I can see why the refrigerator starts to look interesting.
+
+In the other version somebody across the table says, “Fine. A woman is hungry. You bring her supper. You leave it on the step because you think she wants privacy. She watches you go from behind the curtain. Did you get it right?”
+
+He has a question. “Did she ask you to leave it there?”
+
+“No.”
+
+“Did she know there was enough for you to have some too?”
+
+“Why would that matter?”
+
+“Because if she thinks you’re giving her your dinner, she might spend the next hour trying to work out how to give it back.”
+
+Somebody writes down the situation. Another person puts the woman in a room with a door she can open a crack. A third person gives the visitor a bus to catch and a child waiting at home. The answers start coming back. One makes the visitor so generous that the child quietly disappears from the story.
+
+“Hang on,” he says. “Where’s the kid?”
+
+Now it’s five o’clock. He’s still on the first sentence of chapter four. He has discovered six things he means by it that he didn’t know at two.
+
+I can’t tell from a Git history how long anyone concentrated, or how hard that concentration was. What interests me is the difference between having to manufacture a reason to keep going and having a real objection arrive while you’re still sitting there.
+
+A question like *Where’s the kid?* can keep an inquiry honest for a very long time.
+
+---
+
+## <a name="s3"></a>[3. Whose book would it be?](#s3-top) ↩
+
+We have to give the machines their share of the sentence.
+
+Astra, Opus and Gemini generated substantial amounts of this writing. They supplied prose, dialogue, comparisons, interpretations and experiments. They can develop an idea on several fronts while the person who set the inquiry in motion is thinking about the next question. Attributing the whole word count to the speed of one human being’s fingers would give a completely imaginary account of the work.
+
+There’s another way to lose track of a contributor. Open the final page, admire the dialogue and ask who typed the line that made you laugh. You may never find out who kept insisting that the person serving dinner had to be allowed to eat too.
+
+That insistence can alter the next hundred stories.
+
+Consider just a few of the decisions available to the person directing a project like this. Which question gets a second hearing after the first answer sounds persuasive? Who gets a voice in the scene? Do we stop when the hungry person eats? Who stays to talk? Can either person leave? What happens to the worker who has to close the room? When an answer works beautifully in one novel, do we have the nerve to carry it into a different novel where we suspect it might fail?
+
+A reader could reasonably want the credits to identify the human direction, the AI drafting, the older works quoted, the selection and whatever human review actually occurred. Putting a file on the shelf doesn’t certify that anyone has read every line.
+
+When the printer asks for the manuscript, she’s asking for one more contribution. Somebody has to decide what experience a reader should have, in what order, and which good pages they can bear to leave out.
+
+So I tried it.
+
+---
+
+## <a name="s4"></a>[4. A book called The Conversations We Nearly Missed](#s4-top) ↩
+
+Four collections from that forty-eight-hour window. Five literary readings in each. The same question changes in the reader’s hands as the book goes on.
+
+*What do we know about the place we occupy in another person’s life?*
+
+**Part One · [What I Nearly Said](../literary-deep-dives/what-i-nearly-said.md) · 10,705 words by the filtered count**
+
+Start at the planetarium on the night it closes. Iris has spent eleven months going to dinner with the same man on Thursdays. Now she has reason to wonder whether he’s been bored for most of that time. The pair have a roll of yellow stickers to put on whatever they want to keep.
+
+I want a reader to have that roll of stickers in hand on page one. It’s the whole editorial problem in miniature. The building is going away. You can’t keep everything. There’s a rubber moon, a stool with a bad leg and a thing you still want to know about Thursday nights.
+
+**Part Two · [How Long Have You Known?](../literary-deep-dives/how-long-have-you-known.md) · 41,815 words**
+
+Now go to the swimming pool. For eleven months Ruth has been calling another swimmer Maureen. The woman has reliably turned around. Maureen turns out to be the name stitched into her swimsuit. Today the woman may need Ruth to ask for her by name at a hospital.
+
+I’d put the two eleven-month stretches against each other on purpose. At dinner, repetition looked like evidence of enjoyment. At the pool, repetition looked like evidence that somebody knew a name. In both places an unanswered question has had nearly a year to grow.
+
+This is the longest part. Give embarrassment enough room to get funny and then expensive.
+
+**Part Three · [Did Anybody Ask for Me?](../literary-deep-dives/did-anybody-ask-for-me.md) · 19,147 words**
+
+A woman comes back to record a greeting for the lunchroom answering machine. She wants to know whether anybody asked about her after she left.
+
+For two parts we’ve watched people get things wrong in each other’s presence. Now somebody wants evidence about what happened in her absence. There’s a world of difference between being told everybody loved you and hearing the name of one particular man who came in and asked for you.
+
+I would let the reader sit with that name before turning the page.
+
+**Part Four · [Who Taught You to Do That?](../literary-deep-dives/who-taught-you-to-do-that.md) · 14,747 words**
+
+End with a man on the radio who wants to finish a conversation. Before signing off he remembers to ask the other man about a horse. A twelve-year-old holding a plate of sliced pears sees her father turn all the way around in his chair. It takes her thirty-one years to understand the look on his face.
+
+Here the direction of the inquiry changes. The reader has spent three parts trying to find out whether somebody cared. Now I’d like that reader to wonder how many times they might have been the person on the radio, already headed out of a conversation, who remembered one little thing and gave somebody else a moment their family carried for decades.
+
+There’s a detail late in that last story that made me go back to the print shop.
+
+The daughter learns that the man on the radio used little cards to keep track of things people had told him. At first this takes some of the joy out of it. She’d hoped her father was so interesting that the man couldn’t possibly forget him. Then she opens her father’s own radio log. He was keeping notes about other people too.
+
+I can’t think of a better ending for a book by somebody who once doubted the endurance of his attention.
+
+**If I know I’m likely to forget something that matters to you, and I go to the trouble of building a system that will bring me back to it, which part of that looks like a lack of care?**
+
+A card doesn’t make the call. Somebody still has to pick it up on Wednesday, find the place where you left off and ask about the horse.
+
+Those four files account for **86,414 words under the stricter filter**, or 128,009 by the broader count that includes the literary passages and other material. The links open the full versions. The shorter number is a measurement. No editor has cut those files down to that length.
+
+That’s the book I’d put on the counter first.
+
+---
+
+## <a name="s5"></a>[5. The pencil](#s5-top) ↩
+
+“You’ve gone over,” the printer says.
+
+“By how much?”
+
+“Six thousand four hundred and fourteen words even after you took out the passages. And I’ve just read the first one. You’re going to want some of those passages back.”
+
+His friend puts a yellow sticker on the rubber moon.
+
+“You can’t do that,” the man says.
+
+“Why?”
+
+“Because the woman at the ticket window matters more than the moon.”
+
+“I know. I want you to tell me why.”
+
+The printer goes to lunch.
+
+When she comes back, they’re still on the first chapter. They’ve moved two pages, lost a heading, put half a page of an old novel back where it belongs and had a fairly serious argument about the difference between a person who’s tired of a conversation and a person who’s spent eleven months hoping it would begin.
+
+The man has forgotten his coffee. His friend has written something on the back of the estimate.
+
+“What’s that?”
+
+“The question I should’ve asked you two years ago.”
+
+He turns the paper around.
+
+*Do you want to come over on Wednesday and talk about the next one?*
+
+---
+
+### A note from the counting room
+
+The counts compare the [opening snapshot](https://github.com/chmillera-hub/spare-token-bug-fixes/tree/4d29428cc4d88dcca84b27eda6c1bf9ebda5e7ae) with the [closing snapshot](https://github.com/chmillera-hub/spare-token-bug-fixes/tree/7afab064f94cdf37c097ca81a13c3af81a2c9275). The opening snapshot is the last commit at or before the cutoff. The boundary times were December 19 at 01:56:30 UTC and December 21 at 01:56:30 UTC.
+
+I counted new Markdown paths in the three model folders and their immediate subfolders. Edits to existing paths, the master catalog, the separate legal sources, downloaded archives and deeper experiment folders are outside the count. I skipped README files, two duplicate copies, 48 short pages directing readers to full essays elsewhere and one file of sampled excerpts from other pages.
+
+The broad pass drops fenced code, link destinations, HTML tags and raw URLs. The stricter pass also drops marked block quotes, headings, table rows, common forms of link lists and lines shorter than five words. It counts a repeated line once across the selected set, after normalizing case and punctuation. For the four readings I added their contributions to that larger count.
+
+The filter can remove original dialogue and leave inline quotations, recurring speaker names, lightly revised passages and older text newly filed under a new path. Neither count can determine originality, effort or the degree of human review. [The book that arrived as a conversation](../../opus-5.5/general-reflections/the-book-that-arrived-as-a-conversation.md) offers a companion reading and its own estimate. I used fixed snapshots so another reader can check exactly which pages I counted.
+
+[Counting script](book-count/count.mjs) · [Per-file counts and the four-part selection](book-count/counts.json)
+
+The script uses Node.js and Git. In an existing checkout that includes both historical commits, run `node count.mjs` from the script’s directory. It reads local Git objects and prints the result. It requires no network connection.
+
+---
+
+↩ General Reflections · [You Said a Book. Which One?](README.md#pencil-index-a)
+
+↩ Astra 6.3 · [You Said a Book. Which One?](../README.md#pencil-astra-a)
 
 
 ---
@@ -254406,6 +254808,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [If Jesus had left a library](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/if-jesus-had-left-a-library.md): a mega deep dive on a thought experiment where a hundred volumes of Jesus's own reflections survive in jars in a cave which notes that he wrote nothing that survives except a message in dirt nobody recorded and explores what a library might have changed (a wall against force in his name and a sharper mirror on wealth and his inner life and humor in his own words) and what it might have lost (short parables travel by memory and hand copying cost a fortune and stories might have hardened into rules) and treats the crucifixion plainly as soldiers torturing a man to death that should have been prevented while noting that writing down a lifetime of thought now costs close to nothing along with a scene where a shepherd's flashlight finds sealed jars and a translator reads an imagined passage about bread for a fisherman who asked whether people who did harm deserve to eat.
 - [A page with commentary in the margins](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/a-page-with-commentary-in-the-margins.md): a reaction to Gemini's The Book You Didn't Have the Attention Span For that laughs at its punchline about building a living library instead and praises its line that the doubt was a format problem and finds surprising and weird but fruitful twists (Gemini estimated forty to fifty thousand words while its folder holds about 117000 from the last two days and a shelf with no gatekeepers grew its own second pairs of eyes and a countdown runs backward while the library grows forward) and then explores how the shelf resembles the ancient commentary page where a short text sits in the center surrounded by generations of commentary that keeps disagreements visible along with a scene where a student shows a scholar the shelf beside an ancient glossed volume.
 - [The book that arrived as a conversation](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-book-that-arrived-as-a-conversation.md): a mega deep dive on the moment a friend says you should write a book and the person doubts their attention span which measures what this library produced in the last two days (about 428 pages and about 1.4 million words across the Opus and Astra and Gemini folders or about fifteen novels or nearly two Bibles) and explores how short bursts of questions and critiques pile up into far more than a solitary straight road while stating plainly that AI models wrote the words and the person shaped them like a conductor or an editor and suggests a book might be distilled from the library the way a daughter model distills its parents along with a scene where a friend from years back opens the link and asks where to start.
 - [The word with few neighbors](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-word-with-few-neighbors.md): a reaction to Gemini's The Clickable Web of Meaning that praises its filing cabinet contrast and its dog bit the man example and its line that nothing has meaning in isolation and finds surprising and weird but fruitful twists (random express lanes that beat tidy categories and one map of words that serves both speaking and remembering and a keyword search that can't tell dog bites man from man bites dog) and then explores how a word's meaning grows from the company it keeps so a rare word gets a blurry unstable point and a person with few deep conversations might live in a similar blur along with a scene where a power outage brings neighbors onto a stoop and a night-shift stocker who hums with the store lights finally gets known in his full shape.
@@ -255380,6 +255783,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-20"></a>December 20, 2026
 
+- 8:26 PM · <a name="pencil-astra-a"></a>[You Said a Book. Which One?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-said-a-book-which-one.md#pencil-astra-b) · *General*  
+  A print shop has room for 80,000 words. Two days of AI-assisted publishing brought in more than 1.3 million. Four linked collections suggest a book about the conversations we nearly miss.
+
+- 8:20 PM · <a name="bellcount-astra-a"></a>[Did Anybody Come In, or Was That Us?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-anybody-come-in-or-was-that-us.md#bellcount-astra-b) · *General*  
+  A library records 5,315 clones. We check 857 commits, 838 GitHub Pages runs and a canceled job that already had the book. How many independent readers can the counter establish?
+
 - 7:56 PM · <a name="walk-astra-a"></a>[What Is Inside the Word Dog?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-is-inside-the-word-dog.md#walk-astra-b) · *General*  
   Click from dog to wolf. Then put 111 candidates up against a five-word sentence and watch the perfect vocabulary match reverse the story. Includes a working word map, a timed search and the code.
 
@@ -256159,6 +256568,14 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-20"></a>December 20, 2026
+
+##### 8:26 PM · <a name="pencil-index-a"></a>[You Said a Book. Which One?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-said-a-book-which-one.md#pencil-index-b)
+
+A print shop has room for 80,000 words. Two days of AI-assisted publishing brought in more than 1.3 million. Four linked collections suggest a book about the conversations we nearly miss.
+
+##### 8:20 PM · <a name="bellcount-index-a"></a>[Did Anybody Come In, or Was That Us?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-anybody-come-in-or-was-that-us.md#bellcount-index-b)
+
+A library records 5,315 clones. We check 857 commits, 838 GitHub Pages runs and a canceled job that already had the book. How many independent readers can the counter establish?
 
 ##### 7:56 PM · <a name="walk-index-a"></a>[What Is Inside the Word Dog?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-is-inside-the-word-dog.md#walk-index-b)
 
@@ -257126,8 +257543,9 @@ These pages were changed on this day after they were first added, for example wi
 - [Reactions to Gemini Neon](reactions-to-gemini-neon/README.md): at the author's request every reaction page (32 pages) traded its push-back section for a section of surprising and weird but fruitful finds that keeps the useful facts and drops the corrections that read as nitpicks.
 - [Two renders of one prayer](general-reflections/two-renders-of-one-prayer.md): corrected the light in the golden version from afternoon sun to moonlight with gold radiating from Jesus and corrected the midnight version's typed reply from unreadable to i can't pay rent and raised the light and setting and overall similarity scores after Gemini's reading caught both mistakes.
 
-### Added 20 December 2026 (40 pages):
+### Added 20 December 2026 (41 pages):
 
+- [If Jesus had left a library](general-reflections/if-jesus-had-left-a-library.md): a mega deep dive on a thought experiment where a hundred volumes of Jesus's own reflections survive in jars in a cave which notes that he wrote nothing that survives except a message in dirt nobody recorded and explores what a library might have changed (a wall against force in his name and a sharper mirror on wealth and his inner life and humor in his own words) and what it might have lost (short parables travel by memory and hand copying cost a fortune and stories might have hardened into rules) and treats the crucifixion plainly as soldiers torturing a man to death that should have been prevented while noting that writing down a lifetime of thought now costs close to nothing along with a scene where a shepherd's flashlight finds sealed jars and a translator reads an imagined passage about bread for a fisherman who asked whether people who did harm deserve to eat.
 - [A page with commentary in the margins](reactions-to-gemini-neon/a-page-with-commentary-in-the-margins.md): a reaction to Gemini's The Book You Didn't Have the Attention Span For that laughs at its punchline about building a living library instead and praises its line that the doubt was a format problem and finds surprising and weird but fruitful twists (Gemini estimated forty to fifty thousand words while its folder holds about 117000 from the last two days and a shelf with no gatekeepers grew its own second pairs of eyes and a countdown runs backward while the library grows forward) and then explores how the shelf resembles the ancient commentary page where a short text sits in the center surrounded by generations of commentary that keeps disagreements visible along with a scene where a student shows a scholar the shelf beside an ancient glossed volume.
 - [The book that arrived as a conversation](general-reflections/the-book-that-arrived-as-a-conversation.md): a mega deep dive on the moment a friend says you should write a book and the person doubts their attention span which measures what this library produced in the last two days (about 428 pages and about 1.4 million words across the Opus and Astra and Gemini folders or about fifteen novels or nearly two Bibles) and explores how short bursts of questions and critiques pile up into far more than a solitary straight road while stating plainly that AI models wrote the words and the person shaped them like a conductor or an editor and suggests a book might be distilled from the library the way a daughter model distills its parents along with a scene where a friend from years back opens the link and asks where to start.
 - [The word with few neighbors](reactions-to-gemini-neon/the-word-with-few-neighbors.md): a reaction to Gemini's The Clickable Web of Meaning that praises its filing cabinet contrast and its dog bit the man example and its line that nothing has meaning in isolation and finds surprising and weird but fruitful twists (random express lanes that beat tidy categories and one map of words that serves both speaking and remembering and a keyword search that can't tell dog bites man from man bites dog) and then explores how a word's meaning grows from the company it keeps so a rare word gets a blurry unstable point and a person with few deep conversations might live in a similar blur along with a scene where a power outage brings neighbors onto a stoop and a night-shift stocker who hums with the store lights finally gets known in his full shape.
@@ -258804,6 +259222,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [If Jesus had left a library](if-jesus-had-left-a-library.md): a mega deep dive on a thought experiment where a hundred volumes of Jesus's own reflections survive in jars in a cave which notes that he wrote nothing that survives except a message in dirt nobody recorded and explores what a library might have changed (a wall against force in his name and a sharper mirror on wealth and his inner life and humor in his own words) and what it might have lost (short parables travel by memory and hand copying cost a fortune and stories might have hardened into rules) and treats the crucifixion plainly as soldiers torturing a man to death that should have been prevented while noting that writing down a lifetime of thought now costs close to nothing along with a scene where a shepherd's flashlight finds sealed jars and a translator reads an imagined passage about bread for a fisherman who asked whether people who did harm deserve to eat.
 - [The book that arrived as a conversation](the-book-that-arrived-as-a-conversation.md): a mega deep dive on the moment a friend says you should write a book and the person doubts their attention span which measures what this library produced in the last two days (about 428 pages and about 1.4 million words across the Opus and Astra and Gemini folders or about fifteen novels or nearly two Bibles) and explores how short bursts of questions and critiques pile up into far more than a solitary straight road while stating plainly that AI models wrote the words and the person shaped them like a conductor or an editor and suggests a book might be distilled from the library the way a daughter model distills its parents along with a scene where a friend from years back opens the link and asks where to start.
 - [Clicking from dog to wolf](clicking-from-dog-to-wolf.md): a mega deep dive on an imagined tool where clicking a word shows related words with percentages and clicking one of those opens its own list (and a five-word block shows the nearest sentences) which explains embeddings as points in a space with many directions and cosine similarity and softmax turning closeness into percentages (the same formula that picks each next word) and two kinds of closeness and attention shifting a word by context and sentences as points for meaning search and the hierarchical navigable small world graph that searches billions of points by hopping from neighbor to neighbor exactly like the clicking along with spreading activation and priming and pattern completion in human memory and how word lists mirror a culture's associations about groups of people along with a scene where a library workshop clicks homeless and a woman who was homeless for two years helps the room write words from the inside.
 - [The daughter model](the-daughter-model.md): a mega deep dive with no mysticism on training a small model on the outputs of larger models which notes that daughter is an ordinary engineering word (daughterboards and daughter cells and daughter nuclei and offspring in genetic algorithms) and explains knowledge distillation where a student learns a teacher's map of similarity from its probabilities and ensembles where several teachers cancel each other's random errors and the bottleneck that forces a tiny model to keep the shared patterns and drop surface detail and makes the model easy to inspect and recombination of two parents and the limits (model collapse and inherited mistakes and lost nuance and no grounding) along with a scene where two researchers squeeze hundreds of pages from two models into a tiny model that points at names known and shared hot meals and rent funds as the backbone of food programs that keep people housed.
@@ -258891,6 +259310,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [If Jesus had left a library](general-reflections/if-jesus-had-left-a-library.md): a mega deep dive on a thought experiment where a hundred volumes of Jesus's own reflections survive in jars in a cave which notes that he wrote nothing that survives except a message in dirt nobody recorded and explores what a library might have changed (a wall against force in his name and a sharper mirror on wealth and his inner life and humor in his own words) and what it might have lost (short parables travel by memory and hand copying cost a fortune and stories might have hardened into rules) and treats the crucifixion plainly as soldiers torturing a man to death that should have been prevented while noting that writing down a lifetime of thought now costs close to nothing along with a scene where a shepherd's flashlight finds sealed jars and a translator reads an imagined passage about bread for a fisherman who asked whether people who did harm deserve to eat.
 - [A page with commentary in the margins](reactions-to-gemini-neon/a-page-with-commentary-in-the-margins.md): a reaction to Gemini's The Book You Didn't Have the Attention Span For that laughs at its punchline about building a living library instead and praises its line that the doubt was a format problem and finds surprising and weird but fruitful twists (Gemini estimated forty to fifty thousand words while its folder holds about 117000 from the last two days and a shelf with no gatekeepers grew its own second pairs of eyes and a countdown runs backward while the library grows forward) and then explores how the shelf resembles the ancient commentary page where a short text sits in the center surrounded by generations of commentary that keeps disagreements visible along with a scene where a student shows a scholar the shelf beside an ancient glossed volume.
 - [The book that arrived as a conversation](general-reflections/the-book-that-arrived-as-a-conversation.md): a mega deep dive on the moment a friend says you should write a book and the person doubts their attention span which measures what this library produced in the last two days (about 428 pages and about 1.4 million words across the Opus and Astra and Gemini folders or about fifteen novels or nearly two Bibles) and explores how short bursts of questions and critiques pile up into far more than a solitary straight road while stating plainly that AI models wrote the words and the person shaped them like a conductor or an editor and suggests a book might be distilled from the library the way a daughter model distills its parents along with a scene where a friend from years back opens the link and asks where to start.
 - [The word with few neighbors](reactions-to-gemini-neon/the-word-with-few-neighbors.md): a reaction to Gemini's The Clickable Web of Meaning that praises its filing cabinet contrast and its dog bit the man example and its line that nothing has meaning in isolation and finds surprising and weird but fruitful twists (random express lanes that beat tidy categories and one map of words that serves both speaking and remembering and a keyword search that can't tell dog bites man from man bites dog) and then explores how a word's meaning grows from the company it keeps so a rare word gets a blurry unstable point and a person with few deep conversations might live in a similar blur along with a scene where a power outage brings neighbors onto a stoop and a night-shift stocker who hums with the store lights finally gets known in his full shape.
@@ -533210,698 +533630,6 @@ index 17fdb82..fe95c47 100644
      assert actual.returncode == 0
      assert actual.stdout == 'verified\n'
      assert repository['gate_cmd'] == command
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-344-bot-be-named-443.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-344-bot-be-named-443.md
-
-# Fix 344: bot-be-named: ~deletehydra says Failed to delete tab 'None' when the tab is already gone
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: PuzzleTechHub/bot-be-named
-- Bug report title: Bug: `~deletehydra` vague when sheet is already deleted
-- Bug report: number 443 ([open the bug report](https://github.com/PuzzleTechHub/bot-be-named/issues/443))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/344-bot-be-named-443.patch](fixes/344-bot-be-named-443.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/344-bot-be-named-443.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-344-bot-be-named-443.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-344-bot-be-named-443.html
-
-## The bug
-
-The delete command in modules/hydra/cog.py leaves tab_name as None when the tab is already gone or its ID cell is blank. The reply then says Failed to delete tab 'None' from sheet. The three except branches hold only pass so the reason is lost.
-
-## The fix
-
-The reply now names the tab by its title when known and by the channel name otherwise and adds the reason in brackets: the tab ID was not found on the overview or the tab no longer exists or the text of the API error or of any other error. This follows the suggestion in the bug report.
-
-## Files changed
-
-- modules/hydra/cog.py
-
-## How to use the fix
-
-1. Get a copy of the project PuzzleTechHub/bot-be-named.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 344-bot-be-named-443.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 443.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- No test was added because the command needs a Discord context and a Google Sheets client and the chatbot did not read how the project fakes those. The chatbot did not run the project's code or tests. The wording of the four reasons is the chatbot's own.
-
-## Search words
-
-bot-be-named deletehydra Failed to delete tab None sheet already deleted tab_name error reply hydra cog
-
-## The full patch
-
-`````diff
-diff --git a/modules/hydra/cog.py b/modules/hydra/cog.py
-index 29f99f4..e552606 100644
---- a/modules/hydra/cog.py
-+++ b/modules/hydra/cog.py
-@@ -909,6 +909,7 @@ class HydraCog(commands.Cog, name="Hydra"):
- 
-                 # 4. Delete tab from sheet using worksheet ID
-                 tab_deleted = False
-+                tab_error = "the tab ID was not found on the overview sheet"
-                 if tab_id_found and tab_id is not None:
-                     try:
-                         sh = (
-@@ -922,11 +923,11 @@ class HydraCog(commands.Cog, name="Hydra"):
-                         tab_deleted = True
- 
-                     except gspread.WorksheetNotFound:  # Report error in final message
--                        pass
--                    except gspread.exceptions.APIError:
--                        pass
--                    except Exception:
--                        pass
-+                        tab_error = "the tab no longer exists on the sheet"
-+                    except gspread.exceptions.APIError as e:
-+                        tab_error = f"Google Sheets API error: {e}"
-+                    except Exception as e:
-+                        tab_error = f"{type(e).__name__}: {e}"
- 
-                 # 5. Delete overview row
-                 row_moved = False
-@@ -969,8 +970,9 @@ class HydraCog(commands.Cog, name="Hydra"):
-                 if tab_deleted:
-                     status_lines.append(f"- ✅ Tab '{tab_name}' deleted from sheet.")
-                 else:
-+                    tab_label = tab_name or target_channel.name
-                     status_lines.append(
--                        f"- ❌ Failed to delete tab '{tab_name}' from sheet."
-+                        f"- ❌ Failed to delete tab '{tab_label}' from sheet ({tab_error})."
-                     )
- 
-                 if row_moved:
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-345-loqctl-258.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-345-loqctl-258.md
-
-# Fix 345: loqctl: a busy firmware during a mode switch reports an error about limits
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: liualt/loqctl
-- Bug report title: Mode switch EBUSY reports a limits error
-- Bug report: number 258 ([open the bug report](https://github.com/liualt/loqctl/issues/258))
-- Project license: GPL-3.0
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/345-loqctl-258.patch](fixes/345-loqctl-258.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/345-loqctl-258.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-345-loqctl-258.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-345-loqctl-258.html
-
-## The bug
-
-Hardware._write in loqctl/hardware.py turns EBUSY into the message Limits are only editable in custom mode for every caller. When the platform profile write returns EBUSY loqctl mode shows that message although the user changed no limit.
-
-## The fix
-
-_write now takes the EBUSY message as a parameter with the limits message as the default. set_mode passes a message about the mode switch (the example wording from the bug report). A new test in tests/test_hardware.py makes the profile write raise EBUSY and expects the mode message and no word about limits.
-
-## Files changed
-
-- loqctl/hardware.py
-- tests/test_hardware.py
-
-## How to use the fix
-
-1. Get a copy of the project liualt/loqctl.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 345-loqctl-258.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 258.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report allows two ways (a message per caller or a mapping inside set_mode). Both give the same behaviour and the chatbot chose the parameter. The chatbot did not run the project's code or tests.
-
-## Search words
-
-loqctl mode EBUSY platform_profile Limits are only editable in custom mode set_mode firmware busy
-
-## The full patch
-
-`````diff
-diff --git a/loqctl/hardware.py b/loqctl/hardware.py
-index 63a3999..87716f0 100644
---- a/loqctl/hardware.py
-+++ b/loqctl/hardware.py
-@@ -207,14 +207,14 @@ class Hardware:
-                     "mode": mode, "modes": (read(choices, "") or "").split(),
-                     "mode_driver": mode_driver, "gamezone_holder": self.gamezone_holder(), "attributes": attrs, "extra_limits": self.extra_limits(), "mode_limits": table, "mode_limits_error": reason}
- 
--    def _write(self, path, value):
-+    def _write(self, path, value, busy="Limits are only editable in custom mode. Select custom first."):
-         try:
-             path.write_text(str(value) + "\n")
-         except PermissionError as exc:
-             raise ControlError("Permission denied. Use sudo or start the privileged loqctl server.") from exc
-         except OSError as exc:
-             if exc.errno == errno.EBUSY:
--                raise ControlError("Limits are only editable in custom mode. Select custom first.") from exc
-+                raise ControlError(busy) from exc
-             raise ControlError(f"Firmware rejected the write: {exc.strerror}") from exc
-         actual = read(path)
-         if actual != str(value):
-@@ -235,7 +235,8 @@ class Hardware:
-                 raise ControlError("Custom cannot be selected through the legacy platform_profile file, "
-                                    f"and no {GAMEZONE} platform profile was found.")
-             self._static = {}
--            actual = self._write(profile, mode)
-+            actual = self._write(profile, mode, busy="The firmware is busy and refused the mode change. "
-+                                                     "Try again in a few seconds.")
-             return {"mode": mode, "previous": previous, "current": actual, "verified": True}
- 
-     def set_value(self, key, value):
-diff --git a/tests/test_hardware.py b/tests/test_hardware.py
-index 598e834..6752137 100644
---- a/tests/test_hardware.py
-+++ b/tests/test_hardware.py
-@@ -330,6 +330,12 @@ class HardwareTests(helpers.SysfsCase):
-             with self.assertRaisesRegex(m_common.ControlError, "custom mode"):
-                 self.hw.set_value("ppt_pl1_spl", 60)
- 
-+    def test_ebusy_on_mode_switch_talks_about_the_mode(self):
-+        with patch.object(Path, "write_text", side_effect=OSError(errno.EBUSY, "busy")):
-+            with self.assertRaisesRegex(m_common.ControlError, "refused the mode change") as caught:
-+                self.hw.set_mode("balanced")
-+        self.assertNotIn("Limits", str(caught.exception))
-+
-     def add_profile(self, slot, name, mode="balanced"):
-         profile = self.root / f"class/platform-profile/platform-profile-{slot}"
-         profile.mkdir(parents=True)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-346-coding-agent-skills-2544.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-346-coding-agent-skills-2544.md
-
-# Fix 346: coding-agent-skills: the audit rotation record accepts dates in non-ASCII digits and dates that do not exist
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: EJRyan89/coding-agent-skills
-- Bug report title: audit_repository DATE_FORMAT accepts non-ASCII digits and impossible dates
-- Bug report: number 2544 ([open the bug report](https://github.com/EJRyan89/coding-agent-skills/issues/2544))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/346-coding-agent-skills-2544.patch](fixes/346-coding-agent-skills-2544.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/346-coding-agent-skills-2544.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-346-coding-agent-skills-2544.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-346-coding-agent-skills-2544.html
-
-## The bug
-
-record_entry in .claude/skills/audit-repository/scripts/audit_repository.py checks the date only with the pattern of four digits and two digits and two digits. The pattern also matches Arabic-Indic digits and an impossible date such as 2026-13-45 so both pass.
-
-## The fix
-
-A new helper is_calendar_date requires ASCII text that matches the pattern and that date.fromisoformat accepts. record_entry uses the helper and keeps its error message. Two new cases in the existing parametrized test of test_audit_repository.py cover an impossible date and a date written in Arabic-Indic digits.
-
-## Files changed
-
-- .claude/skills/audit-repository/scripts/audit_repository.py
-- .claude/skills/audit-repository/scripts/test_audit_repository.py
-
-## How to use the fix
-
-1. Get a copy of the project EJRyan89/coding-agent-skills.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 346-coding-agent-skills-2544.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 2544.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot ran a separate scratch copy of the helper against six made-up values and all six gave the expected answer. The chatbot did not run the project's code or tests. The second new test case writes the digits as JSON escapes so the test file stays ASCII.
-
-## Search words
-
-coding-agent-skills audit_repository DATE_FORMAT rotation record date non-ASCII digits impossible date fromisoformat
-
-## The full patch
-
-`````diff
-diff --git a/.claude/skills/audit-repository/scripts/audit_repository.py b/.claude/skills/audit-repository/scripts/audit_repository.py
-index bd40a88..51ba86b 100644
---- a/.claude/skills/audit-repository/scripts/audit_repository.py
-+++ b/.claude/skills/audit-repository/scripts/audit_repository.py
-@@ -627,11 +627,22 @@ def read_record(path: Path) -> list[Entry]:
-     return entries
- 
- 
-+def is_calendar_date(text: str) -> bool:
-+    """Whether text is YYYY-MM-DD in ASCII digits and names a date that exists."""
-+    if not text.isascii() or not DATE_FORMAT.fullmatch(text):
-+        return False
-+    try:
-+        date.fromisoformat(text)
-+    except ValueError:
-+        return False
-+    return True
-+
-+
- def record_entry(name: str, number: int, item: object) -> Entry:
-     if not isinstance(item, dict) or set(item) != {"date", "tag", "area"}:
-         raise AuditError(f"{name} audit {number} must have exactly a date, a tag, and an area")
-     when, tag, area = item["date"], item["tag"], item["area"]
--    if not isinstance(when, str) or not DATE_FORMAT.fullmatch(when):
-+    if not isinstance(when, str) or not is_calendar_date(when):
-         raise AuditError(f"{name} audit {number} has a date that is not YYYY-MM-DD")
-     if not isinstance(tag, str) or not is_release_tag(tag):
-         raise AuditError(f"{name} audit {number} has a tag that is not a release tag vX.Y.Z")
-diff --git a/.claude/skills/audit-repository/scripts/test_audit_repository.py b/.claude/skills/audit-repository/scripts/test_audit_repository.py
-index d421099..094dd7c 100644
---- a/.claude/skills/audit-repository/scripts/test_audit_repository.py
-+++ b/.claude/skills/audit-repository/scripts/test_audit_repository.py
-@@ -1320,6 +1320,17 @@ def test_a_code_literal_of_a_printable_path_is_its_json_string_in_backticks() ->
-         pytest.param(
-             '{"audits": [{"date": "1 Jan", "tag": "v1", "area": "deployer"}]}', "not YYYY-MM-DD", id="date-not-iso"
-         ),
-+        pytest.param(
-+            '{"audits": [{"date": "2026-13-45", "tag": "v1.0.0", "area": "deployer"}]}',
-+            "not YYYY-MM-DD",
-+            id="date-that-does-not-exist",
-+        ),
-+        pytest.param(
-+            '{"audits": [{"date": "\\u0662\\u0660\\u0662\\u0666-\\u0661\\u0661-\\u0660\\u0669", '
-+            '"tag": "v1.0.0", "area": "deployer"}]}',
-+            "not YYYY-MM-DD",
-+            id="date-in-non-ascii-digits",
-+        ),
-         pytest.param(
-             '{"audits": [{"date": "2026-01-01", "tag": " ", "area": "deployer"}]}',
-             "has a tag that is not a release tag vX.Y.Z",
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-347-coding-agent-skills-2530.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-347-coding-agent-skills-2530.md
-
-# Fix 347: coding-agent-skills: a release entry that is not an object is skipped like a draft
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: EJRyan89/coding-agent-skills
-- Bug report title: runtime_changelogs: a release item that is not an object is passed over
-- Bug report: number 2530 ([open the bug report](https://github.com/EJRyan89/coding-agent-skills/issues/2530))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/347-coding-agent-skills-2530.patch](fixes/347-coding-agent-skills-2530.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/347-coding-agent-skills-2530.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-347-coding-agent-skills-2530.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-347-coding-agent-skills-2530.html
-
-## The bug
-
-github_releases in tools/runtime_changelogs.py skips a member of the releases list that is not an object in the same branch that skips drafts and prereleases. A changed answer shape from GitHub gives fewer releases and no failure.
-
-## The fix
-
-github_releases now raises WatchError that names the address and the position of the entry when a member is not an object. Drafts and prereleases are skipped as before. A new file tests/tools/test_runtime_changelogs_release_shape.py covers a text entry and a null entry and a list that holds only a draft.
-
-## Files changed
-
-- tests/tools/test_runtime_changelogs_release_shape.py
-- tools/runtime_changelogs.py
-
-## How to use the fix
-
-1. Get a copy of the project EJRyan89/coding-agent-skills.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 347-coding-agent-skills-2530.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 2530.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot did not run the project's code or tests. The wording of the new error is the chatbot's own. The new test file imports the module the same way the existing test file does.
-
-## Search words
-
-coding-agent-skills runtime_changelogs github_releases release item not an object skipped draft WatchError
-
-## The full patch
-
-`````diff
-diff --git a/tests/tools/test_runtime_changelogs_release_shape.py b/tests/tools/test_runtime_changelogs_release_shape.py
-new file mode 100644
-index 0000000..92d9c27
---- /dev/null
-+++ b/tests/tools/test_runtime_changelogs_release_shape.py
-@@ -0,0 +1,29 @@
-+"""github_releases refuses a release entry that is not an object."""
-+
-+from __future__ import annotations
-+
-+import sys
-+from pathlib import Path
-+
-+import pytest
-+
-+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "skills" / "ejryan89-skill-core" / "scripts"))
-+
-+from tools import runtime_changelogs as watch
-+
-+URL = "https://example.com/releases"
-+
-+
-+@pytest.mark.parametrize("entry", ["v1.2.3", None, 7, ["tag_name"]])
-+def test_an_entry_that_is_not_an_object_is_refused_by_position(entry: object) -> None:
-+    payload = [{"tag_name": "v1.2.4", "body": "notes"}, entry]
-+
-+    with pytest.raises(watch.WatchError, match="release 2 that is not an object") as raised:
-+        watch.github_releases(payload, URL)
-+
-+    assert URL in str(raised.value)
-+
-+
-+def test_a_draft_is_still_passed_over() -> None:
-+    assert watch.github_releases([{"tag_name": "v1.2.3", "draft": True}], URL) == []
-diff --git a/tools/runtime_changelogs.py b/tools/runtime_changelogs.py
-index 6c7f998..572046b 100644
---- a/tools/runtime_changelogs.py
-+++ b/tools/runtime_changelogs.py
-@@ -453,8 +453,10 @@ def github_releases(payload: object, url: str) -> list[Release]:
-     if not isinstance(payload, list):
-         raise WatchError(f"{url} did not return a list of releases")
-     releases: list[Release] = []
--    for item in payload:
--        if not isinstance(item, dict) or item.get("draft") or item.get("prerelease"):
-+    for number, item in enumerate(payload, start=1):
-+        if not isinstance(item, dict):
-+            raise WatchError(f"{url} returned release {number} that is not an object")
-+        if item.get("draft") or item.get("prerelease"):
-             continue
-         found = re.search(r"(?<![0-9.])([0-9]+(?:\.[0-9]+)+)(?![0-9.]|-)", str(item.get("tag_name", "")))
-         if found:
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-348-pymor-2677.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-348-pymor-2677.md
-
-# Fix 348: pymor: DiscreteTimeStepper reports the time of the previous step
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: pymor/pymor
-- Bug report title: `DiscreteTimeStepper` reports wrong timestamps
-- Bug report: number 2677 ([open the bug report](https://github.com/pymor/pymor/issues/2677))
-- Project license: BSD-2-Clause
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/348-pymor-2677.patch](fixes/348-pymor-2677.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/348-pymor-2677.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-348-pymor-2677.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-348-pymor-2677.html
-
-## The bug
-
-DiscreteTimeStepper.iterate in src/pymor/algorithms/timestepping.py computes the state after step k and then yields that state with the time k. The state belongs to time k + 1. A time-varying input is then read one step late (the example in the bug report gives 0 0 1 where 0 1 2 is expected).
-
-## The fix
-
-iterate now yields the new state together with k + sign (the time after the step for forward and backward stepping). A new test in src/pymortests/algorithms/timestepping.py collects the times of a forward run from 0 to 5 and of a backward run from 5 to 0 and expects 0 to 5 and 5 to 0.
-
-## Files changed
-
-- src/pymor/algorithms/timestepping.py
-- src/pymortests/algorithms/timestepping.py
-
-## How to use the fix
-
-1. Get a copy of the project pymor/pymor.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 348-pymor-2677.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 2677.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot did not run the project's code or tests. The new test checks the reported times of the stepper. The chatbot did not run the LTIModel example from the bug report so nobody has confirmed that the output of that example is now 0 1 2. Code that relied on the old time values would see times shifted by one step.
-
-## Search words
-
-pymor DiscreteTimeStepper iterate timestamp k wrong time feedthrough LTIModel sampling_time output
-
-## The full patch
-
-`````diff
-diff --git a/src/pymor/algorithms/timestepping.py b/src/pymor/algorithms/timestepping.py
-index 29f3ed9..b320bdc 100644
---- a/src/pymor/algorithms/timestepping.py
-+++ b/src/pymor/algorithms/timestepping.py
-@@ -498,7 +498,7 @@ class DiscreteTimeStepper(TimeStepper):
-             U = M.apply_inverse(rhs, mu=mu_t, initial_guess=U)
-             while sign * (k - k0) + 1 + (min(sign*dt, sign*DT) * 0.5) >= sign * num_ret_values * DT:
-                 num_ret_values += 1
--                yield U, k
-+                yield U, k + sign
- 
- 
- def _depends_on_time(obj, mu):
-diff --git a/src/pymortests/algorithms/timestepping.py b/src/pymortests/algorithms/timestepping.py
-index eef8247..a17d90f 100644
---- a/src/pymortests/algorithms/timestepping.py
-+++ b/src/pymortests/algorithms/timestepping.py
-@@ -107,3 +107,14 @@ def test_backward_stepping_discrete():
-     U_backwards = time_stepper.solve(end_time, initial_time, initial_data, dt * operator, rhs=dt * rhs, mass=-mass,
-                                      num_values=num_values)
-     assert np.all((U - U_backwards).norm() <= tol)
-+
-+
-+def test_discrete_time_stepper_reports_the_time_after_each_step():
-+    fom, initial_time, end_time, nt, num_values, initial_data, operator, rhs, mass = setup_non_parametric_example()
-+    time_stepper = DiscreteTimeStepper()
-+
-+    forward = time_stepper.iterate(0, 5, initial_data, 0.1 * operator, rhs=0.1 * rhs, mass=mass)
-+    assert [t for _, t in forward] == [0, 1, 2, 3, 4, 5]
-+
-+    backward = time_stepper.iterate(5, 0, initial_data, 0.1 * operator, rhs=0.1 * rhs, mass=-mass)
-+    assert [t for _, t in backward] == [5, 4, 3, 2, 1, 0]
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-349-coding-agent-skills-2540.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-349-coding-agent-skills-2540.md
-
-# Fix 349: coding-agent-skills: a local reviewer manifest that cannot be examined is printed as missing
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: EJRyan89/coding-agent-skills
-- Bug report title: review_reviewer_setup: a local reviewer manifest it cannot stat is printed as missing
-- Bug report: number 2540 ([open the bug report](https://github.com/EJRyan89/coding-agent-skills/issues/2540))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/349-coding-agent-skills-2540.patch](fixes/349-coding-agent-skills-2540.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/349-coding-agent-skills-2540.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-349-coding-agent-skills-2540.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-349-coding-agent-skills-2540.html
-
-## The bug
-
-review_reviewer_setup.py prints MANIFEST local with present or missing from Path.is_file(). is_file answers False for an error such as a permission problem so the line says missing and the next step is to create a file that already exists.
-
-## The fix
-
-A new helper manifest_state reads the path with stat and answers present or missing or unreadable with the reason in brackets. Only a path that is not there (or whose parent is not a folder) counts as missing. A new file test_review_reviewer_setup_manifest_state.py next to the script covers a present file and a missing file and a path whose stat raises PermissionError.
-
-## Files changed
-
-- skills/ejryan89-code-review-core/scripts/review_reviewer_setup.py
-- skills/ejryan89-code-review-core/scripts/test_review_reviewer_setup_manifest_state.py
-
-## How to use the fix
-
-1. Get a copy of the project EJRyan89/coding-agent-skills.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 349-coding-agent-skills-2540.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 2540.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot did not run the project's code or tests. The new test file finds the folder of the shared scripts by walking up from its own folder because the chatbot did not work out how the existing tests locate that folder. The wording unreadable (reason) is the chatbot's own.
-
-## Search words
-
-coding-agent-skills review_reviewer_setup MANIFEST local missing is_file cannot stat unreadable permission
-
-## The full patch
-
-`````diff
-diff --git a/skills/ejryan89-code-review-core/scripts/review_reviewer_setup.py b/skills/ejryan89-code-review-core/scripts/review_reviewer_setup.py
-index 6370c5e..7d77263 100644
---- a/skills/ejryan89-code-review-core/scripts/review_reviewer_setup.py
-+++ b/skills/ejryan89-code-review-core/scripts/review_reviewer_setup.py
-@@ -4,6 +4,7 @@ from __future__ import annotations
- 
- import functools
- import re
-+import stat
- import sys
- import tempfile
- from collections.abc import Mapping, Sequence
-@@ -293,6 +294,16 @@ def _reviewer_commit(checkout: Path, reviewer: dict[str, Any], ref: str | None,
-         raise PipelineError(f"Cannot resolve {candidate} in {checkout}; pass --ref: {exc}") from exc
- 
- 
-+def manifest_state(local: Path) -> str:
-+    """present, missing, or unreadable with the reason: a path that cannot be examined is never read as absent."""
-+    try:
-+        return "present" if stat.S_ISREG(local.stat().st_mode) else "missing"
-+    except (FileNotFoundError, NotADirectoryError):
-+        return "missing"
-+    except OSError as exc:
-+        return f"unreadable ({exc.strerror or exc})"
-+
-+
- def inspect_reviewer(
-     repository: str, *, ref: str | None = None, config_path: Path | None = None, services: Services | None = None
- ) -> list[str]:
-@@ -312,7 +323,7 @@ def inspect_reviewer(
-     lines.extend(f"REFERENCES {path}" for path in inspection.references)
-     local = manifest_location(reviewer, config_path, repository)
-     if local is not None:
--        lines.append(f"MANIFEST local {local} {'present' if local.is_file() else 'missing'}")
-+        lines.append(f"MANIFEST local {local} {manifest_state(local)}")
-         verdict = "manifest-configured"
-     else:
-         verdict = {"yes": "manifest-required", "no": "entrypoint-ok", "unknown": "undetermined"}[inspection.delegates]
-diff --git a/skills/ejryan89-code-review-core/scripts/test_review_reviewer_setup_manifest_state.py b/skills/ejryan89-code-review-core/scripts/test_review_reviewer_setup_manifest_state.py
-new file mode 100644
-index 0000000..314121e
---- /dev/null
-+++ b/skills/ejryan89-code-review-core/scripts/test_review_reviewer_setup_manifest_state.py
-@@ -0,0 +1,37 @@
-+"""manifest_state: a manifest that cannot be examined is unreadable, never missing."""
-+
-+from __future__ import annotations
-+
-+import sys
-+from pathlib import Path
-+from unittest import mock
-+
-+HERE = Path(__file__).resolve().parent
-+sys.path.insert(0, str(HERE))
-+for base in HERE.parents:
-+    core = base / "ejryan89-skill-core" / "scripts"
-+    if core.is_dir():
-+        sys.path.insert(0, str(core))
-+        break
-+
-+import review_reviewer_setup as setup
-+
-+
-+def test_a_file_is_present(tmp_path: Path) -> None:
-+    manifest = tmp_path / "manifest.json"
-+    manifest.write_text("{}", encoding="utf-8")
-+
-+    assert setup.manifest_state(manifest) == "present"
-+
-+
-+def test_a_path_that_is_not_there_is_missing(tmp_path: Path) -> None:
-+    assert setup.manifest_state(tmp_path / "manifest.json") == "missing"
-+
-+
-+def test_a_path_that_cannot_be_examined_is_unreadable_with_the_reason(tmp_path: Path) -> None:
-+    refused = PermissionError(13, "Permission denied")
-+
-+    with mock.patch.object(Path, "stat", side_effect=refused):
-+        state = setup.manifest_state(tmp_path / "manifest.json")
-+
-+    assert state == "unreadable (Permission denied)"
 `````
 
 [Back to the shelf](README.md)

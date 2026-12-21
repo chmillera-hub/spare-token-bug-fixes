@@ -1,11 +1,17 @@
 # Everything in one file part 2 of 4
 
-This part joins 102 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 108 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- boring-things/bug-fixes/fix-344-bot-be-named-443.md
+- boring-things/bug-fixes/fix-345-loqctl-258.md
+- boring-things/bug-fixes/fix-346-coding-agent-skills-2544.md
+- boring-things/bug-fixes/fix-347-coding-agent-skills-2530.md
+- boring-things/bug-fixes/fix-348-pymor-2677.md
+- boring-things/bug-fixes/fix-349-coding-agent-skills-2540.md
 - boring-things/bug-fixes/fix-35-archy-754.md
 - boring-things/bug-fixes/fix-350-coding-agent-skills-2527.md
 - boring-things/bug-fixes/fix-351-coding-agent-skills-2524.md
@@ -108,6 +114,698 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-344-bot-be-named-443.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-344-bot-be-named-443.md
+
+# Fix 344: bot-be-named: ~deletehydra says Failed to delete tab 'None' when the tab is already gone
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: PuzzleTechHub/bot-be-named
+- Bug report title: Bug: `~deletehydra` vague when sheet is already deleted
+- Bug report: number 443 ([open the bug report](https://github.com/PuzzleTechHub/bot-be-named/issues/443))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/344-bot-be-named-443.patch](fixes/344-bot-be-named-443.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/344-bot-be-named-443.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-344-bot-be-named-443.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-344-bot-be-named-443.html
+
+## The bug
+
+The delete command in modules/hydra/cog.py leaves tab_name as None when the tab is already gone or its ID cell is blank. The reply then says Failed to delete tab 'None' from sheet. The three except branches hold only pass so the reason is lost.
+
+## The fix
+
+The reply now names the tab by its title when known and by the channel name otherwise and adds the reason in brackets: the tab ID was not found on the overview or the tab no longer exists or the text of the API error or of any other error. This follows the suggestion in the bug report.
+
+## Files changed
+
+- modules/hydra/cog.py
+
+## How to use the fix
+
+1. Get a copy of the project PuzzleTechHub/bot-be-named.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 344-bot-be-named-443.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 443.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- No test was added because the command needs a Discord context and a Google Sheets client and the chatbot did not read how the project fakes those. The chatbot did not run the project's code or tests. The wording of the four reasons is the chatbot's own.
+
+## Search words
+
+bot-be-named deletehydra Failed to delete tab None sheet already deleted tab_name error reply hydra cog
+
+## The full patch
+
+`````diff
+diff --git a/modules/hydra/cog.py b/modules/hydra/cog.py
+index 29f99f4..e552606 100644
+--- a/modules/hydra/cog.py
++++ b/modules/hydra/cog.py
+@@ -909,6 +909,7 @@ class HydraCog(commands.Cog, name="Hydra"):
+ 
+                 # 4. Delete tab from sheet using worksheet ID
+                 tab_deleted = False
++                tab_error = "the tab ID was not found on the overview sheet"
+                 if tab_id_found and tab_id is not None:
+                     try:
+                         sh = (
+@@ -922,11 +923,11 @@ class HydraCog(commands.Cog, name="Hydra"):
+                         tab_deleted = True
+ 
+                     except gspread.WorksheetNotFound:  # Report error in final message
+-                        pass
+-                    except gspread.exceptions.APIError:
+-                        pass
+-                    except Exception:
+-                        pass
++                        tab_error = "the tab no longer exists on the sheet"
++                    except gspread.exceptions.APIError as e:
++                        tab_error = f"Google Sheets API error: {e}"
++                    except Exception as e:
++                        tab_error = f"{type(e).__name__}: {e}"
+ 
+                 # 5. Delete overview row
+                 row_moved = False
+@@ -969,8 +970,9 @@ class HydraCog(commands.Cog, name="Hydra"):
+                 if tab_deleted:
+                     status_lines.append(f"- ✅ Tab '{tab_name}' deleted from sheet.")
+                 else:
++                    tab_label = tab_name or target_channel.name
+                     status_lines.append(
+-                        f"- ❌ Failed to delete tab '{tab_name}' from sheet."
++                        f"- ❌ Failed to delete tab '{tab_label}' from sheet ({tab_error})."
+                     )
+ 
+                 if row_moved:
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-345-loqctl-258.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-345-loqctl-258.md
+
+# Fix 345: loqctl: a busy firmware during a mode switch reports an error about limits
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: liualt/loqctl
+- Bug report title: Mode switch EBUSY reports a limits error
+- Bug report: number 258 ([open the bug report](https://github.com/liualt/loqctl/issues/258))
+- Project license: GPL-3.0
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/345-loqctl-258.patch](fixes/345-loqctl-258.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/345-loqctl-258.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-345-loqctl-258.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-345-loqctl-258.html
+
+## The bug
+
+Hardware._write in loqctl/hardware.py turns EBUSY into the message Limits are only editable in custom mode for every caller. When the platform profile write returns EBUSY loqctl mode shows that message although the user changed no limit.
+
+## The fix
+
+_write now takes the EBUSY message as a parameter with the limits message as the default. set_mode passes a message about the mode switch (the example wording from the bug report). A new test in tests/test_hardware.py makes the profile write raise EBUSY and expects the mode message and no word about limits.
+
+## Files changed
+
+- loqctl/hardware.py
+- tests/test_hardware.py
+
+## How to use the fix
+
+1. Get a copy of the project liualt/loqctl.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 345-loqctl-258.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 258.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report allows two ways (a message per caller or a mapping inside set_mode). Both give the same behaviour and the chatbot chose the parameter. The chatbot did not run the project's code or tests.
+
+## Search words
+
+loqctl mode EBUSY platform_profile Limits are only editable in custom mode set_mode firmware busy
+
+## The full patch
+
+`````diff
+diff --git a/loqctl/hardware.py b/loqctl/hardware.py
+index 63a3999..87716f0 100644
+--- a/loqctl/hardware.py
++++ b/loqctl/hardware.py
+@@ -207,14 +207,14 @@ class Hardware:
+                     "mode": mode, "modes": (read(choices, "") or "").split(),
+                     "mode_driver": mode_driver, "gamezone_holder": self.gamezone_holder(), "attributes": attrs, "extra_limits": self.extra_limits(), "mode_limits": table, "mode_limits_error": reason}
+ 
+-    def _write(self, path, value):
++    def _write(self, path, value, busy="Limits are only editable in custom mode. Select custom first."):
+         try:
+             path.write_text(str(value) + "\n")
+         except PermissionError as exc:
+             raise ControlError("Permission denied. Use sudo or start the privileged loqctl server.") from exc
+         except OSError as exc:
+             if exc.errno == errno.EBUSY:
+-                raise ControlError("Limits are only editable in custom mode. Select custom first.") from exc
++                raise ControlError(busy) from exc
+             raise ControlError(f"Firmware rejected the write: {exc.strerror}") from exc
+         actual = read(path)
+         if actual != str(value):
+@@ -235,7 +235,8 @@ class Hardware:
+                 raise ControlError("Custom cannot be selected through the legacy platform_profile file, "
+                                    f"and no {GAMEZONE} platform profile was found.")
+             self._static = {}
+-            actual = self._write(profile, mode)
++            actual = self._write(profile, mode, busy="The firmware is busy and refused the mode change. "
++                                                     "Try again in a few seconds.")
+             return {"mode": mode, "previous": previous, "current": actual, "verified": True}
+ 
+     def set_value(self, key, value):
+diff --git a/tests/test_hardware.py b/tests/test_hardware.py
+index 598e834..6752137 100644
+--- a/tests/test_hardware.py
++++ b/tests/test_hardware.py
+@@ -330,6 +330,12 @@ class HardwareTests(helpers.SysfsCase):
+             with self.assertRaisesRegex(m_common.ControlError, "custom mode"):
+                 self.hw.set_value("ppt_pl1_spl", 60)
+ 
++    def test_ebusy_on_mode_switch_talks_about_the_mode(self):
++        with patch.object(Path, "write_text", side_effect=OSError(errno.EBUSY, "busy")):
++            with self.assertRaisesRegex(m_common.ControlError, "refused the mode change") as caught:
++                self.hw.set_mode("balanced")
++        self.assertNotIn("Limits", str(caught.exception))
++
+     def add_profile(self, slot, name, mode="balanced"):
+         profile = self.root / f"class/platform-profile/platform-profile-{slot}"
+         profile.mkdir(parents=True)
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-346-coding-agent-skills-2544.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-346-coding-agent-skills-2544.md
+
+# Fix 346: coding-agent-skills: the audit rotation record accepts dates in non-ASCII digits and dates that do not exist
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: EJRyan89/coding-agent-skills
+- Bug report title: audit_repository DATE_FORMAT accepts non-ASCII digits and impossible dates
+- Bug report: number 2544 ([open the bug report](https://github.com/EJRyan89/coding-agent-skills/issues/2544))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/346-coding-agent-skills-2544.patch](fixes/346-coding-agent-skills-2544.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/346-coding-agent-skills-2544.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-346-coding-agent-skills-2544.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-346-coding-agent-skills-2544.html
+
+## The bug
+
+record_entry in .claude/skills/audit-repository/scripts/audit_repository.py checks the date only with the pattern of four digits and two digits and two digits. The pattern also matches Arabic-Indic digits and an impossible date such as 2026-13-45 so both pass.
+
+## The fix
+
+A new helper is_calendar_date requires ASCII text that matches the pattern and that date.fromisoformat accepts. record_entry uses the helper and keeps its error message. Two new cases in the existing parametrized test of test_audit_repository.py cover an impossible date and a date written in Arabic-Indic digits.
+
+## Files changed
+
+- .claude/skills/audit-repository/scripts/audit_repository.py
+- .claude/skills/audit-repository/scripts/test_audit_repository.py
+
+## How to use the fix
+
+1. Get a copy of the project EJRyan89/coding-agent-skills.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 346-coding-agent-skills-2544.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 2544.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot ran a separate scratch copy of the helper against six made-up values and all six gave the expected answer. The chatbot did not run the project's code or tests. The second new test case writes the digits as JSON escapes so the test file stays ASCII.
+
+## Search words
+
+coding-agent-skills audit_repository DATE_FORMAT rotation record date non-ASCII digits impossible date fromisoformat
+
+## The full patch
+
+`````diff
+diff --git a/.claude/skills/audit-repository/scripts/audit_repository.py b/.claude/skills/audit-repository/scripts/audit_repository.py
+index bd40a88..51ba86b 100644
+--- a/.claude/skills/audit-repository/scripts/audit_repository.py
++++ b/.claude/skills/audit-repository/scripts/audit_repository.py
+@@ -627,11 +627,22 @@ def read_record(path: Path) -> list[Entry]:
+     return entries
+ 
+ 
++def is_calendar_date(text: str) -> bool:
++    """Whether text is YYYY-MM-DD in ASCII digits and names a date that exists."""
++    if not text.isascii() or not DATE_FORMAT.fullmatch(text):
++        return False
++    try:
++        date.fromisoformat(text)
++    except ValueError:
++        return False
++    return True
++
++
+ def record_entry(name: str, number: int, item: object) -> Entry:
+     if not isinstance(item, dict) or set(item) != {"date", "tag", "area"}:
+         raise AuditError(f"{name} audit {number} must have exactly a date, a tag, and an area")
+     when, tag, area = item["date"], item["tag"], item["area"]
+-    if not isinstance(when, str) or not DATE_FORMAT.fullmatch(when):
++    if not isinstance(when, str) or not is_calendar_date(when):
+         raise AuditError(f"{name} audit {number} has a date that is not YYYY-MM-DD")
+     if not isinstance(tag, str) or not is_release_tag(tag):
+         raise AuditError(f"{name} audit {number} has a tag that is not a release tag vX.Y.Z")
+diff --git a/.claude/skills/audit-repository/scripts/test_audit_repository.py b/.claude/skills/audit-repository/scripts/test_audit_repository.py
+index d421099..094dd7c 100644
+--- a/.claude/skills/audit-repository/scripts/test_audit_repository.py
++++ b/.claude/skills/audit-repository/scripts/test_audit_repository.py
+@@ -1320,6 +1320,17 @@ def test_a_code_literal_of_a_printable_path_is_its_json_string_in_backticks() ->
+         pytest.param(
+             '{"audits": [{"date": "1 Jan", "tag": "v1", "area": "deployer"}]}', "not YYYY-MM-DD", id="date-not-iso"
+         ),
++        pytest.param(
++            '{"audits": [{"date": "2026-13-45", "tag": "v1.0.0", "area": "deployer"}]}',
++            "not YYYY-MM-DD",
++            id="date-that-does-not-exist",
++        ),
++        pytest.param(
++            '{"audits": [{"date": "\\u0662\\u0660\\u0662\\u0666-\\u0661\\u0661-\\u0660\\u0669", '
++            '"tag": "v1.0.0", "area": "deployer"}]}',
++            "not YYYY-MM-DD",
++            id="date-in-non-ascii-digits",
++        ),
+         pytest.param(
+             '{"audits": [{"date": "2026-01-01", "tag": " ", "area": "deployer"}]}',
+             "has a tag that is not a release tag vX.Y.Z",
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-347-coding-agent-skills-2530.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-347-coding-agent-skills-2530.md
+
+# Fix 347: coding-agent-skills: a release entry that is not an object is skipped like a draft
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: EJRyan89/coding-agent-skills
+- Bug report title: runtime_changelogs: a release item that is not an object is passed over
+- Bug report: number 2530 ([open the bug report](https://github.com/EJRyan89/coding-agent-skills/issues/2530))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/347-coding-agent-skills-2530.patch](fixes/347-coding-agent-skills-2530.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/347-coding-agent-skills-2530.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-347-coding-agent-skills-2530.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-347-coding-agent-skills-2530.html
+
+## The bug
+
+github_releases in tools/runtime_changelogs.py skips a member of the releases list that is not an object in the same branch that skips drafts and prereleases. A changed answer shape from GitHub gives fewer releases and no failure.
+
+## The fix
+
+github_releases now raises WatchError that names the address and the position of the entry when a member is not an object. Drafts and prereleases are skipped as before. A new file tests/tools/test_runtime_changelogs_release_shape.py covers a text entry and a null entry and a list that holds only a draft.
+
+## Files changed
+
+- tests/tools/test_runtime_changelogs_release_shape.py
+- tools/runtime_changelogs.py
+
+## How to use the fix
+
+1. Get a copy of the project EJRyan89/coding-agent-skills.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 347-coding-agent-skills-2530.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 2530.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not run the project's code or tests. The wording of the new error is the chatbot's own. The new test file imports the module the same way the existing test file does.
+
+## Search words
+
+coding-agent-skills runtime_changelogs github_releases release item not an object skipped draft WatchError
+
+## The full patch
+
+`````diff
+diff --git a/tests/tools/test_runtime_changelogs_release_shape.py b/tests/tools/test_runtime_changelogs_release_shape.py
+new file mode 100644
+index 0000000..92d9c27
+--- /dev/null
++++ b/tests/tools/test_runtime_changelogs_release_shape.py
+@@ -0,0 +1,29 @@
++"""github_releases refuses a release entry that is not an object."""
++
++from __future__ import annotations
++
++import sys
++from pathlib import Path
++
++import pytest
++
++sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
++sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "skills" / "ejryan89-skill-core" / "scripts"))
++
++from tools import runtime_changelogs as watch
++
++URL = "https://example.com/releases"
++
++
++@pytest.mark.parametrize("entry", ["v1.2.3", None, 7, ["tag_name"]])
++def test_an_entry_that_is_not_an_object_is_refused_by_position(entry: object) -> None:
++    payload = [{"tag_name": "v1.2.4", "body": "notes"}, entry]
++
++    with pytest.raises(watch.WatchError, match="release 2 that is not an object") as raised:
++        watch.github_releases(payload, URL)
++
++    assert URL in str(raised.value)
++
++
++def test_a_draft_is_still_passed_over() -> None:
++    assert watch.github_releases([{"tag_name": "v1.2.3", "draft": True}], URL) == []
+diff --git a/tools/runtime_changelogs.py b/tools/runtime_changelogs.py
+index 6c7f998..572046b 100644
+--- a/tools/runtime_changelogs.py
++++ b/tools/runtime_changelogs.py
+@@ -453,8 +453,10 @@ def github_releases(payload: object, url: str) -> list[Release]:
+     if not isinstance(payload, list):
+         raise WatchError(f"{url} did not return a list of releases")
+     releases: list[Release] = []
+-    for item in payload:
+-        if not isinstance(item, dict) or item.get("draft") or item.get("prerelease"):
++    for number, item in enumerate(payload, start=1):
++        if not isinstance(item, dict):
++            raise WatchError(f"{url} returned release {number} that is not an object")
++        if item.get("draft") or item.get("prerelease"):
+             continue
+         found = re.search(r"(?<![0-9.])([0-9]+(?:\.[0-9]+)+)(?![0-9.]|-)", str(item.get("tag_name", "")))
+         if found:
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-348-pymor-2677.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-348-pymor-2677.md
+
+# Fix 348: pymor: DiscreteTimeStepper reports the time of the previous step
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: pymor/pymor
+- Bug report title: `DiscreteTimeStepper` reports wrong timestamps
+- Bug report: number 2677 ([open the bug report](https://github.com/pymor/pymor/issues/2677))
+- Project license: BSD-2-Clause
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/348-pymor-2677.patch](fixes/348-pymor-2677.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/348-pymor-2677.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-348-pymor-2677.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-348-pymor-2677.html
+
+## The bug
+
+DiscreteTimeStepper.iterate in src/pymor/algorithms/timestepping.py computes the state after step k and then yields that state with the time k. The state belongs to time k + 1. A time-varying input is then read one step late (the example in the bug report gives 0 0 1 where 0 1 2 is expected).
+
+## The fix
+
+iterate now yields the new state together with k + sign (the time after the step for forward and backward stepping). A new test in src/pymortests/algorithms/timestepping.py collects the times of a forward run from 0 to 5 and of a backward run from 5 to 0 and expects 0 to 5 and 5 to 0.
+
+## Files changed
+
+- src/pymor/algorithms/timestepping.py
+- src/pymortests/algorithms/timestepping.py
+
+## How to use the fix
+
+1. Get a copy of the project pymor/pymor.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 348-pymor-2677.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 2677.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not run the project's code or tests. The new test checks the reported times of the stepper. The chatbot did not run the LTIModel example from the bug report so nobody has confirmed that the output of that example is now 0 1 2. Code that relied on the old time values would see times shifted by one step.
+
+## Search words
+
+pymor DiscreteTimeStepper iterate timestamp k wrong time feedthrough LTIModel sampling_time output
+
+## The full patch
+
+`````diff
+diff --git a/src/pymor/algorithms/timestepping.py b/src/pymor/algorithms/timestepping.py
+index 29f3ed9..b320bdc 100644
+--- a/src/pymor/algorithms/timestepping.py
++++ b/src/pymor/algorithms/timestepping.py
+@@ -498,7 +498,7 @@ class DiscreteTimeStepper(TimeStepper):
+             U = M.apply_inverse(rhs, mu=mu_t, initial_guess=U)
+             while sign * (k - k0) + 1 + (min(sign*dt, sign*DT) * 0.5) >= sign * num_ret_values * DT:
+                 num_ret_values += 1
+-                yield U, k
++                yield U, k + sign
+ 
+ 
+ def _depends_on_time(obj, mu):
+diff --git a/src/pymortests/algorithms/timestepping.py b/src/pymortests/algorithms/timestepping.py
+index eef8247..a17d90f 100644
+--- a/src/pymortests/algorithms/timestepping.py
++++ b/src/pymortests/algorithms/timestepping.py
+@@ -107,3 +107,14 @@ def test_backward_stepping_discrete():
+     U_backwards = time_stepper.solve(end_time, initial_time, initial_data, dt * operator, rhs=dt * rhs, mass=-mass,
+                                      num_values=num_values)
+     assert np.all((U - U_backwards).norm() <= tol)
++
++
++def test_discrete_time_stepper_reports_the_time_after_each_step():
++    fom, initial_time, end_time, nt, num_values, initial_data, operator, rhs, mass = setup_non_parametric_example()
++    time_stepper = DiscreteTimeStepper()
++
++    forward = time_stepper.iterate(0, 5, initial_data, 0.1 * operator, rhs=0.1 * rhs, mass=mass)
++    assert [t for _, t in forward] == [0, 1, 2, 3, 4, 5]
++
++    backward = time_stepper.iterate(5, 0, initial_data, 0.1 * operator, rhs=0.1 * rhs, mass=-mass)
++    assert [t for _, t in backward] == [5, 4, 3, 2, 1, 0]
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-349-coding-agent-skills-2540.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-349-coding-agent-skills-2540.md
+
+# Fix 349: coding-agent-skills: a local reviewer manifest that cannot be examined is printed as missing
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: EJRyan89/coding-agent-skills
+- Bug report title: review_reviewer_setup: a local reviewer manifest it cannot stat is printed as missing
+- Bug report: number 2540 ([open the bug report](https://github.com/EJRyan89/coding-agent-skills/issues/2540))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/349-coding-agent-skills-2540.patch](fixes/349-coding-agent-skills-2540.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/349-coding-agent-skills-2540.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-349-coding-agent-skills-2540.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-349-coding-agent-skills-2540.html
+
+## The bug
+
+review_reviewer_setup.py prints MANIFEST local with present or missing from Path.is_file(). is_file answers False for an error such as a permission problem so the line says missing and the next step is to create a file that already exists.
+
+## The fix
+
+A new helper manifest_state reads the path with stat and answers present or missing or unreadable with the reason in brackets. Only a path that is not there (or whose parent is not a folder) counts as missing. A new file test_review_reviewer_setup_manifest_state.py next to the script covers a present file and a missing file and a path whose stat raises PermissionError.
+
+## Files changed
+
+- skills/ejryan89-code-review-core/scripts/review_reviewer_setup.py
+- skills/ejryan89-code-review-core/scripts/test_review_reviewer_setup_manifest_state.py
+
+## How to use the fix
+
+1. Get a copy of the project EJRyan89/coding-agent-skills.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 349-coding-agent-skills-2540.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 2540.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not run the project's code or tests. The new test file finds the folder of the shared scripts by walking up from its own folder because the chatbot did not work out how the existing tests locate that folder. The wording unreadable (reason) is the chatbot's own.
+
+## Search words
+
+coding-agent-skills review_reviewer_setup MANIFEST local missing is_file cannot stat unreadable permission
+
+## The full patch
+
+`````diff
+diff --git a/skills/ejryan89-code-review-core/scripts/review_reviewer_setup.py b/skills/ejryan89-code-review-core/scripts/review_reviewer_setup.py
+index 6370c5e..7d77263 100644
+--- a/skills/ejryan89-code-review-core/scripts/review_reviewer_setup.py
++++ b/skills/ejryan89-code-review-core/scripts/review_reviewer_setup.py
+@@ -4,6 +4,7 @@ from __future__ import annotations
+ 
+ import functools
+ import re
++import stat
+ import sys
+ import tempfile
+ from collections.abc import Mapping, Sequence
+@@ -293,6 +294,16 @@ def _reviewer_commit(checkout: Path, reviewer: dict[str, Any], ref: str | None,
+         raise PipelineError(f"Cannot resolve {candidate} in {checkout}; pass --ref: {exc}") from exc
+ 
+ 
++def manifest_state(local: Path) -> str:
++    """present, missing, or unreadable with the reason: a path that cannot be examined is never read as absent."""
++    try:
++        return "present" if stat.S_ISREG(local.stat().st_mode) else "missing"
++    except (FileNotFoundError, NotADirectoryError):
++        return "missing"
++    except OSError as exc:
++        return f"unreadable ({exc.strerror or exc})"
++
++
+ def inspect_reviewer(
+     repository: str, *, ref: str | None = None, config_path: Path | None = None, services: Services | None = None
+ ) -> list[str]:
+@@ -312,7 +323,7 @@ def inspect_reviewer(
+     lines.extend(f"REFERENCES {path}" for path in inspection.references)
+     local = manifest_location(reviewer, config_path, repository)
+     if local is not None:
+-        lines.append(f"MANIFEST local {local} {'present' if local.is_file() else 'missing'}")
++        lines.append(f"MANIFEST local {local} {manifest_state(local)}")
+         verdict = "manifest-configured"
+     else:
+         verdict = {"yes": "manifest-required", "no": "entrypoint-ok", "unknown": "undetermined"}[inspection.delegates]
+diff --git a/skills/ejryan89-code-review-core/scripts/test_review_reviewer_setup_manifest_state.py b/skills/ejryan89-code-review-core/scripts/test_review_reviewer_setup_manifest_state.py
+new file mode 100644
+index 0000000..314121e
+--- /dev/null
++++ b/skills/ejryan89-code-review-core/scripts/test_review_reviewer_setup_manifest_state.py
+@@ -0,0 +1,37 @@
++"""manifest_state: a manifest that cannot be examined is unreadable, never missing."""
++
++from __future__ import annotations
++
++import sys
++from pathlib import Path
++from unittest import mock
++
++HERE = Path(__file__).resolve().parent
++sys.path.insert(0, str(HERE))
++for base in HERE.parents:
++    core = base / "ejryan89-skill-core" / "scripts"
++    if core.is_dir():
++        sys.path.insert(0, str(core))
++        break
++
++import review_reviewer_setup as setup
++
++
++def test_a_file_is_present(tmp_path: Path) -> None:
++    manifest = tmp_path / "manifest.json"
++    manifest.write_text("{}", encoding="utf-8")
++
++    assert setup.manifest_state(manifest) == "present"
++
++
++def test_a_path_that_is_not_there_is_missing(tmp_path: Path) -> None:
++    assert setup.manifest_state(tmp_path / "manifest.json") == "missing"
++
++
++def test_a_path_that_cannot_be_examined_is_unreadable_with_the_reason(tmp_path: Path) -> None:
++    refused = PermissionError(13, "Permission denied")
++
++    with mock.patch.object(Path, "stat", side_effect=refused):
++        state = setup.manifest_state(tmp_path / "manifest.json")
++
++    assert state == "unreadable (Permission denied)"
+`````
+
+[Back to the shelf](README.md)
 
 
 ---
