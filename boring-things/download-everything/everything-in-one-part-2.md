@@ -1,11 +1,15 @@
 # Everything in one file part 2 of 4
 
-This part joins 108 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 112 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- boring-things/bug-fixes/fix-340-security-checker-276.md
+- boring-things/bug-fixes/fix-341-security-checker-682.md
+- boring-things/bug-fixes/fix-342-security-checker-659.md
+- boring-things/bug-fixes/fix-343-agent-ops-308.md
 - boring-things/bug-fixes/fix-344-bot-be-named-443.md
 - boring-things/bug-fixes/fix-345-loqctl-258.md
 - boring-things/bug-fixes/fix-346-coding-agent-skills-2544.md
@@ -114,6 +118,595 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-340-security-checker-276.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-340-security-checker-276.md
+
+# Fix 340: security-checker: dependency findings from osv carry no CWE although the advisory names one
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: feat(scanners): osv の advisory にある CWE (database_specific.cwe_ids) を候補の cwe に入れる
+- Bug report: number 276 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/276))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/340-security-checker-276.patch](fixes/340-security-checker-276.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/340-security-checker-276.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-340-security-checker-276.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-340-security-checker-276.html
+
+## The bug
+
+parse_osv in src/security_checker/scanners/osv.py does not pass cwe to the candidate. Advisories that come from GitHub hold the CWE in database_specific.cwe_ids so dependency findings reach the reviewer and the PR comment with no CWE while the same finding from trivy has one.
+
+## The fix
+
+parse_osv now collects database_specific.cwe_ids from every advisory of a group and keeps values of the form CWE-number once each in the order found. An advisory with no value still gives an empty list. A new file tests/unit/test_osv_parser_cwe_ids.py covers both cases with made-up osv-scanner output.
+
+## Files changed
+
+- src/security_checker/scanners/osv.py
+- tests/unit/test_osv_parser_cwe_ids.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 340-security-checker-276.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 276.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. The bug report asks for a test built from real osv-scanner output as a fixture. The chatbot has no such output and used a small made-up payload with the advisory ID from the report.
+
+## Search words
+
+security-checker osv parse_osv cwe database_specific cwe_ids CWE dependency candidate GHSA reviewer hint
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/scanners/osv.py b/src/security_checker/scanners/osv.py
+index e1f2901..f904f6b 100644
+--- a/src/security_checker/scanners/osv.py
++++ b/src/security_checker/scanners/osv.py
+@@ -74,6 +74,19 @@ def _group_severity(group: dict[str, Any], vulns: list[dict[str, Any]]) -> Sever
+     return max(known, key=lambda s: s.order) if known else None
+ 
+ 
++_CWE_RE = re.compile(r"^CWE-\d+$")
++
++
++def _cwe_ids(vulns: list[dict[str, Any]]) -> list[str]:
++    """advisory の `database_specific.cwe_ids` から CWE を重複なく集める (#276)."""
++    found: list[str] = []
++    for vuln in vulns:
++        for item in as_dict(vuln.get("database_specific")).get("cwe_ids") or []:
++            if isinstance(item, str) and _CWE_RE.match(item) and item not in found:
++                found.append(item)
++    return found
++
++
+ def _fixed_version(vulns: list[dict[str, Any]], name: str) -> str | None:
+     fixed: list[str] = []
+     for vuln in vulns:
+@@ -160,6 +173,7 @@ def parse_osv(
+                         package=ref,
+                         # 不明を info にするとゲートから消える。依存の脆弱性は控えめに中とする
+                         severity_reported=severity or Severity.MEDIUM,
++                        cwe=_cwe_ids(vulns),
+                         cve=sorted({a for a in [*aliases, *group_ids] if _CVE_RE.match(a)}),
+                         references=list(dict.fromkeys(references))[:MAX_REFERENCES],
+                         fix_available=_fixed_version(vulns, name),
+diff --git a/tests/unit/test_osv_parser_cwe_ids.py b/tests/unit/test_osv_parser_cwe_ids.py
+new file mode 100644
+index 0000000..1ae400c
+--- /dev/null
++++ b/tests/unit/test_osv_parser_cwe_ids.py
+@@ -0,0 +1,49 @@
++"""parse_osv: advisory の database_specific.cwe_ids を候補の cwe に入れること (#276)."""
++
++from __future__ import annotations
++
++from pathlib import Path
++from typing import Any
++
++from security_checker.scanners.osv import parse_osv
++
++
++def _payload(vulnerabilities: list[dict[str, Any]]) -> dict[str, Any]:
++    return {
++        "results": [
++            {
++                "source": {"path": "requirements.txt"},
++                "packages": [
++                    {
++                        "package": {"name": "django", "version": "3.2.0", "ecosystem": "PyPI"},
++                        "vulnerabilities": vulnerabilities,
++                        "groups": [{"ids": [item["id"] for item in vulnerabilities]}],
++                    }
++                ],
++            }
++        ]
++    }
++
++
++def test_cwe_ids_of_every_advisory_in_the_group_are_collected_once(tmp_path: Path) -> None:
++    payload = _payload(
++        [
++            {
++                "id": "GHSA-2gwj-7jmv-h26r",
++                "summary": "SQL injection",
++                "database_specific": {"cwe_ids": ["CWE-89", "CWE-89", "not-a-cwe", 5]},
++            },
++            {"id": "PYSEC-2022-1", "database_specific": {"cwe_ids": ["CWE-20"]}},
++        ]
++    )
++
++    candidates, _ = parse_osv(payload, tmp_path)
++
++    assert [candidate.cwe for candidate in candidates] == [["CWE-89", "CWE-20"]]
++
++
++def test_advisory_without_cwe_ids_keeps_an_empty_list(tmp_path: Path) -> None:
++    """対になるケース."""
++    candidates, _ = parse_osv(_payload([{"id": "GHSA-aaaa-bbbb-cccc"}]), tmp_path)
++
++    assert [candidate.cwe for candidate in candidates] == [[]]
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-341-security-checker-682.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-341-security-checker-682.md
+
+# Fix 341: security-checker: implicit string concatenation inside list elements looks like a missing comma
+
+<!-- {% raw %} -->
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: refactor: 暗黙の文字列連結をリストの要素の中で使っている箇所に括弧を付ける (ISC004)
+- Bug report: number 682 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/682))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/341-security-checker-682.patch](fixes/341-security-checker-682.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/341-security-checker-682.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-341-security-checker-682.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-341-security-checker-682.html
+
+## The bug
+
+The ruff rule ISC004 reports list and tuple elements that join two string literals with no parentheses. A reader cannot tell such an element from two elements with a forgotten comma. The bug report counted 9 places and the newest code holds 15 in 6 files under src.
+
+## The fix
+
+Every reported element is now wrapped in parentheses. The chatbot let ruff 0.16.9 apply its own fix for ISC004 and then ran ruff format with the settings of the project. Behaviour is unchanged because the joined strings are the same.
+
+## Files changed
+
+- src/security_checker/eval/runner.py
+- src/security_checker/github/comment.py
+- src/security_checker/observability/explain.py
+- src/security_checker/policy/baseline.py
+- src/security_checker/providers/process/runner.py
+- src/security_checker/report/markdown.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 341-security-checker-682.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 682.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- After the change the chatbot ran ruff with the rule ISC004 and saw no report left under src and ran ruff check and ruff format --check with the settings of the project on the six files and both passed. The chatbot did not run the project's tests. The bug report also suggests adding ISC004 to the ruff settings when possible. This patch does not change the settings. No test was added because behaviour is unchanged.
+
+## Search words
+
+security-checker ruff ISC004 implicit string concatenation collection literal parentheses missing comma refactor
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/eval/runner.py b/src/security_checker/eval/runner.py
+index bd36a9c..8bddd68 100644
+--- a/src/security_checker/eval/runner.py
++++ b/src/security_checker/eval/runner.py
+@@ -164,24 +164,34 @@ def to_markdown(result: EvalResult) -> str:
+         "",
+         f"- Reviewer: {', '.join(result.reviewers) or '(なし)'}",
+         f"- 集約戦略: {result.aggregation}",
+-        f"- ケース数: {metrics.cases} "
+-        f"(採点外: エラー {metrics.errors} / 未レビュー {metrics.not_reviewed})",
++        (
++            f"- ケース数: {metrics.cases} "
++            f"(採点外: エラー {metrics.errors} / 未レビュー {metrics.not_reviewed})"
++        ),
+         "",
+         "## 指標",
+         "",
+         "| 指標 | 値 | 位置づけ |",
+         "|---|---|---|",
+-        f"| **Recall (検出率)** | {_pct(metrics.recall)} | "
+-        "**主指標**。陽性全体のうち自動で検出した割合。保留は検出に数えない |",
+-        f"| 判定した中での Recall | {_pct(metrics.answered_recall)} | "
+-        "参考値。保留が増えると上がるので比較に使わない |",
++        (
++            f"| **Recall (検出率)** | {_pct(metrics.recall)} | "
++            "**主指標**。陽性全体のうち自動で検出した割合。保留は検出に数えない |"
++        ),
++        (
++            f"| 判定した中での Recall | {_pct(metrics.answered_recall)} | "
++            "参考値。保留が増えると上がるので比較に使わない |"
++        ),
+         f"| Precision | {_pct(metrics.precision)} | 副指標。ノイズの少なさ |",
+         f"| F1 | {_pct(metrics.f1)} | 総合 |",
+-        f"| **FP 削減率** | {_pct(metrics.fp_reduction)} | "
+-        "このツールの価値そのもの。保留した陰性は削減に数えない |",
++        (
++            f"| **FP 削減率** | {_pct(metrics.fp_reduction)} | "
++            "このツールの価値そのもの。保留した陰性は削減に数えない |"
++        ),
+         f"| **見逃した真陽性** | {metrics.missed_true_positives} 件 | **0 に近いことが必須条件** |",
+-        f"| review_required 率 | {_pct(metrics.review_required_rate)} | "
+-        f"高すぎると実用性が下がる (人間に渡した FP {metrics.deferred_negatives} 件) |",
++        (
++            f"| review_required 率 | {_pct(metrics.review_required_rate)} | "
++            f"高すぎると実用性が下がる (人間に渡した FP {metrics.deferred_negatives} 件) |"
++        ),
+         f"| Severity MAE | {_num(metrics.severity_mae)} | 重大度判定の質 |",
+         f"| CWE 一致率 | {_pct(metrics.cwe_match_rate)} | 分類の質 |",
+         f"| コスト | {_usd(metrics)} | 実運用可能性 |",
+@@ -191,10 +201,14 @@ def to_markdown(result: EvalResult) -> str:
+         "",
+         "| | 脆弱と報告 | 誤検知と判断 | 人間に委ねた |",
+         "|---|---|---|---|",
+-        f"| 正解: 脆弱 | {metrics.true_positives} | **{metrics.false_negatives}** "
+-        f"| {metrics.deferred_positives} |",
+-        f"| 正解: 問題なし | {metrics.false_positives} | {metrics.true_negatives} "
+-        f"| {metrics.deferred_negatives} |",
++        (
++            f"| 正解: 脆弱 | {metrics.true_positives} | **{metrics.false_negatives}** "
++            f"| {metrics.deferred_positives} |"
++        ),
++        (
++            f"| 正解: 問題なし | {metrics.false_positives} | {metrics.true_negatives} "
++            f"| {metrics.deferred_negatives} |"
++        ),
+         "",
+     ]
+ 
+diff --git a/src/security_checker/github/comment.py b/src/security_checker/github/comment.py
+index 274992a..e69954b 100644
+--- a/src/security_checker/github/comment.py
++++ b/src/security_checker/github/comment.py
+@@ -204,8 +204,10 @@ def _summary_block(finding: Finding) -> list[str]:
+         label += " (likely)"
+     lines = [
+         f"### {mark} {label}{cwe} · {title}",
+-        f"{md.code_span(candidate.where)} · confidence **{finding.confidence:.0%}** · "
+-        f"agreement **{finding.agreement.value}**",
++        (
++            f"{md.code_span(candidate.where)} · confidence **{finding.confidence:.0%}** · "
++            f"agreement **{finding.agreement.value}**"
++        ),
+         "",
+     ]
+     ok = [v for v in finding.verdicts if v.status.value == "ok" and v.vulnerable]
+@@ -264,8 +266,10 @@ def _candidate_table(report: Report) -> list[str]:
+ def _footer(report: Report, report_url: str | None) -> str:
+     parts = [
+         f"security-checker v{report.tool_version}",
+-        f"{report.coverage.candidates_total} candidates → "
+-        f"{report.coverage.candidates_reviewed} reviewed",
++        (
++            f"{report.coverage.candidates_total} candidates → "
++            f"{report.coverage.candidates_reviewed} reviewed"
++        ),
+     ]
+     usage = report.usage
+     if usage.cost_known and usage.estimated_usd is not None:
+diff --git a/src/security_checker/observability/explain.py b/src/security_checker/observability/explain.py
+index 939c35d..b5bc667 100644
+--- a/src/security_checker/observability/explain.py
++++ b/src/security_checker/observability/explain.py
+@@ -100,8 +100,10 @@ def render(result: Explanation) -> str:
+     finding = result.finding
+     if finding is not None:
+         lines += [
+-            f"判定: {finding.status.value}  severity {finding.severity.value}  "
+-            f"confidence {finding.confidence:.2f}  agreement {finding.agreement.value}",
++            (
++                f"判定: {finding.status.value}  severity {finding.severity.value}  "
++                f"confidence {finding.confidence:.2f}  agreement {finding.agreement.value}"
++            ),
+             f"  {finding.summary}",
+         ]
+         if finding.aggregation is not None:
+diff --git a/src/security_checker/policy/baseline.py b/src/security_checker/policy/baseline.py
+index 4680006..9141cbf 100644
+--- a/src/security_checker/policy/baseline.py
++++ b/src/security_checker/policy/baseline.py
+@@ -80,9 +80,11 @@ def load_baseline(path: Path) -> Baseline:
+     warnings: tuple[str, ...] = ()
+     if version in LEGACY_VERSIONS:
+         warnings = (
+-            f"{path} は古い形式 (version {version}) です。"
+-            "同じ場所で値を差し替えた秘密も抑制されます。"
+-            "`security-checker baseline update` で更新してください",
++            (
++                f"{path} は古い形式 (version {version}) です。"
++                "同じ場所で値を差し替えた秘密も抑制されます。"
++                "`security-checker baseline update` で更新してください"
++            ),
+         )
+     return Baseline(
+         ids=frozenset(ids),
+diff --git a/src/security_checker/providers/process/runner.py b/src/security_checker/providers/process/runner.py
+index 49e2670..0074053 100644
+--- a/src/security_checker/providers/process/runner.py
++++ b/src/security_checker/providers/process/runner.py
+@@ -199,10 +199,12 @@ class ProcessProvider:
+         if not result.created_paths:
+             return []
+         return [
+-            f"{self.name}: Reviewer が隔離ディレクトリに書き込みを行いました "
+-            f"({', '.join(result.created_paths)})。"
+-            "隔離ディレクトリの外への書き込みは検知できません。"
+-            "書き込み能力を無効化するフラグを command に加えてください"
++            (
++                f"{self.name}: Reviewer が隔離ディレクトリに書き込みを行いました "
++                f"({', '.join(result.created_paths)})。"
++                "隔離ディレクトリの外への書き込みは検知できません。"
++                "書き込み能力を無効化するフラグを command に加えてください"
++            )
+         ]
+ 
+     def _trace_params(self, result: SandboxResult) -> dict[str, Any]:
+diff --git a/src/security_checker/report/markdown.py b/src/security_checker/report/markdown.py
+index d78c871..56d5765 100644
+--- a/src/security_checker/report/markdown.py
++++ b/src/security_checker/report/markdown.py
+@@ -102,8 +102,10 @@ def _summary(report: Report) -> list[str]:
+         "| 項目 | 値 |",
+         "|---|---|",
+         f"| スコア | **{score.value}/100** (rank {score.rank}){partial} |",
+-        f"| 候補 | {report.coverage.candidates_total} 件 "
+-        f"(レビュー済み {report.coverage.candidates_reviewed} 件) |",
++        (
++            f"| 候補 | {report.coverage.candidates_total} 件 "
++            f"(レビュー済み {report.coverage.candidates_reviewed} 件) |"
++        ),
+     ]
+     if report.suppression_label:
+         lines.append(f"| 抑制 | {report.suppression_label} (レビュー・判定の対象外) |")
+@@ -168,8 +170,10 @@ def _findings(report: Report) -> list[str]:
+         lines += [f"## {title} ({len(group)} 件)", ""]
+         if status is FindingStatus.NOT_REVIEWED:
+             lines += [
+-                "予算・上限・中断のためレビューされていません。"
+-                "「問題なし」ではないことに注意してください。",
++                (
++                    "予算・上限・中断のためレビューされていません。"
++                    "「問題なし」ではないことに注意してください。"
++                ),
+                 "",
+             ]
+             lines += [
+@@ -274,8 +278,10 @@ def _footer(report: Report) -> list[str]:
+     lines = [
+         "---",
+         "",
+-        f"security-checker v{report.tool_version} / run `{report.run_id}` / "
+-        f"target `{report.target.root}` ({report.target.label})",
++        (
++            f"security-checker v{report.tool_version} / run `{report.run_id}` / "
++            f"target `{report.target.root}` ({report.target.label})"
++        ),
+     ]
+     if report.stopped_reason:
+         lines += ["", f"⚠️ 途中で停止しました: {report.stopped_reason}"]
+`````
+
+[Back to the shelf](README.md)
+
+<!-- {% endraw %} -->
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-342-security-checker-659.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-342-security-checker-659.md
+
+# Fix 342: security-checker: the security model page does not say that the trace keeps the full answer of the model
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(security-model): トレースに LLM の応答全文が残ることを書いていない
+- Bug report: number 659 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/659))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/342-security-checker-659.patch](fixes/342-security-checker-659.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/342-security-checker-659.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-342-security-checker-659.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-342-security-checker-659.html
+
+## The bug
+
+Section 4 of docs/security-model.md says that by default the trace keeps only a SHA-256 hash of the prompt so that code does not stay on disk in clear text. The trace also stores the full answer of the model (the field raw of each call) with the default settings and the answer quotes code. A reader concludes that no code stays on disk.
+
+## The fix
+
+Section 4 now has one more list item that says the full answer of the model is saved in each call file even with the default settings and that the answer can quote the reviewed code and that the trace folder needs the same care as the code when the folder is uploaded as a CI artifact.
+
+## Files changed
+
+- docs/security-model.md
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 342-security-checker-659.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 659.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Only documentation changed so no test was added. The chatbot read the code that builds the trace record (the field raw in src/security_checker/review/reviewer.py) and saw no condition on save_prompts around that field. The wording is the chatbot's own.
+
+## Search words
+
+security-checker docs security-model trace raw response full answer saved save_prompts artifact code on disk
+
+## The full patch
+
+`````diff
+diff --git a/docs/security-model.md b/docs/security-model.md
+index eab3123..948458a 100644
+--- a/docs/security-model.md
++++ b/docs/security-model.md
+@@ -50,6 +50,9 @@ gitleaks が検出した秘密の値をそのまま外部 LLM に送るのは、
+ - 既定では**プロンプト全文を保存せず、SHA-256 ハッシュのみ**を残す。コードが平文でディスクに残るのを避けるため。
+ - `output.save_prompts: true` にすると全文を保存する。この場合は起動時に警告を出す。
+   出力ディレクトリを `.gitignore` に入れること。
++- **LLM の応答は、既定でも全文 (`calls/*.json` の `response.raw`) を保存する**。応答は検査対象のコードを
++  引用することがあるため、既定の設定でもコードの一部が平文でディスクに残りうる。trace を CI の artifact
++  として上げるときは、検査対象のコードと同じ扱い (公開範囲・保存期間) にすること。
+ 
+ ## 5. プロンプトインジェクション
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-343-agent-ops-308.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-343-agent-ops-308.md
+
+# Fix 343: agent-ops: an inspection test fails under make gate because the nested make prints directory lines
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: jesdi/agent-ops
+- Bug report title: Inspection test fails under make gate because nested Make prints directory lines
+- Bug report: number 308 ([open the bug report](https://github.com/jesdi/agent-ops/issues/308))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/343-agent-ops-308.patch](fixes/343-agent-ops-308.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/343-agent-ops-308.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-343-agent-ops-308.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-343-agent-ops-308.html
+
+## The bug
+
+test_explicit_makefile_draft_bypasses_default_precedence in tests/test_inspection_commands.py starts make and compares the full output with verified. When pytest itself runs under make (make gate) the nested make inherits MAKELEVEL and MAKEFLAGS and prints Entering directory and Leaving directory lines so the comparison fails.
+
+## The fix
+
+The test now starts the nested make with an environment that leaves out MAKEFLAGS and MAKELEVEL and MFLAGS. The nested make then behaves like a top-level make and prints only verified. The strict comparison stays so the test still proves that the explicit Makefile target ran.
+
+## Files changed
+
+- tests/test_inspection_commands.py
+
+## How to use the fix
+
+1. Get a copy of the project jesdi/agent-ops.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 343-agent-ops-308.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 308.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Only a test changed. The chatbot did not run the project's tests or make. The chatbot did not check whether other tests in the project start a nested make and compare the full output.
+
+## Search words
+
+agent-ops make gate nested make Entering directory MAKELEVEL MAKEFLAGS test_inspection_commands verified
+
+## The full patch
+
+`````diff
+diff --git a/tests/test_inspection_commands.py b/tests/test_inspection_commands.py
+index 17fdb82..fe95c47 100644
+--- a/tests/test_inspection_commands.py
++++ b/tests/test_inspection_commands.py
+@@ -155,14 +155,19 @@ def test_implicit_make_draft_cannot_use_a_shadowed_makefile(tmp_path, box, monke
+ 
+ 
+ def test_explicit_makefile_draft_bypasses_default_precedence(tmp_path, box, monkeypatch):
++    import os
+     import subprocess
+     command = 'make -f Makefile gate'
+     rec = draft_for_repository(tmp_path, box, monkeypatch,
+         {'Makefile': 'gate:\n\t@printf "verified\\n"\n', 'GNUmakefile': 'other:\n\t@true\n'},
+         {'gate_cmd': {'value': command, 'reason': 'explicit Makefile target', 'evidence': 'Makefile'}})
+     repository = rec.proposal['repositories'][0]
++    # Under `make gate` this test runs inside make: drop the variables that make a nested
++    # make print "Entering directory" / "Leaving directory" lines.
++    env = {key: value for key, value in os.environ.items()
++           if key not in ('MAKEFLAGS', 'MAKELEVEL', 'MFLAGS')}
+     actual = subprocess.run(['make', '-f', 'Makefile', 'gate'], cwd=repository['clone_path'],
+-                            capture_output=True, text=True, timeout=10)
++                            capture_output=True, text=True, timeout=10, env=env)
+     assert actual.returncode == 0
+     assert actual.stdout == 'verified\n'
+     assert repository['gate_cmd'] == command
+`````
+
+[Back to the shelf](README.md)
 
 
 ---

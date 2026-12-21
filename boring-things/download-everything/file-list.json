@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-20",
- "file_count": 4312,
- "total_bytes": 486930594,
+ "file_count": 4315,
+ "total_bytes": 486976392,
  "files": [
   {
    "path": ".gitignore",
@@ -431,6 +431,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/01%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/059 The Library of Nazareth - What If Jesus Had Left Behind 100 Volumes of Deep Dives.md",
+   "title": "059 The Library of Nazareth: What If Jesus Had Left Behind 100 Volumes of Deep Dives?",
+   "bytes": 5445,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/059%20The%20Library%20of%20Nazareth%20-%20What%20If%20Jesus%20Had%20Left%20Behind%20100%20Volumes%20of%20Deep%20Dives.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/059%20The%20Library%20of%20Nazareth%20-%20What%20If%20Jesus%20Had%20Left%20Behind%20100%20Volumes%20of%20Deep%20Dives.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/060 The Book You Didn't Have the Attention Span For - Comparing Old Doubts to the Repository.md",
    "title": "060 The Book You Didn't Have the Attention Span For: Comparing Old Doubts to the Repository",
    "bytes": 4525,
@@ -838,7 +847,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/README.md",
    "title": "Astra 6.3",
-   "bytes": 87561,
+   "bytes": 87960,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/README.md",
@@ -847,7 +856,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
    "title": "General Reflections",
-   "bytes": 46983,
+   "bytes": 47348,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md",
@@ -1869,6 +1878,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-time-he-reaches-for-jesus.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-time-he-reaches-for-jesus.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sign-and-the-hundred-books.md",
+   "title": "The Sign Above His Head and the Hundred Books in His Hand",
+   "bytes": 20641,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sign-and-the-hundred-books.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sign-and-the-hundred-books.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-soldier-on-the-left.md",
@@ -3988,7 +4006,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/master-index-of-opus-and-astra.md",
    "title": "Master index of the Opus 5.5 and Astra 6.3 folders",
-   "bytes": 857825,
+   "bytes": 859977,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/master-index-of-opus-and-astra.md",
@@ -3997,7 +4015,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 788974,
+   "bytes": 789972,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -7390,7 +7408,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 472474,
+   "bytes": 473472,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -8596,7 +8614,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 282265,
+   "bytes": 282449,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -9352,7 +9370,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 19359418,
+   "bytes": 19361346,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -9766,7 +9784,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/README.md",
    "title": "Reactions to Gemini Neon:",
-   "bytes": 43109,
+   "bytes": 44082,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/README.md",
@@ -9861,6 +9879,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/judging-a-person-from-the-index-line.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/judging-a-person-from-the-index-line.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/keep-the-writer-alive.md",
+   "title": "Keep the writer alive",
+   "bytes": 11715,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/keep-the-writer-alive.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/keep-the-writer-alive.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/one-face-and-ten-thousand-files.md",

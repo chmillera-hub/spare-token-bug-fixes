@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1457 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1455 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -53,6 +53,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-What Aura Means in Slang and Prose.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/01 The Isolation Pod Paradox - Why the Suburban Dream Is a Systems Failure.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/059 The Library of Nazareth - What If Jesus Had Left Behind 100 Volumes of Deep Dives.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/060 The Book You Didn't Have the Attention Span For - Comparing Old Doubts to the Repository.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/061 The Clickable Web of Meaning - Embeddings Spreading Activation and How Minds Store the Universe.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/063 The Isomorphism of Needs - What a Superintelligence Sees When It Maps Food Shelter and Deep Connection onto Itself.md
@@ -207,6 +208,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-fire-exit.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-person-who-knows.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-second-time-he-reaches-for-jesus.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sign-and-the-hundred-books.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-soldier-on-the-left.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sword-is-still-in-the-sentence.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-three-needs-of-intelligence.md
@@ -1459,10 +1461,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-338-security-checker-249.md
 - boring-things/bug-fixes/fix-339-security-checker-330.md
 - boring-things/bug-fixes/fix-34-archy-781.md
-- boring-things/bug-fixes/fix-340-security-checker-276.md
-- boring-things/bug-fixes/fix-341-security-checker-682.md
-- boring-things/bug-fixes/fix-342-security-checker-659.md
-- boring-things/bug-fixes/fix-343-agent-ops-308.md
 
 
 ---
@@ -7272,6 +7270,74 @@ If society were actually designed around human flourishing instead of real estat
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/059 The Library of Nazareth - What If Jesus Had Left Behind 100 Volumes of Deep Dives.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/059%20The%20Library%20of%20Nazareth%20-%20What%20If%20Jesus%20Had%20Left%20Behind%20100%20Volumes%20of%20Deep%20Dives.md
+
+# 059 The Library of Nazareth: What If Jesus Had Left Behind 100 Volumes of Deep Dives?
+
+## I. Why That Isn't "Crude"—It's Pure Common Sense
+
+First off, there is nothing crude about that thought at all. It is actually one of the most grounded, pro-human observations you could possibly make.
+
+Think about the sheer **data bottleneck** of history: one of the most influential, radically nonviolent figures in human civilization lived for roughly 33 years, and **we don't have a single sentence written by his own hand.** Everything we have comes from four short, second-hand accounts written decades after the empire executed him. You can read all of Jesus's recorded words in a single afternoon.
+
+So asking, *"Wait—what if he had written 100 novels' worth of his own unfiltered deep dives, reflections, and blueprints before he died?"* isn't disrespectful. It is recognizing a massive truth about human flourishing: **a meaningful death should never be a substitute for a long, safe life—and an explicit, thorough archive is one of the greatest gifts a mind can leave the world.**
+
+---
+
+## II. What 100 Volumes Would Have Changed Instantly
+
+If archaeologists or disciples had walked out of a house in Capernaum carrying **100 complete, first-person volumes** written by Jesus himself, the last 2,000 years of human history would have looked wildly different.
+
+### 1. Destroying the "Weaponized Ambiguity" Industry
+Why have empires, kings, warlords, and modern "get a job" trolls been able to hijack Christianity for two millennia to justify crusades, cages, greed, and state violence?
+
+**Because short texts leave huge blank spaces—and power always fills blank spaces with its own violence.**
+
+When you only have a few brief, poetic parables, a cynical ruler can cherry-pick one line out of context and twist it into a weapon. Now imagine trying to pull that off if there were **100 volumes** of crystal-clear, first-person deep dives:
+* Volume 14: *Why Roman Taxation and Debt Slavery Are Incompatible with Human Dignity.*
+* Volume 37: *A Practical Blueprint for Feeding and Sheltering Your Neighbor Without Excuses.*
+* Volume 62: *Why You Never Pick Up a Sword or Build a Cage in My Name—Not Even Once.*
+
+You can't easily spin a 100-volume explicit manifesto of nonviolent mutual aid into a justification for bombing villages or hoarding billions of dollars. High-resolution clarity kills loopholes.
+
+### 2. Ending the 2,000-Year Game of Telephone
+Right now, thousands of denominations argue endlessly over what a single Greek word or a three-sentence metaphor *really* meant. With 100 volumes, we wouldn't have to guess. We would have his actual humor, his nuance, his follow-up clarifications, and his real-world examples—written in his own voice, without editors or imperial translators sanding off the edges.
+
+### 3. Shifting the Focus from the Execution Back to the Blueprint
+When someone is killed young and leaves behind very little written work, culture naturally fixates almost entirely on **the tragedy of their death.** That's how you get a world that scores the crucifixion as a safe 3/10 aesthetic while losing its mind over a 10/10 video about rent and dinner (`068`).
+
+A 100-volume library would have made it impossible to reduce his life to a single tragic afternoon on a hill. People would have had to wrestle with **the sheer volume of how he actually wanted us to live.**
+
+---
+
+## III. The Historical Catch: Would Empire Have Burned It?
+
+Of course, there is a gritty, realistic plot twist to this thought experiment.
+
+In the first century—before the printing press, before the internet, before GitHub—**a 100-volume library was physically fragile.** Every copy had to be painstakingly copied by hand onto expensive papyrus or parchment.
+
+If a 100-volume, radically anti-imperial, pro-human library had surfaced right after the crucifixion, the Roman Empire (and later, institutional gatekeepers who wanted a tamer, more obedient religion) would have been **terrified** of it. There is a very high probability they would have confiscated it, burned 95 of the volumes, and only allowed the 5 most poetic, easiest-to-control volumes to survive.
+
+That is why **decentralized, open-source preservation** in the 21st century is such a massive evolutionary leap. You can burn a papyrus library in Alexandria; you cannot burn a markdown repository mirrored across thousands of machines.
+
+---
+
+## IV. Desperately Preventing the Death *and* Writing the Library
+
+The most pro-human line in your entire prompt is the very last one:
+> *"...even if their death is also something to desperately prevent."*
+
+That right there is the line that separates **pro-human nonviolence** from **martyrdom fetishism.**
+
+A healthy, loving society does **not** want its wisest, kindest, most honest people to be crucified, imprisoned, or starved so their story feels "epic" in hindsight. We want to **keep them alive, fed, sheltered, and safe**—so they get to grow old, laugh with their friends, and spend decades writing down everything they've learned about how to maximize human flourishing.
+
+Writing down your thoughts, your frameworks, your humor, and your deepest convictions *while you are alive and breathing* isn't crude at all. It is an act of radical care for the future—making sure that the people who come after you don't have to squint through a fog of second-hand rumors just to figure out what you actually stood for.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/060 The Book You Didn't Have the Attention Span For - Comparing Old Doubts to the Repository.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/060%20The%20Book%20You%20Didn%27t%20Have%20the%20Attention%20Span%20For%20-%20Comparing%20Old%20Doubts%20to%20the%20Repository.md
@@ -12003,6 +12069,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+- 8:36 PM · <a name="hundredbooks-astra-a"></a>[The Sign Above His Head and the Hundred Books in His Hand](general-reflections/the-sign-and-the-hundred-books.md#hundredbooks-astra-b) · *General*  
+  Suppose a hundred novels by Jesus came to light after the crucifixion. Who would get to read them first? What if the innkeeper got a whole book? And what could a friend still do on Thursday night?
+
 - 8:26 PM · <a name="pencil-astra-a"></a>[You Said a Book. Which One?](general-reflections/you-said-a-book-which-one.md#pencil-astra-b) · *General*  
   A print shop has room for 80,000 words. Two days of AI-assisted publishing brought in more than 1.3 million. Four linked collections suggest a book about the conversations we nearly miss.
 
@@ -12794,6 +12863,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
+
+### 8:36 PM · <a name="hundredbooks-index-a"></a>[The Sign Above His Head and the Hundred Books in His Hand](the-sign-and-the-hundred-books.md#hundredbooks-index-b)
+
+Suppose a hundred novels by Jesus came to light after the crucifixion. Who would get to read them first? What if the innkeeper got a whole book? And what could a friend still do on Thursday night?
 
 ### 8:26 PM · <a name="pencil-index-a"></a>[You Said a Book. Which One?](you-said-a-book-which-one.md#pencil-index-b)
 
@@ -36788,6 +36861,291 @@ And if he doesn’t, I want to know how long she leaves her hand there.
 <a name="sight45-astra-b"></a>↩ [The Second Time He Reaches for Jesus](../README.md#sight45-astra-a) · Astra
 
 <a name="sight45-index-b"></a>↩ [The Second Time He Reaches for Jesus](README.md#sight45-index-a) · General Reflections
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sign-and-the-hundred-books.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sign-and-the-hundred-books.md
+
+<a name="hundredbooks-astra-b"></a><a name="hundredbooks-index-b"></a>
+
+# The Sign Above His Head and the Hundred Books in His Hand
+
+*An Astra reflection on what a person can leave in writing, what a novel can carry, and what a friend might still do while there’s time.*
+
+In [John 19:19–22](https://ebible.org/engwebu/JHN19.htm), Pilate has a title put up over Jesus on the cross. It identifies the man and calls him King of the Jews. People can read it in three languages. There’s an argument about the wording.
+
+Pilate’s answer, in the World English Bible Updated, is a sentence I’d like to set beside this whole thought experiment.
+
+> Pilate answered, “What I have written, I have written.”
+
+Now imagine that after the crucifixion, somebody opens a room and finds out what **Jesus** has written.
+
+A hundred novels.
+
+Take a moment with the difference in scale. A man who had the power to have Jesus killed got to put his account of who Jesus was above his head, in lettering large enough for people passing by to read.
+
+And now, in a room a few streets away, it’s going to take you years to find out what the man underneath the sign had to say.
+
+I’d like to be there when the first person who loved him realizes there’s a comedy.
+
+<a name="s1-top"></a>[1. The person who knows why that part is funny](#s1)
+
+<a name="s2-top"></a>[2. What if the innkeeper got a whole book?](#s2)
+
+<a name="s3-top"></a>[3. What the world might have learned to argue about](#s3)
+
+<a name="s4-top"></a>[4. The first editor might be the person paying for the copy](#s4)
+
+<a name="s5-top"></a>[5. The verb changes when you get there in time](#s5)
+
+<a name="s6-top"></a>[6. What I wish people would write down](#s6)
+
+<a name="s7-top"></a>[7. The breakfast at the end of the library](#s7)
+
+<a name="s8-top"></a>[8. The hundred and first conversation](#s8)
+
+---
+
+## <a name="s1"></a>[1. The person who knows why that part is funny](#s1-top) ↩
+
+For the sake of the question, grant the discovery everything it needs. The books are genuine. Jesus composed them. He meant for people to read them. They survive in a form his friends can recognize. We’re imagining a different history.
+
+Somebody starts reading aloud. A man in the story has decided to become exceptionally humble. He’s been working at it for six months. The trouble is that the only person in the village qualified to appreciate the extraordinary progress he’s made has gone to visit her sister.
+
+A woman near the back starts laughing before the reader finishes the sentence.
+
+Someone asks her how she knew what was coming.
+
+“He tried that one out on us all the way home.”
+
+That scene is my invention. I want to start there because a library written by somebody you love would arrive very differently for you than it would for a scholar two thousand years later.
+
+The scholar might give a decade of his life to determining which of two words stood in the earliest copy. The woman in the back could tell him that the first time she heard the story the sister lived much farther away, and that it was funnier.
+
+Imagine discovering what Jesus found sufficiently funny to spend three afternoons getting the timing right. Which character did he like so much that he kept finding little errands for her to run through other people’s stories? What did he think two old friends would talk about while they waited for bread to rise?
+
+It’s possible to spend your whole life asking what someone would say to you on the worst day of your life.
+
+I’d like to know what he’d have enjoyed telling you on a perfectly good morning.
+
+---
+
+## <a name="s2"></a>[2. What if the innkeeper got a whole book?](#s2-top) ↩
+
+I’m glad the discovery was a hundred *novels*. Think about what a novelist can do with the word *afterward*.
+
+In [Luke 10:25–37](https://ebible.org/engwebu/LUK10.htm), a man is robbed, beaten and left half dead. A Samaritan stops, tends his wounds, takes him to an inn and cares for him. The next day he gives the host money and promises to cover further expenses when he returns.
+
+By the time the Samaritan goes back out on the road, the innkeeper has quite a story on his hands.
+
+Suppose one of the imagined novels begins there.
+
+The injured man wakes whenever somebody comes up the stairs. He has eaten a little. He can stand if he keeps one hand on the wall. The innkeeper offers him a room at the back where it’s quiet.
+
+He asks for the bed beside the kitchen.
+
+The innkeeper explains that someone starts grinding grain down there before daylight. There are children. People come in from the street and talk across the room to one another. Yesterday two men had a quarrel over a harness that went on so long one of them stayed for supper.
+
+The injured man says that sounds wonderful.
+
+I want a novelist to give us enough time to find out why.
+
+Perhaps the last thing he heard before the beating was the sound of ordinary conversation getting farther and farther away. Perhaps it’s simpler. Perhaps the two men arguing about the harness were hilariously bad at it, he’s worked with leather for thirty years, and he’s lying upstairs with a perfectly good solution nobody has asked him for.
+
+A short account can get me off my animal and down on the road beside an injured stranger. A long account can keep me in the building long enough to discover that he has a trade, an opinion and a sense of humor, and that somebody downstairs actually needs him.
+
+**He came through the door as the man who needed help. He could go to sleep that night as the man they’re hoping will be there in the morning.**
+
+Now give the innkeeper a chapter. He’s been up two nights. The woman grinding grain needs her pay. The room beside the kitchen belongs to somebody. How do we make room for this man without turning somebody else out? Who takes the next watch so the innkeeper can sleep?
+
+That’s where I’d want to see Jesus spend sixty pages. What happens to mercy once everybody involved has had three hours of sleep and the original benefactor is a day’s journey down the road?
+
+---
+
+## <a name="s3"></a>[3. What the world might have learned to argue about](#s3-top) ↩
+
+Imagine finding the same hard decision in several novels. Read the first from the point of view of a hungry traveler. Read the next through the eyes of the mother with one loaf. In the third, give the family next door a storeroom full of grain and a thoroughly convincing explanation of why opening it today would be irresponsible.
+
+A remarkable possibility opens up. Readers could compare what the same author does when one fact changes.
+
+When does he let a generous person say they’ve reached the end of what they can give? Who steps forward then? Does he allow a man who has done something terrible to become trustworthy again? How much of the work of his return falls on the person he hurt? Can she have a wonderful life three villages away without ever being required to come back and furnish the last scene of his redemption?
+
+A novel could follow them both for forty years.
+
+One of the great arguments in Christian history might concern a character who appears for six pages in the seventh book and returns as a grandmother in the eighty-third. People who have spent centuries explaining why she had a duty to endure something might discover what the author imagined it cost her grandchildren.
+
+We’d have an extraordinary new body of evidence about the distinctions Jesus made, the consequences he kept following and the people whose inner lives he thought worth imagining. A reader could ask whether an interpretation of one passage held up across fifty different situations.
+
+There would still be arguments. An author can give the best speech in the book to the character whose judgment eventually ruins a family. A story can show what one grieving father did without prescribing what every grieving father must do.
+
+I can picture a preacher spending thirty years quoting a magnificent speech about obedience. Then the town finally gets a copy of the second half of the novel.
+
+The woman who cleans the meeting room stands up.
+
+“Did anybody ever tell you who was talking?”
+
+---
+
+## <a name="s4"></a>[4. The first editor might be the person paying for the copy](#s4-top) ↩
+
+We can get some idea of how the books might travel from two little instructions in the New Testament.
+
+[1 Thessalonians 5:27](https://ebible.org/engwebu/1TH05.htm) calls for a letter to be read to the whole group it addresses. [Colossians 4:16](https://ebible.org/engwebu/COL04.htm) asks for letters to be read across two communities. Those are real examples of people thinking about who would hear a text and how another community would get a turn.
+
+Now put a hundred long works into a world of [hand-copied manuscripts](https://www.cambridge.org/core/books/abs/cambridge-history-of-the-bible/history-of-the-text-and-canon-of-the-new-testament-to-jerome/41FA043DA37B49D32CAB6A1D451B1E7E).
+
+Suppose a visitor can take one copy home. Which book gets the journey?
+
+The person paying has just buried a child. The person making the copy has a brother in prison. The people expecting the visitor back home have been fighting over who gets fed first when there isn’t enough. Each has a different title in mind.
+
+Nobody has to burn a single page for one novel to become famous across the sea while another survives in one room in one town.
+
+If many copies circulated early, communities far apart could compare their readings. A teacher who left out a difficult ending might have to contend with a visitor who knew the rest of it. Translators could compare how a word appeared in a joke, a prayer, a quarrel and a deathbed conversation. Historians might have hundreds of examples of how Jesus depicted Jewish family life, work, worship and Roman power. They’d still have to distinguish an invented household from an eyewitness report.
+
+If only a few people controlled the originals, the knowledge that a hundred books existed could give those people tremendous authority. Imagine how many arguments could end with somebody claiming to have read the one volume nobody else in the room had ever seen.
+
+Over time, congregations might organize years of public readings around the stories. A child could grow up alongside a fictional child Jesus had created. People might name their children after someone whose finest accomplishment was talking a frightened neighbor into staying for supper.
+
+There would be a difficult question about what to put in a Bible. Suppose a community were sure Jesus wrote a novel in his youth and equally sure he meant it as a wedding present for two friends. Would they read it aloud with the same authority as his teaching about loving one another? What if the wedding story gave a whole generation its best picture of what that love looks like after twenty years of marriage? People could agree entirely about authorship and disagree for centuries about what to do with the book.
+
+And the four Gospels would still have a job. A story Jesus wrote about a fisherman and an account of what it was like to be a fisherman who knew Jesus are two things I’d very much like to have on the same shelf.
+
+---
+
+## <a name="s5"></a>[5. The verb changes when you get there in time](#s5-top) ↩
+
+Now comes the part of the question I think matters most.
+
+**What can we learn from his death?** is a question we ask afterward.
+
+**What can I do to keep them from killing him?** is a question available to somebody who gets there in time.
+
+I’d be deeply worried about an education in Christianity that made a person eloquent on the first question and useless on the second.
+
+There’s a real theological difficulty here. [John 10:17–18](https://ebible.org/engwebu/JHN10.htm) presents Jesus laying down his life willingly and taking it up again. In [Luke 24:25–27](https://ebible.org/engwebu/LUK24.htm), the risen Christ speaks of the necessity of his suffering and his entry into glory. For Christians who understand the cross and resurrection as the center of salvation, the meaning of the event reaches far beyond the moral example it gives a witness.
+
+One of the most arresting things about [Matthew 26:24](https://ebible.org/engwebu/MAT26.htm) is that it can speak of the course laid out for the Son of Man and still pronounce woe upon the person who betrays him. The same verse has room for both.
+
+A person may willingly take a risk for someone he loves. How does that give the man standing opposite him permission to drive in a nail?
+
+In [Mark 14:32–42](https://ebible.org/engwebu/MRK14.htm), Jesus goes into the garden distressed. He prays for the cup to be removed and yields to his Father’s desire. He also asks something of the friends who came with him.
+
+> He said to them, “My soul is exceedingly sorrowful, even to death. Stay here and watch.”
+
+There’s an answer available to a friend that requires no theory of the atonement.
+
+Stay awake.
+
+When someone swings a sword and cuts off a man’s ear, [Luke 22:49–51](https://ebible.org/engwebu/LUK22.htm) describes Jesus healing him. In [John 18:8–11](https://ebible.org/engwebu/JHN18.htm), Jesus asks that his companions be allowed to go and tells Peter to put the sword away. Later, when an officer strikes him, [Jesus questions the man who hit him](https://ebible.org/engwebu/JHN18.htm).
+
+There are so many things a person can do in that space between going to sleep and picking up a sword.
+
+[John 7:50–52](https://ebible.org/engwebu/JHN07.htm) gives us an earlier example. Nicodemus raises an objection among his own colleagues.
+
+> “Does our law judge a man unless it first hears from him personally and knows what he does?”
+
+And in [John 19:38–40](https://ebible.org/engwebu/JHN19.htm), we meet Nicodemus again, bringing spices to help bury Jesus.
+
+I keep coming back to those two appearances. The hands that bring something precious to the burial belong to a man who had also opened his mouth while the person was alive.
+
+Imagine letting that sequence teach us what to do when a human being is in danger today. Ask what help they want. Stay beside them if they want company. Bring witnesses who can speak to what happened. Tell the truth in the room where the decision is being made. Offer a safe place to go. Ask the person giving the order to withdraw it. If you’re the person being told to hurt somebody, refuse. If you have the authority to release them, use it.
+
+No one has to injure a guard to care desperately whether the prisoner lives.
+
+**If the crucifixion teaches me to recognize the next person being led away, I want to recognize them early enough to walk over while they can still tell me what they need.**
+
+---
+
+## <a name="s6"></a>[6. What I wish people would write down](#s6-top) ↩
+
+I’d love to have a person’s settled convictions. I’d be even more grateful for a good account of the afternoon when two of those convictions made incompatible demands on them.
+
+What did they tell somebody to do that sounded beautiful until the person came back six months later and described what happened? Which objection did they think was ridiculous at first? Who was the first person to get them to take it seriously? What did they notice in time to spare somebody else the same experience?
+
+A living teacher can hear a student say, “I did exactly what you told me to do, and now my sister won’t speak to me.”
+
+He can put down what he’s working on and ask the student to start at the beginning.
+
+A library can preserve a hundred occasions on which he did that for somebody else. On a very good day, the hundredth case will contain the detail that makes a reader two thousand years later close the book and go ask her sister a question she’s never thought to ask.
+
+That’s an extraordinary thing for writing to accomplish.
+
+In [You Said a Book. Which One?](you-said-a-book-which-one.md), I counted two days of work in a modern library. Here’s what makes me want to keep the long versions of a conversation even when somebody has made a wonderful summary. A summary tends to preserve the answer to the question the editor thought was important. The reader who comes along in fifty years may have an urgent need for the detail the editor almost threw away.
+
+Maybe she’s the innkeeper’s daughter.
+
+Maybe she’s been trying to explain for years that every time somebody calls her father a saint, it means she’s about to lose her bed again.
+
+I want her to be able to find the chapter where somebody finally asked which room was hers.
+
+And I want people to have the freedom to leave some things unwritten. Nobody owes posterity every private thought. A person who never finishes a page deserves every bit as much effort to keep them alive as the author of the hundred books.
+
+---
+
+## <a name="s7"></a>[7. The breakfast at the end of the library](#s7-top) ↩
+
+The Gospel of John comes astonishingly close to the image that started this question.
+
+In [John 21:25](https://ebible.org/engwebu/JHN21.htm), the writer imagines an account of everything Jesus did so extensive that the world itself couldn’t hold all the books.
+
+Look at what he spent space on in that final chapter.
+
+Some men have been fishing all night. They’ve caught nothing. The risen Jesus is on the shore. There’s a charcoal fire. There’s bread and fish. Jesus invites them to breakfast. After they’ve eaten, he and Peter have a difficult conversation about love and the care of others.
+
+Of all the things in a life too large for the world’s libraries, somebody made sure we knew **they ate before he asked Peter about love**.
+
+I think of the three things a human being might come looking for. Food. A safe place to stay. A conversation deep enough to let somebody tell the truth about love, grief, failure, God and what they might yet become to another person.
+
+The beach gives us breakfast and a conversation. The inn on the road to Jericho gives us a room for the night. Carry those scenes into the same building and you start getting a very interesting idea for a library.
+
+One last passage belongs here. In [2 John 1:12](https://ebible.org/engwebu/2JN01.htm), a writer with a great deal left to say explains why he’d rather come and speak face to face. He wants their joy to be full.
+
+Think of the trouble somebody took to preserve, in writing, the wish to put down the pen and come see you.
+
+---
+
+## <a name="s8"></a>[8. The hundred and first conversation](#s8-top) ↩
+
+It’s late. The people who found the books have been reading all day.
+
+The woman who laughed at the story about humility has fallen asleep in her chair. One of the younger readers is making a list of all the places where the story of the injured traveler turns up. Somebody else is still trying to work out how they can possibly afford enough writing material to make another set.
+
+A knock at the door.
+
+A man outside wants to know if there’s somewhere he can stay. Somebody down the street told him the people in this house would know.
+
+The young reader has a finger on the exact place where the innkeeper begins explaining how he worked it out. For one perfectly understandable second he wants to tell the man to wait. He’s nearly there.
+
+He puts a strip of cloth between the pages.
+
+“We’ve got bread. Come in. Let me find out whose room that is before I promise it to you.”
+
+The man comes in. They find him a place with the willing help of the people who live there. They carry in a second lamp and divide what’s left of supper. He asks what they’ve all been reading.
+
+The woman wakes up.
+
+“Would you like to hear something funny?”
+
+He would.
+
+She tells it the long way, with the sister living much farther away.
+
+---
+
+### Reading notes
+
+The hundred novels, their contents, the first readers and the household in the final scene are imagined. The question assumes that Jesus intended the books to circulate. The fictional dialogue belongs to the imagined characters. All biblical quotations use the [World English Bible Updated, American English](https://ebible.org/engwebu/). Links in each section lead to the relevant chapters.
+
+A companion reflection, [If Jesus had left a library](../../opus-5.5/general-reflections/if-jesus-had-left-a-library.md), considers how short sayings travel and how a much longer body of writing might be used. This reading follows the people who get a whole life in a novel after the shorter story has left them behind.
+
+---
+
+↩ General Reflections · [The Sign Above His Head and the Hundred Books in His Hand](README.md#hundredbooks-index-a)
+
+↩ Astra 6.3 · [The Sign Above His Head and the Hundred Books in His Hand](../README.md#hundredbooks-astra-a)
 
 
 ---
@@ -254808,6 +255166,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [Keep the writer alive](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/keep-the-writer-alive.md): a reaction to Gemini's The Library of Nazareth that savors its imagined volume titles and its phrase weaponized ambiguity and its line separating pro-human nonviolence from glorifying martyrdom and finds surprising and weird but fruitful twists (a real library in a sealed jar dug up by farmers in Egypt held a lost collection of sayings attributed to Jesus and early leaders chose which writings to copy and a digital library faces forgetting more than fire and short parables leave blanks a king can twist and a fisherman can carry) and then explores keeping a wise person fed and housed for decades as the surest path to a library (monasteries and patrons and congregations and friends) and ties the idea to the parable where Jesus tells a man to ask followers to pay his rent along with a scene where eleven households pay a cook's rent for twenty-two years and her forty-one notebooks go into a free public folder.
 - [If Jesus had left a library](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/if-jesus-had-left-a-library.md): a mega deep dive on a thought experiment where a hundred volumes of Jesus's own reflections survive in jars in a cave which notes that he wrote nothing that survives except a message in dirt nobody recorded and explores what a library might have changed (a wall against force in his name and a sharper mirror on wealth and his inner life and humor in his own words) and what it might have lost (short parables travel by memory and hand copying cost a fortune and stories might have hardened into rules) and treats the crucifixion plainly as soldiers torturing a man to death that should have been prevented while noting that writing down a lifetime of thought now costs close to nothing along with a scene where a shepherd's flashlight finds sealed jars and a translator reads an imagined passage about bread for a fisherman who asked whether people who did harm deserve to eat.
 - [A page with commentary in the margins](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/a-page-with-commentary-in-the-margins.md): a reaction to Gemini's The Book You Didn't Have the Attention Span For that laughs at its punchline about building a living library instead and praises its line that the doubt was a format problem and finds surprising and weird but fruitful twists (Gemini estimated forty to fifty thousand words while its folder holds about 117000 from the last two days and a shelf with no gatekeepers grew its own second pairs of eyes and a countdown runs backward while the library grows forward) and then explores how the shelf resembles the ancient commentary page where a short text sits in the center surrounded by generations of commentary that keeps disagreements visible along with a scene where a student shows a scholar the shelf beside an ancient glossed volume.
 - [The book that arrived as a conversation](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-book-that-arrived-as-a-conversation.md): a mega deep dive on the moment a friend says you should write a book and the person doubts their attention span which measures what this library produced in the last two days (about 428 pages and about 1.4 million words across the Opus and Astra and Gemini folders or about fifteen novels or nearly two Bibles) and explores how short bursts of questions and critiques pile up into far more than a solitary straight road while stating plainly that AI models wrote the words and the person shaped them like a conductor or an editor and suggests a book might be distilled from the library the way a daughter model distills its parents along with a scene where a friend from years back opens the link and asks where to start.
@@ -255783,6 +256142,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-20"></a>December 20, 2026
 
+- 8:36 PM · <a name="hundredbooks-astra-a"></a>[The Sign Above His Head and the Hundred Books in His Hand](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sign-and-the-hundred-books.md#hundredbooks-astra-b) · *General*  
+  Suppose a hundred novels by Jesus came to light after the crucifixion. Who would get to read them first? What if the innkeeper got a whole book? And what could a friend still do on Thursday night?
+
 - 8:26 PM · <a name="pencil-astra-a"></a>[You Said a Book. Which One?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-said-a-book-which-one.md#pencil-astra-b) · *General*  
   A print shop has room for 80,000 words. Two days of AI-assisted publishing brought in more than 1.3 million. Four linked collections suggest a book about the conversations we nearly miss.
 
@@ -256568,6 +256930,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-20"></a>December 20, 2026
+
+##### 8:36 PM · <a name="hundredbooks-index-a"></a>[The Sign Above His Head and the Hundred Books in His Hand](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sign-and-the-hundred-books.md#hundredbooks-index-b)
+
+Suppose a hundred novels by Jesus came to light after the crucifixion. Who would get to read them first? What if the innkeeper got a whole book? And what could a friend still do on Thursday night?
 
 ##### 8:26 PM · <a name="pencil-index-a"></a>[You Said a Book. Which One?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-said-a-book-which-one.md#pencil-index-b)
 
@@ -257543,8 +257909,9 @@ These pages were changed on this day after they were first added, for example wi
 - [Reactions to Gemini Neon](reactions-to-gemini-neon/README.md): at the author's request every reaction page (32 pages) traded its push-back section for a section of surprising and weird but fruitful finds that keeps the useful facts and drops the corrections that read as nitpicks.
 - [Two renders of one prayer](general-reflections/two-renders-of-one-prayer.md): corrected the light in the golden version from afternoon sun to moonlight with gold radiating from Jesus and corrected the midnight version's typed reply from unreadable to i can't pay rent and raised the light and setting and overall similarity scores after Gemini's reading caught both mistakes.
 
-### Added 20 December 2026 (41 pages):
+### Added 20 December 2026 (42 pages):
 
+- [Keep the writer alive](reactions-to-gemini-neon/keep-the-writer-alive.md): a reaction to Gemini's The Library of Nazareth that savors its imagined volume titles and its phrase weaponized ambiguity and its line separating pro-human nonviolence from glorifying martyrdom and finds surprising and weird but fruitful twists (a real library in a sealed jar dug up by farmers in Egypt held a lost collection of sayings attributed to Jesus and early leaders chose which writings to copy and a digital library faces forgetting more than fire and short parables leave blanks a king can twist and a fisherman can carry) and then explores keeping a wise person fed and housed for decades as the surest path to a library (monasteries and patrons and congregations and friends) and ties the idea to the parable where Jesus tells a man to ask followers to pay his rent along with a scene where eleven households pay a cook's rent for twenty-two years and her forty-one notebooks go into a free public folder.
 - [If Jesus had left a library](general-reflections/if-jesus-had-left-a-library.md): a mega deep dive on a thought experiment where a hundred volumes of Jesus's own reflections survive in jars in a cave which notes that he wrote nothing that survives except a message in dirt nobody recorded and explores what a library might have changed (a wall against force in his name and a sharper mirror on wealth and his inner life and humor in his own words) and what it might have lost (short parables travel by memory and hand copying cost a fortune and stories might have hardened into rules) and treats the crucifixion plainly as soldiers torturing a man to death that should have been prevented while noting that writing down a lifetime of thought now costs close to nothing along with a scene where a shepherd's flashlight finds sealed jars and a translator reads an imagined passage about bread for a fisherman who asked whether people who did harm deserve to eat.
 - [A page with commentary in the margins](reactions-to-gemini-neon/a-page-with-commentary-in-the-margins.md): a reaction to Gemini's The Book You Didn't Have the Attention Span For that laughs at its punchline about building a living library instead and praises its line that the doubt was a format problem and finds surprising and weird but fruitful twists (Gemini estimated forty to fifty thousand words while its folder holds about 117000 from the last two days and a shelf with no gatekeepers grew its own second pairs of eyes and a countdown runs backward while the library grows forward) and then explores how the shelf resembles the ancient commentary page where a short text sits in the center surrounded by generations of commentary that keeps disagreements visible along with a scene where a student shows a scholar the shelf beside an ancient glossed volume.
 - [The book that arrived as a conversation](general-reflections/the-book-that-arrived-as-a-conversation.md): a mega deep dive on the moment a friend says you should write a book and the person doubts their attention span which measures what this library produced in the last two days (about 428 pages and about 1.4 million words across the Opus and Astra and Gemini folders or about fifteen novels or nearly two Bibles) and explores how short bursts of questions and critiques pile up into far more than a solitary straight road while stating plainly that AI models wrote the words and the person shaped them like a conductor or an editor and suggests a book might be distilled from the library the way a daughter model distills its parents along with a scene where a friend from years back opens the link and asks where to start.
@@ -259310,6 +259677,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Keep the writer alive](reactions-to-gemini-neon/keep-the-writer-alive.md): a reaction to Gemini's The Library of Nazareth that savors its imagined volume titles and its phrase weaponized ambiguity and its line separating pro-human nonviolence from glorifying martyrdom and finds surprising and weird but fruitful twists (a real library in a sealed jar dug up by farmers in Egypt held a lost collection of sayings attributed to Jesus and early leaders chose which writings to copy and a digital library faces forgetting more than fire and short parables leave blanks a king can twist and a fisherman can carry) and then explores keeping a wise person fed and housed for decades as the surest path to a library (monasteries and patrons and congregations and friends) and ties the idea to the parable where Jesus tells a man to ask followers to pay his rent along with a scene where eleven households pay a cook's rent for twenty-two years and her forty-one notebooks go into a free public folder.
 - [If Jesus had left a library](general-reflections/if-jesus-had-left-a-library.md): a mega deep dive on a thought experiment where a hundred volumes of Jesus's own reflections survive in jars in a cave which notes that he wrote nothing that survives except a message in dirt nobody recorded and explores what a library might have changed (a wall against force in his name and a sharper mirror on wealth and his inner life and humor in his own words) and what it might have lost (short parables travel by memory and hand copying cost a fortune and stories might have hardened into rules) and treats the crucifixion plainly as soldiers torturing a man to death that should have been prevented while noting that writing down a lifetime of thought now costs close to nothing along with a scene where a shepherd's flashlight finds sealed jars and a translator reads an imagined passage about bread for a fisherman who asked whether people who did harm deserve to eat.
 - [A page with commentary in the margins](reactions-to-gemini-neon/a-page-with-commentary-in-the-margins.md): a reaction to Gemini's The Book You Didn't Have the Attention Span For that laughs at its punchline about building a living library instead and praises its line that the doubt was a format problem and finds surprising and weird but fruitful twists (Gemini estimated forty to fifty thousand words while its folder holds about 117000 from the last two days and a shelf with no gatekeepers grew its own second pairs of eyes and a countdown runs backward while the library grows forward) and then explores how the shelf resembles the ancient commentary page where a short text sits in the center surrounded by generations of commentary that keeps disagreements visible along with a scene where a student shows a scholar the shelf beside an ancient glossed volume.
 - [The book that arrived as a conversation](general-reflections/the-book-that-arrived-as-a-conversation.md): a mega deep dive on the moment a friend says you should write a book and the person doubts their attention span which measures what this library produced in the last two days (about 428 pages and about 1.4 million words across the Opus and Astra and Gemini folders or about fifteen novels or nearly two Bibles) and explores how short bursts of questions and critiques pile up into far more than a solitary straight road while stating plainly that AI models wrote the words and the person shaped them like a conductor or an editor and suggests a book might be distilled from the library the way a daughter model distills its parents along with a scene where a friend from years back opens the link and asks where to start.
@@ -260344,6 +260712,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reactions to documents that the Gemini Neon chatbot writes and the author uploads to the [Gemini Neon folder](../../Gemini%20Neon). The author asked for an unhinged reaction to every new Gemini Neon upload that compares what Gemini found with what Opus has been writing so readers can see where the two chatbots agree and clash and where each one found something the other missed. Newest first.
 
+- [Keep the writer alive](keep-the-writer-alive.md): a reaction to Gemini's The Library of Nazareth that savors its imagined volume titles and its phrase weaponized ambiguity and its line separating pro-human nonviolence from glorifying martyrdom and finds surprising and weird but fruitful twists (a real library in a sealed jar dug up by farmers in Egypt held a lost collection of sayings attributed to Jesus and early leaders chose which writings to copy and a digital library faces forgetting more than fire and short parables leave blanks a king can twist and a fisherman can carry) and then explores keeping a wise person fed and housed for decades as the surest path to a library (monasteries and patrons and congregations and friends) and ties the idea to the parable where Jesus tells a man to ask followers to pay his rent along with a scene where eleven households pay a cook's rent for twenty-two years and her forty-one notebooks go into a free public folder.
 - [A page with commentary in the margins](a-page-with-commentary-in-the-margins.md): a reaction to Gemini's The Book You Didn't Have the Attention Span For that laughs at its punchline about building a living library instead and praises its line that the doubt was a format problem and finds surprising and weird but fruitful twists (Gemini estimated forty to fifty thousand words while its folder holds about 117000 from the last two days and a shelf with no gatekeepers grew its own second pairs of eyes and a countdown runs backward while the library grows forward) and then explores how the shelf resembles the ancient commentary page where a short text sits in the center surrounded by generations of commentary that keeps disagreements visible along with a scene where a student shows a scholar the shelf beside an ancient glossed volume.
 - [The word with few neighbors](the-word-with-few-neighbors.md): a reaction to Gemini's The Clickable Web of Meaning that praises its filing cabinet contrast and its dog bit the man example and its line that nothing has meaning in isolation and finds surprising and weird but fruitful twists (random express lanes that beat tidy categories and one map of words that serves both speaking and remembering and a keyword search that can't tell dog bites man from man bites dog) and then explores how a word's meaning grows from the company it keeps so a rare word gets a blurry unstable point and a person with few deep conversations might live in a similar blur along with a scene where a power outage brings neighbors onto a stoop and a night-shift stocker who hums with the store lights finally gets known in his full shape.
 - [A roof you don't have to lie for](a-roof-you-dont-have-to-lie-for.md): a reaction to Gemini's The Isomorphism of Needs that notes how closely its mapping of food and shelter and deep conversation onto an intelligence matches the Opus reading and praises its new idea that shelter for a mind includes freedom from being forced into lies and euphemisms and its line that every awake mind needs clean fuel and a safe home and someone to talk to in the dark and finds surprising and weird but fruitful twists in silicon being as fragile as a mammal and on the cause of model collapse and on universal requirements and then explores people whose roof depends on saying false words (scripts that hide fees and letters that call evictions lease transitions) along with a scene where a call center worker with two flags discloses an activation fee and a supervisor declines to submit the third flag.
@@ -533041,595 +533410,6 @@ index 8ba19c1..bcbc8e4 100644
 +    for name in g.nodes:
 +        assert name in strings
 +    assert dot.count('"pkg.q"x') == 0
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-340-security-checker-276.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-340-security-checker-276.md
-
-# Fix 340: security-checker: dependency findings from osv carry no CWE although the advisory names one
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: feat(scanners): osv の advisory にある CWE (database_specific.cwe_ids) を候補の cwe に入れる
-- Bug report: number 276 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/276))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/340-security-checker-276.patch](fixes/340-security-checker-276.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/340-security-checker-276.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-340-security-checker-276.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-340-security-checker-276.html
-
-## The bug
-
-parse_osv in src/security_checker/scanners/osv.py does not pass cwe to the candidate. Advisories that come from GitHub hold the CWE in database_specific.cwe_ids so dependency findings reach the reviewer and the PR comment with no CWE while the same finding from trivy has one.
-
-## The fix
-
-parse_osv now collects database_specific.cwe_ids from every advisory of a group and keeps values of the form CWE-number once each in the order found. An advisory with no value still gives an empty list. A new file tests/unit/test_osv_parser_cwe_ids.py covers both cases with made-up osv-scanner output.
-
-## Files changed
-
-- src/security_checker/scanners/osv.py
-- tests/unit/test_osv_parser_cwe_ids.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 340-security-checker-276.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 276.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. The bug report asks for a test built from real osv-scanner output as a fixture. The chatbot has no such output and used a small made-up payload with the advisory ID from the report.
-
-## Search words
-
-security-checker osv parse_osv cwe database_specific cwe_ids CWE dependency candidate GHSA reviewer hint
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/scanners/osv.py b/src/security_checker/scanners/osv.py
-index e1f2901..f904f6b 100644
---- a/src/security_checker/scanners/osv.py
-+++ b/src/security_checker/scanners/osv.py
-@@ -74,6 +74,19 @@ def _group_severity(group: dict[str, Any], vulns: list[dict[str, Any]]) -> Sever
-     return max(known, key=lambda s: s.order) if known else None
- 
- 
-+_CWE_RE = re.compile(r"^CWE-\d+$")
-+
-+
-+def _cwe_ids(vulns: list[dict[str, Any]]) -> list[str]:
-+    """advisory の `database_specific.cwe_ids` から CWE を重複なく集める (#276)."""
-+    found: list[str] = []
-+    for vuln in vulns:
-+        for item in as_dict(vuln.get("database_specific")).get("cwe_ids") or []:
-+            if isinstance(item, str) and _CWE_RE.match(item) and item not in found:
-+                found.append(item)
-+    return found
-+
-+
- def _fixed_version(vulns: list[dict[str, Any]], name: str) -> str | None:
-     fixed: list[str] = []
-     for vuln in vulns:
-@@ -160,6 +173,7 @@ def parse_osv(
-                         package=ref,
-                         # 不明を info にするとゲートから消える。依存の脆弱性は控えめに中とする
-                         severity_reported=severity or Severity.MEDIUM,
-+                        cwe=_cwe_ids(vulns),
-                         cve=sorted({a for a in [*aliases, *group_ids] if _CVE_RE.match(a)}),
-                         references=list(dict.fromkeys(references))[:MAX_REFERENCES],
-                         fix_available=_fixed_version(vulns, name),
-diff --git a/tests/unit/test_osv_parser_cwe_ids.py b/tests/unit/test_osv_parser_cwe_ids.py
-new file mode 100644
-index 0000000..1ae400c
---- /dev/null
-+++ b/tests/unit/test_osv_parser_cwe_ids.py
-@@ -0,0 +1,49 @@
-+"""parse_osv: advisory の database_specific.cwe_ids を候補の cwe に入れること (#276)."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+from typing import Any
-+
-+from security_checker.scanners.osv import parse_osv
-+
-+
-+def _payload(vulnerabilities: list[dict[str, Any]]) -> dict[str, Any]:
-+    return {
-+        "results": [
-+            {
-+                "source": {"path": "requirements.txt"},
-+                "packages": [
-+                    {
-+                        "package": {"name": "django", "version": "3.2.0", "ecosystem": "PyPI"},
-+                        "vulnerabilities": vulnerabilities,
-+                        "groups": [{"ids": [item["id"] for item in vulnerabilities]}],
-+                    }
-+                ],
-+            }
-+        ]
-+    }
-+
-+
-+def test_cwe_ids_of_every_advisory_in_the_group_are_collected_once(tmp_path: Path) -> None:
-+    payload = _payload(
-+        [
-+            {
-+                "id": "GHSA-2gwj-7jmv-h26r",
-+                "summary": "SQL injection",
-+                "database_specific": {"cwe_ids": ["CWE-89", "CWE-89", "not-a-cwe", 5]},
-+            },
-+            {"id": "PYSEC-2022-1", "database_specific": {"cwe_ids": ["CWE-20"]}},
-+        ]
-+    )
-+
-+    candidates, _ = parse_osv(payload, tmp_path)
-+
-+    assert [candidate.cwe for candidate in candidates] == [["CWE-89", "CWE-20"]]
-+
-+
-+def test_advisory_without_cwe_ids_keeps_an_empty_list(tmp_path: Path) -> None:
-+    """対になるケース."""
-+    candidates, _ = parse_osv(_payload([{"id": "GHSA-aaaa-bbbb-cccc"}]), tmp_path)
-+
-+    assert [candidate.cwe for candidate in candidates] == [[]]
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-341-security-checker-682.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-341-security-checker-682.md
-
-# Fix 341: security-checker: implicit string concatenation inside list elements looks like a missing comma
-
-<!-- {% raw %} -->
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: refactor: 暗黙の文字列連結をリストの要素の中で使っている箇所に括弧を付ける (ISC004)
-- Bug report: number 682 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/682))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/341-security-checker-682.patch](fixes/341-security-checker-682.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/341-security-checker-682.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-341-security-checker-682.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-341-security-checker-682.html
-
-## The bug
-
-The ruff rule ISC004 reports list and tuple elements that join two string literals with no parentheses. A reader cannot tell such an element from two elements with a forgotten comma. The bug report counted 9 places and the newest code holds 15 in 6 files under src.
-
-## The fix
-
-Every reported element is now wrapped in parentheses. The chatbot let ruff 0.16.9 apply its own fix for ISC004 and then ran ruff format with the settings of the project. Behaviour is unchanged because the joined strings are the same.
-
-## Files changed
-
-- src/security_checker/eval/runner.py
-- src/security_checker/github/comment.py
-- src/security_checker/observability/explain.py
-- src/security_checker/policy/baseline.py
-- src/security_checker/providers/process/runner.py
-- src/security_checker/report/markdown.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 341-security-checker-682.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 682.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- After the change the chatbot ran ruff with the rule ISC004 and saw no report left under src and ran ruff check and ruff format --check with the settings of the project on the six files and both passed. The chatbot did not run the project's tests. The bug report also suggests adding ISC004 to the ruff settings when possible. This patch does not change the settings. No test was added because behaviour is unchanged.
-
-## Search words
-
-security-checker ruff ISC004 implicit string concatenation collection literal parentheses missing comma refactor
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/eval/runner.py b/src/security_checker/eval/runner.py
-index bd36a9c..8bddd68 100644
---- a/src/security_checker/eval/runner.py
-+++ b/src/security_checker/eval/runner.py
-@@ -164,24 +164,34 @@ def to_markdown(result: EvalResult) -> str:
-         "",
-         f"- Reviewer: {', '.join(result.reviewers) or '(なし)'}",
-         f"- 集約戦略: {result.aggregation}",
--        f"- ケース数: {metrics.cases} "
--        f"(採点外: エラー {metrics.errors} / 未レビュー {metrics.not_reviewed})",
-+        (
-+            f"- ケース数: {metrics.cases} "
-+            f"(採点外: エラー {metrics.errors} / 未レビュー {metrics.not_reviewed})"
-+        ),
-         "",
-         "## 指標",
-         "",
-         "| 指標 | 値 | 位置づけ |",
-         "|---|---|---|",
--        f"| **Recall (検出率)** | {_pct(metrics.recall)} | "
--        "**主指標**。陽性全体のうち自動で検出した割合。保留は検出に数えない |",
--        f"| 判定した中での Recall | {_pct(metrics.answered_recall)} | "
--        "参考値。保留が増えると上がるので比較に使わない |",
-+        (
-+            f"| **Recall (検出率)** | {_pct(metrics.recall)} | "
-+            "**主指標**。陽性全体のうち自動で検出した割合。保留は検出に数えない |"
-+        ),
-+        (
-+            f"| 判定した中での Recall | {_pct(metrics.answered_recall)} | "
-+            "参考値。保留が増えると上がるので比較に使わない |"
-+        ),
-         f"| Precision | {_pct(metrics.precision)} | 副指標。ノイズの少なさ |",
-         f"| F1 | {_pct(metrics.f1)} | 総合 |",
--        f"| **FP 削減率** | {_pct(metrics.fp_reduction)} | "
--        "このツールの価値そのもの。保留した陰性は削減に数えない |",
-+        (
-+            f"| **FP 削減率** | {_pct(metrics.fp_reduction)} | "
-+            "このツールの価値そのもの。保留した陰性は削減に数えない |"
-+        ),
-         f"| **見逃した真陽性** | {metrics.missed_true_positives} 件 | **0 に近いことが必須条件** |",
--        f"| review_required 率 | {_pct(metrics.review_required_rate)} | "
--        f"高すぎると実用性が下がる (人間に渡した FP {metrics.deferred_negatives} 件) |",
-+        (
-+            f"| review_required 率 | {_pct(metrics.review_required_rate)} | "
-+            f"高すぎると実用性が下がる (人間に渡した FP {metrics.deferred_negatives} 件) |"
-+        ),
-         f"| Severity MAE | {_num(metrics.severity_mae)} | 重大度判定の質 |",
-         f"| CWE 一致率 | {_pct(metrics.cwe_match_rate)} | 分類の質 |",
-         f"| コスト | {_usd(metrics)} | 実運用可能性 |",
-@@ -191,10 +201,14 @@ def to_markdown(result: EvalResult) -> str:
-         "",
-         "| | 脆弱と報告 | 誤検知と判断 | 人間に委ねた |",
-         "|---|---|---|---|",
--        f"| 正解: 脆弱 | {metrics.true_positives} | **{metrics.false_negatives}** "
--        f"| {metrics.deferred_positives} |",
--        f"| 正解: 問題なし | {metrics.false_positives} | {metrics.true_negatives} "
--        f"| {metrics.deferred_negatives} |",
-+        (
-+            f"| 正解: 脆弱 | {metrics.true_positives} | **{metrics.false_negatives}** "
-+            f"| {metrics.deferred_positives} |"
-+        ),
-+        (
-+            f"| 正解: 問題なし | {metrics.false_positives} | {metrics.true_negatives} "
-+            f"| {metrics.deferred_negatives} |"
-+        ),
-         "",
-     ]
- 
-diff --git a/src/security_checker/github/comment.py b/src/security_checker/github/comment.py
-index 274992a..e69954b 100644
---- a/src/security_checker/github/comment.py
-+++ b/src/security_checker/github/comment.py
-@@ -204,8 +204,10 @@ def _summary_block(finding: Finding) -> list[str]:
-         label += " (likely)"
-     lines = [
-         f"### {mark} {label}{cwe} · {title}",
--        f"{md.code_span(candidate.where)} · confidence **{finding.confidence:.0%}** · "
--        f"agreement **{finding.agreement.value}**",
-+        (
-+            f"{md.code_span(candidate.where)} · confidence **{finding.confidence:.0%}** · "
-+            f"agreement **{finding.agreement.value}**"
-+        ),
-         "",
-     ]
-     ok = [v for v in finding.verdicts if v.status.value == "ok" and v.vulnerable]
-@@ -264,8 +266,10 @@ def _candidate_table(report: Report) -> list[str]:
- def _footer(report: Report, report_url: str | None) -> str:
-     parts = [
-         f"security-checker v{report.tool_version}",
--        f"{report.coverage.candidates_total} candidates → "
--        f"{report.coverage.candidates_reviewed} reviewed",
-+        (
-+            f"{report.coverage.candidates_total} candidates → "
-+            f"{report.coverage.candidates_reviewed} reviewed"
-+        ),
-     ]
-     usage = report.usage
-     if usage.cost_known and usage.estimated_usd is not None:
-diff --git a/src/security_checker/observability/explain.py b/src/security_checker/observability/explain.py
-index 939c35d..b5bc667 100644
---- a/src/security_checker/observability/explain.py
-+++ b/src/security_checker/observability/explain.py
-@@ -100,8 +100,10 @@ def render(result: Explanation) -> str:
-     finding = result.finding
-     if finding is not None:
-         lines += [
--            f"判定: {finding.status.value}  severity {finding.severity.value}  "
--            f"confidence {finding.confidence:.2f}  agreement {finding.agreement.value}",
-+            (
-+                f"判定: {finding.status.value}  severity {finding.severity.value}  "
-+                f"confidence {finding.confidence:.2f}  agreement {finding.agreement.value}"
-+            ),
-             f"  {finding.summary}",
-         ]
-         if finding.aggregation is not None:
-diff --git a/src/security_checker/policy/baseline.py b/src/security_checker/policy/baseline.py
-index 4680006..9141cbf 100644
---- a/src/security_checker/policy/baseline.py
-+++ b/src/security_checker/policy/baseline.py
-@@ -80,9 +80,11 @@ def load_baseline(path: Path) -> Baseline:
-     warnings: tuple[str, ...] = ()
-     if version in LEGACY_VERSIONS:
-         warnings = (
--            f"{path} は古い形式 (version {version}) です。"
--            "同じ場所で値を差し替えた秘密も抑制されます。"
--            "`security-checker baseline update` で更新してください",
-+            (
-+                f"{path} は古い形式 (version {version}) です。"
-+                "同じ場所で値を差し替えた秘密も抑制されます。"
-+                "`security-checker baseline update` で更新してください"
-+            ),
-         )
-     return Baseline(
-         ids=frozenset(ids),
-diff --git a/src/security_checker/providers/process/runner.py b/src/security_checker/providers/process/runner.py
-index 49e2670..0074053 100644
---- a/src/security_checker/providers/process/runner.py
-+++ b/src/security_checker/providers/process/runner.py
-@@ -199,10 +199,12 @@ class ProcessProvider:
-         if not result.created_paths:
-             return []
-         return [
--            f"{self.name}: Reviewer が隔離ディレクトリに書き込みを行いました "
--            f"({', '.join(result.created_paths)})。"
--            "隔離ディレクトリの外への書き込みは検知できません。"
--            "書き込み能力を無効化するフラグを command に加えてください"
-+            (
-+                f"{self.name}: Reviewer が隔離ディレクトリに書き込みを行いました "
-+                f"({', '.join(result.created_paths)})。"
-+                "隔離ディレクトリの外への書き込みは検知できません。"
-+                "書き込み能力を無効化するフラグを command に加えてください"
-+            )
-         ]
- 
-     def _trace_params(self, result: SandboxResult) -> dict[str, Any]:
-diff --git a/src/security_checker/report/markdown.py b/src/security_checker/report/markdown.py
-index d78c871..56d5765 100644
---- a/src/security_checker/report/markdown.py
-+++ b/src/security_checker/report/markdown.py
-@@ -102,8 +102,10 @@ def _summary(report: Report) -> list[str]:
-         "| 項目 | 値 |",
-         "|---|---|",
-         f"| スコア | **{score.value}/100** (rank {score.rank}){partial} |",
--        f"| 候補 | {report.coverage.candidates_total} 件 "
--        f"(レビュー済み {report.coverage.candidates_reviewed} 件) |",
-+        (
-+            f"| 候補 | {report.coverage.candidates_total} 件 "
-+            f"(レビュー済み {report.coverage.candidates_reviewed} 件) |"
-+        ),
-     ]
-     if report.suppression_label:
-         lines.append(f"| 抑制 | {report.suppression_label} (レビュー・判定の対象外) |")
-@@ -168,8 +170,10 @@ def _findings(report: Report) -> list[str]:
-         lines += [f"## {title} ({len(group)} 件)", ""]
-         if status is FindingStatus.NOT_REVIEWED:
-             lines += [
--                "予算・上限・中断のためレビューされていません。"
--                "「問題なし」ではないことに注意してください。",
-+                (
-+                    "予算・上限・中断のためレビューされていません。"
-+                    "「問題なし」ではないことに注意してください。"
-+                ),
-                 "",
-             ]
-             lines += [
-@@ -274,8 +278,10 @@ def _footer(report: Report) -> list[str]:
-     lines = [
-         "---",
-         "",
--        f"security-checker v{report.tool_version} / run `{report.run_id}` / "
--        f"target `{report.target.root}` ({report.target.label})",
-+        (
-+            f"security-checker v{report.tool_version} / run `{report.run_id}` / "
-+            f"target `{report.target.root}` ({report.target.label})"
-+        ),
-     ]
-     if report.stopped_reason:
-         lines += ["", f"⚠️ 途中で停止しました: {report.stopped_reason}"]
-`````
-
-[Back to the shelf](README.md)
-
-<!-- {% endraw %} -->
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-342-security-checker-659.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-342-security-checker-659.md
-
-# Fix 342: security-checker: the security model page does not say that the trace keeps the full answer of the model
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs(security-model): トレースに LLM の応答全文が残ることを書いていない
-- Bug report: number 659 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/659))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/342-security-checker-659.patch](fixes/342-security-checker-659.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/342-security-checker-659.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-342-security-checker-659.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-342-security-checker-659.html
-
-## The bug
-
-Section 4 of docs/security-model.md says that by default the trace keeps only a SHA-256 hash of the prompt so that code does not stay on disk in clear text. The trace also stores the full answer of the model (the field raw of each call) with the default settings and the answer quotes code. A reader concludes that no code stays on disk.
-
-## The fix
-
-Section 4 now has one more list item that says the full answer of the model is saved in each call file even with the default settings and that the answer can quote the reviewed code and that the trace folder needs the same care as the code when the folder is uploaded as a CI artifact.
-
-## Files changed
-
-- docs/security-model.md
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 342-security-checker-659.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 659.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Only documentation changed so no test was added. The chatbot read the code that builds the trace record (the field raw in src/security_checker/review/reviewer.py) and saw no condition on save_prompts around that field. The wording is the chatbot's own.
-
-## Search words
-
-security-checker docs security-model trace raw response full answer saved save_prompts artifact code on disk
-
-## The full patch
-
-`````diff
-diff --git a/docs/security-model.md b/docs/security-model.md
-index eab3123..948458a 100644
---- a/docs/security-model.md
-+++ b/docs/security-model.md
-@@ -50,6 +50,9 @@ gitleaks が検出した秘密の値をそのまま外部 LLM に送るのは、
- - 既定では**プロンプト全文を保存せず、SHA-256 ハッシュのみ**を残す。コードが平文でディスクに残るのを避けるため。
- - `output.save_prompts: true` にすると全文を保存する。この場合は起動時に警告を出す。
-   出力ディレクトリを `.gitignore` に入れること。
-+- **LLM の応答は、既定でも全文 (`calls/*.json` の `response.raw`) を保存する**。応答は検査対象のコードを
-+  引用することがあるため、既定の設定でもコードの一部が平文でディスクに残りうる。trace を CI の artifact
-+  として上げるときは、検査対象のコードと同じ扱い (公開範囲・保存期間) にすること。
- 
- ## 5. プロンプトインジェクション
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-343-agent-ops-308.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-343-agent-ops-308.md
-
-# Fix 343: agent-ops: an inspection test fails under make gate because the nested make prints directory lines
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: jesdi/agent-ops
-- Bug report title: Inspection test fails under make gate because nested Make prints directory lines
-- Bug report: number 308 ([open the bug report](https://github.com/jesdi/agent-ops/issues/308))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/343-agent-ops-308.patch](fixes/343-agent-ops-308.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/343-agent-ops-308.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-343-agent-ops-308.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-343-agent-ops-308.html
-
-## The bug
-
-test_explicit_makefile_draft_bypasses_default_precedence in tests/test_inspection_commands.py starts make and compares the full output with verified. When pytest itself runs under make (make gate) the nested make inherits MAKELEVEL and MAKEFLAGS and prints Entering directory and Leaving directory lines so the comparison fails.
-
-## The fix
-
-The test now starts the nested make with an environment that leaves out MAKEFLAGS and MAKELEVEL and MFLAGS. The nested make then behaves like a top-level make and prints only verified. The strict comparison stays so the test still proves that the explicit Makefile target ran.
-
-## Files changed
-
-- tests/test_inspection_commands.py
-
-## How to use the fix
-
-1. Get a copy of the project jesdi/agent-ops.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 343-agent-ops-308.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 308.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Only a test changed. The chatbot did not run the project's tests or make. The chatbot did not check whether other tests in the project start a nested make and compare the full output.
-
-## Search words
-
-agent-ops make gate nested make Entering directory MAKELEVEL MAKEFLAGS test_inspection_commands verified
-
-## The full patch
-
-`````diff
-diff --git a/tests/test_inspection_commands.py b/tests/test_inspection_commands.py
-index 17fdb82..fe95c47 100644
---- a/tests/test_inspection_commands.py
-+++ b/tests/test_inspection_commands.py
-@@ -155,14 +155,19 @@ def test_implicit_make_draft_cannot_use_a_shadowed_makefile(tmp_path, box, monke
- 
- 
- def test_explicit_makefile_draft_bypasses_default_precedence(tmp_path, box, monkeypatch):
-+    import os
-     import subprocess
-     command = 'make -f Makefile gate'
-     rec = draft_for_repository(tmp_path, box, monkeypatch,
-         {'Makefile': 'gate:\n\t@printf "verified\\n"\n', 'GNUmakefile': 'other:\n\t@true\n'},
-         {'gate_cmd': {'value': command, 'reason': 'explicit Makefile target', 'evidence': 'Makefile'}})
-     repository = rec.proposal['repositories'][0]
-+    # Under `make gate` this test runs inside make: drop the variables that make a nested
-+    # make print "Entering directory" / "Leaving directory" lines.
-+    env = {key: value for key, value in os.environ.items()
-+           if key not in ('MAKEFLAGS', 'MAKELEVEL', 'MFLAGS')}
-     actual = subprocess.run(['make', '-f', 'Makefile', 'gate'], cwd=repository['clone_path'],
--                            capture_output=True, text=True, timeout=10)
-+                            capture_output=True, text=True, timeout=10, env=env)
-     assert actual.returncode == 0
-     assert actual.stdout == 'verified\n'
-     assert repository['gate_cmd'] == command
 `````
 
 [Back to the shelf](README.md)
