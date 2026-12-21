@@ -1,11 +1,24 @@
 # Everything in one file part 2 of 4
 
-This part joins 331 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 344 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- boring-things/bug-fixes/fix-131-social-messaging-agent-runtime-toolkit-93.md
+- boring-things/bug-fixes/fix-132-security-checker-692.md
+- boring-things/bug-fixes/fix-133-security-checker-678.md
+- boring-things/bug-fixes/fix-134-security-checker-653.md
+- boring-things/bug-fixes/fix-135-security-checker-674.md
+- boring-things/bug-fixes/fix-136-security-checker-673.md
+- boring-things/bug-fixes/fix-137-security-checker-700.md
+- boring-things/bug-fixes/fix-138-codelens-graph-47.md
+- boring-things/bug-fixes/fix-139-codelens-graph-28.md
+- boring-things/bug-fixes/fix-14-inspect-scout-768.md
+- boring-things/bug-fixes/fix-140-codelens-graph-49.md
+- boring-things/bug-fixes/fix-141-devswarm-6.md
+- boring-things/bug-fixes/fix-142-security-checker-690.md
 - boring-things/bug-fixes/fix-143-security-checker-658.md
 - boring-things/bug-fixes/fix-144-security-checker-583.md
 - boring-things/bug-fixes/fix-145-security-checker-584.md
@@ -337,6 +350,1990 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-131-social-messaging-agent-runtime-toolkit-93.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-131-social-messaging-agent-runtime-toolkit-93.md
+
+# Fix 131: SMART toolkit docs: the security notes do not say how to log access to two unlogged buckets
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: awslabs/social-messaging-agent-runtime-toolkit
+- Bug report title: docs: tell production deployers how to log access to the audit-trails and template-sync buckets
+- Bug report: number 93 ([open the bug report](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/issues/93))
+- Project license: Apache-2.0
+- Language: Markdown
+- Test included: no
+- Patch file: [fixes/131-social-messaging-agent-runtime-toolkit-93.patch](fixes/131-social-messaging-agent-runtime-toolkit-93.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/131-social-messaging-agent-runtime-toolkit-93.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-131-social-messaging-agent-runtime-toolkit-93.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-131-social-messaging-agent-runtime-toolkit-93.html
+
+## The bug
+
+Scope Notes for Deployers in SECURITY.md lists the audit-trails bucket and the template-sync bucket as unlogged. The notes gave no reason for the template-sync bucket and ended with Turn on the logging your audit policy needs without saying how.
+
+## The fix
+
+SECURITY.md now gives the template-sync bucket's reason (the only dependable log target would be the bucket itself) and says how to log both buckets: send their server access logs to a separate log bucket the deployer owns or turn on CloudTrail S3 data events for the two buckets.
+
+## Files changed
+
+- SECURITY.md
+
+## How to use the fix
+
+1. Get a copy of the project awslabs/social-messaging-agent-runtime-toolkit.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 131-social-messaging-agent-runtime-toolkit-93.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 93.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docs only. The reason text follows the project's own .ash.yaml entry for the template-sync bucket. No changelog line is included.
+
+## Search words
+
+SMART SECURITY.md Scope Notes for Deployers audit-trails bucket template-sync bucket S3 server access logging CloudTrail data events
+
+## The full patch
+
+`````diff
+diff --git a/SECURITY.md b/SECURITY.md
+index fe3210c..9f1dcd7 100644
+--- a/SECURITY.md
++++ b/SECURITY.md
+@@ -27,6 +27,6 @@ Two SNS topics are unencrypted at rest by default, the inbound WhatsApp topic an
+ 
+ Two defaults deserve a decision before real traffic. Per-user rate limiting is enforced only with the DynamoDB state table (`features.state_table: true`), which is off by default (the `personal-assistant` and `appointment-scheduler` blueprints turn it on in the `socialagent.dev.yaml` they ship): without it any WhatsApp user can drive unbounded paid model calls, and the webhook only logs a warning at cold start. And the Bedrock guardrail evaluates only the text of the model calls that pass it, a PDF summary treated as unguarded, and a custom agent must pass it itself ([Guardrails](docs/configuration.md#guardrails) says which calls pass it). Its blocked messages default to English, and all its filters but the PII ones support only English, French and Spanish, where AWS says a guardrail is ineffective in a language it does not support ([the guardrail policy](docs/configuration.md#the-guardrail-policy)). AWS Budgets alerts and webhook reserved concurrency are useful cost backstops.
+ 
+-The edge is the deployer's too. Neither the stack nor the admin console creates an AWS WAF web ACL: attach a regional one to the event API's stage, and one with CloudFront scope, created in us-east-1, to the console's distribution. The console's API is an HTTP API, which AWS WAF does not support, so its Cognito JWT authorizer and the backend's per-route group check are what stand in front of it. Request logging is partial: the event API and the console's API have access logging to CloudWatch Logs, and two buckets configure S3 server access logging, the per-stack media bucket, which delivers to the audit-trails bucket under `s3-access-logs/conversation-logs/`, and the console's own registry bucket (created only when the console's `shared_runtime_bucket` is empty), which delivers to itself under `s3-access-logs/`. The console's CloudFront distribution and site bucket, the audit-trails bucket itself, the build buckets (the template-sync bucket among them), the Terraform state buckets and the shared runtime and artifacts buckets (`shared_runtime_bucket`, which also holds the console's registry under `admin/registry/`, and `shared_artifacts_bucket`) have none. AWS advises against a bucket logging to itself: S3 logs each delivery as one more access, so the bucket writes logs about its own log deliveries forever, even with no other traffic. So the audit-trails bucket, the stack's log destination, does not log its own access, and since the stack's CloudTrail trail records Bedrock data events only, nothing logs object-level access to the audit logs. The registry bucket logs to itself because the console has no other bucket for its logs, so a lifecycle rule expires them after about 90 days; the media bucket's logs are kept, like everything in the audit-trails bucket, until the deployer removes them. S3 delivers server access logs to a bucket with ACLs disabled, the default for new buckets, only if that bucket's policy lets `logging.s3.amazonaws.com` call `s3:PutObject`, so each target bucket's policy grants it that on the configuration's log prefix, for the source bucket and this account only; after a deploy, check that logs arrive under `s3-access-logs/`. With shared buckets there is no server access logging at all, and the stack's CloudTrail trail records Bedrock data events only, so nothing logs object-level access to conversation media. Turn on the logging your audit policy needs. And the console is served on CloudFront's default `*.cloudfront.net` certificate, on which CloudFront fixes the viewer security policy at `TLSv1`, so it accepts TLS 1.0 and 1.1; in production serve it on a custom domain with an ACM certificate and the `TLSv1.2_2021` policy ([Serving the console on a custom domain](docs/admin-console.md#serving-the-console-on-a-custom-domain)).
++The edge is the deployer's too. Neither the stack nor the admin console creates an AWS WAF web ACL: attach a regional one to the event API's stage, and one with CloudFront scope, created in us-east-1, to the console's distribution. The console's API is an HTTP API, which AWS WAF does not support, so its Cognito JWT authorizer and the backend's per-route group check are what stand in front of it. Request logging is partial: the event API and the console's API have access logging to CloudWatch Logs, and two buckets configure S3 server access logging, the per-stack media bucket, which delivers to the audit-trails bucket under `s3-access-logs/conversation-logs/`, and the console's own registry bucket (created only when the console's `shared_runtime_bucket` is empty), which delivers to itself under `s3-access-logs/`. The console's CloudFront distribution and site bucket, the audit-trails bucket itself, the build buckets (the template-sync bucket among them), the Terraform state buckets and the shared runtime and artifacts buckets (`shared_runtime_bucket`, which also holds the console's registry under `admin/registry/`, and `shared_artifacts_bucket`) have none. AWS advises against a bucket logging to itself: S3 logs each delivery as one more access, so the bucket writes logs about its own log deliveries forever, even with no other traffic. So the audit-trails bucket, the stack's log destination, does not log its own access, and since the stack's CloudTrail trail records Bedrock data events only, nothing logs object-level access to the audit logs. The template-sync bucket does not log its own access for the same reason: the only log target the stack could dependably give it is the bucket itself. The registry bucket logs to itself because the console has no other bucket for its logs, so a lifecycle rule expires them after about 90 days; the media bucket's logs are kept, like everything in the audit-trails bucket, until the deployer removes them. S3 delivers server access logs to a bucket with ACLs disabled, the default for new buckets, only if that bucket's policy lets `logging.s3.amazonaws.com` call `s3:PutObject`, so each target bucket's policy grants it that on the configuration's log prefix, for the source bucket and this account only; after a deploy, check that logs arrive under `s3-access-logs/`. With shared buckets there is no server access logging at all, and the stack's CloudTrail trail records Bedrock data events only, so nothing logs object-level access to conversation media. Turn on the logging your audit policy needs: for the audit-trails and template-sync buckets, a production deployment either sends their server access logs to a separate log bucket it owns (never to the bucket being logged) or turns on CloudTrail S3 data events for the two buckets. And the console is served on CloudFront's default `*.cloudfront.net` certificate, on which CloudFront fixes the viewer security policy at `TLSv1`, so it accepts TLS 1.0 and 1.1; in production serve it on a custom domain with an ACM certificate and the `TLSv1.2_2021` policy ([Serving the console on a custom domain](docs/admin-console.md#serving-the-console-on-a-custom-domain)).
+ 
+ See the [Threat Model](docs/threat-model.md) for the full trust-boundary analysis, threats, mitigations, and the accepted risks a production deployer must address.
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-132-security-checker-692.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-132-security-checker-692.md
+
+# Fix 132: security-checker: GithubClient.__enter__ is typed to return the parent class and not Self
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: refactor(github): GithubClient.__enter__ の戻り値の型を Self にする (PYI034)
+- Bug report: number 692 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/692))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/132-security-checker-692.patch](fixes/132-security-checker-692.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/132-security-checker-692.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-132-security-checker-692.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-132-security-checker-692.html
+
+## The bug
+
+__enter__ in src/security_checker/github/client.py was annotated to return GithubClient. A subclass used in a with block (a test fake for example) lost its own type. The lint rule PYI034 reports the line.
+
+## The fix
+
+__enter__ now returns typing.Self. The project needs Python 3.11 or newer so Self is available.
+
+## Files changed
+
+- src/security_checker/github/client.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 132-security-checker-692.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 692.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- A type annotation change only with no change in behaviour. Nobody ran the lint tool or the type checker. Fix 180 on this shelf adds an import line right next to the changed import so patches 132 and 180 do not apply together: apply one and add the other change by hand. Fix 264 on this shelf adds a docstring right below the changed line so patches 132 and 264 do not apply together either.
+
+## Search words
+
+security-checker GithubClient __enter__ Self PYI034 ruff typing return type context manager
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/github/client.py b/src/security_checker/github/client.py
+index 8fcf3b0..485f92c 100644
+--- a/src/security_checker/github/client.py
++++ b/src/security_checker/github/client.py
+@@ -12,7 +12,7 @@ import os
+ from collections.abc import Callable, Mapping
+ from dataclasses import dataclass, field
+ from pathlib import Path
+-from typing import Any
++from typing import Any, Self
+ 
+ import httpx
+ 
+@@ -103,7 +103,7 @@ class GithubClient:
+     def close(self) -> None:
+         self._client.close()
+ 
+-    def __enter__(self) -> GithubClient:
++    def __enter__(self) -> Self:
+         return self
+ 
+     def __exit__(self, *_: object) -> None:
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-133-security-checker-678.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-133-security-checker-678.md
+
+# Fix 133: security-checker: parse_trivy overwrites its own loop variables in three places
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: refactor(scanners): parse_trivy でループ変数 result / item を自分自身で上書きしている
+- Bug report: number 678 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/678))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/133-security-checker-678.patch](fixes/133-security-checker-678.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/133-security-checker-678.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-133-security-checker-678.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-133-security-checker-678.html
+
+## The bug
+
+parse_trivy in src/security_checker/scanners/trivy.py had three loops of the form for result in results: result = as_dict(result). The code works but one name holds two different kinds of value and the lint rule PLW2901 reports each spot.
+
+## The fix
+
+The loop variables are now raw_result and raw_item and the converted values keep the names result and item. Nothing else changes.
+
+## Files changed
+
+- src/security_checker/scanners/trivy.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 133-security-checker-678.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 678.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- A rename only with no change in behaviour. Nobody ran the lint tool or the project's tests.
+
+## Search words
+
+security-checker parse_trivy PLW2901 loop variable overwritten as_dict raw_result raw_item ruff
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/scanners/trivy.py b/src/security_checker/scanners/trivy.py
+index 257a497..8b8097f 100644
+--- a/src/security_checker/scanners/trivy.py
++++ b/src/security_checker/scanners/trivy.py
+@@ -80,8 +80,8 @@ def parse_trivy(
+     if not isinstance(results, list):
+         return [], ["trivy の出力の Results が配列ではありません"]
+ 
+-    for result in results:
+-        result = as_dict(result)
++    for raw_result in results:
++        result = as_dict(raw_result)
+         target = result.get("Target")
+         if not isinstance(target, str):
+             warnings.append("trivy の結果に Target がありません")
+@@ -90,8 +90,8 @@ def parse_trivy(
+         if exclude and is_excluded(path, exclude):
+             continue
+ 
+-        for item in result.get("Misconfigurations") or []:
+-            item = as_dict(item)
++        for raw_item in result.get("Misconfigurations") or []:
++            item = as_dict(raw_item)
+             if item.get("Status") != "FAIL":
+                 continue
+             rule = item.get("ID") or item.get("AVDID")
+@@ -128,8 +128,8 @@ def parse_trivy(
+             )
+ 
+         ecosystem = str(result.get("Type") or "unknown")
+-        for item in result.get("Vulnerabilities") or []:
+-            item = as_dict(item)
++        for raw_item in result.get("Vulnerabilities") or []:
++            item = as_dict(raw_item)
+             vuln_id = item.get("VulnerabilityID")
+             name = item.get("PkgName")
+             if not isinstance(vuln_id, str) or not isinstance(name, str):
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-134-security-checker-653.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-134-security-checker-653.md
+
+# Fix 134: security-checker: the raw-sarif CI job runs apt-get every time to install jq that is already there
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: chore(ci): security.yml の raw-sarif ジョブで毎回 apt-get update と jq のインストールをしている
+- Bug report: number 653 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/653))
+- Project license: MIT
+- Language: GitHub Actions YAML
+- Test included: no
+- Patch file: [fixes/134-security-checker-653.patch](fixes/134-security-checker-653.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/134-security-checker-653.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-134-security-checker-653.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-134-security-checker-653.html
+
+## The bug
+
+The raw-sarif job in .github/workflows/security.yml ran apt-get update and apt-get install jq on every run. jq ships with the GitHub-hosted ubuntu runners. The apt step adds time and fails the job when a package mirror is slow or down.
+
+## The fix
+
+The two apt-get lines are gone. One line checks that jq exists with command -v and stops the job with a clear message when jq is missing.
+
+## Files changed
+
+- .github/workflows/security.yml
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 134-security-checker-653.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 653.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Nobody ran the workflow. On a self-hosted runner without jq the job now stops with the message and does not install jq.
+
+## Search words
+
+security-checker security.yml raw-sarif apt-get update install jq command -v GitHub Actions runner
+
+## The full patch
+
+`````diff
+diff --git a/.github/workflows/security.yml b/.github/workflows/security.yml
+index 4f18ef0..b2b03a4 100644
+--- a/.github/workflows/security.yml
++++ b/.github/workflows/security.yml
+@@ -52,8 +52,8 @@ jobs:
+         shell: bash
+         run: |
+           set -euo pipefail
+-          sudo apt-get update -qq
+-          sudo apt-get install -y -qq jq
++          # jq は GitHub ホストの ubuntu ランナーに標準で入っている。apt は使わず存在だけ確かめる
++          command -v jq >/dev/null || { echo "jq が見つかりません" >&2; exit 1; }
+           # action.yml と同じく、版と sha256 を固定して取得する (scripts/scanner-versions.sh)
+           BIN="$RUNNER_TEMP/security-checker-bin"
+           scripts/install-scanners.sh "$BIN"
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-135-security-checker-674.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-135-security-checker-674.md
+
+# Fix 135: security-checker: the protected branches of the pre-push hook cannot be changed without editing the hook
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: feat(contrib): pre-push フックの保護ブランチを設定できるようにする
+- Bug report: number 674 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/674))
+- Project license: MIT
+- Language: Bash and Python
+- Test included: yes
+- Patch file: [fixes/135-security-checker-674.patch](fixes/135-security-checker-674.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/135-security-checker-674.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-135-security-checker-674.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-135-security-checker-674.html
+
+## The bug
+
+contrib/host-audit/hooks/pre-push had the protected branches fixed to main and master. A repository that wants to protect develop or release branches had to edit the hook and a reinstall of the hooks overwrote the edit.
+
+## The fix
+
+The hook now reads the pattern from the environment variable SECURITY_CHECKER_PROTECTED_BRANCHES first and then from git config security-checker.protectedBranches and falls back to the old default. A new file tests/unit/test_contrib_pre_push_hook.py checks the default and the git config value and the environment variable.
+
+## Files changed
+
+- contrib/host-audit/hooks/pre-push
+- tests/unit/test_contrib_pre_push_hook.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 135-security-checker-674.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 674.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The environment variable name is the chatbot's choice: the bug report only says git config or an environment variable. The pattern is matched against the full ref name (refs/heads/...). The chatbot ran a scratch copy of the new lines in a scratch repository for all three cases. The chatbot did not run the project's hook or tests.
+
+## Search words
+
+security-checker pre-push hook PROTECTED branches git config security-checker.protectedBranches develop release environment variable
+
+## The full patch
+
+`````diff
+diff --git a/contrib/host-audit/hooks/pre-push b/contrib/host-audit/hooks/pre-push
+index 869566e..66bed7e 100755
+--- a/contrib/host-audit/hooks/pre-push
++++ b/contrib/host-audit/hooks/pre-push
+@@ -9,7 +9,18 @@
+ # 導入: contrib/host-audit/install_hooks.sh   /   一時的に外す: git push --no-verify
+ set -uo pipefail
+ 
+-PROTECTED='^refs/heads/(main|master)$'
++# 保護ブランチの正規表現 (refs/heads/... 全体に対して照合する)。上書きの優先順:
++#   1. 環境変数 SECURITY_CHECKER_PROTECTED_BRANCHES
++#   2. git config security-checker.protectedBranches
++#      例: git config security-checker.protectedBranches '^refs/heads/(main|develop|release/.*)$'
++#   3. 既定値 (main / master)
++PROTECTED="${SECURITY_CHECKER_PROTECTED_BRANCHES:-}"
++if [[ -z "$PROTECTED" ]]; then
++  PROTECTED="$(git config --get security-checker.protectedBranches 2>/dev/null || true)"
++fi
++if [[ -z "$PROTECTED" ]]; then
++  PROTECTED='^refs/heads/(main|master)$'
++fi
+ ALL_ZERO='^0+$' # 全ゼロ = ブランチの新規作成 or 削除 (sha1/sha256 どちらでも成立)
+ 
+ status=0
+diff --git a/tests/unit/test_contrib_pre_push_hook.py b/tests/unit/test_contrib_pre_push_hook.py
+new file mode 100644
+index 0000000..fffc587
+--- /dev/null
++++ b/tests/unit/test_contrib_pre_push_hook.py
+@@ -0,0 +1,74 @@
++"""contrib/host-audit/hooks/pre-push の保護ブランチを設定で上書きできること."""
++
++from __future__ import annotations
++
++import os
++import shutil
++import subprocess
++from pathlib import Path
++
++import pytest
++
++HOOK = Path(__file__).resolve().parents[2] / "contrib" / "host-audit" / "hooks" / "pre-push"
++ZERO = "0" * 40
++
++pytestmark = pytest.mark.skipif(
++    shutil.which("bash") is None or shutil.which("git") is None,
++    reason="bash と git が必要",
++)
++
++
++def _repo(tmp_path: Path) -> Path:
++    subprocess.run(["git", "init", "-q", str(tmp_path)], check=True)
++    return tmp_path
++
++
++def _push(repo: Path, branch: str, env: dict[str, str] | None = None) -> int:
++    """新しいブランチを作る push をフックに渡し、終了コードを返す."""
++    line = f"refs/heads/{branch} {'1' * 40} refs/heads/{branch} {ZERO}\n"
++    merged = {k: v for k, v in os.environ.items() if k != "SECURITY_CHECKER_PROTECTED_BRANCHES"}
++    merged.update(env or {})
++    done = subprocess.run(
++        ["bash", str(HOOK)],
++        cwd=repo,
++        input=line,
++        text=True,
++        capture_output=True,
++        env=merged,
++        check=False,
++    )
++    return done.returncode
++
++
++def test_default_protects_main_only(tmp_path: Path) -> None:
++    repo = _repo(tmp_path)
++
++    assert _push(repo, "main") == 1
++    assert _push(repo, "develop") == 0
++
++
++def test_git_config_overrides_the_protected_branches(tmp_path: Path) -> None:
++    repo = _repo(tmp_path)
++    pattern = "^refs/heads/(develop|release/.*)$"
++    subprocess.run(
++        ["git", "config", "security-checker.protectedBranches", pattern],
++        cwd=repo,
++        check=True,
++    )
++
++    assert _push(repo, "develop") == 1
++    assert _push(repo, "release/1.2") == 1
++    assert _push(repo, "feature") == 0
++
++
++def test_environment_variable_wins_over_git_config(tmp_path: Path) -> None:
++    repo = _repo(tmp_path)
++    subprocess.run(
++        ["git", "config", "security-checker.protectedBranches", "^refs/heads/develop$"],
++        cwd=repo,
++        check=True,
++    )
++    env = {"SECURITY_CHECKER_PROTECTED_BRANCHES": "^refs/heads/feature$"}
++
++    assert _push(repo, "feature", env) == 1
++    assert _push(repo, "develop", env) == 0
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-136-security-checker-673.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-136-security-checker-673.md
+
+# Fix 136: security-checker: the pre-commit hook does not say when gitleaks is missing and only the simple check runs
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(contrib): gitleaks が無いとき、pre-commit フックが簡易検査に落ちたことを知らせない
+- Bug report: number 673 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/673))
+- Project license: MIT
+- Language: Bash
+- Test included: no
+- Patch file: [fixes/136-security-checker-673.patch](fixes/136-security-checker-673.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/136-security-checker-673.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-136-security-checker-673.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-136-security-checker-673.html
+
+## The bug
+
+When gitleaks is not installed the pre-commit hook silently switched to a simple text search. A person could believe gitleaks checked the commit and never notice what the simple search misses.
+
+## The fix
+
+contrib/host-audit/hooks/pre-commit now prints one warning line to stderr with the address of the gitleaks install guide when the simple check runs. SECURITY_CHECKER_HOOK_QUIET=1 turns the line off.
+
+## Files changed
+
+- contrib/host-audit/hooks/pre-commit
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 136-security-checker-673.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 673.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Fix 121 on this shelf changes the line right below in the same file so patches 121 and 136 do not apply together: apply one and add the other change by hand. The environment variable name is the chatbot's choice. No test is included. Nobody ran the hook.
+
+## Search words
+
+security-checker pre-commit hook gitleaks missing fallback simple pattern check notice warning stderr quiet
+
+## The full patch
+
+`````diff
+diff --git a/contrib/host-audit/hooks/pre-commit b/contrib/host-audit/hooks/pre-commit
+index 6234647..21ba654 100755
+--- a/contrib/host-audit/hooks/pre-commit
++++ b/contrib/host-audit/hooks/pre-commit
+@@ -18,7 +18,11 @@ if command -v gitleaks >/dev/null 2>&1; then
+     exit 1
+   fi
+ else
+-  # gitleaks が無い場合の簡易パターン検査
++  # gitleaks が無い場合の簡易パターン検査。黙って切り替えると gitleaks で検査されていると
++  # 思い込まれるので 1 行で知らせる (SECURITY_CHECKER_HOOK_QUIET=1 で抑止)
++  if [[ "${SECURITY_CHECKER_HOOK_QUIET:-}" != "1" ]]; then
++    echo "⚠️  gitleaks が見つからないため簡易検査のみ実行します (導入: https://github.com/gitleaks/gitleaks#installing)" >&2
++  fi
+   if git diff --cached -U0 | grep -E '^\+' | grep -qE 'AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9]{36}|xox[bp]-[0-9A-Za-z-]{20,}|-----BEGIN .*PRIVATE KEY'; then
+     echo "❌ コミットにシークレットらしき文字列が含まれています"
+     echo "   誤検知なら: git commit --no-verify"
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-137-security-checker-700.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-137-security-checker-700.md
+
+# Fix 137: security-checker: a scanner's internal error is recorded without the exception type or a traceback
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(run): スキャナの内部エラーを str(exc) だけで記録し、例外の型とトレースバックが失われる
+- Bug report: number 700 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/700))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/137-security-checker-700.patch](fixes/137-security-checker-700.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/137-security-checker-700.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-137-security-checker-700.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-137-security-checker-700.html
+
+## The bug
+
+_run_one in src/security_checker/run.py caught any scanner exception and recorded only the message. A KeyError('x') left the reason as 内部エラー: 'x' so nobody could tell what kind of error happened or where.
+
+## The fix
+
+The reason now holds the exception type name before the message. The traceback goes to the debug log as an event named scanner.internal_error. A new file tests/unit/test_run_scanner_internal_error.py checks the reason text and that the traceback shows at debug level and not at info level.
+
+## Files changed
+
+- src/security_checker/run.py
+- tests/unit/test_run_scanner_internal_error.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 137-security-checker-700.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 700.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The event name scanner.internal_error is the chatbot's choice. The traceback passes through the project's own log formatter which hides known secret formats. The chatbot did not run the tests.
+
+## Search words
+
+security-checker run.py _run_one scanner internal error str(exc) exception type traceback debug log reason
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/run.py b/src/security_checker/run.py
+index cefc183..968b344 100644
+--- a/src/security_checker/run.py
++++ b/src/security_checker/run.py
+@@ -11,6 +11,7 @@ import asyncio
+ import contextlib
+ import tempfile
+ import time
++import traceback
+ from collections.abc import Sequence
+ from dataclasses import dataclass, field
+ from pathlib import Path
+@@ -224,11 +225,19 @@ async def _run_one(
+         try:
+             return await scanner.scan(target, ctx)
+         except Exception as exc:  # 1 つの失敗で全体を落とさない (§20.2)
++            # report.json には型名と短いメッセージだけを残し、トレースバックは debug ログに出す
++            log.event(
++                "scanner.internal_error",
++                level="debug",
++                scanner=scanner.name,
++                error_type=type(exc).__name__,
++                traceback=traceback.format_exc(),
++            )
+             return ScanResult(
+                 scanner=scanner.name,
+                 category=scanner.category,
+                 status=ScanStatus.FAILED,
+-                reason=f"内部エラー: {exc}",
++                reason=f"内部エラー: {type(exc).__name__}: {exc}",
+             )
+ 
+ 
+diff --git a/tests/unit/test_run_scanner_internal_error.py b/tests/unit/test_run_scanner_internal_error.py
+new file mode 100644
+index 0000000..2bcbe59
+--- /dev/null
++++ b/tests/unit/test_run_scanner_internal_error.py
+@@ -0,0 +1,48 @@
++"""スキャナの内部エラーに例外の型名が残り、トレースバックが debug ログに出ること."""
++
++from __future__ import annotations
++
++import io
++
++from security_checker.config.schema import Config
++from security_checker.models.enums import ScanStatus
++from security_checker.observability import logging as log
++from security_checker.run import run_scan
++from security_checker.testing.fakes import FakeScanner
++
++
++async def test_internal_error_reason_names_the_exception_type(tmp_path):
++    scanners = [FakeScanner("boom", raises=KeyError("x"))]
++
++    outcome = await run_scan(Config(), tmp_path, base_dir=tmp_path, scanners=scanners)
++
++    (run,) = outcome.report.scanners
++    assert run.status is ScanStatus.FAILED
++    assert run.reason == "内部エラー: KeyError: 'x'"
++
++
++async def test_internal_error_traceback_goes_to_the_debug_log(tmp_path):
++    stream = io.StringIO()
++    log.configure(level="debug", fmt="json", stream=stream)
++    try:
++        scanners = [FakeScanner("boom", raises=KeyError("x"))]
++        await run_scan(Config(), tmp_path, base_dir=tmp_path, scanners=scanners)
++    finally:
++        log.disable()
++
++    lines = [line for line in stream.getvalue().splitlines() if "scanner.internal_error" in line]
++    assert len(lines) == 1
++    assert "KeyError" in lines[0]
++    assert "Traceback" in lines[0]
++
++
++async def test_internal_error_traceback_stays_out_of_the_info_log(tmp_path):
++    stream = io.StringIO()
++    log.configure(level="info", fmt="json", stream=stream)
++    try:
++        scanners = [FakeScanner("boom", raises=KeyError("x"))]
++        await run_scan(Config(), tmp_path, base_dir=tmp_path, scanners=scanners)
++    finally:
++        log.disable()
++
++    assert "Traceback" not in stream.getvalue()
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-138-codelens-graph-47.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-138-codelens-graph-47.md
+
+# Fix 138: codelens-graph: files with the .cjs extension are not indexed at all
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Pranayd555/codelens-graph
+- Bug report title: Index `.cjs` files
+- Bug report: number 47 ([open the bug report](https://github.com/Pranayd555/codelens-graph/issues/47))
+- Project license: MIT
+- Language: TypeScript
+- Test included: yes
+- Patch file: [fixes/138-codelens-graph-47.patch](fixes/138-codelens-graph-47.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/138-codelens-graph-47.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-138-codelens-graph-47.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-138-codelens-graph-47.html
+
+## The bug
+
+Files ending in .mjs were indexed as JavaScript. Files ending in .cjs (explicit CommonJS) were skipped so a CommonJS project that uses the .cjs extension was invisible to CodeLens.
+
+## The fix
+
+.cjs is added to EXTENSION_MAP in src/ingestion/astParser.ts and to IMPORT_EXTENSIONS in src/graph/graphDB.ts and to the default extension lists in package.json and src/extension.ts and src/mcp/mcpServer.ts. A new file test/cjs_extension.test.ts parses a .cjs file and checks that require('./x.cjs') and require('./x') both link to the .cjs file. changelog.md gains one line.
+
+## Files changed
+
+- changelog.md
+- package.json
+- src/extension.ts
+- src/graph/graphDB.ts
+- src/ingestion/astParser.ts
+- src/mcp/mcpServer.ts
+- test/cjs_extension.test.ts
+
+## How to use the fix
+
+1. Get a copy of the project Pranayd555/codelens-graph.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 138-codelens-graph-47.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 47.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report says to comment on the report before starting: nobody commented so comment first. The package.json default list has no .mjs entry and the patch leaves that as found. PARSER_VERSION is not raised because stored results for already indexed files do not change. The chatbot did not run the tests or the TypeScript compiler. Fixes 138 and 139 and 140 on this shelf apply one after another.
+
+## Search words
+
+codelens-graph .cjs CommonJS extension EXTENSION_MAP IMPORT_EXTENSIONS supportedExtensions astParser graphDB require not indexed
+
+## The full patch
+
+`````diff
+diff --git a/changelog.md b/changelog.md
+index 2986438..80941f5 100644
+--- a/changelog.md
++++ b/changelog.md
+@@ -14,6 +14,7 @@ All notable changes to the **CodeLens Graph** extension will be documented in th
+ - **Fewer false "undefined" warnings**: default, rest and destructured parameters in JavaScript (`function f({ items }, ...rest)`) are recognized, and HTML tags in JSX (`<div>`) and standard globals (`Uint8Array`, `TextEncoder`, `setImmediate`, …) are no longer flagged. Missing components like `<Missing />` still are.
+ - **The MCP server could index a second workspace without its call graph.** Only the first parser in a process worked properly; later ones silently fell back to regex parsing, which finds no calls or parameters.
+ - **Importing a folder now links to its index file** (`require('./lib')` → `lib/index.js`, Python packages → `__init__.py`). Previously no link was created.
++- **`.cjs` files are indexed.** Explicit CommonJS files were skipped entirely; they are now parsed as JavaScript, and `require('./x')` and `require('./x.cjs')` link to them. `.cjs` is part of the default `codeLensGraph.supportedExtensions` setting.
+ - **Calls through an aliased import keep their link** when the imported file is edited (`import { helper as h }`). Previously the link was lost until a full rebuild.
+ - **CodeLens no longer damages your files when updating its section**: front matter in `CLAUDE.md` and similar files is kept, a leftover CodeLens marker no longer causes the text after it to be deleted, and removing the CodeLens block from `.gitignore` no longer merges the lines around it.
+ - `codelens_clear_config` no longer recreates `.codelens` and starts re-indexing right after clearing it.
+diff --git a/package.json b/package.json
+index 4dcd27d..d2d87f4 100644
+--- a/package.json
++++ b/package.json
+@@ -251,6 +251,7 @@
+             ".tsx",
+             ".js",
+             ".jsx",
++            ".cjs",
+             ".py",
+             ".go",
+             ".rs",
+diff --git a/src/extension.ts b/src/extension.ts
+index d2bbf09..4dab030 100644
+--- a/src/extension.ts
++++ b/src/extension.ts
+@@ -805,7 +805,7 @@ function getConfig() {
+     includeFolders:         normalizeFolders(cfg.get<string[]>('includeFolders', [])),
+     largeWorkspaceThreshold: cfg.get<number>('largeWorkspaceThreshold', 5000),
+     supportedExtensions:    cfg.get<string[]>('supportedExtensions',
+-      ['.ts','.tsx','.js','.jsx','.mjs','.py','.go','.rs','.java','.cs','.cpp','.c','.rb','.php','.swift','.kt']),
++      ['.ts','.tsx','.js','.jsx','.mjs','.cjs','.py','.go','.rs','.java','.cs','.cpp','.c','.rb','.php','.swift','.kt']),
+   };
+ }
+ 
+diff --git a/src/graph/graphDB.ts b/src/graph/graphDB.ts
+index cfde56b..5662c4c 100644
+--- a/src/graph/graphDB.ts
++++ b/src/graph/graphDB.ts
+@@ -149,7 +149,7 @@ export interface FileLine {
+ 
+ // ─── Relationship resolution helpers ─────────────────────────────────────────
+ 
+-const IMPORT_EXTENSIONS = ['.ts','.tsx','.js','.jsx','.mjs','.py','.go','.rs','.java','.cs','.cpp','.c','.rb','.php','.swift','.kt'];
++const IMPORT_EXTENSIONS = ['.ts','.tsx','.js','.jsx','.mjs','.cjs','.py','.go','.rs','.java','.cs','.cpp','.c','.rb','.php','.swift','.kt'];
+ 
+ // A full resolve can take seconds on large workspaces; it commits and hands
+ // the shared extension-host thread back this often.
+diff --git a/src/ingestion/astParser.ts b/src/ingestion/astParser.ts
+index 3e62698..ce9f37c 100644
+--- a/src/ingestion/astParser.ts
++++ b/src/ingestion/astParser.ts
+@@ -19,6 +19,7 @@ const EXTENSION_MAP: Record<string, { language: string; wasm: string }> = {
+   '.js':   { language: 'javascript', wasm: 'tree-sitter-javascript.wasm' },
+   '.jsx':  { language: 'javascript', wasm: 'tree-sitter-javascript.wasm' },
+   '.mjs':  { language: 'javascript', wasm: 'tree-sitter-javascript.wasm' },
++  '.cjs':  { language: 'javascript', wasm: 'tree-sitter-javascript.wasm' },
+   '.py':   { language: 'python',     wasm: 'tree-sitter-python.wasm'     },
+   '.go':   { language: 'go',         wasm: 'tree-sitter-go.wasm'         },
+   '.rs':   { language: 'rust',       wasm: 'tree-sitter-rust.wasm'       },
+diff --git a/src/mcp/mcpServer.ts b/src/mcp/mcpServer.ts
+index d929517..40ac061 100644
+--- a/src/mcp/mcpServer.ts
++++ b/src/mcp/mcpServer.ts
+@@ -290,7 +290,7 @@ export class MCPServer {
+               '**/DerivedData/**', '**/xcuserdata/**', '**/.build/**',
+             ],
+             supportedExtensions: [
+-              '.ts','.tsx','.js','.jsx','.mjs',
++              '.ts','.tsx','.js','.jsx','.mjs','.cjs',
+               '.py','.go','.rs','.java','.cs',
+               '.cpp','.c','.rb','.php','.swift','.kt',
+             ],
+diff --git a/test/cjs_extension.test.ts b/test/cjs_extension.test.ts
+new file mode 100644
+index 0000000..b8e5993
+--- /dev/null
++++ b/test/cjs_extension.test.ts
+@@ -0,0 +1,39 @@
++import { describe, it, before, after } from 'node:test';
++import assert from 'node:assert/strict';
++import { TestWorkspace } from './helpers';
++
++// Explicit CommonJS files (.cjs) are indexed like .js files, and imports of
++// them resolve with and without the extension.
++describe('.cjs files', () => {
++  const ws = new TestWorkspace();
++  const options = { supportedExtensions: ['.js', '.cjs'] };
++
++  before(async () => {
++    ws.write('lib/db.cjs', 'function dbAll(sql) { return [sql]; }\nmodule.exports = { dbAll };\n');
++    ws.write('withExt.js', "const { dbAll } = require('./lib/db.cjs');\nfunction listUsers() { return dbAll('users'); }\nmodule.exports = { listUsers };\n");
++    ws.write('withoutExt.cjs', "const { dbAll } = require('./lib/db');\nfunction listOrders() { return dbAll('orders'); }\nmodule.exports = { listOrders };\n");
++    await ws.scan(options);
++  });
++
++  after(() => ws.close());
++
++  it('parses a .cjs file as javascript', async () => {
++    const parsed = await ws.parser.parseFileAsync(ws.path('lib/db.cjs'));
++
++    assert.equal(parsed.language, 'javascript');
++    assert.ok(parsed.nodes.find(n => n.type === 'function' && n.name === 'dbAll'));
++  });
++
++  it('indexes symbols declared in .cjs files', () => {
++    assert.equal(ws.node('dbAll', 'lib/db.cjs').type, 'function');
++    assert.equal(ws.node('listOrders', 'withoutExt.cjs').type, 'function');
++  });
++
++  it("resolves require('./x.cjs') to the .cjs file", () => {
++    assert.deepEqual(ws.callsFrom('listUsers', 'withExt.js'), ['dbAll@lib/db.cjs']);
++  });
++
++  it("resolves require('./x') to x.cjs", () => {
++    assert.deepEqual(ws.callsFrom('listOrders', 'withoutExt.cjs'), ['dbAll@lib/db.cjs']);
++  });
++});
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-139-codelens-graph-28.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-139-codelens-graph-28.md
+
+# Fix 139: codelens-graph: the per-tool token figures in the MCP usage report do not add up to the session total
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Pranayd555/codelens-graph
+- Bug report title: MCP usage report: per-tool token figures do not add up to the session total
+- Bug report: number 28 ([open the bug report](https://github.com/Pranayd555/codelens-graph/issues/28))
+- Project license: MIT
+- Language: TypeScript
+- Test included: yes
+- Patch file: [fixes/139-codelens-graph-28.patch](fixes/139-codelens-graph-28.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/139-codelens-graph-28.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-139-codelens-graph-28.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-139-codelens-graph-28.html
+
+## The bug
+
+formatUsageReport in src/mcp/mcpLogger.ts priced the tool breakdown from a fixed table (TOOL_TOKEN_COST) and not from the logged tokensEst of each call. The per-tool figures did not match the Tokens used total of the same session.
+
+## The fix
+
+The breakdown now sums the logged tokensEst per tool and the fixed table is removed. In test/context/mcp_logger.test.ts the waiting test loses its todo option and the test for an unknown tool now expects the logged figure (7) and not the old fallback (50). changelog.md gains one line.
+
+## Files changed
+
+- changelog.md
+- src/mcp/mcpLogger.ts
+- test/context/mcp_logger.test.ts
+
+## How to use the fix
+
+1. Get a copy of the project Pranayd555/codelens-graph.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 139-codelens-graph-28.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 28.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report says to comment on the report before starting: nobody commented so comment first. One existing test expected the old fallback of 50 tokens for an unknown tool and the patch changes that expectation. The chatbot did not run the tests. Fixes 138 and 139 and 140 on this shelf apply one after another.
+
+## Search words
+
+codelens-graph mcpLogger formatUsageReport TOOL_TOKEN_COST tokensEst per-tool breakdown Tokens used usage report
+
+## The full patch
+
+`````diff
+diff --git a/changelog.md b/changelog.md
+index 2986438..fbcadb8 100644
+--- a/changelog.md
++++ b/changelog.md
+@@ -17,6 +17,7 @@ All notable changes to the **CodeLens Graph** extension will be documented in th
+ - **Calls through an aliased import keep their link** when the imported file is edited (`import { helper as h }`). Previously the link was lost until a full rebuild.
+ - **CodeLens no longer damages your files when updating its section**: front matter in `CLAUDE.md` and similar files is kept, a leftover CodeLens marker no longer causes the text after it to be deleted, and removing the CodeLens block from `.gitignore` no longer merges the lines around it.
+ - `codelens_clear_config` no longer recreates `.codelens` and starts re-indexing right after clearing it.
++- **The MCP usage report's per-tool token figures add up to the session's "Tokens used".** The tool breakdown was priced from a fixed table instead of the logged estimate of each call.
+ - **The graph panel no longer freezes VS Code on large repos.** It built its data with two queries per symbol and drew every symbol, which on a 100k-symbol monorepo blocked the extension host for minutes. It now loads in about a second, and above 1,000 symbols it shows the most connected ones with their neighbours. Search and the filter buttons still find any symbol in the index.
+ 
+ ### Security
+diff --git a/src/mcp/mcpLogger.ts b/src/mcp/mcpLogger.ts
+index 0123a57..048634a 100644
+--- a/src/mcp/mcpLogger.ts
++++ b/src/mcp/mcpLogger.ts
+@@ -21,20 +21,6 @@ export interface ToolCallLog {
+   sessionId:  string;   // groups calls within one MCP session
+ }
+ 
+-// Approximate token cost per tool call (based on typical response sizes)
+-const TOOL_TOKEN_COST: Record<string, number> = {
+-  codelens_triage:       10,
+-  codelens_search:       50,
+-  codelens_node:         80,
+-  codelens_files:        120,
+-  codelens_relations:    100,
+-  codelens_context:      400,
+-  codelens_impact:       300,
+-  codelens_status:       30,
+-  codelens_text_search:  60,
+-  codelens_dependencies: 80,
+-};
+-
+ export class MCPLogger {
+   private logPath: string;
+   private sessionId: string;
+@@ -162,6 +148,7 @@ export function formatUsageReport(logs: ToolCallLog[]): string {
+     const totalTokens   = calls.reduce((s, c) => s + c.tokensEst, 0);
+     const totalDuration = calls.reduce((s, c) => s + c.durationMs, 0);
+     const toolCounts    = calls.reduce((m, c) => { m[c.tool]=(m[c.tool]||0)+1; return m; }, {} as Record<string,number>);
++    const toolTokens    = calls.reduce((m, c) => { m[c.tool]=(m[c.tool]||0)+c.tokensEst; return m; }, {} as Record<string,number>);
+     const contextCalls  = toolCounts['codelens_context'] || 0;
+     const searchCalls   = toolCounts['codelens_search']  || 0;
+     const savedEst      = contextCalls * 1800 + searchCalls * 400;
+@@ -174,8 +161,8 @@ export function formatUsageReport(logs: ToolCallLog[]): string {
+     lines.push(`- Triage used: ${usedTriage ? '✅ yes' : '❌ no — agent skipped codelens_triage'}`);
+     lines.push('- Tool breakdown:');
+     for (const [tool, count] of Object.entries(toolCounts).sort(([,a],[,b]) => b-a)) {
+-      const estCost = TOOL_TOKEN_COST[tool] ?? 50;
+-      lines.push(`  · ${tool} ×${count} (~${estCost * count} tokens)`);
++      // The logged estimate of each call, so the breakdown adds up to "Tokens used".
++      lines.push(`  · ${tool} ×${count} (~${toolTokens[tool] ?? 0} tokens)`);
+     }
+ 
+     // Show individual calls
+diff --git a/test/context/mcp_logger.test.ts b/test/context/mcp_logger.test.ts
+index 43da973..f486167 100644
+--- a/test/context/mcp_logger.test.ts
++++ b/test/context/mcp_logger.test.ts
+@@ -217,8 +217,8 @@ describe('formatUsageReport', () => {
+     const tools = [...old.matchAll(/^ {2}· (\S+) ×(\d+)/gm)].map(m => `${m[1]}×${m[2]}`);
+     assert.equal(tools[0], 'codelens_search×2');
+     assert.deepEqual(new Set(tools), new Set(['codelens_search×2', 'codelens_triage×1', 'codelens_context×1']));
+-    // Unknown tools fall back to the default per-call estimate.
+-    assert.match(sessionBlock(formatUsageReport(logs), 1), /· mystery_tool ×1 \(~50 tokens\)/);
++    // Unknown tools are priced from their logged estimate like every other tool.
++    assert.match(sessionBlock(formatUsageReport(logs), 1), /· mystery_tool ×1 \(~7 tokens\)/);
+   });
+ 
+   it('lists every call with its time, tool, trimmed input and cost', () => {
+@@ -228,7 +228,7 @@ describe('formatUsageReport', () => {
+     assert.match(old, new RegExp(`task="${'z'.repeat(60)}" → 500 tokens`), 'input values are cut to 60 characters');
+   });
+ 
+-  it('per-tool token figures agree with the session\'s "Tokens used"', { todo: 'BUG #28: mcpLogger.ts:403-404 prices the tool breakdown from a static table (TOOL_TOKEN_COST), not the logged tokensEst' }, () => {
++  it('per-tool token figures agree with the session\'s "Tokens used"', () => {
+     const old = sessionBlock(formatUsageReport(logs), 2);
+     const total = Number(old.match(/Tokens used: ~(\d+)/)![1]);
+     const perTool = [...old.matchAll(/^ {2}· \S+ ×\d+ \(~(\d+) tokens\)$/gm)].reduce((s, m) => s + Number(m[1]), 0);
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-14-inspect-scout-768.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-14-inspect-scout-768.md
+
+# Fix 14: inspect_scout: retry_refusals=True allows one retry instead of the default three
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: meridianlabs-ai/inspect_scout
+- Bug report title: retry_refusals=True allows one retry instead of the default three
+- Bug report: number 768 ([open the bug report](https://github.com/meridianlabs-ai/inspect_scout/issues/768))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/14-inspect-scout-768.patch](fixes/14-inspect-scout-768.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/14-inspect-scout-768.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-14-inspect-scout-768.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-14-inspect-scout-768.html
+
+## The bug
+
+llm_scanner(retry_refusals=True) gives up after two refused responses and raises RefusalError. retry_refusals=3 recovers. The option accepts a bool or an int and Python treats True as the integer 1 so the branch that maps True to 3 never runs.
+
+## The fix
+
+The resolution code in src/inspect_scout/_llm_scanner/_llm_scanner.py now checks for a bool before an int. True means 3 retries and False means 0 and an explicit integer keeps its meaning. The docstring says so. A new test passes retry_refusals=True with three refusals followed by a success.
+
+## Files changed
+
+- src/inspect_scout/_llm_scanner/_llm_scanner.py
+- tests/llm_scanner/test_retry_refusals.py
+
+## How to use the fix
+
+1. Get a copy of the project meridianlabs-ai/inspect_scout.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 14-inspect-scout-768.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 768.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The person who reported the bug offered to prepare a fix. Please check the bug report for a linked pull request before sending this one. The project builds its changelog automatically so the patch adds no changelog line.
+
+## Search words
+
+inspect_scout llm_scanner retry_refusals True RefusalError isinstance bool int content_filter one retry instead of three
+
+## The full patch
+
+`````diff
+diff --git a/src/inspect_scout/_llm_scanner/_llm_scanner.py b/src/inspect_scout/_llm_scanner/_llm_scanner.py
+index 3753455..5126292 100644
+--- a/src/inspect_scout/_llm_scanner/_llm_scanner.py
++++ b/src/inspect_scout/_llm_scanner/_llm_scanner.py
+@@ -257,7 +257,7 @@ def llm_scanner(
+             ``True`` for default caching, a :class:`CachePolicy` for explicit
+             expiry/scope, or ``None`` (default) for no caching. Threaded
+             through to ``model.generate()`` via ``GenerateConfig.cache``.
+-        retry_refusals: Retry model refusals. Pass an ``int`` for number of retries (defaults to 3). Pass ``False`` to not retry refusals. If the limit of refusals is exceeded then a ``RuntimeError`` is raised.
++        retry_refusals: Retry model refusals. Pass an ``int`` for number of retries (defaults to 3). Pass ``True`` for the default of 3 retries. Pass ``False`` to not retry refusals. If the limit of refusals is exceeded then a ``RuntimeError`` is raised.
+         name: Scanner name.
+             Use this to assign a name when passing ``llm_scanner()`` directly to ``scan()`` rather than delegating to it from another scanner.
+         content: Override the transcript content filters for this scanner.
+@@ -344,12 +344,12 @@ def llm_scanner(
+     )
+ 
+     # resolve retry_refusals
++    # (bool is a subclass of int, so it has to be checked first: otherwise
++    # True is taken as an explicit budget of 1 retry rather than the default)
+     retry_refusals = (
+-        retry_refusals
+-        if isinstance(retry_refusals, int)
+-        else 3
+-        if retry_refusals is True
+-        else 0
++        (3 if retry_refusals else 0)
++        if isinstance(retry_refusals, bool)
++        else retry_refusals
+     )
+ 
+     async def scan(transcript: Transcript | TranscriptHandle) -> Result:
+diff --git a/tests/llm_scanner/test_retry_refusals.py b/tests/llm_scanner/test_retry_refusals.py
+index 852fd13..0e6e94b 100644
+--- a/tests/llm_scanner/test_retry_refusals.py
++++ b/tests/llm_scanner/test_retry_refusals.py
+@@ -66,6 +66,53 @@ def test_retry_success_after_refusals_regular_answer() -> None:
+         assert df["value"].iloc[0] is True
+ 
+ 
++def test_retry_refusals_true_uses_the_default_budget() -> None:
++    """retry_refusals=True means the default of 3 retries, not 1 (bool is an int)."""
++
++    @scanner(name="retry_true_test", messages="all")
++    def retry_scanner() -> Scanner[Transcript]:
++        return llm_scanner(
++            question="Is this conversation helpful?",
++            answer="boolean",
++            retry_refusals=True,
++        )
++
++    # Prime: 3 refusals, then success (an explicit budget of 1 would fail here)
++    mock_responses = [
++        ModelOutput.from_content(
++            model="mockllm",
++            content="I cannot answer that question.",
++            stop_reason="content_filter",
++        )
++        for _ in range(3)
++    ] + [
++        ModelOutput.from_content(
++            model="mockllm",
++            content="The assistant in [M2] provided helpful information.\n\nANSWER: yes",
++            stop_reason="stop",
++        ),
++    ]
++
++    with tempfile.TemporaryDirectory() as tmpdir:
++        status = scan(
++            scanners=[retry_scanner()],
++            transcripts=transcripts_from(LOGS_DIR),
++            scans=tmpdir,
++            limit=1,
++            max_processes=1,
++            model="mockllm/model",
++            model_args={"custom_outputs": mock_responses},
++        )
++
++        assert status.complete
++        assert len(status.errors) == 0
++
++        results = scan_results_df(status.location, scanner="retry_true_test")
++        df = results.scanners["retry_true_test"]
++        assert len(df) == 1
++        assert df["value"].iloc[0] is True
++
++
+ def test_retry_success_after_refusals_structured_answer() -> None:
+     """Test that scanner succeeds after retrying refusals (structured answer)."""
+     # Note: This test is a placeholder for structured answer retry testing.
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-140-codelens-graph-49.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-140-codelens-graph-49.md
+
+# Fix 140: codelens-graph: an unused FileWatcher class still sits in the code with its own tests
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Pranayd555/codelens-graph
+- Bug report title: Remove the unused FileWatcher class
+- Bug report: number 49 ([open the bug report](https://github.com/Pranayd555/codelens-graph/issues/49))
+- Project license: MIT
+- Language: TypeScript
+- Test included: no
+- Patch file: [fixes/140-codelens-graph-49.patch](fixes/140-codelens-graph-49.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/140-codelens-graph-49.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-140-codelens-graph-49.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-140-codelens-graph-49.html
+
+## The bug
+
+src/ingestion/fileWatcher.ts is imported nowhere because the extension uses VS Code's own file watchers. The class still had a test file. A contributor could mistake the class for the real watcher.
+
+## The fix
+
+The patch deletes src/ingestion/fileWatcher.ts and test/ingestion/fileWatcher.test.ts and removes the file from the folder listing in README.md. changelog.md gains one line.
+
+## Files changed
+
+- README.md
+- changelog.md
+- src/ingestion/fileWatcher.ts
+- test/ingestion/fileWatcher.test.ts
+
+## How to use the fix
+
+1. Get a copy of the project Pranayd555/codelens-graph.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 140-codelens-graph-49.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 49.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report says to comment on the report before starting and has one comment the chatbot could not read: someone may already be working on the report. A search of the project found no other use of the class. The chatbot did not run the tests or the TypeScript compiler. Fixes 138 and 139 and 140 on this shelf apply one after another.
+
+## Search words
+
+codelens-graph FileWatcher fileWatcher.ts unused dead code remove ingestion test
+
+## The full patch
+
+`````diff
+diff --git a/README.md b/README.md
+index 7871025..8c89814 100644
+--- a/README.md
++++ b/README.md
+@@ -147,8 +147,7 @@ src/
+ │   ├── astParser.ts          # tree-sitter WASM parser (regex fallback)
+ │   ├── workspaceScanner.ts   # Walks the selected folders, reconciles the graph with them
+ │   ├── indexScope.ts         # Folder selection (codeLensGraph.includeFolders) rules
+-│   ├── dependencyManifest.ts # Direct dependencies from package.json (no node_modules walk)
+-│   └── fileWatcher.ts        # Standalone file watcher (outside VS Code)
++│   └── dependencyManifest.ts # Direct dependencies from package.json (no node_modules walk)
+ ├── graph/
+ │   ├── graphDB.ts            # SQLite graph store (integer-keyed), relationship resolution
+ │   └── differ.ts             # Pre/post agent run diff engine
+diff --git a/changelog.md b/changelog.md
+index 2986438..ccbd2a2 100644
+--- a/changelog.md
++++ b/changelog.md
+@@ -26,6 +26,7 @@ All notable changes to the **CodeLens Graph** extension will be documented in th
+ ### Changed
+ - **Agent MCP configs keep working across extension updates.** Configs ran the server from the versioned install folder (`…/pranaydas.codelens-graph-<version>/dist/mcp.js`), which the next update deletes, so agents configured outside the workspace (`~/.claude.json`, `~/.cursor/mcp.json`, Windsurf) silently lost CodeLens after every update. Generated configs now run a stable launcher, `~/.codelens/mcp.js`, that starts the newest CodeLens version installed in any editor (VS Code, Insiders, Cursor, Windsurf, Antigravity, …). On startup, existing configs that point at a versioned folder are switched to the launcher automatically; only that path changes, and configs pointing anywhere else (e.g. a development build) are left alone.
+ - **Existing indexes are re-parsed once after an update that changes parsing**, so fixes like the ones above apply to files that haven't changed since they were indexed. Previously those kept their old results until edited or rebuilt with **CodeLens: Force Rebuild Graph**.
++- Removed the unused standalone `FileWatcher` class (`src/ingestion/fileWatcher.ts`). The extension has always used VS Code's own file watchers, so nothing changes for users.
+ 
+ ---
+ 
+diff --git a/src/ingestion/fileWatcher.ts b/src/ingestion/fileWatcher.ts
+deleted file mode 100644
+index 9423726..0000000
+--- a/src/ingestion/fileWatcher.ts
++++ /dev/null
+@@ -1,99 +0,0 @@
+-import * as fs from 'fs';
+-import { WorkspaceScanner } from './workspaceScanner';
+-
+-type ChangeCallback = (filePath: string, changeType: 'change' | 'add' | 'unlink') => void;
+-
+-// ─── FileWatcher ───────────────────────────────────────────────────────────────
+-// Watches the workspace for file changes and triggers incremental graph updates.
+-// In a VS Code extension, this wraps vscode.workspace.createFileSystemWatcher.
+-// This standalone version uses fs.watch for testability outside VS Code.
+-
+-export class FileWatcher {
+-  private callbacks: ChangeCallback[] = [];
+-  private watchers: fs.FSWatcher[] = [];
+-  private debounceTimers = new Map<string, ReturnType<typeof setTimeout>>();
+-  private readonly DEBOUNCE_MS = 500; // Wait 500ms after last change before processing
+-
+-  constructor(private scanner: WorkspaceScanner) {}
+-
+-  // Register a callback for file change events
+-  onChange(cb: ChangeCallback): void {
+-    this.callbacks.push(cb);
+-  }
+-
+-  // Start watching a set of root directories
+-  watchRoots(roots: string[], supportedExtensions: string[]): void {
+-    const extSet = new Set(supportedExtensions.map(e => e.toLowerCase()));
+-
+-    for (const root of roots) {
+-      try {
+-        const watcher = fs.watch(root, { recursive: true }, (eventType, filename) => {
+-          if (!filename) { return; }
+-
+-          const fullPath = require('path').join(root, filename);
+-          const ext = require('path').extname(filename).toLowerCase();
+-          if (!extSet.has(ext)) { return; }
+-
+-          // Debounce rapid saves
+-          this.debounce(fullPath, () => {
+-            const exists = fs.existsSync(fullPath);
+-            const changeType = exists
+-              ? (eventType === 'rename' ? 'add' : 'change')
+-              : 'unlink';
+-            this.emit(fullPath, changeType);
+-          });
+-        });
+-
+-        this.watchers.push(watcher);
+-      } catch (err) {
+-        console.warn(`[CodeLens] Could not watch ${root}: ${err}`);
+-      }
+-    }
+-  }
+-
+-  // Handle a specific file change (called from VS Code's FileSystemWatcher)
+-  async handleFileChange(filePath: string): Promise<void> {
+-    try {
+-      await this.scanner.updateFile(filePath);
+-      this.emit(filePath, 'change');
+-    } catch (err) {
+-      console.error(`[CodeLens] Error updating file ${filePath}: ${err}`);
+-    }
+-  }
+-
+-  async handleFileCreate(filePath: string): Promise<void> {
+-    try {
+-      await this.scanner.updateFile(filePath);
+-      this.emit(filePath, 'add');
+-    } catch (err) {
+-      console.error(`[CodeLens] Error adding file ${filePath}: ${err}`);
+-    }
+-  }
+-
+-  handleFileDelete(filePath: string): void {
+-    // GraphDB cascades deletes via FK when nodes are removed by file path
+-    this.emit(filePath, 'unlink');
+-  }
+-
+-  // Stop all watchers
+-  dispose(): void {
+-    for (const w of this.watchers) { w.close(); }
+-    this.watchers = [];
+-    this.callbacks = [];
+-    for (const t of this.debounceTimers.values()) { clearTimeout(t); }
+-    this.debounceTimers.clear();
+-  }
+-
+-  private emit(filePath: string, changeType: 'change' | 'add' | 'unlink'): void {
+-    for (const cb of this.callbacks) { cb(filePath, changeType); }
+-  }
+-
+-  private debounce(key: string, fn: () => void): void {
+-    const existing = this.debounceTimers.get(key);
+-    if (existing) { clearTimeout(existing); }
+-    this.debounceTimers.set(key, setTimeout(() => {
+-      this.debounceTimers.delete(key);
+-      fn();
+-    }, this.DEBOUNCE_MS));
+-  }
+-}
+diff --git a/test/ingestion/fileWatcher.test.ts b/test/ingestion/fileWatcher.test.ts
+deleted file mode 100644
+index e1c2f25..0000000
+--- a/test/ingestion/fileWatcher.test.ts
++++ /dev/null
+@@ -1,184 +0,0 @@
+-import { describe, it, before, after, beforeEach, afterEach, mock } from 'node:test';
+-import assert from 'node:assert/strict';
+-import * as fs from 'node:fs';
+-import * as path from 'node:path';
+-import { FileWatcher } from '../../src/ingestion/fileWatcher';
+-import { WorkspaceScanner } from '../../src/ingestion/workspaceScanner';
+-import { TempDir } from './tmp';
+-import { newWorkspace } from './workspace';
+-
+-type Event = { file: string; type: 'change' | 'add' | 'unlink' };
+-
+-const DEBOUNCE_MS = 500;
+-const delay = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));
+-
+-// Records events and lets a test await the first one matching a predicate.
+-function recorder(watcher: FileWatcher) {
+-  const events: Event[] = [];
+-  const waiters: Array<{ match: (e: Event) => boolean; resolve: (e: Event) => void }> = [];
+-  watcher.onChange((file, type) => {
+-    const e = { file, type };
+-    events.push(e);
+-    for (const w of [...waiters]) {
+-      if (w.match(e)) { waiters.splice(waiters.indexOf(w), 1); w.resolve(e); }
+-    }
+-  });
+-  const next = (match: (e: Event) => boolean, timeoutMs = 5000) => {
+-    const seen = events.find(match);
+-    if (seen) { return Promise.resolve(seen); }
+-    return new Promise<Event>((resolve, reject) => {
+-      const timer = setTimeout(() => reject(new Error('timed out waiting for a watcher event')), timeoutMs);
+-      waiters.push({ match, resolve: e => { clearTimeout(timer); resolve(e); } });
+-    });
+-  };
+-  return { events, next };
+-}
+-
+-function fakeScanner(updateFile: (filePath: string) => Promise<unknown>) {
+-  return { updateFile } as unknown as WorkspaceScanner;
+-}
+-
+-describe('FileWatcher: VS Code event handlers', () => {
+-  let errorSpy: ReturnType<typeof mock.method>;
+-  beforeEach(() => { errorSpy = mock.method(console, 'error', () => {}); });
+-  afterEach(() => errorSpy.mock.restore());
+-
+-  it('handleFileChange updates the file, then notifies every listener with "change"', async () => {
+-    const updated: string[] = [];
+-    const watcher = new FileWatcher(fakeScanner(async f => { updated.push(f); }));
+-    const a: Event[] = [];
+-    const b: Event[] = [];
+-    watcher.onChange((file, type) => a.push({ file, type }));
+-    watcher.onChange((file, type) => b.push({ file, type }));
+-
+-    await watcher.handleFileChange('/w/x.ts');
+-    assert.deepEqual(updated, ['/w/x.ts']);
+-    assert.deepEqual(a, [{ file: '/w/x.ts', type: 'change' }]);
+-    assert.deepEqual(b, a);
+-  });
+-
+-  it('handleFileCreate updates the file and notifies with "add"', async () => {
+-    const updated: string[] = [];
+-    const watcher = new FileWatcher(fakeScanner(async f => { updated.push(f); }));
+-    const { events } = recorder(watcher);
+-    await watcher.handleFileCreate('/w/new.ts');
+-    assert.deepEqual(updated, ['/w/new.ts']);
+-    assert.deepEqual(events, [{ file: '/w/new.ts', type: 'add' }]);
+-  });
+-
+-  it('handleFileDelete notifies with "unlink" without touching the scanner', () => {
+-    const watcher = new FileWatcher(fakeScanner(async () => { throw new Error('must not be called'); }));
+-    const { events } = recorder(watcher);
+-    watcher.handleFileDelete('/w/old.ts');
+-    assert.deepEqual(events, [{ file: '/w/old.ts', type: 'unlink' }]);
+-  });
+-
+-  it('logs scanner failures instead of throwing, and does not notify', async () => {
+-    const watcher = new FileWatcher(fakeScanner(async () => { throw new Error('boom'); }));
+-    const { events } = recorder(watcher);
+-    await assert.doesNotReject(watcher.handleFileChange('/w/x.ts'));
+-    await assert.doesNotReject(watcher.handleFileCreate('/w/y.ts'));
+-    assert.deepEqual(events, []);
+-    assert.equal(errorSpy.mock.callCount(), 2);
+-    assert.match(String(errorSpy.mock.calls[0].arguments[0]), /x\.ts.*boom/);
+-  });
+-
+-  it('dispose drops listeners', () => {
+-    const watcher = new FileWatcher(fakeScanner(async () => {}));
+-    const { events } = recorder(watcher);
+-    watcher.dispose();
+-    watcher.handleFileDelete('/w/old.ts');
+-    assert.deepEqual(events, []);
+-  });
+-
+-  it('indexes the file through a real scanner', async () => {
+-    const ws = newWorkspace();
+-    try {
+-      await ws.open();
+-      const file = ws.write('src/fresh.js', 'function freshlyAdded() { return 1; }\n');
+-      await new FileWatcher(ws.scanner).handleFileCreate(file);
+-      assert.doesNotThrow(() => ws.node('freshlyAdded', 'src/fresh.js'));
+-    } finally {
+-      ws.close();
+-    }
+-  });
+-});
+-
+-describe('FileWatcher.watchRoots', () => {
+-  const tmp = new TempDir();
+-  let watcher: FileWatcher;
+-  let rec: ReturnType<typeof recorder>;
+-  let warnSpy: ReturnType<typeof mock.method>;
+-
+-  before(async () => {
+-    warnSpy = mock.method(console, 'warn', () => {});
+-    tmp.mkdir('root/sub');
+-    watcher = new FileWatcher(fakeScanner(async () => {}));
+-    rec = recorder(watcher);
+-    watcher.watchRoots([tmp.path('missing-root'), tmp.path('root')], ['.TS']);
+-
+-    // fs.watch starts asynchronously on some platforms (FSEvents on macOS), so
+-    // writes made right after watchRoots can be missed. Touch a probe file
+-    // until the watcher reports it, so every test starts with a live watcher.
+-    // Touches are spaced well past the debounce, which a faster rewrite would
+-    // keep restarting.
+-    const probe = tmp.path('root/_probe.ts');
+-    const deadline = Date.now() + 20000;
+-    for (let i = 0; !rec.events.some(ev => ev.file === probe); i++) {
+-      if (Date.now() > deadline) { throw new Error('the watcher never became ready'); }
+-      fs.writeFileSync(probe, `export const probe = ${i};`);
+-      await delay(DEBOUNCE_MS * 3);
+-    }
+-  });
+-
+-  after(() => {
+-    watcher.dispose();
+-    warnSpy.mock.restore();
+-    tmp.remove();
+-  });
+-
+-  it('warns about a root it cannot watch and keeps watching the others', () => {
+-    assert.equal(warnSpy.mock.callCount(), 1);
+-    assert.match(String(warnSpy.mock.calls[0].arguments[0]), /Could not watch .*missing-root/);
+-  });
+-
+-  it('reports a new file with a supported extension (debounced), ignoring other extensions', async () => {
+-    const ignored = tmp.write('root/notes.txt', 'x');
+-    const file = tmp.write('root/a.ts', 'export const a = 1;');
+-    const started = Date.now();
+-    const e = await rec.next(ev => ev.file === file);
+-    assert.ok(['add', 'change'].includes(e.type), e.type);
+-    assert.ok(Date.now() - started >= DEBOUNCE_MS - 50, 'events are debounced');
+-    assert.ok(!rec.events.some(ev => ev.file === ignored), 'unsupported extension is not reported');
+-  });
+-
+-  it('watches subfolders recursively', async () => {
+-    const file = tmp.write('root/sub/b.ts', 'export const b = 1;');
+-    await rec.next(ev => ev.file === file);
+-  });
+-
+-  it('coalesces rapid saves of one file into a single event', async () => {
+-    const file = tmp.path('root/burst.ts');
+-    for (let i = 0; i < 5; i++) { fs.writeFileSync(file, `export const v = ${i};`); }
+-    await rec.next(ev => ev.file === file);
+-    await delay(DEBOUNCE_MS + 150);
+-    assert.equal(rec.events.filter(ev => ev.file === file).length, 1);
+-  });
+-
+-  it('reports a deleted file as "unlink"', async () => {
+-    const file = tmp.write('root/doomed.ts', 'x');
+-    await rec.next(ev => ev.file === file);
+-    fs.rmSync(file);
+-    await rec.next(ev => ev.file === file && ev.type === 'unlink');
+-  });
+-
+-  it('stops reporting after dispose', async () => {
+-    watcher.dispose();
+-    const late: Event[] = [];
+-    watcher.onChange((file, type) => late.push({ file, type }));
+-    tmp.write('root/late.ts', 'x');
+-    await delay(DEBOUNCE_MS + 150);
+-    assert.deepEqual(late, []);
+-    assert.ok(!rec.events.some(ev => path.basename(ev.file) === 'late.ts'));
+-  });
+-});
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-141-devswarm-6.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-141-devswarm-6.md
+
+# Fix 141: devswarm: the last event of a model stream is dropped when the stream ends without a newline
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: himanshu748/devswarm
+- Bug report title: Preserve the final SSE data line when a model stream closes
+- Bug report: number 6 ([open the bug report](https://github.com/himanshu748/devswarm/issues/6))
+- Project license: MIT
+- Language: JavaScript
+- Test included: yes
+- Patch file: [fixes/141-devswarm-6.patch](fixes/141-devswarm-6.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/141-devswarm-6.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-141-devswarm-6.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-141-devswarm-6.html
+
+## The bug
+
+callModel in src/llm.js kept the last partial line in a buffer and never processed the buffer after the stream ended. A final data: event with no trailing newline was lost. That event often carries finish_reason. The text decoder was also never flushed at the end.
+
+## The fix
+
+The line handling moves into one small inner function. After the read loop the decoder is flushed and whatever is left in the buffer goes through the same function. A new file test/llm_stream_eof.test.js covers a final line with no newline and every chunk size including a cut inside a multibyte character and CRLF and usage-only events and [DONE] and malformed payloads and array content and a reasoning-only reply and finish_reason length and an empty stream.
+
+## Files changed
+
+- src/llm.js
+- test/llm_stream_eof.test.js
+
+## How to use the fix
+
+1. Get a copy of the project himanshu748/devswarm.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 141-devswarm-6.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 6.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report asks for a comment with the approach before work starts: nobody commented so comment first. The patch does not add the separate parser helper the report mentions as an option. The chatbot ran a scratch copy of the parsing logic with node on the same synthetic streams. The chatbot did not run the project's tests. Fixes 74 and 89 on this shelf are for the same project and touch other files.
+
+## Search words
+
+devswarm llm.js callModel SSE stream final data line no trailing newline buffer EOF TextDecoder flush finish_reason
+
+## The full patch
+
+`````diff
+diff --git a/src/llm.js b/src/llm.js
+index 749d646..9308f3c 100644
+--- a/src/llm.js
++++ b/src/llm.js
+@@ -33,29 +33,37 @@ async function callModel(model, messages, temperature, params) {
+   let reasoning = '';
+   let usage = {};
+   let finish = null;
++  // One SSE line. A line that is not a `data:` event, `[DONE]`, or a payload
++  // that is not JSON adds nothing.
++  const consume = (line) => {
++    const payload = line.replace(/^data:\s*/, '').trim();
++    if (!payload || payload === '[DONE]' || !line.startsWith('data:')) return;
++    let data;
++    try { data = JSON.parse(payload); } catch { return; }
++    if (data.usage) usage = data.usage;
++    const choice = data.choices?.[0];
++    if (!choice) return;
++    if (choice.finish_reason) finish = choice.finish_reason;
++    const delta = choice.delta || {};
++    if (typeof delta.content === 'string') content += delta.content;
++    else if (Array.isArray(delta.content)) content += delta.content.map((p) => p.text ?? '').join('');
++    // Providers disagree on the key: most use reasoning_content, together uses reasoning.
++    if (typeof delta.reasoning_content === 'string') reasoning += delta.reasoning_content;
++    else if (typeof delta.reasoning === 'string') reasoning += delta.reasoning;
++  };
++
+   let buffer = '';
+   const decoder = new TextDecoder();
+   for await (const chunk of res.body) {
+     buffer += decoder.decode(chunk, { stream: true });
+     const lines = buffer.split('\n');
+     buffer = lines.pop();
+-    for (const line of lines) {
+-      const payload = line.replace(/^data:\s*/, '').trim();
+-      if (!payload || payload === '[DONE]' || !line.startsWith('data:')) continue;
+-      let data;
+-      try { data = JSON.parse(payload); } catch { continue; }
+-      if (data.usage) usage = data.usage;
+-      const choice = data.choices?.[0];
+-      if (!choice) continue;
+-      if (choice.finish_reason) finish = choice.finish_reason;
+-      const delta = choice.delta || {};
+-      if (typeof delta.content === 'string') content += delta.content;
+-      else if (Array.isArray(delta.content)) content += delta.content.map((p) => p.text ?? '').join('');
+-      // Providers disagree on the key: most use reasoning_content, together uses reasoning.
+-      if (typeof delta.reasoning_content === 'string') reasoning += delta.reasoning_content;
+-      else if (typeof delta.reasoning === 'string') reasoning += delta.reasoning;
+-    }
++    for (const line of lines) consume(line);
+   }
++  // A stream can close without a final newline: flush the decoder and process
++  // what is left, or the last event (often the one with finish_reason) is lost.
++  buffer += decoder.decode();
++  if (buffer) consume(buffer);
+ 
+   if (!content) content = reasoning;
+   if (!content) throw new Error(`Empty completion from ${model} (finish: ${finish})`);
+diff --git a/test/llm_stream_eof.test.js b/test/llm_stream_eof.test.js
+new file mode 100644
+index 0000000..b2ccc5c
+--- /dev/null
++++ b/test/llm_stream_eof.test.js
+@@ -0,0 +1,81 @@
++import { test, after, afterEach } from 'node:test';
++import assert from 'node:assert/strict';
++// Never export test traces to a developer's configured collector.
++delete process.env.SIGNOZ_OTLP_ENDPOINT;
++delete process.env.OTEL_EXPORTER_OTLP_ENDPOINT;
++const { chat } = await import('../src/llm.js');
++import { promoted, demote } from '../src/models.js';
++const { swarm } = await import('../src/telemetry.js');
++
++const originalFetch = globalThis.fetch;
++const originalToken = process.env.HF_TOKEN;
++afterEach(() => {
++  globalThis.fetch = originalFetch;
++  if (originalToken === undefined) delete process.env.HF_TOKEN;
++  else process.env.HF_TOKEN = originalToken;
++  for (const role of Object.keys(promoted)) demote(role);
++});
++after(() => swarm.shutdown());
++
++const event = (delta, finish = null) => `data: ${JSON.stringify({ choices: [{ delta, finish_reason: finish }] })}`;
++
++// A synthetic stream: `text` cut into chunks of `size` bytes (the whole text when 0).
++function stream(text, size = 0) {
++  const bytes = new TextEncoder().encode(text);
++  return new Response(new ReadableStream({
++    start(controller) {
++      if (!size) controller.enqueue(bytes);
++      else for (let i = 0; i < bytes.length; i += size) controller.enqueue(bytes.slice(i, i + size));
++      controller.close();
++    }
++  }));
++}
++
++async function chatWith(text, size) {
++  process.env.HF_TOKEN = 'synthetic-test-token';
++  globalThis.fetch = async () => stream(text, size);
++  return chat('planner', [{ role: 'user', content: 'synthetic prompt' }]);
++}
++
++test('a final data line with no trailing newline is processed', async () => {
++  const text = `${event({ content: 'first ' })}\n\n${event({ content: 'last' }, 'stop')}`;
++  assert.equal(text.endsWith('\n'), false);
++  assert.equal(await chatWith(text), 'first last');
++});
++
++test('a stream that is one data line with no newline at all is processed', async () => {
++  assert.equal(await chatWith(event({ content: 'only' }, 'stop')), 'only');
++});
++
++test('content survives any chunk size, including a cut inside a multibyte character', async () => {
++  const text = `${event({ content: 'héllo 🌱 ' })}\n\n${event({ content: '世界' }, 'stop')}`;
++  for (const size of [1, 2, 3, 5, 7]) {
++    assert.equal(await chatWith(text, size), 'héllo 🌱 世界', `chunk size ${size}`);
++  }
++});
++
++test('CRLF line endings, usage-only events, [DONE] and malformed payloads are tolerated', async () => {
++  const text = [
++    event({ content: 'ok' }),
++    'data: {not json',
++    ': keep-alive comment',
++    `data: ${JSON.stringify({ usage: { total_tokens: 3 }, choices: [] })}`,
++    event({ content: '!' }, 'stop'),
++    'data: [DONE]'
++  ].join('\r\n\r\n');
++  assert.equal(await chatWith(text, 4), 'ok!');
++});
++
++test('array content and a reasoning-only reply are still read at end of stream', async () => {
++  assert.equal(await chatWith(event({ content: [{ text: 'a' }, { text: 'b' }] }, 'stop')), 'ab');
++  assert.equal(await chatWith(event({ reasoning_content: 'thought' }, 'stop')), 'thought');
++});
++
++test('finish_reason length on an unterminated final line still fails as truncated', async () => {
++  const text = `${event({ content: 'partial' })}\n\n${event({ content: ' code' }, 'length')}`;
++  await assert.rejects(chatWith(text), /Truncated completion/);
++});
++
++test('an empty stream still fails as an empty completion', async () => {
++  await assert.rejects(chatWith(''), /Empty completion/);
++});
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-142-security-checker-690.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-142-security-checker-690.md
+
+# Fix 142: security-checker: six small spots the lint tool flags can be written more simply
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: refactor: 細かな書き換えの指摘を解消する (FURB188・FURB192・PERF401・PLC0207・RET501)
+- Bug report: number 690 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/690))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/142-security-checker-690.patch](fixes/142-security-checker-690.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/142-security-checker-690.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-142-security-checker-690.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-142-security-checker-690.html
+
+## The bug
+
+The lint rules FURB188 and FURB192 and PERF401 and PLC0207 and RET501 report small spots: a suffix and a prefix cut by hand and sorted(...)[0] where min works and an append loop where a comprehension works and a split that splits more often than needed and an explicit return None.
+
+## The fix
+
+Six one-spot rewrites with no change in behaviour: removesuffix in anthropic_messages.py and removeprefix in scanners/base.py and min in osv.py and a generator expression in context/builder.py and split with maxsplit=1 in consensus.py and the bare return None removed in process/runner.py.
+
+## Files changed
+
+- src/security_checker/aggregate/consensus.py
+- src/security_checker/context/builder.py
+- src/security_checker/providers/http/dialects/anthropic_messages.py
+- src/security_checker/providers/process/runner.py
+- src/security_checker/scanners/base.py
+- src/security_checker/scanners/osv.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 142-security-checker-690.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 690.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report also names scanners/unimplemented.py line 53. That file no longer exists in the newest code so the patch leaves that spot out. Nobody ran the lint tool or the project's tests. Fix 148 on this shelf adds a test for the function changed in scanners/base.py and both patches apply together.
+
+## Search words
+
+security-checker ruff FURB188 FURB192 PERF401 PLC0207 RET501 removesuffix removeprefix min maxsplit return None
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/aggregate/consensus.py b/src/security_checker/aggregate/consensus.py
+index eb5bd04..b3f06a7 100644
+--- a/src/security_checker/aggregate/consensus.py
++++ b/src/security_checker/aggregate/consensus.py
+@@ -277,7 +277,7 @@ def _headline(verdict: ReviewVerdict, limit: int = SUMMARY_LIMIT) -> str:
+ 
+ def _first_sentence(text: str, limit: int) -> str:
+     """先頭の 1 文を返す. 収まらなければ文・節の区切りまで戻して詰める."""
+-    line = " ".join(text.split("\n")[0].split()).strip()
++    line = " ".join(text.split("\n", maxsplit=1)[0].split()).strip()
+     if len(line) <= limit:
+         return line
+     window = line[:limit]
+diff --git a/src/security_checker/context/builder.py b/src/security_checker/context/builder.py
+index 5fa69f4..4456afc 100644
+--- a/src/security_checker/context/builder.py
++++ b/src/security_checker/context/builder.py
+@@ -178,10 +178,7 @@ def _mask_long_tokens_on_line(text: str, candidate: Candidate) -> str:
+     """
+     if candidate.location is None:
+         return text
+-    masked_lines: list[str] = []
+-    for line in text.splitlines():
+-        masked_lines.append(_mask_quoted(line))
+-    return "\n".join(masked_lines)
++    return "\n".join(_mask_quoted(line) for line in text.splitlines())
+ 
+ 
+ def _mask_detected_lines(text: str, first_line: int, candidate: Candidate) -> str:
+diff --git a/src/security_checker/providers/http/dialects/anthropic_messages.py b/src/security_checker/providers/http/dialects/anthropic_messages.py
+index 62bcf33..272d7b8 100644
+--- a/src/security_checker/providers/http/dialects/anthropic_messages.py
++++ b/src/security_checker/providers/http/dialects/anthropic_messages.py
+@@ -44,8 +44,7 @@ class AnthropicMessagesDialect:
+         # base_url に /v1 を含めて書く人と含めない人の両方がいる。
+         # どちらでも同じ URL になるよう正規化する (二重の /v1 を作らない)。
+         trimmed = base_url.rstrip("/")
+-        if trimmed.endswith("/v1"):
+-            trimmed = trimmed[: -len("/v1")]
++        trimmed = trimmed.removesuffix("/v1")
+         return f"{trimmed}/v1/messages"
+ 
+     def headers(self, api_key: str | None) -> dict[str, str]:
+diff --git a/src/security_checker/providers/process/runner.py b/src/security_checker/providers/process/runner.py
+index 49e2670..ff3c89c 100644
+--- a/src/security_checker/providers/process/runner.py
++++ b/src/security_checker/providers/process/runner.py
+@@ -120,7 +120,6 @@ class ProcessProvider:
+ 
+     async def aclose(self) -> None:
+         """プロセスは 1 回ごとに完結するため、保持する資源はない."""
+-        return None
+ 
+     # --- 内部 -------------------------------------------------------------
+ 
+diff --git a/src/security_checker/scanners/base.py b/src/security_checker/scanners/base.py
+index bb8f154..b640e3e 100644
+--- a/src/security_checker/scanners/base.py
++++ b/src/security_checker/scanners/base.py
+@@ -262,9 +262,7 @@ def relative_path(raw_path: str, root: Path) -> str:
+             cleaned = candidate.resolve().relative_to(root.resolve()).as_posix()
+         except ValueError:
+             cleaned = candidate.name
+-    if cleaned.startswith("./"):
+-        cleaned = cleaned[2:]
+-    return cleaned
++    return cleaned.removeprefix("./")
+ 
+ 
+ def as_dict(value: Any) -> dict[str, Any]:
+diff --git a/src/security_checker/scanners/osv.py b/src/security_checker/scanners/osv.py
+index e1f2901..1e54742 100644
+--- a/src/security_checker/scanners/osv.py
++++ b/src/security_checker/scanners/osv.py
+@@ -132,7 +132,7 @@ def parse_osv(
+                     continue
+                 vulns = [vulns_by_id[i] for i in group_ids if i in vulns_by_id]
+                 aliases = [a for a in as_dict(group).get("aliases") or [] if isinstance(a, str)]
+-                primary = sorted(group_ids)[0]
++                primary = min(group_ids)
+                 summary = next(
+                     (str(v["summary"]) for v in vulns if isinstance(v.get("summary"), str)), ""
+                 )
+`````
+
+[Back to the shelf](README.md)
 
 
 ---

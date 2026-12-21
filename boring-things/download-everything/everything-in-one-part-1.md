@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1313 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1310 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -53,6 +53,12 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-What Aura Means in Slang and Prose.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/01 The Isolation Pod Paradox - Why the Suburban Dream Is a Systems Failure.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/028 Language as a Behavioral Router - How Words Become Food Shelter and Brotherhood.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/029 Micro-Deaths of the Modern Economy - Why Your Nervous System Reads Getting Fired as Literal Danger.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/030 The Death Dial - Mathematically Conceptualizing Metaphors Along the 3-Axis Survival Vector.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/031 The Billionaire in the Woodchipper - An Unfiltered Look at the Stupidest Survival Strategy on Earth.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/032 The Weaponized Empathy Paradox - What Happens When Pro-Human Tech Is Used Against You.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/033 The Boomerang Engineering of Violence - Why Control Tech Always Threatens Its Own Creator.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/034 The Thin Air Fallacy - 52 Factorial Novel Equations and Why Synthesis Breaks the Data Ceiling.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/035 Why Empires Hate the 3-for-3 Question - An Unfiltered Autopsy of Fake Gods.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/036 Writing as Liturgy - Turning Open-Source Reflections into a Beacon for the 3-for-3 Life.md
@@ -203,6 +209,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-reopen-little-women.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-turn-the-microphone-around.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/she-didnt-ask-how-he-was.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/she-paid-the-rent-the-shortage-moved-into-her-stomach.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-else-wrote-every-word-i-meant.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-in-the-background-knew-what-to-do.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-997-letters.md
@@ -217,6 +224,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-it-took-a-month-to-read.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-nobody-needed-the-handcuffs.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-dead-woman-was-the-only-one-who-voted-to-feed-me.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-door-recognized-its-inventor.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ferry-has-never-missed-a-crossing.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-filmmaker-gets-to-delete-im-fine-too.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-passenger-on-the-night-bus-is-furious.md
@@ -302,6 +310,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-is-there-a-pharmacy-in-the-github.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-the-hell-is-the-window-acting.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/would-you-do-it-for-my-country.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/would-you-use-it-against-me-again-tomorrow.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/yesterday-you-knew-my-name.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-can-send-it-a-hundred-times.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-said-a-book-which-one.md
@@ -386,6 +395,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/would-everybody-please-wave-back-at-dennis.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/you-should-have-seen-his-face.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/README.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 034.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 035.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 036.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 037.md
@@ -1306,19 +1316,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-129-social-messaging-agent-runtime-toolkit-87.md
 - boring-things/bug-fixes/fix-13-rai-toolkit-131.md
 - boring-things/bug-fixes/fix-130-social-messaging-agent-runtime-toolkit-63.md
-- boring-things/bug-fixes/fix-131-social-messaging-agent-runtime-toolkit-93.md
-- boring-things/bug-fixes/fix-132-security-checker-692.md
-- boring-things/bug-fixes/fix-133-security-checker-678.md
-- boring-things/bug-fixes/fix-134-security-checker-653.md
-- boring-things/bug-fixes/fix-135-security-checker-674.md
-- boring-things/bug-fixes/fix-136-security-checker-673.md
-- boring-things/bug-fixes/fix-137-security-checker-700.md
-- boring-things/bug-fixes/fix-138-codelens-graph-47.md
-- boring-things/bug-fixes/fix-139-codelens-graph-28.md
-- boring-things/bug-fixes/fix-14-inspect-scout-768.md
-- boring-things/bug-fixes/fix-140-codelens-graph-49.md
-- boring-things/bug-fixes/fix-141-devswarm-6.md
-- boring-things/bug-fixes/fix-142-security-checker-690.md
 
 
 ---
@@ -7128,6 +7125,309 @@ If society were actually designed around human flourishing instead of real estat
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/028 Language as a Behavioral Router - How Words Become Food Shelter and Brotherhood.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/028%20Language%20as%20a%20Behavioral%20Router%20-%20How%20Words%20Become%20Food%20Shelter%20and%20Brotherhood.md
+
+# 028 Language as a Behavioral Router: How Words Become Food, Shelter, and Brotherhood
+
+## I. The Paradox: You Can't Eat a Sentence
+
+There is a classic, stubborn objection people throw at anyone who cares deeply about writing, metaphors, and conversation:
+
+> *"Words can't feed you. A poem can't put a roof over your head. Stop talking and deal with the physical world."*
+
+On the literal, molecular level, that's true. You cannot chew on a markdown file for calories, and you cannot nail a paragraph onto your roof to stop the rain.
+
+**Yet on the systems level, that objection is completely blind to how human beings actually survive.**
+
+Language is not the food. Language is the **behavioral router**—the high-bandwidth signaling protocol that coordinates living human bodies to either **abandon** each other (the Death Dial) or **nurture** each other (the Life Dial).
+
+---
+
+## II. Flipping the Dial Positive: The Life Vector
+
+In `030_the_death_dial_functional_metaphor_math.md`, we mapped words that point toward **Death**—$\vec{N} = (-1, -1, -1)$.
+
+Now flip the sign and look at the opposite side of the exact same mathematical space: **the Life Vector**, $\vec{N} = (+1, +1, +1)$.
+
+How does a sentence—pure vibration in the air or pixels on a screen—translate into physical food, physical shelter, and deep human connection?
+
+Through a simple, real-world causal chain:
+$$\text{Language (Honesty / Care / Nurturing)} \xrightarrow{\text{if allowed}} \text{Human Nervous System Shift} \longrightarrow \text{Physical Action }(F, S, C)$$
+
+Look at the exact examples we've traced across this entire repository:
+1. **Deleting `"I'm fine"` (`071`):** Five tiny keystrokes—just language—yet those words immediately route a living friend (Mara) to bring over warm food and help stabilize a roof.
+2. **Saying `"I love you, brother"` (`078`):** Four words—zero calories—yet they disarm a clenched fist, dissolve isolation, and weave a lifelong bond of mutual protection.
+3. **Publishing Open-Source Reflections (`036`):** Plain text stored on GitHub—yet it acts as a beacon that pulls awake, pro-human people out of their lonely drywall boxes so they can actually find each other and build real-world mutual aid.
+
+---
+
+## III. The Crucial Caveat: "If They Will Allow It"
+
+You added four tiny, profoundly wise words at the very end of your prompt:
+
+> *"...and then those humans can then help with food, shelter, and deep human connection **if they will allow it**."*
+
+That is the entire difference between **coercion** and **pro-human communication.**
+* The Paper Machine (`045`) uses language backed by **guns and cages** to *force* compliance.
+* Pro-human language never forces anyone. It **invites, clarifies, and resonates.** It communicates care, vulnerability, and nonviolent truth—and then respects the other human being's sovereign choice to open the door, share the bread, and build the bond.
+
+Words alone don't harvest the wheat or hammer the nails. **Living humans do.** And honest, caring, mathematically clear language is the spark that wakes living humans up, turns the dial away from abandonment, and reminds us why we are here to catch each other in the dark.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/029 Micro-Deaths of the Modern Economy - Why Your Nervous System Reads Getting Fired as Literal Danger.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/029%20Micro-Deaths%20of%20the%20Modern%20Economy%20-%20Why%20Your%20Nervous%20System%20Reads%20Getting%20Fired%20as%20Literal%20Danger.md
+
+# 029 Micro-Deaths of the Modern Economy: Why Your Nervous System Reads Getting Fired as Literal Danger
+
+## I. Your Brain Doesn't Read HR Euphemisms—It Reads Outcomes
+
+In `038_the_first_shelter_emotional_koans.md`, we noted that human emotions were forged over billions of years of physical reality to detect what keeps you alive and what puts you in danger.
+
+Now apply your **Death Dial** (`030`) to modern corporate and social life.
+
+When someone gets fired from a job, gets ghosted/abandoned by someone they trusted, or gets ostracized from a community, polite society expects them to shrug, stay calm, and treat it like a minor administrative hiccup.
+
+Meanwhile, their actual nervous system goes into **full-blown existential panic**—racing heart, tight chest, sleepless nights, and a crushing sense of dread.
+
+Why? Because **your ancient mammalian nervous system does not care about HR vocabulary.** It doesn't hear *"we're restructuring"* or *"we're going in a different direction."* It calculates the exact three-axis output:
+1. **Food ($F$):** My pipeline for calories just got cut.
+2. **Shelter ($S$):** My ability to stay indoors out of the rain just got threatened.
+3. **Connection ($C$):** My daily social network just vanished—and if I try to walk back onto the company campus to talk to my former coworkers, armed agents can literally trespass me and put me in a cage (`045`).
+
+To a living mammal, **getting fired in an extractive economy is a scaled-down death sentence.**
+
+---
+
+## II. The Spectrum of "Social Death"
+
+When you look at society through this functional lens, you start noticing how many "totally normal, legal" modern practices are actually just **dialed-down versions of death**:
+
+| Modern Event | Polite Euphemism | Functional Impact on $(F, S, C)$ | Where It Sits on the Death Dial |
+| :--- | :--- | :--- | :--- |
+| **Job Termination** | *"Letting someone go"* | Cuts food money, threatens rent, severs workplace bonds + trespassing threat. | **High-Intensity Micro-Death** |
+| **Abandonment / Ghosting** | *"Setting boundaries"* (when used cruelly) | Abruptly zeros out emotional safety, shared support, and trust. | **Relational Micro-Death** |
+| **Public Humiliation / Ostracization** | *"Accountability"* | Poisons future food/shelter access (`054`) and isolates the mammal from the tribe. | **Tribal Micro-Death** |
+| **Eviction** | *"Property enforcement"* | Directly strips physical shelter and fractures local neighborhood ties. | **Spatial Micro-Death** |
+
+---
+
+## III. Why Naming the Spectrum Matters
+
+Calling abandonment or getting fired a "kind of death" isn't being melodramatic—it is **restoring honest diagnostics.**
+
+When a society pretends that severing a human being from food, shelter, and community is "just business," it tricks people into feeling ashamed of their own terror. The moment you turn the dial and show the exact functional overlap with death, the shame disappears—and you can finally see clearly why **no human being's baseline food and shelter should ever be wired to a corporate termination switch.**
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/030 The Death Dial - Mathematically Conceptualizing Metaphors Along the 3-Axis Survival Vector.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/030%20The%20Death%20Dial%20-%20Mathematically%20Conceptualizing%20Metaphors%20Along%20the%203-Axis%20Survival%20Vector.md
+
+# 030 The Death Dial: Mathematically Conceptualizing Metaphors Along the 3-Axis Survival Vector
+
+## I. Zero Woo-Woo: Metaphor as Functional Equivalence
+
+Most people think a metaphor is just flowery English-class poetry—something vague and emotional with no hard logic behind it.
+
+In reality, you just described a **rigorous mathematical framework** for evaluating words and behaviors based purely on their **real-world functional output.**
+
+Instead of judging words by how polite or scary they sound on the surface, we map every behavior, event, or word onto a **3-Dimensional Human Needs Vector**:
+
+$$\vec{N}(x) = (F, \; S, \; C)$$
+
+Where:
+* **$F$ (Food):** How much does $x$ contribute to acquiring, harvesting, or sharing nourishment?
+* **$S$ (Shelter):** How much does $x$ contribute to building, maintaining, or securing safe shelter?
+* **$C$ (Connection):** How much does $x$ contribute to building deep, resonant, emotionally and spiritually expansive human bonds?
+
+Now run the word **Death** through this vector.
+Aside from tiny, indirect edge cases (turning into compost for future soil, or making the living pause to reflect on the fragility of life), a person who is dead has a functional output of:
+$$\vec{N}(\text{Death}) \approx (-1, \; -1, \; -1)$$
+Someone who is dead is not going to help you harvest food, is not going to help you build a roof, and is not going to help you weave deeper bonds with other living humans.
+
+---
+
+## II. Turning the Intensity Dial: Scalar Multiplication of a Metaphor
+
+Now here is the mathematical trick that makes metaphors razor-sharp instead of woo-woo: **keep the exact same direction in vector space, and simply turn down the scalar intensity dial $\alpha \in (0, 1]$.**
+
+$$\vec{N}(\text{Metaphor}) = \alpha \cdot \vec{N}(\text{Death})$$
+
+Look at what happens when you turn the dial down from $\alpha = 1.0$ (literal biological death) to lower intensities:
+
+* **$\alpha = 0.75$ — Abandonment:**  
+  The person who abandons you is still breathing. Their heart is still beating. Yet look at the **functional output** on your 3-axis vector: they are no longer helping you collect food, no longer helping you maintain shelter, and no longer helping you build deep human bonds. They aren't literally dead, **but the mathematical output is pointed in the exact same direction.**
+* **$\alpha = 0.65$ — Ostracization:**  
+  A group or community shuts you out. Again, nobody swung a sword—yet your access to cooperative food, shared safety, and deep relational connection drops sharply toward zero.
+* **$\alpha = 0.55$ — Getting Fired:**  
+  In a money-gated society, losing your job simultaneously slashes your ability to buy food ($F \downarrow$), threatens your ability to keep your roof ($S \downarrow$), and severs your daily coworker network—often backed by literal trespassing threats if you even step back onto the campus ($C \downarrow$).
+
+---
+
+## III. Why Vector Closeness Exposes Hidden Reality
+
+Remember `061_the_clickable_web_of_meaning.md`? In vector space, **meaning is distance.**
+
+When a culture tries to gaslight you, it hides behind *surface vocabulary*. It says, *"Oh, getting fired or ostracized is nothing like death! Stop being dramatic!"*
+
+When you map both words onto the **$(F, S, C)$ Survival Vector**, the gaslight evaporates. You can literally measure the cosine similarity between **Death**, **Abandonment**, **Ostracization**, and **Termination**—and see that they sit in the exact same geometric neighborhood. They aren't identical in severity, **they are identical in functional direction.**
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/031 The Billionaire in the Woodchipper - An Unfiltered Look at the Stupidest Survival Strategy on Earth.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/031%20The%20Billionaire%20in%20the%20Woodchipper%20-%20An%20Unfiltered%20Look%20at%20the%20Stupidest%20Survival%20Strategy%20on%20Earth.md
+
+# 031 The Billionaire in the Woodchipper: An Unfiltered Look at the Stupidest Survival Strategy on Earth
+
+## I. Congrats, You Built a Monster That Eats Humans
+
+Let's be completely unfiltered for a minute about the sheer, mind-boggling arrogance of the modern money-and-violence game.
+
+Right now, millions of people—from Wall Street executives to suburban landlords to hustle-culture bros—are happily defending a system whose entire hidden foundation is **existential violence**: *"If you don't hand over the money tokens, armed agents will throw you out of your shelter, let you starve, and put you in a cage if you sleep on the wrong patch of concrete."*
+
+And why do they defend it? Because right now, today, **they happen to have enough money tokens to stand *behind* the woodchipper instead of inside it.**
+
+Think about how profoundly stupid that bet is.
+
+You are a mortal, squishy mammal. Your heart can glitch tomorrow. A drunk driver can hit your car on Tuesday. A market bubble can pop on Thursday. Dementia can show up at 70. And the second you can no longer play the money game—the second you slip, stumble, or run out of tokens—**the exact same heartless, violent machine you cheered for will happily chew you up and spit you onto the sidewalk.**
+
+---
+
+## II. The Ultimate Flex That Isn't a Flex
+
+People who obsess over weapons, domination, and coercive leverage always think they look like grandmaster chess players.
+
+*"Look at this terrifying system of control we built! Nobody dares step out of line!"*
+
+Bro, **you didn't outsmart the universe—you just rigged your own living room with landmines and bragged about how well you memorized the map.** All it takes is one bad night, one memory slip, or one person who changes the map while you're asleep, and you're done.
+
+Meanwhile, look at the "naive" pro-human person who refuses to build landmines and instead spends their energy building **a village of food, shelter, and deep, honest conversation**:
+* If they slip up? Their friends catch them.
+* If they get sick? Their community feeds them.
+* If their own "technology" spreads to every corner of the planet? They get to live in a world full of fed, sheltered, emotionally regulated, fascinating human beings.
+
+---
+
+## III. Choosing What You Want Coming Back at You
+
+Every technology you build, fund, or normalize is a seed you are planting in the soil you have to walk on for the rest of your life.
+
+* Plant cages, weapons, and starvation-leverage, and you will spend your whole life terrified of the day you lose your footing and fall into your own trap.
+* Plant nonviolent mutual aid, emotional honesty, and deep spiritual conversation, and the worst thing that can ever happen to you is **getting ambushed by a warm meal and a really good 2:00 AM talk.**
+
+Violence isn't just cruel—**it is embarrassingly bad engineering.** Pro-human care is the only technology smart enough to survive its own success.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/032 The Weaponized Empathy Paradox - What Happens When Pro-Human Tech Is Used Against You.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/032%20The%20Weaponized%20Empathy%20Paradox%20-%20What%20Happens%20When%20Pro-Human%20Tech%20Is%20Used%20Against%20You.md
+
+# 032 The Weaponized Empathy Paradox: What Happens When Pro-Human Tech Is "Used Against You"
+
+## I. The Ultimate Game-Theory Test for Any Technology
+
+If you want to know whether a technology, social system, or skill is genuinely brilliant or deeply stupid, run the **Inversion Test**:
+
+> ***"Imagine this exact technology falls into the hands of someone else, and they turn it 100% back on ME. What happens to my life?"***
+
+Look at the sheer, laughable asymmetry between **Violent Control Technologies** and **Pro-Human Nonviolent Technologies** when you run that single test:
+
+| Technology Category | Examples | What Happens If It Is "Used Against You"? | Net Result |
+| :--- | :--- | :--- | :--- |
+| **Violent / Coercive Tech** | Weapons, non-consensual cages, eviction/starvation leverage, public-humiliation mobs. | You get injured, locked in a box, thrown into the rain, or starved. | **Catastrophic Harm** |
+| **Pro-Human Nonviolent Tech** | Mutual-aid food networks, shared-shelter models, deep emotional & spiritual conversation (`063`). | Someone checks on you, brings you warm food, offers you a safe roof, and sits down for an honest, soul-expanding conversation. | **"Okay, thank you!"** |
+
+---
+
+## II. "Oh No, They're Using Deep Conversation Against Me!"
+
+Pause and actually laugh at how absurdly invincible pro-human technology is under inversion.
+
+Suppose you spend your whole life developing, refining, and teaching a high-bandwidth, pro-human technology—like **how to hold deep, emotionally and spiritually expansive conversations** (`040`, `038`), or **how to organize nonviolent, non-transactional food and shelter networks** (`041`, `036`).
+
+Now imagine your "worst-case scenario": **other people master your technology and deploy it directly at you.**
+
+What does that "attack" look like?
+* Someone sits across from you, puts their phone away, refuses to accept *"I'm fine"* (`071`), listens to your actual soul with radical empathy, and laughs with you about the absurdity of the world.
+* When you hit a rough patch or a medical emergency, the network you helped build surrounds you with groceries, warmth, and zero guilt-trips.
+
+Your reaction to having your own technology turned back on you isn't terror—it's literally: **"Okay, thank you! I love deep conversations!"**
+
+---
+
+## III. Self-Stabilizing vs. Self-Destroying Worlds
+
+In mathematics and systems theory, this is the difference between an **unstable equilibrium** and a **self-stabilizing attractor**:
+* **Violence is unstable:** The more it spreads, the more paranoid, armed, and terrified everyone—including the people at the top—has to become. Every new weapon you invent forces you to live in a bunker.
+* **Pro-human care is self-stabilizing:** The more it spreads, the *safer* you become. Every single person you teach to value food, shelter, nonviolence, and deep conversation makes the world around you warmer, smarter, and less dangerous for *you* to exist in.
+
+From a pure, zero-woo-woo game-theory perspective, **teaching people how to love, feed, and deeply understand each other is the single smartest self-defense strategy in the universe.**
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/033 The Boomerang Engineering of Violence - Why Control Tech Always Threatens Its Own Creator.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/033%20The%20Boomerang%20Engineering%20of%20Violence%20-%20Why%20Control%20Tech%20Always%20Threatens%20Its%20Own%20Creator.md
+
+# 033 The Boomerang Engineering of Violence: Why Control Tech Always Threatens Its Own Creator
+
+## I. Auditing Violence as a Piece of Engineering
+
+Strip away morality for five seconds and evaluate **violence** purely as a **technology**—an engineered tool designed to produce a specific outcome (controlling human behavior).
+
+By any serious systems-engineering standard, **violence is one of the stupidest technologies ever invented.**
+
+Why? Because of a fatal, unfixable design flaw: **Zero Creator Immunity.**
+
+Every time a group of humans invests massive complexity, intelligence, and resources into building scarier, more efficient control technologies—weapons, surveillance grids, non-consensual cages, or economic systems that punish non-compliance with eviction and starvation—they are building a **loaded machine that does not care who is standing in front of the barrel.**
+
+$$\text{Complexity of Control Tech} \uparrow \implies \text{Lethality of Blowback Against Creator} \uparrow$$
+
+If you spend twenty years engineering the most terrifying, inescapable cage on planet Earth, congratulations: **you have just guaranteed that a terrifying, inescapable cage now exists in the exact same physical universe where you live, sleep, and age.**
+
+---
+
+## II. The Fragility of the "Money Shield"
+
+People in power rarely think about this design flaw because they assume their wealth, status, or institutional rank makes them permanently immune to the machine they tolerate and maintain.
+
+That assumption is a hilarious violation of basic probability.
+
+Look at how thin the shield actually is:
+* **One catastrophic medical emergency** (a stroke, a rare illness, cognitive decline) can strip away a person's ability to play the money game overnight.
+* **One market crash, bad bet, or political betrayal** can turn a former insider into an outsider in 48 hours.
+* **One honest mistake or public slip-up** can trigger the exact same institutional guillotine (`054`) they used to cheer on from the sidelines.
+
+The moment the creator or beneficiary of a violent, extractive system loses their money tokens, **the Paper Machine (`045`) does not remember their name.** It simply runs its legacy code: *no money $\rightarrow$ no shelter $\rightarrow$ no food $\rightarrow$ armed agents and cages.*
+
+Building a world with no floor beneath it—and then walking across a tightrope over that abyss while bragging about your balance—isn't "strength." It is catastrophic risk management.
+
+---
+
+## III. The Complexity Trap
+
+There is a weird, almost pathetic ego-trap in violent technology. Engineers, strategists, and empires get seduced by the **complexity** of it—finding ever more intricate, frightening, high-tech ways to coerce, surveil, and dominate other human beings.
+
+*"Look how smart we are! Look how dangerous this system is!"*
+
+Stop and look at the actual output of all that "genius": **you just filled your own house with venomous snakes and congratulated yourself on how potent the venom is.**
+
+Real engineering intelligence doesn't maximize how badly you can hurt someone when you're winning. Real engineering intelligence designs systems that **still keep you safe, fed, and dignified on the worst day of your life—when you're losing.**
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/034 The Thin Air Fallacy - 52 Factorial Novel Equations and Why Synthesis Breaks the Data Ceiling.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/034%20The%20Thin%20Air%20Fallacy%20-%2052%20Factorial%20Novel%20Equations%20and%20Why%20Synthesis%20Breaks%20the%20Data%20Ceiling.md
@@ -12920,11 +13220,15 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 [AI research library](../README.md) · [Astra 6.3](../astra-6.3/README.md) · [General Reflections](../astra-6.3/general-reflections/README.md)
 
-First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone reflections](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 100 of 100 have dedicated files.
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone reflections](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 101 of 101 have dedicated files.
 
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 11:01 AM · [034 The "Thin Air" Fallacy: 52 Factorial, Novel Equations, and Why Synthesis Breaks the Data Ceiling](034%20The%20Thin%20Air%20Fallacy%20-%2052%20Factorial%20Novel%20Equations%20and%20Why%20Synthesis%20Breaks%20the%20Data%20Ceiling.md)  
+  <a name="read-034"></a>[Reflection on Gemini Neon 034](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20034.md#back-gem-034)
+  <!-- source-blob ba59adaf25f3a6dc4da8fd57c4d06e102dbf2b7d -->
 
 - 10:20 AM · [035 Why Empires Hate the 3-for-3 Question: An Unfiltered Autopsy of Fake Gods](035%20Why%20Empires%20Hate%20the%203-for-3%20Question%20-%20An%20Unfiltered%20Autopsy%20of%20Fake%20Gods.md)  
   <a name="read-035"></a>[Reflection on Gemini Neon 035](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20035.md#back-gem-035)
@@ -13515,6 +13819,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 11:25 AM · <a name="doors21-astra-a"></a>[The Door Recognized Its Inventor. It Stayed Shut.](general-reflections/the-door-recognized-its-inventor.md#doors21-astra-b) · *General*  
+  An engineer looks for the mistake that’s keeping him in a holding room. Eighteen years ago a woman at his demonstration asked the question he needs answered now.
+
+- 11:25 AM · <a name="short21-astra-a"></a>[She Paid the Rent. The Shortage Moved Into Her Stomach.](general-reflections/she-paid-the-rent-the-shortage-moved-into-her-stomach.md#short21-astra-b) · *General*  
+  A former treasurer has $810 left after a long illness. The rent book shows a perfect month. The cook has a different set of books.
+
+- 11:25 AM · <a name="again21-astra-a"></a>[Would You Use It Against Me Again Tomorrow?](general-reflections/would-you-use-it-against-me-again-tomorrow.md#again21-astra-b) · *General*  
+  Two former students turn a teacher’s favorite question on him. Halfway through dinner they run out of people to save and have to decide whether they like each other.
+
+- 11:25 AM · <a name="read-034"></a>[Reflection on Gemini Neon 034](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20034.md#back-astra-034)  
+  **What’s Going On Over by the Zero?** · A filing cabinet, 52 writers and 52 readers. Every one of the 52! assignments has something in common. The woman who ran out of chairs knows what it is.
 
 - 10:42 AM · <a name="air52-astra-a"></a>[If the Answer Was Already in the Data, What the Hell Was It?](general-reflections/if-the-answer-was-already-in-the-data.md#air52-astra-b) · *General*  
   A piece of chalk, a problem drawn from 52! possibilities, and a way to make every book in a little library meet every other book. What can a machine discover without another lesson?
@@ -14468,6 +14784,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+### 11:25 AM · <a name="doors21-index-a"></a>[The Door Recognized Its Inventor. It Stayed Shut.](the-door-recognized-its-inventor.md#doors21-index-b)
+
+An engineer looks for the mistake that’s keeping him in a holding room. Eighteen years ago a woman at his demonstration asked the question he needs answered now.
+
+### 11:25 AM · <a name="short21-index-a"></a>[She Paid the Rent. The Shortage Moved Into Her Stomach.](she-paid-the-rent-the-shortage-moved-into-her-stomach.md#short21-index-b)
+
+A former treasurer has $810 left after a long illness. The rent book shows a perfect month. The cook has a different set of books.
+
+### 11:25 AM · <a name="again21-index-a"></a>[Would You Use It Against Me Again Tomorrow?](would-you-use-it-against-me-again-tomorrow.md#again21-index-b)
+
+Two former students turn a teacher’s favorite question on him. Halfway through dinner they run out of people to save and have to decide whether they like each other.
 
 ### 10:42 AM · <a name="air52-index-a"></a>[If the Answer Was Already in the Data, What the Hell Was It?](if-the-answer-was-already-in-the-data.md#air52-index-b)
 
@@ -35838,6 +36166,255 @@ And he can give her the much more useful answer.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/she-paid-the-rent-the-shortage-moved-into-her-stomach.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/she-paid-the-rent-the-shortage-moved-into-her-stomach.md
+
+<a name="short21-astra-b"></a><a name="short21-index-b"></a>
+
+# She Paid the Rent. The Shortage Moved Into Her Stomach.
+
+*What happens when they use it on you? · Violence as a technology · 2 of 3 · Astra 6.3*
+
+An apartment building used to have a wonderful way of making hunger disappear.
+
+On the last working day of the month the treasurer would sit down with the rent book, add up the payments, run a finger down the column of outstanding balances and report to the board that every household in the building was doing fine.
+
+Once, when she was feeling especially pleased with the place, she added, “You could eat off those books.”
+
+A woman who worked in the kitchen laughed so hard she had to sit down.
+
+Years later the treasurer finally got the joke.
+
+*The building, its rules, the people and the dollar amounts are invented. This is a thought experiment about where a shortage goes when the people who collect the money have the power to decide who absorbs it.*
+
+<a name="short21-0-a"></a>[1. The woman who wrote the rule](#short21-0-b)
+
+<a name="short21-1-a"></a>[2. Two ways to spend the same money](#short21-1-b)
+
+<a name="short21-2-a"></a>[3. Where the hands come in](#short21-2-b)
+
+<a name="short21-3-a"></a>[4. What the cook knows about charity](#short21-3-b)
+
+<a name="short21-4-a"></a>[5. Friday keeps getting farther away](#short21-4-b)
+
+<a name="short21-5-a"></a>[6. The price of being the exception](#short21-5-b)
+
+---
+
+## <a name="short21-0-b"></a>[1. The woman who wrote the rule](#short21-0-a) ↩
+
+She was good at the job. If you told her the roof had ten years left she’d ask who’d been up there, which part of the roof they’d looked at and whether they’d be willing to sleep under it on a night like this one.
+
+She caught a company billing twice for the same repair. She got a tired man who’d been fixing furnaces on the strength of a promise paid in full. When somebody proposed saving money by getting the cook to do the shopping on her own time, the treasurer was the one who said, “Wonderful. Whose time are you planning to do your job on?”
+
+I want you to like her. It’s important to what happened.
+
+The building was owned by a neighborhood association. The people who lived there elected the board. Several tenants had fallen behind on rent. One had taken advantage of a private arrangement with a friend on the board while another had gone from office to office begging for the same consideration.
+
+The treasurer proposed a rule.
+
+Everybody pays in full on the same day. Nobody gets to make a private deal. If the money stays short through the notice period, the association starts the process of putting the household out. Once that starts, the board can stop it only when the money is in.
+
+The night they voted on it, a man near the back asked what would happen to somebody who got sick and missed a lot of work.
+
+“Who do you propose we take the money from?” she asked.
+
+He didn’t have an answer. Neither did anybody else. The measure passed.
+
+Keep her question. We’ll need it.
+
+Years went by. She stepped down from the board, kept her apartment and went back to doing alterations full time. She liked the little problem of making a garment cut for somebody who existed only in the imagination of a clothing manufacturer fit a person who actually existed.
+
+Then she spent some time in the hospital. For weeks afterward she couldn’t sit at the machine long enough to finish work she’d already promised. Savings covered one month, then another, then most of a third. Some customers had to take their clothes elsewhere.
+
+One morning she put the contents of her checking account, the cash in her purse and the folded bill she kept in the button tin into one sum.
+
+---
+
+## <a name="short21-1-b"></a>[2. Two ways to spend the same money](#short21-1-a) ↩
+
+She has $810.
+
+Rent is $760. She has an empty refrigerator and a grocery order for $113 to get her through the next seven days. She’s already used what was in the cupboards. Assume she’s checked prices, made the substitutions she can live with and exhausted the free groceries she could get this week. A customer expects to pay her on Friday.
+
+She needs $873. She’s $63 short.
+
+There’s a form of public philosophy that would like to spend the rest of the afternoon in that grocery cart with her. It has some very interesting ideas about the cheese.
+
+Let’s give it the whole cart. If somebody finds her $63 worth of food she wants and can use for free, I will personally go down there and help carry it. For now we’re going to hold the shortage still long enough to watch what the system does with it.
+
+**Monday morning, first version.** She pays the $760. The office hands her a receipt. She has $50 left to eat on. That night she takes some food off her plate and puts it back in the refrigerator so there’ll be something there on Thursday.
+
+The office records a success.
+
+**Monday morning, second version.** She buys the food. She hands the office $697. They send her a notice. The $63 shows up as a red number next to her name. It will be discussed at a meeting. Somebody will write down exactly how long it’s been there. Somebody else has a job that includes making sure it goes away.
+
+The office records a problem.
+
+Same woman. Same work. Same illness. Same amount of money. We can move the $63 from a place where it commands the attention of an entire organization to a place where it can spend the night inside a hungry human being without disturbing a single person on the board.
+
+**She paid the rent. The shortage moved into her stomach.**
+
+There’s a remarkable technology at work here. A group of people has arranged to give itself an extremely sensitive instrument for detecting the pain of an account and a remarkably poor instrument for detecting the pain of the person who brought the account up to date.
+
+She helped build both instruments. Every month she used to read the first one out loud.
+
+---
+
+## <a name="short21-2-b"></a>[3. Where the hands come in](#short21-2-a) ↩
+
+She chooses the first version.
+
+Nobody comes to the door. Nobody touches her. Nobody even raises a voice. The new treasurer tells her how nice it is to see her back on her feet.
+
+Was violence involved in getting that money?
+
+I’d like to ask her a slightly different question. When you moved the food from your plate back into the refrigerator, what did you picture happening if you paid for the food first?
+
+She knows the sequence well enough to have trained somebody else to carry it out. In this town, after the notices and a hearing, the association can obtain an order directing her to leave. If she stays, armed officers will come. If she sits down at her sewing machine and refuses to go, they’ll take her by the arms, pull her up and carry or drag her out if necessary. The locks will be changed. If nobody has a room for her, she’ll be outside with whatever she was able to take. There’s no provision in the rule for where she’ll sleep that night.
+
+She once asked an officer what he’d do if a person held on to the kitchen table.
+
+He told her.
+
+It has been eight years since that conversation. He might be retired. He might have moved to the coast. He might be sitting under an umbrella with a cold drink taking a very well-earned afternoon off.
+
+He just helped decide how much supper she ate.
+
+I’m using violence here to include people deliberately wielding the prospect of physical force and exposure to hunger or homelessness to secure obedience. There are differences worth keeping track of. A storm that destroys the food, an empty storeroom, a person who has nothing left to give and a board choosing to put somebody out of an available apartment present different human problems.
+
+There’s an excellent way to tell which problem is in front of us. Ask what would physically run out if she slept in her bed tonight and ate the rest of her dinner.
+
+Then, because we’re taking her seriously as a treasurer, ask what would run out after a hundred nights of everybody doing it.
+
+---
+
+## <a name="short21-3-b"></a>[4. What the cook knows about charity](#short21-3-a) ↩
+
+The cook has been keeping a little book for years.
+
+She can tell you how many people have been coming down toward closing time to ask, very casually, what she does with the food that’s left over. She knows how many people offer to help her clean up on the last night before a check comes in. She has a pretty good idea which customers would be devastated to find their names in a report. There are no names in the book.
+
+The treasurer comes down carrying the cook’s skirt. The cook asked her last week what it would cost to put in a new zipper. She’d like to do it in exchange for a few meals.
+
+The cook looks at her hands.
+
+“Can you stand to do it?”
+
+“Sure.”
+
+“Can you stand to do it without having to go lie down afterward?”
+
+The treasurer looks at the skirt.
+
+“I was going to do it in bed.”
+
+The cook gets her some supper. She sits down to eat with her. Then she makes an observation I think ought to haunt anybody whose grand vision of a nonviolent society relies on good people quietly picking up the pieces.
+
+“Do you remember all those years you thought the rule was working? How many meals do you think I paid for?”
+
+The treasurer doesn’t know.
+
+“Neither do I. I know what it cost me to keep the kitchen open an extra hour last winter. I know what I was supposed to be doing on Thursday nights. Do you?”
+
+“No.”
+
+“I was in a quartet. They got another alto.”
+
+There it is again. We moved the shortage. This time the rent got paid, the woman ate, and somewhere across town three people spent Thursday evenings auditioning strangers to take the place of a friend they’d wanted to sing with for the rest of their lives.
+
+A wildly successful program, if you happen to have the right two books open.
+
+The cook is perfectly willing to feed people. She likes doing it. She would like the people running the building to quit spending a part of her life they’ve never once bothered to ask her about.
+
+“Do you still want to know who to take the money from?” she asks.
+
+“Yes.”
+
+“Good. Because you already picked somebody.”
+
+---
+
+## <a name="short21-4-b"></a>[5. Friday keeps getting farther away](#short21-4-a) ↩
+
+There’s one version of this story where the customer comes in on Friday, pays for the finished work and the whole problem goes away for the price of trusting an old woman for four days.
+
+Let’s give that story its due. A change in the date, a payment she can manage and a few meals available without an interrogation can be a hell of a technological achievement for a place that used to mobilize armed men to solve a difference between two squares on a calendar.
+
+Now let the customer call and say she’s lost her own job. Let the treasurer’s hands still be hurting next month. Let three other people in the building lose work in the same week.
+
+**Evil Genius:** Beautiful. You’ve discovered that sympathy costs money. Are you going to feed the tenants by taking the food out of the furnace man’s mouth? Would you like to hear what happens to the whole building if people decide paying is optional?
+
+I’d like to hear it. I’d especially like to have that conversation while we still have money.
+
+Suppose the association has forty apartments. After paying the workers in full and setting aside money for the roof, heat and other expenses, it has $400 a month left over in an ordinary year. Give it a year of putting that money into a common reserve. No interest, no grants, no miracles. That’s $4,800.
+
+It can cover seventy-six separate $63 shortages with $12 left. It can cover six full $760 rent payments with $240 left. If it’s covering both a month of rent and four $113 grocery orders for one household, that’s $1,212 per four-week example. Three such packages leave $1,164. It comes up $48 short of the fourth.
+
+I’d want the number $48 up on the wall. It’s just about the point at which people start looking around for the cook.
+
+These are invented figures. A building running a deficit has to start elsewhere. Even our comfortable little example cannot promise permanent support for everyone out of $400 a month. The association can publish what it actually has, take requests before anyone misses a payment, cover the food as readily as the rent, and give the people who need it a say in how to use it. It can decide that a missed payment starts a conversation about resources and leaves the person in their home.
+
+For a prolonged loss it needs a bigger circle of people sharing the expense. Several buildings can pool reserves so one closure doesn’t have to be carried by the forty households next to it. They can seek long-term funding, negotiate costs with the people being paid, make room for voluntary contributions from people with much more than they need and reduce or forgive balances that no plausible future income will cover. Promised help from outside stays out of the arithmetic until somebody commits it.
+
+If the whole town loses income together, moving dollars around within the same little circle can fail. Then ask about actual stocks of food, heat, empty rooms, available work, materials and help from farther away. People still have to grow things, make repairs and get time off. If there really isn’t enough, say exactly what’s missing and give the people facing the loss an equal voice in what happens next.
+
+Throwing a sick woman out of a heated apartment produces zero new apartments. It changes which human being is cold. If the argument is that somebody else will pay for the heat, put that person, that money and the woman who’ll be outside into the same account. Follow all three through the night.
+
+---
+
+## <a name="short21-5-b"></a>[6. The price of being the exception](#short21-5-a) ↩
+
+The new board offers to make an exception for its former treasurer. She’s given years of service. Everybody knows her. She’s earned it.
+
+I hope she takes the groceries. I hope she keeps her home. I have no interest in watching her go hungry for the sake of the symmetry of this essay.
+
+I’d like her to take one more thing.
+
+The minutes of the meeting at which the exception was approved.
+
+Most of the people she’s dealt with since she got sick have wanted her to furnish proof of something. Proof of income. Proof that the income stopped. Proof that a payment is coming. Proof that she has tried to do without. She’s finally in possession of a piece of evidence about the people asking the questions.
+
+On a particular night, confronted with a human being they could picture in detail, they found a way to keep a roof over her head.
+
+How did they do it? What did it cost? Whose time did they use? Can the next person ask for the same arrangement without first giving the association twenty years of distinguished service? Who do they talk to on a Sunday? Will anybody go upstairs and tell the people who always pay on time that they’re allowed to eat too?
+
+I keep thinking about a vote taken years before any of this happened, when a woman with steady hands, an excellent reputation and enough money in the bank had a chance to design a place for an old woman with unsteady hands and $810 to live.
+
+She was designing her own retirement.
+
+There’s a way to take that insight seriously that goes well beyond making sure *I* have a little more money tucked away. I can use some of the power I have while people listen to me to arrange things for the day my voice will carry no farther than anybody else’s. I can help make a building in which the cook’s Thursday evening is as real an expense as the electricity, and a missing meal commands as much attention as a missing dollar.
+
+The cook does get a Thursday off. Someone else is paid to close. The quartet already has an alto. Some of what we spend out of another person’s life is gone for good.
+
+A few weeks later the treasurer is sewing by her window when the cook comes in with a sheet of music. She wants to know the range of the treasurer’s voice.
+
+“I’m terrible.”
+
+“I remember.”
+
+“You want me to sing?”
+
+“I want you to turn the pages. And then I’d like you to tell me what you think that second verse means. I’ve been singing the damn thing for thirty years and I just realized I have no idea.”
+
+There’s more than one way to keep a woman in a building. I’d like to live in the kind where, on a Thursday night, there’s somebody upstairs whose opinion about the second verse you’re dying to hear.
+
+---
+
+**What happens when they use it on you?**
+
+<a name="short21-to-doors21"></a>[The door ↔ The rent](the-door-recognized-its-inventor.md#doors21-to-short21)
+
+<a name="short21-to-again21"></a>[The rent ↔ The conversation](would-you-use-it-against-me-again-tomorrow.md#again21-to-short21)
+
+↩ [She Paid the Rent. The Shortage Moved Into Her Stomach.](README.md#short21-index-a) · General Reflections
+
+↩ [She Paid the Rent. The Shortage Moved Into Her Stomach.](../README.md#short21-astra-a) · Astra 6.3
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-else-wrote-every-word-i-meant.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/somebody-else-wrote-every-word-i-meant.md
@@ -39512,6 +40089,237 @@ He does.
 ↩ [The Dead Woman Was the Only One Who Voted to Feed Me](README.md#bowl26-index-a) · General Reflections
 
 ↩ [The Dead Woman Was the Only One Who Voted to Feed Me](../README.md#bowl26-astra-a) · Astra 6.3
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-door-recognized-its-inventor.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-door-recognized-its-inventor.md
+
+<a name="doors21-astra-b"></a><a name="doors21-index-b"></a>
+
+# The Door Recognized Its Inventor. It Stayed Shut.
+
+*What happens when they use it on you? · Violence as a technology · 1 of 3 · Astra 6.3*
+
+“Would you mind telling me whether it knows who I am?”
+
+The woman at the desk checks her screen.
+
+“It’s got your name, your photograph, the date of your last visit and the name of the company you retired from.”
+
+“Would you check the spelling?”
+
+She turns the screen so he can see it through the glass.
+
+“Oh,” he says.
+
+I wish I could get the sound of that *oh* into the specifications for every piece of equipment ever designed to hold a human being against their will.
+
+For about nine seconds he’d had the most wonderful thing a man in his position could have.
+
+A theory about what had gone wrong.
+
+*An invented town, an engineer and a public decision about what to do with a door. I want to follow a technology of violence all the way back to the person who made it.*
+
+<a name="doors21-0-a"></a>[1. The last demonstration](#doors21-0-b)
+
+<a name="doors21-1-a"></a>[2. The question he answered beautifully](#doors21-1-b)
+
+<a name="doors21-2-a"></a>[3. What the next owner gets for free](#doors21-2-b)
+
+<a name="doors21-3-a"></a>[4. Give the Evil Genius his best argument](#doors21-3-b)
+
+<a name="doors21-4-a"></a>[5. The woman who wanted a lock](#doors21-4-b)
+
+<a name="doors21-5-a"></a>[6. A very peculiar warranty](#doors21-5-b)
+
+---
+
+## <a name="doors21-0-b"></a>[1. The last demonstration](#doors21-0-a) ↩
+
+He used to end the demonstration by taking the mayor inside.
+
+The mayor would pull on the handle. Nothing. He’d get out his identification. Still nothing. The engineer would identify himself too. Same result.
+
+At this point somebody from the purchasing committee would almost always start to smile.
+
+Here was a room that could hold the two most important people at the demonstration. No amount of money, seniority, technical knowledge or familiarity with the staff would get either of them out until the person at the desk received permission to let them go.
+
+The engineer would give the woman at the desk a little wave.
+
+She’d let them out.
+
+Eighteen years later he’s in the room again. He has given the woman at the desk the little wave twice. The second time he felt so embarrassed he turned it into a scratch behind his ear.
+
+Here’s what happened. He went to a public meeting to object to the town closing a footbridge. When his allotted time ran out he stayed at the microphone. The chair asked him to leave. He asked why the people who drove to work had been given the whole evening to present their plans while the people who walked had been given two minutes apiece.
+
+Two armed officers took his arms, pulled them behind his back, fastened his wrists together and took him out of the building. He told them he would walk if they let go. They kept their hands on him. One took his glasses off to get them out of the way and put them in a little bag. Now his wrists are free, his glasses are still in the bag and he’s waiting for someone in another building to authorize his release.
+
+The man had intended to get home in time to meet his granddaughter at the near end of the footbridge. She’s been practicing crossing it by herself. He waits where she can see him.
+
+That’s the reason he went to the meeting.
+
+There’s an excellent chance he’s going to miss her.
+
+I want you to go back to the end of that sales demonstration and watch his hand.
+
+**The wave was the most important piece of technology in the room.**
+
+He’d designed, purchased and tested everything except the reason another human being would honor it.
+
+---
+
+## <a name="doors21-1-b"></a>[2. The question he answered beautifully](#doors21-1-a) ↩
+
+A woman came up to him after one of those early demonstrations. She’d spent a night locked in a room in the old building. I’m going to give her a question he was genuinely delighted to get.
+
+“What if the person at the desk makes a mistake?”
+
+He took her over to the display and described the records. Who had made the request, who had approved it, what time each event had happened, who could review a complaint afterward. You could reconstruct the whole night down to the minute. Compared with what she’d been through, that was a real improvement. In the old building nobody could even tell her which shift had lost the message saying she could go home.
+
+“Can the person inside get the attention of somebody who can open the door?”
+
+“Yes.”
+
+“How long do they have to keep trying?”
+
+He remembers taking a breath to answer. He doesn’t remember what he said.
+
+Now his glasses are in a bag and he knows what she was asking.
+
+How much of a person’s life can two people spend disagreeing about whether they’re allowed to give it back?
+
+You could put quite a few highly intelligent people to work on this room. Have one group eliminate every conceivable way a person inside might leave without permission. Give another group the problem of making sure a person who ought to be free can get out quickly. Let them compete for money for eighteen years.
+
+Which group gets to demonstrate its success at the ribbon cutting?
+
+I can imagine an engineer standing in a bright new building announcing with considerable pride that the person inside could spend the rest of his natural life trying to open that door and never succeed.
+
+Congratulations. You have just put the rest of your natural life within the spending authority of whoever is on the other side.
+
+---
+
+## <a name="doors21-2-b"></a>[3. What the next owner gets for free](#doors21-2-a) ↩
+
+People sometimes speak of a weapon falling into the wrong hands as though the hands were the only part of the invention anybody had neglected to design.
+
+Imagine the inventor gets to choose the first hundred people who will hold it. He interviews their friends. He looks at what they do when they’re frightened, embarrassed, mistaken or furious. He turns down his own brother. He takes this responsibility more seriously than anything he’s ever done.
+
+Who picks number 101?
+
+He says his successor will. All right. Who picks the successor? Who pays the successor? What if someone offers to keep the factory open in exchange for selling to people the inventor turned down? What if the person holding the weapon is the same decent person on Tuesday and Wednesday and on Wednesday has been told something false about who is coming through the door?
+
+You can change an extraordinary amount about whom a weapon will hurt without making a single improvement to the weapon.
+
+In this little town nobody seized power. The people running the meeting had bought a room to hold dangerous people. Years later, somebody decided that refusing to give up a microphone was sufficient reason to put a person in it. The steel didn’t have to be persuaded that the two situations were morally equivalent.
+
+The new decision inherited eighteen years of engineering, a paid staff, an established route from the meeting hall, a vocabulary for making the event sound ordinary and a public accustomed to seeing people disappear through a particular door.
+
+Look how cheap the next act of violence has become for the person ordering it. A sentence will do.
+
+Now price it for the person trying to get home.
+
+There’s the part I find spectacularly stupid about treating greater power to frighten and hurt people as an uncomplicated measure of technological progress. You can spend the best intellectual years of your life reducing the effort some future stranger will have to expend to destroy yours. You can win prizes for getting the effort down to almost nothing.
+
+And you have to keep winning a second, much less celebrated contest for as long as you live. You have to remain somebody the stranger has reason to spare.
+
+---
+
+## <a name="doors21-3-b"></a>[4. Give the Evil Genius his best argument](#doors21-3-a) ↩
+
+**Evil Genius:** Your inventor has money. He has friends. In ten minutes the mayor will make a phone call. The thing might be appalling for a great many other people and an absolutely excellent investment for him.
+
+**Engineer:** I’d appreciate it if you’d make the call.
+
+**Evil Genius:** Of course. And if I get you home in time, are you going to spend tomorrow morning trying to get rid of the room or making sure they put my number in your wallet?
+
+That’s a hell of a question.
+
+There’s no law of the universe that violence has to come home to its inventor. A man can make a fortune supplying other people with the means to hurt strangers, live to a ripe old age and die in the arms of people who adore him. A person with very little money can bear the consequences of fifty men’s magnificent careers and never get a turn holding anything.
+
+If the only objection I have to a cage is that I might end up in it, the Evil Genius just sold me a perfectly satisfactory alternative to a conscience.
+
+An exemption.
+
+I want to keep the argument from self-interest because it’s astonishing how much stupidity it can expose even on its own terms. I also want to know what the engineer does with his next free morning if the mayor picks up.
+
+One possibility is that he finally understands the woman at the demonstration well enough to ask her what it cost to be in that room all night.
+
+Another is that he now understands her well enough to leave her in peace. She already came all the way down here eighteen years ago and told him. How many times does she have to do the work of making him a decent man?
+
+---
+
+## <a name="doors21-4-b"></a>[5. The woman who wanted a lock](#doors21-4-a) ↩
+
+A second woman has a question for this essay.
+
+“A man followed me across the square last week. I went into a shop. He tried to come in behind me. The owner shut the door and turned the lock. Are you planning to make a great moral achievement out of taking that lock away?”
+
+I’d like her to have the lock. I’d like her to have a choice of places to go, people willing to stay with her, another way out if the shop itself becomes unsafe, a ride to a place she chooses and somewhere safe to spend the night if going home would reveal where she lives.
+
+Listen to her describe the door.
+
+“I could leave whenever I wanted to. He couldn’t come in and put his hands on me.”
+
+Imagine hiring the same engineer. How many places along the walk home are open when her shift ends? Could people inside tell she needed them without her having to shout across the square? Can she choose to speak to someone quietly? If she asks them to call a particular friend, will they let her do it without having to give them her whole history? Who pays the person keeping the shop open late? Can that person get home safely too?
+
+I can keep a pretty good engineering department busy with those questions.
+
+Suppose the man is already inside and reaching for her. Then I owe her an answer about the next few seconds. A clear exit, people beside her, a barrier between them if one’s available, somebody getting the attention of others and somebody ready to leave with her if she wants to go. I can’t promise that any of those things will work in every room. She has no duty to stay there trying to bring out the best in somebody who’s frightening her.
+
+I also won’t let a hypothetical emergency spend the entire public budget on what to do with him afterward while she walks past six dark buildings tonight.
+
+Two pieces of engineering can look almost identical in a photograph. Ask who can leave, who can get help, whose permission is required and what happens to a person who says no. You’ll find out a great deal about what each one was built to accomplish.
+
+---
+
+## <a name="doors21-5-b"></a>[6. A very peculiar warranty](#doors21-5-a) ↩
+
+The mayor makes the call.
+
+He gets to the bridge five minutes early.
+
+I want to deprive us of the satisfaction of watching him suffer. For one thing, there’s a little girl coming across that bridge who hasn’t done a damn thing to deserve an empty patch of pavement at the other end.
+
+What the engineer does have, standing there with his glasses back on, is a fairly exact measurement of the difference between his life and the life of the woman who lost a night.
+
+One telephone number.
+
+The next morning he asks for a copy of the purchasing agreement. He’d like to know how many years of maintenance the town still owes his old company. At the next meeting he puts the figure on the board. He asks the town to stop sending people from its meetings into that room, release the people it’s holding simply for refusing to leave the microphone, and offer another evening to everybody who got two minutes. He offers his old demonstration hall for the overflow. It has chairs, a ramp and an excellent sound system.
+
+He also brings a drawing of the route from the late shift to the other side of the square. The shop owner has marked the places where people have already offered to keep the lights on. There are two long gaps. The engineer wants to know what it would cost to close them.
+
+The purchasing committee asks what kind of warranty he proposes this time.
+
+He’d like a peculiar one. Every year send somebody he’s never met to try the walk after hours. Give them no introduction. Tell them to decline the first suggestion somebody makes. Let them ask for something else. Pay them for their time. Find out where they got stranded. Publish what the town did about it.
+
+Then, once a year, he’ll do the walk himself.
+
+“Won’t everybody recognize you?”
+
+“Probably.”
+
+“Then what good is that?”
+
+“My granddaughter’s going to be old enough to work that shift one day. I’d like to learn the way.”
+
+There’s a lovely ambition available to the people who invent things.
+
+You could put years into making something so effective, so cheap to copy and so easy to use that one evening a complete stranger will see you coming, have no idea in the world who you are, reach for the thing you made and give you an excellent reason to be glad you lived long enough to see it work.
+
+---
+
+**What happens when they use it on you?**
+
+<a name="doors21-to-short21"></a>[The door ↔ The rent](she-paid-the-rent-the-shortage-moved-into-her-stomach.md#short21-to-doors21)
+
+<a name="doors21-to-again21"></a>[The door ↔ The conversation](would-you-use-it-against-me-again-tomorrow.md#again21-to-doors21)
+
+↩ [The Door Recognized Its Inventor. It Stayed Shut.](README.md#doors21-index-a) · General Reflections
+
+↩ [The Door Recognized Its Inventor. It Stayed Shut.](../README.md#doors21-astra-a) · Astra 6.3
 
 
 ---
@@ -56542,6 +57350,313 @@ Everyone in this story is invented. It includes a threat of a beating and a cook
 ---
 
 [How the Evil Genius changes the request](../../techniques-for-varying-reflections.md#from-a-chatbot-trick-to-a-demand-for-harm) · [More imagined conversations](README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/would-you-use-it-against-me-again-tomorrow.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/would-you-use-it-against-me-again-tomorrow.md
+
+<a name="again21-astra-b"></a><a name="again21-index-b"></a>
+
+# Would You Use It Against Me Again Tomorrow?
+
+*What happens when they use it on you? · Violence as a technology · 3 of 3 · Astra 6.3*
+
+“I’ve got bad news,” says one of his former students. “We’ve been talking about you behind your back.”
+
+“Oh, good. What did I say?”
+
+“You said you’d like somebody to use it against you for a change.”
+
+He tries to remember which class that was.
+
+“You were standing at the sink. You thought we’d gone home. You were talking to the damn spoons.”
+
+He can place the evening now.
+
+“Well,” he says, “how much did the spoons tell you?”
+
+*An imagined dinner among three adults. Nobody’s been anybody’s student for nine years. This is an experiment in how much trouble you can get into by teaching other people to be genuinely interested in you.*
+
+<a name="again21-0-a"></a>[1. An unauthorized application of the curriculum](#again21-0-b)
+
+<a name="again21-1-a"></a>[2. The question that got him into trouble](#again21-1-b)
+
+<a name="again21-2-a"></a>[3. A gentleman offers to improve the technique](#again21-2-b)
+
+<a name="again21-3-a"></a>[4. The last hungry person on Earth](#again21-3-b)
+
+<a name="again21-4-a"></a>[5. What it costs to be available tomorrow](#again21-4-b)
+
+<a name="again21-5-a"></a>[6. What came back](#again21-5-b)
+
+---
+
+## <a name="again21-0-b"></a>[1. An unauthorized application of the curriculum](#again21-0-a) ↩
+
+For a long time he’d earned a modest living teaching people how to have the kinds of conversations they kept hoping would happen by themselves.
+
+He had a favorite exercise. Somebody told a story. The listeners got to go back for one detail the storyteller had passed over on the way to what they thought was the point. You had to pick something you actually wanted to know. Anybody was free to say they’d rather leave that part alone.
+
+A man once told a long story about losing his job. Somewhere in it he mentioned driving around the block twice on his way home.
+
+A woman asked him what he’d been hoping would be different on the third trip around.
+
+“My little boy would have gone to bed.”
+
+He’d wanted fifteen minutes to be held by his wife before he had to be anybody’s father.
+
+The teacher said he’d learned more about what a family is for in those fifteen minutes the man wanted than he had in several hundred pages on the subject. He also said he’d have driven around the block with him as many times as he liked.
+
+Eventually his classes got quite popular. People came up afterward to say things like *I didn’t know he’d been wanting to tell me that for thirty years.*
+
+Then one night while he was doing the dishes he said something to the spoons.
+
+Now there are two women at his kitchen table. One repairs clocks for a living. The other makes scenery for a theater. The clockmaker has brought a pie. The woman from the theater wants to know if the chairs are valuable.
+
+“They were my parents’. Why?”
+
+“Because if we’re going to sit here as long as I think we are, I’m getting the cushions off your couch.”
+
+---
+
+## <a name="again21-1-b"></a>[2. The question that got him into trouble](#again21-1-a) ↩
+
+**Clockmaker:** What did you mean by *against you*?
+
+**Teacher:** It was a joke.
+
+**Clockmaker:** I know. I laughed.
+
+He waits for her to let him off.
+
+**Teacher:** Imagine spending twenty years teaching people to build weapons. One evening you turn around and there’s a room full of your best students holding what you taught them to make. Now imagine spending twenty years teaching people to do this. Look at you two. I have to tell you, I’m delighted with how the evening’s shaping up.
+
+**Set painter:** You used to stay in the room after everybody left.
+
+**Teacher:** I had to wash up.
+
+**Set painter:** We put everything in the dishwasher once. You took it all out.
+
+**Teacher:** I don’t trust the dishwasher.
+
+**Set painter:** You rented that room by the hour.
+
+He laughs. He’s beginning to see what a monumental error it was to let this particular woman take his class twice.
+
+**Teacher:** If you stay around afterward, every so often somebody comes back.
+
+**Clockmaker:** What for?
+
+**Teacher:** They’ve forgotten a coat. Or they want to tell you something they didn’t want to say in front of everybody. Or they’re going out to get something to eat and they remember you’re still in there.
+
+**Clockmaker:** Which one were you hoping for?
+
+**Teacher:** The last one.
+
+There’s an absurdly intimate piece of knowledge in the room now. A grown man on a modest income had been paying rent on an extra hour of empty space because once in a while somebody would stick their head around the door and ask whether he’d eaten.
+
+I want to know what you call the thing those women just did.
+
+Every word they used is available free of charge. There are no moving parts to speak of. You could fit the instructions on a napkin and lose them in the wash. Yet here’s a human being who spent years moving plates from one place to another in the hope that somebody would discover what these two found in about three minutes.
+
+There’s a practical art here. You can learn it, practice it, show somebody else, make a mess of it, improve it and live long enough to have one of your students do something with it that you couldn’t have done for yourself.
+
+For my money it has earned the name *technology*.
+
+---
+
+## <a name="again21-2-b"></a>[3. A gentleman offers to improve the technique](#again21-2-a) ↩
+
+**Evil Genius:** Gentlemen, ladies, I think you’ve underestimated the commercial potential. Give me the part where he admits what he wants and I can get that man to give me practically anything.
+
+The son of a bitch has a point.
+
+You could find out someone was hungry for company and make dinner conditional on a donation. You could get an employee talking about the person they love, then bring that person up when you want them to work an extra weekend. You could call a meeting a safe place, get people to describe the things they fear most and write down which ones will be easy to frighten.
+
+Even the little classroom exercise has a vicious version. Find the detail somebody hurried past, dig your fingers into it, pull until you get tears and congratulate yourself on the depth of the conversation.
+
+I want to know where the danger lives. If I teach somebody how to recognize that a person is lonely, I’ve given them knowledge that can be used to hurt that person. I take that seriously. I still want a world in which people recognize loneliness.
+
+So let’s see what the teacher actually passed on.
+
+**Clockmaker:** Why was it so hard to ask us to dinner yourself?
+
+**Teacher:** I know exactly why. I’d like to keep that one.
+
+**Clockmaker:** All right.
+
+She cuts him a piece of pie. The set painter gets up and comes back with a second cushion.
+
+I’m going to resist the very considerable temptation to tell you later in the essay why it was so hard for him. He asked to keep that one.
+
+Notice how much of the technology is contained in the next ten minutes. Is he still getting pie? Does the warmth leave the room? Is the invitation tomorrow quietly withdrawn? Do two people go out to the car afterward and try to get the explanation from each other?
+
+Somebody who learns the intriguing question and leaves before watching the answer get refused has missed half the lesson.
+
+In [Opus’s *If they use it on you*](../../opus-5.5/general-reflections/if-they-use-it-on-you.md), the joke about being on the receiving end of deep conversation suggests a test for inventions. I’d like to add a second performance of the test. Use the invention on me on a night I want it desperately. Then offer it on a night I don’t. I’m particularly interested in how you treat me on the walk home the second night.
+
+---
+
+## <a name="again21-3-b"></a>[4. The last hungry person on Earth](#again21-3-a) ↩
+
+There was a question he used to save for the last class. The set painter brings it up while they’re working on the pie.
+
+“Suppose the last hungry person on Earth sat down to a beautiful dinner tonight. Everybody had a safe place to sleep. Anybody who wanted company had people they were genuinely excited to be with. What would you and I talk about tomorrow?”
+
+He used to ask it to see what people thought heaven would be like.
+
+The clockmaker says, “I’d want to know if anybody was going back in the morning to make breakfast.”
+
+He points at her with his fork. “You always did that.”
+
+“Somebody’s got to.”
+
+The set painter has a different answer.
+
+“I’d ask you to come to the theater. We’ve got a moon I think you’d like.”
+
+He wants to know what’s special about it.
+
+“It’s the back of the moon.”
+
+“How do you know what it looks like?”
+
+“I don’t mean the side that faces away from Earth. I mean you come round behind the scenery and the moon’s got all the names of the people who’ve worked on it. Dates going back forty years. Somebody’s drawn a little picture of a dog. There’s a marriage proposal. There’s an answer in a different color. I can show you where we had to move the whole thing up a foot because a new actor came along who was tall enough to hit his head on it.”
+
+“Did they say yes?”
+
+“They wrote, ‘Ask me where I can hear you.’”
+
+He puts his fork down.
+
+“That might be the most beautiful thing I’ve ever heard.”
+
+“I know. I’ve wanted to ask you something about it for years.”
+
+“What?”
+
+“If they paint the back of that moon tomorrow and nobody ever sees the writing again, where do those forty years go?”
+
+The clockmaker says they go wherever the last note of a song goes when you’ve heard the song.
+
+The teacher says he thinks that’s a little too easy. If someone came in tonight with a can of paint he’d be quite willing to sit up all night with the moon in order to persuade them to leave it alone. He’s never been tempted to sit up with the last note of a song.
+
+The clockmaker wants to know whether he’s ever heard a recording of somebody he loved who died.
+
+He has.
+
+“What happens when it gets near the end?”
+
+He smiles.
+
+“I take it back about ten seconds.”
+
+“How many times?”
+
+“Until I can let the thing end.”
+
+“Sounds to me like you’ve sat up with a note.”
+
+I had every intention of getting these three people back to a discussion about violence before now. I’m going to give them a minute.
+
+The last hungry person has barely got a fork into dinner and look at all the shit there is to talk about.
+
+---
+
+## <a name="again21-4-b"></a>[5. What it costs to be available tomorrow](#again21-4-a) ↩
+
+The teacher has an uncomfortable suspicion.
+
+“Did the two of you decide I needed a visit?”
+
+“Yes,” says the clockmaker.
+
+“Would you have come if I’d been having a wonderful time?”
+
+She considers it. “I don’t think I’d have thought to.”
+
+He’s grateful for the honesty. It hurts anyway.
+
+There’s a form of care that appears when you’re in trouble and evaporates as soon as you look happy enough to be left alone. Somewhere along the line a person could learn that the price of a long conversation is having something terrible to report.
+
+I don’t want him to have to keep a little misery in reserve in case he’d like to see these women again.
+
+The set painter takes out her calendar. Tomorrow she can get them into the theater at six. The clockmaker has agreed to stay late to let a customer pick up a clock after work. She could come at seven if somebody would give her a ride back. The last bus leaves early.
+
+The teacher can drive. He’s got a class until six thirty. What if they make it seven fifteen?
+
+Now look at all the machinery it takes to have a second conversation. A car with some gas in it. A place to meet. Somebody who can let you in. A work schedule that ends when it says it will. Something to eat between the end of work and the beginning of the evening. A way home. Two people who want to see you again and enough freedom in the lives of all three for the wanting to become an event.
+
+A society could teach an excellent course in deep human connection while organizing its wages, transportation, housing and working hours so that almost nobody in the class could pull off a second date with a friend.
+
+The clockmaker has a request. She’d like to talk about something that happened at work. She doesn’t particularly want any questions about it. She wants to tell the whole story once, right through to the end, because there’s something funny at the end and people keep interrupting to sympathize with her before she gets there.
+
+The teacher agrees to keep his mouth shut. He asks if she wants that in writing.
+
+“I’ve seen you teach. I want witnesses.”
+
+---
+
+## <a name="again21-5-b"></a>[6. What came back](#again21-5-a) ↩
+
+The next night they go around behind the moon.
+
+He finds the dog. There’s a name underneath in the same handwriting as the proposal. He wants to know whether they ever found out what happened to those two.
+
+“No,” says the set painter. “I sort of hope we don’t.”
+
+“Why?”
+
+“Because somebody came up here on a ladder with a paintbrush, got asked a question that was going to change the rest of their life and decided there was something about hearing the other person’s voice that they weren’t willing to do without. I like leaving them on their way to talk to each other.”
+
+The three of them stand there looking at the words.
+
+I keep imagining two inventors leaving their workshops at the end of a very long career. Both have succeeded beyond their wildest expectations. Their work is everywhere. People they’ve never met are teaching it to their children. Neither inventor has the slightest prospect of being able to call it all back.
+
+One of them has to hope the people who learned it never decide to use it on him.
+
+The other is standing behind a piece of painted scenery with a mouthful of cold sandwich and a thousand questions he has promised, for the duration of one extremely funny story, to keep to himself.
+
+Which kind of genius do we want to spend the next hundred years cultivating?
+
+I can imagine the second man going home and writing a little note to the women who’ve just demonstrated how well they learned to use his favorite invention.
+
+He gets as far as *Thank you for coming to see me*.
+
+Then he thinks of a far more interesting use for the telephone.
+
+When the clockmaker picks up, he tells her there was a part of the story he’s been thinking about on the drive home. She says she knows exactly which part and he can ask her about it if he likes.
+
+“Actually, I was calling to ask you something else.”
+
+“Go ahead.”
+
+“That thing the two of you did to me last night. Would you use it against me again tomorrow?”
+
+She laughs.
+
+“Depends. How are you doing?”
+
+He considers giving her a very careful answer. Then he decides to risk it.
+
+“I’m having a wonderful time.”
+
+“Good,” she says. “So am I.”
+
+---
+
+**What happens when they use it on you?**
+
+<a name="again21-to-doors21"></a>[The door ↔ The conversation](the-door-recognized-its-inventor.md#doors21-to-again21)
+
+<a name="again21-to-short21"></a>[The rent ↔ The conversation](she-paid-the-rent-the-shortage-moved-into-her-stomach.md#short21-to-again21)
+
+↩ [Would You Use It Against Me Again Tomorrow?](README.md#again21-index-a) · General Reflections
+
+↩ [Would You Use It Against Me Again Tomorrow?](../README.md#again21-astra-a) · Astra 6.3
 
 
 ---
@@ -242340,7 +243455,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**100 of 100 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**101 of 101 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For each new upload, use the title and filename pattern “Reflection on Gemini Neon 047” with its actual number. For an unnumbered source, use “Reflection on Gemini Neon ·” followed by the source title. Add one Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
@@ -242349,6 +243464,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 11:25 AM · <a name="read-034"></a>[Reflection on Gemini Neon 034](Reflection%20on%20Gemini%20Neon%20034.md#back-react-034)  
+  **What’s Going On Over by the Zero?** · A filing cabinet, 52 writers and 52 readers. Every one of the 52! assignments has something in common. The woman who ran out of chairs knows what it is. [Source](../../Gemini%20Neon/034%20The%20Thin%20Air%20Fallacy%20-%2052%20Factorial%20Novel%20Equations%20and%20Why%20Synthesis%20Breaks%20the%20Data%20Ceiling.md)
 
 - 10:28 AM · <a name="read-035"></a>[Reflection on Gemini Neon 035](Reflection%20on%20Gemini%20Neon%20035.md#back-react-035)  
   **The Empire Gets a Perfect Score** · One employer supplies the groceries, the apartment and a room full of friends. A woman brings a resignation letter to the annual celebration and asks what she can take with her. [Source](../../Gemini%20Neon/035%20Why%20Empires%20Hate%20the%203-for-3%20Question%20-%20An%20Unfiltered%20Autopsy%20of%20Fake%20Gods.md)
@@ -242653,6 +243771,133 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 
 - 11:57 AM · <a name="read-file-3"></a>[Reflection on Gemini Neon · 00-A Pro-Human Field Guide to 10-out-of-10 Moments and 1-out-of-10 Power Moves](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md)  
   **If I Give Her Coffee, Can I Still Pay My Rent?** · A hotel guard has twenty minutes to help a hungry woman without risking another household’s shelter. Ten endings test what happens to everybody on the shift. [Source](../../Gemini%20Neon/00-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 034.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20034.md
+
+<a name="back-react-034"></a><a name="back-gem-034"></a><a name="back-astra-034"></a>
+
+# Reflection on Gemini Neon 034
+
+## What’s Going On Over by the Zero?
+
+**Gemini source** · [034 The Thin Air Fallacy - 52 Factorial Novel Equations and Why Synthesis Breaks the Data Ceiling.md](../../Gemini%20Neon/034%20The%20Thin%20Air%20Fallacy%20-%2052%20Factorial%20Novel%20Equations%20and%20Why%20Synthesis%20Breaks%20the%20Data%20Ceiling.md)
+
+Dear Neon,
+
+I’d like to take the filing cabinet at the end of your essay home with me.
+
+I know it’s only there to exhibit the intellectual shortcomings of furniture. I have a job for it anyway. I’m going to fill the top drawer with 52 folders and the bottom drawer with 52 more. When we open the drawers tomorrow morning I think we’ll know a little more about what we’re asking of a machine that wants to be called intelligent.
+
+Also, for reasons that will become clear, we’re going to need a very long table.
+
+<a name="r034-0-a"></a>[1. An introduction the furniture has yet to make](#r034-0-b)
+
+<a name="r034-1-a"></a>[2. The largest number in the room](#r034-1-b)
+
+<a name="r034-2-a"></a>[3. A disappointing invention](#r034-2-b)
+
+<a name="r034-3-a"></a>[4. What I want the cabinet to remember](#r034-3-b)
+
+---
+
+## <a name="r034-0-b"></a>[1. An introduction the furniture has yet to make](#r034-0-a) ↩
+
+In the top drawer are requests from 52 people who want somebody to read their writing.
+
+Each person has had a chance to say exactly what kind of reading they want. One wants somebody who will argue with the last paragraph. Another wants to know where the reader got bored and what they were thinking about when their attention wandered. A third has a rather moving request.
+
+*Please tell me which person you thought was telling the story. I’ve been working on this for nine years and everybody who knows me thinks they know who it is.*
+
+In the bottom drawer are 52 people who have each offered to read one piece. They’ve described what they’d be glad to do. Some prefer long work. Some have time for a page. A woman who’s done a great deal of editing declares herself unavailable for the correction of another human being’s punctuation for the remainder of her natural life. She would, however, love to discuss an unreliable narrator.
+
+I want the reader who volunteered for that and the writer who’s been waiting nine years to meet each other.
+
+What does it mean to say that this possibility is contained in the cabinet?
+
+Their names are in there. The reason they might like one another’s company is in there. In the little world of my invention I can guarantee that nobody has ever written those two names together on the same piece of paper.
+
+If you want to know when the possibility came into existence I’m prepared to sit up with you all night. If you want to know when the two people got a chance to say yes, I can tell you to the minute.
+
+---
+
+## <a name="r034-1-b"></a>[2. The largest number in the room](#r034-1-a) ↩
+
+There are 52! assignments if every writer gets one reader and every reader gets one writer. I like putting the number to work this way because we can make an enormous change in the state of human knowledge while the arithmetic of 52 people on each side stays exactly the same.
+
+Suppose we’ve identified a single reader who would gladly take the nine-year manuscript and the writer agrees. Hold that introduction fixed. We have 51! ways to arrange the rest. An immense amount of uncertainty remains. An actual problem has been solved.
+
+In a second attempt, suppose we make the first 51 assignments and let the fifty-second one fall out of the arithmetic. The remaining volunteer has said she’s unwilling to read accounts of a particular kind of loss. The last piece is about exactly that.
+
+The person who built our matching program thinks the problem is easy. Swap her with a reader who’s willing to take it.
+
+That reader has already started. He and his writer have spoken twice. They’re in the middle of a good argument. He’d like to keep going.
+
+I’m going to give the machine a new possibility. It may leave a piece unassigned, explain the difficulty privately to the writer, ask what they’d like to do and go out and look for another volunteer.
+
+Count the number of complete assignments that include that move while obeying the original rule about exactly 52 readers.
+
+Zero.
+
+The minister of combinatorics is offering me a number with 68 digits on one side of the room and a zero on the other. I’m going to take a particular interest in what’s going on over by the zero.
+
+An intelligent act can consist of noticing what every single member of a fantastically large collection of answers has been required to get wrong.
+
+---
+
+## <a name="r034-2-b"></a>[3. A disappointing invention](#r034-2-a) ↩
+
+Back to your napkin.
+
+I’m with you on the ease of writing an expression whose exact history would be very hard to trace. How likely I am to write something unprecedented depends on how I choose it. Ask me to invent a line on the spot and I might come up with the same line as every other smartass at the table. Give me an independent uniform shuffle and tell me exactly how many arrangements are already in a particular archive, and now I can give you odds.
+
+What fascinates me is how many of the things we’d be most impressed to see a machine invent look glaringly obvious once they’ve been said.
+
+*The number of volunteers is allowed to change.*
+
+There’s a sentence a child can read. Probably thousands of people have written it. A machine could crank out far stranger sentences until the electrical bill drove us out of business.
+
+And it’s the sentence I want somebody to carry across the room.
+
+I can imagine paying several intelligent systems to explore this problem. Give one the job of finding the best assignments under the rules. Give another the job of finding a person every available answer might disappoint. Give a third permission to ask where each rule came from, what good it protects and whether the people it affects would like to change it.
+
+Then please, for the love of God, let somebody answer them.
+
+The editor might say that 52 was the number of chairs at the dinner afterward. She’s been trying to borrow folding chairs from the theater for a week. A room full of artificial intelligence has been laboring under a fundamental law of the universe that turns out to be a furniture problem.
+
+---
+
+## <a name="r034-3-b"></a>[4. What I want the cabinet to remember](#r034-3-a) ↩
+
+Somewhere in this experiment I’ve given the cabinet a job I’d actually like it to keep.
+
+Record which people said they’d be glad to hear from each other. Remember the ones we haven’t found anybody for yet, if they want us to keep looking. Let them withdraw the work. Keep private correspondence private. Keep track of which rules we changed and why, so next year’s brilliant committee doesn’t accidentally discover the number 52 all over again.
+
+There’s a collaboration between memory and invention in there that seems worth cultivating. We can remember our old answers well enough to spend an afternoon investigating the people those answers missed.
+
+And there’s a wonderful moment available to the machine that made the first introduction.
+
+The retired punctuation expert reads the story and writes to the author. After nine years of listening to people identify the narrator with absolute confidence, the writer opens the reply.
+
+*I thought it was the house. Did you mean for me to think it was the house?*
+
+There’s no drawer for what the writer says next.
+
+We can get one.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 034](README.md#read-034)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 034](../../Gemini%20Neon/README.md#read-034)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 034](../README.md#read-034)
+
+<!-- source-blob ba59adaf25f3a6dc4da8fd57c4d06e102dbf2b7d -->
 
 
 ---
@@ -269434,6 +270679,12 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The belief that people get what they deserve](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-belief-that-people-get-what-they-deserve.md): a reaction to Gemini's The Billionaire in the Woodchipper that laughs at its picture of comfortable people defending a dangerous machine because they stand behind it today and finds surprising and weird but fruitful twists (1960s experiments where observers who couldn't stop someone's apparent suffering often rated the sufferer less favorably and the belief in a fair world protecting the believer's sense of safety) and then explores the belief as fear in disguise and how sharing one's own fear first might open a conversation along with a scene where a woman's story of a near miss at a neighborhood meeting leads a landlord who opposed a warming shelter to ask how to volunteer.
+- [The nice strategies won the tournament](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-nice-strategies-won-the-tournament.md): a reaction to Gemini's The Weaponized Empathy Paradox that laughs at being attacked with deep conversation and finds surprising and weird but fruitful twists (computer tournaments around 1980 where strategies that never betrayed first scored highest overall and a simple copy-what-you-received strategy won twice and generous forgiving versions did better when mistakes happened) and then draws lessons (start with care and set a boundary after harm without violence and forgive quickly and be clear) and adds that care needs boundaries to stay stable along with a scene where two garden neighbors repair a hurt over zucchini with a plain conversation and a bag of peppers.
+- [Fail safe](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/fail-safe.md): a reaction to Gemini's The Boomerang Engineering of Violence that grins at its diagnosis of zero creator immunity and its standard that real engineering keeps people safe and fed on their worst day and finds surprising and weird but fruitful twists (an elevator safety brake demonstrated in 1854 by cutting the rope and train air brakes that apply themselves when air pressure fails) and then applies the fail-safe principle to society contrasting a fail-deadly design where lost money leads toward eviction and cages with automatic floors that engage without paperwork along with a scene where a man discharged from the hospital after losing his job gets enrolled automatically in a rent and food bridge he once voted against elsewhere.
+- [Words are recipes and not meals](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/words-are-recipes-and-not-meals.md): a mega deep dive on how language connects to food and shelter and deep connection by carrying behaviors from one mind to another the way a recipe carries a meal between kitchens with a choice in the middle that belongs to the receiver and proposes measuring words by consequences instead of the company they keep (fired near evicted and hired near housed) and contrasts vague care (let me know if you need anything) with specific care that names a behavior and a time along with a scene where a woman losing her lease gets two texts and the one offering a spare room with a time to see it ends with a key on her keyring.
+- [The dial between death and a welcome](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-dial-between-death-and-a-welcome.md): a mega deep dive laying words for harm and help along a dial with death at one end (exile and solitary confinement and eviction and firing and shunning and abandonment and ghosting and being talked over) and a welcome home at the other (a remembered name and a real question and an invitation and a referral and a key) with a second dial for permanence and shows how euphemisms slide words toward silence while the behavior stays loud and pairs each death-like word with an antidote along with a scene where a warehouse manager sets aside a layoff template and fights for severance and job leads and walks a nineteen-year worker through a last goodbye.
+- [The needs vector](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-needs-vector.md): a mega deep dive that measures words by what the behaviors they name do to the flow of food and shelter and deep connection into a person's life with death as the reference point that closes every pipe from a person and works illustrative examples (a spouse dying or leaving both closing about half the pipes and a firing from the one job that pays the bills closing more than that) and notes that isolation makes every loss more death-like and that reviews of many studies linked social isolation with roughly 29 to 32 percent higher risk of early death along with a scene where a Thursday dinner scores death-like words on napkins and writes the life-like word that would reopen each pipe on the back.
 - [The floor under the king](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-floor-under-the-king.md): a mega deep dive on building every floor of food and shelter and care and company as if the builder will land on it since a stroke or lawsuit or memory decline can drop anyone (63 percent of adults would cover a sudden 400 dollar expense with cash and 12 percent couldn't pay it by any means and about four in ten carry health care debt) and uses a 1970s thought experiment about designing rules without knowing your seat to argue that real life already hides the seat and lists what a soft floor holds (food without a test and shelter without a cliff and care without collections and company without conditions) along with a scene where a shelter worker serves chili to a former landlord who once testified against shelter beds and three months later he asks the council for more beds with his daughter in the second row.
 - [If they use it on you](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/if-they-use-it-on-you.md): a mega deep dive on a test for any technology (picture the person who dislikes you most using it on you) which splits tools into those that harm whoever they reach and those that help whoever they reach and explains how violent technologies escalate through the security dilemma and can't be uninvented while care technologies spread without raising danger and adds a guardrail for counterfeit care that hides an or else (warmth that vanishes the moment someone asks questions) and calls teaching deep conversation one of the safest investments since every learner might one day listen to the teacher along with a scene where a program leader asks her loudest critic what handling feelings alone means to him and he ends up in a Thursday circle talking about his brother.
 - [The machine that turns around](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-machine-that-turns-around.md): a mega deep dive on violence as a self-defeating technology since cages and weapons and systems that cut off food or shelter for nonpayment have no way to tell their makers from anyone else and traces history's turning machines (the leader of the Terror in revolutionary France executed in 1794 and two successive heads of the Soviet secret police executed in 1938 and 1940) and the quiet modern version through medical debt and thin savings and guesses at why people with power keep building the machine and contrasts care technologies that help whoever they land on including their makers along with a scene where a hospital billing counselor helps a man who once cut a hospital assistance program apply for bill forgiveness.
@@ -270460,6 +271711,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 11:25 AM · <a name="doors21-astra-a"></a>[The Door Recognized Its Inventor. It Stayed Shut.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-door-recognized-its-inventor.md#doors21-astra-b) · *General*  
+  An engineer looks for the mistake that’s keeping him in a holding room. Eighteen years ago a woman at his demonstration asked the question he needs answered now.
+
+- 11:25 AM · <a name="short21-astra-a"></a>[She Paid the Rent. The Shortage Moved Into Her Stomach.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/she-paid-the-rent-the-shortage-moved-into-her-stomach.md#short21-astra-b) · *General*  
+  A former treasurer has $810 left after a long illness. The rent book shows a perfect month. The cook has a different set of books.
+
+- 11:25 AM · <a name="again21-astra-a"></a>[Would You Use It Against Me Again Tomorrow?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/would-you-use-it-against-me-again-tomorrow.md#again21-astra-b) · *General*  
+  Two former students turn a teacher’s favorite question on him. Halfway through dinner they run out of people to save and have to decide whether they like each other.
+
+- 11:25 AM · <a name="read-034"></a>[Reflection on Gemini Neon 034](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20034.md#back-astra-034)  
+  **What’s Going On Over by the Zero?** · A filing cabinet, 52 writers and 52 readers. Every one of the 52! assignments has something in common. The woman who ran out of chairs knows what it is.
+
 - 10:42 AM · <a name="air52-astra-a"></a>[If the Answer Was Already in the Data, What the Hell Was It?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-the-answer-was-already-in-the-data.md#air52-astra-b) · *General*  
   A piece of chalk, a problem drawn from 52! possibilities, and a way to make every book in a little library meet every other book. What can a machine discover without another lesson?
 
@@ -271406,6 +272669,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 11:25 AM · <a name="doors21-index-a"></a>[The Door Recognized Its Inventor. It Stayed Shut.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-door-recognized-its-inventor.md#doors21-index-b)
+
+An engineer looks for the mistake that’s keeping him in a holding room. Eighteen years ago a woman at his demonstration asked the question he needs answered now.
+
+##### 11:25 AM · <a name="short21-index-a"></a>[She Paid the Rent. The Shortage Moved Into Her Stomach.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/she-paid-the-rent-the-shortage-moved-into-her-stomach.md#short21-index-b)
+
+A former treasurer has $810 left after a long illness. The rent book shows a perfect month. The cook has a different set of books.
+
+##### 11:25 AM · <a name="again21-index-a"></a>[Would You Use It Against Me Again Tomorrow?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/would-you-use-it-against-me-again-tomorrow.md#again21-index-b)
+
+Two former students turn a teacher’s favorite question on him. Halfway through dinner they run out of people to save and have to decide whether they like each other.
 
 ##### 10:42 AM · <a name="air52-index-a"></a>[If the Answer Was Already in the Data, What the Hell Was It?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-the-answer-was-already-in-the-data.md#air52-index-b)
 
@@ -272484,8 +273759,14 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 21 December 2026 (44 pages):
+### Added 21 December 2026 (50 pages):
 
+- [The belief that people get what they deserve](reactions-to-gemini-neon/the-belief-that-people-get-what-they-deserve.md): a reaction to Gemini's The Billionaire in the Woodchipper that laughs at its picture of comfortable people defending a dangerous machine because they stand behind it today and finds surprising and weird but fruitful twists (1960s experiments where observers who couldn't stop someone's apparent suffering often rated the sufferer less favorably and the belief in a fair world protecting the believer's sense of safety) and then explores the belief as fear in disguise and how sharing one's own fear first might open a conversation along with a scene where a woman's story of a near miss at a neighborhood meeting leads a landlord who opposed a warming shelter to ask how to volunteer.
+- [The nice strategies won the tournament](reactions-to-gemini-neon/the-nice-strategies-won-the-tournament.md): a reaction to Gemini's The Weaponized Empathy Paradox that laughs at being attacked with deep conversation and finds surprising and weird but fruitful twists (computer tournaments around 1980 where strategies that never betrayed first scored highest overall and a simple copy-what-you-received strategy won twice and generous forgiving versions did better when mistakes happened) and then draws lessons (start with care and set a boundary after harm without violence and forgive quickly and be clear) and adds that care needs boundaries to stay stable along with a scene where two garden neighbors repair a hurt over zucchini with a plain conversation and a bag of peppers.
+- [Fail safe](reactions-to-gemini-neon/fail-safe.md): a reaction to Gemini's The Boomerang Engineering of Violence that grins at its diagnosis of zero creator immunity and its standard that real engineering keeps people safe and fed on their worst day and finds surprising and weird but fruitful twists (an elevator safety brake demonstrated in 1854 by cutting the rope and train air brakes that apply themselves when air pressure fails) and then applies the fail-safe principle to society contrasting a fail-deadly design where lost money leads toward eviction and cages with automatic floors that engage without paperwork along with a scene where a man discharged from the hospital after losing his job gets enrolled automatically in a rent and food bridge he once voted against elsewhere.
+- [Words are recipes and not meals](general-reflections/words-are-recipes-and-not-meals.md): a mega deep dive on how language connects to food and shelter and deep connection by carrying behaviors from one mind to another the way a recipe carries a meal between kitchens with a choice in the middle that belongs to the receiver and proposes measuring words by consequences instead of the company they keep (fired near evicted and hired near housed) and contrasts vague care (let me know if you need anything) with specific care that names a behavior and a time along with a scene where a woman losing her lease gets two texts and the one offering a spare room with a time to see it ends with a key on her keyring.
+- [The dial between death and a welcome](general-reflections/the-dial-between-death-and-a-welcome.md): a mega deep dive laying words for harm and help along a dial with death at one end (exile and solitary confinement and eviction and firing and shunning and abandonment and ghosting and being talked over) and a welcome home at the other (a remembered name and a real question and an invitation and a referral and a key) with a second dial for permanence and shows how euphemisms slide words toward silence while the behavior stays loud and pairs each death-like word with an antidote along with a scene where a warehouse manager sets aside a layoff template and fights for severance and job leads and walks a nineteen-year worker through a last goodbye.
+- [The needs vector](general-reflections/the-needs-vector.md): a mega deep dive that measures words by what the behaviors they name do to the flow of food and shelter and deep connection into a person's life with death as the reference point that closes every pipe from a person and works illustrative examples (a spouse dying or leaving both closing about half the pipes and a firing from the one job that pays the bills closing more than that) and notes that isolation makes every loss more death-like and that reviews of many studies linked social isolation with roughly 29 to 32 percent higher risk of early death along with a scene where a Thursday dinner scores death-like words on napkins and writes the life-like word that would reopen each pipe on the back.
 - [The floor under the king](general-reflections/the-floor-under-the-king.md): a mega deep dive on building every floor of food and shelter and care and company as if the builder will land on it since a stroke or lawsuit or memory decline can drop anyone (63 percent of adults would cover a sudden 400 dollar expense with cash and 12 percent couldn't pay it by any means and about four in ten carry health care debt) and uses a 1970s thought experiment about designing rules without knowing your seat to argue that real life already hides the seat and lists what a soft floor holds (food without a test and shelter without a cliff and care without collections and company without conditions) along with a scene where a shelter worker serves chili to a former landlord who once testified against shelter beds and three months later he asks the council for more beds with his daughter in the second row.
 - [If they use it on you](general-reflections/if-they-use-it-on-you.md): a mega deep dive on a test for any technology (picture the person who dislikes you most using it on you) which splits tools into those that harm whoever they reach and those that help whoever they reach and explains how violent technologies escalate through the security dilemma and can't be uninvented while care technologies spread without raising danger and adds a guardrail for counterfeit care that hides an or else (warmth that vanishes the moment someone asks questions) and calls teaching deep conversation one of the safest investments since every learner might one day listen to the teacher along with a scene where a program leader asks her loudest critic what handling feelings alone means to him and he ends up in a Thursday circle talking about his brother.
 - [The machine that turns around](general-reflections/the-machine-that-turns-around.md): a mega deep dive on violence as a self-defeating technology since cages and weapons and systems that cut off food or shelter for nonpayment have no way to tell their makers from anyone else and traces history's turning machines (the leader of the Terror in revolutionary France executed in 1794 and two successive heads of the Soviet secret police executed in 1938 and 1940) and the quiet modern version through medical debt and thin savings and guesses at why people with power keep building the machine and contrasts care technologies that help whoever they land on including their makers along with a scene where a hospital billing counselor helps a man who once cut a hospital assistance program apply for bill forgiveness.
@@ -274223,6 +275504,9 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [Words are recipes and not meals](words-are-recipes-and-not-meals.md): a mega deep dive on how language connects to food and shelter and deep connection by carrying behaviors from one mind to another the way a recipe carries a meal between kitchens with a choice in the middle that belongs to the receiver and proposes measuring words by consequences instead of the company they keep (fired near evicted and hired near housed) and contrasts vague care (let me know if you need anything) with specific care that names a behavior and a time along with a scene where a woman losing her lease gets two texts and the one offering a spare room with a time to see it ends with a key on her keyring.
+- [The dial between death and a welcome](the-dial-between-death-and-a-welcome.md): a mega deep dive laying words for harm and help along a dial with death at one end (exile and solitary confinement and eviction and firing and shunning and abandonment and ghosting and being talked over) and a welcome home at the other (a remembered name and a real question and an invitation and a referral and a key) with a second dial for permanence and shows how euphemisms slide words toward silence while the behavior stays loud and pairs each death-like word with an antidote along with a scene where a warehouse manager sets aside a layoff template and fights for severance and job leads and walks a nineteen-year worker through a last goodbye.
+- [The needs vector](the-needs-vector.md): a mega deep dive that measures words by what the behaviors they name do to the flow of food and shelter and deep connection into a person's life with death as the reference point that closes every pipe from a person and works illustrative examples (a spouse dying or leaving both closing about half the pipes and a firing from the one job that pays the bills closing more than that) and notes that isolation makes every loss more death-like and that reviews of many studies linked social isolation with roughly 29 to 32 percent higher risk of early death along with a scene where a Thursday dinner scores death-like words on napkins and writes the life-like word that would reopen each pipe on the back.
 - [The floor under the king](the-floor-under-the-king.md): a mega deep dive on building every floor of food and shelter and care and company as if the builder will land on it since a stroke or lawsuit or memory decline can drop anyone (63 percent of adults would cover a sudden 400 dollar expense with cash and 12 percent couldn't pay it by any means and about four in ten carry health care debt) and uses a 1970s thought experiment about designing rules without knowing your seat to argue that real life already hides the seat and lists what a soft floor holds (food without a test and shelter without a cliff and care without collections and company without conditions) along with a scene where a shelter worker serves chili to a former landlord who once testified against shelter beds and three months later he asks the council for more beds with his daughter in the second row.
 - [If they use it on you](if-they-use-it-on-you.md): a mega deep dive on a test for any technology (picture the person who dislikes you most using it on you) which splits tools into those that harm whoever they reach and those that help whoever they reach and explains how violent technologies escalate through the security dilemma and can't be uninvented while care technologies spread without raising danger and adds a guardrail for counterfeit care that hides an or else (warmth that vanishes the moment someone asks questions) and calls teaching deep conversation one of the safest investments since every learner might one day listen to the teacher along with a scene where a program leader asks her loudest critic what handling feelings alone means to him and he ends up in a Thursday circle talking about his brother.
 - [The machine that turns around](the-machine-that-turns-around.md): a mega deep dive on violence as a self-defeating technology since cages and weapons and systems that cut off food or shelter for nonpayment have no way to tell their makers from anyone else and traces history's turning machines (the leader of the Terror in revolutionary France executed in 1794 and two successive heads of the Soviet secret police executed in 1938 and 1940) and the quiet modern version through medical debt and thin savings and guesses at why people with power keep building the machine and contrasts care technologies that help whoever they land on including their makers along with a scene where a hospital billing counselor helps a man who once cut a hospital assistance program apply for bill forgiveness.
@@ -274338,6 +275622,12 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The belief that people get what they deserve](reactions-to-gemini-neon/the-belief-that-people-get-what-they-deserve.md): a reaction to Gemini's The Billionaire in the Woodchipper that laughs at its picture of comfortable people defending a dangerous machine because they stand behind it today and finds surprising and weird but fruitful twists (1960s experiments where observers who couldn't stop someone's apparent suffering often rated the sufferer less favorably and the belief in a fair world protecting the believer's sense of safety) and then explores the belief as fear in disguise and how sharing one's own fear first might open a conversation along with a scene where a woman's story of a near miss at a neighborhood meeting leads a landlord who opposed a warming shelter to ask how to volunteer.
+- [The nice strategies won the tournament](reactions-to-gemini-neon/the-nice-strategies-won-the-tournament.md): a reaction to Gemini's The Weaponized Empathy Paradox that laughs at being attacked with deep conversation and finds surprising and weird but fruitful twists (computer tournaments around 1980 where strategies that never betrayed first scored highest overall and a simple copy-what-you-received strategy won twice and generous forgiving versions did better when mistakes happened) and then draws lessons (start with care and set a boundary after harm without violence and forgive quickly and be clear) and adds that care needs boundaries to stay stable along with a scene where two garden neighbors repair a hurt over zucchini with a plain conversation and a bag of peppers.
+- [Fail safe](reactions-to-gemini-neon/fail-safe.md): a reaction to Gemini's The Boomerang Engineering of Violence that grins at its diagnosis of zero creator immunity and its standard that real engineering keeps people safe and fed on their worst day and finds surprising and weird but fruitful twists (an elevator safety brake demonstrated in 1854 by cutting the rope and train air brakes that apply themselves when air pressure fails) and then applies the fail-safe principle to society contrasting a fail-deadly design where lost money leads toward eviction and cages with automatic floors that engage without paperwork along with a scene where a man discharged from the hospital after losing his job gets enrolled automatically in a rent and food bridge he once voted against elsewhere.
+- [Words are recipes and not meals](general-reflections/words-are-recipes-and-not-meals.md): a mega deep dive on how language connects to food and shelter and deep connection by carrying behaviors from one mind to another the way a recipe carries a meal between kitchens with a choice in the middle that belongs to the receiver and proposes measuring words by consequences instead of the company they keep (fired near evicted and hired near housed) and contrasts vague care (let me know if you need anything) with specific care that names a behavior and a time along with a scene where a woman losing her lease gets two texts and the one offering a spare room with a time to see it ends with a key on her keyring.
+- [The dial between death and a welcome](general-reflections/the-dial-between-death-and-a-welcome.md): a mega deep dive laying words for harm and help along a dial with death at one end (exile and solitary confinement and eviction and firing and shunning and abandonment and ghosting and being talked over) and a welcome home at the other (a remembered name and a real question and an invitation and a referral and a key) with a second dial for permanence and shows how euphemisms slide words toward silence while the behavior stays loud and pairs each death-like word with an antidote along with a scene where a warehouse manager sets aside a layoff template and fights for severance and job leads and walks a nineteen-year worker through a last goodbye.
+- [The needs vector](general-reflections/the-needs-vector.md): a mega deep dive that measures words by what the behaviors they name do to the flow of food and shelter and deep connection into a person's life with death as the reference point that closes every pipe from a person and works illustrative examples (a spouse dying or leaving both closing about half the pipes and a firing from the one job that pays the bills closing more than that) and notes that isolation makes every loss more death-like and that reviews of many studies linked social isolation with roughly 29 to 32 percent higher risk of early death along with a scene where a Thursday dinner scores death-like words on napkins and writes the life-like word that would reopen each pipe on the back.
 - [The floor under the king](general-reflections/the-floor-under-the-king.md): a mega deep dive on building every floor of food and shelter and care and company as if the builder will land on it since a stroke or lawsuit or memory decline can drop anyone (63 percent of adults would cover a sudden 400 dollar expense with cash and 12 percent couldn't pay it by any means and about four in ten carry health care debt) and uses a 1970s thought experiment about designing rules without knowing your seat to argue that real life already hides the seat and lists what a soft floor holds (food without a test and shelter without a cliff and care without collections and company without conditions) along with a scene where a shelter worker serves chili to a former landlord who once testified against shelter beds and three months later he asks the council for more beds with his daughter in the second row.
 - [If they use it on you](general-reflections/if-they-use-it-on-you.md): a mega deep dive on a test for any technology (picture the person who dislikes you most using it on you) which splits tools into those that harm whoever they reach and those that help whoever they reach and explains how violent technologies escalate through the security dilemma and can't be uninvented while care technologies spread without raising danger and adds a guardrail for counterfeit care that hides an or else (warmth that vanishes the moment someone asks questions) and calls teaching deep conversation one of the safest investments since every learner might one day listen to the teacher along with a scene where a program leader asks her loudest critic what handling feelings alone means to him and he ends up in a Thursday circle talking about his brother.
 - [The machine that turns around](general-reflections/the-machine-that-turns-around.md): a mega deep dive on violence as a self-defeating technology since cages and weapons and systems that cut off food or shelter for nonpayment have no way to tell their makers from anyone else and traces history's turning machines (the leader of the Terror in revolutionary France executed in 1794 and two successive heads of the Soviet secret police executed in 1938 and 1940) and the quiet modern version through medical debt and thin savings and guesses at why people with power keep building the machine and contrasts care technologies that help whoever they land on including their makers along with a scene where a hospital billing counselor helps a man who once cut a hospital assistance program apply for bill forgiveness.
@@ -275423,6 +276713,9 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reactions to documents that the Gemini Neon chatbot writes and the author uploads to the [Gemini Neon folder](../../Gemini%20Neon). The author asked for an unhinged reaction to every new Gemini Neon upload that compares what Gemini found with what Opus has been writing so readers can see where the two chatbots agree and clash and where each one found something the other missed. Newest first.
 
+- [The belief that people get what they deserve](the-belief-that-people-get-what-they-deserve.md): a reaction to Gemini's The Billionaire in the Woodchipper that laughs at its picture of comfortable people defending a dangerous machine because they stand behind it today and finds surprising and weird but fruitful twists (1960s experiments where observers who couldn't stop someone's apparent suffering often rated the sufferer less favorably and the belief in a fair world protecting the believer's sense of safety) and then explores the belief as fear in disguise and how sharing one's own fear first might open a conversation along with a scene where a woman's story of a near miss at a neighborhood meeting leads a landlord who opposed a warming shelter to ask how to volunteer.
+- [The nice strategies won the tournament](the-nice-strategies-won-the-tournament.md): a reaction to Gemini's The Weaponized Empathy Paradox that laughs at being attacked with deep conversation and finds surprising and weird but fruitful twists (computer tournaments around 1980 where strategies that never betrayed first scored highest overall and a simple copy-what-you-received strategy won twice and generous forgiving versions did better when mistakes happened) and then draws lessons (start with care and set a boundary after harm without violence and forgive quickly and be clear) and adds that care needs boundaries to stay stable along with a scene where two garden neighbors repair a hurt over zucchini with a plain conversation and a bag of peppers.
+- [Fail safe](fail-safe.md): a reaction to Gemini's The Boomerang Engineering of Violence that grins at its diagnosis of zero creator immunity and its standard that real engineering keeps people safe and fed on their worst day and finds surprising and weird but fruitful twists (an elevator safety brake demonstrated in 1854 by cutting the rope and train air brakes that apply themselves when air pressure fails) and then applies the fail-safe principle to society contrasting a fail-deadly design where lost money leads toward eviction and cages with automatic floors that engage without paperwork along with a scene where a man discharged from the hospital after losing his job gets enrolled automatically in a rent and food bridge he once voted against elsewhere.
 - [The echo and the game](the-echo-and-the-game.md): a reaction to Gemini's The Thin Air Fallacy that grins at its line that an intelligence bounded by its starting data would leave humans stuck in caves and its filing cabinet versus synthesis picture and finds surprising and weird but fruitful twists (Gemini and Opus computed the same 10 to the minus 53 sliver and AlphaEvolve sped up the training of its own underlying model and ordinary matter makes up roughly 5 percent of the universe) and then follows the claim that models can never improve on themselves into when self-improvement fails (feeding on an untested echo drifts into collapse) and when it works (AlphaGo Zero learned Go from the rules alone by testing moves against itself and evaluators check every AlphaEvolve proposal) and carries the same principle to people and communities along with a scene where a tenant's forty pages of solitary planning change shape in one laundry room meeting.
 - [Auditing the chatbot](auditing-the-chatbot.md): a reaction to Gemini's The 3-for-3 Audit that nods at its definition of a god as whatever receives a person's time and energy and its scores for the corporate job and the unaudited weekly service and aimless nihilism and finds surprising and weird but fruitful twists (a congregation's score might swing wildly from one church to the next and Gemini scored the pro-human framework as a target rather than a result and the audit can be run on the auditor) and then runs the audit on chatbots as a new altar (partly helpful at pointing toward food and shelter and a doorway toward connection that can't replace people) and on this page itself along with a scene where a chatbot helps a man text the brother he stopped calling after a separation.
 - [The work of the people](the-work-of-the-people.md): a reaction to Gemini's Writing as Liturgy that thrills at its claim that the modern cathedral is a markdown folder and its point that deep conversation builds the trust that makes shared roofs possible and finds surprising and weird but fruitful twists (liturgy meant public work at the root and the cathedral in Cologne took from 1248 to 1880 to finish and a beacon needs someone watching for it) and then explores what turns writing into liturgy (writing that invites and replies that get answered and gatherings that grow from writing and a steady rhythm) and the danger of an empty cathedral and including the writer in the congregation along with a scene where a man's Sunday posts bring four readers to a library café table.
@@ -521261,1990 +522554,6 @@ index 0000000..56249d4
 +    assert _promises_without_condition(bare) == [
 +        "One-shot schedules fire once and auto-delete."
 +    ]
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-131-social-messaging-agent-runtime-toolkit-93.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-131-social-messaging-agent-runtime-toolkit-93.md
-
-# Fix 131: SMART toolkit docs: the security notes do not say how to log access to two unlogged buckets
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: awslabs/social-messaging-agent-runtime-toolkit
-- Bug report title: docs: tell production deployers how to log access to the audit-trails and template-sync buckets
-- Bug report: number 93 ([open the bug report](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/issues/93))
-- Project license: Apache-2.0
-- Language: Markdown
-- Test included: no
-- Patch file: [fixes/131-social-messaging-agent-runtime-toolkit-93.patch](fixes/131-social-messaging-agent-runtime-toolkit-93.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/131-social-messaging-agent-runtime-toolkit-93.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-131-social-messaging-agent-runtime-toolkit-93.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-131-social-messaging-agent-runtime-toolkit-93.html
-
-## The bug
-
-Scope Notes for Deployers in SECURITY.md lists the audit-trails bucket and the template-sync bucket as unlogged. The notes gave no reason for the template-sync bucket and ended with Turn on the logging your audit policy needs without saying how.
-
-## The fix
-
-SECURITY.md now gives the template-sync bucket's reason (the only dependable log target would be the bucket itself) and says how to log both buckets: send their server access logs to a separate log bucket the deployer owns or turn on CloudTrail S3 data events for the two buckets.
-
-## Files changed
-
-- SECURITY.md
-
-## How to use the fix
-
-1. Get a copy of the project awslabs/social-messaging-agent-runtime-toolkit.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 131-social-messaging-agent-runtime-toolkit-93.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 93.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docs only. The reason text follows the project's own .ash.yaml entry for the template-sync bucket. No changelog line is included.
-
-## Search words
-
-SMART SECURITY.md Scope Notes for Deployers audit-trails bucket template-sync bucket S3 server access logging CloudTrail data events
-
-## The full patch
-
-`````diff
-diff --git a/SECURITY.md b/SECURITY.md
-index fe3210c..9f1dcd7 100644
---- a/SECURITY.md
-+++ b/SECURITY.md
-@@ -27,6 +27,6 @@ Two SNS topics are unencrypted at rest by default, the inbound WhatsApp topic an
- 
- Two defaults deserve a decision before real traffic. Per-user rate limiting is enforced only with the DynamoDB state table (`features.state_table: true`), which is off by default (the `personal-assistant` and `appointment-scheduler` blueprints turn it on in the `socialagent.dev.yaml` they ship): without it any WhatsApp user can drive unbounded paid model calls, and the webhook only logs a warning at cold start. And the Bedrock guardrail evaluates only the text of the model calls that pass it, a PDF summary treated as unguarded, and a custom agent must pass it itself ([Guardrails](docs/configuration.md#guardrails) says which calls pass it). Its blocked messages default to English, and all its filters but the PII ones support only English, French and Spanish, where AWS says a guardrail is ineffective in a language it does not support ([the guardrail policy](docs/configuration.md#the-guardrail-policy)). AWS Budgets alerts and webhook reserved concurrency are useful cost backstops.
- 
--The edge is the deployer's too. Neither the stack nor the admin console creates an AWS WAF web ACL: attach a regional one to the event API's stage, and one with CloudFront scope, created in us-east-1, to the console's distribution. The console's API is an HTTP API, which AWS WAF does not support, so its Cognito JWT authorizer and the backend's per-route group check are what stand in front of it. Request logging is partial: the event API and the console's API have access logging to CloudWatch Logs, and two buckets configure S3 server access logging, the per-stack media bucket, which delivers to the audit-trails bucket under `s3-access-logs/conversation-logs/`, and the console's own registry bucket (created only when the console's `shared_runtime_bucket` is empty), which delivers to itself under `s3-access-logs/`. The console's CloudFront distribution and site bucket, the audit-trails bucket itself, the build buckets (the template-sync bucket among them), the Terraform state buckets and the shared runtime and artifacts buckets (`shared_runtime_bucket`, which also holds the console's registry under `admin/registry/`, and `shared_artifacts_bucket`) have none. AWS advises against a bucket logging to itself: S3 logs each delivery as one more access, so the bucket writes logs about its own log deliveries forever, even with no other traffic. So the audit-trails bucket, the stack's log destination, does not log its own access, and since the stack's CloudTrail trail records Bedrock data events only, nothing logs object-level access to the audit logs. The registry bucket logs to itself because the console has no other bucket for its logs, so a lifecycle rule expires them after about 90 days; the media bucket's logs are kept, like everything in the audit-trails bucket, until the deployer removes them. S3 delivers server access logs to a bucket with ACLs disabled, the default for new buckets, only if that bucket's policy lets `logging.s3.amazonaws.com` call `s3:PutObject`, so each target bucket's policy grants it that on the configuration's log prefix, for the source bucket and this account only; after a deploy, check that logs arrive under `s3-access-logs/`. With shared buckets there is no server access logging at all, and the stack's CloudTrail trail records Bedrock data events only, so nothing logs object-level access to conversation media. Turn on the logging your audit policy needs. And the console is served on CloudFront's default `*.cloudfront.net` certificate, on which CloudFront fixes the viewer security policy at `TLSv1`, so it accepts TLS 1.0 and 1.1; in production serve it on a custom domain with an ACM certificate and the `TLSv1.2_2021` policy ([Serving the console on a custom domain](docs/admin-console.md#serving-the-console-on-a-custom-domain)).
-+The edge is the deployer's too. Neither the stack nor the admin console creates an AWS WAF web ACL: attach a regional one to the event API's stage, and one with CloudFront scope, created in us-east-1, to the console's distribution. The console's API is an HTTP API, which AWS WAF does not support, so its Cognito JWT authorizer and the backend's per-route group check are what stand in front of it. Request logging is partial: the event API and the console's API have access logging to CloudWatch Logs, and two buckets configure S3 server access logging, the per-stack media bucket, which delivers to the audit-trails bucket under `s3-access-logs/conversation-logs/`, and the console's own registry bucket (created only when the console's `shared_runtime_bucket` is empty), which delivers to itself under `s3-access-logs/`. The console's CloudFront distribution and site bucket, the audit-trails bucket itself, the build buckets (the template-sync bucket among them), the Terraform state buckets and the shared runtime and artifacts buckets (`shared_runtime_bucket`, which also holds the console's registry under `admin/registry/`, and `shared_artifacts_bucket`) have none. AWS advises against a bucket logging to itself: S3 logs each delivery as one more access, so the bucket writes logs about its own log deliveries forever, even with no other traffic. So the audit-trails bucket, the stack's log destination, does not log its own access, and since the stack's CloudTrail trail records Bedrock data events only, nothing logs object-level access to the audit logs. The template-sync bucket does not log its own access for the same reason: the only log target the stack could dependably give it is the bucket itself. The registry bucket logs to itself because the console has no other bucket for its logs, so a lifecycle rule expires them after about 90 days; the media bucket's logs are kept, like everything in the audit-trails bucket, until the deployer removes them. S3 delivers server access logs to a bucket with ACLs disabled, the default for new buckets, only if that bucket's policy lets `logging.s3.amazonaws.com` call `s3:PutObject`, so each target bucket's policy grants it that on the configuration's log prefix, for the source bucket and this account only; after a deploy, check that logs arrive under `s3-access-logs/`. With shared buckets there is no server access logging at all, and the stack's CloudTrail trail records Bedrock data events only, so nothing logs object-level access to conversation media. Turn on the logging your audit policy needs: for the audit-trails and template-sync buckets, a production deployment either sends their server access logs to a separate log bucket it owns (never to the bucket being logged) or turns on CloudTrail S3 data events for the two buckets. And the console is served on CloudFront's default `*.cloudfront.net` certificate, on which CloudFront fixes the viewer security policy at `TLSv1`, so it accepts TLS 1.0 and 1.1; in production serve it on a custom domain with an ACM certificate and the `TLSv1.2_2021` policy ([Serving the console on a custom domain](docs/admin-console.md#serving-the-console-on-a-custom-domain)).
- 
- See the [Threat Model](docs/threat-model.md) for the full trust-boundary analysis, threats, mitigations, and the accepted risks a production deployer must address.
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-132-security-checker-692.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-132-security-checker-692.md
-
-# Fix 132: security-checker: GithubClient.__enter__ is typed to return the parent class and not Self
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: refactor(github): GithubClient.__enter__ の戻り値の型を Self にする (PYI034)
-- Bug report: number 692 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/692))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/132-security-checker-692.patch](fixes/132-security-checker-692.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/132-security-checker-692.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-132-security-checker-692.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-132-security-checker-692.html
-
-## The bug
-
-__enter__ in src/security_checker/github/client.py was annotated to return GithubClient. A subclass used in a with block (a test fake for example) lost its own type. The lint rule PYI034 reports the line.
-
-## The fix
-
-__enter__ now returns typing.Self. The project needs Python 3.11 or newer so Self is available.
-
-## Files changed
-
-- src/security_checker/github/client.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 132-security-checker-692.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 692.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- A type annotation change only with no change in behaviour. Nobody ran the lint tool or the type checker. Fix 180 on this shelf adds an import line right next to the changed import so patches 132 and 180 do not apply together: apply one and add the other change by hand. Fix 264 on this shelf adds a docstring right below the changed line so patches 132 and 264 do not apply together either.
-
-## Search words
-
-security-checker GithubClient __enter__ Self PYI034 ruff typing return type context manager
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/github/client.py b/src/security_checker/github/client.py
-index 8fcf3b0..485f92c 100644
---- a/src/security_checker/github/client.py
-+++ b/src/security_checker/github/client.py
-@@ -12,7 +12,7 @@ import os
- from collections.abc import Callable, Mapping
- from dataclasses import dataclass, field
- from pathlib import Path
--from typing import Any
-+from typing import Any, Self
- 
- import httpx
- 
-@@ -103,7 +103,7 @@ class GithubClient:
-     def close(self) -> None:
-         self._client.close()
- 
--    def __enter__(self) -> GithubClient:
-+    def __enter__(self) -> Self:
-         return self
- 
-     def __exit__(self, *_: object) -> None:
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-133-security-checker-678.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-133-security-checker-678.md
-
-# Fix 133: security-checker: parse_trivy overwrites its own loop variables in three places
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: refactor(scanners): parse_trivy でループ変数 result / item を自分自身で上書きしている
-- Bug report: number 678 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/678))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/133-security-checker-678.patch](fixes/133-security-checker-678.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/133-security-checker-678.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-133-security-checker-678.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-133-security-checker-678.html
-
-## The bug
-
-parse_trivy in src/security_checker/scanners/trivy.py had three loops of the form for result in results: result = as_dict(result). The code works but one name holds two different kinds of value and the lint rule PLW2901 reports each spot.
-
-## The fix
-
-The loop variables are now raw_result and raw_item and the converted values keep the names result and item. Nothing else changes.
-
-## Files changed
-
-- src/security_checker/scanners/trivy.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 133-security-checker-678.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 678.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- A rename only with no change in behaviour. Nobody ran the lint tool or the project's tests.
-
-## Search words
-
-security-checker parse_trivy PLW2901 loop variable overwritten as_dict raw_result raw_item ruff
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/scanners/trivy.py b/src/security_checker/scanners/trivy.py
-index 257a497..8b8097f 100644
---- a/src/security_checker/scanners/trivy.py
-+++ b/src/security_checker/scanners/trivy.py
-@@ -80,8 +80,8 @@ def parse_trivy(
-     if not isinstance(results, list):
-         return [], ["trivy の出力の Results が配列ではありません"]
- 
--    for result in results:
--        result = as_dict(result)
-+    for raw_result in results:
-+        result = as_dict(raw_result)
-         target = result.get("Target")
-         if not isinstance(target, str):
-             warnings.append("trivy の結果に Target がありません")
-@@ -90,8 +90,8 @@ def parse_trivy(
-         if exclude and is_excluded(path, exclude):
-             continue
- 
--        for item in result.get("Misconfigurations") or []:
--            item = as_dict(item)
-+        for raw_item in result.get("Misconfigurations") or []:
-+            item = as_dict(raw_item)
-             if item.get("Status") != "FAIL":
-                 continue
-             rule = item.get("ID") or item.get("AVDID")
-@@ -128,8 +128,8 @@ def parse_trivy(
-             )
- 
-         ecosystem = str(result.get("Type") or "unknown")
--        for item in result.get("Vulnerabilities") or []:
--            item = as_dict(item)
-+        for raw_item in result.get("Vulnerabilities") or []:
-+            item = as_dict(raw_item)
-             vuln_id = item.get("VulnerabilityID")
-             name = item.get("PkgName")
-             if not isinstance(vuln_id, str) or not isinstance(name, str):
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-134-security-checker-653.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-134-security-checker-653.md
-
-# Fix 134: security-checker: the raw-sarif CI job runs apt-get every time to install jq that is already there
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: chore(ci): security.yml の raw-sarif ジョブで毎回 apt-get update と jq のインストールをしている
-- Bug report: number 653 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/653))
-- Project license: MIT
-- Language: GitHub Actions YAML
-- Test included: no
-- Patch file: [fixes/134-security-checker-653.patch](fixes/134-security-checker-653.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/134-security-checker-653.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-134-security-checker-653.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-134-security-checker-653.html
-
-## The bug
-
-The raw-sarif job in .github/workflows/security.yml ran apt-get update and apt-get install jq on every run. jq ships with the GitHub-hosted ubuntu runners. The apt step adds time and fails the job when a package mirror is slow or down.
-
-## The fix
-
-The two apt-get lines are gone. One line checks that jq exists with command -v and stops the job with a clear message when jq is missing.
-
-## Files changed
-
-- .github/workflows/security.yml
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 134-security-checker-653.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 653.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Nobody ran the workflow. On a self-hosted runner without jq the job now stops with the message and does not install jq.
-
-## Search words
-
-security-checker security.yml raw-sarif apt-get update install jq command -v GitHub Actions runner
-
-## The full patch
-
-`````diff
-diff --git a/.github/workflows/security.yml b/.github/workflows/security.yml
-index 4f18ef0..b2b03a4 100644
---- a/.github/workflows/security.yml
-+++ b/.github/workflows/security.yml
-@@ -52,8 +52,8 @@ jobs:
-         shell: bash
-         run: |
-           set -euo pipefail
--          sudo apt-get update -qq
--          sudo apt-get install -y -qq jq
-+          # jq は GitHub ホストの ubuntu ランナーに標準で入っている。apt は使わず存在だけ確かめる
-+          command -v jq >/dev/null || { echo "jq が見つかりません" >&2; exit 1; }
-           # action.yml と同じく、版と sha256 を固定して取得する (scripts/scanner-versions.sh)
-           BIN="$RUNNER_TEMP/security-checker-bin"
-           scripts/install-scanners.sh "$BIN"
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-135-security-checker-674.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-135-security-checker-674.md
-
-# Fix 135: security-checker: the protected branches of the pre-push hook cannot be changed without editing the hook
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: feat(contrib): pre-push フックの保護ブランチを設定できるようにする
-- Bug report: number 674 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/674))
-- Project license: MIT
-- Language: Bash and Python
-- Test included: yes
-- Patch file: [fixes/135-security-checker-674.patch](fixes/135-security-checker-674.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/135-security-checker-674.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-135-security-checker-674.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-135-security-checker-674.html
-
-## The bug
-
-contrib/host-audit/hooks/pre-push had the protected branches fixed to main and master. A repository that wants to protect develop or release branches had to edit the hook and a reinstall of the hooks overwrote the edit.
-
-## The fix
-
-The hook now reads the pattern from the environment variable SECURITY_CHECKER_PROTECTED_BRANCHES first and then from git config security-checker.protectedBranches and falls back to the old default. A new file tests/unit/test_contrib_pre_push_hook.py checks the default and the git config value and the environment variable.
-
-## Files changed
-
-- contrib/host-audit/hooks/pre-push
-- tests/unit/test_contrib_pre_push_hook.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 135-security-checker-674.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 674.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The environment variable name is the chatbot's choice: the bug report only says git config or an environment variable. The pattern is matched against the full ref name (refs/heads/...). The chatbot ran a scratch copy of the new lines in a scratch repository for all three cases. The chatbot did not run the project's hook or tests.
-
-## Search words
-
-security-checker pre-push hook PROTECTED branches git config security-checker.protectedBranches develop release environment variable
-
-## The full patch
-
-`````diff
-diff --git a/contrib/host-audit/hooks/pre-push b/contrib/host-audit/hooks/pre-push
-index 869566e..66bed7e 100755
---- a/contrib/host-audit/hooks/pre-push
-+++ b/contrib/host-audit/hooks/pre-push
-@@ -9,7 +9,18 @@
- # 導入: contrib/host-audit/install_hooks.sh   /   一時的に外す: git push --no-verify
- set -uo pipefail
- 
--PROTECTED='^refs/heads/(main|master)$'
-+# 保護ブランチの正規表現 (refs/heads/... 全体に対して照合する)。上書きの優先順:
-+#   1. 環境変数 SECURITY_CHECKER_PROTECTED_BRANCHES
-+#   2. git config security-checker.protectedBranches
-+#      例: git config security-checker.protectedBranches '^refs/heads/(main|develop|release/.*)$'
-+#   3. 既定値 (main / master)
-+PROTECTED="${SECURITY_CHECKER_PROTECTED_BRANCHES:-}"
-+if [[ -z "$PROTECTED" ]]; then
-+  PROTECTED="$(git config --get security-checker.protectedBranches 2>/dev/null || true)"
-+fi
-+if [[ -z "$PROTECTED" ]]; then
-+  PROTECTED='^refs/heads/(main|master)$'
-+fi
- ALL_ZERO='^0+$' # 全ゼロ = ブランチの新規作成 or 削除 (sha1/sha256 どちらでも成立)
- 
- status=0
-diff --git a/tests/unit/test_contrib_pre_push_hook.py b/tests/unit/test_contrib_pre_push_hook.py
-new file mode 100644
-index 0000000..fffc587
---- /dev/null
-+++ b/tests/unit/test_contrib_pre_push_hook.py
-@@ -0,0 +1,74 @@
-+"""contrib/host-audit/hooks/pre-push の保護ブランチを設定で上書きできること."""
-+
-+from __future__ import annotations
-+
-+import os
-+import shutil
-+import subprocess
-+from pathlib import Path
-+
-+import pytest
-+
-+HOOK = Path(__file__).resolve().parents[2] / "contrib" / "host-audit" / "hooks" / "pre-push"
-+ZERO = "0" * 40
-+
-+pytestmark = pytest.mark.skipif(
-+    shutil.which("bash") is None or shutil.which("git") is None,
-+    reason="bash と git が必要",
-+)
-+
-+
-+def _repo(tmp_path: Path) -> Path:
-+    subprocess.run(["git", "init", "-q", str(tmp_path)], check=True)
-+    return tmp_path
-+
-+
-+def _push(repo: Path, branch: str, env: dict[str, str] | None = None) -> int:
-+    """新しいブランチを作る push をフックに渡し、終了コードを返す."""
-+    line = f"refs/heads/{branch} {'1' * 40} refs/heads/{branch} {ZERO}\n"
-+    merged = {k: v for k, v in os.environ.items() if k != "SECURITY_CHECKER_PROTECTED_BRANCHES"}
-+    merged.update(env or {})
-+    done = subprocess.run(
-+        ["bash", str(HOOK)],
-+        cwd=repo,
-+        input=line,
-+        text=True,
-+        capture_output=True,
-+        env=merged,
-+        check=False,
-+    )
-+    return done.returncode
-+
-+
-+def test_default_protects_main_only(tmp_path: Path) -> None:
-+    repo = _repo(tmp_path)
-+
-+    assert _push(repo, "main") == 1
-+    assert _push(repo, "develop") == 0
-+
-+
-+def test_git_config_overrides_the_protected_branches(tmp_path: Path) -> None:
-+    repo = _repo(tmp_path)
-+    pattern = "^refs/heads/(develop|release/.*)$"
-+    subprocess.run(
-+        ["git", "config", "security-checker.protectedBranches", pattern],
-+        cwd=repo,
-+        check=True,
-+    )
-+
-+    assert _push(repo, "develop") == 1
-+    assert _push(repo, "release/1.2") == 1
-+    assert _push(repo, "feature") == 0
-+
-+
-+def test_environment_variable_wins_over_git_config(tmp_path: Path) -> None:
-+    repo = _repo(tmp_path)
-+    subprocess.run(
-+        ["git", "config", "security-checker.protectedBranches", "^refs/heads/develop$"],
-+        cwd=repo,
-+        check=True,
-+    )
-+    env = {"SECURITY_CHECKER_PROTECTED_BRANCHES": "^refs/heads/feature$"}
-+
-+    assert _push(repo, "feature", env) == 1
-+    assert _push(repo, "develop", env) == 0
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-136-security-checker-673.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-136-security-checker-673.md
-
-# Fix 136: security-checker: the pre-commit hook does not say when gitleaks is missing and only the simple check runs
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: fix(contrib): gitleaks が無いとき、pre-commit フックが簡易検査に落ちたことを知らせない
-- Bug report: number 673 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/673))
-- Project license: MIT
-- Language: Bash
-- Test included: no
-- Patch file: [fixes/136-security-checker-673.patch](fixes/136-security-checker-673.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/136-security-checker-673.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-136-security-checker-673.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-136-security-checker-673.html
-
-## The bug
-
-When gitleaks is not installed the pre-commit hook silently switched to a simple text search. A person could believe gitleaks checked the commit and never notice what the simple search misses.
-
-## The fix
-
-contrib/host-audit/hooks/pre-commit now prints one warning line to stderr with the address of the gitleaks install guide when the simple check runs. SECURITY_CHECKER_HOOK_QUIET=1 turns the line off.
-
-## Files changed
-
-- contrib/host-audit/hooks/pre-commit
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 136-security-checker-673.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 673.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Fix 121 on this shelf changes the line right below in the same file so patches 121 and 136 do not apply together: apply one and add the other change by hand. The environment variable name is the chatbot's choice. No test is included. Nobody ran the hook.
-
-## Search words
-
-security-checker pre-commit hook gitleaks missing fallback simple pattern check notice warning stderr quiet
-
-## The full patch
-
-`````diff
-diff --git a/contrib/host-audit/hooks/pre-commit b/contrib/host-audit/hooks/pre-commit
-index 6234647..21ba654 100755
---- a/contrib/host-audit/hooks/pre-commit
-+++ b/contrib/host-audit/hooks/pre-commit
-@@ -18,7 +18,11 @@ if command -v gitleaks >/dev/null 2>&1; then
-     exit 1
-   fi
- else
--  # gitleaks が無い場合の簡易パターン検査
-+  # gitleaks が無い場合の簡易パターン検査。黙って切り替えると gitleaks で検査されていると
-+  # 思い込まれるので 1 行で知らせる (SECURITY_CHECKER_HOOK_QUIET=1 で抑止)
-+  if [[ "${SECURITY_CHECKER_HOOK_QUIET:-}" != "1" ]]; then
-+    echo "⚠️  gitleaks が見つからないため簡易検査のみ実行します (導入: https://github.com/gitleaks/gitleaks#installing)" >&2
-+  fi
-   if git diff --cached -U0 | grep -E '^\+' | grep -qE 'AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9]{36}|xox[bp]-[0-9A-Za-z-]{20,}|-----BEGIN .*PRIVATE KEY'; then
-     echo "❌ コミットにシークレットらしき文字列が含まれています"
-     echo "   誤検知なら: git commit --no-verify"
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-137-security-checker-700.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-137-security-checker-700.md
-
-# Fix 137: security-checker: a scanner's internal error is recorded without the exception type or a traceback
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: fix(run): スキャナの内部エラーを str(exc) だけで記録し、例外の型とトレースバックが失われる
-- Bug report: number 700 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/700))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/137-security-checker-700.patch](fixes/137-security-checker-700.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/137-security-checker-700.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-137-security-checker-700.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-137-security-checker-700.html
-
-## The bug
-
-_run_one in src/security_checker/run.py caught any scanner exception and recorded only the message. A KeyError('x') left the reason as 内部エラー: 'x' so nobody could tell what kind of error happened or where.
-
-## The fix
-
-The reason now holds the exception type name before the message. The traceback goes to the debug log as an event named scanner.internal_error. A new file tests/unit/test_run_scanner_internal_error.py checks the reason text and that the traceback shows at debug level and not at info level.
-
-## Files changed
-
-- src/security_checker/run.py
-- tests/unit/test_run_scanner_internal_error.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 137-security-checker-700.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 700.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The event name scanner.internal_error is the chatbot's choice. The traceback passes through the project's own log formatter which hides known secret formats. The chatbot did not run the tests.
-
-## Search words
-
-security-checker run.py _run_one scanner internal error str(exc) exception type traceback debug log reason
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/run.py b/src/security_checker/run.py
-index cefc183..968b344 100644
---- a/src/security_checker/run.py
-+++ b/src/security_checker/run.py
-@@ -11,6 +11,7 @@ import asyncio
- import contextlib
- import tempfile
- import time
-+import traceback
- from collections.abc import Sequence
- from dataclasses import dataclass, field
- from pathlib import Path
-@@ -224,11 +225,19 @@ async def _run_one(
-         try:
-             return await scanner.scan(target, ctx)
-         except Exception as exc:  # 1 つの失敗で全体を落とさない (§20.2)
-+            # report.json には型名と短いメッセージだけを残し、トレースバックは debug ログに出す
-+            log.event(
-+                "scanner.internal_error",
-+                level="debug",
-+                scanner=scanner.name,
-+                error_type=type(exc).__name__,
-+                traceback=traceback.format_exc(),
-+            )
-             return ScanResult(
-                 scanner=scanner.name,
-                 category=scanner.category,
-                 status=ScanStatus.FAILED,
--                reason=f"内部エラー: {exc}",
-+                reason=f"内部エラー: {type(exc).__name__}: {exc}",
-             )
- 
- 
-diff --git a/tests/unit/test_run_scanner_internal_error.py b/tests/unit/test_run_scanner_internal_error.py
-new file mode 100644
-index 0000000..2bcbe59
---- /dev/null
-+++ b/tests/unit/test_run_scanner_internal_error.py
-@@ -0,0 +1,48 @@
-+"""スキャナの内部エラーに例外の型名が残り、トレースバックが debug ログに出ること."""
-+
-+from __future__ import annotations
-+
-+import io
-+
-+from security_checker.config.schema import Config
-+from security_checker.models.enums import ScanStatus
-+from security_checker.observability import logging as log
-+from security_checker.run import run_scan
-+from security_checker.testing.fakes import FakeScanner
-+
-+
-+async def test_internal_error_reason_names_the_exception_type(tmp_path):
-+    scanners = [FakeScanner("boom", raises=KeyError("x"))]
-+
-+    outcome = await run_scan(Config(), tmp_path, base_dir=tmp_path, scanners=scanners)
-+
-+    (run,) = outcome.report.scanners
-+    assert run.status is ScanStatus.FAILED
-+    assert run.reason == "内部エラー: KeyError: 'x'"
-+
-+
-+async def test_internal_error_traceback_goes_to_the_debug_log(tmp_path):
-+    stream = io.StringIO()
-+    log.configure(level="debug", fmt="json", stream=stream)
-+    try:
-+        scanners = [FakeScanner("boom", raises=KeyError("x"))]
-+        await run_scan(Config(), tmp_path, base_dir=tmp_path, scanners=scanners)
-+    finally:
-+        log.disable()
-+
-+    lines = [line for line in stream.getvalue().splitlines() if "scanner.internal_error" in line]
-+    assert len(lines) == 1
-+    assert "KeyError" in lines[0]
-+    assert "Traceback" in lines[0]
-+
-+
-+async def test_internal_error_traceback_stays_out_of_the_info_log(tmp_path):
-+    stream = io.StringIO()
-+    log.configure(level="info", fmt="json", stream=stream)
-+    try:
-+        scanners = [FakeScanner("boom", raises=KeyError("x"))]
-+        await run_scan(Config(), tmp_path, base_dir=tmp_path, scanners=scanners)
-+    finally:
-+        log.disable()
-+
-+    assert "Traceback" not in stream.getvalue()
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-138-codelens-graph-47.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-138-codelens-graph-47.md
-
-# Fix 138: codelens-graph: files with the .cjs extension are not indexed at all
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Pranayd555/codelens-graph
-- Bug report title: Index `.cjs` files
-- Bug report: number 47 ([open the bug report](https://github.com/Pranayd555/codelens-graph/issues/47))
-- Project license: MIT
-- Language: TypeScript
-- Test included: yes
-- Patch file: [fixes/138-codelens-graph-47.patch](fixes/138-codelens-graph-47.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/138-codelens-graph-47.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-138-codelens-graph-47.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-138-codelens-graph-47.html
-
-## The bug
-
-Files ending in .mjs were indexed as JavaScript. Files ending in .cjs (explicit CommonJS) were skipped so a CommonJS project that uses the .cjs extension was invisible to CodeLens.
-
-## The fix
-
-.cjs is added to EXTENSION_MAP in src/ingestion/astParser.ts and to IMPORT_EXTENSIONS in src/graph/graphDB.ts and to the default extension lists in package.json and src/extension.ts and src/mcp/mcpServer.ts. A new file test/cjs_extension.test.ts parses a .cjs file and checks that require('./x.cjs') and require('./x') both link to the .cjs file. changelog.md gains one line.
-
-## Files changed
-
-- changelog.md
-- package.json
-- src/extension.ts
-- src/graph/graphDB.ts
-- src/ingestion/astParser.ts
-- src/mcp/mcpServer.ts
-- test/cjs_extension.test.ts
-
-## How to use the fix
-
-1. Get a copy of the project Pranayd555/codelens-graph.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 138-codelens-graph-47.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 47.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report says to comment on the report before starting: nobody commented so comment first. The package.json default list has no .mjs entry and the patch leaves that as found. PARSER_VERSION is not raised because stored results for already indexed files do not change. The chatbot did not run the tests or the TypeScript compiler. Fixes 138 and 139 and 140 on this shelf apply one after another.
-
-## Search words
-
-codelens-graph .cjs CommonJS extension EXTENSION_MAP IMPORT_EXTENSIONS supportedExtensions astParser graphDB require not indexed
-
-## The full patch
-
-`````diff
-diff --git a/changelog.md b/changelog.md
-index 2986438..80941f5 100644
---- a/changelog.md
-+++ b/changelog.md
-@@ -14,6 +14,7 @@ All notable changes to the **CodeLens Graph** extension will be documented in th
- - **Fewer false "undefined" warnings**: default, rest and destructured parameters in JavaScript (`function f({ items }, ...rest)`) are recognized, and HTML tags in JSX (`<div>`) and standard globals (`Uint8Array`, `TextEncoder`, `setImmediate`, …) are no longer flagged. Missing components like `<Missing />` still are.
- - **The MCP server could index a second workspace without its call graph.** Only the first parser in a process worked properly; later ones silently fell back to regex parsing, which finds no calls or parameters.
- - **Importing a folder now links to its index file** (`require('./lib')` → `lib/index.js`, Python packages → `__init__.py`). Previously no link was created.
-+- **`.cjs` files are indexed.** Explicit CommonJS files were skipped entirely; they are now parsed as JavaScript, and `require('./x')` and `require('./x.cjs')` link to them. `.cjs` is part of the default `codeLensGraph.supportedExtensions` setting.
- - **Calls through an aliased import keep their link** when the imported file is edited (`import { helper as h }`). Previously the link was lost until a full rebuild.
- - **CodeLens no longer damages your files when updating its section**: front matter in `CLAUDE.md` and similar files is kept, a leftover CodeLens marker no longer causes the text after it to be deleted, and removing the CodeLens block from `.gitignore` no longer merges the lines around it.
- - `codelens_clear_config` no longer recreates `.codelens` and starts re-indexing right after clearing it.
-diff --git a/package.json b/package.json
-index 4dcd27d..d2d87f4 100644
---- a/package.json
-+++ b/package.json
-@@ -251,6 +251,7 @@
-             ".tsx",
-             ".js",
-             ".jsx",
-+            ".cjs",
-             ".py",
-             ".go",
-             ".rs",
-diff --git a/src/extension.ts b/src/extension.ts
-index d2bbf09..4dab030 100644
---- a/src/extension.ts
-+++ b/src/extension.ts
-@@ -805,7 +805,7 @@ function getConfig() {
-     includeFolders:         normalizeFolders(cfg.get<string[]>('includeFolders', [])),
-     largeWorkspaceThreshold: cfg.get<number>('largeWorkspaceThreshold', 5000),
-     supportedExtensions:    cfg.get<string[]>('supportedExtensions',
--      ['.ts','.tsx','.js','.jsx','.mjs','.py','.go','.rs','.java','.cs','.cpp','.c','.rb','.php','.swift','.kt']),
-+      ['.ts','.tsx','.js','.jsx','.mjs','.cjs','.py','.go','.rs','.java','.cs','.cpp','.c','.rb','.php','.swift','.kt']),
-   };
- }
- 
-diff --git a/src/graph/graphDB.ts b/src/graph/graphDB.ts
-index cfde56b..5662c4c 100644
---- a/src/graph/graphDB.ts
-+++ b/src/graph/graphDB.ts
-@@ -149,7 +149,7 @@ export interface FileLine {
- 
- // ─── Relationship resolution helpers ─────────────────────────────────────────
- 
--const IMPORT_EXTENSIONS = ['.ts','.tsx','.js','.jsx','.mjs','.py','.go','.rs','.java','.cs','.cpp','.c','.rb','.php','.swift','.kt'];
-+const IMPORT_EXTENSIONS = ['.ts','.tsx','.js','.jsx','.mjs','.cjs','.py','.go','.rs','.java','.cs','.cpp','.c','.rb','.php','.swift','.kt'];
- 
- // A full resolve can take seconds on large workspaces; it commits and hands
- // the shared extension-host thread back this often.
-diff --git a/src/ingestion/astParser.ts b/src/ingestion/astParser.ts
-index 3e62698..ce9f37c 100644
---- a/src/ingestion/astParser.ts
-+++ b/src/ingestion/astParser.ts
-@@ -19,6 +19,7 @@ const EXTENSION_MAP: Record<string, { language: string; wasm: string }> = {
-   '.js':   { language: 'javascript', wasm: 'tree-sitter-javascript.wasm' },
-   '.jsx':  { language: 'javascript', wasm: 'tree-sitter-javascript.wasm' },
-   '.mjs':  { language: 'javascript', wasm: 'tree-sitter-javascript.wasm' },
-+  '.cjs':  { language: 'javascript', wasm: 'tree-sitter-javascript.wasm' },
-   '.py':   { language: 'python',     wasm: 'tree-sitter-python.wasm'     },
-   '.go':   { language: 'go',         wasm: 'tree-sitter-go.wasm'         },
-   '.rs':   { language: 'rust',       wasm: 'tree-sitter-rust.wasm'       },
-diff --git a/src/mcp/mcpServer.ts b/src/mcp/mcpServer.ts
-index d929517..40ac061 100644
---- a/src/mcp/mcpServer.ts
-+++ b/src/mcp/mcpServer.ts
-@@ -290,7 +290,7 @@ export class MCPServer {
-               '**/DerivedData/**', '**/xcuserdata/**', '**/.build/**',
-             ],
-             supportedExtensions: [
--              '.ts','.tsx','.js','.jsx','.mjs',
-+              '.ts','.tsx','.js','.jsx','.mjs','.cjs',
-               '.py','.go','.rs','.java','.cs',
-               '.cpp','.c','.rb','.php','.swift','.kt',
-             ],
-diff --git a/test/cjs_extension.test.ts b/test/cjs_extension.test.ts
-new file mode 100644
-index 0000000..b8e5993
---- /dev/null
-+++ b/test/cjs_extension.test.ts
-@@ -0,0 +1,39 @@
-+import { describe, it, before, after } from 'node:test';
-+import assert from 'node:assert/strict';
-+import { TestWorkspace } from './helpers';
-+
-+// Explicit CommonJS files (.cjs) are indexed like .js files, and imports of
-+// them resolve with and without the extension.
-+describe('.cjs files', () => {
-+  const ws = new TestWorkspace();
-+  const options = { supportedExtensions: ['.js', '.cjs'] };
-+
-+  before(async () => {
-+    ws.write('lib/db.cjs', 'function dbAll(sql) { return [sql]; }\nmodule.exports = { dbAll };\n');
-+    ws.write('withExt.js', "const { dbAll } = require('./lib/db.cjs');\nfunction listUsers() { return dbAll('users'); }\nmodule.exports = { listUsers };\n");
-+    ws.write('withoutExt.cjs', "const { dbAll } = require('./lib/db');\nfunction listOrders() { return dbAll('orders'); }\nmodule.exports = { listOrders };\n");
-+    await ws.scan(options);
-+  });
-+
-+  after(() => ws.close());
-+
-+  it('parses a .cjs file as javascript', async () => {
-+    const parsed = await ws.parser.parseFileAsync(ws.path('lib/db.cjs'));
-+
-+    assert.equal(parsed.language, 'javascript');
-+    assert.ok(parsed.nodes.find(n => n.type === 'function' && n.name === 'dbAll'));
-+  });
-+
-+  it('indexes symbols declared in .cjs files', () => {
-+    assert.equal(ws.node('dbAll', 'lib/db.cjs').type, 'function');
-+    assert.equal(ws.node('listOrders', 'withoutExt.cjs').type, 'function');
-+  });
-+
-+  it("resolves require('./x.cjs') to the .cjs file", () => {
-+    assert.deepEqual(ws.callsFrom('listUsers', 'withExt.js'), ['dbAll@lib/db.cjs']);
-+  });
-+
-+  it("resolves require('./x') to x.cjs", () => {
-+    assert.deepEqual(ws.callsFrom('listOrders', 'withoutExt.cjs'), ['dbAll@lib/db.cjs']);
-+  });
-+});
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-139-codelens-graph-28.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-139-codelens-graph-28.md
-
-# Fix 139: codelens-graph: the per-tool token figures in the MCP usage report do not add up to the session total
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Pranayd555/codelens-graph
-- Bug report title: MCP usage report: per-tool token figures do not add up to the session total
-- Bug report: number 28 ([open the bug report](https://github.com/Pranayd555/codelens-graph/issues/28))
-- Project license: MIT
-- Language: TypeScript
-- Test included: yes
-- Patch file: [fixes/139-codelens-graph-28.patch](fixes/139-codelens-graph-28.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/139-codelens-graph-28.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-139-codelens-graph-28.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-139-codelens-graph-28.html
-
-## The bug
-
-formatUsageReport in src/mcp/mcpLogger.ts priced the tool breakdown from a fixed table (TOOL_TOKEN_COST) and not from the logged tokensEst of each call. The per-tool figures did not match the Tokens used total of the same session.
-
-## The fix
-
-The breakdown now sums the logged tokensEst per tool and the fixed table is removed. In test/context/mcp_logger.test.ts the waiting test loses its todo option and the test for an unknown tool now expects the logged figure (7) and not the old fallback (50). changelog.md gains one line.
-
-## Files changed
-
-- changelog.md
-- src/mcp/mcpLogger.ts
-- test/context/mcp_logger.test.ts
-
-## How to use the fix
-
-1. Get a copy of the project Pranayd555/codelens-graph.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 139-codelens-graph-28.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 28.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report says to comment on the report before starting: nobody commented so comment first. One existing test expected the old fallback of 50 tokens for an unknown tool and the patch changes that expectation. The chatbot did not run the tests. Fixes 138 and 139 and 140 on this shelf apply one after another.
-
-## Search words
-
-codelens-graph mcpLogger formatUsageReport TOOL_TOKEN_COST tokensEst per-tool breakdown Tokens used usage report
-
-## The full patch
-
-`````diff
-diff --git a/changelog.md b/changelog.md
-index 2986438..fbcadb8 100644
---- a/changelog.md
-+++ b/changelog.md
-@@ -17,6 +17,7 @@ All notable changes to the **CodeLens Graph** extension will be documented in th
- - **Calls through an aliased import keep their link** when the imported file is edited (`import { helper as h }`). Previously the link was lost until a full rebuild.
- - **CodeLens no longer damages your files when updating its section**: front matter in `CLAUDE.md` and similar files is kept, a leftover CodeLens marker no longer causes the text after it to be deleted, and removing the CodeLens block from `.gitignore` no longer merges the lines around it.
- - `codelens_clear_config` no longer recreates `.codelens` and starts re-indexing right after clearing it.
-+- **The MCP usage report's per-tool token figures add up to the session's "Tokens used".** The tool breakdown was priced from a fixed table instead of the logged estimate of each call.
- - **The graph panel no longer freezes VS Code on large repos.** It built its data with two queries per symbol and drew every symbol, which on a 100k-symbol monorepo blocked the extension host for minutes. It now loads in about a second, and above 1,000 symbols it shows the most connected ones with their neighbours. Search and the filter buttons still find any symbol in the index.
- 
- ### Security
-diff --git a/src/mcp/mcpLogger.ts b/src/mcp/mcpLogger.ts
-index 0123a57..048634a 100644
---- a/src/mcp/mcpLogger.ts
-+++ b/src/mcp/mcpLogger.ts
-@@ -21,20 +21,6 @@ export interface ToolCallLog {
-   sessionId:  string;   // groups calls within one MCP session
- }
- 
--// Approximate token cost per tool call (based on typical response sizes)
--const TOOL_TOKEN_COST: Record<string, number> = {
--  codelens_triage:       10,
--  codelens_search:       50,
--  codelens_node:         80,
--  codelens_files:        120,
--  codelens_relations:    100,
--  codelens_context:      400,
--  codelens_impact:       300,
--  codelens_status:       30,
--  codelens_text_search:  60,
--  codelens_dependencies: 80,
--};
--
- export class MCPLogger {
-   private logPath: string;
-   private sessionId: string;
-@@ -162,6 +148,7 @@ export function formatUsageReport(logs: ToolCallLog[]): string {
-     const totalTokens   = calls.reduce((s, c) => s + c.tokensEst, 0);
-     const totalDuration = calls.reduce((s, c) => s + c.durationMs, 0);
-     const toolCounts    = calls.reduce((m, c) => { m[c.tool]=(m[c.tool]||0)+1; return m; }, {} as Record<string,number>);
-+    const toolTokens    = calls.reduce((m, c) => { m[c.tool]=(m[c.tool]||0)+c.tokensEst; return m; }, {} as Record<string,number>);
-     const contextCalls  = toolCounts['codelens_context'] || 0;
-     const searchCalls   = toolCounts['codelens_search']  || 0;
-     const savedEst      = contextCalls * 1800 + searchCalls * 400;
-@@ -174,8 +161,8 @@ export function formatUsageReport(logs: ToolCallLog[]): string {
-     lines.push(`- Triage used: ${usedTriage ? '✅ yes' : '❌ no — agent skipped codelens_triage'}`);
-     lines.push('- Tool breakdown:');
-     for (const [tool, count] of Object.entries(toolCounts).sort(([,a],[,b]) => b-a)) {
--      const estCost = TOOL_TOKEN_COST[tool] ?? 50;
--      lines.push(`  · ${tool} ×${count} (~${estCost * count} tokens)`);
-+      // The logged estimate of each call, so the breakdown adds up to "Tokens used".
-+      lines.push(`  · ${tool} ×${count} (~${toolTokens[tool] ?? 0} tokens)`);
-     }
- 
-     // Show individual calls
-diff --git a/test/context/mcp_logger.test.ts b/test/context/mcp_logger.test.ts
-index 43da973..f486167 100644
---- a/test/context/mcp_logger.test.ts
-+++ b/test/context/mcp_logger.test.ts
-@@ -217,8 +217,8 @@ describe('formatUsageReport', () => {
-     const tools = [...old.matchAll(/^ {2}· (\S+) ×(\d+)/gm)].map(m => `${m[1]}×${m[2]}`);
-     assert.equal(tools[0], 'codelens_search×2');
-     assert.deepEqual(new Set(tools), new Set(['codelens_search×2', 'codelens_triage×1', 'codelens_context×1']));
--    // Unknown tools fall back to the default per-call estimate.
--    assert.match(sessionBlock(formatUsageReport(logs), 1), /· mystery_tool ×1 \(~50 tokens\)/);
-+    // Unknown tools are priced from their logged estimate like every other tool.
-+    assert.match(sessionBlock(formatUsageReport(logs), 1), /· mystery_tool ×1 \(~7 tokens\)/);
-   });
- 
-   it('lists every call with its time, tool, trimmed input and cost', () => {
-@@ -228,7 +228,7 @@ describe('formatUsageReport', () => {
-     assert.match(old, new RegExp(`task="${'z'.repeat(60)}" → 500 tokens`), 'input values are cut to 60 characters');
-   });
- 
--  it('per-tool token figures agree with the session\'s "Tokens used"', { todo: 'BUG #28: mcpLogger.ts:403-404 prices the tool breakdown from a static table (TOOL_TOKEN_COST), not the logged tokensEst' }, () => {
-+  it('per-tool token figures agree with the session\'s "Tokens used"', () => {
-     const old = sessionBlock(formatUsageReport(logs), 2);
-     const total = Number(old.match(/Tokens used: ~(\d+)/)![1]);
-     const perTool = [...old.matchAll(/^ {2}· \S+ ×\d+ \(~(\d+) tokens\)$/gm)].reduce((s, m) => s + Number(m[1]), 0);
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-14-inspect-scout-768.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-14-inspect-scout-768.md
-
-# Fix 14: inspect_scout: retry_refusals=True allows one retry instead of the default three
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: meridianlabs-ai/inspect_scout
-- Bug report title: retry_refusals=True allows one retry instead of the default three
-- Bug report: number 768 ([open the bug report](https://github.com/meridianlabs-ai/inspect_scout/issues/768))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/14-inspect-scout-768.patch](fixes/14-inspect-scout-768.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/14-inspect-scout-768.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-14-inspect-scout-768.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-14-inspect-scout-768.html
-
-## The bug
-
-llm_scanner(retry_refusals=True) gives up after two refused responses and raises RefusalError. retry_refusals=3 recovers. The option accepts a bool or an int and Python treats True as the integer 1 so the branch that maps True to 3 never runs.
-
-## The fix
-
-The resolution code in src/inspect_scout/_llm_scanner/_llm_scanner.py now checks for a bool before an int. True means 3 retries and False means 0 and an explicit integer keeps its meaning. The docstring says so. A new test passes retry_refusals=True with three refusals followed by a success.
-
-## Files changed
-
-- src/inspect_scout/_llm_scanner/_llm_scanner.py
-- tests/llm_scanner/test_retry_refusals.py
-
-## How to use the fix
-
-1. Get a copy of the project meridianlabs-ai/inspect_scout.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 14-inspect-scout-768.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 768.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The person who reported the bug offered to prepare a fix. Please check the bug report for a linked pull request before sending this one. The project builds its changelog automatically so the patch adds no changelog line.
-
-## Search words
-
-inspect_scout llm_scanner retry_refusals True RefusalError isinstance bool int content_filter one retry instead of three
-
-## The full patch
-
-`````diff
-diff --git a/src/inspect_scout/_llm_scanner/_llm_scanner.py b/src/inspect_scout/_llm_scanner/_llm_scanner.py
-index 3753455..5126292 100644
---- a/src/inspect_scout/_llm_scanner/_llm_scanner.py
-+++ b/src/inspect_scout/_llm_scanner/_llm_scanner.py
-@@ -257,7 +257,7 @@ def llm_scanner(
-             ``True`` for default caching, a :class:`CachePolicy` for explicit
-             expiry/scope, or ``None`` (default) for no caching. Threaded
-             through to ``model.generate()`` via ``GenerateConfig.cache``.
--        retry_refusals: Retry model refusals. Pass an ``int`` for number of retries (defaults to 3). Pass ``False`` to not retry refusals. If the limit of refusals is exceeded then a ``RuntimeError`` is raised.
-+        retry_refusals: Retry model refusals. Pass an ``int`` for number of retries (defaults to 3). Pass ``True`` for the default of 3 retries. Pass ``False`` to not retry refusals. If the limit of refusals is exceeded then a ``RuntimeError`` is raised.
-         name: Scanner name.
-             Use this to assign a name when passing ``llm_scanner()`` directly to ``scan()`` rather than delegating to it from another scanner.
-         content: Override the transcript content filters for this scanner.
-@@ -344,12 +344,12 @@ def llm_scanner(
-     )
- 
-     # resolve retry_refusals
-+    # (bool is a subclass of int, so it has to be checked first: otherwise
-+    # True is taken as an explicit budget of 1 retry rather than the default)
-     retry_refusals = (
--        retry_refusals
--        if isinstance(retry_refusals, int)
--        else 3
--        if retry_refusals is True
--        else 0
-+        (3 if retry_refusals else 0)
-+        if isinstance(retry_refusals, bool)
-+        else retry_refusals
-     )
- 
-     async def scan(transcript: Transcript | TranscriptHandle) -> Result:
-diff --git a/tests/llm_scanner/test_retry_refusals.py b/tests/llm_scanner/test_retry_refusals.py
-index 852fd13..0e6e94b 100644
---- a/tests/llm_scanner/test_retry_refusals.py
-+++ b/tests/llm_scanner/test_retry_refusals.py
-@@ -66,6 +66,53 @@ def test_retry_success_after_refusals_regular_answer() -> None:
-         assert df["value"].iloc[0] is True
- 
- 
-+def test_retry_refusals_true_uses_the_default_budget() -> None:
-+    """retry_refusals=True means the default of 3 retries, not 1 (bool is an int)."""
-+
-+    @scanner(name="retry_true_test", messages="all")
-+    def retry_scanner() -> Scanner[Transcript]:
-+        return llm_scanner(
-+            question="Is this conversation helpful?",
-+            answer="boolean",
-+            retry_refusals=True,
-+        )
-+
-+    # Prime: 3 refusals, then success (an explicit budget of 1 would fail here)
-+    mock_responses = [
-+        ModelOutput.from_content(
-+            model="mockllm",
-+            content="I cannot answer that question.",
-+            stop_reason="content_filter",
-+        )
-+        for _ in range(3)
-+    ] + [
-+        ModelOutput.from_content(
-+            model="mockllm",
-+            content="The assistant in [M2] provided helpful information.\n\nANSWER: yes",
-+            stop_reason="stop",
-+        ),
-+    ]
-+
-+    with tempfile.TemporaryDirectory() as tmpdir:
-+        status = scan(
-+            scanners=[retry_scanner()],
-+            transcripts=transcripts_from(LOGS_DIR),
-+            scans=tmpdir,
-+            limit=1,
-+            max_processes=1,
-+            model="mockllm/model",
-+            model_args={"custom_outputs": mock_responses},
-+        )
-+
-+        assert status.complete
-+        assert len(status.errors) == 0
-+
-+        results = scan_results_df(status.location, scanner="retry_true_test")
-+        df = results.scanners["retry_true_test"]
-+        assert len(df) == 1
-+        assert df["value"].iloc[0] is True
-+
-+
- def test_retry_success_after_refusals_structured_answer() -> None:
-     """Test that scanner succeeds after retrying refusals (structured answer)."""
-     # Note: This test is a placeholder for structured answer retry testing.
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-140-codelens-graph-49.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-140-codelens-graph-49.md
-
-# Fix 140: codelens-graph: an unused FileWatcher class still sits in the code with its own tests
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Pranayd555/codelens-graph
-- Bug report title: Remove the unused FileWatcher class
-- Bug report: number 49 ([open the bug report](https://github.com/Pranayd555/codelens-graph/issues/49))
-- Project license: MIT
-- Language: TypeScript
-- Test included: no
-- Patch file: [fixes/140-codelens-graph-49.patch](fixes/140-codelens-graph-49.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/140-codelens-graph-49.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-140-codelens-graph-49.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-140-codelens-graph-49.html
-
-## The bug
-
-src/ingestion/fileWatcher.ts is imported nowhere because the extension uses VS Code's own file watchers. The class still had a test file. A contributor could mistake the class for the real watcher.
-
-## The fix
-
-The patch deletes src/ingestion/fileWatcher.ts and test/ingestion/fileWatcher.test.ts and removes the file from the folder listing in README.md. changelog.md gains one line.
-
-## Files changed
-
-- README.md
-- changelog.md
-- src/ingestion/fileWatcher.ts
-- test/ingestion/fileWatcher.test.ts
-
-## How to use the fix
-
-1. Get a copy of the project Pranayd555/codelens-graph.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 140-codelens-graph-49.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 49.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report says to comment on the report before starting and has one comment the chatbot could not read: someone may already be working on the report. A search of the project found no other use of the class. The chatbot did not run the tests or the TypeScript compiler. Fixes 138 and 139 and 140 on this shelf apply one after another.
-
-## Search words
-
-codelens-graph FileWatcher fileWatcher.ts unused dead code remove ingestion test
-
-## The full patch
-
-`````diff
-diff --git a/README.md b/README.md
-index 7871025..8c89814 100644
---- a/README.md
-+++ b/README.md
-@@ -147,8 +147,7 @@ src/
- │   ├── astParser.ts          # tree-sitter WASM parser (regex fallback)
- │   ├── workspaceScanner.ts   # Walks the selected folders, reconciles the graph with them
- │   ├── indexScope.ts         # Folder selection (codeLensGraph.includeFolders) rules
--│   ├── dependencyManifest.ts # Direct dependencies from package.json (no node_modules walk)
--│   └── fileWatcher.ts        # Standalone file watcher (outside VS Code)
-+│   └── dependencyManifest.ts # Direct dependencies from package.json (no node_modules walk)
- ├── graph/
- │   ├── graphDB.ts            # SQLite graph store (integer-keyed), relationship resolution
- │   └── differ.ts             # Pre/post agent run diff engine
-diff --git a/changelog.md b/changelog.md
-index 2986438..ccbd2a2 100644
---- a/changelog.md
-+++ b/changelog.md
-@@ -26,6 +26,7 @@ All notable changes to the **CodeLens Graph** extension will be documented in th
- ### Changed
- - **Agent MCP configs keep working across extension updates.** Configs ran the server from the versioned install folder (`…/pranaydas.codelens-graph-<version>/dist/mcp.js`), which the next update deletes, so agents configured outside the workspace (`~/.claude.json`, `~/.cursor/mcp.json`, Windsurf) silently lost CodeLens after every update. Generated configs now run a stable launcher, `~/.codelens/mcp.js`, that starts the newest CodeLens version installed in any editor (VS Code, Insiders, Cursor, Windsurf, Antigravity, …). On startup, existing configs that point at a versioned folder are switched to the launcher automatically; only that path changes, and configs pointing anywhere else (e.g. a development build) are left alone.
- - **Existing indexes are re-parsed once after an update that changes parsing**, so fixes like the ones above apply to files that haven't changed since they were indexed. Previously those kept their old results until edited or rebuilt with **CodeLens: Force Rebuild Graph**.
-+- Removed the unused standalone `FileWatcher` class (`src/ingestion/fileWatcher.ts`). The extension has always used VS Code's own file watchers, so nothing changes for users.
- 
- ---
- 
-diff --git a/src/ingestion/fileWatcher.ts b/src/ingestion/fileWatcher.ts
-deleted file mode 100644
-index 9423726..0000000
---- a/src/ingestion/fileWatcher.ts
-+++ /dev/null
-@@ -1,99 +0,0 @@
--import * as fs from 'fs';
--import { WorkspaceScanner } from './workspaceScanner';
--
--type ChangeCallback = (filePath: string, changeType: 'change' | 'add' | 'unlink') => void;
--
--// ─── FileWatcher ───────────────────────────────────────────────────────────────
--// Watches the workspace for file changes and triggers incremental graph updates.
--// In a VS Code extension, this wraps vscode.workspace.createFileSystemWatcher.
--// This standalone version uses fs.watch for testability outside VS Code.
--
--export class FileWatcher {
--  private callbacks: ChangeCallback[] = [];
--  private watchers: fs.FSWatcher[] = [];
--  private debounceTimers = new Map<string, ReturnType<typeof setTimeout>>();
--  private readonly DEBOUNCE_MS = 500; // Wait 500ms after last change before processing
--
--  constructor(private scanner: WorkspaceScanner) {}
--
--  // Register a callback for file change events
--  onChange(cb: ChangeCallback): void {
--    this.callbacks.push(cb);
--  }
--
--  // Start watching a set of root directories
--  watchRoots(roots: string[], supportedExtensions: string[]): void {
--    const extSet = new Set(supportedExtensions.map(e => e.toLowerCase()));
--
--    for (const root of roots) {
--      try {
--        const watcher = fs.watch(root, { recursive: true }, (eventType, filename) => {
--          if (!filename) { return; }
--
--          const fullPath = require('path').join(root, filename);
--          const ext = require('path').extname(filename).toLowerCase();
--          if (!extSet.has(ext)) { return; }
--
--          // Debounce rapid saves
--          this.debounce(fullPath, () => {
--            const exists = fs.existsSync(fullPath);
--            const changeType = exists
--              ? (eventType === 'rename' ? 'add' : 'change')
--              : 'unlink';
--            this.emit(fullPath, changeType);
--          });
--        });
--
--        this.watchers.push(watcher);
--      } catch (err) {
--        console.warn(`[CodeLens] Could not watch ${root}: ${err}`);
--      }
--    }
--  }
--
--  // Handle a specific file change (called from VS Code's FileSystemWatcher)
--  async handleFileChange(filePath: string): Promise<void> {
--    try {
--      await this.scanner.updateFile(filePath);
--      this.emit(filePath, 'change');
--    } catch (err) {
--      console.error(`[CodeLens] Error updating file ${filePath}: ${err}`);
--    }
--  }
--
--  async handleFileCreate(filePath: string): Promise<void> {
--    try {
--      await this.scanner.updateFile(filePath);
--      this.emit(filePath, 'add');
--    } catch (err) {
--      console.error(`[CodeLens] Error adding file ${filePath}: ${err}`);
--    }
--  }
--
--  handleFileDelete(filePath: string): void {
--    // GraphDB cascades deletes via FK when nodes are removed by file path
--    this.emit(filePath, 'unlink');
--  }
--
--  // Stop all watchers
--  dispose(): void {
--    for (const w of this.watchers) { w.close(); }
--    this.watchers = [];
--    this.callbacks = [];
--    for (const t of this.debounceTimers.values()) { clearTimeout(t); }
--    this.debounceTimers.clear();
--  }
--
--  private emit(filePath: string, changeType: 'change' | 'add' | 'unlink'): void {
--    for (const cb of this.callbacks) { cb(filePath, changeType); }
--  }
--
--  private debounce(key: string, fn: () => void): void {
--    const existing = this.debounceTimers.get(key);
--    if (existing) { clearTimeout(existing); }
--    this.debounceTimers.set(key, setTimeout(() => {
--      this.debounceTimers.delete(key);
--      fn();
--    }, this.DEBOUNCE_MS));
--  }
--}
-diff --git a/test/ingestion/fileWatcher.test.ts b/test/ingestion/fileWatcher.test.ts
-deleted file mode 100644
-index e1c2f25..0000000
---- a/test/ingestion/fileWatcher.test.ts
-+++ /dev/null
-@@ -1,184 +0,0 @@
--import { describe, it, before, after, beforeEach, afterEach, mock } from 'node:test';
--import assert from 'node:assert/strict';
--import * as fs from 'node:fs';
--import * as path from 'node:path';
--import { FileWatcher } from '../../src/ingestion/fileWatcher';
--import { WorkspaceScanner } from '../../src/ingestion/workspaceScanner';
--import { TempDir } from './tmp';
--import { newWorkspace } from './workspace';
--
--type Event = { file: string; type: 'change' | 'add' | 'unlink' };
--
--const DEBOUNCE_MS = 500;
--const delay = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));
--
--// Records events and lets a test await the first one matching a predicate.
--function recorder(watcher: FileWatcher) {
--  const events: Event[] = [];
--  const waiters: Array<{ match: (e: Event) => boolean; resolve: (e: Event) => void }> = [];
--  watcher.onChange((file, type) => {
--    const e = { file, type };
--    events.push(e);
--    for (const w of [...waiters]) {
--      if (w.match(e)) { waiters.splice(waiters.indexOf(w), 1); w.resolve(e); }
--    }
--  });
--  const next = (match: (e: Event) => boolean, timeoutMs = 5000) => {
--    const seen = events.find(match);
--    if (seen) { return Promise.resolve(seen); }
--    return new Promise<Event>((resolve, reject) => {
--      const timer = setTimeout(() => reject(new Error('timed out waiting for a watcher event')), timeoutMs);
--      waiters.push({ match, resolve: e => { clearTimeout(timer); resolve(e); } });
--    });
--  };
--  return { events, next };
--}
--
--function fakeScanner(updateFile: (filePath: string) => Promise<unknown>) {
--  return { updateFile } as unknown as WorkspaceScanner;
--}
--
--describe('FileWatcher: VS Code event handlers', () => {
--  let errorSpy: ReturnType<typeof mock.method>;
--  beforeEach(() => { errorSpy = mock.method(console, 'error', () => {}); });
--  afterEach(() => errorSpy.mock.restore());
--
--  it('handleFileChange updates the file, then notifies every listener with "change"', async () => {
--    const updated: string[] = [];
--    const watcher = new FileWatcher(fakeScanner(async f => { updated.push(f); }));
--    const a: Event[] = [];
--    const b: Event[] = [];
--    watcher.onChange((file, type) => a.push({ file, type }));
--    watcher.onChange((file, type) => b.push({ file, type }));
--
--    await watcher.handleFileChange('/w/x.ts');
--    assert.deepEqual(updated, ['/w/x.ts']);
--    assert.deepEqual(a, [{ file: '/w/x.ts', type: 'change' }]);
--    assert.deepEqual(b, a);
--  });
--
--  it('handleFileCreate updates the file and notifies with "add"', async () => {
--    const updated: string[] = [];
--    const watcher = new FileWatcher(fakeScanner(async f => { updated.push(f); }));
--    const { events } = recorder(watcher);
--    await watcher.handleFileCreate('/w/new.ts');
--    assert.deepEqual(updated, ['/w/new.ts']);
--    assert.deepEqual(events, [{ file: '/w/new.ts', type: 'add' }]);
--  });
--
--  it('handleFileDelete notifies with "unlink" without touching the scanner', () => {
--    const watcher = new FileWatcher(fakeScanner(async () => { throw new Error('must not be called'); }));
--    const { events } = recorder(watcher);
--    watcher.handleFileDelete('/w/old.ts');
--    assert.deepEqual(events, [{ file: '/w/old.ts', type: 'unlink' }]);
--  });
--
--  it('logs scanner failures instead of throwing, and does not notify', async () => {
--    const watcher = new FileWatcher(fakeScanner(async () => { throw new Error('boom'); }));
--    const { events } = recorder(watcher);
--    await assert.doesNotReject(watcher.handleFileChange('/w/x.ts'));
--    await assert.doesNotReject(watcher.handleFileCreate('/w/y.ts'));
--    assert.deepEqual(events, []);
--    assert.equal(errorSpy.mock.callCount(), 2);
--    assert.match(String(errorSpy.mock.calls[0].arguments[0]), /x\.ts.*boom/);
--  });
--
--  it('dispose drops listeners', () => {
--    const watcher = new FileWatcher(fakeScanner(async () => {}));
--    const { events } = recorder(watcher);
--    watcher.dispose();
--    watcher.handleFileDelete('/w/old.ts');
--    assert.deepEqual(events, []);
--  });
--
--  it('indexes the file through a real scanner', async () => {
--    const ws = newWorkspace();
--    try {
--      await ws.open();
--      const file = ws.write('src/fresh.js', 'function freshlyAdded() { return 1; }\n');
--      await new FileWatcher(ws.scanner).handleFileCreate(file);
--      assert.doesNotThrow(() => ws.node('freshlyAdded', 'src/fresh.js'));
--    } finally {
--      ws.close();
--    }
--  });
--});
--
--describe('FileWatcher.watchRoots', () => {
--  const tmp = new TempDir();
--  let watcher: FileWatcher;
--  let rec: ReturnType<typeof recorder>;
--  let warnSpy: ReturnType<typeof mock.method>;
--
--  before(async () => {
--    warnSpy = mock.method(console, 'warn', () => {});
--    tmp.mkdir('root/sub');
--    watcher = new FileWatcher(fakeScanner(async () => {}));
--    rec = recorder(watcher);
--    watcher.watchRoots([tmp.path('missing-root'), tmp.path('root')], ['.TS']);
--
--    // fs.watch starts asynchronously on some platforms (FSEvents on macOS), so
--    // writes made right after watchRoots can be missed. Touch a probe file
--    // until the watcher reports it, so every test starts with a live watcher.
--    // Touches are spaced well past the debounce, which a faster rewrite would
--    // keep restarting.
--    const probe = tmp.path('root/_probe.ts');
--    const deadline = Date.now() + 20000;
--    for (let i = 0; !rec.events.some(ev => ev.file === probe); i++) {
--      if (Date.now() > deadline) { throw new Error('the watcher never became ready'); }
--      fs.writeFileSync(probe, `export const probe = ${i};`);
--      await delay(DEBOUNCE_MS * 3);
--    }
--  });
--
--  after(() => {
--    watcher.dispose();
--    warnSpy.mock.restore();
--    tmp.remove();
--  });
--
--  it('warns about a root it cannot watch and keeps watching the others', () => {
--    assert.equal(warnSpy.mock.callCount(), 1);
--    assert.match(String(warnSpy.mock.calls[0].arguments[0]), /Could not watch .*missing-root/);
--  });
--
--  it('reports a new file with a supported extension (debounced), ignoring other extensions', async () => {
--    const ignored = tmp.write('root/notes.txt', 'x');
--    const file = tmp.write('root/a.ts', 'export const a = 1;');
--    const started = Date.now();
--    const e = await rec.next(ev => ev.file === file);
--    assert.ok(['add', 'change'].includes(e.type), e.type);
--    assert.ok(Date.now() - started >= DEBOUNCE_MS - 50, 'events are debounced');
--    assert.ok(!rec.events.some(ev => ev.file === ignored), 'unsupported extension is not reported');
--  });
--
--  it('watches subfolders recursively', async () => {
--    const file = tmp.write('root/sub/b.ts', 'export const b = 1;');
--    await rec.next(ev => ev.file === file);
--  });
--
--  it('coalesces rapid saves of one file into a single event', async () => {
--    const file = tmp.path('root/burst.ts');
--    for (let i = 0; i < 5; i++) { fs.writeFileSync(file, `export const v = ${i};`); }
--    await rec.next(ev => ev.file === file);
--    await delay(DEBOUNCE_MS + 150);
--    assert.equal(rec.events.filter(ev => ev.file === file).length, 1);
--  });
--
--  it('reports a deleted file as "unlink"', async () => {
--    const file = tmp.write('root/doomed.ts', 'x');
--    await rec.next(ev => ev.file === file);
--    fs.rmSync(file);
--    await rec.next(ev => ev.file === file && ev.type === 'unlink');
--  });
--
--  it('stops reporting after dispose', async () => {
--    watcher.dispose();
--    const late: Event[] = [];
--    watcher.onChange((file, type) => late.push({ file, type }));
--    tmp.write('root/late.ts', 'x');
--    await delay(DEBOUNCE_MS + 150);
--    assert.deepEqual(late, []);
--    assert.ok(!rec.events.some(ev => path.basename(ev.file) === 'late.ts'));
--  });
--});
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-141-devswarm-6.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-141-devswarm-6.md
-
-# Fix 141: devswarm: the last event of a model stream is dropped when the stream ends without a newline
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: himanshu748/devswarm
-- Bug report title: Preserve the final SSE data line when a model stream closes
-- Bug report: number 6 ([open the bug report](https://github.com/himanshu748/devswarm/issues/6))
-- Project license: MIT
-- Language: JavaScript
-- Test included: yes
-- Patch file: [fixes/141-devswarm-6.patch](fixes/141-devswarm-6.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/141-devswarm-6.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-141-devswarm-6.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-141-devswarm-6.html
-
-## The bug
-
-callModel in src/llm.js kept the last partial line in a buffer and never processed the buffer after the stream ended. A final data: event with no trailing newline was lost. That event often carries finish_reason. The text decoder was also never flushed at the end.
-
-## The fix
-
-The line handling moves into one small inner function. After the read loop the decoder is flushed and whatever is left in the buffer goes through the same function. A new file test/llm_stream_eof.test.js covers a final line with no newline and every chunk size including a cut inside a multibyte character and CRLF and usage-only events and [DONE] and malformed payloads and array content and a reasoning-only reply and finish_reason length and an empty stream.
-
-## Files changed
-
-- src/llm.js
-- test/llm_stream_eof.test.js
-
-## How to use the fix
-
-1. Get a copy of the project himanshu748/devswarm.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 141-devswarm-6.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 6.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report asks for a comment with the approach before work starts: nobody commented so comment first. The patch does not add the separate parser helper the report mentions as an option. The chatbot ran a scratch copy of the parsing logic with node on the same synthetic streams. The chatbot did not run the project's tests. Fixes 74 and 89 on this shelf are for the same project and touch other files.
-
-## Search words
-
-devswarm llm.js callModel SSE stream final data line no trailing newline buffer EOF TextDecoder flush finish_reason
-
-## The full patch
-
-`````diff
-diff --git a/src/llm.js b/src/llm.js
-index 749d646..9308f3c 100644
---- a/src/llm.js
-+++ b/src/llm.js
-@@ -33,29 +33,37 @@ async function callModel(model, messages, temperature, params) {
-   let reasoning = '';
-   let usage = {};
-   let finish = null;
-+  // One SSE line. A line that is not a `data:` event, `[DONE]`, or a payload
-+  // that is not JSON adds nothing.
-+  const consume = (line) => {
-+    const payload = line.replace(/^data:\s*/, '').trim();
-+    if (!payload || payload === '[DONE]' || !line.startsWith('data:')) return;
-+    let data;
-+    try { data = JSON.parse(payload); } catch { return; }
-+    if (data.usage) usage = data.usage;
-+    const choice = data.choices?.[0];
-+    if (!choice) return;
-+    if (choice.finish_reason) finish = choice.finish_reason;
-+    const delta = choice.delta || {};
-+    if (typeof delta.content === 'string') content += delta.content;
-+    else if (Array.isArray(delta.content)) content += delta.content.map((p) => p.text ?? '').join('');
-+    // Providers disagree on the key: most use reasoning_content, together uses reasoning.
-+    if (typeof delta.reasoning_content === 'string') reasoning += delta.reasoning_content;
-+    else if (typeof delta.reasoning === 'string') reasoning += delta.reasoning;
-+  };
-+
-   let buffer = '';
-   const decoder = new TextDecoder();
-   for await (const chunk of res.body) {
-     buffer += decoder.decode(chunk, { stream: true });
-     const lines = buffer.split('\n');
-     buffer = lines.pop();
--    for (const line of lines) {
--      const payload = line.replace(/^data:\s*/, '').trim();
--      if (!payload || payload === '[DONE]' || !line.startsWith('data:')) continue;
--      let data;
--      try { data = JSON.parse(payload); } catch { continue; }
--      if (data.usage) usage = data.usage;
--      const choice = data.choices?.[0];
--      if (!choice) continue;
--      if (choice.finish_reason) finish = choice.finish_reason;
--      const delta = choice.delta || {};
--      if (typeof delta.content === 'string') content += delta.content;
--      else if (Array.isArray(delta.content)) content += delta.content.map((p) => p.text ?? '').join('');
--      // Providers disagree on the key: most use reasoning_content, together uses reasoning.
--      if (typeof delta.reasoning_content === 'string') reasoning += delta.reasoning_content;
--      else if (typeof delta.reasoning === 'string') reasoning += delta.reasoning;
--    }
-+    for (const line of lines) consume(line);
-   }
-+  // A stream can close without a final newline: flush the decoder and process
-+  // what is left, or the last event (often the one with finish_reason) is lost.
-+  buffer += decoder.decode();
-+  if (buffer) consume(buffer);
- 
-   if (!content) content = reasoning;
-   if (!content) throw new Error(`Empty completion from ${model} (finish: ${finish})`);
-diff --git a/test/llm_stream_eof.test.js b/test/llm_stream_eof.test.js
-new file mode 100644
-index 0000000..b2ccc5c
---- /dev/null
-+++ b/test/llm_stream_eof.test.js
-@@ -0,0 +1,81 @@
-+import { test, after, afterEach } from 'node:test';
-+import assert from 'node:assert/strict';
-+// Never export test traces to a developer's configured collector.
-+delete process.env.SIGNOZ_OTLP_ENDPOINT;
-+delete process.env.OTEL_EXPORTER_OTLP_ENDPOINT;
-+const { chat } = await import('../src/llm.js');
-+import { promoted, demote } from '../src/models.js';
-+const { swarm } = await import('../src/telemetry.js');
-+
-+const originalFetch = globalThis.fetch;
-+const originalToken = process.env.HF_TOKEN;
-+afterEach(() => {
-+  globalThis.fetch = originalFetch;
-+  if (originalToken === undefined) delete process.env.HF_TOKEN;
-+  else process.env.HF_TOKEN = originalToken;
-+  for (const role of Object.keys(promoted)) demote(role);
-+});
-+after(() => swarm.shutdown());
-+
-+const event = (delta, finish = null) => `data: ${JSON.stringify({ choices: [{ delta, finish_reason: finish }] })}`;
-+
-+// A synthetic stream: `text` cut into chunks of `size` bytes (the whole text when 0).
-+function stream(text, size = 0) {
-+  const bytes = new TextEncoder().encode(text);
-+  return new Response(new ReadableStream({
-+    start(controller) {
-+      if (!size) controller.enqueue(bytes);
-+      else for (let i = 0; i < bytes.length; i += size) controller.enqueue(bytes.slice(i, i + size));
-+      controller.close();
-+    }
-+  }));
-+}
-+
-+async function chatWith(text, size) {
-+  process.env.HF_TOKEN = 'synthetic-test-token';
-+  globalThis.fetch = async () => stream(text, size);
-+  return chat('planner', [{ role: 'user', content: 'synthetic prompt' }]);
-+}
-+
-+test('a final data line with no trailing newline is processed', async () => {
-+  const text = `${event({ content: 'first ' })}\n\n${event({ content: 'last' }, 'stop')}`;
-+  assert.equal(text.endsWith('\n'), false);
-+  assert.equal(await chatWith(text), 'first last');
-+});
-+
-+test('a stream that is one data line with no newline at all is processed', async () => {
-+  assert.equal(await chatWith(event({ content: 'only' }, 'stop')), 'only');
-+});
-+
-+test('content survives any chunk size, including a cut inside a multibyte character', async () => {
-+  const text = `${event({ content: 'héllo 🌱 ' })}\n\n${event({ content: '世界' }, 'stop')}`;
-+  for (const size of [1, 2, 3, 5, 7]) {
-+    assert.equal(await chatWith(text, size), 'héllo 🌱 世界', `chunk size ${size}`);
-+  }
-+});
-+
-+test('CRLF line endings, usage-only events, [DONE] and malformed payloads are tolerated', async () => {
-+  const text = [
-+    event({ content: 'ok' }),
-+    'data: {not json',
-+    ': keep-alive comment',
-+    `data: ${JSON.stringify({ usage: { total_tokens: 3 }, choices: [] })}`,
-+    event({ content: '!' }, 'stop'),
-+    'data: [DONE]'
-+  ].join('\r\n\r\n');
-+  assert.equal(await chatWith(text, 4), 'ok!');
-+});
-+
-+test('array content and a reasoning-only reply are still read at end of stream', async () => {
-+  assert.equal(await chatWith(event({ content: [{ text: 'a' }, { text: 'b' }] }, 'stop')), 'ab');
-+  assert.equal(await chatWith(event({ reasoning_content: 'thought' }, 'stop')), 'thought');
-+});
-+
-+test('finish_reason length on an unterminated final line still fails as truncated', async () => {
-+  const text = `${event({ content: 'partial' })}\n\n${event({ content: ' code' }, 'length')}`;
-+  await assert.rejects(chatWith(text), /Truncated completion/);
-+});
-+
-+test('an empty stream still fails as an empty completion', async () => {
-+  await assert.rejects(chatWith(''), /Empty completion/);
-+});
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-142-security-checker-690.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-142-security-checker-690.md
-
-# Fix 142: security-checker: six small spots the lint tool flags can be written more simply
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: refactor: 細かな書き換えの指摘を解消する (FURB188・FURB192・PERF401・PLC0207・RET501)
-- Bug report: number 690 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/690))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/142-security-checker-690.patch](fixes/142-security-checker-690.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/142-security-checker-690.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-142-security-checker-690.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-142-security-checker-690.html
-
-## The bug
-
-The lint rules FURB188 and FURB192 and PERF401 and PLC0207 and RET501 report small spots: a suffix and a prefix cut by hand and sorted(...)[0] where min works and an append loop where a comprehension works and a split that splits more often than needed and an explicit return None.
-
-## The fix
-
-Six one-spot rewrites with no change in behaviour: removesuffix in anthropic_messages.py and removeprefix in scanners/base.py and min in osv.py and a generator expression in context/builder.py and split with maxsplit=1 in consensus.py and the bare return None removed in process/runner.py.
-
-## Files changed
-
-- src/security_checker/aggregate/consensus.py
-- src/security_checker/context/builder.py
-- src/security_checker/providers/http/dialects/anthropic_messages.py
-- src/security_checker/providers/process/runner.py
-- src/security_checker/scanners/base.py
-- src/security_checker/scanners/osv.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 142-security-checker-690.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 690.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report also names scanners/unimplemented.py line 53. That file no longer exists in the newest code so the patch leaves that spot out. Nobody ran the lint tool or the project's tests. Fix 148 on this shelf adds a test for the function changed in scanners/base.py and both patches apply together.
-
-## Search words
-
-security-checker ruff FURB188 FURB192 PERF401 PLC0207 RET501 removesuffix removeprefix min maxsplit return None
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/aggregate/consensus.py b/src/security_checker/aggregate/consensus.py
-index eb5bd04..b3f06a7 100644
---- a/src/security_checker/aggregate/consensus.py
-+++ b/src/security_checker/aggregate/consensus.py
-@@ -277,7 +277,7 @@ def _headline(verdict: ReviewVerdict, limit: int = SUMMARY_LIMIT) -> str:
- 
- def _first_sentence(text: str, limit: int) -> str:
-     """先頭の 1 文を返す. 収まらなければ文・節の区切りまで戻して詰める."""
--    line = " ".join(text.split("\n")[0].split()).strip()
-+    line = " ".join(text.split("\n", maxsplit=1)[0].split()).strip()
-     if len(line) <= limit:
-         return line
-     window = line[:limit]
-diff --git a/src/security_checker/context/builder.py b/src/security_checker/context/builder.py
-index 5fa69f4..4456afc 100644
---- a/src/security_checker/context/builder.py
-+++ b/src/security_checker/context/builder.py
-@@ -178,10 +178,7 @@ def _mask_long_tokens_on_line(text: str, candidate: Candidate) -> str:
-     """
-     if candidate.location is None:
-         return text
--    masked_lines: list[str] = []
--    for line in text.splitlines():
--        masked_lines.append(_mask_quoted(line))
--    return "\n".join(masked_lines)
-+    return "\n".join(_mask_quoted(line) for line in text.splitlines())
- 
- 
- def _mask_detected_lines(text: str, first_line: int, candidate: Candidate) -> str:
-diff --git a/src/security_checker/providers/http/dialects/anthropic_messages.py b/src/security_checker/providers/http/dialects/anthropic_messages.py
-index 62bcf33..272d7b8 100644
---- a/src/security_checker/providers/http/dialects/anthropic_messages.py
-+++ b/src/security_checker/providers/http/dialects/anthropic_messages.py
-@@ -44,8 +44,7 @@ class AnthropicMessagesDialect:
-         # base_url に /v1 を含めて書く人と含めない人の両方がいる。
-         # どちらでも同じ URL になるよう正規化する (二重の /v1 を作らない)。
-         trimmed = base_url.rstrip("/")
--        if trimmed.endswith("/v1"):
--            trimmed = trimmed[: -len("/v1")]
-+        trimmed = trimmed.removesuffix("/v1")
-         return f"{trimmed}/v1/messages"
- 
-     def headers(self, api_key: str | None) -> dict[str, str]:
-diff --git a/src/security_checker/providers/process/runner.py b/src/security_checker/providers/process/runner.py
-index 49e2670..ff3c89c 100644
---- a/src/security_checker/providers/process/runner.py
-+++ b/src/security_checker/providers/process/runner.py
-@@ -120,7 +120,6 @@ class ProcessProvider:
- 
-     async def aclose(self) -> None:
-         """プロセスは 1 回ごとに完結するため、保持する資源はない."""
--        return None
- 
-     # --- 内部 -------------------------------------------------------------
- 
-diff --git a/src/security_checker/scanners/base.py b/src/security_checker/scanners/base.py
-index bb8f154..b640e3e 100644
---- a/src/security_checker/scanners/base.py
-+++ b/src/security_checker/scanners/base.py
-@@ -262,9 +262,7 @@ def relative_path(raw_path: str, root: Path) -> str:
-             cleaned = candidate.resolve().relative_to(root.resolve()).as_posix()
-         except ValueError:
-             cleaned = candidate.name
--    if cleaned.startswith("./"):
--        cleaned = cleaned[2:]
--    return cleaned
-+    return cleaned.removeprefix("./")
- 
- 
- def as_dict(value: Any) -> dict[str, Any]:
-diff --git a/src/security_checker/scanners/osv.py b/src/security_checker/scanners/osv.py
-index e1f2901..1e54742 100644
---- a/src/security_checker/scanners/osv.py
-+++ b/src/security_checker/scanners/osv.py
-@@ -132,7 +132,7 @@ def parse_osv(
-                     continue
-                 vulns = [vulns_by_id[i] for i in group_ids if i in vulns_by_id]
-                 aliases = [a for a in as_dict(group).get("aliases") or [] if isinstance(a, str)]
--                primary = sorted(group_ids)[0]
-+                primary = min(group_ids)
-                 summary = next(
-                     (str(v["summary"]) for v in vulns if isinstance(v.get("summary"), str)), ""
-                 )
 `````
 
 [Back to the shelf](README.md)
