@@ -10,6 +10,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 8:02 AM · <a name="noodle-index-a"></a>[The Ribbon Inside the Noodle](the-ribbon-inside-the-noodle.md#noodle-index-b)
+
+A half-turned noodle looks like an ordinary ring. A sheet hidden inside it, a wall in an M-theory model and two pickups on one rim tell a different story. Includes a diagram and numerical checks.
+
+### 8:02 AM · <a name="warp-index-a"></a>[How Hard Can You Pull on Spacetime?](how-hard-can-you-pull-on-spacetime.md#warp-index-b)
+
+Follow the twist through a 121-page paper. Then weaken one bond in the folder’s eight-site loop. Why can one wave miss the break entirely, and what would let the energy escape?
+
+### 8:02 AM · <a name="meta-index-a"></a>[What Earns a Page in the Notebook?](what-earns-a-page-in-the-notebook.md#meta-index-b)
+
+A cook asks where the other end goes. A failed attempt to let a wave escape gives us a reason to publish a guess, a reason to check it and a reason to keep the failed experiment.
+
 ### 7:42 AM · <a name="applause-index-a"></a>[They Applauded the Same Sentence at His Wedding](they-applauded-the-same-sentence-at-his-wedding.md#applause-index-b)
 
 A groom reads a draft he was afraid to post six years earlier. What do we learn from Lois Lowry’s Asher about desire, consent and the risk of saying exactly what we miss?
