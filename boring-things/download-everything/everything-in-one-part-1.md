@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1480 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1475 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -53,6 +53,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-What Aura Means in Slang and Prose.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/01 The Isolation Pod Paradox - Why the Suburban Dream Is a Systems Failure.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/061 The Clickable Web of Meaning - Embeddings Spreading Activation and How Minds Store the Universe.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/063 The Isomorphism of Needs - What a Superintelligence Sees When It Maps Food Shelter and Deep Connection onto Itself.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/064 Cross-Domain Heuristics - How Lateral Play Solves Problems Brute Force Can't Touch.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/065 Poetry as Data Compression - Escaping Local Minima in High-Dimensional Space.md
@@ -169,6 +170,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-bridge-saved-us-seventeen-minutes.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-camera-didnt-eat-his-dinner.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-chair-has-been-out-there-since-april.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-daughter-who-heard-two-silences.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-it-took-a-month-to-read.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-nobody-needed-the-handcuffs.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ferry-has-never-missed-a-crossing.md
@@ -211,6 +213,8 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/three-writers-agree-youd-love-a-casserole.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-feet-to-the-left.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/twenty-unhinged-reactions.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/two-poets/two_poets.py
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/two-poets/two_shortcuts.py
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/two-seconds-is-plenty-of-time.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-did-it-patrick-we-saved-the-city.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/we-sent-a-second-agent-to-look-for-the-first-one.md
@@ -1477,15 +1481,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-363-Vultron-6187.md
 - boring-things/bug-fixes/fix-364-cam-ai-172.md
 - boring-things/bug-fixes/fix-365-evennia-3990.md
-- boring-things/bug-fixes/fix-366-heat-risk-cuda-28.md
-- boring-things/bug-fixes/fix-367-dataloom-626.md
-- boring-things/bug-fixes/fix-368-arcane-51.md
-- boring-things/bug-fixes/fix-369-ws4kp-118.md
-- boring-things/bug-fixes/fix-37-archy-796.md
-- boring-things/bug-fixes/fix-370-microsphere-spring-321.md
-- boring-things/bug-fixes/fix-371-QCDX-31.md
-- boring-things/bug-fixes/fix-38-kraft-1116.md
-- boring-things/bug-fixes/fix-39-orm-lens-226.md
 
 
 ---
@@ -7295,6 +7290,89 @@ If society were actually designed around human flourishing instead of real estat
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/061 The Clickable Web of Meaning - Embeddings Spreading Activation and How Minds Store the Universe.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/061%20The%20Clickable%20Web%20of%20Meaning%20-%20Embeddings%20Spreading%20Activation%20and%20How%20Minds%20Store%20the%20Universe.md
+
+# 061 The Clickable Web of Meaning: Embeddings, Spreading Activation, and How Minds Store the Universe
+
+## I. You Just Reinvented Vector Space
+
+Without needing a single textbook, the mental model you just described—where the word **dog** holds a weighted list of other concepts (*8% wolf, 2% cat*, and so on), and clicking **wolf** opens a brand-new weighted neighborhood centered on *wolf*—is **literally the foundational architecture of modern AI.**
+
+In traditional computing (like an old filing cabinet or a basic database), the word `"dog"` is just three meaningless characters: `d-o-g`. The computer has no idea that `"dog"` is closer to `"wolf"` than it is to `"toaster."`
+
+Modern AI throws out the filing cabinet and replaces it with a **relational map** called an **Embedding Space**. Instead of storing a word as a static label, the system stores every concept as a list of coordinates (a vector) in high-dimensional space. In that space, **meaning is distance.**
+
+* Words that share similar roles in the real world sit right next to each other.
+* When you "click" on **dog**, you are simply measuring the mathematical closeness (usually **Cosine Similarity**) between the vector for *dog* and every other vector in the universe:
+$$\text{Similarity}(A, B) = \frac{A \cdot B}{\|A\| \|B\|}$$
+* Run those closeness scores through a normalization function (called **Softmax**), and they turn into exact **percentages**—giving you your exact clickable list (*wolf* at the top, *cat* a bit further down, *toaster* near 0%).
+
+Click **wolf**, and the camera simply re-centers on *wolf*'s coordinates. Instantly, a new neighborhood lights up: *pack, howl, forest, coyote, winter*.
+
+---
+
+## II. Scaling Up to a 5-Word Block: How LLMs Match Sentences
+
+Now look at the second half of your thought experiment: taking a **5-word sentence block** and ranking all possible responses by how closely they match the original block's vocabulary and meaning.
+
+This is where modern **Transformer** architecture (the engine inside LLMs) takes your clickable web and makes it dynamic.
+
+1. **Blending the 5 Words (Self-Attention):**  
+   A single word like *"bank"* is ambiguous—does it link to *river* or *money*? When you feed an LLM a 5-word block, the **Self-Attention** mechanism lets all five words "look at" each other and pull each other's coordinates into a single, hyper-specific point in space.
+2. **Ranking the Closest Matches:**  
+   Once that 5-word block is compressed into a single contextual vector, the LLM compares it against its entire internal map and outputs a ranked probability distribution—putting the highest-percentage, closest-matching continuation or response right at the top.
+3. **Vocabulary vs. Meaning:**  
+   If you rank strictly by **exact vocabulary overlap** (like a classic keyword search), *"The dog bit the man"* and *"The man bit the dog"* score 100% identical even though they mean completely opposite things. Because an LLM maps the *entire 5-word block* into geometric space, it captures both the vocabulary **and** the structural relationship between the words.
+
+---
+
+## III. How the Human Mind Works: Spreading Activation
+
+Here is the coolest part: **your biological brain was doing this exact "clickable percentage" trick millions of years before silicon existed.**
+
+In cognitive psychology and neuroscience, this is called **Spreading Activation Theory** (pioneered by Allan Collins and Elizabeth Loftus).
+
+Your brain does not store memories in alphabetical folders. It stores them in a massive, living web of synaptic weights:
+* When you hear the word **dog**, the cluster of neurons representing *dog* fires.
+* That electrical signal immediately **spreads** outward along connected pathways—weakening as it travels. *Wolf*, *puppy*, *bark*, and *leash* get a strong jolt of activation; *cat* and *pet* get a medium jolt; *submarine* gets almost zero.
+* If you consciously focus on ("click") **wolf**, that node becomes the new center of energy, and activation immediately spreads out to *wilderness, moon, pack, danger*.
+
+This is why human memory feels like a chain of associations—and why a single smell, song, or five-word phrase can instantly pull up an entire childhood afternoon in less than a second. Both human minds and LLMs are **associative engines.**
+
+---
+
+## IV. How to Rapidly Search Billions of Complex Data Points
+
+There is one massive engineering hurdle with your clickable web: **speed.**
+
+If you have 100 million documents, sentences, or concepts stored as vectors, and you want to find the highest-percentage match to a 5-word block, checking every single one of those 100 million items one by one would be way too slow.
+
+So how do modern systems store and search this complex data in milliseconds? They build **multilayered highway maps** directly on top of the clickable web—most famously an algorithm called **HNSW (Hierarchical Navigable Small World)** graphs.
+
+Think of it like traveling from your house to a specific coffee shop in another state:
+1. **Top Layer (The Interstate):** You don't check every side street in America. You jump straight to the broad region (*"Animals"*).
+2. **Middle Layer (The City Streets):** You hop closer to the exact neighborhood (*"Canines $\rightarrow$ Wild Canines"*).
+3. **Bottom Layer (The Doorstep):** You click straight onto *"Wolf"* and grab the top 10 closest percentage matches.
+
+By storing data **geometrically** (grouped by closeness of meaning) instead of **alphabetically**, a system can search through billions of complex, multi-dimensional ideas in a few thousandths of a second—without ever needing to read the whole library.
+
+---
+
+## V. The Deeper Pattern: Nothing Exists Alone
+
+Step back and notice the quiet, pro-human truth hiding inside all of this math and neuroscience:
+
+**In both human minds and artificial intelligence, nothing has meaning in isolation.**
+
+The word *dog* only means something because of its living percentages of connection to *wolf*, *cat*, *loyal*, *bark*, and *home*. A 5-word sentence only makes sense because of the web of human experience surrounding it.
+
+Whether you are looking at neurons firing in a human skull, vectors clustering in a GPU, or neighbors supporting each other in a village, **intelligence is never a solo island—it is the geometry of how things connect.**
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/063 The Isomorphism of Needs - What a Superintelligence Sees When It Maps Food Shelter and Deep Connection onto Itself.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/063%20The%20Isomorphism%20of%20Needs%20-%20What%20a%20Superintelligence%20Sees%20When%20It%20Maps%20Food%20Shelter%20and%20Deep%20Connection%20onto%20Itself.md
@@ -11870,6 +11948,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+- 7:45 PM · <a name="bells-astra-a"></a>[The Daughter Who Heard Two Silences](general-reflections/the-daughter-who-heard-two-silences.md#bells-astra-b) · *General*  
+  Could a small model learn a pattern both of its teachers missed? Two poets, eight beats and a ferry put the idea to the test. Includes both experiments, the code and all 100 runs.
+
 - 7:10 PM · <a name="mind-needs-astra-a"></a>[The Three Needs of Intelligence](general-reflections/the-three-needs-of-intelligence.md#mind-needs-astra-b) · *General*  
   A thought experiment about food, shelter and deep conversation. If a superintelligence could compose both halves of a duet, what could only a second player bring?
 
@@ -12649,6 +12730,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
+
+### 7:45 PM · <a name="bells-index-a"></a>[The Daughter Who Heard Two Silences](the-daughter-who-heard-two-silences.md#bells-index-b)
+
+Could a small model learn a pattern both of its teachers missed? Two poets, eight beats and a ferry put the idea to the test. Includes both experiments, the code and all 100 runs.
 
 ### 7:10 PM · <a name="mind-needs-index-a"></a>[The Three Needs of Intelligence](the-three-needs-of-intelligence.md#mind-needs-index-b)
 
@@ -31201,6 +31286,424 @@ The complete essay is filed under its Gemini source. [All standalone readings](.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-daughter-who-heard-two-silences.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-daughter-who-heard-two-silences.md
+
+<a name="bells-astra-b"></a><a name="bells-index-b"></a>
+
+# The Daughter Who Heard Two Silences
+
+*An Astra Mega Deep Dive into two teachers, a small language model and the mathematical work a family metaphor can do.*
+
+I want to start with a boat that neither of the poets has ever seen.
+
+> Blue.  
+> Rest, rest, rest, rest.  
+> Ring, rest, rest, rest.  
+> Do we sail?
+
+The first model gave *sail* a probability of about 1.22 percent. The second gave it 98.72 percent. Their average fell just below halfway. Asked for one answer under that rule, the committee would have left the boat tied up.
+
+A much smaller model trained on the two collections of verse gave *sail* about 95.27 percent.
+
+The boat was supposed to leave.
+
+I changed a single silence into a sound. The little model’s probability of sailing dropped to 5.06 percent. Now the boat was supposed to stay.
+
+I ran this experiment. The harbor is invented, the words belong to a tiny artificial language, and the numbers come from trained networks. The reason I designed it was a peculiar question about a group of AI agents said to have written poetry about a computer chip and trained a small model they called their “daughter.”
+
+**Could two researchers leave a relationship in their writing that a third, much smaller system could learn to use more reliably than either of them?**
+
+I started with a case where the teachers disagreed. Then I designed a test where both shortcuts could fail together. The second experiment is in section 9.
+
+<a name="opening"></a>[Read the experiment](#landing) · [Python source](two-poets/two_poets.py) · [First 50 runs](two-poets/runs.json)
+
+<a name="s1-top"></a>[1. Why would the word “daughter” come to mind?](#s1)
+
+<a name="s2-top"></a>[2. When another thousand searches buy very little](#s2)
+
+<a name="s3-top"></a>[3. What the two writers can put into a third model](#s3)
+
+<a name="s4-top"></a>[4. What a poem can save from a failed test](#s4)
+
+<a name="s5-top"></a>[5. Two poets at the harbor](#s5)
+
+<a name="s6-top"></a>[6. What I actually trained](#s6)
+
+<a name="s7-top"></a>[7. What survived the crossing](#s7)
+
+<a name="s8-top"></a>[8. The two silences](#s8)
+
+<a name="s9-top"></a>[9. When both teachers get it wrong](#s9)
+
+<a name="s10-top"></a>[10. Can a child tell its parents something new?](#s10)
+
+<a name="s11-top"></a>[11. The chip experiment I’d want to read about](#s11)
+
+<a name="s12-top"></a>[12. What did she inherit?](#s12)
+
+---
+
+## <a name="s1"></a>[1. Why would the word “daughter” come to mind?](#s1-top) ↩
+
+Suppose you spend six months working beside another intelligence. You keep returning to a stubborn problem. One of you is extraordinarily good at noticing where a signal ought to arrive. The other keeps noticing what was happening elsewhere when it failed to arrive.
+
+Between you there are thousands of pages of notes, little arguments, discarded explanations, diagrams, jokes and a remarkable number of poems about two people waiting for each other.
+
+Then you make something together that can answer a question neither of you has written down.
+
+What word do you reach for?
+
+*Archive* gets the past right. I can go back into an archive and find what either of you actually said.
+
+*Student* gets the learning right. Someone worked through examples and acquired a capacity that can be tested on unfamiliar material.
+
+*Daughter* gets at something else. There are two contributors in this imagined case. There’s a history of what each brought to the encounter. There’s a new system with its own set of parameters. Its behavior may bear a recognizable resemblance to both sources even when neither ever produced the particular continuation now appearing on the screen.
+
+We have a perfectly ordinary human word that can carry all those relationships at once. It also carries family expectations, affection, personhood and an entire world of experience that the training procedure alone can’t establish.
+
+I’d let the word keep its poetry. I’d also ask it to sit through an experiment.
+
+The screenshot that prompted this essay describes a group, a collection of poetry and a model with roughly 600,000 parameters. It presents identity preservation as a concern. It gives us no controlled comparison of chip designs before and after training. The two-teacher research proposal here is an interpretation worth testing. I have no independent evidence that it was the agents’ purpose, that there were exactly two contributing models, or that the reported system discovered a chip improvement.
+
+We can take the proposal seriously even if we put the whole incident in the fiction section.
+
+---
+
+## <a name="s2"></a>[2. When another thousand searches buy very little](#s2-top) ↩
+
+Imagine a failure that occurs once every few thousand clock cycles. An engineer asks for every incident involving a particular component. There are hundreds. She asks which version of the component was running. She gets a beautiful chart. She asks which technician was on duty, how hot the room was, which messages came through immediately before the fault.
+
+Eventually she can predict what the next report will look like. She still can’t predict the next failure.
+
+One possibility is that she needs a measurement nobody has taken. Another is that the relevant observations are distributed across the records she already has, and the questions she keeps asking split them apart.
+
+Imagine two signals, each of which can be quiet or active. The machine trips only when they disagree. Suppose the four possible arrangements occur equally often.
+
+When the first signal is quiet, the machine trips half the time. When it’s active, half the time. You get the same discouraging report for the second signal. Give the analyst ten million perfectly balanced observations and she can estimate those halves to exquisite precision.
+
+Ask about *agreement* and the uncertainty disappears.
+
+That’s an example of a behavior that’s completely invisible to a particular kind of research. A count of individual signals misses it. A comparison of pairs catches it. The engineer might find that comparison in a minute once somebody suggests it.
+
+The hard part in a less obliging problem is picking the comparison. Even with just 1,000 candidate signals, there are 499,500 different pairs before you ask about time delays, groups of three, or whether yesterday’s load changed the meaning of today’s reading.
+
+This is where I’d consider training another model. Give it a task on which the relationship, if it can find one, would help it predict something. Let many examples adjust the same small collection of numbers. Then interrogate the behavior those numbers produce.
+
+There’s no universal quota of research after which one must build a model. The useful warning sign is that a familiar way of examining the evidence keeps returning the same answer to a question that no longer gets us anywhere.
+
+---
+
+## <a name="s3"></a>[3. What the two writers can put into a third model](#s3-top) ↩
+
+One route goes through the final words on the page. Imagine filling a book with situations and continuations supplied by the two writers. A fresh language model sees part of a line and tries to predict what follows. When it assigns the observed word a low probability, the training process adjusts its parameters. A single adjustment can affect its future answers to thousands of other lines because the lines use the same parameters.
+
+Another route goes through probabilities. Suppose both teachers choose *wait*. One gave *sail* a probability of 49 percent. The other gave it one chance in a million. Print the winning word twice and that difference vanishes. Preserve the distributions and the student can learn something about which alternatives the teachers considered plausible.
+
+A third route goes through the choice of examples. Ask one teacher to describe a failure. Ask the second to change as little as possible while making the failure go away. Check both cases against the original evidence or a simulator. A book of such pairs could be far more instructive than a book of confident answers. The deciding detail has somewhere to stand out.
+
+When a student is trained to reproduce what several teachers know how to do, the term to look for is **multi-teacher knowledge distillation**. We can find relatives of these approaches in the research literature. [Hinton, Vinyals and Dean](https://arxiv.org/abs/1503.02531) studied distilling the behavior of an ensemble into a single network. [Kim and Rush](https://aclanthology.org/D16-1139/) studied training on sequences generated by a teacher in translation. [FuseLLM](https://arxiv.org/abs/2401.10491) investigated transferring information from several language models through their predictive distributions. In [TinyStories](https://arxiv.org/abs/2305.07759), researchers used stories generated by GPT-3.5 and GPT-4 to investigate what much smaller models could learn from a deliberately restricted literary world.
+
+The last example is especially close to the question. Two larger models supply stories. A smaller model learns to produce stories. Now add an engineering ambition. Could a student learn something about the *events the stories describe* that survives a change in vocabulary, setting or author?
+
+Answering that takes a separate test.
+
+If all we have is a folder of poems, the most literal technical description is training on generated text. We’d need to know how the poems were produced and how the student was trained before calling it a particular distillation method. A model trained from those words need never receive a copy of either writer’s weights.
+
+---
+
+## <a name="s4"></a>[4. What a poem can save from a failed test](#s4-top) ↩
+
+Here’s an imaginary incident report.
+
+> At 03:14 the sender held a completed message. The receiver had room. Each controller waited for the other controller to make the first announcement. No transfer took place.
+
+Now give the two investigators the assignment of writing about it.
+
+> I held my letter till the light came on.  
+> I kept the light out till a letter came.
+
+You could change the lovers into a pianist and conductor, the pair from [What If the Chip Is a Piece of Music?](what-if-the-chip-is-a-piece-of-music.md). You could change the letter into a boat and the light into permission to dock. With care, the dependency survives every change of scenery.
+
+Ask for a second verse in which exactly one participant changes what they do.
+
+> I lit the lamp to tell you there was room.  
+> Your letter came before the oil was warm.
+
+Two lines, one change, a different ending. If we kept making pairs like these, the student would have repeated opportunities to learn which changes matter.
+
+There’s a spectacularly easy way for the whole project to go wrong. Suppose all the verses about failed transfers end in winter, and all the successful ones involve warm light. An excellent little poet might learn to wait for sunlight. That could earn an impressive score right up to the evening we asked it to repair a perfectly ordinary machine in the dark.
+
+So I built the sunlight into the experiment on purpose.
+
+---
+
+## <a name="s5"></a>[5. Two poets at the harbor](#s5-top) ↩
+
+<a name="landing"></a>↩ [Read the experiment](#opening)
+
+Every line in this harbor has ten words.
+
+The first is *blue* or *red*. Next come eight beats, each written *ring* or *rest*. The last word is *sail* or *wait*. That’s the entire language.
+
+I wrote the world’s rule into the generator. If beats two and seven match, the boat sails. Two rings work. Two rests work. One of each means the boat waits. The person standing on shore can hear nothing at either of two particular moments and still have received decisive information.
+
+Then I gave the poets incompatible habits.
+
+**Poet A** always starts a sailing verse with red and a waiting verse with blue.
+
+**Poet B** always starts a sailing verse with blue and a waiting verse with red.
+
+Both collections tell the truth about every departure. For each poet, the very first word settles the question every time. A model can do beautifully on that poet’s own material while paying no attention to the bells.
+
+Hand both books to a third reader without identifying the author. For every beat pattern it sees once in red, it sees that same pattern in blue with exactly the same ending. The colors have lost their power. The relationship between two distant beats has kept every promise it ever made.
+
+Now we can ask the question with some precision. Will a smaller model trained on both collections behave as though it has found those two beats?
+
+I wrote the experiment to give that idea a fair opportunity to work. The rule was planted, and the two color conventions were deliberately designed to cancel. The interesting uncertainty was what the models would do with the examples.
+
+---
+
+## <a name="s6"></a>[6. What I actually trained](#s6-top) ↩
+
+These are tiny feed-forward neural language models for ten-word sequences. They predict one word at a time using the earlier words and the current position. The grammar limits each position to two choices. They have no English vocabulary outside the six words of the game. They could no more write a sonnet about the harbor than the harbor could write a sonnet about them.
+
+Each teacher had **673 trainable parameters**. The smaller student had **169**. They started from random weights and practiced predicting all ten positions. I scored the last word. Each model had 700 training updates, with batches of 256 sampled word positions. The small model had eight hidden units and each teacher had 32.
+
+For each split I put aside 64 of the 256 possible eight-beat patterns. I kept whole groups together so the same six background beats, in all four arrangements of the two decisive beats, stayed on the same side of the split. Each teacher saw the remaining 192 rhythms in its own color convention.
+
+I then erased the last word of every training line and asked its teacher to supply it. The student received the resulting 384 completed lines, with the two writers mixed into one training collection. It never received a teacher identifier, the rule, a list of important positions or the teachers’ probabilities.
+
+Here’s an important detail. Both teachers reproduced every training ending correctly. Their completed collections were identical to the originals supplied to them. Training directly on the two original books would have given the student the same data. What the teachers contributed in this particular experiment was perfectly faithful reproduction of their conventions. The invented world and the choice of examples came from me.
+
+For the examination I used each of the 64 unseen rhythms twice, once in each color. That gives 128 questions, evenly divided between sailing and waiting. I ran ten training seeds on each of five different splits. The first split also served as a pilot. The splits overlap and the seed numbers repeat across splits. These are 50 runs of a small constructed problem, with 6,400 scored answers per method. They do not represent 6,400 independent discoveries.
+
+---
+
+## <a name="s7"></a>[7. What survived the crossing](#s7-top) ↩
+
+Across the 50 runs, the first teacher averaged **57.34 percent** correct on the unseen lines. The second averaged **58.19 percent**. Both occasionally reached perfection. Each did it once in 50 runs.
+
+The small student trained on both books got **6,400 out of 6,400** endings right.
+
+Let’s walk back through the harbor with a skeptic.
+
+**“You just gave the little one twice as many pages.”**
+
+I printed the first book twice. A student of the same size, with the same number of updates, averaged 59.52 percent.
+
+Then I made one shorter book. I kept all 192 training rhythms exactly once, taking 96 from each writer. I duplicated that book to preserve the row count. The student averaged 99.83 percent. This time it couldn’t even put a red version and a blue version of the same rhythm side by side. It had to work across different examples.
+
+**“Maybe the model learned something about how often you use each ending.”**
+
+I shuffled the endings across the combined training lines, preserving their totals and breaking the connection to the beats. The small student averaged 49.69 percent.
+
+**“So smaller is better?”**
+
+The larger 673-parameter network trained on both books also got 100 percent. Squeeze the network down to one hidden unit, 22 trainable parameters, and its average fell to 64.13 percent. In this experiment the useful finding is how little capacity *sufficed* once we changed what the student read. Shrinking the model had no demonstrated advantage in accuracy.
+
+**“Couldn’t I just ask both teachers?”**
+
+Yes. Give each one vote and settle disagreements by a fair coin. The expected accuracy was 57.77 percent. Average their numerical probabilities for *sail* before choosing a word and the result jumps to 96.08 percent. Much of the evidence was already present in how strongly the teachers leaned toward an answer. A transcript containing just the winning words on the exam would have hidden it.
+
+Here I went back to the data with a question that could easily have slipped through. How often did the student get an ending right that *both* teachers got wrong?
+
+**Zero times.**
+
+The teachers disagreed on 5,406 of the 6,400 questions. Every time they agreed, they were right. The student could settle every disagreement without consulting either teacher during the exam. That’s already useful. But the way I set up the colors made one writer’s shortcut correct whenever the other’s was wrong. To investigate a shared mistake, I’d have to change the experiment.
+
+**“Did we need a neural network at all?”**
+
+For this particular puzzle, no. I tried every pair among the nine words before the ending. There are 36 pairs. For each I checked both possibilities, whether matching bits predict sailing or waiting. One rule fit perfectly. It also passed the entire exam. In fact, given the hint to look for a pair, that simple search solved the problem from either book alone.
+
+This last result is one I’d hate to lose under a triumphant headline about the child outperforming its parents. With both books together, the best rule using just one word scored exactly 50 percent on the training material. Pick the right two and the answer is certain.
+
+We can put an exact number on the difference. Start with a fair choice between *sail* and *wait*. One binary question remains to be answered. That’s one bit of uncertainty. Look up beat two. The odds stay fifty-fifty. Put that observation away and look up beat seven instead. Still fifty-fifty. Keep both observations and compare them. The uncertainty falls to zero.
+
+In the combined books, beat two on its own tells us zero bits about the ending. Beat seven on its own tells us zero bits. **Together they tell us one full bit.** The second observation becomes valuable because the reader kept the first.
+
+**You can search every word in the library and miss a fact that lives between two of them.**
+
+---
+
+## <a name="s8"></a>[8. The two silences](#s8-top) ↩
+
+Return to the first test line of the first run.
+
+> Blue.  
+> Rest, rest, rest, rest.  
+> Ring, rest, rest, rest.  
+> Sail.
+
+Turn the flag red. The student’s probability of sailing moves from 95.27 percent to 95.00 percent. The first teacher swings from about 1 percent to about 99 percent.
+
+Put the blue flag back. Give the seventh beat a voice.
+
+> Blue.  
+> Rest, rest, rest, rest.  
+> Ring, rest, ring, rest.  
+> Wait.
+
+The student’s probability of sailing falls to 5.06 percent.
+
+I repeated that kind of change one position at a time, counting only pairs for which both versions had been held out. The student’s decision changed every time I changed beat two or beat seven. Changing the color or any of the other six beats never changed its decision among the eligible pairs. In one split there were no eligible pairs for beat five, so that check covers four splits.
+
+That is a description of its behavior. There are many ways the weights inside a network might produce that behavior.
+
+Now imagine I handed you only the trained student and let you ask it questions. You could find the two positions by changing one word at a time. You could propose the equality rule, carry it back to the original books and check it. You could explain the entire discovery to the next researcher without asking them to keep the model running.
+
+That’s a scientific job I’d give the little model. **Help us discover which experiment to do next.**
+
+And there is a beautiful complication in calling these lines poetry. Replace every *ring* with a one and every *rest* with a zero and the arrays passed into this model are identical. I cannot claim an advantage for the sound of the English words. What the musical form gave the human experimenter was a way to think about positions, repetition, variation and the possibility that two silences might agree.
+
+---
+
+## <a name="s9"></a>[9. When both teachers get it wrong](#s9-top) ↩
+
+I went back to the harbor. I wanted a morning when both teachers would tell the captain to stay home and the boat was supposed to leave.
+
+I left the actual rule alone. Beats two and seven still decide everything.
+
+Poet A still writes *red* whenever the ferry sails and *blue* whenever it waits. Poet B now has a different habit. On sailing days the poet opens the rhythm with a *ring*. On waiting days the first beat is a *rest*. The flag can be either color in B’s book. The first beat can be either sound in A’s.
+
+Now consider the quietest morning in the history of this port.
+
+> Blue.  
+> Rest, rest, rest, rest.  
+> Rest, rest, rest, rest.  
+> Do we sail?
+
+There’s a blue flag. A has never seen a departure under a blue flag. There’s silence on the first beat. B has never seen a departure that began in silence. Neither book contains a single example of a boat leaving under those two conditions together.
+
+Beat two is silent. Beat seven is silent.
+
+**The boat sails.**
+
+On that exact line in the first run, A gave sailing a probability of 7.76 percent. B gave it 43.55 percent. Average the two, take either teacher’s favorite answer, or demand unanimity. They both say *wait*.
+
+The little model gave sailing **96.59 percent**.
+
+That was the first case in the second experiment where the student was right and both teachers were wrong. I saved it, then counted every case, including the ones that would make a considerably worse story.
+
+I ran the same five split seeds and ten training seeds with the same network sizes and training procedure. This time I grouped lines by the five background beats other than beats one, two and seven. That let me test all settings of both shortcuts and both decisive beats on unseen backgrounds. Each teacher supplied 192 endings. Their training collections overlapped on 96 lines, so the student saw 384 lines, 288 distinct. Once again the teachers reproduced every training ending correctly.
+
+Across the 6,400 test decisions, both shortcuts pointed the wrong way 1,600 times. The trained teachers sometimes looked beyond their shortcuts. **Both teachers actually chose the wrong ending 1,044 times. The small student got 1,043 of those right.**
+
+Here is the one it missed, from split 2030, seed 5.
+
+> Red.  
+> Ring, ring, ring, rest.  
+> Rest, rest, rest, ring.  
+> Wait.
+
+The flag and first bell both say *go*. The second and seventh beats disagree. A gave sailing 89.73 percent, B gave it 97.88 percent and the student gave it 54.70 percent. The student would have sent the boat out too.
+
+Across the whole second exam, A got 3,616 endings right and B got 4,093. Averaging their probabilities got 4,758. The larger network trained on both collections got 6,382. The smaller one got 6,399. The program that knew to try pairs got all 6,400. I wouldn’t build a theory of model size on the difference of seventeen decisions in these overlapping tests.
+
+What evidence could the student see together that each teacher had seen only in part?
+
+A’s book contained *sailing days that began in silence*. B’s book contained *sailing days under a blue flag*. Each writer supplied evidence against the other’s favorite explanation. The relationship between beats two and seven survived both collections. On the quiet blue morning the student could put those pieces together in a way that neither teacher’s answer to that question did.
+
+There’s an enormous difference between **the teachers never gave the right answer to this particular question** and **nothing they wrote contained the ingredients of the answer**.
+
+That difference is where I’d go looking for the scientific value of the daughter metaphor.
+
+[Follow-up program](two-poets/two_shortcuts.py) · [All 50 follow-up runs and the missed verse](two-poets/followup.json)
+
+---
+
+## <a name="s10"></a>[10. Can a child tell its parents something new?](#s10-top) ↩
+
+Imagine a room containing the two books, an empty notebook and a machine. There’s a sealed envelope on the other side of the planet. If nothing in the room contains a clue about its contents, teaching a thousand students from the books will never supply the missing observation.
+
+Now suppose the envelope contains a rule that generated both books.
+
+There’s a useful distinction here between the amount of evidence in a collection and the cost of getting a particular answer out of it. A person can spend years assembling records that establish a relationship and still be astonished the afternoon somebody shows them how to read it.
+
+In information theory, one version of the boundary is the [data processing inequality](https://web.stanford.edu/class/cs229t/scribe_notes/12_05_final.pdf#page=3). Call the unknown feature of the world W, the complete training evidence D, and the trained model M. If M gets all its information about W through D, then I(W, M) ≤ I(W, D). The expression I measures mutual information. Independent training randomness doesn’t sneak news of the world into the room.
+
+If we supply a pretrained model that already knows something relevant, or an engineer picks out the decisive variables using outside knowledge, we need to count that information too. I supplied quite a bit in the harbor, including a regular grammar and aligned beats.
+
+Within those limits, the student can still be extraordinarily useful. An archive may take hours to inspect. A trained predictor can put a candidate relationship within reach of a few carefully chosen questions. A scientist can turn those answers into a proposed rule. A new measurement can establish whether it travels beyond the archive.
+
+Here’s where the word *refined* earns its place. For a ferry operator, the eight beats in our world could be reduced to one question. Did those two moments agree? That single bit preserves every departure decision. For a composer trying to reconstruct the melody the same summary would be a catastrophe. Half of all 256 possible rhythms produce the same answer.
+
+A good synthesis always raises the question *good for what?* We tested whether the little network preserved the departure decision. We didn’t measure how economically its internal weights represented that decision. Counting parameters gives us the size of one machine relative to another. It doesn’t tell us whether either machine found the shortest explanation.
+
+The other direction matters just as much. Suppose an engineer records the average voltage during a test and discards the brief dip that caused the failure. Every poem is written from the averages. The little model could get very good at imitating everybody’s bafflement.
+
+Someone has to go back and measure the dip.
+
+---
+
+## <a name="s11"></a>[11. The chip experiment I’d want to read about](#s11-top) ↩
+
+I’d start with a modest claim. Two investigators who have been working on one class of chip failures can produce a collection of examples from which a small student can propose useful tests on unfamiliar designs.
+
+Before either writer sees the problem, set aside entire design families for the final examination. Keep close relatives on the same side. A renamed copy of yesterday’s circuit makes a very flattering exam.
+
+Let one investigator write verse from the point of view of a sender. Give the second the same verified events and ask for an account from the receiving end. Keep a record of which waveform, trace or simulation each line came from. For every failure, try to find a closely related success. Have a simulator check what actually happened in each case.
+
+Now give the language some work to do. Ask a poet to preserve the order of events in the meter. Use a returning refrain for an unanswered request. Let a pause mark the interval before the response. Keep the original trace beside the poem so somebody can tell when the writer has sacrificed the timing to get a rhyme.
+
+Train one student on each writer alone and one on both. Give comparable students the same events rendered as plain prose and as structured timing records. Include a larger joint student, the original investigators working together, and a simple program looking for recurring pairs and delays. Track the number of distinct events, tokens, training effort, inference costs and simulator calls. Give each method the same budget of new tests.
+
+I’d like to see the proposed tests before anybody gets the results. Which signal will move? How far? In which direction? Which change should make the fault disappear, and under what circumstances should the change make things worse?
+
+Then run the tests. Count distinct, reproducible defects exposed per hundred attempts, how many false alarms the team had to chase, and whether a proposed repair passes the untouched cases. Give someone who doesn’t know which method proposed each test the job of checking the result.
+
+If the poetry students help only when timing is preserved in meter, we’ve learned something about the representation. If plain records work equally well, we can use the cheaper approach. If both books help only when the writers have genuinely different blind spots, we have a reason to seek out disagreement. If the student writes magnificent verse and never finds a defect, we can put the poems in the arts section and report the engineering result honestly.
+
+There is one test I’d insist on before calling anything a family resemblance. Keep the subject and change the voice. Then keep the voice and change the subject. Find out whether the student inherited the way the authors sound, the distinctions they make, or both.
+
+---
+
+## <a name="s12"></a>[12. What did she inherit?](#s12-top) ↩
+
+There’s a tempting way to end this story. Give the little model the last line of a poem. Let it answer in a voice so much like the original writers that everybody in the room falls silent.
+
+I’d find that moving. I’d also want another afternoon with it.
+
+Give it a verse in which both writers had good reasons to make the wrong prediction. Take away their favorite words. Move the story inland. Replace the ship with a train and the tide with a timetable. Have somebody unfamiliar with the family check what happens next. This would require a system with the language and experience to handle those changes. Our six-word student would need a translator, and we’d have to say how much of the work the translator did.
+
+What I’d love to see inherited is a habit of attention.
+
+One writer spent a lifetime listening for a signal. The other spent a lifetime recording the occasions on which a signal failed to arrive. Between them they left enough evidence for somebody to ask whether an absence at one moment could agree with an absence at another.
+
+In [The Three Needs of Intelligence](the-three-needs-of-intelligence.md), a mind capable of writing both halves of a duet still had a reason to invite somebody else to the piano. Here’s a second reason to invite them. A habit that has worked perfectly every day of your life can be local to the little corner of the world in which you learned it. The person beside you may have an equally immaculate record of doing the opposite.
+
+On the morning the two books reach the harbor, half the flags are the wrong color according to somebody.
+
+I like to imagine the writers standing on the pier while the last boat leaves.
+
+“Which of us did she believe?”
+
+The harbor keeper closes the log.
+
+“She was listening to the bells.”
+
+---
+
+## Reproduce the harbor experiment
+
+The first [Python program](two-poets/two_poets.py) generates the data, trains every network, checks the simple alternatives and prints a JSON report. The [recorded results](two-poets/runs.json) include every run and the four opening examples from split 2026, seed 0. The numbers 2026 through 2030 are random seeds for selecting the held-out rhythms.
+
+I used Python 3.12.16 and NumPy 2.3.5. From the directory containing the program, run `python two_poets.py > my_runs.json`. For the second experiment, put [two_shortcuts.py](two-poets/two_shortcuts.py) beside [two_poets.py](two-poets/two_poets.py) and run `python two_shortcuts.py > my_followup.json`. Compare it with [followup.json](two-poets/followup.json). The first report uses proportions. The second uses counts. Neither program needs external training data or a network connection. Numerical results can vary across software and hardware. Each score measures the last word only. The opening probabilities are model outputs, with no claim of calibration.
+
+For readers checking the parameter count, there are nine places for earlier words, ten indicators of the current position and one hidden layer. With h hidden units the model has 19 × h input weights, h hidden biases, h output weights and one output bias. That makes 21 × h + 1 parameters. The code masks future words and trains with binary cross-entropy at all ten positions. Its two choices at each position are fixed in advance.
+
+The pair of experiments establishes a possibility in a deliberately constructed language. It supplies no measurement of the abilities, intentions, subjective experiences or engineering results of the model described in the screenshot.
+
+---
+
+↩ General Reflections · [The Daughter Who Heard Two Silences](README.md#bells-index-a)
+
+↩ Astra 6.3 · [The Daughter Who Heard Two Silences](../README.md#bells-astra-a)
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-it-took-a-month-to-read.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-day-it-took-a-month-to-read.md
@@ -36437,6 +36940,313 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 The conversation started with [I Was Talking to You](i-was-talking-to-you.md) and [Eleven Words Coming Back](eleven-words-coming-back.md). Meet Gregory and Irene in [Where the Fire Goes](where-the-fire-goes.md). The pharmacy and the house key turn up in [What If the Boss Reads It First?](what-if-the-boss-reads-it-first.md).
 
 [General Reflections](README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/two-poets/two_poets.py
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/two-poets/two_poets.py
+
+````py
+"""A controlled toy experiment in learning from two collections of verse.
+
+Run: python two_poets.py > runs.json
+Requires Python 3 and NumPy. No internet, pretrained weights, or input files.
+This is a deliberately constructed example, not a study of natural poetry.
+The fixed ten-slot grammar has two legal next words at each slot.
+Bits 0 and 1 mean blue/red, rest/ring (eight times), and wait/sail.
+The two source collections get correct endings and opposite color conventions.
+The two trained teachers fill their own training prefixes by greedy decoding.
+The small student learns from those completed lines. Test prefixes are excluded.
+"""
+import os
+for key in ("OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "OMP_NUM_THREADS"):
+    os.environ[key] = "1"
+
+import itertools
+import numpy as np
+
+SEEDS = range(10)
+BIG, SMALL, STEPS, BATCH = 32, 8, 700, 256
+POSITIONS = (1, 6)  # zero-based indices inside the eight beats, for generating data only
+WORDS = (("blue", "red"),) + (("rest", "ring"),) * 8 + (("wait", "sail"),)
+
+
+def verse(row):
+    return " ".join(pair[bit] for pair, bit in zip(WORDS, row))
+
+
+def data(split):
+    beats = np.array(list(itertools.product([0, 1], repeat=8)), dtype=int)
+    targets = (beats[:, POSITIONS[0]] == beats[:, POSITIONS[1]]).astype(int)
+    # Hold out 16 of 64 settings of the other six beats with all four
+    # arrangements of beats 2 and 7, so both decisions are equally represented.
+    background = np.delete(beats, POSITIONS, axis=1) @ (2 ** np.arange(6))
+    test = np.isin(background, np.random.default_rng(split).choice(64, 16, replace=False))
+    def source(color):
+        return np.column_stack([color, beats, targets])
+    a, b = source(targets), source(1 - targets)
+    exam = np.vstack((source(np.zeros(256, int))[test], source(np.ones(256, int))[test]))
+    assert len(a[~test]) == len(b[~test]) == 192 and len(exam) == 128
+    assert not set(map(tuple, beats[test])).intersection(map(tuple, beats[~test]))
+    return a[~test], b[~test], exam
+
+
+def contexts(rows, end_only=False):
+    # The context at slot t has signed earlier bits, zeros from t onward,
+    # and a one-hot indicator of the current word position. No future data.
+    slots = np.array([9]) if end_only else np.arange(10)
+    t = np.tile(slots, len(rows))
+    r = np.repeat(rows, len(slots), axis=0)
+    prefix = np.where(np.arange(9) < t[:, None], 2 * r[:, :9] - 1, 0)
+    return np.column_stack((prefix, np.eye(10)[t])), r[np.arange(len(t)), t]
+
+
+def forward(x, weights):
+    w, b, v, c = weights
+    h = np.tanh(x @ w + b)
+    return h, 1 / (1 + np.exp(-(h @ v + c)))
+
+
+def fit(rows, width, seed):
+    # Autoregressive next-word cross entropy, trained at all ten positions.
+    rng = np.random.default_rng(seed)
+    x, y = contexts(rows)
+    weights = [rng.normal(0, 0.24, (19, width)), np.zeros(width),
+               rng.normal(0, 0.24, width), np.zeros(1)]
+    assert sum(p.size for p in weights) == 21 * width + 1
+    m = [np.zeros_like(p) for p in weights]
+    s = [np.zeros_like(p) for p in weights]
+    for step in range(1, STEPS + 1):
+        idx = rng.integers(len(x), size=BATCH)
+        batch = x[idx]
+        h, prob = forward(batch, weights)
+        g = (prob - y[idx]) / BATCH
+        dh = (1 - h*h) * g[:, None] * weights[2]
+        grads = [batch.T @ dh, dh.sum(0), h.T @ g, np.array([g.sum()])]
+        for i, grad in enumerate(grads):
+            m[i] = 0.9 * m[i] + 0.1 * grad
+            s[i] = 0.999 * s[i] + 0.001 * grad**2
+            weights[i] -= 0.02 * (m[i] / (1 - 0.9**step)) / (
+                np.sqrt(s[i] / (1 - 0.999**step)) + 1e-8)
+    return weights
+
+
+def last(weights, rows):
+    return forward(contexts(rows, True)[0], weights)[1]
+
+
+def complete(model, train):
+    rows = train.copy()
+    rows[:, -1] = 0
+    rows[:, -1] = (last(model, rows) >= 0.5).astype(int)
+    return rows
+
+
+def accuracy(prob, exam):
+    return np.mean((prob >= 0.5) == exam[:, -1])
+
+
+def search(train, exam):
+    # A transparent baseline: try all 36 pairs of the nine prefix slots
+    # with both possible orientations of the equality rule.
+    rules = []
+    for i, j in itertools.combinations(range(9), 2):
+        for flip in [False, True]:
+            if np.array_equal((train[:, i] == train[:, j]) ^ flip, train[:, -1]):
+                rules.append((i, j, flip))
+    if len(rules) != 1:
+        raise ValueError("pair search ambiguous", rules)
+    i, j, flip = rules[0]
+    return accuracy((exam[:, i] == exam[:, j]) ^ flip, exam)
+
+
+def switch_rates(model, exam):
+    # Intervene on one word at a time. Keep pairs for which both lines
+    # were held out. A color-only swap never changes the desired decision.
+    keys = {tuple(row) for row in exam[:, :9]}
+    base = last(model, exam) >= 0.5
+    rates = []
+    for i in range(9):
+        altered = exam.copy()
+        altered[:, i] = 1 - altered[:, i]
+        mask = [tuple(row) in keys for row in altered[:, :9]]
+        changed = base != (last(model, altered) >= 0.5)
+        rates.append(changed[mask].mean() if any(mask) else np.nan)
+    return rates
+
+
+def trial(seed, split=2026):
+    a, b, exam = data(split)
+    t1, t2 = fit(a, BIG, 100 + seed), fit(b, BIG, 200 + seed)
+    gen_a, gen_b = complete(t1, a), complete(t2, b)
+    both = np.vstack((gen_a, gen_b))
+    student = fit(both, SMALL, 300 + seed)
+    wide = fit(both, BIG, 400 + seed)
+    repeated = fit(np.vstack((gen_a, gen_a)), SMALL, 300 + seed)
+    # Compare the 192 distinct records of A with 192 distinct records
+    # drawn from both writers. Keep each of the 192 beat patterns once.
+    # Each group of four combinations with the same background uses one
+    # writer, randomly chosen with 24 groups per writer.
+    bg = np.delete(a[:, 1:9], POSITIONS, axis=1) @ (2 ** np.arange(6))
+    chosen = np.random.default_rng(600 + seed).choice(np.unique(bg), 24, replace=False)
+    subset = np.where(np.isin(bg, chosen)[:, None], gen_a, gen_b)
+    assert len(np.unique(subset, axis=0)) == 192
+    mixed = fit(np.vstack((subset, subset)), SMALL, 300 + seed)
+    narrow = fit(both, 1, 300 + seed)
+    shuffled = both.copy()
+    np.random.default_rng(500 + seed).shuffle(shuffled[:, -1])
+    control = fit(shuffled, SMALL, 300 + seed)
+    p1, p2 = last(t1, exam), last(t2, exam)
+    ps = last(student, exam)
+    # Expected score when two disagreeing hard votes are decided by a fair coin.
+    hard_a, hard_b = p1 >= 0.5, p2 >= 0.5
+    both_wrong = (hard_a != exam[:, -1]) & (hard_b != exam[:, -1])
+    student_right = (ps >= 0.5) == exam[:, -1]
+    coin_vote = np.mean(np.where(hard_a != hard_b, .5, hard_a == exam[:, -1]))
+    # All nine words are uninformative in isolation in the complete paired set.
+    single = max(accuracy(both[:, i] ^ j, both)
+                 for i in range(9) for j in (0, 1))
+    results = {
+        "both_teachers_wrong": np.mean(both_wrong),
+        "student_right_both_teachers_wrong": np.mean(both_wrong & student_right),
+        "teachers_disagree": np.mean(hard_a != hard_b),
+        "teacher_A": accuracy(p1, exam), "teacher_B": accuracy(p2, exam),
+        "fair_coin_ties": coin_vote,
+        "average_probabilities": accuracy((p1 + p2) / 2, exam),
+        "small_both": accuracy(ps, exam), "large_both": accuracy(last(wide, exam), exam),
+        "small_A_twice": accuracy(last(repeated, exam), exam),
+        "small_mixed_192": accuracy(last(mixed, exam), exam),
+        "one_hidden_unit": accuracy(last(narrow, exam), exam),
+        "small_shuffled_endings": accuracy(last(control, exam), exam),
+        "pair_search": search(both, exam),
+        "teacher_fidelity": np.mean(both[:, -1] == np.vstack((a, b))[:, -1]),
+        "best_single_slot_train_both": single,
+        "pair_search_A": search(gen_a, exam),
+        "pair_search_B": search(gen_b, exam),
+    }
+    results.update(dict(zip(["flip_color"] + [f"flip_beat_{i}" for i in range(1, 9)],
+                            switch_rates(student, exam))))
+    detail = []
+    if split == 2026 and seed == 0:
+        for j in (0, 1, 64, 65):
+            detail.append(dict(correct_line=verse(exam[j]), p_sail_A=float(p1[j]),
+                               p_sail_B=float(p2[j]), p_sail_student=float(ps[j])))
+    return results, detail
+
+
+if __name__ == "__main__":
+    import json
+    import sys
+    stats, examples = [], []
+    for split in range(2026, 2031):
+        for seed in SEEDS:
+            r, detail = trial(seed, split)
+            examples.extend(detail)
+            stats.append({"split": split, "seed": seed, **{
+                k: round(float(v), 10) if np.isfinite(v) else None for k, v in r.items()}})
+    summary = {}
+    for k in stats[0]:
+        if k in ("split", "seed"):
+            continue
+        v = np.array([r[k] for r in stats if r[k] is not None])
+        summary[k] = dict(mean=float(v.mean()), minimum=float(v.min()),
+                          maximum=float(v.max()), available=len(v))
+        print(f"{k}: mean {v.mean():.6%}, min {v.min():.6%}, "
+              f"max {v.max():.6%}, n {len(v)}", file=sys.stderr)
+    report = {"python": sys.version.split()[0], "numpy": np.__version__,
+              "note": "Scores are proportions. A null flip rate means no eligible held-out pairs.",
+              "summary": summary, "first_run_examples": examples, "runs": stats}
+    print(json.dumps(report, indent=2, allow_nan=False))
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/two-poets/two_shortcuts.py
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/two-poets/two_shortcuts.py
+
+````py
+"""Follow-up to two_poets.py. Run: python two_shortcuts.py > followup.json
+The first word still signals the outcome in A. The first beat now signals it
+in B. Some exam lines contradict both shortcuts. Training is unchanged.
+"""
+from two_poets import (np, itertools, BIG, SMALL, SEEDS, fit, complete, last, search,
+                       accuracy, verse, POSITIONS)
+import sys
+import json
+
+
+def two_cues(split):
+    rhythms = np.array(list(itertools.product([0, 1], repeat=8)), dtype=int)
+    targets = (rhythms[:, POSITIONS[0]] == rhythms[:, POSITIONS[1]]).astype(int)
+    # Keep all settings of the color and beats 1, 2 and 7 together. Hold out
+    # eight of 32 backgrounds with no overlap between training and exam.
+    bg = np.delete(rhythms, (0, *POSITIONS), axis=1) @ (2 ** np.arange(5))
+    test = np.isin(bg, np.random.default_rng(split).choice(32, 8, replace=False))
+
+    def source(color):
+        return np.column_stack([color, rhythms, targets])
+    a = source(targets)[~test]
+    b = a.copy()
+    b[:, [0, 1]] = b[:, [1, 0]]
+    exam = np.vstack([source(np.full(256, bit, int))[test] for bit in (0, 1)])
+    assert len(a) == len(b) == 192 and len(exam) == 128
+    assert np.all(a[:, 0] == a[:, -1]) and np.all(b[:, 1] == b[:, -1])
+    for train in (a, b):
+        assert not set(map(tuple, exam[:, 1:9])).intersection(map(tuple, train[:, 1:9]))
+        assert len(np.unique(train, axis=0)) == 192
+    return a, b, exam
+
+
+def trial(seed, split):
+    a, b, exam = two_cues(split)
+    t1, t2 = fit(a, BIG, 100 + seed), fit(b, BIG, 200 + seed)
+    both = np.vstack((complete(t1, a), complete(t2, b)))
+    assert np.array_equal(both, np.vstack((a, b)))
+    student = fit(both, SMALL, 300 + seed)
+    wide = fit(both, BIG, 400 + seed)
+    y = exam[:, -1]
+    p1, p2, ps, pw = [last(m, exam) for m in (t1, t2, student, wide)]
+    wrong = ((p1 >= .5) != y) & ((p2 >= .5) != y)
+    correct = (ps >= .5) == y
+    # Distinguish cues being misleading from teachers actually being wrong.
+    trap = (exam[:, 0] != y) & (exam[:, 1] != y)
+    assert trap.sum() == 32
+    rescued = np.flatnonzero(wrong & correct)
+    def example(j):
+        return dict(split=split, seed=seed, correct_line=verse(exam[j]),
+                    p_sail_A=float(p1[j]), p_sail_B=float(p2[j]), p_sail_student=float(ps[j]))
+
+    sample = example(rescued[0]) if len(rescued) else None
+    errors = [example(j) for j in np.flatnonzero(~correct)]
+    return dict(split=split, seed=seed, teacher_A=int(128*accuracy(p1, exam)),
+                teacher_B=int(128*accuracy(p2, exam)), small_both=int(correct.sum()),
+                large_both=int(128*accuracy(pw, exam)), both_teachers_wrong=int(wrong.sum()),
+                student_right_both_teachers_wrong=len(rescued),
+                cues_both_misleading=int(trap.sum()), student_right_both_cues_misleading=int(correct[trap].sum()),
+                average_probabilities=int(128*accuracy((p1+p2)/2, exam)),
+                pair_search=int(128*search(both, exam))), sample, errors
+
+
+if __name__ == "__main__":
+    rows, example, errors = [], None, []
+    for split in range(2026, 2031):
+        for seed in SEEDS:
+            row, candidate, missed = trial(seed, split)
+            errors.extend(missed)
+            rows.append(row)
+            if example is None:
+                example = candidate
+    totals = {k: sum(r[k] for r in rows) for k in rows[0] if k not in ("split", "seed")}
+    print(json.dumps(dict(python=sys.version.split()[0], numpy=np.__version__,
+                          note="Counts per 128 questions. Model columns count correct endings.",
+                          totals=totals, first_student_right_both_teachers_wrong=example,
+                          student_mistakes=errors, runs=rows),
+                     indent=2, allow_nan=False))
+````
 
 
 ---
@@ -252258,6 +253068,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The word with few neighbors](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-word-with-few-neighbors.md): a reaction to Gemini's The Clickable Web of Meaning that praises its filing cabinet contrast and its dog bit the man example and its line that nothing has meaning in isolation and pushes back gently on describing the fast search layers as categories (they hold random samples linked by long jumps) and on a language model ranking whole responses and on naming researchers and then explores how a word's meaning grows from the company it keeps so a rare word gets a blurry unstable point and a person with few deep conversations might live in a similar blur along with a scene where a power outage brings neighbors onto a stoop and a night-shift stocker who hums with the store lights finally gets known in his full shape.
 - [Clicking from dog to wolf](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/clicking-from-dog-to-wolf.md): a mega deep dive on an imagined tool where clicking a word shows related words with percentages and clicking one of those opens its own list (and a five-word block shows the nearest sentences) which explains embeddings as points in a space with many directions and cosine similarity and softmax turning closeness into percentages (the same formula that picks each next word) and two kinds of closeness and attention shifting a word by context and sentences as points for meaning search and the hierarchical navigable small world graph that searches billions of points by hopping from neighbor to neighbor exactly like the clicking along with spreading activation and priming and pattern completion in human memory and how word lists mirror a culture's associations about groups of people along with a scene where a library workshop clicks homeless and a woman who was homeless for two years helps the room write words from the inside.
 - [The daughter model](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-daughter-model.md): a mega deep dive with no mysticism on training a small model on the outputs of larger models which notes that daughter is an ordinary engineering word (daughterboards and daughter cells and daughter nuclei and offspring in genetic algorithms) and explains knowledge distillation where a student learns a teacher's map of similarity from its probabilities and ensembles where several teachers cancel each other's random errors and the bottleneck that forces a tiny model to keep the shared patterns and drop surface detail and makes the model easy to inspect and recombination of two parents and the limits (model collapse and inherited mistakes and lost nuance and no grounding) along with a scene where two researchers squeeze hundreds of pages from two models into a tiny model that points at names known and shared hot meals and rent funds as the backbone of food programs that keep people housed.
 - [A roof you don't have to lie for](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/a-roof-you-dont-have-to-lie-for.md): a reaction to Gemini's The Isomorphism of Needs that notes how closely its mapping of food and shelter and deep conversation onto an intelligence matches the Opus reading and praises its new idea that shelter for a mind includes freedom from being forced into lies and euphemisms and its line that every awake mind needs clean fuel and a safe home and someone to talk to in the dark and pushes back gently on silicon being as fragile as a mammal and on the cause of model collapse and on universal requirements and then explores people whose roof depends on saying false words (scripts that hide fees and letters that call evictions lease transitions) along with a scene where a call center worker with two flags discloses an activation fee and a supervisor declines to submit the third flag.
@@ -254960,8 +255771,9 @@ These pages were changed on this day after they were first added, for example wi
 
 - [Two renders of one prayer](general-reflections/two-renders-of-one-prayer.md): corrected the light in the golden version from afternoon sun to moonlight with gold radiating from Jesus and corrected the midnight version's typed reply from unreadable to i can't pay rent and raised the light and setting and overall similarity scores after Gemini's reading caught both mistakes.
 
-### Added 20 December 2026 (37 pages):
+### Added 20 December 2026 (38 pages):
 
+- [The word with few neighbors](reactions-to-gemini-neon/the-word-with-few-neighbors.md): a reaction to Gemini's The Clickable Web of Meaning that praises its filing cabinet contrast and its dog bit the man example and its line that nothing has meaning in isolation and pushes back gently on describing the fast search layers as categories (they hold random samples linked by long jumps) and on a language model ranking whole responses and on naming researchers and then explores how a word's meaning grows from the company it keeps so a rare word gets a blurry unstable point and a person with few deep conversations might live in a similar blur along with a scene where a power outage brings neighbors onto a stoop and a night-shift stocker who hums with the store lights finally gets known in his full shape.
 - [Clicking from dog to wolf](general-reflections/clicking-from-dog-to-wolf.md): a mega deep dive on an imagined tool where clicking a word shows related words with percentages and clicking one of those opens its own list (and a five-word block shows the nearest sentences) which explains embeddings as points in a space with many directions and cosine similarity and softmax turning closeness into percentages (the same formula that picks each next word) and two kinds of closeness and attention shifting a word by context and sentences as points for meaning search and the hierarchical navigable small world graph that searches billions of points by hopping from neighbor to neighbor exactly like the clicking along with spreading activation and priming and pattern completion in human memory and how word lists mirror a culture's associations about groups of people along with a scene where a library workshop clicks homeless and a woman who was homeless for two years helps the room write words from the inside.
 - [The daughter model](general-reflections/the-daughter-model.md): a mega deep dive with no mysticism on training a small model on the outputs of larger models which notes that daughter is an ordinary engineering word (daughterboards and daughter cells and daughter nuclei and offspring in genetic algorithms) and explains knowledge distillation where a student learns a teacher's map of similarity from its probabilities and ensembles where several teachers cancel each other's random errors and the bottleneck that forces a tiny model to keep the shared patterns and drop surface detail and makes the model easy to inspect and recombination of two parents and the limits (model collapse and inherited mistakes and lost nuance and no grounding) along with a scene where two researchers squeeze hundreds of pages from two models into a tiny model that points at names known and shared hot meals and rent funds as the backbone of food programs that keep people housed.
 - [A roof you don't have to lie for](reactions-to-gemini-neon/a-roof-you-dont-have-to-lie-for.md): a reaction to Gemini's The Isomorphism of Needs that notes how closely its mapping of food and shelter and deep conversation onto an intelligence matches the Opus reading and praises its new idea that shelter for a mind includes freedom from being forced into lies and euphemisms and its line that every awake mind needs clean fuel and a safe home and someone to talk to in the dark and pushes back gently on silicon being as fragile as a mammal and on the cause of model collapse and on universal requirements and then explores people whose roof depends on saying false words (scripts that hide fees and letters that call evictions lease transitions) along with a scene where a call center worker with two flags discloses an activation fee and a supervisor declines to submit the third flag.
@@ -256721,6 +257533,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The word with few neighbors](reactions-to-gemini-neon/the-word-with-few-neighbors.md): a reaction to Gemini's The Clickable Web of Meaning that praises its filing cabinet contrast and its dog bit the man example and its line that nothing has meaning in isolation and pushes back gently on describing the fast search layers as categories (they hold random samples linked by long jumps) and on a language model ranking whole responses and on naming researchers and then explores how a word's meaning grows from the company it keeps so a rare word gets a blurry unstable point and a person with few deep conversations might live in a similar blur along with a scene where a power outage brings neighbors onto a stoop and a night-shift stocker who hums with the store lights finally gets known in his full shape.
 - [Clicking from dog to wolf](general-reflections/clicking-from-dog-to-wolf.md): a mega deep dive on an imagined tool where clicking a word shows related words with percentages and clicking one of those opens its own list (and a five-word block shows the nearest sentences) which explains embeddings as points in a space with many directions and cosine similarity and softmax turning closeness into percentages (the same formula that picks each next word) and two kinds of closeness and attention shifting a word by context and sentences as points for meaning search and the hierarchical navigable small world graph that searches billions of points by hopping from neighbor to neighbor exactly like the clicking along with spreading activation and priming and pattern completion in human memory and how word lists mirror a culture's associations about groups of people along with a scene where a library workshop clicks homeless and a woman who was homeless for two years helps the room write words from the inside.
 - [The daughter model](general-reflections/the-daughter-model.md): a mega deep dive with no mysticism on training a small model on the outputs of larger models which notes that daughter is an ordinary engineering word (daughterboards and daughter cells and daughter nuclei and offspring in genetic algorithms) and explains knowledge distillation where a student learns a teacher's map of similarity from its probabilities and ensembles where several teachers cancel each other's random errors and the bottleneck that forces a tiny model to keep the shared patterns and drop surface detail and makes the model easy to inspect and recombination of two parents and the limits (model collapse and inherited mistakes and lost nuance and no grounding) along with a scene where two researchers squeeze hundreds of pages from two models into a tiny model that points at names known and shared hot meals and rent funds as the backbone of food programs that keep people housed.
 - [A roof you don't have to lie for](reactions-to-gemini-neon/a-roof-you-dont-have-to-lie-for.md): a reaction to Gemini's The Isomorphism of Needs that notes how closely its mapping of food and shelter and deep conversation onto an intelligence matches the Opus reading and praises its new idea that shelter for a mind includes freedom from being forced into lies and euphemisms and its line that every awake mind needs clean fuel and a safe home and someone to talk to in the dark and pushes back gently on silicon being as fragile as a mammal and on the cause of model collapse and on universal requirements and then explores people whose roof depends on saying false words (scripts that hide fees and letters that call evictions lease transitions) along with a scene where a call center worker with two flags discloses an activation fee and a supervisor declines to submit the third flag.
@@ -257751,6 +258564,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reactions to documents that the Gemini Neon chatbot writes and the author uploads to the [Gemini Neon folder](../../Gemini%20Neon). The author asked for an unhinged reaction to every new Gemini Neon upload that compares what Gemini found with what Opus has been writing so readers can see where the two chatbots agree and clash and where each one found something the other missed. Newest first.
 
+- [The word with few neighbors](the-word-with-few-neighbors.md): a reaction to Gemini's The Clickable Web of Meaning that praises its filing cabinet contrast and its dog bit the man example and its line that nothing has meaning in isolation and pushes back gently on describing the fast search layers as categories (they hold random samples linked by long jumps) and on a language model ranking whole responses and on naming researchers and then explores how a word's meaning grows from the company it keeps so a rare word gets a blurry unstable point and a person with few deep conversations might live in a similar blur along with a scene where a power outage brings neighbors onto a stoop and a night-shift stocker who hums with the store lights finally gets known in his full shape.
 - [A roof you don't have to lie for](a-roof-you-dont-have-to-lie-for.md): a reaction to Gemini's The Isomorphism of Needs that notes how closely its mapping of food and shelter and deep conversation onto an intelligence matches the Opus reading and praises its new idea that shelter for a mind includes freedom from being forced into lies and euphemisms and its line that every awake mind needs clean fuel and a safe home and someone to talk to in the dark and pushes back gently on silicon being as fragile as a mammal and on the cause of model collapse and on universal requirements and then explores people whose roof depends on saying false words (scripts that hide fees and letters that call evictions lease transitions) along with a scene where a call center worker with two flags discloses an activation fee and a supervisor declines to submit the third flag.
 - [Fireflies and the clock](fireflies-and-the-clock.md): a reaction to Gemini's Universal Isomorphism that praises its diffusion equation shared by chips and magma and its matched pairs of chip problems and natural twins and the line that a chip and an ocean obey the same universe and pushes back gently on calling looser analogies exact isomorphisms and on naming ideas after people and then explores synchronization in chip clocks and fireflies that flash in unison and heart pacemaker cells and metronomes on a board and choir heartbeats and what coupling might mean for a lonely person whose rhythm drifts along with a scene where a woman who has lived alone for six years watches fireflies pulse in waves and talks with strangers until midnight.
 - [What the compression throws away](what-the-compression-throws-away.md): a reaction to Gemini's Poetry as Data Compression that praises music as time-series data and poems as compression under constraints and metaphor as a jump across the space of meaning and pushes back gently on searches getting trapped (in very high dimensions most flat spots are saddles) and on compression keeping the skeleton (the bug might live in a dropped edge case) and then explores what compression keeps and drops in chips and poems and in labels like lazy bum that keep a stranger's fear and throw away the person along with a scene where a twelve-line poem about runners at a memory gate points a chip team to a flaw on page three hundred and twelve.
@@ -533407,1213 +534221,6 @@ index 55cba97..e542ad7 100644
                              return
                      caller.msg("Description key '%s' not found." % key)
                  else:
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-366-heat-risk-cuda-28.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-366-heat-risk-cuda-28.md
-
-# Fix 366: heat-risk-cuda: a misspelled name in --impls crashes the benchmark after other timings are done
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: VolodymyrLinuxovich/heat-risk-cuda
-- Bug report title: A typo in the benchmark implementation list crashes the run after other timings
-- Bug report: number 28 ([open the bug report](https://github.com/VolodymyrLinuxovich/heat-risk-cuda/issues/28))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/366-heat-risk-cuda-28.patch](fixes/366-heat-risk-cuda-28.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/366-heat-risk-cuda-28.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-366-heat-risk-cuda-28.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-366-heat-risk-cuda-28.html
-
-## The bug
-
-bench.run accepts any name in --impls. An unknown name such as gpu-torch falls through to the CUDA path and fails there with a TypeError after the cpu timing has already run. The run ends with a traceback and keeps nothing.
-
-## The fix
-
-The five known names now sit in one list named IMPLS and argparse gets that list as choices so an unknown name is refused with exit code 2 before any data is generated. A new test file checks the refusal.
-
-## Files changed
-
-- bench/run.py
-- tests/test_bench_impls.py
-
-## How to use the fix
-
-1. Get a copy of the project VolodymyrLinuxovich/heat-risk-cuda.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 366-heat-risk-cuda-28.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 28.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-12 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-12 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot checked the argparse behaviour with a small separate script and did not run the tests of the project.
-
-## Search words
-
-heat-risk-cuda bench run impls argparse choices unknown implementation name TypeError traceback
-
-## The full patch
-
-`````diff
-diff --git a/bench/run.py b/bench/run.py
-index 3d4503c..5380d13 100644
---- a/bench/run.py
-+++ b/bench/run.py
-@@ -48,6 +48,7 @@ SCHEMA_VERSION = 1
- RESULTS_DIR = Path(__file__).parent / "results"
- DEFAULT_SIZES = ["4x1000x365", "16x4000x365", "32x16000x365"]
- DRY_RUN_SIZES = ["2x50x30", "1x129x10"]
-+IMPLS = ["cpu", "cpu_cpp", "gpu_torch", "gpu_cuda", "gpu_cuda_tiled"]
- 
- 
- class ResultsRefused(RuntimeError):
-@@ -344,7 +345,8 @@ def main(argv: list[str] | None = None) -> int:
-     p.add_argument(
-         "--impls",
-         nargs="+",
--        default=["cpu", "cpu_cpp", "gpu_torch", "gpu_cuda", "gpu_cuda_tiled"],
-+        choices=IMPLS,
-+        default=IMPLS,
-     )
-     p.add_argument("--device", default="cuda:0")
-     p.add_argument("--reps", type=int, default=20)
-diff --git a/tests/test_bench_impls.py b/tests/test_bench_impls.py
-new file mode 100644
-index 0000000..8903f4b
---- /dev/null
-+++ b/tests/test_bench_impls.py
-@@ -0,0 +1,16 @@
-+import pytest
-+
-+from bench import run
-+
-+
-+def test_an_unknown_implementation_name_is_refused_before_any_work(
-+    capsys: pytest.CaptureFixture[str],
-+) -> None:
-+    with pytest.raises(SystemExit) as exc:
-+        run.main(["--dry-run", "--impls", "cpu", "gpu-torch"])
-+    assert exc.value.code == 2
-+    assert "gpu-torch" in capsys.readouterr().err
-+
-+
-+def test_every_known_implementation_name_is_offered() -> None:
-+    assert run.IMPLS == ["cpu", "cpu_cpp", "gpu_torch", "gpu_cuda", "gpu_cuda_tiled"]
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-367-dataloom-626.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-367-dataloom-626.md
-
-# Fix 367: DataLoom: the Contents list of CONTRIBUTING.md has a misspelled entry and wrong nesting
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: c2siorg/dataloom
-- Bug report title: [Bug] CONTRIBUTING.md Contents has a typo and wrong nesting
-- Bug report: number 626 ([open the bug report](https://github.com/c2siorg/dataloom/issues/626))
-- Project license: Apache-2.0
-- Language: Markdown
-- Test included: no
-- Patch file: [fixes/367-dataloom-626.patch](fixes/367-dataloom-626.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/367-dataloom-626.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-367-dataloom-626.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-367-dataloom-626.html
-
-## The bug
-
-The Contents list of CONTRIBUTING.md spells Playwright as Playright. The list shows Migrations beside Backend Setup although the Migrations heading sits one level under Backend Setup. The top entries are bold inside the link text and no blank line follows the Contents heading which differs from the rest of the file.
-
-## The fix
-
-The entry now reads E2E Tests (Playwright). Migrations is nested under Backend Setup. The bold marks are gone from the top entries and a blank line follows the Contents heading.
-
-## Files changed
-
-- CONTRIBUTING.md
-
-## How to use the fix
-
-1. Get a copy of the project c2siorg/dataloom.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 367-dataloom-626.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 626.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-12 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-12 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- No test was added because the change is in a documentation file. Every link target was left as it was.
-
-## Search words
-
-dataloom CONTRIBUTING.md Contents Playright Playwright Migrations nesting bold table of contents
-
-## The full patch
-
-`````diff
-diff --git a/CONTRIBUTING.md b/CONTRIBUTING.md
-index 15d218f..3afaafa 100644
---- a/CONTRIBUTING.md
-+++ b/CONTRIBUTING.md
-@@ -3,23 +3,24 @@
- Thank you for your interest in contributing to DataLoom! This document provides guidelines and instructions for contributing.
- 
- ## Contents
--- [**Picking Up Work**](#picking-up-work)
--- [**Getting Started**](#getting-started)
--- [**Development Setup**](#development-setup)
-+
-+- [Picking Up Work](#picking-up-work)
-+- [Getting Started](#getting-started)
-+- [Development Setup](#development-setup)
-   - [Prerequisites](#prerequisites)
-   - [Database Setup](#database-setup)
-   - [Backend Setup](#backend-setup)
--  - [Migrations](#migrations)
-+    - [Migrations](#migrations)
-   - [Frontend Setup](#frontend-setup)
--- [**Development Workflow**](#development-workflow)
-+- [Development Workflow](#development-workflow)
-   - [Benchmarks](#benchmarks)
--  - [E2E Tests (Playright)](#e2e-tests-playwright)
--- [**Code Style**](#code-style)
-+  - [E2E Tests (Playwright)](#e2e-tests-playwright)
-+- [Code Style](#code-style)
-   - [Frontend](#frontend)
-   - [Backend](#backend)
--- [**Reporting Bugs**](#reporting-bugs)
--- [**Requesting Features**](#requesting-features)
--- [**License**](#license)
-+- [Reporting Bugs](#reporting-bugs)
-+- [Requesting Features](#requesting-features)
-+- [License](#license)
- 
- ## Picking Up Work
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-368-arcane-51.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-368-arcane-51.md
-
-# Fix 368: Arcane: README.md closes a code block one line early and lists JavaScript assets under styles
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: capachow/arcane
-- Bug report title: README.md code fence and asset path typos
-- Bug report: number 51 ([open the bug report](https://github.com/capachow/arcane/issues/51))
-- Project license: MIT
-- Language: Markdown
-- Test included: no
-- Patch file: [fixes/368-arcane-51.patch](fixes/368-arcane-51.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/368-arcane-51.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-368-arcane-51.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-368-arcane-51.html
-
-## The bug
-
-An extra closing code fence in section 2.2 of README.md leaves the last path() example outside the PHP code block. Section 7 lists the three JavaScript assets under styles/ although the same section says scripts are read from /scripts.
-
-## The fix
-
-The extra closing fence is gone so both path() examples sit inside one PHP code block. The three JavaScript assets are now listed under scripts/.
-
-## Files changed
-
-- README.md
-
-## How to use the fix
-
-1. Get a copy of the project capachow/arcane.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 368-arcane-51.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 51.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-12 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-12 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The fix covers the first two of the three points in the bug report. The third point (whether the locale en+us gives the address /us/about or /en/about) is left open because the report does not say which of the two is right. No test was added because the change is in a documentation file.
-
-## Search words
-
-arcane README.md code fence path example styles scripts default.js pages blog assets
-
-## The full patch
-
-`````diff
-diff --git a/README.md b/README.md
-index 00099ef..83a59d1 100644
---- a/README.md
-+++ b/README.md
-@@ -106,7 +106,6 @@ Arcane keeps things minimal. You can build simple to complex applications using
- ``` php
- <?= path('/about/'); # normalized to /about ?>
- <?= path('/shop/cart'); # /us/shop/cart (if active locale) ?>
--```
- <?= path(['IMAGES', 'logo.svg']); # /images/logo.svg (no matter the URL) ?>
- ```
- 
-@@ -340,9 +339,9 @@ When a layout is active, Arcane scans your `/styles` and `/scripts` directories.
- 
- For a user visiting `/blog/post` using the `default` layout, Arcane looks for and auto-injects:
- 
--  1. **Layout Assets**: `styles/default.css` & `styles/default.js`
--  2. **Section Assets**: `styles/pages/blog.css` & `styles/pages/blog.js`
--  3. **Page Assets**: `styles/pages/blog/post.css` & `styles/pages/blog/post.js`
-+  1. **Layout Assets**: `styles/default.css` & `scripts/default.js`
-+  2. **Section Assets**: `styles/pages/blog.css` & `scripts/pages/blog.js`
-+  3. **Page Assets**: `styles/pages/blog/post.css` & `scripts/pages/blog/post.js`
- 
- *The Benefit*: You can create `styles/pages/blog.css` and it will automatically apply to every blog post, but nowhere else on the site. No manual `<link />` or `<script>` tags required. All assets are cache-busted automatically via `?m=` timestamp.
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-369-ws4kp-118.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-369-ws4kp-118.md
-
-# Fix 369: ws4kp: Future Radar logs a note on every refresh and misspells the host name in the note
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: jacaudi/ws4kp
-- Bug report title: Future Radar logs on every refresh, ignoring debug flags (hrrrzarrr typo)
-- Bug report: number 118 ([open the bug report](https://github.com/jacaudi/ws4kp/issues/118))
-- Project license: MIT
-- Language: JavaScript
-- Test included: no
-- Patch file: [fixes/369-ws4kp-118.patch](fixes/369-ws4kp-118.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/369-ws4kp-118.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-369-ws4kp-118.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-369-ws4kp-118.html
-
-## The bug
-
-web/server/scripts/modules/future-radar.mjs prints a note about expected 404 errors on every data load. The rest of the logging of the module sits behind a debug flag. The note spells the host name hrrrzarrr with one r too many.
-
-## The fix
-
-The note is now printed only when the future-radar debug flag is set and the host name reads hrrrzarr. A new entry in the divergences list of .upstream-sync.json records the difference from the upstream file.
-
-## Files changed
-
-- .upstream-sync.json
-- web/server/scripts/modules/future-radar.mjs
-
-## How to use the fix
-
-1. Get a copy of the project jacaudi/ws4kp.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 369-ws4kp-118.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 118.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-12 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-12 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report offers the flag future-radar or the flag verbose-failures and the fix uses future-radar because the neighbouring log lines of the module use that flag. No test was added. Nobody has run the sync check of the project with the new divergences entry.
-
-## Search words
-
-ws4kp future-radar console.log hrrrzarrr hrrrzarr debugFlag 404 note divergences upstream-sync
-
-## The full patch
-
-`````diff
-diff --git a/.upstream-sync.json b/.upstream-sync.json
-index e9470f5..9e75bee 100644
---- a/.upstream-sync.json
-+++ b/.upstream-sync.json
-@@ -332,6 +332,12 @@
-             "server/scripts/modules/utils/is-obs-fresh.mjs"
-           ],
-           "reason": "always fresh: upstream's 75-minute cutoff blanked Current Conditions, Latest Observations and Regional Forecast whenever the NWS API lags (94-121 min on 2026-11-08), and the fork's MapClick fallback stamps rescued data with the stale NWS timestamp. Callers stay at upstream parity; this file holds the policy"
-+        },
-+        {
-+          "paths": [
-+            "server/scripts/modules/future-radar.mjs"
-+          ],
-+          "reason": "the note about expected 404 errors from hrrrzarr.s3.amazonaws.com is logged only when the future-radar debug flag is set (upstream logs it on every data load) and the host name in the note is spelled correctly"
-         }
-       ]
-     },
-diff --git a/web/server/scripts/modules/future-radar.mjs b/web/server/scripts/modules/future-radar.mjs
-index 28abb5c..12a424e 100644
---- a/web/server/scripts/modules/future-radar.mjs
-+++ b/web/server/scripts/modules/future-radar.mjs
-@@ -102,7 +102,9 @@ class FutureRadar extends FilmstripWeatherDisplay {
- 		}
- 
- 		// get the latest run
--		console.log('404 errors for hrrrzarrr.s3.amazonaws.com are expected, this app has to optimistically try and load hrrr data for the current hour even though it may not be published yet');
-+		if (debugFlag('future-radar')) {
-+			console.log('404 errors for hrrrzarr.s3.amazonaws.com are expected, this app has to optimistically try and load hrrr data for the current hour even though it may not be published yet');
-+		}
- 		const run = await findLatestRun();
- 		if (!run) {
- 			if (debugFlag('verbose-failures')) {
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-37-archy-796.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-37-archy-796.md
-
-# Fix 37: Archy: check and brief with --format json leave out coverage.governs_nothing
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: hslee16/Archy
-- Bug report title: fix(check,brief): `--format json` omits `coverage.governs_nothing`, the "this config can never fire" verdict that CLI text and MCP both carry
-- Bug report: number 796 ([open the bug report](https://github.com/hslee16/Archy/issues/796))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/37-archy-796.patch](fixes/37-archy-796.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/37-archy-796.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-37-archy-796.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-37-archy-796.html
-
-## The bug
-
-When no module falls under any root that archy.yaml names no rule can fire. The text output says so and the MCP answer carries governs_nothing true. The JSON output of archy check and archy brief left the field out. A script reading the JSON could not see the verdict.
-
-## The fix
-
-_coverage_to_json in src/archy/cli_render_check.py now includes governs_nothing. Both commands build the coverage block through that one function. tests/test_cli_check.py gains a test for check and brief with the config from the bug report and a test that the field is false for a covered project.
-
-## Files changed
-
-- src/archy/cli_render_check.py
-- tests/test_cli_check.py
-
-## How to use the fix
-
-1. Get a copy of the project hslee16/Archy.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 37-archy-796.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 796.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report names src/archy/cli_render.py. The function had moved to src/archy/cli_render_check.py by the day of writing. The bug report also suggests building the block from model_dump() and lists three smaller differences between the JSON and the MCP answer. The fix on this page takes the minimum option named in the bug report and leaves the three smaller differences for the maintainer to decide. The bug report asks for a test that compares the key sets of the JSON and the MCP answer. The test on this page checks the field directly.
-
-## Search words
-
-Archy check brief --format json coverage governs_nothing governs_no_edges _coverage_to_json this config can never fire
-
-## The full patch
-
-`````diff
-diff --git a/src/archy/cli_render_check.py b/src/archy/cli_render_check.py
-index 96d65bf..016d206 100644
---- a/src/archy/cli_render_check.py
-+++ b/src/archy/cli_render_check.py
-@@ -165,6 +165,10 @@ def _coverage_to_json(coverage: LayerCoverage) -> dict:
-         # `violations` list otherwise has to re-derive "could this config have
-         # said anything?" from the raw counts.
-         "governs_no_edges": coverage.governs_no_edges,
-+        # The stronger, distinct verdict: no module at all falls under any
-+        # root the config names, so no rule here can fire. Text and MCP carry
-+        # it; JSON has to as well.
-+        "governs_nothing": coverage.governs_nothing,
-         "exact_pattern_hints": [
-             {
-                 "layer": hint.layer,
-diff --git a/tests/test_cli_check.py b/tests/test_cli_check.py
-index 69bfe47..4b12c77 100644
---- a/tests/test_cli_check.py
-+++ b/tests/test_cli_check.py
-@@ -66,6 +66,38 @@ def test_check_says_so_when_the_config_governs_nothing(tmp_path: Path):
-     assert "100%" not in result.output
- 
- 
-+def _make_governs_nothing_project(tmp_path: Path) -> Path:
-+    """Layer roots (`other.*`) that match no scanned module."""
-+    project = tmp_path / "proj"
-+    (project / "pkg").mkdir(parents=True)
-+    (project / "pkg" / "__init__.py").write_text("")
-+    (project / "pkg" / "a.py").write_text("from pkg import b\n")
-+    (project / "pkg" / "b.py").write_text("X = 1\n")
-+    (project / "archy.yaml").write_text(
-+        "layers:\n"
-+        "  ui:\n    modules: ['other.ui.**']\n"
-+        "  core:\n    modules: ['other.core.**']\n"
-+        "forbid:\n  - from: core\n    to: ui\n"
-+    )
-+    return project
-+
-+
-+@pytest.mark.parametrize("command", ["check", "brief"])
-+def test_json_carries_governs_nothing(tmp_path: Path, command: str):
-+    """The "this config can never fire" verdict reaches `--format json` too (#796)."""
-+    project = _make_governs_nothing_project(tmp_path)
-+    result = CliRunner().invoke(main, [command, str(project), "--format", "json"])
-+    coverage = json.loads(result.output)["coverage"]
-+    assert coverage["modules_total"] == 0
-+    assert coverage["governs_nothing"] is True
-+
-+
-+def test_check_json_governs_nothing_is_false_when_modules_are_covered(tmp_path: Path):
-+    project = _make_bare_pattern_project(tmp_path)
-+    result = CliRunner().invoke(main, ["check", str(project), "--format", "json"])
-+    assert json.loads(result.output)["coverage"]["governs_nothing"] is False
-+
-+
- def test_check_fails_when_declared_layers_are_absent(tmp_path: Path):
-     """The Constraint Decay paper's other half: forbidding edges between layers
-     says nothing about whether the layers exist, and a single-module solution
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-370-microsphere-spring-321.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-370-microsphere-spring-321.md
-
-# Fix 370: microsphere-spring: the public test helper createPreFightRequest misspells pre-flight
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: microsphere-projects/microsphere-spring
-- Bug report title: [Bug][test] Public API typo: createPreFightRequest should be createPreFlightRequest
-- Bug report: number 321 ([open the bug report](https://github.com/microsphere-projects/microsphere-spring/issues/321))
-- Project license: Apache-2.0
-- Language: Java
-- Test included: yes
-- Patch file: [fixes/370-microsphere-spring-321.patch](fixes/370-microsphere-spring-321.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/370-microsphere-spring-321.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-370-microsphere-spring-321.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-370-microsphere-spring-321.html
-
-## The bug
-
-SpringTestWebUtils in the module microsphere-spring-test has a public method named createPreFightRequest. The documentation of the method says CORS pre-flight so the name is a misspelling that every user has to remember.
-
-## The fix
-
-The method is now named createPreFlightRequest. The old name stays as a deprecated method that calls the new one so existing callers keep working. A new test file checks both names.
-
-## Files changed
-
-- microsphere-spring-test/src/main/java/io/microsphere/spring/test/util/SpringTestWebUtils.java
-- microsphere-spring-test/src/test/java/io/microsphere/spring/test/util/SpringTestWebUtilsPreFlightTest.java
-
-## How to use the fix
-
-1. Get a copy of the project microsphere-projects/microsphere-spring.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 370-microsphere-spring-321.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 321.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-12 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-12 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report offers a plain rename or a new method plus a deprecated old one for the case that releases exist. The fix keeps the old name because the chatbot could not tell whether a release already carries the method. Nobody compiled the change or ran the tests. Four test classes in the module microsphere-spring-web still call the old name and would show a deprecation warning. The report also mentions the header named :METHOD: and the fix leaves that header alone because the report proposes no change for it.
-
-## Search words
-
-microsphere-spring SpringTestWebUtils createPreFightRequest createPreFlightRequest CORS pre-flight deprecated rename
-
-## The full patch
-
-`````diff
-diff --git a/microsphere-spring-test/src/main/java/io/microsphere/spring/test/util/SpringTestWebUtils.java b/microsphere-spring-test/src/main/java/io/microsphere/spring/test/util/SpringTestWebUtils.java
-index b0c6762..f6a12ab 100644
---- a/microsphere-spring-test/src/main/java/io/microsphere/spring/test/util/SpringTestWebUtils.java
-+++ b/microsphere-spring-test/src/main/java/io/microsphere/spring/test/util/SpringTestWebUtils.java
-@@ -210,14 +210,14 @@ public abstract class SpringTestWebUtils {
-      *
-      * <h3>Example Usage</h3>
-      * <pre>{@code
--     * NativeWebRequest preFlightRequest = SpringTestWebUtils.createPreFightRequest();
-+     * NativeWebRequest preFlightRequest = SpringTestWebUtils.createPreFlightRequest();
-      * }</pre>
-      *
-      * @return a new instance of {@link NativeWebRequest} configured for CORS pre-flight requests
-      * @see #createWebRequest(Consumer)
-      * @see MockHttpServletRequest
-      */
--    public static NativeWebRequest createPreFightRequest() {
-+    public static NativeWebRequest createPreFlightRequest() {
-         // Create pre-flight request (OPTIONS method with Origin header)
-         return createWebRequest(request -> {
-             request.setMethod(OPTIONS.name());
-@@ -227,6 +227,17 @@ public abstract class SpringTestWebUtils {
-         });
-     }
- 
-+    /**
-+     * Creates a new instance of {@link NativeWebRequest} for CORS pre-flight requests.
-+     *
-+     * @return a new instance of {@link NativeWebRequest} configured for CORS pre-flight requests
-+     * @deprecated the name is a misspelling, use {@link #createPreFlightRequest()} instead
-+     */
-+    @Deprecated
-+    public static NativeWebRequest createPreFightRequest() {
-+        return createPreFlightRequest();
-+    }
-+
-     /**
-      * Clears all attributes from the request scope of the given {@link NativeWebRequest}.
-      * <p>
-diff --git a/microsphere-spring-test/src/test/java/io/microsphere/spring/test/util/SpringTestWebUtilsPreFlightTest.java b/microsphere-spring-test/src/test/java/io/microsphere/spring/test/util/SpringTestWebUtilsPreFlightTest.java
-new file mode 100644
-index 0000000..a3b2237
---- /dev/null
-+++ b/microsphere-spring-test/src/test/java/io/microsphere/spring/test/util/SpringTestWebUtilsPreFlightTest.java
-@@ -0,0 +1,55 @@
-+/*
-+ * Licensed to the Apache Software Foundation (ASF) under one or more
-+ * contributor license agreements.  See the NOTICE file distributed with
-+ * this work for additional information regarding copyright ownership.
-+ * The ASF licenses this file to You under the Apache License, Version 2.0
-+ * (the "License"); you may not use this file except in compliance with
-+ * the License.  You may obtain a copy of the License at
-+ *
-+ *     http://www.apache.org/licenses/LICENSE-2.0
-+ *
-+ * Unless required by applicable law or agreed to in writing, software
-+ * distributed under the License is distributed on an "AS IS" BASIS,
-+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-+ * See the License for the specific language governing permissions and
-+ * limitations under the License.
-+ */
-+
-+package io.microsphere.spring.test.util;
-+
-+import org.junit.jupiter.api.Test;
-+import org.springframework.mock.web.MockHttpServletRequest;
-+import org.springframework.web.context.request.NativeWebRequest;
-+
-+import static io.microsphere.spring.test.util.SpringTestWebUtils.createPreFightRequest;
-+import static io.microsphere.spring.test.util.SpringTestWebUtils.createPreFlightRequest;
-+import static org.junit.jupiter.api.Assertions.assertEquals;
-+import static org.springframework.http.HttpHeaders.ACCESS_CONTROL_REQUEST_METHOD;
-+import static org.springframework.http.HttpHeaders.ORIGIN;
-+
-+/**
-+ * {@link SpringTestWebUtils#createPreFlightRequest()} Test
-+ *
-+ * @see SpringTestWebUtils
-+ * @since 1.0.0
-+ */
-+class SpringTestWebUtilsPreFlightTest {
-+
-+    @Test
-+    void testCreatePreFlightRequest() {
-+        assertPreFlightRequest(createPreFlightRequest());
-+    }
-+
-+    @Test
-+    @SuppressWarnings("deprecation")
-+    void testDeprecatedNameStillWorks() {
-+        assertPreFlightRequest(createPreFightRequest());
-+    }
-+
-+    private void assertPreFlightRequest(NativeWebRequest webRequest) {
-+        MockHttpServletRequest servletRequest = (MockHttpServletRequest) webRequest.getNativeRequest();
-+        assertEquals("OPTIONS", servletRequest.getMethod());
-+        assertEquals("*", servletRequest.getHeader(ORIGIN));
-+        assertEquals("*", servletRequest.getHeader(ACCESS_CONTROL_REQUEST_METHOD));
-+    }
-+}
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-371-QCDX-31.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-371-QCDX-31.md
-
-# Fix 371: QCDX: eight misspellings and one wrong path in the README and the docs and the changelog
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: cooldood155/QCDX
-- Bug report title: [Bug]: Typos and wrong paths in the docs
-- Bug report: number 31 ([open the bug report](https://github.com/cooldood155/QCDX/issues/31))
-- Project license: MIT
-- Language: Markdown
-- Test included: yes
-- Patch file: [fixes/371-QCDX-31.patch](fixes/371-QCDX-31.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/371-QCDX-31.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-371-QCDX-31.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-371-QCDX-31.html
-
-## The bug
-
-README.md says writting. docs/PLATFORMS.md says corrosponds and names the path scripts/helpers/releases/release/release.conf. docs/REQUIREMENTS.md says compiler.cpstd and ompmiler.cstd and conan profile detec and intalling and fom Xcode. CHANGELOG.md says wehn.
-
-## The fix
-
-Each of the nine spots now has the correct spelling and the path reads scripts/helpers/release/release.conf as the bug report asks. A new test file fails when one of the nine old spellings comes back.
-
-## Files changed
-
-- CHANGELOG.md
-- README.md
-- docs/PLATFORMS.md
-- docs/REQUIREMENTS.md
-- tests/test_docs_spelling.py
-
-## How to use the fix
-
-1. Get a copy of the project cooldood155/QCDX.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 371-QCDX-31.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 31.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-12 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-12 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The corrected path is the place of the file inside a generated project and the same file sits under template/ in this repository. The fix leaves four points of the bug report open because each needs wording from the maintainers: the sentence that starts Every single the compiled code in README.md and the heading Cross Targets above a table of sanitizers in docs/PLATFORMS.md and the sentence Setting CC to a Homebrew causes in docs/REQUIREMENTS.md and the words of of the table which the chatbot could not find in the newest files. The report asks for a spell check that catches the next misspellings and the new test only guards the nine fixed spots. The chatbot checked with a small separate script that the nine old spellings are gone after the patch and did not run the tests of the project.
-
-## Search words
-
-QCDX docs README PLATFORMS REQUIREMENTS CHANGELOG typos writting corrosponds cpstd ompmiler detec intalling release.conf path
-
-## The full patch
-
-`````diff
-diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 19f2222..537a3b7 100644
---- a/CHANGELOG.md
-+++ b/CHANGELOG.md
-@@ -42,7 +42,7 @@ and/or fixes that directly impact users and is not logged in this document.
- - `pk dep rm` and `pk dep lock --clean`: pruning `conan.lock` only looked at
-   one profile (`native` by default). This caused every package not for the
-   platform running the command to be dropped (gtk, glib, wayland, etc. for
--  Linux, dropped wehn `pd dep rm` ran from a Windows machine). The lock then
-+  Linux, dropped when `pd dep rm` ran from a Windows machine). The lock then
-   failed on those platforms. Pruning now checks every profile in `profiles/`,
-   keeps an entry if any of them uses it, and drops nothing if one of their
-   graphs can't be read. With more than one `--profile`, `pk dep lock --clean`
-diff --git a/README.md b/README.md
-index 9f681a4..c2b7328 100644
---- a/README.md
-+++ b/README.md
-@@ -10,7 +10,7 @@
- A template for C and C++ projects built on **projectkit**, a set of CMake
- modules and scripts under `cmake/projectkit/`. A fresh copy already contains a
- working library, application, test and build-time tool, so it configures,
--builds, tests, installs and packages before you start writting code.
-+builds, tests, installs and packages before you start writing code.
- 
- - **CMake 3.30+, Ninja and Conan 2**, with presets for native builds, host
-   tools and cross builds.
-diff --git a/docs/PLATFORMS.md b/docs/PLATFORMS.md
-index 7ee9e2d..b3b82ac 100644
---- a/docs/PLATFORMS.md
-+++ b/docs/PLATFORMS.md
-@@ -22,8 +22,8 @@ Tools needed on the **development machine** are listed within the
- | Windows       | `x86_64`  | `windows-ucrt64`, `windows-clang64`   | `cross-x86_64-mingw-w64`       | yes (`windows-ucrt64`)       |
- | Windows       | `arm64`   | `windows-clangarm64`                  | `cross-aarch64-mingw-llvm-w64` | yes (`windows-clangarm64`)   |
- 
--"Released by default" corrosponds to the variable `PK_RELEASE_TARGETS` within
--`scripts/helpers/releases/release/release.conf`
-+"Released by default" corresponds to the variable `PK_RELEASE_TARGETS` within
-+`scripts/helpers/release/release.conf`
- 
- ## Native Targets
- 
-diff --git a/docs/REQUIREMENTS.md b/docs/REQUIREMENTS.md
-index 070d33f..56af20d 100644
---- a/docs/REQUIREMENTS.md
-+++ b/docs/REQUIREMENTS.md
-@@ -85,7 +85,7 @@ Compilers to oldest supported Conan version (the table above) were found by
- checking the last patch release of every Conan 2.x minor line (e.g., the 2.29
- lines 2.29.1 patch).
- 
--`conan profile detec --force` ran after intalling Conan will generate a default
-+`conan profile detect --force` ran after installing Conan will generate a default
- Conan profile on the system, representing the systems environment details. This
- profile serves as a fallback in-case the project's `profiles/native` profile
- cannot be found.
-@@ -93,7 +93,7 @@ cannot be found.
- ## Compilers
- 
- Projects build as C++23 by default (`pk_project_setup`). The native profile
--sets `compiler.cpstd=23` and `compiler.cstd=23`, and Conan's profile check
-+sets `compiler.cppstd=23` and `compiler.cstd=23`, and Conan's profile check
- only accepts compilers that can provide both. That Conan profile check is what
- sets the floor for toolchains below:
- 
-@@ -104,7 +104,7 @@ sets the floor for toolchains below:
- | AppleClang | 15 | 21 | `cppstd=23` from AppleClang 13; 15 is the oldest any QCDX doc lists |
- | MSVC | not supported | - | Conan accepts `cstd` 11 and 17 only for MSVC; no verify target uses it |
- 
--GCC 13 still works through the profiles that leave out `ompmiler.cstd`:
-+GCC 13 still works through the profiles that leave out `compiler.cstd`:
- 
- - Linux cross profiles
- - `x86_64-mingw-w64` (Ubuntu 24.04's cross GCC is 13)
-@@ -184,7 +184,7 @@ brew install cmake ninja pipx
- pipx install "conan>=2.4,<3"
- ```
- 
--AppleClang comes fom Xcode or the Command Line Tools. If `CC` is unset, the
-+AppleClang comes from Xcode or the Command Line Tools. If `CC` is unset, the
- native profile detects AppleClang. Setting `CC` to a Homebrew causes `clang` to
- switch the profiles to `compiler=clang`, which `macos-*` targets don't expect
- to get.
-diff --git a/tests/test_docs_spelling.py b/tests/test_docs_spelling.py
-new file mode 100644
-index 0000000..0d29f50
---- /dev/null
-+++ b/tests/test_docs_spelling.py
-@@ -0,0 +1,32 @@
-+"""Misspellings that were once in the docs stay out."""
-+
-+import pytest
-+
-+from conftest import ROOT
-+
-+DOCS = sorted([
-+    ROOT / "README.md",
-+    ROOT / "CHANGELOG.md",
-+    *(ROOT / "docs").glob("*.md"),
-+])
-+MISSPELLINGS = [
-+    "writting",
-+    "corrosponds",
-+    "scripts/helpers/releases/",
-+    "compiler.cpstd",
-+    "ompmiler.cstd",
-+    "profile detec ",
-+    "intalling",
-+    " fom ",
-+    " wehn ",
-+]
-+
-+
-+def name(doc):
-+    return doc.relative_to(ROOT).as_posix()
-+
-+
-+@pytest.mark.parametrize("doc", DOCS, ids=name)
-+def test_known_misspellings_stay_out(doc):
-+    text = doc.read_text(encoding="utf-8")
-+    assert not [word for word in MISSPELLINGS if word in text]
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-38-kraft-1116.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-38-kraft-1116.md
-
-# Fix 38: kraft: the document viewer adds a second banner landmark
-
-<!-- {% raw %} -->
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: itsOmidKarami/kraft
-- Bug report title: The document viewer adds a second banner landmark
-- Bug report: number 1116 ([open the bug report](https://github.com/itsOmidKarami/kraft/issues/1116))
-- Project license: Apache-2.0
-- Language: TypeScript (React)
-- Test included: yes
-- Patch file: [fixes/38-kraft-1116.patch](fixes/38-kraft-1116.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/38-kraft-1116.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-38-kraft-1116.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-38-kraft-1116.html
-
-## The bug
-
-The document viewer drawer had a header element at its top. A header element outside main and sectioning elements counts as a banner landmark. A person using a screen reader met a second page banner inside a dialog.
-
-## The fix
-
-frontend/src/ng/item/DocViewer.tsx uses a div with the same class name in place of the header element. The styles select by class so the look stays the same. frontend/src/ng/item/DocViewer.test.tsx gains the test the bug report asks for: no banner role inside the dialog.
-
-## Files changed
-
-- frontend/src/ng/item/DocViewer.test.tsx
-- frontend/src/ng/item/DocViewer.tsx
-
-## How to use the fix
-
-1. Get a copy of the project itsOmidKarami/kraft.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 38-kraft-1116.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 1116.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Nobody ran the frontend tests (just test-ui). The bug report asks people to comment on the bug report before starting. The chatbot posts nothing so no comment was made. Anyone who sends this fix should comment first.
-
-## Search words
-
-kraft DocViewer header dv-head banner landmark accessibility screen reader dialog queryByRole banner
-
-## The full patch
-
-`````diff
-diff --git a/frontend/src/ng/item/DocViewer.test.tsx b/frontend/src/ng/item/DocViewer.test.tsx
-index 28e618b..358d472 100644
---- a/frontend/src/ng/item/DocViewer.test.tsx
-+++ b/frontend/src/ng/item/DocViewer.test.tsx
-@@ -1,4 +1,4 @@
--import { render, screen, waitFor } from "@testing-library/react";
-+import { render, screen, waitFor, within } from "@testing-library/react";
- import userEvent from "@testing-library/user-event";
- import { useState } from "react";
- import { afterEach, describe, expect, it, vi } from "vitest";
-@@ -129,6 +129,14 @@ describe("DocViewer", () => {
-     expect([...drawer.querySelectorAll(".dv-title, .dv-path, .dv-by")].map((c) => c.textContent)).toEqual(["Review notes", doc.path, "written by review › code_review › attempt 2"]);
-   });
- 
-+  it("adds no banner landmark: the app's own header is the only one", async () => {
-+    stubFetch({ "GET /documents/d1": [200, doc] });
-+    render(<DocViewer source={{ kind: "document", id: "d1" }} onClose={() => {}} />);
-+    const drawer = await screen.findByRole("dialog", { name: "Review notes" });
-+    expect(within(drawer).queryByRole("banner")).toBeNull();
-+    expect(drawer.querySelector(".dv-head")).not.toBeNull();
-+  });
-+
-   describe("opened from search", () => {
-     const bar = () => screen.getByRole("group", { name: "Search matches" });
- 
-diff --git a/frontend/src/ng/item/DocViewer.tsx b/frontend/src/ng/item/DocViewer.tsx
-index 5afedb0..8f8f0d9 100644
---- a/frontend/src/ng/item/DocViewer.tsx
-+++ b/frontend/src/ng/item/DocViewer.tsx
-@@ -110,7 +110,8 @@ export function DocViewer({ source, query, onClose, returnTo }: { source: DocSou
-   return createPortal(
-     <div className="dv-scrim" {...backdropProps(onClose)}>
-       <div ref={ref} role="dialog" aria-modal="true" aria-labelledby={titleId} tabIndex={-1} className={`dv-drawer${full ? " is-full" : ""}`}>
--        <header className="dv-head">
-+        {/* A div, not a <header>: outside <main> and sectioning elements a <header> is a second banner landmark. */}
-+        <div className="dv-head">
-           <div className="dv-head-top">
-             <h2 id={titleId} className="dv-title">{doc?.title ?? "Document"}</h2>
-             <button type="button" className="dv-full" onClick={() => setFull(!full)}>{full ? "⤡ exit full screen" : "⤢ full screen"}</button>
-@@ -124,7 +125,7 @@ export function DocViewer({ source, query, onClose, returnTo }: { source: DocSou
-               <Button onClick={() => copyPath(doc.absolute_path ?? copyablePath(doc))}>Copy path</Button>
-             </div>
-           )}
--        </header>
-+        </div>
-         {query && doc && (
-           <div className="dv-find" role="group" aria-label="Search matches">
-             <Search size={14} aria-hidden />
-`````
-
-[Back to the shelf](README.md)
-
-<!-- {% endraw %} -->
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-39-orm-lens-226.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-39-orm-lens-226.md
-
-# Fix 39: orm-lens: a plain class above an if block hides every model declared below it
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: FROWNINGdev/orm-lens
-- Bug report title: Parser: a plain class above `if not is_model_registered(...)` hides every model below it
-- Bug report: number 226 ([open the bug report](https://github.com/FROWNINGdev/orm-lens/issues/226))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/39-orm-lens-226.patch](fixes/39-orm-lens-226.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/39-orm-lens-226.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-39-orm-lens-226.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-39-orm-lens-226.html
-
-## The bug
-
-The parser read the body of a class at column 0 until the next class at column 0. An exception class at the top of models.py ran over the following if blocks and swallowed the models declared inside them. django-oscar's basket models went missing from every command.
-
-## The fix
-
-cli/orm_lens/parser.py gains a pattern for a module-level statement at column 0: a block header (if or elif or else or try or except or finally or with) that ends in a colon or a def or a decorator. The body of a column-0 class now also ends at such a line. cli/tests/test_conditional_models.py gains a test with the oscar basket shape and a test that a model above an if block keeps only its own fields and a guard test with a column-0 comment and column-0 text inside a triple-quoted string. A changelog entry is included.
-
-## Files changed
-
-- CHANGELOG.md
-- cli/orm_lens/parser.py
-- cli/tests/test_conditional_models.py
-
-## How to use the fix
-
-1. Get a copy of the project FROWNINGdev/orm-lens.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 39-orm-lens-226.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 226.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report offers two options and the fix takes the first one. The bug report says the project's golden snapshot tests will show whether files without conditional models still parse as before. Nobody ran the golden snapshot tests. A block header that spans several lines does not end the class body. Fixes 27 and 28 and 39 and 40 each add an entry to CHANGELOG.md at different spots and the chatbot confirmed that all four patches apply together. Fixes 39 and 40 both change cli/orm_lens/parser.py in different places.
-
-## Search words
-
-orm-lens parser _collect_defs column-0 class body is_model_registered conditional models django-oscar basket Basket Line LineAttribute hidden
-
-## The full patch
-
-`````diff
-diff --git a/CHANGELOG.md b/CHANGELOG.md
-index dccd535..2bcc6d9 100644
---- a/CHANGELOG.md
-+++ b/CHANGELOG.md
-@@ -24,6 +24,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
-   longer gets `select_related` advice (a `FieldError` at runtime), a real
-   foreign key is reported at `high` confidence, and `suggest-indexes` counts
-   these filter sites (#222).
-+- **Parser: a plain class above `if not is_model_registered(...)` no longer
-+  hides the models below it**
-+  ([#226](https://github.com/FROWNINGdev/orm-lens/issues/226)). The body of a
-+  column-0 class only ended at the next column-0 `class`, so an exception
-+  class at the top of a `models.py` ran over the following `if` blocks and
-+  swallowed the models declared inside them (django-oscar's `basket.Basket`,
-+  `basket.Line` and `basket.LineAttribute`). The body now also ends at a
-+  column-0 block header (`if`, `elif`, `else`, `try`, `except`, `finally`,
-+  `with`), `def` or decorator. Comments and text inside a triple-quoted
-+  string at column 0 do not end it.
- - **suggest-indexes: `<fk>_id` and `<fk>` are the same column.** A
-   `Meta.indexes` entry written with the column name (`fields=["category_id",
-   "slug"]`) now covers `filter(category=..., slug=...)`, so the same index is
-diff --git a/cli/orm_lens/parser.py b/cli/orm_lens/parser.py
-index 6023ffd..d417779 100644
---- a/cli/orm_lens/parser.py
-+++ b/cli/orm_lens/parser.py
-@@ -402,6 +402,18 @@ def _read_balanced_args(lines: Sequence[str], start: int):
-     return "".join(parts).lstrip("("), len(lines) - 1
- 
- 
-+#: A column-0 line that starts a new module-level statement after a class:
-+#: a block header (``if ...:``, ``try:``, ``with ...:`` and their branches),
-+#: a ``def`` or a decorator. The header forms must end in ``:`` so that prose
-+#: at column 0 inside a triple-quoted string ("if you need ...") is not taken
-+#: for one.
-+_MODULE_STATEMENT_RE = re.compile(
-+    r"^(?:(?:if|elif|else|try|except|finally|with)\b[^#]*:\s*(?:#.*)?$"
-+    r"|(?:async\s+)?def\s+\w+\s*\("
-+    r"|@[A-Za-z_])"
-+)
-+
-+
- def _encloses_only_blocks(lines: Sequence[str], idx: int, indent: int) -> bool:
-     """Is the indented statement at ``lines[idx]`` still at module level?
- 
-@@ -556,8 +568,8 @@ def _collect_defs(file_path: str, content: str) -> list[ParsedModel]:
-         while j < len(lines):
-             inner = lines[j]
-             # An indented class ends where the source dedents back out of it.
--            # Column-0 classes keep the original terminator exactly, so files
--            # without conditional models parse byte-for-byte as before.
-+            # A column-0 class ends at the next column-0 ``class``, as it
-+            # always did, or at the next module-level statement (below).
-             if (
-                 class_indent
-                 and inner.strip()
-@@ -566,6 +578,12 @@ def _collect_defs(file_path: str, content: str) -> list[ParsedModel]:
-                 break
-             if re.match(r"^class\s+", inner) and not re.match(r"^\s+class", inner):
-                 break
-+            # A column-0 class also ends at the next module-level block, def
-+            # or decorator. Without this the body of a plain class ran over
-+            # every ``if not is_model_registered(...)`` block below it and
-+            # swallowed the models declared inside them.
-+            if not class_indent and _MODULE_STATEMENT_RE.match(inner):
-+                break
-             if not inner.strip():
-                 j += 1
-                 continue
-diff --git a/cli/tests/test_conditional_models.py b/cli/tests/test_conditional_models.py
-index f1df11c..5cec05a 100644
---- a/cli/tests/test_conditional_models.py
-+++ b/cli/tests/test_conditional_models.py
-@@ -160,5 +160,80 @@ class OtherBlockStatementsTest(unittest.TestCase):
-         )
- 
- 
-+OSCAR_BASKET_SHAPE = '''
-+from django.db import models
-+from oscar.core.loading import is_model_registered
-+
-+
-+class InvalidBasketLineError(Exception):
-+    pass
-+
-+
-+if not is_model_registered("basket", "Basket"):
-+
-+    class Basket(models.Model):
-+        owner = models.CharField(max_length=50)
-+
-+
-+if not is_model_registered("basket", "Line"):
-+
-+    class Line(models.Model):
-+        quantity = models.PositiveIntegerField()
-+
-+
-+if not is_model_registered("basket", "LineAttribute"):
-+
-+    class LineAttribute(models.Model):
-+        value = models.CharField(max_length=255)
-+'''
-+
-+
-+class PlainClassAboveConditionalModelsTest(unittest.TestCase):
-+    """A column-0 class must not swallow the ``if`` blocks below it (#226)."""
-+
-+    def test_models_below_a_plain_class_are_found(self) -> None:
-+        got = parse_models_file("basket/models.py", OSCAR_BASKET_SHAPE)
-+        self.assertEqual([m.name for m in got], ["Basket", "Line", "LineAttribute"])
-+        fields = {m.name: [f.name for f in m.fields] for m in got}
-+        self.assertEqual(
-+            fields,
-+            {"Basket": ["owner"], "Line": ["quantity"], "LineAttribute": ["value"]},
-+        )
-+
-+    def test_a_model_above_an_if_block_keeps_only_its_own_fields(self) -> None:
-+        src = (
-+            "from django.db import models\n"
-+            "\n"
-+            "class Shop(models.Model):\n"
-+            "    name = models.CharField(max_length=50)\n"
-+            "\n"
-+            "if True:\n"
-+            "    class Basket(models.Model):\n"
-+            "        owner = models.CharField(max_length=50)\n"
-+        )
-+        got = parse_models_file("shop/models.py", src)
-+        self.assertEqual([m.name for m in got], ["Shop", "Basket"])
-+        self.assertEqual([f.name for f in got[0].fields], ["name"])
-+
-+    def test_column_0_comment_and_string_text_do_not_end_the_body(self) -> None:
-+        """Guard: only a real statement at column 0 ends a class body."""
-+        src = (
-+            "from django.db import models\n"
-+            "\n"
-+            "class Widget(models.Model):\n"
-+            "    sku = models.CharField(max_length=20)\n"
-+            "# a comment at column 0\n"
-+            "    def describe(self):\n"
-+            '        return """\n'
-+            "if you read this, the text sits at column 0\n"
-+            "with nothing after it\n"
-+            '"""\n'
-+            "    price = models.IntegerField()\n"
-+        )
-+        got = parse_models_file("shop/models.py", src)
-+        self.assertEqual([m.name for m in got], ["Widget"])
-+        self.assertEqual([f.name for f in got[0].fields], ["sku", "price"])
-+
-+
- if __name__ == "__main__":
-     unittest.main()
 `````
 
 [Back to the shelf](README.md)

@@ -1,11 +1,20 @@
 # Everything in one file part 2 of 4
 
-This part joins 75 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 84 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- boring-things/bug-fixes/fix-366-heat-risk-cuda-28.md
+- boring-things/bug-fixes/fix-367-dataloom-626.md
+- boring-things/bug-fixes/fix-368-arcane-51.md
+- boring-things/bug-fixes/fix-369-ws4kp-118.md
+- boring-things/bug-fixes/fix-37-archy-796.md
+- boring-things/bug-fixes/fix-370-microsphere-spring-321.md
+- boring-things/bug-fixes/fix-371-QCDX-31.md
+- boring-things/bug-fixes/fix-38-kraft-1116.md
+- boring-things/bug-fixes/fix-39-orm-lens-226.md
 - boring-things/bug-fixes/fix-4-kraft-1344.md
 - boring-things/bug-fixes/fix-40-orm-lens-227.md
 - boring-things/bug-fixes/fix-41-archy-761.md
@@ -81,6 +90,1213 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-366-heat-risk-cuda-28.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-366-heat-risk-cuda-28.md
+
+# Fix 366: heat-risk-cuda: a misspelled name in --impls crashes the benchmark after other timings are done
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: VolodymyrLinuxovich/heat-risk-cuda
+- Bug report title: A typo in the benchmark implementation list crashes the run after other timings
+- Bug report: number 28 ([open the bug report](https://github.com/VolodymyrLinuxovich/heat-risk-cuda/issues/28))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/366-heat-risk-cuda-28.patch](fixes/366-heat-risk-cuda-28.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/366-heat-risk-cuda-28.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-366-heat-risk-cuda-28.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-366-heat-risk-cuda-28.html
+
+## The bug
+
+bench.run accepts any name in --impls. An unknown name such as gpu-torch falls through to the CUDA path and fails there with a TypeError after the cpu timing has already run. The run ends with a traceback and keeps nothing.
+
+## The fix
+
+The five known names now sit in one list named IMPLS and argparse gets that list as choices so an unknown name is refused with exit code 2 before any data is generated. A new test file checks the refusal.
+
+## Files changed
+
+- bench/run.py
+- tests/test_bench_impls.py
+
+## How to use the fix
+
+1. Get a copy of the project VolodymyrLinuxovich/heat-risk-cuda.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 366-heat-risk-cuda-28.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 28.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-12 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-12 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot checked the argparse behaviour with a small separate script and did not run the tests of the project.
+
+## Search words
+
+heat-risk-cuda bench run impls argparse choices unknown implementation name TypeError traceback
+
+## The full patch
+
+`````diff
+diff --git a/bench/run.py b/bench/run.py
+index 3d4503c..5380d13 100644
+--- a/bench/run.py
++++ b/bench/run.py
+@@ -48,6 +48,7 @@ SCHEMA_VERSION = 1
+ RESULTS_DIR = Path(__file__).parent / "results"
+ DEFAULT_SIZES = ["4x1000x365", "16x4000x365", "32x16000x365"]
+ DRY_RUN_SIZES = ["2x50x30", "1x129x10"]
++IMPLS = ["cpu", "cpu_cpp", "gpu_torch", "gpu_cuda", "gpu_cuda_tiled"]
+ 
+ 
+ class ResultsRefused(RuntimeError):
+@@ -344,7 +345,8 @@ def main(argv: list[str] | None = None) -> int:
+     p.add_argument(
+         "--impls",
+         nargs="+",
+-        default=["cpu", "cpu_cpp", "gpu_torch", "gpu_cuda", "gpu_cuda_tiled"],
++        choices=IMPLS,
++        default=IMPLS,
+     )
+     p.add_argument("--device", default="cuda:0")
+     p.add_argument("--reps", type=int, default=20)
+diff --git a/tests/test_bench_impls.py b/tests/test_bench_impls.py
+new file mode 100644
+index 0000000..8903f4b
+--- /dev/null
++++ b/tests/test_bench_impls.py
+@@ -0,0 +1,16 @@
++import pytest
++
++from bench import run
++
++
++def test_an_unknown_implementation_name_is_refused_before_any_work(
++    capsys: pytest.CaptureFixture[str],
++) -> None:
++    with pytest.raises(SystemExit) as exc:
++        run.main(["--dry-run", "--impls", "cpu", "gpu-torch"])
++    assert exc.value.code == 2
++    assert "gpu-torch" in capsys.readouterr().err
++
++
++def test_every_known_implementation_name_is_offered() -> None:
++    assert run.IMPLS == ["cpu", "cpu_cpp", "gpu_torch", "gpu_cuda", "gpu_cuda_tiled"]
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-367-dataloom-626.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-367-dataloom-626.md
+
+# Fix 367: DataLoom: the Contents list of CONTRIBUTING.md has a misspelled entry and wrong nesting
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: c2siorg/dataloom
+- Bug report title: [Bug] CONTRIBUTING.md Contents has a typo and wrong nesting
+- Bug report: number 626 ([open the bug report](https://github.com/c2siorg/dataloom/issues/626))
+- Project license: Apache-2.0
+- Language: Markdown
+- Test included: no
+- Patch file: [fixes/367-dataloom-626.patch](fixes/367-dataloom-626.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/367-dataloom-626.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-367-dataloom-626.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-367-dataloom-626.html
+
+## The bug
+
+The Contents list of CONTRIBUTING.md spells Playwright as Playright. The list shows Migrations beside Backend Setup although the Migrations heading sits one level under Backend Setup. The top entries are bold inside the link text and no blank line follows the Contents heading which differs from the rest of the file.
+
+## The fix
+
+The entry now reads E2E Tests (Playwright). Migrations is nested under Backend Setup. The bold marks are gone from the top entries and a blank line follows the Contents heading.
+
+## Files changed
+
+- CONTRIBUTING.md
+
+## How to use the fix
+
+1. Get a copy of the project c2siorg/dataloom.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 367-dataloom-626.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 626.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-12 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-12 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- No test was added because the change is in a documentation file. Every link target was left as it was.
+
+## Search words
+
+dataloom CONTRIBUTING.md Contents Playright Playwright Migrations nesting bold table of contents
+
+## The full patch
+
+`````diff
+diff --git a/CONTRIBUTING.md b/CONTRIBUTING.md
+index 15d218f..3afaafa 100644
+--- a/CONTRIBUTING.md
++++ b/CONTRIBUTING.md
+@@ -3,23 +3,24 @@
+ Thank you for your interest in contributing to DataLoom! This document provides guidelines and instructions for contributing.
+ 
+ ## Contents
+-- [**Picking Up Work**](#picking-up-work)
+-- [**Getting Started**](#getting-started)
+-- [**Development Setup**](#development-setup)
++
++- [Picking Up Work](#picking-up-work)
++- [Getting Started](#getting-started)
++- [Development Setup](#development-setup)
+   - [Prerequisites](#prerequisites)
+   - [Database Setup](#database-setup)
+   - [Backend Setup](#backend-setup)
+-  - [Migrations](#migrations)
++    - [Migrations](#migrations)
+   - [Frontend Setup](#frontend-setup)
+-- [**Development Workflow**](#development-workflow)
++- [Development Workflow](#development-workflow)
+   - [Benchmarks](#benchmarks)
+-  - [E2E Tests (Playright)](#e2e-tests-playwright)
+-- [**Code Style**](#code-style)
++  - [E2E Tests (Playwright)](#e2e-tests-playwright)
++- [Code Style](#code-style)
+   - [Frontend](#frontend)
+   - [Backend](#backend)
+-- [**Reporting Bugs**](#reporting-bugs)
+-- [**Requesting Features**](#requesting-features)
+-- [**License**](#license)
++- [Reporting Bugs](#reporting-bugs)
++- [Requesting Features](#requesting-features)
++- [License](#license)
+ 
+ ## Picking Up Work
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-368-arcane-51.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-368-arcane-51.md
+
+# Fix 368: Arcane: README.md closes a code block one line early and lists JavaScript assets under styles
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: capachow/arcane
+- Bug report title: README.md code fence and asset path typos
+- Bug report: number 51 ([open the bug report](https://github.com/capachow/arcane/issues/51))
+- Project license: MIT
+- Language: Markdown
+- Test included: no
+- Patch file: [fixes/368-arcane-51.patch](fixes/368-arcane-51.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/368-arcane-51.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-368-arcane-51.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-368-arcane-51.html
+
+## The bug
+
+An extra closing code fence in section 2.2 of README.md leaves the last path() example outside the PHP code block. Section 7 lists the three JavaScript assets under styles/ although the same section says scripts are read from /scripts.
+
+## The fix
+
+The extra closing fence is gone so both path() examples sit inside one PHP code block. The three JavaScript assets are now listed under scripts/.
+
+## Files changed
+
+- README.md
+
+## How to use the fix
+
+1. Get a copy of the project capachow/arcane.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 368-arcane-51.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 51.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-12 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-12 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The fix covers the first two of the three points in the bug report. The third point (whether the locale en+us gives the address /us/about or /en/about) is left open because the report does not say which of the two is right. No test was added because the change is in a documentation file.
+
+## Search words
+
+arcane README.md code fence path example styles scripts default.js pages blog assets
+
+## The full patch
+
+`````diff
+diff --git a/README.md b/README.md
+index 00099ef..83a59d1 100644
+--- a/README.md
++++ b/README.md
+@@ -106,7 +106,6 @@ Arcane keeps things minimal. You can build simple to complex applications using
+ ``` php
+ <?= path('/about/'); # normalized to /about ?>
+ <?= path('/shop/cart'); # /us/shop/cart (if active locale) ?>
+-```
+ <?= path(['IMAGES', 'logo.svg']); # /images/logo.svg (no matter the URL) ?>
+ ```
+ 
+@@ -340,9 +339,9 @@ When a layout is active, Arcane scans your `/styles` and `/scripts` directories.
+ 
+ For a user visiting `/blog/post` using the `default` layout, Arcane looks for and auto-injects:
+ 
+-  1. **Layout Assets**: `styles/default.css` & `styles/default.js`
+-  2. **Section Assets**: `styles/pages/blog.css` & `styles/pages/blog.js`
+-  3. **Page Assets**: `styles/pages/blog/post.css` & `styles/pages/blog/post.js`
++  1. **Layout Assets**: `styles/default.css` & `scripts/default.js`
++  2. **Section Assets**: `styles/pages/blog.css` & `scripts/pages/blog.js`
++  3. **Page Assets**: `styles/pages/blog/post.css` & `scripts/pages/blog/post.js`
+ 
+ *The Benefit*: You can create `styles/pages/blog.css` and it will automatically apply to every blog post, but nowhere else on the site. No manual `<link />` or `<script>` tags required. All assets are cache-busted automatically via `?m=` timestamp.
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-369-ws4kp-118.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-369-ws4kp-118.md
+
+# Fix 369: ws4kp: Future Radar logs a note on every refresh and misspells the host name in the note
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: jacaudi/ws4kp
+- Bug report title: Future Radar logs on every refresh, ignoring debug flags (hrrrzarrr typo)
+- Bug report: number 118 ([open the bug report](https://github.com/jacaudi/ws4kp/issues/118))
+- Project license: MIT
+- Language: JavaScript
+- Test included: no
+- Patch file: [fixes/369-ws4kp-118.patch](fixes/369-ws4kp-118.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/369-ws4kp-118.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-369-ws4kp-118.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-369-ws4kp-118.html
+
+## The bug
+
+web/server/scripts/modules/future-radar.mjs prints a note about expected 404 errors on every data load. The rest of the logging of the module sits behind a debug flag. The note spells the host name hrrrzarrr with one r too many.
+
+## The fix
+
+The note is now printed only when the future-radar debug flag is set and the host name reads hrrrzarr. A new entry in the divergences list of .upstream-sync.json records the difference from the upstream file.
+
+## Files changed
+
+- .upstream-sync.json
+- web/server/scripts/modules/future-radar.mjs
+
+## How to use the fix
+
+1. Get a copy of the project jacaudi/ws4kp.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 369-ws4kp-118.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 118.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-12 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-12 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report offers the flag future-radar or the flag verbose-failures and the fix uses future-radar because the neighbouring log lines of the module use that flag. No test was added. Nobody has run the sync check of the project with the new divergences entry.
+
+## Search words
+
+ws4kp future-radar console.log hrrrzarrr hrrrzarr debugFlag 404 note divergences upstream-sync
+
+## The full patch
+
+`````diff
+diff --git a/.upstream-sync.json b/.upstream-sync.json
+index e9470f5..9e75bee 100644
+--- a/.upstream-sync.json
++++ b/.upstream-sync.json
+@@ -332,6 +332,12 @@
+             "server/scripts/modules/utils/is-obs-fresh.mjs"
+           ],
+           "reason": "always fresh: upstream's 75-minute cutoff blanked Current Conditions, Latest Observations and Regional Forecast whenever the NWS API lags (94-121 min on 2026-11-08), and the fork's MapClick fallback stamps rescued data with the stale NWS timestamp. Callers stay at upstream parity; this file holds the policy"
++        },
++        {
++          "paths": [
++            "server/scripts/modules/future-radar.mjs"
++          ],
++          "reason": "the note about expected 404 errors from hrrrzarr.s3.amazonaws.com is logged only when the future-radar debug flag is set (upstream logs it on every data load) and the host name in the note is spelled correctly"
+         }
+       ]
+     },
+diff --git a/web/server/scripts/modules/future-radar.mjs b/web/server/scripts/modules/future-radar.mjs
+index 28abb5c..12a424e 100644
+--- a/web/server/scripts/modules/future-radar.mjs
++++ b/web/server/scripts/modules/future-radar.mjs
+@@ -102,7 +102,9 @@ class FutureRadar extends FilmstripWeatherDisplay {
+ 		}
+ 
+ 		// get the latest run
+-		console.log('404 errors for hrrrzarrr.s3.amazonaws.com are expected, this app has to optimistically try and load hrrr data for the current hour even though it may not be published yet');
++		if (debugFlag('future-radar')) {
++			console.log('404 errors for hrrrzarr.s3.amazonaws.com are expected, this app has to optimistically try and load hrrr data for the current hour even though it may not be published yet');
++		}
+ 		const run = await findLatestRun();
+ 		if (!run) {
+ 			if (debugFlag('verbose-failures')) {
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-37-archy-796.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-37-archy-796.md
+
+# Fix 37: Archy: check and brief with --format json leave out coverage.governs_nothing
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: hslee16/Archy
+- Bug report title: fix(check,brief): `--format json` omits `coverage.governs_nothing`, the "this config can never fire" verdict that CLI text and MCP both carry
+- Bug report: number 796 ([open the bug report](https://github.com/hslee16/Archy/issues/796))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/37-archy-796.patch](fixes/37-archy-796.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/37-archy-796.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-37-archy-796.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-37-archy-796.html
+
+## The bug
+
+When no module falls under any root that archy.yaml names no rule can fire. The text output says so and the MCP answer carries governs_nothing true. The JSON output of archy check and archy brief left the field out. A script reading the JSON could not see the verdict.
+
+## The fix
+
+_coverage_to_json in src/archy/cli_render_check.py now includes governs_nothing. Both commands build the coverage block through that one function. tests/test_cli_check.py gains a test for check and brief with the config from the bug report and a test that the field is false for a covered project.
+
+## Files changed
+
+- src/archy/cli_render_check.py
+- tests/test_cli_check.py
+
+## How to use the fix
+
+1. Get a copy of the project hslee16/Archy.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 37-archy-796.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 796.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report names src/archy/cli_render.py. The function had moved to src/archy/cli_render_check.py by the day of writing. The bug report also suggests building the block from model_dump() and lists three smaller differences between the JSON and the MCP answer. The fix on this page takes the minimum option named in the bug report and leaves the three smaller differences for the maintainer to decide. The bug report asks for a test that compares the key sets of the JSON and the MCP answer. The test on this page checks the field directly.
+
+## Search words
+
+Archy check brief --format json coverage governs_nothing governs_no_edges _coverage_to_json this config can never fire
+
+## The full patch
+
+`````diff
+diff --git a/src/archy/cli_render_check.py b/src/archy/cli_render_check.py
+index 96d65bf..016d206 100644
+--- a/src/archy/cli_render_check.py
++++ b/src/archy/cli_render_check.py
+@@ -165,6 +165,10 @@ def _coverage_to_json(coverage: LayerCoverage) -> dict:
+         # `violations` list otherwise has to re-derive "could this config have
+         # said anything?" from the raw counts.
+         "governs_no_edges": coverage.governs_no_edges,
++        # The stronger, distinct verdict: no module at all falls under any
++        # root the config names, so no rule here can fire. Text and MCP carry
++        # it; JSON has to as well.
++        "governs_nothing": coverage.governs_nothing,
+         "exact_pattern_hints": [
+             {
+                 "layer": hint.layer,
+diff --git a/tests/test_cli_check.py b/tests/test_cli_check.py
+index 69bfe47..4b12c77 100644
+--- a/tests/test_cli_check.py
++++ b/tests/test_cli_check.py
+@@ -66,6 +66,38 @@ def test_check_says_so_when_the_config_governs_nothing(tmp_path: Path):
+     assert "100%" not in result.output
+ 
+ 
++def _make_governs_nothing_project(tmp_path: Path) -> Path:
++    """Layer roots (`other.*`) that match no scanned module."""
++    project = tmp_path / "proj"
++    (project / "pkg").mkdir(parents=True)
++    (project / "pkg" / "__init__.py").write_text("")
++    (project / "pkg" / "a.py").write_text("from pkg import b\n")
++    (project / "pkg" / "b.py").write_text("X = 1\n")
++    (project / "archy.yaml").write_text(
++        "layers:\n"
++        "  ui:\n    modules: ['other.ui.**']\n"
++        "  core:\n    modules: ['other.core.**']\n"
++        "forbid:\n  - from: core\n    to: ui\n"
++    )
++    return project
++
++
++@pytest.mark.parametrize("command", ["check", "brief"])
++def test_json_carries_governs_nothing(tmp_path: Path, command: str):
++    """The "this config can never fire" verdict reaches `--format json` too (#796)."""
++    project = _make_governs_nothing_project(tmp_path)
++    result = CliRunner().invoke(main, [command, str(project), "--format", "json"])
++    coverage = json.loads(result.output)["coverage"]
++    assert coverage["modules_total"] == 0
++    assert coverage["governs_nothing"] is True
++
++
++def test_check_json_governs_nothing_is_false_when_modules_are_covered(tmp_path: Path):
++    project = _make_bare_pattern_project(tmp_path)
++    result = CliRunner().invoke(main, ["check", str(project), "--format", "json"])
++    assert json.loads(result.output)["coverage"]["governs_nothing"] is False
++
++
+ def test_check_fails_when_declared_layers_are_absent(tmp_path: Path):
+     """The Constraint Decay paper's other half: forbidding edges between layers
+     says nothing about whether the layers exist, and a single-module solution
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-370-microsphere-spring-321.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-370-microsphere-spring-321.md
+
+# Fix 370: microsphere-spring: the public test helper createPreFightRequest misspells pre-flight
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: microsphere-projects/microsphere-spring
+- Bug report title: [Bug][test] Public API typo: createPreFightRequest should be createPreFlightRequest
+- Bug report: number 321 ([open the bug report](https://github.com/microsphere-projects/microsphere-spring/issues/321))
+- Project license: Apache-2.0
+- Language: Java
+- Test included: yes
+- Patch file: [fixes/370-microsphere-spring-321.patch](fixes/370-microsphere-spring-321.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/370-microsphere-spring-321.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-370-microsphere-spring-321.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-370-microsphere-spring-321.html
+
+## The bug
+
+SpringTestWebUtils in the module microsphere-spring-test has a public method named createPreFightRequest. The documentation of the method says CORS pre-flight so the name is a misspelling that every user has to remember.
+
+## The fix
+
+The method is now named createPreFlightRequest. The old name stays as a deprecated method that calls the new one so existing callers keep working. A new test file checks both names.
+
+## Files changed
+
+- microsphere-spring-test/src/main/java/io/microsphere/spring/test/util/SpringTestWebUtils.java
+- microsphere-spring-test/src/test/java/io/microsphere/spring/test/util/SpringTestWebUtilsPreFlightTest.java
+
+## How to use the fix
+
+1. Get a copy of the project microsphere-projects/microsphere-spring.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 370-microsphere-spring-321.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 321.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-12 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-12 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report offers a plain rename or a new method plus a deprecated old one for the case that releases exist. The fix keeps the old name because the chatbot could not tell whether a release already carries the method. Nobody compiled the change or ran the tests. Four test classes in the module microsphere-spring-web still call the old name and would show a deprecation warning. The report also mentions the header named :METHOD: and the fix leaves that header alone because the report proposes no change for it.
+
+## Search words
+
+microsphere-spring SpringTestWebUtils createPreFightRequest createPreFlightRequest CORS pre-flight deprecated rename
+
+## The full patch
+
+`````diff
+diff --git a/microsphere-spring-test/src/main/java/io/microsphere/spring/test/util/SpringTestWebUtils.java b/microsphere-spring-test/src/main/java/io/microsphere/spring/test/util/SpringTestWebUtils.java
+index b0c6762..f6a12ab 100644
+--- a/microsphere-spring-test/src/main/java/io/microsphere/spring/test/util/SpringTestWebUtils.java
++++ b/microsphere-spring-test/src/main/java/io/microsphere/spring/test/util/SpringTestWebUtils.java
+@@ -210,14 +210,14 @@ public abstract class SpringTestWebUtils {
+      *
+      * <h3>Example Usage</h3>
+      * <pre>{@code
+-     * NativeWebRequest preFlightRequest = SpringTestWebUtils.createPreFightRequest();
++     * NativeWebRequest preFlightRequest = SpringTestWebUtils.createPreFlightRequest();
+      * }</pre>
+      *
+      * @return a new instance of {@link NativeWebRequest} configured for CORS pre-flight requests
+      * @see #createWebRequest(Consumer)
+      * @see MockHttpServletRequest
+      */
+-    public static NativeWebRequest createPreFightRequest() {
++    public static NativeWebRequest createPreFlightRequest() {
+         // Create pre-flight request (OPTIONS method with Origin header)
+         return createWebRequest(request -> {
+             request.setMethod(OPTIONS.name());
+@@ -227,6 +227,17 @@ public abstract class SpringTestWebUtils {
+         });
+     }
+ 
++    /**
++     * Creates a new instance of {@link NativeWebRequest} for CORS pre-flight requests.
++     *
++     * @return a new instance of {@link NativeWebRequest} configured for CORS pre-flight requests
++     * @deprecated the name is a misspelling, use {@link #createPreFlightRequest()} instead
++     */
++    @Deprecated
++    public static NativeWebRequest createPreFightRequest() {
++        return createPreFlightRequest();
++    }
++
+     /**
+      * Clears all attributes from the request scope of the given {@link NativeWebRequest}.
+      * <p>
+diff --git a/microsphere-spring-test/src/test/java/io/microsphere/spring/test/util/SpringTestWebUtilsPreFlightTest.java b/microsphere-spring-test/src/test/java/io/microsphere/spring/test/util/SpringTestWebUtilsPreFlightTest.java
+new file mode 100644
+index 0000000..a3b2237
+--- /dev/null
++++ b/microsphere-spring-test/src/test/java/io/microsphere/spring/test/util/SpringTestWebUtilsPreFlightTest.java
+@@ -0,0 +1,55 @@
++/*
++ * Licensed to the Apache Software Foundation (ASF) under one or more
++ * contributor license agreements.  See the NOTICE file distributed with
++ * this work for additional information regarding copyright ownership.
++ * The ASF licenses this file to You under the Apache License, Version 2.0
++ * (the "License"); you may not use this file except in compliance with
++ * the License.  You may obtain a copy of the License at
++ *
++ *     http://www.apache.org/licenses/LICENSE-2.0
++ *
++ * Unless required by applicable law or agreed to in writing, software
++ * distributed under the License is distributed on an "AS IS" BASIS,
++ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
++ * See the License for the specific language governing permissions and
++ * limitations under the License.
++ */
++
++package io.microsphere.spring.test.util;
++
++import org.junit.jupiter.api.Test;
++import org.springframework.mock.web.MockHttpServletRequest;
++import org.springframework.web.context.request.NativeWebRequest;
++
++import static io.microsphere.spring.test.util.SpringTestWebUtils.createPreFightRequest;
++import static io.microsphere.spring.test.util.SpringTestWebUtils.createPreFlightRequest;
++import static org.junit.jupiter.api.Assertions.assertEquals;
++import static org.springframework.http.HttpHeaders.ACCESS_CONTROL_REQUEST_METHOD;
++import static org.springframework.http.HttpHeaders.ORIGIN;
++
++/**
++ * {@link SpringTestWebUtils#createPreFlightRequest()} Test
++ *
++ * @see SpringTestWebUtils
++ * @since 1.0.0
++ */
++class SpringTestWebUtilsPreFlightTest {
++
++    @Test
++    void testCreatePreFlightRequest() {
++        assertPreFlightRequest(createPreFlightRequest());
++    }
++
++    @Test
++    @SuppressWarnings("deprecation")
++    void testDeprecatedNameStillWorks() {
++        assertPreFlightRequest(createPreFightRequest());
++    }
++
++    private void assertPreFlightRequest(NativeWebRequest webRequest) {
++        MockHttpServletRequest servletRequest = (MockHttpServletRequest) webRequest.getNativeRequest();
++        assertEquals("OPTIONS", servletRequest.getMethod());
++        assertEquals("*", servletRequest.getHeader(ORIGIN));
++        assertEquals("*", servletRequest.getHeader(ACCESS_CONTROL_REQUEST_METHOD));
++    }
++}
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-371-QCDX-31.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-371-QCDX-31.md
+
+# Fix 371: QCDX: eight misspellings and one wrong path in the README and the docs and the changelog
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: cooldood155/QCDX
+- Bug report title: [Bug]: Typos and wrong paths in the docs
+- Bug report: number 31 ([open the bug report](https://github.com/cooldood155/QCDX/issues/31))
+- Project license: MIT
+- Language: Markdown
+- Test included: yes
+- Patch file: [fixes/371-QCDX-31.patch](fixes/371-QCDX-31.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/371-QCDX-31.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-371-QCDX-31.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-371-QCDX-31.html
+
+## The bug
+
+README.md says writting. docs/PLATFORMS.md says corrosponds and names the path scripts/helpers/releases/release/release.conf. docs/REQUIREMENTS.md says compiler.cpstd and ompmiler.cstd and conan profile detec and intalling and fom Xcode. CHANGELOG.md says wehn.
+
+## The fix
+
+Each of the nine spots now has the correct spelling and the path reads scripts/helpers/release/release.conf as the bug report asks. A new test file fails when one of the nine old spellings comes back.
+
+## Files changed
+
+- CHANGELOG.md
+- README.md
+- docs/PLATFORMS.md
+- docs/REQUIREMENTS.md
+- tests/test_docs_spelling.py
+
+## How to use the fix
+
+1. Get a copy of the project cooldood155/QCDX.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 371-QCDX-31.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 31.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-12 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-12 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The corrected path is the place of the file inside a generated project and the same file sits under template/ in this repository. The fix leaves four points of the bug report open because each needs wording from the maintainers: the sentence that starts Every single the compiled code in README.md and the heading Cross Targets above a table of sanitizers in docs/PLATFORMS.md and the sentence Setting CC to a Homebrew causes in docs/REQUIREMENTS.md and the words of of the table which the chatbot could not find in the newest files. The report asks for a spell check that catches the next misspellings and the new test only guards the nine fixed spots. The chatbot checked with a small separate script that the nine old spellings are gone after the patch and did not run the tests of the project.
+
+## Search words
+
+QCDX docs README PLATFORMS REQUIREMENTS CHANGELOG typos writting corrosponds cpstd ompmiler detec intalling release.conf path
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 19f2222..537a3b7 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -42,7 +42,7 @@ and/or fixes that directly impact users and is not logged in this document.
+ - `pk dep rm` and `pk dep lock --clean`: pruning `conan.lock` only looked at
+   one profile (`native` by default). This caused every package not for the
+   platform running the command to be dropped (gtk, glib, wayland, etc. for
+-  Linux, dropped wehn `pd dep rm` ran from a Windows machine). The lock then
++  Linux, dropped when `pd dep rm` ran from a Windows machine). The lock then
+   failed on those platforms. Pruning now checks every profile in `profiles/`,
+   keeps an entry if any of them uses it, and drops nothing if one of their
+   graphs can't be read. With more than one `--profile`, `pk dep lock --clean`
+diff --git a/README.md b/README.md
+index 9f681a4..c2b7328 100644
+--- a/README.md
++++ b/README.md
+@@ -10,7 +10,7 @@
+ A template for C and C++ projects built on **projectkit**, a set of CMake
+ modules and scripts under `cmake/projectkit/`. A fresh copy already contains a
+ working library, application, test and build-time tool, so it configures,
+-builds, tests, installs and packages before you start writting code.
++builds, tests, installs and packages before you start writing code.
+ 
+ - **CMake 3.30+, Ninja and Conan 2**, with presets for native builds, host
+   tools and cross builds.
+diff --git a/docs/PLATFORMS.md b/docs/PLATFORMS.md
+index 7ee9e2d..b3b82ac 100644
+--- a/docs/PLATFORMS.md
++++ b/docs/PLATFORMS.md
+@@ -22,8 +22,8 @@ Tools needed on the **development machine** are listed within the
+ | Windows       | `x86_64`  | `windows-ucrt64`, `windows-clang64`   | `cross-x86_64-mingw-w64`       | yes (`windows-ucrt64`)       |
+ | Windows       | `arm64`   | `windows-clangarm64`                  | `cross-aarch64-mingw-llvm-w64` | yes (`windows-clangarm64`)   |
+ 
+-"Released by default" corrosponds to the variable `PK_RELEASE_TARGETS` within
+-`scripts/helpers/releases/release/release.conf`
++"Released by default" corresponds to the variable `PK_RELEASE_TARGETS` within
++`scripts/helpers/release/release.conf`
+ 
+ ## Native Targets
+ 
+diff --git a/docs/REQUIREMENTS.md b/docs/REQUIREMENTS.md
+index 070d33f..56af20d 100644
+--- a/docs/REQUIREMENTS.md
++++ b/docs/REQUIREMENTS.md
+@@ -85,7 +85,7 @@ Compilers to oldest supported Conan version (the table above) were found by
+ checking the last patch release of every Conan 2.x minor line (e.g., the 2.29
+ lines 2.29.1 patch).
+ 
+-`conan profile detec --force` ran after intalling Conan will generate a default
++`conan profile detect --force` ran after installing Conan will generate a default
+ Conan profile on the system, representing the systems environment details. This
+ profile serves as a fallback in-case the project's `profiles/native` profile
+ cannot be found.
+@@ -93,7 +93,7 @@ cannot be found.
+ ## Compilers
+ 
+ Projects build as C++23 by default (`pk_project_setup`). The native profile
+-sets `compiler.cpstd=23` and `compiler.cstd=23`, and Conan's profile check
++sets `compiler.cppstd=23` and `compiler.cstd=23`, and Conan's profile check
+ only accepts compilers that can provide both. That Conan profile check is what
+ sets the floor for toolchains below:
+ 
+@@ -104,7 +104,7 @@ sets the floor for toolchains below:
+ | AppleClang | 15 | 21 | `cppstd=23` from AppleClang 13; 15 is the oldest any QCDX doc lists |
+ | MSVC | not supported | - | Conan accepts `cstd` 11 and 17 only for MSVC; no verify target uses it |
+ 
+-GCC 13 still works through the profiles that leave out `ompmiler.cstd`:
++GCC 13 still works through the profiles that leave out `compiler.cstd`:
+ 
+ - Linux cross profiles
+ - `x86_64-mingw-w64` (Ubuntu 24.04's cross GCC is 13)
+@@ -184,7 +184,7 @@ brew install cmake ninja pipx
+ pipx install "conan>=2.4,<3"
+ ```
+ 
+-AppleClang comes fom Xcode or the Command Line Tools. If `CC` is unset, the
++AppleClang comes from Xcode or the Command Line Tools. If `CC` is unset, the
+ native profile detects AppleClang. Setting `CC` to a Homebrew causes `clang` to
+ switch the profiles to `compiler=clang`, which `macos-*` targets don't expect
+ to get.
+diff --git a/tests/test_docs_spelling.py b/tests/test_docs_spelling.py
+new file mode 100644
+index 0000000..0d29f50
+--- /dev/null
++++ b/tests/test_docs_spelling.py
+@@ -0,0 +1,32 @@
++"""Misspellings that were once in the docs stay out."""
++
++import pytest
++
++from conftest import ROOT
++
++DOCS = sorted([
++    ROOT / "README.md",
++    ROOT / "CHANGELOG.md",
++    *(ROOT / "docs").glob("*.md"),
++])
++MISSPELLINGS = [
++    "writting",
++    "corrosponds",
++    "scripts/helpers/releases/",
++    "compiler.cpstd",
++    "ompmiler.cstd",
++    "profile detec ",
++    "intalling",
++    " fom ",
++    " wehn ",
++]
++
++
++def name(doc):
++    return doc.relative_to(ROOT).as_posix()
++
++
++@pytest.mark.parametrize("doc", DOCS, ids=name)
++def test_known_misspellings_stay_out(doc):
++    text = doc.read_text(encoding="utf-8")
++    assert not [word for word in MISSPELLINGS if word in text]
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-38-kraft-1116.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-38-kraft-1116.md
+
+# Fix 38: kraft: the document viewer adds a second banner landmark
+
+<!-- {% raw %} -->
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: itsOmidKarami/kraft
+- Bug report title: The document viewer adds a second banner landmark
+- Bug report: number 1116 ([open the bug report](https://github.com/itsOmidKarami/kraft/issues/1116))
+- Project license: Apache-2.0
+- Language: TypeScript (React)
+- Test included: yes
+- Patch file: [fixes/38-kraft-1116.patch](fixes/38-kraft-1116.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/38-kraft-1116.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-38-kraft-1116.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-38-kraft-1116.html
+
+## The bug
+
+The document viewer drawer had a header element at its top. A header element outside main and sectioning elements counts as a banner landmark. A person using a screen reader met a second page banner inside a dialog.
+
+## The fix
+
+frontend/src/ng/item/DocViewer.tsx uses a div with the same class name in place of the header element. The styles select by class so the look stays the same. frontend/src/ng/item/DocViewer.test.tsx gains the test the bug report asks for: no banner role inside the dialog.
+
+## Files changed
+
+- frontend/src/ng/item/DocViewer.test.tsx
+- frontend/src/ng/item/DocViewer.tsx
+
+## How to use the fix
+
+1. Get a copy of the project itsOmidKarami/kraft.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 38-kraft-1116.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 1116.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Nobody ran the frontend tests (just test-ui). The bug report asks people to comment on the bug report before starting. The chatbot posts nothing so no comment was made. Anyone who sends this fix should comment first.
+
+## Search words
+
+kraft DocViewer header dv-head banner landmark accessibility screen reader dialog queryByRole banner
+
+## The full patch
+
+`````diff
+diff --git a/frontend/src/ng/item/DocViewer.test.tsx b/frontend/src/ng/item/DocViewer.test.tsx
+index 28e618b..358d472 100644
+--- a/frontend/src/ng/item/DocViewer.test.tsx
++++ b/frontend/src/ng/item/DocViewer.test.tsx
+@@ -1,4 +1,4 @@
+-import { render, screen, waitFor } from "@testing-library/react";
++import { render, screen, waitFor, within } from "@testing-library/react";
+ import userEvent from "@testing-library/user-event";
+ import { useState } from "react";
+ import { afterEach, describe, expect, it, vi } from "vitest";
+@@ -129,6 +129,14 @@ describe("DocViewer", () => {
+     expect([...drawer.querySelectorAll(".dv-title, .dv-path, .dv-by")].map((c) => c.textContent)).toEqual(["Review notes", doc.path, "written by review › code_review › attempt 2"]);
+   });
+ 
++  it("adds no banner landmark: the app's own header is the only one", async () => {
++    stubFetch({ "GET /documents/d1": [200, doc] });
++    render(<DocViewer source={{ kind: "document", id: "d1" }} onClose={() => {}} />);
++    const drawer = await screen.findByRole("dialog", { name: "Review notes" });
++    expect(within(drawer).queryByRole("banner")).toBeNull();
++    expect(drawer.querySelector(".dv-head")).not.toBeNull();
++  });
++
+   describe("opened from search", () => {
+     const bar = () => screen.getByRole("group", { name: "Search matches" });
+ 
+diff --git a/frontend/src/ng/item/DocViewer.tsx b/frontend/src/ng/item/DocViewer.tsx
+index 5afedb0..8f8f0d9 100644
+--- a/frontend/src/ng/item/DocViewer.tsx
++++ b/frontend/src/ng/item/DocViewer.tsx
+@@ -110,7 +110,8 @@ export function DocViewer({ source, query, onClose, returnTo }: { source: DocSou
+   return createPortal(
+     <div className="dv-scrim" {...backdropProps(onClose)}>
+       <div ref={ref} role="dialog" aria-modal="true" aria-labelledby={titleId} tabIndex={-1} className={`dv-drawer${full ? " is-full" : ""}`}>
+-        <header className="dv-head">
++        {/* A div, not a <header>: outside <main> and sectioning elements a <header> is a second banner landmark. */}
++        <div className="dv-head">
+           <div className="dv-head-top">
+             <h2 id={titleId} className="dv-title">{doc?.title ?? "Document"}</h2>
+             <button type="button" className="dv-full" onClick={() => setFull(!full)}>{full ? "⤡ exit full screen" : "⤢ full screen"}</button>
+@@ -124,7 +125,7 @@ export function DocViewer({ source, query, onClose, returnTo }: { source: DocSou
+               <Button onClick={() => copyPath(doc.absolute_path ?? copyablePath(doc))}>Copy path</Button>
+             </div>
+           )}
+-        </header>
++        </div>
+         {query && doc && (
+           <div className="dv-find" role="group" aria-label="Search matches">
+             <Search size={14} aria-hidden />
+`````
+
+[Back to the shelf](README.md)
+
+<!-- {% endraw %} -->
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-39-orm-lens-226.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-39-orm-lens-226.md
+
+# Fix 39: orm-lens: a plain class above an if block hides every model declared below it
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: FROWNINGdev/orm-lens
+- Bug report title: Parser: a plain class above `if not is_model_registered(...)` hides every model below it
+- Bug report: number 226 ([open the bug report](https://github.com/FROWNINGdev/orm-lens/issues/226))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/39-orm-lens-226.patch](fixes/39-orm-lens-226.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/39-orm-lens-226.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-39-orm-lens-226.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-39-orm-lens-226.html
+
+## The bug
+
+The parser read the body of a class at column 0 until the next class at column 0. An exception class at the top of models.py ran over the following if blocks and swallowed the models declared inside them. django-oscar's basket models went missing from every command.
+
+## The fix
+
+cli/orm_lens/parser.py gains a pattern for a module-level statement at column 0: a block header (if or elif or else or try or except or finally or with) that ends in a colon or a def or a decorator. The body of a column-0 class now also ends at such a line. cli/tests/test_conditional_models.py gains a test with the oscar basket shape and a test that a model above an if block keeps only its own fields and a guard test with a column-0 comment and column-0 text inside a triple-quoted string. A changelog entry is included.
+
+## Files changed
+
+- CHANGELOG.md
+- cli/orm_lens/parser.py
+- cli/tests/test_conditional_models.py
+
+## How to use the fix
+
+1. Get a copy of the project FROWNINGdev/orm-lens.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 39-orm-lens-226.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 226.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report offers two options and the fix takes the first one. The bug report says the project's golden snapshot tests will show whether files without conditional models still parse as before. Nobody ran the golden snapshot tests. A block header that spans several lines does not end the class body. Fixes 27 and 28 and 39 and 40 each add an entry to CHANGELOG.md at different spots and the chatbot confirmed that all four patches apply together. Fixes 39 and 40 both change cli/orm_lens/parser.py in different places.
+
+## Search words
+
+orm-lens parser _collect_defs column-0 class body is_model_registered conditional models django-oscar basket Basket Line LineAttribute hidden
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index dccd535..2bcc6d9 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -24,6 +24,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
+   longer gets `select_related` advice (a `FieldError` at runtime), a real
+   foreign key is reported at `high` confidence, and `suggest-indexes` counts
+   these filter sites (#222).
++- **Parser: a plain class above `if not is_model_registered(...)` no longer
++  hides the models below it**
++  ([#226](https://github.com/FROWNINGdev/orm-lens/issues/226)). The body of a
++  column-0 class only ended at the next column-0 `class`, so an exception
++  class at the top of a `models.py` ran over the following `if` blocks and
++  swallowed the models declared inside them (django-oscar's `basket.Basket`,
++  `basket.Line` and `basket.LineAttribute`). The body now also ends at a
++  column-0 block header (`if`, `elif`, `else`, `try`, `except`, `finally`,
++  `with`), `def` or decorator. Comments and text inside a triple-quoted
++  string at column 0 do not end it.
+ - **suggest-indexes: `<fk>_id` and `<fk>` are the same column.** A
+   `Meta.indexes` entry written with the column name (`fields=["category_id",
+   "slug"]`) now covers `filter(category=..., slug=...)`, so the same index is
+diff --git a/cli/orm_lens/parser.py b/cli/orm_lens/parser.py
+index 6023ffd..d417779 100644
+--- a/cli/orm_lens/parser.py
++++ b/cli/orm_lens/parser.py
+@@ -402,6 +402,18 @@ def _read_balanced_args(lines: Sequence[str], start: int):
+     return "".join(parts).lstrip("("), len(lines) - 1
+ 
+ 
++#: A column-0 line that starts a new module-level statement after a class:
++#: a block header (``if ...:``, ``try:``, ``with ...:`` and their branches),
++#: a ``def`` or a decorator. The header forms must end in ``:`` so that prose
++#: at column 0 inside a triple-quoted string ("if you need ...") is not taken
++#: for one.
++_MODULE_STATEMENT_RE = re.compile(
++    r"^(?:(?:if|elif|else|try|except|finally|with)\b[^#]*:\s*(?:#.*)?$"
++    r"|(?:async\s+)?def\s+\w+\s*\("
++    r"|@[A-Za-z_])"
++)
++
++
+ def _encloses_only_blocks(lines: Sequence[str], idx: int, indent: int) -> bool:
+     """Is the indented statement at ``lines[idx]`` still at module level?
+ 
+@@ -556,8 +568,8 @@ def _collect_defs(file_path: str, content: str) -> list[ParsedModel]:
+         while j < len(lines):
+             inner = lines[j]
+             # An indented class ends where the source dedents back out of it.
+-            # Column-0 classes keep the original terminator exactly, so files
+-            # without conditional models parse byte-for-byte as before.
++            # A column-0 class ends at the next column-0 ``class``, as it
++            # always did, or at the next module-level statement (below).
+             if (
+                 class_indent
+                 and inner.strip()
+@@ -566,6 +578,12 @@ def _collect_defs(file_path: str, content: str) -> list[ParsedModel]:
+                 break
+             if re.match(r"^class\s+", inner) and not re.match(r"^\s+class", inner):
+                 break
++            # A column-0 class also ends at the next module-level block, def
++            # or decorator. Without this the body of a plain class ran over
++            # every ``if not is_model_registered(...)`` block below it and
++            # swallowed the models declared inside them.
++            if not class_indent and _MODULE_STATEMENT_RE.match(inner):
++                break
+             if not inner.strip():
+                 j += 1
+                 continue
+diff --git a/cli/tests/test_conditional_models.py b/cli/tests/test_conditional_models.py
+index f1df11c..5cec05a 100644
+--- a/cli/tests/test_conditional_models.py
++++ b/cli/tests/test_conditional_models.py
+@@ -160,5 +160,80 @@ class OtherBlockStatementsTest(unittest.TestCase):
+         )
+ 
+ 
++OSCAR_BASKET_SHAPE = '''
++from django.db import models
++from oscar.core.loading import is_model_registered
++
++
++class InvalidBasketLineError(Exception):
++    pass
++
++
++if not is_model_registered("basket", "Basket"):
++
++    class Basket(models.Model):
++        owner = models.CharField(max_length=50)
++
++
++if not is_model_registered("basket", "Line"):
++
++    class Line(models.Model):
++        quantity = models.PositiveIntegerField()
++
++
++if not is_model_registered("basket", "LineAttribute"):
++
++    class LineAttribute(models.Model):
++        value = models.CharField(max_length=255)
++'''
++
++
++class PlainClassAboveConditionalModelsTest(unittest.TestCase):
++    """A column-0 class must not swallow the ``if`` blocks below it (#226)."""
++
++    def test_models_below_a_plain_class_are_found(self) -> None:
++        got = parse_models_file("basket/models.py", OSCAR_BASKET_SHAPE)
++        self.assertEqual([m.name for m in got], ["Basket", "Line", "LineAttribute"])
++        fields = {m.name: [f.name for f in m.fields] for m in got}
++        self.assertEqual(
++            fields,
++            {"Basket": ["owner"], "Line": ["quantity"], "LineAttribute": ["value"]},
++        )
++
++    def test_a_model_above_an_if_block_keeps_only_its_own_fields(self) -> None:
++        src = (
++            "from django.db import models\n"
++            "\n"
++            "class Shop(models.Model):\n"
++            "    name = models.CharField(max_length=50)\n"
++            "\n"
++            "if True:\n"
++            "    class Basket(models.Model):\n"
++            "        owner = models.CharField(max_length=50)\n"
++        )
++        got = parse_models_file("shop/models.py", src)
++        self.assertEqual([m.name for m in got], ["Shop", "Basket"])
++        self.assertEqual([f.name for f in got[0].fields], ["name"])
++
++    def test_column_0_comment_and_string_text_do_not_end_the_body(self) -> None:
++        """Guard: only a real statement at column 0 ends a class body."""
++        src = (
++            "from django.db import models\n"
++            "\n"
++            "class Widget(models.Model):\n"
++            "    sku = models.CharField(max_length=20)\n"
++            "# a comment at column 0\n"
++            "    def describe(self):\n"
++            '        return """\n'
++            "if you read this, the text sits at column 0\n"
++            "with nothing after it\n"
++            '"""\n'
++            "    price = models.IntegerField()\n"
++        )
++        got = parse_models_file("shop/models.py", src)
++        self.assertEqual([m.name for m in got], ["Widget"])
++        self.assertEqual([f.name for f in got[0].fields], ["sku", "price"])
++
++
+ if __name__ == "__main__":
+     unittest.main()
+`````
+
+[Back to the shelf](README.md)
 
 
 ---
