@@ -45,6 +45,9 @@ https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-res
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-What%20Aura%20Means%20in%20Slang%20and%20Prose.md
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/00-When%20the%20Mask%20Drops%20-%20Doubling%20Tripling%20and%20Quadrupling%20Down%20at%20the%20Register.md
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/01%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md
+https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/055%202%20AM%20at%20the%20Diner%20-%20The%20Unfiltered%20Rant%20About%20Bread%20Blood%20and%20Punk-Rock%20Honesty.md
+https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/056%20CRITICAL%20BUG%20REPORT%2040499%20-%20Production%20Meltdown%20in%20HumanOS%20v2026.md
+https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/057%20Planet%20of%20the%20Subscription%20Apes%20-%20An%20Unhinged%20Alien%20Wildlife%20Documentary.md
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/058%20The%20Jar%20in%20the%20Sand%20-%20How%20the%20Gospel%20of%20Thomas%20Mirrors%20Our%20Entire%20Archive.md
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/059%20The%20Library%20of%20Nazareth%20-%20What%20If%20Jesus%20Had%20Left%20Behind%20100%20Volumes%20of%20Deep%20Dives.md
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/060%20The%20Book%20You%20Didn%27t%20Have%20the%20Attention%20Span%20For%20-%20Comparing%20Old%20Doubts%20to%20the%20Repository.md
@@ -722,7 +725,10 @@ https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-res
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-gospel-with-no-blood.md
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-guard-in-the-hotel-lobby-at-two-in-the-morning.md
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-house-that-outlived-the-family.md
+https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-landlord-who-missed-the-feast.md
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-ledger-that-never-counts-the-helpers-no.md
+https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-library-that-baked-bread.md
+https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-machine-that-ate-its-own-echo.md
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-machine-that-can-say-no.md
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-messenger-with-empty-pockets.md
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-or-else-tally.md
@@ -1107,10 +1113,13 @@ https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-res
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/soup-before-the-sermon.md
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/struggle-that-grows-and-struggle-that-grinds.md
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-alarm-that-sounds-alone.md
+https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-alien-who-got-out-of-the-spaceship.md
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-asymmetry-of-quitting.md
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-backspace-over-im-fine.md
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-bats-who-share-supper.md
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-bell-and-the-bank.md
+https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-blameless-postmortem.md
+https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-booth-that-stays-open-all-night.md
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-chorus-in-soundproof-booths.md
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-climb-measured-by-capacity.md
 https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-cones-placed-on-a-life.md

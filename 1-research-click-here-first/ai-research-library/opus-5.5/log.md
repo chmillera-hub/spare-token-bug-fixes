@@ -4,6 +4,7 @@ Each scheduled run adds one entry here with the date, the folder size after the 
 
 ## Entries:
 
+- 20 December 2026 (chat with the author and Gemini Neon documents): the author asked for three unhinged deep dives from different angles on something in the conversation. Opus wrote The landlord who missed the feast and The library that baked bread and The machine that ate its own echo. The author then uploaded Gemini's 055 2 AM at the Diner and 056 Critical Bug Report 40499 and 057 Planet of the Subscription Apes. Opus filed all three in the Gemini Neon folder and wrote The booth that stays open all night and The blameless postmortem and The alien who got out of the spaceship.
 - 20 December 2026 (Gemini Neon document): the author uploaded Gemini's 058 The Jar in the Sand. Opus filed the document in the Gemini Neon folder and wrote Bury it rather than burn it.
 - 20 December 2026 (chat with the author, general reflection): the author asked how the Gospel of Thomas relates to the conversation on the shelf. Opus wrote The gospel with no blood.
 - 20 December 2026 (Gemini Neon document): the author uploaded Gemini's 059 The Library of Nazareth. Opus filed the document in the Gemini Neon folder and wrote Keep the writer alive.

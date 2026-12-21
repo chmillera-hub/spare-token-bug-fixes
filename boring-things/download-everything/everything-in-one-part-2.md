@@ -1,11 +1,16 @@
 # Everything in one file part 2 of 4
 
-This part joins 115 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 120 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- boring-things/bug-fixes/fix-333-security-checker-624.md
+- boring-things/bug-fixes/fix-334-security-checker-648.md
+- boring-things/bug-fixes/fix-335-security-checker-670.md
+- boring-things/bug-fixes/fix-336-security-checker-671.md
+- boring-things/bug-fixes/fix-337-security-checker-196.md
 - boring-things/bug-fixes/fix-338-security-checker-249.md
 - boring-things/bug-fixes/fix-339-security-checker-330.md
 - boring-things/bug-fixes/fix-34-archy-781.md
@@ -121,6 +126,640 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-333-security-checker-624.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-333-security-checker-624.md
+
+# Fix 333: security-checker: an evaluation case can write outside the temporary workspace through ../ in its id or path
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(eval): 評価ケースの path と id に ../ を書くと、一時ワークスペースの外にファイルを書き出す
+- Bug report: number 624 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/624))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/333-security-checker-624.patch](fixes/333-security-checker-624.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/333-security-checker-624.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-333-security-checker-624.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-333-security-checker-624.html
+
+## The bug
+
+_prepare in src/security_checker/eval/runner.py writes the code of a case to workspace / id / path with no check. An id or a path with ../ writes a file outside the temporary workspace.
+
+## The fix
+
+EvalCase.id now accepts only letters and digits and . and _ and - (the pattern from the bug report). _prepare also resolves the folder and the file of each case and raises ConfigError when the folder is not directly inside the workspace or the file is not inside the folder. A new file tests/unit/test_eval_case_id_stays_inside_workspace.py covers five bad ids and one good id.
+
+## Files changed
+
+- src/security_checker/eval/dataset.py
+- src/security_checker/eval/runner.py
+- tests/unit/test_eval_case_id_stays_inside_workspace.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 333-security-checker-624.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 624.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. The new tests cover the id pattern only. The resolve check in _prepare (which also catches ../ in the path and an id of two dots) has no test because the chatbot did not read how to build the objects that _prepare needs. All 100 bundled case ids fit the pattern (the chatbot checked the id lines of the bundled files).
+
+## Search words
+
+security-checker eval dataset EvalCase id path traversal ../ workspace resolve ConfigError _prepare
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/eval/dataset.py b/src/security_checker/eval/dataset.py
+index afc618b..ba3579f 100644
+--- a/src/security_checker/eval/dataset.py
++++ b/src/security_checker/eval/dataset.py
+@@ -52,7 +52,7 @@ class EvalCase(BaseModel):
+ 
+     model_config = ConfigDict(frozen=True, extra="forbid")
+ 
+-    id: str
++    id: str = Field(pattern=r"^[A-Za-z0-9._-]+$")
+     source: str = "handmade"
+     language: str = "python"
+     candidate: CaseCandidate
+diff --git a/src/security_checker/eval/runner.py b/src/security_checker/eval/runner.py
+index bd36a9c..9623f3a 100644
+--- a/src/security_checker/eval/runner.py
++++ b/src/security_checker/eval/runner.py
+@@ -64,6 +64,14 @@ def _prepare(dataset: Dataset, config: Config, workspace: Path, setup: ReviewerS
+     for case in dataset.cases:
+         root = workspace / case.id
+         target = root / case.candidate.path
++        # id や path の ../ で一時ワークスペースの外に書かない (#624)
++        inside = root.resolve().parent == workspace.resolve() and target.resolve().is_relative_to(
++            root.resolve()
++        )
++        if not inside:
++            raise ConfigError(
++                f"評価ケース {case.id!r} の id / path がワークスペースの外を指しています"
++            )
+         target.parent.mkdir(parents=True, exist_ok=True)
+         target.write_text(case.code, encoding="utf-8")
+ 
+diff --git a/tests/unit/test_eval_case_id_stays_inside_workspace.py b/tests/unit/test_eval_case_id_stays_inside_workspace.py
+new file mode 100644
+index 0000000..9885a16
+--- /dev/null
++++ b/tests/unit/test_eval_case_id_stays_inside_workspace.py
+@@ -0,0 +1,44 @@
++"""評価ケースの id: ../ などで一時ワークスペースの外を指せないこと (#624)."""
++
++from __future__ import annotations
++
++from pathlib import Path
++
++import pytest
++
++from security_checker.errors import ConfigError
++from security_checker.eval.dataset import load_dataset
++
++CASE = """\
++candidate:
++  scanner: semgrep
++  rule_id: python.lang.security.dangerous-subprocess-use
++  path: app/upload.py
++  start_line: 12
++code: |
++  import subprocess
++ground_truth:
++  vulnerable: true
++  severity: high
++  rationale: 引数が利用者の入力から来る
++"""
++
++
++def _dataset(tmp_path: Path, case_id: str) -> Path:
++    cases = tmp_path / "cases"
++    cases.mkdir()
++    (cases / "x.yaml").write_text(f'id: "{case_id}"\n' + CASE, encoding="utf-8")
++    return tmp_path
++
++
++@pytest.mark.parametrize("case_id", ["../evil", "a/b", "a\\\\b", "", "名前"])
++def test_id_with_other_characters_is_a_config_error(tmp_path: Path, case_id: str) -> None:
++    with pytest.raises(ConfigError):
++        load_dataset(_dataset(tmp_path, case_id))
++
++
++def test_plain_id_still_loads(tmp_path: Path) -> None:
++    """対になるケース."""
++    dataset = load_dataset(_dataset(tmp_path, "0001-upload.v2_a"))
++
++    assert dataset.cases[0].id == "0001-upload.v2_a"
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-334-security-checker-648.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-334-security-checker-648.md
+
+# Fix 334: security-checker: the action downloads Linux scanner binaries on macOS and Windows runners and fails later
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(action): Linux 以外のランナーで action を使うと、スキャナのインストールが分かりにくい形で失敗する
+- Bug report: number 648 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/648))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/334-security-checker-648.patch](fixes/334-security-checker-648.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/334-security-checker-648.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-334-security-checker-648.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-334-security-checker-648.html
+
+## The bug
+
+scripts/install-scanners.sh handles only Linux binaries and checks only the CPU type. On a macos-latest runner the script downloads the Linux arm64 binaries and the checksums match and the scanners then fail with exec format error. Neither action.yml nor the docs say that the action needs a Linux runner.
+
+## The fix
+
+install-scanners.sh now stops near the top with an ::error:: line when uname -s is not Linux. The description in action.yml and a new sentence at the top of docs/github-actions.md say that the action needs a Linux runner.
+
+## Files changed
+
+- action.yml
+- docs/github-actions.md
+- scripts/install-scanners.sh
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 334-security-checker-648.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 648.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- No test was added because the change is a guard in a shell script plus two lines of text. The chatbot checked the script with bash -n and did not run the script. Nobody has run the action with the change.
+
+## Search words
+
+security-checker action install-scanners.sh uname -s Linux only macos windows runner exec format error action.yml
+
+## The full patch
+
+`````diff
+diff --git a/action.yml b/action.yml
+index a2e1123..b7462d4 100644
+--- a/action.yml
++++ b/action.yml
+@@ -19,7 +19,7 @@
+ # 設計書 §21.1 は Docker コンテナアクションを最終形としているが、GHCR へのイメージ公開 (P6) までは
+ # composite で配る。composite なら Code Scanning へのアップロードに公式の upload-sarif を使える。
+ name: security-checker
+-description: スキャナの検出を LLM でレビューし、PR コメントと SARIF (Code Scanning) で報告する
++description: スキャナの検出を LLM でレビューし、PR コメントと SARIF (Code Scanning) で報告する (Linux ランナー専用)
+ author: Sh1n1230
+ branding:
+   icon: shield
+diff --git a/docs/github-actions.md b/docs/github-actions.md
+index 7250be2..4151e5e 100644
+--- a/docs/github-actions.md
++++ b/docs/github-actions.md
+@@ -2,6 +2,9 @@
+ 
+ security-checker を PR ごとに動かし、結果を 3 か所に出す方法です。
+ 
++この action は Linux のランナー (`ubuntu-latest` など) 専用です。スキャナのバイナリが Linux 用しか無いため、
++macOS・Windows のランナーではスキャナのインストールの段階でエラーにして止めます。
++
+ | 出し先 | 中身 | 役割 |
+ |---|---|---|
+ | **status check** (ジョブの成否) | exit code | 「ツールが壊れたか」「ポリシー違反があるか」 |
+diff --git a/scripts/install-scanners.sh b/scripts/install-scanners.sh
+index db636d0..21cf239 100755
+--- a/scripts/install-scanners.sh
++++ b/scripts/install-scanners.sh
+@@ -19,6 +19,12 @@ script_dir=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
+ # shellcheck source=scripts/scanner-versions.sh
+ source "$script_dir/scanner-versions.sh"
+ 
++# Linux 用のバイナリしか扱わない。ほかの OS では、取得した後に exec format error で失敗する前に止める (#648)
++if [[ "$(uname -s)" != "Linux" ]]; then
++  echo "::error::install-scanners.sh は Linux のランナー専用です (この環境: $(uname -s))" >&2
++  exit 1
++fi
++
+ if [[ $# -ne 1 ]]; then
+   echo "使い方: $0 <インストール先ディレクトリ>" >&2
+   exit 2
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-335-security-checker-670.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-335-security-checker-670.md
+
+# Fix 335: security-checker: a changed binary file is missing from the changed files of a diff
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(github): バイナリファイルの変更が changed_files に入らず、依存の jar などの変更が diff 外になる
+- Bug report: number 670 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/670))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/335-security-checker-670.patch](fixes/335-security-checker-670.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/335-security-checker-670.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-335-security-checker-670.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-335-security-checker-670.html
+
+## The bug
+
+parse_unified_diff in src/security_checker/github/pr.py learns the path of a file from the --- and +++ lines. A binary change has neither line (only Binary files ... differ) so the file never reaches changed_files.
+
+## The fix
+
+The parser now remembers the path from the diff --git line and adds that path to the changed files when the header holds a Binary files ... differ line. A new file tests/unit/test_diff_binary_files_are_changed_files.py covers a changed binary file and a new binary file with a space in the name and a text file that follows a binary file.
+
+## Files changed
+
+- src/security_checker/github/pr.py
+- tests/unit/test_diff_binary_files_are_changed_files.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 335-security-checker-670.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 670.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot ran a separate scratch copy of the new helper that splits the diff --git line against six made-up lines and all six gave the expected result. The chatbot did not run the project's tests. A binary file that was renamed in the same change (two different paths on the diff --git line) is still not counted.
+
+## Search words
+
+security-checker github pr parse_unified_diff Binary files differ changed_files diff --git binary change missing
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/github/pr.py b/src/security_checker/github/pr.py
+index d412df7..3261495 100644
+--- a/src/security_checker/github/pr.py
++++ b/src/security_checker/github/pr.py
+@@ -84,12 +84,19 @@ def parse_unified_diff(text: str) -> tuple[dict[str, tuple[tuple[int, int], ...]
+     changed: set[str] = set()
+     current: str | None = None
+     old_path: str | None = None
++    git_path: str | None = None
+     # `diff --git` 行の無い素の unified diff も受け付けるよう、先頭はヘッダとして扱う
+     in_header = True
+     for line in text.splitlines():
+         if line.startswith("diff --git "):
+             in_header = True
+             current = old_path = None
++            git_path = _same_path(line[len("diff --git ") :])
++            continue
++        if in_header and line.startswith("Binary files ") and line.endswith(" differ"):
++            # バイナリの変更には --- / +++ もハンクも無い. diff --git 行のパスで数える (#670)
++            if git_path is not None:
++                changed.add(git_path)
+             continue
+         if in_header and line.startswith("--- "):
+             old_path = _strip_prefix(line[4:])
+@@ -113,6 +120,17 @@ def parse_unified_diff(text: str) -> tuple[dict[str, tuple[tuple[int, int], ...]
+     return {path: tuple(ranges) for path, ranges in added.items()}, changed
+ 
+ 
++def _same_path(rest: str) -> str | None:
++    """`a/x b/x` から x を取り出す. 前後でパスが違う (名前の変更) ときは None."""
++    half, odd = divmod(len(rest) - 1, 2)
++    if odd or half < 0 or rest[half] != " ":
++        return None
++    before, after = rest[:half], rest[half + 1 :]
++    if before.startswith("a/") and after.startswith("b/") and before[2:] == after[2:]:
++        return before[2:]
++    return None
++
++
+ def _strip_prefix(raw: str) -> str | None:
+     path = raw.split("\t", 1)[0]
+     if path == "/dev/null":
+diff --git a/tests/unit/test_diff_binary_files_are_changed_files.py b/tests/unit/test_diff_binary_files_are_changed_files.py
+new file mode 100644
+index 0000000..be6d0a3
+--- /dev/null
++++ b/tests/unit/test_diff_binary_files_are_changed_files.py
+@@ -0,0 +1,46 @@
++"""parse_unified_diff: バイナリファイルの変更も changed_files に入れること (#670)."""
++
++from __future__ import annotations
++
++from security_checker.github.pr import parse_unified_diff
++
++BINARY = (
++    "diff --git a/img/logo.png b/img/logo.png\n"
++    "index 1111111..2222222 100644\n"
++    "Binary files a/img/logo.png and b/img/logo.png differ\n"
++)
++NEW_BINARY = (
++    "diff --git a/data/a b.bin b/data/a b.bin\n"
++    "new file mode 100644\n"
++    "index 0000000..3333333\n"
++    "Binary files /dev/null and b/data/a b.bin differ\n"
++)
++TEXT = (
++    "diff --git a/app.py b/app.py\n"
++    "index 4444444..5555555 100644\n"
++    "--- a/app.py\n"
++    "+++ b/app.py\n"
++    "@@ -1,0 +2,1 @@\n"
++    "+x = 1\n"
++)
++
++
++def test_changed_binary_file_is_counted() -> None:
++    added, changed = parse_unified_diff(BINARY)
++
++    assert added == {}
++    assert changed == {"img/logo.png"}
++
++
++def test_new_binary_file_with_a_space_in_its_name_is_counted() -> None:
++    added, changed = parse_unified_diff(NEW_BINARY)
++
++    assert added == {}
++    assert changed == {"data/a b.bin"}
++
++
++def test_text_file_after_a_binary_file_is_still_parsed() -> None:
++    added, changed = parse_unified_diff(BINARY + TEXT)
++
++    assert added == {"app.py": ((2, 2),)}
++    assert changed == {"img/logo.png", "app.py"}
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-336-security-checker-671.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-336-security-checker-671.md
+
+# Fix 336: security-checker: the pre-commit hook reports a gitleaks crash as a leaked secret
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(contrib): pre-commit フックが gitleaks の実行エラーを「シークレットを検出」と表示する
+- Bug report: number 671 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/671))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/336-security-checker-671.patch](fixes/336-security-checker-671.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/336-security-checker-671.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-336-security-checker-671.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-336-security-checker-671.html
+
+## The bug
+
+contrib/host-audit/hooks/pre-commit runs gitleaks with --exit-code 1 and hides all output. Any failure of gitleaks itself (a bad option or a broken install) also ends with a non-zero code so the hook says the commit may hold a secret and hides the real error.
+
+## The fix
+
+The hook now passes --exit-code 99 and keeps the error output. Exit code 99 gives the existing secret message. Any other non-zero code gives a new message that says gitleaks could not run and shows what gitleaks wrote to standard error. Both cases still stop the commit.
+
+## Files changed
+
+- contrib/host-audit/hooks/pre-commit
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 336-security-checker-671.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 671.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- No test was added because the project has no tests for the hook scripts as far as the chatbot saw. The chatbot checked the script with bash -n and did not run the hook. The bug report does not say whether a gitleaks failure should stop the commit. The chatbot kept the stop because a check that did not run is not a pass.
+
+## Search words
+
+security-checker contrib host-audit pre-commit hook gitleaks --exit-code 99 execution error stderr secret false alarm
+
+## The full patch
+
+`````diff
+diff --git a/contrib/host-audit/hooks/pre-commit b/contrib/host-audit/hooks/pre-commit
+index 6234647..f6e238f 100755
+--- a/contrib/host-audit/hooks/pre-commit
++++ b/contrib/host-audit/hooks/pre-commit
+@@ -11,11 +11,19 @@ if command -v gitleaks >/dev/null 2>&1; then
+   else
+     sub=(protect --staged)
+   fi
+-  if ! gitleaks "${sub[@]}" --exit-code 1 >/dev/null 2>&1; then
++  # 検出 (99) と gitleaks 自体の実行エラー (それ以外の非 0) を区別する (#671)
++  leak_err=$(gitleaks "${sub[@]}" --exit-code 99 2>&1 >/dev/null)
++  leak_status=$?
++  if [[ "$leak_status" -eq 99 ]]; then
+     echo "❌ コミットにシークレットが含まれている可能性があります (gitleaks)"
+     echo "   詳細: gitleaks ${sub[*]} --verbose"
+     echo "   誤検知なら: git commit --no-verify"
+     exit 1
++  elif [[ "$leak_status" -ne 0 ]]; then
++    echo "❌ gitleaks を実行できませんでした (終了コード $leak_status)。シークレット検査は行われていません"
++    [[ -n "$leak_err" ]] && echo "$leak_err"
++    echo "   一時的に外すなら: git commit --no-verify"
++    exit 1
+   fi
+ else
+   # gitleaks が無い場合の簡易パターン検査
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-337-security-checker-196.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-337-security-checker-196.md
+
+# Fix 337: security-checker: the command line has no --version flag
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: feat(cli): --version フラグを追加する
+- Bug report: number 196 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/196))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/337-security-checker-196.patch](fixes/337-security-checker-196.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/337-security-checker-196.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-337-security-checker-196.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-337-security-checker-196.html
+
+## The bug
+
+src/security_checker/cli.py offers the version only through the version subcommand. security-checker --version ends with a usage error.
+
+## The fix
+
+A typer callback now adds an eager --version option that prints the same line as the version subcommand and exits with code 0. The subcommand stays. A new file tests/unit/test_cli_version_flag.py covers the flag and the subcommand.
+
+## Files changed
+
+- src/security_checker/cli.py
+- tests/unit/test_cli_version_flag.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 337-security-checker-196.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 196.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes.
+
+## Search words
+
+security-checker cli --version flag typer callback is_eager version subcommand
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/cli.py b/src/security_checker/cli.py
+index 6f0a497..82da04f 100644
+--- a/src/security_checker/cli.py
++++ b/src/security_checker/cli.py
+@@ -66,6 +66,27 @@ app = typer.Typer(
+     no_args_is_help=True,
+     add_completion=False,
+ )
++
++
++def _version_callback(value: bool) -> None:
++    if value:
++        print(f"security-checker {__version__}")
++        raise typer.Exit
++
++
++@app.callback()
++def _root(
++    show_version: Annotated[
++        bool,
++        typer.Option(
++            "--version",
++            callback=_version_callback,
++            is_eager=True,
++            help="バージョンを表示する",
++        ),
++    ] = False,
++) -> None:
++    """拡張可能な AI Security Review プラットフォーム."""
+ config_app = typer.Typer(help="設定の確認", no_args_is_help=True)
+ app.add_typer(config_app, name="config")
+ 
+diff --git a/tests/unit/test_cli_version_flag.py b/tests/unit/test_cli_version_flag.py
+new file mode 100644
+index 0000000..7731d5a
+--- /dev/null
++++ b/tests/unit/test_cli_version_flag.py
+@@ -0,0 +1,25 @@
++"""--version: サブコマンド無しでバージョンを表示すること (#196)."""
++
++from __future__ import annotations
++
++from typer.testing import CliRunner
++
++from security_checker import __version__
++from security_checker.cli import app
++
++runner = CliRunner()
++
++
++def test_version_flag_prints_the_version_and_exits_0() -> None:
++    result = runner.invoke(app, ["--version"])
++
++    assert result.exit_code == 0
++    assert result.stdout == f"security-checker {__version__}\n"
++
++
++def test_version_subcommand_still_works() -> None:
++    """対になるケース. 既存の version サブコマンドは残す."""
++    result = runner.invoke(app, ["version"])
++
++    assert result.exit_code == 0
++    assert result.stdout == f"security-checker {__version__}\n"
+`````
+
+[Back to the shelf](README.md)
 
 
 ---
