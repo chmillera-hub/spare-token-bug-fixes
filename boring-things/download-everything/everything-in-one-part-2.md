@@ -1,11 +1,26 @@
 # Everything in one file part 2 of 4
 
-This part joins 346 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 361 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- boring-things/bug-fixes/fix-116-mfeflow-99.md
+- boring-things/bug-fixes/fix-117-maximem-synap-core-21.md
+- boring-things/bug-fixes/fix-118-codelens-graph-36.md
+- boring-things/bug-fixes/fix-119-ourdao-frontend-528.md
+- boring-things/bug-fixes/fix-12-repowise-5368.md
+- boring-things/bug-fixes/fix-120-pidrang-191.md
+- boring-things/bug-fixes/fix-121-security-checker-672.md
+- boring-things/bug-fixes/fix-122-archy-784.md
+- boring-things/bug-fixes/fix-123-archy-805.md
+- boring-things/bug-fixes/fix-124-archy-807.md
+- boring-things/bug-fixes/fix-125-archy-808.md
+- boring-things/bug-fixes/fix-126-social-messaging-agent-runtime-toolkit-65.md
+- boring-things/bug-fixes/fix-127-social-messaging-agent-runtime-toolkit-61.md
+- boring-things/bug-fixes/fix-128-social-messaging-agent-runtime-toolkit-74.md
+- boring-things/bug-fixes/fix-129-social-messaging-agent-runtime-toolkit-87.md
 - boring-things/bug-fixes/fix-13-rai-toolkit-131.md
 - boring-things/bug-fixes/fix-130-social-messaging-agent-runtime-toolkit-63.md
 - boring-things/bug-fixes/fix-131-social-messaging-agent-runtime-toolkit-93.md
@@ -352,6 +367,1992 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-116-mfeflow-99.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-116-mfeflow-99.md
+
+# Fix 116: mfeflow: mfeflow add in a tooling repo prints a --features flag that the command does not have
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: mfeflow/mfeflow
+- Bug report title: add in a tooling repo prints --features in its E216 message
+- Bug report: number 99 ([open the bug report](https://github.com/mfeflow/mfeflow/issues/99))
+- Project license: MIT
+- Language: TypeScript
+- Test included: yes
+- Patch file: [fixes/116-mfeflow-99.patch](fixes/116-mfeflow-99.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/116-mfeflow-99.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-116-mfeflow-99.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-116-mfeflow-99.html
+
+## The bug
+
+In a tooling repo the command mfeflow add theming is refused which is correct. The message started with --features theming even though add takes feature names as plain arguments and has no --features flag. The same happened for ci-github.
+
+## The fix
+
+toolingRefusal in packages/cli/src/polyrepo.ts now takes the label to print. init passes --features plus the name and add passes the plain name (packages/cli/src/commands/add.ts). The add tests in packages/cli/src/kind-tooling.test.ts now expect the plain name and check that --features is absent. A changeset file is included.
+
+## Files changed
+
+- .changeset/add-tooling-refusal-label.md
+- packages/cli/src/commands/add.ts
+- packages/cli/src/kind-tooling.test.ts
+- packages/cli/src/polyrepo.ts
+
+## How to use the fix
+
+1. Get a copy of the project mfeflow/mfeflow.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 116-mfeflow-99.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 99.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not run the project's tests. The bug report also names packages/cli/src/commands/add.test.ts and the chatbot found no check of this message in that file so that file is unchanged.
+
+## Search words
+
+mfeflow add tooling repo E216 E107 --features theming message toolingRefusal polyrepo.ts label
+
+## The full patch
+
+`````diff
+diff --git a/.changeset/add-tooling-refusal-label.md b/.changeset/add-tooling-refusal-label.md
+new file mode 100644
+index 0000000..5c5c1ae
+--- /dev/null
++++ b/.changeset/add-tooling-refusal-label.md
+@@ -0,0 +1,5 @@
++---
++'mfeflow': patch
++---
++
++`mfeflow add` in a tooling repo no longer prints a `--features` flag it does not have. The E216 and E107 refusals now read `theming: needs an app ...` and `ci-github: not in a tooling repo ...`. `mfeflow init --kind tooling --features ...` keeps the flag in its message.
+diff --git a/packages/cli/src/commands/add.ts b/packages/cli/src/commands/add.ts
+index 68849b3..8756fdd 100644
+--- a/packages/cli/src/commands/add.ts
++++ b/packages/cli/src/commands/add.ts
+@@ -381,7 +381,8 @@ async function addFeatures(
+   );
+   if (hasNoApps(project) && project.topology !== 'polyrepo') {
+     for (const feature of loaded) {
+-      const refusal = toolingRefusal(feature);
++      // `add` takes feature names as arguments, so the message names the feature alone.
++      const refusal = toolingRefusal(feature, feature.manifest.name);
+       if (refusal) throw refusal;
+     }
+   }
+diff --git a/packages/cli/src/kind-tooling.test.ts b/packages/cli/src/kind-tooling.test.ts
+index 17b7bcf..fed8452 100644
+--- a/packages/cli/src/kind-tooling.test.ts
++++ b/packages/cli/src/kind-tooling.test.ts
+@@ -503,7 +503,9 @@ describe('mfeflow add in a tooling repo', () => {
+       const { code, err } = await add(root, name);
+       expect(code).toBe(2);
+       expect(err).toContain('MFEFLOW_E216');
+-      expect(err).toContain(`--features ${name}: needs an app (`);
++      // `add` has no --features flag: the message names the feature alone.
++      expect(err).toContain(`: ${name}: needs an app (`);
++      expect(err).not.toContain('--features');
+       expect(err).toContain('a tooling repo has none');
+       expect(await readTree(root)).toEqual(before);
+     },
+@@ -515,7 +517,8 @@ describe('mfeflow add in a tooling repo', () => {
+     const { code, err } = await add(root, 'ci-github');
+     expect(code).toBe(2);
+     expect(err).toContain('MFEFLOW_E107');
+-    expect(err).toContain('--features ci-github: not in a tooling repo');
++    expect(err).toContain(': ci-github: not in a tooling repo');
++    expect(err).not.toContain('--features');
+     expect(await readTree(root)).toEqual(before);
+   });
+ 
+diff --git a/packages/cli/src/polyrepo.ts b/packages/cli/src/polyrepo.ts
+index a91fe88..73e08b9 100644
+--- a/packages/cli/src/polyrepo.ts
++++ b/packages/cli/src/polyrepo.ts
+@@ -70,18 +70,22 @@ export function appPartOf(feature: LoadedFeature): string | undefined {
+   return part && `${part.label} goes to ${part.target ?? 'root'}`;
+ }
+ 
+-/** The one place that decides whether a tooling repo takes a feature: the refusal, or undefined. */
+-export function toolingRefusal(feature: LoadedFeature): MfeflowError | undefined {
++/**
++ * The one place that decides whether a tooling repo takes a feature: the refusal, or undefined.
++ * `label` is how the caller's command names the feature: `--features theming` for init, which
++ * takes a flag, and plain `theming` for add, which takes feature names as arguments.
++ */
++export function toolingRefusal(feature: LoadedFeature, label: string): MfeflowError | undefined {
+   const name = feature.manifest.name;
+   const clash = TOOLING_CLASHES[name];
+   if (clash !== undefined) {
+-    return new MfeflowError('E107', `--features ${name}: not in a tooling repo, ${clash}`);
++    return new MfeflowError('E107', `${label}: not in a tooling repo, ${clash}`);
+   }
+   const app = appPartOf(feature);
+   if (app !== undefined) {
+     return new MfeflowError(
+       'E216',
+-      `--features ${name}: needs an app (${app}), and a tooling repo has none. Use a repo with apps, or the shell and remote repos of a polyrepo.`,
++      `${label}: needs an app (${app}), and a tooling repo has none. Use a repo with apps, or the shell and remote repos of a polyrepo.`,
+     );
+   }
+   return undefined;
+@@ -94,7 +98,7 @@ export async function assertToolingFeatures(
+ ): Promise<void> {
+   const loaded = await Promise.all(features.map((name) => loadAny(name, { roots: rt.roots })));
+   for (const feature of loaded) {
+-    const refusal = toolingRefusal(feature);
++    const refusal = toolingRefusal(feature, `--features ${feature.manifest.name}`);
+     if (refusal) throw refusal;
+   }
+ }
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-117-maximem-synap-core-21.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-117-maximem-synap-core-21.md
+
+# Fix 117: maximem_synap_core: the document id returned to the caller differs from the id stored on the memories
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: maximem-ai/maximem_synap_core
+- Bug report title: Returned `document_id` does not match the one stored on the memories
+- Bug report: number 21 ([open the bug report](https://github.com/maximem-ai/maximem_synap_core/issues/21))
+- Project license: Apache-2.0
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/117-maximem-synap-core-21.patch](fixes/117-maximem-synap-core-21.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/117-maximem-synap-core-21.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-117-maximem-synap-core-21.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-117-maximem-synap-core-21.html
+
+## The bug
+
+When a memory was created without a document id the service made up an id and returned the id in the response. The request that went into the queue did not carry that id so the workers used the ingestion id instead. Callers could not link the stored memories to the document they had sent.
+
+## The fix
+
+ingest_document in synap/cloud/application/ingestion/manager.py now writes the generated id onto the request before the request is queued. The path for split documents already did the same. synap/tests/application/ingestion/test_manager.py gains a test that the queued request carries the returned id and a test that a supplied id is kept.
+
+## Files changed
+
+- synap/cloud/application/ingestion/manager.py
+- synap/tests/application/ingestion/test_manager.py
+
+## How to use the fix
+
+1. Get a copy of the project maximem-ai/maximem_synap_core.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 117-maximem-synap-core-21.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 21.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The request object passed in by the caller is changed in place (its document_id is filled in). The chatbot confirmed by reading that the duplicate check hashes only the content so the new field value does not change that check. The chatbot did not run the project's tests or the pipeline. Fixes 70 and 87 and 88 and 101 on this shelf are for the same project and all five patches apply one after another.
+
+## Search words
+
+maximem synap ingest_document document_id source_document_id ingestion id mismatch queue request stage4_worker
+
+## The full patch
+
+`````diff
+diff --git a/synap/cloud/application/ingestion/manager.py b/synap/cloud/application/ingestion/manager.py
+index df2bc9b..c82cd42 100644
+--- a/synap/cloud/application/ingestion/manager.py
++++ b/synap/cloud/application/ingestion/manager.py
+@@ -471,6 +471,10 @@ class IngestionManager:
+             # Generate IDs
+             ingestion_id = uuid4()
+             document_id = request.document_id or str(uuid4())
++            # The queued request must carry the id returned to the caller. Without
++            # it the workers fell back to the ingestion id, so the stored memories
++            # carried a different source_document_id than the response.
++            request.document_id = document_id
+             set_current_span_attributes({"synap.ingestion_id": str(ingestion_id)})
+             logger.info(
+                 "ingestion_ids_allocated request_id=%s ingestion_id=%s document_id=%s",
+diff --git a/synap/tests/application/ingestion/test_manager.py b/synap/tests/application/ingestion/test_manager.py
+index f411520..17e2c2e 100644
+--- a/synap/tests/application/ingestion/test_manager.py
++++ b/synap/tests/application/ingestion/test_manager.py
+@@ -96,6 +96,39 @@ class TestIngestionManager:
+         assert response.ingestion_id is not None
+         assert response.document_id is not None
+ 
++    @pytest.mark.asyncio
++    async def test_generated_document_id_is_on_the_queued_request(self, manager, doc_request):
++        """The id returned to the caller is the id the workers stamp on the memories.
++
++        The manager generated a document_id for the response and queued the
++        request without it, so the workers fell back to the ingestion id and
++        callers could not link memories to the document they sent.
++        """
++        assert doc_request.document_id is None
++        queued = {}
++        real_enqueue = manager._queue.enqueue
++
++        async def spy(*, ingestion_id, request, priority):
++            queued["document_id"] = request.document_id
++            return await real_enqueue(ingestion_id=ingestion_id, request=request, priority=priority)
++
++        manager._queue.enqueue = spy
++
++        response = await manager.ingest_document(doc_request)
++
++        assert response.document_id
++        assert queued["document_id"] == response.document_id
++
++    @pytest.mark.asyncio
++    async def test_supplied_document_id_is_kept(self, manager, scope):
++        """A document_id the caller supplies is returned and queued unchanged."""
++        request = IngestDocumentRequest(content="Test content", scope=scope, document_id="doc-123")
++
++        response = await manager.ingest_document(request)
++
++        assert response.document_id == "doc-123"
++        assert request.document_id == "doc-123"
++
+     @pytest.mark.asyncio
+     async def test_ingest_document_validates_request(self, manager, scope):
+         """Test ingestion validates request."""
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-118-codelens-graph-36.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-118-codelens-graph-36.md
+
+# Fix 118: codelens-graph: on Windows unchecking a folder that is spelled with different capital letters fails
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Pranayd555/codelens-graph
+- Bug report title: Windows: unchecking a folder spelled with different letter case fails
+- Bug report: number 36 ([open the bug report](https://github.com/Pranayd555/codelens-graph/issues/36))
+- Project license: MIT
+- Language: TypeScript
+- Test included: yes
+- Patch file: [fixes/118-codelens-graph-36.patch](fixes/118-codelens-graph-36.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/118-codelens-graph-36.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-118-codelens-graph-36.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-118-codelens-graph-36.html
+
+## The bug
+
+On Windows folder names are compared without regard to capital letters everywhere except one comparison. With the folder Src selected unchecking src treated Src as a parent folder and selected its subfolders and did not remove the folder.
+
+## The fix
+
+toggleFolder in src/ingestion/indexScope.ts now compares the two names with the same helper the rest of the file uses. The existing Windows-only test in test/ingestion/indexScope.test.ts loses its todo mark. changelog.md gains one line.
+
+## Files changed
+
+- changelog.md
+- src/ingestion/indexScope.ts
+- test/ingestion/indexScope.test.ts
+
+## How to use the fix
+
+1. Get a copy of the project Pranayd555/codelens-graph.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 118-codelens-graph-36.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 36.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The test only runs on Windows and the chatbot works on Linux so the chatbot checked the rule with a scratch copy that has case folding switched on. The bug report asks people to comment before starting and the chatbot made no comment. Anyone who sends this fix should comment first. This patch applies together with fix 102 or fix 103 and its changelog line collides with fix 104: add that changelog line by hand when both are wanted.
+
+## Search words
+
+codelens-graph indexScope toggleFolder Windows case-insensitive includeFolders Src src uncheck folder ancestor
+
+## The full patch
+
+`````diff
+diff --git a/changelog.md b/changelog.md
+index 2986438..da87d4d 100644
+--- a/changelog.md
++++ b/changelog.md
+@@ -9,6 +9,7 @@ All notable changes to the **CodeLens Graph** extension will be documented in th
+ ### Fixed
+ - **CommonJS `require()` is understood as an import** (#8, thanks @Sebxxs004 in #9). `const { dbAll } = require('./db')`, `const db = require('./db')` and renamed forms like `const { dbAll: myDb } = require('./db')` no longer cause false "undefined" warnings on the functions that use them, calls link to the required file even when another file has a function with the same name, and CommonJS files now show which files they import. Nodes named after the pattern (`{ dbAll, dbGet }`) are gone.
+ - **Calls into npm packages and Node built-ins** are no longer linked to an unrelated workspace symbol that happens to share the name (e.g. `path.normalize()` or `fast-deep-equal`'s `equal()`). Packages count as external when installed in `node_modules` or declared in `package.json`; workspace packages (symlinked or `workspace:`/`file:`/`link:`) and path aliases such as `@/utils` still link into the workspace.
++- On Windows, unchecking a folder that is selected under a different spelling (`Src` and `src`) removes the folder. It used to select the folder's subfolders instead.
+ - **Import hints match the project's module system**: CommonJS files get `const { x } = require(…)` instead of an ES-module `import`. "Import as" paths are now relative to the workspace root (they were relative to the symbol's own folder), and `codelens_node` no longer suggests a JavaScript import for Java, Go, C# and other languages.
+ - **Arrow functions are now real symbols.** `const f = () => {}`, `const f = function () {}` and class fields like `handler = () => {}` were indexed as variables (or not at all), so the calls inside them were lost. They are now functions and methods with parameters, return types and call links, which adds a lot of call links in modern TypeScript and React code.
+ - **Fewer false "undefined" warnings**: default, rest and destructured parameters in JavaScript (`function f({ items }, ...rest)`) are recognized, and HTML tags in JSX (`<div>`) and standard globals (`Uint8Array`, `TextEncoder`, `setImmediate`, …) are no longer flagged. Missing components like `<Missing />` still are.
+diff --git a/src/ingestion/indexScope.ts b/src/ingestion/indexScope.ts
+index ef77206..1af2829 100644
+--- a/src/ingestion/indexScope.ts
++++ b/src/ingestion/indexScope.ts
+@@ -87,7 +87,8 @@ export function toggleFolder(
+   // Unchecking: drop the folder itself and anything selected inside it.
+   const withoutTarget = folders.filter(f => !isWithin(f, target));
+   const ancestor = folders.length
+-    ? folders.find(f => f !== target && isWithin(target, f))
++    // `key` folds case on Windows, where `Src` and `src` are the same folder and not a parent of it.
++    ? folders.find(f => key(f) !== key(target) && isWithin(target, f))
+     : '';
+   if (ancestor === undefined) {
+     return withoutTarget.length ? withoutTarget : null;
+diff --git a/test/ingestion/indexScope.test.ts b/test/ingestion/indexScope.test.ts
+index 7734203..588dfd3 100644
+--- a/test/ingestion/indexScope.test.ts
++++ b/test/ingestion/indexScope.test.ts
+@@ -193,7 +193,7 @@ describe('toggleFolder', () => {
+   });
+ 
+   it('on Windows, unchecking a selected folder spelled differently removes it',
+-    { skip: !isWin, todo: 'BUG #36: indexScope.ts:90 compares `f !== target` case-sensitively, so ["Src"] unchecking "src" treats Src as an ancestor and selects its children instead of removing it' },
++    { skip: !isWin },
+     () => {
+       // On Windows, listing "Src" or "src" reads the same directory.
+       const winFs = (relDir: string) => (relDir.toLowerCase() === 'src' ? ['a', 'b'] : relDir === '' ? ['src'] : []);
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-119-ourdao-frontend-528.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-119-ourdao-frontend-528.md
+
+# Fix 119: ourdao-frontend: the step that posts the preview link on a pull request would stop with an error
+
+<!-- {% raw %} -->
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: ourdao/ourdao-frontend
+- Bug report title: The Deploy Preview comment step reads `steps.deployment` inside github-script, where `steps` is not defined, so it throws a ReferenceError
+- Bug report: number 528 ([open the bug report](https://github.com/ourdao/ourdao-frontend/issues/528))
+- Project license: MIT
+- Language: YAML and TypeScript
+- Test included: yes
+- Patch file: [fixes/119-ourdao-frontend-528.patch](fixes/119-ourdao-frontend-528.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/119-ourdao-frontend-528.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-119-ourdao-frontend-528.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-119-ourdao-frontend-528.html
+
+## The bug
+
+The preview workflow has a step that posts a comment with the preview address. The script of that step read steps.deployment and the word steps does not exist inside that kind of script so the step would stop with a ReferenceError. The script also did not wait for the comment call so a refused comment would not fail the step.
+
+## The fix
+
+.github/workflows/preview.yml now passes the address to the script through an environment value named DEPLOYMENT_URL and the script reads that value and waits for the comment call. A new file test/preview-workflow.test.ts takes the script out of the workflow file and runs the script with stand-ins: one test checks the posted link and one test checks that a refused comment fails the step.
+
+## Files changed
+
+- .github/workflows/preview.yml
+- test/preview-workflow.test.ts
+
+## How to use the fix
+
+1. Get a copy of the project ourdao/ourdao-frontend.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 119-ourdao-frontend-528.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 528.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot worked from the bug report title plus the code and did not read the full bug report text.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The step has never run in the project's automated checks because an earlier step fails (the bug report says so). The chatbot ran a scratch copy of the test logic against the workflow before and after the change: before the change the script stopped with steps is not defined and after the change the script posted the link and passed a refusal on. That run executed the short script of this one step and no other project code. The search result cut off the last lines of the bug report text. Fixes 109 and 113 on this shelf are for the same project and all three patches apply together.
+
+## Search words
+
+ourdao-frontend preview.yml actions/github-script steps.deployment ReferenceError page_url env createComment await
+
+## The full patch
+
+`````diff
+diff --git a/.github/workflows/preview.yml b/.github/workflows/preview.yml
+index e0dbdfb..e724dbe 100644
+--- a/.github/workflows/preview.yml
++++ b/.github/workflows/preview.yml
+@@ -54,9 +54,13 @@ jobs:
+       - name: Add preview comment
+         if: github.event_name == 'pull_request'
+         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
++        env:
++          # `steps` is a workflow context, not a variable inside github-script, so
++          # the URL is interpolated here and read from the environment below.
++          DEPLOYMENT_URL: ${{ steps.deployment.outputs.page_url }}
+         with:
+           script: |
+-            const deploymentUrl = steps.deployment.outputs.page_url;
++            const deploymentUrl = process.env.DEPLOYMENT_URL;
+             const body = `## 🔍 Preview Deployment
+ 
+             A preview of this PR has been built with **testnet** configuration.
+@@ -71,7 +75,7 @@ jobs:
+ 
+             > **Note:** If this PR requires a wallet (Freighter), please test locally as preview deployments may not have full wallet integration.`;
+ 
+-            github.rest.issues.createComment({
++            await github.rest.issues.createComment({
+               issue_number: context.issue.number,
+               owner: context.repo.owner,
+               repo: context.repo.repo,
+diff --git a/test/preview-workflow.test.ts b/test/preview-workflow.test.ts
+new file mode 100644
+index 0000000..91ae821
+--- /dev/null
++++ b/test/preview-workflow.test.ts
+@@ -0,0 +1,59 @@
++import { describe, expect, it, vi } from 'vitest'
++import fs from 'node:fs'
++import path from 'node:path'
++
++/**
++ * Issue #528: the "Add preview comment" step read `steps.deployment` inside
++ * actions/github-script, where `steps` is not a variable, and did not await
++ * `createComment`. These tests take the script body out of preview.yml and run
++ * it with stand-ins for `github`, `context` and `process`.
++ */
++const workflow = fs.readFileSync(path.resolve('.github/workflows/preview.yml'), 'utf8')
++
++function commentScript(): string {
++  const lines = workflow.split('\n')
++  const start = lines.findIndex((line) => /^\s+script: \|\s*$/.test(line))
++  expect(start, 'preview.yml has a github-script step').toBeGreaterThan(-1)
++  const indent = lines[start].indexOf('script') + 2
++  const body: string[] = []
++  for (const line of lines.slice(start + 1)) {
++    if (line.trim() !== '' && line.search(/\S/) < indent) break
++    body.push(line.slice(indent))
++  }
++  return body.join('\n')
++}
++
++type Comment = { issue_number: number; owner: string; repo: string; body: string }
++
++function run(createComment: (comment: Comment) => Promise<unknown>) {
++  const AsyncFunction = Object.getPrototypeOf(async () => {}).constructor as new (
++    ...args: string[]
++  ) => (...args: unknown[]) => Promise<unknown>
++  const script = new AsyncFunction('github', 'context', 'process', commentScript())
++  const github = { rest: { issues: { createComment } } }
++  const context = { issue: { number: 7 }, repo: { owner: 'ourdao', repo: 'ourdao-frontend' } }
++  const process = { env: { DEPLOYMENT_URL: 'https://preview.example/pr-7/' } }
++  return script(github, context, process)
++}
++
++describe('issue #528: preview comment step', () => {
++  it('passes the deployment URL through env, not the bare steps context', () => {
++    expect(workflow).toContain('DEPLOYMENT_URL: ${{ steps.deployment.outputs.page_url }}')
++    expect(commentScript()).not.toMatch(/\bsteps\./)
++  })
++
++  it('posts a comment that links the deployment URL', async () => {
++    const createComment = vi.fn((comment: Comment) => Promise.resolve(comment))
++    await run(createComment)
++
++    expect(createComment).toHaveBeenCalledTimes(1)
++    const comment = createComment.mock.calls[0][0]
++    expect(comment).toMatchObject({ issue_number: 7, owner: 'ourdao', repo: 'ourdao-frontend' })
++    expect(comment.body).toContain('[View Preview](https://preview.example/pr-7/)')
++  })
++
++  it('fails the step when the comment cannot be posted', async () => {
++    const refused = () => Promise.reject(new Error('403 Forbidden'))
++    await expect(run(refused)).rejects.toThrow('403 Forbidden')
++  })
++})
+`````
+
+[Back to the shelf](README.md)
+
+<!-- {% endraw %} -->
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-12-repowise-5368.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-12-repowise-5368.md
+
+# Fix 12: repowise: test_tool_overview.py fails when run alone because ov.health does not exist yet
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: repowise-dev/repowise
+- Bug report title: [Bug] test_tool_overview.py fails when run on its own because `ov.health` only exists after another test imports it
+- Bug report: number 5368 ([open the bug report](https://github.com/repowise-dev/repowise/issues/5368))
+- Project license: AGPL-3.0
+- Language: Python (test only)
+- Test included: yes
+- Patch file: [fixes/12-repowise-5368.patch](fixes/12-repowise-5368.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/12-repowise-5368.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-12-repowise-5368.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-12-repowise-5368.html
+
+## The bug
+
+Running tests/unit/server/mcp/test_tool_overview.py alone fails with AttributeError: module 'repowise.server.mcp_server.tool_overview' has no attribute 'health'. The package loads its submodules lazily so ov.health only exists after another test imports the submodule.
+
+## The fix
+
+The test now imports repowise.server.mcp_server.tool_overview.health itself and patches _get_health_metrics on that module. One test changed. No product code changed.
+
+## Files changed
+
+- tests/unit/server/mcp/test_tool_overview.py
+
+## How to use the fix
+
+1. Get a copy of the project repowise-dev/repowise.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 12-repowise-5368.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 5368.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report already had one comment on 9 November 2026 and the chatbot could not read comments. Someone may already be working on the bug report.
+
+## Search words
+
+repowise test_tool_overview AttributeError has no attribute health lazy_exports monkeypatch test order dependent
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/server/mcp/test_tool_overview.py b/tests/unit/server/mcp/test_tool_overview.py
+index 9ddafda..0e1f8c3 100644
+--- a/tests/unit/server/mcp/test_tool_overview.py
++++ b/tests/unit/server/mcp/test_tool_overview.py
+@@ -284,10 +284,14 @@ async def test_code_health_read_failure_degrades_to_an_empty_block(
+ ):
+     """A broken health read must cost the block, never the whole overview call."""
+ 
++    # The package exports its submodules lazily, so ``ov.health`` only exists once
++    # something has imported it. Import it here so this test also passes on its own.
++    from repowise.server.mcp_server.tool_overview import health
++
+     async def boom(*_a, **_k):
+         raise RuntimeError("health tables unreadable")
+ 
+-    monkeypatch.setattr(ov.health, "_get_health_metrics", boom)
++    monkeypatch.setattr(health, "_get_health_metrics", boom)
+     repo = SimpleNamespace(id=populated_db)
+     assert await ov._build_code_health(session, repo) == {}
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-120-pidrang-191.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-120-pidrang-191.md
+
+# Fix 120: pidrang: the notice for an existing app says the app has its own routes when it may have none
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: pidrang/pidrang
+- Bug report title: cli: make the existing app notice match what init checks
+- Bug report: number 191 ([open the bug report](https://github.com/pidrang/pidrang/issues/191))
+- Project license: MIT
+- Language: TypeScript
+- Test included: yes
+- Patch file: [fixes/120-pidrang-191.patch](fixes/120-pidrang-191.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/120-pidrang-191.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-120-pidrang-191.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-120-pidrang-191.html
+
+## The bug
+
+When pidrang init runs on an app that is not a fresh ng new app it printed that the app already has its own pages and routes. An app counts as not new when its start page was edited or when its routes file has routes. An app with an edited start page and no routes got the sentence about routes too.
+
+## The fix
+
+The sentence in apps/pidrang-cli/src/run-cli.ts now says: This is not a new ng new app (its start page or its routes file was changed). The two tests in apps/pidrang-cli/src/run-cli.spec.ts that check the old text now check the new text.
+
+## Files changed
+
+- apps/pidrang-cli/src/run-cli.spec.ts
+- apps/pidrang-cli/src/run-cli.ts
+
+## How to use the fix
+
+1. Get a copy of the project pidrang/pidrang.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 120-pidrang-191.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 191.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The new wording follows the example in the bug report with one change: the chatbot wrote its start page or its routes file in place of the two file names because file names differ between Angular versions. The chatbot did not run the project's tests. The project builds its changelog from commit messages so the patch adds no changelog line.
+
+## Search words
+
+pidrang init existing app notice already has its own pages and routes printExistingAppNotice isNewApp app.html app.routes.ts
+
+## The full patch
+
+`````diff
+diff --git a/apps/pidrang-cli/src/run-cli.spec.ts b/apps/pidrang-cli/src/run-cli.spec.ts
+index 8842135..bf646b9 100644
+--- a/apps/pidrang-cli/src/run-cli.spec.ts
++++ b/apps/pidrang-cli/src/run-cli.spec.ts
+@@ -834,7 +834,7 @@ export const routes: Routes = [
+         "export const routes: Routes = [\n  ...resourceRoutes,\n  { path: 'sign-in', component: SignInPage },\n];",
+       );
+       expect(output()).toContain(
+-        'The app already has its own pages and routes, so pidrang only added the resource routes to src/app/app.routes.ts.',
++        'This is not a new `ng new` app (its start page or its routes file was changed), so pidrang only added the resource routes to src/app/app.routes.ts.',
+       );
+       expect(output()).toContain(
+         "  { path: '', pathMatch: 'full', redirectTo: '/products' },",
+@@ -933,7 +933,7 @@ export const routes: Routes = [
+           await runCli(['init', '--plan', plan], context(undefined, tooling)),
+         ).toBe(0);
+ 
+-        expect(output()).not.toContain('The app already has its own pages');
++        expect(output()).not.toContain('This is not a new `ng new` app');
+         expect(output()).not.toContain("redirectTo: '/products'");
+       },
+     );
+diff --git a/apps/pidrang-cli/src/run-cli.ts b/apps/pidrang-cli/src/run-cli.ts
+index df07ea0..5c75b99 100644
+--- a/apps/pidrang-cli/src/run-cli.ts
++++ b/apps/pidrang-cli/src/run-cli.ts
+@@ -342,7 +342,7 @@ function printExistingAppNotice(
+   }
+   context.out('');
+   context.out(
+-    `The app already has its own pages and routes, so pidrang only added the resource routes to ${layout.routesFile}. To open the first generated page, add this route above the others:`,
++    `This is not a new \`ng new\` app (its start page or its routes file was changed), so pidrang only added the resource routes to ${layout.routesFile}. To open the first generated page, add this route above the others:`,
+   );
+   context.out(
+     `  { path: '', pathMatch: 'full', redirectTo: ${quote(entry.path)} },`,
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-121-security-checker-672.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-121-security-checker-672.md
+
+# Fix 121: security-checker: the simple secret check in the pre-commit hook misses several common key formats
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(contrib): pre-commit フックの簡易パターンが github_pat_・sk-・AIza などを見ない
+- Bug report: number 672 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/672))
+- Project license: MIT
+- Language: Bash and Python
+- Test included: yes
+- Patch file: [fixes/121-security-checker-672.patch](fixes/121-security-checker-672.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/121-security-checker-672.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-121-security-checker-672.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-121-security-checker-672.html
+
+## The bug
+
+When gitleaks is not installed the pre-commit hook falls back to a simple text search. The search only looked for four formats. Fine-grained GitHub tokens (github_pat_) and keys that start with sk- and Google keys that start with AIza were not found even though another part of the project already treats those formats as known secrets.
+
+## The fix
+
+contrib/host-audit/hooks/pre-commit now searches for the same formats as redact_known_patterns in the project plus github_pat_ tokens and private keys. A new file tests/unit/test_contrib_pre_commit_hook.py makes a small repository and runs the hook with gitleaks hidden: nine made-up values in secret formats stop the commit and three ordinary lines pass.
+
+## Files changed
+
+- contrib/host-audit/hooks/pre-commit
+- tests/unit/test_contrib_pre_commit_hook.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 121-security-checker-672.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 672.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The new patterns are looser than the old ones (for example any word that starts with sk- followed by eight or more letters is stopped) so harmless text can stop a commit more often. The hook already tells the person how to skip the check. The chatbot ran a scratch copy of the pattern lines against eleven made-up values in a scratch repository. The chatbot did not run the project's hook or tests. The test builds its made-up values from two parts so the test file itself holds no text in a secret format. Fixes 71 and 79 and 82 and 83 and 84 and 85 on this shelf are for the same project and all seven patches apply one after another. Fix 136 on this shelf changes the line right above in the same file so patches 121 and 136 do not apply together: apply one and add the other change by hand.
+
+## Search words
+
+security-checker pre-commit hook simple pattern gitleaks missing github_pat_ sk- AIza redact_known_patterns grep
+
+## The full patch
+
+`````diff
+diff --git a/contrib/host-audit/hooks/pre-commit b/contrib/host-audit/hooks/pre-commit
+index 6234647..60aadce 100755
+--- a/contrib/host-audit/hooks/pre-commit
++++ b/contrib/host-audit/hooks/pre-commit
+@@ -18,8 +18,12 @@ if command -v gitleaks >/dev/null 2>&1; then
+     exit 1
+   fi
+ else
+-  # gitleaks が無い場合の簡易パターン検査
+-  if git diff --cached -U0 | grep -E '^\+' | grep -qE 'AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9]{36}|xox[bp]-[0-9A-Za-z-]{20,}|-----BEGIN .*PRIVATE KEY'; then
++  # gitleaks が無い場合の簡易パターン検査。
++  # 形式は src/security_checker/context/redact.py の redact_known_patterns にそろえ、
++  # fine-grained PAT (github_pat_) と秘密鍵を加えている。
++  keys='sk-[A-Za-z0-9_-]{8,}|AIza[A-Za-z0-9_-]{10,}|gh[pousr]_[A-Za-z0-9]{16,}'
++  keys="$keys|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{12,}|xox[baprs]-[A-Za-z0-9-]{8,}"
++  if git diff --cached -U0 | grep -E '^\+' | grep -qE "(^|[^A-Za-z0-9_])($keys)|-----BEGIN .*PRIVATE KEY"; then
+     echo "❌ コミットにシークレットらしき文字列が含まれています"
+     echo "   誤検知なら: git commit --no-verify"
+     exit 1
+diff --git a/tests/unit/test_contrib_pre_commit_hook.py b/tests/unit/test_contrib_pre_commit_hook.py
+new file mode 100644
+index 0000000..3ccea5a
+--- /dev/null
++++ b/tests/unit/test_contrib_pre_commit_hook.py
+@@ -0,0 +1,79 @@
++"""contrib/host-audit/hooks/pre-commit の、gitleaks が無いときの簡易パターン検査。
++
++実際のシークレットは使わない。形式だけ合わせた偽の値をテストの中で組み立てる。
++"""
++
++from __future__ import annotations
++
++import os
++import shutil
++import subprocess
++from pathlib import Path
++
++import pytest
++
++HOOK = Path(__file__).resolve().parents[2] / "contrib" / "host-audit" / "hooks" / "pre-commit"
++
++pytestmark = pytest.mark.skipif(
++    not all(shutil.which(tool) for tool in ("bash", "git", "grep")),
++    reason="bash・git・grep が必要",
++)
++
++
++@pytest.fixture
++def repo(tmp_path: Path) -> tuple[Path, dict[str, str]]:
++    """空の git リポジトリと、git と grep だけが見える PATH (gitleaks は見えない)。"""
++    bin_dir = tmp_path / "bin"
++    bin_dir.mkdir()
++    for tool in ("git", "grep"):
++        found = shutil.which(tool)
++        assert found is not None
++        (bin_dir / tool).symlink_to(found)
++    work = tmp_path / "work"
++    work.mkdir()
++    env = {
++        **os.environ,
++        "PATH": str(bin_dir),
++        "HOME": str(tmp_path),
++        "GIT_CONFIG_NOSYSTEM": "1",
++    }
++    subprocess.run(["git", "init", "-q", str(work)], check=True, env=env)
++    return work, env
++
++
++def _commit_check(repo: tuple[Path, dict[str, str]], text: str) -> int:
++    work, env = repo
++    (work / "config.txt").write_text(text + "\n", encoding="utf-8")
++    subprocess.run(["git", "add", "config.txt"], cwd=work, check=True, env=env)
++    bash = shutil.which("bash")
++    assert bash is not None
++    result = subprocess.run(
++        [bash, str(HOOK)], cwd=work, env=env, capture_output=True, check=False
++    )
++    return result.returncode
++
++
++@pytest.mark.parametrize(
++    "fake_secret",
++    [
++        "github_pat_" + "A1b2C3d4E5" * 3,
++        "sk-" + "a1B2c3D4" * 4,
++        "AIza" + "Sy0123456789abcdef",
++        "ghs_" + "0123456789abcdefABCD",
++        "gho_" + "0123456789abcdefABCD",
++        "AKIA" + "IOSFODNN7EXAMPLE",
++        "ghp_" + "0123456789abcdefABCDEFGHIJ0123456789",
++        "xoxb-" + "123456789012-abcdefABCDEF",
++        "-----BEGIN RSA " + "PRIVATE KEY-----",
++    ],
++)
++def test_simple_check_stops_known_secret_formats(repo, fake_secret: str) -> None:
++    assert _commit_check(repo, f"token = {fake_secret}") == 1
++
++
++@pytest.mark.parametrize(
++    "harmless",
++    ["name = task-management-board", "color = desk-lamp", "note = see the risk-assessment-file"],
++)
++def test_simple_check_lets_ordinary_text_through(repo, harmless: str) -> None:
++    assert _commit_check(repo, harmless) == 0
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-122-archy-784.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-122-archy-784.md
+
+# Fix 122: Archy: writing a header into a file with no docstring pushes the shebang line and the coding line down
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: hslee16/Archy
+- Bug report title: fix(conventions): `--emit-headers --write` puts the new docstring above a shebang and coding cookie, disabling both
+- Bug report: number 784 ([open the bug report](https://github.com/hslee16/Archy/issues/784))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/122-archy-784.patch](fixes/122-archy-784.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/122-archy-784.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-122-archy-784.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-122-archy-784.html
+
+## The bug
+
+archy conventions --emit-headers --write put the new docstring at the very top of a file that had no docstring. A line that starts with #! only works as line 1 and a coding line only works on line 1 or 2. After the write the script no longer started with its shebang line and the coding line was ignored.
+
+## The fix
+
+apply_header in src/archy/headers.py now keeps a leading #! line and a coding line where they are and places the new docstring right below them. Two tests in tests/test_headers.py check a file with both lines and a file with only the #! line.
+
+## Files changed
+
+- src/archy/headers.py
+- tests/test_headers.py
+
+## How to use the fix
+
+1. Get a copy of the project hslee16/Archy.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 122-archy-784.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 784.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The fix does the minimum the bug report names: only a #! line and a coding line stay on top. Other leading comment lines (a license comment for example) still end up below the new docstring. The chatbot ran a scratch copy of the new logic on five small inputs. The chatbot did not run the project's tests. The older Archy patches on the shelf were not re-checked against the newest Archy code.
+
+## Search words
+
+Archy conventions emit-headers write apply_header shebang coding cookie PEP 263 docstring byte 0 headers.py
+
+## The full patch
+
+`````diff
+diff --git a/src/archy/headers.py b/src/archy/headers.py
+index faba319..3d7bf65 100644
+--- a/src/archy/headers.py
++++ b/src/archy/headers.py
+@@ -37,6 +37,7 @@ from __future__ import annotations
+ 
+ import ast
+ import io
++import re
+ import tokenize
+ from collections.abc import Iterable
+ from pathlib import Path
+@@ -277,6 +278,22 @@ def split_block(doc: str) -> tuple[list[str], list[str]]:
+     return block, prose
+ 
+ 
++_CODING_COOKIE = re.compile(r"^[ \t\f]*#.*?coding[:=][ \t]*[-\w.]+")
++
++
++def _shebang_and_cookie_end(source: str) -> int:
++    """The offset just past a leading `#!` line and a coding cookie on line 1 or 2."""
++    lines = source.splitlines(keepends=True)
++    end = 0
++    index = 0
++    if lines and lines[0].startswith("#!"):
++        end += len(lines[0])
++        index = 1
++    if index < len(lines) and _CODING_COOKIE.match(lines[index]):
++        end += len(lines[index])
++    return end
++
++
+ def apply_header(source: str, block: str) -> str:
+     """Put `block` at the end of the module docstring, replacing any block already there.
+ 
+@@ -289,7 +306,15 @@ def apply_header(source: str, block: str) -> str:
+     if span is None:
+         # Nothing to preserve here by construction, so the block can be the
+         # whole docstring rather than being merged into one.
+-        return f'"""{block}\n"""\n\n{source}' if source.strip() else f'"""{block}\n"""\n'
++        if not source.strip():
++            return f'"""{block}\n"""\n'
++        # A shebang only works on line 1 and a PEP 263 coding cookie only on
++        # line 1 or 2, so the docstring goes below them rather than at byte 0.
++        keep = _shebang_and_cookie_end(source)
++        head = source[:keep]
++        if head and not head.endswith("\n"):
++            head += "\n"
++        return f'{head}"""{block}\n"""\n\n{source[keep:]}'
+ 
+     doc = source[span[0] : span[1]]
+     quote = '"""' if '"""' in doc else "'''"
+diff --git a/tests/test_headers.py b/tests/test_headers.py
+index 8ca1317..ddc1ce8 100644
+--- a/tests/test_headers.py
++++ b/tests/test_headers.py
+@@ -8,6 +8,7 @@ wrote, which is the part archy cannot derive.
+ 
+ from __future__ import annotations
+ 
++import ast
+ from pathlib import Path
+ 
+ from click.testing import CliRunner
+@@ -250,6 +251,28 @@ def test_apply_header_gives_a_docstring_to_a_module_without_one(tmp_path: Path):
+     assert "import sys" in out
+ 
+ 
++def test_apply_header_keeps_a_shebang_and_coding_cookie_on_their_lines():
++    source = (
++        "#!/usr/bin/env python\n# -*- coding: utf-8 -*-\nimport os\n\n\ndef shebang_fn():\n    return os\n"
++    )
++    assert ast.get_docstring(ast.parse(source)) is None
++
++    out = apply_header(source, "archy:owns        shebang_fn")
++    lines = out.splitlines()
++
++    assert lines[0] == "#!/usr/bin/env python"
++    assert lines[1] == "# -*- coding: utf-8 -*-"
++    assert ast.get_docstring(ast.parse(out)) == "archy:owns        shebang_fn"
++    assert "import os" in out
++
++
++def test_apply_header_keeps_a_lone_shebang_on_line_one():
++    out = apply_header("#!/usr/bin/env python\nimport os\n", "archy:owns        f")
++
++    assert out.splitlines()[0] == "#!/usr/bin/env python"
++    assert existing_block(out) == "archy:owns        f"
++
++
+ def test_render_wraps_long_lists_under_the_value_column(tmp_path: Path):
+     root = _project(tmp_path)
+     header = next(h for h in _headers(root) if h.module == "myapp.core.rules")
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-123-archy-805.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-123-archy-805.md
+
+# Fix 123: Archy: no test checks that a project that meets the layer floor exactly passes the MCP check
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: hslee16/Archy
+- Bug report title: test(mcp): `archy_check` can fail a project that meets `min_layers_present` exactly, with the suite green
+- Bug report: number 805 ([open the bug report](https://github.com/hslee16/Archy/issues/805))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/123-archy-805.patch](fixes/123-archy-805.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/123-archy-805.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-123-archy-805.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-123-archy-805.html
+
+## The bug
+
+The only test of min_layers_present on the MCP side had zero layers present against a floor of two. A change of the comparison from less-than to less-than-or-equal would fail every project that meets the floor exactly and the tests would stay green.
+
+## The fix
+
+Tests only. tests/test_mcp_check.py gains a small project with two filled layers and one empty layer. One test sets the floor to 2 and expects passed true and presence_fails false. One test sets the floor to 3 and expects passed false and presence_fails true.
+
+## Files changed
+
+- tests/test_mcp_check.py
+
+## How to use the fix
+
+1. Get a copy of the project hslee16/Archy.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 123-archy-805.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 805.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report's example uses two declared layers and a floor of 3. The project rejects a floor above the number of declared layers so the tests declare a third empty layer. The chatbot did not run the tests. The optional comparison with the command line in the bug report is not included.
+
+## Search words
+
+Archy archy_check min_layers_present boundary run_check presence_fails layers_present mutation test mcp
+
+## The full patch
+
+`````diff
+diff --git a/tests/test_mcp_check.py b/tests/test_mcp_check.py
+index 404ea34..1c7f191 100644
+--- a/tests/test_mcp_check.py
++++ b/tests/test_mcp_check.py
+@@ -63,6 +63,50 @@ def test_check_passed_respects_the_layer_presence_floor(tmp_path: Path):
+     assert sorted(dumped["coverage"]["empty_layers"]) == ["routes", "services"]
+ 
+ 
++def _three_layer_project(root: Path, floor: int) -> None:
++    """Two populated layers (ui and core) and one empty layer (data)."""
++    for package in ("app", "app/ui", "app/core"):
++        (root / package).mkdir(exist_ok=True)
++        (root / package / "__init__.py").write_text("")
++    (root / "app" / "ui" / "x.py").write_text("x = 1\n")
++    (root / "app" / "core" / "y.py").write_text("y = 1\n")
++    (root / "archy.yaml").write_text(
++        f"min_layers_present: {floor}\n"
++        "layers:\n"
++        "  ui:\n    modules: ['app.ui.**']\n"
++        "  core:\n    modules: ['app.core.**']\n"
++        "  data:\n    modules: ['app.data.**']\n"
++    )
++
++
++def test_check_passes_when_the_layer_presence_floor_is_met_exactly(tmp_path: Path):
++    """The boundary of the floor: `layers_present == min_layers_present` passes (#805).
++
++    The floor test above sits far from the boundary (0 present against 2), so
++    the comparison could become `<=` unnoticed and fail a project that meets
++    the floor exactly while `archy check` on the same project exits 0.
++    """
++    _three_layer_project(tmp_path, floor=2)
++
++    dumped = run_check(tmp_path, config_path=None).model_dump()
++
++    # Asserted first so the fixture provably sits on the boundary.
++    assert dumped["coverage"]["layers_present"] == 2
++    assert dumped["min_layers_present"] == 2
++    assert dumped["passed"] is True
++    assert dumped["presence_fails"] is False
++
++
++def test_check_fails_one_layer_below_the_layer_presence_floor(tmp_path: Path):
++    _three_layer_project(tmp_path, floor=3)
++
++    dumped = run_check(tmp_path, config_path=None).model_dump()
++
++    assert dumped["coverage"]["layers_present"] == 2
++    assert dumped["passed"] is False
++    assert dumped["presence_fails"] is True
++
++
+ @pytest.mark.parametrize("relative", [True, False], ids=["relative", "absolute"])
+ def test_check_config_path_is_relative_to_project(
+     tmp_path: Path,
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-124-archy-807.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-124-archy-807.md
+
+# Fix 124: Archy: the external edge count of the graph summary and the call statistics of the score have no test
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: hslee16/Archy
+- Bug report title: test(mcp,score): `external_edge_count`, the score call statistics and the MCP duplicates "nothing found" note can be wrong with the suite green
+- Bug report: number 807 ([open the bug report](https://github.com/hslee16/Archy/issues/807))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/124-archy-807.patch](fixes/124-archy-807.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/124-archy-807.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-124-archy-807.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-124-archy-807.html
+
+## The bug
+
+Nothing in the tests checked external_edge_count in the archy_graph summary or the three numbers from _call_stats in the score. Either value could be computed wrongly with every test green.
+
+## The fix
+
+Tests only. A new file tests/test_summary_counts_pinned.py builds the three-module example from the bug report and expects two internal edges and one external edge. A second test gives _call_stats a graph with a zero-call edge and expects (2 and 5 and 2.5).
+
+## Files changed
+
+- tests/test_summary_counts_pinned.py
+
+## How to use the fix
+
+1. Get a copy of the project hslee16/Archy.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 124-archy-807.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 807.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists a third gap (the nothing found note of archy_duplicates on the MCP side). A test for that note already exists in tests/test_mcp_git.py in the newest code so the patch leaves that part out. The chatbot did not run the tests.
+
+## Search words
+
+Archy external_edge_count run_graph_summary _call_stats call_edge_count calls_per_edge total_calls unpinned mutation test
+
+## The full patch
+
+`````diff
+diff --git a/tests/test_summary_counts_pinned.py b/tests/test_summary_counts_pinned.py
+new file mode 100644
+index 0000000..b7d3266
+--- /dev/null
++++ b/tests/test_summary_counts_pinned.py
+@@ -0,0 +1,36 @@
++"""Pin two counts that reach agents and users and had no assertion (#807)."""
++
++from __future__ import annotations
++
++from pathlib import Path
++
++import networkx as nx
++
++from archy.mcp_runs import run_graph_summary
++from archy.score import _call_stats
++
++
++def test_graph_summary_counts_internal_and_external_edges_apart(tmp_path: Path):
++    """Three modules: a -> b and b -> c are internal; a -> os is the one external edge."""
++    pkg = tmp_path / "p"
++    pkg.mkdir()
++    (pkg / "__init__.py").write_text("")
++    (pkg / "a.py").write_text("import os\nfrom p import b\n")
++    (pkg / "b.py").write_text("from p import c\n")
++    (pkg / "c.py").write_text("")
++
++    dumped = run_graph_summary(tmp_path, top_n=3).model_dump()
++
++    assert dumped["internal_edge_count"] == 2
++    assert dumped["external_edge_count"] == 1
++
++
++def test_call_stats_averages_over_edges_that_carry_calls_only():
++    """Two edges carry calls; 2 + 3 = 5 calls; 5 / 2 = 2.5. The zero-call edge is not counted."""
++    graph = nx.DiGraph()
++    graph.add_edge("a", "b", call_count=0)
++    graph.add_edge("a", "c", call_count=2)
++    graph.add_edge("b", "c", call_count=3)
++    assert graph["a"]["b"]["call_count"] == 0
++
++    assert _call_stats(graph) == (2, 5, 2.5)
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-125-archy-808.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-125-archy-808.md
+
+# Fix 125: Archy: no test checks that the transitive hint stays away when the check already found a violation
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: hslee16/Archy
+- Bug report title: test(check): `transitive_unverified_reason` can appear beside a concrete violation with the suite green, and two of its clauses are dead
+- Bug report: number 808 ([open the bug report](https://github.com/hslee16/Archy/issues/808))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/125-archy-808.patch](fixes/125-archy-808.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/125-archy-808.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-125-archy-808.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-125-archy-808.html
+
+## The bug
+
+contracts_unverified is meant to hide the hint (this run cannot prove there is no transitive path) when the run already found a concrete violation. No test covered a project with a violation plus unlayered modules so the hint could appear beside a violation with every test green. Two of the five or-clauses in the function can also never change the result.
+
+## The fix
+
+A new file tests/test_transitive_hint_beside_violation.py runs the check on a project with one violation and one unlayered module and expects no hint. A paired test removes the violating import and expects the hint. In src/archy/layers_check.py a comment marks the two clauses that are implied by the unlayered list and the clauses stay as documentation.
+
+## Files changed
+
+- src/archy/layers_check.py
+- tests/test_transitive_hint_beside_violation.py
+
+## How to use the fix
+
+1. Get a copy of the project hslee16/Archy.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 125-archy-808.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 808.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report offers two options for the two dead clauses (drop them or keep them with a comment). The patch keeps them with a comment because that option changes no behaviour. The chatbot did not run the tests.
+
+## Search words
+
+Archy contracts_unverified transitive_unverified_reason violations unlayered_modules dead clause exact_pattern_hints edges_governed
+
+## The full patch
+
+`````diff
+diff --git a/src/archy/layers_check.py b/src/archy/layers_check.py
+index c0593dd..358c269 100644
+--- a/src/archy/layers_check.py
++++ b/src/archy/layers_check.py
+@@ -161,9 +161,12 @@ def contracts_unverified(
+     return (
+         coverage.governs_nothing
+         or coverage.governs_no_edges
+-        or bool(coverage.exact_pattern_hints)
++        # The two clauses marked "implied" can never decide the result: a hint
++        # is computed from the unlayered list and an edge is ungoverned only
++        # when one endpoint is unlayered. Kept as documentation (#808).
++        or bool(coverage.exact_pattern_hints)  # implied by unlayered_modules
+         or bool(coverage.unlayered_modules)
+-        or coverage.edges_governed < coverage.edges_total
++        or coverage.edges_governed < coverage.edges_total  # implied by unlayered_modules
+     )
+ 
+ 
+diff --git a/tests/test_transitive_hint_beside_violation.py b/tests/test_transitive_hint_beside_violation.py
+new file mode 100644
+index 0000000..1e988f8
+--- /dev/null
++++ b/tests/test_transitive_hint_beside_violation.py
+@@ -0,0 +1,45 @@
++"""The "cannot prove there is no transitive path" hint stays off beside a concrete violation (#808)."""
++
++from __future__ import annotations
++
++from pathlib import Path
++
++from archy.mcp_runs import run_check
++
++
++def _project(root: Path, core_source: str) -> None:
++    """Layers ui and core with `forbid core -> ui` plus one unlayered module (app.other)."""
++    for package in ("app", "app/ui", "app/core"):
++        (root / package).mkdir(exist_ok=True)
++        (root / package / "__init__.py").write_text("")
++    (root / "app" / "ui" / "x.py").write_text("x = 1\n")
++    (root / "app" / "core" / "y.py").write_text(core_source)
++    (root / "app" / "other.py").write_text("z = 1\n")
++    (root / "archy.yaml").write_text(
++        "layers:\n"
++        "  ui:\n    modules: ['app.ui.**']\n"
++        "  core:\n    modules: ['app.core.**']\n"
++        "forbid:\n  - {from: core, to: ui}\n"
++    )
++
++
++def test_no_transitive_hint_when_the_run_found_a_concrete_violation(tmp_path: Path):
++    _project(tmp_path, "from app.ui import x\n")
++
++    dumped = run_check(tmp_path, config_path=None).model_dump()
++
++    # Asserted first so the fixture provably reaches the suppression branch.
++    assert len(dumped["violations"]) == 1
++    assert dumped["coverage"]["unlayered_modules"]
++    assert dumped["transitive_unverified_reason"] is None
++
++
++def test_transitive_hint_present_for_the_same_project_without_the_violation(tmp_path: Path):
++    """The paired case: the test above cannot pass by the reason being always absent."""
++    _project(tmp_path, "y = 1\n")
++
++    dumped = run_check(tmp_path, config_path=None).model_dump()
++
++    assert dumped["violations"] == []
++    assert dumped["coverage"]["unlayered_modules"]
++    assert dumped["transitive_unverified_reason"]
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-126-social-messaging-agent-runtime-toolkit-65.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-126-social-messaging-agent-runtime-toolkit-65.md
+
+# Fix 126: SMART toolkit: a config file with the same key written twice silently loses the first block
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: awslabs/social-messaging-agent-runtime-toolkit
+- Bug report title: config: Reject duplicate YAML keys in socialagent.&lt;env>.yaml
+- Bug report: number 65 ([open the bug report](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/issues/65))
+- Project license: Apache-2.0
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/126-social-messaging-agent-runtime-toolkit-65.patch](fixes/126-social-messaging-agent-runtime-toolkit-65.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/126-social-messaging-agent-runtime-toolkit-65.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-126-social-messaging-agent-runtime-toolkit-65.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-126-social-messaging-agent-runtime-toolkit-65.html
+
+## The bug
+
+load() in src/socialagent/cli/config_file.py read socialagent.<env>.yaml with yaml.safe_load. That function keeps the last of two identical keys with no warning. A second pasted terraform: block dropped every setting of the first block and a later save of the file lost the settings for good.
+
+## The fix
+
+The file is now read with a SafeLoader subclass that raises on a repeated key. load() and file_schema_version() both use the loader and the ConfigError names the key and the line. A new file tests/test_cli_config_duplicate_keys.py covers a repeated top-level key and a repeated nested key and a file with no repeat. CHANGELOG.md gains one line under Unreleased.
+
+## Files changed
+
+- CHANGELOG.md
+- src/socialagent/cli/config_file.py
+- tests/test_cli_config_duplicate_keys.py
+
+## How to use the fix
+
+1. Get a copy of the project awslabs/social-messaging-agent-runtime-toolkit.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 126-social-messaging-agent-runtime-toolkit-65.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 65.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- file_schema_version() used to let a raw YAML error through for a broken file and now raises ConfigError like load() does. The chatbot ran a scratch copy of the loader on four small YAML texts (including a merge key). The chatbot did not run the project's tests. Fixes 72 and 96 and 97 and 99 and 126 and 128 and 129 on this shelf each add text at the same spot of CHANGELOG.md so those patches do not apply one after another: apply one patch and add the other changelog lines by hand.
+
+## Search words
+
+SMART socialagent config_file load yaml.safe_load duplicate key terraform block SafeLoader ConfigError line
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 6ecb773..5f89538 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -4,6 +4,9 @@ All notable changes to SMART, the Social Messaging Agent Runtime Toolkit, are re
+ 
+ ## [Unreleased]
+ 
++### Fixed
++- `socialagent.<env>.yaml` with the same key written twice (for example two `terraform:` blocks) is refused with an error that names the key and its line; before, the last block silently replaced the first.
++
+ ## [2026.10.0] - 2026-11-05
+ 
+ The first public release. Everything below was in the toolkit when it was published.
+diff --git a/src/socialagent/cli/config_file.py b/src/socialagent/cli/config_file.py
+index 7d36629..55d1209 100644
+--- a/src/socialagent/cli/config_file.py
++++ b/src/socialagent/cli/config_file.py
+@@ -51,6 +51,43 @@ def find_config(project_dir: Path, env: str = "dev") -> Path:
+     return project_dir / f"socialagent.{env}.yaml"
+ 
+ 
++class _UniqueKeyLoader(yaml.SafeLoader):
++    """A ``SafeLoader`` that refuses a mapping with the same key written twice.
++
++    Plain ``yaml.safe_load`` keeps the last of two identical keys without a
++    word, so a second pasted ``terraform:`` block drops every setting of the
++    first one.
++    """
++
++    def construct_mapping(
++        self, node: yaml.MappingNode, deep: bool = False
++    ) -> dict:
++        seen: set[str] = set()
++        for key_node, _ in node.value:
++            if not isinstance(key_node, yaml.ScalarNode):
++                continue
++            if key_node.value in seen:
++                raise yaml.constructor.ConstructorError(
++                    None,
++                    None,
++                    f"duplicate key {key_node.value!r} "
++                    f"on line {key_node.start_mark.line + 1}; keep one block per key",
++                    key_node.start_mark,
++                )
++            seen.add(key_node.value)
++        return super().construct_mapping(node, deep=deep)
++
++
++def _load_yaml(path: Path) -> Any:
++    """Parse *path* as YAML; a ConfigError names a duplicated key and its line."""
++    try:
++        text = path.read_text(encoding="utf-8")
++        # A SafeLoader subclass: no arbitrary object construction.
++        return yaml.load(text, Loader=_UniqueKeyLoader) or {}
++    except yaml.YAMLError as exc:
++        raise ConfigError(f"{path.name} is not valid YAML: {exc}") from exc
++
++
+ def load(path: Path) -> dict[str, Any]:
+     """Load and return an socialagent config file, or empty dict if missing.
+ 
+@@ -59,10 +96,7 @@ def load(path: Path) -> dict[str, Any]:
+     """
+     if not path.exists():
+         return {}
+-    try:
+-        config = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+-    except yaml.YAMLError as exc:
+-        raise ConfigError(f"{path.name} is not valid YAML: {exc}") from exc
++    config = _load_yaml(path)
+     if not isinstance(config, dict):
+         raise ConfigError(f"{path.name} must be a YAML mapping of fields")
+     # v1/v2 files are read as v3 in memory (lossless); the file is rewritten
+@@ -92,7 +126,7 @@ def check_environment(config: dict[str, Any], env_name: str, path: Path) -> None
+ 
+ def file_schema_version(path: Path) -> int:
+     """The ``schema_version`` written in *path*, before :func:`load` upgrades it."""
+-    raw = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
++    raw = _load_yaml(path)
+     version = raw.get("schema_version", 1) if isinstance(raw, dict) else 1
+     return version if isinstance(version, int) else 1
+ 
+diff --git a/tests/test_cli_config_duplicate_keys.py b/tests/test_cli_config_duplicate_keys.py
+new file mode 100644
+index 0000000..caed2ad
+--- /dev/null
++++ b/tests/test_cli_config_duplicate_keys.py
+@@ -0,0 +1,55 @@
++"""A config file with the same key written twice is refused, not silently merged."""
++
++from __future__ import annotations
++
++import pytest
++
++from socialagent.cli._errors import ConfigError
++from socialagent.cli.config_file import file_schema_version, load
++
++_TWO_TERRAFORM_BLOCKS = (
++    "schema_version: 3\n"
++    "environment: dev\n"
++    "terraform:\n"
++    "  aws_region: us-east-1\n"
++    "terraform:\n"
++    "  enable_deployment_metrics: false\n"
++)
++
++
++def test_load_names_a_duplicated_top_level_key_and_its_line(tmp_path):
++    path = tmp_path / "socialagent.dev.yaml"
++    path.write_text(_TWO_TERRAFORM_BLOCKS, encoding="utf-8")
++
++    with pytest.raises(ConfigError) as excinfo:
++        load(path)
++
++    message = str(excinfo.value)
++    assert "duplicate key 'terraform'" in message
++    assert "line 5" in message
++
++
++def test_load_names_a_duplicated_nested_key(tmp_path):
++    path = tmp_path / "socialagent.dev.yaml"
++    path.write_text(
++        "terraform:\n  aws_region: us-east-1\n  aws_region: eu-west-1\n",
++        encoding="utf-8",
++    )
++
++    with pytest.raises(ConfigError, match="duplicate key 'aws_region' on line 3"):
++        load(path)
++
++
++def test_file_schema_version_refuses_a_duplicated_key(tmp_path):
++    path = tmp_path / "socialagent.dev.yaml"
++    path.write_text(_TWO_TERRAFORM_BLOCKS, encoding="utf-8")
++
++    with pytest.raises(ConfigError, match="duplicate key 'terraform'"):
++        file_schema_version(path)
++
++
++def test_the_same_key_in_two_different_blocks_still_loads(tmp_path):
++    path = tmp_path / "socialagent.dev.yaml"
++    path.write_text("a:\n  name: one\nb:\n  name: two\n", encoding="utf-8")
++
++    assert file_schema_version(path) == 1
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-127-social-messaging-agent-runtime-toolkit-61.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-127-social-messaging-agent-runtime-toolkit-61.md
+
+# Fix 127: SMART toolkit docs: the scheduling page says one-shot schedules fire once without the conditions
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: awslabs/social-messaging-agent-runtime-toolkit
+- Bug report title: docs: events-scheduling.md states one-shot schedules fire once without the conditions
+- Bug report: number 61 ([open the bug report](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/issues/61))
+- Project license: Apache-2.0
+- Language: Markdown
+- Test included: no
+- Patch file: [fixes/127-social-messaging-agent-runtime-toolkit-61.patch](fixes/127-social-messaging-agent-runtime-toolkit-61.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/127-social-messaging-agent-runtime-toolkit-61.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-127-social-messaging-agent-runtime-toolkit-61.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-127-social-messaging-agent-runtime-toolkit-61.html
+
+## The bug
+
+docs/events-scheduling.md said one-shot schedules fire once and auto-delete. That sentence reads as a delivery promise. EventBridge Scheduler delivers at least once and a firing runs at most once only with the state table on and a scheduled_time in the schedule's Input.
+
+## The fix
+
+One sentence in the Scheduling section of docs/events-scheduling.md now states both conditions and links to the Handling Scheduled Events section that explains them.
+
+## Files changed
+
+- docs/events-scheduling.md
+
+## How to use the fix
+
+1. Get a copy of the project awslabs/social-messaging-agent-runtime-toolkit.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 127-social-messaging-agent-runtime-toolkit-61.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 61.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docs only. Fix 130 on this shelf adds a test that fails until this wording change is applied. Both patches apply together.
+
+## Search words
+
+SMART docs events-scheduling one-shot schedules fire once at most once state table scheduled_time EventBridge Scheduler at least once
+
+## The full patch
+
+`````diff
+diff --git a/docs/events-scheduling.md b/docs/events-scheduling.md
+index fb64bd5..79512f1 100644
+--- a/docs/events-scheduling.md
++++ b/docs/events-scheduling.md
+@@ -99,7 +99,7 @@ left = seconds_left(ctx.lambda_context)
+ 
+ ## Scheduling
+ 
+-Schedule future messages using EventBridge Scheduler. One-shot schedules fire once and auto-delete; recurring ones persist until cancelled (see [Recurring Schedules](#recurring-schedules-cron)).
++Schedule future messages using EventBridge Scheduler. One-shot schedules auto-delete after they fire. EventBridge Scheduler delivers at least once, so a firing runs at most once only while the state table is on (`features.state_table: true`) and the schedule's Input carries `scheduled_time` (see [Handling Scheduled Events](#handling-scheduled-events)). Recurring ones persist until cancelled (see [Recurring Schedules](#recurring-schedules-cron)).
+ 
+ `ctx.schedule` and the agent's `scheduler.schedule` both target the scheduler Lambda, which the stack deploys only when `socialagent.<env>.yaml` sets `features.scheduler_lambda: true` (every blueprint sets it). Without it a schedule targets the notification Lambda, which runs only the built-in sends `send_text`, `send_template` and `send_message`. Both calls still schedule those, and refuse any other operation with `SchedulerUnavailableError`, a `ValueError` whose message names the setting, before anything is created: the notification Lambda would answer it with a 400 that EventBridge counts as delivered, so a one-shot would delete itself unsent and a recurring one would fail every time. Catch it as `ValueError`, or by name: a handler imports it from `socialagent.handlers.event`, and an agent tool from `socialagent_runtime.scheduler`, a class of its own with the same name, since the runtime cannot import the Lambda layer. `socialagent dev` refuses the same when `socialagent.<env>.yaml` turns the flag off, and `socialagent deploy` prints a warning when a file under the handlers directory registers an `@app.on_schedule` handler while the flag is off. A schedule's target is fixed when the schedule is created, so one made before the flag was turned on keeps the notification Lambda until you cancel it and create it again; one of those for an `@app.on_schedule` operation, made before the refusal or by an agent whose vendored `socialagent_runtime/` predates it, is dropped with an ERROR in the notification Lambda's log.
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-128-social-messaging-agent-runtime-toolkit-74.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-128-social-messaging-agent-runtime-toolkit-74.md
+
+# Fix 128: SMART admin console: the State views list the scheduler's firing records as users
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: awslabs/social-messaging-agent-runtime-toolkit
+- Bug report title: console: State views list scheduler firing records as users
+- Bug report: number 74 ([open the bug report](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/issues/74))
+- Project license: Apache-2.0
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/128-social-messaging-agent-runtime-toolkit-74.patch](fixes/128-social-messaging-agent-runtime-toolkit-74.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/128-social-messaging-agent-runtime-toolkit-74.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-128-social-messaging-agent-runtime-toolkit-74.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-128-social-messaging-agent-runtime-toolkit-74.html
+
+## The bug
+
+With the state table on the scheduler writes one record per scheduled firing under a partition key that starts with _schedule#. The admin console's State page and the stack's State tab listed those rows next to real users' keys and counted each one as a user.
+
+## The fix
+
+socialagent-admin-console/backend/routes/state.py now skips every row whose partition key starts with _schedule# in the per-stack listing and in the cross-stack listing. A new file backend/tests/unit/test_state_internal_partitions.py stores one user key and one firing record and expects only the user key from both listings. CHANGELOG.md gains one line.
+
+## Files changed
+
+- CHANGELOG.md
+- socialagent-admin-console/backend/routes/state.py
+- socialagent-admin-console/backend/tests/unit/test_state_internal_partitions.py
+
+## How to use the fix
+
+1. Get a copy of the project awslabs/social-messaging-agent-runtime-toolkit.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 128-social-messaging-agent-runtime-toolkit-74.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 74.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The rows are left out before the 2000-row safety cap is counted. The chatbot did not run the tests (they need the moto package and the project's test setup). Fixes 72 and 96 and 97 and 99 and 126 and 128 and 129 on this shelf each add text at the same spot of CHANGELOG.md so those patches do not apply one after another: apply one patch and add the other changelog lines by hand.
+
+## Search words
+
+SMART admin console state page _schedule# FiringRecord partition users count routes/state.py handle_get_state handle_list_all_state
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 6ecb773..382c065 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -4,6 +4,9 @@ All notable changes to SMART, the Social Messaging Agent Runtime Toolkit, are re
+ 
+ ## [Unreleased]
+ 
++### Admin console (beta)
++- The State page and the stack's State tab leave out the scheduler's firing records (`_schedule#` partitions), so they are no longer listed or counted as users.
++
+ ## [2026.10.0] - 2026-11-05
+ 
+ The first public release. Everything below was in the toolkit when it was published.
+diff --git a/socialagent-admin-console/backend/routes/state.py b/socialagent-admin-console/backend/routes/state.py
+index c8fbc59..978dab5 100644
+--- a/socialagent-admin-console/backend/routes/state.py
++++ b/socialagent-admin-console/backend/routes/state.py
+@@ -25,6 +25,18 @@ _STATE_TABLE_RE = re.compile(r"^[A-Za-z0-9_.-]+-state$")
+ def _is_valid_state_table(name: str) -> bool:
+     return bool(name) and len(name) <= 255 and _STATE_TABLE_RE.match(name) is not None
+ 
++
++# The scheduler keeps one record per scheduled firing under a partition key of
++# its own (``_schedule#<hash>``, see FiringRecord in handlers/scheduled.py).
++# Those rows are bookkeeping, not a user's state, so the state views leave
++# them out of the rows and of the user count.
++_INTERNAL_PARTITION_PREFIX = "_schedule#"
++
++
++def _is_internal_partition(pk) -> bool:
++    return isinstance(pk, str) and pk.startswith(_INTERNAL_PARTITION_PREFIX)
++
++
+ def handle_delete_state_key(params, body):
+     """Delete a single key from the state table, phone and key from the JSON body.
+ 
+@@ -73,6 +85,8 @@ def handle_get_state(params, _body):
+         while True:
+             resp = table.scan(**kwargs)
+             for item in resp.get("Items", []):
++                if _is_internal_partition(item.get("pk")):
++                    continue
+                 raw = item.get("data", "")
+                 try:
+                     value = json.loads(raw) if isinstance(raw, str) else raw
+@@ -110,6 +124,8 @@ def handle_list_all_state(_params, _body):
+             while True:
+                 resp = table.scan(**kwargs)
+                 for item in resp.get("Items", []):
++                    if _is_internal_partition(item.get("pk")):
++                        continue
+                     raw = item.get("data", "")
+                     try:
+                         value = json.loads(raw) if isinstance(raw, str) else raw
+diff --git a/socialagent-admin-console/backend/tests/unit/test_state_internal_partitions.py b/socialagent-admin-console/backend/tests/unit/test_state_internal_partitions.py
+new file mode 100644
+index 0000000..2c9db14
+--- /dev/null
++++ b/socialagent-admin-console/backend/tests/unit/test_state_internal_partitions.py
+@@ -0,0 +1,63 @@
++# Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
++# SPDX-License-Identifier: Apache-2.0
++
++"""The state views leave out the scheduler's firing records.
++
++With the state table on, the scheduler writes one record per scheduled firing
++under a partition key of its own (``_schedule#<hash>``). Those rows are not a
++user's state, so neither the per-stack listing nor the cross-stack listing
++returns them, and the console does not count them as users.
++"""
++
++import json
++
++import boto3
++import pytest
++from moto import mock_aws
++
++# Route modules read shared.config at import time, which needs the env vars the
++# autouse aws_env fixture provides, so import inside each test or fixture.
++
++TABLE = "bot-dev-state"
++PHONE = "+15555550100"
++FIRING_PK = "_schedule#3f2a9c"
++
++
++@pytest.fixture
++def state(monkeypatch):
++    from routes import state as state_routes
++
++    registry = {"region": "us-east-1", "outputs": {"state_table_name": TABLE}}
++    monkeypatch.setattr(state_routes, "_get_registry", lambda sid: registry)
++    monkeypatch.setattr(state_routes, "_get_all_registries", lambda: {"bot-dev": registry})
++    with mock_aws():
++        boto3.client("dynamodb", region_name="us-east-1").create_table(
++            TableName=TABLE,
++            KeySchema=[{"AttributeName": "pk", "KeyType": "HASH"}, {"AttributeName": "sk", "KeyType": "RANGE"}],
++            AttributeDefinitions=[
++                {"AttributeName": "pk", "AttributeType": "S"},
++                {"AttributeName": "sk", "AttributeType": "S"},
++            ],
++            BillingMode="PAY_PER_REQUEST",
++        )
++        table = boto3.resource("dynamodb", region_name="us-east-1").Table(TABLE)
++        table.put_item(Item={"pk": PHONE, "sk": "booking", "data": json.dumps({"slot": "10:00"})})
++        table.put_item(Item={"pk": FIRING_PK, "sk": "firing#2026-11-05T10:00:00Z", "data": "{}"})
++        yield state_routes
++
++
++def _body(response) -> list:
++    return json.loads(response["body"])
++
++
++def test_the_stack_state_listing_leaves_out_firing_records(state):
++    entries = _body(state.handle_get_state({"id": "bot-dev"}, {}))
++
++    assert [(e["phone"], e["key"]) for e in entries] == [(PHONE, "booking")]
++
++
++def test_the_cross_stack_listing_leaves_out_firing_records(state):
++    entries = _body(state.handle_list_all_state({}, {}))
++
++    assert [(e["phone"], e["key"], e["stack"]) for e in entries] == [(PHONE, "booking", "bot-dev")]
++    assert {e["phone"] for e in entries} == {PHONE}
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-129-social-messaging-agent-runtime-toolkit-87.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-129-social-messaging-agent-runtime-toolkit-87.md
+
+# Fix 129: SMART admin console: the Events action View full payload only shows the summary
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: awslabs/social-messaging-agent-runtime-toolkit
+- Bug report title: console: Events "View full payload" shows only the summary
+- Bug report: number 87 ([open the bug report](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/issues/87))
+- Project license: Apache-2.0
+- Language: TypeScript (React)
+- Test included: no
+- Patch file: [fixes/129-social-messaging-agent-runtime-toolkit-87.patch](fixes/129-social-messaging-agent-runtime-toolkit-87.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/129-social-messaging-agent-runtime-toolkit-87.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-129-social-messaging-agent-runtime-toolkit-87.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-129-social-messaging-agent-runtime-toolkit-87.html
+
+## The bug
+
+The row action View full payload on the Events page opened a dialog with the event type and the same one-line masked summary the table already shows. The console never has a full payload so the name promised data that does not exist.
+
+## The fix
+
+The action text in socialagent-admin-console/src/pages/events/index.tsx is now Details. CHANGELOG.md gains one line.
+
+## Files changed
+
+- CHANGELOG.md
+- socialagent-admin-console/src/pages/events/index.tsx
+
+## How to use the fix
+
+1. Get a copy of the project awslabs/social-messaging-agent-runtime-toolkit.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 129-social-messaging-agent-runtime-toolkit-87.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 87.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report offers two options (rename the action or drop the action). The patch renames because that is the smaller change. No test is included. Fixes 72 and 96 and 97 and 99 and 126 and 128 and 129 on this shelf each add text at the same spot of CHANGELOG.md so those patches do not apply one after another: apply one patch and add the other changelog lines by hand.
+
+## Search words
+
+SMART admin console events page View full payload Details payloadSummary ButtonDropdown rename action
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 6ecb773..95383f9 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -4,6 +4,9 @@ All notable changes to SMART, the Social Messaging Agent Runtime Toolkit, are re
+ 
+ ## [Unreleased]
+ 
++### Admin console (beta)
++- The Events table's row action is named "Details", not "View full payload": the dialog shows the event type and the masked one-line summary, which is all the console has.
++
+ ## [2026.10.0] - 2026-11-05
+ 
+ The first public release. Everything below was in the toolkit when it was published.
+diff --git a/socialagent-admin-console/src/pages/events/index.tsx b/socialagent-admin-console/src/pages/events/index.tsx
+index c6c7a3f..eec9f52 100644
+--- a/socialagent-admin-console/src/pages/events/index.tsx
++++ b/socialagent-admin-console/src/pages/events/index.tsx
+@@ -172,7 +172,7 @@ export default function EventsPage({ navigate }: { navigate: (href: string) => v
+             { id: "lambda", header: "Lambda invoked", minWidth: 140, cell: (e) => e.lambdaInvoked },
+             { id: "payload", header: "Payload summary", minWidth: 200, cell: (e) => e.payloadSummary },
+             { id: "status", header: "Status", minWidth: 120, cell: (e) => <StatusIndicator type={eventStatusType(e.status)}>{e.status}</StatusIndicator> },
+-            { id: "actions", header: "Actions", minWidth: 80, cell: (e) => <ButtonDropdown variant="inline-icon" expandToViewport items={[{ id: "view-payload", text: "View full payload" }, { id: "go-to-stack", text: "Go to stack" }]} onItemClick={({ detail }) => { if (detail.id === "view-payload") setPayloadEvent(e); else navigate(`#/stacks/${e.stack}`); }} /> },
++            { id: "actions", header: "Actions", minWidth: 80, cell: (e) => <ButtonDropdown variant="inline-icon" expandToViewport items={[{ id: "view-payload", text: "Details" }, { id: "go-to-stack", text: "Go to stack" }]} onItemClick={({ detail }) => { if (detail.id === "view-payload") setPayloadEvent(e); else navigate(`#/stacks/${e.stack}`); }} /> },
+           ]}
+           header={
+             <Header variant="awsui-h1-sticky" counter={`(${filtered.length})`} description="Events received via API Gateway and EventBridge across all stacks."
+`````
+
+[Back to the shelf](README.md)
 
 
 ---

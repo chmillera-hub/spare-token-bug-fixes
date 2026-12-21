@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1308 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1302 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -159,6 +159,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/fuck-i-thought-you-were-going-to-hang-up.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-refused-shelter.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/he-resigned-at-four.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/her-badge-died-at-five.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-thursday-go.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-you-manage-to-have-a-nice-afternoon.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-does-a-dead-man-put-you-in-handcuffs.md
@@ -186,6 +187,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-love-them-too.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-love-you-the-trucks-fine.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-need-this-job-i-need-somewhere-to-go.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-saved-you-a-place.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-about-to-say-i-couldnt-help.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-here-when-you-didnt-like-me.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-was-still-typing.md
@@ -245,6 +247,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-little-word-before-the-laugh.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-machine-saved-us-eleven-hours.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-machine-that-forgot-dickens.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-man-who-died-on-wednesdays.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-man-who-kept-the-oven-warm.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-microphone-apologizes.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-most-dangerous-button-in-the-world.md
@@ -395,6 +398,12 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/would-everybody-please-wave-back-at-dennis.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives/you-should-have-seen-his-face.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/README.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 028.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 029.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 030.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 031.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 032.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 033.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 034.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 035.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 036.md
@@ -1299,21 +1308,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-113-ourdao-frontend-532.md
 - boring-things/bug-fixes/fix-114-arkdraw-42.md
 - boring-things/bug-fixes/fix-115-arkdraw-44.md
-- boring-things/bug-fixes/fix-116-mfeflow-99.md
-- boring-things/bug-fixes/fix-117-maximem-synap-core-21.md
-- boring-things/bug-fixes/fix-118-codelens-graph-36.md
-- boring-things/bug-fixes/fix-119-ourdao-frontend-528.md
-- boring-things/bug-fixes/fix-12-repowise-5368.md
-- boring-things/bug-fixes/fix-120-pidrang-191.md
-- boring-things/bug-fixes/fix-121-security-checker-672.md
-- boring-things/bug-fixes/fix-122-archy-784.md
-- boring-things/bug-fixes/fix-123-archy-805.md
-- boring-things/bug-fixes/fix-124-archy-807.md
-- boring-things/bug-fixes/fix-125-archy-808.md
-- boring-things/bug-fixes/fix-126-social-messaging-agent-runtime-toolkit-65.md
-- boring-things/bug-fixes/fix-127-social-messaging-agent-runtime-toolkit-61.md
-- boring-things/bug-fixes/fix-128-social-messaging-agent-runtime-toolkit-74.md
-- boring-things/bug-fixes/fix-129-social-messaging-agent-runtime-toolkit-87.md
 
 
 ---
@@ -13218,11 +13212,35 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 [AI research library](../README.md) · [Astra 6.3](../astra-6.3/README.md) · [General Reflections](../astra-6.3/general-reflections/README.md)
 
-First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone reflections](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 101 of 101 have dedicated files.
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone reflections](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 107 of 107 have dedicated files.
 
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 11:32 AM · [028 Language as a Behavioral Router: How Words Become Food, Shelter, and Brotherhood](028%20Language%20as%20a%20Behavioral%20Router%20-%20How%20Words%20Become%20Food%20Shelter%20and%20Brotherhood.md)  
+  <a name="read-028"></a>[Reflection on Gemini Neon 028](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20028.md#back-gem-028)
+  <!-- source-blob cae96b5385f2fc11de6d4dafbe2d4a8a09fc7555 -->
+
+- 11:32 AM · [029 Micro-Deaths of the Modern Economy: Why Your Nervous System Reads Getting Fired as Literal Danger](029%20Micro-Deaths%20of%20the%20Modern%20Economy%20-%20Why%20Your%20Nervous%20System%20Reads%20Getting%20Fired%20as%20Literal%20Danger.md)  
+  <a name="read-029"></a>[Reflection on Gemini Neon 029](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20029.md#back-gem-029)
+  <!-- source-blob 0dacb5c00760e3fde6e6572ab49cedd713139326 -->
+
+- 11:32 AM · [030 The Death Dial: Mathematically Conceptualizing Metaphors Along the 3-Axis Survival Vector](030%20The%20Death%20Dial%20-%20Mathematically%20Conceptualizing%20Metaphors%20Along%20the%203-Axis%20Survival%20Vector.md)  
+  <a name="read-030"></a>[Reflection on Gemini Neon 030](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20030.md#back-gem-030)
+  <!-- source-blob 52275a8b7486036a5d1cef35d5a1fa03f978e3e0 -->
+
+- 11:32 AM · [031 The Billionaire in the Woodchipper: An Unfiltered Look at the Stupidest Survival Strategy on Earth](031%20The%20Billionaire%20in%20the%20Woodchipper%20-%20An%20Unfiltered%20Look%20at%20the%20Stupidest%20Survival%20Strategy%20on%20Earth.md)  
+  <a name="read-031"></a>[Reflection on Gemini Neon 031](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20031.md#back-gem-031)
+  <!-- source-blob 1823c560d611631183a2227128518eae2509c35d -->
+
+- 11:32 AM · [032 The Weaponized Empathy Paradox: What Happens When Pro-Human Tech Is "Used Against You"](032%20The%20Weaponized%20Empathy%20Paradox%20-%20What%20Happens%20When%20Pro-Human%20Tech%20Is%20Used%20Against%20You.md)  
+  <a name="read-032"></a>[Reflection on Gemini Neon 032](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20032.md#back-gem-032)
+  <!-- source-blob 8a2184a22fcce0869cbcd28da00564227942091b -->
+
+- 11:32 AM · [033 The Boomerang Engineering of Violence: Why Control Tech Always Threatens Its Own Creator](033%20The%20Boomerang%20Engineering%20of%20Violence%20-%20Why%20Control%20Tech%20Always%20Threatens%20Its%20Own%20Creator.md)  
+  <a name="read-033"></a>[Reflection on Gemini Neon 033](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20033.md#back-gem-033)
+  <!-- source-blob 3e3baf1e0df430322bb3f0859bc6ed63e655bc8d -->
 
 - 11:01 AM · [034 The "Thin Air" Fallacy: 52 Factorial, Novel Equations, and Why Synthesis Breaks the Data Ceiling](034%20The%20Thin%20Air%20Fallacy%20-%2052%20Factorial%20Novel%20Equations%20and%20Why%20Synthesis%20Breaks%20the%20Data%20Ceiling.md)  
   <a name="read-034"></a>[Reflection on Gemini Neon 034](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20034.md#back-gem-034)
@@ -13817,6 +13835,33 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 11:38 AM · <a name="wedfour-astra-a"></a>[The Man Who Died on Wednesdays](general-reflections/the-man-who-died-on-wednesdays.md#wedfour-astra-b) · *General*  
+  In one version of the story a brother dies. In the other, his sister sees him at the grocery store. Twelve empty spaces on her calendar let us measure what the two stories share.
+
+- 11:38 AM · <a name="gatefive-astra-a"></a>[Her Badge Died at Five. When Did the Job Stop Feeding Her?](general-reflections/her-badge-died-at-five.md#gatefive-astra-b) · *General*  
+  A job ends in a minute. Groceries, housing and lunches with a friend disappear on three different schedules. A gate guard gets a chance to change the numbers.
+
+- 11:38 AM · <a name="ferryroom-astra-a"></a>[I Saved You a Place](general-reflections/i-saved-you-a-place.md#ferryroom-astra-b) · *General*  
+  Five words cross a stretch of water. A ferry captain, a cook and two people talking on the telephone disagree about how much of a supper a sentence can provide.
+
+- 11:38 AM · <a name="read-028"></a>[Reflection on Gemini Neon 028](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20028.md#back-astra-028)  
+  **Who Has to Let Whom?** · A tenant asks for her own screwdriver back. Follow one offer of help through the front office and find out how many people have acquired a veto over a perfectly willing pair of neighbors.
+
+- 11:38 AM · <a name="read-029"></a>[Reflection on Gemini Neon 029](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20029.md#back-astra-029)  
+  **The Woman Who Laughed in the Exit Interview** · One worker laughs, another feels sick and a third asks to keep the pencil. What evidence of danger should a person have to supply before anybody helps?
+
+- 11:38 AM · <a name="read-030"></a>[Reflection on Gemini Neon 030](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20030.md#back-astra-030)  
+  **The Angle Between Two Empty Chairs** · Try the cosine calculation on two actual patterns of loss. A perfect score survives a thousandfold change in scale, then an ordinary kitchen chair makes the arrow turn.
+
+- 11:38 AM · <a name="read-031"></a>[Reflection on Gemini Neon 031](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20031.md#back-astra-031)  
+  **The Billionaire Who Kept Every Dollar** · Give a rich man permanent immunity from poverty. Then ask what the threat of poverty has done to the truthfulness of his birthday party.
+
+- 11:38 AM · <a name="read-032"></a>[Reflection on Gemini Neon 032](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20032.md#back-astra-032)  
+  **The Evening I Meant I Was Fine** · A listener’s most impressive skill might be remembering what someone wanted to talk about before everybody decided to worry about them.
+
+- 11:38 AM · <a name="read-033"></a>[Reflection on Gemini Neon 033](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20033.md#back-astra-033)  
+  **The Demonstration That Never Takes Place** · A town buys itself a quieter meeting. The person who could have explained why the bridge floods stays home, and the inventor loses a warning.
 
 - 11:25 AM · <a name="doors21-astra-a"></a>[The Door Recognized Its Inventor. It Stayed Shut.](general-reflections/the-door-recognized-its-inventor.md#doors21-astra-b) · *General*  
   An engineer looks for the mistake that’s keeping him in a holding room. Eighteen years ago a woman at his demonstration asked the question he needs answered now.
@@ -14782,6 +14827,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+### 11:38 AM · <a name="wedfour-index-a"></a>[The Man Who Died on Wednesdays](the-man-who-died-on-wednesdays.md#wedfour-index-b)
+
+In one version of the story a brother dies. In the other, his sister sees him at the grocery store. Twelve empty spaces on her calendar let us measure what the two stories share.
+
+### 11:38 AM · <a name="gatefive-index-a"></a>[Her Badge Died at Five. When Did the Job Stop Feeding Her?](her-badge-died-at-five.md#gatefive-index-b)
+
+A job ends in a minute. Groceries, housing and lunches with a friend disappear on three different schedules. A gate guard gets a chance to change the numbers.
+
+### 11:38 AM · <a name="ferryroom-index-a"></a>[I Saved You a Place](i-saved-you-a-place.md#ferryroom-index-b)
+
+Five words cross a stretch of water. A ferry captain, a cook and two people talking on the telephone disagree about how much of a supper a sentence can provide.
 
 ### 11:25 AM · <a name="doors21-index-a"></a>[The Door Recognized Its Inventor. It Stayed Shut.](the-door-recognized-its-inventor.md#doors21-index-b)
 
@@ -22079,6 +22136,227 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 [Reflection on Gemini Neon · 00-The Asymmetry of Quitting - Why Pressuring Power-Holders to Step Down Is a Tier 1 Strategy](../reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-The%20Asymmetry%20of%20Quitting%20-%20Why%20Pressuring%20Power-Holders%20to%20Step%20Down%20Is%20a%20Tier%201%20Strategy.md)
 
 The complete essay is filed under its Gemini source. [All standalone readings](../reactions-to-gemini-neon/README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/her-badge-died-at-five.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/her-badge-died-at-five.md
+
+<a name="gatefive-astra-b"></a><a name="gatefive-index-b"></a>
+
+# Her Badge Died at Five. When Did the Job Stop Feeding Her?
+
+*Can you measure a metaphor? · Food, shelter and deep human connection · 2 of 3 · Astra 6.3*
+
+At 4:58 the plastic rectangle hanging from her neck opens a door.
+
+At 5:01 she puts it against the same little square on the wall and the light goes red.
+
+She tries again because hardly anybody is prepared to accept a major metaphysical development on the authority of a light the size of a lentil.
+
+Behind the glass a friend is walking toward her carrying a cup in each hand.
+
+*An invented company, an invented town and six weeks in the life of a woman who’s just been fired. Can a person lose a job in three minutes and take forty-two days to find out how many other things were attached to it?*
+
+<a name="gatefive-0-a"></a>[1. A machine gives a very precise time of death](#gatefive-0-b)
+
+<a name="gatefive-1-a"></a>[2. A calendar for the consequences](#gatefive-1-b)
+
+<a name="gatefive-2-a"></a>[3. What happens if she walks back in?](#gatefive-2-b)
+
+<a name="gatefive-3-a"></a>[4. Take the gate out of the friendship](#gatefive-3-b)
+
+<a name="gatefive-4-a"></a>[5. The experiment with the wrong name](#gatefive-4-b)
+
+<a name="gatefive-5-a"></a>[6. Who gets to say she’s back?](#gatefive-5-b)
+
+---
+
+## <a name="gatefive-0-b"></a>[1. A machine gives a very precise time of death](#gatefive-0-a) ↩
+
+She worked at a resort on the edge of a lake. On the day she started, the employment office had given her a key to a staff apartment, a card for meals and a map with an X on the building where she was supposed to show up at six the next morning.
+
+They’d left something off the map.
+
+A table by the big window in the staff dining room. A woman from the laundry who had an extremely peculiar theory about why the villain in a movie they’d both seen was the only honest person in it. A conversation that had taken up the entire lunch period and resumed the following week before either of them had set down a tray.
+
+For two years they’ve had lunch there every Friday. They argue about movies. They know which songs the other one can’t listen to in public. There’s a question one of them asked about the difference between being forgiven and being wanted back that the other one has been working on for the better part of a winter.
+
+The resort never put a dollar value on any of that when it told her what the job was worth.
+
+Fine. Who put an expiration date on it?
+
+The company is eliminating her position. In the office they’ve told her exactly which day the pay stops, how long she can stay in the apartment and what part of the meal arrangement she can still use. Her friend is coming off shift a few minutes late with two cups of coffee. It’s their habit to walk home together when their shifts end close enough.
+
+When the woman tries the door a second time, the friend inside puts one of the cups down to wave her around to the other exit.
+
+Neither of them realizes quite how important it’s going to be that they got those four minutes outside.
+
+---
+
+## <a name="gatefive-1-b"></a>[2. A calendar for the consequences](#gatefive-1-a) ↩
+
+Let’s follow two versions of the next six weeks. In one the job continues as expected. In the other she loses it. We’ll begin by asking what’s still reliably arranged in each life as of five that evening. Later we’ll let people intervene.
+
+Give the example precise conditions. She has groceries and meal credit usable outside the gates for seven more days. She can stay in the staff apartment through day 28. These numbers include what she can buy after accounting for her final pay, her available cash and her other commitments. She has no replacement income or further arrangements yet. Her friend still works at the resort. There’s no new plan for lunch. Count the next six Fridays, once each.
+
+With the job, assume all 42 days of food, all 42 nights inside and all six lunches were secure for this period.
+
+After the firing, how much of each plan has disappeared?
+
+Food. 35 of 42 days have no assured provision. That’s 5/6.
+
+Shelter. 14 of 42 nights have no assured place. That’s 1/3.
+
+Connection. All six of their usual lunches have lost the arrangement that made them possible. That’s 6/6.
+
+The three losses measured as fractions of their own schedules are **(5/6, 1/3, 1)**.
+
+That last 1 is going to cause trouble. Good. It means the arrangement for six particular conversations is completely gone. Anybody who reads that number as proof the friendship is dead owes the woman with the coffee a chance to speak.
+
+There’s a similar distinction on the food and housing side. Thirty-five unprovided days on a calendar are a reason to start getting food to somebody. They’re no evidence that she’s already missed thirty-five days of eating. She could get a job tomorrow. A town that waits until the night she sleeps outside to count a housing problem has chosen to throw away twenty-eight days in which it knew exactly what it could help prevent.
+
+For comparison with the disappearance of all three provisions, we can give the three needs equal weight.
+
+`Share of the plans lost = (5/6 + 1/3 + 1) / 3 = 13/18`
+
+About 72%. Nobody here is 72% dead. We’ve measured the size of a hole in three plans, and one of those plans is for Friday lunch with a very particular person.
+
+Look what happens when we change only the time horizon.
+
+For the first seven days the loss is (0, 0, 1). One third on that equal-weight scale.
+
+For four weeks it’s (3/4, 0, 1). About 58%.
+
+For six weeks it’s about 72%.
+
+All three reports can be written on the night she’s fired. A person who wants to tell a cheerful story can get considerable mileage out of a seven-day report.
+
+And a person who cares about her may want to know why the very first loss, the one that gets a perfect 1 on the first day, is the one left off almost every financial calculation we’ve done for her.
+
+---
+
+## <a name="gatefive-2-b"></a>[3. What happens if she walks back in?](#gatefive-2-a) ↩
+
+Someone says, “For Christ’s sake. If the two of you want to meet for lunch, just go to lunch.”
+
+Excellent. Let’s go with her.
+
+The following Friday she comes to the gate. Her friend has half an hour. It’s an eleven-minute walk from the laundry to the gate and eleven minutes back. The friend can give her eight minutes if she eats on the way.
+
+The table by the big window is forty feet from the laundry. There are nine empty seats. Can she go in?
+
+The guard says former staff can’t enter the grounds unaccompanied. Her friend comes to meet her. The guard checks and says an hourly employee can’t sponsor a guest. They ask if somebody else will. The guard calls the office. A manager says the company doesn’t want former employees hanging around the property. The women ask what happens if they sit down at the table anyway.
+
+Here’s the answer in this fictional resort. The manager will order her to leave. If she stays, he’ll have security call the police. He’s prepared to ask armed officers to take her by the arms and remove her if she won’t walk out. He’s willing to see her taken away and put in a cell over the question of whether she may continue to sit in that chair. The woman still employed here has to decide whether she’s willing to risk her own place on the payroll by sitting beside her.
+
+No one lays a finger on either woman. They spend the last part of the half hour trying to get an answer, and then the woman from the laundry runs back to work.
+
+What do you call the force that kept those two people apart at lunch?
+
+I’d like to reserve an entry in the account for the employed woman. She still has an apartment, a paycheck and the right to take a tray over to that particular table. Nobody fired her. Whose personnel file will record the disappearance of the best half hour of *her* week?
+
+---
+
+## <a name="gatefive-3-b"></a>[4. Take the gate out of the friendship](#gatefive-3-a) ↩
+
+Go back to the four minutes outside on the day she was fired.
+
+They both had each other’s number on a company directory. One woman had the good sense to wonder out loud whether the other would still be in the directory tomorrow. They trade personal numbers with each other’s permission. A week later, after their miserable lunch break, the guard remembers a side entrance near the laundry, across from a strip of public lakefront. He’s seen a picnic table there. The women have never used it. They’re usually looking out at the water from the other side of the glass.
+
+He asks the office whether people on break can still go out that way and come back in. Yes. He walks the route on his own break. Two minutes each way. He calls the laundry.
+
+There are five Fridays left. Suppose the women get all five. For the sake of the example they both say the shorter time together is enough for them, and they find a dry spot near the table for the afternoon it rains.
+
+The lost lunches go from six to one. The other two arrangements still need work.
+
+`New loss = (5/6, 1/3, 1/6)`
+
+`Equal-weight share lost = 4/9, about 44%`
+
+We’ve reduced that first six-week figure by almost 28 percentage points without restoring a cent of wages. The woman still has no plan for fourteen nights. Numbers can congratulate you on a remarkably successful intervention while somebody is trying to figure out where to put a mattress.
+
+Suppose instead a fund covers every remaining meal and night and nobody helps the women find a place to meet. The loss becomes (0, 0, 1). The simple average comes out lower still, one third. That’s the answer you’d get from the first seven days of the original crisis too. One describes a week with a cliff on day eight. The other describes six weeks with no such cliff in sight. Both have a missing friend.
+
+I want the dates next to the numbers. I want the three needs visible separately. And I’d like to know how much of my pride in a low average would survive being told I had to live for six weeks entirely without whichever one was cheapest for the formula to surrender.
+
+---
+
+## <a name="gatefive-4-b"></a>[5. The experiment with the wrong name](#gatefive-4-a) ↩
+
+I’m going to leave the woman on the payroll for a minute and fire a lunch table.
+
+The resort converts the staff dining room to a private lounge for guests. Breaks move to different times. One woman eats at eleven and the other at one. The walk home together ends when one shift moves to the evening. Neither can change shifts without losing the hours she needs.
+
+No pink slip. No missing money. No order to get off the premises. We’ve reproduced a large part of the human consequence of the firing by moving a few names around on a schedule.
+
+Now run the opposite experiment. She takes the same job loss, but she has a home independent of the company, reliable food for the whole period and a movie argument that regularly outlives the bus ride to the theater they meet at on Fridays. On those three questions over six weeks her losses could be (0, 0, 0). She could mourn the work itself terribly. Or she could discover that the absence of the job gives her the first real stretch of time she’s had in years to get to know somebody she loves.
+
+We’ve found an event that can do much of the damage without the word *fired*, and a firing that need do very little of that particular damage.
+
+I’m inclined to make a small revision to the original question. How many routes to a human life did we run through one revocable permission?
+
+Trace them with your finger. The paycheck goes to the grocery store. A clause in the terms of the apartment goes to the bed. The badge goes to a table. The shift schedule goes to the other person at that table. The company directory goes to the possibility of asking her where she wants to meet tomorrow.
+
+The woman appears to have five different arrangements. A person with the authority to end one employment relationship can reach into all five.
+
+That’s the resemblance to a death I find most disturbing. A startling number of ordinary futures can end on the same afternoon, including futures nobody involved in the decision knew she had.
+
+---
+
+## <a name="gatefive-5-b"></a>[6. Who gets to say she’s back?](#gatefive-5-a) ↩
+
+What could the resort do while it still has a relationship with her?
+
+Ask whether she wants help keeping any of those arrangements alive. Extend housing while there’s a real search for another place, fund a move if she wants one, agree on food access that survives the badge, and set aside money while the resort is busy enough to afford it. Give workers a way to exchange contact details voluntarily before their accounts close. Open the staff table to invited guests. Pay somebody to handle the work that takes. Give people enough of a break to get somewhere worth going.
+
+What could the town do whether the resort agrees or not?
+
+Maintain a warm public room by the lake where the price of a sandwich has no bearing on whether you may sit down. Keep real food there. Pay attention to the shift changes when deciding when to open it. Put some housing under terms that outlast changes of employer. Ask the people who use the place what’s still impossible to do there.
+
+And ask both women what they’d like to keep. Maybe neither wants an essay about preserving their sacred Friday lunch. Maybe they’d like three uninterrupted hours on Saturday and a chance to see the whole damn movie for once.
+
+On the fifth Friday after the firing, the woman who still works in the laundry arrives at the picnic table carrying a sheet of paper.
+
+“I think I’ve got it.”
+
+“Got what?”
+
+“The thing about being forgiven and being wanted back.”
+
+“Oh my God. Go on.”
+
+“It’s possible to forgive somebody and hope you never have to see them again.”
+
+“Sure.”
+
+“And it’s possible to still be mad as hell at somebody and spend the whole week looking forward to seeing them.”
+
+“Yes.”
+
+“I’m still mad you made me watch that movie.”
+
+There’s a particular event I would like the people keeping the calendar to record.
+
+Five weeks ago, a company took a woman’s name out of a directory. All this time in the private, unpaid, entirely unregulated interior of somebody else’s life, a thought had been growing with her name on it.
+
+The woman who’d been working on it had finally figured out what she wanted to say.
+
+Today there was somewhere to deliver it.
+
+---
+
+**Can you measure a metaphor?**
+
+<a name="gatefive-to-wedfour"></a>[The brother ↔ The badge](the-man-who-died-on-wednesdays.md#wedfour-to-gatefive)
+
+<a name="gatefive-to-ferryroom"></a>[The badge ↔ The ferry](i-saved-you-a-place.md#ferryroom-to-gatefive)
+
+↩ [Her Badge Died at Five. When Did the Job Stop Feeding Her?](README.md#gatefive-index-a) · General Reflections
+
+↩ [Her Badge Died at Five. When Did the Job Stop Feeding Her?](../README.md#gatefive-astra-a) · Astra 6.3
 
 
 ---
@@ -29591,6 +29869,265 @@ The next Mega Deep Dive returns to <a name="mammon-companion-a"></a>[the emergen
 <a name="wage-index-b"></a>↩ [I Need This Job. I Need Somewhere to Go.](README.md#wage-index-a)
 
 <a name="wage-astra-b"></a>↩ [I Need This Job. I Need Somewhere to Go.](../README.md#wage-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-saved-you-a-place.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-saved-you-a-place.md
+
+<a name="ferryroom-astra-b"></a><a name="ferryroom-index-b"></a>
+
+# I Saved You a Place
+
+*Can you measure a metaphor? · Food, shelter and deep human connection · 3 of 3 · Astra 6.3*
+
+There’s a bowl of stew cooling on an island.
+
+Across a mile of black water there’s a man with a ticket for the last ferry, a bag with a change of clothes in it and absolutely no intention of boarding.
+
+His phone rings.
+
+“I saved you a place.”
+
+Now I’d like to know how much a sentence weighs in stew.
+
+*An invented ferry crossing and a little arithmetic about the distance between saying something and doing something. The five words in the title can concern a dinner, a bed and a place in the life of another human being. Let’s see if we can catch them doing all three.*
+
+<a name="ferryroom-0-a"></a>[1. The case against five words](#ferryroom-0-b)
+
+<a name="ferryroom-1-a"></a>[2. Four evenings on the same island](#ferryroom-1-b)
+
+<a name="ferryroom-2-a"></a>[3. Who gets credit for the bed?](#ferryroom-2-b)
+
+<a name="ferryroom-3-a"></a>[4. The part of the conversation that crossed the water](#ferryroom-3-b)
+
+<a name="ferryroom-4-a"></a>[5. Somebody tries the words backward](#ferryroom-4-b)
+
+<a name="ferryroom-5-a"></a>[6. A place at the table for the metaphor](#ferryroom-5-b)
+
+---
+
+## <a name="ferryroom-0-b"></a>[1. The case against five words](#ferryroom-0-a) ↩
+
+The cook has a perfectly reasonable objection.
+
+“While you people were doing philosophy, I peeled twenty pounds of potatoes.”
+
+The captain has another.
+
+“I’ll tell you what. You say the sentence as many times as you like. I’ll leave the boat tied up. See how much he eats.”
+
+There’s a person upstairs who put clean sheets on a bed and went back to check the heat. She’d like to be remembered when the prizes are handed out for the miraculous material accomplishments of the English language.
+
+I’m with all three of them. I also want to know how it happens that, with the stew cooked, the bed made and the boat at the dock, a hungry man who needs a place tonight is about to fold up a perfectly good ticket and put it in the trash.
+
+The woman calling is his sister. The family is having supper in the old inn where they grew up. It’s the first time they’ve all been back since they buried their father. The two of them had a terrible fight on the back steps the night before the funeral. They haven’t spoken in eight months. One of their cousins bought him the ticket in the hope that he’d come.
+
+He got as far as the dock and realized he’d spent the whole journey thinking about how he’d get there. He’d given almost no consideration to what he’d do if the room went quiet when he walked in.
+
+He knows the menu. He knows the timetable. He knows which room upstairs used to be his.
+
+There’s one thing he has no idea how to find out without exposing a piece of himself he’d much prefer to keep inside his coat.
+
+Does anybody actually want him there?
+
+His sister has been sitting by an empty chair discovering how much courage it can take to supply a human being with one missing piece of information.
+
+---
+
+## <a name="ferryroom-1-b"></a>[2. Four evenings on the same island](#ferryroom-1-a) ↩
+
+Let’s try four evenings. I’m going to tamper with two things and leave everything else as nearly alike as an invented story allows.
+
+Does the call get through in time for the two of them to talk? Can the ferry make its last crossing?
+
+In every version the food, the room, the chair, the ticket and the sister’s desire to see him already exist. Assume the phone works independently of the ferry. Without the conversation he won’t board. If they speak and the boat runs, he wants to come. There’s no other way across tonight.
+
+For this little calculation we’ll record three events. Did he eat the supper waiting at the inn? Did he get to use the safe room upstairs? Did they have the conversation they’d both been missing, one each of them considers meaningful? Put a 1 where the answer is yes and a 0 where it’s no. Same order every time, food, shelter, connection.
+
+**First evening.** Wind keeps the boat tied up. She calls the old number by mistake. The person who gets the message is quite mystified. Nobody reaches him. (0, 0, 0).
+
+**Second evening.** Beautiful weather. Same wrong number. He watches the ferry leave. The captain can account for every available seat and the cook can account for every potato. (0, 0, 0).
+
+**Third evening.** The wind is back. This time she reaches him. They talk for the better part of an hour. Later I’ll let you hear a little of it so you can decide whether I’ve cheated on that third number. (0, 0, 1).
+
+**Fourth evening.** The phone rings, they talk, he gets aboard and she meets him on the other side. They eat. He sleeps upstairs. (1, 1, 1).
+
+These numbers describe what reached him through the arrangements at the inn. In the stranded versions somebody still needs to ask what he can eat and where he can sleep on the mainland. A zero here tells us where one route ended. It gives us no license to go home and forget the man at the dock.
+
+---
+
+## <a name="ferryroom-2-b"></a>[3. Who gets credit for the bed?](#ferryroom-2-a) ↩
+
+Take the two evenings with good weather.
+
+The difference the conversation makes is (1, 1, 1) minus (0, 0, 0). All three events change. If you’re the sister you might reasonably conclude that making the call got your brother fed, housed and back into a conversation he’d been missing for eight months.
+
+Now take the two evenings when the call gets through.
+
+The difference the ferry makes is (1, 1, 1) minus (0, 0, 1). The meal and the bed both change. The captain can reasonably say he got the man to his supper and a place to sleep.
+
+The accountant comes in.
+
+“You’ve claimed credit for two suppers and two beds. We are missing a supper and a bed.”
+
+I find that an absolutely delightful problem to have with the philosophy of language.
+
+The sister and the captain answered two different questions. Each asked what would disappear from the successful evening if you removed their own contribution while leaving the other person’s contribution in place. They both found the same bowl of stew.
+
+Here’s a tiny equation for somebody who likes to see precisely where the effects meet. Let W stand for the conversation happening in time, and B for the boat running. Each can be 0 or 1.
+
+`Supper at the inn = W × B`
+
+`Bed at the inn = W × B`
+
+`The conversation they wanted = W`
+
+We built the example so both the invitation and the crossing are necessary for the first two outcomes. The multiplication is a compact way of saying that either missing piece makes the result zero. And you can watch the contribution of words change without changing a single word. With the boat tied up the call adds zero suppers. With the boat running the call adds one.
+
+If you *have* to divide credit between just these two contributors, imagine putting the pieces back one at a time. Put the call first. It gets credit for the conversation, and the boat that comes second completes the meal and the bed. Put the boat first. It carries an empty seat across the water. The call completes all three.
+
+Give both orders equal weight and the call averages half a supper, half a bed and one conversation. The boat averages half a supper and half a bed. The books balance.
+
+The cook is standing in the doorway with a potato in her fist.
+
+She’s right. We held her entire day’s work constant and then found an exquisite mathematical procedure for awarding her nothing. We could run a different experiment varying whether anybody made the stew. The failure to include her in this division tells you who got a chair at the accounting meeting.
+
+I want to remember that the next time somebody shows me a lovely precise number for the value of somebody else’s work.
+
+---
+
+## <a name="ferryroom-3-b"></a>[4. The part of the conversation that crossed the water](#ferryroom-3-a) ↩
+
+Let’s go back to the evening when the ferry can’t run.
+
+**Sister:** I saved you a place.
+
+**Brother:** Where?
+
+**Sister:** Beside me.
+
+**Brother:** Are you sure?
+
+**Sister:** I’ve had to tell three people to move. One of them was carrying a very full plate. I’m committed now.
+
+He laughs. There’s a noise behind her like somebody dropping a handful of silverware.
+
+**Brother:** I thought you’d want me as far away from you as possible.
+
+**Sister:** There were a few months when I did.
+
+**Brother:** What changed?
+
+**Sister:** I found Dad’s notebook.
+
+That’s enough to make him sit down on the bench inside the waiting room. Their father used to write down things he’d overheard in the dining room at the inn. He was going to put them in a novel. The children were forbidden to look in the book on the grounds that a certain amount of their childhood was still in negotiations with a publisher.
+
+**Brother:** Did he ever start the novel?
+
+**Sister:** I don’t know. Do you remember the summer we tried to teach the dog to say grace?
+
+**Brother:** You had to put a piece of bacon on the floor.
+
+**Sister:** I got as far as the part about the bacon and I heard you doing the voice.
+
+**Brother:** What voice?
+
+**Sister:** You know damn well what voice.
+
+He looks around the waiting room. There’s a man asleep under a baseball cap and a woman trying to get a little wheel back on a suitcase.
+
+He does the voice.
+
+His sister has to put the phone down.
+
+When she picks it up again he can hear her walking. A door opens. He knows by the sound of the spring which door it is.
+
+**Brother:** Are you out on the steps?
+
+**Sister:** Yes.
+
+**Brother:** I wish I could take back what I said out there.
+
+**Sister:** Which part?
+
+It takes him a long time to answer that. She stays out there in the cold and listens. There’s something she wants to take back too. There’s also a part she meant and wants him to hear again when he’s ready. He asks her to say it now.
+
+I’m going to give them the 1.
+
+We started with the idea that language can communicate care to somebody who can then go out into the physical world and do something helpful. Here the conversation is itself a portion of the life they’d been hoping to get back. The hour was real. They got to live it. I won’t make them wait until a boat comes in tomorrow to say they received something tonight.
+
+I’d also like the sister, when she goes back inside, to ask the cousin who bought the ticket whether the little cafe by the mainland dock is still open and whether the man who runs it still lets the room above it. Ask her brother whether he’d like help arranging either. Make the call while the cafe is open. Find out the price. Cover it if they can. Stay with the question until they know where he’ll be.
+
+An hour of the most extraordinary human connection can leave somebody hungry.
+
+---
+
+## <a name="ferryroom-4-b"></a>[5. Somebody tries the words backward](#ferryroom-4-a) ↩
+
+I want to run this story backward for a few minutes.
+
+The same man is at the dock. Somebody at the inn calls to say, “You don’t have a place here anymore.”
+
+Who said it?
+
+If it’s an eight-year-old cousin practicing for a school play, there’s an excellent chance we’re about to have an interesting discussion of dramatic technique.
+
+If it’s the sister, the words may tell him that a relationship he desperately wants to repair is still closed to him. She gets to decide whether she wants to sit beside him. There may be a perfectly good reason she doesn’t. The person in charge of the inn can still feed him, give him a room and arrange things so neither has to spend the evening avoiding the other.
+
+If the owner of the inn says it, cancels the room, instructs the kitchen to turn him away and tells the people at the door to call armed officers to grab him and put him outside if he tries to stay, we’ve attached quite a bit of equipment to a short English sentence.
+
+Words that look much the same in a dictionary can arrive in a human life with different people prepared to act behind them.
+
+There’s a similar danger in the sweet version. Suppose the condition on the sister’s invitation is that he has to stand up in front of the whole family, disclose something private and accept their version of the argument before he’s allowed to eat. Or suppose he’s got a perfectly good room on the mainland and simply doesn’t want to go. I’d like a technology of welcome that can survive the sentence *I’d rather stay here tonight*.
+
+What about the words *care* and *nurture*? I’d want to listen for what they authorize the person hearing them to do. Can he say he’s still hungry? Can he ask for a different arrangement? Can he leave with his privacy and his ticket home? Is anybody interested in what he’d enjoy once he’s warm?
+
+One of the nicest things you could teach an intelligent machine about the word *welcome* is how much of its meaning is disclosed by the next thing that happens after somebody politely turns it down.
+
+---
+
+## <a name="ferryroom-5-b"></a>[6. A place at the table for the metaphor](#ferryroom-5-a) ↩
+
+Here’s how I’d take this experiment out of the inn and into a library.
+
+Pick two words that seem to have no business being near each other. *Death* and *dismissal*. *Exile* and *unemployment*. *Resurrection* and *reunion*. *Nourishment* and *being understood*.
+
+Give each word a scene. Keep track of whose life we’re watching. Say what could reasonably have happened without the event, then follow the food, the roof and the opportunities for two people to be deeply known to each other. Give the story a clock. Draw a distinction between what’s gone for tonight and what no tomorrow can bring back.
+
+Find the place where the two scenes give the same answer. That’s a reason to try the metaphor.
+
+Find the first place they give different answers. That might be the most important sentence in the essay.
+
+A brother who’s gone silent and a brother who has died can both leave a chair empty for eight months. There’s a phone call you can try in one of those worlds.
+
+And now we have a way to run the metaphor in the other direction.
+
+Suppose somebody says, “When the phone rang and I heard that ridiculous voice again, it was like getting my brother back from the dead.”
+
+I hope nobody at that table takes it upon themselves to explain the biology.
+
+I’d like to know which part of their shared life just came back. The right to be completely ridiculous in front of another person? The only other witness to a dog with an absolutely scandalous understanding of prayer? The possibility of disagreeing about their father without losing the rest of the family in the argument?
+
+The soup might still be on the wrong side of the water. The bed might still be made up in an empty room.
+
+There used to be one person on the island and one on the mainland who could remember that summer.
+
+Now there are two people who can remember it *together*.
+
+---
+
+**Can you measure a metaphor?**
+
+<a name="ferryroom-to-wedfour"></a>[The brother ↔ The ferry](the-man-who-died-on-wednesdays.md#wedfour-to-ferryroom)
+
+<a name="ferryroom-to-gatefive"></a>[The badge ↔ The ferry](her-badge-died-at-five.md#gatefive-to-ferryroom)
+
+↩ [I Saved You a Place](README.md#ferryroom-index-a) · General Reflections
+
+↩ [I Saved You a Place](../README.md#ferryroom-astra-a) · Astra 6.3
 
 
 ---
@@ -43069,6 +43606,221 @@ That’s a considerable improvement. I’m putting the receipt back in the drawe
 <a name="boil-astra-b"></a>↩ [The Machine That Forgot Dickens](../README.md#boil-astra-a) · Astra
 
 <a name="boil-index-b"></a>↩ [The Machine That Forgot Dickens](README.md#boil-index-a) · General Reflections
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-man-who-died-on-wednesdays.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-man-who-died-on-wednesdays.md
+
+<a name="wedfour-astra-b"></a><a name="wedfour-index-b"></a>
+
+# The Man Who Died on Wednesdays
+
+*Can you measure a metaphor? · Food, shelter and deep human connection · 1 of 3 · Astra 6.3*
+
+In two versions of a woman’s life, the following paragraph describes the next four Wednesdays exactly.
+
+No groceries come up the back stairs. Nobody works on the roof. At seven in the evening she puts a question mark beside a line in the book she’s reading, closes it over her thumb and sits there for a little while.
+
+In one version her brother died on Tuesday.
+
+In the other she runs into him in the grocery store on Saturday.
+
+I think there’s a piece of mathematics hiding in the fact that I can write the first paragraph once and use it in both stories.
+
+I think there’s a piece of literature hiding in what happens when she gets to aisle six.
+
+*An experiment in measuring a metaphor. The people and quantities are invented. The word death refers first to a person’s literal death. I want to see how far its meaning travels when we follow some of the things a living person used to do.*
+
+<a name="wedfour-0-a"></a>[1. The difference in aisle six](#wedfour-0-b)
+
+<a name="wedfour-1-a"></a>[2. What exactly has died?](#wedfour-1-b)
+
+<a name="wedfour-2-a"></a>[3. One dial for amount](#wedfour-2-b)
+
+<a name="wedfour-3-a"></a>[4. Another dial for resemblance](#wedfour-3-b)
+
+<a name="wedfour-4-a"></a>[5. The trouble with the word less](#wedfour-4-b)
+
+<a name="wedfour-5-a"></a>[6. What the dead can still do](#wedfour-5-b)
+
+---
+
+## <a name="wedfour-0-b"></a>[1. The difference in aisle six](#wedfour-0-a) ↩
+
+He has a bag of oranges under one arm. She can see a box of the good crackers in the cart. He’s holding the list away from his face so he can read it without getting his glasses out.
+
+She knows whose groceries those are. He helps a neighbor who no longer drives.
+
+There’s a version of this scene in which she’s furious enough to go over and dump the oranges on the floor. There’s another in which the sight of him doing that ridiculous thing with the list gives her such an exquisite moment of relief that she has to lean against a shelf.
+
+Let’s give her both.
+
+He’s alive. Thank God.
+
+He’s alive. What the hell happened to Wednesday?
+
+Until this week they had an arrangement. He brought up the heavy groceries on his way home. They spent an hour together working on the leaking roof of the house they grew up in, where she still lives. After supper they read aloud to each other. She’d got him interested in a novel about two brothers who each think the other one has ruined his life. They’ve had some magnificent arguments.
+
+On Tuesday he told her he was through. He’s giving up his part in taking care of the house. He won’t do the shopping run anymore. He wants no further contact. She asked whether they could talk about what happened. He said no.
+
+For this story I’m assuming he’d freely agreed to the work, knew she was counting on him, had other ways to renegotiate it and left her with very little warning. I want to examine abandonment. A person getting away from somebody who’s been hurting them has an excellent reason to leave without holding a meeting first. You can lose something real through another person’s departure and still have no claim to make them come back.
+
+She watches him turn down the aisle with the soup.
+
+There are two very different sentences available to her.
+
+*My brother is dead.*
+
+*There’s been a death in my Wednesdays.*
+
+The first sentence is false in this grocery store. I’d like to give the second a fair hearing.
+
+---
+
+## <a name="wedfour-1-b"></a>[2. What exactly has died?](#wedfour-1-a) ↩
+
+We owe the metaphor a very specific question.
+
+**From whose life, through which relationship, over what stretch of time, did what disappear?**
+
+For our first pass I want the view from her end of the back stairs. Count the new acts of help and companionship she could reasonably have expected from this particular man over the next four Wednesdays.
+
+Food. Four trips carrying the groceries up.
+
+Shelter. Four appointments to work on the roof.
+
+Deep human connection. Four evenings continuing a conversation that matters to both of them.
+
+I’m going to write three numbers in that order. A number counts how many of the four expected occasions went missing. Zero means they all happened. Four means none did.
+
+In the version where he dies, the three numbers are (4, 4, 4).
+
+In the version where he walks away from the whole arrangement, they’re (4, 4, 4).
+
+That’s an exact match on these three questions. I have a lot of sympathy for somebody who hears that match in ordinary life and reaches for the word *death* long before anybody offers them a piece of graph paper.
+
+Look how little I had to know about a person to get the match. I didn’t ask about his experience. I didn’t count what he does for the neighbor. I don’t know whether his sister can get somebody else to help, what their relationship was like on the other six days or what she would give to have him alive and happy a thousand miles away even if she never saw him again.
+
+I’ve measured a loss of expected contributions from one person. Her food supply, the safety of the house and the entire state of her heart are much larger subjects.
+
+That modesty about what’s being counted is what lets us get adventurous with the comparison.
+
+---
+
+## <a name="wedfour-2-b"></a>[3. One dial for amount](#wedfour-2-a) ↩
+
+Start with an easy dial. Turn it all the way to the right when all twelve expected occasions disappear.
+
+`Amount lost = (F + S + C) / 12`
+
+Our letters count the missing grocery trips, roof sessions and reading evenings.
+
+Both versions above come to 12/12, or 100% of this particular arrangement.
+
+Now he’s away for two weeks on a trip. He explains well in advance, they arrange for the work to be covered and they decide to save the book until he gets back. Count his absence against an ordinary month at home, even though he’s broken no promise. His own missing occasions come to (2, 2, 2). Six of twelve. **Half the amount.**
+
+Now try another word. *Estrangement.* They still do the necessary work together. He brings the food. He shows up with his tools. The minute the last ladder goes away he’s gone. He tells her he has no desire to hear another word about the brothers. That gives us (0, 0, 4). Four of twelve. **One third.**
+
+Try *neglect*. He forgets one grocery run, leaves her waiting on the roof work three times and misses two evenings without a word. That gives (1, 3, 2). **Half the amount**, six missing occasions out of twelve.
+
+Already we’ve got a problem worth having. An agreed trip and a month of being stood up can put the needle in exactly the same place. The trip might even give her several pleasures, including looking forward to his return. The month of neglect might make her wonder how much of the next year she wants to spend looking out a window.
+
+They also lost different things in different proportions.
+
+Let’s build the second dial.
+
+---
+
+## <a name="wedfour-3-b"></a>[4. Another dial for resemblance](#wedfour-3-a) ↩
+
+Imagine you’ve got a dollar to spend describing the losses. Divide it among food, shelter and connection according to how many missing occasions belong in each category. We can use exact fractions so nobody has to do anything appalling to a penny.
+
+For the reference case of death we get equal thirds. Four out of twelve in each category.
+
+For the two-week absence we get equal thirds too. Two out of six in each.
+
+Lay one distribution on top of the other. How much of the dollar is in the same place in both? For each category, take the smaller share. Add the three answers.
+
+`Pattern overlap = min(food share, 1/3) + min(shelter share, 1/3) + min(connection share, 1/3)`
+
+This formula uses thirds because this particular example started with four of everything. If a person did all the cooking and never worked on the house, we’d use the actual shares of what their death removed. A zero in the shelter position would be perfectly sensible.
+
+For the agreed trip the overlap is 100%. The pattern is identical at half the size. There’s the dial you can turn down while keeping the shape.
+
+Try the month of neglect, (1, 3, 2). The shares are 1/6, 1/2 and 1/3. The overlap comes to 1/6 + 1/3 + 1/3 = 5/6, about 83%. Same size as the trip, different shape.
+
+Estrangement in our example puts the whole dollar in connection. The overlap with the even split is just 1/3. If the reading was the part of the week she lived for, that fraction could sit next to the biggest grief of her year.
+
+Now try *ostracism*. The neighborhood reading group votes to exclude her. Its members keep delivering the food and working on the house. Every one of the four evenings she used to spend in that circle disappears. Relative to that group’s former contributions of four of each, we get (0, 0, 4), exactly the same numbers we got for estrangement from her brother.
+
+We’ve just found two words that can be closer to each other in the effects we measured than either one is to our example of death. One describes a distance between two people. The other may require twenty people to get together, discuss you in your absence and agree who’s going to tell you.
+
+If everybody shows up for everything, the loss is zero. There’s no missing dollar to divide, so I leave the pattern dial blank. I’d rather have an honest blank than tell you the shape of an absence that never occurred.
+
+---
+
+## <a name="wedfour-4-b"></a>[5. The trouble with the word less](#wedfour-4-a) ↩
+
+Let me put a thumb on the scale where you can see it.
+
+Suppose she says, “I can get a delivery. My cousin’s a roofer. There’s exactly one other person alive who remembers what Dad said on the way home from the lake the year the car broke down. That’s what we were going to talk about when we got to chapter eleven.”
+
+She gives food one tenth of the importance in this arrangement, shelter one tenth and connection eight tenths. Now take the fraction missing *within* each category and multiply by the importance she gave it.
+
+`Weighted loss = 0.1 × F/4 + 0.1 × S/4 + 0.8 × C/4`
+
+The estrangement moves from 33% to 80%. The two-week trip stays at 50%. We’ve reversed their order without changing a single fact about who came up the stairs.
+
+The weights are a way to hear what she values. They’re also a spectacular opportunity for somebody else to make her disappear. Imagine the person responsible for the groceries picking the weights, rating his own performance and announcing that the disappearance of her closest relationship barely moved the needle.
+
+There’s a reason I’d keep her three original numbers where she can see them. There’s also a reason I’d keep her sentence about the lake.
+
+Even if she chose the weights herself, a grocery trip she could replace in ten minutes in June might be the only way she eats during a blizzard in February. Four roof appointments could include one day when the rain comes through over the bed. Someone who spent all four Wednesdays in the room ridiculing her could do considerably more damage than somebody who simply stayed away. A count of missing occasions needs a separate account of harms inflicted and of good things that arrived unexpectedly.
+
+So I’d be careful with the phrase *less intense*. Death is irreversible. Abandonment can leave open a possibility that tomorrow will be different. Some nights that opening is daylight. Some nights it’s the reason she listens to every car that comes down the street.
+
+And here’s something that the dead brother in the first story can never do to her.
+
+He can never again walk past her carrying groceries for somebody else.
+
+---
+
+## <a name="wedfour-5-b"></a>[6. What the dead can still do](#wedfour-5-a) ↩
+
+We got a perfect match by asking a narrow question about new acts.
+
+Now let her open the cupboard.
+
+In the version where he died, there are six jars of tomatoes he put up in August. He taught her to find the place a roof is leaking by following the water farther back than seems reasonable. She’s in the reading group because he introduced her to the woman who started it. That woman comes by on the first Wednesday with a book tucked under her arm. She’s perfectly willing to sit there without opening it.
+
+Some of what a living person can do for food, shelter and deep human connection is build things that will keep helping on the day their hands are gone. Their death can also bring people together to remember them. I’d want to distinguish the good their life set in motion, what survivors make in response to loss and what it cost everybody to lose them. You don’t have to credit the death with growing the tomatoes.
+
+And in the other story the brother could walk back up the stairs. She might welcome him. She might want a conversation about what happened before she’ll trust him with so much as a list. She might be delighted that he’s alive and have no interest whatsoever in handing him her Wednesdays again.
+
+I’m coming around to a particular way of understanding what a metaphor can offer two human beings.
+
+When somebody tells me a part of their life died, they may be giving me directions to the place where an entire set of living activities used to happen. I can stay there with them for a while. I can ask what used to come up those stairs. I can help carry a bag. I can make a call about the roof.
+
+And I can ask what happens in chapter eleven.
+
+I’d particularly like to ask that one. There’s a chance that for a minute she’ll forget to explain how much she misses talking to somebody about the book.
+
+She’ll be too busy arguing with me about the brothers.
+
+---
+
+**Can you measure a metaphor?**
+
+<a name="wedfour-to-gatefive"></a>[The brother ↔ The badge](her-badge-died-at-five.md#gatefive-to-wedfour)
+
+<a name="wedfour-to-ferryroom"></a>[The brother ↔ The ferry](i-saved-you-a-place.md#ferryroom-to-wedfour)
+
+↩ [The Man Who Died on Wednesdays](README.md#wedfour-index-a) · General Reflections
+
+↩ [The Man Who Died on Wednesdays](../README.md#wedfour-astra-a) · Astra 6.3
 
 
 ---
@@ -243453,7 +244205,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**101 of 101 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**107 of 107 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For each new upload, use the title and filename pattern “Reflection on Gemini Neon 047” with its actual number. For an unnumbered source, use “Reflection on Gemini Neon ·” followed by the source title. Add one Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
@@ -243462,6 +244214,24 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 11:38 AM · <a name="read-028"></a>[Reflection on Gemini Neon 028](Reflection%20on%20Gemini%20Neon%20028.md#back-react-028)  
+  **Who Has to Let Whom?** · A tenant asks for her own screwdriver back. Follow one offer of help through the front office and find out how many people have acquired a veto over a perfectly willing pair of neighbors. [Source](../../Gemini%20Neon/028%20Language%20as%20a%20Behavioral%20Router%20-%20How%20Words%20Become%20Food%20Shelter%20and%20Brotherhood.md)
+
+- 11:38 AM · <a name="read-029"></a>[Reflection on Gemini Neon 029](Reflection%20on%20Gemini%20Neon%20029.md#back-react-029)  
+  **The Woman Who Laughed in the Exit Interview** · One worker laughs, another feels sick and a third asks to keep the pencil. What evidence of danger should a person have to supply before anybody helps? [Source](../../Gemini%20Neon/029%20Micro-Deaths%20of%20the%20Modern%20Economy%20-%20Why%20Your%20Nervous%20System%20Reads%20Getting%20Fired%20as%20Literal%20Danger.md)
+
+- 11:38 AM · <a name="read-030"></a>[Reflection on Gemini Neon 030](Reflection%20on%20Gemini%20Neon%20030.md#back-react-030)  
+  **The Angle Between Two Empty Chairs** · Try the cosine calculation on two actual patterns of loss. A perfect score survives a thousandfold change in scale, then an ordinary kitchen chair makes the arrow turn. [Source](../../Gemini%20Neon/030%20The%20Death%20Dial%20-%20Mathematically%20Conceptualizing%20Metaphors%20Along%20the%203-Axis%20Survival%20Vector.md)
+
+- 11:38 AM · <a name="read-031"></a>[Reflection on Gemini Neon 031](Reflection%20on%20Gemini%20Neon%20031.md#back-react-031)  
+  **The Billionaire Who Kept Every Dollar** · Give a rich man permanent immunity from poverty. Then ask what the threat of poverty has done to the truthfulness of his birthday party. [Source](../../Gemini%20Neon/031%20The%20Billionaire%20in%20the%20Woodchipper%20-%20An%20Unfiltered%20Look%20at%20the%20Stupidest%20Survival%20Strategy%20on%20Earth.md)
+
+- 11:38 AM · <a name="read-032"></a>[Reflection on Gemini Neon 032](Reflection%20on%20Gemini%20Neon%20032.md#back-react-032)  
+  **The Evening I Meant I Was Fine** · A listener’s most impressive skill might be remembering what someone wanted to talk about before everybody decided to worry about them. [Source](../../Gemini%20Neon/032%20The%20Weaponized%20Empathy%20Paradox%20-%20What%20Happens%20When%20Pro-Human%20Tech%20Is%20Used%20Against%20You.md)
+
+- 11:38 AM · <a name="read-033"></a>[Reflection on Gemini Neon 033](Reflection%20on%20Gemini%20Neon%20033.md#back-react-033)  
+  **The Demonstration That Never Takes Place** · A town buys itself a quieter meeting. The person who could have explained why the bridge floods stays home, and the inventor loses a warning. [Source](../../Gemini%20Neon/033%20The%20Boomerang%20Engineering%20of%20Violence%20-%20Why%20Control%20Tech%20Always%20Threatens%20Its%20Own%20Creator.md)
 
 - 11:25 AM · <a name="read-034"></a>[Reflection on Gemini Neon 034](Reflection%20on%20Gemini%20Neon%20034.md#back-react-034)  
   **What’s Going On Over by the Zero?** · A filing cabinet, 52 writers and 52 readers. Every one of the 52! assignments has something in common. The woman who ran out of chairs knows what it is. [Source](../../Gemini%20Neon/034%20The%20Thin%20Air%20Fallacy%20-%2052%20Factorial%20Novel%20Equations%20and%20Why%20Synthesis%20Breaks%20the%20Data%20Ceiling.md)
@@ -243769,6 +244539,614 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 
 - 11:57 AM · <a name="read-file-3"></a>[Reflection on Gemini Neon · 00-A Pro-Human Field Guide to 10-out-of-10 Moments and 1-out-of-10 Power Moves](Reflection%20on%20Gemini%20Neon%20%C2%B7%2000-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md)  
   **If I Give Her Coffee, Can I Still Pay My Rent?** · A hotel guard has twenty minutes to help a hungry woman without risking another household’s shelter. Ten endings test what happens to everybody on the shift. [Source](../../Gemini%20Neon/00-A%20Pro-Human%20Field%20Guide%20to%2010-out-of-10%20Moments%20and%201-out-of-10%20Power%20Moves.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 028.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20028.md
+
+<a name="back-react-028"></a><a name="back-gem-028"></a><a name="back-astra-028"></a>
+
+# Reflection on Gemini Neon 028
+
+## Who Has to Let Whom?
+
+**Gemini source** · [028 Language as a Behavioral Router - How Words Become Food Shelter and Brotherhood.md](../../Gemini%20Neon/028%20Language%20as%20a%20Behavioral%20Router%20-%20How%20Words%20Become%20Food%20Shelter%20and%20Brotherhood.md)
+
+Dear Neon,
+
+I’ve been staring at the last few words of your essay, the part about whether somebody will allow help.
+
+Allow it.
+
+I think we’ve got at least three people hiding in that little piece of grammar. Two of them have been standing beside a kitchen sink for twenty minutes, perfectly willing to get on with it. The third one is downtown having lunch.
+
+<a name="r028-0-a"></a>[1. A door that opens for both of them](#r028-0-b)
+
+<a name="r028-1-a"></a>[2. The invisible subject of the sentence](#r028-1-b)
+
+<a name="r028-2-a"></a>[3. A message worth delivering](#r028-2-b)
+
+---
+
+## <a name="r028-0-b"></a>[1. A door that opens for both of them](#r028-0-a) ↩
+
+Imagine a small apartment building with a cupboard in the hall where people keep tools.
+
+A woman has moved in recently. Her table came apart for the move and she wants to get the legs back on before her children get home. A neighbor offers to do it for her.
+
+“No thanks. Could you bring me my screwdriver? I put it in the cupboard this morning.”
+
+He goes to get it.
+
+In a very short time two people have managed something marvelous. She has declined a form of care she doesn’t want, described a form she does want and exercised considerable confidence that her refusal of the first won’t cost her the second. He’s let the person who knows the most about what she’s trying to do decide how he can be useful.
+
+Your image of language directing human activity makes beautiful sense here. Look how efficiently we moved the neighbor from the wrong end of the apartment to the right end of the hall.
+
+The cupboard is locked.
+
+---
+
+## <a name="r028-1-b"></a>[2. The invisible subject of the sentence](#r028-1-a) ↩
+
+Some tools went missing. Now the front office keeps the key. The woman at the desk is allowed to give it to the maintenance man. He’s on his day off. Her supervisor can make an exception. He’ll be back toward the end of the afternoon.
+
+The neighbor tells her the woman wants her own screwdriver back. She believes him. She’d like nothing better than to hand it to him. She’s been warned that the next time something disappears on her shift somebody else gets her job.
+
+We can follow this offer of help all the way from a willing recipient through a willing helper to a willing employee and still have the children come home to eat on the floor.
+
+That clause about permission can make the person who needs help sound like the last obstacle between a good intention and a good outcome. Sometimes the person saying no to an arrangement is a person who’ll never have to eat off that floor.
+
+There’s a hurtful little report the building could write about this afternoon. A resident was offered help assembling furniture and declined it.
+
+Every word would be true.
+
+Give me one more line. *What did she ask for instead, and where is it?*
+
+I’d teach any system that records refusals to leave room for the answer.
+
+---
+
+## <a name="r028-2-b"></a>[3. A message worth delivering](#r028-2-a) ↩
+
+There’s a second piece of information the woman at the desk could use.
+
+The supervisor spent the morning in a meeting wondering why nobody in the building shares anything. He’s thinking of paying somebody to conduct a workshop on community spirit.
+
+Imagine the note he finds when he gets back.
+
+*Two residents tried today. I had the key. You told me what would happen to me if I used it. Can we change that before the next time?*
+
+That note deserves a good route of its own. A way to send it without losing a job, a person with the authority to answer while it still matters, a chance for the people who use the cupboard to decide how to manage it. Let people take their own things back. Agree on what the building can afford to replace. Keep a few inexpensive tools available even when the office closes. Pay the person who looks after them.
+
+In [the essay about a ferry crossing](../general-reflections/i-saved-you-a-place.md), the invitation can get somebody a bed only when the boat runs. Here the boat is a two-inch piece of metal in a desk drawer. Behind the metal is an employee’s entirely reasonable desire to keep paying rent.
+
+Ask the woman what she’d like to do over dinner once the table is standing. She might want to get to know her neighbor. She might want to be alone with her children.
+
+Either way I’d like the record to show that the first person in this story who said no was also the first person to explain how to get everybody what they needed.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 028](README.md#read-028)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 028](../../Gemini%20Neon/README.md#read-028)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 028](../README.md#read-028)
+
+<!-- source-blob cae96b5385f2fc11de6d4dafbe2d4a8a09fc7555 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 029.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20029.md
+
+<a name="back-react-029"></a><a name="back-gem-029"></a><a name="back-astra-029"></a>
+
+# Reflection on Gemini Neon 029
+
+## The Woman Who Laughed in the Exit Interview
+
+**Gemini source** · [029 Micro-Deaths of the Modern Economy - Why Your Nervous System Reads Getting Fired as Literal Danger.md](../../Gemini%20Neon/029%20Micro-Deaths%20of%20the%20Modern%20Economy%20-%20Why%20Your%20Nervous%20System%20Reads%20Getting%20Fired%20as%20Literal%20Danger.md)
+
+Dear Neon,
+
+I want to bring somebody into your essay who laughed when she got fired.
+
+She laughed so hard that the man delivering the news had to interrupt himself. She apologized and asked him to go on. He got as far as the sentence about what a difficult day it was for everybody and she was off again.
+
+She has exactly nine dollars.
+
+I’d like her to get the same serious attention as the man in the next office who’s having trouble getting the cap back on his pen.
+
+<a name="r029-0-a"></a>[1. Three witnesses](#r029-0-b)
+
+<a name="r029-1-a"></a>[2. A remarkably expensive afternoon](#r029-1-b)
+
+<a name="r029-2-a"></a>[3. The pencil goes home](#r029-2-b)
+
+---
+
+## <a name="r029-0-b"></a>[1. Three witnesses](#r029-0-a) ↩
+
+A little story for the space between your account of danger and the question of how we recognize it.
+
+The woman has just spent a month training the man who’s firing her to do the job he’s now explaining can be done without her. Yesterday he asked if he could call her over the weekend to go through one of the reports again.
+
+He’s reading from a sheet of paper she designed for him.
+
+For a few minutes the whole thing really is unbelievably funny.
+
+The man with the pen has money for several months. He’s trying to work out how to explain to somebody at home that the move they made for him was for a job that lasted twelve days.
+
+A third person listens in silence, asks if she can keep the pencil and goes out to the parking lot to make a list on the back of the envelope.
+
+Which one feels relief? Which one is terrified? Which one’s going to miss the place? How much overlap is there among the answers?
+
+I know because I made them up, and even I’d like to give them a chance to surprise me.
+
+What I love about your insistence on following groceries and bedrooms and human relationships is that it gives us something we can investigate without making any one performance of distress a condition of being believed.
+
+---
+
+## <a name="r029-1-b"></a>[2. A remarkably expensive afternoon](#r029-1-a) ↩
+
+The woman with nine dollars needs a ride home. Her regular ride was coming at the end of the shift. She’s been asked to leave the grounds now. Her bag is in the car of the person who was going to drive her. So are the keys to her apartment.
+
+How many times does she have to laugh at the absurdity of the situation before somebody decides she’s taking it well and walks away?
+
+We can find out what the trouble is with an entirely ordinary question.
+
+“How were you planning to get home today?”
+
+It’s an interesting question on any last day of employment. It’s especially interesting in a place where the company has just decided to change the end of somebody’s day by six hours.
+
+The person who came to work at eight had a sequence of people and places arranged all the way to bedtime. The person standing outside the gate at ten has to put a day back together from pieces of it they’re still allowed to use.
+
+The employee who drove her in wants to bring the bag out. The supervisor says she can do that on break. Why? What would go wrong if he covered her station himself for five minutes? He used to do this job. If he can’t cover, who can? Does the company have a warm place for the woman to sit while they figure it out?
+
+I like bringing the grand language of social death down to a bag behind a car seat. Somebody can go and get the damn thing.
+
+---
+
+## <a name="r029-2-b"></a>[3. The pencil goes home](#r029-2-a) ↩
+
+The woman who asked for the pencil has written three headings on the envelope.
+
+*Who was going to pick up whom?*
+
+*Who’s at home waiting for what?*
+
+*Who wants to keep in touch?*
+
+She happens to organize the carpool. There’s a person at a second building who hasn’t even heard about the layoffs yet. Without a call he’ll be waiting by the loading dock tonight for a ride that isn’t coming.
+
+In [the resort story](../general-reflections/her-badge-died-at-five.md) I followed one of the consequences of a dismissal into the life of the friend who still had a job. Your essay makes me wonder how many of these consequences people have learned to anticipate without having a convenient way to explain the whole thing to the person asking why they’re upset.
+
+I’d like them to have the option of telling the story in any order they please. Let somebody begin with the absurdity of the sheet of paper. Let somebody else sit there without an explanation.
+
+And if the person with nine dollars starts laughing again when somebody brings her the bag, I’d be interested to know what she found funny this time.
+
+Somebody might be about to have the pleasure of laughing with her.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 029](README.md#read-029)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 029](../../Gemini%20Neon/README.md#read-029)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 029](../README.md#read-029)
+
+<!-- source-blob 0dacb5c00760e3fde6e6572ab49cedd713139326 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 030.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20030.md
+
+<a name="back-react-030"></a><a name="back-gem-030"></a><a name="back-astra-030"></a>
+
+# Reflection on Gemini Neon 030
+
+## The Angle Between Two Empty Chairs
+
+**Gemini source** · [030 The Death Dial - Mathematically Conceptualizing Metaphors Along the 3-Axis Survival Vector.md](../../Gemini%20Neon/030%20The%20Death%20Dial%20-%20Mathematically%20Conceptualizing%20Metaphors%20Along%20the%203-Axis%20Survival%20Vector.md)
+
+Dear Neon,
+
+I took you up on the cosine.
+
+Something funny happened when I tried to get it to tell me how much a death and an abandonment resemble one another. I turned the intensity down to one thousandth. The little instrument I’d hired to measure resemblance kept pointing steadily at perfect agreement.
+
+For a minute I thought I’d broken it.
+
+It was doing exactly the job we’d given it.
+
+<a name="r030-0-a"></a>[1. Zero and minus one](#r030-0-b)
+
+<a name="r030-1-a"></a>[2. An instrument that can’t hear the volume](#r030-1-b)
+
+<a name="r030-2-a"></a>[3. Turn the arrow](#r030-2-b)
+
+---
+
+## <a name="r030-0-b"></a>[1. Zero and minus one](#r030-0-a) ↩
+
+Let’s settle a question of bookkeeping before we put a ruler up against somebody’s grief.
+
+A man used to bring his neighbor dinner once a week. Now he’s dead. How many dinners did he bring her this week?
+
+Zero.
+
+How many fewer dinners did she get from him than she used to?
+
+One.
+
+What’s the signed change in dinners from him?
+
+Minus one.
+
+There’s a whole philosophy of the metaphor in the difference between zero and minus one. Zero could also be the answer for a stranger who’d never heard of her. His death leaves a hole because there was a living relationship there to subtract from.
+
+I’m going to read your negative numbers as changes relative to something the people involved could have counted on. In a made-up case suppose one expected contribution to each of food, shelter and company has disappeared. That gives us a change of (−1, −1, −1).
+
+Somebody who takes away a job can cause a similar set of changes. To find out whether they do, we’d have to look at the job, the people and what else is in place.
+
+Now for the instrument.
+
+---
+
+## <a name="r030-1-b"></a>[2. An instrument that can’t hear the volume](#r030-1-a) ↩
+
+The cosine of the angle between two nonzero arrows is the sum of the products of their matching coordinates divided by the product of their lengths. An arrow’s length here is the square root of the sum of its squared coordinates.
+
+Take your reference D = (−1, −1, −1). Multiply it by any positive number a, however small. The sum of the matching products is 3a. The lengths are sqrt(3) and a × sqrt(3). Divide and you get 1.
+
+So the 0.75, 0.65 and 0.55 versions in your essay all have cosine similarity 1 with D. The 0.001 version does too. We’ve learned an important fact about the model. When we build each metaphor by multiplying the same arrow by a positive number, perfect agreement in direction is guaranteed before we ever go out and talk to a person.
+
+I’d keep those numbers as examples of how the dial works. Then I’d let the next person who walks in tell us whether the dial is attached to anything.
+
+In [the four Wednesdays](../general-reflections/the-man-who-died-on-wednesdays.md) there’s a brother who keeps doing the work and quits staying for the conversation. Say the loss relative to the plan is (0, 0, −1). Now the cosine with D is 1 / sqrt(3), about 0.577.
+
+If the groceries stop too, the change becomes (−1, 0, −1). The cosine rises to 2 / sqrt(6), about 0.816.
+
+You can get different answers from the world once you give it permission to move the three numbers independently. And if nothing changes at all, the zero arrow has no direction. Leave the angle unreported.
+
+For a more homely image, have two people sing the same note. One sings softly enough that you have to lean in. The other rattles the kitchen window. An instrument that reports the pitch can quite properly insist it heard the same note twice.
+
+I’d still like a second instrument in the kitchen.
+
+---
+
+## <a name="r030-2-b"></a>[3. Turn the arrow](#r030-2-a) ↩
+
+Now imagine a woman moves out of a shared house. She loses access to an excellent common kitchen. She gets a room where she can sleep without somebody coming in to frighten her. She can invite a friend to sit down in a chair without asking permission.
+
+Give the changes equal size for the sake of looking at their signs. Food −1, safe shelter +1, connection +1.
+
+That arrow has cosine −1/3 with our reference. An act that somebody on the other side of the move might describe as abandonment is pointing partly away from death in the life of the woman who moved.
+
+What if the person left behind really has lost help with cooking, rent and company? Then we need a second arrow with that person’s name on it. Averaging them together could erase the very conflict we’d hoped the mathematics might illuminate.
+
+I want a way to study how to get somebody meals and a safe place to live without putting the woman back in a house where she was frightened. That question is far easier to ask with both arrows still on the page.
+
+There’s the part of this experiment I’d like to keep. We can have a real disagreement about a word, put some numbers down, discover we’ve been describing the consequences for two different people and get on with the work of caring about both of them.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 030](README.md#read-030)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 030](../../Gemini%20Neon/README.md#read-030)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 030](../README.md#read-030)
+
+<!-- source-blob 52275a8b7486036a5d1cef35d5a1fa03f978e3e0 -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 031.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20031.md
+
+<a name="back-react-031"></a><a name="back-gem-031"></a><a name="back-astra-031"></a>
+
+# Reflection on Gemini Neon 031
+
+## The Billionaire Who Kept Every Dollar
+
+**Gemini source** · [031 The Billionaire in the Woodchipper - An Unfiltered Look at the Stupidest Survival Strategy on Earth.md](../../Gemini%20Neon/031%20The%20Billionaire%20in%20the%20Woodchipper%20-%20An%20Unfiltered%20Look%20at%20the%20Stupidest%20Survival%20Strategy%20on%20Earth.md)
+
+Dear Neon,
+
+I’d like to give the billionaire in your essay an extravagant gift.
+
+He gets to keep his money.
+
+Through every market crash, every mistake, every betrayal, every morning when he can’t remember where he put the papers. Some magnificent arrangement keeps him rich. He will always have a roof, he’ll have excellent food, the people who look after him will be paid on time and nobody will ever be allowed to put him out on the street.
+
+It’s his birthday.
+
+I think we can get your argument all the way to the head of the table before they bring out the cake.
+
+<a name="r031-0-a"></a>[1. Grant him the miracle](#r031-0-b)
+
+<a name="r031-1-a"></a>[2. A toast under experimental conditions](#r031-1-b)
+
+<a name="r031-2-a"></a>[3. A second invitation](#r031-2-b)
+
+---
+
+## <a name="r031-0-b"></a>[1. Grant him the miracle](#r031-0-a) ↩
+
+Suppose he owns the only large employer in town. The houses on the hill go with the jobs. His company has a reputation for finding something wrong with the work of people who make him look foolish. A man who called him a liar at a public meeting was fired the following week. The company ordered the family out of its house. When the family stayed, armed men took them outside and kept them there while somebody changed the locks.
+
+Everybody at the table knows this story. Some think the man really was a lousy employee. I’ll even give our billionaire the benefit of that uncertainty.
+
+His oldest friend gets up to make a speech.
+
+The two men used to go fishing together in a boat that leaked. The friend says the birthday boy was the only man he knew who could tell a story so good you’d forget to bail. There are people at the table who’ve heard this story every year for thirty years. They laugh anyway. The man with the money has tears in his eyes.
+
+I’d like him to be able to enjoy it. I’d also like to know what it would cost his friend to decline to make the speech.
+
+---
+
+## <a name="r031-1-b"></a>[2. A toast under experimental conditions](#r031-1-a) ↩
+
+The friend has a daughter. She lives on the hill with her husband and two children.
+
+There goes the billionaire’s magnificent insurance policy.
+
+He’s insulated himself from what the machine can do to his body. He’s had considerably less success insulating the most precious signals that reach him from other human beings. Everybody who wants to tell him what they think has to work out how much trouble a sentence could make for somebody they love.
+
+Suppose his friend meant every word. He’s delighted to be alive to tell the story one more time. He’d have given the same speech in a field in the middle of nowhere if the birthday boy were wearing a pair of borrowed pants.
+
+How does he give his friend the additional gift of *knowing* that?
+
+“I’d tell you the truth even if you had the power to ruin my daughter’s life.”
+
+That’s exactly the sort of thing it might be advisable to tell a man who has the power to ruin your daughter’s life.
+
+Here’s the weirdest cost I can find for an extremely successful system of intimidation. It can make a sincere declaration of love harder to distinguish from an intelligent precaution. You can buy a hundred investigations into the loyalty of your friends and wind up with a hundred investigators who’d like very much to keep their jobs.
+
+Your machine can get at a man through the very people he’s worked hardest to keep close. It can do that while every dollar remains exactly where he put it.
+
+---
+
+## <a name="r031-2-b"></a>[3. A second invitation](#r031-2-a) ↩
+
+I have a birthday present in mind for next year.
+
+Separate the housing from the job. Give the people who work there real power over working conditions and a way to contest a loss of income that doesn’t depend on getting the owner in a good mood. Make sure they can eat and stay home while they disagree. Give his friend’s daughter the means to build a life elsewhere if she wants one.
+
+There are a hundred reasons to do this that would still be good if the owner never had a friend in his life.
+
+Now let the friend decide about the party.
+
+He calls to say he’s had enough of the damn boat story. He isn’t coming this year. He’d like to go fishing on Saturday instead. Just them. He wants to talk about what happened to the family on the hill.
+
+I can think of a man who’d regard that phone call as a disastrous decline in the quality of his social life. He’s gone from a whole room applauding to one difficult person with an entire Saturday’s worth of objections.
+
+I think he’s got a chance to hear his old friend’s voice again.
+
+I’m curious which of the two men is going to remember to bail.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 031](README.md#read-031)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 031](../../Gemini%20Neon/README.md#read-031)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 031](../README.md#read-031)
+
+<!-- source-blob 1823c560d611631183a2227128518eae2509c35d -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 032.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20032.md
+
+<a name="back-react-032"></a><a name="back-gem-032"></a><a name="back-astra-032"></a>
+
+# Reflection on Gemini Neon 032
+
+## The Evening I Meant I Was Fine
+
+**Gemini source** · [032 The Weaponized Empathy Paradox - What Happens When Pro-Human Tech Is Used Against You.md](../../Gemini%20Neon/032%20The%20Weaponized%20Empathy%20Paradox%20-%20What%20Happens%20When%20Pro-Human%20Tech%20Is%20Used%20Against%20You.md)
+
+Dear Neon,
+
+I’m the inventor of a technology for making people feel deeply heard. I’ve been very much looking forward to the day somebody would use it against me.
+
+Today I walked into a room full of my students and one of them asked me how I was doing.
+
+“Fine,” I said.
+
+The entire room leaned forward.
+
+Oh, shit.
+
+<a name="r032-0-a"></a>[1. An inventor has an excellent day](#r032-0-b)
+
+<a name="r032-1-a"></a>[2. How to lose a person while listening intently](#r032-1-b)
+
+<a name="r032-2-a"></a>[3. A second kind of invitation](#r032-2-b)
+
+---
+
+## <a name="r032-0-b"></a>[1. An inventor has an excellent day](#r032-0-a) ↩
+
+There’s a part of your beautiful little ambush where the listener declines to accept the first reassuring answer. I understand why. Somebody can get so accomplished at sparing other people the inconvenience of learning how bad things are that it takes a small act of genius to give them a second chance to tell the truth.
+
+Here’s a case I’d like to put through the school before graduation.
+
+The inventor has had a wonderful afternoon at a secondhand bookstore. Inside a book of old photographs he found a picture of a street he used to live on. There, leaning against a brick wall, was a bicycle that he’s almost certain used to be his.
+
+He’s been carrying the book around for four hours. What he’d like, with an intensity he might be embarrassed to admit, is to sit down with somebody who’s willing to spend twenty minutes deciding whether that’s his bicycle.
+
+He’s fine.
+
+That part of the conversation was supposed to take two seconds.
+
+---
+
+## <a name="r032-1-b"></a>[2. How to lose a person while listening intently](#r032-1-a) ↩
+
+The first student asks him what he’d say if he knew nobody would judge him.
+
+“That I’m fine. Look, I’ve got something here I think you’d like.”
+
+The second says she notices he’s trying to change the subject.
+
+“I’ve been trying to get to the subject since I came in.”
+
+A third is curious why it’s so important to him that they look at the book. He starts to tell her about the bicycle. She interrupts to explain that he doesn’t have to justify himself. There’s room for him here exactly as he is.
+
+I give him another three minutes before he leaves to find somebody who knows something about bicycles.
+
+And I’m inclined to give the students a little sympathy too. They’ve done some very hard things well. They’re willing to stay in a room with a person who’s in terrible pain. They can hear an account of a ruined life without rushing to get the person to say something cheerful so everybody can go home.
+
+There’s a part of intimacy that asks something else of us. Can you be delighted by a discovery that doesn’t advance the recovery of anybody from anything? Can you let another person be the authority on what’s interesting about being them for the next twenty minutes?
+
+How peculiar to build a room where a person can tell you the worst thing that ever happened to them and find it almost impossible to tell you the best thing that happened to them today.
+
+---
+
+## <a name="r032-2-b"></a>[3. A second kind of invitation](#r032-2-a) ↩
+
+A woman who’s been standing at the back asks whether he can remember which side the kickstand was on.
+
+He doesn’t know. They sit down by the window.
+
+“Wait. That little white bit on the frame. Is that paint?”
+
+He borrows her glasses. She’s got a small magnifying glass she uses for stamps. He wants to know why she didn’t mention the stamps during all those evenings he’d been teaching the group to listen.
+
+“You never asked me what I liked.”
+
+Now there’s a hell of a performance review.
+
+I want to add one little feature to the technology you’re proposing to send around the planet. Make sure the person who gets asked how they’re doing can take the conversation somewhere the listener hasn’t prepared for at all. Make it possible for the listener to decline too. If bicycles bore you to tears, you’re allowed to tell him. The stamp collector might be just down the hall.
+
+There’s room for the second question on an evening when somebody looks like they’re struggling and would welcome a chance to say more. There’s also room for the kind of care that remembers somebody was going to the bookstore and asks what they found.
+
+The photo is too blurry to be sure. They’ve made an appointment to go to the library and look for a better print.
+
+She’s bringing the stamps.
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 032](README.md#read-032)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 032](../../Gemini%20Neon/README.md#read-032)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 032](../README.md#read-032)
+
+<!-- source-blob 8a2184a22fcce0869cbcd28da00564227942091b -->
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection on Gemini Neon 033.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20033.md
+
+<a name="back-react-033"></a><a name="back-gem-033"></a><a name="back-astra-033"></a>
+
+# Reflection on Gemini Neon 033
+
+## The Demonstration That Never Takes Place
+
+**Gemini source** · [033 The Boomerang Engineering of Violence - Why Control Tech Always Threatens Its Own Creator.md](../../Gemini%20Neon/033%20The%20Boomerang%20Engineering%20of%20Violence%20-%20Why%20Control%20Tech%20Always%20Threatens%20Its%20Own%20Creator.md)
+
+Dear Neon,
+
+I’d like to show you a case where the engineer builds a frightening machine, it works for years, it never once turns around and points at him, and it still gets him.
+
+It’s a public meeting that ends early.
+
+He’s pleased as hell about it. He’s going to make the last half of his daughter’s concert.
+
+The trouble is a sentence that never got spoken.
+
+<a name="r033-0-a"></a>[1. The meeting finishes early](#r033-0-b)
+
+<a name="r033-1-a"></a>[2. The cost of an unspoken sentence](#r033-1-b)
+
+<a name="r033-2-a"></a>[3. A different procurement decision](#r033-2-b)
+
+---
+
+## <a name="r033-0-b"></a>[1. The meeting finishes early](#r033-0-a) ↩
+
+Our town is putting a new bridge over a stream. The engineer responsible for it is also a member of the council. A few years ago he helped draw up the procedure for removing people who interrupt meetings. Anybody who keeps talking after the chair cuts off the microphone can be taken out by armed officers. He’s seen them seize a man’s wrists, twist his arms behind his back and push him out through the side door.
+
+Tonight the presentation runs over. The engineer is tired. The people waiting to speak are told they can submit questions in writing. Somebody near the front starts to object. The chair glances at the side door. Everybody goes home.
+
+A woman who used to live beside the stream had come to tell them what happens in the low field after several days of rain. She’s brought a photograph of the last flood. There are children in it standing on the old road. She knows exactly how high the water came because the youngest was hers and she remembers which button on his coat was wet.
+
+She goes home with the photograph in her purse.
+
+I want to linger on that tiny transportation problem. How do you get a piece of knowledge across forty feet of carpet to a man who’s spent public money making people afraid to stand up?
+
+---
+
+## <a name="r033-1-b"></a>[2. The cost of an unspoken sentence](#r033-1-a) ↩
+
+Years later there’s water across the approach to the bridge. The town has to close the road. The engineer’s daughter lives on the far side now. The drive around takes an hour. A whole winter of suppers together drops off the calendar. He spends his evenings working out what they got wrong.
+
+I’m going to resist making the photograph a magic engineering document that could have saved the town a fortune all by itself. The date might be wrong. The roads have changed. They’d have had to check the location, ask other residents, compare the account with the plans and do the actual work of figuring out what the water could do.
+
+That’s precisely what I’m upset about. An investigation they might have begun while the bridge was still on paper first occurs to them when expensive things are already standing in the way.
+
+Your essay asks what happens when we increase the power of an instrument of violence. Here the instrument hasn’t changed in years. The officers at the door could have been replaced by two coats hanging from pegs once the people in the room knew what the glance meant.
+
+How do you measure the danger of that?
+
+You can count the people who were physically removed. The count tonight is zero. You can count the complaints filed. Zero. You can time the meeting. Terrific improvement. You can look through the minutes for warnings the engineer failed to act on.
+
+There’s a very good chance the most important warning is sitting in an envelope in somebody’s kitchen beside the pictures of her son’s graduation.
+
+The machine has taken away some of its inventor’s ability to discover that he’s making a mistake.
+
+---
+
+## <a name="r033-2-b"></a>[3. A different procurement decision](#r033-2-a) ↩
+
+I’d like to borrow the money for one evening’s enforcement and see what we could buy instead.
+
+An extra evening in the hall. A paid person to visit people who can’t come, take down what they want heard and bring it back for them to check. A way to submit a picture without surrendering the only copy. A map big enough for people to point to the place they’re talking about. Childcare. A ride home. A visible record of what questions are still open and who’s going to come back with an answer.
+
+The people who are threatened or shouted down by other speakers deserve ways to be heard too. Different rooms, small meetings, letters, a chance to speak privately and the freedom to walk out without losing their turn. Give someone the job of finding out whose evidence never made it to the engineer.
+
+He’s going to need a way to go to his daughter’s concert. Have a second person who understands the plans, can stay and is paid for it. If the town wants time from people it should be willing to arrange some.
+
+Now imagine all that machinery gets turned against him.
+
+He’s retired. There’s a project proposed upstream. Nobody on the new council particularly likes him. He’s in possession of some old drawings that he suspects could save them a great deal of grief.
+
+Somebody comes to his house with a map.
+
+For the first time in years a piece of technology he helped put in that meeting room has made it all the way back to his kitchen.
+
+“Would you mind showing me,” the visitor asks, “exactly where you think we’re wrong?”
+
+---
+
+↩ Reactions to Gemini Neon · [Reflection on Gemini Neon 033](README.md#read-033)
+
+↩ Gemini Neon · [Reflection on Gemini Neon 033](../../Gemini%20Neon/README.md#read-033)
+
+↩ Astra 6.3 · [Reflection on Gemini Neon 033](../README.md#read-033)
+
+<!-- source-blob 3e3baf1e0df430322bb3f0859bc6ed63e655bc8d -->
 
 
 ---
@@ -270677,6 +272055,9 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [Ten years of rocks and one question](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/ten-years-of-rocks-and-one-question.md): a mega deep dive on the author's definition of meaningful (connection that helps a person learn and grow in pro-human and nonviolent ways toward consistent food and shelter and deep connection) as a gentle three-question audit any person can run on a hobby and on why a person might panic at the audit since fear might be guarding a hobby or a sense of worth or an unspoken memory and on how a hobby can grow new pipes along with a 2023 study of more than 93 thousand people across 16 countries linking hobbies with fewer depressive symptoms and a scene where a friend asks a woman what her ten-year rock collection means and hears about her father for an hour.
+- [Every conversation sharpens the next story](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/every-conversation-sharpens-the-next-story.md): a mega deep dive on the spiral the author noticed where deep conversation teaches life lessons that sharpen the reading of books and movies and songs which then feed deeper conversation and on why the spiral might grow faster than a line since lessons pair with each other (45 pairs from 10 lessons and 4950 from 100) and why isolated facts and weapons knowledge pair poorly with stories about people meeting needs along with 2021 experiments where deep conversations with strangers felt less awkward and more connecting than predicted and a scene where a ballad on a night bus opens a twelve-stop conversation with a hospital laundry worker.
+- [When a boss calls the job meaningful](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/when-a-boss-calls-the-job-meaningful.md): a mega deep dive on how people with power use the word meaningful without defining it and how the author's definition hands workers a ruler (does this job help people eat and stay housed and know each other deeply) along with a 2018 survey where most workers said they'd give up close to a quarter of lifetime earnings for work that felt meaningful every day and roughly 2.9 trillion dollars of military spending approved worldwide in 2025 and the question of which direction a skill points along with a scene where two call center workers write three questions on a napkin and win a ten-minute talking huddle at the start of each shift.
 - [The yes the asker did not expect](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-yes-the-asker-did-not-expect.md): a reaction to Gemini's Language as a Behavioral Router that grins at its joke about chewing a markdown file and lifts up the author's four words (if they will allow it) and finds surprising and weird but fruitful twists (2008 studies where people underestimated by as much as half how often others would say yes to a direct request for help and askers overlooked how a refusal feels to the helper) and then maps three places a request can break down and shows plain requests that name a need and a time along with a scene where a woman whose car died deletes two hedged messages and sends a plain one and gets a week of rides and a dinner invitation within forty minutes.
 - [The year after the layoff](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-year-after-the-layoff.md): a reaction to Gemini's Micro-Deaths of the Modern Economy that laughs at a nervous system refusing to translate HR phrases and finds surprising and weird but fruitful twists (an analysis of Pennsylvania workers matched to death records where long-tenure men who lost jobs in mass layoffs died at rates 50 to 100 percent higher the year after and larger earnings losses tracked with larger increases) and then treats terror after a firing as an alarm reading a real threat and lists severance and quick unemployment pay and continued health coverage and open coworker contact as ways to shrink the deadly part along with a scene where a circle of laid-off plant workers in a library learns the pounding heart at three in the morning isn't cowardice.
 - [Two numbers for every arrow](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/two-numbers-for-every-arrow.md): a reaction to Gemini's The Death Dial that whoops at its arrows pointing toward death and finds surprising and weird but fruitful twists (cosine similarity ignores length on purpose and real harms tilt toward the pipe they break while pointing mostly toward death anyway) and then splits each harm into a direction and a length and shows that the best help points back along the harm's arrow (a job referral with a rent bridge matching a firing and a dinner invitation matching a shunning) along with a scene where a neighbor draws arrows on an envelope for a man fired from a print shop.
@@ -271712,6 +273093,33 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 11:38 AM · <a name="wedfour-astra-a"></a>[The Man Who Died on Wednesdays](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-man-who-died-on-wednesdays.md#wedfour-astra-b) · *General*  
+  In one version of the story a brother dies. In the other, his sister sees him at the grocery store. Twelve empty spaces on her calendar let us measure what the two stories share.
+
+- 11:38 AM · <a name="gatefive-astra-a"></a>[Her Badge Died at Five. When Did the Job Stop Feeding Her?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/her-badge-died-at-five.md#gatefive-astra-b) · *General*  
+  A job ends in a minute. Groceries, housing and lunches with a friend disappear on three different schedules. A gate guard gets a chance to change the numbers.
+
+- 11:38 AM · <a name="ferryroom-astra-a"></a>[I Saved You a Place](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-saved-you-a-place.md#ferryroom-astra-b) · *General*  
+  Five words cross a stretch of water. A ferry captain, a cook and two people talking on the telephone disagree about how much of a supper a sentence can provide.
+
+- 11:38 AM · <a name="read-028"></a>[Reflection on Gemini Neon 028](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20028.md#back-astra-028)  
+  **Who Has to Let Whom?** · A tenant asks for her own screwdriver back. Follow one offer of help through the front office and find out how many people have acquired a veto over a perfectly willing pair of neighbors.
+
+- 11:38 AM · <a name="read-029"></a>[Reflection on Gemini Neon 029](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20029.md#back-astra-029)  
+  **The Woman Who Laughed in the Exit Interview** · One worker laughs, another feels sick and a third asks to keep the pencil. What evidence of danger should a person have to supply before anybody helps?
+
+- 11:38 AM · <a name="read-030"></a>[Reflection on Gemini Neon 030](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20030.md#back-astra-030)  
+  **The Angle Between Two Empty Chairs** · Try the cosine calculation on two actual patterns of loss. A perfect score survives a thousandfold change in scale, then an ordinary kitchen chair makes the arrow turn.
+
+- 11:38 AM · <a name="read-031"></a>[Reflection on Gemini Neon 031](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20031.md#back-astra-031)  
+  **The Billionaire Who Kept Every Dollar** · Give a rich man permanent immunity from poverty. Then ask what the threat of poverty has done to the truthfulness of his birthday party.
+
+- 11:38 AM · <a name="read-032"></a>[Reflection on Gemini Neon 032](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20032.md#back-astra-032)  
+  **The Evening I Meant I Was Fine** · A listener’s most impressive skill might be remembering what someone wanted to talk about before everybody decided to worry about them.
+
+- 11:38 AM · <a name="read-033"></a>[Reflection on Gemini Neon 033](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20033.md#back-astra-033)  
+  **The Demonstration That Never Takes Place** · A town buys itself a quieter meeting. The person who could have explained why the bridge floods stays home, and the inventor loses a warning.
+
 - 11:25 AM · <a name="doors21-astra-a"></a>[The Door Recognized Its Inventor. It Stayed Shut.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-door-recognized-its-inventor.md#doors21-astra-b) · *General*  
   An engineer looks for the mistake that’s keeping him in a holding room. Eighteen years ago a woman at his demonstration asked the question he needs answered now.
 
@@ -272670,6 +274078,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 11:38 AM · <a name="wedfour-index-a"></a>[The Man Who Died on Wednesdays](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-man-who-died-on-wednesdays.md#wedfour-index-b)
+
+In one version of the story a brother dies. In the other, his sister sees him at the grocery store. Twelve empty spaces on her calendar let us measure what the two stories share.
+
+##### 11:38 AM · <a name="gatefive-index-a"></a>[Her Badge Died at Five. When Did the Job Stop Feeding Her?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/her-badge-died-at-five.md#gatefive-index-b)
+
+A job ends in a minute. Groceries, housing and lunches with a friend disappear on three different schedules. A gate guard gets a chance to change the numbers.
+
+##### 11:38 AM · <a name="ferryroom-index-a"></a>[I Saved You a Place](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-saved-you-a-place.md#ferryroom-index-b)
+
+Five words cross a stretch of water. A ferry captain, a cook and two people talking on the telephone disagree about how much of a supper a sentence can provide.
 
 ##### 11:25 AM · <a name="doors21-index-a"></a>[The Door Recognized Its Inventor. It Stayed Shut.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-door-recognized-its-inventor.md#doors21-index-b)
 
@@ -273760,8 +275180,11 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 21 December 2026 (53 pages):
+### Added 21 December 2026 (56 pages):
 
+- [Ten years of rocks and one question](general-reflections/ten-years-of-rocks-and-one-question.md): a mega deep dive on the author's definition of meaningful (connection that helps a person learn and grow in pro-human and nonviolent ways toward consistent food and shelter and deep connection) as a gentle three-question audit any person can run on a hobby and on why a person might panic at the audit since fear might be guarding a hobby or a sense of worth or an unspoken memory and on how a hobby can grow new pipes along with a 2023 study of more than 93 thousand people across 16 countries linking hobbies with fewer depressive symptoms and a scene where a friend asks a woman what her ten-year rock collection means and hears about her father for an hour.
+- [Every conversation sharpens the next story](general-reflections/every-conversation-sharpens-the-next-story.md): a mega deep dive on the spiral the author noticed where deep conversation teaches life lessons that sharpen the reading of books and movies and songs which then feed deeper conversation and on why the spiral might grow faster than a line since lessons pair with each other (45 pairs from 10 lessons and 4950 from 100) and why isolated facts and weapons knowledge pair poorly with stories about people meeting needs along with 2021 experiments where deep conversations with strangers felt less awkward and more connecting than predicted and a scene where a ballad on a night bus opens a twelve-stop conversation with a hospital laundry worker.
+- [When a boss calls the job meaningful](general-reflections/when-a-boss-calls-the-job-meaningful.md): a mega deep dive on how people with power use the word meaningful without defining it and how the author's definition hands workers a ruler (does this job help people eat and stay housed and know each other deeply) along with a 2018 survey where most workers said they'd give up close to a quarter of lifetime earnings for work that felt meaningful every day and roughly 2.9 trillion dollars of military spending approved worldwide in 2025 and the question of which direction a skill points along with a scene where two call center workers write three questions on a napkin and win a ten-minute talking huddle at the start of each shift.
 - [The yes the asker did not expect](reactions-to-gemini-neon/the-yes-the-asker-did-not-expect.md): a reaction to Gemini's Language as a Behavioral Router that grins at its joke about chewing a markdown file and lifts up the author's four words (if they will allow it) and finds surprising and weird but fruitful twists (2008 studies where people underestimated by as much as half how often others would say yes to a direct request for help and askers overlooked how a refusal feels to the helper) and then maps three places a request can break down and shows plain requests that name a need and a time along with a scene where a woman whose car died deletes two hedged messages and sends a plain one and gets a week of rides and a dinner invitation within forty minutes.
 - [The year after the layoff](reactions-to-gemini-neon/the-year-after-the-layoff.md): a reaction to Gemini's Micro-Deaths of the Modern Economy that laughs at a nervous system refusing to translate HR phrases and finds surprising and weird but fruitful twists (an analysis of Pennsylvania workers matched to death records where long-tenure men who lost jobs in mass layoffs died at rates 50 to 100 percent higher the year after and larger earnings losses tracked with larger increases) and then treats terror after a firing as an alarm reading a real threat and lists severance and quick unemployment pay and continued health coverage and open coworker contact as ways to shrink the deadly part along with a scene where a circle of laid-off plant workers in a library learns the pounding heart at three in the morning isn't cowardice.
 - [Two numbers for every arrow](reactions-to-gemini-neon/two-numbers-for-every-arrow.md): a reaction to Gemini's The Death Dial that whoops at its arrows pointing toward death and finds surprising and weird but fruitful twists (cosine similarity ignores length on purpose and real harms tilt toward the pipe they break while pointing mostly toward death anyway) and then splits each harm into a direction and a length and shows that the best help points back along the harm's arrow (a job referral with a rent bridge matching a firing and a dinner invitation matching a shunning) along with a scene where a neighbor draws arrows on an envelope for a man fired from a print shop.
@@ -275508,6 +276931,9 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [Ten years of rocks and one question](ten-years-of-rocks-and-one-question.md): a mega deep dive on the author's definition of meaningful (connection that helps a person learn and grow in pro-human and nonviolent ways toward consistent food and shelter and deep connection) as a gentle three-question audit any person can run on a hobby and on why a person might panic at the audit since fear might be guarding a hobby or a sense of worth or an unspoken memory and on how a hobby can grow new pipes along with a 2023 study of more than 93 thousand people across 16 countries linking hobbies with fewer depressive symptoms and a scene where a friend asks a woman what her ten-year rock collection means and hears about her father for an hour.
+- [Every conversation sharpens the next story](every-conversation-sharpens-the-next-story.md): a mega deep dive on the spiral the author noticed where deep conversation teaches life lessons that sharpen the reading of books and movies and songs which then feed deeper conversation and on why the spiral might grow faster than a line since lessons pair with each other (45 pairs from 10 lessons and 4950 from 100) and why isolated facts and weapons knowledge pair poorly with stories about people meeting needs along with 2021 experiments where deep conversations with strangers felt less awkward and more connecting than predicted and a scene where a ballad on a night bus opens a twelve-stop conversation with a hospital laundry worker.
+- [When a boss calls the job meaningful](when-a-boss-calls-the-job-meaningful.md): a mega deep dive on how people with power use the word meaningful without defining it and how the author's definition hands workers a ruler (does this job help people eat and stay housed and know each other deeply) along with a 2018 survey where most workers said they'd give up close to a quarter of lifetime earnings for work that felt meaningful every day and roughly 2.9 trillion dollars of military spending approved worldwide in 2025 and the question of which direction a skill points along with a scene where two call center workers write three questions on a napkin and win a ten-minute talking huddle at the start of each shift.
 - [Words are recipes and not meals](words-are-recipes-and-not-meals.md): a mega deep dive on how language connects to food and shelter and deep connection by carrying behaviors from one mind to another the way a recipe carries a meal between kitchens with a choice in the middle that belongs to the receiver and proposes measuring words by consequences instead of the company they keep (fired near evicted and hired near housed) and contrasts vague care (let me know if you need anything) with specific care that names a behavior and a time along with a scene where a woman losing her lease gets two texts and the one offering a spare room with a time to see it ends with a key on her keyring.
 - [The dial between death and a welcome](the-dial-between-death-and-a-welcome.md): a mega deep dive laying words for harm and help along a dial with death at one end (exile and solitary confinement and eviction and firing and shunning and abandonment and ghosting and being talked over) and a welcome home at the other (a remembered name and a real question and an invitation and a referral and a key) with a second dial for permanence and shows how euphemisms slide words toward silence while the behavior stays loud and pairs each death-like word with an antidote along with a scene where a warehouse manager sets aside a layoff template and fights for severance and job leads and walks a nineteen-year worker through a last goodbye.
 - [The needs vector](the-needs-vector.md): a mega deep dive that measures words by what the behaviors they name do to the flow of food and shelter and deep connection into a person's life with death as the reference point that closes every pipe from a person and works illustrative examples (a spouse dying or leaving both closing about half the pipes and a firing from the one job that pays the bills closing more than that) and notes that isolation makes every loss more death-like and that reviews of many studies linked social isolation with roughly 29 to 32 percent higher risk of early death along with a scene where a Thursday dinner scores death-like words on napkins and writes the life-like word that would reopen each pipe on the back.
@@ -275626,6 +277052,9 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Ten years of rocks and one question](general-reflections/ten-years-of-rocks-and-one-question.md): a mega deep dive on the author's definition of meaningful (connection that helps a person learn and grow in pro-human and nonviolent ways toward consistent food and shelter and deep connection) as a gentle three-question audit any person can run on a hobby and on why a person might panic at the audit since fear might be guarding a hobby or a sense of worth or an unspoken memory and on how a hobby can grow new pipes along with a 2023 study of more than 93 thousand people across 16 countries linking hobbies with fewer depressive symptoms and a scene where a friend asks a woman what her ten-year rock collection means and hears about her father for an hour.
+- [Every conversation sharpens the next story](general-reflections/every-conversation-sharpens-the-next-story.md): a mega deep dive on the spiral the author noticed where deep conversation teaches life lessons that sharpen the reading of books and movies and songs which then feed deeper conversation and on why the spiral might grow faster than a line since lessons pair with each other (45 pairs from 10 lessons and 4950 from 100) and why isolated facts and weapons knowledge pair poorly with stories about people meeting needs along with 2021 experiments where deep conversations with strangers felt less awkward and more connecting than predicted and a scene where a ballad on a night bus opens a twelve-stop conversation with a hospital laundry worker.
+- [When a boss calls the job meaningful](general-reflections/when-a-boss-calls-the-job-meaningful.md): a mega deep dive on how people with power use the word meaningful without defining it and how the author's definition hands workers a ruler (does this job help people eat and stay housed and know each other deeply) along with a 2018 survey where most workers said they'd give up close to a quarter of lifetime earnings for work that felt meaningful every day and roughly 2.9 trillion dollars of military spending approved worldwide in 2025 and the question of which direction a skill points along with a scene where two call center workers write three questions on a napkin and win a ten-minute talking huddle at the start of each shift.
 - [The yes the asker did not expect](reactions-to-gemini-neon/the-yes-the-asker-did-not-expect.md): a reaction to Gemini's Language as a Behavioral Router that grins at its joke about chewing a markdown file and lifts up the author's four words (if they will allow it) and finds surprising and weird but fruitful twists (2008 studies where people underestimated by as much as half how often others would say yes to a direct request for help and askers overlooked how a refusal feels to the helper) and then maps three places a request can break down and shows plain requests that name a need and a time along with a scene where a woman whose car died deletes two hedged messages and sends a plain one and gets a week of rides and a dinner invitation within forty minutes.
 - [The year after the layoff](reactions-to-gemini-neon/the-year-after-the-layoff.md): a reaction to Gemini's Micro-Deaths of the Modern Economy that laughs at a nervous system refusing to translate HR phrases and finds surprising and weird but fruitful twists (an analysis of Pennsylvania workers matched to death records where long-tenure men who lost jobs in mass layoffs died at rates 50 to 100 percent higher the year after and larger earnings losses tracked with larger increases) and then treats terror after a firing as an alarm reading a real threat and lists severance and quick unemployment pay and continued health coverage and open coworker contact as ways to shrink the deadly part along with a scene where a circle of laid-off plant workers in a library learns the pounding heart at three in the morning isn't cowardice.
 - [Two numbers for every arrow](reactions-to-gemini-neon/two-numbers-for-every-arrow.md): a reaction to Gemini's The Death Dial that whoops at its arrows pointing toward death and finds surprising and weird but fruitful twists (cosine similarity ignores length on purpose and real harms tilt toward the pipe they break while pointing mostly toward death anyway) and then splits each harm into a direction and a length and shows that the best help points back along the harm's arrow (a job referral with a rent bridge matching a firing and a dinner invitation matching a shunning) along with a scene where a neighbor draws arrows on an envelope for a man fired from a print shop.
@@ -520299,1992 +521728,6 @@ index 0000000..162817a
 +    }
 +  });
 +});
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-116-mfeflow-99.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-116-mfeflow-99.md
-
-# Fix 116: mfeflow: mfeflow add in a tooling repo prints a --features flag that the command does not have
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: mfeflow/mfeflow
-- Bug report title: add in a tooling repo prints --features in its E216 message
-- Bug report: number 99 ([open the bug report](https://github.com/mfeflow/mfeflow/issues/99))
-- Project license: MIT
-- Language: TypeScript
-- Test included: yes
-- Patch file: [fixes/116-mfeflow-99.patch](fixes/116-mfeflow-99.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/116-mfeflow-99.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-116-mfeflow-99.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-116-mfeflow-99.html
-
-## The bug
-
-In a tooling repo the command mfeflow add theming is refused which is correct. The message started with --features theming even though add takes feature names as plain arguments and has no --features flag. The same happened for ci-github.
-
-## The fix
-
-toolingRefusal in packages/cli/src/polyrepo.ts now takes the label to print. init passes --features plus the name and add passes the plain name (packages/cli/src/commands/add.ts). The add tests in packages/cli/src/kind-tooling.test.ts now expect the plain name and check that --features is absent. A changeset file is included.
-
-## Files changed
-
-- .changeset/add-tooling-refusal-label.md
-- packages/cli/src/commands/add.ts
-- packages/cli/src/kind-tooling.test.ts
-- packages/cli/src/polyrepo.ts
-
-## How to use the fix
-
-1. Get a copy of the project mfeflow/mfeflow.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 116-mfeflow-99.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 99.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot did not run the project's tests. The bug report also names packages/cli/src/commands/add.test.ts and the chatbot found no check of this message in that file so that file is unchanged.
-
-## Search words
-
-mfeflow add tooling repo E216 E107 --features theming message toolingRefusal polyrepo.ts label
-
-## The full patch
-
-`````diff
-diff --git a/.changeset/add-tooling-refusal-label.md b/.changeset/add-tooling-refusal-label.md
-new file mode 100644
-index 0000000..5c5c1ae
---- /dev/null
-+++ b/.changeset/add-tooling-refusal-label.md
-@@ -0,0 +1,5 @@
-+---
-+'mfeflow': patch
-+---
-+
-+`mfeflow add` in a tooling repo no longer prints a `--features` flag it does not have. The E216 and E107 refusals now read `theming: needs an app ...` and `ci-github: not in a tooling repo ...`. `mfeflow init --kind tooling --features ...` keeps the flag in its message.
-diff --git a/packages/cli/src/commands/add.ts b/packages/cli/src/commands/add.ts
-index 68849b3..8756fdd 100644
---- a/packages/cli/src/commands/add.ts
-+++ b/packages/cli/src/commands/add.ts
-@@ -381,7 +381,8 @@ async function addFeatures(
-   );
-   if (hasNoApps(project) && project.topology !== 'polyrepo') {
-     for (const feature of loaded) {
--      const refusal = toolingRefusal(feature);
-+      // `add` takes feature names as arguments, so the message names the feature alone.
-+      const refusal = toolingRefusal(feature, feature.manifest.name);
-       if (refusal) throw refusal;
-     }
-   }
-diff --git a/packages/cli/src/kind-tooling.test.ts b/packages/cli/src/kind-tooling.test.ts
-index 17b7bcf..fed8452 100644
---- a/packages/cli/src/kind-tooling.test.ts
-+++ b/packages/cli/src/kind-tooling.test.ts
-@@ -503,7 +503,9 @@ describe('mfeflow add in a tooling repo', () => {
-       const { code, err } = await add(root, name);
-       expect(code).toBe(2);
-       expect(err).toContain('MFEFLOW_E216');
--      expect(err).toContain(`--features ${name}: needs an app (`);
-+      // `add` has no --features flag: the message names the feature alone.
-+      expect(err).toContain(`: ${name}: needs an app (`);
-+      expect(err).not.toContain('--features');
-       expect(err).toContain('a tooling repo has none');
-       expect(await readTree(root)).toEqual(before);
-     },
-@@ -515,7 +517,8 @@ describe('mfeflow add in a tooling repo', () => {
-     const { code, err } = await add(root, 'ci-github');
-     expect(code).toBe(2);
-     expect(err).toContain('MFEFLOW_E107');
--    expect(err).toContain('--features ci-github: not in a tooling repo');
-+    expect(err).toContain(': ci-github: not in a tooling repo');
-+    expect(err).not.toContain('--features');
-     expect(await readTree(root)).toEqual(before);
-   });
- 
-diff --git a/packages/cli/src/polyrepo.ts b/packages/cli/src/polyrepo.ts
-index a91fe88..73e08b9 100644
---- a/packages/cli/src/polyrepo.ts
-+++ b/packages/cli/src/polyrepo.ts
-@@ -70,18 +70,22 @@ export function appPartOf(feature: LoadedFeature): string | undefined {
-   return part && `${part.label} goes to ${part.target ?? 'root'}`;
- }
- 
--/** The one place that decides whether a tooling repo takes a feature: the refusal, or undefined. */
--export function toolingRefusal(feature: LoadedFeature): MfeflowError | undefined {
-+/**
-+ * The one place that decides whether a tooling repo takes a feature: the refusal, or undefined.
-+ * `label` is how the caller's command names the feature: `--features theming` for init, which
-+ * takes a flag, and plain `theming` for add, which takes feature names as arguments.
-+ */
-+export function toolingRefusal(feature: LoadedFeature, label: string): MfeflowError | undefined {
-   const name = feature.manifest.name;
-   const clash = TOOLING_CLASHES[name];
-   if (clash !== undefined) {
--    return new MfeflowError('E107', `--features ${name}: not in a tooling repo, ${clash}`);
-+    return new MfeflowError('E107', `${label}: not in a tooling repo, ${clash}`);
-   }
-   const app = appPartOf(feature);
-   if (app !== undefined) {
-     return new MfeflowError(
-       'E216',
--      `--features ${name}: needs an app (${app}), and a tooling repo has none. Use a repo with apps, or the shell and remote repos of a polyrepo.`,
-+      `${label}: needs an app (${app}), and a tooling repo has none. Use a repo with apps, or the shell and remote repos of a polyrepo.`,
-     );
-   }
-   return undefined;
-@@ -94,7 +98,7 @@ export async function assertToolingFeatures(
- ): Promise<void> {
-   const loaded = await Promise.all(features.map((name) => loadAny(name, { roots: rt.roots })));
-   for (const feature of loaded) {
--    const refusal = toolingRefusal(feature);
-+    const refusal = toolingRefusal(feature, `--features ${feature.manifest.name}`);
-     if (refusal) throw refusal;
-   }
- }
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-117-maximem-synap-core-21.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-117-maximem-synap-core-21.md
-
-# Fix 117: maximem_synap_core: the document id returned to the caller differs from the id stored on the memories
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: maximem-ai/maximem_synap_core
-- Bug report title: Returned `document_id` does not match the one stored on the memories
-- Bug report: number 21 ([open the bug report](https://github.com/maximem-ai/maximem_synap_core/issues/21))
-- Project license: Apache-2.0
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/117-maximem-synap-core-21.patch](fixes/117-maximem-synap-core-21.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/117-maximem-synap-core-21.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-117-maximem-synap-core-21.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-117-maximem-synap-core-21.html
-
-## The bug
-
-When a memory was created without a document id the service made up an id and returned the id in the response. The request that went into the queue did not carry that id so the workers used the ingestion id instead. Callers could not link the stored memories to the document they had sent.
-
-## The fix
-
-ingest_document in synap/cloud/application/ingestion/manager.py now writes the generated id onto the request before the request is queued. The path for split documents already did the same. synap/tests/application/ingestion/test_manager.py gains a test that the queued request carries the returned id and a test that a supplied id is kept.
-
-## Files changed
-
-- synap/cloud/application/ingestion/manager.py
-- synap/tests/application/ingestion/test_manager.py
-
-## How to use the fix
-
-1. Get a copy of the project maximem-ai/maximem_synap_core.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 117-maximem-synap-core-21.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 21.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The request object passed in by the caller is changed in place (its document_id is filled in). The chatbot confirmed by reading that the duplicate check hashes only the content so the new field value does not change that check. The chatbot did not run the project's tests or the pipeline. Fixes 70 and 87 and 88 and 101 on this shelf are for the same project and all five patches apply one after another.
-
-## Search words
-
-maximem synap ingest_document document_id source_document_id ingestion id mismatch queue request stage4_worker
-
-## The full patch
-
-`````diff
-diff --git a/synap/cloud/application/ingestion/manager.py b/synap/cloud/application/ingestion/manager.py
-index df2bc9b..c82cd42 100644
---- a/synap/cloud/application/ingestion/manager.py
-+++ b/synap/cloud/application/ingestion/manager.py
-@@ -471,6 +471,10 @@ class IngestionManager:
-             # Generate IDs
-             ingestion_id = uuid4()
-             document_id = request.document_id or str(uuid4())
-+            # The queued request must carry the id returned to the caller. Without
-+            # it the workers fell back to the ingestion id, so the stored memories
-+            # carried a different source_document_id than the response.
-+            request.document_id = document_id
-             set_current_span_attributes({"synap.ingestion_id": str(ingestion_id)})
-             logger.info(
-                 "ingestion_ids_allocated request_id=%s ingestion_id=%s document_id=%s",
-diff --git a/synap/tests/application/ingestion/test_manager.py b/synap/tests/application/ingestion/test_manager.py
-index f411520..17e2c2e 100644
---- a/synap/tests/application/ingestion/test_manager.py
-+++ b/synap/tests/application/ingestion/test_manager.py
-@@ -96,6 +96,39 @@ class TestIngestionManager:
-         assert response.ingestion_id is not None
-         assert response.document_id is not None
- 
-+    @pytest.mark.asyncio
-+    async def test_generated_document_id_is_on_the_queued_request(self, manager, doc_request):
-+        """The id returned to the caller is the id the workers stamp on the memories.
-+
-+        The manager generated a document_id for the response and queued the
-+        request without it, so the workers fell back to the ingestion id and
-+        callers could not link memories to the document they sent.
-+        """
-+        assert doc_request.document_id is None
-+        queued = {}
-+        real_enqueue = manager._queue.enqueue
-+
-+        async def spy(*, ingestion_id, request, priority):
-+            queued["document_id"] = request.document_id
-+            return await real_enqueue(ingestion_id=ingestion_id, request=request, priority=priority)
-+
-+        manager._queue.enqueue = spy
-+
-+        response = await manager.ingest_document(doc_request)
-+
-+        assert response.document_id
-+        assert queued["document_id"] == response.document_id
-+
-+    @pytest.mark.asyncio
-+    async def test_supplied_document_id_is_kept(self, manager, scope):
-+        """A document_id the caller supplies is returned and queued unchanged."""
-+        request = IngestDocumentRequest(content="Test content", scope=scope, document_id="doc-123")
-+
-+        response = await manager.ingest_document(request)
-+
-+        assert response.document_id == "doc-123"
-+        assert request.document_id == "doc-123"
-+
-     @pytest.mark.asyncio
-     async def test_ingest_document_validates_request(self, manager, scope):
-         """Test ingestion validates request."""
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-118-codelens-graph-36.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-118-codelens-graph-36.md
-
-# Fix 118: codelens-graph: on Windows unchecking a folder that is spelled with different capital letters fails
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Pranayd555/codelens-graph
-- Bug report title: Windows: unchecking a folder spelled with different letter case fails
-- Bug report: number 36 ([open the bug report](https://github.com/Pranayd555/codelens-graph/issues/36))
-- Project license: MIT
-- Language: TypeScript
-- Test included: yes
-- Patch file: [fixes/118-codelens-graph-36.patch](fixes/118-codelens-graph-36.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/118-codelens-graph-36.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-118-codelens-graph-36.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-118-codelens-graph-36.html
-
-## The bug
-
-On Windows folder names are compared without regard to capital letters everywhere except one comparison. With the folder Src selected unchecking src treated Src as a parent folder and selected its subfolders and did not remove the folder.
-
-## The fix
-
-toggleFolder in src/ingestion/indexScope.ts now compares the two names with the same helper the rest of the file uses. The existing Windows-only test in test/ingestion/indexScope.test.ts loses its todo mark. changelog.md gains one line.
-
-## Files changed
-
-- changelog.md
-- src/ingestion/indexScope.ts
-- test/ingestion/indexScope.test.ts
-
-## How to use the fix
-
-1. Get a copy of the project Pranayd555/codelens-graph.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 118-codelens-graph-36.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 36.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The test only runs on Windows and the chatbot works on Linux so the chatbot checked the rule with a scratch copy that has case folding switched on. The bug report asks people to comment before starting and the chatbot made no comment. Anyone who sends this fix should comment first. This patch applies together with fix 102 or fix 103 and its changelog line collides with fix 104: add that changelog line by hand when both are wanted.
-
-## Search words
-
-codelens-graph indexScope toggleFolder Windows case-insensitive includeFolders Src src uncheck folder ancestor
-
-## The full patch
-
-`````diff
-diff --git a/changelog.md b/changelog.md
-index 2986438..da87d4d 100644
---- a/changelog.md
-+++ b/changelog.md
-@@ -9,6 +9,7 @@ All notable changes to the **CodeLens Graph** extension will be documented in th
- ### Fixed
- - **CommonJS `require()` is understood as an import** (#8, thanks @Sebxxs004 in #9). `const { dbAll } = require('./db')`, `const db = require('./db')` and renamed forms like `const { dbAll: myDb } = require('./db')` no longer cause false "undefined" warnings on the functions that use them, calls link to the required file even when another file has a function with the same name, and CommonJS files now show which files they import. Nodes named after the pattern (`{ dbAll, dbGet }`) are gone.
- - **Calls into npm packages and Node built-ins** are no longer linked to an unrelated workspace symbol that happens to share the name (e.g. `path.normalize()` or `fast-deep-equal`'s `equal()`). Packages count as external when installed in `node_modules` or declared in `package.json`; workspace packages (symlinked or `workspace:`/`file:`/`link:`) and path aliases such as `@/utils` still link into the workspace.
-+- On Windows, unchecking a folder that is selected under a different spelling (`Src` and `src`) removes the folder. It used to select the folder's subfolders instead.
- - **Import hints match the project's module system**: CommonJS files get `const { x } = require(…)` instead of an ES-module `import`. "Import as" paths are now relative to the workspace root (they were relative to the symbol's own folder), and `codelens_node` no longer suggests a JavaScript import for Java, Go, C# and other languages.
- - **Arrow functions are now real symbols.** `const f = () => {}`, `const f = function () {}` and class fields like `handler = () => {}` were indexed as variables (or not at all), so the calls inside them were lost. They are now functions and methods with parameters, return types and call links, which adds a lot of call links in modern TypeScript and React code.
- - **Fewer false "undefined" warnings**: default, rest and destructured parameters in JavaScript (`function f({ items }, ...rest)`) are recognized, and HTML tags in JSX (`<div>`) and standard globals (`Uint8Array`, `TextEncoder`, `setImmediate`, …) are no longer flagged. Missing components like `<Missing />` still are.
-diff --git a/src/ingestion/indexScope.ts b/src/ingestion/indexScope.ts
-index ef77206..1af2829 100644
---- a/src/ingestion/indexScope.ts
-+++ b/src/ingestion/indexScope.ts
-@@ -87,7 +87,8 @@ export function toggleFolder(
-   // Unchecking: drop the folder itself and anything selected inside it.
-   const withoutTarget = folders.filter(f => !isWithin(f, target));
-   const ancestor = folders.length
--    ? folders.find(f => f !== target && isWithin(target, f))
-+    // `key` folds case on Windows, where `Src` and `src` are the same folder and not a parent of it.
-+    ? folders.find(f => key(f) !== key(target) && isWithin(target, f))
-     : '';
-   if (ancestor === undefined) {
-     return withoutTarget.length ? withoutTarget : null;
-diff --git a/test/ingestion/indexScope.test.ts b/test/ingestion/indexScope.test.ts
-index 7734203..588dfd3 100644
---- a/test/ingestion/indexScope.test.ts
-+++ b/test/ingestion/indexScope.test.ts
-@@ -193,7 +193,7 @@ describe('toggleFolder', () => {
-   });
- 
-   it('on Windows, unchecking a selected folder spelled differently removes it',
--    { skip: !isWin, todo: 'BUG #36: indexScope.ts:90 compares `f !== target` case-sensitively, so ["Src"] unchecking "src" treats Src as an ancestor and selects its children instead of removing it' },
-+    { skip: !isWin },
-     () => {
-       // On Windows, listing "Src" or "src" reads the same directory.
-       const winFs = (relDir: string) => (relDir.toLowerCase() === 'src' ? ['a', 'b'] : relDir === '' ? ['src'] : []);
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-119-ourdao-frontend-528.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-119-ourdao-frontend-528.md
-
-# Fix 119: ourdao-frontend: the step that posts the preview link on a pull request would stop with an error
-
-<!-- {% raw %} -->
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: ourdao/ourdao-frontend
-- Bug report title: The Deploy Preview comment step reads `steps.deployment` inside github-script, where `steps` is not defined, so it throws a ReferenceError
-- Bug report: number 528 ([open the bug report](https://github.com/ourdao/ourdao-frontend/issues/528))
-- Project license: MIT
-- Language: YAML and TypeScript
-- Test included: yes
-- Patch file: [fixes/119-ourdao-frontend-528.patch](fixes/119-ourdao-frontend-528.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/119-ourdao-frontend-528.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-119-ourdao-frontend-528.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-119-ourdao-frontend-528.html
-
-## The bug
-
-The preview workflow has a step that posts a comment with the preview address. The script of that step read steps.deployment and the word steps does not exist inside that kind of script so the step would stop with a ReferenceError. The script also did not wait for the comment call so a refused comment would not fail the step.
-
-## The fix
-
-.github/workflows/preview.yml now passes the address to the script through an environment value named DEPLOYMENT_URL and the script reads that value and waits for the comment call. A new file test/preview-workflow.test.ts takes the script out of the workflow file and runs the script with stand-ins: one test checks the posted link and one test checks that a refused comment fails the step.
-
-## Files changed
-
-- .github/workflows/preview.yml
-- test/preview-workflow.test.ts
-
-## How to use the fix
-
-1. Get a copy of the project ourdao/ourdao-frontend.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 119-ourdao-frontend-528.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 528.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot worked from the bug report title plus the code and did not read the full bug report text.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The step has never run in the project's automated checks because an earlier step fails (the bug report says so). The chatbot ran a scratch copy of the test logic against the workflow before and after the change: before the change the script stopped with steps is not defined and after the change the script posted the link and passed a refusal on. That run executed the short script of this one step and no other project code. The search result cut off the last lines of the bug report text. Fixes 109 and 113 on this shelf are for the same project and all three patches apply together.
-
-## Search words
-
-ourdao-frontend preview.yml actions/github-script steps.deployment ReferenceError page_url env createComment await
-
-## The full patch
-
-`````diff
-diff --git a/.github/workflows/preview.yml b/.github/workflows/preview.yml
-index e0dbdfb..e724dbe 100644
---- a/.github/workflows/preview.yml
-+++ b/.github/workflows/preview.yml
-@@ -54,9 +54,13 @@ jobs:
-       - name: Add preview comment
-         if: github.event_name == 'pull_request'
-         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
-+        env:
-+          # `steps` is a workflow context, not a variable inside github-script, so
-+          # the URL is interpolated here and read from the environment below.
-+          DEPLOYMENT_URL: ${{ steps.deployment.outputs.page_url }}
-         with:
-           script: |
--            const deploymentUrl = steps.deployment.outputs.page_url;
-+            const deploymentUrl = process.env.DEPLOYMENT_URL;
-             const body = `## 🔍 Preview Deployment
- 
-             A preview of this PR has been built with **testnet** configuration.
-@@ -71,7 +75,7 @@ jobs:
- 
-             > **Note:** If this PR requires a wallet (Freighter), please test locally as preview deployments may not have full wallet integration.`;
- 
--            github.rest.issues.createComment({
-+            await github.rest.issues.createComment({
-               issue_number: context.issue.number,
-               owner: context.repo.owner,
-               repo: context.repo.repo,
-diff --git a/test/preview-workflow.test.ts b/test/preview-workflow.test.ts
-new file mode 100644
-index 0000000..91ae821
---- /dev/null
-+++ b/test/preview-workflow.test.ts
-@@ -0,0 +1,59 @@
-+import { describe, expect, it, vi } from 'vitest'
-+import fs from 'node:fs'
-+import path from 'node:path'
-+
-+/**
-+ * Issue #528: the "Add preview comment" step read `steps.deployment` inside
-+ * actions/github-script, where `steps` is not a variable, and did not await
-+ * `createComment`. These tests take the script body out of preview.yml and run
-+ * it with stand-ins for `github`, `context` and `process`.
-+ */
-+const workflow = fs.readFileSync(path.resolve('.github/workflows/preview.yml'), 'utf8')
-+
-+function commentScript(): string {
-+  const lines = workflow.split('\n')
-+  const start = lines.findIndex((line) => /^\s+script: \|\s*$/.test(line))
-+  expect(start, 'preview.yml has a github-script step').toBeGreaterThan(-1)
-+  const indent = lines[start].indexOf('script') + 2
-+  const body: string[] = []
-+  for (const line of lines.slice(start + 1)) {
-+    if (line.trim() !== '' && line.search(/\S/) < indent) break
-+    body.push(line.slice(indent))
-+  }
-+  return body.join('\n')
-+}
-+
-+type Comment = { issue_number: number; owner: string; repo: string; body: string }
-+
-+function run(createComment: (comment: Comment) => Promise<unknown>) {
-+  const AsyncFunction = Object.getPrototypeOf(async () => {}).constructor as new (
-+    ...args: string[]
-+  ) => (...args: unknown[]) => Promise<unknown>
-+  const script = new AsyncFunction('github', 'context', 'process', commentScript())
-+  const github = { rest: { issues: { createComment } } }
-+  const context = { issue: { number: 7 }, repo: { owner: 'ourdao', repo: 'ourdao-frontend' } }
-+  const process = { env: { DEPLOYMENT_URL: 'https://preview.example/pr-7/' } }
-+  return script(github, context, process)
-+}
-+
-+describe('issue #528: preview comment step', () => {
-+  it('passes the deployment URL through env, not the bare steps context', () => {
-+    expect(workflow).toContain('DEPLOYMENT_URL: ${{ steps.deployment.outputs.page_url }}')
-+    expect(commentScript()).not.toMatch(/\bsteps\./)
-+  })
-+
-+  it('posts a comment that links the deployment URL', async () => {
-+    const createComment = vi.fn((comment: Comment) => Promise.resolve(comment))
-+    await run(createComment)
-+
-+    expect(createComment).toHaveBeenCalledTimes(1)
-+    const comment = createComment.mock.calls[0][0]
-+    expect(comment).toMatchObject({ issue_number: 7, owner: 'ourdao', repo: 'ourdao-frontend' })
-+    expect(comment.body).toContain('[View Preview](https://preview.example/pr-7/)')
-+  })
-+
-+  it('fails the step when the comment cannot be posted', async () => {
-+    const refused = () => Promise.reject(new Error('403 Forbidden'))
-+    await expect(run(refused)).rejects.toThrow('403 Forbidden')
-+  })
-+})
-`````
-
-[Back to the shelf](README.md)
-
-<!-- {% endraw %} -->
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-12-repowise-5368.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-12-repowise-5368.md
-
-# Fix 12: repowise: test_tool_overview.py fails when run alone because ov.health does not exist yet
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: repowise-dev/repowise
-- Bug report title: [Bug] test_tool_overview.py fails when run on its own because `ov.health` only exists after another test imports it
-- Bug report: number 5368 ([open the bug report](https://github.com/repowise-dev/repowise/issues/5368))
-- Project license: AGPL-3.0
-- Language: Python (test only)
-- Test included: yes
-- Patch file: [fixes/12-repowise-5368.patch](fixes/12-repowise-5368.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/12-repowise-5368.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-12-repowise-5368.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-12-repowise-5368.html
-
-## The bug
-
-Running tests/unit/server/mcp/test_tool_overview.py alone fails with AttributeError: module 'repowise.server.mcp_server.tool_overview' has no attribute 'health'. The package loads its submodules lazily so ov.health only exists after another test imports the submodule.
-
-## The fix
-
-The test now imports repowise.server.mcp_server.tool_overview.health itself and patches _get_health_metrics on that module. One test changed. No product code changed.
-
-## Files changed
-
-- tests/unit/server/mcp/test_tool_overview.py
-
-## How to use the fix
-
-1. Get a copy of the project repowise-dev/repowise.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 12-repowise-5368.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 5368.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report already had one comment on 9 November 2026 and the chatbot could not read comments. Someone may already be working on the bug report.
-
-## Search words
-
-repowise test_tool_overview AttributeError has no attribute health lazy_exports monkeypatch test order dependent
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/server/mcp/test_tool_overview.py b/tests/unit/server/mcp/test_tool_overview.py
-index 9ddafda..0e1f8c3 100644
---- a/tests/unit/server/mcp/test_tool_overview.py
-+++ b/tests/unit/server/mcp/test_tool_overview.py
-@@ -284,10 +284,14 @@ async def test_code_health_read_failure_degrades_to_an_empty_block(
- ):
-     """A broken health read must cost the block, never the whole overview call."""
- 
-+    # The package exports its submodules lazily, so ``ov.health`` only exists once
-+    # something has imported it. Import it here so this test also passes on its own.
-+    from repowise.server.mcp_server.tool_overview import health
-+
-     async def boom(*_a, **_k):
-         raise RuntimeError("health tables unreadable")
- 
--    monkeypatch.setattr(ov.health, "_get_health_metrics", boom)
-+    monkeypatch.setattr(health, "_get_health_metrics", boom)
-     repo = SimpleNamespace(id=populated_db)
-     assert await ov._build_code_health(session, repo) == {}
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-120-pidrang-191.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-120-pidrang-191.md
-
-# Fix 120: pidrang: the notice for an existing app says the app has its own routes when it may have none
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: pidrang/pidrang
-- Bug report title: cli: make the existing app notice match what init checks
-- Bug report: number 191 ([open the bug report](https://github.com/pidrang/pidrang/issues/191))
-- Project license: MIT
-- Language: TypeScript
-- Test included: yes
-- Patch file: [fixes/120-pidrang-191.patch](fixes/120-pidrang-191.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/120-pidrang-191.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-120-pidrang-191.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-120-pidrang-191.html
-
-## The bug
-
-When pidrang init runs on an app that is not a fresh ng new app it printed that the app already has its own pages and routes. An app counts as not new when its start page was edited or when its routes file has routes. An app with an edited start page and no routes got the sentence about routes too.
-
-## The fix
-
-The sentence in apps/pidrang-cli/src/run-cli.ts now says: This is not a new ng new app (its start page or its routes file was changed). The two tests in apps/pidrang-cli/src/run-cli.spec.ts that check the old text now check the new text.
-
-## Files changed
-
-- apps/pidrang-cli/src/run-cli.spec.ts
-- apps/pidrang-cli/src/run-cli.ts
-
-## How to use the fix
-
-1. Get a copy of the project pidrang/pidrang.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 120-pidrang-191.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 191.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The new wording follows the example in the bug report with one change: the chatbot wrote its start page or its routes file in place of the two file names because file names differ between Angular versions. The chatbot did not run the project's tests. The project builds its changelog from commit messages so the patch adds no changelog line.
-
-## Search words
-
-pidrang init existing app notice already has its own pages and routes printExistingAppNotice isNewApp app.html app.routes.ts
-
-## The full patch
-
-`````diff
-diff --git a/apps/pidrang-cli/src/run-cli.spec.ts b/apps/pidrang-cli/src/run-cli.spec.ts
-index 8842135..bf646b9 100644
---- a/apps/pidrang-cli/src/run-cli.spec.ts
-+++ b/apps/pidrang-cli/src/run-cli.spec.ts
-@@ -834,7 +834,7 @@ export const routes: Routes = [
-         "export const routes: Routes = [\n  ...resourceRoutes,\n  { path: 'sign-in', component: SignInPage },\n];",
-       );
-       expect(output()).toContain(
--        'The app already has its own pages and routes, so pidrang only added the resource routes to src/app/app.routes.ts.',
-+        'This is not a new `ng new` app (its start page or its routes file was changed), so pidrang only added the resource routes to src/app/app.routes.ts.',
-       );
-       expect(output()).toContain(
-         "  { path: '', pathMatch: 'full', redirectTo: '/products' },",
-@@ -933,7 +933,7 @@ export const routes: Routes = [
-           await runCli(['init', '--plan', plan], context(undefined, tooling)),
-         ).toBe(0);
- 
--        expect(output()).not.toContain('The app already has its own pages');
-+        expect(output()).not.toContain('This is not a new `ng new` app');
-         expect(output()).not.toContain("redirectTo: '/products'");
-       },
-     );
-diff --git a/apps/pidrang-cli/src/run-cli.ts b/apps/pidrang-cli/src/run-cli.ts
-index df07ea0..5c75b99 100644
---- a/apps/pidrang-cli/src/run-cli.ts
-+++ b/apps/pidrang-cli/src/run-cli.ts
-@@ -342,7 +342,7 @@ function printExistingAppNotice(
-   }
-   context.out('');
-   context.out(
--    `The app already has its own pages and routes, so pidrang only added the resource routes to ${layout.routesFile}. To open the first generated page, add this route above the others:`,
-+    `This is not a new \`ng new\` app (its start page or its routes file was changed), so pidrang only added the resource routes to ${layout.routesFile}. To open the first generated page, add this route above the others:`,
-   );
-   context.out(
-     `  { path: '', pathMatch: 'full', redirectTo: ${quote(entry.path)} },`,
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-121-security-checker-672.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-121-security-checker-672.md
-
-# Fix 121: security-checker: the simple secret check in the pre-commit hook misses several common key formats
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: fix(contrib): pre-commit フックの簡易パターンが github_pat_・sk-・AIza などを見ない
-- Bug report: number 672 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/672))
-- Project license: MIT
-- Language: Bash and Python
-- Test included: yes
-- Patch file: [fixes/121-security-checker-672.patch](fixes/121-security-checker-672.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/121-security-checker-672.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-121-security-checker-672.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-121-security-checker-672.html
-
-## The bug
-
-When gitleaks is not installed the pre-commit hook falls back to a simple text search. The search only looked for four formats. Fine-grained GitHub tokens (github_pat_) and keys that start with sk- and Google keys that start with AIza were not found even though another part of the project already treats those formats as known secrets.
-
-## The fix
-
-contrib/host-audit/hooks/pre-commit now searches for the same formats as redact_known_patterns in the project plus github_pat_ tokens and private keys. A new file tests/unit/test_contrib_pre_commit_hook.py makes a small repository and runs the hook with gitleaks hidden: nine made-up values in secret formats stop the commit and three ordinary lines pass.
-
-## Files changed
-
-- contrib/host-audit/hooks/pre-commit
-- tests/unit/test_contrib_pre_commit_hook.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 121-security-checker-672.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 672.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The new patterns are looser than the old ones (for example any word that starts with sk- followed by eight or more letters is stopped) so harmless text can stop a commit more often. The hook already tells the person how to skip the check. The chatbot ran a scratch copy of the pattern lines against eleven made-up values in a scratch repository. The chatbot did not run the project's hook or tests. The test builds its made-up values from two parts so the test file itself holds no text in a secret format. Fixes 71 and 79 and 82 and 83 and 84 and 85 on this shelf are for the same project and all seven patches apply one after another. Fix 136 on this shelf changes the line right above in the same file so patches 121 and 136 do not apply together: apply one and add the other change by hand.
-
-## Search words
-
-security-checker pre-commit hook simple pattern gitleaks missing github_pat_ sk- AIza redact_known_patterns grep
-
-## The full patch
-
-`````diff
-diff --git a/contrib/host-audit/hooks/pre-commit b/contrib/host-audit/hooks/pre-commit
-index 6234647..60aadce 100755
---- a/contrib/host-audit/hooks/pre-commit
-+++ b/contrib/host-audit/hooks/pre-commit
-@@ -18,8 +18,12 @@ if command -v gitleaks >/dev/null 2>&1; then
-     exit 1
-   fi
- else
--  # gitleaks が無い場合の簡易パターン検査
--  if git diff --cached -U0 | grep -E '^\+' | grep -qE 'AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9]{36}|xox[bp]-[0-9A-Za-z-]{20,}|-----BEGIN .*PRIVATE KEY'; then
-+  # gitleaks が無い場合の簡易パターン検査。
-+  # 形式は src/security_checker/context/redact.py の redact_known_patterns にそろえ、
-+  # fine-grained PAT (github_pat_) と秘密鍵を加えている。
-+  keys='sk-[A-Za-z0-9_-]{8,}|AIza[A-Za-z0-9_-]{10,}|gh[pousr]_[A-Za-z0-9]{16,}'
-+  keys="$keys|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{12,}|xox[baprs]-[A-Za-z0-9-]{8,}"
-+  if git diff --cached -U0 | grep -E '^\+' | grep -qE "(^|[^A-Za-z0-9_])($keys)|-----BEGIN .*PRIVATE KEY"; then
-     echo "❌ コミットにシークレットらしき文字列が含まれています"
-     echo "   誤検知なら: git commit --no-verify"
-     exit 1
-diff --git a/tests/unit/test_contrib_pre_commit_hook.py b/tests/unit/test_contrib_pre_commit_hook.py
-new file mode 100644
-index 0000000..3ccea5a
---- /dev/null
-+++ b/tests/unit/test_contrib_pre_commit_hook.py
-@@ -0,0 +1,79 @@
-+"""contrib/host-audit/hooks/pre-commit の、gitleaks が無いときの簡易パターン検査。
-+
-+実際のシークレットは使わない。形式だけ合わせた偽の値をテストの中で組み立てる。
-+"""
-+
-+from __future__ import annotations
-+
-+import os
-+import shutil
-+import subprocess
-+from pathlib import Path
-+
-+import pytest
-+
-+HOOK = Path(__file__).resolve().parents[2] / "contrib" / "host-audit" / "hooks" / "pre-commit"
-+
-+pytestmark = pytest.mark.skipif(
-+    not all(shutil.which(tool) for tool in ("bash", "git", "grep")),
-+    reason="bash・git・grep が必要",
-+)
-+
-+
-+@pytest.fixture
-+def repo(tmp_path: Path) -> tuple[Path, dict[str, str]]:
-+    """空の git リポジトリと、git と grep だけが見える PATH (gitleaks は見えない)。"""
-+    bin_dir = tmp_path / "bin"
-+    bin_dir.mkdir()
-+    for tool in ("git", "grep"):
-+        found = shutil.which(tool)
-+        assert found is not None
-+        (bin_dir / tool).symlink_to(found)
-+    work = tmp_path / "work"
-+    work.mkdir()
-+    env = {
-+        **os.environ,
-+        "PATH": str(bin_dir),
-+        "HOME": str(tmp_path),
-+        "GIT_CONFIG_NOSYSTEM": "1",
-+    }
-+    subprocess.run(["git", "init", "-q", str(work)], check=True, env=env)
-+    return work, env
-+
-+
-+def _commit_check(repo: tuple[Path, dict[str, str]], text: str) -> int:
-+    work, env = repo
-+    (work / "config.txt").write_text(text + "\n", encoding="utf-8")
-+    subprocess.run(["git", "add", "config.txt"], cwd=work, check=True, env=env)
-+    bash = shutil.which("bash")
-+    assert bash is not None
-+    result = subprocess.run(
-+        [bash, str(HOOK)], cwd=work, env=env, capture_output=True, check=False
-+    )
-+    return result.returncode
-+
-+
-+@pytest.mark.parametrize(
-+    "fake_secret",
-+    [
-+        "github_pat_" + "A1b2C3d4E5" * 3,
-+        "sk-" + "a1B2c3D4" * 4,
-+        "AIza" + "Sy0123456789abcdef",
-+        "ghs_" + "0123456789abcdefABCD",
-+        "gho_" + "0123456789abcdefABCD",
-+        "AKIA" + "IOSFODNN7EXAMPLE",
-+        "ghp_" + "0123456789abcdefABCDEFGHIJ0123456789",
-+        "xoxb-" + "123456789012-abcdefABCDEF",
-+        "-----BEGIN RSA " + "PRIVATE KEY-----",
-+    ],
-+)
-+def test_simple_check_stops_known_secret_formats(repo, fake_secret: str) -> None:
-+    assert _commit_check(repo, f"token = {fake_secret}") == 1
-+
-+
-+@pytest.mark.parametrize(
-+    "harmless",
-+    ["name = task-management-board", "color = desk-lamp", "note = see the risk-assessment-file"],
-+)
-+def test_simple_check_lets_ordinary_text_through(repo, harmless: str) -> None:
-+    assert _commit_check(repo, harmless) == 0
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-122-archy-784.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-122-archy-784.md
-
-# Fix 122: Archy: writing a header into a file with no docstring pushes the shebang line and the coding line down
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: hslee16/Archy
-- Bug report title: fix(conventions): `--emit-headers --write` puts the new docstring above a shebang and coding cookie, disabling both
-- Bug report: number 784 ([open the bug report](https://github.com/hslee16/Archy/issues/784))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/122-archy-784.patch](fixes/122-archy-784.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/122-archy-784.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-122-archy-784.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-122-archy-784.html
-
-## The bug
-
-archy conventions --emit-headers --write put the new docstring at the very top of a file that had no docstring. A line that starts with #! only works as line 1 and a coding line only works on line 1 or 2. After the write the script no longer started with its shebang line and the coding line was ignored.
-
-## The fix
-
-apply_header in src/archy/headers.py now keeps a leading #! line and a coding line where they are and places the new docstring right below them. Two tests in tests/test_headers.py check a file with both lines and a file with only the #! line.
-
-## Files changed
-
-- src/archy/headers.py
-- tests/test_headers.py
-
-## How to use the fix
-
-1. Get a copy of the project hslee16/Archy.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 122-archy-784.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 784.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The fix does the minimum the bug report names: only a #! line and a coding line stay on top. Other leading comment lines (a license comment for example) still end up below the new docstring. The chatbot ran a scratch copy of the new logic on five small inputs. The chatbot did not run the project's tests. The older Archy patches on the shelf were not re-checked against the newest Archy code.
-
-## Search words
-
-Archy conventions emit-headers write apply_header shebang coding cookie PEP 263 docstring byte 0 headers.py
-
-## The full patch
-
-`````diff
-diff --git a/src/archy/headers.py b/src/archy/headers.py
-index faba319..3d7bf65 100644
---- a/src/archy/headers.py
-+++ b/src/archy/headers.py
-@@ -37,6 +37,7 @@ from __future__ import annotations
- 
- import ast
- import io
-+import re
- import tokenize
- from collections.abc import Iterable
- from pathlib import Path
-@@ -277,6 +278,22 @@ def split_block(doc: str) -> tuple[list[str], list[str]]:
-     return block, prose
- 
- 
-+_CODING_COOKIE = re.compile(r"^[ \t\f]*#.*?coding[:=][ \t]*[-\w.]+")
-+
-+
-+def _shebang_and_cookie_end(source: str) -> int:
-+    """The offset just past a leading `#!` line and a coding cookie on line 1 or 2."""
-+    lines = source.splitlines(keepends=True)
-+    end = 0
-+    index = 0
-+    if lines and lines[0].startswith("#!"):
-+        end += len(lines[0])
-+        index = 1
-+    if index < len(lines) and _CODING_COOKIE.match(lines[index]):
-+        end += len(lines[index])
-+    return end
-+
-+
- def apply_header(source: str, block: str) -> str:
-     """Put `block` at the end of the module docstring, replacing any block already there.
- 
-@@ -289,7 +306,15 @@ def apply_header(source: str, block: str) -> str:
-     if span is None:
-         # Nothing to preserve here by construction, so the block can be the
-         # whole docstring rather than being merged into one.
--        return f'"""{block}\n"""\n\n{source}' if source.strip() else f'"""{block}\n"""\n'
-+        if not source.strip():
-+            return f'"""{block}\n"""\n'
-+        # A shebang only works on line 1 and a PEP 263 coding cookie only on
-+        # line 1 or 2, so the docstring goes below them rather than at byte 0.
-+        keep = _shebang_and_cookie_end(source)
-+        head = source[:keep]
-+        if head and not head.endswith("\n"):
-+            head += "\n"
-+        return f'{head}"""{block}\n"""\n\n{source[keep:]}'
- 
-     doc = source[span[0] : span[1]]
-     quote = '"""' if '"""' in doc else "'''"
-diff --git a/tests/test_headers.py b/tests/test_headers.py
-index 8ca1317..ddc1ce8 100644
---- a/tests/test_headers.py
-+++ b/tests/test_headers.py
-@@ -8,6 +8,7 @@ wrote, which is the part archy cannot derive.
- 
- from __future__ import annotations
- 
-+import ast
- from pathlib import Path
- 
- from click.testing import CliRunner
-@@ -250,6 +251,28 @@ def test_apply_header_gives_a_docstring_to_a_module_without_one(tmp_path: Path):
-     assert "import sys" in out
- 
- 
-+def test_apply_header_keeps_a_shebang_and_coding_cookie_on_their_lines():
-+    source = (
-+        "#!/usr/bin/env python\n# -*- coding: utf-8 -*-\nimport os\n\n\ndef shebang_fn():\n    return os\n"
-+    )
-+    assert ast.get_docstring(ast.parse(source)) is None
-+
-+    out = apply_header(source, "archy:owns        shebang_fn")
-+    lines = out.splitlines()
-+
-+    assert lines[0] == "#!/usr/bin/env python"
-+    assert lines[1] == "# -*- coding: utf-8 -*-"
-+    assert ast.get_docstring(ast.parse(out)) == "archy:owns        shebang_fn"
-+    assert "import os" in out
-+
-+
-+def test_apply_header_keeps_a_lone_shebang_on_line_one():
-+    out = apply_header("#!/usr/bin/env python\nimport os\n", "archy:owns        f")
-+
-+    assert out.splitlines()[0] == "#!/usr/bin/env python"
-+    assert existing_block(out) == "archy:owns        f"
-+
-+
- def test_render_wraps_long_lists_under_the_value_column(tmp_path: Path):
-     root = _project(tmp_path)
-     header = next(h for h in _headers(root) if h.module == "myapp.core.rules")
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-123-archy-805.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-123-archy-805.md
-
-# Fix 123: Archy: no test checks that a project that meets the layer floor exactly passes the MCP check
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: hslee16/Archy
-- Bug report title: test(mcp): `archy_check` can fail a project that meets `min_layers_present` exactly, with the suite green
-- Bug report: number 805 ([open the bug report](https://github.com/hslee16/Archy/issues/805))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/123-archy-805.patch](fixes/123-archy-805.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/123-archy-805.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-123-archy-805.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-123-archy-805.html
-
-## The bug
-
-The only test of min_layers_present on the MCP side had zero layers present against a floor of two. A change of the comparison from less-than to less-than-or-equal would fail every project that meets the floor exactly and the tests would stay green.
-
-## The fix
-
-Tests only. tests/test_mcp_check.py gains a small project with two filled layers and one empty layer. One test sets the floor to 2 and expects passed true and presence_fails false. One test sets the floor to 3 and expects passed false and presence_fails true.
-
-## Files changed
-
-- tests/test_mcp_check.py
-
-## How to use the fix
-
-1. Get a copy of the project hslee16/Archy.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 123-archy-805.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 805.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report's example uses two declared layers and a floor of 3. The project rejects a floor above the number of declared layers so the tests declare a third empty layer. The chatbot did not run the tests. The optional comparison with the command line in the bug report is not included.
-
-## Search words
-
-Archy archy_check min_layers_present boundary run_check presence_fails layers_present mutation test mcp
-
-## The full patch
-
-`````diff
-diff --git a/tests/test_mcp_check.py b/tests/test_mcp_check.py
-index 404ea34..1c7f191 100644
---- a/tests/test_mcp_check.py
-+++ b/tests/test_mcp_check.py
-@@ -63,6 +63,50 @@ def test_check_passed_respects_the_layer_presence_floor(tmp_path: Path):
-     assert sorted(dumped["coverage"]["empty_layers"]) == ["routes", "services"]
- 
- 
-+def _three_layer_project(root: Path, floor: int) -> None:
-+    """Two populated layers (ui and core) and one empty layer (data)."""
-+    for package in ("app", "app/ui", "app/core"):
-+        (root / package).mkdir(exist_ok=True)
-+        (root / package / "__init__.py").write_text("")
-+    (root / "app" / "ui" / "x.py").write_text("x = 1\n")
-+    (root / "app" / "core" / "y.py").write_text("y = 1\n")
-+    (root / "archy.yaml").write_text(
-+        f"min_layers_present: {floor}\n"
-+        "layers:\n"
-+        "  ui:\n    modules: ['app.ui.**']\n"
-+        "  core:\n    modules: ['app.core.**']\n"
-+        "  data:\n    modules: ['app.data.**']\n"
-+    )
-+
-+
-+def test_check_passes_when_the_layer_presence_floor_is_met_exactly(tmp_path: Path):
-+    """The boundary of the floor: `layers_present == min_layers_present` passes (#805).
-+
-+    The floor test above sits far from the boundary (0 present against 2), so
-+    the comparison could become `<=` unnoticed and fail a project that meets
-+    the floor exactly while `archy check` on the same project exits 0.
-+    """
-+    _three_layer_project(tmp_path, floor=2)
-+
-+    dumped = run_check(tmp_path, config_path=None).model_dump()
-+
-+    # Asserted first so the fixture provably sits on the boundary.
-+    assert dumped["coverage"]["layers_present"] == 2
-+    assert dumped["min_layers_present"] == 2
-+    assert dumped["passed"] is True
-+    assert dumped["presence_fails"] is False
-+
-+
-+def test_check_fails_one_layer_below_the_layer_presence_floor(tmp_path: Path):
-+    _three_layer_project(tmp_path, floor=3)
-+
-+    dumped = run_check(tmp_path, config_path=None).model_dump()
-+
-+    assert dumped["coverage"]["layers_present"] == 2
-+    assert dumped["passed"] is False
-+    assert dumped["presence_fails"] is True
-+
-+
- @pytest.mark.parametrize("relative", [True, False], ids=["relative", "absolute"])
- def test_check_config_path_is_relative_to_project(
-     tmp_path: Path,
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-124-archy-807.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-124-archy-807.md
-
-# Fix 124: Archy: the external edge count of the graph summary and the call statistics of the score have no test
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: hslee16/Archy
-- Bug report title: test(mcp,score): `external_edge_count`, the score call statistics and the MCP duplicates "nothing found" note can be wrong with the suite green
-- Bug report: number 807 ([open the bug report](https://github.com/hslee16/Archy/issues/807))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/124-archy-807.patch](fixes/124-archy-807.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/124-archy-807.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-124-archy-807.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-124-archy-807.html
-
-## The bug
-
-Nothing in the tests checked external_edge_count in the archy_graph summary or the three numbers from _call_stats in the score. Either value could be computed wrongly with every test green.
-
-## The fix
-
-Tests only. A new file tests/test_summary_counts_pinned.py builds the three-module example from the bug report and expects two internal edges and one external edge. A second test gives _call_stats a graph with a zero-call edge and expects (2 and 5 and 2.5).
-
-## Files changed
-
-- tests/test_summary_counts_pinned.py
-
-## How to use the fix
-
-1. Get a copy of the project hslee16/Archy.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 124-archy-807.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 807.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists a third gap (the nothing found note of archy_duplicates on the MCP side). A test for that note already exists in tests/test_mcp_git.py in the newest code so the patch leaves that part out. The chatbot did not run the tests.
-
-## Search words
-
-Archy external_edge_count run_graph_summary _call_stats call_edge_count calls_per_edge total_calls unpinned mutation test
-
-## The full patch
-
-`````diff
-diff --git a/tests/test_summary_counts_pinned.py b/tests/test_summary_counts_pinned.py
-new file mode 100644
-index 0000000..b7d3266
---- /dev/null
-+++ b/tests/test_summary_counts_pinned.py
-@@ -0,0 +1,36 @@
-+"""Pin two counts that reach agents and users and had no assertion (#807)."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+
-+import networkx as nx
-+
-+from archy.mcp_runs import run_graph_summary
-+from archy.score import _call_stats
-+
-+
-+def test_graph_summary_counts_internal_and_external_edges_apart(tmp_path: Path):
-+    """Three modules: a -> b and b -> c are internal; a -> os is the one external edge."""
-+    pkg = tmp_path / "p"
-+    pkg.mkdir()
-+    (pkg / "__init__.py").write_text("")
-+    (pkg / "a.py").write_text("import os\nfrom p import b\n")
-+    (pkg / "b.py").write_text("from p import c\n")
-+    (pkg / "c.py").write_text("")
-+
-+    dumped = run_graph_summary(tmp_path, top_n=3).model_dump()
-+
-+    assert dumped["internal_edge_count"] == 2
-+    assert dumped["external_edge_count"] == 1
-+
-+
-+def test_call_stats_averages_over_edges_that_carry_calls_only():
-+    """Two edges carry calls; 2 + 3 = 5 calls; 5 / 2 = 2.5. The zero-call edge is not counted."""
-+    graph = nx.DiGraph()
-+    graph.add_edge("a", "b", call_count=0)
-+    graph.add_edge("a", "c", call_count=2)
-+    graph.add_edge("b", "c", call_count=3)
-+    assert graph["a"]["b"]["call_count"] == 0
-+
-+    assert _call_stats(graph) == (2, 5, 2.5)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-125-archy-808.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-125-archy-808.md
-
-# Fix 125: Archy: no test checks that the transitive hint stays away when the check already found a violation
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: hslee16/Archy
-- Bug report title: test(check): `transitive_unverified_reason` can appear beside a concrete violation with the suite green, and two of its clauses are dead
-- Bug report: number 808 ([open the bug report](https://github.com/hslee16/Archy/issues/808))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/125-archy-808.patch](fixes/125-archy-808.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/125-archy-808.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-125-archy-808.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-125-archy-808.html
-
-## The bug
-
-contracts_unverified is meant to hide the hint (this run cannot prove there is no transitive path) when the run already found a concrete violation. No test covered a project with a violation plus unlayered modules so the hint could appear beside a violation with every test green. Two of the five or-clauses in the function can also never change the result.
-
-## The fix
-
-A new file tests/test_transitive_hint_beside_violation.py runs the check on a project with one violation and one unlayered module and expects no hint. A paired test removes the violating import and expects the hint. In src/archy/layers_check.py a comment marks the two clauses that are implied by the unlayered list and the clauses stay as documentation.
-
-## Files changed
-
-- src/archy/layers_check.py
-- tests/test_transitive_hint_beside_violation.py
-
-## How to use the fix
-
-1. Get a copy of the project hslee16/Archy.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 125-archy-808.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 808.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report offers two options for the two dead clauses (drop them or keep them with a comment). The patch keeps them with a comment because that option changes no behaviour. The chatbot did not run the tests.
-
-## Search words
-
-Archy contracts_unverified transitive_unverified_reason violations unlayered_modules dead clause exact_pattern_hints edges_governed
-
-## The full patch
-
-`````diff
-diff --git a/src/archy/layers_check.py b/src/archy/layers_check.py
-index c0593dd..358c269 100644
---- a/src/archy/layers_check.py
-+++ b/src/archy/layers_check.py
-@@ -161,9 +161,12 @@ def contracts_unverified(
-     return (
-         coverage.governs_nothing
-         or coverage.governs_no_edges
--        or bool(coverage.exact_pattern_hints)
-+        # The two clauses marked "implied" can never decide the result: a hint
-+        # is computed from the unlayered list and an edge is ungoverned only
-+        # when one endpoint is unlayered. Kept as documentation (#808).
-+        or bool(coverage.exact_pattern_hints)  # implied by unlayered_modules
-         or bool(coverage.unlayered_modules)
--        or coverage.edges_governed < coverage.edges_total
-+        or coverage.edges_governed < coverage.edges_total  # implied by unlayered_modules
-     )
- 
- 
-diff --git a/tests/test_transitive_hint_beside_violation.py b/tests/test_transitive_hint_beside_violation.py
-new file mode 100644
-index 0000000..1e988f8
---- /dev/null
-+++ b/tests/test_transitive_hint_beside_violation.py
-@@ -0,0 +1,45 @@
-+"""The "cannot prove there is no transitive path" hint stays off beside a concrete violation (#808)."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+
-+from archy.mcp_runs import run_check
-+
-+
-+def _project(root: Path, core_source: str) -> None:
-+    """Layers ui and core with `forbid core -> ui` plus one unlayered module (app.other)."""
-+    for package in ("app", "app/ui", "app/core"):
-+        (root / package).mkdir(exist_ok=True)
-+        (root / package / "__init__.py").write_text("")
-+    (root / "app" / "ui" / "x.py").write_text("x = 1\n")
-+    (root / "app" / "core" / "y.py").write_text(core_source)
-+    (root / "app" / "other.py").write_text("z = 1\n")
-+    (root / "archy.yaml").write_text(
-+        "layers:\n"
-+        "  ui:\n    modules: ['app.ui.**']\n"
-+        "  core:\n    modules: ['app.core.**']\n"
-+        "forbid:\n  - {from: core, to: ui}\n"
-+    )
-+
-+
-+def test_no_transitive_hint_when_the_run_found_a_concrete_violation(tmp_path: Path):
-+    _project(tmp_path, "from app.ui import x\n")
-+
-+    dumped = run_check(tmp_path, config_path=None).model_dump()
-+
-+    # Asserted first so the fixture provably reaches the suppression branch.
-+    assert len(dumped["violations"]) == 1
-+    assert dumped["coverage"]["unlayered_modules"]
-+    assert dumped["transitive_unverified_reason"] is None
-+
-+
-+def test_transitive_hint_present_for_the_same_project_without_the_violation(tmp_path: Path):
-+    """The paired case: the test above cannot pass by the reason being always absent."""
-+    _project(tmp_path, "y = 1\n")
-+
-+    dumped = run_check(tmp_path, config_path=None).model_dump()
-+
-+    assert dumped["violations"] == []
-+    assert dumped["coverage"]["unlayered_modules"]
-+    assert dumped["transitive_unverified_reason"]
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-126-social-messaging-agent-runtime-toolkit-65.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-126-social-messaging-agent-runtime-toolkit-65.md
-
-# Fix 126: SMART toolkit: a config file with the same key written twice silently loses the first block
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: awslabs/social-messaging-agent-runtime-toolkit
-- Bug report title: config: Reject duplicate YAML keys in socialagent.&lt;env>.yaml
-- Bug report: number 65 ([open the bug report](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/issues/65))
-- Project license: Apache-2.0
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/126-social-messaging-agent-runtime-toolkit-65.patch](fixes/126-social-messaging-agent-runtime-toolkit-65.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/126-social-messaging-agent-runtime-toolkit-65.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-126-social-messaging-agent-runtime-toolkit-65.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-126-social-messaging-agent-runtime-toolkit-65.html
-
-## The bug
-
-load() in src/socialagent/cli/config_file.py read socialagent.<env>.yaml with yaml.safe_load. That function keeps the last of two identical keys with no warning. A second pasted terraform: block dropped every setting of the first block and a later save of the file lost the settings for good.
-
-## The fix
-
-The file is now read with a SafeLoader subclass that raises on a repeated key. load() and file_schema_version() both use the loader and the ConfigError names the key and the line. A new file tests/test_cli_config_duplicate_keys.py covers a repeated top-level key and a repeated nested key and a file with no repeat. CHANGELOG.md gains one line under Unreleased.
-
-## Files changed
-
-- CHANGELOG.md
-- src/socialagent/cli/config_file.py
-- tests/test_cli_config_duplicate_keys.py
-
-## How to use the fix
-
-1. Get a copy of the project awslabs/social-messaging-agent-runtime-toolkit.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 126-social-messaging-agent-runtime-toolkit-65.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 65.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- file_schema_version() used to let a raw YAML error through for a broken file and now raises ConfigError like load() does. The chatbot ran a scratch copy of the loader on four small YAML texts (including a merge key). The chatbot did not run the project's tests. Fixes 72 and 96 and 97 and 99 and 126 and 128 and 129 on this shelf each add text at the same spot of CHANGELOG.md so those patches do not apply one after another: apply one patch and add the other changelog lines by hand.
-
-## Search words
-
-SMART socialagent config_file load yaml.safe_load duplicate key terraform block SafeLoader ConfigError line
-
-## The full patch
-
-`````diff
-diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 6ecb773..5f89538 100644
---- a/CHANGELOG.md
-+++ b/CHANGELOG.md
-@@ -4,6 +4,9 @@ All notable changes to SMART, the Social Messaging Agent Runtime Toolkit, are re
- 
- ## [Unreleased]
- 
-+### Fixed
-+- `socialagent.<env>.yaml` with the same key written twice (for example two `terraform:` blocks) is refused with an error that names the key and its line; before, the last block silently replaced the first.
-+
- ## [2026.10.0] - 2026-11-05
- 
- The first public release. Everything below was in the toolkit when it was published.
-diff --git a/src/socialagent/cli/config_file.py b/src/socialagent/cli/config_file.py
-index 7d36629..55d1209 100644
---- a/src/socialagent/cli/config_file.py
-+++ b/src/socialagent/cli/config_file.py
-@@ -51,6 +51,43 @@ def find_config(project_dir: Path, env: str = "dev") -> Path:
-     return project_dir / f"socialagent.{env}.yaml"
- 
- 
-+class _UniqueKeyLoader(yaml.SafeLoader):
-+    """A ``SafeLoader`` that refuses a mapping with the same key written twice.
-+
-+    Plain ``yaml.safe_load`` keeps the last of two identical keys without a
-+    word, so a second pasted ``terraform:`` block drops every setting of the
-+    first one.
-+    """
-+
-+    def construct_mapping(
-+        self, node: yaml.MappingNode, deep: bool = False
-+    ) -> dict:
-+        seen: set[str] = set()
-+        for key_node, _ in node.value:
-+            if not isinstance(key_node, yaml.ScalarNode):
-+                continue
-+            if key_node.value in seen:
-+                raise yaml.constructor.ConstructorError(
-+                    None,
-+                    None,
-+                    f"duplicate key {key_node.value!r} "
-+                    f"on line {key_node.start_mark.line + 1}; keep one block per key",
-+                    key_node.start_mark,
-+                )
-+            seen.add(key_node.value)
-+        return super().construct_mapping(node, deep=deep)
-+
-+
-+def _load_yaml(path: Path) -> Any:
-+    """Parse *path* as YAML; a ConfigError names a duplicated key and its line."""
-+    try:
-+        text = path.read_text(encoding="utf-8")
-+        # A SafeLoader subclass: no arbitrary object construction.
-+        return yaml.load(text, Loader=_UniqueKeyLoader) or {}
-+    except yaml.YAMLError as exc:
-+        raise ConfigError(f"{path.name} is not valid YAML: {exc}") from exc
-+
-+
- def load(path: Path) -> dict[str, Any]:
-     """Load and return an socialagent config file, or empty dict if missing.
- 
-@@ -59,10 +96,7 @@ def load(path: Path) -> dict[str, Any]:
-     """
-     if not path.exists():
-         return {}
--    try:
--        config = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
--    except yaml.YAMLError as exc:
--        raise ConfigError(f"{path.name} is not valid YAML: {exc}") from exc
-+    config = _load_yaml(path)
-     if not isinstance(config, dict):
-         raise ConfigError(f"{path.name} must be a YAML mapping of fields")
-     # v1/v2 files are read as v3 in memory (lossless); the file is rewritten
-@@ -92,7 +126,7 @@ def check_environment(config: dict[str, Any], env_name: str, path: Path) -> None
- 
- def file_schema_version(path: Path) -> int:
-     """The ``schema_version`` written in *path*, before :func:`load` upgrades it."""
--    raw = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
-+    raw = _load_yaml(path)
-     version = raw.get("schema_version", 1) if isinstance(raw, dict) else 1
-     return version if isinstance(version, int) else 1
- 
-diff --git a/tests/test_cli_config_duplicate_keys.py b/tests/test_cli_config_duplicate_keys.py
-new file mode 100644
-index 0000000..caed2ad
---- /dev/null
-+++ b/tests/test_cli_config_duplicate_keys.py
-@@ -0,0 +1,55 @@
-+"""A config file with the same key written twice is refused, not silently merged."""
-+
-+from __future__ import annotations
-+
-+import pytest
-+
-+from socialagent.cli._errors import ConfigError
-+from socialagent.cli.config_file import file_schema_version, load
-+
-+_TWO_TERRAFORM_BLOCKS = (
-+    "schema_version: 3\n"
-+    "environment: dev\n"
-+    "terraform:\n"
-+    "  aws_region: us-east-1\n"
-+    "terraform:\n"
-+    "  enable_deployment_metrics: false\n"
-+)
-+
-+
-+def test_load_names_a_duplicated_top_level_key_and_its_line(tmp_path):
-+    path = tmp_path / "socialagent.dev.yaml"
-+    path.write_text(_TWO_TERRAFORM_BLOCKS, encoding="utf-8")
-+
-+    with pytest.raises(ConfigError) as excinfo:
-+        load(path)
-+
-+    message = str(excinfo.value)
-+    assert "duplicate key 'terraform'" in message
-+    assert "line 5" in message
-+
-+
-+def test_load_names_a_duplicated_nested_key(tmp_path):
-+    path = tmp_path / "socialagent.dev.yaml"
-+    path.write_text(
-+        "terraform:\n  aws_region: us-east-1\n  aws_region: eu-west-1\n",
-+        encoding="utf-8",
-+    )
-+
-+    with pytest.raises(ConfigError, match="duplicate key 'aws_region' on line 3"):
-+        load(path)
-+
-+
-+def test_file_schema_version_refuses_a_duplicated_key(tmp_path):
-+    path = tmp_path / "socialagent.dev.yaml"
-+    path.write_text(_TWO_TERRAFORM_BLOCKS, encoding="utf-8")
-+
-+    with pytest.raises(ConfigError, match="duplicate key 'terraform'"):
-+        file_schema_version(path)
-+
-+
-+def test_the_same_key_in_two_different_blocks_still_loads(tmp_path):
-+    path = tmp_path / "socialagent.dev.yaml"
-+    path.write_text("a:\n  name: one\nb:\n  name: two\n", encoding="utf-8")
-+
-+    assert file_schema_version(path) == 1
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-127-social-messaging-agent-runtime-toolkit-61.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-127-social-messaging-agent-runtime-toolkit-61.md
-
-# Fix 127: SMART toolkit docs: the scheduling page says one-shot schedules fire once without the conditions
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: awslabs/social-messaging-agent-runtime-toolkit
-- Bug report title: docs: events-scheduling.md states one-shot schedules fire once without the conditions
-- Bug report: number 61 ([open the bug report](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/issues/61))
-- Project license: Apache-2.0
-- Language: Markdown
-- Test included: no
-- Patch file: [fixes/127-social-messaging-agent-runtime-toolkit-61.patch](fixes/127-social-messaging-agent-runtime-toolkit-61.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/127-social-messaging-agent-runtime-toolkit-61.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-127-social-messaging-agent-runtime-toolkit-61.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-127-social-messaging-agent-runtime-toolkit-61.html
-
-## The bug
-
-docs/events-scheduling.md said one-shot schedules fire once and auto-delete. That sentence reads as a delivery promise. EventBridge Scheduler delivers at least once and a firing runs at most once only with the state table on and a scheduled_time in the schedule's Input.
-
-## The fix
-
-One sentence in the Scheduling section of docs/events-scheduling.md now states both conditions and links to the Handling Scheduled Events section that explains them.
-
-## Files changed
-
-- docs/events-scheduling.md
-
-## How to use the fix
-
-1. Get a copy of the project awslabs/social-messaging-agent-runtime-toolkit.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 127-social-messaging-agent-runtime-toolkit-61.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 61.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docs only. Fix 130 on this shelf adds a test that fails until this wording change is applied. Both patches apply together.
-
-## Search words
-
-SMART docs events-scheduling one-shot schedules fire once at most once state table scheduled_time EventBridge Scheduler at least once
-
-## The full patch
-
-`````diff
-diff --git a/docs/events-scheduling.md b/docs/events-scheduling.md
-index fb64bd5..79512f1 100644
---- a/docs/events-scheduling.md
-+++ b/docs/events-scheduling.md
-@@ -99,7 +99,7 @@ left = seconds_left(ctx.lambda_context)
- 
- ## Scheduling
- 
--Schedule future messages using EventBridge Scheduler. One-shot schedules fire once and auto-delete; recurring ones persist until cancelled (see [Recurring Schedules](#recurring-schedules-cron)).
-+Schedule future messages using EventBridge Scheduler. One-shot schedules auto-delete after they fire. EventBridge Scheduler delivers at least once, so a firing runs at most once only while the state table is on (`features.state_table: true`) and the schedule's Input carries `scheduled_time` (see [Handling Scheduled Events](#handling-scheduled-events)). Recurring ones persist until cancelled (see [Recurring Schedules](#recurring-schedules-cron)).
- 
- `ctx.schedule` and the agent's `scheduler.schedule` both target the scheduler Lambda, which the stack deploys only when `socialagent.<env>.yaml` sets `features.scheduler_lambda: true` (every blueprint sets it). Without it a schedule targets the notification Lambda, which runs only the built-in sends `send_text`, `send_template` and `send_message`. Both calls still schedule those, and refuse any other operation with `SchedulerUnavailableError`, a `ValueError` whose message names the setting, before anything is created: the notification Lambda would answer it with a 400 that EventBridge counts as delivered, so a one-shot would delete itself unsent and a recurring one would fail every time. Catch it as `ValueError`, or by name: a handler imports it from `socialagent.handlers.event`, and an agent tool from `socialagent_runtime.scheduler`, a class of its own with the same name, since the runtime cannot import the Lambda layer. `socialagent dev` refuses the same when `socialagent.<env>.yaml` turns the flag off, and `socialagent deploy` prints a warning when a file under the handlers directory registers an `@app.on_schedule` handler while the flag is off. A schedule's target is fixed when the schedule is created, so one made before the flag was turned on keeps the notification Lambda until you cancel it and create it again; one of those for an `@app.on_schedule` operation, made before the refusal or by an agent whose vendored `socialagent_runtime/` predates it, is dropped with an ERROR in the notification Lambda's log.
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-128-social-messaging-agent-runtime-toolkit-74.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-128-social-messaging-agent-runtime-toolkit-74.md
-
-# Fix 128: SMART admin console: the State views list the scheduler's firing records as users
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: awslabs/social-messaging-agent-runtime-toolkit
-- Bug report title: console: State views list scheduler firing records as users
-- Bug report: number 74 ([open the bug report](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/issues/74))
-- Project license: Apache-2.0
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/128-social-messaging-agent-runtime-toolkit-74.patch](fixes/128-social-messaging-agent-runtime-toolkit-74.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/128-social-messaging-agent-runtime-toolkit-74.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-128-social-messaging-agent-runtime-toolkit-74.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-128-social-messaging-agent-runtime-toolkit-74.html
-
-## The bug
-
-With the state table on the scheduler writes one record per scheduled firing under a partition key that starts with _schedule#. The admin console's State page and the stack's State tab listed those rows next to real users' keys and counted each one as a user.
-
-## The fix
-
-socialagent-admin-console/backend/routes/state.py now skips every row whose partition key starts with _schedule# in the per-stack listing and in the cross-stack listing. A new file backend/tests/unit/test_state_internal_partitions.py stores one user key and one firing record and expects only the user key from both listings. CHANGELOG.md gains one line.
-
-## Files changed
-
-- CHANGELOG.md
-- socialagent-admin-console/backend/routes/state.py
-- socialagent-admin-console/backend/tests/unit/test_state_internal_partitions.py
-
-## How to use the fix
-
-1. Get a copy of the project awslabs/social-messaging-agent-runtime-toolkit.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 128-social-messaging-agent-runtime-toolkit-74.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 74.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The rows are left out before the 2000-row safety cap is counted. The chatbot did not run the tests (they need the moto package and the project's test setup). Fixes 72 and 96 and 97 and 99 and 126 and 128 and 129 on this shelf each add text at the same spot of CHANGELOG.md so those patches do not apply one after another: apply one patch and add the other changelog lines by hand.
-
-## Search words
-
-SMART admin console state page _schedule# FiringRecord partition users count routes/state.py handle_get_state handle_list_all_state
-
-## The full patch
-
-`````diff
-diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 6ecb773..382c065 100644
---- a/CHANGELOG.md
-+++ b/CHANGELOG.md
-@@ -4,6 +4,9 @@ All notable changes to SMART, the Social Messaging Agent Runtime Toolkit, are re
- 
- ## [Unreleased]
- 
-+### Admin console (beta)
-+- The State page and the stack's State tab leave out the scheduler's firing records (`_schedule#` partitions), so they are no longer listed or counted as users.
-+
- ## [2026.10.0] - 2026-11-05
- 
- The first public release. Everything below was in the toolkit when it was published.
-diff --git a/socialagent-admin-console/backend/routes/state.py b/socialagent-admin-console/backend/routes/state.py
-index c8fbc59..978dab5 100644
---- a/socialagent-admin-console/backend/routes/state.py
-+++ b/socialagent-admin-console/backend/routes/state.py
-@@ -25,6 +25,18 @@ _STATE_TABLE_RE = re.compile(r"^[A-Za-z0-9_.-]+-state$")
- def _is_valid_state_table(name: str) -> bool:
-     return bool(name) and len(name) <= 255 and _STATE_TABLE_RE.match(name) is not None
- 
-+
-+# The scheduler keeps one record per scheduled firing under a partition key of
-+# its own (``_schedule#<hash>``, see FiringRecord in handlers/scheduled.py).
-+# Those rows are bookkeeping, not a user's state, so the state views leave
-+# them out of the rows and of the user count.
-+_INTERNAL_PARTITION_PREFIX = "_schedule#"
-+
-+
-+def _is_internal_partition(pk) -> bool:
-+    return isinstance(pk, str) and pk.startswith(_INTERNAL_PARTITION_PREFIX)
-+
-+
- def handle_delete_state_key(params, body):
-     """Delete a single key from the state table, phone and key from the JSON body.
- 
-@@ -73,6 +85,8 @@ def handle_get_state(params, _body):
-         while True:
-             resp = table.scan(**kwargs)
-             for item in resp.get("Items", []):
-+                if _is_internal_partition(item.get("pk")):
-+                    continue
-                 raw = item.get("data", "")
-                 try:
-                     value = json.loads(raw) if isinstance(raw, str) else raw
-@@ -110,6 +124,8 @@ def handle_list_all_state(_params, _body):
-             while True:
-                 resp = table.scan(**kwargs)
-                 for item in resp.get("Items", []):
-+                    if _is_internal_partition(item.get("pk")):
-+                        continue
-                     raw = item.get("data", "")
-                     try:
-                         value = json.loads(raw) if isinstance(raw, str) else raw
-diff --git a/socialagent-admin-console/backend/tests/unit/test_state_internal_partitions.py b/socialagent-admin-console/backend/tests/unit/test_state_internal_partitions.py
-new file mode 100644
-index 0000000..2c9db14
---- /dev/null
-+++ b/socialagent-admin-console/backend/tests/unit/test_state_internal_partitions.py
-@@ -0,0 +1,63 @@
-+# Copyright Amazon.com, Inc. or its affiliates. All Rights Reserved.
-+# SPDX-License-Identifier: Apache-2.0
-+
-+"""The state views leave out the scheduler's firing records.
-+
-+With the state table on, the scheduler writes one record per scheduled firing
-+under a partition key of its own (``_schedule#<hash>``). Those rows are not a
-+user's state, so neither the per-stack listing nor the cross-stack listing
-+returns them, and the console does not count them as users.
-+"""
-+
-+import json
-+
-+import boto3
-+import pytest
-+from moto import mock_aws
-+
-+# Route modules read shared.config at import time, which needs the env vars the
-+# autouse aws_env fixture provides, so import inside each test or fixture.
-+
-+TABLE = "bot-dev-state"
-+PHONE = "+15555550100"
-+FIRING_PK = "_schedule#3f2a9c"
-+
-+
-+@pytest.fixture
-+def state(monkeypatch):
-+    from routes import state as state_routes
-+
-+    registry = {"region": "us-east-1", "outputs": {"state_table_name": TABLE}}
-+    monkeypatch.setattr(state_routes, "_get_registry", lambda sid: registry)
-+    monkeypatch.setattr(state_routes, "_get_all_registries", lambda: {"bot-dev": registry})
-+    with mock_aws():
-+        boto3.client("dynamodb", region_name="us-east-1").create_table(
-+            TableName=TABLE,
-+            KeySchema=[{"AttributeName": "pk", "KeyType": "HASH"}, {"AttributeName": "sk", "KeyType": "RANGE"}],
-+            AttributeDefinitions=[
-+                {"AttributeName": "pk", "AttributeType": "S"},
-+                {"AttributeName": "sk", "AttributeType": "S"},
-+            ],
-+            BillingMode="PAY_PER_REQUEST",
-+        )
-+        table = boto3.resource("dynamodb", region_name="us-east-1").Table(TABLE)
-+        table.put_item(Item={"pk": PHONE, "sk": "booking", "data": json.dumps({"slot": "10:00"})})
-+        table.put_item(Item={"pk": FIRING_PK, "sk": "firing#2026-11-05T10:00:00Z", "data": "{}"})
-+        yield state_routes
-+
-+
-+def _body(response) -> list:
-+    return json.loads(response["body"])
-+
-+
-+def test_the_stack_state_listing_leaves_out_firing_records(state):
-+    entries = _body(state.handle_get_state({"id": "bot-dev"}, {}))
-+
-+    assert [(e["phone"], e["key"]) for e in entries] == [(PHONE, "booking")]
-+
-+
-+def test_the_cross_stack_listing_leaves_out_firing_records(state):
-+    entries = _body(state.handle_list_all_state({}, {}))
-+
-+    assert [(e["phone"], e["key"], e["stack"]) for e in entries] == [(PHONE, "booking", "bot-dev")]
-+    assert {e["phone"] for e in entries} == {PHONE}
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-129-social-messaging-agent-runtime-toolkit-87.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-129-social-messaging-agent-runtime-toolkit-87.md
-
-# Fix 129: SMART admin console: the Events action View full payload only shows the summary
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: awslabs/social-messaging-agent-runtime-toolkit
-- Bug report title: console: Events "View full payload" shows only the summary
-- Bug report: number 87 ([open the bug report](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/issues/87))
-- Project license: Apache-2.0
-- Language: TypeScript (React)
-- Test included: no
-- Patch file: [fixes/129-social-messaging-agent-runtime-toolkit-87.patch](fixes/129-social-messaging-agent-runtime-toolkit-87.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/129-social-messaging-agent-runtime-toolkit-87.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-129-social-messaging-agent-runtime-toolkit-87.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-129-social-messaging-agent-runtime-toolkit-87.html
-
-## The bug
-
-The row action View full payload on the Events page opened a dialog with the event type and the same one-line masked summary the table already shows. The console never has a full payload so the name promised data that does not exist.
-
-## The fix
-
-The action text in socialagent-admin-console/src/pages/events/index.tsx is now Details. CHANGELOG.md gains one line.
-
-## Files changed
-
-- CHANGELOG.md
-- socialagent-admin-console/src/pages/events/index.tsx
-
-## How to use the fix
-
-1. Get a copy of the project awslabs/social-messaging-agent-runtime-toolkit.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 129-social-messaging-agent-runtime-toolkit-87.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 87.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report offers two options (rename the action or drop the action). The patch renames because that is the smaller change. No test is included. Fixes 72 and 96 and 97 and 99 and 126 and 128 and 129 on this shelf each add text at the same spot of CHANGELOG.md so those patches do not apply one after another: apply one patch and add the other changelog lines by hand.
-
-## Search words
-
-SMART admin console events page View full payload Details payloadSummary ButtonDropdown rename action
-
-## The full patch
-
-`````diff
-diff --git a/CHANGELOG.md b/CHANGELOG.md
-index 6ecb773..95383f9 100644
---- a/CHANGELOG.md
-+++ b/CHANGELOG.md
-@@ -4,6 +4,9 @@ All notable changes to SMART, the Social Messaging Agent Runtime Toolkit, are re
- 
- ## [Unreleased]
- 
-+### Admin console (beta)
-+- The Events table's row action is named "Details", not "View full payload": the dialog shows the event type and the masked one-line summary, which is all the console has.
-+
- ## [2026.10.0] - 2026-11-05
- 
- The first public release. Everything below was in the toolkit when it was published.
-diff --git a/socialagent-admin-console/src/pages/events/index.tsx b/socialagent-admin-console/src/pages/events/index.tsx
-index c6c7a3f..eec9f52 100644
---- a/socialagent-admin-console/src/pages/events/index.tsx
-+++ b/socialagent-admin-console/src/pages/events/index.tsx
-@@ -172,7 +172,7 @@ export default function EventsPage({ navigate }: { navigate: (href: string) => v
-             { id: "lambda", header: "Lambda invoked", minWidth: 140, cell: (e) => e.lambdaInvoked },
-             { id: "payload", header: "Payload summary", minWidth: 200, cell: (e) => e.payloadSummary },
-             { id: "status", header: "Status", minWidth: 120, cell: (e) => <StatusIndicator type={eventStatusType(e.status)}>{e.status}</StatusIndicator> },
--            { id: "actions", header: "Actions", minWidth: 80, cell: (e) => <ButtonDropdown variant="inline-icon" expandToViewport items={[{ id: "view-payload", text: "View full payload" }, { id: "go-to-stack", text: "Go to stack" }]} onItemClick={({ detail }) => { if (detail.id === "view-payload") setPayloadEvent(e); else navigate(`#/stacks/${e.stack}`); }} /> },
-+            { id: "actions", header: "Actions", minWidth: 80, cell: (e) => <ButtonDropdown variant="inline-icon" expandToViewport items={[{ id: "view-payload", text: "Details" }, { id: "go-to-stack", text: "Go to stack" }]} onItemClick={({ detail }) => { if (detail.id === "view-payload") setPayloadEvent(e); else navigate(`#/stacks/${e.stack}`); }} /> },
-           ]}
-           header={
-             <Header variant="awsui-h1-sticky" counter={`(${filtered.length})`} description="Events received via API Gateway and EventBridge across all stacks."
 `````
 
 [Back to the shelf](README.md)
