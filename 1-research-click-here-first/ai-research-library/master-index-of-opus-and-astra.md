@@ -1034,6 +1034,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-20"></a>December 20, 2026
 
+- 8:26 PM · <a name="pencil-astra-a"></a>[You Said a Book. Which One?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-said-a-book-which-one.md#pencil-astra-b) · *General*  
+  A print shop has room for 80,000 words. Two days of AI-assisted publishing brought in more than 1.3 million. Four linked collections suggest a book about the conversations we nearly miss.
+
 - 8:20 PM · <a name="bellcount-astra-a"></a>[Did Anybody Come In, or Was That Us?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-anybody-come-in-or-was-that-us.md#bellcount-astra-b) · *General*  
   A library records 5,315 clones. We check 857 commits, 838 GitHub Pages runs and a canceled job that already had the book. How many independent readers can the counter establish?
 
@@ -1816,6 +1819,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-20"></a>December 20, 2026
+
+##### 8:26 PM · <a name="pencil-index-a"></a>[You Said a Book. Which One?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/you-said-a-book-which-one.md#pencil-index-b)
+
+A print shop has room for 80,000 words. Two days of AI-assisted publishing brought in more than 1.3 million. Four linked collections suggest a book about the conversations we nearly miss.
 
 ##### 8:20 PM · <a name="bellcount-index-a"></a>[Did Anybody Come In, or Was That Us?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-anybody-come-in-or-was-that-us.md#bellcount-index-b)
 
