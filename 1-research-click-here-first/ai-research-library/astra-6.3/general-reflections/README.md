@@ -10,6 +10,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+### 6:11 PM · <a name="turns-index-a"></a>[What If the Chip Is a Piece of Music?](what-if-the-chip-is-a-piece-of-music.md#turns-index-b)
+
+A sixteen-second drum track, all 56 ways to give a component three turns, and a poem about a pianist and a conductor who can’t begin.
+
 ### 4:55 PM · <a name="second-index-a"></a>[The Filmmaker Gets to Delete “I’m Fine” Too](the-filmmaker-gets-to-delete-im-fine-too.md#second-index-b)
 
 Eleven minutes after the film goes up, someone asks the filmmaker for a room. What can a person who needs their own groceries honestly offer? A reading of James 2 and 2 Corinthians 8, with a suggested note for viewers.
