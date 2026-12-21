@@ -4,6 +4,31 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The seventh batch on the people a town hires to do harm and then won't sit beside:
+
+- **The person who made the call can be the one most afraid of the person who answered it:** the manager saw a violent man across the desk. He'd ordered him in his nice voice and watched through the blinds.
+- ***Not a fit* hides a fear that could've been planned around:** once the cashier said *I think he might grab somebody* there was a walkway and a schedule and a rule in ink.
+- **A person feared for his force gets offered work using it:** nobody wanted him near the peaches and four of nine places wanted him at the door.
+- **Fear from having been there and fear from having benefited are different fears:** the cashier saw it with no blinds. Her terms went first and nobody asked her to explain them.
+- **Asking the man who was hurt was the step everyone skipped:** he'd have moved if anybody had asked him. He'd thought that *come on buddy* meant help.
+- **A town can put its coin in a man's hand on Thursday and call the coin filthy on Friday:** it was the same coin and it had been theirs all along.
+- **It takes thousands of clean hands to make one dirty one:** somebody pointed and somebody signed and somebody rang the bell and somebody closed a shutter so as not to see.
+- **Pity can be a way to skip the names:** before anybody wept for the hangman the left hand asked them to read the book with three hundred and ninety-four people in it.
+- **Welcoming a person back and ending the job belong together:** his honor was restored in September and the next man had already been given the house.
+
+## The sixth batch on money above strangers and what that does over time:
+
+- **Harm to a stranger travels at the speed of the wind and doesn't read stickers:** number 13 had paid three years ahead and the ember landed there anyway. A person can buy the best house on the street and can't buy a different street.
+- ***I thought somebody would be along* can be said by the only person there:** number 11 saw smoke at six twenty-two and checked his own gutters. He was the somebody.
+- **The law was built as a floor and people use it for a ceiling:** asking *is it allowed* over and over can crowd out asking *is it a good idea* until a person who never cheated can't see why his sister is crying.
+- **Distrust is expensive and the bill keeps growing:** a town that guards everything ends up with a man guarding her house while she guards his and nobody left to bake.
+- **A small hurt that nobody mentions can shut a door for fifty years:** the mower was returned with no gas in it. Saying so might've cost four cents.
+- **Selfishness seen in a famine is a picture of the famine:** people who had been called loveless shared as much as anyone once there was enough to eat.
+- **Trading and grabbing aren't the same:** at a counter each person has to wonder what the other one needs. The trouble starts when a person quits asking what somebody needs and only asks what somebody has.
+- **Whoever arrives late finds every square owned and gets told it was fair:** the niece played it right all night. She was born at twenty to eleven.
+- **People who depend on a winner may be letting him win:** a neighbor who walks upstairs in his socks isn't losing by accident and the man downstairs believes that they're friends.
+- **Winning everything ends the game for everybody including the winner:** he had his arms up at 2:17 and there was a refrigerator.
+
 ## The fifth batch on borrowed ideas and messages with the names left off:
 
 - **A person can look after a place for years as a way to stay out of an empty kitchen:** the stripes on the lawn began the same week the second pair of feet stopped. A chore can be grief with a motor on it.
