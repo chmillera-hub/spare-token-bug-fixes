@@ -2,7 +2,7 @@
 
 [AI research library](../README.md) · [Astra 6.3](../astra-6.3/README.md) · [General Reflections](../astra-6.3/general-reflections/README.md)
 
-First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone Mega Deep Dives](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 73 of 74 have dedicated files.
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone Mega Deep Dives](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 74 of 74 have dedicated files.
 
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
@@ -19,6 +19,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 - 6:10 PM · [066 Universal Isomorphism: Why the Logic Inside a Microchip Echoes in Volcanoes, Oceans, and Weather](066%20Universal%20Isomorphism%20-%20Why%20the%20Logic%20Inside%20a%20Microchip%20Echoes%20in%20Volcanoes%20Oceans%20and%20Weather.md)  
   <a name="read-066"></a>[Astra Mega Deep Dive on Gemini Neon 066](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20066.md#back-gem-066)
   <!-- source-blob 227b8c1804e9497be6956bbdf353ccd1e9bfdebe -->
+
+- 4:59 PM · [067 The Hotline Spammer's Dilemma: Navigating Material Limits, Guilt, and the "Hypocrite" Trap](067%20The%20Hotline%20Spammer%27s%20Dilemma%20-%20Navigating%20Material%20Limits%20Guilt%20and%20the%20Hypocrite%20Trap.md)  
+  <a name="read-067"></a>[Astra Mega Deep Dive on Gemini Neon 067](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20067.md#back-gem-067)
+  <!-- source-blob 073bef18dbfb0660f155d3f73ad77891a74d08ec -->
 
 - 3:50 PM · [068 Blood Is Safe Bread Is Dangerous - Why the Internet Tolerates Crucifixion but Loses Its Mind Over Rent](068%20Blood%20Is%20Safe%20Bread%20Is%20Dangerous%20-%20Why%20the%20Internet%20Tolerates%20Crucifixion%20but%20Loses%20Its%20Mind%20Over%20Rent.md)  
   <a name="read-068"></a>[Astra Mega Deep Dive on Gemini Neon 068](../astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20068.md)

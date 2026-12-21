@@ -10,6 +10,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
 
+- 6:44 PM · <a name="read-067"></a>[Astra Mega Deep Dive on Gemini Neon 067](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20067.md#back-astra-067)  
+  **Mara Asked First** · Fifty people ask for help. Then the friend everyone counts on writes back. A late supper, a room for one night and a question that survives the arrival of both.
+
 - 6:17 PM · <a name="read-064"></a>[Astra Mega Deep Dive on Gemini Neon 064](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20064.md#back-astra-064)  
   **The Rest Belongs to the Other Drummer** · Two perfect solos jam the same memory port. A drummer finds three ways to play together, and a late entrance tells the engineer which one to try first.
 

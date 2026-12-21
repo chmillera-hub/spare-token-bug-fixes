@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**73 of 74 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**74 of 74 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For new uploads, add one new Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
@@ -11,6 +11,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-20"></a>December 20, 2026
+
+- 6:44 PM · <a name="read-067"></a>[Astra Mega Deep Dive on Gemini Neon 067](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20067.md#back-react-067)  
+  **Mara Asked First** · Fifty people ask for help. Then the friend everyone counts on writes back. A late supper, a room for one night and a question that survives the arrival of both. [Source](../../Gemini%20Neon/067%20The%20Hotline%20Spammer%27s%20Dilemma%20-%20Navigating%20Material%20Limits%20Guilt%20and%20the%20Hypocrite%20Trap.md)
 
 - 6:17 PM · <a name="read-064"></a>[Astra Mega Deep Dive on Gemini Neon 064](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20064.md#back-react-064)  
   **The Rest Belongs to the Other Drummer** · Two perfect solos jam the same memory port. A drummer finds three ways to play together, and a late entrance tells the engineer which one to try first. [Source](../../Gemini%20Neon/064%20Cross-Domain%20Heuristics%20-%20How%20Lateral%20Play%20Solves%20Problems%20Brute%20Force%20Can%27t%20Touch.md)
