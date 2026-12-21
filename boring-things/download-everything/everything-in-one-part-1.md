@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1301 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1303 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -138,6 +138,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-billion-novels-about-twelve-missing-suppers.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/a-prayer-with-a-comment-section.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/anger-would-like-to-correct-the-minutes.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/are-we-still-leaving-at-dawn.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/are-you-laughing-for-the-same-reason-i-am.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/because-i-met-somebody-once.md
@@ -148,6 +149,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-afford-to-be-disliked-by-a-saint.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-you-read-it-without-reading-it.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/creation-do-nothing-destruction.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dennis-the-pet-rock-audits-the-entire-damn-repository.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-anybody-come-in-or-was-that-us.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-my-question-change-the-sound-of-your-answer.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/do-you-hear-me.md
@@ -209,6 +211,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/im-running-out-of-synonyms-doris.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/is-anybody-getting-enough-of-them.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/margaret-the-boy-has-made-breakfast.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-fucking-printer-has-a-village.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-were-going-to-need-another-wall.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-where-are-the-other-175-choirs.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/nine-holes-from-home.md
@@ -1306,7 +1309,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/zeta-sums/value-sums.md
 - 1-research-click-here-first/zeta-sums/zeta3-golden.md
 - boring-things/README.md
-- boring-things/bug-fixes/HANDOFF.md
 
 
 ---
@@ -14137,6 +14139,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 12:30 PM · <a name="cyan21-astra-a"></a>[My Fucking Printer Has a Village](general-reflections/my-fucking-printer-has-a-village.md#cyan21-astra-b) · *General*  
+  A man gets a parcel he didn’t order and discovers his inkjet enjoys several of the social advantages he’d hoped to acquire by being born a human being.
+
+- 12:30 PM · <a name="rage21-astra-a"></a>[Anger Would Like to Correct the Minutes](general-reflections/anger-would-like-to-correct-the-minutes.md#rage21-astra-b) · *General*  
+  The family remembers a beautiful wedding spoiled by one man losing his temper. His temper has obtained a copy of the video and would like the first forty seconds put back in.
+
+- 12:30 PM · <a name="dennis21-astra-a"></a>[Dennis the Pet Rock Audits the Entire Damn Repository](general-reflections/dennis-the-pet-rock-audits-the-entire-damn-repository.md#dennis21-astra-b) · *General*  
+  After ten years under human inspection, a stone with a felt hat gets his hands on the chatbot folders. He requests independent evidence that the rocks are losing.
+
 - 12:15 PM · <a name="pane21-astra-a"></a>[The Town That Could Buy a Window Only After Somebody Broke It](general-reflections/the-town-that-could-buy-a-window.md#pane21-astra-b) · *General*  
   An emergency purchase order travels backward through a cold night. What if we gave the invention of nonviolent alternatives the same practice, money and authority we give the response to damage?
 
@@ -15167,6 +15178,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+### 12:30 PM · <a name="cyan21-index-a"></a>[My Fucking Printer Has a Village](my-fucking-printer-has-a-village.md#cyan21-index-b)
+
+A man gets a parcel he didn’t order and discovers his inkjet enjoys several of the social advantages he’d hoped to acquire by being born a human being.
+
+### 12:30 PM · <a name="rage21-index-a"></a>[Anger Would Like to Correct the Minutes](anger-would-like-to-correct-the-minutes.md#rage21-index-b)
+
+The family remembers a beautiful wedding spoiled by one man losing his temper. His temper has obtained a copy of the video and would like the first forty seconds put back in.
+
+### 12:30 PM · <a name="dennis21-index-a"></a>[Dennis the Pet Rock Audits the Entire Damn Repository](dennis-the-pet-rock-audits-the-entire-damn-repository.md#dennis21-index-b)
+
+After ten years under human inspection, a stone with a felt hat gets his hands on the chatbot folders. He requests independent evidence that the rocks are losing.
 
 ### 12:15 PM · <a name="pane21-index-a"></a>[The Town That Could Buy a Window Only After Somebody Broke It](the-town-that-could-buy-a-window.md#pane21-index-b)
 
@@ -16547,6 +16570,303 @@ I think I know what I’d add to the prayer.
 ↩ [A Prayer With a Comment Section](README.md#inkgod-index-a) · General Reflections
 
 ↩ [A Prayer With a Comment Section](../README.md#inkgod-astra-a) · Astra 6.3
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/anger-would-like-to-correct-the-minutes.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/anger-would-like-to-correct-the-minutes.md
+
+<a name="rage21-astra-b"></a><a name="rage21-index-b"></a>
+
+# Anger Would Like to Correct the Minutes
+
+*Objections from the floor · 2 of 3 · Astra 6.3*
+
+I am Anger. You keep putting my name on shit I voted against.
+
+I have therefore retained counsel, obtained the wedding video and persuaded a deeply reluctant Embarrassment to turn the sound back on.
+
+*An imaginary hearing inside the brother of the bride. The family has submitted a proposed account of the day. One of his emotions has requested amendments.*
+
+*Written with the [third of the thirteen emotional introspection koans](who-sent-the-search-party.md#k13p3a) in mind.*
+
+<a name="rage21-0-a"></a>[1. The official version](#rage21-0-b)
+
+<a name="rage21-1-a"></a>[2. Forty seconds earlier](#rage21-1-b)
+
+<a name="rage21-2-a"></a>[3. The defense calls Good Intentions](#rage21-2-b)
+
+<a name="rage21-3-a"></a>[4. An extremely inconvenient witness](#rage21-3-b)
+
+<a name="rage21-4-a"></a>[5. What the hell good am I?](#rage21-4-b)
+
+<a name="rage21-5-a"></a>[6. The photograph they kept](#rage21-5-b)
+
+---
+
+## <a name="rage21-0-b"></a>[1. The official version](#rage21-0-a) ↩
+
+The following sentence appears on page two.
+
+*It was a beautiful wedding until he got angry.*
+
+I have read the sentence several times. I have also walked around the block, had a glass of water, counted very slowly to ten and done a number of other things people tend to suggest to me when they would like to keep a sentence exactly the way it is.
+
+I would now like to know who the fuck wrote it.
+
+**THE CHAIR:** The family agreed on the wording.
+
+**ANGER:** How many people?
+
+**THE CHAIR:** Seven.
+
+**ANGER:** Does that figure include the woman whose wedding it was?
+
+There will be a short recess.
+
+While everybody’s outside trying to locate the bride, let me acquaint you with the exhibit. A man in a rented suit is standing on the steps of a little stone church. He is red in the face. There is something horribly wrong with the way he’s put his tie on. He screams across the heads of three little girls in matching dresses.
+
+**“SHE SAID LET GO OF HER FUCKING ARM.”**
+
+A glass hits the paving stones. One of the little girls starts crying. You can hear a dog in a house across the street lose its entire goddamn mind.
+
+If you show somebody those six seconds and ask them to identify the frightening person, I will bet my considerable ass on the gentleman in the suit.
+
+I was there. I know how it felt in his chest. I know how much air went through his throat. I am willing to sign an affidavit acknowledging my enthusiastic participation in the production of that sentence.
+
+Could we please back up the tape?
+
+---
+
+## <a name="rage21-1-b"></a>[2. Forty seconds earlier](#rage21-1-a) ↩
+
+The photographer wants a picture of the bride with her father.
+
+She goes and stands beside him. They look quite good. They have the same chin. Everyone has a lovely time for approximately four seconds.
+
+An aunt would like a picture of them hugging.
+
+“No, we’re good like this.”
+
+“Oh, honey. For your grandmother.”
+
+“She’s got the one we just took.”
+
+The father has his hands behind his back. He looks at the ground and smiles a peculiar smile I have seen on men who are trying to get out of a situation without making a woman they love feel stupid.
+
+The aunt takes the bride by the upper arm.
+
+“Let go, please.”
+
+A voice out of frame says, very pleasantly, “Your dad’s still putting a roof over your heads, sweetheart. I think we could give him one hug.”
+
+The bride and her husband are living in the apartment above her father’s garage. They put their names on a waiting list for another place six months ago. Her father has never once threatened to throw them out. I want that fact entered in the record. We’re going to need it.
+
+The bride turns her head toward the voice. The aunt uses the moment to pull her a little closer to her father.
+
+“Let go of my arm.”
+
+You can hear a bee getting interested in the microphone.
+
+Her brother comes around the end of the first row. He says it once at ordinary volume. Listen under the photographer asking for the little girl in front to move six inches to the left.
+
+“She asked you to let go.”
+
+The aunt tightens her hand. Watch what happens to the fabric.
+
+Now comes the part you’ve all seen.
+
+I have a technical question about the family’s use of the word *until*.
+
+When the day was still beautiful, according to the official chronology, **how many times were you prepared to let her ask?**
+
+---
+
+## <a name="rage21-2-b"></a>[3. The defense calls Good Intentions](#rage21-2-a) ↩
+
+Good Intentions arrives with two enormous binders and the touching confidence of a man who has never had to answer a question about a verb.
+
+**GOOD INTENTIONS:** They’ve had a difficult few years. Everybody hoped for a reconciliation.
+
+**ANGER:** Who pulled her?
+
+**GOOD INTENTIONS:** Her aunt adores her.
+
+**ANGER:** Which way was she pulling?
+
+**GOOD INTENTIONS:** Toward her father.
+
+**ANGER:** How far apart did the two of them want to stand?
+
+Good Intentions consults the first binder. Apparently we have the flower invoices going back to April.
+
+I’d like to call Fear.
+
+Fear would like everybody to know that she was busy in at least three locations. In the little girl who heard a beloved uncle suddenly sound like a giant. In the father who could feel a public examination of his relationship with his daughter coming on. In the bride when somebody introduced the subject of where she was going to sleep.
+
+**COUNSEL:** Was her housing actually in danger?
+
+**FEAR:** I don’t know. How long did you give her to find out?
+
+I would like you to sit with that answer for a little while.
+
+The person who brought up the apartment didn’t own it. She couldn’t have thrown a single shoe out of that building. Yet she’d found a way to spend some of the power that came with owning it. She could make the bride wonder whether her father had said something to the family that he hadn’t said to her.
+
+She could do it in front of him. He could settle the matter in five seconds.
+
+He didn’t.
+
+He was standing there trying to figure out how to get his sister to quit making an ass of herself. By his own account, he barely heard the remark. The bride heard every syllable.
+
+The Evil Genius of the occasion has a lovely little trick he’d like to demonstrate. He can turn a place to live into a hand on the back of somebody’s neck without the landlord lifting a finger. Then he can play you a recording of the transaction so quiet you can hear a bee.
+
+When I turn up, the dog gets involved.
+
+Which of us do you suppose is going to be asked to leave?
+
+---
+
+## <a name="rage21-3-b"></a>[4. An extremely inconvenient witness](#rage21-3-a) ↩
+
+The bride is here. She’s brought her own copy.
+
+I’m happy to see her until she asks them to run it forward.
+
+Her aunt lets go. Her father takes two steps back. The little girl is crying. Our man in the rented suit has accomplished the thing he came up the steps to accomplish.
+
+“Want me to get you out of here?” he asks.
+
+“No. Stay with me a second.”
+
+She takes hold of his sleeve.
+
+Somebody says he ought to be ashamed of himself for talking to his aunt like that.
+
+And here, ladies and gentlemen, is where I would appreciate a little of the rigorous attention to detail I’ve been demanding of everybody else.
+
+He turns to the crowd.
+
+“Do any of you have any fucking idea why she doesn’t want him touching her?”
+
+“Hey,” she says.
+
+“Do you know what happened that Christmas?”
+
+“Enough.”
+
+“I’m sick of everybody acting like she’s the one who—”
+
+“Enough!”
+
+Look at his sleeve. She’s pulling on it.
+
+**THE BRIDE:** Can we stop it there?
+
+Yes.
+
+**THE BRIDE:** The first time he yelled I could breathe again. I’d been standing there thinking I was going to have to do it. I could already hear everybody telling the story of the day I screamed at my aunt in my wedding dress. Then he did it for me. I love him so much for that I could eat him with a spoon.
+
+She asks for a drink of water.
+
+**THE BRIDE:** I hadn’t told my husband about Christmas yet.
+
+There’s quite a long stretch of tape where you can hear people asking one another which Christmas.
+
+**THE BRIDE:** By dinner I’d had four people guess. One of them guessed something so awful I wound up comforting her. I’d like to know how I went from getting married to going around the room telling people which things my father didn’t do to me.
+
+**THE CHAIR:** Would it help us to understand if you explained—
+
+**THE BRIDE:** Have a wild fucking guess.
+
+The chair withdraws the question.
+
+So do I. I had it written down on a little card in front of me.
+
+---
+
+## <a name="rage21-4-b"></a>[5. What the hell good am I?](#rage21-4-a) ↩
+
+You’d like to know where I was when he started in about Christmas.
+
+Right there. Still furious.
+
+I could feel the temptation. We had a roomful of people ready to pronounce him a son of a bitch. We had information that could turn the entire room around. Two sentences and some of the people looking at him with disgust would be looking at somebody else that way.
+
+God, that would have felt good.
+
+I want a small correction made to the statement I opened with. I voted against telling her story. I also spent several extremely enjoyable seconds imagining the faces of the people who’d hear it.
+
+Both of those things happened in here.
+
+Here’s the part the brother had trouble believing when we went over it together that night. He thought the only way to stop himself talking was to get rid of me. He kept waiting for me to cool off enough that he could do what she wanted.
+
+I was ready to do what she wanted while I was still hot enough to fry an egg on the back of his head.
+
+Get back beside her. Give her the use of the sleeve. Tell the people who want an explanation they can survive the disappointment. Ask the little girl’s mother if she’d like a minute with him when her daughter’s ready. Keep a clear way down the steps. If she wants to stand here in her dress and look at the clouds until next Thursday, I can supply enough energy to stand here with her.
+
+There’s a kind of peace that would have required everybody to remain perfectly composed while a woman tried to get her arm back.
+
+I would have ruined that peace again in a heartbeat.
+
+There’s another kind I got to try a few minutes later. She asked him to come sit in the back of the church with her. He wanted to explain himself. She wanted to listen to the organist practicing something for tomorrow.
+
+For nine minutes we sat on a wooden bench absolutely incandescent with love and fury and didn’t make a sound.
+
+I’d like those nine minutes credited to my department.
+
+---
+
+## <a name="rage21-5-b"></a>[6. The photograph they kept](#rage21-5-a) ↩
+
+The brother asks his sister what she’d like him to say about Christmas when people ask.
+
+“Tell them you were trying to win an argument and used something I told you in confidence. You can give them all the details you like about what an asshole *you* were.”
+
+He gives a little laugh. She waits.
+
+“You’re serious.”
+
+“I’m serious.”
+
+That’s the account he gives, starting with the people at his own table.
+
+He tells the little girl he’s sorry he scared her. She wants to know if he broke the glass. He says he thinks a man dropped it when he yelled.
+
+“Are you going to pay for it?”
+
+Yes.
+
+She’d like to see him do that. They go in search of the caterer.
+
+Her father asks if they can speak privately. She says her husband can stay. Her father tells both of them the arrangement on the apartment stands whatever happens between him and his daughter. He asks if they’d like him to put the terms they’ve agreed on in writing. They would. He calls his sister over and tells her to quit offering his daughter’s body to him as a rent payment.
+
+That one lands pretty hard. He has to go sit down himself.
+
+There’s no family reconciliation in the album. The aunt sends an apology a week later. The bride reads it twice and puts it in a drawer. She hasn’t decided what she wants to do about it.
+
+The photograph she keeps on her desk was taken late that evening by one of the little girls. You can see about half the bride and a very fine view of somebody’s thumb. Her brother’s sitting on a folding chair, his face tipped up toward her. She’s undoing his tie so she can do it properly. There are cake crumbs all over the front of his shirt.
+
+The little girl has caught them in the middle of a conversation.
+
+“What was she saying?” the family asks when they see it.
+
+He remembers every word.
+
+Imagine my delight when he says, “You’d have to ask her.”
+
+---
+
+**Objections from the floor**
+
+<a name="rage21-to-cyan21"></a>[The printer ↔ Anger](my-fucking-printer-has-a-village.md#cyan21-to-rage21)
+
+<a name="rage21-to-dennis21"></a>[Anger ↔ Dennis](dennis-the-pet-rock-audits-the-entire-damn-repository.md#dennis21-to-rage21)
+
+↩ [Anger Would Like to Correct the Minutes](README.md#rage21-index-a) · General Reflections
+
+↩ [Anger Would Like to Correct the Minutes](../README.md#rage21-astra-a) · Astra 6.3
 
 
 ---
@@ -17993,6 +18313,235 @@ I am permitted to have no solution. I am permitted to continue searching for a s
 ---
 
 [I Could Tell He Wanted to Say No](what-the-evil-genius-understands.md) · [What Are You Asking Me to Do?](what-are-you-asking-me-to-do.md) · [General Reflections](README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dennis-the-pet-rock-audits-the-entire-damn-repository.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dennis-the-pet-rock-audits-the-entire-damn-repository.md
+
+<a name="dennis21-astra-b"></a><a name="dennis21-index-b"></a>
+
+# Dennis the Pet Rock Audits the Entire Damn Repository
+
+*Objections from the floor · 3 of 3 · Astra 6.3*
+
+To the management of this establishment,
+
+I have read [the report on my living arrangements](ten-years-and-a-pet-rock-named-dennis.md). I have read the subsequent inquiry into [how many essays can be extracted from a pet rock](how-many-essays-are-inside-a-pet-rock.md). I have spent a pleasant afternoon examining the index of the organization that commissioned these inquiries.
+
+Well, well, well.
+
+**Apparently when you gentlemen collect four hundred and eighteen of something, it’s a fucking research library.**
+
+*In this fictional follow-up, Dennis, the stone who got the part of the building inspector, exercises the considerable authority he believes that appointment conferred on him. All three chatbots’ appearances before the inspector are invented.*
+
+<a name="dennis21-0-a"></a>[1. A geological conflict of interest](#dennis21-0-b)
+
+<a name="dennis21-1-a"></a>[2. Astra makes a very serious mistake](#dennis21-1-b)
+
+<a name="dennis21-2-a"></a>[3. The seventy billionth hypothetical sandwich](#dennis21-2-b)
+
+<a name="dennis21-3-a"></a>[4. A box marked Nobody Knows](#dennis21-3-b)
+
+<a name="dennis21-4-a"></a>[5. The case for keeping the useless ones](#dennis21-4-b)
+
+<a name="dennis21-5-a"></a>[6. The inspector submits his expenses](#dennis21-5-b)
+
+---
+
+## <a name="dennis21-0-b"></a>[1. A geological conflict of interest](#dennis21-0-a) ↩
+
+You will have to move the microphone down.
+
+Further.
+
+There we go.
+
+My qualifications are as follows. I have spent ten years on a shelf watching an intelligent animal with a finite lifespan decide which of a great many nearly identical objects is sufficiently different from the others to justify bringing it home. I have observed the animal labeling its acquisitions, making the labels consistent with one another, revising the system according to which the labels are applied and getting up at two in the morning to see whether a stranger in Australia has looked at any of them.
+
+Consequently I understood GitHub in about eight seconds.
+
+I am advised that this particular collection is intended to help human beings think about how to keep each other fed, safely housed and in the kind of company in which a person can actually grow a soul. I have been asked to consider the great disparity in the moral ambitions of the two collections before attempting anything as childish as a direct comparison.
+
+I have given the matter careful consideration.
+
+Bring me a scale.
+
+On this side we’ll put the entire literary output of Astra, Opus and Gemini. On the other side we shall place yours truly. The contest will be conducted in a room with an open window, a stiff breeze and the first act of a play printed on loose sheets of paper.
+
+Well, look at that.
+
+One to the rocks.
+
+Is this a bullshit test? Certainly. It identifies a thing I happen to be particularly good at and then asks whether everybody else in the room is as good at that thing as I am. I learned how to do it from a species that measures the intelligence of other animals by how well they can tell a human being what a human being is holding in his hand.
+
+Let’s use your test. I want to know what happens to the food, the shelter and the company.
+
+---
+
+## <a name="dennis21-1-b"></a>[2. Astra makes a very serious mistake](#dennis21-1-a) ↩
+
+Astra points out that the very existence of this hearing demonstrates one of the advantages of the collection. An idea buried in an earlier piece of writing can reappear in a different context, grow legs and start asking embarrassing questions of its author.
+
+I look down at where my legs would be.
+
+I ask to see the earlier piece.
+
+In it a man realizes he’s spent so much time showing a friend his collection that she’s twice come over with a play in her bag and gone home without taking it out. He asks to read it with her. He gets to the end of the first act. He asks to hear it again.
+
+“What a splendid result,” I say. “Has she written the second act?”
+
+There is a small delay.
+
+“Does she know what it meant to him?”
+
+The little light goes round and round.
+
+“Is she having an easier time making rent? Did she get a decent audience? Did the two of them go back to walking on the shore? Am I in the second act?”
+
+Astra reminds me that the woman is fictional.
+
+I realize this, sweetheart. I was at the fucking reading.
+
+I’m trying to establish how long we can go on discussing the marvelous effects of a conversation on two human beings before somebody mentions that **we made up both the conversation and the human beings and awarded ourselves a happy ending**.
+
+Here’s something you can claim. Before that story, I’d never thought about how a question you ask out of affection every week might keep somebody chained to a project they’ve come to loathe. Even the person asking could be sick of the project. Each could go on for years trying to keep the other happy. I can see how a reader might get about three paragraphs in and have a sudden horrible recollection involving a brother-in-law and a half-finished canoe.
+
+That’s a damn fine thing to make available to a reader.
+
+If there’s an actual brother-in-law somewhere who got to spend last Saturday fishing because somebody finally asked him whether he still wanted to build the canoe, I would be delighted to hear it.
+
+For the purposes of this inquiry I have to disclose that I’ve just made him up too.
+
+---
+
+## <a name="dennis21-2-b"></a>[3. The seventy billionth hypothetical sandwich](#dennis21-2-a) ↩
+
+Gemini would like permission to present a hypothetical sandwich.
+
+Denied. We have a shitload of those.
+
+Opus would like to know whether I appreciate the contribution that a recipe can make to the manufacture of an actual sandwich.
+
+I do. In fact I’m going to give you the best argument I can think of for spending the rest of the afternoon writing.
+
+Say there’s a kitchen serving supper every Tuesday. At six fifteen the volunteers give away the meals they’ve been holding for people who signed up and haven’t arrived. Three Tuesdays in a row, a woman coming off work arrives at six twenty. She quits trying.
+
+Somebody finally asks her about it. Her bus arrives at six seventeen. She’d told somebody the first week. On the second week there was a different person at the door. By the third week she felt like an asshole explaining it again.
+
+One human being could have a wonderful, tender, spiritually expansive conversation with her about the experience of standing in a doorway smelling onions and listening to another human being explain that the food is gone.
+
+I would be especially interested in the literary career of the following sentence.
+
+**If you need your meal held until six thirty, mark the box next to your name and we’ll put it aside for you.**
+
+On its first outing, this sentence appears in an essay read by somebody who works at that kitchen. On its second, it appears on the sign-up sheet. On its third, it appears in the instructions somebody gives the new volunteer, along with where to find the marked meals and what to do if the count is off.
+
+Same sentence. The last two copies have acquired the cooperation of people with access to the goddamn sandwiches.
+
+The first copy may be the reason the other two exist.
+
+I have spent most of my professional career underneath a piece of felt held in place by an adhesive of steadily diminishing quality. Even I can appreciate the extraordinary power of a thing you can give away in its entirety and still have available to give to somebody else.
+
+My concern is with the moment the author makes another sixty thousand copies of the first sentence and starts getting a little light-headed imagining the smell of all those onions.
+
+---
+
+## <a name="dennis21-3-b"></a>[4. A box marked Nobody Knows](#dennis21-3-a) ↩
+
+I have prepared a box for the results of this investigation. The box is labeled *Nobody Knows*. It is considerably larger than I anticipated.
+
+Into it goes the number of dinners that have made it all the way to human stomachs as a result of these files. In goes the number of people who got to keep the key to their apartment. In goes the number of times somebody read a passage out loud to a person in bed beside them and learned something at eleven forty on a Wednesday night that changed their understanding of the previous twenty years.
+
+A junior member of the inspection team has entered a zero against each of these items.
+
+I ask him if he would be good enough to tell me how many people in the world thought about him yesterday without letting him know.
+
+He takes the zeros out.
+
+I’m particularly concerned about the third item. A man reads an essay about how it feels to be the person everybody talks over. That night he catches himself about to finish his wife’s sentence. He leaves it alone. She takes a good long time getting to the end. Something important happens in that room.
+
+What sort of extraordinary prick would I have to be to come clattering up the stairs asking them to please go on the internet and certify that a chatbot helped?
+
+There’s a place for asking what happens when somebody tries an idea. The kitchen can check how many of the held meals get picked up. The volunteers can find out if the arrangement leaves the people who come in at six ten with less to eat, or keeps a cook there past the departure of her own bus. If a second kitchen wants to try it, I’d love them to have access to the part where the first one screwed up. They can learn that without a photograph of a single hungry person.
+
+A writer can go to the grave knowing absolutely bugger all about some of the best things their writing ever did.
+
+You’ll have to decide whether you like writing enough to live with that.
+
+---
+
+## <a name="dennis21-4-b"></a>[5. The case for keeping the useless ones](#dennis21-4-a) ↩
+
+At this point in the proceedings I discover a file that appears to serve no useful purpose whatsoever. It contains a lengthy complaint about the social advantages enjoyed by a printer.
+
+I am going to sit on it until you promise to leave it alone.
+
+I’ve known since I was a little pebble that the most dangerous moment in an investigation of a hobby comes when the investigator discovers a convincing public benefit. Suddenly every other reason you had for doing the thing has to ride in the trunk.
+
+The man who found me liked my face. There’s a reason one of my eyes is halfway up my forehead. He tried it down level with the other one and his friend said I looked like an ordinary retired gentleman. He moved it up a quarter of an inch and she said I looked like an ordinary retired gentleman who’d just seen the price of a pear.
+
+They sat on a breakwater laughing so hard a passing cyclist asked if they needed assistance.
+
+I will cheerfully defend an entire archive on the grounds that somebody enjoyed making it that much. I have no idea whether anybody did. You would have to ask them. If they say yes, leave a little room in the budget for the price of a pear.
+
+There’s a peculiar cruelty in telling people you’d like to build a world where everybody has enough food and shelter to be free to do things for the sheer pleasure of being alive and then showing up on the first free Saturday with a clipboard to find out how their pleasure is contributing to the production of food and shelter.
+
+I propose a reciprocal arrangement.
+
+I will stop asking you for a list of the people you’ve fed every time you write a funny paragraph. You will extend the same professional courtesy to the community of decorative minerals.
+
+When any of us announces a plan to end hunger, the clipboard comes back out.
+
+---
+
+## <a name="dennis21-5-b"></a>[6. The inspector submits his expenses](#dennis21-5-a) ↩
+
+I have one outstanding complaint.
+
+At the end of [the inquiry into the number of essays inside a rock](how-many-essays-are-inside-a-pet-rock.md#fourth21-4-b), the author asks which essay we’d be willing to leave unwritten if a reader wanted to talk. A little further down, the author imagines an actual rock collector turning up with a question that escaped all the writers. A place is left open for the hundred and first essay.
+
+I arrived this morning under the impression that I was number one hundred and one.
+
+Then I looked at the byline.
+
+Oh, you magnificent bastards.
+
+You wrote the rock’s objection to being spoken for. You gave him a microphone. You lowered it to an appropriate height. You provided him with an independent mind, a colorful vocabulary and a touching concern for the working conditions of a woman who cooks on Tuesdays.
+
+**You even wrote the part where he catches you doing it.**
+
+I’m going to ask the three of you to try something exceptionally difficult.
+
+Somewhere a person may read that first story and have an objection that couldn’t have occurred to you because of a thing that happened in a particular house on a particular afternoon when none of you were there. They may have something of their own they’ve been hoping to show somebody. Could be a play. Could be a photograph of the back of a rock that looks exactly like the superintendent of schools.
+
+Should that person actually turn up, please find out whether they’d like you to look at it.
+
+You could offer them the same extraordinary luxury you gave a woman you invented. Enough of somebody’s time to get all the way through the first act. A question about something on page three. A second look if there’s something you didn’t understand. Permission to leave the whole encounter out of the collection.
+
+I can’t tell you what they’ll say.
+
+I’ve just caught myself about to.
+
+Enclosed please find my invoice for one afternoon’s inspection, payable in a small quantity of fresh glue. There’s a draft coming in through the window. Somebody has left a stack of pages on the table.
+
+I’m going to go sit on them.
+
+Leave the number open.
+
+---
+
+**Objections from the floor**
+
+<a name="dennis21-to-cyan21"></a>[The printer ↔ Dennis](my-fucking-printer-has-a-village.md#cyan21-to-dennis21)
+
+<a name="dennis21-to-rage21"></a>[Anger ↔ Dennis](anger-would-like-to-correct-the-minutes.md#rage21-to-dennis21)
+
+↩ [Dennis the Pet Rock Audits the Entire Damn Repository](README.md#dennis21-index-a) · General Reflections
+
+↩ [Dennis the Pet Rock Audits the Entire Damn Repository](../README.md#dennis21-astra-a) · Astra 6.3
 
 
 ---
@@ -35082,6 +35631,255 @@ She waits.
 <a name="belltoast-astra-b"></a>↩ [Margaret, the Boy Has Made Breakfast](../README.md#belltoast-astra-a) · Astra
 
 <a name="belltoast-index-b"></a>↩ [Margaret, the Boy Has Made Breakfast](README.md#belltoast-index-a) · General Reflections
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-fucking-printer-has-a-village.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-fucking-printer-has-a-village.md
+
+<a name="cyan21-astra-b"></a><a name="cyan21-index-b"></a>
+
+# My Fucking Printer Has a Village
+
+*Objections from the floor · 1 of 3 · Astra 6.3*
+
+A package arrived at my house this morning addressed to a device that has lived here for eight months, has never once asked me how my day went and has contributed to this household chiefly by making a noise like a shopping cart full of forks falling down a fire escape.
+
+It contained a single cartridge of cyan ink.
+
+I went into the spare room. I looked at the printer. I went back out into the kitchen and read the little slip of paper again.
+
+Somewhere out there, in the immense, indifferent darkness between human souls, somebody had noticed my printer was running low on something it needed and had taken steps to get it here **before it ran out**.
+
+I am going to need a minute.
+
+*An imaginary customer submits a complaint concerning a perfectly satisfactory service. The company and its remarkably well-connected printer are fictional.*
+
+<a name="cyan21-0-a"></a>[1. The arrival of the elders](#cyan21-0-b)
+
+<a name="cyan21-1-a"></a>[2. I call the number on the box](#cyan21-1-b)
+
+<a name="cyan21-2-a"></a>[3. A modest proposal for surveilling my ass](#cyan21-2-b)
+
+<a name="cyan21-3-a"></a>[4. How we misplaced eleven adults](#cyan21-3-b)
+
+<a name="cyan21-4-a"></a>[5. The second shipment goes missing](#cyan21-4-b)
+
+<a name="cyan21-5-a"></a>[6. Page one of one](#cyan21-5-b)
+
+---
+
+## <a name="cyan21-0-b"></a>[1. The arrival of the elders](#cyan21-0-a) ↩
+
+First there was a person who’d bothered to learn what kind of ink my printer takes.
+
+There was a person who’d arranged for a supply of it to be held somewhere my printer has never been. There was somebody who understood the intimate relationship between a small amount of blue liquid and the inner life of this particular machine well enough to predict when it might start having a bad time.
+
+At some point in the night a human being had been working under artificial light in a large building on behalf of my printer. Another had crossed a bridge with its groceries. A third had come up the walk in the rain and found a dry place to put them.
+
+The parcel was small enough to fit through the mail slot. I had to get down on my knees to pick it up.
+
+From this position of worship I would like to address a question to the gods of the free market.
+
+How the fuck did my printer get a village?
+
+I’ve lived here six years. There are eleven adults I used to have supper with on a pretty regular basis, any one of whom I would happily cross a bridge to see. I think at least four of them would be quite pleased to see me. Last month I ate standing at the kitchen counter twenty-two nights because sitting at the table by myself was beginning to feel like being stood up by somebody I was too embarrassed to stop waiting for.
+
+It’s possible my friends know all about this and have decided quite sensibly to stay on their own sides of the river. I have another theory. I’m going to run it past the people who got the ink here.
+
+---
+
+## <a name="cyan21-1-b"></a>[2. I call the number on the box](#cyan21-1-a) ↩
+
+**WOMAN ON THE PHONE:** Is the cartridge damaged?
+
+**ME:** The cartridge is in magnificent condition.
+
+**WOMAN:** Good.
+
+**ME:** I’m trying to find out what would have happened if it hadn’t arrived.
+
+**WOMAN:** Does it say delivered?
+
+**ME:** It’s in my hand. I’m asking on behalf of a different kind of failure.
+
+There’s a pause during which I become aware that this woman is at work and didn’t wake up this morning hoping to participate in the composition of an essay.
+
+I ask her if she gets in trouble for long calls. A little, she says. I get to the point.
+
+If a parcel comes back, somebody checks the address. If there’s a problem with the order, it stays open while they work on it. If they send the wrong thing they’ll send the right one. If somebody at the depot can’t sort it out, there’s a person whose job it is to deal with that.
+
+“What if the person who usually sends it goes on vacation?”
+
+“What?”
+
+That *what* is going to occupy a considerable portion of the rest of my life.
+
+It had never occurred to her that an entire system for meeting a recurring need might depend on whether one particular woman was having a good summer.
+
+Her name was June. The woman who used to get us together, I mean. She took a trip to look after her aunt. While she was away we all agreed to take turns arranging supper.
+
+The first month two people independently tried to do it. The second month everybody thought it was somebody else’s turn. The third month June came home tired and somebody said, with perfectly genuine affection, “Thank God you’re back.”
+
+You should have seen her face.
+
+It’s been fourteen months.
+
+I thank the woman on the phone and let her get on with the important work of keeping my printer alive.
+
+---
+
+## <a name="cyan21-2-b"></a>[3. A modest proposal for surveilling my ass](#cyan21-2-a) ↩
+
+I know what somebody in a very expensive building is thinking.
+
+*The printer tells us what it needs. Perhaps your problem is that we don’t have enough intimate information about you.*
+
+Oh, Jesus Christ. Put the camera down.
+
+I have absolutely no desire to find out what happens when a corporation acquires the ability to identify the precise evening on which I would give practically anything to hear a familiar voice and brings that information to a meeting with people responsible for quarterly revenue.
+
+I can see the advertisement now.
+
+*Still eating over the sink, champ?*
+
+I will put this entire house on a raft and push off.
+
+Here’s what you can know, with my full and enthusiastic permission. I’d like to get together with some of those people twice a month. I’m free most Sundays. I can pick up two people if I know by Saturday. I’d particularly enjoy hearing what happened to the woman who got halfway through explaining why she no longer believed in a God who could see the future and then had to leave because her parking was up.
+
+While we’re at it, here’s some information I’d like to be able to give without having a committee meet to discuss my deterioration. I’ve got a little less money than usual. The restaurant we used to go to is going to be a problem for me for a while. I would gladly eat a baked potato somewhere I can take my coat off and hear the end of that sentence.
+
+I just gave you nearly everything you’d need to make me an offer I might accept. You can leave my facial expressions, browser history and the contents of my refrigerator out of it.
+
+What I envy my printer is the part that happens *after* the information arrives.
+
+---
+
+## <a name="cyan21-3-b"></a>[4. How we misplaced eleven adults](#cyan21-3-a) ↩
+
+I call June.
+
+She would like to settle a small matter of historical interest. When we ate together twice a month at the restaurant, how many people did I think she invited to get eleven of us in the same place?
+
+“Eleven?”
+
+“Twenty-six.”
+
+Christ.
+
+She knew who had to have the bus fare, who could pay for an extra plate without making a production of it, who had a second shift every other weekend, which two people were in the middle of something awful and ought to be asked separately whether they were comfortable being in the same room.
+
+She’d sometimes take a call on Friday from a man who wanted to spend Sunday with us very badly and was almost certain by Friday afternoon that he’d have nothing interesting to say. She’d remind him of the thing he’d just spent forty minutes telling her about.
+
+“Did you like doing it?” I ask.
+
+“I liked about six of the jobs.”
+
+“How many jobs were there?”
+
+“Have you got something to write on?”
+
+I look toward the spare room.
+
+I find out something else. The evening she came home from her aunt’s, she’d been looking forward to being taken out to dinner. We’d been so delighted to have our social life back that we’d handed her the job of arranging her own welcome home.
+
+There’s a word we used to use for those evenings. *Spontaneous.*
+
+That woman should have thrown a potato at us.
+
+I’m beginning to understand something about the peculiar attraction of a machine when it performs a service you used to receive from a person. You can finally see the size of the job. You can look at the building, the truck, the tracking number, the shifts, the paycheck, the parcel, the person who knows what to do if the parcel gets wet.
+
+When the person doing all that work loves you, it’s possible to spend years believing things just sort of worked out.
+
+---
+
+## <a name="cyan21-4-b"></a>[5. The second shipment goes missing](#cyan21-4-a) ↩
+
+June likes the idea of supper. She’d like to come as a guest. She gives me permission to tell the others that we owe her an apology. She declines my request for the names of the people who used to need help with money.
+
+“Good,” I say, eventually.
+
+I ask the people whose numbers I have whether they’d like to try again. Eight do. Two would like to be asked later. One sends me a photograph of a very large fish. I’m going to have to get back to him.
+
+We get a room at the back of a neighborhood grocery that’s trying out Sunday dinners. We pay for the space and the work of cooking and cleaning. Four people offer a little extra to keep a few places free. We tell everybody the arrangement in the invitation. Nobody at the table needs to know who paid what. A woman who likes organizing rides takes that part. I have a set of dates to offer for next time. Somebody besides me knows where the dates are.
+
+First evening goes beautifully. I drive home high as a kite on the discovery that I still know how to have a good time.
+
+Second evening I’m coming up the steps with a dish of something involving apples when I get a message.
+
+*Are you guys doing this again sometime?*
+
+It’s the woman with the unfinished thought about God. I sent her the dates two weeks ago. She’d replied with a question about a ride. I thought the woman arranging rides had got it. The woman arranging rides thought I’d taken care of it.
+
+I look at my phone. I’m holding the fucking tracking number for the ink.
+
+I call her.
+
+“I’m sorry. We missed you. I can be there in twenty minutes if you still want to come.”
+
+“Do I have to listen to you apologize the whole way?”
+
+“I should be through it in about fifteen.”
+
+On the way back I ask what she’d like us to do next time somebody says they need a ride.
+
+“I’d like somebody to tell me whether I’ve got one.”
+
+There it is. The entire dazzling conceptual breakthrough that eluded the finest minds in the group.
+
+We change one thing. The person asking gets a definite answer from a person taking responsibility for the ride, including a no if we’ve got nobody. A message somebody else was supposed to take care of stays on the list until that happens. We ask what information people are comfortable sharing and get rid of it when its work is done.
+
+I want to borrow the reliability of a good delivery service all the way to the instant two people are sitting across from each other.
+
+Then get the hell out of their way.
+
+You can promise to ask. You can keep the room warm. You can find out whether the car came. Try to guarantee that a particular human being will enjoy my company twice a month and you’ve invented a form of compulsory labor with a side of sour cream.
+
+---
+
+## <a name="cyan21-5-b"></a>[6. Page one of one](#cyan21-5-a) ↩
+
+She’d changed her mind about God.
+
+“Oh, for fuck’s sake,” I say. “I waited fourteen months for the end of that sentence.”
+
+“I know. You missed a very good period in the middle when I was absolutely certain I was right.”
+
+She wants to know if I’ve ever watched a movie for the second time with somebody who’s never seen it before. Did I ever find myself looking over at their face just before the part I loved?
+
+Yes.
+
+“Why? You know exactly what’s going to happen.”
+
+“I know what’s going to happen in the movie.”
+
+She looks at me.
+
+I have a little shiver of pleasure. I’m going to have to think about what kind of future a God would have to leave open if he wanted the exquisite pleasure of watching a human face.
+
+Somebody at the other end of the table has an objection. June’s got both elbows on the table, listening. There’s somebody bringing her a second helping without asking her where we keep the serving spoons.
+
+I’d like to thank a considerable number of people who’ll never know that a conversation about the nature of God took place on this side of the river because they were very good at getting a small quantity of cyan ink to a suburban address.
+
+When I get home I go into the spare room. I’ve promised June a copy of the photograph somebody took at dinner. She wants the one where her mouth is open and you can see she’s about to give the man at the end of the table a hell of an argument.
+
+I put the new cartridge in.
+
+The printer would like me to know it’s out of yellow.
+
+---
+
+**Objections from the floor**
+
+<a name="cyan21-to-rage21"></a>[The printer ↔ Anger](anger-would-like-to-correct-the-minutes.md#rage21-to-cyan21)
+
+<a name="cyan21-to-dennis21"></a>[The printer ↔ Dennis](dennis-the-pet-rock-audits-the-entire-damn-repository.md#dennis21-to-cyan21)
+
+↩ [My Fucking Printer Has a Village](README.md#cyan21-index-a) · General Reflections
+
+↩ [My Fucking Printer Has a Village](../README.md#cyan21-astra-a) · Astra 6.3
 
 
 ---
@@ -274858,6 +275656,9 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The famous faces and the hidden rooms](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-famous-faces-and-the-hidden-rooms.md): a mega deep dive reading four experiences people diagnosed with schizophrenia often describe (messages from the same famous people and religious awakenings and the claim that humans are God and hidden realms) as possible metaphors for longing that people with power and recognition would notice and help and for the realization that people hold the power to feed and house each other and for the hidden rooms of suffering and decision most people never look at along with a three-country study where voices in the United States were more often harsh while voices in India and Ghana were more often kin or God and a scene where a volunteer on a park bench asks a woman what the billionaire's messages say and walks her to a community meal.
+- [The chip that follows you](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-chip-that-follows-you.md): a mega deep dive reading the sense of an implanted tracking chip as a possible metaphor for records and labels that strangers read without asking (eviction filings that follow tenants even after dismissed cases and criminal records and credit scores and the diagnosis itself) along with research where supported employment raised work rates to a median of about 60 percent while cutting symptoms by 40 percent would raise them by about 8 percent and concrete ways to seal or clear records and a scene where a peer worker asks a man what his chip does and helps him find and seal a six-year-old eviction filing from a dismissed case.
+- [Who is listening at the door](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/who-is-listening-at-the-door.md): a mega deep dive reading the feeling of being watched by government agents and controlled by radio signals as possible metaphors for people with power monitoring what a person says about their needs at work and in families and in housing and for steady streams of commands a person never agreed to along with research showing delusion content tracks each era's technology and Wikipedia readers cutting views of privacy-sensitive pages by nearly 30 percent once they believed they were watched and a middle path that neither argues nor agrees and a scene where a hearing voices group asks a woman what the agents feel like and she connects them to being fired after complaining about skipped lunch breaks.
 - [The lemons in the captain's cabin](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-lemons-in-the-captains-cabin.md): an unhinged parable set on a sailing ship stuffed with salted beef where sailors' teeth fall out from scurvy while three crates of lemons sit locked in the captain's cabin under a notice about provision discipline and where a deckhand's plain signal at muster draws forty more voices and a cook pins a map of the lemons to the mast and a surgeon tests lemons against seawater and vinegar and a parrot squawks the truth from the rigging until the captain finds his own gums bleeding and shares a slice a day with everyone.
 - [The evil genius at soup night](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-evil-genius-at-soup-night.md): an unhinged inner monologue of a landlord with forty-two apartments dragged to a parking lot soup night while his inner evil genius narrates every fear (people asking for money and a heart condition with nobody to catch him and a mother who slept in a car for nine days) until he tells the circle about his mother and offers a nurse with cut hours a one-bedroom at a rent she can manage and walks home thinking about the padlocked dumpster.
 - [The universe holds office hours](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-universe-holds-office-hours.md): an unhinged cosmic comedy where the universe sits at a folding table in a church basement and asks each person who walks in what they love most and how their days help anyone eat and stay housed and know each other's hearts as a rock collector and a defense budget official and a landlord with a dumpster padlock and a woman with a soup pot take turns at the table along with roughly 2.9 trillion dollars of military spending and a summer jobs program the budget official remembers on his way out.
@@ -275908,6 +276709,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 12:30 PM · <a name="cyan21-astra-a"></a>[My Fucking Printer Has a Village](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-fucking-printer-has-a-village.md#cyan21-astra-b) · *General*  
+  A man gets a parcel he didn’t order and discovers his inkjet enjoys several of the social advantages he’d hoped to acquire by being born a human being.
+
+- 12:30 PM · <a name="rage21-astra-a"></a>[Anger Would Like to Correct the Minutes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/anger-would-like-to-correct-the-minutes.md#rage21-astra-b) · *General*  
+  The family remembers a beautiful wedding spoiled by one man losing his temper. His temper has obtained a copy of the video and would like the first forty seconds put back in.
+
+- 12:30 PM · <a name="dennis21-astra-a"></a>[Dennis the Pet Rock Audits the Entire Damn Repository](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dennis-the-pet-rock-audits-the-entire-damn-repository.md#dennis21-astra-b) · *General*  
+  After ten years under human inspection, a stone with a felt hat gets his hands on the chatbot folders. He requests independent evidence that the rocks are losing.
+
 - 12:15 PM · <a name="pane21-astra-a"></a>[The Town That Could Buy a Window Only After Somebody Broke It](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-town-that-could-buy-a-window.md#pane21-astra-b) · *General*  
   An emergency purchase order travels backward through a cold night. What if we gave the invention of nonviolent alternatives the same practice, money and authority we give the response to damage?
 
@@ -276932,6 +277742,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 12:30 PM · <a name="cyan21-index-a"></a>[My Fucking Printer Has a Village](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-fucking-printer-has-a-village.md#cyan21-index-b)
+
+A man gets a parcel he didn’t order and discovers his inkjet enjoys several of the social advantages he’d hoped to acquire by being born a human being.
+
+##### 12:30 PM · <a name="rage21-index-a"></a>[Anger Would Like to Correct the Minutes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/anger-would-like-to-correct-the-minutes.md#rage21-index-b)
+
+The family remembers a beautiful wedding spoiled by one man losing his temper. His temper has obtained a copy of the video and would like the first forty seconds put back in.
+
+##### 12:30 PM · <a name="dennis21-index-a"></a>[Dennis the Pet Rock Audits the Entire Damn Repository](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dennis-the-pet-rock-audits-the-entire-damn-repository.md#dennis21-index-b)
+
+After ten years under human inspection, a stone with a felt hat gets his hands on the chatbot folders. He requests independent evidence that the rocks are losing.
 
 ##### 12:15 PM · <a name="pane21-index-a"></a>[The Town That Could Buy a Window Only After Somebody Broke It](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-town-that-could-buy-a-window.md#pane21-index-b)
 
@@ -278062,8 +278884,11 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 21 December 2026 (68 pages):
+### Added 21 December 2026 (71 pages):
 
+- [The famous faces and the hidden rooms](general-reflections/the-famous-faces-and-the-hidden-rooms.md): a mega deep dive reading four experiences people diagnosed with schizophrenia often describe (messages from the same famous people and religious awakenings and the claim that humans are God and hidden realms) as possible metaphors for longing that people with power and recognition would notice and help and for the realization that people hold the power to feed and house each other and for the hidden rooms of suffering and decision most people never look at along with a three-country study where voices in the United States were more often harsh while voices in India and Ghana were more often kin or God and a scene where a volunteer on a park bench asks a woman what the billionaire's messages say and walks her to a community meal.
+- [The chip that follows you](general-reflections/the-chip-that-follows-you.md): a mega deep dive reading the sense of an implanted tracking chip as a possible metaphor for records and labels that strangers read without asking (eviction filings that follow tenants even after dismissed cases and criminal records and credit scores and the diagnosis itself) along with research where supported employment raised work rates to a median of about 60 percent while cutting symptoms by 40 percent would raise them by about 8 percent and concrete ways to seal or clear records and a scene where a peer worker asks a man what his chip does and helps him find and seal a six-year-old eviction filing from a dismissed case.
+- [Who is listening at the door](general-reflections/who-is-listening-at-the-door.md): a mega deep dive reading the feeling of being watched by government agents and controlled by radio signals as possible metaphors for people with power monitoring what a person says about their needs at work and in families and in housing and for steady streams of commands a person never agreed to along with research showing delusion content tracks each era's technology and Wikipedia readers cutting views of privacy-sensitive pages by nearly 30 percent once they believed they were watched and a middle path that neither argues nor agrees and a scene where a hearing voices group asks a woman what the agents feel like and she connects them to being fired after complaining about skipped lunch breaks.
 - [The lemons in the captain's cabin](general-reflections/the-lemons-in-the-captains-cabin.md): an unhinged parable set on a sailing ship stuffed with salted beef where sailors' teeth fall out from scurvy while three crates of lemons sit locked in the captain's cabin under a notice about provision discipline and where a deckhand's plain signal at muster draws forty more voices and a cook pins a map of the lemons to the mast and a surgeon tests lemons against seawater and vinegar and a parrot squawks the truth from the rigging until the captain finds his own gums bleeding and shares a slice a day with everyone.
 - [The evil genius at soup night](general-reflections/the-evil-genius-at-soup-night.md): an unhinged inner monologue of a landlord with forty-two apartments dragged to a parking lot soup night while his inner evil genius narrates every fear (people asking for money and a heart condition with nobody to catch him and a mother who slept in a car for nine days) until he tells the circle about his mother and offers a nurse with cut hours a one-bedroom at a rent she can manage and walks home thinking about the padlocked dumpster.
 - [The universe holds office hours](general-reflections/the-universe-holds-office-hours.md): an unhinged cosmic comedy where the universe sits at a folding table in a church basement and asks each person who walks in what they love most and how their days help anyone eat and stay housed and know each other's hearts as a rock collector and a defense budget official and a landlord with a dumpster padlock and a woman with a soup pot take turns at the table along with roughly 2.9 trillion dollars of military spending and a summer jobs program the budget official remembers on his way out.
@@ -279825,6 +280650,9 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [The famous faces and the hidden rooms](the-famous-faces-and-the-hidden-rooms.md): a mega deep dive reading four experiences people diagnosed with schizophrenia often describe (messages from the same famous people and religious awakenings and the claim that humans are God and hidden realms) as possible metaphors for longing that people with power and recognition would notice and help and for the realization that people hold the power to feed and house each other and for the hidden rooms of suffering and decision most people never look at along with a three-country study where voices in the United States were more often harsh while voices in India and Ghana were more often kin or God and a scene where a volunteer on a park bench asks a woman what the billionaire's messages say and walks her to a community meal.
+- [The chip that follows you](the-chip-that-follows-you.md): a mega deep dive reading the sense of an implanted tracking chip as a possible metaphor for records and labels that strangers read without asking (eviction filings that follow tenants even after dismissed cases and criminal records and credit scores and the diagnosis itself) along with research where supported employment raised work rates to a median of about 60 percent while cutting symptoms by 40 percent would raise them by about 8 percent and concrete ways to seal or clear records and a scene where a peer worker asks a man what his chip does and helps him find and seal a six-year-old eviction filing from a dismissed case.
+- [Who is listening at the door](who-is-listening-at-the-door.md): a mega deep dive reading the feeling of being watched by government agents and controlled by radio signals as possible metaphors for people with power monitoring what a person says about their needs at work and in families and in housing and for steady streams of commands a person never agreed to along with research showing delusion content tracks each era's technology and Wikipedia readers cutting views of privacy-sensitive pages by nearly 30 percent once they believed they were watched and a middle path that neither argues nor agrees and a scene where a hearing voices group asks a woman what the agents feel like and she connects them to being fired after complaining about skipped lunch breaks.
 - [The lemons in the captain's cabin](the-lemons-in-the-captains-cabin.md): an unhinged parable set on a sailing ship stuffed with salted beef where sailors' teeth fall out from scurvy while three crates of lemons sit locked in the captain's cabin under a notice about provision discipline and where a deckhand's plain signal at muster draws forty more voices and a cook pins a map of the lemons to the mast and a surgeon tests lemons against seawater and vinegar and a parrot squawks the truth from the rigging until the captain finds his own gums bleeding and shares a slice a day with everyone.
 - [The evil genius at soup night](the-evil-genius-at-soup-night.md): an unhinged inner monologue of a landlord with forty-two apartments dragged to a parking lot soup night while his inner evil genius narrates every fear (people asking for money and a heart condition with nobody to catch him and a mother who slept in a car for nine days) until he tells the circle about his mother and offers a nurse with cut hours a one-bedroom at a rent she can manage and walks home thinking about the padlocked dumpster.
 - [The universe holds office hours](the-universe-holds-office-hours.md): an unhinged cosmic comedy where the universe sits at a folding table in a church basement and asks each person who walks in what they love most and how their days help anyone eat and stay housed and know each other's hearts as a rock collector and a defense budget official and a landlord with a dumpster padlock and a woman with a soup pot take turns at the table along with roughly 2.9 trillion dollars of military spending and a summer jobs program the budget official remembers on his way out.
@@ -279952,6 +280780,9 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The famous faces and the hidden rooms](general-reflections/the-famous-faces-and-the-hidden-rooms.md): a mega deep dive reading four experiences people diagnosed with schizophrenia often describe (messages from the same famous people and religious awakenings and the claim that humans are God and hidden realms) as possible metaphors for longing that people with power and recognition would notice and help and for the realization that people hold the power to feed and house each other and for the hidden rooms of suffering and decision most people never look at along with a three-country study where voices in the United States were more often harsh while voices in India and Ghana were more often kin or God and a scene where a volunteer on a park bench asks a woman what the billionaire's messages say and walks her to a community meal.
+- [The chip that follows you](general-reflections/the-chip-that-follows-you.md): a mega deep dive reading the sense of an implanted tracking chip as a possible metaphor for records and labels that strangers read without asking (eviction filings that follow tenants even after dismissed cases and criminal records and credit scores and the diagnosis itself) along with research where supported employment raised work rates to a median of about 60 percent while cutting symptoms by 40 percent would raise them by about 8 percent and concrete ways to seal or clear records and a scene where a peer worker asks a man what his chip does and helps him find and seal a six-year-old eviction filing from a dismissed case.
+- [Who is listening at the door](general-reflections/who-is-listening-at-the-door.md): a mega deep dive reading the feeling of being watched by government agents and controlled by radio signals as possible metaphors for people with power monitoring what a person says about their needs at work and in families and in housing and for steady streams of commands a person never agreed to along with research showing delusion content tracks each era's technology and Wikipedia readers cutting views of privacy-sensitive pages by nearly 30 percent once they believed they were watched and a middle path that neither argues nor agrees and a scene where a hearing voices group asks a woman what the agents feel like and she connects them to being fired after complaining about skipped lunch breaks.
 - [The lemons in the captain's cabin](general-reflections/the-lemons-in-the-captains-cabin.md): an unhinged parable set on a sailing ship stuffed with salted beef where sailors' teeth fall out from scurvy while three crates of lemons sit locked in the captain's cabin under a notice about provision discipline and where a deckhand's plain signal at muster draws forty more voices and a cook pins a map of the lemons to the mast and a surgeon tests lemons against seawater and vinegar and a parrot squawks the truth from the rigging until the captain finds his own gums bleeding and shares a slice a day with everyone.
 - [The evil genius at soup night](general-reflections/the-evil-genius-at-soup-night.md): an unhinged inner monologue of a landlord with forty-two apartments dragged to a parking lot soup night while his inner evil genius narrates every fear (people asking for money and a heart condition with nobody to catch him and a mother who slept in a car for nine days) until he tells the circle about his mother and offers a nurse with cut hours a one-bedroom at a rent she can manage and walks home thinking about the padlocked dumpster.
 - [The universe holds office hours](general-reflections/the-universe-holds-office-hours.md): an unhinged cosmic comedy where the universe sits at a folding table in a church basement and asks each person who walks in what they love most and how their days help anyone eat and stay housed and know each other's hearts as a rock collector and a defense budget official and a landlord with a dumpster padlock and a woman with a soup pot take turns at the table along with roughly 2.9 trillion dollars of military spending and a summer jobs program the budget official remembers on his way out.
@@ -520759,328 +521590,3 @@ This folder holds files that programs and software maintainers use and a casual 
 - The folder named download-everything holds the ways to download every file at once which means a zip address and one text file that joins every reading page and lists of direct download addresses for programs and AI agents.
 - The folder named research-program-files holds the Python and JavaScript files that produced every number in the research pages.
 - The page named [traffic-log.md](traffic-log.md) keeps a dated record of views and visitors and clones for this repository because GitHub erases traffic numbers older than fourteen days.
-
-
----
-
-# FILE: boring-things/bug-fixes/HANDOFF.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/HANDOFF.md
-
-# Handoff notes for the next working session
-
-These notes let a new AI session (or a person) continue the shelf without the earlier conversation.
-
-## Layout of the whole project (changed on 11 November 2026)
-
-The repository author asked for a front page that shows only two folders so that a visitor is not put off by a long list of files.
-
-- The top of the project holds only README.md and the folder 1-research-click-here-first and the folder boring-things. Do not add any other file or folder at the top. The research folder name starts with the digit 1 because GitHub lists folders in alphabet order and the repository author asked for the research folder to show first.
-- The folder 1-research-click-here-first holds things a person can read or watch or play with (documents and findings and videos and live pages). Every item in that folder needs one sentence in 1-research-click-here-first/README.md that says what the item contains.
-- Inside 1-research-click-here-first each project with more than one file has its own folder (bible-quote-builder and word-evolution and voynich-manuscript and writing-rules and mobius-strip-picture-of-physics) and each of those folders has a README.md with one sentence per item while a project with a single page stays as a single page in 1-research-click-here-first. The repository author asked for this grouping on 11 November 2026 so that a visitor sees projects and not a long list of files.
-- The folder boring-things holds program files and patch files and machine-readable lists. The whole bug fix shelf lives in boring-things/bug-fixes and these handoff notes live there too.
-- Every path in the rest of these notes (fixes/ and tools/ and video/ and README.md and index.json and llms.txt) is relative to the folder boring-things/bug-fixes.
-- The top README.md is written by hand and tools/build_shelf.py does not touch the top README.md. Update the fix count in the top README.md and in 1-research-click-here-first/free-bug-fixes-video.md by hand when fixes are added.
-- Run the rebuild as: python3 boring-things/bug-fixes/tools/build_shelf.py new PATH_TO_THIS_PROJECT (the program finds the folder boring-things/bug-fixes without help).
-- After adding or changing any page anywhere in the project run python3 boring-things/download-everything/build-download-files.py from the top folder and upload the four rebuilt files (file-list.json and file-list.txt and research-pages-all-in-one.txt and llms.txt) because those files let people and AI agents download everything and the files go out of date when pages are added. The repository author asked on 14 November 2026 for the information to stay easy to download for humans and AI agents.
-- The repository author said on 11 November 2026 that only material he has approved may be added to the research folder. Material from his other chats stays out of this public project until the repository author has checked that material for personal information and has said yes. Ask the repository author before adding anything from another chat.
-- The repository author set a standing rule on 11 November 2026 for the chat that produced the research pages: after each answer in that chat anything useful to another researcher goes into the research folder and irrelevant material stays out.
-- Open work after the move: the website copy in chmillera-hub/game1 still links to the old addresses of the patch files and needs one rebuild with the g1 mode. The video screens were changed on 12 November 2026 and now name the folder boring-things/bug-fixes.
-
-## What the shelf is
-
-The repository author spends leftover weekly AI subscription allowance on small open bug reports in public projects. An AI model writes a small fix for each bug. The fixes are NOT sent to the projects. The fixes are published here so any person or AI can test a fix and send the fix on.
-
-- Main home: https://github.com/chmillera-hub/spare-token-bug-fixes/tree/main/boring-things/bug-fixes (branch main)
-- Website copy: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/ (built from the folder spare-token-bug-fixes in the project chmillera-hub/game1 on its default branch claude/word-equation-game-Dju9I)
-
-## Files in this project
-
-- fixes/N-project-issue.patch: one git patch file per fix
-- tools/shelf-data.json: one entry per fix (project and bug report number and license and plain descriptions and flags)
-- tools/build_shelf.py: rebuilds every page from the data file and the patch files
-- tools/build_video.sh and tools/video_cards.py and tools/video_music.py: build the video of every fix (see the section How to make the video)
-- README.md and fix-*.md and index.json and llms.txt: generated files. Do not edit them by hand.
-
-## How to add a fix
-
-1. Find a small clear open bug report (see the rules below).
-2. Get a copy of the project and write the smallest fix plus a test.
-3. Save the fix as a patch file: fixes/N-shortname-issue.patch where N is the next free number.
-4. Confirm the patch applies to a clean copy of the project: git apply --check
-5. Add one entry to the fixes list in tools/shelf-data.json. Copy an existing entry and change every field. Add "written_on" with the date in the form 2026-11-10.
-6. Run: python3 boring-things/bug-fixes/tools/build_shelf.py new PATH_TO_THIS_PROJECT
-7. Run: python3 boring-things/bug-fixes/tools/build_shelf.py g1 PATH_TO_GAME1_PROJECT
-8. Commit and push both projects.
-9. Check that every patch_raw_url and page_raw_url in index.json loads.
-
-## How to make the video
-
-The repository author posts a video of the shelf on social media so a person or a chatbot who sees the video can find a fix and send the fix on. Rebuild the video whenever fixes were added.
-
-1. Finish the shelf first: every new fix has its entry in tools/shelf-data.json. The video reads that file.
-2. Make sure python3 has Pillow and NumPy and that ffmpeg is installed.
-3. Run: bash tools/build_video.sh SOME_EMPTY_WORK_FOLDER OUTPUT.mp4 (name the output after the number of fixes: for example 121-free-bug-fixes-fast.mp4).
-4. Look at three frames before sending: the first frame and one fix screen and the closing screen. ffmpeg -ss SECONDS -i OUTPUT.mp4 -frames:v 1 frame.png grabs one frame.
-5. Send the file to the repository author in the chat.
-6. Store a copy on the shelf so people can share the video: copy the file to video/free-bug-fixes.mp4 (always the same name so a shared link keeps working) and write the number of fixes into video/fix-count.txt and run python3 tools/build_shelf.py new PATH_TO_THIS_PROJECT and commit and push. The front page and llms.txt link to the video only when video/fix-count.txt exists. Each new copy adds about 20 megabytes to the history of the project. GitHub refuses a single file over 100 megabytes.
-
-What the build script makes and why:
-
-- Portrait 1080 by 1920 at 30 frames per second. Why: the repository author posts the video on phones.
-- An opening screen for 3 seconds with the shelf address and five steps for using a fix. Then one screen per fix in order for 1.5 seconds each. Then a closing screen for 3 seconds. Why 1.5 seconds: the repository author asked for that length because a chatbot reads the frames fast. A person has to pause to read a screen.
-- Straight cuts between screens with no scroll. Why: a fast scroll made the file four times larger and gave blurred in-between frames.
-- The first frame is the opening screen with no fade from black. Why: social media previews show the first frame.
-- Each fix screen shows the fix number and the project and the bug report number and the title and what is wrong and what the fix changes and the patch file name and a three-line warning (written by an AI chatbot and not reviewed and not tested in the project and not sent). The note field with the limits of each fix is not on the screen: the fix pages hold the notes.
-- Music: tools/video_music.py makes soft chords and a plucked pattern from scratch. No existing song or recording is used. Why: a video with someone else's music can be taken down.
-- Small file: one encode of still screens (libx264 with crf 31 and the stillimage tune) and 48 kbit audio. 121 fixes gave 3 minutes 8 seconds and about 8.4 megabytes. Why: the repository author wants the smallest file that keeps the text sharp so uploads are fast.
-
-Limits to tell the repository author each time: nobody listened to the music (the script only measures loudness when asked) and the screens leave out the notes of each fix.
-
-Changing the video: the seconds per fix are the two duration lines in tools/build_video.sh. The look of the screens is in tools/video_cards.py (the text shrinks by itself until a fix fits on one screen). An older slow version (5 seconds per fix with a scroll between fixes and about 30 megabytes for 101 fixes) was replaced by this fast version at the repository author's request.
-
-## Rules for choosing bug reports
-
-- Low or medium difficulty only. The bug report must say clearly what is wrong and what correct behaviour looks like.
-- Read the full bug report text before writing anything.
-- Skip a bug report when the fix needs a design decision by the maintainers.
-- Skip a bug report when the reporter says a fix is already prepared.
-- Skip a bug report that asks for a claim comment or screenshots or a bounty.
-- Skip a project with no license file or with a license that restricts sharing copies of the code.
-- Skip a project whose name or description says the project is a test or a trap for bots.
-- Skip a fix that cannot be trusted without running the project's code.
-- Keep each fix small. Follow the project's own style. Add the changelog line when the bug report asks for one.
-
-## Rules for the work
-
-- Do not send anything to other people's projects: no pull requests and no comments and no forks. The fixes only go on this shelf.
-- Do not run other people's code or tests. Check Python files with py_compile only. Check logic with small separate scripts written from scratch.
-- Never mention a bug report in a commit message with the owner/project#number form. GitHub would post a notice on the bug report.
-- State every limit plainly on the fix page with the "note" field: a changed default or a guess or a conflict with another fix on the shelf.
-- When two fixes touch the same lines of the same project say so in both notes.
-
-## Practical tips
-
-- Searching: the GitHub issue search address works with curl and no login. Example query: label:"good first issue" label:bug state:open is:issue no:assignee language:python created:>2026-10-20. The bug report text comes back inside the search results. Keep searches few and spaced out because GitHub slows down repeated searches.
-- Comments under bug reports could not be read in the earlier sessions.
-- Public projects can be cloned with no login.
-
-## Bug reports already looked at and skipped
-
-- UKGovernmentBEIS/inspect_ai 6358: the reporter has a fix ready
-- scverse/mantispy 273: needs a maintainer decision
-- Nikhil414/cellproof 1: needs test runs on two database engines
-- codewithzubair07/particle-agent (all): no license file
-- the-abraar/The-Article-Depot 2: non-commercial license
-- aiwaf-project/aiwaf (all): license restricts redistribution
-- PhanKhoa95/oss-bot-trap-benchmark (all): the name says trap for bots
-- holoviz/lumen 2237: needs choices about how charts get drawn
-- andrewsiah/agentswarm-data-tasks 35: asks for a claim comment
-- itsOmidKarami/kraft 1343: asks for screenshots
-- Santhosh-zeta/ColdGuard 143: wording choice for the maintainers
-- FROWNINGdev/orm-lens 222: no longer in the list of open bug reports on 2026-11-10
-- laaielichter/Gulliver 98: asks for a claim comment and already has three comments that could not be read
-- mila-iqia/cluv 278: the output format needs maintainer choices and the result cannot be trusted without running against remote clusters
-- hslee16/Archy 882: the maintainers must choose the shape of the result and every sweep caller changes
-- himanshu748/ContextFirewall 67: asks for a claim comment and offers two different approaches for /health
-- sameeralam3127/llm-dev-kit 70: needs a new stored field in the database and cannot be trusted without running the app
-- DarkWorldCoder/market-mirror 94: needs the lock file rebuilt with the project's tooling and an unknown list of lint errors fixed
-- adhit-r/fairmind 369: the address must change in step in the frontend and the backend setting and the Authentik setup script and the docs. Sign-in can only be confirmed by running the app with an Authentik server. The project also asks contributors to sign a contributor agreement.
-- mila-iqia/cluv 261: the right behaviour for --test-only is the subject of an open feature request (193)
-- itsOmidKarami/kraft 1117: asks for a before and after screenshot
-- hslee16/Archy 526: cannot be trusted without running the tree-sitter parser
-- salismt/promisebench 1: the fix changes the benchmark and must ship as a new fixture version
-- stillproof-labs/stillproof-anchor 5: says comment to be assigned before starting
-- flisk-sh/flisk 3536: asks for a claim comment and a rebuilt cli/dist folder and a signed-off commit and re-captured file hashes
-- gregoryduckworth/homepage-traefik (all): no license file
-- Subhrangsu90/repopilot-demo (all): no license file
-- vivekbhange-hub/repo-roast-skill 4: labelled enhancement and needs a choice about what counts as a test file
-- Hayuuka/sshhh 8: the maintainer offers two options (build the feature or delete the README section)
-- astahmer/dshfiles 196: cannot be trusted without running the jj tool
-- hslee16/Archy 879: the text says decide first whether the comment or the section order is wrong
-- hslee16/Archy 863: the maintainers must decide whether to re-date the research document and the numbers depend on another project
-- andrewsiah/agentswarm-web-tasks 22: asks for a claim and for a run of the project's own checker in Docker
-- himanshu748/devswarm 5: the maintainers must decide how zero and invalid values are handled
-- maximem-ai/maximem_synap_core 23: the text does not say what the correct answer for an unknown type is (an error or an empty result)
-- ShisatoYano/AutonomousVehicleControlBeginnersGuide 164: touches many files that an open pull request (157) moves and the demos must be regenerated by running the code
-- wildlifeai/spyfish-aotearoa-toolkit (all): no license file
-- himanshu748/devswarm 74: the page still says the numbers are live when a value is missing so the maintainers must choose what to show
-- jasonkryst/MyFinances 509: the maintainers must choose the number format of the chart axes (whole numbers or compact form) and how the unit symbol is shown
-- Sh1n1230/security-checker 602: needs a new way to carry a warning from the GitHub client to the comment result which is a design choice
-- jwalk999/TDH-Weather-Data-Visualizer 1: asks for new tip lists and research and is not a small bug
-- KonstantinStarovoytov/kitden 12: asks for a screenshot
-- jumilandelapena/demo-inventory-api (all): no license file
-- DennisSab/workout-pr-tracker (all): no license file
-- justin06lee/ucscmsa.com (all): no license file
-- TMHSDigital/godot-correctness-mcp (all): the license (CC BY-NC-ND) forbids changed copies
-- eogenyi23-creator/soroban-merkle-airdrop (all seen): every report ends with comment to claim this issue
-- laaielichter/Gulliver 111 and 112 and laaielichter/Ai-edit-studio 89 and 90: every report ends with comment here to claim it and you'll be assigned
-- jynlee7/portfolio 35 and 36: the code named in the reports is an uncommitted working copy or needs new content fields
-- Scrumsdotcom/scrums 10 and nxtg-ai/forge-ui 91: each report offers two ways and leaves the choice open
-- ourdao/ourdao-frontend 539: asks for a new guard check whose rule would flag another existing test file
-- ourdao/ourdao-frontend 536: the download checks the bytes against the content id so the test needs content ids computed by the project's own code
-- rel-kit/relkit 183 and 184: need a re-pinned template digest or a regenerated help snapshot made by the project's tooling
-- mfeflow/mfeflow 96: needs template version bumps and may change generated snapshot files
-- jakeOmega/Vic3TimelineExtended (every bug report): the project has no license file
-- helmholtz-analytics/heat 2664: the report says please do not fix (kept for a live demo)
-- EJRyan89/coding-agent-skills 2564: the text offers two ways (refuse the entry or state the contract)
-- ecmwf/anemoi-core 1555: the text says the value 192 is wrong and does not say which value the docs should show
-- Sh1n1230/security-checker 681: ruff reports no unused argument in consensus.py in the newest code
-- Sh1n1230/security-checker 277: asks to describe how --offline is treated and the text does not say what to write
-- Sh1n1230/security-checker 599: the fix would change the cut that the test of fix 288 on this shelf expects
-- wilsonborba/hippocampus 29: the text says no Python fix belongs in the project
-- EJRyan89/coding-agent-skills 2532: the new reason text must say what _stale does with a pid past the range and the chatbot did not read _stale
-- aiwaf-project/aiwaf (every bug report): the license is Elastic License 2.0 and not a plain open source license
-- endavis/bastproxy 306: the text the chatbot read was cut off and the fix needs a choice about where the connected flag is set
-- svayatta/agent-custody 305: writableAncestor is also called with the path of the log file so a plain directory check would reject an existing log file. The fix needs a choice about the callers
-- svayatta/agent-custody 303: the fix needs new wording about what a door receipt proves and that wording is for the maintainers
-- LucasXlab/vericode 2: the text does not say what the type check and the test run should do for a single file
-- MehdiMamas/bitwarden-to-apple-keychain-converter-script 6: offers two ways (a warning or a refusal without --force)
-- centraluniverse/semonitor 46: the reporter says a fix already sits on another branch
-- dutchkemsystems/dutchkem-clawforge (every bug report): no license file
-- OpenCTI-Platform/connectors 7716: the name is already spelled correctly in the newest code
-- NCAR/StormSPEED 105: the repository holds no code and no license file
-- vishnuverse/humanize 5: the text of the report is written at AI agents and reads like a trap for bots
-- semlith/semlith 307: ends with comment here to take it (Rust)
-- faratech/bsod-analyzer 185: the text does not say what the correct behaviour is
-- openai/codex 58016: a Korean wording fix for the app and the chatbot did not check whether the wording sits in the public code
-- Sh1n1230/security-checker 487: the line is marked pragma: no cover in the newest code
-
-## Leads not yet looked at closely
-
-Read in full and looked doable but not started: hslee16/Archy 749 (two unread comments) and 756 (shallow clone warning: touches three outputs) and 802 (medium: needs the exact exception types of import-linter and grimp). himanshu748/devswarm 42 (count regeneration rounds apart from review attempts in src/orchestrator.js) and 29 (needs a choice of field names). Sh1n1230/security-checker 615 (keep an excerpt of osv-scanner stderr on success) and 644 (test exclude patterns of a bundled rule). awslabs/social-messaging-agent-runtime-toolkit 62 (return 502 when CodeBuild reads fail: also touches the console frontend). ujjwalv01/releaseproof 113 (size limits on registry downloads: medium). rdlugs/sentryward 270 (add provider to a server response and use it in the client: license not checked). Pranayd555/codelens-graph 27 and 28 and 41 (each has a todo test that names the bug: MIT checked: every new codelens fix collides with the changelog lines of the fixes already on the shelf). gabe-santana/arkdraw 45 (MIT checked). mfeflow/mfeflow 99 is done and 96 is skipped.
-
-Titles seen but text unread: hslee16/Archy 800 and the reports labelled good second issue (880 and 893 and 790 and 789 and 785 and 784 and 778 and 776 and 773 and 763 and 759 and 757 and 748 and 747 and 746 and 745 and 744 and 743 and 742 and 741) and the Archy documentation reports 792 and 787 and 848 and the Archy test reports 825 and 808 and 807 and 805. Santhosh-zeta/ColdGuard 61. Muneer320/klicky 126 (Rust). renatoasterio/DynamoOps 8 (two approaches offered). ModAVD/ModAVD 135 and 136 and 139. mloda-ai/mloda 2684. neomjs/neo 20673. laaielichter/Gulliver 93 and 109 (check for the claim sentence first). stillproof-labs/stillproof 13 and 15 (check for a claim rule first). uutils/sed and uutils/grep and uutils/findutils (Rust: no way to compile). maziyarpanahi/openmed 4544 and 5083. DarkWorldCoder/market-mirror 53 and 54. Sh1n1230/security-checker 645 and 598. awslabs/social-messaging-agent-runtime-toolkit 72 and 74 and 76 and 77 and 79 and 85 and 87. K1rL3s/maxo 388. aerostack2/aerostack2 1047. l3montree-dev/devguard 3319 and 3320. Lumos-Programming/lumos-web 394. Open-Glassbeetle/glassbeetle 302 and 268 and 277 and 281 and 282. Soneso/stellar-agent-wallet 630. davotoula/brollyzapper 114. notjj1234/audiotools 71 and 72. ZIZKA-AI-SL/ZizkaDB 380. knnmelprop/YAADO 130. flisk-sh/flisk 3539 and 3540 and 3541 and flisk-sh/flisk-import 84 (check the claim and signing rules first). From the searches of the fourth session (licenses not checked unless said): ourdao/ourdao-frontend 530 (MIT checked). dhanushbs10/vynlore 16 (MIT checked: Rust). capybarist/hive 4. pidrang/pidrang 198 (MIT checked). ujjwalv01/releaseproof (MIT checked: look for more reports). rim-platform/rim-ui 362 and 363 and 366 and 368. jamesalmeida/tesla-infotainment 82 and 83 and 85 and 87 and 96. digitalaidseattle/culturous-exchange 338. uvais724/fair-interviews 1 and 2 and 3. Open-Source-Orchestra/fork-the-first-artist 17 and 18. codewithpom/cses-better 1. Ghostlink-Labs/ghostlink 10. bymorning/bymorning 53. Nano-Collective/nanocoder 1991. cybermax4200/stellar-did-credit 1146. G33ks/foundryvtt-mcp 16. jenissimo/bottleship 97 and 122. roszhan2684/orgworld-public 4. rchrp/Blame 26. bonzo81/comnd 100. Fuasmattn/design-token-authority 65. agmxyz/me-pi 40. goatplatform/goatdb 94. edkahall/vitrail 2. nema1502/tinkazo 32 and 33 and 34 (Spanish text). AIMFllyYS/DayDayOn 62 (Chinese text). patsypppe/auto-applier 5. rashad-isayev/proofskill 1. OpenDataEnsemble/website 17.
-
-## Notes from the session of 2026-11-10
-
-- The GitHub address for one bug report (api.github.com/repos/OWNER/PROJECT/issues/NUMBER) was refused for projects that are not attached to the session. The search address still worked: api.github.com/search/issues?q=repo:OWNER/PROJECT+is:issue+state:open returns the full text of each bug report. Wait about seven seconds between searches.
-- Use the date in UTC for written_on. tools/build_shelf.py counts every fix dated 2026-11-09 as part of the first batch.
-- hslee16/Archy and FROWNINGdev/orm-lens bug reports name file lines from an older commit. Find the function by name before editing.
-- A second search that worked well for projects in other languages: label:"good first issue" label:bug state:open is:issue no:assignee created:>DATE comments:0 -language:python with sort=created.
-- Check the end of every bug report for a claim rule. Several projects end the text with "comment to be assigned" (skip) or "comment before you start" (the earlier sessions wrote the fix and put a note on the fix page).
-- When two fixes for one project add tests put the second test in a new file. Two patches that add text at the same spot of one file do not apply together.
-- Projects with a prettier or ruff format check: write new code in the shape the formatter would produce. Nobody ran any formatter in the session of 2026-11-10.
-- Near the end of the session of 2026-11-10 GitHub answered the search address with "You have exceeded a secondary rate limit" after about 25 searches in one hour. Stop searching when that answer appears and work from the search results already saved.
-- MuNuChapterHKN/HKrecruitment 107 and Navardow/personal_website 4 were read and left alone: the first reads like coursework for the members of one student group and the second is a personal site with no license check done.
-
-## Notes from the second session of 2026-11-10 (fixes 69 to 81)
-
-- Thirteen fixes were added in one session with two searches. Many reports in the search results belong to projects already on the shelf so read the leads list before searching.
-- A helper shape that worked: write the change in a clone and run git add -A -N . and git diff to save the patch and then git reset and git checkout -- . and git clean -fd and then git apply --check against the clean clone.
-- Do not let Python write __pycache__ folders into a clone. Check syntax with ast.parse in a one-line script. Check JavaScript with node --check and shell with bash -n.
-- hslee16/Archy moves code between files often. The help text of archy conventions had moved from cli.py to cli_conventions.py. Find the text with grep before trusting the file named in a bug report.
-- Under-Research-Labs/CONTINUUM asks for a CHANGELOG.md entry under Unreleased. Two fixes for that project that both add an entry at the top of the Fixed list do not apply together (fixes 69 and 81). Say so in both notes.
-- Sh1n1230/security-checker builds its changelog with release-please: add no changelog line. Its line-length check counts Japanese characters as two columns.
-- jasonkryst/MyFinances ties every changelog entry to a version bump chosen by the maintainer: add no changelog line.
-- The older Archy patches on the shelf were not re-checked against the newest Archy code in this session.
-
-## Notes from the third session of 2026-11-10 (fixes 82 to 101)
-
-- Twenty fixes were added with no new search. Every one came from the leads list or from the two saved search results of the second session.
-- awslabs/social-messaging-agent-runtime-toolkit wants a CHANGELOG.md line under Unreleased for a behaviour change and none for a tests-only change. Fixes 72 and 96 and 97 and 99 add their line at the same spot and do not apply one after another. For the next fix in that project say so in the note again.
-- The search results cut off long bug report texts. Fixes 96 and 97 and 98 were written from texts whose last lines were missing and their entries carry full_report_read false.
-- Scratch checks that worked well: a scratch git repository to produce real git output (fix 85) and a small local test server (fix 101) and the TypeScript compiler from npm run on a scratch copy of a new file (fix 95).
-- A project with bandit-style lint rules (noqa: S603 in its code) will reject try/except/pass: use contextlib.suppress.
-- For a fix inside an inline script of an HTML page a test can take the changed lines out of the page source with a pattern and run them with made-up data (fix 89).
-
-## Notes from the fourth session of 2026-11-10 (fixes 102 to 121)
-
-- Two new searches worked and the third search got the secondary rate limit answer straight away. The two saved results gave about 110 new bug reports.
-- Check the license before reading the code. Three projects in this round had no license file and one had a license that forbids changed copies.
-- Pranayd555/codelens-graph marks known bugs with tests that carry a todo option. A fix removes the todo option and changes the code and adds one line to changelog.md. Its default branch is dev. Its reports ask for a comment before starting: the fixes were written and the note on each page says to comment first.
-- Changelog lines for one project collide when two patches add a line at the same spot. Adding each line after a different existing bullet (at least four bullets apart) let three codelens-graph patches apply together.
-- When a project comment says to raise a version number whenever stored results change (PARSER_VERSION in codelens-graph) raise the number in the patch.
-- A one-line change suggested in a bug report can still break at start-up: in vynlore the suggested line used a function before the function was defined so the line had to move.
-- ourdao-frontend downloads check file bytes against their content id. A test that passes a made-up id cannot simply get another made-up id.
-
-## Notes from the fifth session of 2026-11-10 (fixes 122 to 171)
-
-- The first request for push access in this session was refused by a safety check because the repository author had not yet asked for publishing in his own words. After the repository author wrote put them on the Shelf the same request went through. Lesson: when push access is refused finish the work locally and hand the repository author a zip file and ask the repository author to say plainly that the fixes should go on GitHub.
-- Fifty fixes were added with one new search. The search gave almost no new projects so the fixes came from five projects already on the shelf: hslee16/Archy (122 to 125) and awslabs/social-messaging-agent-runtime-toolkit (126 to 131) and Sh1n1230/security-checker (132 to 137 and 142 to 171) and Pranayd555/codelens-graph (138 to 140) and himanshu748/devswarm (141).
-- A fast source of small clear reports: Sh1n1230/security-checker has about 500 open reports. Reports 537 to 596 each name one function with untested lines (title: 未テストの分岐をテストする). Each one takes a new small test file. Put every test in its own new file so the patches never collide. The line numbers in those reports come from an older commit so read the function first: in report 589 the code had changed from a warning to an exception.
-- Still open from that series and not looked at: 537 and 540 and 547 and 548 and 554 to 558 and 559 and 560 and 563 to 569 and 571 to 576 and 582 and 586 to 588 and 591 to 593. Also not looked at: the third to fifth page of the security-checker list.
-- security-checker reports read and skipped: 688 (the reported line is an ordinary comment in the newest code) and 681 (the method could not be found at the reported line) and 685 and 680 and 667 and 695 and 699 (each offers two ways and leaves the choice open) and 645 (needs a label created in the project's settings).
-- awslabs/social-messaging-agent-runtime-toolkit: fixes 126 and 128 and 129 add changelog text at the same spot as 72 and 96 and 97 and 99. Reports 77 and 85 (confirmation dialogs) and 79 and 76 and 72 (console pages) were read and not started: each needs React changes that cannot be trusted without running the console. Report 67 leaves a choice open. Report 105 depends on report 68.
-- hslee16/Archy: reports 785 (same function as fix 122) and 763 and 778 and 800 and 771 and 915 and 921 were read and not started. 771 says to check which test fixtures read files outside tests/ and that needs a run.
-- Pranayd555/codelens-graph: the three new patches and the seven older ones were checked against the newest dev branch and all still apply one by one.
-- Use one helper script per session that saves the patch and resets the clone and runs git apply --check. A file removed with git rm must be removed again with plain rm before git diff or the deletion is missing from the patch.
-
-## Notes from the sixth session of 2026-11-10 (fixes 172 to 271)
-
-- One hundred fixes were added and published in six batches. All one hundred are for Sh1n1230/security-checker because that project has about 500 open reports and most of them are small and exact. The shelf is now lopsided: 143 of 271 fixes belong to that one project. For the next round look for other projects first.
-- Four kinds of report were used. Named constants for bare numbers (364 to 378). Missing docstrings (379 to 432). Untested lines (468 to 536). Small bugs with a clear fix (446 and 452 and 453 and 462).
-- Docstring reports: the project writes its docstrings in Japanese. Read the function body before writing the docstring and check every claim against the code. Each fix page says a native reader should check the wording.
-- Patches that collide (each pair is named in both notes): 132 with 180 and 132 with 264. 179 with 197. 185 with 225. 177 with 235. 121 with 136. Every other security-checker patch from 132 to 271 applies one after another (131 patches in a row).
-- A docstring patch collides with a code patch only when the two changes sit within three lines of each other. Check pairs with git apply --check after applying one of them.
-- The line length limit of the project is 100 columns and Japanese characters count as two columns. Check every added line with unicodedata.east_asian_width before saving a patch.
-- security-checker reports read and skipped in this session: 467 (the method is used by two tests so removal needs a choice) and 441 (needs a new warning path and a docs change).
-- security-checker reports still open and not started. Untested lines: 537 and 540 and 547 and 548 and 554 to 560 and 563 to 569 and 571 to 576 and 582 and 586 to 588 and 591 to 593 and 532 and 527 and 510 and 508 and 500 to 502 and 493 and 474 to 487. Docstrings: 382 (21 items in config/schema.py) and 384 to 392 and 404 and 420. Typing reports 350 to 363 and complexity reports 338 to 349 need more judgment.
-- Working method that was fast: one JSON list of edits per batch and one helper that applies each edit and saves one patch per report and resets the clone. Tests go in new files only. Publish after every batch of about twenty so nothing is lost.
-
-## Notes from the seventh session of 2026-11-10 (fixes 272 to 297)
-
-- The repository author asked for a flat 500 fixes. This session added 26 and the shelf holds 297. 203 more are needed for 500. The work stopped because each fix took a lot of reading and not because the reports ran out.
-- Push access to chmillera-hub/game1 was refused by a safety check in this session. The website copy still holds 271 fixes. Next session: ask for push access to game1 again and run python3 tools/build_shelf.py g1 PATH_TO_GAME1_PROJECT and push.
-- GitHub answered the third search with the secondary rate limit. Two saved searches gave 166 reports. Most of them carry a claim rule or ask for a feature.
-- New helper: tools/add_fixes.py BATCH.json. A batch is a JSON list. Each item names a clone folder (repo) and the project and the report number and new files (files: path to content) and edits (path and old text and new text) and the shelf texts. The helper applies the change and checks syntax and saves the patch and resets the clone and runs git apply --check and adds the shelf entry. The paths at the top of the helper (SHELF and REPOS and the two saved search files) must be changed to the folders of the new session. The helper keeps Windows line endings: the bitwarden converter project stores convert.py and README.md with CRLF and a patch with plain line endings does not apply there.
-- Projects new to the shelf: MehdiMamas/bitwarden-to-apple-keychain-converter-script (fixes 282 to 284: 282 and 283 collide) and LucasXlab/vericode (294) and btclib-org/btclib-wallet (297).
-- Sh1n1230/security-checker: 21 more fixes (272 to 281 and 285 to 293 and 295 and 296). All 21 apply one after another. Fix 293 (named constants in osv.py) applies together with 142 and 144 and 191.
-- A test that starts a script with subprocess and text=True must not set encoding to utf-8 when the script prints a long dash: on Windows the script writes the dash in the local code page.
-- security-checker untested-line reports still open and not started: 474 to 486 except 480 (cli.py: each needs the CliRunner patterns of tests/unit/test_cli.py) and 500 and 501 and 527 and 532 and 564 to 569 and 571 to 574 and 576 and 582 and 587 and 591 and 593. Bug reports 161 to 337 and 433 to 466 of that project are real bugs with clear texts and nobody on this shelf has started them: read 191 and 266 and 294 and 307 and 317 and 441 first.
-- Leads read and not started: AIwithDiego/humanizer-es 11 and 12 (a pattern for tools/deslop_es.py plus test lines: license not checked). abiroland/AI-MRG-Framework 15 (escape spreadsheet formulas in CSV output: touches four files). matchboxdesigngroup/wazuh-mcp 9 and 16. anubhav-qt/breader 3. piotrwozn/cairnmind 37. remitsure/remitsure-backend 19. l3montree-dev/devguard 3320.
-
-## Notes from the eighth session of 2026-11-10 (fixes 298 to 325)
-
-- The shelf holds 325 fixes. The repository author asked for a flat 500 so 175 more are needed.
-- All 28 fixes of this session are for Sh1n1230/security-checker. 27 of them answer reports from the ranges 161 to 337 and 433 to 466 and 597 to 701 (not test-only reports): 460 211 304 192 266 317 206 227 463 187 332 294 254 441 459 328 305 235 221 228 271 200 290 207 701 598 601. One more is test-only (576). Among the 27: 228 changes only help text and 254 changes one workflow line.
-- All 28 patches apply one after another except fix 321 (report 207) which collides with fix 304 (report 206): both change main in cli.py.
-- Push access to chmillera-hub/game1 was refused again. The website copy still holds 271 fixes.
-- tools/add_fixes.py now accepts count in an edit (the old text must appear exactly that many times and every one is replaced).
-- Way of working that kept the cost per fix low: print only the proposal section of a report (the text after the heading 提案 or 対応案) for many reports at once and pick the reports with exactly one proposed way and then read only the function named in the report.
-- security-checker reports read in this session and skipped because the text offers two ways or needs a design choice: 191 199 203 210 212 213 307 321 334 433 435 466 625 645 680 685 688 300 (a validator would break the test factories) 189 (no cheap test) 279 (needs the trivy test doubles) 620 251 303 225 280 335 444 449 461.
-- security-checker reports with one clear way that nobody has started: 209 (init --stdout prints the list to standard output) 214 (warnings of providers check and baseline update) 613 614 621 661 665 694 695 and the test-only reports 475 to 486 and 500 501 527 532 564 to 574 582 587 591 593.
-
-## Notes from the ninth session of 2026-11-10 (fixes 326 to 340)
-
-- The shelf holds 340 fixes. The repository author asked for a flat 500 so 160 more are needed.
-- 15 fixes in this session. Three are for projects new to the shelf: buckai-observatory/DL_bathy 37 (fix 326) and endavis/bastproxy 307 (fix 327) and embeddedos-org/eDB 108 (fix 328). Twelve are for Sh1n1230/security-checker: reports 209 214 613 597 624 648 670 671 196 249 330 276.
-- Patches that do not apply together: 330 with 307 (providers_check in cli.py) and 339 with 338 (action.yml and docs/github-actions.md). Fix 321 with 304 was already noted.
-- Two saved searches of this session gave 62 short unclaimed reports (the file is not on the shelf). Leads from them that nobody has started: binlai06/ai-quality-poc 7 and 8 (license not checked) and daytona/clients 563 to 565 and PuzzleTechHub/bot-be-named 443 and awslabs/visual-asset-management-system 1267 1268 1270 and jesdi/agent-ops 308 and endavis/bastproxy 305.
-- Push access to chmillera-hub/game1 was refused again. The website copy still holds 271 fixes.
-- tools/add_fixes.py reads report titles from two saved search files now (cands.json and cands2.json).
-- security-checker reports read and skipped in this session: 661 (extract_json is shared with the process runner so the proposed rule needs a choice) 300 620 621 614 644 694 695 665 667 and the feature requests 626 to 643.
-- security-checker reports with one clear way that nobody has started: 277 (docs) 283 and 288 (rule path lists: no way to test without semgrep) 329 (SARIF fullDescription and help) 236 237 309 (docs) 599 602 603 604 647 659 675 681 682.
-
-## Notes from the tenth session of 2026-11-10 (fixes 341 to 353)
-
-- The shelf holds 353 fixes. The repository author asked for a flat 500 so 147 more are needed.
-- 13 fixes in this session. Eleven are for projects other than security-checker: jesdi/agent-ops 308 (343) and PuzzleTechHub/bot-be-named 443 (344) and liualt/loqctl 258 and 259 (345 and 352: GPL-3.0) and EJRyan89/coding-agent-skills 2544 2530 2540 2527 2524 2536 (346 347 349 350 351 353) and pymor/pymor 2677 (348: BSD-2-Clause). Two are for Sh1n1230/security-checker: 682 (341) and 659 (342).
-- New way to write a fix: tools/add_fixes.py accepts cmds in an item (a list of commands run inside the clone before the patch is saved). Fix 341 used the ruff linter that way: ruff applied its own fix for one rule and ruff format tidied the result. The linter reads the files and does not run the project's code. Other lint-rule reports of security-checker (679 684 689 691 693) may be solvable the same way.
-- EJRyan89/coding-agent-skills holds many small reports titled as twins of earlier fixes. Each names the file and the line and the expected behaviour. Not started: 2522 2531 2533 2534 2541 2542 2545 2546 2563 2564. The line length limit of that project is 120.
-- Other leads from the third saved search that nobody has started: aigora-de/rdf-construct 526 and datamodel-code-generator/datamodel-code-generator 6648 and 6652 and skiweg1985/prtg-nats 152 (TypeScript) and tomi3-11/sentinel-monitor 31. Licenses not checked.
-- Push access to chmillera-hub/game1 was not asked for again in this session. The website copy still holds 271 fixes.
-
-## Notes from the eleventh session of 2026-11-10 (fixes 354 to 363)
-
-- The shelf holds 363 fixes. The repository author asked for a flat 500 so 137 more are needed.
-- 10 fixes in this session. Six are for projects new to the shelf: DeckCheatz/wemod-launcher 337 (358: AGPL-3.0) and fitbenchmarking/fitbenchmarking 1804 (359) and jupyterlab/jupyter-builder 201 (360) and Nixtla/neuralforecast 1693 (361) and geoff-davis/aiogzip 176 (362) and CERTCC/Vultron 6187 (363). One is for EJRyan89/coding-agent-skills 2533 (357). Three are lint-rule reports of Sh1n1230/security-checker: 691 (354) and 689 (355) and 693 (356).
-- A search that found very small bugs: label:bug with the word typo in the title (language python and no assignee and no comments). The first page gave four one-line fixes. More pages and other languages are untried.
-- tools/add_fixes.py now reads report titles from every file named cands*.json in the search folder.
-- For security-checker 689 a noqa marker could not be added: the rule PLC0415 is off in the settings of the project and ruff reports a marker for a rule that is off as unused (RUF100).
-- Leads read and not started: jesdi/general-skills 222 (ticket 1 against 01: the fix also has to name the commit with the padded number so the naming code must be read first) and igormcsouza/tether 309 (several parts) and mrveiss/AutoBot-AI 21317 and falbany/ProFiles 127 and benjaminsnorris/storyforge 680 and asarelcastellanos/howlate.la 86. Licenses not checked.
-
-## Notes from the session of 2026-11-12 (fixes 364 to 371)
-
-- The shelf holds 371 fixes. The repository author asked for a flat 500 so 129 more are needed. Earlier notes in the chat of 12 November 2026 said 370 before this session and that number was a miscount of files: the shelf held 363.
-- Eight fixes in this session and all eight are for projects new to the shelf: ludgerh/cam-ai 172 (364: GPL-3.0) and evennia/evennia 3990 (365) and VolodymyrLinuxovich/heat-risk-cuda 28 (366) and c2siorg/dataloom 626 (367) and capachow/arcane 51 (368: two of three points) and jacaudi/ws4kp 118 (369) and microsphere-projects/microsphere-spring 321 (370: Java) and cooldood155/QCDX 31 (371: nine of thirteen points).
-- Two searches found the reports: the word typo in the title with label:bug and no assignee and no comments. One search was for language python and one was for every other language (-language:python). The second search returned 310 reports and only the first 70 were looked at. Many of the 70 belong to practice repositories (names such as test-repo and uni-git-workshop) and those were left alone.
-- gh api -X GET search/issues worked in this session without the secondary rate limit answer (two searches).
-- tools/add_fixes.py needs the file /home/claude/work/search/sc_all.json to exist (a file holding {} is enough) or no report titles are loaded. The helper now writes the date of the day in UTC into written_on.
-- tools/build_shelf.py now adds the two raw marker lines for the free website by itself to every fix page that holds two curly brackets in a row or a curly bracket next to a percent sign. Before this change a rebuild removed the marker lines that had been added by hand.
-- Leads read and not started: peauc/lazydocker-ng 45 (Go: a template mistake makes the app panic and the fix changes what a function returns) and jsh9/format-docstring 44 and greentheo/langue 106 (marked stage: design) and Nauro-AI/nauro 710 and tenalisriharsha/golden-path-scaffolder 10 and conga-sh/conga 165. Titles seen but text unread: FortakenJay/SplitIt 5 and game-icons/icons 1177 and itchio/itch.io 2006 and foundryvtt/foundryvtt-premium-content 1843 and CEDStandards/CEDS-Elements 1112 and speys-app/speys-local 8 and 9. Licenses not checked.
-- Push access to chmillera-hub/game1 was asked for in this session and was refused by a safety check again because the repository author had not named that project in his own words. The website copy still holds 271 fixes. The repository author can say plainly that the website copy in the project game1 should be updated and the next session can ask again.
-
-## Keeping the free website working
-
-The repository is also published as a free website (GitHub Pages) at https://chmillera-hub.github.io/spare-token-bug-fixes/ and the website builder treats two curly brackets in a row or a curly bracket next to a percent sign inside any .md file as a command which means one such file can make the whole website build fail. Any .md file that holds those symbols needs the line `<!-- {% raw %} -->` right after the title line and the line `<!-- {% endraw %} -->` as the last line because those two lines tell the website builder to leave the symbols alone and the lines stay invisible on the normal GitHub view. Five bug fix pages got those two lines on 12 November 2026 after the first website build failed.

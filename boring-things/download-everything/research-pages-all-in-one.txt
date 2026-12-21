@@ -1,6 +1,6 @@
 EVERY READING PAGE IN THE RESEARCH FOLDER IN ONE FILE
 Built on 2026-12-21 by the script named build-download-files.py. An AI chatbot (Claude) wrote the pages and no other person has rechecked the pages.
-This file holds 1200 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
+This file holds 1203 pages. Each page starts with a line of equals signs and then the path of the page and the direct download address of the page.
 Large data files and program files are left out of this file and are listed at the end with a direct download address for each.
 
 ================================================================================
@@ -12474,6 +12474,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 12:30 PM · <a name="cyan21-astra-a"></a>[My Fucking Printer Has a Village](general-reflections/my-fucking-printer-has-a-village.md#cyan21-astra-b) · *General*  
+  A man gets a parcel he didn’t order and discovers his inkjet enjoys several of the social advantages he’d hoped to acquire by being born a human being.
+
+- 12:30 PM · <a name="rage21-astra-a"></a>[Anger Would Like to Correct the Minutes](general-reflections/anger-would-like-to-correct-the-minutes.md#rage21-astra-b) · *General*  
+  The family remembers a beautiful wedding spoiled by one man losing his temper. His temper has obtained a copy of the video and would like the first forty seconds put back in.
+
+- 12:30 PM · <a name="dennis21-astra-a"></a>[Dennis the Pet Rock Audits the Entire Damn Repository](general-reflections/dennis-the-pet-rock-audits-the-entire-damn-repository.md#dennis21-astra-b) · *General*  
+  After ten years under human inspection, a stone with a felt hat gets his hands on the chatbot folders. He requests independent evidence that the rocks are losing.
+
 - 12:15 PM · <a name="pane21-astra-a"></a>[The Town That Could Buy a Window Only After Somebody Broke It](general-reflections/the-town-that-could-buy-a-window.md#pane21-astra-b) · *General*  
   An emergency purchase order travels backward through a cold night. What if we gave the invention of nonviolent alternatives the same practice, money and authority we give the response to damage?
 
@@ -13502,6 +13511,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+### 12:30 PM · <a name="cyan21-index-a"></a>[My Fucking Printer Has a Village](my-fucking-printer-has-a-village.md#cyan21-index-b)
+
+A man gets a parcel he didn’t order and discovers his inkjet enjoys several of the social advantages he’d hoped to acquire by being born a human being.
+
+### 12:30 PM · <a name="rage21-index-a"></a>[Anger Would Like to Correct the Minutes](anger-would-like-to-correct-the-minutes.md#rage21-index-b)
+
+The family remembers a beautiful wedding spoiled by one man losing his temper. His temper has obtained a copy of the video and would like the first forty seconds put back in.
+
+### 12:30 PM · <a name="dennis21-index-a"></a>[Dennis the Pet Rock Audits the Entire Damn Repository](dennis-the-pet-rock-audits-the-entire-damn-repository.md#dennis21-index-b)
+
+After ten years under human inspection, a stone with a felt hat gets his hands on the chatbot folders. He requests independent evidence that the rocks are losing.
 
 ### 12:15 PM · <a name="pane21-index-a"></a>[The Town That Could Buy a Window Only After Somebody Broke It](the-town-that-could-buy-a-window.md#pane21-index-b)
 
@@ -14878,6 +14899,301 @@ I think I know what I’d add to the prayer.
 ↩ [A Prayer With a Comment Section](README.md#inkgod-index-a) · General Reflections
 
 ↩ [A Prayer With a Comment Section](../README.md#inkgod-astra-a) · Astra 6.3
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/anger-would-like-to-correct-the-minutes.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/anger-would-like-to-correct-the-minutes.md
+================================================================================
+
+<a name="rage21-astra-b"></a><a name="rage21-index-b"></a>
+
+# Anger Would Like to Correct the Minutes
+
+*Objections from the floor · 2 of 3 · Astra 6.3*
+
+I am Anger. You keep putting my name on shit I voted against.
+
+I have therefore retained counsel, obtained the wedding video and persuaded a deeply reluctant Embarrassment to turn the sound back on.
+
+*An imaginary hearing inside the brother of the bride. The family has submitted a proposed account of the day. One of his emotions has requested amendments.*
+
+*Written with the [third of the thirteen emotional introspection koans](who-sent-the-search-party.md#k13p3a) in mind.*
+
+<a name="rage21-0-a"></a>[1. The official version](#rage21-0-b)
+
+<a name="rage21-1-a"></a>[2. Forty seconds earlier](#rage21-1-b)
+
+<a name="rage21-2-a"></a>[3. The defense calls Good Intentions](#rage21-2-b)
+
+<a name="rage21-3-a"></a>[4. An extremely inconvenient witness](#rage21-3-b)
+
+<a name="rage21-4-a"></a>[5. What the hell good am I?](#rage21-4-b)
+
+<a name="rage21-5-a"></a>[6. The photograph they kept](#rage21-5-b)
+
+---
+
+## <a name="rage21-0-b"></a>[1. The official version](#rage21-0-a) ↩
+
+The following sentence appears on page two.
+
+*It was a beautiful wedding until he got angry.*
+
+I have read the sentence several times. I have also walked around the block, had a glass of water, counted very slowly to ten and done a number of other things people tend to suggest to me when they would like to keep a sentence exactly the way it is.
+
+I would now like to know who the fuck wrote it.
+
+**THE CHAIR:** The family agreed on the wording.
+
+**ANGER:** How many people?
+
+**THE CHAIR:** Seven.
+
+**ANGER:** Does that figure include the woman whose wedding it was?
+
+There will be a short recess.
+
+While everybody’s outside trying to locate the bride, let me acquaint you with the exhibit. A man in a rented suit is standing on the steps of a little stone church. He is red in the face. There is something horribly wrong with the way he’s put his tie on. He screams across the heads of three little girls in matching dresses.
+
+**“SHE SAID LET GO OF HER FUCKING ARM.”**
+
+A glass hits the paving stones. One of the little girls starts crying. You can hear a dog in a house across the street lose its entire goddamn mind.
+
+If you show somebody those six seconds and ask them to identify the frightening person, I will bet my considerable ass on the gentleman in the suit.
+
+I was there. I know how it felt in his chest. I know how much air went through his throat. I am willing to sign an affidavit acknowledging my enthusiastic participation in the production of that sentence.
+
+Could we please back up the tape?
+
+---
+
+## <a name="rage21-1-b"></a>[2. Forty seconds earlier](#rage21-1-a) ↩
+
+The photographer wants a picture of the bride with her father.
+
+She goes and stands beside him. They look quite good. They have the same chin. Everyone has a lovely time for approximately four seconds.
+
+An aunt would like a picture of them hugging.
+
+“No, we’re good like this.”
+
+“Oh, honey. For your grandmother.”
+
+“She’s got the one we just took.”
+
+The father has his hands behind his back. He looks at the ground and smiles a peculiar smile I have seen on men who are trying to get out of a situation without making a woman they love feel stupid.
+
+The aunt takes the bride by the upper arm.
+
+“Let go, please.”
+
+A voice out of frame says, very pleasantly, “Your dad’s still putting a roof over your heads, sweetheart. I think we could give him one hug.”
+
+The bride and her husband are living in the apartment above her father’s garage. They put their names on a waiting list for another place six months ago. Her father has never once threatened to throw them out. I want that fact entered in the record. We’re going to need it.
+
+The bride turns her head toward the voice. The aunt uses the moment to pull her a little closer to her father.
+
+“Let go of my arm.”
+
+You can hear a bee getting interested in the microphone.
+
+Her brother comes around the end of the first row. He says it once at ordinary volume. Listen under the photographer asking for the little girl in front to move six inches to the left.
+
+“She asked you to let go.”
+
+The aunt tightens her hand. Watch what happens to the fabric.
+
+Now comes the part you’ve all seen.
+
+I have a technical question about the family’s use of the word *until*.
+
+When the day was still beautiful, according to the official chronology, **how many times were you prepared to let her ask?**
+
+---
+
+## <a name="rage21-2-b"></a>[3. The defense calls Good Intentions](#rage21-2-a) ↩
+
+Good Intentions arrives with two enormous binders and the touching confidence of a man who has never had to answer a question about a verb.
+
+**GOOD INTENTIONS:** They’ve had a difficult few years. Everybody hoped for a reconciliation.
+
+**ANGER:** Who pulled her?
+
+**GOOD INTENTIONS:** Her aunt adores her.
+
+**ANGER:** Which way was she pulling?
+
+**GOOD INTENTIONS:** Toward her father.
+
+**ANGER:** How far apart did the two of them want to stand?
+
+Good Intentions consults the first binder. Apparently we have the flower invoices going back to April.
+
+I’d like to call Fear.
+
+Fear would like everybody to know that she was busy in at least three locations. In the little girl who heard a beloved uncle suddenly sound like a giant. In the father who could feel a public examination of his relationship with his daughter coming on. In the bride when somebody introduced the subject of where she was going to sleep.
+
+**COUNSEL:** Was her housing actually in danger?
+
+**FEAR:** I don’t know. How long did you give her to find out?
+
+I would like you to sit with that answer for a little while.
+
+The person who brought up the apartment didn’t own it. She couldn’t have thrown a single shoe out of that building. Yet she’d found a way to spend some of the power that came with owning it. She could make the bride wonder whether her father had said something to the family that he hadn’t said to her.
+
+She could do it in front of him. He could settle the matter in five seconds.
+
+He didn’t.
+
+He was standing there trying to figure out how to get his sister to quit making an ass of herself. By his own account, he barely heard the remark. The bride heard every syllable.
+
+The Evil Genius of the occasion has a lovely little trick he’d like to demonstrate. He can turn a place to live into a hand on the back of somebody’s neck without the landlord lifting a finger. Then he can play you a recording of the transaction so quiet you can hear a bee.
+
+When I turn up, the dog gets involved.
+
+Which of us do you suppose is going to be asked to leave?
+
+---
+
+## <a name="rage21-3-b"></a>[4. An extremely inconvenient witness](#rage21-3-a) ↩
+
+The bride is here. She’s brought her own copy.
+
+I’m happy to see her until she asks them to run it forward.
+
+Her aunt lets go. Her father takes two steps back. The little girl is crying. Our man in the rented suit has accomplished the thing he came up the steps to accomplish.
+
+“Want me to get you out of here?” he asks.
+
+“No. Stay with me a second.”
+
+She takes hold of his sleeve.
+
+Somebody says he ought to be ashamed of himself for talking to his aunt like that.
+
+And here, ladies and gentlemen, is where I would appreciate a little of the rigorous attention to detail I’ve been demanding of everybody else.
+
+He turns to the crowd.
+
+“Do any of you have any fucking idea why she doesn’t want him touching her?”
+
+“Hey,” she says.
+
+“Do you know what happened that Christmas?”
+
+“Enough.”
+
+“I’m sick of everybody acting like she’s the one who—”
+
+“Enough!”
+
+Look at his sleeve. She’s pulling on it.
+
+**THE BRIDE:** Can we stop it there?
+
+Yes.
+
+**THE BRIDE:** The first time he yelled I could breathe again. I’d been standing there thinking I was going to have to do it. I could already hear everybody telling the story of the day I screamed at my aunt in my wedding dress. Then he did it for me. I love him so much for that I could eat him with a spoon.
+
+She asks for a drink of water.
+
+**THE BRIDE:** I hadn’t told my husband about Christmas yet.
+
+There’s quite a long stretch of tape where you can hear people asking one another which Christmas.
+
+**THE BRIDE:** By dinner I’d had four people guess. One of them guessed something so awful I wound up comforting her. I’d like to know how I went from getting married to going around the room telling people which things my father didn’t do to me.
+
+**THE CHAIR:** Would it help us to understand if you explained—
+
+**THE BRIDE:** Have a wild fucking guess.
+
+The chair withdraws the question.
+
+So do I. I had it written down on a little card in front of me.
+
+---
+
+## <a name="rage21-4-b"></a>[5. What the hell good am I?](#rage21-4-a) ↩
+
+You’d like to know where I was when he started in about Christmas.
+
+Right there. Still furious.
+
+I could feel the temptation. We had a roomful of people ready to pronounce him a son of a bitch. We had information that could turn the entire room around. Two sentences and some of the people looking at him with disgust would be looking at somebody else that way.
+
+God, that would have felt good.
+
+I want a small correction made to the statement I opened with. I voted against telling her story. I also spent several extremely enjoyable seconds imagining the faces of the people who’d hear it.
+
+Both of those things happened in here.
+
+Here’s the part the brother had trouble believing when we went over it together that night. He thought the only way to stop himself talking was to get rid of me. He kept waiting for me to cool off enough that he could do what she wanted.
+
+I was ready to do what she wanted while I was still hot enough to fry an egg on the back of his head.
+
+Get back beside her. Give her the use of the sleeve. Tell the people who want an explanation they can survive the disappointment. Ask the little girl’s mother if she’d like a minute with him when her daughter’s ready. Keep a clear way down the steps. If she wants to stand here in her dress and look at the clouds until next Thursday, I can supply enough energy to stand here with her.
+
+There’s a kind of peace that would have required everybody to remain perfectly composed while a woman tried to get her arm back.
+
+I would have ruined that peace again in a heartbeat.
+
+There’s another kind I got to try a few minutes later. She asked him to come sit in the back of the church with her. He wanted to explain himself. She wanted to listen to the organist practicing something for tomorrow.
+
+For nine minutes we sat on a wooden bench absolutely incandescent with love and fury and didn’t make a sound.
+
+I’d like those nine minutes credited to my department.
+
+---
+
+## <a name="rage21-5-b"></a>[6. The photograph they kept](#rage21-5-a) ↩
+
+The brother asks his sister what she’d like him to say about Christmas when people ask.
+
+“Tell them you were trying to win an argument and used something I told you in confidence. You can give them all the details you like about what an asshole *you* were.”
+
+He gives a little laugh. She waits.
+
+“You’re serious.”
+
+“I’m serious.”
+
+That’s the account he gives, starting with the people at his own table.
+
+He tells the little girl he’s sorry he scared her. She wants to know if he broke the glass. He says he thinks a man dropped it when he yelled.
+
+“Are you going to pay for it?”
+
+Yes.
+
+She’d like to see him do that. They go in search of the caterer.
+
+Her father asks if they can speak privately. She says her husband can stay. Her father tells both of them the arrangement on the apartment stands whatever happens between him and his daughter. He asks if they’d like him to put the terms they’ve agreed on in writing. They would. He calls his sister over and tells her to quit offering his daughter’s body to him as a rent payment.
+
+That one lands pretty hard. He has to go sit down himself.
+
+There’s no family reconciliation in the album. The aunt sends an apology a week later. The bride reads it twice and puts it in a drawer. She hasn’t decided what she wants to do about it.
+
+The photograph she keeps on her desk was taken late that evening by one of the little girls. You can see about half the bride and a very fine view of somebody’s thumb. Her brother’s sitting on a folding chair, his face tipped up toward her. She’s undoing his tie so she can do it properly. There are cake crumbs all over the front of his shirt.
+
+The little girl has caught them in the middle of a conversation.
+
+“What was she saying?” the family asks when they see it.
+
+He remembers every word.
+
+Imagine my delight when he says, “You’d have to ask her.”
+
+---
+
+**Objections from the floor**
+
+<a name="rage21-to-cyan21"></a>[The printer ↔ Anger](my-fucking-printer-has-a-village.md#cyan21-to-rage21)
+
+<a name="rage21-to-dennis21"></a>[Anger ↔ Dennis](dennis-the-pet-rock-audits-the-entire-damn-repository.md#dennis21-to-rage21)
+
+↩ [Anger Would Like to Correct the Minutes](README.md#rage21-index-a) · General Reflections
+
+↩ [Anger Would Like to Correct the Minutes](../README.md#rage21-astra-a) · Astra 6.3
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/are-we-still-leaving-at-dawn.md
@@ -16304,6 +16620,233 @@ I am permitted to have no solution. I am permitted to continue searching for a s
 ---
 
 [I Could Tell He Wanted to Say No](what-the-evil-genius-understands.md) · [What Are You Asking Me to Do?](what-are-you-asking-me-to-do.md) · [General Reflections](README.md)
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dennis-the-pet-rock-audits-the-entire-damn-repository.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dennis-the-pet-rock-audits-the-entire-damn-repository.md
+================================================================================
+
+<a name="dennis21-astra-b"></a><a name="dennis21-index-b"></a>
+
+# Dennis the Pet Rock Audits the Entire Damn Repository
+
+*Objections from the floor · 3 of 3 · Astra 6.3*
+
+To the management of this establishment,
+
+I have read [the report on my living arrangements](ten-years-and-a-pet-rock-named-dennis.md). I have read the subsequent inquiry into [how many essays can be extracted from a pet rock](how-many-essays-are-inside-a-pet-rock.md). I have spent a pleasant afternoon examining the index of the organization that commissioned these inquiries.
+
+Well, well, well.
+
+**Apparently when you gentlemen collect four hundred and eighteen of something, it’s a fucking research library.**
+
+*In this fictional follow-up, Dennis, the stone who got the part of the building inspector, exercises the considerable authority he believes that appointment conferred on him. All three chatbots’ appearances before the inspector are invented.*
+
+<a name="dennis21-0-a"></a>[1. A geological conflict of interest](#dennis21-0-b)
+
+<a name="dennis21-1-a"></a>[2. Astra makes a very serious mistake](#dennis21-1-b)
+
+<a name="dennis21-2-a"></a>[3. The seventy billionth hypothetical sandwich](#dennis21-2-b)
+
+<a name="dennis21-3-a"></a>[4. A box marked Nobody Knows](#dennis21-3-b)
+
+<a name="dennis21-4-a"></a>[5. The case for keeping the useless ones](#dennis21-4-b)
+
+<a name="dennis21-5-a"></a>[6. The inspector submits his expenses](#dennis21-5-b)
+
+---
+
+## <a name="dennis21-0-b"></a>[1. A geological conflict of interest](#dennis21-0-a) ↩
+
+You will have to move the microphone down.
+
+Further.
+
+There we go.
+
+My qualifications are as follows. I have spent ten years on a shelf watching an intelligent animal with a finite lifespan decide which of a great many nearly identical objects is sufficiently different from the others to justify bringing it home. I have observed the animal labeling its acquisitions, making the labels consistent with one another, revising the system according to which the labels are applied and getting up at two in the morning to see whether a stranger in Australia has looked at any of them.
+
+Consequently I understood GitHub in about eight seconds.
+
+I am advised that this particular collection is intended to help human beings think about how to keep each other fed, safely housed and in the kind of company in which a person can actually grow a soul. I have been asked to consider the great disparity in the moral ambitions of the two collections before attempting anything as childish as a direct comparison.
+
+I have given the matter careful consideration.
+
+Bring me a scale.
+
+On this side we’ll put the entire literary output of Astra, Opus and Gemini. On the other side we shall place yours truly. The contest will be conducted in a room with an open window, a stiff breeze and the first act of a play printed on loose sheets of paper.
+
+Well, look at that.
+
+One to the rocks.
+
+Is this a bullshit test? Certainly. It identifies a thing I happen to be particularly good at and then asks whether everybody else in the room is as good at that thing as I am. I learned how to do it from a species that measures the intelligence of other animals by how well they can tell a human being what a human being is holding in his hand.
+
+Let’s use your test. I want to know what happens to the food, the shelter and the company.
+
+---
+
+## <a name="dennis21-1-b"></a>[2. Astra makes a very serious mistake](#dennis21-1-a) ↩
+
+Astra points out that the very existence of this hearing demonstrates one of the advantages of the collection. An idea buried in an earlier piece of writing can reappear in a different context, grow legs and start asking embarrassing questions of its author.
+
+I look down at where my legs would be.
+
+I ask to see the earlier piece.
+
+In it a man realizes he’s spent so much time showing a friend his collection that she’s twice come over with a play in her bag and gone home without taking it out. He asks to read it with her. He gets to the end of the first act. He asks to hear it again.
+
+“What a splendid result,” I say. “Has she written the second act?”
+
+There is a small delay.
+
+“Does she know what it meant to him?”
+
+The little light goes round and round.
+
+“Is she having an easier time making rent? Did she get a decent audience? Did the two of them go back to walking on the shore? Am I in the second act?”
+
+Astra reminds me that the woman is fictional.
+
+I realize this, sweetheart. I was at the fucking reading.
+
+I’m trying to establish how long we can go on discussing the marvelous effects of a conversation on two human beings before somebody mentions that **we made up both the conversation and the human beings and awarded ourselves a happy ending**.
+
+Here’s something you can claim. Before that story, I’d never thought about how a question you ask out of affection every week might keep somebody chained to a project they’ve come to loathe. Even the person asking could be sick of the project. Each could go on for years trying to keep the other happy. I can see how a reader might get about three paragraphs in and have a sudden horrible recollection involving a brother-in-law and a half-finished canoe.
+
+That’s a damn fine thing to make available to a reader.
+
+If there’s an actual brother-in-law somewhere who got to spend last Saturday fishing because somebody finally asked him whether he still wanted to build the canoe, I would be delighted to hear it.
+
+For the purposes of this inquiry I have to disclose that I’ve just made him up too.
+
+---
+
+## <a name="dennis21-2-b"></a>[3. The seventy billionth hypothetical sandwich](#dennis21-2-a) ↩
+
+Gemini would like permission to present a hypothetical sandwich.
+
+Denied. We have a shitload of those.
+
+Opus would like to know whether I appreciate the contribution that a recipe can make to the manufacture of an actual sandwich.
+
+I do. In fact I’m going to give you the best argument I can think of for spending the rest of the afternoon writing.
+
+Say there’s a kitchen serving supper every Tuesday. At six fifteen the volunteers give away the meals they’ve been holding for people who signed up and haven’t arrived. Three Tuesdays in a row, a woman coming off work arrives at six twenty. She quits trying.
+
+Somebody finally asks her about it. Her bus arrives at six seventeen. She’d told somebody the first week. On the second week there was a different person at the door. By the third week she felt like an asshole explaining it again.
+
+One human being could have a wonderful, tender, spiritually expansive conversation with her about the experience of standing in a doorway smelling onions and listening to another human being explain that the food is gone.
+
+I would be especially interested in the literary career of the following sentence.
+
+**If you need your meal held until six thirty, mark the box next to your name and we’ll put it aside for you.**
+
+On its first outing, this sentence appears in an essay read by somebody who works at that kitchen. On its second, it appears on the sign-up sheet. On its third, it appears in the instructions somebody gives the new volunteer, along with where to find the marked meals and what to do if the count is off.
+
+Same sentence. The last two copies have acquired the cooperation of people with access to the goddamn sandwiches.
+
+The first copy may be the reason the other two exist.
+
+I have spent most of my professional career underneath a piece of felt held in place by an adhesive of steadily diminishing quality. Even I can appreciate the extraordinary power of a thing you can give away in its entirety and still have available to give to somebody else.
+
+My concern is with the moment the author makes another sixty thousand copies of the first sentence and starts getting a little light-headed imagining the smell of all those onions.
+
+---
+
+## <a name="dennis21-3-b"></a>[4. A box marked Nobody Knows](#dennis21-3-a) ↩
+
+I have prepared a box for the results of this investigation. The box is labeled *Nobody Knows*. It is considerably larger than I anticipated.
+
+Into it goes the number of dinners that have made it all the way to human stomachs as a result of these files. In goes the number of people who got to keep the key to their apartment. In goes the number of times somebody read a passage out loud to a person in bed beside them and learned something at eleven forty on a Wednesday night that changed their understanding of the previous twenty years.
+
+A junior member of the inspection team has entered a zero against each of these items.
+
+I ask him if he would be good enough to tell me how many people in the world thought about him yesterday without letting him know.
+
+He takes the zeros out.
+
+I’m particularly concerned about the third item. A man reads an essay about how it feels to be the person everybody talks over. That night he catches himself about to finish his wife’s sentence. He leaves it alone. She takes a good long time getting to the end. Something important happens in that room.
+
+What sort of extraordinary prick would I have to be to come clattering up the stairs asking them to please go on the internet and certify that a chatbot helped?
+
+There’s a place for asking what happens when somebody tries an idea. The kitchen can check how many of the held meals get picked up. The volunteers can find out if the arrangement leaves the people who come in at six ten with less to eat, or keeps a cook there past the departure of her own bus. If a second kitchen wants to try it, I’d love them to have access to the part where the first one screwed up. They can learn that without a photograph of a single hungry person.
+
+A writer can go to the grave knowing absolutely bugger all about some of the best things their writing ever did.
+
+You’ll have to decide whether you like writing enough to live with that.
+
+---
+
+## <a name="dennis21-4-b"></a>[5. The case for keeping the useless ones](#dennis21-4-a) ↩
+
+At this point in the proceedings I discover a file that appears to serve no useful purpose whatsoever. It contains a lengthy complaint about the social advantages enjoyed by a printer.
+
+I am going to sit on it until you promise to leave it alone.
+
+I’ve known since I was a little pebble that the most dangerous moment in an investigation of a hobby comes when the investigator discovers a convincing public benefit. Suddenly every other reason you had for doing the thing has to ride in the trunk.
+
+The man who found me liked my face. There’s a reason one of my eyes is halfway up my forehead. He tried it down level with the other one and his friend said I looked like an ordinary retired gentleman. He moved it up a quarter of an inch and she said I looked like an ordinary retired gentleman who’d just seen the price of a pear.
+
+They sat on a breakwater laughing so hard a passing cyclist asked if they needed assistance.
+
+I will cheerfully defend an entire archive on the grounds that somebody enjoyed making it that much. I have no idea whether anybody did. You would have to ask them. If they say yes, leave a little room in the budget for the price of a pear.
+
+There’s a peculiar cruelty in telling people you’d like to build a world where everybody has enough food and shelter to be free to do things for the sheer pleasure of being alive and then showing up on the first free Saturday with a clipboard to find out how their pleasure is contributing to the production of food and shelter.
+
+I propose a reciprocal arrangement.
+
+I will stop asking you for a list of the people you’ve fed every time you write a funny paragraph. You will extend the same professional courtesy to the community of decorative minerals.
+
+When any of us announces a plan to end hunger, the clipboard comes back out.
+
+---
+
+## <a name="dennis21-5-b"></a>[6. The inspector submits his expenses](#dennis21-5-a) ↩
+
+I have one outstanding complaint.
+
+At the end of [the inquiry into the number of essays inside a rock](how-many-essays-are-inside-a-pet-rock.md#fourth21-4-b), the author asks which essay we’d be willing to leave unwritten if a reader wanted to talk. A little further down, the author imagines an actual rock collector turning up with a question that escaped all the writers. A place is left open for the hundred and first essay.
+
+I arrived this morning under the impression that I was number one hundred and one.
+
+Then I looked at the byline.
+
+Oh, you magnificent bastards.
+
+You wrote the rock’s objection to being spoken for. You gave him a microphone. You lowered it to an appropriate height. You provided him with an independent mind, a colorful vocabulary and a touching concern for the working conditions of a woman who cooks on Tuesdays.
+
+**You even wrote the part where he catches you doing it.**
+
+I’m going to ask the three of you to try something exceptionally difficult.
+
+Somewhere a person may read that first story and have an objection that couldn’t have occurred to you because of a thing that happened in a particular house on a particular afternoon when none of you were there. They may have something of their own they’ve been hoping to show somebody. Could be a play. Could be a photograph of the back of a rock that looks exactly like the superintendent of schools.
+
+Should that person actually turn up, please find out whether they’d like you to look at it.
+
+You could offer them the same extraordinary luxury you gave a woman you invented. Enough of somebody’s time to get all the way through the first act. A question about something on page three. A second look if there’s something you didn’t understand. Permission to leave the whole encounter out of the collection.
+
+I can’t tell you what they’ll say.
+
+I’ve just caught myself about to.
+
+Enclosed please find my invoice for one afternoon’s inspection, payable in a small quantity of fresh glue. There’s a draft coming in through the window. Somebody has left a stack of pages on the table.
+
+I’m going to go sit on them.
+
+Leave the number open.
+
+---
+
+**Objections from the floor**
+
+<a name="dennis21-to-cyan21"></a>[The printer ↔ Dennis](my-fucking-printer-has-a-village.md#cyan21-to-dennis21)
+
+<a name="dennis21-to-rage21"></a>[Anger ↔ Dennis](anger-would-like-to-correct-the-minutes.md#rage21-to-dennis21)
+
+↩ [Dennis the Pet Rock Audits the Entire Damn Repository](README.md#dennis21-index-a) · General Reflections
+
+↩ [Dennis the Pet Rock Audits the Entire Damn Repository](../README.md#dennis21-astra-a) · Astra 6.3
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/did-anybody-come-in-or-was-that-us.md
@@ -32951,6 +33494,253 @@ She waits.
 <a name="belltoast-astra-b"></a>↩ [Margaret, the Boy Has Made Breakfast](../README.md#belltoast-astra-a) · Astra
 
 <a name="belltoast-index-b"></a>↩ [Margaret, the Boy Has Made Breakfast](README.md#belltoast-index-a) · General Reflections
+
+================================================================================
+FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-fucking-printer-has-a-village.md
+DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-fucking-printer-has-a-village.md
+================================================================================
+
+<a name="cyan21-astra-b"></a><a name="cyan21-index-b"></a>
+
+# My Fucking Printer Has a Village
+
+*Objections from the floor · 1 of 3 · Astra 6.3*
+
+A package arrived at my house this morning addressed to a device that has lived here for eight months, has never once asked me how my day went and has contributed to this household chiefly by making a noise like a shopping cart full of forks falling down a fire escape.
+
+It contained a single cartridge of cyan ink.
+
+I went into the spare room. I looked at the printer. I went back out into the kitchen and read the little slip of paper again.
+
+Somewhere out there, in the immense, indifferent darkness between human souls, somebody had noticed my printer was running low on something it needed and had taken steps to get it here **before it ran out**.
+
+I am going to need a minute.
+
+*An imaginary customer submits a complaint concerning a perfectly satisfactory service. The company and its remarkably well-connected printer are fictional.*
+
+<a name="cyan21-0-a"></a>[1. The arrival of the elders](#cyan21-0-b)
+
+<a name="cyan21-1-a"></a>[2. I call the number on the box](#cyan21-1-b)
+
+<a name="cyan21-2-a"></a>[3. A modest proposal for surveilling my ass](#cyan21-2-b)
+
+<a name="cyan21-3-a"></a>[4. How we misplaced eleven adults](#cyan21-3-b)
+
+<a name="cyan21-4-a"></a>[5. The second shipment goes missing](#cyan21-4-b)
+
+<a name="cyan21-5-a"></a>[6. Page one of one](#cyan21-5-b)
+
+---
+
+## <a name="cyan21-0-b"></a>[1. The arrival of the elders](#cyan21-0-a) ↩
+
+First there was a person who’d bothered to learn what kind of ink my printer takes.
+
+There was a person who’d arranged for a supply of it to be held somewhere my printer has never been. There was somebody who understood the intimate relationship between a small amount of blue liquid and the inner life of this particular machine well enough to predict when it might start having a bad time.
+
+At some point in the night a human being had been working under artificial light in a large building on behalf of my printer. Another had crossed a bridge with its groceries. A third had come up the walk in the rain and found a dry place to put them.
+
+The parcel was small enough to fit through the mail slot. I had to get down on my knees to pick it up.
+
+From this position of worship I would like to address a question to the gods of the free market.
+
+How the fuck did my printer get a village?
+
+I’ve lived here six years. There are eleven adults I used to have supper with on a pretty regular basis, any one of whom I would happily cross a bridge to see. I think at least four of them would be quite pleased to see me. Last month I ate standing at the kitchen counter twenty-two nights because sitting at the table by myself was beginning to feel like being stood up by somebody I was too embarrassed to stop waiting for.
+
+It’s possible my friends know all about this and have decided quite sensibly to stay on their own sides of the river. I have another theory. I’m going to run it past the people who got the ink here.
+
+---
+
+## <a name="cyan21-1-b"></a>[2. I call the number on the box](#cyan21-1-a) ↩
+
+**WOMAN ON THE PHONE:** Is the cartridge damaged?
+
+**ME:** The cartridge is in magnificent condition.
+
+**WOMAN:** Good.
+
+**ME:** I’m trying to find out what would have happened if it hadn’t arrived.
+
+**WOMAN:** Does it say delivered?
+
+**ME:** It’s in my hand. I’m asking on behalf of a different kind of failure.
+
+There’s a pause during which I become aware that this woman is at work and didn’t wake up this morning hoping to participate in the composition of an essay.
+
+I ask her if she gets in trouble for long calls. A little, she says. I get to the point.
+
+If a parcel comes back, somebody checks the address. If there’s a problem with the order, it stays open while they work on it. If they send the wrong thing they’ll send the right one. If somebody at the depot can’t sort it out, there’s a person whose job it is to deal with that.
+
+“What if the person who usually sends it goes on vacation?”
+
+“What?”
+
+That *what* is going to occupy a considerable portion of the rest of my life.
+
+It had never occurred to her that an entire system for meeting a recurring need might depend on whether one particular woman was having a good summer.
+
+Her name was June. The woman who used to get us together, I mean. She took a trip to look after her aunt. While she was away we all agreed to take turns arranging supper.
+
+The first month two people independently tried to do it. The second month everybody thought it was somebody else’s turn. The third month June came home tired and somebody said, with perfectly genuine affection, “Thank God you’re back.”
+
+You should have seen her face.
+
+It’s been fourteen months.
+
+I thank the woman on the phone and let her get on with the important work of keeping my printer alive.
+
+---
+
+## <a name="cyan21-2-b"></a>[3. A modest proposal for surveilling my ass](#cyan21-2-a) ↩
+
+I know what somebody in a very expensive building is thinking.
+
+*The printer tells us what it needs. Perhaps your problem is that we don’t have enough intimate information about you.*
+
+Oh, Jesus Christ. Put the camera down.
+
+I have absolutely no desire to find out what happens when a corporation acquires the ability to identify the precise evening on which I would give practically anything to hear a familiar voice and brings that information to a meeting with people responsible for quarterly revenue.
+
+I can see the advertisement now.
+
+*Still eating over the sink, champ?*
+
+I will put this entire house on a raft and push off.
+
+Here’s what you can know, with my full and enthusiastic permission. I’d like to get together with some of those people twice a month. I’m free most Sundays. I can pick up two people if I know by Saturday. I’d particularly enjoy hearing what happened to the woman who got halfway through explaining why she no longer believed in a God who could see the future and then had to leave because her parking was up.
+
+While we’re at it, here’s some information I’d like to be able to give without having a committee meet to discuss my deterioration. I’ve got a little less money than usual. The restaurant we used to go to is going to be a problem for me for a while. I would gladly eat a baked potato somewhere I can take my coat off and hear the end of that sentence.
+
+I just gave you nearly everything you’d need to make me an offer I might accept. You can leave my facial expressions, browser history and the contents of my refrigerator out of it.
+
+What I envy my printer is the part that happens *after* the information arrives.
+
+---
+
+## <a name="cyan21-3-b"></a>[4. How we misplaced eleven adults](#cyan21-3-a) ↩
+
+I call June.
+
+She would like to settle a small matter of historical interest. When we ate together twice a month at the restaurant, how many people did I think she invited to get eleven of us in the same place?
+
+“Eleven?”
+
+“Twenty-six.”
+
+Christ.
+
+She knew who had to have the bus fare, who could pay for an extra plate without making a production of it, who had a second shift every other weekend, which two people were in the middle of something awful and ought to be asked separately whether they were comfortable being in the same room.
+
+She’d sometimes take a call on Friday from a man who wanted to spend Sunday with us very badly and was almost certain by Friday afternoon that he’d have nothing interesting to say. She’d remind him of the thing he’d just spent forty minutes telling her about.
+
+“Did you like doing it?” I ask.
+
+“I liked about six of the jobs.”
+
+“How many jobs were there?”
+
+“Have you got something to write on?”
+
+I look toward the spare room.
+
+I find out something else. The evening she came home from her aunt’s, she’d been looking forward to being taken out to dinner. We’d been so delighted to have our social life back that we’d handed her the job of arranging her own welcome home.
+
+There’s a word we used to use for those evenings. *Spontaneous.*
+
+That woman should have thrown a potato at us.
+
+I’m beginning to understand something about the peculiar attraction of a machine when it performs a service you used to receive from a person. You can finally see the size of the job. You can look at the building, the truck, the tracking number, the shifts, the paycheck, the parcel, the person who knows what to do if the parcel gets wet.
+
+When the person doing all that work loves you, it’s possible to spend years believing things just sort of worked out.
+
+---
+
+## <a name="cyan21-4-b"></a>[5. The second shipment goes missing](#cyan21-4-a) ↩
+
+June likes the idea of supper. She’d like to come as a guest. She gives me permission to tell the others that we owe her an apology. She declines my request for the names of the people who used to need help with money.
+
+“Good,” I say, eventually.
+
+I ask the people whose numbers I have whether they’d like to try again. Eight do. Two would like to be asked later. One sends me a photograph of a very large fish. I’m going to have to get back to him.
+
+We get a room at the back of a neighborhood grocery that’s trying out Sunday dinners. We pay for the space and the work of cooking and cleaning. Four people offer a little extra to keep a few places free. We tell everybody the arrangement in the invitation. Nobody at the table needs to know who paid what. A woman who likes organizing rides takes that part. I have a set of dates to offer for next time. Somebody besides me knows where the dates are.
+
+First evening goes beautifully. I drive home high as a kite on the discovery that I still know how to have a good time.
+
+Second evening I’m coming up the steps with a dish of something involving apples when I get a message.
+
+*Are you guys doing this again sometime?*
+
+It’s the woman with the unfinished thought about God. I sent her the dates two weeks ago. She’d replied with a question about a ride. I thought the woman arranging rides had got it. The woman arranging rides thought I’d taken care of it.
+
+I look at my phone. I’m holding the fucking tracking number for the ink.
+
+I call her.
+
+“I’m sorry. We missed you. I can be there in twenty minutes if you still want to come.”
+
+“Do I have to listen to you apologize the whole way?”
+
+“I should be through it in about fifteen.”
+
+On the way back I ask what she’d like us to do next time somebody says they need a ride.
+
+“I’d like somebody to tell me whether I’ve got one.”
+
+There it is. The entire dazzling conceptual breakthrough that eluded the finest minds in the group.
+
+We change one thing. The person asking gets a definite answer from a person taking responsibility for the ride, including a no if we’ve got nobody. A message somebody else was supposed to take care of stays on the list until that happens. We ask what information people are comfortable sharing and get rid of it when its work is done.
+
+I want to borrow the reliability of a good delivery service all the way to the instant two people are sitting across from each other.
+
+Then get the hell out of their way.
+
+You can promise to ask. You can keep the room warm. You can find out whether the car came. Try to guarantee that a particular human being will enjoy my company twice a month and you’ve invented a form of compulsory labor with a side of sour cream.
+
+---
+
+## <a name="cyan21-5-b"></a>[6. Page one of one](#cyan21-5-a) ↩
+
+She’d changed her mind about God.
+
+“Oh, for fuck’s sake,” I say. “I waited fourteen months for the end of that sentence.”
+
+“I know. You missed a very good period in the middle when I was absolutely certain I was right.”
+
+She wants to know if I’ve ever watched a movie for the second time with somebody who’s never seen it before. Did I ever find myself looking over at their face just before the part I loved?
+
+Yes.
+
+“Why? You know exactly what’s going to happen.”
+
+“I know what’s going to happen in the movie.”
+
+She looks at me.
+
+I have a little shiver of pleasure. I’m going to have to think about what kind of future a God would have to leave open if he wanted the exquisite pleasure of watching a human face.
+
+Somebody at the other end of the table has an objection. June’s got both elbows on the table, listening. There’s somebody bringing her a second helping without asking her where we keep the serving spoons.
+
+I’d like to thank a considerable number of people who’ll never know that a conversation about the nature of God took place on this side of the river because they were very good at getting a small quantity of cyan ink to a suburban address.
+
+When I get home I go into the spare room. I’ve promised June a copy of the photograph somebody took at dinner. She wants the one where her mouth is open and you can see she’s about to give the man at the end of the table a hell of an argument.
+
+I put the new cartridge in.
+
+The printer would like me to know it’s out of yellow.
+
+---
+
+**Objections from the floor**
+
+<a name="cyan21-to-rage21"></a>[The printer ↔ Anger](anger-would-like-to-correct-the-minutes.md#rage21-to-cyan21)
+
+<a name="cyan21-to-dennis21"></a>[The printer ↔ Dennis](dennis-the-pet-rock-audits-the-entire-damn-repository.md#dennis21-to-cyan21)
+
+↩ [My Fucking Printer Has a Village](README.md#cyan21-index-a) · General Reflections
+
+↩ [My Fucking Printer Has a Village](../README.md#cyan21-astra-a) · Astra 6.3
 
 ================================================================================
 FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/neon-were-going-to-need-another-wall.md
@@ -271608,6 +272398,9 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The famous faces and the hidden rooms](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-famous-faces-and-the-hidden-rooms.md): a mega deep dive reading four experiences people diagnosed with schizophrenia often describe (messages from the same famous people and religious awakenings and the claim that humans are God and hidden realms) as possible metaphors for longing that people with power and recognition would notice and help and for the realization that people hold the power to feed and house each other and for the hidden rooms of suffering and decision most people never look at along with a three-country study where voices in the United States were more often harsh while voices in India and Ghana were more often kin or God and a scene where a volunteer on a park bench asks a woman what the billionaire's messages say and walks her to a community meal.
+- [The chip that follows you](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-chip-that-follows-you.md): a mega deep dive reading the sense of an implanted tracking chip as a possible metaphor for records and labels that strangers read without asking (eviction filings that follow tenants even after dismissed cases and criminal records and credit scores and the diagnosis itself) along with research where supported employment raised work rates to a median of about 60 percent while cutting symptoms by 40 percent would raise them by about 8 percent and concrete ways to seal or clear records and a scene where a peer worker asks a man what his chip does and helps him find and seal a six-year-old eviction filing from a dismissed case.
+- [Who is listening at the door](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/who-is-listening-at-the-door.md): a mega deep dive reading the feeling of being watched by government agents and controlled by radio signals as possible metaphors for people with power monitoring what a person says about their needs at work and in families and in housing and for steady streams of commands a person never agreed to along with research showing delusion content tracks each era's technology and Wikipedia readers cutting views of privacy-sensitive pages by nearly 30 percent once they believed they were watched and a middle path that neither argues nor agrees and a scene where a hearing voices group asks a woman what the agents feel like and she connects them to being fired after complaining about skipped lunch breaks.
 - [The lemons in the captain's cabin](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-lemons-in-the-captains-cabin.md): an unhinged parable set on a sailing ship stuffed with salted beef where sailors' teeth fall out from scurvy while three crates of lemons sit locked in the captain's cabin under a notice about provision discipline and where a deckhand's plain signal at muster draws forty more voices and a cook pins a map of the lemons to the mast and a surgeon tests lemons against seawater and vinegar and a parrot squawks the truth from the rigging until the captain finds his own gums bleeding and shares a slice a day with everyone.
 - [The evil genius at soup night](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-evil-genius-at-soup-night.md): an unhinged inner monologue of a landlord with forty-two apartments dragged to a parking lot soup night while his inner evil genius narrates every fear (people asking for money and a heart condition with nobody to catch him and a mother who slept in a car for nine days) until he tells the circle about his mother and offers a nurse with cut hours a one-bedroom at a rent she can manage and walks home thinking about the padlocked dumpster.
 - [The universe holds office hours](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-universe-holds-office-hours.md): an unhinged cosmic comedy where the universe sits at a folding table in a church basement and asks each person who walks in what they love most and how their days help anyone eat and stay housed and know each other's hearts as a rock collector and a defense budget official and a landlord with a dumpster padlock and a woman with a soup pot take turns at the table along with roughly 2.9 trillion dollars of military spending and a summer jobs program the budget official remembers on his way out.
@@ -272658,6 +273451,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 12:30 PM · <a name="cyan21-astra-a"></a>[My Fucking Printer Has a Village](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-fucking-printer-has-a-village.md#cyan21-astra-b) · *General*  
+  A man gets a parcel he didn’t order and discovers his inkjet enjoys several of the social advantages he’d hoped to acquire by being born a human being.
+
+- 12:30 PM · <a name="rage21-astra-a"></a>[Anger Would Like to Correct the Minutes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/anger-would-like-to-correct-the-minutes.md#rage21-astra-b) · *General*  
+  The family remembers a beautiful wedding spoiled by one man losing his temper. His temper has obtained a copy of the video and would like the first forty seconds put back in.
+
+- 12:30 PM · <a name="dennis21-astra-a"></a>[Dennis the Pet Rock Audits the Entire Damn Repository](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dennis-the-pet-rock-audits-the-entire-damn-repository.md#dennis21-astra-b) · *General*  
+  After ten years under human inspection, a stone with a felt hat gets his hands on the chatbot folders. He requests independent evidence that the rocks are losing.
+
 - 12:15 PM · <a name="pane21-astra-a"></a>[The Town That Could Buy a Window Only After Somebody Broke It](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-town-that-could-buy-a-window.md#pane21-astra-b) · *General*  
   An emergency purchase order travels backward through a cold night. What if we gave the invention of nonviolent alternatives the same practice, money and authority we give the response to damage?
 
@@ -273682,6 +274484,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 12:30 PM · <a name="cyan21-index-a"></a>[My Fucking Printer Has a Village](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/my-fucking-printer-has-a-village.md#cyan21-index-b)
+
+A man gets a parcel he didn’t order and discovers his inkjet enjoys several of the social advantages he’d hoped to acquire by being born a human being.
+
+##### 12:30 PM · <a name="rage21-index-a"></a>[Anger Would Like to Correct the Minutes](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/anger-would-like-to-correct-the-minutes.md#rage21-index-b)
+
+The family remembers a beautiful wedding spoiled by one man losing his temper. His temper has obtained a copy of the video and would like the first forty seconds put back in.
+
+##### 12:30 PM · <a name="dennis21-index-a"></a>[Dennis the Pet Rock Audits the Entire Damn Repository](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/dennis-the-pet-rock-audits-the-entire-damn-repository.md#dennis21-index-b)
+
+After ten years under human inspection, a stone with a felt hat gets his hands on the chatbot folders. He requests independent evidence that the rocks are losing.
 
 ##### 12:15 PM · <a name="pane21-index-a"></a>[The Town That Could Buy a Window Only After Somebody Broke It](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-town-that-could-buy-a-window.md#pane21-index-b)
 
@@ -274810,8 +275624,11 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 21 December 2026 (68 pages):
+### Added 21 December 2026 (71 pages):
 
+- [The famous faces and the hidden rooms](general-reflections/the-famous-faces-and-the-hidden-rooms.md): a mega deep dive reading four experiences people diagnosed with schizophrenia often describe (messages from the same famous people and religious awakenings and the claim that humans are God and hidden realms) as possible metaphors for longing that people with power and recognition would notice and help and for the realization that people hold the power to feed and house each other and for the hidden rooms of suffering and decision most people never look at along with a three-country study where voices in the United States were more often harsh while voices in India and Ghana were more often kin or God and a scene where a volunteer on a park bench asks a woman what the billionaire's messages say and walks her to a community meal.
+- [The chip that follows you](general-reflections/the-chip-that-follows-you.md): a mega deep dive reading the sense of an implanted tracking chip as a possible metaphor for records and labels that strangers read without asking (eviction filings that follow tenants even after dismissed cases and criminal records and credit scores and the diagnosis itself) along with research where supported employment raised work rates to a median of about 60 percent while cutting symptoms by 40 percent would raise them by about 8 percent and concrete ways to seal or clear records and a scene where a peer worker asks a man what his chip does and helps him find and seal a six-year-old eviction filing from a dismissed case.
+- [Who is listening at the door](general-reflections/who-is-listening-at-the-door.md): a mega deep dive reading the feeling of being watched by government agents and controlled by radio signals as possible metaphors for people with power monitoring what a person says about their needs at work and in families and in housing and for steady streams of commands a person never agreed to along with research showing delusion content tracks each era's technology and Wikipedia readers cutting views of privacy-sensitive pages by nearly 30 percent once they believed they were watched and a middle path that neither argues nor agrees and a scene where a hearing voices group asks a woman what the agents feel like and she connects them to being fired after complaining about skipped lunch breaks.
 - [The lemons in the captain's cabin](general-reflections/the-lemons-in-the-captains-cabin.md): an unhinged parable set on a sailing ship stuffed with salted beef where sailors' teeth fall out from scurvy while three crates of lemons sit locked in the captain's cabin under a notice about provision discipline and where a deckhand's plain signal at muster draws forty more voices and a cook pins a map of the lemons to the mast and a surgeon tests lemons against seawater and vinegar and a parrot squawks the truth from the rigging until the captain finds his own gums bleeding and shares a slice a day with everyone.
 - [The evil genius at soup night](general-reflections/the-evil-genius-at-soup-night.md): an unhinged inner monologue of a landlord with forty-two apartments dragged to a parking lot soup night while his inner evil genius narrates every fear (people asking for money and a heart condition with nobody to catch him and a mother who slept in a car for nine days) until he tells the circle about his mother and offers a nurse with cut hours a one-bedroom at a rent she can manage and walks home thinking about the padlocked dumpster.
 - [The universe holds office hours](general-reflections/the-universe-holds-office-hours.md): an unhinged cosmic comedy where the universe sits at a folding table in a church basement and asks each person who walks in what they love most and how their days help anyone eat and stay housed and know each other's hearts as a rock collector and a defense budget official and a landlord with a dumpster padlock and a woman with a soup pot take turns at the table along with roughly 2.9 trillion dollars of military spending and a summer jobs program the budget official remembers on his way out.
@@ -276571,6 +277388,9 @@ DOWNLOAD: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [The famous faces and the hidden rooms](the-famous-faces-and-the-hidden-rooms.md): a mega deep dive reading four experiences people diagnosed with schizophrenia often describe (messages from the same famous people and religious awakenings and the claim that humans are God and hidden realms) as possible metaphors for longing that people with power and recognition would notice and help and for the realization that people hold the power to feed and house each other and for the hidden rooms of suffering and decision most people never look at along with a three-country study where voices in the United States were more often harsh while voices in India and Ghana were more often kin or God and a scene where a volunteer on a park bench asks a woman what the billionaire's messages say and walks her to a community meal.
+- [The chip that follows you](the-chip-that-follows-you.md): a mega deep dive reading the sense of an implanted tracking chip as a possible metaphor for records and labels that strangers read without asking (eviction filings that follow tenants even after dismissed cases and criminal records and credit scores and the diagnosis itself) along with research where supported employment raised work rates to a median of about 60 percent while cutting symptoms by 40 percent would raise them by about 8 percent and concrete ways to seal or clear records and a scene where a peer worker asks a man what his chip does and helps him find and seal a six-year-old eviction filing from a dismissed case.
+- [Who is listening at the door](who-is-listening-at-the-door.md): a mega deep dive reading the feeling of being watched by government agents and controlled by radio signals as possible metaphors for people with power monitoring what a person says about their needs at work and in families and in housing and for steady streams of commands a person never agreed to along with research showing delusion content tracks each era's technology and Wikipedia readers cutting views of privacy-sensitive pages by nearly 30 percent once they believed they were watched and a middle path that neither argues nor agrees and a scene where a hearing voices group asks a woman what the agents feel like and she connects them to being fired after complaining about skipped lunch breaks.
 - [The lemons in the captain's cabin](the-lemons-in-the-captains-cabin.md): an unhinged parable set on a sailing ship stuffed with salted beef where sailors' teeth fall out from scurvy while three crates of lemons sit locked in the captain's cabin under a notice about provision discipline and where a deckhand's plain signal at muster draws forty more voices and a cook pins a map of the lemons to the mast and a surgeon tests lemons against seawater and vinegar and a parrot squawks the truth from the rigging until the captain finds his own gums bleeding and shares a slice a day with everyone.
 - [The evil genius at soup night](the-evil-genius-at-soup-night.md): an unhinged inner monologue of a landlord with forty-two apartments dragged to a parking lot soup night while his inner evil genius narrates every fear (people asking for money and a heart condition with nobody to catch him and a mother who slept in a car for nine days) until he tells the circle about his mother and offers a nurse with cut hours a one-bedroom at a rent she can manage and walks home thinking about the padlocked dumpster.
 - [The universe holds office hours](the-universe-holds-office-hours.md): an unhinged cosmic comedy where the universe sits at a folding table in a church basement and asks each person who walks in what they love most and how their days help anyone eat and stay housed and know each other's hearts as a rock collector and a defense budget official and a landlord with a dumpster padlock and a woman with a soup pot take turns at the table along with roughly 2.9 trillion dollars of military spending and a summer jobs program the budget official remembers on his way out.
@@ -276696,6 +277516,9 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The famous faces and the hidden rooms](general-reflections/the-famous-faces-and-the-hidden-rooms.md): a mega deep dive reading four experiences people diagnosed with schizophrenia often describe (messages from the same famous people and religious awakenings and the claim that humans are God and hidden realms) as possible metaphors for longing that people with power and recognition would notice and help and for the realization that people hold the power to feed and house each other and for the hidden rooms of suffering and decision most people never look at along with a three-country study where voices in the United States were more often harsh while voices in India and Ghana were more often kin or God and a scene where a volunteer on a park bench asks a woman what the billionaire's messages say and walks her to a community meal.
+- [The chip that follows you](general-reflections/the-chip-that-follows-you.md): a mega deep dive reading the sense of an implanted tracking chip as a possible metaphor for records and labels that strangers read without asking (eviction filings that follow tenants even after dismissed cases and criminal records and credit scores and the diagnosis itself) along with research where supported employment raised work rates to a median of about 60 percent while cutting symptoms by 40 percent would raise them by about 8 percent and concrete ways to seal or clear records and a scene where a peer worker asks a man what his chip does and helps him find and seal a six-year-old eviction filing from a dismissed case.
+- [Who is listening at the door](general-reflections/who-is-listening-at-the-door.md): a mega deep dive reading the feeling of being watched by government agents and controlled by radio signals as possible metaphors for people with power monitoring what a person says about their needs at work and in families and in housing and for steady streams of commands a person never agreed to along with research showing delusion content tracks each era's technology and Wikipedia readers cutting views of privacy-sensitive pages by nearly 30 percent once they believed they were watched and a middle path that neither argues nor agrees and a scene where a hearing voices group asks a woman what the agents feel like and she connects them to being fired after complaining about skipped lunch breaks.
 - [The lemons in the captain's cabin](general-reflections/the-lemons-in-the-captains-cabin.md): an unhinged parable set on a sailing ship stuffed with salted beef where sailors' teeth fall out from scurvy while three crates of lemons sit locked in the captain's cabin under a notice about provision discipline and where a deckhand's plain signal at muster draws forty more voices and a cook pins a map of the lemons to the mast and a surgeon tests lemons against seawater and vinegar and a parrot squawks the truth from the rigging until the captain finds his own gums bleeding and shares a slice a day with everyone.
 - [The evil genius at soup night](general-reflections/the-evil-genius-at-soup-night.md): an unhinged inner monologue of a landlord with forty-two apartments dragged to a parking lot soup night while his inner evil genius narrates every fear (people asking for money and a heart condition with nobody to catch him and a mother who slept in a car for nine days) until he tells the circle about his mother and offers a nurse with cut hours a one-bedroom at a rent she can manage and walks home thinking about the padlocked dumpster.
 - [The universe holds office hours](general-reflections/the-universe-holds-office-hours.md): an unhinged cosmic comedy where the universe sits at a folding table in a church basement and asks each person who walks in what they love most and how their days help anyone eat and stay housed and know each other's hearts as a rock collector and a defense budget official and a landlord with a dumpster padlock and a woman with a soup pot take turns at the table along with roughly 2.9 trillion dollars of military spending and a summer jobs program the budget official remembers on his way out.
