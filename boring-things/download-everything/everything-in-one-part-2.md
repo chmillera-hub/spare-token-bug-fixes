@@ -1,11 +1,20 @@
 # Everything in one file part 2 of 4
 
-This part joins 179 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 188 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- boring-things/bug-fixes/fix-272-security-checker-554.md
+- boring-things/bug-fixes/fix-273-security-checker-555.md
+- boring-things/bug-fixes/fix-274-security-checker-556.md
+- boring-things/bug-fixes/fix-275-security-checker-557.md
+- boring-things/bug-fixes/fix-276-security-checker-558.md
+- boring-things/bug-fixes/fix-277-security-checker-547.md
+- boring-things/bug-fixes/fix-278-security-checker-548.md
+- boring-things/bug-fixes/fix-279-security-checker-537.md
+- boring-things/bug-fixes/fix-28-orm-lens-224.md
 - boring-things/bug-fixes/fix-280-security-checker-540.md
 - boring-things/bug-fixes/fix-281-security-checker-559.md
 - boring-things/bug-fixes/fix-282-bitwarden-to-apple-keychain-7.md
@@ -185,6 +194,1089 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-272-security-checker-554.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-272-security-checker-554.md
+
+# Fix 272: security-checker: no test covers a provider plugin that fails to load
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(providers): registry.py の discover_plugin_providers で未テストの分岐をテストする（4 行）
+- Bug report: number 554 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/554))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/272-security-checker-554.patch](fixes/272-security-checker-554.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/272-security-checker-554.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-272-security-checker-554.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-272-security-checker-554.html
+
+## The bug
+
+discover_plugin_providers in src/security_checker/providers/registry.py loads every provider plugin and turns a failed load into a warning. No test ran the loading lines or the warning line.
+
+## The fix
+
+Tests only. A new file tests/unit/test_registry_plugin_discovery_failure.py replaces entry_points with two made-up entries. One loads and one raises ImportError. The test expects the good factory in the result and one warning that names the broken plugin and the error text.
+
+## Files changed
+
+- tests/unit/test_registry_plugin_discovery_failure.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 272-security-checker-554.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 554.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker registry discover_plugin_providers entry_points plugin load failure warning untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_registry_plugin_discovery_failure.py b/tests/unit/test_registry_plugin_discovery_failure.py
+new file mode 100644
+index 0000000..418aa4b
+--- /dev/null
++++ b/tests/unit/test_registry_plugin_discovery_failure.py
+@@ -0,0 +1,44 @@
++"""discover_plugin_providers: 読み込みに失敗したプラグインは警告にして残りを返すこと."""
++
++from __future__ import annotations
++
++from typing import Any
++
++import pytest
++
++from security_checker.providers import registry
++
++
++class _Entry:
++    def __init__(self, name: str, value: Any = None, error: Exception | None = None) -> None:
++        self.name = name
++        self._value = value
++        self._error = error
++
++    def load(self) -> Any:
++        if self._error is not None:
++            raise self._error
++        return self._value
++
++
++def test_broken_plugin_becomes_a_warning_and_the_rest_is_kept(
++    monkeypatch: pytest.MonkeyPatch,
++) -> None:
++    def factory(reviewer: Any) -> Any:
++        return reviewer
++
++    groups: list[str] = []
++
++    def fake_entry_points(*, group: str) -> list[_Entry]:
++        groups.append(group)
++        return [_Entry("good", value=factory), _Entry("broken", error=ImportError("no module x"))]
++
++    monkeypatch.setattr(registry, "entry_points", fake_entry_points)
++
++    found, warnings = registry.discover_plugin_providers()
++
++    assert groups == [registry.ENTRY_POINT_GROUP]
++    assert found == {"good": factory}
++    assert len(warnings) == 1
++    assert "broken" in warnings[0]
++    assert "no module x" in warnings[0]
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-273-security-checker-555.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-273-security-checker-555.md
+
+# Fix 273: security-checker: no test covers broken preset capabilities or a raised output token limit
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(providers): registry.py の resolve_capabilities で未テストの分岐をテストする（3 行）
+- Bug report: number 555 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/555))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/273-security-checker-555.patch](fixes/273-security-checker-555.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/273-security-checker-555.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-273-security-checker-555.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-273-security-checker-555.html
+
+## The bug
+
+resolve_capabilities in src/security_checker/providers/registry.py turns invalid preset capabilities into a ConfigError and raises the output token limit when the reviewer asks for more. No test ran those lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_registry_capabilities_preset_error_and_output_limit.py expects a ConfigError that names the preset for a non-numeric max_context_tokens and expects 9000 output tokens when the reviewer asks for 9000 and 4096 when the reviewer asks for 100.
+
+## Files changed
+
+- tests/unit/test_registry_capabilities_preset_error_and_output_limit.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 273-security-checker-555.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 555.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker registry resolve_capabilities preset capabilities ValidationError ConfigError max_output_tokens untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_registry_capabilities_preset_error_and_output_limit.py b/tests/unit/test_registry_capabilities_preset_error_and_output_limit.py
+new file mode 100644
+index 0000000..1eeb3e1
+--- /dev/null
++++ b/tests/unit/test_registry_capabilities_preset_error_and_output_limit.py
+@@ -0,0 +1,48 @@
++"""resolve_capabilities: プリセットの不正な capabilities と max_output_tokens の引き上げ."""
++
++from __future__ import annotations
++
++from typing import Any
++
++import pytest
++
++from security_checker.config.schema import ReviewerConfig
++from security_checker.errors import ConfigError
++from security_checker.providers.presets.loader import HttpPreset
++from security_checker.providers.registry import resolve_capabilities
++
++
++def _reviewer(**overrides: Any) -> ReviewerConfig:
++    payload: dict[str, Any] = {
++        "name": "r1",
++        "transport": "http",
++        "dialect": "openai_chat",
++        "base_url": "https://endpoint.test/v1",
++        "model": "m",
++    }
++    payload.update(overrides)
++    return ReviewerConfig(**payload)
++
++
++def test_invalid_preset_capabilities_are_a_config_error_naming_the_preset() -> None:
++    preset = HttpPreset(
++        name="broken-preset",
++        dialect="openai_chat",
++        capabilities={"max_context_tokens": "not-a-number"},
++    )
++
++    with pytest.raises(ConfigError, match="broken-preset"):
++        resolve_capabilities(_reviewer(), preset)
++
++
++def test_reviewer_max_output_tokens_above_the_capability_raises_the_limit() -> None:
++    capabilities = resolve_capabilities(_reviewer(max_output_tokens=9000), None)
++
++    assert capabilities.max_output_tokens == 9000
++
++
++def test_reviewer_max_output_tokens_below_the_capability_keeps_the_limit() -> None:
++    """対になるケース. 既定の上限 4096 より小さい値では上限を変えない."""
++    capabilities = resolve_capabilities(_reviewer(max_output_tokens=100), None)
++
++    assert capabilities.max_output_tokens == 4096
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-274-security-checker-556.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-274-security-checker-556.md
+
+# Fix 274: security-checker: no test covers an http reviewer whose base_url cannot be resolved
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(providers): registry.py の build_http_provider で未テストの分岐をテストする（1 行）
+- Bug report: number 556 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/556))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/274-security-checker-556.patch](fixes/274-security-checker-556.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/274-security-checker-556.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-274-security-checker-556.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-274-security-checker-556.html
+
+## The bug
+
+build_http_provider in src/security_checker/providers/registry.py raises a ConfigError when dialect or base_url or model stays unresolved after the preset lookup. No test ran that line.
+
+## The fix
+
+Tests only. A new file tests/unit/test_registry_http_provider_unresolved_base_url.py builds a reviewer that names a preset with no base_url and expects a ConfigError that names the reviewer.
+
+## Files changed
+
+- tests/unit/test_registry_http_provider_unresolved_base_url.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 274-security-checker-556.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 556.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker registry build_http_provider preset base_url dialect model unresolved ConfigError untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_registry_http_provider_unresolved_base_url.py b/tests/unit/test_registry_http_provider_unresolved_base_url.py
+new file mode 100644
+index 0000000..452740d
+--- /dev/null
++++ b/tests/unit/test_registry_http_provider_unresolved_base_url.py
+@@ -0,0 +1,20 @@
++"""build_http_provider: preset からも base_url が決まらないときは ConfigError になること."""
++
++from __future__ import annotations
++
++import pytest
++
++from security_checker.config.schema import ReviewerConfig
++from security_checker.errors import ConfigError
++from security_checker.providers.presets.loader import HttpPreset
++from security_checker.providers.registry import build_http_provider
++
++
++def test_preset_without_base_url_and_reviewer_without_base_url_is_a_config_error() -> None:
++    reviewer = ReviewerConfig(name="r1", transport="http", preset="no-url", model="m")
++    presets = {"no-url": HttpPreset(name="no-url", dialect="openai_chat")}
++
++    with pytest.raises(ConfigError, match="dialect / base_url / model") as excinfo:
++        build_http_provider(reviewer, environ={}, presets=presets)
++
++    assert "r1" in str(excinfo.value)
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-275-security-checker-557.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-275-security-checker-557.md
+
+# Fix 275: security-checker: no test covers a process reviewer whose command cannot be resolved
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(providers): registry.py の build_process_provider で未テストの分岐をテストする（1 行）
+- Bug report: number 557 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/557))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/275-security-checker-557.patch](fixes/275-security-checker-557.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/275-security-checker-557.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-275-security-checker-557.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-275-security-checker-557.html
+
+## The bug
+
+build_process_provider in src/security_checker/providers/registry.py raises a ConfigError when neither the reviewer nor the preset gives a command. No test ran that line.
+
+## The fix
+
+Tests only. A new file tests/unit/test_registry_process_provider_empty_command.py builds a reviewer that names a preset with an empty command list and expects a ConfigError that names the reviewer and expects no warning to be added first.
+
+## Files changed
+
+- tests/unit/test_registry_process_provider_empty_command.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 275-security-checker-557.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 557.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker registry build_process_provider preset command empty ConfigError untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_registry_process_provider_empty_command.py b/tests/unit/test_registry_process_provider_empty_command.py
+new file mode 100644
+index 0000000..886fb63
+--- /dev/null
++++ b/tests/unit/test_registry_process_provider_empty_command.py
+@@ -0,0 +1,22 @@
++"""build_process_provider: preset の command が空なら ConfigError になること."""
++
++from __future__ import annotations
++
++import pytest
++
++from security_checker.config.schema import ReviewerConfig
++from security_checker.errors import ConfigError
++from security_checker.providers.presets.loader import ProcessPreset
++from security_checker.providers.registry import build_process_provider
++
++
++def test_preset_with_an_empty_command_is_a_config_error() -> None:
++    reviewer = ReviewerConfig(name="r1", transport="process", preset="empty")
++    presets = {"empty": ProcessPreset(name="empty", command=[])}
++    warnings: list[str] = []
++
++    with pytest.raises(ConfigError, match="command を解決できません") as excinfo:
++        build_process_provider(reviewer, environ={}, presets=presets, warnings=warnings)
++
++    assert "r1" in str(excinfo.value)
++    assert warnings == []
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-276-security-checker-558.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-276-security-checker-558.md
+
+# Fix 276: security-checker: no test covers a reviewer whose transport belongs to a plugin
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(providers): registry.py の build_provider で未テストの分岐をテストする（2 行）
+- Bug report: number 558 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/558))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/276-security-checker-558.patch](fixes/276-security-checker-558.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/276-security-checker-558.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-276-security-checker-558.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-276-security-checker-558.html
+
+## The bug
+
+build_provider in src/security_checker/providers/registry.py hands a reviewer with a plugin transport to the plugin factory and returns the result. No test ran those two lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_registry_build_provider_plugin_transport.py swaps the transport name with model_copy and expects the plugin factory to receive the reviewer and expects its result back. A second test expects a ConfigError that lists the registered plugin names when no plugin matches.
+
+## Files changed
+
+- tests/unit/test_registry_build_provider_plugin_transport.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 276-security-checker-558.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 558.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker registry build_provider plugins transport factory entry point ConfigError untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_registry_build_provider_plugin_transport.py b/tests/unit/test_registry_build_provider_plugin_transport.py
+new file mode 100644
+index 0000000..33d3005
+--- /dev/null
++++ b/tests/unit/test_registry_build_provider_plugin_transport.py
+@@ -0,0 +1,44 @@
++"""build_provider: http / process 以外の transport はプラグインの factory に渡すこと."""
++
++from __future__ import annotations
++
++from typing import Any
++
++import pytest
++
++from security_checker.config.schema import ReviewerConfig
++from security_checker.errors import ConfigError
++from security_checker.providers.registry import build_provider
++
++
++def _plugin_reviewer() -> ReviewerConfig:
++    base = ReviewerConfig(name="r1", transport="process", command=["tool"])
++    # transport は Literal なので、検証を通さない model_copy でプラグインの名前に差し替える
++    return base.model_copy(update={"transport": "custom"})
++
++
++def test_plugin_factory_receives_the_reviewer_and_its_result_is_returned() -> None:
++    reviewer = _plugin_reviewer()
++    received: list[Any] = []
++    sentinel = object()
++
++    def factory(config: Any) -> Any:
++        received.append(config)
++        return sentinel
++
++    provider = build_provider(reviewer, plugins={"custom": factory})
++
++    assert provider is sentinel
++    assert received == [reviewer]
++
++
++def test_unknown_transport_lists_the_registered_plugins() -> None:
++    """対になるケース. 該当するプラグインが無ければ、登録済みの名前を添えて ConfigError."""
++
++    def factory(config: Any) -> Any:
++        return config
++
++    with pytest.raises(ConfigError, match="custom") as excinfo:
++        build_provider(_plugin_reviewer(), plugins={"other": factory})
++
++    assert "other" in str(excinfo.value)
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-277-security-checker-547.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-277-security-checker-547.md
+
+# Fix 277: security-checker: no test covers closing the HTTP client that the provider created
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(providers): transport.py の aclose で未テストの分岐をテストする（1 行）
+- Bug report: number 547 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/547))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/277-security-checker-547.patch](fixes/277-security-checker-547.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/277-security-checker-547.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-277-security-checker-547.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-277-security-checker-547.html
+
+## The bug
+
+HttpProvider.aclose in src/security_checker/providers/http/transport.py closes the HTTP client only when the provider created the client. No test ran the closing line.
+
+## The fix
+
+Tests only. A new file tests/unit/test_http_transport_aclose_owned_client.py builds a provider with no client and expects the created client to be closed after aclose. A second test passes a client in and expects that client to stay open.
+
+## Files changed
+
+- tests/unit/test_http_transport_aclose_owned_client.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 277-security-checker-547.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 547.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker transport HttpProvider aclose owns_client httpx AsyncClient is_closed untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_http_transport_aclose_owned_client.py b/tests/unit/test_http_transport_aclose_owned_client.py
+new file mode 100644
+index 0000000..de6fc56
+--- /dev/null
++++ b/tests/unit/test_http_transport_aclose_owned_client.py
+@@ -0,0 +1,42 @@
++"""HttpProvider.aclose: 自分で作ったクライアントだけを閉じること."""
++
++from __future__ import annotations
++
++import httpx
++
++from security_checker.providers.base import Capabilities
++from security_checker.providers.http.dialects.openai_chat import OpenAIChatDialect
++from security_checker.providers.http.transport import HttpProvider
++
++
++def _provider(client: httpx.AsyncClient | None) -> HttpProvider:
++    return HttpProvider(
++        name="r1",
++        dialect=OpenAIChatDialect(),
++        base_url="http://endpoint.test/v1",
++        model="m",
++        capabilities=Capabilities(),
++        api_key=None,
++        client=client,
++    )
++
++
++async def test_aclose_closes_the_client_the_provider_created() -> None:
++    provider = _provider(None)
++    owned = provider._client
++    assert not owned.is_closed
++
++    await provider.aclose()
++
++    assert owned.is_closed
++
++
++async def test_aclose_leaves_a_client_passed_in_by_the_caller_open() -> None:
++    """対になるケース. 呼び出し側が渡したクライアントは呼び出し側が閉じる."""
++    client = httpx.AsyncClient()
++    provider = _provider(client)
++
++    await provider.aclose()
++
++    assert not client.is_closed
++    await client.aclose()
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-278-security-checker-548.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-278-security-checker-548.md
+
+# Fix 278: security-checker: no test covers a 200 answer whose JSON is a list or a bare value
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(providers): transport.py の _post で未テストの分岐をテストする（1 行）
+- Bug report: number 548 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/548))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/278-security-checker-548.patch](fixes/278-security-checker-548.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/278-security-checker-548.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-278-security-checker-548.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-278-security-checker-548.html
+
+## The bug
+
+HttpProvider._post in src/security_checker/providers/http/transport.py raises ProviderResponseError when the answer is valid JSON and the top level is not an object. No test ran that line.
+
+## The fix
+
+Tests only. A new file tests/unit/test_http_transport_non_object_json_body.py answers a request with a list and a string and a number and expects ProviderResponseError each time.
+
+## Files changed
+
+- tests/unit/test_http_transport_non_object_json_body.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 278-security-checker-548.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 548.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested line from a coverage run on an older commit. In the newest code two lines raise ProviderResponseError in _post (invalid JSON and JSON that is not an object). The chatbot guessed that the second one is the line meant because an existing test already expects ProviderResponseError. The chatbot did not run the tests or a coverage tool.
+
+## Search words
+
+security-checker transport HttpProvider _post response json list top level object ProviderResponseError untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_http_transport_non_object_json_body.py b/tests/unit/test_http_transport_non_object_json_body.py
+new file mode 100644
+index 0000000..076066f
+--- /dev/null
++++ b/tests/unit/test_http_transport_non_object_json_body.py
+@@ -0,0 +1,36 @@
++"""HttpProvider: 応答の JSON がオブジェクトでなければ ProviderResponseError になること."""
++
++from __future__ import annotations
++
++import httpx
++import pytest
++import respx
++
++from security_checker.providers.base import Capabilities, CompletionRequest
++from security_checker.providers.errors import ProviderResponseError
++from security_checker.providers.http.dialects.openai_chat import OpenAIChatDialect
++from security_checker.providers.http.transport import HttpProvider
++
++BASE_URL = "http://endpoint.test/v1"
++URL = f"{BASE_URL}/chat/completions"
++
++
++@respx.mock
++@pytest.mark.parametrize("body", [["a", "b"], "text", 3])
++async def test_top_level_json_that_is_not_an_object_is_a_response_error(body: object) -> None:
++    respx.post(URL).mock(return_value=httpx.Response(200, json=body))
++    client = httpx.AsyncClient()
++    provider = HttpProvider(
++        name="r1",
++        dialect=OpenAIChatDialect(),
++        base_url=BASE_URL,
++        model="m",
++        capabilities=Capabilities(),
++        api_key="secret-key",
++        client=client,
++    )
++
++    with pytest.raises(ProviderResponseError, match="オブジェクトではありません"):
++        await provider.complete(CompletionRequest(system="s", user="u", timeout_s=5.0))
++
++    await client.aclose()
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-279-security-checker-537.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-279-security-checker-537.md
+
+# Fix 279: security-checker: no test covers sending a seed or joining the system text into the user turn for Gemini
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(providers): gemini_generate.py の build_payload で未テストの分岐をテストする（2 行）
+- Bug report: number 537 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/537))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/279-security-checker-537.patch](fixes/279-security-checker-537.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/279-security-checker-537.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-279-security-checker-537.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-279-security-checker-537.html
+
+## The bug
+
+build_payload in src/security_checker/providers/http/dialects/gemini_generate.py sends a seed when the endpoint supports one and joins the system text into the user turn when the endpoint has no system role. No test ran those two lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_gemini_generate_seed_and_no_system_role.py expects seed 7 in generationConfig with supports_seed and no seed without and expects one user turn holding both texts when supports_system_role is false.
+
+## Files changed
+
+- tests/unit/test_gemini_generate_seed_and_no_system_role.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 279-security-checker-537.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 537.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker gemini_generate build_payload seed supports_seed supports_system_role systemInstruction contents untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_gemini_generate_seed_and_no_system_role.py b/tests/unit/test_gemini_generate_seed_and_no_system_role.py
+new file mode 100644
+index 0000000..b5782e1
+--- /dev/null
++++ b/tests/unit/test_gemini_generate_seed_and_no_system_role.py
+@@ -0,0 +1,41 @@
++"""gemini_generate の build_payload: seed の送信と、system ロールが使えないときの連結."""
++
++from __future__ import annotations
++
++from security_checker.providers.base import Capabilities, CompletionRequest, StructuredMode
++from security_checker.providers.http.dialects.gemini_generate import GeminiGenerateDialect
++
++
++def _payload(capabilities: Capabilities, request: CompletionRequest) -> dict[str, object]:
++    return GeminiGenerateDialect().build_payload(
++        request, model="m", capabilities=capabilities, mode=StructuredMode.PROMPT_ONLY
++    )
++
++
++def test_seed_is_sent_when_the_endpoint_supports_it() -> None:
++    request = CompletionRequest(system="sys", user="usr", seed=7)
++
++    payload = _payload(Capabilities(supports_seed=True), request)
++
++    generation = payload["generationConfig"]
++    assert isinstance(generation, dict)
++    assert generation["seed"] == 7
++
++
++def test_seed_is_not_sent_when_the_endpoint_does_not_support_it() -> None:
++    request = CompletionRequest(system="sys", user="usr", seed=7)
++
++    payload = _payload(Capabilities(supports_seed=False), request)
++
++    generation = payload["generationConfig"]
++    assert isinstance(generation, dict)
++    assert "seed" not in generation
++
++
++def test_system_text_is_joined_into_the_user_turn_without_a_system_role() -> None:
++    request = CompletionRequest(system="sys", user="usr")
++
++    payload = _payload(Capabilities(supports_system_role=False), request)
++
++    assert "systemInstruction" not in payload
++    assert payload["contents"] == [{"role": "user", "parts": [{"text": "sys\n\nusr"}]}]
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-28-orm-lens-224.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-28-orm-lens-224.md
+
+# Fix 28: orm-lens: suggest-indexes counts lookups from test files and proposes indexes that production code never uses
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: FROWNINGdev/orm-lens
+- Bug report title: suggest-indexes counts queries from test modules and proposes indexes production never uses
+- Bug report: number 224 ([open the bug report](https://github.com/FROWNINGdev/orm-lens/issues/224))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/28-orm-lens-224.patch](fixes/28-orm-lens-224.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/28-orm-lens-224.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-28-orm-lens-224.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-28-orm-lens-224.html
+
+## The bug
+
+suggest-indexes proposes an index when a field is filtered on in two or more places. Every .py file was counted including test files. A field that only tests filter on reached the threshold and got an index proposal. An unused index still slows down every write.
+
+## The fix
+
+suggest_indexes() in cli/orm_lens/query_analyzer.py gains an include_tests parameter that defaults to False and skips test files with the existing _is_test_file helper. cli/orm_lens/cli.py gains the --include-tests option on suggest-indexes with the same help text as on nplusone as the bug report asks. Three new tests in cli/tests/test_query_analyzer.py cover the example from the bug report. A changelog entry is included.
+
+## Files changed
+
+- CHANGELOG.md
+- cli/orm_lens/cli.py
+- cli/orm_lens/query_analyzer.py
+- cli/tests/test_query_analyzer.py
+
+## How to use the fix
+
+1. Get a copy of the project FROWNINGdev/orm-lens.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 28-orm-lens-224.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 224.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The default behaviour changes: lookups in test files no longer count unless --include-tests is given. The bug report asks for that change. The MCP tool calls the same function and gets the new default with no new argument. Fixes 27 and 28 both add an entry to CHANGELOG.md at different spots and apply together.
+
+## Search words
+
+orm-lens suggest-indexes include-tests test modules _is_test_file Meta.indexes proposal 2 filter sites healthchecks
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index dccd535..4f7f57a 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -17,6 +17,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
+   (`basket_Line`, `order_Line`), and relation ends resolve to the model in
+   the field's own app, or the app named in the reference (`"order.Line"`).
+   Diagrams without duplicate names are unchanged.
++- **`orm-lens suggest-indexes` skips test modules by default**
++  ([#224](https://github.com/FROWNINGdev/orm-lens/issues/224)). Every `.py`
++  file was counted, so a field that only tests filter on (`get(name="Mug")`)
++  reached the 2-site threshold and got an index proposal that production
++  never uses. Test modules are now left out, the same set `nplusone` skips
++  (`test_*.py`, `*_test.py`, `tests.py`, `conftest.py`, anything under
++  `tests/` or `test/`). `--include-tests` (and `include_tests=True` on
++  `suggest_indexes()`) counts them again. The MCP tool gets the new default.
+ - **nplusone / suggest-indexes: `models.Nap.objects` is a model.** Projects
+   that import the models module (`from core import models`) and write
+   `models.Nap.objects.filter(...)` now get the model resolved like
+diff --git a/cli/orm_lens/cli.py b/cli/orm_lens/cli.py
+index 185e8da..9f8af33 100644
+--- a/cli/orm_lens/cli.py
++++ b/cli/orm_lens/cli.py
+@@ -333,7 +333,9 @@ def _cmd_suggest_indexes(args: argparse.Namespace) -> int:
+         print(f"error: model {args.model!r} not found", file=sys.stderr)
+         return 2
+     app_label = next((a.name for a in idx.apps if model in a.models), "")
+-    result = suggest_indexes(app_label, model.name, args.path, index=idx)
++    result = suggest_indexes(
++        app_label, model.name, args.path, index=idx, include_tests=args.include_tests
++    )
+     if args.format == "json":
+         print(json.dumps(result, indent=2, ensure_ascii=False))
+         return 0
+@@ -872,6 +874,15 @@ def build_parser() -> argparse.ArgumentParser:
+     sidx.add_argument(
+         "--format", "-f", choices=("text", "json"), default="text"
+     )
++    sidx.add_argument(
++        "--include-tests",
++        action="store_true",
++        help=(
++            "Also scan test modules (test_*.py, *_test.py, tests.py, conftest.py "
++            "and anything under tests/ or test/). Skipped by default: a query "
++            "per row in a test is not a production N+1"
++        ),
++    )
+     sidx.set_defaults(func=_cmd_suggest_indexes)
+ 
+     signals = sub.add_parser(
+diff --git a/cli/orm_lens/query_analyzer.py b/cli/orm_lens/query_analyzer.py
+index 4ab33f6..85c2ec2 100644
+--- a/cli/orm_lens/query_analyzer.py
++++ b/cli/orm_lens/query_analyzer.py
+@@ -590,12 +590,17 @@ def suggest_indexes(
+     model_name: str,
+     root: str,
+     index: WorkspaceIndex | None = None,
++    include_tests: bool = False,
+ ) -> dict[str, Any]:
+     """Analyse the workspace for QuerySet usage of ``app_label.model_name``.
+ 
+     Returns the dict shape documented in the MCP tool spec. If the model
+     isn't found in the parsed workspace, returns an ``error`` key rather
+     than raising — matches the existing tool conventions.
++
++    Test modules are skipped unless ``include_tests``: a test filters on
++    whatever is convenient to assert, and an index that only tests would
++    use still costs every write.
+     """
+     from .parser import DEFAULT_EXCLUDES, scan_workspace
+ 
+@@ -630,6 +635,13 @@ def suggest_indexes(
+     all_aggregate: list[dict[str, Any]] = []
+ 
+     for py in _iter_py_files(root_path):
++        if not include_tests:
++            try:
++                rel = py.relative_to(root_path)
++            except ValueError:
++                rel = py
++            if _is_test_file(rel):
++                continue
+         try:
+             source = py.read_text(encoding="utf-8", errors="replace")
+         except OSError:
+diff --git a/cli/tests/test_query_analyzer.py b/cli/tests/test_query_analyzer.py
+index 52627c4..4351ed3 100644
+--- a/cli/tests/test_query_analyzer.py
++++ b/cli/tests/test_query_analyzer.py
+@@ -287,5 +287,68 @@ class ForeignKeyColumnAliasTest(unittest.TestCase):
+             self.assertIn(["external_id"], [p["fields"] for p in result["proposed_indexes"]])
+ 
+ 
++class TestModulesAreSkippedTest(unittest.TestCase):
++    """Lookups that only tests make do not earn an index (#224)."""
++
++    _MODELS = (
++        "from django.db import models\n\n\n"
++        "class Product(models.Model):\n"
++        "    slug = models.SlugField()\n"
++        "    name = models.CharField(max_length=100)\n"
++    )
++    _TESTS = (
++        "from shop.models import Product\n\n\n"
++        "def test_lookup_by_name():\n"
++        '    assert Product.objects.filter(name="Mug").exists()\n\n\n'
++        "def test_get_by_name():\n"
++        '    Product.objects.get(name="Mug")\n'
++    )
++
++    def _workspace(self, root: Path) -> None:
++        _write(root / "shop" / "models.py", self._MODELS)
++        _write(root / "shop" / "tests" / "test_products.py", self._TESTS)
++
++    def test_usage_only_in_tests_proposes_nothing(self) -> None:
++        with TemporaryDirectory() as tmp:
++            root = Path(tmp)
++            self._workspace(root)
++
++            result = suggest_indexes("shop", "Product", str(root))
++
++            self.assertEqual(result["proposed_indexes"], [])
++            self.assertEqual(result["filter_usages"], [])
++
++    def test_include_tests_brings_the_proposal_back(self) -> None:
++        with TemporaryDirectory() as tmp:
++            root = Path(tmp)
++            self._workspace(root)
++
++            result = suggest_indexes("shop", "Product", str(root), include_tests=True)
++
++            proposed = [p["fields"] for p in result["proposed_indexes"]]
++            self.assertIn(["name"], proposed)
++
++    def test_production_usage_still_counts_beside_tests(self) -> None:
++        with TemporaryDirectory() as tmp:
++            root = Path(tmp)
++            self._workspace(root)
++            _write(
++                root / "shop" / "views.py",
++                "from .models import Product\n"
++                "def a(name):\n"
++                "    return Product.objects.get(name=name)\n"
++                "def b(name):\n"
++                "    return Product.objects.filter(name=name)\n",
++            )
++
++            result = suggest_indexes("shop", "Product", str(root))
++
++            proposed = [p["fields"] for p in result["proposed_indexes"]]
++            self.assertIn(["name"], proposed)
++            # The two test-module lookups are not added to the two real ones.
++            usage = next(u for u in result["filter_usages"] if u.get("field") == "name")
++            self.assertEqual(usage["sites"], 2)
++
++
+ if __name__ == "__main__":
+     unittest.main()
+`````
+
+[Back to the shelf](README.md)
 
 
 ---

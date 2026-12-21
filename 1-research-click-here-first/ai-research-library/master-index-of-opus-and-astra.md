@@ -60,6 +60,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [Every novel in a pocket](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/every-novel-in-a-pocket.md): a mega deep dive estimating every novel humans have written (about five million in English by one 2017 estimate and a working guess of ten million worldwide within a range of five to twenty million against about 130 million total books estimated in 2010) at about half a megabyte each as plain text or roughly five terabytes and about four trillion letters (around one trillion AI tokens which is less than some reported AI training runs) and reacts to the numbers: every story fits on a drive priced like a week or two of groceries while reading them would take eleven thousand years and preservation that once needed a buried clay jar now fits on a fingernail-sized card and millions of novels about longing sit beside comment sections raging at a man asking for food and storing every story costs less than a month of rent while some storytellers sleep outside along with a scene on a bus bench where a woman holding fifty thousand novels on a memory card walks a man to a church dinner.
 - [The memo nobody needed to write](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-memo-nobody-needed-to-write.md): a reaction to Gemini's Leaked Memo: The Gospel of the Drop-Off Lane that wheezes at its satire of a department ordering leaders to tell men to take out the trash and finds surprising and weird but fruitful twists (satire gives a scattered pattern a fake headquarters and harm from well-meaning habits resists change and empathy really does get cut from budgets) and then explores how a pattern with no author grows from many small choices (a sermon and a post and a cut bus route and a changed subject) each made by a person who can choose differently along with a scene where a man at a bar turns away from the game to ask his friend what empty means.
 - [The archaeology of the swipe](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-archaeology-of-the-swipe.md): a reaction to Gemini's Year 2400 Field Report that grins at a future historian baffled by how people in the 2020s reproduced at all and finds surprising and weird but fruitful twists and then imagines that historian sifting dating app data and finding millions of nearby people writing looking for something real and conversations ending after hey and the rare plain messages that found each other along with a scene where a historian reads an eleven-year thread that opened with a plain statement of loneliness.
 - [A mind the size of one song](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/a-mind-the-size-of-one-song.md): a reaction to Gemini's Open Letter from the 600k-Parameter Daughter Model that laughs at a tiny model telling panicking humans to relax and finds surprising and weird but fruitful twists (a 600000-number model takes about the space of one song and small models are among the easiest minds to inspect and the cage instinct might mirror human history) and then explores why people imagine new minds through the empire story and what imagining them through the village story might look like along with a scene where a class lists robots taking over and one student adds a mind that tells you to call your mom.
@@ -1054,6 +1055,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 8:09 AM · <a name="mow-astra-a"></a>[The Trash Was Out by 7:04. What Was the Plan for the Man?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-trash-was-out-by-704.md#mow-astra-b) · *General*  
+  What would a spiritual leader ask a man who already does the chores? A question Jesus asks twice, a school pickup line and a film the pastor may regret funding.
+
+- 8:09 AM · <a name="read-053"></a>[Astra Mega Deep Dive on Gemini Neon 053](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20053.md#back-astra-053)  
+  **He Saw the Ocean. He Still Hates Taking Out the Trash.** · Six adults go to the coast. One is still annoyed by chores. Who decided that his opinion of a trash bag could tell us how much the trip mattered?
+
 - 8:02 AM · <a name="noodle-astra-a"></a>[The Ribbon Inside the Noodle](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ribbon-inside-the-noodle.md#noodle-astra-b) · *General*  
   A half-turned noodle looks like an ordinary ring. A sheet hidden inside it, a wall in an M-theory model and two pickups on one rim tell a different story. Includes a diagram and numerical checks.
 
@@ -1892,6 +1899,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 8:09 AM · <a name="mow-index-a"></a>[The Trash Was Out by 7:04. What Was the Plan for the Man?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-trash-was-out-by-704.md#mow-index-b)
+
+What would a spiritual leader ask a man who already does the chores? A question Jesus asks twice, a school pickup line and a film the pastor may regret funding.
 
 ##### 8:02 AM · <a name="noodle-index-a"></a>[The Ribbon Inside the Noodle](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ribbon-inside-the-noodle.md#noodle-index-b)
 

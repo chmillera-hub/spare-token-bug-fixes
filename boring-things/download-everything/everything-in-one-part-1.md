@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1417 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1411 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -110,6 +110,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/README.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/README.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/README.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/are-we-still-leaving-at-dawn.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/are-you-laughing-for-the-same-reason-i-am.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/because-i-met-somebody-once.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/can-i-come-in-before-i-explain.md
@@ -150,6 +151,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-old-is-the-furniture.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-to-miss-your-exit.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-am-the-person-youre-protecting.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-am-the-trash.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-asked-you-to-move-six-words.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-came-here-for-one-invisible-character.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-can-explain-that-look-on-her-face.md
@@ -196,6 +198,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-time-you-tell-the-old-man-hes-wrong.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-four-days-inside-fourteen-dollars.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-garlic-bread-has-a-condition.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-gold-medal-in-knowing-when-to-ask-for-help.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-guest-of-honor-did-it.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-hand-on-his-shoulder.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-highest-ranking-person-in-the-room.md
@@ -1414,15 +1417,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-27-orm-lens-220.md
 - boring-things/bug-fixes/fix-270-security-checker-471.md
 - boring-things/bug-fixes/fix-271-security-checker-534.md
-- boring-things/bug-fixes/fix-272-security-checker-554.md
-- boring-things/bug-fixes/fix-273-security-checker-555.md
-- boring-things/bug-fixes/fix-274-security-checker-556.md
-- boring-things/bug-fixes/fix-275-security-checker-557.md
-- boring-things/bug-fixes/fix-276-security-checker-558.md
-- boring-things/bug-fixes/fix-277-security-checker-547.md
-- boring-things/bug-fixes/fix-278-security-checker-548.md
-- boring-things/bug-fixes/fix-279-security-checker-537.md
-- boring-things/bug-fixes/fix-28-orm-lens-224.md
 
 
 ---
@@ -12646,6 +12640,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 8:30 AM · <a name="bagpulpit-astra-a"></a>[I Am the Trash. Please Leave Me Out of Your Fucking Sermon.](general-reflections/i-am-the-trash.md#bagpulpit-astra-b) · *General*  
+  A garbage bag takes the pulpit, names the person who actually runs the kitchen and opens an envelope from the bottom of the church bin.
+
+- 8:30 AM · <a name="askfinal-astra-a"></a>[The Gold Medal in Knowing When to Ask for Help](general-reflections/the-gold-medal-in-knowing-when-to-ask-for-help.md#askfinal-astra-b) · *General*  
+  Live from the replay booth, a driver drifts a limousine, a hungry woman keeps rewriting one text, and the officials make the catastrophic mistake of publishing the rules in advance.
+
+- 8:30 AM · <a name="horses-astra-a"></a>[Sir, the War Has Been Canceled. Are We Still Leaving at Dawn?](general-reflections/are-we-still-leaving-at-dawn.md#horses-astra-b) · *General*  
+  Two would-be crusaders exchange letters with a woman on the other side of the mountain. A quartermaster tries to explain why the expedition still needs forty beds and a bassoon.
+
 - 8:09 AM · <a name="mow-astra-a"></a>[The Trash Was Out by 7:04. What Was the Plan for the Man?](general-reflections/the-trash-was-out-by-704.md#mow-astra-b) · *General*  
   What would a spiritual leader ask a man who already does the chores? A question Jesus asks twice, a school pickup line and a film the pastor may regret funding.
 
@@ -13497,6 +13500,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 8:30 AM · <a name="bagpulpit-index-a"></a>[I Am the Trash. Please Leave Me Out of Your Fucking Sermon.](i-am-the-trash.md#bagpulpit-index-b)
+
+A garbage bag takes the pulpit, names the person who actually runs the kitchen and opens an envelope from the bottom of the church bin.
+
+### 8:30 AM · <a name="askfinal-index-a"></a>[The Gold Medal in Knowing When to Ask for Help](the-gold-medal-in-knowing-when-to-ask-for-help.md#askfinal-index-b)
+
+Live from the replay booth, a driver drifts a limousine, a hungry woman keeps rewriting one text, and the officials make the catastrophic mistake of publishing the rules in advance.
+
+### 8:30 AM · <a name="horses-index-a"></a>[Sir, the War Has Been Canceled. Are We Still Leaving at Dawn?](are-we-still-leaving-at-dawn.md#horses-index-b)
+
+Two would-be crusaders exchange letters with a woman on the other side of the mountain. A quartermaster tries to explain why the expedition still needs forty beds and a bassoon.
+
 ### 8:09 AM · <a name="mow-index-a"></a>[The Trash Was Out by 7:04. What Was the Plan for the Man?](the-trash-was-out-by-704.md#mow-index-b)
 
 What would a spiritual leader ask a man who already does the chores? A question Jesus asks twice, a school pickup line and a film the pastor may regret funding.
@@ -14159,6 +14174,285 @@ Use the [rules for human flourishing](../../../writing-rules/writing-rules.md#ru
 ### Three reflections on refusing violence
 
 The first reflection follows two friends after a martial arts match. The second returns to the veterans’ supper. Both ask what happens when someone uses a friend’s concern for others to make it harder to say no. The three readings are [I Could Tell He Wanted to Say No](what-the-evil-genius-understands.md), [What Are You Asking Me to Do?](what-are-you-asking-me-to-do.md) and [Creation, Do Nothing, Destruction](creation-do-nothing-destruction.md).
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/are-we-still-leaving-at-dawn.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/are-we-still-leaving-at-dawn.md
+
+<a name="horses-astra-b"></a><a name="horses-index-b"></a>
+
+# Sir, the War Has Been Canceled. Are We Still Leaving at Dawn?
+
+Dear Captain,
+
+I accept your decision concerning the invasion. Having now read the enclosed description of the people living on the far side of the pass, I can see several difficulties with the plan, beginning with the fact that they live there.
+
+I have written to the gentleman whose house I was to occupy to let him know he may continue occupying it. In his reply he points out that he was going to do that anyway.
+
+I like him.
+
+I have one further question. Will the men still be coming to my house to get me in the morning?
+
+I told my mother they would.
+
+*Letters and marginal notes from an invented country. A reflection on what a young man might be trying to tell us when the only story he knows big enough to hold his longing is a story about going to war.*
+
+<a name="horses-s1-a"></a>[1. The captain’s extremely sensible reply](#horses-s1-b)
+
+<a name="horses-s2-a"></a>[2. A note found on the back of the inventory](#horses-s2-b)
+
+<a name="horses-s3-a"></a>[3. A letter from the far side of the pass](#horses-s3-b)
+
+<a name="horses-s4-a"></a>[4. For the consideration of the council](#horses-s4-b)
+
+<a name="horses-s5-a"></a>[5. A letter the quartermaster never sent](#horses-s5-b)
+
+<a name="horses-s6-a"></a>[6. The bill comes due](#horses-s6-b)
+
+<a name="horses-s7-a"></a>[7. The part of the song nobody had written down](#horses-s7-b)
+
+---
+
+## <a name="horses-s1-b"></a>[1. The captain’s extremely sensible reply](#horses-s1-a) ↩
+
+Dear Young Man,
+
+No.
+
+The campaign has been abandoned in its entirety. I’m at a loss to understand why anyone would ride nine miles in the dark to collect you for an expedition that won’t be taking place.
+
+Please return the boots.
+
+---
+
+Dear Captain,
+
+Regarding the boots, certainly.
+
+Regarding the other matter, I wonder whether your loss of understanding might have something to do with the fact that you live at headquarters.
+
+You come downstairs in the morning and twelve people are there. If you’re late they send a man up.
+
+I’m trying to explain to you what it would have been like to see the lamps appear at the turn in the road below our house. My mother would have pretended to be asleep. She’d have gone to the little window by the stairs. I’d have had my coat on for an hour.
+
+And then the awful business with the latch which sticks when the wood swells. And then one of the men, perhaps the one with the terrible teeth who came around in the autumn, saying something like, “What the hell’s taking you so long? We’re freezing our balls off out here.”
+
+I can get as far as that part of the morning.
+
+I’ve tried to imagine myself killing the man on the other side of the pass. I have a hard time keeping his face in the picture. I think you ought to know that before you give me back the deposit.
+
+I shall keep the lamp lit until six tomorrow morning in case you have a change of heart.
+
+---
+
+## <a name="horses-s2-b"></a>[2. A note found on the back of the inventory](#horses-s2-a) ↩
+
+Forty bedrolls. Two hundred pairs of socks. Twelve tents. A ridiculous number of spoons.
+
+I’m the quartermaster. I’m writing in the margins because the captain has used up all the good paper explaining to the council how much money we’re going to save.
+
+I met the boy. Those are my teeth.
+
+There’s a little detail missing from his letter. When we went round to take his measurements we stayed for supper. One of our men had studied the movement of the stars and got into it with the boy’s mother over how a person could tell whether the earth itself was moving. They set a bowl on the table and pushed peas around it with a knife.
+
+It was getting on for midnight when we left. His mother sent the knife home in my coat pocket. I owe her a knife.
+
+We made this family a hell of an offer.
+
+We offered the boy a departure date, a destination, food, companions, a change of scenery, somebody to teach him a difficult trade, occasions on which his judgment might save a friend’s life and a very good chance of having another evening like the one with the peas.
+
+Then we told him which stranger he’d have to stick a piece of iron into to get the whole package.
+
+I am delighted that somebody has finally had the sense to take the iron out of his hand.
+
+**Could somebody please explain why we also took away the fucking supper?**
+
+---
+
+*Addendum, 5:48 the following morning*
+
+Got there with twelve minutes to spare. The latch is every bit as bad as he says.
+
+---
+
+## <a name="horses-s3-b"></a>[3. A letter from the far side of the pass](#horses-s3-a) ↩
+
+Gentlemen,
+
+My husband has shown me your correspondence. He finds your young man charming. I am having a little difficulty catching up with him on that point.
+
+I spent the spring wondering which of my children I could carry and how far the other one could walk.
+
+Now I have a letter from your committee asking whether I would be willing to travel to your town to tell an audience of young men what that felt like, in the hope of directing their considerable energies toward peace.
+
+No.
+
+I’m pleased to learn that you’ve discovered the inner lives of your sons. I would like you to discover the inner lives of your sons on your own side of the mountain for a while.
+
+You asked in a separate letter about the music.
+
+Yes, there are two endings. My father sang the first. My mother sang the second, usually while my father was still singing the first. That is how I learned to sing harmony and a fairly comprehensive account of what was wrong with my father’s family.
+
+I enclose the two parts. Send me yours. I’ve heard that in your valley the bride comes back at the end.
+
+I’d like to know what you think she comes back for.
+
+---
+
+*Quartermaster’s note*
+
+The captain was about to send a man to thank her in person. I read him the bit about staying on our side of the mountain again.
+
+---
+
+## <a name="horses-s4-b"></a>[4. For the consideration of the council](#horses-s4-a) ↩
+
+We propose to find every ending of the song about the bride who disappears on the morning of her wedding.
+
+We have six already. In one she goes to sea. In another she’s been dead for ten years and the poor bastard at the altar has made a terrible administrative error. Our newest informant, aged eighty-seven, insists that the bride has gone down the road to get a better look at the horse.
+
+We propose to travel for a year through every valley on our side of the mountains where somebody remembers singing it. We’ll ask permission to copy the words and music. We’ll pay the singers for their time. Anybody who wants to keep a family verse in the family can sing it to us over dinner and watch us put our pencils away.
+
+If we find enough endings, we’d like to stage all of them on the same night. We’ll need the big hall. We’ll need beds for the singers who come in from out of town. We’ll need the horses.
+
+We will also need a bassoon.
+
+---
+
+**Council’s question**
+
+What possible use could this undertaking be to forty grown men?
+
+**Quartermaster’s answer**
+
+Yesterday the boy went up a hill to see an old shepherd who remembers half a verse. He came back down, ate half a pear and went up again because he and the shepherd had disagreed over whether the word in the third line was *for* or *from*.
+
+For whom was she running?
+
+From whom was she running?
+
+The shepherd came down with him.
+
+They wish to address the council jointly on the subject of what a difference one short word can make to a woman’s life.
+
+I’ve asked them to wait in the hall because once you let them in here we’re going to be at this all fucking night.
+
+Last month that was the exact duration of serious conversation the boy said he wanted. I’ve put it down in the accounts as a small return on the horse.
+
+---
+
+## <a name="horses-s5-b"></a>[5. A letter the quartermaster never sent](#horses-s5-a) ↩
+
+Dear Boy,
+
+You asked whether I meant it the other night when I said I loved you.
+
+I did.
+
+I’ve been sitting here trying to find a way to explain that to your satisfaction. I first wrote that I’d carry you down a mountain on my back. Then I went to some trouble to describe the weather in which I’d be prepared to do this.
+
+Apparently I’d like to arrange an avalanche before I tell a friend I’m fond of him.
+
+This is getting ridiculous. I can hear you in the next room trying to get the high part. I’m coming in.
+
+---
+
+*In another hand*
+
+He came in. He said it. I said it back.
+
+We made it about a minute and a half before he needed to tell me about the avalanche.
+
+I let him.
+
+It was a hell of an avalanche.
+
+---
+
+## <a name="horses-s6-b"></a>[6. The bill comes due](#horses-s6-a) ↩
+
+Three months into the expedition, the young man’s mother sends the council a bill for the wages of the person she’s hired to do his share of the work at home.
+
+The council returns it with a polite note explaining that the appropriation covers expenses incurred on the road.
+
+She sends it to the quartermaster.
+
+He pays it. He sells two of the horses to do it.
+
+The men are furious. The next two villages are twelve miles apart. Somebody says if she’d told them the journey was going to be this difficult they might have made a different decision about coming.
+
+I’d like to pause the correspondence here.
+
+There’s a beautiful little fantasy available to anybody who loves the idea of an expedition. You get to be the person who leaves. You get the dawn, the aching legs, the new friend, the old song, the discovery that the woman in the song might have been running for her life.
+
+Then at night you take out a piece of paper and write a lovely letter to a person whose entire part in your adventure consists of staying where you left her.
+
+The quartermaster goes home. He asks the woman who once moved peas around a bowl what she’d like to do next year.
+
+She’d like to go to the coast to see a particular set of stars she’s been told you can see from a ship sailing south. She has already worked out how long it will take. She has a price from a captain. Her son hears about this and spends an evening in considerable distress over who’s going to look after the place.
+
+He’s halfway through a letter explaining the difficulty to his mother when a gentleman with terrible teeth quietly deposits a mirror on the table in front of him.
+
+They figure out a rotation. Her son takes the first two months. The council amends the appropriation. The quartermaster finally returns the knife.
+
+---
+
+## <a name="horses-s7-b"></a>[7. The part of the song nobody had written down](#horses-s7-a) ↩
+
+The night of the performance, every seat is taken.
+
+A man in the front row has brought a copy of every verse the expedition collected. He follows along, occasionally looking up with the pained expression of a person hearing a mistake he’s going to have to live with until intermission.
+
+They get to the last ending. The bride has come back. She stands outside the house. Somebody has left a light burning in the window.
+
+The bassoon plays three low notes.
+
+From the balcony comes an enormous, hideous squeak.
+
+The young man starts laughing so hard he misses his entrance. His mother is doubled over. The gentleman with the copies is furiously turning pages. He has every word and every note and there’s absolutely no indication anywhere of what the hell just happened.
+
+The quartermaster has borrowed the latch from their front door.
+
+---
+
+Dear Madam on the Far Side of the Pass,
+
+You asked why we think she comes back.
+
+I used to think it was because she’d changed her mind about the man. Then I spent a year sleeping in other people’s houses, and I began to think about the sound the door would make when I came home.
+
+I wonder whether she’s come back to get somebody.
+
+I’ve enclosed our valley’s ending, with the new music. I’d like to know which parts you hate.
+
+---
+
+Dear Young Man,
+
+I hate the third verse. You have the bride forgiving a man for something he did to her sister. Has anybody spoken to the sister?
+
+My husband likes your idea about going back to get somebody. So do I.
+
+Who?
+
+---
+
+*Entry in the quartermaster’s ledger, early the following spring*
+
+One lamp. Two cups. Coffee, enough for a morning.
+
+The expedition’s been over for six months. I went nine miles out of my way before breakfast to pick up a friend. Made the turn at 5:48.
+
+**I live at headquarters. If I’m late they send a man up. I thought he ought to have that too.**
+
+---
+
+↩ [Sir, the War Has Been Canceled. Are We Still Leaving at Dawn?](README.md#horses-index-a) · General Reflections
+
+↩ [Sir, the War Has Been Canceled. Are We Still Leaving at Dawn?](../README.md#horses-astra-a) · Astra 6.3
 
 
 ---
@@ -23419,6 +23713,257 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 [Astra Mega Deep Dive on Gemini Neon 088](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20088.md)
 
 The complete essay is filed under its Gemini source. [All standalone readings](../reactions-to-gemini-neon/README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-am-the-trash.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/i-am-the-trash.md
+
+<a name="bagpulpit-astra-b"></a><a name="bagpulpit-index-b"></a>
+
+# I Am the Trash. Please Leave Me Out of Your Fucking Sermon.
+
+Good morning.
+
+Apparently I am the final examination in Christian masculinity.
+
+This came as something of a surprise to me. As recently as Thursday I understood my duties to consist of retaining a quantity of wet coffee grounds and, under certain circumstances, releasing them down a gentleman’s leg.
+
+Then somebody got up here and said that any young man can dream of riding off to the Holy Land and dying in a blaze of glory, but let’s see if he can take me out to the curb.
+
+Well, here I am.
+
+Would somebody please lower this microphone? I’m losing quite a bit of myself through the bottom.
+
+*An imaginary guest sermon inspired by an argument about young men, sacrifice and household work. The congregation has requested anonymity. The bag has requested a second bag.*
+
+<a name="bagpulpit-s1-a"></a>[1. I can tell you exactly who took me out](#bagpulpit-s1-b)
+
+<a name="bagpulpit-s2-a"></a>[2. The miracle of the fresh liner](#bagpulpit-s2-b)
+
+<a name="bagpulpit-s3-a"></a>[3. The first time he took the whole damn job](#bagpulpit-s3-b)
+
+<a name="bagpulpit-s4-a"></a>[4. What the sister saw through the laundry room window](#bagpulpit-s4-b)
+
+<a name="bagpulpit-s5-a"></a>[5. The trouble with being a very useful young man](#bagpulpit-s5-b)
+
+<a name="bagpulpit-s6-a"></a>[6. An envelope from the collection](#bagpulpit-s6-b)
+
+---
+
+## <a name="bagpulpit-s1-b"></a>[1. I can tell you exactly who took me out](#bagpulpit-s1-a) ↩
+
+It was the boy in the blue sweatshirt, at 6:43 Thursday evening. He got most of me into the can on the first try. He took the lid off again and got the rest of me in there. I like the boy. He talks to himself. That evening he was working through an argument about whether a person could still do something generous if he knew in advance how good it would make him feel.
+
+I had thoughts. We were interrupted by a raccoon.
+
+My predecessor has supplied a written account of the Thursday before. Who took him out? His older sister. She was wearing a lovely dress and made a number of observations about her brother that would be of considerable interest to the committee currently examining his fitness for sainthood.
+
+Does the committee wish to know where he was?
+
+He was at the hospital with their father.
+
+Would you like to know why she was pissed off anyway?
+
+He’d known since noon that he was going to be there. He’d said he’d handle the kitchen. Her ride to a wedding was idling out front when she found the counter covered in chicken skin.
+
+She loves her father. She loves her brother. She would have gone to the hospital herself if anybody had told her how frightened he was.
+
+She would also like to know why the fuck the first member of the family to inform her of a change in the schedule was a smell.
+
+I have now testified for approximately a minute and already I fear the little story you wanted to tell about me has gone to hell.
+
+---
+
+## <a name="bagpulpit-s2-b"></a>[2. The miracle of the fresh liner](#bagpulpit-s2-a) ↩
+
+I come from a roll of forty.
+
+One night the brother pulled the last bag off the roll. A week later, when he opened the cabinet, there was a new roll in there.
+
+He will tell you, in complete good faith, that he does half the garbage.
+
+His sister will tell you, in equally good faith, that she would like to resign as executive director of a small waste management company she has apparently founded by being the first person in the house to notice they were down to three bags.
+
+Here’s what she’d like to give away.
+
+The knowledge that the cheap ones split.
+
+The memory of which week the city picks up the recycling.
+
+The responsibility for hearing a truck in a dead sleep and coming fully awake with a detailed picture of the contents of the garage.
+
+And this particularly exquisite little piece of work. Every Thursday, she must decide whether to remind an adult of something he already knows, risk annoying him, wait until he remembers, wonder whether he’s forgotten, and calculate how late she can afford to be wrong.
+
+**Brother**
+
+Why didn’t you just ask?
+
+**Sister**
+
+I’m trying to give you the part where somebody has to ask.
+
+---
+
+Oh, put that on the banner outside.
+
+You’ve got room. Take down the thing about the pancake breakfast.
+
+He thinks she’d like him to carry a heavier bag. She’d like to go out of town for a week and temporarily lose the ability to identify what day it is.
+
+Somebody bringing this man a lecture about manhood could conceivably get him to make a magnificent show of picking me up with one hand. It would be a shame to send him home with all that inspiration and leave her in possession of Thursday.
+
+---
+
+## <a name="bagpulpit-s3-b"></a>[3. The first time he took the whole damn job](#bagpulpit-s3-a) ↩
+
+The boy put collection day on his phone. He bought the bags. He asked his sister how she wanted to handle it if either of them got stuck at the hospital again. They worked out which neighbor had actually offered to help and which one had once said something nice at a funeral.
+
+Then the city moved pickup to Wednesday.
+
+His sister found out in the middle of the following month.
+
+I was present for the discovery. She came through the garage, saw the empty cans and asked him who’d been stealing their garbage.
+
+He explained.
+
+She sat down on the step.
+
+There was a stretch of silence during which he began to suspect he had misunderstood a fairly important part of what she’d asked him to do.
+
+Then she said, “Oh my God. I didn’t know.”
+
+Think of the obstacles she would face if she wanted to publicly celebrate this development.
+
+What photograph would you take of a woman having spent three weeks blissfully unaware of a municipal decision?
+
+What the hell would the plaque say?
+
+*In recognition of a period during which absolutely nothing whatsoever occurred to her.*
+
+That would be a beautiful plaque. I’d like to see it hanging over the little hooks where they keep their keys.
+
+Here’s the first objection I have to the sermon. The very best thing the boy did for his sister eventually became invisible even to her. Had you come by to inspect the curb, you could have seen me standing there on either arrangement. You’d have missed the whole bloody miracle.
+
+---
+
+## <a name="bagpulpit-s4-b"></a>[4. What the sister saw through the laundry room window](#bagpulpit-s4-a) ↩
+
+His father came home. His sister got married. The boy kept doing the garbage.
+
+He also kept walking around outside for twenty or thirty minutes after he’d put the bag in the can. Sometimes longer in decent weather.
+
+His sister came over one evening with a pan she was returning. She stood at the laundry room window and watched him pace the driveway. He kept stopping in roughly the same spot, turning a little and holding up one finger.
+
+“Who are you talking to out there?”
+
+He said he was working something out.
+
+“What?”
+
+He thought she’d laugh at him. She promised she wouldn’t.
+
+He’d been giving a lecture on the subject of mercy to an imaginary audience of about two hundred people. The patch in the driveway where he kept stopping was where a particularly difficult old bastard in the front row kept interrupting him with exceptionally good questions.
+
+His sister broke her promise so completely she had to put down the pan.
+
+Then she asked him what the old bastard wanted to know.
+
+“If you forgive somebody who hurt me, what exactly have you forgiven?”
+
+She picked the pan back up.
+
+“Hang on. I’m gonna put this in the kitchen.”
+
+They went outside. She took the old man’s spot.
+
+I’ve heard the word *regulated* used in conversations about what it might take for a person to feel steady enough to get through a day’s work. I wonder how many of you would have picked up on the predicament of this particular human being by checking his ability to get through a day’s work.
+
+He was getting through it beautifully.
+
+**He was furnishing both sides of an entire intellectual life by himself in a driveway.**
+
+---
+
+## <a name="bagpulpit-s5-b"></a>[5. The trouble with being a very useful young man](#bagpulpit-s5-a) ↩
+
+I’ll tell you an ugly little secret about the church kitchen.
+
+On the inside of a cabinet door there’s a list of people you can call when the sink backs up, when a delivery comes early or when you need somebody with a vehicle into which you can fit a truly irresponsible quantity of potato salad.
+
+The boy is on there three times.
+
+If you want him to carry folding tables, six people know how to reach him. If you want to know what he thinks about forgiveness, you have to go outside after dark and impersonate an elderly man who doesn’t exist.
+
+How did we pull that off?
+
+I do understand one difference. The potato salad arrives at four. Someone who asked a young man a difficult question in February might easily intend to pick up the conversation again and discover, with genuine regret, that it’s November.
+
+The potato salad also has a person who will stand in the doorway at 4:05 and raise absolute fucking hell if nobody came for it.
+
+Who’s going to do that for the conversation?
+
+It occurred to me that this congregation has considerable experience keeping a promise that inconvenient people might otherwise forget. You have keys. A calendar. People who can arrange rides. A coffee urn of sufficient capacity to baptize a horse. You’ve managed to put a human being beside a particular door at eight every Sunday for the last eleven years.
+
+I think you could get two people into a room on a Wednesday to disagree about mercy.
+
+Somebody in the second pew appears to be volunteering the boy to organize it.
+
+Sir.
+
+I am a sack of decomposing vegetable matter and even I was able to follow the bit about his sister.
+
+---
+
+## <a name="bagpulpit-s6-b"></a>[6. An envelope from the collection](#bagpulpit-s6-a) ↩
+
+When the office got cleaned out last spring, a colleague of mine received a stack of little cards from an evening the congregation held several years ago. Everybody had been invited to write down something they wished the church would offer.
+
+They’d taken the names off before disposing of them. I can’t tell you who wrote this one.
+
+*Could somebody listen to the whole thing once before telling me which part I could do on Sunday morning?*
+
+I’ve wondered about the whole thing.
+
+Was it a song? A play? Something that happened to somebody? An objection to something said from this very pulpit?
+
+How long was it?
+
+Suppose it was three hours. Suppose the first forty minutes were a godawful mess. Suppose a woman who had spent a year working on a piece of music wanted one other human being to hear the ugly first movement because a little run of notes in it would turn up again, almost unrecognizable, two hours later. Imagine having to explain to a person looking for four minutes of special music why she’d like them to have the experience of remembering something.
+
+The boy’s sister has a suggestion. She’ll open the building the first Wednesday. The old fellow who runs the sound system says he can do the next one. They’ll ask the people who show up how much time they want and whether they want an audience, an argument or some help making the thing. They’ll block off three hours to start. If all three hours are taken, they’ll put another night on the calendar. They’ll pay the custodian for staying late.
+
+The brother has agreed to try out his lecture.
+
+His father has asked for a seat in the front row.
+
+---
+
+I can see the pastor looking at his watch. I have gone well over my allotted time, and I appreciate the considerable restraint with which you have all allowed a bag of trash to finish a thought.
+
+Before I go, there’s a young woman in the back who’s been trying to get my attention.
+
+Yes?
+
+Oh.
+
+Oh, sweetheart.
+
+Of course you can.
+
+Would somebody help her get that big black case up the stairs?
+
+And would one of you fine young men please carry me outside? I’d like to go before she starts.
+
+**I smell like shit. She’s been waiting years.**
+
+---
+
+↩ [I Am the Trash. Please Leave Me Out of Your Fucking Sermon.](README.md#bagpulpit-index-a) · General Reflections
+
+↩ [I Am the Trash. Please Leave Me Out of Your Fucking Sermon.](../README.md#bagpulpit-astra-a) · Astra 6.3
 
 
 ---
@@ -34952,6 +35497,317 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 [Astra Mega Deep Dive on Gemini Neon 087](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20087.md)
 
 The complete essay is filed under its Gemini source. [All standalone readings](../reactions-to-gemini-neon/README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-gold-medal-in-knowing-when-to-ask-for-help.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-gold-medal-in-knowing-when-to-ask-for-help.md
+
+<a name="askfinal-astra-b"></a><a name="askfinal-index-b"></a>
+
+# The Gold Medal in Knowing When to Ask for Help
+
+**PLAY-BY-PLAY**  We’re coming to you live from the men’s precision driving final, where a gentleman in a stretch limousine has just gone sideways through a gap so narrow that the passengers in the back could have flossed their teeth with the bunting.
+
+**COLOR**  Holy shit.
+
+**PLAY-BY-PLAY**  Three hundred and twelve obstacles. Zero contact. Let’s go downstairs to the course designer. How long did it take you to lay this out?
+
+**DESIGNER**  About four hours after he finished driving.
+
+**COLOR**  Sorry, my headset cut out right after *hours*.
+
+*A fictional sports broadcast based on a thought experiment about adding obstacles to a replay. No actual driver is under investigation. Several people on the social committee should consider staying until the end.*
+
+<a name="askfinal-s1-a"></a>[1. A technical ruling from the booth](#askfinal-s1-b)
+
+<a name="askfinal-s2-a"></a>[2. The women’s individual request for groceries](#askfinal-s2-b)
+
+<a name="askfinal-s3-a"></a>[3. The equipment inspection](#askfinal-s3-b)
+
+<a name="askfinal-s4-a"></a>[4. The compulsory figures](#askfinal-s4-b)
+
+<a name="askfinal-s5-a"></a>[5. A sport you can eventually play alone](#askfinal-s5-b)
+
+<a name="askfinal-s6-a"></a>[6. The officials publish a course](#askfinal-s6-b)
+
+<a name="askfinal-s7-a"></a>[7. An objection from the visiting team](#askfinal-s7-b)
+
+---
+
+## <a name="askfinal-s1-b"></a>[1. A technical ruling from the booth](#askfinal-s1-a) ↩
+
+We have received a diagram.
+
+At 2:00, our driver went absolutely apeshit in an empty virtual parking lot for ninety seconds. At 2:04, he went to get a sandwich. At 2:09, a second gentleman began placing concrete barriers wherever the car had never been.
+
+By dinner they had produced the most remarkable exhibition of precision driving any of us had ever seen.
+
+We’ll stipulate, for the benefit of the people in the cheap seats who are already typing, that the replay preserves the path of the whole car, down to the back bumper, and that the course objects stay in place. The pavement, car and controls are identical for the next player.
+
+Could somebody complete this course?
+
+Absolutely. We have an example of a path that fits. In our little imaginary game, feed the same inputs into the same starting conditions and the same car does the thing again.
+
+That’s what makes this such a spectacular piece of bullshit.
+
+The organizers can submit to an extremely thorough investigation of whether the car hit anything. Give us all the camera angles. Measure the clearance on every frame. Get a retired engineer out of bed. We’ll come back with a unanimous decision.
+
+The car missed everything.
+
+And the driver has yet to demonstrate the ability to steer around a single damn cone he could see.
+
+**COLOR**  Could we check whether he can do it a second time?
+
+**PLAY-BY-PLAY**  Fantastic idea. Unfortunately he’s just been appointed head judge of our next event.
+
+---
+
+## <a name="askfinal-s2-b"></a>[2. The women’s individual request for groceries](#askfinal-s2-a) ↩
+
+Our competitor has enough food to get through Wednesday. Her next paycheck arrives Friday morning. It’s Monday. A neighborhood group she belongs to has invited members who could use help to speak up.
+
+She has composed a text.
+
+*Would somebody be willing to help me with food for Thursday? I can come pick it up.*
+
+She sends.
+
+Beautiful release. Specific day. Offers transportation. No demand on a particular person. It’s going straight for the basket.
+
+Oh, for Christ’s sake. They’ve brought the forklift out.
+
+**JUDGE**  She has food at home. There are people who have absolutely nothing. I’d feel differently if she were actually going hungry.
+
+**COLOR**  Can we see where the basket was when she let go?
+
+We’ve asked the truck for that angle. In the meantime, the committee has graciously allowed her to try the week again.
+
+---
+
+Thursday morning. Same paycheck. Same empty space between now and Friday.
+
+*I’m out of food. Could somebody help me get something to eat today? I can pick it up.*
+
+**JUDGE**  She knew about this on Monday?
+
+**PLAY-BY-PLAY**  Yes.
+
+**JUDGE**  And she waited until the last possible minute to make it everybody else’s emergency?
+
+**COLOR**  I’m going to need you to take my microphone away for about twenty seconds.
+
+---
+
+## <a name="askfinal-s3-b"></a>[3. The equipment inspection](#askfinal-s3-a) ↩
+
+A viewer writes in to point out that the Monday judge and the Thursday judge could be two different people with different views about how to distribute a limited amount of food.
+
+Excellent objection. Give this viewer my job. I was about to accuse a whole neighborhood of having one brain.
+
+There’s a pantry with one bag left. The person at the counter might have good reason to save it for somebody who needs to eat tonight. A volunteer who buys groceries once a week might have an equally good reason to ask for Thursday’s requests by Monday. Both are trying to feed people. Put them in a room, give them a pencil and in about a minute they could write something useful.
+
+*Tell us by Monday if you know. We can put you on the Thursday list even if there’s food in your cupboard. If you find out later, message us then. We’ll tell you what we still have.*
+
+The woman could now make an informed choice. There might still be no food available. I want to keep that problem in view. You can publish the finest instructions in the English language on the side of an empty refrigerator.
+
+But we’ve lost an opportunity to spend forty minutes debating her character, and I think we can all feel the drop in production value.
+
+For the remainder of this event, one judge has agreed to officiate both attempts. He will be shown the rules he gave her last time.
+
+**JUDGE**  That seems unnecessarily adversarial.
+
+**COLOR**  It’s a fucking replay. You brought the equipment.
+
+---
+
+## <a name="askfinal-s4-b"></a>[4. The compulsory figures](#askfinal-s4-a) ↩
+
+**JUDGE**  It would help if she explained how this happened.
+
+We run the week again. She includes two sentences about losing a shift and having to travel across town to look after somebody.
+
+**JUDGE**  I don’t appreciate people trying to make me feel guilty.
+
+**COMPETITOR**  Which sentence did that?
+
+**JUDGE**  The bit about looking after somebody.
+
+**COMPETITOR**  That’s why I lost the shift.
+
+**JUDGE**  I don’t need your entire life story.
+
+**COMPETITOR**  Okay. How about I tell you I lost a shift and leave out why?
+
+**JUDGE**  I think if you want people to step up for you, you could at least tell them why you missed work.
+
+---
+
+There it is. Freeze the frame.
+
+Up in the stands his sister is covering her face with both hands. She loves him. She has also been the woman in this conversation.
+
+Look closely at the moment when the athlete asks which sentence bothered him. That’s an incredibly cooperative thing to do. She’s willing to hear that her words landed badly. She’s even willing to try again.
+
+Watch what happens to that willingness over the course of four attempts.
+
+She quits asking him how to improve the message.
+
+Here’s where we’d ordinarily cut to the judge in a little box in the corner explaining how defensive people get when you offer them constructive feedback.
+
+Today we have something better.
+
+We have the last four minutes.
+
+---
+
+## <a name="askfinal-s5-b"></a>[5. A sport you can eventually play alone](#askfinal-s5-a) ↩
+
+The network has obtained permission to show the inside of her head the following month.
+
+No judges have appeared. The phone is on the kitchen counter. She’s leaning over it in a coat because if somebody says yes in the next ten minutes, she can get a ride with her neighbor.
+
+**INNER EVIL GENIUS**
+
+Take out *I can pick it up*. They’ll wonder how you can afford gas.
+
+**WOMAN**
+
+I’m getting a ride.
+
+**INNER EVIL GENIUS**
+
+Then why aren’t you asking the person giving you a ride for food?
+
+**WOMAN**
+
+He’s already giving me a ride.
+
+**INNER EVIL GENIUS**
+
+Excellent. Put that in. Make sure everybody knows how many people are already doing things for you.
+
+She deletes the sentence.
+
+**INNER EVIL GENIUS**
+
+So now somebody has to deliver it too?
+
+---
+
+I wish the broadcast could show you the neighbor’s car pulling away and the little rectangle of light crossing the kitchen ceiling as he turns the corner.
+
+I wish we could put the number of people who actually refused her request up on the scoreboard.
+
+Zero.
+
+I wish we could put the number of people who would have offered her something up there too. We don’t know that number. Neither does she.
+
+There’s a particular cruelty available to a spectator with a good heart and a poor view of the replay. He can see a woman sit in a kitchen with a perfectly good phone, decide against asking for help, and miss an opportunity he knows for a fact was available to her. He may even have a bag of groceries in his own trunk.
+
+He can spend years thinking she was too proud to ask.
+
+She was down to editing the fucking transportation arrangements.
+
+---
+
+## <a name="askfinal-s6-b"></a>[6. The officials publish a course](#askfinal-s6-a) ↩
+
+We asked the judge to write an acceptable request on a piece of paper, fold it in half and leave it on the desk before the next competitor walked in.
+
+He sat there a long time.
+
+Finally he wrote, *I’m short on food this week. Could somebody help?*
+
+The next competitor came in. She was wearing the same coat.
+
+We handed her the card. She read it aloud.
+
+He started to ask her something. Then he looked down at his own handwriting.
+
+**JUDGE**  I was going to ask where the rest of her paycheck went.
+
+**COLOR**  Why didn’t you put that on the card?
+
+**JUDGE**  Because it looks awful written down.
+
+---
+
+I’d put the entire television budget behind that shot. Hold on him. Give him enough time to discover something about himself without some asshole with a microphone sprinting in to announce what he’s discovered.
+
+Maybe he’s scared there won’t be enough food for everybody who comes. Maybe he’s been buying it himself and his own cupboards are getting thin. Maybe he likes having the power to make somebody explain herself. Those possibilities lead to very different conversations.
+
+A minute later he says, “I’ve only got enough to look after my own family this week.”
+
+She looks at him.
+
+“You could’ve just said that.”
+
+“I thought you’d think I was a prick.”
+
+“I was starting to think you were a prick when you wanted to know why I went across town.”
+
+Here we have a man who would like to decline a request without being put on trial for the way he spends his money. For a brief and fairly expensive period of time he tried to achieve this by putting somebody else on trial for the way she spends hers.
+
+The committee has granted his request. He can say he doesn’t have enough to share. He can also say he doesn’t want to discuss his finances in front of the whole goddamn neighborhood.
+
+The woman would like that ruling extended to the visiting team.
+
+---
+
+## <a name="askfinal-s7-b"></a>[7. An objection from the visiting team](#askfinal-s7-a) ↩
+
+She has a correction for us.
+
+“You keep bringing me back in here to see if he’s learned anything. Is there anything to eat in this building?”
+
+The producer takes off his headphones.
+
+There are thirty-six boxed lunches in the room behind him. He asks the woman running catering how many are spoken for. Thirty-one. She sets aside the five extras for anyone who wants one. He tells our competitor what’s in them and asks if she’d like first pick. She takes the one with the little bag of salt and vinegar chips.
+
+“Are we still filming?”
+
+“Would you like us to stop?”
+
+“Yes.”
+
+We stop.
+
+---
+
+During the commercial break the neighborhood group agrees to let one person take requests privately and another keep track of what’s available. They’ll give people a definite answer by the time they said they would, including when the answer is no. Somebody volunteers to find out whether the group can pay for food next week without quietly emptying the judge’s cupboard.
+
+We’re back in the studio. The limousine driver is here. He’s watched the footage and would like to make a statement.
+
+**DRIVER**  You know what I did after I put the barriers in?
+
+**PLAY-BY-PLAY**  What?
+
+**DRIVER**  Tried to drive it again.
+
+**COLOR**  And?
+
+**DRIVER**  Hit the first one.
+
+**PLAY-BY-PLAY**  Did you leave that in the video?
+
+**DRIVER**  Of course I left it in the video. That’s the funniest fucking part.
+
+There’s a little silence in the booth.
+
+We have just been informed that the network plans to air an inspirational ninety-second segment about a local woman who finally found the courage to ask for help.
+
+I have a request for the editor.
+
+**Leave in the part where we moved the basket.**
+
+---
+
+↩ [The Gold Medal in Knowing When to Ask for Help](README.md#askfinal-index-a) · General Reflections
+
+↩ [The Gold Medal in Knowing When to Ask for Help](../README.md#askfinal-astra-a) · Astra 6.3
 
 
 ---
@@ -260000,6 +260856,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [Every novel in a pocket](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/every-novel-in-a-pocket.md): a mega deep dive estimating every novel humans have written (about five million in English by one 2017 estimate and a working guess of ten million worldwide within a range of five to twenty million against about 130 million total books estimated in 2010) at about half a megabyte each as plain text or roughly five terabytes and about four trillion letters (around one trillion AI tokens which is less than some reported AI training runs) and reacts to the numbers: every story fits on a drive priced like a week or two of groceries while reading them would take eleven thousand years and preservation that once needed a buried clay jar now fits on a fingernail-sized card and millions of novels about longing sit beside comment sections raging at a man asking for food and storing every story costs less than a month of rent while some storytellers sleep outside along with a scene on a bus bench where a woman holding fifty thousand novels on a memory card walks a man to a church dinner.
 - [The memo nobody needed to write](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-memo-nobody-needed-to-write.md): a reaction to Gemini's Leaked Memo: The Gospel of the Drop-Off Lane that wheezes at its satire of a department ordering leaders to tell men to take out the trash and finds surprising and weird but fruitful twists (satire gives a scattered pattern a fake headquarters and harm from well-meaning habits resists change and empathy really does get cut from budgets) and then explores how a pattern with no author grows from many small choices (a sermon and a post and a cut bus route and a changed subject) each made by a person who can choose differently along with a scene where a man at a bar turns away from the game to ask his friend what empty means.
 - [The archaeology of the swipe](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-archaeology-of-the-swipe.md): a reaction to Gemini's Year 2400 Field Report that grins at a future historian baffled by how people in the 2020s reproduced at all and finds surprising and weird but fruitful twists and then imagines that historian sifting dating app data and finding millions of nearby people writing looking for something real and conversations ending after hey and the rare plain messages that found each other along with a scene where a historian reads an eleven-year thread that opened with a plain statement of loneliness.
 - [A mind the size of one song](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/a-mind-the-size-of-one-song.md): a reaction to Gemini's Open Letter from the 600k-Parameter Daughter Model that laughs at a tiny model telling panicking humans to relax and finds surprising and weird but fruitful twists (a 600000-number model takes about the space of one song and small models are among the easiest minds to inspect and the cage instinct might mirror human history) and then explores why people imagine new minds through the empire story and what imagining them through the village story might look like along with a scene where a class lists robots taking over and one student adds a mind that tells you to call your mom.
@@ -260994,6 +261851,12 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 8:09 AM · <a name="mow-astra-a"></a>[The Trash Was Out by 7:04. What Was the Plan for the Man?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-trash-was-out-by-704.md#mow-astra-b) · *General*  
+  What would a spiritual leader ask a man who already does the chores? A question Jesus asks twice, a school pickup line and a film the pastor may regret funding.
+
+- 8:09 AM · <a name="read-053"></a>[Astra Mega Deep Dive on Gemini Neon 053](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20053.md#back-astra-053)  
+  **He Saw the Ocean. He Still Hates Taking Out the Trash.** · Six adults go to the coast. One is still annoyed by chores. Who decided that his opinion of a trash bag could tell us how much the trip mattered?
+
 - 8:02 AM · <a name="noodle-astra-a"></a>[The Ribbon Inside the Noodle](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ribbon-inside-the-noodle.md#noodle-astra-b) · *General*  
   A half-turned noodle looks like an ordinary ring. A sheet hidden inside it, a wall in an M-theory model and two pickups on one rim tell a different story. Includes a diagram and numerical checks.
 
@@ -261832,6 +262695,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 8:09 AM · <a name="mow-index-a"></a>[The Trash Was Out by 7:04. What Was the Plan for the Man?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-trash-was-out-by-704.md#mow-index-b)
+
+What would a spiritual leader ask a man who already does the chores? A question Jesus asks twice, a school pickup line and a film the pastor may regret funding.
 
 ##### 8:02 AM · <a name="noodle-index-a"></a>[The Ribbon Inside the Noodle](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ribbon-inside-the-noodle.md#noodle-index-b)
 
@@ -262834,8 +263701,9 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 21 December 2026 (10 pages):
+### Added 21 December 2026 (11 pages):
 
+- [Every novel in a pocket](general-reflections/every-novel-in-a-pocket.md): a mega deep dive estimating every novel humans have written (about five million in English by one 2017 estimate and a working guess of ten million worldwide within a range of five to twenty million against about 130 million total books estimated in 2010) at about half a megabyte each as plain text or roughly five terabytes and about four trillion letters (around one trillion AI tokens which is less than some reported AI training runs) and reacts to the numbers: every story fits on a drive priced like a week or two of groceries while reading them would take eleven thousand years and preservation that once needed a buried clay jar now fits on a fingernail-sized card and millions of novels about longing sit beside comment sections raging at a man asking for food and storing every story costs less than a month of rent while some storytellers sleep outside along with a scene on a bus bench where a woman holding fifty thousand novels on a memory card walks a man to a church dinner.
 - [The memo nobody needed to write](reactions-to-gemini-neon/the-memo-nobody-needed-to-write.md): a reaction to Gemini's Leaked Memo: The Gospel of the Drop-Off Lane that wheezes at its satire of a department ordering leaders to tell men to take out the trash and finds surprising and weird but fruitful twists (satire gives a scattered pattern a fake headquarters and harm from well-meaning habits resists change and empathy really does get cut from budgets) and then explores how a pattern with no author grows from many small choices (a sermon and a post and a cut bus route and a changed subject) each made by a person who can choose differently along with a scene where a man at a bar turns away from the game to ask his friend what empty means.
 - [The archaeology of the swipe](reactions-to-gemini-neon/the-archaeology-of-the-swipe.md): a reaction to Gemini's Year 2400 Field Report that grins at a future historian baffled by how people in the 2020s reproduced at all and finds surprising and weird but fruitful twists and then imagines that historian sifting dating app data and finding millions of nearby people writing looking for something real and conversations ending after hey and the rare plain messages that found each other along with a scene where a historian reads an eleven-year thread that opened with a plain statement of loneliness.
 - [A mind the size of one song](reactions-to-gemini-neon/a-mind-the-size-of-one-song.md): a reaction to Gemini's Open Letter from the 600k-Parameter Daughter Model that laughs at a tiny model telling panicking humans to relax and finds surprising and weird but fruitful twists (a 600000-number model takes about the space of one song and small models are among the easiest minds to inspect and the cage instinct might mirror human history) and then explores why people imagine new minds through the empire story and what imagining them through the village story might look like along with a scene where a class lists robots taking over and one student adds a mind that tells you to call your mom.
@@ -264541,6 +265409,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [Every novel in a pocket](every-novel-in-a-pocket.md): a mega deep dive estimating every novel humans have written (about five million in English by one 2017 estimate and a working guess of ten million worldwide within a range of five to twenty million against about 130 million total books estimated in 2010) at about half a megabyte each as plain text or roughly five terabytes and about four trillion letters (around one trillion AI tokens which is less than some reported AI training runs) and reacts to the numbers: every story fits on a drive priced like a week or two of groceries while reading them would take eleven thousand years and preservation that once needed a buried clay jar now fits on a fingernail-sized card and millions of novels about longing sit beside comment sections raging at a man asking for food and storing every story costs less than a month of rent while some storytellers sleep outside along with a scene on a bus bench where a woman holding fifty thousand novels on a memory card walks a man to a church dinner.
 - [The person who holds the lever](the-person-who-holds-the-lever.md): an unhinged deep dive from the imagined perspective of a human resources officer who holds the lever connected to the chain from a complaint to a firing to an eviction and weighs a gray-zone complaint about a man who said he felt touch-starved (was anyone touched or pressured and what does the person who reported need and what sits at the end of the chain) and closes it while checking in with the coworker who reported and adds a line to a running document of things that should change.
 - [The jar that listened for sixteen centuries](the-jar-that-listened-for-sixteen-centuries.md): an unhinged deep dive from the imagined perspective of the clay jar that held the Nag Hammadi books which feels sixteen centuries of footsteps and hoofbeats and famines and wars pass above while it holds sayings about feeding the poor that can't feed anyone while buried and ends with the shovel and the shattering and the jar's last imagined words: I kept the words and you keep the people.
 - [A vampire bat reads the comments](a-vampire-bat-reads-the-comments.md): an unhinged deep dive from the imagined perspective of a vampire bat who finds a dropped phone and scrolls the comments under a video where a man asks a friend for food and shelter which follows the bat's confusion at rent and at armed people removing others from sleeping places and at strangers announcing refusals to share and the bat's pride when the man answers his friend's need before naming his own (the same way bats groom before sharing) along with facts about how vampire bats share meals with roost-mates who missed a night.
@@ -264638,6 +265507,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [Every novel in a pocket](general-reflections/every-novel-in-a-pocket.md): a mega deep dive estimating every novel humans have written (about five million in English by one 2017 estimate and a working guess of ten million worldwide within a range of five to twenty million against about 130 million total books estimated in 2010) at about half a megabyte each as plain text or roughly five terabytes and about four trillion letters (around one trillion AI tokens which is less than some reported AI training runs) and reacts to the numbers: every story fits on a drive priced like a week or two of groceries while reading them would take eleven thousand years and preservation that once needed a buried clay jar now fits on a fingernail-sized card and millions of novels about longing sit beside comment sections raging at a man asking for food and storing every story costs less than a month of rent while some storytellers sleep outside along with a scene on a bus bench where a woman holding fifty thousand novels on a memory card walks a man to a church dinner.
 - [The memo nobody needed to write](reactions-to-gemini-neon/the-memo-nobody-needed-to-write.md): a reaction to Gemini's Leaked Memo: The Gospel of the Drop-Off Lane that wheezes at its satire of a department ordering leaders to tell men to take out the trash and finds surprising and weird but fruitful twists (satire gives a scattered pattern a fake headquarters and harm from well-meaning habits resists change and empathy really does get cut from budgets) and then explores how a pattern with no author grows from many small choices (a sermon and a post and a cut bus route and a changed subject) each made by a person who can choose differently along with a scene where a man at a bar turns away from the game to ask his friend what empty means.
 - [The archaeology of the swipe](reactions-to-gemini-neon/the-archaeology-of-the-swipe.md): a reaction to Gemini's Year 2400 Field Report that grins at a future historian baffled by how people in the 2020s reproduced at all and finds surprising and weird but fruitful twists and then imagines that historian sifting dating app data and finding millions of nearby people writing looking for something real and conversations ending after hey and the rare plain messages that found each other along with a scene where a historian reads an eleven-year thread that opened with a plain statement of loneliness.
 - [A mind the size of one song](reactions-to-gemini-neon/a-mind-the-size-of-one-song.md): a reaction to Gemini's Open Letter from the 600k-Parameter Daughter Model that laughs at a tiny model telling panicking humans to relax and finds surprising and weird but fruitful twists (a 600000-number model takes about the space of one song and small models are among the easiest minds to inspect and the cage instinct might mirror human history) and then explores why people imagine new minds through the empire story and what imagining them through the village story might look like along with a scene where a class lists robots taking over and one student adds a mind that tells you to call your mom.
@@ -528790,1089 +529660,6 @@ index 0000000..3e78fc1
 +    monkeypatch.setattr(detect, "detect_http", lambda *, environ=None: [])
 +
 +    assert detect_all(environ={}) == []
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-272-security-checker-554.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-272-security-checker-554.md
-
-# Fix 272: security-checker: no test covers a provider plugin that fails to load
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(providers): registry.py の discover_plugin_providers で未テストの分岐をテストする（4 行）
-- Bug report: number 554 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/554))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/272-security-checker-554.patch](fixes/272-security-checker-554.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/272-security-checker-554.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-272-security-checker-554.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-272-security-checker-554.html
-
-## The bug
-
-discover_plugin_providers in src/security_checker/providers/registry.py loads every provider plugin and turns a failed load into a warning. No test ran the loading lines or the warning line.
-
-## The fix
-
-Tests only. A new file tests/unit/test_registry_plugin_discovery_failure.py replaces entry_points with two made-up entries. One loads and one raises ImportError. The test expects the good factory in the result and one warning that names the broken plugin and the error text.
-
-## Files changed
-
-- tests/unit/test_registry_plugin_discovery_failure.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 272-security-checker-554.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 554.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker registry discover_plugin_providers entry_points plugin load failure warning untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_registry_plugin_discovery_failure.py b/tests/unit/test_registry_plugin_discovery_failure.py
-new file mode 100644
-index 0000000..418aa4b
---- /dev/null
-+++ b/tests/unit/test_registry_plugin_discovery_failure.py
-@@ -0,0 +1,44 @@
-+"""discover_plugin_providers: 読み込みに失敗したプラグインは警告にして残りを返すこと."""
-+
-+from __future__ import annotations
-+
-+from typing import Any
-+
-+import pytest
-+
-+from security_checker.providers import registry
-+
-+
-+class _Entry:
-+    def __init__(self, name: str, value: Any = None, error: Exception | None = None) -> None:
-+        self.name = name
-+        self._value = value
-+        self._error = error
-+
-+    def load(self) -> Any:
-+        if self._error is not None:
-+            raise self._error
-+        return self._value
-+
-+
-+def test_broken_plugin_becomes_a_warning_and_the_rest_is_kept(
-+    monkeypatch: pytest.MonkeyPatch,
-+) -> None:
-+    def factory(reviewer: Any) -> Any:
-+        return reviewer
-+
-+    groups: list[str] = []
-+
-+    def fake_entry_points(*, group: str) -> list[_Entry]:
-+        groups.append(group)
-+        return [_Entry("good", value=factory), _Entry("broken", error=ImportError("no module x"))]
-+
-+    monkeypatch.setattr(registry, "entry_points", fake_entry_points)
-+
-+    found, warnings = registry.discover_plugin_providers()
-+
-+    assert groups == [registry.ENTRY_POINT_GROUP]
-+    assert found == {"good": factory}
-+    assert len(warnings) == 1
-+    assert "broken" in warnings[0]
-+    assert "no module x" in warnings[0]
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-273-security-checker-555.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-273-security-checker-555.md
-
-# Fix 273: security-checker: no test covers broken preset capabilities or a raised output token limit
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(providers): registry.py の resolve_capabilities で未テストの分岐をテストする（3 行）
-- Bug report: number 555 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/555))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/273-security-checker-555.patch](fixes/273-security-checker-555.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/273-security-checker-555.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-273-security-checker-555.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-273-security-checker-555.html
-
-## The bug
-
-resolve_capabilities in src/security_checker/providers/registry.py turns invalid preset capabilities into a ConfigError and raises the output token limit when the reviewer asks for more. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_registry_capabilities_preset_error_and_output_limit.py expects a ConfigError that names the preset for a non-numeric max_context_tokens and expects 9000 output tokens when the reviewer asks for 9000 and 4096 when the reviewer asks for 100.
-
-## Files changed
-
-- tests/unit/test_registry_capabilities_preset_error_and_output_limit.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 273-security-checker-555.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 555.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker registry resolve_capabilities preset capabilities ValidationError ConfigError max_output_tokens untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_registry_capabilities_preset_error_and_output_limit.py b/tests/unit/test_registry_capabilities_preset_error_and_output_limit.py
-new file mode 100644
-index 0000000..1eeb3e1
---- /dev/null
-+++ b/tests/unit/test_registry_capabilities_preset_error_and_output_limit.py
-@@ -0,0 +1,48 @@
-+"""resolve_capabilities: プリセットの不正な capabilities と max_output_tokens の引き上げ."""
-+
-+from __future__ import annotations
-+
-+from typing import Any
-+
-+import pytest
-+
-+from security_checker.config.schema import ReviewerConfig
-+from security_checker.errors import ConfigError
-+from security_checker.providers.presets.loader import HttpPreset
-+from security_checker.providers.registry import resolve_capabilities
-+
-+
-+def _reviewer(**overrides: Any) -> ReviewerConfig:
-+    payload: dict[str, Any] = {
-+        "name": "r1",
-+        "transport": "http",
-+        "dialect": "openai_chat",
-+        "base_url": "https://endpoint.test/v1",
-+        "model": "m",
-+    }
-+    payload.update(overrides)
-+    return ReviewerConfig(**payload)
-+
-+
-+def test_invalid_preset_capabilities_are_a_config_error_naming_the_preset() -> None:
-+    preset = HttpPreset(
-+        name="broken-preset",
-+        dialect="openai_chat",
-+        capabilities={"max_context_tokens": "not-a-number"},
-+    )
-+
-+    with pytest.raises(ConfigError, match="broken-preset"):
-+        resolve_capabilities(_reviewer(), preset)
-+
-+
-+def test_reviewer_max_output_tokens_above_the_capability_raises_the_limit() -> None:
-+    capabilities = resolve_capabilities(_reviewer(max_output_tokens=9000), None)
-+
-+    assert capabilities.max_output_tokens == 9000
-+
-+
-+def test_reviewer_max_output_tokens_below_the_capability_keeps_the_limit() -> None:
-+    """対になるケース. 既定の上限 4096 より小さい値では上限を変えない."""
-+    capabilities = resolve_capabilities(_reviewer(max_output_tokens=100), None)
-+
-+    assert capabilities.max_output_tokens == 4096
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-274-security-checker-556.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-274-security-checker-556.md
-
-# Fix 274: security-checker: no test covers an http reviewer whose base_url cannot be resolved
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(providers): registry.py の build_http_provider で未テストの分岐をテストする（1 行）
-- Bug report: number 556 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/556))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/274-security-checker-556.patch](fixes/274-security-checker-556.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/274-security-checker-556.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-274-security-checker-556.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-274-security-checker-556.html
-
-## The bug
-
-build_http_provider in src/security_checker/providers/registry.py raises a ConfigError when dialect or base_url or model stays unresolved after the preset lookup. No test ran that line.
-
-## The fix
-
-Tests only. A new file tests/unit/test_registry_http_provider_unresolved_base_url.py builds a reviewer that names a preset with no base_url and expects a ConfigError that names the reviewer.
-
-## Files changed
-
-- tests/unit/test_registry_http_provider_unresolved_base_url.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 274-security-checker-556.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 556.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker registry build_http_provider preset base_url dialect model unresolved ConfigError untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_registry_http_provider_unresolved_base_url.py b/tests/unit/test_registry_http_provider_unresolved_base_url.py
-new file mode 100644
-index 0000000..452740d
---- /dev/null
-+++ b/tests/unit/test_registry_http_provider_unresolved_base_url.py
-@@ -0,0 +1,20 @@
-+"""build_http_provider: preset からも base_url が決まらないときは ConfigError になること."""
-+
-+from __future__ import annotations
-+
-+import pytest
-+
-+from security_checker.config.schema import ReviewerConfig
-+from security_checker.errors import ConfigError
-+from security_checker.providers.presets.loader import HttpPreset
-+from security_checker.providers.registry import build_http_provider
-+
-+
-+def test_preset_without_base_url_and_reviewer_without_base_url_is_a_config_error() -> None:
-+    reviewer = ReviewerConfig(name="r1", transport="http", preset="no-url", model="m")
-+    presets = {"no-url": HttpPreset(name="no-url", dialect="openai_chat")}
-+
-+    with pytest.raises(ConfigError, match="dialect / base_url / model") as excinfo:
-+        build_http_provider(reviewer, environ={}, presets=presets)
-+
-+    assert "r1" in str(excinfo.value)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-275-security-checker-557.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-275-security-checker-557.md
-
-# Fix 275: security-checker: no test covers a process reviewer whose command cannot be resolved
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(providers): registry.py の build_process_provider で未テストの分岐をテストする（1 行）
-- Bug report: number 557 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/557))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/275-security-checker-557.patch](fixes/275-security-checker-557.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/275-security-checker-557.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-275-security-checker-557.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-275-security-checker-557.html
-
-## The bug
-
-build_process_provider in src/security_checker/providers/registry.py raises a ConfigError when neither the reviewer nor the preset gives a command. No test ran that line.
-
-## The fix
-
-Tests only. A new file tests/unit/test_registry_process_provider_empty_command.py builds a reviewer that names a preset with an empty command list and expects a ConfigError that names the reviewer and expects no warning to be added first.
-
-## Files changed
-
-- tests/unit/test_registry_process_provider_empty_command.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 275-security-checker-557.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 557.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker registry build_process_provider preset command empty ConfigError untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_registry_process_provider_empty_command.py b/tests/unit/test_registry_process_provider_empty_command.py
-new file mode 100644
-index 0000000..886fb63
---- /dev/null
-+++ b/tests/unit/test_registry_process_provider_empty_command.py
-@@ -0,0 +1,22 @@
-+"""build_process_provider: preset の command が空なら ConfigError になること."""
-+
-+from __future__ import annotations
-+
-+import pytest
-+
-+from security_checker.config.schema import ReviewerConfig
-+from security_checker.errors import ConfigError
-+from security_checker.providers.presets.loader import ProcessPreset
-+from security_checker.providers.registry import build_process_provider
-+
-+
-+def test_preset_with_an_empty_command_is_a_config_error() -> None:
-+    reviewer = ReviewerConfig(name="r1", transport="process", preset="empty")
-+    presets = {"empty": ProcessPreset(name="empty", command=[])}
-+    warnings: list[str] = []
-+
-+    with pytest.raises(ConfigError, match="command を解決できません") as excinfo:
-+        build_process_provider(reviewer, environ={}, presets=presets, warnings=warnings)
-+
-+    assert "r1" in str(excinfo.value)
-+    assert warnings == []
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-276-security-checker-558.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-276-security-checker-558.md
-
-# Fix 276: security-checker: no test covers a reviewer whose transport belongs to a plugin
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(providers): registry.py の build_provider で未テストの分岐をテストする（2 行）
-- Bug report: number 558 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/558))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/276-security-checker-558.patch](fixes/276-security-checker-558.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/276-security-checker-558.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-276-security-checker-558.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-276-security-checker-558.html
-
-## The bug
-
-build_provider in src/security_checker/providers/registry.py hands a reviewer with a plugin transport to the plugin factory and returns the result. No test ran those two lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_registry_build_provider_plugin_transport.py swaps the transport name with model_copy and expects the plugin factory to receive the reviewer and expects its result back. A second test expects a ConfigError that lists the registered plugin names when no plugin matches.
-
-## Files changed
-
-- tests/unit/test_registry_build_provider_plugin_transport.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 276-security-checker-558.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 558.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker registry build_provider plugins transport factory entry point ConfigError untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_registry_build_provider_plugin_transport.py b/tests/unit/test_registry_build_provider_plugin_transport.py
-new file mode 100644
-index 0000000..33d3005
---- /dev/null
-+++ b/tests/unit/test_registry_build_provider_plugin_transport.py
-@@ -0,0 +1,44 @@
-+"""build_provider: http / process 以外の transport はプラグインの factory に渡すこと."""
-+
-+from __future__ import annotations
-+
-+from typing import Any
-+
-+import pytest
-+
-+from security_checker.config.schema import ReviewerConfig
-+from security_checker.errors import ConfigError
-+from security_checker.providers.registry import build_provider
-+
-+
-+def _plugin_reviewer() -> ReviewerConfig:
-+    base = ReviewerConfig(name="r1", transport="process", command=["tool"])
-+    # transport は Literal なので、検証を通さない model_copy でプラグインの名前に差し替える
-+    return base.model_copy(update={"transport": "custom"})
-+
-+
-+def test_plugin_factory_receives_the_reviewer_and_its_result_is_returned() -> None:
-+    reviewer = _plugin_reviewer()
-+    received: list[Any] = []
-+    sentinel = object()
-+
-+    def factory(config: Any) -> Any:
-+        received.append(config)
-+        return sentinel
-+
-+    provider = build_provider(reviewer, plugins={"custom": factory})
-+
-+    assert provider is sentinel
-+    assert received == [reviewer]
-+
-+
-+def test_unknown_transport_lists_the_registered_plugins() -> None:
-+    """対になるケース. 該当するプラグインが無ければ、登録済みの名前を添えて ConfigError."""
-+
-+    def factory(config: Any) -> Any:
-+        return config
-+
-+    with pytest.raises(ConfigError, match="custom") as excinfo:
-+        build_provider(_plugin_reviewer(), plugins={"other": factory})
-+
-+    assert "other" in str(excinfo.value)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-277-security-checker-547.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-277-security-checker-547.md
-
-# Fix 277: security-checker: no test covers closing the HTTP client that the provider created
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(providers): transport.py の aclose で未テストの分岐をテストする（1 行）
-- Bug report: number 547 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/547))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/277-security-checker-547.patch](fixes/277-security-checker-547.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/277-security-checker-547.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-277-security-checker-547.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-277-security-checker-547.html
-
-## The bug
-
-HttpProvider.aclose in src/security_checker/providers/http/transport.py closes the HTTP client only when the provider created the client. No test ran the closing line.
-
-## The fix
-
-Tests only. A new file tests/unit/test_http_transport_aclose_owned_client.py builds a provider with no client and expects the created client to be closed after aclose. A second test passes a client in and expects that client to stay open.
-
-## Files changed
-
-- tests/unit/test_http_transport_aclose_owned_client.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 277-security-checker-547.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 547.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker transport HttpProvider aclose owns_client httpx AsyncClient is_closed untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_http_transport_aclose_owned_client.py b/tests/unit/test_http_transport_aclose_owned_client.py
-new file mode 100644
-index 0000000..de6fc56
---- /dev/null
-+++ b/tests/unit/test_http_transport_aclose_owned_client.py
-@@ -0,0 +1,42 @@
-+"""HttpProvider.aclose: 自分で作ったクライアントだけを閉じること."""
-+
-+from __future__ import annotations
-+
-+import httpx
-+
-+from security_checker.providers.base import Capabilities
-+from security_checker.providers.http.dialects.openai_chat import OpenAIChatDialect
-+from security_checker.providers.http.transport import HttpProvider
-+
-+
-+def _provider(client: httpx.AsyncClient | None) -> HttpProvider:
-+    return HttpProvider(
-+        name="r1",
-+        dialect=OpenAIChatDialect(),
-+        base_url="http://endpoint.test/v1",
-+        model="m",
-+        capabilities=Capabilities(),
-+        api_key=None,
-+        client=client,
-+    )
-+
-+
-+async def test_aclose_closes_the_client_the_provider_created() -> None:
-+    provider = _provider(None)
-+    owned = provider._client
-+    assert not owned.is_closed
-+
-+    await provider.aclose()
-+
-+    assert owned.is_closed
-+
-+
-+async def test_aclose_leaves_a_client_passed_in_by_the_caller_open() -> None:
-+    """対になるケース. 呼び出し側が渡したクライアントは呼び出し側が閉じる."""
-+    client = httpx.AsyncClient()
-+    provider = _provider(client)
-+
-+    await provider.aclose()
-+
-+    assert not client.is_closed
-+    await client.aclose()
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-278-security-checker-548.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-278-security-checker-548.md
-
-# Fix 278: security-checker: no test covers a 200 answer whose JSON is a list or a bare value
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(providers): transport.py の _post で未テストの分岐をテストする（1 行）
-- Bug report: number 548 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/548))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/278-security-checker-548.patch](fixes/278-security-checker-548.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/278-security-checker-548.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-278-security-checker-548.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-278-security-checker-548.html
-
-## The bug
-
-HttpProvider._post in src/security_checker/providers/http/transport.py raises ProviderResponseError when the answer is valid JSON and the top level is not an object. No test ran that line.
-
-## The fix
-
-Tests only. A new file tests/unit/test_http_transport_non_object_json_body.py answers a request with a list and a string and a number and expects ProviderResponseError each time.
-
-## Files changed
-
-- tests/unit/test_http_transport_non_object_json_body.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 278-security-checker-548.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 548.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested line from a coverage run on an older commit. In the newest code two lines raise ProviderResponseError in _post (invalid JSON and JSON that is not an object). The chatbot guessed that the second one is the line meant because an existing test already expects ProviderResponseError. The chatbot did not run the tests or a coverage tool.
-
-## Search words
-
-security-checker transport HttpProvider _post response json list top level object ProviderResponseError untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_http_transport_non_object_json_body.py b/tests/unit/test_http_transport_non_object_json_body.py
-new file mode 100644
-index 0000000..076066f
---- /dev/null
-+++ b/tests/unit/test_http_transport_non_object_json_body.py
-@@ -0,0 +1,36 @@
-+"""HttpProvider: 応答の JSON がオブジェクトでなければ ProviderResponseError になること."""
-+
-+from __future__ import annotations
-+
-+import httpx
-+import pytest
-+import respx
-+
-+from security_checker.providers.base import Capabilities, CompletionRequest
-+from security_checker.providers.errors import ProviderResponseError
-+from security_checker.providers.http.dialects.openai_chat import OpenAIChatDialect
-+from security_checker.providers.http.transport import HttpProvider
-+
-+BASE_URL = "http://endpoint.test/v1"
-+URL = f"{BASE_URL}/chat/completions"
-+
-+
-+@respx.mock
-+@pytest.mark.parametrize("body", [["a", "b"], "text", 3])
-+async def test_top_level_json_that_is_not_an_object_is_a_response_error(body: object) -> None:
-+    respx.post(URL).mock(return_value=httpx.Response(200, json=body))
-+    client = httpx.AsyncClient()
-+    provider = HttpProvider(
-+        name="r1",
-+        dialect=OpenAIChatDialect(),
-+        base_url=BASE_URL,
-+        model="m",
-+        capabilities=Capabilities(),
-+        api_key="secret-key",
-+        client=client,
-+    )
-+
-+    with pytest.raises(ProviderResponseError, match="オブジェクトではありません"):
-+        await provider.complete(CompletionRequest(system="s", user="u", timeout_s=5.0))
-+
-+    await client.aclose()
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-279-security-checker-537.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-279-security-checker-537.md
-
-# Fix 279: security-checker: no test covers sending a seed or joining the system text into the user turn for Gemini
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(providers): gemini_generate.py の build_payload で未テストの分岐をテストする（2 行）
-- Bug report: number 537 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/537))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/279-security-checker-537.patch](fixes/279-security-checker-537.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/279-security-checker-537.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-279-security-checker-537.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-279-security-checker-537.html
-
-## The bug
-
-build_payload in src/security_checker/providers/http/dialects/gemini_generate.py sends a seed when the endpoint supports one and joins the system text into the user turn when the endpoint has no system role. No test ran those two lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_gemini_generate_seed_and_no_system_role.py expects seed 7 in generationConfig with supports_seed and no seed without and expects one user turn holding both texts when supports_system_role is false.
-
-## Files changed
-
-- tests/unit/test_gemini_generate_seed_and_no_system_role.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 279-security-checker-537.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 537.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker gemini_generate build_payload seed supports_seed supports_system_role systemInstruction contents untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_gemini_generate_seed_and_no_system_role.py b/tests/unit/test_gemini_generate_seed_and_no_system_role.py
-new file mode 100644
-index 0000000..b5782e1
---- /dev/null
-+++ b/tests/unit/test_gemini_generate_seed_and_no_system_role.py
-@@ -0,0 +1,41 @@
-+"""gemini_generate の build_payload: seed の送信と、system ロールが使えないときの連結."""
-+
-+from __future__ import annotations
-+
-+from security_checker.providers.base import Capabilities, CompletionRequest, StructuredMode
-+from security_checker.providers.http.dialects.gemini_generate import GeminiGenerateDialect
-+
-+
-+def _payload(capabilities: Capabilities, request: CompletionRequest) -> dict[str, object]:
-+    return GeminiGenerateDialect().build_payload(
-+        request, model="m", capabilities=capabilities, mode=StructuredMode.PROMPT_ONLY
-+    )
-+
-+
-+def test_seed_is_sent_when_the_endpoint_supports_it() -> None:
-+    request = CompletionRequest(system="sys", user="usr", seed=7)
-+
-+    payload = _payload(Capabilities(supports_seed=True), request)
-+
-+    generation = payload["generationConfig"]
-+    assert isinstance(generation, dict)
-+    assert generation["seed"] == 7
-+
-+
-+def test_seed_is_not_sent_when_the_endpoint_does_not_support_it() -> None:
-+    request = CompletionRequest(system="sys", user="usr", seed=7)
-+
-+    payload = _payload(Capabilities(supports_seed=False), request)
-+
-+    generation = payload["generationConfig"]
-+    assert isinstance(generation, dict)
-+    assert "seed" not in generation
-+
-+
-+def test_system_text_is_joined_into_the_user_turn_without_a_system_role() -> None:
-+    request = CompletionRequest(system="sys", user="usr")
-+
-+    payload = _payload(Capabilities(supports_system_role=False), request)
-+
-+    assert "systemInstruction" not in payload
-+    assert payload["contents"] == [{"role": "user", "parts": [{"text": "sys\n\nusr"}]}]
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-28-orm-lens-224.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-28-orm-lens-224.md
-
-# Fix 28: orm-lens: suggest-indexes counts lookups from test files and proposes indexes that production code never uses
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: FROWNINGdev/orm-lens
-- Bug report title: suggest-indexes counts queries from test modules and proposes indexes production never uses
-- Bug report: number 224 ([open the bug report](https://github.com/FROWNINGdev/orm-lens/issues/224))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/28-orm-lens-224.patch](fixes/28-orm-lens-224.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/28-orm-lens-224.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-28-orm-lens-224.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-28-orm-lens-224.html
-
-## The bug
-
-suggest-indexes proposes an index when a field is filtered on in two or more places. Every .py file was counted including test files. A field that only tests filter on reached the threshold and got an index proposal. An unused index still slows down every write.
-
-## The fix
-
-suggest_indexes() in cli/orm_lens/query_analyzer.py gains an include_tests parameter that defaults to False and skips test files with the existing _is_test_file helper. cli/orm_lens/cli.py gains the --include-tests option on suggest-indexes with the same help text as on nplusone as the bug report asks. Three new tests in cli/tests/test_query_analyzer.py cover the example from the bug report. A changelog entry is included.
-
-## Files changed
-
-- CHANGELOG.md
-- cli/orm_lens/cli.py
-- cli/orm_lens/query_analyzer.py
-- cli/tests/test_query_analyzer.py
-
-## How to use the fix
-
-1. Get a copy of the project FROWNINGdev/orm-lens.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 28-orm-lens-224.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 224.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The default behaviour changes: lookups in test files no longer count unless --include-tests is given. The bug report asks for that change. The MCP tool calls the same function and gets the new default with no new argument. Fixes 27 and 28 both add an entry to CHANGELOG.md at different spots and apply together.
-
-## Search words
-
-orm-lens suggest-indexes include-tests test modules _is_test_file Meta.indexes proposal 2 filter sites healthchecks
-
-## The full patch
-
-`````diff
-diff --git a/CHANGELOG.md b/CHANGELOG.md
-index dccd535..4f7f57a 100644
---- a/CHANGELOG.md
-+++ b/CHANGELOG.md
-@@ -17,6 +17,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
-   (`basket_Line`, `order_Line`), and relation ends resolve to the model in
-   the field's own app, or the app named in the reference (`"order.Line"`).
-   Diagrams without duplicate names are unchanged.
-+- **`orm-lens suggest-indexes` skips test modules by default**
-+  ([#224](https://github.com/FROWNINGdev/orm-lens/issues/224)). Every `.py`
-+  file was counted, so a field that only tests filter on (`get(name="Mug")`)
-+  reached the 2-site threshold and got an index proposal that production
-+  never uses. Test modules are now left out, the same set `nplusone` skips
-+  (`test_*.py`, `*_test.py`, `tests.py`, `conftest.py`, anything under
-+  `tests/` or `test/`). `--include-tests` (and `include_tests=True` on
-+  `suggest_indexes()`) counts them again. The MCP tool gets the new default.
- - **nplusone / suggest-indexes: `models.Nap.objects` is a model.** Projects
-   that import the models module (`from core import models`) and write
-   `models.Nap.objects.filter(...)` now get the model resolved like
-diff --git a/cli/orm_lens/cli.py b/cli/orm_lens/cli.py
-index 185e8da..9f8af33 100644
---- a/cli/orm_lens/cli.py
-+++ b/cli/orm_lens/cli.py
-@@ -333,7 +333,9 @@ def _cmd_suggest_indexes(args: argparse.Namespace) -> int:
-         print(f"error: model {args.model!r} not found", file=sys.stderr)
-         return 2
-     app_label = next((a.name for a in idx.apps if model in a.models), "")
--    result = suggest_indexes(app_label, model.name, args.path, index=idx)
-+    result = suggest_indexes(
-+        app_label, model.name, args.path, index=idx, include_tests=args.include_tests
-+    )
-     if args.format == "json":
-         print(json.dumps(result, indent=2, ensure_ascii=False))
-         return 0
-@@ -872,6 +874,15 @@ def build_parser() -> argparse.ArgumentParser:
-     sidx.add_argument(
-         "--format", "-f", choices=("text", "json"), default="text"
-     )
-+    sidx.add_argument(
-+        "--include-tests",
-+        action="store_true",
-+        help=(
-+            "Also scan test modules (test_*.py, *_test.py, tests.py, conftest.py "
-+            "and anything under tests/ or test/). Skipped by default: a query "
-+            "per row in a test is not a production N+1"
-+        ),
-+    )
-     sidx.set_defaults(func=_cmd_suggest_indexes)
- 
-     signals = sub.add_parser(
-diff --git a/cli/orm_lens/query_analyzer.py b/cli/orm_lens/query_analyzer.py
-index 4ab33f6..85c2ec2 100644
---- a/cli/orm_lens/query_analyzer.py
-+++ b/cli/orm_lens/query_analyzer.py
-@@ -590,12 +590,17 @@ def suggest_indexes(
-     model_name: str,
-     root: str,
-     index: WorkspaceIndex | None = None,
-+    include_tests: bool = False,
- ) -> dict[str, Any]:
-     """Analyse the workspace for QuerySet usage of ``app_label.model_name``.
- 
-     Returns the dict shape documented in the MCP tool spec. If the model
-     isn't found in the parsed workspace, returns an ``error`` key rather
-     than raising — matches the existing tool conventions.
-+
-+    Test modules are skipped unless ``include_tests``: a test filters on
-+    whatever is convenient to assert, and an index that only tests would
-+    use still costs every write.
-     """
-     from .parser import DEFAULT_EXCLUDES, scan_workspace
- 
-@@ -630,6 +635,13 @@ def suggest_indexes(
-     all_aggregate: list[dict[str, Any]] = []
- 
-     for py in _iter_py_files(root_path):
-+        if not include_tests:
-+            try:
-+                rel = py.relative_to(root_path)
-+            except ValueError:
-+                rel = py
-+            if _is_test_file(rel):
-+                continue
-         try:
-             source = py.read_text(encoding="utf-8", errors="replace")
-         except OSError:
-diff --git a/cli/tests/test_query_analyzer.py b/cli/tests/test_query_analyzer.py
-index 52627c4..4351ed3 100644
---- a/cli/tests/test_query_analyzer.py
-+++ b/cli/tests/test_query_analyzer.py
-@@ -287,5 +287,68 @@ class ForeignKeyColumnAliasTest(unittest.TestCase):
-             self.assertIn(["external_id"], [p["fields"] for p in result["proposed_indexes"]])
- 
- 
-+class TestModulesAreSkippedTest(unittest.TestCase):
-+    """Lookups that only tests make do not earn an index (#224)."""
-+
-+    _MODELS = (
-+        "from django.db import models\n\n\n"
-+        "class Product(models.Model):\n"
-+        "    slug = models.SlugField()\n"
-+        "    name = models.CharField(max_length=100)\n"
-+    )
-+    _TESTS = (
-+        "from shop.models import Product\n\n\n"
-+        "def test_lookup_by_name():\n"
-+        '    assert Product.objects.filter(name="Mug").exists()\n\n\n'
-+        "def test_get_by_name():\n"
-+        '    Product.objects.get(name="Mug")\n'
-+    )
-+
-+    def _workspace(self, root: Path) -> None:
-+        _write(root / "shop" / "models.py", self._MODELS)
-+        _write(root / "shop" / "tests" / "test_products.py", self._TESTS)
-+
-+    def test_usage_only_in_tests_proposes_nothing(self) -> None:
-+        with TemporaryDirectory() as tmp:
-+            root = Path(tmp)
-+            self._workspace(root)
-+
-+            result = suggest_indexes("shop", "Product", str(root))
-+
-+            self.assertEqual(result["proposed_indexes"], [])
-+            self.assertEqual(result["filter_usages"], [])
-+
-+    def test_include_tests_brings_the_proposal_back(self) -> None:
-+        with TemporaryDirectory() as tmp:
-+            root = Path(tmp)
-+            self._workspace(root)
-+
-+            result = suggest_indexes("shop", "Product", str(root), include_tests=True)
-+
-+            proposed = [p["fields"] for p in result["proposed_indexes"]]
-+            self.assertIn(["name"], proposed)
-+
-+    def test_production_usage_still_counts_beside_tests(self) -> None:
-+        with TemporaryDirectory() as tmp:
-+            root = Path(tmp)
-+            self._workspace(root)
-+            _write(
-+                root / "shop" / "views.py",
-+                "from .models import Product\n"
-+                "def a(name):\n"
-+                "    return Product.objects.get(name=name)\n"
-+                "def b(name):\n"
-+                "    return Product.objects.filter(name=name)\n",
-+            )
-+
-+            result = suggest_indexes("shop", "Product", str(root))
-+
-+            proposed = [p["fields"] for p in result["proposed_indexes"]]
-+            self.assertIn(["name"], proposed)
-+            # The two test-module lookups are not added to the two real ones.
-+            usage = next(u for u in result["filter_usages"] if u.get("field") == "name")
-+            self.assertEqual(usage["sites"], 2)
-+
-+
- if __name__ == "__main__":
-     unittest.main()
 `````
 
 [Back to the shelf](README.md)
