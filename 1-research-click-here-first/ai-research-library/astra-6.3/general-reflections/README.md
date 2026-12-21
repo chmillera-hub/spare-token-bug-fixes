@@ -10,6 +10,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 9:55 AM · <a name="lastbus21-index-a"></a>[The First Passenger on the Night Bus Is Furious](the-first-passenger-on-the-night-bus-is-furious.md#lastbus21-index-b)
+
+A woman finally gets the eleven-minute ride she spent four years asking for. She wants to know who had the keys while her father was alive.
+
+### 9:55 AM · <a name="seven21-index-a"></a>[Everybody Met Everybody. Nobody Met Twice.](everybody-met-everybody-nobody-met-twice.md#seven21-index-b)
+
+Eight people, seven Tuesdays, 112 hours. Three ways to arrange the same evenings produce three different kinds of town. One woman would like to hear the rest of the story.
+
+### 9:55 AM · <a name="pegs21-index-a"></a>[Nine Holes from Home](nine-holes-from-home.md#pegs21-index-b)
+
+The cribbage players from the neighborhood kitchen finally get their ride. One came to ask a question about heaven. The other has been rehearsing a much more dangerous question about Friday.
+
 ### 9:39 AM · <a name="wrists26-index-a"></a>[How Does a Dead Man Put You in Handcuffs?](how-does-a-dead-man-put-you-in-handcuffs.md#wrists26-index-b)
 
 An old lodging-house rule travels from a drawer to a woman’s wrists. At every stop, somebody living gets to finish the sentence. A reading of Frank Herbert’s machines.

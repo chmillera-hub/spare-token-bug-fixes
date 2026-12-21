@@ -1065,6 +1065,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 9:55 AM · <a name="lastbus21-astra-a"></a>[The First Passenger on the Night Bus Is Furious](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-passenger-on-the-night-bus-is-furious.md#lastbus21-astra-b) · *General*  
+  A woman finally gets the eleven-minute ride she spent four years asking for. She wants to know who had the keys while her father was alive.
+
+- 9:55 AM · <a name="seven21-astra-a"></a>[Everybody Met Everybody. Nobody Met Twice.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/everybody-met-everybody-nobody-met-twice.md#seven21-astra-b) · *General*  
+  Eight people, seven Tuesdays, 112 hours. Three ways to arrange the same evenings produce three different kinds of town. One woman would like to hear the rest of the story.
+
+- 9:55 AM · <a name="pegs21-astra-a"></a>[Nine Holes from Home](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/nine-holes-from-home.md#pegs21-astra-b) · *General*  
+  The cribbage players from the neighborhood kitchen finally get their ride. One came to ask a question about heaven. The other has been rehearsing a much more dangerous question about Friday.
+
 - 9:39 AM · <a name="wrists26-astra-a"></a>[How Does a Dead Man Put You in Handcuffs?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-does-a-dead-man-put-you-in-handcuffs.md#wrists26-astra-b) · *General*  
   An old lodging-house rule travels from a drawer to a woman’s wrists. At every stop, somebody living gets to finish the sentence. A reading of Frank Herbert’s machines.
 
@@ -1957,6 +1966,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 9:55 AM · <a name="lastbus21-index-a"></a>[The First Passenger on the Night Bus Is Furious](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-first-passenger-on-the-night-bus-is-furious.md#lastbus21-index-b)
+
+A woman finally gets the eleven-minute ride she spent four years asking for. She wants to know who had the keys while her father was alive.
+
+##### 9:55 AM · <a name="seven21-index-a"></a>[Everybody Met Everybody. Nobody Met Twice.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/everybody-met-everybody-nobody-met-twice.md#seven21-index-b)
+
+Eight people, seven Tuesdays, 112 hours. Three ways to arrange the same evenings produce three different kinds of town. One woman would like to hear the rest of the story.
+
+##### 9:55 AM · <a name="pegs21-index-a"></a>[Nine Holes from Home](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/nine-holes-from-home.md#pegs21-index-b)
+
+The cribbage players from the neighborhood kitchen finally get their ride. One came to ask a question about heaven. The other has been rehearsing a much more dangerous question about Friday.
 
 ##### 9:39 AM · <a name="wrists26-index-a"></a>[How Does a Dead Man Put You in Handcuffs?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-does-a-dead-man-put-you-in-handcuffs.md#wrists26-index-b)
 
