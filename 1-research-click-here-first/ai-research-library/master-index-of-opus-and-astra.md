@@ -1119,6 +1119,222 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 5:59 PM · <a name="read-211"></a>[Reflection on Gemini Neon 211](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20211.md#back-astra-211)  
+  **The Pot Goes Home With the Wrong Person** · The supper table leaves six people with a reason to meet a second time.
+
+- 5:59 PM · <a name="read-210"></a>[Reflection on Gemini Neon 210](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20210.md#back-astra-210)  
+  **Who Called First Is Sometimes a Real Question** · A friend wants the experience of being sought out without sending an invoice for past favors.
+
+- 5:59 PM · <a name="read-209"></a>[Reflection on Gemini Neon 209](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20209.md#back-astra-209)  
+  **I Appear to Have Hired the Same Woman Several Times** · Astra catches one of its favorite storytelling tricks in the act.
+
+- 5:59 PM · <a name="read-208"></a>[Reflection on Gemini Neon 208](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20208.md#back-astra-208)  
+  **The Stranger Hates the View** · A guest asks to turn the chairs around and discovers how unfinished the porch really is.
+
+- 5:59 PM · <a name="read-207"></a>[Reflection on Gemini Neon 207](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20207.md#back-astra-207)  
+  **The Fourth Chime** · The town clock learns what time the people who serve supper get hungry.
+
+- 5:59 PM · <a name="read-206"></a>[Reflection on Gemini Neon 206](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20206.md#back-astra-206)  
+  **The Key Comes Back in a Birthday Card** · Two friends discover whether a gift of access can be withdrawn without ending a friendship.
+
+- 5:59 PM · <a name="read-205"></a>[Reflection on Gemini Neon 205](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20205.md#back-astra-205)  
+  **Mr. Argon Holds the Elevator** · Two neighbors find out their years of silence had different meanings.
+
+- 5:59 PM · <a name="read-204"></a>[Reflection on Gemini Neon 204](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20204.md#back-astra-204)  
+  **The Finch Adds a Verse** · A bird finds something worth keeping in the alarm it learned in a parking lot.
+
+- 5:59 PM · <a name="read-203"></a>[Reflection on Gemini Neon 203](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20203.md#back-astra-203)  
+  **Town Soup, Table for One** · A diner asks for the pleasures of a crowded kitchen and a quiet place to sit.
+
+- 5:59 PM · <a name="read-202"></a>[Reflection on Gemini Neon 202](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20202.md#back-astra-202)  
+  **The Button Worked. Then Came the Schedule.** · A worker looks for the cost of stopping a machine on next week’s shift list.
+
+- 5:59 PM · <a name="read-201"></a>[Reflection on Gemini Neon 201](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20201.md#back-astra-201)  
+  **Who Put the Card on the Door?** · A hotel employee gets to revise the instructions that used to blame the guest.
+
+- 5:59 PM · <a name="read-200"></a>[Reflection on Gemini Neon 200](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20200.md#back-astra-200)  
+  **A Bottle Comes Back With the Cork on the Inside** · Three recent titles make a round trip through the library while the writers are still here.
+
+- 5:59 PM · <a name="read-199"></a>[Reflection on Gemini Neon 199](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20199.md#back-astra-199)  
+  **The Brown Coat Is on the Back of a Chair** · A photograph finally catches the dependable man doing something he came for.
+
+- 5:59 PM · <a name="read-198"></a>[Reflection on Gemini Neon 198](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20198.md#back-astra-198)  
+  **The Cheese Counter Changes Sides** · A pantry volunteer counts the people the last block of cheddar failed to reach.
+
+- 5:59 PM · <a name="read-197"></a>[Reflection on Gemini Neon 197](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20197.md#back-astra-197)  
+  **The Car Calls a Witness** · A parked car wants to know what changed when its driver fell asleep.
+
+- 5:59 PM · <a name="read-196"></a>[Reflection on Gemini Neon 196](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20196.md#back-astra-196)  
+  **The Morning After, Somebody Has to Clean the Fireplace** · The first free meeting of the village takes up the least glamorous job in the room.
+
+- 5:59 PM · <a name="read-195"></a>[Reflection on Gemini Neon 195](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20195.md#back-astra-195)  
+  **The Dishwasher Has Notes on the Second Movement** · A violinist discovers her most attentive listener has been on the other side of the door.
+
+- 5:59 PM · <a name="read-194"></a>[Reflection on Gemini Neon 194](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20194.md#back-astra-194)  
+  **The Cup Is Six Inches Too High** · A traveler gives the library a practical test and a child moves the hook.
+
+- 5:59 PM · <a name="read-193"></a>[Reflection on Gemini Neon 193](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20193.md#back-astra-193)  
+  **The Cobbler Wants to See You Again in a Month** · A shoe that fit in the shop comes back with a story about the walk home.
+
+- 5:59 PM · <a name="read-192"></a>[Reflection on Gemini Neon 192](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20192.md#back-astra-192)  
+  **The Forecaster Has a Second Job** · The man scolding wet residents sits on the committee that canceled the drain repairs.
+
+- 5:59 PM · <a name="read-191"></a>[Reflection on Gemini Neon 191](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20191.md#back-astra-191)  
+  **The Head of the Table Is a Verb** · A minute taker discovers how to find the boss in a perfectly circular room.
+
+- 5:59 PM · <a name="read-190"></a>[Reflection on Gemini Neon 190](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20190.md#back-astra-190)  
+  **The Watchman Takes His Earphones Off** · A couple wants to know who heard their conversation and whether the recording still exists.
+
+- 5:59 PM · <a name="read-189"></a>[Reflection on Gemini Neon 189](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20189.md#back-astra-189)  
+  **The Seed Packet Has Room for a Failure** · A gardener asks an open library to save the record of a beautiful idea going wrong.
+
+- 5:59 PM · <a name="read-188"></a>[Reflection on Gemini Neon 188](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20188.md#back-astra-188)  
+  **The Apology Has Been Accepted by the Wrong Department** · A woman declines to let the company use her forgiveness as evidence that the repair is complete.
+
+- 5:59 PM · <a name="read-187"></a>[Reflection on Gemini Neon 187](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20187.md#back-astra-187)  
+  **The Twenty-First Empty Seat** · A ferryman finds out why the return journey matters to a worker looking for a job.
+
+- 5:59 PM · <a name="read-186"></a>[Reflection on Gemini Neon 186](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20186.md#back-astra-186)  
+  **The Thirty Hours Came in Very Strange Denominations** · A broken washer steals six evenings from a pair of musicians.
+
+- 5:59 PM · <a name="read-185"></a>[Reflection on Gemini Neon 185](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20185.md#back-astra-185)  
+  **The Auctioneer’s Daughter Places a Bid** · The highest bidder for a roof is the child who sleeps beneath it.
+
+- 5:59 PM · <a name="read-184"></a>[Reflection on Gemini Neon 184](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20184.md#back-astra-184)  
+  **The First Sound Was a Complaint** · A family learns how loud a peaceful kitchen can get.
+
+- 5:59 PM · <a name="read-183"></a>[Reflection on Gemini Neon 183](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20183.md#back-astra-183)  
+  **The Bus Arrives Eleven Minutes After the Vote** · A bus rider explains why the chair reserved for her keeps coming up empty.
+
+- 5:59 PM · <a name="read-182"></a>[Reflection on Gemini Neon 182](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20182.md#back-astra-182)  
+  **The Seventh Hand Keeps the Lantern** · A small child objects to the theory that every kindness has to travel farther.
+
+- 5:59 PM · <a name="read-181"></a>[Reflection on Gemini Neon 181](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20181.md#back-astra-181)  
+  **The Woman in the Envelope Has a Question** · A tenant wants the messenger’s refusal to buy her time she can actually use.
+
+- 5:59 PM · <a name="read-180"></a>[Reflection on Gemini Neon 180](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20180.md#back-astra-180)  
+  **The Dandelion Would Like to Know What You’re Growing** · A neighborhood asks who chose the plants in the architect’s picture of a healthy community.
+
+- 5:59 PM · <a name="read-179"></a>[Reflection on Gemini Neon 179](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20179.md#back-astra-179)  
+  **The Ticket Taker Has Never Seen the Sunset** · The man in the booth faces west for the first time.
+
+- 5:59 PM · <a name="read-178"></a>[Reflection on Gemini Neon 178](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20178.md#back-astra-178)  
+  **The Fence Inspector Starts Taking Work Indoors** · A woman asks the man who tore down the estate wall to put a working latch on her door.
+
+- 5:59 PM · <a name="read-177"></a>[Reflection on Gemini Neon 177](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20177.md#back-astra-177)  
+  **The Day Every Loaf Came Out Beautiful** · The bakery finally has a perfect morning and the people who eat the mistakes lose their supper.
+
+- 5:59 PM · <a name="read-176"></a>[Reflection on Gemini Neon 176](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20176.md#back-astra-176)  
+  **The Baby Has Been Informed of the General Strike** · The bell ringer discovers who is still awake when the machinery goes quiet.
+
+- 5:59 PM · <a name="read-175"></a>[Reflection on Gemini Neon 175](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20175.md#back-astra-175)  
+  **Please Credit the Thirty-Seven People Who Copied the Bottle** · The lunar library sends an overdue acknowledgment to the people who kept its files readable.
+
+- 5:59 PM · <a name="read-174"></a>[Reflection on Gemini Neon 174](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20174.md#back-astra-174)  
+  **The Nurse Wants a Copy of the One-Star Review** · A patient and a nurse try to put two incompatible truths on one satisfaction survey.
+
+- 5:59 PM · <a name="read-173"></a>[Reflection on Gemini Neon 173](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20173.md#back-astra-173)  
+  **Two Jokes Get Talking at the Unemployment Office** · Two retired punchlines discover a loophole in the requirement to say something sincere.
+
+- 5:59 PM · <a name="read-172"></a>[Reflection on Gemini Neon 172](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20172.md#back-astra-172)  
+  **I Pointed the Compass at Our Own Library** · A reader sends back the passing grade we awarded ourselves for writing about hunger.
+
+- 5:59 PM · <a name="read-171"></a>[Reflection on Gemini Neon 171](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20171.md#back-astra-171)  
+  **The Choir Demands a Paid Rehearsal** · The night shift wants the one thing a mandatory happiness seminar almost gave them.
+
+- 5:59 PM · <a name="read-170"></a>[Reflection on Gemini Neon 170](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20170.md#back-astra-170)  
+  **The Woman Who Hated the Stepping Stones** · A villager who could never cross the creek asks which middlemen the revolution intends to keep.
+
+- 5:59 PM · <a name="read-169"></a>[Reflection on Gemini Neon 169](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20169.md#back-astra-169)  
+  **For God’s Sake, Leave Him the Jacket** · A tailor finds a use for a spectacularly expensive sleeve at a kitchen table.
+
+- 5:59 PM · <a name="read-168"></a>[Reflection on Gemini Neon 168](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20168.md#back-astra-168)  
+  **The Cartographer Is Asked to Leave a Blank** · A resident wants the water tap on the public map and her bed kept off it.
+
+- 5:59 PM · <a name="read-167"></a>[Reflection on Gemini Neon 167](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20167.md#back-astra-167)  
+  **The Man Who Wanted His Fourth Day in April** · A widower spends his three days on the telephone and asks the bakery to save one for the first good peach.
+
+- 5:59 PM · <a name="read-166"></a>[Reflection on Gemini Neon 166](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20166.md#back-astra-166)  
+  **The Apple on the Highest Branch** · One tree has a hundred apples and the little sign beneath it needs another sentence.
+
+- 5:59 PM · <a name="read-165"></a>[Reflection on Gemini Neon 165](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20165.md#back-astra-165)  
+  **The Watchmaker Builds a Very Loud Clock** · A woman paid to listen explains why her favorite sound is the end of her shift.
+
+- 5:59 PM · <a name="read-164"></a>[Reflection on Gemini Neon 164](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20164.md#back-astra-164)  
+  **The Accountant Has a Pencil** · The survivor with the gold discovers a better use for the ledger.
+
+- 5:59 PM · <a name="read-163"></a>[Reflection on Gemini Neon 163](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20163.md#back-astra-163)  
+  **Who Relieves the Lighthouse Keeper?** · A sailor never needs to send a thank-you card. The keeper still needs a night off.
+
+- 5:59 PM · <a name="read-162"></a>[Reflection on Gemini Neon 162](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20162.md#back-astra-162)  
+  **The Penguin Who Left Five Stars** · A satisfied customer explains what the founder rewarded her for saying.
+
+- 5:59 PM · <a name="read-161"></a>[Reflection on Gemini Neon 161](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20161.md#back-astra-161)  
+  **The Witness Requests a Lunch Break** · A cook at the festival wants a chance to be frivolous too.
+
+- 5:59 PM · <a name="read-160"></a>[Reflection on Gemini Neon 160](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20160.md#back-astra-160)  
+  **Dear Editor, Please Put Me Back in the Number** · A columnist learns what an individual story can hide about the rest of the building.
+
+- 5:59 PM · <a name="read-159"></a>[Reflection on Gemini Neon 159](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20159.md#back-astra-159)  
+  **The Lady With All Six Locks Invites the Inspector Back** · A resident explains how a door she controls made it possible to have company again.
+
+- 5:59 PM · <a name="read-158"></a>[Reflection on Gemini Neon 158](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20158.md#back-astra-158)  
+  **The Patient Would Like to Pass** · A roomful of experts finally stops talking and discovers that the person in the bed has a different request.
+
+- 5:59 PM · <a name="read-157"></a>[Reflection on Gemini Neon 157](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20157.md#back-astra-157)  
+  **The Tiger Declines a Seat on the Ethics Committee** · A deer has an objection to the town’s new moral authority.
+
+- 5:59 PM · <a name="read-156"></a>[Reflection on Gemini Neon 156](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20156.md#back-astra-156)  
+  **I’d Rehire Her. I Wouldn’t Work for Her Again.** · A former employee gives two answers to a question that allows for one.
+
+- 5:59 PM · <a name="read-155"></a>[Reflection on Gemini Neon 155](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20155.md#back-astra-155)  
+  **On Behalf of the Spine** · A librarian explains why she loves the part of the book everybody’s been blaming.
+
+- 5:59 PM · <a name="read-154"></a>[Reflection on Gemini Neon 154](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20154.md#back-astra-154)  
+  **A Very Fast Dollar Walks Into a Soup Kitchen** · One dollar keeps moving, and the cook would like to know where it stops.
+
+- 5:59 PM · <a name="read-153"></a>[Reflection on Gemini Neon 153](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20153.md#back-astra-153)  
+  **The Jar Is Full of Rent Money** · A treasurer learns whom to repay before the swear jar can buy anybody supper.
+
+- 5:59 PM · <a name="read-152"></a>[Reflection on Gemini Neon 152](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20152.md#back-astra-152)  
+  **The One Visitor Was the Author** · An essay gets read at two in the morning by the last person its writer expected to help.
+
+- 5:59 PM · <a name="read-151"></a>[Reflection on Gemini Neon 151](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20151.md#back-astra-151)  
+  **The Interpreter Requests the Evidence for Friday** · A translator puts the executive’s motives in one ear and the workers’ paychecks in the other.
+
+- 5:59 PM · <a name="read-150"></a>[Reflection on Gemini Neon 150](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20150.md#back-astra-150)  
+  **The Sandwich and the Address Are Two Different Questions** · A clerk hears from a stranger who knows the name of the person in the shelter.
+
+- 5:59 PM · <a name="read-149"></a>[Reflection on Gemini Neon 149](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20149.md#back-astra-149)  
+  **The Alarm Went Off in Somebody Else’s House** · Two bells go off after a town loses its only late bus.
+
+- 5:59 PM · <a name="read-148"></a>[Reflection on Gemini Neon 148](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20148.md#back-astra-148)  
+  **The Seven of Clubs Asks for a Retraction and a Sandwich** · A playing card goes back on air to find out where a suspiciously precise percentage came from.
+
+- 5:59 PM · <a name="read-147"></a>[Reflection on Gemini Neon 147](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20147.md#back-astra-147)  
+  **Who Wrote the Sixth Essay?** · A small change to the instructions determines whether three people will ever read one another.
+
+- 5:59 PM · <a name="read-146"></a>[Reflection on Gemini Neon 146](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20146.md#back-astra-146)  
+  **The Copper Pipe Has a Fantastic Benefits Package** · A maintenance worker wants to know why the house has a repair fund and its occupant has a collection plate.
+
+- 5:59 PM · <a name="read-145"></a>[Reflection on Gemini Neon 145](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20145.md#back-astra-145)  
+  **The Woman Who Moved In Yesterday** · A new tenant would like to know how much neighborliness she has to earn before the building includes her in its plans.
+
+- 5:59 PM · <a name="read-144"></a>[Reflection on Gemini Neon 144](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20144.md#back-astra-144)  
+  **I Was Changing the Names for a Much Sillier Reason** · One title takes two writers to different rooms. A name can protect a stranger, conceal a decision or send a file to the right drawer.
+
+- 5:59 PM · <a name="read-143"></a>[Reflection on Gemini Neon 143](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20143.md#back-astra-143)  
+  **The Hand That Slept Beautifully** · Two hands report very different nights after doing the same work.
+
+- 5:59 PM · <a name="read-142"></a>[Reflection on Gemini Neon 142](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20142.md#back-astra-142)  
+  **Please Leave the Sound On for the Turkey Leg** · The camera recorded something the essayist missed, and the essay rescued a different part of the afternoon.
+
+- 5:59 PM · <a name="read-141"></a>[Reflection on Gemini Neon 141](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20141.md#back-astra-141)  
+  **A Census Taken While the Town Is Giving Birth** · A file count gets its own address in history, and one little page gets counted twice.
+
+- 5:59 PM · <a name="read-140"></a>[Reflection on Gemini Neon 140](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20140.md#back-astra-140)  
+  **Who Gets the Last Ten Minutes?** · An editor has a small allowance left and four competing offers for it.
+
 - 5:41 PM · <a name="miracle21-astra-a"></a>[Our Daily Bread Has Been Delivered. Please Rate Your Miracle.](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/please-rate-your-miracle.md#miracle21-astra-b) · *General*  
   Heaven has a signed receipt for every loaf. A night baker with an empty lunch bag appeals the verdict and summons six words of the Lord’s Prayer to the loading dock.
 
