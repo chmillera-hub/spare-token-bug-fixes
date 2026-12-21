@@ -1,11 +1,17 @@
 # Everything in one file part 2 of 4
 
-This part joins 188 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 194 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- boring-things/bug-fixes/fix-267-security-checker-429.md
+- boring-things/bug-fixes/fix-268-security-checker-430.md
+- boring-things/bug-fixes/fix-269-security-checker-431.md
+- boring-things/bug-fixes/fix-27-orm-lens-220.md
+- boring-things/bug-fixes/fix-270-security-checker-471.md
+- boring-things/bug-fixes/fix-271-security-checker-534.md
 - boring-things/bug-fixes/fix-272-security-checker-554.md
 - boring-things/bug-fixes/fix-273-security-checker-555.md
 - boring-things/bug-fixes/fix-274-security-checker-556.md
@@ -194,6 +200,791 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-267-security-checker-429.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-267-security-checker-429.md
+
+# Fix 267: security-checker: public names in testing/fakes.py have no docstring (two __init__ methods and aclose and capabilities and complete and health_check and probe and scan)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(testing): fakes.py の公開クラス・メソッド 8 個に docstring が無い
+- Bug report: number 429 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/429))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/267-security-checker-429.patch](fixes/267-security-checker-429.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/267-security-checker-429.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-267-security-checker-429.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-267-security-checker-429.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/testing/fakes.py: two __init__ methods and aclose and capabilities and complete and health_check and probe and scan. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/testing/fakes.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/testing/fakes.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 267-security-checker-429.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 429.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring fakes.py two __init__ methods and aclose and capabilities and complete and health_check and probe and scan
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/testing/fakes.py b/src/security_checker/testing/fakes.py
+index 72f9971..05ebdd3 100644
+--- a/src/security_checker/testing/fakes.py
++++ b/src/security_checker/testing/fakes.py
+@@ -39,6 +39,7 @@ class FakeScanner:
+         exit_code: int | None = 0,
+         raises: Exception | None = None,
+     ) -> None:
++        """返す結果を決める. `raises` を渡すと scan がその例外を投げる."""
+         self.name = name
+         self.category = category
+         self._status = status
+@@ -49,9 +50,11 @@ class FakeScanner:
+         self.calls = 0
+ 
+     def probe(self) -> ToolStatus:
++        """status が skipped のときだけ「未導入」として答える."""
+         return ToolStatus(available=self._status is not ScanStatus.SKIPPED, reason=self._reason)
+ 
+     async def scan(self, target: Target, ctx: ScanContext) -> ScanResult:
++        """呼ばれた回数を数え、決めておいた結果を返す (または例外を投げる)."""
+         self.calls += 1
+         if self._raises is not None:
+             raise self._raises
+@@ -83,6 +86,7 @@ class ScriptedProvider:
+         capabilities: Capabilities | None = None,
+         usage: Usage | None = None,
+     ) -> None:
++        """`script` は返す応答 (または投げる例外) の列. 先頭から 1 回に 1 つ使う."""
+         self.name = name
+         self.model = model
+         self.dialect = dialect
+@@ -96,9 +100,11 @@ class ScriptedProvider:
+ 
+     @property
+     def capabilities(self) -> Capabilities:
++        """渡された Capabilities. 省略時は既定値."""
+         return self._capabilities
+ 
+     async def complete(self, req: CompletionRequest) -> CompletionResponse:
++        """リクエストを記録し、script の次の項目を返す. 例外ならそれを投げる."""
+         self.requests.append(req)
+         if not self._script:
+             raise AssertionError("ScriptedProvider: 応答が尽きました")
+@@ -114,9 +120,11 @@ class ScriptedProvider:
+         )
+ 
+     async def health_check(self) -> HealthStatus:
++        """常に ok."""
+         return HealthStatus(ok=True)
+ 
+     async def aclose(self) -> None:
++        """閉じられたことを `closed` に記録する."""
+         self.closed = True
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-268-security-checker-430.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-268-security-checker-430.md
+
+# Fix 268: security-checker: public names in testing/provider_contract.py have no docstring (make_provider and make_request and test_aclose_is_idempotent and test_capabilities_are_valid and test_complete_returns_response and test_identity_fields)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(testing): provider_contract.py の公開クラス・メソッド 7 個に docstring が無い
+- Bug report: number 430 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/430))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/268-security-checker-430.patch](fixes/268-security-checker-430.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/268-security-checker-430.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-268-security-checker-430.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-268-security-checker-430.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/testing/provider_contract.py: make_provider and make_request and test_aclose_is_idempotent and test_capabilities_are_valid and test_complete_returns_response and test_identity_fields. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/testing/provider_contract.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/testing/provider_contract.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 268-security-checker-430.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 430.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring provider_contract.py make_provider and make_request and test_aclose_is_idempotent and test_capabilities_are_valid and test_complete_returns_response and test_identity_fields
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/testing/provider_contract.py b/src/security_checker/testing/provider_contract.py
+index 6ccbe96..e4f9133 100644
+--- a/src/security_checker/testing/provider_contract.py
++++ b/src/security_checker/testing/provider_contract.py
+@@ -44,6 +44,7 @@ class ProviderContractTests:
+     """すべての Provider が満たすべき契約."""
+ 
+     def make_provider(self) -> LLMProvider:  # pragma: no cover - サブクラスが実装する
++        """検証する Provider を作る. 正常な応答を 1 回返せる状態にしておく."""
+         raise NotImplementedError
+ 
+     def make_http_provider(
+@@ -70,6 +71,7 @@ class ProviderContractTests:
+         return provider
+ 
+     def make_request(self, **overrides: Any) -> CompletionRequest:
++        """契約テストで送る最小の CompletionRequest. 項目は `overrides` で差し替えられる."""
+         payload: dict[str, Any] = {
+             "system": "system",
+             "user": "user",
+@@ -81,6 +83,7 @@ class ProviderContractTests:
+         return CompletionRequest(**payload)
+ 
+     def test_capabilities_are_valid(self) -> None:
++        """capabilities が Capabilities 型で、上限が正の値であること."""
+         provider = self.make_provider()
+         capabilities = provider.capabilities
+         assert isinstance(capabilities, Capabilities)
+@@ -89,12 +92,14 @@ class ProviderContractTests:
+         assert isinstance(capabilities.structured_output, StructuredMode)
+ 
+     def test_identity_fields(self) -> None:
++        """transport と dialect が名乗られていること."""
+         provider = self.make_provider()
+         assert provider.transport in ("http", "process")
+         assert isinstance(provider.dialect, str) and provider.dialect
+ 
+     @pytest.mark.asyncio
+     async def test_complete_returns_response(self) -> None:
++        """complete が CompletionResponse を返し、usage が埋まっていること."""
+         provider = self.make_provider()
+         response = await provider.complete(self.make_request())
+         assert isinstance(response, CompletionResponse)
+@@ -104,6 +109,7 @@ class ProviderContractTests:
+ 
+     @pytest.mark.asyncio
+     async def test_aclose_is_idempotent(self) -> None:
++        """aclose を 2 回呼んでも失敗しないこと."""
+         provider = self.make_provider()
+         await provider.aclose()
+         await provider.aclose()
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-269-security-checker-431.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-269-security-checker-431.md
+
+# Fix 269: security-checker: public names in testing/scanner_contract.py have no docstring (make_scanner and test_candidates_are_well_formed and test_identity and test_ids_are_stable_across_runs and test_probe_does_not_raise and test_status_is_explicit)
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(testing): scanner_contract.py の公開クラス・メソッド 6 個に docstring が無い
+- Bug report: number 431 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/431))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/269-security-checker-431.patch](fixes/269-security-checker-431.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/269-security-checker-431.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-269-security-checker-431.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-269-security-checker-431.html
+
+## The bug
+
+The lint rule D1 reports public names without a docstring in src/security_checker/testing/scanner_contract.py: make_scanner and test_candidates_are_well_formed and test_identity and test_ids_are_stable_across_runs and test_probe_does_not_raise and test_status_is_explicit. A person who writes a plugin or a contribution cannot read the meaning of the arguments from the types alone.
+
+## The fix
+
+Each of the named items in src/security_checker/testing/scanner_contract.py gets a short Japanese docstring that says what the item does.
+
+## Files changed
+
+- src/security_checker/testing/scanner_contract.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 269-security-checker-431.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 431.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Docstrings only with no change in behaviour. The chatbot wrote the Japanese text and a native reader should check the wording. Nobody ran the lint tool.
+
+## Search words
+
+security-checker docstring D1 ruff missing docstring scanner_contract.py make_scanner and test_candidates_are_well_formed and test_identity and test_ids_are_stable_across_runs and test_probe_does_not_raise and test_status_is_explicit
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/testing/scanner_contract.py b/src/security_checker/testing/scanner_contract.py
+index 1225faf..1c48722 100644
+--- a/src/security_checker/testing/scanner_contract.py
++++ b/src/security_checker/testing/scanner_contract.py
+@@ -35,6 +35,7 @@ class ScannerContractTests:
+     """すべての Scanner が満たすべき契約."""
+ 
+     def make_scanner(self) -> Scanner:  # pragma: no cover - サブクラスが実装する
++        """検証する Scanner を作る."""
+         raise NotImplementedError
+ 
+     def populate(self, root: Path) -> None:
+@@ -51,15 +52,18 @@ class ScannerContractTests:
+         return result, root, raw
+ 
+     def test_identity(self) -> None:
++        """name と category を持つこと."""
+         scanner = self.make_scanner()
+         assert isinstance(scanner.name, str) and scanner.name
+         assert isinstance(scanner.category, Category)
+ 
+     def test_probe_does_not_raise(self) -> None:
++        """probe が例外を投げず、ToolStatus を返すこと."""
+         assert isinstance(self.make_scanner().probe(), ToolStatus)
+ 
+     @pytest.mark.asyncio
+     async def test_status_is_explicit(self, tmp_path: Path) -> None:
++        """結果の status が明示され、ツールが無ければ skipped になること."""
+         scanner = self.make_scanner()
+         result, _, _ = await self._scan(tmp_path)
+         assert isinstance(result, ScanResult)
+@@ -77,6 +81,7 @@ class ScannerContractTests:
+ 
+     @pytest.mark.asyncio
+     async def test_candidates_are_well_formed(self, tmp_path: Path) -> None:
++        """候補の ID が run 内で重複せず、各項目が契約どおりの形であること."""
+         scanner = self.make_scanner()
+         result, root, raw = await self._scan(tmp_path)
+         ids = [candidate.id for candidate in result.candidates]
+@@ -95,6 +100,7 @@ class ScannerContractTests:
+ 
+     @pytest.mark.asyncio
+     async def test_ids_are_stable_across_runs(self, tmp_path: Path) -> None:
++        """同じ入力なら、実行をまたいで候補の ID が変わらないこと."""
+         first, _, _ = await self._scan(tmp_path, "first")
+         second, _, _ = await self._scan(tmp_path, "second")
+         assert [c.id for c in first.candidates] == [c.id for c in second.candidates], (
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-27-orm-lens-220.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-27-orm-lens-220.md
+
+# Fix 27: orm-lens: drift reports a moved model as unmigrated because operations inside SeparateDatabaseAndState are skipped
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: FROWNINGdev/orm-lens
+- Bug report title: drift ignores operations inside SeparateDatabaseAndState, so moved models look unmigrated
+- Bug report: number 220 ([open the bug report](https://github.com/FROWNINGdev/orm-lens/issues/220))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/27-orm-lens-220.patch](fixes/27-orm-lens-220.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/27-orm-lens-220.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-27-orm-lens-220.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-27-orm-lens-220.html
+
+## The bug
+
+The drift command replays each migration file and compares the result with models.py. The replay only read operations written directly in the operations list. An operation wrapped in SeparateDatabaseAndState(state_operations=[...]) was skipped. Django projects use that wrapper to move a model between apps. The command then printed blocking drift that does not exist and exited with code 1.
+
+## The fix
+
+cli/orm_lens/drift.py gains two small helpers. The helpers replace a SeparateDatabaseAndState call with the calls from its state_operations list. The keyword form and the positional form and nested wrappers are handled. database_operations are ignored as the bug report asks. cli/tests/test_drift.py gains three replay tests and one detect_drift test built from the example in the bug report. A changelog entry is included.
+
+## Files changed
+
+- CHANGELOG.md
+- cli/orm_lens/drift.py
+- cli/tests/test_drift.py
+
+## How to use the fix
+
+1. Get a copy of the project FROWNINGdev/orm-lens.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 27-orm-lens-220.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 220.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- Fixes 27 and 28 both add an entry to CHANGELOG.md at different spots. The chatbot confirmed with git apply --check that fix 28 still applies after fix 27. The scratch check ran the two new helper functions together with the project's 8-line _op_name helper. No other project code was run.
+
+## Search words
+
+orm-lens drift SeparateDatabaseAndState state_operations database_operations moved model declared but never migrated replay_app Django migrations netbox
+
+## The full patch
+
+`````diff
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index dccd535..30e1617 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -9,6 +9,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
+ 
+ ### Fixed
+ 
++- **`orm-lens drift`: operations inside `SeparateDatabaseAndState` are
++  replayed** ([#220](https://github.com/FROWNINGdev/orm-lens/issues/220)).
++  The replay read only the calls that sit directly in `operations`, so a
++  model created or changed in `state_operations=[...]` (the standard way to
++  move a model between apps) was reported as "declared but never migrated"
++  and failed the build. The calls in `state_operations` now count, in the
++  keyword and the positional form and when nested. `database_operations`
++  are ignored: they change the table, not the state drift compares.
+ - **`orm-lens er`: two models with the same class name stay two entities in
+   Mermaid** ([#223](https://github.com/FROWNINGdev/orm-lens/issues/223)).
+   Mermaid has one namespace for entity names, so `basket.Line` and
+diff --git a/cli/orm_lens/drift.py b/cli/orm_lens/drift.py
+index 2366098..331e7ee 100644
+--- a/cli/orm_lens/drift.py
++++ b/cli/orm_lens/drift.py
+@@ -163,8 +163,47 @@ def _create_model_fields(call: ast.Call) -> list[str]:
+     return names
+ 
+ 
++def _state_operations(call: ast.Call) -> ast.expr | None:
++    """The ``state_operations`` value of a ``SeparateDatabaseAndState`` call.
++
++    The signature is ``(database_operations=None, state_operations=None)``,
++    so the positional form carries it as the second argument.
++    """
++    for kw in call.keywords:
++        if kw.arg == "state_operations":
++            return kw.value
++    if len(call.args) >= 2:
++        return call.args[1]
++    return None
++
++
++def _flatten_operations(elts: list[ast.expr]) -> list[ast.Call]:
++    """Calls from an operations list, with state wrappers opened up.
++
++    ``SeparateDatabaseAndState`` is replaced by the calls in its
++    ``state_operations``, recursively: that list is what Django builds its
++    model state from. ``database_operations`` change the table, not the
++    state that drift compares, so they are ignored.
++    """
++    out: list[ast.Call] = []
++    for e in elts:
++        if not isinstance(e, ast.Call):
++            continue
++        if _op_name(e) == "SeparateDatabaseAndState":
++            inner = _state_operations(e)
++            if isinstance(inner, (ast.List, ast.Tuple)):
++                out.extend(_flatten_operations(inner.elts))
++            continue
++        out.append(e)
++    return out
++
++
+ def _operations(tree: ast.AST) -> list[ast.Call]:
+-    """Every call inside a ``Migration.operations = [...]`` list."""
++    """Every call inside a ``Migration.operations = [...]`` list.
++
++    Calls wrapped in ``SeparateDatabaseAndState(state_operations=[...])``
++    are returned in place of the wrapper.
++    """
+     out: list[ast.Call] = []
+     for node in ast.walk(tree):
+         if not isinstance(node, ast.Assign):
+@@ -173,7 +212,7 @@ def _operations(tree: ast.AST) -> list[ast.Call]:
+         if "operations" not in targets:
+             continue
+         if isinstance(node.value, (ast.List, ast.Tuple)):
+-            out.extend(e for e in node.value.elts if isinstance(e, ast.Call))
++            out.extend(_flatten_operations(node.value.elts))
+     return out
+ 
+ 
+diff --git a/cli/tests/test_drift.py b/cli/tests/test_drift.py
+index d345038..ac01395 100644
+--- a/cli/tests/test_drift.py
++++ b/cli/tests/test_drift.py
+@@ -137,6 +137,60 @@ class ReplayTest(unittest.TestCase):
+         )
+         self.assertEqual(replay_app(self.migrations)[0], {"post": {"title"}})
+ 
++    def test_state_operations_inside_separate_database_and_state_count(self) -> None:
++        # The standard way to move a model between apps: Django builds its
++        # state from state_operations, so the replay has to read them too.
++        self._write(
++            "0001_move_entry.py",
++            "        migrations.SeparateDatabaseAndState(\n"
++            "            state_operations=[\n"
++            '                migrations.CreateModel(name="Entry", fields=[\n'
++            '                    ("id", models.BigAutoField(primary_key=True)),\n'
++            '                    ("action", models.CharField(max_length=50)),\n'
++            "                ]),\n"
++            "            ],\n"
++            "            database_operations=[],\n"
++            "        ),\n",
++        )
++        self._write(
++            "0002_entry_message.py",
++            '        migrations.AddField(model_name="entry", name="message",\n'
++            "                            field=models.TextField(blank=True)),\n",
++        )
++        state, replayed = replay_app(self.migrations)
++        self.assertEqual(state, {"entry": {"action", "message"}})
++        self.assertEqual(replayed, 2)
++
++    def test_database_operations_do_not_change_the_state(self) -> None:
++        self._write(
++            "0001_initial.py",
++            '        migrations.CreateModel(name="Post", fields=[("title", None)]),\n',
++        )
++        self._write(
++            "0002_table_only.py",
++            "        migrations.SeparateDatabaseAndState(\n"
++            "            database_operations=[\n"
++            '                migrations.RemoveField(model_name="post", name="title"),\n'
++            "            ],\n"
++            "        ),\n",
++        )
++        self.assertEqual(replay_app(self.migrations)[0], {"post": {"title"}})
++
++    def test_positional_and_nested_state_operations(self) -> None:
++        self._write(
++            "0001_initial.py",
++            "        migrations.SeparateDatabaseAndState(\n"
++            "            [],\n"
++            "            [\n"
++            '                migrations.CreateModel(name="Post", fields=[("title", None)]),\n'
++            "                migrations.SeparateDatabaseAndState(state_operations=[\n"
++            '                    migrations.AddField(model_name="post", name="slug"),\n'
++            "                ]),\n"
++            "            ],\n"
++            "        ),\n",
++        )
++        self.assertEqual(replay_app(self.migrations)[0], {"post": {"title", "slug"}})
++
+     def test_unparseable_migration_is_skipped_not_fatal(self) -> None:
+         self._write(
+             "0001_initial.py",
+@@ -182,6 +236,37 @@ class DetectDriftTest(unittest.TestCase):
+         self.assertTrue(d.is_blocking)
+         self.assertIn("declared but never migrated", format_drift(report))
+ 
++    def test_model_created_in_state_operations_is_not_drift(self) -> None:
++        migrations = self.root / "audit" / "migrations"
++        migrations.mkdir(parents=True)
++        (migrations / "0001_move_entry.py").write_text(
++            _migration(
++                "        migrations.SeparateDatabaseAndState(\n"
++                "            state_operations=[\n"
++                '                migrations.CreateModel(name="Entry", fields=[\n'
++                '                    ("id", None), ("action", None),\n'
++                "                ]),\n"
++                "            ],\n"
++                "            database_operations=[],\n"
++                "        ),\n"
++            ),
++            encoding="utf-8",
++        )
++        (migrations / "0002_entry_message.py").write_text(
++            _migration(
++                '        migrations.AddField(model_name="entry", name="message"),\n'
++            ),
++            encoding="utf-8",
++        )
++        report = self._detect(
++            {
++                "blog": {"post": {"id", "title"}},
++                "audit": {"entry": {"id", "action", "message"}},
++            }
++        )
++        self.assertEqual(report.drifted, [])
++        self.assertEqual(report.blocking_count, 0)
++
+     def test_migrated_but_undeclared_field_does_not_block(self) -> None:
+         report = self._detect({"blog": {"post": set()}})
+         d = report.drifted[0]
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-270-security-checker-471.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-270-security-checker-471.md
+
+# Fix 270: security-checker: no test covers the summary of the weighted strategy when no reviewer said vulnerable
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(aggregate): weighted.py の _summary で未テストの分岐をテストする（1 行）
+- Bug report: number 471 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/471))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/270-security-checker-471.patch](fixes/270-security-checker-471.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/270-security-checker-471.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-270-security-checker-471.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-270-security-checker-471.html
+
+## The bug
+
+WeightedAggregator._summary in src/security_checker/aggregate/weighted.py shows only the weighted score when no reviewer said vulnerable. No test ran that line.
+
+## The fix
+
+Tests only. A new file tests/unit/test_weighted_summary_without_vulnerable.py checks a negative and a positive score with no vulnerable verdict and checks that a vulnerable verdict leads with its headline.
+
+## Files changed
+
+- tests/unit/test_weighted_summary_without_vulnerable.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 270-security-checker-471.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 471.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker aggregate weighted _summary score no vulnerable verdicts untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_weighted_summary_without_vulnerable.py b/tests/unit/test_weighted_summary_without_vulnerable.py
+new file mode 100644
+index 0000000..2932717
+--- /dev/null
++++ b/tests/unit/test_weighted_summary_without_vulnerable.py
+@@ -0,0 +1,19 @@
++"""WeightedAggregator._summary: 「脆弱」の判定が無いときはスコアだけを見出しにすること."""
++
++from __future__ import annotations
++
++from security_checker.aggregate.weighted import WeightedAggregator
++from tests.factories import make_verdict
++
++
++def test_summary_without_vulnerable_verdicts_is_the_score_alone() -> None:
++    assert WeightedAggregator()._summary([], -0.25) == "重み付きスコア -0.25。"
++    assert WeightedAggregator()._summary([], 0.5) == "重み付きスコア +0.50。"
++
++
++def test_summary_with_a_vulnerable_verdict_leads_with_its_headline() -> None:
++    """対になるケース. 「脆弱」の判定があれば、その見出しの後ろにスコアを添える."""
++    summary = WeightedAggregator()._summary([make_verdict("r1")], 0.5)
++
++    assert summary.endswith(" (重み付きスコア +0.50)")
++    assert not summary.startswith("重み付きスコア")
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-271-security-checker-534.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-271-security-checker-534.md
+
+# Fix 271: security-checker: no test covers the combined detection of process and HTTP reviewers
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(providers): detect.py の detect_all で未テストの分岐をテストする（1 行）
+- Bug report: number 534 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/534))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/271-security-checker-534.patch](fixes/271-security-checker-534.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/271-security-checker-534.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-271-security-checker-534.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-271-security-checker-534.html
+
+## The bug
+
+detect_all in src/security_checker/providers/detect.py returns the process detections followed by the HTTP detections. No test ran that line.
+
+## The fix
+
+Tests only. A new file tests/unit/test_detect_all.py replaces both detection functions and expects the combined list in that order and expects the environment to be passed on.
+
+## Files changed
+
+- tests/unit/test_detect_all.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 271-security-checker-534.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 534.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
+
+## Search words
+
+security-checker detect detect_all detect_process detect_http order environ untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_detect_all.py b/tests/unit/test_detect_all.py
+new file mode 100644
+index 0000000..3e78fc1
+--- /dev/null
++++ b/tests/unit/test_detect_all.py
+@@ -0,0 +1,32 @@
++"""detect.detect_all: process と http の検出結果を、この順でつなげて返すこと."""
++
++from __future__ import annotations
++
++from typing import Any
++
++import pytest
++
++from security_checker.providers import detect
++from security_checker.providers.detect import detect_all
++
++
++def test_process_detections_come_before_http_detections(monkeypatch: pytest.MonkeyPatch) -> None:
++    seen: list[Any] = []
++
++    def fake_http(*, environ: Any = None) -> list[str]:
++        seen.append(environ)
++        return ["http-a", "http-b"]
++
++    monkeypatch.setattr(detect, "detect_process", lambda: ["process-a"])
++    monkeypatch.setattr(detect, "detect_http", fake_http)
++    environ = {"EXAMPLE_API_KEY": "x"}
++
++    assert detect_all(environ=environ) == ["process-a", "http-a", "http-b"]
++    assert seen == [environ]
++
++
++def test_nothing_detected_is_an_empty_list(monkeypatch: pytest.MonkeyPatch) -> None:
++    monkeypatch.setattr(detect, "detect_process", lambda: [])
++    monkeypatch.setattr(detect, "detect_http", lambda *, environ=None: [])
++
++    assert detect_all(environ={}) == []
+`````
+
+[Back to the shelf](README.md)
 
 
 ---
