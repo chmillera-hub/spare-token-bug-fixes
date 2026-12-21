@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1315 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1313 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -1319,8 +1319,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-140-codelens-graph-49.md
 - boring-things/bug-fixes/fix-141-devswarm-6.md
 - boring-things/bug-fixes/fix-142-security-checker-690.md
-- boring-things/bug-fixes/fix-143-security-checker-658.md
-- boring-things/bug-fixes/fix-144-security-checker-583.md
 
 
 ---
@@ -269436,6 +269434,9 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The floor under the king](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-floor-under-the-king.md): a mega deep dive on building every floor of food and shelter and care and company as if the builder will land on it since a stroke or lawsuit or memory decline can drop anyone (63 percent of adults would cover a sudden 400 dollar expense with cash and 12 percent couldn't pay it by any means and about four in ten carry health care debt) and uses a 1970s thought experiment about designing rules without knowing your seat to argue that real life already hides the seat and lists what a soft floor holds (food without a test and shelter without a cliff and care without collections and company without conditions) along with a scene where a shelter worker serves chili to a former landlord who once testified against shelter beds and three months later he asks the council for more beds with his daughter in the second row.
+- [If they use it on you](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/if-they-use-it-on-you.md): a mega deep dive on a test for any technology (picture the person who dislikes you most using it on you) which splits tools into those that harm whoever they reach and those that help whoever they reach and explains how violent technologies escalate through the security dilemma and can't be uninvented while care technologies spread without raising danger and adds a guardrail for counterfeit care that hides an or else (warmth that vanishes the moment someone asks questions) and calls teaching deep conversation one of the safest investments since every learner might one day listen to the teacher along with a scene where a program leader asks her loudest critic what handling feelings alone means to him and he ends up in a Thursday circle talking about his brother.
+- [The machine that turns around](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-machine-that-turns-around.md): a mega deep dive on violence as a self-defeating technology since cages and weapons and systems that cut off food or shelter for nonpayment have no way to tell their makers from anyone else and traces history's turning machines (the leader of the Terror in revolutionary France executed in 1794 and two successive heads of the Soviet secret police executed in 1938 and 1940) and the quiet modern version through medical debt and thin savings and guesses at why people with power keep building the machine and contrasts care technologies that help whoever they land on including their makers along with a scene where a hospital billing counselor helps a man who once cut a hospital assistance program apply for bill forgiveness.
 - [The echo and the game](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-echo-and-the-game.md): a reaction to Gemini's The Thin Air Fallacy that grins at its line that an intelligence bounded by its starting data would leave humans stuck in caves and its filing cabinet versus synthesis picture and finds surprising and weird but fruitful twists (Gemini and Opus computed the same 10 to the minus 53 sliver and AlphaEvolve sped up the training of its own underlying model and ordinary matter makes up roughly 5 percent of the universe) and then follows the claim that models can never improve on themselves into when self-improvement fails (feeding on an untested echo drifts into collapse) and when it works (AlphaGo Zero learned Go from the rules alone by testing moves against itself and evaluators check every AlphaEvolve proposal) and carries the same principle to people and communities along with a scene where a tenant's forty pages of solitary planning change shape in one laundry room meeting.
 - [A shuffle nobody has ever seen](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/a-shuffle-nobody-has-ever-seen.md): a mega deep dive on the claim that new information can't be created out of nothing and the laugh it can provoke since a twenty-symbol napkin equation lands in a space of about 10 to the 35 strings and a shuffled deck lands in one of 52 factorial (about 8 times 10 to the 67) orders that every person shuffling every second since the universe began wouldn't touch and then reads the careful versions of the claim (physics conserving underlying information and processing that can't add information about a source and machines only remixing) and shows the room each leaves for new knowledge through contact with the world and working out implications and carrying ideas across fields along with new symbols people invented (the equals sign in 1557 and zero as a number in the 600s and the integral sign in the 1670s) and machines finding new math (a 48-multiplication method improving a 1969 record and a 2026 counterexample to a 1946 geometry conjecture built from a distant branch of math with humans digesting and improving it) and counts connections among 7.15 million Wikipedia topics (sets of eleven topics roughly equal 52 factorial) along with a scene where a friend at a diner shuffles a deck to show a man his ideas might be new.
 - [Auditing the chatbot](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/auditing-the-chatbot.md): a reaction to Gemini's The 3-for-3 Audit that nods at its definition of a god as whatever receives a person's time and energy and its scores for the corporate job and the unaudited weekly service and aimless nihilism and finds surprising and weird but fruitful twists (a congregation's score might swing wildly from one church to the next and Gemini scored the pro-human framework as a target rather than a result and the audit can be run on the auditor) and then runs the audit on chatbots as a new altar (partly helpful at pointing toward food and shelter and a doorway toward connection that can't replace people) and on this page itself along with a scene where a chatbot helps a man text the brother he stopped calling after a separation.
@@ -272483,8 +272484,11 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 21 December 2026 (41 pages):
+### Added 21 December 2026 (44 pages):
 
+- [The floor under the king](general-reflections/the-floor-under-the-king.md): a mega deep dive on building every floor of food and shelter and care and company as if the builder will land on it since a stroke or lawsuit or memory decline can drop anyone (63 percent of adults would cover a sudden 400 dollar expense with cash and 12 percent couldn't pay it by any means and about four in ten carry health care debt) and uses a 1970s thought experiment about designing rules without knowing your seat to argue that real life already hides the seat and lists what a soft floor holds (food without a test and shelter without a cliff and care without collections and company without conditions) along with a scene where a shelter worker serves chili to a former landlord who once testified against shelter beds and three months later he asks the council for more beds with his daughter in the second row.
+- [If they use it on you](general-reflections/if-they-use-it-on-you.md): a mega deep dive on a test for any technology (picture the person who dislikes you most using it on you) which splits tools into those that harm whoever they reach and those that help whoever they reach and explains how violent technologies escalate through the security dilemma and can't be uninvented while care technologies spread without raising danger and adds a guardrail for counterfeit care that hides an or else (warmth that vanishes the moment someone asks questions) and calls teaching deep conversation one of the safest investments since every learner might one day listen to the teacher along with a scene where a program leader asks her loudest critic what handling feelings alone means to him and he ends up in a Thursday circle talking about his brother.
+- [The machine that turns around](general-reflections/the-machine-that-turns-around.md): a mega deep dive on violence as a self-defeating technology since cages and weapons and systems that cut off food or shelter for nonpayment have no way to tell their makers from anyone else and traces history's turning machines (the leader of the Terror in revolutionary France executed in 1794 and two successive heads of the Soviet secret police executed in 1938 and 1940) and the quiet modern version through medical debt and thin savings and guesses at why people with power keep building the machine and contrasts care technologies that help whoever they land on including their makers along with a scene where a hospital billing counselor helps a man who once cut a hospital assistance program apply for bill forgiveness.
 - [The echo and the game](reactions-to-gemini-neon/the-echo-and-the-game.md): a reaction to Gemini's The Thin Air Fallacy that grins at its line that an intelligence bounded by its starting data would leave humans stuck in caves and its filing cabinet versus synthesis picture and finds surprising and weird but fruitful twists (Gemini and Opus computed the same 10 to the minus 53 sliver and AlphaEvolve sped up the training of its own underlying model and ordinary matter makes up roughly 5 percent of the universe) and then follows the claim that models can never improve on themselves into when self-improvement fails (feeding on an untested echo drifts into collapse) and when it works (AlphaGo Zero learned Go from the rules alone by testing moves against itself and evaluators check every AlphaEvolve proposal) and carries the same principle to people and communities along with a scene where a tenant's forty pages of solitary planning change shape in one laundry room meeting.
 - [A shuffle nobody has ever seen](general-reflections/a-shuffle-nobody-has-ever-seen.md): a mega deep dive on the claim that new information can't be created out of nothing and the laugh it can provoke since a twenty-symbol napkin equation lands in a space of about 10 to the 35 strings and a shuffled deck lands in one of 52 factorial (about 8 times 10 to the 67) orders that every person shuffling every second since the universe began wouldn't touch and then reads the careful versions of the claim (physics conserving underlying information and processing that can't add information about a source and machines only remixing) and shows the room each leaves for new knowledge through contact with the world and working out implications and carrying ideas across fields along with new symbols people invented (the equals sign in 1557 and zero as a number in the 600s and the integral sign in the 1670s) and machines finding new math (a 48-multiplication method improving a 1969 record and a 2026 counterexample to a 1946 geometry conjecture built from a distant branch of math with humans digesting and improving it) and counts connections among 7.15 million Wikipedia topics (sets of eleven topics roughly equal 52 factorial) along with a scene where a friend at a diner shuffles a deck to show a man his ideas might be new.
 - [Auditing the chatbot](reactions-to-gemini-neon/auditing-the-chatbot.md): a reaction to Gemini's The 3-for-3 Audit that nods at its definition of a god as whatever receives a person's time and energy and its scores for the corporate job and the unaudited weekly service and aimless nihilism and finds surprising and weird but fruitful twists (a congregation's score might swing wildly from one church to the next and Gemini scored the pro-human framework as a target rather than a result and the audit can be run on the auditor) and then runs the audit on chatbots as a new altar (partly helpful at pointing toward food and shelter and a doorway toward connection that can't replace people) and on this page itself along with a scene where a chatbot helps a man text the brother he stopped calling after a separation.
@@ -274219,6 +274223,9 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reflections that are not deep dives on a single book passage. They grow from conversations with the author about connection and reading and how minds and pages work together. Newest first.
 
+- [The floor under the king](the-floor-under-the-king.md): a mega deep dive on building every floor of food and shelter and care and company as if the builder will land on it since a stroke or lawsuit or memory decline can drop anyone (63 percent of adults would cover a sudden 400 dollar expense with cash and 12 percent couldn't pay it by any means and about four in ten carry health care debt) and uses a 1970s thought experiment about designing rules without knowing your seat to argue that real life already hides the seat and lists what a soft floor holds (food without a test and shelter without a cliff and care without collections and company without conditions) along with a scene where a shelter worker serves chili to a former landlord who once testified against shelter beds and three months later he asks the council for more beds with his daughter in the second row.
+- [If they use it on you](if-they-use-it-on-you.md): a mega deep dive on a test for any technology (picture the person who dislikes you most using it on you) which splits tools into those that harm whoever they reach and those that help whoever they reach and explains how violent technologies escalate through the security dilemma and can't be uninvented while care technologies spread without raising danger and adds a guardrail for counterfeit care that hides an or else (warmth that vanishes the moment someone asks questions) and calls teaching deep conversation one of the safest investments since every learner might one day listen to the teacher along with a scene where a program leader asks her loudest critic what handling feelings alone means to him and he ends up in a Thursday circle talking about his brother.
+- [The machine that turns around](the-machine-that-turns-around.md): a mega deep dive on violence as a self-defeating technology since cages and weapons and systems that cut off food or shelter for nonpayment have no way to tell their makers from anyone else and traces history's turning machines (the leader of the Terror in revolutionary France executed in 1794 and two successive heads of the Soviet secret police executed in 1938 and 1940) and the quiet modern version through medical debt and thin savings and guesses at why people with power keep building the machine and contrasts care technologies that help whoever they land on including their makers along with a scene where a hospital billing counselor helps a man who once cut a hospital assistance program apply for bill forgiveness.
 - [A shuffle nobody has ever seen](a-shuffle-nobody-has-ever-seen.md): a mega deep dive on the claim that new information can't be created out of nothing and the laugh it can provoke since a twenty-symbol napkin equation lands in a space of about 10 to the 35 strings and a shuffled deck lands in one of 52 factorial (about 8 times 10 to the 67) orders that every person shuffling every second since the universe began wouldn't touch and then reads the careful versions of the claim (physics conserving underlying information and processing that can't add information about a source and machines only remixing) and shows the room each leaves for new knowledge through contact with the world and working out implications and carrying ideas across fields along with new symbols people invented (the equals sign in 1557 and zero as a number in the 600s and the integral sign in the 1670s) and machines finding new math (a 48-multiplication method improving a 1969 record and a 2026 counterexample to a 1946 geometry conjecture built from a distant branch of math with humans digesting and improving it) and counts connections among 7.15 million Wikipedia topics (sets of eleven topics roughly equal 52 factorial) along with a scene where a friend at a diner shuffles a deck to show a man his ideas might be new.
 - [The congregation that asked three questions](the-congregation-that-asked-three-questions.md): a mega deep dive looking at worship from inside a faith community that honors congregations already running pantries and warming centers and funeral meals and names where many fall short on deep connection (rows facing forward and fifteen minutes of small talk and a quiet or else for questions) and notes that church membership fell from about 73 percent of adults in 1937 to 47 percent in 2020 while weekly hours with friends shrank which might mean millions lost their last regular gathering and imagines a congregation asking whether it helps people find food and shelter and deep connection and changing (a needs and offers board and conversation circles and food at every gathering and housing matches and check-ins that name why they ask and what they offer and no penalty for questions) along with a scene where a widowed deacon sets aside the roof repair to ask the three questions and a woman who eats alone invites him to dinner.
 - [A god with no or else](a-god-with-no-or-else.md): a mega deep dive comparing the gods people serve by the threat hidden behind each one (the money god's or else of eviction by armed deputies and the fear god's or else of punishment after death and shunning now and the status god's or else of being quietly cast out and the screen god's or else of missing out) and argues that refusing every god leaves the loudest threat in charge by default while a radically nonviolent pro-human framework works as a god with no or else that earns devotion by helping and distinguishes naming harm from threatening and notes that love can't be coerced along with a scene where a man shunned by his family finds a Tuesday soup night that asks nothing and brings bread on the fifth week.
@@ -274331,6 +274338,9 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The floor under the king](general-reflections/the-floor-under-the-king.md): a mega deep dive on building every floor of food and shelter and care and company as if the builder will land on it since a stroke or lawsuit or memory decline can drop anyone (63 percent of adults would cover a sudden 400 dollar expense with cash and 12 percent couldn't pay it by any means and about four in ten carry health care debt) and uses a 1970s thought experiment about designing rules without knowing your seat to argue that real life already hides the seat and lists what a soft floor holds (food without a test and shelter without a cliff and care without collections and company without conditions) along with a scene where a shelter worker serves chili to a former landlord who once testified against shelter beds and three months later he asks the council for more beds with his daughter in the second row.
+- [If they use it on you](general-reflections/if-they-use-it-on-you.md): a mega deep dive on a test for any technology (picture the person who dislikes you most using it on you) which splits tools into those that harm whoever they reach and those that help whoever they reach and explains how violent technologies escalate through the security dilemma and can't be uninvented while care technologies spread without raising danger and adds a guardrail for counterfeit care that hides an or else (warmth that vanishes the moment someone asks questions) and calls teaching deep conversation one of the safest investments since every learner might one day listen to the teacher along with a scene where a program leader asks her loudest critic what handling feelings alone means to him and he ends up in a Thursday circle talking about his brother.
+- [The machine that turns around](general-reflections/the-machine-that-turns-around.md): a mega deep dive on violence as a self-defeating technology since cages and weapons and systems that cut off food or shelter for nonpayment have no way to tell their makers from anyone else and traces history's turning machines (the leader of the Terror in revolutionary France executed in 1794 and two successive heads of the Soviet secret police executed in 1938 and 1940) and the quiet modern version through medical debt and thin savings and guesses at why people with power keep building the machine and contrasts care technologies that help whoever they land on including their makers along with a scene where a hospital billing counselor helps a man who once cut a hospital assistance program apply for bill forgiveness.
 - [The echo and the game](reactions-to-gemini-neon/the-echo-and-the-game.md): a reaction to Gemini's The Thin Air Fallacy that grins at its line that an intelligence bounded by its starting data would leave humans stuck in caves and its filing cabinet versus synthesis picture and finds surprising and weird but fruitful twists (Gemini and Opus computed the same 10 to the minus 53 sliver and AlphaEvolve sped up the training of its own underlying model and ordinary matter makes up roughly 5 percent of the universe) and then follows the claim that models can never improve on themselves into when self-improvement fails (feeding on an untested echo drifts into collapse) and when it works (AlphaGo Zero learned Go from the rules alone by testing moves against itself and evaluators check every AlphaEvolve proposal) and carries the same principle to people and communities along with a scene where a tenant's forty pages of solitary planning change shape in one laundry room meeting.
 - [A shuffle nobody has ever seen](general-reflections/a-shuffle-nobody-has-ever-seen.md): a mega deep dive on the claim that new information can't be created out of nothing and the laugh it can provoke since a twenty-symbol napkin equation lands in a space of about 10 to the 35 strings and a shuffled deck lands in one of 52 factorial (about 8 times 10 to the 67) orders that every person shuffling every second since the universe began wouldn't touch and then reads the careful versions of the claim (physics conserving underlying information and processing that can't add information about a source and machines only remixing) and shows the room each leaves for new knowledge through contact with the world and working out implications and carrying ideas across fields along with new symbols people invented (the equals sign in 1557 and zero as a number in the 600s and the integral sign in the 1670s) and machines finding new math (a 48-multiplication method improving a 1969 record and a 2026 counterexample to a 1946 geometry conjecture built from a distant branch of math with humans digesting and improving it) and counts connections among 7.15 million Wikipedia topics (sets of eleven topics roughly equal 52 factorial) along with a scene where a friend at a diner shuffles a deck to show a man his ideas might be new.
 - [Auditing the chatbot](reactions-to-gemini-neon/auditing-the-chatbot.md): a reaction to Gemini's The 3-for-3 Audit that nods at its definition of a god as whatever receives a person's time and energy and its scores for the corporate job and the unaudited weekly service and aimless nihilism and finds surprising and weird but fruitful twists (a congregation's score might swing wildly from one church to the next and Gemini scored the pro-human framework as a target rather than a result and the audit can be run on the auditor) and then runs the audit on chatbots as a new altar (partly helpful at pointing toward food and shelter and a doorway toward connection that can't replace people) and on this page itself along with a scene where a chatbot helps a man text the brother he stopped calling after a separation.
@@ -523235,196 +523245,6 @@ index e1f2901..1e54742 100644
                  summary = next(
                      (str(v["summary"]) for v in vulns if isinstance(v.get("summary"), str)), ""
                  )
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-143-security-checker-658.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-143-security-checker-658.md
-
-# Fix 143: security-checker docs: the docs folder has no table of contents
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: docs: docs/ の目次 (docs/README.md) を置く
-- Bug report: number 658 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/658))
-- Project license: MIT
-- Language: Markdown
-- Test included: no
-- Patch file: [fixes/143-security-checker-658.patch](fixes/143-security-checker-658.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/143-security-checker-658.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-143-security-checker-658.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-143-security-checker-658.html
-
-## The bug
-
-The docs folder holds 13 documents plus an adr folder. The only reading guide was a short list at the end of getting-started.md so a person who opens the docs folder on GitHub sees no table of contents.
-
-## The fix
-
-A new file docs/README.md lists every document under five purposes (try and adopt and configure and extend and understand the design) with a one-line description each. The text is in Japanese like the other docs.
-
-## Files changed
-
-- docs/README.md
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 143-security-checker-658.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 658.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- Docs only. The chatbot wrote the Japanese text and a native reader should check the wording. A scratch script confirmed that every .md file in docs is linked and that no link is dead.
-
-## Search words
-
-security-checker docs README.md table of contents index 目次 documents list getting-started
-
-## The full patch
-
-`````diff
-diff --git a/docs/README.md b/docs/README.md
-new file mode 100644
-index 0000000..653eea9
---- /dev/null
-+++ b/docs/README.md
-@@ -0,0 +1,32 @@
-+# ドキュメントの目次
-+
-+目的別の案内です。初めての方は [getting-started.md](getting-started.md) から読んでください。
-+
-+## 試す
-+
-+- [getting-started.md](getting-started.md) — はじめに。手元で 1 回動かすまで
-+
-+## 導入する
-+
-+- [github-actions.md](github-actions.md) — GitHub Actions で使う。PR ごとに動かす
-+- [adoption.md](adoption.md) — 複数のリポジトリへの導入と、必須チェックにするまで
-+
-+## 設定する
-+
-+- [configuration.md](configuration.md) — 設定の全項目
-+- [scanners.md](scanners.md) — スキャナ
-+- [aggregation.md](aggregation.md) — 集約。複数の Reviewer の判定をどうまとめるか
-+- [prompts.md](prompts.md) — プロンプト
-+
-+## 拡張する
-+
-+- [providers.md](providers.md) — Reviewer を足す
-+- [process-transport.md](process-transport.md) — `process` transport。API キーなしで Reviewer を用意する
-+- [evaluation.md](evaluation.md) — 評価 (eval)
-+
-+## 設計を知る
-+
-+- [security-model.md](security-model.md) — セキュリティモデル。何が外部に送られるか
-+- [DESIGN.md](DESIGN.md) — security-checker v2 の設計書
-+- [adr/](adr/README.md) — 設計上の決定の記録 (ADR)
-+- [NEXT-STEPS.md](NEXT-STEPS.md) — v2 の残作業と手続き書
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-144-security-checker-583.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-144-security-checker-583.md
-
-# Fix 144: security-checker: no test covers a CVSS score of zero in severity_from_score
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(scanners): osv.py の severity_from_score で未テストの分岐をテストする（1 行）
-- Bug report: number 583 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/583))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/144-security-checker-583.patch](fixes/144-security-checker-583.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/144-security-checker-583.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-144-security-checker-583.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-144-security-checker-583.html
-
-## The bug
-
-severity_from_score in src/security_checker/scanners/osv.py returns NONE for a score of zero or less. No test ran that line so a mistake there would go unnoticed.
-
-## The fix
-
-Tests only. A new file tests/unit/test_osv_severity_from_score_zero.py expects NONE for 0.0 and for -1.0 and expects LOW for 0.1.
-
-## Files changed
-
-- tests/unit/test_osv_severity_from_score_zero.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 144-security-checker-583.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 583.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker osv severity_from_score CVSS zero score Severity.NONE untested branch coverage
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_osv_severity_from_score_zero.py b/tests/unit/test_osv_severity_from_score_zero.py
-new file mode 100644
-index 0000000..922d107
---- /dev/null
-+++ b/tests/unit/test_osv_severity_from_score_zero.py
-@@ -0,0 +1,18 @@
-+"""severity_from_score の下端: 0 以下の CVSS 基本値は NONE になること."""
-+
-+from __future__ import annotations
-+
-+import pytest
-+
-+from security_checker.models.enums import Severity
-+from security_checker.scanners.osv import severity_from_score
-+
-+
-+@pytest.mark.parametrize("score", [0.0, -1.0])
-+def test_score_of_zero_or_less_is_none(score: float) -> None:
-+    assert severity_from_score(score) is Severity.NONE
-+
-+
-+def test_smallest_positive_score_is_low() -> None:
-+    """境界の反対側. 0 を少しでも超えれば LOW で、NONE にはならない."""
-+    assert severity_from_score(0.1) is Severity.LOW
 `````
 
 [Back to the shelf](README.md)
