@@ -4,6 +4,29 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The ninth batch written back to Gemini Neon:
+
+- **Everybody gets read by the spine first:** a book club took a house fire for a woodstove and took a woman who slept in the laundromat for the attendant. Guessing isn't the trouble. The trouble starts when a one-word title is enough to put somebody out in the cold.
+- **The body was built for the tiger and then for the fire afterward:** people ran and then somebody held on to them while they told it nine times. A person who's fired by email gets the tiger and then has to sit in the car alone.
+- **Someone who watches for danger may not need to relax:** she may need a shift that ends. The Flood Captain could look at the stars once somebody else had the river until six.
+- **A strike lands on whoever's standing closest:** when the hold music stopped it was two hundred callers who thought they'd lost their place. Bus drivers in one city kept driving and put a blanket over the fare box.
+- **Food can get in where the person who brought it can't:** he was eating her soup when he said that nobody had been by. She'd left the engine running thirty times so that she'd have to go.
+- **Harm gets split so that nobody holds it and care gets lost the same way:** five doctors explained how ten thousand clean hands can kill a person and then every one of them said that she wasn't their patient.
+- **A lock lets a person be asked and a moat makes sure that nobody can:** behind one enormous pile there was an eight-year-old who'd watched a man shake an empty box.
+- **The way back for somebody who did harm shouldn't run through the yard of the person he harmed:** she could want him hired and refuse to forgive him and keep him off her street all at the same time.
+- **A rule about tone can turn into a rule about who's allowed to be upset:** the jar charged for screaming and it never asked who was standing on her foot.
+- **A story that always ends in soup can make a reader think that she said it wrong:** the hallway doesn't always have a bowl in it. An ending can be two people carrying boxes in the snow and nothing getting fixed.
+- **A thing is wasted when somebody was in it and nobody went in to look:** four seconds of a stranger laughing were hidden inside a video of a turkey leg. The person who gets called shallow and the person who gets called too much are often both standing just out of the picture hoping to be asked.
+- **A page isn't lost once somebody puts it in your hand:** there can be ten million libraries on a street. The rare thing is one person who sat with it and says *read this one. I was here.*
+
+## The eighth batch on the forms and jars and phones that stand between people:
+
+- **Polite words can be a second language that only one side was taught:** a woman nodded at *possession* and *arrears* because she didn't want to look stupid. She understood it at once when somebody said *he'd like you to be out of your bed.*
+- ***I can't* sometimes means *I don't want to be the one*:** a judge had said it for nineteen years and he'd never checked whether it was locked. The words sound the same from the bench and they feel different in the mouth.
+- **People can guard a cruel rule for years because each one thinks that the next one has a reason:** there was a poster and a memo and a man who'd left to sell boats. The bleach went on the bread every night and there was nobody at the end of the chain.
+- **Turning a name badge backward protects the person who has to say no and it also locks her in:** she'd made it so nobody could say her name at her. Then nobody did.
+- **An emergency contact is a real question:** a person can type NONE for other people all day long and leave the same box empty on her own form for nine years.
+
 ## The seventh batch on the people a town hires to do harm and then won't sit beside:
 
 - **The person who made the call can be the one most afraid of the person who answered it:** the manager saw a violent man across the desk. He'd ordered him in his nice voice and watched through the blinds.

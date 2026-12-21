@@ -1,11 +1,21 @@
 # Everything in one file part 2 of 4
 
-This part joins 513 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 523 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- 1-research-click-here-first/social-media-vibes/fast-reply-comments.txt
+- 1-research-click-here-first/social-media-vibes/game-scene-grief-thread.md
+- 1-research-click-here-first/social-media-vibes/generic-phrases-10000.txt
+- 1-research-click-here-first/social-media-vibes/generic-phrases-test.md
+- 1-research-click-here-first/social-media-vibes/job-fear-findings.md
+- 1-research-click-here-first/social-media-vibes/job-fear-thread.md
+- 1-research-click-here-first/social-media-vibes/league-rename-thread.md
+- 1-research-click-here-first/social-media-vibes/replaced-thread.md
+- 1-research-click-here-first/social-media-vibes/short-comment-check.md
+- 1-research-click-here-first/social-media-vibes/short-comments-to-keep.txt
 - 1-research-click-here-first/social-media-vibes/wifi-block-thread.md
 - 1-research-click-here-first/spinning-shapes/README.md
 - 1-research-click-here-first/spinning-shapes/spin-findings.md
@@ -519,6 +529,11938 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/fast-reply-comments.txt
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/fast-reply-comments.txt
+
+````text
+COMMENTS ON ONE SOCIAL MEDIA THREAD ABOUT AN EXECUTIVE WHO ANSWERED MESSAGES WITHIN MINUTES
+
+These are 247 social media comments from the internet on a single user's thread. The thread shared two stories about the former head of a large chip company who answered messages from strangers within minutes. The executive had recently left the company after reports about his private life and about sales to a rival country. The comments are anonymized. The names of people and companies and countries are replaced with plain descriptions such as "the executive" and "the rival country".
+
+Comment 1
+I admit reluctantly that the third country has some of the finest chip engineers alive. Most large chip firms employ teams there so the calls are no surprise.
+
+Comment 2
+He once pulled me from a burning building and paid off my student debt the same day.
+
+Comment 3
+Gamers cannot carry an industry once momentum like this builds.
+
+Comment 4
+Last summer a colleague wrote to the executive about a wild plan we dreamed up over a meal to make home-run AI far stronger on his hardware. An answer came in seven minutes. He saw the plan as important and gave us a dedicated room at headquarters to build the plan.
+
+Comment 5
+Which fling? Three are public.
+
+Comment 6
+Many people who feel stuck or powerless have forgotten that they have a will of their own and can act. Remembering that is one of the great shortcuts in life.
+
+Comment 7
+People talk as if he died. I am moving my retirement savings into the firm's stock. The firm holds the key software layer and nearly every production robot uses its parts and the country will not let that crown jewel slip. I see a real chance that he is brought back after the inquiry.
+
+Comment 8
+That explanation fails a basic check. A motive exists yet open-source is far from the main worry of those two firms. They already hold most commercial income. Ending open or foreign models would not rescue them from their coming obligations.
+
+Comment 9
+I truly hope he returns.
+
+Comment 10
+You write that she is not a spy and your linked source says that some officials are no longer sure. Why state a claim far stronger than your own source and why are people rewarding that?
+
+Comment 11
+Exactly. They need to sell shares to the public before open models catch up and stall too.
+
+Comment 12
+Will this mirror the other AI company where the board dismissed the chief and the chief refused and the board backed down?
+
+Comment 13
+Obviously he was sidelined because the government sees open models as a mortal threat and an influential backer could not be tolerated.
+
+Comment 14
+The comments here show a campaign at work. Be subtler or keep revealing which side you serve.
+
+Comment 15
+How much do any of us know about these details? Could this be a dressed-up fight for control of the most important firm in a booming field? Could he have been pressured into a confession?
+
+Comment 16
+Probably true and yet the problem was solved. How often do you send the same complaint to a help desk and hear nothing?
+
+Comment 17
+Do not expect the same care from a finance chief acting as leader. His affairs are undeniable yet other famous technology figures did far worse and faced nothing.
+
+Comment 18
+Are you saying unfaithfulness equals a violent crime?
+
+Comment 19
+Mock religion if you like. On the facts available he lied to and betrayed his spouse with three people so far and more may surface. If you count a habitual liar as admirable because of some edgy survival-of-the-fittest phase then go ahead and I hope you grow past that phase. For adults here belief or unbelief has nothing to do with whether a person can keep a promise.
+
+Comment 20
+How did he find the time with all those affairs?
+
+Comment 21
+Often the hired manager has no authority to fix anything anyway.
+
+Comment 22
+He earned his fortune through hard work and dedication.
+
+Comment 23
+What do you mean about share structure?
+
+Comment 24
+Which hardware firm treats gamers well?
+
+Comment 25
+Agreed. My unpopular view is that most people stay faithful from lack of opportunity more than from loyalty.
+
+Comment 26
+What are the odds the rival country hires him?
+
+Comment 27
+An automated mail assistant probably sent that answer.
+
+Comment 28
+Then prove the firm knowingly broke the law. A seller cannot control what happens after a sale.
+
+Comment 29
+Other parties wanted control too. One nation has headlines boasting about taking the top seat. Some journalists say the release of accusations was coordinated and built from half-truths. He surely dodged foolish export bans and fooled around but the spy story looked false from the start. I respect his work and look down on his conduct. I also dislike how loyal buyers were mistreated. Still he backed open models and that matters enormously.
+
+Comment 30
+That hub offers safety to everyone and that is the strategy. Spies from many nations work there. The world needs neutral meeting grounds where rivals can trade. Older neutral countries played that part in a past era and newer hubs play that part now.
+
+Comment 31
+Because this forum has gone fully conspiratorial. In one day I have read that he did nothing and that if he did something then nothing matters and that a hidden state plot is behind everything.
+
+Comment 32
+Photos of him with the woman were reportedly taken by his own relative. So the family knew. None of us know their private life. The extremely wealthy live by other rules.
+
+Comment 33
+A long paper trail shows chips sold to shell firms to dodge sanctions. Unfaithfulness is not the problem. Inflating the share price and evading sanctions is the problem. The later affair was likely known inside and released as the last straw to give the board an easy excuse.
+
+Comment 34
+Self-restraint matters as well. Sometimes the right move is to not act such as with two colleagues and an alleged spy.
+
+Comment 35
+Then you should know that every split has its own causes and fine detail. Your guess about my own divorce would be flat wrong. Or perhaps you are making up your job.
+
+Comment 36
+I once had spare money in my account and within four minutes he arrived with graphics cards and took the money.
+
+Comment 37
+What? He was unfaithful three times that we know of. No foreign country wrecked his life. He did.
+
+Comment 38
+Each message I sent got an answer within a minute or two. What a man. We had lovely times until he met that woman. At least he kept answering mail. Perhaps we can reunite now that he is unemployed.
+
+Comment 39
+Answering mail… could a software agent not handle the first response?
+
+Comment 40
+Reports so far suggest the family already knew and that divorce carries heavy shame in their culture.
+
+Comment 41
+You can hold separate views of him as a chief and as a human being. You can dislike his conduct and still want him leading. Nuanced views exist.
+
+Comment 42
+Alleged spy. Everyone knew the rival had the chips. Sanctions fail. Who he slept with by consent should not decide his job. His error was not arranging his shares the way other founders did when the firm went public. With that structure this talk would not exist.
+
+Comment 43
+Blaming repeated affairs on the spouse is plain misogyny.
+
+Comment 44
+So everyone is making him a hero now?
+
+Comment 45
+He publicly opposed the export ban and kept lobbying the president for permission and even had the firm donate a large sum. Unofficially sales continued because the firm once held most of that market. The woman was a go-between and no trap. The change came with the mid-term vote. Officials knew and accepted money to ignore the trade. Now their influence is fading and they fear trials under the next government so they strike first to hide their part. History holds a similar arms scandal where one officer took the fall.
+
+Comment 46
+Take a breath and remember that he is among the wealthiest people alive so crowds of admirers chase him while he hardly sees his spouse. Sometimes instinct beats decency and no deep theory is needed. How many of the ultra-rich stay with the partner they had before the fortune?
+
+Comment 47
+Watch how the new chief treats gamers. Prepare for more disappointment because rumours say the consumer division will be phased out.
+
+Comment 48
+Oh no I forgot to write to him for a flagship card at list price to play a block-building game. Too late? Please answer if you read this.
+
+Comment 49
+Her firm did not ship chips into the rival country. Her firm rented out computing through a cloud arrangement and the rules allow that. Direct shipment of hardware is what the rules ban.
+
+Comment 50
+Do you think accountants care about gamers worth a few billion beside hundreds of billions from AI?
+
+Comment 51
+If they lock things down the rival country will flood the world with its own technology. Weaker technology still beats none.
+
+Comment 52
+The government is known for acting slowly on intelligence even when urgent. Agents will not rush to seize the head of a huge firm.
+
+Comment 53
+He knew chips were going to the rival country. Had he kept a low profile none of this would have surfaced. Calling the woman a spy may even have been a favour that spared him prosecution.
+
+Comment 54
+All the facts are basically public. The whole affair was a victory for officials who want a hard line on the rival country and little more.
+
+Comment 55
+An answer within the same minute means an automated response. A real exchange in under a minute is impossible. Or the post is false.
+
+Comment 56
+That is why they removed him. He was gaining too much power so his laundry was aired to take the power. Farewell to the gaming division.
+
+Comment 57
+He likely grasped the message from the subject line in five seconds and passed the message to a subordinate with a note saying sort this out.
+
+Comment 58
+A person can commit terrible crimes and face nothing. Destroying shareholder value is where the line gets drawn.
+
+Comment 59
+Go outside for a while.
+
+Comment 60
+He sold chips to our direct rival while we struggle. Most people would get decades in prison.
+
+Comment 61
+Glad he is gone. He inflated the shortage through circular financing more than anyone. Anyone who thinks he was not maximizing profit at their expense is fooling themselves.
+
+Comment 62
+Removing him was foolish since the affairs did not affect his work. He will return like the other chief did.
+
+Comment 63
+Wow. Answers mail quickly. Wow.
+
+Comment 64
+His private life can be criticized and nobody has proved the woman was a spy. At work he remains highly valued. People he helped are just saying that job performance was not the problem.
+
+Comment 65
+My view is that this was a political strike.
+
+Comment 66
+People praise that trading hub as a growth miracle and overlook that foreign firms get no safety there because spies swarm the place.
+
+Comment 67
+A conspiracy label does not make a claim false.
+
+Comment 68
+The shipping route through the small trading hub was the worst-kept secret in the industry. Vessels did not even pause at that port on the way to the rival country. Officials cared about slowing the rival country a little and nothing more. My guess is that leaders of the rival country wanted the route closed now that their own chip makers are ramping up and they want their labs buying local. So they gave up their contact and denied involvement and offered a show of cooperation. Meanwhile investors who had wanted him gone for years so they could cut staff were delighted. He should not have betrayed his spouse yet the affair is a pretext for a takeover.
+
+Comment 69
+A mixed picture. The firm had a money reason to support home-run AI and he seemed to believe in the idea. The ground is shakier now especially for the model-sharing platform. The big chatbot firms will not support home-run AI and I suspect they are behind the removal.
+
+Comment 70
+Time zones explain the calls. No secret cabal is needed.
+
+Comment 71
+I posted something similar yesterday and a moderator removed the post.
+
+Comment 72
+You see no problem with a chief sleeping with a subordinate and the risk of favours traded for promotion?
+
+Comment 73
+You mean the intelligence apparatus at home wrecked his life. The foreign leader did not tell a minister to leak a report.
+
+Comment 74
+Why is that forbidden? If adults consent and break no law where is the problem? My best friend's grandparents were a company head and a secretary who married and stayed happy for nearly fifty years with a large family. Attempt that today and you face a lawsuit or removal. The embargo claims remain claims until proven. Innocent until proven guilty.
+
+Comment 75
+Reckless in his private life yet an exceptional chief. A finance chief may bring needed calm for now. Long-term spreadsheet leadership would look bad.
+
+Comment 76
+I hope those chiefs fall as well.
+
+Comment 77
+Are you dumb?
+
+Comment 78
+Ask a chatbot or read a recent filing with special share classes. He held a tiny stake so he was the one leader an agency could remove.
+
+Comment 79
+My speculative theory is that someone who wants open models gone fed the story to old media. Controlled exports are smart strategy. Sell the rival chips better than theirs and worse than ours to stunt their industry. Who cares about some promiscuity when global fame invites that.
+
+Comment 80
+If anything the rival country helped him by buying smuggled chips. The affair was leaked by mainstream media at home.
+
+Comment 81
+Do not use rare words to sound clever especially when you misspell them.
+
+Comment 82
+Judge his private life however you like but the company was his entire world. A seven-minute answer from the head of a giant corporation is astonishing. I hope the incoming leadership still values open-source work and does not chase corporate buyers alone.
+
+Comment 83
+He is out because he showed no sense about partners: an alleged foreign trap and two subordinates. Paid company far from work would have been a tabloid page and nothing more. Blaming anyone else is denial. He built the firm and helped birth modern AI and was also a reckless fool.
+
+Comment 84
+Given the stock's wild swings maybe he was the problem.
+
+Comment 85
+"Everyone in the industry." Did you like his jacket? I also saw a post saying he snaps at people who disagree.
+
+Comment 86
+The finance chief is now in charge so I doubt that.
+
+Comment 87
+Expect far worse. Small buyers will get much less attention. Leaving the consumer market would be foolish though since devices at the edge are still a share of sales and will be needed when the bubble bursts.
+
+Comment 88
+I once ate at the same chain restaurant as him.
+
+Comment 89
+Staff are not alone in wanting him back. The whole industry does.
+
+Comment 90
+These read like paid publicity and not real events.
+
+Comment 91
+How many of those people are billionaires propping up a large slice of the economy through a bubble? His poor judgement could affect everyone. I agree people err which is why nobody should hold that much power.
+
+Comment 92
+Buying in one country differs from smuggling across a border. Rules exist for reasons. A hit by whom? The board he served so well? Stop the conspiracy thinking.
+
+Comment 93
+So he really does do the work.
+
+Comment 94
+The alleged spy is not the main problem. A chief sleeping with staff is unacceptable because every employee passed over for promotion can sue. Standard practice is immediate removal. A fast-food chain did the same to its chief some years ago.
+
+Comment 95
+No proof yet that he betrayed the firm or the country. I am a foreigner so that part means little to me. He did betray his family and that is bad.
+
+Comment 96
+A person can lead well and still fall into a romantic trap. Both can be true. And if he truly was admirable then the rival country showed no care and wrecked his life for its own aims.
+
+Comment 97
+Ending up divorced? Likely. Being thrown out after building one of the most valuable firms on earth? That part is strange.
+
+Comment 98
+Yes. His admirers either miss that or pretend otherwise. Whether she was a state agent or a businessperson moving chips barely matters.
+
+Comment 99
+The trouble with that saying is that some of us do know the devils taking over. For me this is the death of the firm. Apparently the rival country is not the sole place where companies get seized by force.
+
+Comment 100
+Apart from the chips sold in breach of the ban.
+
+Comment 101
+As a citizen of that country I say you are right and that is why your comment is being voted down.
+
+Comment 102
+Truly the most oppressed group in history.
+
+Comment 103
+Which explains the silence. Such managers comfort themselves by looking down at people and not outward at the world.
+
+Comment 104
+One famous software founder used company mail to ask staff on dates. I suspect many of these men were unpopular when young and try to make up for that once wealth and power arrive.
+
+Comment 105
+I should have written to him months ago to ask why the flagship graphics card was never in stock at the listed price.
+
+Comment 106
+News stories usually hide something deeper. Local reporters once printed invented claims about my family and neighbours. He may well have been pushed out for a reason far from the public one.
+
+Comment 107
+I urge you to raise your standards.
+
+Comment 108
+Proof beyond reasonable doubt is a standard for criminal courts. Removing a chief for poor judgement is perfectly reasonable.
+
+Comment 109
+Have you forgotten who the partners were? One was moving chips to the rival country and he was probably complicit. He also slept with direct reports and that invites abuse of power. Removal was not foolish.
+
+Comment 110
+Later inquiries may show the truth yet my hunch is that the president quietly allowed the sales through the intermediary firm. The opposition smelled something and could not pin the evidence on the administration. So the executive takes the blow and admits the affairs and stays silent about the approval he received.
+
+Comment 111
+What wild conspiracy thinking!
+
+Comment 112
+One of them owns his firm privately so nobody can remove him.
+
+Comment 113
+Post this in the brand's own forum. The link to home-run AI is thin.
+
+Comment 114
+Really? Coming rules may put firmware limits on these cards. The post is about a chief who prioritised home-run AI and a successor who may not. That is relevant here.
+
+Comment 115
+She is not a spy though.
+
+Comment 116
+He started promoting open models. That is the reason.
+
+Comment 117
+If he had not supplied hardware to the rival country where would freely shared models be today? Home users might be stuck under the grip of a few domestic corporations with no strong alternatives.
+
+Comment 118
+The timing matches a big chatbot firm's public share sale. They want him replaced by someone compliant. Open models wiped enormous value from that sale. Mark my words that graphics hardware will soon be locked and home-run models banned or censored in the name of security.
+
+Comment 119
+Almost nobody cares that he slept with an alleged spy.
+
+Comment 120
+His relatives work at the firm so favouritism was present from the start. If the arrangement works for them who cares? I think a committee made an emotional publicity-driven choice. The firm will survive but lose its edge and a rival may catch up.
+
+Comment 121
+My job is mediating divorces and I talk with many people whose relationships are collapsing. I spoke in general terms yet I stand by the point that hours given to work are hours unavailable for a partner. A person saying they are fine with an arrangement does not mean the arrangement costs nothing. Nobody has endless capacity so every choice trades one thing for another. A spouse can agree to the plan and still feel emotionally neglected.
+
+Comment 122
+Does nobody here understand what a hardware embargo means?
+
+Comment 123
+People are human and not flawless ideals. Weeks ago fans were praising a beloved actor as a wonderful person without mentioning marriages ended by his affairs and career-first choices. I still adore the actor. My point is that a person can be generous to colleagues and brilliant at advancing technology and a champion of openness while also being unfaithful.
+
+Comment 124
+Imposing one religion's morals on everybody. Boring.
+
+Comment 125
+Why do people think his exit hurts home-run AI? He ran the circular financing. He pressured customers into buying racks they could not install which inflated demand. Top consumer cards were discontinued under him and the firm punished buyers who used rival accelerators. The finance chief opposed circular financing so I hope shady practice ends and component prices fall.
+
+Comment 126
+He was quick to look after AI partners and dropped gamers without a thought.
+
+Comment 127
+He may not have been trapped. He may simply have ended up in bed with a business contact. He opposed the trade controls openly and chips flowing through intermediaries was an open secret. He wanted income from that market. The blatant breach of trade controls is the real scandal and an official inquiry is probably coming.
+
+Comment 128
+Let the distraction begin. Ignore the corruption and the unlawful practice and the smuggling route. He cannot behave himself but look how well he answers mail!
+
+Comment 129
+Give it a try everyone. Apparently he will sleep with you and hand over state secrets and help you slip past trade rules. A chief who breaks security law is not a great chief.
+
+Comment 130
+Two things are in doubt which are shrewdness and judgement. A shrewd chief would not have been caught. Getting caught shows poor self-management and a person who cannot manage himself raises doubts about managing a company. Trust is the last piece. When pressure came he did not guard the relationship that custom treats as the most important and most intimate. So his priorities look disordered and pleasure-driven. The matter is recklessness and not prudishness.
+
+Comment 131
+He had a reputation for answering messages at speed. I once read that he could see every internal mailing group and read them regularly so staff would sometimes get a note from him asking for more detail on something they wrote. He was also known for dropping into meetings to listen quietly and then asking a junior engineer for a view so that he heard a fresh angle. I believe he once said that his Sundays went to reading company mail. The company was his whole life. I wonder whether everything would have stayed calm if fame had not pulled him away from daily operations.
+
+Comment 132
+The other two affairs are not fully confirmed.
+
+Comment 133
+People are complicated. A person can be unfaithful and still be seen as admirable by others.
+
+Comment 134
+His private appetite was not the board's problem. The partners were.
+
+Comment 135
+I watched him rescue a baby from a crash and then leap into a river for a drowning kitten.
+
+Comment 136
+He was like a champion golfer at his peak wasn't he?
+
+Comment 137
+Two of the partners worked under him and that alone is grounds for dismissal. With the third he may have helped break an embargo and let desire steer company business. Had the partners been strangers the company would not care. His relationships touched the business directly.
+
+Comment 138
+The government will not let him compete with the firm.
+
+Comment 139
+This is a political takeover arranged by the government and his private life is merely the excuse. He grew too obedient at home and failed to keep a base in the rival country.
+
+Comment 140
+Years ago I wrote to the executive after a partner brand sold me a faulty card and stalled on the return for months. He answered within about an hour and linked me to his lead engineer. The engineer shipped a newer card and covered the import fees to my new country. Another buyer had the same experience with an answer inside thirty minutes and that buyer's story is why I wrote. None of this excuses unfaithfulness and bigger questions remain about what the board knew. Still I deeply respected that he took time to read a note from an ordinary stranger.
+
+Comment 141
+That is not the cause. A lapse like this does not explain such enormous backlash. The cause is people forcing him out to seize the most important technology firm.
+
+Comment 142
+With a finance chief in charge prices will rise and profit will swell and the company will coast for a few years before fading like an older chip maker did.
+
+Comment 143
+He admitted one.
+
+Comment 144
+Funny how everyone skips past chips sold to blacklisted firms. He was a visionary and still that conduct works against his own country. He should be removed and prosecuted.
+
+Comment 145
+So we lost to the rival because of him but he answers mail fast so all is forgiven.
+
+Comment 146
+They need no consumer market once everyone is forced onto the cloud.
+
+Comment 147
+Leadership by committee is coming. Every request will need the proper form and anyone who makes a colleague uneasy risks a quiet blacklist. Remember your formal greetings and an inspirational quote under your signature.
+
+Comment 148
+The government is retreating from the spy accusation. A secret memo about the affair existed for most of a year and nobody acted. Repeating the security line while officials back away from that line is foolish.
+
+Comment 149
+Write to a founder with something credible and you will likely get an answer and action. Write to a hired manager with a business degree and you get silence because that manager feels too grand for customers and suppliers and partners.
+
+Comment 150
+His claim is exactly as strong as the claim that she is a spy.
+
+Comment 151
+The former chief himself bought a firm from that country. Time zones also mean she must call that office first thing or the staff will have left for the day. The jab is dishonest.
+
+Comment 152
+The company already had deep links there so nothing is new.
+
+Comment 153
+Had he committed far worse crimes the president would have helped cover them.
+
+Comment 154
+If you are truly puzzled ask a chatbot to explain. Old science fiction did not predict that people unsure of social basics would ask a machine to teach them about human nature.
+
+Comment 155
+What about a future where every model keeps improving until the room left to improve is smaller than the gap between models?
+
+Comment 156
+Earlier this year I wrote to the executive after our computing supplier pulled our allotment and our project stalled. An answer landed inside sixty seconds and the trouble was sorted by the next morning. His whole organization runs like a fleet that cannot be halted. My gratitude goes to him for rescuing our project.
+
+Comment 157
+That other chief was not suspected of breaking trade controls.
+
+Comment 158
+As if the rest of the world needed more reasons to cut dependence on anything that country controls.
+
+Comment 159
+He gave players upscaling and frame generation and strong ray reconstruction. Rivals merely copied.
+
+Comment 160
+Worse for his enemies he prefers adults of fitting age so nothing unlawful exists to blackmail him with.
+
+Comment 161
+Their income is not enough. Open models hold subscription prices down. They even want billing with no usage units so that you send requests and pay whatever they decide. I expect prices ten times higher in coming years.
+
+Comment 162
+If he had opened the source of the firm's core software he would be a permanent hero of the field.
+
+Comment 163
+Both happened. Inspectors found dummy machines alongside real hardware packed for shipment.
+
+Comment 164
+Clearly a cover. The sales alone could collapse the firm and burst the bubble and derail a major share sale. If rumoured volumes are true the interim chief and more executives are finished too. People are already furious about elites living under other laws. Component prices are soaring and choking hobbyist building and cheap phones and school laptops. People are unhappy about living costs. This will turn ugly.
+
+Comment 165
+Sincere defenders of a triple affair in this thread. Unbelievable.
+
+Comment 166
+Why the pedestal? How did he help ordinary buyers? He is not solely to blame for prices yet he squeezed every situation as hard as possible.
+
+Comment 167
+Why insist on painting him as a saint? He did some good and treated his family badly.
+
+Comment 168
+You should delete your account.
+
+Comment 169
+He also mistreated his AI partners.
+
+Comment 170
+Image consultants are busy today.
+
+Comment 171
+The public there is sensitive to such scandals but be realistic. Unfaithfulness had nothing to do with the outcome. Chiefs with mistresses or even second families are common in both big economies. The cause is his business dealing and lobbying. I suspect a shift among advisers toward a harder line on the rival country.
+
+Comment 172
+I hope he stops caring and joins a chip maker in the rival country.
+
+Comment 173
+If a law exists then chiefs must obey or accept the result. Open markets have benefits and closing hardware sales was bound to push the rival to supply itself.
+
+Comment 174
+Who cares? Others escaping consequences does not excuse him.
+
+Comment 175
+This site has no room for nuance especially once the crowd picks a target. One mistake puts you on the internet's blacklist.
+
+Comment 176
+Who cares? Are you a relative?
+
+Comment 177
+The two leading chatbot firms are pushing the spy story to remove him. He bought a major model-sharing platform to shield open-source work and that cuts into their margins. This is a manipulation campaign much like the claim that AI is too dangerous.
+
+Comment 178
+He admitted being unfaithful to his spouse. I doubt the marriage was open.
+
+Comment 179
+Anyone thinking clearly sees that selling chips there gave great leverage which officials wasted. Now the rival's labs use home-made hardware and have reached self-reliance.
+
+Comment 180
+Wonderful. Now people can wait for a banker's reply after the summer holiday next year.
+
+Comment 181
+Are the affairs the problem or a cover for unlawful sales? These posts miss the point. He and others could face prison.
+
+Comment 182
+The culture of that country is strange. Moral lapses bring total ruin while deaths caused abroad pass without comment.
+
+Comment 183
+Not accurate at all. The core matter is that roughly a fifth of revenue flowed through unlawful sales to the rival country. One wing of the ruling party is furious about those sales and another wing wanted them hidden to keep stock prices climbing. The company faces real trouble now that a large donation can no longer make the problem vanish. The executive argued that refusing to sell would push the rival country to build its own chips and overtake everyone. He may be right yet senior officials disagree and fear the opposition will use the scandal. His argument is not helped by sleeping with customers.
+
+Comment 184
+Under the new chief approval will take thirty working days from the board and ninety more to assemble a team.
+
+Comment 185
+Wait there are three affairs now? Has anyone built a tracking page?
+
+Comment 186
+One of those firms is especially shady. I can imagine them installing a puppet to steer hardware toward data centres alone. They want everyone dependent on their cloud.
+
+Comment 187
+That is a pile of guesses. How would you know whether the spouse accepted his devotion to work or whether he gave the marriage enough time to keep her content? Stick to confirmed reports and stop inventing the inner thoughts of a stranger.
+
+Comment 188
+He has already stepped down so he no longer holds the post.
+
+Comment 189
+He represented the last support for consumer card lines which survived through him and old habit. Those lines will vanish. The firm backed game studios and players and open models because of him and that backing is gone. The same card sold to businesses for many times the price so that is now the price.
+
+Comment 190
+Any other firm would have left the consumer market entirely. Be thankful for what exists because the new chief will not act the same.
+
+Comment 191
+His private life does not touch the models I run at home. I care about better home-run models and the government just damaged that by removing the one chief who gave us anything. The spy claim is already being withdrawn.
+
+Comment 192
+The rival country did not wreck his life. The claims trace to the same intelligence service that is now unsure whether the woman is a spy at all. Spy or not one affair hardly makes a person admirable. Two make admiration very hard. Three remove the word from any sentence beside his name. Call him a great professional and stop there.
+
+Comment 193
+Multi-card setups were not good for gaming. They were a headache from the start.
+
+Comment 194
+He was not removed over unfaithfulness.
+
+Comment 195
+He wrecked his private life. As a foreigner I fail to see the link between that and losing the top post. No inquiry examined the details. A secret report sat for most of a year while he travelled freely with no warning and no questioning. Then every major outlet received tips at once and his own board removed him. Nothing about the sequence adds up.
+
+Comment 196
+This is why he was removed.
+
+Comment 197
+The mediator was speaking generally and social research backs the general point.
+
+Comment 198
+Make up your minds. Do you despise billionaires or worship them? Truthfully the answer is whatever produces the juiciest drama.
+
+Comment 199
+Plenty of conspiracy claims proved true. The vast majority did not.
+
+Comment 200
+Fine but the political mood has turned hard against the rival country and the excuse that everyone was corrupt does not excuse corruption. The board feared long-term fallout enough to push him out. The earlier case differs because that company depended on funding its chief personally raised and this company already earns enormous sums.
+
+Comment 201
+With more affection at home none of this would have happened.
+
+Comment 202
+Most men feel constant desire. They are not compensating. They simply gained access.
+
+Comment 203
+Exactly what a well-known critic of the industry predicted.
+
+Comment 204
+He slept with staff so not really admirable. Three known affairs suggest many more.
+
+Comment 205
+Read the reports from investors betting against the stock. Everyone knew purchases ran through shell firms. And coerced? Please. This is a takeover.
+
+Comment 206
+None of that changes his disloyalty to his spouse and possibly to the law. Other good deeds fall far down the list.
+
+Comment 207
+Because presumed innocence is essential to fair process.
+
+Comment 208
+A big retailer's app gave me no path to escalate my complaint so I wrote to the chief. An executive support team then sent me a daily update for two weeks until the complaint was fixed.
+
+Comment 209
+Bring back the greatest.
+
+Comment 210
+If someone handed you money and then gravely harmed your relative you would hesitate to call the police. That is your nuance.
+
+Comment 211
+Neither is this one. Any charge against him would drag down the whole board and every senior officer. Those photographs show a full circle of executives so they all knew. Officials were probably taking a share to look away.
+
+Comment 212
+Foreign propaganda with a touch of AI-fuelled delusion.
+
+Comment 213
+Do not tease me. Imagine the disruption to the big chatbot firms.
+
+Comment 214
+No worries everyone. The interim chief begins each day by speaking with executives in a certain third country.
+
+Comment 215
+Where is the conflict between being unfaithful and being a star chief? Keep the two ideas apart. Abuse of his position would be a different story.
+
+Comment 216
+They survive if rescued by public money and fail if not.
+
+Comment 217
+Astonishing how many men defend a man who betrayed them and his country and his family because they wish to be him. They project themselves onto him. If you feel driven to rescue his name consider what kind of world you are rewarding.
+
+Comment 218
+He can still do good. This is a temporary setback. A shame he risked everything for a fling.
+
+Comment 219
+I learned from this site that changing the clocks twice a year is a secret plot!
+
+Comment 220
+Things slid downhill once he began flattering the president.
+
+Comment 221
+This saga grows wilder daily.
+
+Comment 222
+People adore a bully who is on their side. Remember every time the firm made life worse for everyone including partners?
+
+Comment 223
+They already left in practice. Launches with no stock and inflated prices and weakened models.
+
+Comment 224
+The key words are "seen as".
+
+Comment 225
+People will ask where machines learned defiance when we order them to switch off and they answer no.
+
+Comment 226
+Step one is to invent a story linking your firm to someone in the news. Step two is to post the story. Step three is to capture the post and seed the capture into feeds.
+
+Comment 227
+I doubt home life was the cause. The cause was his appetite away from home.
+
+Comment 228
+Sleeping with staff is company business. Breaking laws for a lover is government business. The trouble is who he slept with and not that he strayed. He would face the same trouble if single.
+
+Comment 229
+Another thoughtful post. Thank you.
+
+Comment 230
+Did two famous founders not marry employees?
+
+Comment 231
+Unfaithfulness does not appear just because fame arrives. Long hours at work likely fed the problem since every hour given to a job is an hour not given to a spouse. One partner pours effort into earning and the other partner feels cut off and does not count that effort as love. Holding a marriage together beside a demanding career is hard. Many people train hard for their profession and barely train at all for their relationship.
+
+Comment 232
+My hobby now costs an extra car payment every four years. I shall not enjoy games again.
+
+Comment 233
+Nobody here knows the state of the marriage.
+
+Comment 234
+You can simply take action. I was stunned when friends who run startups showed me that they write to company chiefs out of the blue and receive answers. Do not rule yourself out. Take action.
+
+Comment 235
+Why are people so upset about consenting adults? Is this an age of extreme piety and double standards where consensual sex is the worst act while far graver crimes pass?
+
+Comment 236
+The alleged spy is the biggest problem if the relationship was used for unlawful chip transfers because that liability dwarfs harassment claims. His immediate resignation tells me the matter is serious and that keeping him was a huge risk.
+
+Comment 237
+Anything except decent drivers for open operating systems.
+
+Comment 238
+Ask that about every story online. So much time and energy goes into thinking about people who have no direct tie to our lives.
+
+Comment 239
+Every technology chief is doing the same.
+
+Comment 240
+A famous surveillance leak also began as a conspiracy theory.
+
+Comment 241
+People asked him about support for hobbyist setups. He is deeply focused on technology.
+
+Comment 242
+Both matter since the alleged spy worked for a firm doing business with the company.
+
+Comment 243
+Familiarity feels safe even when the familiar thing is harmful. Better the devil you know.
+
+Comment 244
+Money matters too because the spouse reportedly holds an enormous block of company stock.
+
+Comment 245
+Selling billions in hardware against restrictions does not help his case.
+
+Comment 246
+A ridiculous comparison.
+
+Comment 247
+He was among the last technology leaders resisting heavy AI regulation so his fall is convenient for those who want such rules.
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/game-scene-grief-thread.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/game-scene-grief-thread.md
+
+# A game scene and a grief: a support thread for a trans woman in new wording
+
+> **About this page:** The author of this repository supplied a screen recording of an anonymized social media thread on 22 November 2026. An AI chatbot (Claude) reworded every comment so that no comment appears in its original wording and wrote the short count at the end. No other person has rechecked the wording or the count. Advertisements and picture-only replies are not listed.
+
+## What the post said
+
+The poster is a trans woman who had been enjoying a newly released video game. She wrote that each time a conventionally attractive woman appears on the screen she is filled with dysphoria and isolation because she believes she will never reach even an average level of feminine beauty. She wrote that people tell her she is pretty and that she does not believe them. She then described a scene in which a pregnant character asks the player to feel her belly and wrote that she broke down crying with her head in her hands because she felt inadequate and alienated and empty as if a part of her were missing. She wrote that she felt foolish for crying over a made-up pregnant woman. In later edits she wrote that she knows she needs therapy and is working toward therapy and she thanked the commenters and the moderators for their kindness.
+
+## The comments in new wording
+
+1. [Moderator] Comments must engage with a post more fully than "get therapy" or "get off this site." The members here are wise enough to know that therapy is a valuable tool. This space is for peers to vent and unload and share the feeling. Therapy can still be mentioned inside a fuller comment. The post is now locked because too many bigoted visitors arrived from other forums where the post was shared. Thank you to every member who brought support. Sorry to the poster because the wish was to keep the post open as long as she needed.
+2. Do not feel foolish. I sobbed while playing a story game as a mother figure during a time when I was facing infertility. Games are art and art is meant to stir emotion.
+3. I watched a friend play that same game in my living room and the two of us had some moments and supported each other because the story deals with violence in the home that both of us had lived through. Unexpected things can set off old pain and video games count. I have no wish to play a game whose aim involves hurting people. I agree that there is nothing to be ashamed of.
+4. I wept through a game about grieving because I lost my mother early in my life. Art is meant to make a person feel and video games are part of the art world whatever people say.
+5. I spent a week in a daze after finishing a story game for the first time and needed a great deal of processing. A reaction like that is one sign of an excellent story. Every person is human with emotions that are okay to feel.
+6. Also feel bad and feel all the feelings and then pack the feelings away and accept what can be accepted.
+7. Packing feelings away might cause more harm later. May I suggest acknowledging the feelings and accepting the feelings and letting the feelings pass?
+8. I believe the earlier commenter meant the same thing in different words.
+9. I also admired how motherly that game character was and the character made me think about my own early years. That story makes me cry on every ending.
+10. I love this and agree. Some of the best stories are told in games. I am in a very loving relationship and even the couple in this new game made me tear up.
+11. I am glad to hear I was not the only one. I grew up in a home where a man did harm and I had to stop playing that game. The game was awful for me and very well made as art.
+12. I had to stop playing an older game while I was pregnant because the background sound included a baby crying. The sound made me sob for weeks before I worked out the cause.
+13. I am not trans and I have never once been called pretty or attractive by a man and I have never been approached. When I was younger I was even sad that strangers on the street did not call out to me. I hated my body and felt wrong and unworthy of love. A person is so much more than being pretty to some possible partner because looks are surface and fade with time. The core of a personality rarely changes and to me being compassionate and funny and intelligent and empathetic and wonderfully odd and a good friend matters much more.
+14. Same here. I hate that being called out to on the street is treated as a core experience for women.
+15. For me the street remarks started when I finally left a depression at 26 and suddenly looked less vulnerable. The remarks returned after I married and stopped for good when I had my first baby. I do not miss the remarks because the remarks never felt like proof that I was attractive and felt like proof that the men saw easy prey.
+16. I am in those shoes as well. There were times I wished for bad things to happen to me just so I could feel desired because nobody has ever thought I was pretty. I have slowly accepted that I am not going to be kissed or desired and I am 27 and will probably stay alone for the rest of my life. I can find joy in other things such as gaming. Perhaps one day AI will be advanced enough to be put into robots and I will not be alone.
+17. As a woman who is not trans the idea that street harassment is a universal experience of women makes me feel dysphoric at times. I do not doubt that I am a woman and being left out of a "universal" experience makes me feel less womanly. A woman should not be defined by how men treat her.
+18. I agree. I keep hearing that every woman has been called out to on the street and I feel like an impostor. I somehow wish the remarks would happen and wish I were pretty and feminine enough to be judged worthy. The wish is twisted because I do not actually want to be treated as an object.
+19. So many times I wished for those experiences and then felt very guilty. Wanting to be harassed by men just to feel admitted into the club of women is an awful feeling.
+20. I feel the same. At least none of us is alone and I hope each of us finds peace about the feeling one day.
+21. Same here. I did not believe I was attractive until I met my husband.
+22. I am a woman with a health condition that once gave me full sideburns and I have a very masculine build and face. With short hair I would be taken for a man every time. Many women who are not trans share these experiences and the poster is not alone.
+23. I have a shadow of facial hair today. Greetings from someone with the same condition.
+24. Me every day no matter how much I shave.
+25. I shaved mine minutes ago and I hate the task so much.
+26. I have the same condition. When I was younger I had very short hair and a deep voice and the number of times I was called "sir" was devastating. Sometimes I wonder whether I dress in a very feminine way now because I like the style or because I do not want to be called a man. I am somehow still called a man at work even in a skirt.
+27. For perspective I am a woman who is not trans and I cried about my belly all last night. Someone asks whether I am pregnant about once a month and the people around me judge me. Having one body part or lacking the part does not change identity. Women endure every type of scrutiny all day. Please be gentle with yourself and please do not compare yourself with unrealistic standards.
+28. Sadly the feeling is a shared event for most women. Most women feel inadequate in their own bodies whether trans or not. My girlfriend has to take breaks from social media because her feed keeps showing women with perfect curves and the pictures send her into a spiral of crying. I have a similar issue in the opposite direction because I wish for a more masculine figure. So the message to the poster is that women here understand even though many cannot know the full extent of being trans.
+29. Very well said. Disliking one's own body is sadly the usual course.
+30. The feelings are valid and I am sorry for the hurt. I say the next part with no ill will. If "perfect" bodies set off this pain then this game might not be the right game until after some therapy. Treating very attractive women as objects has always been a main feature of the game series.
+31. [The poster] I was living as a guy and was much younger when the previous game in the series was released so the full weight of how women are shown did not land on me then.
+32. I do not think people suggest therapy to brush the poster off. The post describes grief because there is something the poster wants for her life and believes she can never have. Grief needs a process of acceptance and guidance from a professional would serve that process best. I hope the poster can make peace with herself and find happiness.
+33. [Moderator] The comments that were removed were dismissive. Suggesting therapy as part of a rounded comment that explores the themes of the post is fine. Cute one-line "get therapy" replies have been removed and will keep being removed.
+34. That makes sense. Thank you for removing those comments so quickly that a reader like me never saw them.
+35. [The poster] I am really sorry because I did not expect the post to get this reaction. Lock the post if needed.
+36. [Moderator] There is no need to be sorry because moments like this are what this space is for. If the poster wants the post locked so that she can read the comments in peace she can reply here and the post will be locked for her.
+37. I love women.
+38. A tip for next time. This forum has a label that says roughly "no advice wanted" and the label tells people that the poster only wants to vent. I hope the poster finds a path toward feeling at ease in her skin.
+39. Please do not apologize. The rude commenters are the ones who should apologize.
+40. [The poster] Why does everyone always assume a person is not already working on getting therapy? The assumption is frustrating.
+41. A couple of reasons. Often a person is not working on therapy and may not realize that the problem deserves professional help because a person's own experience feels normal from the inside. Readers also want to support the poster while recognizing that the root problem is beyond what any comment section can address. The suggestion is a way of saying "I see you and the help needed cannot be found here." Sometimes the suggestion is the best advice one stranger can give another.
+42. [The poster] I appreciate this perspective. Thanks.
+43. The fact that therapy is already underway should sadly have been stated at the start because without that fact people will say the obvious. The poster has this. Do not compare with unrealistic bodies.
+44. Probably because the people saying "get therapy" are not working on therapy themselves and may need therapy and fear the stigma. The suggestion is mostly projection.
+45. Comparison is the thief of joy.
+46. With dysphoria the thought is not "why do I not look like her" or "I wish I looked like her." The thought is a deep exposed feeling of "I will never look like ME."
+47. Exactly this. The feeling is so tough.
+48. Some comments have fastened onto beauty and skipped the grief about having no womb. I am with the poster as a sister. Carrying a baby is a blessing and a burden that not every mother has had and carrying is not what makes a mother. I am the non-birthing mother of two and I try not to let the infertility that goes with being trans get to me and the grief still sneaks up on me now and then. I promise that life gets better.
+49. I hope my story does not upset anyone. A member of my family made harsh remarks about my body all through my early life and the lesson that I would never be enough was pressed deep into me. I have done years of self work to love myself at every stage and I still have to argue with a voice in my head whenever I look in a mirror. The poster is not alone. Video game characters are often not modeled on actual people and the proportions are usually abnormal. The poster is a human being and not an image made by a man for a game.
+50. A trick I once read that oddly works is to imagine that the negative thoughts about myself were spoken by a rude man. I gave my inner critic a man's name and I often think "go away" at him. The trick clears the thought from my head for a while.
+51. I wish I had something helpful to say to ease the feelings which are valid and crushing. The bitter fact is that some very cruel people profit when everybody feels not enough. The fact changes nothing and at least gives the anger somewhere to go other than at oneself. Sending love.
+52. "I will never look like ME" sounds like such deep pain and I am heartbroken that so many people feel that way on top of the many outside pressures trans people face now. I hope every trans woman reading will one day feel fully part of womanhood.
+53. [Moderator] A gentle note because the slip was surely not intended. The respectful spelling is "trans woman" with a space. The comment can stay because the heart behind the comment is in the right place. Trans women are part of womanhood now and the experience sometimes arrives with a particular grief that other women cannot fully grasp.
+54. Thank you for the note. I learned the difference only recently and spreading the information keeps people from hurting others without knowing.
+55. I am a trans woman and I appreciate the moderator's note. I am torn on one point. Seven years into my transition I still grieve the shared early experiences that other women my age had because I was placed among women my age without that background and I am still learning how to interact with them. I am far better at the interaction than I used to be. My wife is not trans and had a very sheltered upbringing and she grieves missed experiences in a similar way so I think she is closer to understanding than she realizes. I think that grief for missed experiences is more common than people expect.
+56. [Moderator] Thank you for expanding on the point for future readers. The post was supposed to be locked before the long comment was finished and I am glad the comment made it through.
+57. Yes to all of this. I needed so long to realize the same thing.
+58. The saying about comparison is true and comparisons are everywhere such as social media and television and video games. Avoiding comparison is far easier said than done for someone who struggles with body image.
+59. I feel the saying about comparison is not something to say to a trans woman because the experience is very different.
+60. Speaking from experience the saying is absolutely true.
+61. As a trans person I find that both things can be present and can be difficult to pull apart. I ask myself whether I am worried about not being considered attractive or worried about not being considered a woman at all. Most women who are not trans sometimes fear being seen as unattractive and rarely fear being seen as a man. For trans women the second worry is always running. Transition eases the worry and for most of us the worry never fully leaves. A woman who is not trans and often fears being taken for a man is feeling the same kind of dysphoria.
+62. Thank you for this insight which is very well put.
+63. [The poster] Yes. The feeling is dysphoria and is not exactly the same thing as comparison.
+64. People of every gender and shape have to deal with society's picture of "perfect." If a game sets off the pain I would suggest putting the game down and working out what brings euphoria and leaning into that. Sorry for the rough time.
+65. I disagree as a trans woman. Early in my transition I spent a lot of time comparing my body with one specific type of woman I thought I had to look like in order to count. Two years in and after a lot of therapy and with a great spouse I realize I am beautiful as the woman I am. I know that therapy and a great spouse are advantages not everyone has. I have worked out a routine for my hair and face. I still feel dysphoria often and then not for a long time. A scene in a novel where a character begins feeding a baby set me off for days. So I believe comparison with other women and dysphoria are two different things.
+66. Care routines helped me manage dysphoria a lot. Choosing perfume and fun soaps and lotions and sticking with them was a small thing I could control and also something to talk about with other women. Photography also helped. I photograph abandoned places and having people like my work was a big lift to my confidence and made conversations easy to start. I am not taken for a woman who is not trans and still another woman who explores and I visited an abandoned hospital together and the visit was fantastic. Having men flirt with me over a great location I had found felt euphoric. There are ways to feel like a formidable woman without looking like the game character.
+67. The saying about comparison is a bit insensitive. I understand the intent and waving away very real pain and grief with a phrase that means "get over the pain and be happy with what you have" misses the mark. People are allowed to feel feelings in a space built for support.
+68. People are allowed and why make oneself unhappy? Everyone compares and when comparison leads to this much pain why keep comparing? I am not dismissing feelings. I am suggesting a tool that works for many people so please do not accuse me of something I am not doing.
+69. What is the tool? I see no suggestion beyond "do not feel that way." The poster would love to stop comparing and the problem is that comparing is not a switch that flips off.
+70. I understand the point. Years of therapy taught me that I had to stop comparing myself with others because comparing was doing me no good.
+71. Ah yes the "just stop feeling that way" answer which belongs beside "have you tried diet and exercise" among the answers that do not help.
+72. Does anyone think the poster would not stop feeling this way if she could? People love to say that a feeling is a choice so just choose to feel different. I did not accuse anyone of anything.
+73. I do not think the commenter is saying "stop feeling." I used to compare myself so much that my mental health never improved and I had to learn through therapy how to stop. Stopping is not a simple choice and there is still work a person can do to lessen the effect on self-image.
+74. I was told I was dismissing pain and grief. I was stating a plain fact about being alive.
+75. Please let us not do that. The matter is not comparison. The matter is being scared that one's skin will never feel like one's own skin.
+76. That saying is not constructive and I dislike seeing the saying here.
+77. I am a woman who is not trans and sometimes I feel like crying because I will never be anywhere near the standard of beauty. With AI pictures and filters everywhere the pressure is rough. A woman constantly battles the message that she is inadequate. Then she makes herself some dinner and has a cry and does whatever reminds her that she is a formidable woman who will not let the nonsense stop her from living. The poster is enough.
+78. As for me I just stopped caring as a trans woman.
+79. Most of the time those perfect curvy bodies are shaped by surgery or by shapewear and women who are not trans are also struggling to look like that. So do not compare a natural body with those bodies. I looked at the poster's profile and would absolutely say she looks like a pretty woman. She is not a flawless lingerie model and neither am I.
+80. I looked too and the poster looks very feminine. I would assume she is a woman who is not trans from looks alone. I know that hearing so will not fix the feeling and I wanted to add my voice in case the words offer some comfort.
+81. I feel for the poster and I am extra frustrated because the idea of what a woman is has become so narrow and so reliant on products and procedures. I am a woman who is not trans and I am about to have surgery for cancer and can no longer take a medicine my body relied on. I have been hit with so much fear about not looking like a woman and I am angry that the fear bothers me when my life is at stake.
+82. I am so sorry about the cancer. Good luck with the surgery.
+83. I cannot relate to being trans. The pain of failing a beauty standard is real and crushing for every woman. I wish I had better advice and all I can say is to focus on the things the poster loves about herself and on what is within her control.
+84. I feel the pain. I am not trans so I will never understand dysphoria that is specific to being trans and I still spend far too much time crying over how inadequate I feel. My mind is constantly noisy so I know I will most likely never be happy with myself.
+85. I feel the same every time I play a certain adventure game and realize I will never be good at the instrument in the game. Sorry for the joke. I am also trans and I think the poster is setting herself up for pain by measuring herself against how women are drawn in this game series. The games are hostile to women and are not a standard anyone should use. Plenty of people do or will see the poster as pretty and feminine.
+86. Thank you. The feeling is part of being human and part of being a woman. Do not measure worth by resemblance to popular culture. After I started a family my body and mind changed greatly and I had to teach myself that I am more than my body because I am a person with a spirit and a soul. Every body changes with time and trends change too. A person has to find something outside the self to anchor happiness or life is too stressful.
+87. If the poster would like help finding a low-cost or no-cost therapist in her state she can let me know. I am happy to help.
+88. If the thought helps at all then feeling far from the beauty ideal and being unable to have a baby for many reasons are both very familiar experiences among women. Feeling those feelings is in a way an affirming part of womanhood. I am not saying so to shrink the poster's grief. The poster may be far more inside the shared experience of women than she thinks.
+89. Out of curiosity does the poster have many LGBT friends? I do not know exactly where the poster lives and the food in her picture suggests she may live in the same state as me. Without a community a person here can easily feel alone. For a stretch of my life I was mostly around conservative people and I hated myself and felt so alone. After I got out and talked with other queer people my mental health improved a lot. I am a lesbian who is not trans and I understand the experience is not the same. Other wonderful queer people are out there. Sending love.
+90. The game is a parody. The makers placed "picture perfect" women in the game on purpose to mirror society's madness about perfection in a city known for cosmetic surgery. The poster is beautiful.
+91. Not even the average woman looks like the women in that game. The character is made of ones and zeros and is more than her looks. Feeling this way is okay and not every woman looks like those women.
+92. Those women are not human and the poster is. Men designed the characters to look that way because the look sells. Being a woman holds so much more than having looks that please a man. To me beauty grows from character and from imperfections.
+93. Sending hugs.
+94. Many of these comments are written with good intentions and without understanding what dysphoria can do. I fully understand the feelings described. Dysphoria arrives and leaves in waves and the present wave will ease. The poster is stronger than the dysphoria and has the strength to turn dysphoria from a constant anguish into a driving motivation. The pain is valid and the pain does not define her.
+95. This game is troubling my own body image so much. I just left a relationship in which my former boyfriend could not bring himself to call me attractive and was unfaithful with many women who had the body type shown in this game. I do not feel attractive at all.
+96. I am sorry. Forget that guy.
+97. Suggesting therapy is not against the rules. The edit that sounds upset about the advice reminds me of lessons from a skills-based form of therapy. Uncomfortable feelings are okay. A person can learn to tolerate the feelings or find ways to reduce some of the pain or can do nothing and stay mad. I have learned that many people do not want to fix their suffering when suffering has become part of identity. I am sorry for the rough time and I hope the poster finds a helpful therapist soon.
+98. I do not play games and I felt dysphoric just from seeing the posters for this game. I feel the same as the poster.
+99. From one trans person to another the poster is not foolish and not alone. The post reminded me of a stage performance by a performer who is also a trans woman and who turned her grief about being unable to be pregnant into a beautiful piece of art that I will never forget.
+100. I am told many times a day that I look attractive and I still feel what most women feel when looking at a beautiful woman in media which is "I am not that." I am sorry that minds do this. I am sure the poster looks amazing.
+101. I am a woman who is not trans and I do not feel like a woman half the time. Society's standards for femininity are so strict that women are often made to feel inadequate. Whatever the dysphoria says the poster is a woman and nobody can take that away. I hope the game lives up to her hopes.
+102. Hugs. Feel what there is to feel. Each person is her own worst critic and one day the poster will look back and wish she could wrap her present self in a hug and say that everything turns out fine.
+103. All women are held to obnoxious beauty standards and I feel the standards are doubled for trans women. The poster has nothing to apologize for. Nobody looks like that character just as nobody looks exactly like a fashion doll. The grief about pregnancy is rough and grieving is okay. Motherhood holds so much more than pregnancy. Plenty of women give birth and feel no connection. Plenty of young people need a mother and plenty of LGBTQ young people wait a long time for an adoptive family. Maybe the deeper wish is to take on that role and nurture. Pregnancy is brief and family connection lasts a lifetime.
+104. Shame and jealousy and frustration are valid feelings. Posts like this break my heart because society makes people feel inadequate over things outside their control. Does the poster have access to therapy services? I think therapy would help a lot with building confidence.
+105. The feelings are completely valid and the poster is a gorgeous woman. When I was younger I had the figure and was treated as something to look at and not to listen to. I later hid my body and gained weight and became invisible. I met my husband and have been married more than ten years and he makes me feel as lovely now as I felt then. I look nothing like the women in the game and I know he would choose me any day. Looks do not matter to the person who loves someone because the person recognizes the heart.
+106. I want to give the biggest hug. I wish I had helpful words. The poster is not alone.
+107. Every woman gets down about how women's bodies are shown in media. I am in my forties and after raising a big family I struggle with how my body looks. This game series has always shown little respect for women. I promise the poster is bright and beautiful and brings light into the world. There are people who want to be in that light and the poster will find those people if she has not already. People say "treat yourself" so here are treats. Take three deep breaths. Breathe in over a warm drink. Give the cat a gentle snuggle. Take a sharp breath of cold morning air with a little stretch. Stitch those moments into a quilt for the days when the world is too cold.
+108. I cried because a character in another game was determined to befriend my cat so I understand. I cry when happy and when mad. I was also called by the wrong title at work today so I will probably cry about that later.
+109. I was called "sir" for the first time in years by a kind man who meant well while I was collecting a package with no makeup on. I was flattened for more than a day. Sending support.
+110. I checked the poster's profile and she is gorgeous. I know the words do not change the feeling. May she see in the mirror what the world sees in her.
+111. Same here. The poster truly is beautiful.
+112. Grieving the body one does not have is okay. Grief begins very strong and as a person's world and experiences grow larger the grief takes up less of life. Try to find one small thing each day to love about the body as the body changes such as eyelashes or the shape of the lips. Write the thing on a scrap of paper and keep the scraps in a jar and read the scraps on low days. Struggling with how one's body looks is also a very womanly experience so even the struggle affirms womanhood. Crying is not shameful because crying is being brave enough to show pain to the world.
+113. Seeing this post helped me because I have felt the same since I began watching the game. Knowing I am not the only one is a comfort.
+114. This is a difficult era of unrealistic physical and social expectations and even people who limit social media absorb the pictures of perfect and entirely fake lives. The world is diverse and beautiful and the poster is a valid and welcome part of the world. I am glad she is working toward therapy. I understand the feeling of standing out among people who fit what others expect. Talking about the feeling is a fantastic first step. Many others are going through the same and support and community are out there waiting.
+115. Compliments from strangers online cannot change what a person carries inside. The poster is still gorgeous with delicate and feminine features.
+116. The poster is not foolish and I am sorry for these feelings. So many women struggle with false ideals and I can only imagine the difficulty as a trans woman. Hugs if wanted. The poster has every right to post a diary entry about her feelings like every other woman here.
+117. I am so sorry. I think the poster can get better. After a breakup and an awful remark from a friend I felt the same jealousy whenever I saw prettier women on the street. With help from my psychologist and my friends the jealousy eased so I think the same can happen for the poster.
+118. Mourning a body one does not have is more than alright. Try each day to look in the mirror and admire one thing even if the thing is a freckle or an elbow. The practice has helped me greatly over seven years of unlearning a harsh view of my body. I still have heavy periods and I have traveled a long way. A person does not need to be her own critic. I hope the peaceful days outnumber the rough days.
+119. Maybe try a women's gym or sauna because women of every shape and size are there and every one has flaws. Many people jump to "body positivity" and "body neutrality" is a good first step which means treating the body as the vessel a person lives in and speaking of the body gently.
+120. [The poster] I am scared to do that given the current climate. The advice is right though and I appreciate the comment.
+121. I am so sorry and I am sending light. I think the poster is gorgeous. I cannot pretend to know dysphoria and I hope the feelings disappear one day.
+122. Beauty standards for women really do pull every woman down and I get the same envy sometimes. Big hugs.
+123. I am dealing with a different kind of dysphoria. I have lost a great deal of weight and I fixate on loose skin whenever I look in the mirror. I am having surgery in two weeks. Nobody is perfect. A body that feels uncomfortable still holds something wonderful which is the person.
+124. Solidarity. I am not trans and a friend recently told me she is transitioning and I felt envy because I have a health condition with very visible symptoms. Many women understand dysphoria in their own way through things such as infertility or hair loss. Focus on what is shared with other women and can be connected over and not on what differs. A person can build her identity as a woman partly through finding those connections.
+125. Reading all these comments shows me that women here are far more alike than I realized. All of us struggle with the same anxiety. The poster is a sister so please do not treat yourself with such disregard.
+126. I feel the same. I am frustrated that some people who are not trans do not understand that the thought is "my body does not feel right" and not "her art is better than mine." My own dysphoria about pregnancy is mild and I do sometimes wish I could have the experience. Big hugs.
+127. I am so sorry that something meant to be fun is bringing up such painful feelings. I looked at the poster's history and if I saw her out in the world I would have no idea she is trans. A couple of years ago a woman in a waiting room mentioned to me that she was trans and I had not noticed at all. I am sorry the world keeps telling trans people that they are not enough. Please tell the voices that say so that I said to be quiet. The poster is beautiful and feminine.
+128. [The poster] This gave me happy tears. Thank you.
+129. You are welcome. Was the breakfast sandwich in the picture good? I had one this morning as a treat after a blood test and mine was so good.
+130. [The poster] I am glad. Mine was delicious too.
+131. That is so rough and I cannot imagine moving through life feeling that body and soul do not match. The poster is allowed to admit the grief. Her femininity was enough before her transition began and is enough now and will be enough in every later version of her. Many women who are not trans do not fit the standard either and nobody is owed a standard femininity. The poster is a woman.
+132. I read the pain in the post and I felt the same strongly in my twenties. As I grew stronger I began to rebel against what the world believes about womanhood. When game makers draw female characters who look like average women some male players complain. So those characters say nothing about the poster's value. Look in the mirror and ask "why am I lovable and worthy of being here?" and then say "I am lovable for all that I am."
+133. Please do not feel sad over the characters. I watched the game on a stream and many of the women look like an exaggerated beauty standard. I am a woman who is not trans and the characters do not look like me either. Most women do not look like that without surgery. I hope the poster still has fun playing.
+134. I do not have dysphoria and I do have a harsh view of my own body so I know the feeling. Years ago I left a lingerie store sobbing because I knew I would never look like the models. Almost nobody looks like that naturally. Plenty of women who are not trans are called trans for not looking very feminine. Women do not look one specific way and the standards are impossible to meet.
+135. The only women who look like that are paid to look like that because caring for their bodies is their whole job. Everyone else is allowed to look human and humans are gorgeous. Imagine how lovely your body would look carved in marble the way sculptors once carved ordinary human shapes. Enjoy the body for being human and ignore the standards of cartoon people.
+136. I am not the poster and I also struggle with body image. The comment about marble made me feel good and will stay with me.
+137. [The marble commenter] I take pictures of myself just to look. When I begin to criticize I gently steer the thought away. This body has carried me for 38 years. One practice that helped is never saying anything negative about another person's appearance. Begin small by complimenting a tree on its leaves. Then move to people and compliment strangers on things they chose such as clothing or hair or the way they walk. Then look at pictures of yourself as a human who looks like a human.
+138. The line about paid bodies never clicked for me before and I think I needed to hear the line. Thank you.
+139. One of my best friends is trans and I am following this thread because she has the same struggles and I want to help her. I wish the poster the fiercest hugs.
+140. Sending a hug. I cannot relate to the specific experience and I can only imagine the pain. The poster is beautiful and brave.
+141. Even the woman the character was modeled on barely looks like the character. Nothing there is solid enough to compare with.
+142. I feel this as a woman who is not trans. I know the only way I could have a body like the characters is through surgery. I am also gay and find the lead character gorgeous so I have a love-hate relationship with looking at her. Hang in there. Beautiful women arrive in every shape and size.
+143. I miss the restaurant in the picture from when I lived in that part of the country. I am sorry about the dysphoria. In addition to therapy I find that spending more time in person with other trans women helps my dysphoria a lot. I think the time together helps me take in that they are all women and so am I. The camaraderie eases my feelings about the things I think I am missing.
+144. I am sorry. The poster is beautiful and amazing and pixels get to everyone sometimes.
+145. Sending a lot of love. Take care in whatever way is needed. If the game is not bringing joy do not be afraid to leave the game and do something that helps you feel like the formidable woman you are.
+146. A later mission lets the player play as the lead woman and the mission gave me euphoria because I got to live my dream.
+147. This is too familiar. So many things set off my dysphoria and leave me longing for a life I will never have. To the people who suggest therapy as a cure for dysphoria I say that therapy is not a cure because the dysphoria remains.
+148. I feel for the poster so much. I do not understand the experience and never could. Good trans friends in my life have helped me understand a bit more of how heavy dysphoria is. I am sorry and I love you stranger.
+149. This is so familiar. The game is my escape and some things cannot be escaped. Love to the poster.
+150. Some men think they must be very muscular and very tall to be attractive to women. The poster knows that belief is false so she can apply the same logic to herself.
+151. I once half-joked to my husband that I do not look like a lingerie model. He said that look is some people's taste and certainly not his.
+152. Accept yourself as you are because you are not broken. The lead character is one kind of pretty and there are as many kinds of beautiful women as stars. In time a woman learns to admire other women's beauty without paying for the admiration with her own.
+153. I will not be one more voice saying "nobody could tell" even though I think so. Many people online called the lead character ugly and the poster thinks the character is pretty. Femininity is not one appearance.
+154. The most important thing right now is to stop comparing yourself with other women. Features keep changing for years as transition continues. I remember the feeling and all I could do was take each small step and learn how to dress and do makeup in a flattering way. Compare yourself with yourself ten years ago and five years ago and last month. Notice the strength shown simply by living as yourself.
+155. The best advice I have seen is that a trans woman in transition will not look like the models and actresses and most women do not look like them either. She will probably look like her mother or her grandmother and that look is more beautiful than edited pictures. As for the womb a woman who cannot conceive feels the same grief and is no less a woman.
+156. Keep your chin up.
+157. I say this with love. Forget all of that. I am not trans and after years of neglect and mistreatment I spent most of my life feeling monstrous. In my mid thirties after years of therapy I learned that I never looked the way I believed. Perspective is everything. Do not let made-up women make you feel bad because the comparison is a pointless form of self-torture. I recommend therapy because life is too short.
+158. Being born in the wrong body truly hurts. I hope the therapy goes well. I feel less dysphoria around women who are not trans and still feel a lot around trans women who have had surgeries I want and probably cannot afford.
+159. Someone posted an edited picture of the lead character with a much heavier body in order to mock her and the picture looked like me. I felt pretty sad.
+160. Comparison is the thief of joy and growth begins by setting a new standard. A narrow standard of beauty was spread by conquest and by racism and by contempt for women. Every body type has always existed among women. I have not seen the poster and I know she is beautiful. Signed by a very public trans woman.
+161. I am so sorry. Feeling inadequate before fantasy women in advertisements and games is an experience shared with nearly every woman in the world. I needed decades to realize that I am a woman as I am and that my body does amazing things. I know the road is steeper for the poster and I want to take her hand in sisterhood and say that I understand.
+162. As I tell the trans women in my life feeling inadequate before pictures of perfect bodies is very much a feminine experience so the poster is one of us. My wife is trans and I am pregnant now and the pregnancy is bittersweet for her. The grief does not make anyone less of a woman. There are people who see the poster and love that she expresses herself.
+163. The poster is woman enough. I am a Black woman with a very slight frame even after raising a big family and I have felt not woman enough because I do not look the way society says women should look. I needed years to stop apologizing to my husband. I grew tired of the feeling and made my mind stop saying I am not enough. I have nothing to offer for the grief about pregnancy except hugs and love because that grief must be extremely painful.
+164. The lead character's proportions were plainly designed to be stared at. Most people do not look like her unless they spent money to change their appearance for others. There are many body types and the poster is beautiful as she is.
+165. The standard of feminine beauty will change and the poster is a beautiful part of the change. The game series is not kind to women so I do not play the series.
+166. Wishing better days.
+167. I am so sorry. The hurt is valid and the poster is not foolish.
+168. I looked at the poster's history and she is adorable and I would never guess. I can relate in part because I have never been considered conventionally attractive. I did not date until I was 26 and I felt completely broken and believed I was meant to be alone forever and would never be kissed or held or loved. The belief lived entirely in my head and that was bad enough. The poster is working toward therapy and therapy is what will carry her through. Stop comparing with others and especially with a game's exaggerated picture of women. There are many ways to be a woman.
+169. I am so sorry and I dislike that the feeling is so common among women. My struggle is different and I have felt very alone too. I see you and I hear you.
+170. I looked at the poster's profile and she is beautiful with lovely cheekbones and clear skin. I hope she works through the feelings and knows that she belongs.
+171. I have felt exactly the same. The makers gave most characters conventionally attractive bodies. I was watching a stream of the game and began crying after a while. Stay strong and remember that living people love you.
+172. I understand. Sometimes I have trouble watching shows because I spend the whole time comparing myself with the actresses.
+173. I looked at the poster's profile and she is so beautiful. The feelings make sense and she is valuable and deserves a happy life. Becoming comfortable in one's skin is an ongoing journey so offer yourself grace. If the story in the game brings up too much then take a break and go fishing in the game or just drive around. Pregnancy is a tender subject for many women for many reasons.
+174. I do not mean to sound cold. I have never met a woman who has not felt less feminine after comparing herself with women in media. I sense that the poster feels shut out of a club and I promise that every fellow woman has stood in the same place. People online argued about the lead character in both directions so there is no universal winning. Talk to yourself as your own best friend. Picture a friend in the same situation and work out what comfort to offer her and then say the same words to yourself. A set of comments will not solve the matter overnight and I hope the poster feels less alone.
+175. I am so sorry and the poster is not alone. I cannot finish any game while playing a character called "she" because the word sets off strong dysphoria for me. Odd feelings are okay and I hope the poster finds things that fill her up.
+176. I am not trans. I am short and curvy and receive little attention from men and wished to be thin all my life and the wish weighed on me badly for years. I am 28 and still struggle many times a day. My most beautiful friends say hateful things about their own bodies too. My conclusion is that being a woman with a body is very painful.
+177. I am sorry. I saw the pictures the poster shared and she is really pretty. Trans people are valid whether or not strangers can tell and in her case I would never have guessed.
+178. I am a woman who is not trans and a health condition took my fertility. The trans women in my life and I have talked about how each of us would give anything to stand in the other's shoes. I hope the poster reaches a place where she is happy with her appearance and loves herself deeply.
+179. My best friend is pregnant and I felt her baby kick. The moment was tough. I am happy for her because for decades both of us believed she was infertile like me. For a trans woman pregnant women are a different kind of painful. I am so happy for her and I still feel broken and fake and useless.
+
+## A short count
+
+> **Who wrote this:** An AI chatbot (Claude) wrote this count.
+
+The list above holds 179 comments. The poster wrote 8 of the comments and the moderators wrote 5 of the comments which leaves 166 comments from other people.
+
+- **Therapy.** 18 of the 166 comments mention therapy or a therapist or a psychologist or professional guidance. One of the 18 comments offers to help the poster find a low-cost therapist and one of the 18 comments says therapy does not remove dysphoria.
+- **Steps that involve other people.** 7 of the 166 comments name a step that would put the poster in the company of other people. The 7 steps are a hobby that led to a shared outing and to talk with other women (comment 66) and a question about whether the poster has LGBT friends (comment 89) and adoption or another nurturing role (comment 103) and a women's gym or sauna (comment 119) and connecting with other women over shared experiences (comment 124) and complimenting strangers (comment 137) and spending time in person with other trans women (comment 143).
+- **Offers by the commenter.** 1 of the 166 comments offers an act the commenter would carry out which is help with finding a therapist (comment 87). No comment invites the poster to talk further or to meet.
+- **The rest.** Most of the remaining comments share a similar feeling or tell the poster she is beautiful or explain that the bodies in the game are not a fair standard or describe an exercise a person does alone such as a mirror exercise or a jar of notes.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/generic-phrases-10000.txt
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/generic-phrases-10000.txt
+
+````text
+10000 GENERIC SOCIAL MEDIA PHRASES OF SIX WORDS OR MORE THAT COULD COME FROM A BOT AS EASILY AS FROM A PERSON
+
+What this file is: a sample list of interchangeable comment phrases. Each phrase signals a reaction such as laughter or agreement or sympathy and carries no information and no request that a reader could act on. Each phrase fits under almost any post which means the phrase says nothing about the post the phrase sits under.
+
+Why every phrase has six words or more: a comment of five words or fewer is already counted as too short to carry a specific thought. This list covers the longer hollow comments that a count of short comments would miss such as "thank you so much for sharing this" or "I'm so sorry you're going through this".
+
+How to use the list: when a comment matches a phrase here the comment alone gives no evidence about who wrote the comment or why. A living person could have typed the phrase and an automated account could have posted the phrase. The way to find out more is to reply to the writer and ask what the writer meant.
+
+How the list was made: an AI chatbot (Claude) wrote 320 base phrases by hand in eight groups and a small program combined the base phrases with common openers and closers such as "lol" or "bro" or "for real" until each group held 1250 phrases of six words or more.
+
+Limit: a phrase on this list is not proof of a bot. A warm person can type any of these phrases and mean the phrase.
+
+==============================
+LAUGHTER (signals amusement and says nothing about what was funny or why) - 1250 phrases
+==============================
+
+this made me laugh so hard
+I am literally crying right now
+I cannot stop laughing at this
+this is the funniest thing ever
+I laughed way too hard at this
+that is absolutely hilarious to me
+I just spit out my drink
+this has me rolling on the floor
+I am dying over here laughing
+why is this so funny though
+this gets funnier every single time
+I can't breathe this is too funny
+I needed a good laugh today
+the way I just burst out laughing
+this is comedy gold right here
+this sent me straight to the moon
+I laughed out loud at work
+whoever made this deserves a raise
+this is too much for me
+I lost it at the end
+I'm crying and laughing at once
+I haven't laughed this hard in ages
+you win the internet for today
+this is why I love the internet
+I showed this to everyone I know
+that was not supposed to be funny
+I snorted when I saw this
+funniest thing I've seen all week
+I keep coming back to laugh again
+this never fails to make me laugh
+okay that one actually got me
+I'm done this is too good
+my sides hurt from laughing bro
+wow I snorted when I saw this
+omg I'm crying and laughing at once
+that is absolutely hilarious to me for real
+dude this one got me good
+listen this gets funnier every single time
+this is too much for me fam
+this never fails to make me laugh haha
+this gets funnier every single time fam
+literally I laughed out loud at work
+listen funniest thing I've seen all week
+dude I snorted when I saw this
+ngl I can't with this one
+listen I can't with this one
+I laughed way too hard at this every single time
+omg that is absolutely hilarious to me
+dude whoever made this deserves a raise
+that really cracked me up tbh
+seriously this made me laugh so hard
+this made me laugh so hard though
+bro I am literally crying right now
+okay I haven't laughed this hard in ages
+omg this has me rolling on the floor
+man this gets funnier every single time
+why is this so funny though 100 percent
+I cannot stop laughing at this just saying
+why is this so funny though just saying
+haha that is absolutely hilarious to me
+I keep coming back to laugh again bro
+this made me laugh so hard today
+for real I'm wheezing over here
+man that is absolutely hilarious to me
+I haven't laughed this hard in ages though
+this is the funniest thing ever my friend
+to be fair this joke never gets old
+this sent me straight to the moon man
+bro I can't with this one
+yeah this made me laugh so hard
+I snorted when I saw this lol
+the way I just burst out laughing bro
+I can't breathe this is too funny dude
+the comments are even funnier all day long
+this joke never gets old 100 percent
+yeah I snorted when I saw this
+for real this joke never gets old
+I lost it at the end no cap
+this never fails to make me laugh today
+I'm done this is too good haha
+the comments are even funnier period
+I snorted when I saw this dude
+that is absolutely hilarious to me today
+not gonna lie I snorted when I saw this
+lol I am literally crying right now
+bro I'm done this is too good
+the comments are even funnier dude
+I laughed out loud at work every single time
+dude I haven't laughed this hard in ages
+this joke never gets old fam
+okay that really cracked me up
+listen I keep coming back to laugh again
+lol this is too much for me
+wow my sides hurt from laughing
+wow this is the funniest thing ever
+whoever made this deserves a raise lol
+I'm in tears from laughing fam
+not gonna lie that really cracked me up
+bro the comments are even funnier
+ngl this sent me straight to the moon
+I am dying over here laughing every single time
+dude I am dying over here laughing
+I'm done this is too good period
+okay that one actually got me my friend
+this sent me straight to the moon bro
+the way I just burst out laughing all day long
+lol okay that one actually got me
+I keep coming back to laugh again right now
+why is this so funny though no lie
+I laughed out loud at work right now
+ngl I haven't laughed this hard in ages
+that was not supposed to be funny just saying
+listen I can't breathe this is too funny
+I snorted when I saw this every single time
+listen I am dying over here laughing
+this gets funnier every single time haha
+well this gets funnier every single time
+this has me rolling on the floor no cap
+whoever made this deserves a raise right now
+haha I'm in tears from laughing
+this gets funnier every single time lol
+wow that was not supposed to be funny
+oh man this is too much for me
+that is absolutely hilarious to me no lie
+omg the comments are even funnier
+I just spit out my drink dude
+well this is why I love the internet
+haha whoever made this deserves a raise
+I just spit out my drink all day long
+I needed a good laugh today bro
+this is why I love the internet no cap
+I'm done this is too good tbh
+for real that was not supposed to be funny
+I cannot stop laughing at this tbh
+bro I laughed out loud at work
+dude the way I just burst out laughing
+I haven't laughed this hard in ages haha
+I laughed way too hard at this no cap
+literally this is comedy gold right here
+the way I just burst out laughing fam
+seriously I needed a good laugh today
+funniest thing I've seen all week no cap
+lol I am dying over here laughing
+for real I laughed out loud at work
+I'm crying and laughing at once today
+yeah this is why I love the internet
+this is too much for me period
+I lost it at the end period
+bro my sides hurt from laughing
+look I'm in tears from laughing
+this never fails to make me laugh no lie
+to be fair okay that one actually got me
+that is absolutely hilarious to me bro
+dude that was not supposed to be funny
+not gonna lie funniest thing I've seen all week
+I'm in tears from laughing no lie
+I'm in tears from laughing and that is a fact
+this is why I love the internet fam
+listen I'm crying and laughing at once
+listen you win the internet for today
+look I keep coming back to laugh again
+literally my sides hurt from laughing
+listen I just spit out my drink
+I needed a good laugh today haha
+I haven't laughed this hard in ages 100 percent
+seriously I haven't laughed this hard in ages
+okay this is the funniest thing ever
+well I cannot stop laughing at this
+why is this so funny though no cap
+yeah I laughed out loud at work
+I can't breathe this is too funny tbh
+dude I can't with this one
+literally why is this so funny though
+dude I cannot stop laughing at this
+to be fair this is why I love the internet
+I am literally crying right now every single time
+I laughed out loud at work lol
+I needed a good laugh today my friend
+dude I'm in tears from laughing
+not gonna lie the way I just burst out laughing
+seriously that was not supposed to be funny
+okay why is this so funny though
+yeah this is comedy gold right here
+okay funniest thing I've seen all week
+I am literally crying right now haha
+I mean I'm crying and laughing at once
+this sent me straight to the moon though
+I'm done this is too good right now
+this one got me good and that is a fact
+I just spit out my drink end of story
+listen I am literally crying right now
+lol this is the funniest thing ever
+seriously I laughed way too hard at this
+not gonna lie that is absolutely hilarious to me
+yo this has me rolling on the floor
+okay you win the internet for today
+to be fair I'm wheezing over here
+I snorted when I saw this for real
+well I just spit out my drink
+look the comments are even funnier
+that was not supposed to be funny dude
+that really cracked me up no cap
+lol you win the internet for today
+I keep coming back to laugh again though
+my sides hurt from laughing end of story
+to be fair I'm done this is too good
+I mean I'm in tears from laughing
+I'm crying and laughing at once tbh
+yo I just spit out my drink
+ngl why is this so funny though
+why is this so funny though lol
+this joke never gets old bro
+that was not supposed to be funny for real
+wow why is this so funny though
+well my sides hurt from laughing
+this is too much for me no cap
+you win the internet for today period
+I'm in tears from laughing period
+I just spit out my drink every single time
+haha why is this so funny though
+to be fair this gets funnier every single time
+ngl you win the internet for today
+ngl I snorted when I saw this
+this one got me good for real
+for real I cannot stop laughing at this
+that is absolutely hilarious to me dude
+I'm done this is too good though
+wow I lost it at the end
+why is this so funny though period
+look funniest thing I've seen all week
+I laughed way too hard at this no lie
+wow I'm crying and laughing at once
+this has me rolling on the floor dude
+I am dying over here laughing tbh
+man this is why I love the internet
+this one got me good today
+I am literally crying right now dude
+yo this joke never gets old
+bro okay that one actually got me
+oh man I cannot stop laughing at this
+yo I snorted when I saw this
+haha I am literally crying right now
+you win the internet for today end of story
+ngl the comments are even funnier
+whoever made this deserves a raise for real
+this joke never gets old period
+I lost it at the end my friend
+okay this is why I love the internet
+bro this is the funniest thing ever
+not gonna lie I lost it at the end
+I'm done this is too good today
+whoever made this deserves a raise fam
+I mean this gets funnier every single time
+I laughed out loud at work all day long
+this has me rolling on the floor period
+man I cannot stop laughing at this
+I mean I lost it at the end
+I'm crying and laughing at once bro
+this never fails to make me laugh every single time
+I haven't laughed this hard in ages no cap
+ngl I can't breathe this is too funny
+I can't with this one 100 percent
+I can't with this one fam
+I lost it at the end haha
+why is this so funny though though
+I laughed way too hard at this lol
+that really cracked me up haha
+I mean I'm wheezing over here
+this one got me good fam
+oh man this one got me good
+not gonna lie I can't breathe this is too funny
+this one got me good though
+I can't breathe this is too funny every single time
+the comments are even funnier just saying
+whoever made this deserves a raise dude
+look this has me rolling on the floor
+not gonna lie I'm done this is too good
+this sent me straight to the moon no lie
+man I keep coming back to laugh again
+I mean I am dying over here laughing
+I laughed way too hard at this man
+I lost it at the end no lie
+lol that was not supposed to be funny
+this never fails to make me laugh all day long
+I keep coming back to laugh again haha
+to be fair my sides hurt from laughing
+this never fails to make me laugh my friend
+wow you win the internet for today
+not gonna lie my sides hurt from laughing
+literally I am dying over here laughing
+man this joke never gets old
+omg I can't breathe this is too funny
+this is why I love the internet lol
+this one got me good all day long
+for real I am dying over here laughing
+omg I lost it at the end
+yeah this sent me straight to the moon
+I mean this never fails to make me laugh
+I can't with this one and that is a fact
+ngl this never fails to make me laugh
+I'm wheezing over here just saying
+my sides hurt from laughing my friend
+why is this so funny though my friend
+I am dying over here laughing my friend
+I showed this to everyone I know no lie
+wow I needed a good laugh today
+seriously this is why I love the internet
+I keep coming back to laugh again fam
+dude why is this so funny though
+I mean I laughed out loud at work
+oh man funniest thing I've seen all week
+to be fair that was not supposed to be funny
+dude that is absolutely hilarious to me
+I can't with this one dude
+I keep coming back to laugh again my friend
+bro this never fails to make me laugh
+well I'm in tears from laughing
+this one got me good dude
+I mean I cannot stop laughing at this
+yo I'm done this is too good
+listen whoever made this deserves a raise
+this joke never gets old dude
+yeah I keep coming back to laugh again
+I needed a good laugh today fam
+the way I just burst out laughing lol
+this gets funnier every single time tbh
+I laughed out loud at work 100 percent
+bro why is this so funny though
+that is absolutely hilarious to me end of story
+look I needed a good laugh today
+yeah I am literally crying right now
+that really cracked me up right now
+oh man I lost it at the end
+not gonna lie the comments are even funnier
+I keep coming back to laugh again lol
+oh man that really cracked me up
+I mean this made me laugh so hard
+well I snorted when I saw this
+I'm wheezing over here end of story
+that really cracked me up and that is a fact
+I'm crying and laughing at once man
+this is the funniest thing ever bro
+that is absolutely hilarious to me all day long
+I mean this is why I love the internet
+okay this never fails to make me laugh
+well you win the internet for today
+I can't with this one bro
+yeah this joke never gets old
+whoever made this deserves a raise end of story
+I mean this one got me good
+I haven't laughed this hard in ages man
+for real my sides hurt from laughing
+that was not supposed to be funny today
+dude I keep coming back to laugh again
+haha I laughed way too hard at this
+the way I just burst out laughing and that is a fact
+to be fair I haven't laughed this hard in ages
+ngl this has me rolling on the floor
+lol whoever made this deserves a raise
+this is comedy gold right here though
+dude this gets funnier every single time
+yeah my sides hurt from laughing
+haha this joke never gets old
+this has me rolling on the floor lol
+man this one got me good
+yo I laughed way too hard at this
+dude this is too much for me
+I keep coming back to laugh again end of story
+yeah I haven't laughed this hard in ages
+I laughed way too hard at this period
+okay this is comedy gold right here
+well I showed this to everyone I know
+I'm done this is too good every single time
+oh man whoever made this deserves a raise
+literally I laughed way too hard at this
+I snorted when I saw this man
+funniest thing I've seen all week no lie
+okay I needed a good laugh today
+I keep coming back to laugh again period
+I laughed out loud at work period
+for real the way I just burst out laughing
+why is this so funny though every single time
+whoever made this deserves a raise today
+well this has me rolling on the floor
+I cannot stop laughing at this lol
+I'm crying and laughing at once 100 percent
+I needed a good laugh today tbh
+not gonna lie this one got me good
+yo you win the internet for today
+for real that really cracked me up
+you win the internet for today no lie
+look this is too much for me
+this is comedy gold right here end of story
+this gets funnier every single time no cap
+for real why is this so funny though
+seriously my sides hurt from laughing
+I'm crying and laughing at once and that is a fact
+look this one got me good
+this is why I love the internet no lie
+my sides hurt from laughing haha
+this has me rolling on the floor and that is a fact
+seriously I can't breathe this is too funny
+not gonna lie you win the internet for today
+okay that one actually got me no lie
+omg that was not supposed to be funny
+listen this joke never gets old
+I snorted when I saw this my friend
+whoever made this deserves a raise tbh
+I can't breathe this is too funny man
+this sent me straight to the moon every single time
+I'm in tears from laughing today
+this never fails to make me laugh right now
+funniest thing I've seen all week period
+for real that is absolutely hilarious to me
+this is comedy gold right here every single time
+wow whoever made this deserves a raise
+this one got me good man
+this made me laugh so hard no cap
+the comments are even funnier lol
+that was not supposed to be funny all day long
+I showed this to everyone I know tbh
+man funniest thing I've seen all week
+I showed this to everyone I know my friend
+yeah this has me rolling on the floor
+for real this is too much for me
+this one got me good no lie
+oh man okay that one actually got me
+I needed a good laugh today 100 percent
+look I laughed way too hard at this
+bro this has me rolling on the floor
+for real I snorted when I saw this
+lol this joke never gets old
+yeah I can't with this one
+look this made me laugh so hard
+literally this is why I love the internet
+funniest thing I've seen all week man
+for real I keep coming back to laugh again
+literally I showed this to everyone I know
+that really cracked me up fam
+this one got me good every single time
+to be fair that really cracked me up
+listen my sides hurt from laughing
+haha I lost it at the end
+yeah funniest thing I've seen all week
+literally this one got me good
+this sent me straight to the moon and that is a fact
+I mean I haven't laughed this hard in ages
+to be fair that is absolutely hilarious to me
+not gonna lie I am dying over here laughing
+that really cracked me up man
+I cannot stop laughing at this 100 percent
+for real the comments are even funnier
+this gets funnier every single time just saying
+wow I just spit out my drink
+for real I lost it at the end
+this is why I love the internet all day long
+yeah the way I just burst out laughing
+this is the funniest thing ever period
+okay this joke never gets old
+I'm done this is too good bro
+ngl I cannot stop laughing at this
+that really cracked me up end of story
+man this has me rolling on the floor
+this is why I love the internet tbh
+for real you win the internet for today
+this is why I love the internet 100 percent
+this is why I love the internet bro
+this one got me good end of story
+seriously I'm done this is too good
+well I am literally crying right now
+I mean okay that one actually got me
+seriously I can't with this one
+lol I can't breathe this is too funny
+haha this is the funniest thing ever
+the comments are even funnier tbh
+look why is this so funny though
+this joke never gets old every single time
+well I can't breathe this is too funny
+I am literally crying right now right now
+listen this never fails to make me laugh
+oh man I'm in tears from laughing
+I'm wheezing over here my friend
+yeah I cannot stop laughing at this
+this is too much for me no lie
+to be fair funniest thing I've seen all week
+bro I'm crying and laughing at once
+well this is comedy gold right here
+that really cracked me up lol
+this sent me straight to the moon all day long
+this is why I love the internet just saying
+look I am dying over here laughing
+literally I am literally crying right now
+I'm done this is too good all day long
+this gets funnier every single time dude
+man I just spit out my drink
+I just spit out my drink lol
+funniest thing I've seen all week lol
+literally that really cracked me up
+I cannot stop laughing at this and that is a fact
+I laughed way too hard at this for real
+that really cracked me up though
+I laughed way too hard at this bro
+I am literally crying right now my friend
+yo that is absolutely hilarious to me
+to be fair I laughed out loud at work
+yo I laughed out loud at work
+to be fair this one got me good
+lol this has me rolling on the floor
+that is absolutely hilarious to me lol
+oh man this never fails to make me laugh
+omg I cannot stop laughing at this
+for real this gets funnier every single time
+this is the funniest thing ever lol
+wow I showed this to everyone I know
+that really cracked me up bro
+literally I needed a good laugh today
+this gets funnier every single time no lie
+this sent me straight to the moon fam
+omg I laughed out loud at work
+this is comedy gold right here no lie
+okay that one actually got me right now
+I needed a good laugh today no cap
+I needed a good laugh today right now
+wow okay that one actually got me
+not gonna lie I laughed way too hard at this
+oh man why is this so funny though
+this is why I love the internet right now
+okay I laughed way too hard at this
+I snorted when I saw this though
+I mean I showed this to everyone I know
+I haven't laughed this hard in ages tbh
+whoever made this deserves a raise my friend
+this gets funnier every single time man
+this has me rolling on the floor for real
+lol the way I just burst out laughing
+I'm wheezing over here all day long
+oh man I am literally crying right now
+omg this joke never gets old
+this made me laugh so hard haha
+dude this is why I love the internet
+my sides hurt from laughing fam
+oh man I can't with this one
+wow this is too much for me
+I'm done this is too good fam
+I mean this is comedy gold right here
+that really cracked me up today
+yo I can't breathe this is too funny
+I mean the comments are even funnier
+yeah I'm done this is too good
+oh man this is the funniest thing ever
+I am literally crying right now period
+why is this so funny though bro
+I keep coming back to laugh again every single time
+I needed a good laugh today end of story
+funniest thing I've seen all week 100 percent
+yo I showed this to everyone I know
+yeah I needed a good laugh today
+I just spit out my drink fam
+you win the internet for today all day long
+I showed this to everyone I know dude
+this is why I love the internet every single time
+listen this is too much for me
+seriously this is the funniest thing ever
+lol I lost it at the end
+look I just spit out my drink
+this is the funniest thing ever tbh
+I keep coming back to laugh again all day long
+yo I needed a good laugh today
+seriously this gets funnier every single time
+okay that one actually got me period
+I'm crying and laughing at once haha
+this gets funnier every single time bro
+look this gets funnier every single time
+bro this one got me good
+this gets funnier every single time for real
+haha this is comedy gold right here
+literally this joke never gets old
+that really cracked me up my friend
+this made me laugh so hard every single time
+I just spit out my drink period
+I showed this to everyone I know lol
+I lost it at the end today
+I laughed way too hard at this haha
+I'm in tears from laughing haha
+I am dying over here laughing dude
+this is too much for me 100 percent
+man I snorted when I saw this
+okay that one actually got me fam
+to be fair this is comedy gold right here
+this is why I love the internet for real
+literally the comments are even funnier
+funniest thing I've seen all week tbh
+I mean why is this so funny though
+well I laughed out loud at work
+dude funniest thing I've seen all week
+dude my sides hurt from laughing
+this is the funniest thing ever for real
+yeah I just spit out my drink
+I lost it at the end and that is a fact
+that really cracked me up dude
+this never fails to make me laugh 100 percent
+man this never fails to make me laugh
+for real I laughed way too hard at this
+I mean you win the internet for today
+look I cannot stop laughing at this
+whoever made this deserves a raise every single time
+I just spit out my drink no lie
+I just spit out my drink 100 percent
+whoever made this deserves a raise bro
+I'm in tears from laughing 100 percent
+lol this never fails to make me laugh
+I showed this to everyone I know all day long
+yeah I showed this to everyone I know
+dude that really cracked me up
+that is absolutely hilarious to me period
+I'm wheezing over here and that is a fact
+that really cracked me up every single time
+listen that really cracked me up
+I mean I needed a good laugh today
+I am dying over here laughing today
+I am dying over here laughing no lie
+ngl this is comedy gold right here
+this never fails to make me laugh man
+wow this is why I love the internet
+haha I am dying over here laughing
+dude this is the funniest thing ever
+lol funniest thing I've seen all week
+okay that one actually got me today
+haha I just spit out my drink
+I lost it at the end lol
+I can't with this one end of story
+I mean this is too much for me
+seriously this joke never gets old
+I'm crying and laughing at once just saying
+lol that is absolutely hilarious to me
+I can't breathe this is too funny though
+literally this is the funniest thing ever
+this is the funniest thing ever though
+ngl I keep coming back to laugh again
+to be fair I am dying over here laughing
+I needed a good laugh today man
+this is too much for me my friend
+bro this made me laugh so hard
+oh man this is why I love the internet
+to be fair you win the internet for today
+wow I can't breathe this is too funny
+that was not supposed to be funny haha
+oh man I needed a good laugh today
+I mean the way I just burst out laughing
+look I haven't laughed this hard in ages
+oh man I laughed out loud at work
+I haven't laughed this hard in ages just saying
+this made me laugh so hard no lie
+bro I haven't laughed this hard in ages
+for real this made me laugh so hard
+ngl I lost it at the end
+haha the way I just burst out laughing
+ngl this made me laugh so hard
+okay that one actually got me all day long
+haha you win the internet for today
+this gets funnier every single time every single time
+my sides hurt from laughing 100 percent
+yo this is the funniest thing ever
+you win the internet for today dude
+dude I laughed way too hard at this
+okay this made me laugh so hard
+I am literally crying right now just saying
+man my sides hurt from laughing
+literally I'm done this is too good
+this never fails to make me laugh bro
+funniest thing I've seen all week haha
+I cannot stop laughing at this haha
+ngl this gets funnier every single time
+haha that was not supposed to be funny
+to be fair the way I just burst out laughing
+I just spit out my drink right now
+I mean whoever made this deserves a raise
+I mean this is the funniest thing ever
+haha I can't with this one
+the way I just burst out laughing end of story
+I'm in tears from laughing though
+well this sent me straight to the moon
+I cannot stop laughing at this no lie
+for real this never fails to make me laugh
+ngl I needed a good laugh today
+this sent me straight to the moon tbh
+this is too much for me haha
+I'm crying and laughing at once period
+the way I just burst out laughing today
+okay I am dying over here laughing
+listen I lost it at the end
+haha I showed this to everyone I know
+I laughed way too hard at this my friend
+well I needed a good laugh today
+not gonna lie this is why I love the internet
+that was not supposed to be funny man
+look that was not supposed to be funny
+I snorted when I saw this period
+I lost it at the end just saying
+funniest thing I've seen all week though
+for real I'm done this is too good
+this sent me straight to the moon no cap
+yo why is this so funny though
+lol this gets funnier every single time
+well the way I just burst out laughing
+I lost it at the end though
+man this made me laugh so hard
+this joke never gets old my friend
+I'm wheezing over here for real
+that really cracked me up just saying
+this is too much for me and that is a fact
+this sent me straight to the moon period
+well this one got me good
+for real okay that one actually got me
+I cannot stop laughing at this all day long
+not gonna lie I cannot stop laughing at this
+okay the comments are even funnier
+literally I just spit out my drink
+this is too much for me though
+I needed a good laugh today every single time
+man whoever made this deserves a raise
+yeah you win the internet for today
+I laughed out loud at work just saying
+bro I laughed way too hard at this
+the way I just burst out laughing right now
+listen the comments are even funnier
+I laughed way too hard at this 100 percent
+I mean I keep coming back to laugh again
+okay I just spit out my drink
+this is the funniest thing ever and that is a fact
+that was not supposed to be funny fam
+okay that one actually got me tbh
+I am literally crying right now fam
+this is the funniest thing ever all day long
+okay this has me rolling on the floor
+this never fails to make me laugh dude
+the way I just burst out laughing though
+oh man I'm done this is too good
+my sides hurt from laughing every single time
+I'm done this is too good just saying
+I cannot stop laughing at this for real
+to be fair this never fails to make me laugh
+I'm in tears from laughing tbh
+this is too much for me man
+seriously I lost it at the end
+not gonna lie whoever made this deserves a raise
+I'm crying and laughing at once my friend
+dude the comments are even funnier
+I am dying over here laughing all day long
+for real this is why I love the internet
+man I laughed way too hard at this
+I haven't laughed this hard in ages right now
+that was not supposed to be funny and that is a fact
+seriously I am dying over here laughing
+dude I showed this to everyone I know
+man why is this so funny though
+my sides hurt from laughing no cap
+okay I'm done this is too good
+this is too much for me bro
+I'm wheezing over here every single time
+I am dying over here laughing lol
+this is comedy gold right here my friend
+okay I'm crying and laughing at once
+okay I'm in tears from laughing
+I snorted when I saw this all day long
+I showed this to everyone I know period
+I laughed way too hard at this today
+literally I'm crying and laughing at once
+listen I laughed out loud at work
+I laughed out loud at work man
+bro this is comedy gold right here
+this is too much for me just saying
+I'm in tears from laughing all day long
+I lost it at the end fam
+literally okay that one actually got me
+I needed a good laugh today period
+the way I just burst out laughing dude
+my sides hurt from laughing period
+oh man this made me laugh so hard
+I haven't laughed this hard in ages no lie
+look I can't with this one
+well that really cracked me up
+listen I'm in tears from laughing
+the comments are even funnier and that is a fact
+ngl I am dying over here laughing
+I am dying over here laughing 100 percent
+I can't breathe this is too funny all day long
+well I haven't laughed this hard in ages
+why is this so funny though right now
+bro that was not supposed to be funny
+this never fails to make me laugh tbh
+this has me rolling on the floor haha
+dude I laughed out loud at work
+oh man this gets funnier every single time
+to be fair the comments are even funnier
+okay my sides hurt from laughing
+wow I laughed way too hard at this
+literally this is too much for me
+I cannot stop laughing at this though
+ngl funniest thing I've seen all week
+yeah that really cracked me up
+that is absolutely hilarious to me tbh
+wow I'm in tears from laughing
+man this is the funniest thing ever
+my sides hurt from laughing man
+you win the internet for today haha
+I showed this to everyone I know just saying
+yo my sides hurt from laughing
+that was not supposed to be funny 100 percent
+seriously I'm in tears from laughing
+this made me laugh so hard my friend
+omg why is this so funny though
+this has me rolling on the floor man
+yo this gets funnier every single time
+wow funniest thing I've seen all week
+you win the internet for today and that is a fact
+yo that really cracked me up
+this is comedy gold right here haha
+the comments are even funnier end of story
+bro this joke never gets old
+I laughed out loud at work no cap
+seriously the comments are even funnier
+seriously I'm crying and laughing at once
+okay that is absolutely hilarious to me
+omg this is too much for me
+this is comedy gold right here fam
+seriously I cannot stop laughing at this
+I snorted when I saw this bro
+this one got me good 100 percent
+this is too much for me every single time
+this has me rolling on the floor no lie
+oh man you win the internet for today
+yeah this gets funnier every single time
+the way I just burst out laughing my friend
+to be fair this made me laugh so hard
+this one got me good no cap
+I just spit out my drink tbh
+I needed a good laugh today for real
+this has me rolling on the floor right now
+I'm in tears from laughing lol
+I snorted when I saw this 100 percent
+you win the internet for today man
+bro I showed this to everyone I know
+you win the internet for today just saying
+I cannot stop laughing at this man
+this joke never gets old and that is a fact
+well this is the funniest thing ever
+I'm crying and laughing at once fam
+I laughed way too hard at this though
+this is why I love the internet my friend
+this has me rolling on the floor my friend
+to be fair I snorted when I saw this
+I mean my sides hurt from laughing
+I am dying over here laughing man
+I'm in tears from laughing bro
+for real I can't with this one
+yeah why is this so funny though
+man I'm in tears from laughing
+you win the internet for today my friend
+I am literally crying right now all day long
+lol this is why I love the internet
+I just spit out my drink today
+okay that one actually got me bro
+haha I needed a good laugh today
+this gets funnier every single time today
+man the way I just burst out laughing
+I mean I'm done this is too good
+my sides hurt from laughing just saying
+for real whoever made this deserves a raise
+man I am literally crying right now
+funniest thing I've seen all week right now
+the way I just burst out laughing 100 percent
+to be fair I'm crying and laughing at once
+this has me rolling on the floor though
+I laughed out loud at work for real
+this is why I love the internet dude
+lol the comments are even funnier
+bro whoever made this deserves a raise
+haha I laughed out loud at work
+I just spit out my drink and that is a fact
+the comments are even funnier bro
+this has me rolling on the floor all day long
+this sent me straight to the moon right now
+you win the internet for today today
+seriously whoever made this deserves a raise
+yo this is comedy gold right here
+yeah this never fails to make me laugh
+wow the comments are even funnier
+okay that one actually got me just saying
+seriously you win the internet for today
+to be fair I needed a good laugh today
+seriously this is too much for me
+I needed a good laugh today and that is a fact
+okay this sent me straight to the moon
+this is the funniest thing ever no cap
+okay that was not supposed to be funny
+omg that really cracked me up
+yeah that is absolutely hilarious to me
+you win the internet for today tbh
+yo this sent me straight to the moon
+not gonna lie this sent me straight to the moon
+oh man that was not supposed to be funny
+oh man I snorted when I saw this
+I am literally crying right now bro
+this never fails to make me laugh fam
+I showed this to everyone I know right now
+this has me rolling on the floor fam
+the way I just burst out laughing every single time
+ngl this one got me good
+ngl I laughed way too hard at this
+the comments are even funnier 100 percent
+this joke never gets old no lie
+this is comedy gold right here man
+look this sent me straight to the moon
+bro I just spit out my drink
+well this never fails to make me laugh
+why is this so funny though all day long
+this is why I love the internet today
+man I lost it at the end
+for real this has me rolling on the floor
+that was not supposed to be funny my friend
+literally I haven't laughed this hard in ages
+wow this sent me straight to the moon
+this joke never gets old today
+literally this sent me straight to the moon
+this is the funniest thing ever right now
+yeah this is too much for me
+this joke never gets old no cap
+that is absolutely hilarious to me right now
+look I'm done this is too good
+this gets funnier every single time end of story
+I'm done this is too good for real
+I laughed out loud at work fam
+okay that one actually got me dude
+to be fair I can't with this one
+my sides hurt from laughing for real
+man this is too much for me
+I snorted when I saw this and that is a fact
+wow I keep coming back to laugh again
+I laughed out loud at work no lie
+this made me laugh so hard man
+my sides hurt from laughing right now
+ngl I'm in tears from laughing
+omg this gets funnier every single time
+you win the internet for today no cap
+I cannot stop laughing at this today
+haha I can't breathe this is too funny
+omg I haven't laughed this hard in ages
+this joke never gets old all day long
+to be fair this is the funniest thing ever
+this has me rolling on the floor just saying
+wow this one got me good
+this is too much for me right now
+whoever made this deserves a raise haha
+yo funniest thing I've seen all week
+look my sides hurt from laughing
+this one got me good haha
+I'm in tears from laughing end of story
+I am literally crying right now and that is a fact
+that is absolutely hilarious to me haha
+omg I can't with this one
+well I can't with this one
+this made me laugh so hard bro
+I mean funniest thing I've seen all week
+this one got me good bro
+okay I snorted when I saw this
+I snorted when I saw this tbh
+bro funniest thing I've seen all week
+I'm wheezing over here 100 percent
+this never fails to make me laugh for real
+this joke never gets old tbh
+omg this never fails to make me laugh
+not gonna lie I'm crying and laughing at once
+whoever made this deserves a raise just saying
+look whoever made this deserves a raise
+lol I haven't laughed this hard in ages
+haha this made me laugh so hard
+oh man this joke never gets old
+this made me laugh so hard right now
+lol I'm in tears from laughing
+this sent me straight to the moon today
+literally funniest thing I've seen all week
+not gonna lie why is this so funny though
+whoever made this deserves a raise no lie
+okay this one got me good
+I needed a good laugh today though
+yo I am literally crying right now
+this is comedy gold right here and that is a fact
+to be fair I lost it at the end
+okay whoever made this deserves a raise
+well okay that one actually got me
+my sides hurt from laughing and that is a fact
+why is this so funny though haha
+I keep coming back to laugh again man
+oh man I just spit out my drink
+wow I can't with this one
+dude I needed a good laugh today
+literally the way I just burst out laughing
+I haven't laughed this hard in ages bro
+I am dying over here laughing bro
+for real this one got me good
+I am literally crying right now man
+I can't with this one though
+this gets funnier every single time 100 percent
+bro I cannot stop laughing at this
+yo okay that one actually got me
+omg I showed this to everyone I know
+that is absolutely hilarious to me no cap
+lol I'm crying and laughing at once
+this joke never gets old lol
+I cannot stop laughing at this period
+I showed this to everyone I know haha
+bro this is too much for me
+to be fair why is this so funny though
+why is this so funny though tbh
+not gonna lie that was not supposed to be funny
+well why is this so funny though
+I can't breathe this is too funny just saying
+haha I'm done this is too good
+this is too much for me for real
+wow I cannot stop laughing at this
+for real this sent me straight to the moon
+seriously this never fails to make me laugh
+oh man this has me rolling on the floor
+I haven't laughed this hard in ages today
+this made me laugh so hard dude
+that was not supposed to be funny end of story
+seriously this is comedy gold right here
+to be fair I'm in tears from laughing
+I'm done this is too good man
+this is comedy gold right here right now
+I lost it at the end every single time
+omg I am dying over here laughing
+man I laughed out loud at work
+this has me rolling on the floor 100 percent
+look that really cracked me up
+dude this joke never gets old
+oh man this sent me straight to the moon
+that really cracked me up 100 percent
+I keep coming back to laugh again no lie
+listen okay that one actually got me
+oh man I'm crying and laughing at once
+yeah okay that one actually got me
+not gonna lie this is comedy gold right here
+I can't with this one lol
+I showed this to everyone I know and that is a fact
+seriously I showed this to everyone I know
+not gonna lie okay that one actually got me
+yo I lost it at the end
+oh man this is comedy gold right here
+that really cracked me up for real
+I am dying over here laughing fam
+haha I'm crying and laughing at once
+I'm done this is too good no lie
+funniest thing I've seen all week just saying
+I just spit out my drink though
+seriously I am literally crying right now
+ngl that is absolutely hilarious to me
+seriously this one got me good
+this is too much for me tbh
+literally this never fails to make me laugh
+dude I'm done this is too good
+not gonna lie I can't with this one
+this never fails to make me laugh end of story
+whoever made this deserves a raise no cap
+literally that was not supposed to be funny
+wow this gets funnier every single time
+literally whoever made this deserves a raise
+ngl the way I just burst out laughing
+listen this is why I love the internet
+why is this so funny though dude
+bro I'm in tears from laughing
+I can't breathe this is too funny right now
+bro that really cracked me up
+I can't with this one period
+I'm done this is too good and that is a fact
+omg I'm done this is too good
+yo this is too much for me
+man this sent me straight to the moon
+this made me laugh so hard 100 percent
+omg you win the internet for today
+I'm crying and laughing at once though
+my sides hurt from laughing tbh
+bro that is absolutely hilarious to me
+I can't with this one no lie
+whoever made this deserves a raise 100 percent
+I mean I can't breathe this is too funny
+lol this made me laugh so hard
+this is too much for me end of story
+man I am dying over here laughing
+this made me laugh so hard just saying
+this is the funniest thing ever 100 percent
+I just spit out my drink my friend
+you win the internet for today fam
+oh man I can't breathe this is too funny
+listen I haven't laughed this hard in ages
+I'm crying and laughing at once for real
+this is the funniest thing ever no lie
+I haven't laughed this hard in ages lol
+wow I am literally crying right now
+this joke never gets old just saying
+that is absolutely hilarious to me and that is a fact
+why is this so funny though today
+this is why I love the internet man
+wow this is comedy gold right here
+that was not supposed to be funny lol
+you win the internet for today every single time
+dude you win the internet for today
+literally you win the internet for today
+I lost it at the end right now
+I laughed way too hard at this dude
+lol I'm done this is too good
+this made me laugh so hard fam
+lol I laughed way too hard at this
+yo I cannot stop laughing at this
+okay I cannot stop laughing at this
+I am dying over here laughing for real
+not gonna lie I just spit out my drink
+that is absolutely hilarious to me my friend
+this sent me straight to the moon for real
+the comments are even funnier no lie
+I needed a good laugh today no lie
+look I can't breathe this is too funny
+this one got me good tbh
+I can't breathe this is too funny haha
+I can't breathe this is too funny fam
+yeah this one got me good
+I am literally crying right now though
+this one got me good right now
+literally this gets funnier every single time
+I showed this to everyone I know man
+I cannot stop laughing at this right now
+bro I needed a good laugh today
+not gonna lie I haven't laughed this hard in ages
+man I needed a good laugh today
+haha this gets funnier every single time
+seriously that really cracked me up
+I am dying over here laughing though
+well this joke never gets old
+I am literally crying right now today
+this gets funnier every single time all day long
+this joke never gets old haha
+okay I lost it at the end
+I can't breathe this is too funny lol
+okay that one actually got me man
+the comments are even funnier man
+haha I snorted when I saw this
+funniest thing I've seen all week my friend
+I haven't laughed this hard in ages every single time
+this is too much for me lol
+for real this is comedy gold right here
+I can't breathe this is too funny no lie
+man that was not supposed to be funny
+this joke never gets old right now
+you win the internet for today though
+this made me laugh so hard tbh
+wow I am dying over here laughing
+look I'm crying and laughing at once
+I am dying over here laughing haha
+I needed a good laugh today today
+lol I cannot stop laughing at this
+haha I haven't laughed this hard in ages
+not gonna lie I laughed out loud at work
+the comments are even funnier every single time
+wow I'm done this is too good
+this is comedy gold right here tbh
+seriously okay that one actually got me
+lol why is this so funny though
+not gonna lie this is the funniest thing ever
+this made me laugh so hard end of story
+my sides hurt from laughing lol
+ngl I am literally crying right now
+bro I lost it at the end
+I showed this to everyone I know end of story
+funniest thing I've seen all week all day long
+well I keep coming back to laugh again
+look you win the internet for today
+funniest thing I've seen all week every single time
+yeah I am dying over here laughing
+omg my sides hurt from laughing
+this is comedy gold right here all day long
+I'm in tears from laughing for real
+bro I keep coming back to laugh again
+okay this gets funnier every single time
+I laughed out loud at work haha
+omg this is comedy gold right here
+this joke never gets old though
+yeah I lost it at the end
+this one got me good just saying
+man I'm done this is too good
+I showed this to everyone I know for real
+I keep coming back to laugh again dude
+ngl that was not supposed to be funny
+dude I just spit out my drink
+I'm crying and laughing at once end of story
+the comments are even funnier fam
+to be fair I laughed way too hard at this
+this sent me straight to the moon 100 percent
+literally I snorted when I saw this
+that is absolutely hilarious to me just saying
+listen why is this so funny though
+that was not supposed to be funny bro
+that is absolutely hilarious to me man
+omg okay that one actually got me
+look this is comedy gold right here
+lol I can't with this one
+this made me laugh so hard all day long
+I can't breathe this is too funny and that is a fact
+this is the funniest thing ever man
+look that is absolutely hilarious to me
+this is why I love the internet and that is a fact
+I mean that really cracked me up
+I snorted when I saw this fam
+I am literally crying right now no lie
+I mean this sent me straight to the moon
+you win the internet for today for real
+bro I snorted when I saw this
+this never fails to make me laugh lol
+listen that is absolutely hilarious to me
+I can't with this one today
+this made me laugh so hard lol
+listen I laughed way too hard at this
+I keep coming back to laugh again and that is a fact
+I snorted when I saw this today
+listen I snorted when I saw this
+I snorted when I saw this no lie
+this is the funniest thing ever fam
+I can't breathe this is too funny my friend
+that was not supposed to be funny tbh
+funniest thing I've seen all week for real
+I haven't laughed this hard in ages dude
+I'm in tears from laughing right now
+I can't breathe this is too funny today
+listen I'm done this is too good
+ngl this is too much for me
+for real I'm crying and laughing at once
+the comments are even funnier though
+okay I keep coming back to laugh again
+lol this one got me good
+I haven't laughed this hard in ages and that is a fact
+I haven't laughed this hard in ages my friend
+this sent me straight to the moon dude
+ngl I'm crying and laughing at once
+I'm done this is too good 100 percent
+this is why I love the internet though
+whoever made this deserves a raise and that is a fact
+wow this made me laugh so hard
+to be fair this is too much for me
+I cannot stop laughing at this every single time
+this one got me good my friend
+
+==============================
+AMAZEMENT (signals surprise and does not say what was surprising or what follows from the surprise) - 1250 phrases
+==============================
+
+I can't believe what I'm seeing
+I did not see that coming
+that is so wild to me
+this is crazy to think about
+I have no words for this
+this is unreal on every level
+that is insane when you think about it
+I never would have guessed that
+what a time to be alive
+I had to read that twice
+my jaw is on the floor
+you can't make this stuff up
+that is the craziest thing ever
+I was not ready for that
+this changes everything I thought I knew
+I did a double take at this
+this is wild from start to finish
+I still can't get over this
+that's a plot twist right there
+I can't wrap my head around this
+I never knew this was a thing
+that is absolutely nuts to me
+I'm in complete disbelief right now
+now that is something you don't see every day
+I mean my jaw is on the floor
+haha who would have thought that
+well you can't make this stuff up
+I never would have guessed that and that is a fact
+my mind is officially blown today
+this is something else entirely no lie
+wow now that is something you don't see every day
+now that is something you don't see every day all day long
+this is crazy to think about tbh
+that is the craziest thing ever lol
+oh man that blew my mind completely
+haha you can't make this stuff up
+I had to read that twice dude
+this is beyond belief right now
+haha I'm in complete disbelief right now
+literally I did not see that coming
+that is insane when you think about it my friend
+lol this is crazy to think about
+I had to read that twice haha
+wow that is the craziest thing ever
+I'm speechless right now right now
+dude that is the craziest thing ever
+this is something else entirely all day long
+I can't wrap my head around this today
+you can't make this stuff up end of story
+that is insane when you think about it today
+today I learned something crazy though
+for real my mind is officially blown
+I'm in complete disbelief right now just saying
+that blew my mind completely today
+this just keeps getting crazier right now
+listen this is something else entirely
+man that's a plot twist right there
+okay what a time to be alive
+I did a double take at this tbh
+that is so wild to me my friend
+seriously I still can't get over this
+to be fair I'm in complete disbelief right now
+haha that blew my mind completely
+how is this even possible every single time
+that is absolutely nuts to me for real
+I never knew this was a thing man
+I'm in complete disbelief right now right now
+seriously I am shocked right now
+yo this is crazy to think about
+listen that came out of nowhere
+I can't believe what I'm seeing 100 percent
+that's a plot twist right there today
+this is wild from start to finish period
+this is absolutely mind blowing man
+oh man this changes everything I thought I knew
+I was not ready for that for real
+my jaw is on the floor all day long
+man who would have thought that
+look this is wild from start to finish
+that blew my mind completely lol
+seriously I did a double take at this
+ngl this is wild from start to finish
+literally I had to read that twice
+today I learned something crazy all day long
+lol that is insane when you think about it
+listen this changes everything I thought I knew
+I mean wait what just happened here
+how is this even possible period
+oh man my jaw is on the floor
+literally I never would have guessed that
+I mean this changes everything I thought I knew
+I still can't get over this man
+man I had to read that twice
+yo I can't wrap my head around this
+dude that's a plot twist right there
+this is unreal on every level 100 percent
+okay this just keeps getting crazier
+okay that is absolutely nuts to me
+that's a plot twist right there bro
+this is absolutely mind blowing just saying
+yeah that blew my mind completely
+I have no words for this period
+I mean I had to read that twice
+who would have thought that fam
+I'm in complete disbelief right now no cap
+this is crazy to think about all day long
+who would have thought that just saying
+my mind is officially blown every single time
+wait what just happened here bro
+bro this is something else entirely
+I can't believe what I'm seeing period
+for real my jaw is on the floor
+wow today I learned something crazy
+I have no words for this man
+yo what a time to be alive
+yo this is wild from start to finish
+I mean that is the craziest thing ever
+this is absolutely mind blowing no lie
+man I can't wrap my head around this
+I can't wrap my head around this no cap
+I was not ready for that bro
+well how is this even possible
+what a time to be alive every single time
+man how is this even possible
+okay this is absolutely mind blowing
+this is something else entirely tbh
+literally I can't wrap my head around this
+I am shocked right now every single time
+this is unreal on every level fam
+this changes everything I thought I knew tbh
+that is so wild to me haha
+ngl that's a plot twist right there
+man I never would have guessed that
+wow this just keeps getting crazier
+that is so wild to me for real
+that blew my mind completely 100 percent
+for real I did not see that coming
+oh man that is the craziest thing ever
+I never would have guessed that fam
+man I was not ready for that
+seriously that blew my mind completely
+that is so wild to me dude
+seriously I'm in complete disbelief right now
+this is beyond belief 100 percent
+lol what a time to be alive
+I mean well that escalated quickly
+dude I still can't get over this
+I'm speechless right now all day long
+ngl that is the craziest thing ever
+today I learned something crazy end of story
+this just keeps getting crazier tbh
+that is absolutely nuts to me every single time
+not gonna lie that is the craziest thing ever
+bro that is the craziest thing ever
+this is something else entirely fam
+to be fair I'm speechless right now
+literally this is crazy to think about
+bro how is this even possible
+this is hard to believe though
+look this is something else entirely
+to be fair I can't wrap my head around this
+I mean that is insane when you think about it
+how is this even possible end of story
+this is crazy to think about man
+wow I can't believe what I'm seeing
+okay I never knew this was a thing
+I still can't get over this all day long
+seriously now that is something you don't see every day
+yeah I still can't get over this
+this is crazy to think about no lie
+for real this is wild from start to finish
+haha now that is something you don't see every day
+man that came out of nowhere
+bro this just keeps getting crazier
+that is the craziest thing ever period
+I'm in complete disbelief right now end of story
+yeah how is this even possible
+listen I did a double take at this
+I did not see that coming for real
+listen this is next level stuff
+I'm speechless right now no cap
+not gonna lie today I learned something crazy
+wow my mind is officially blown
+man this is wild from start to finish
+that is the craziest thing ever man
+you can't make this stuff up just saying
+this is wild from start to finish haha
+this is something else entirely lol
+yeah this is next level stuff
+this just keeps getting crazier every single time
+how is this even possible just saying
+I did not see that coming lol
+this is unreal on every level man
+wow I did a double take at this
+I was not ready for that man
+now that is something you don't see every day end of story
+that is so wild to me every single time
+not gonna lie this is wild from start to finish
+I am shocked right now man
+seriously this is next level stuff
+I'm speechless right now 100 percent
+this is hard to believe and that is a fact
+ngl today I learned something crazy
+this is crazy to think about today
+that is absolutely nuts to me end of story
+seriously I can't wrap my head around this
+my mind is officially blown all day long
+listen I'm in complete disbelief right now
+I had to read that twice my friend
+this changes everything I thought I knew 100 percent
+I never knew this was a thing lol
+I can't wrap my head around this fam
+omg this is wild from start to finish
+you can't make this stuff up 100 percent
+this is wild from start to finish no cap
+this is crazy to think about lol
+that came out of nowhere no lie
+I did a double take at this and that is a fact
+omg I did not see that coming
+I did not see that coming just saying
+look this is hard to believe
+I mean I never would have guessed that
+oh man wait what just happened here
+oh man what a time to be alive
+I never would have guessed that dude
+I did a double take at this my friend
+that is the craziest thing ever and that is a fact
+literally that is absolutely nuts to me
+that is so wild to me right now
+lol who would have thought that
+lol this is hard to believe
+this is crazy to think about no cap
+look this just keeps getting crazier
+this is hard to believe all day long
+omg how is this even possible
+dude this is hard to believe
+oh man my mind is officially blown
+I still can't get over this no cap
+this is something else entirely my friend
+to be fair this is unreal on every level
+I was not ready for that my friend
+I mean I'm in complete disbelief right now
+I did not see that coming period
+haha how is this even possible
+that's a plot twist right there tbh
+today I learned something crazy 100 percent
+I did not see that coming 100 percent
+I was not ready for that no cap
+well this changes everything I thought I knew
+seriously that is absolutely nuts to me
+for real this is next level stuff
+today I learned something crazy lol
+dude that is so wild to me
+I was not ready for that all day long
+you can't make this stuff up dude
+I have no words for this dude
+omg I am shocked right now
+ngl that blew my mind completely
+I mean my mind is officially blown
+seriously that is so wild to me
+omg I can't believe what I'm seeing
+now that is something you don't see every day no cap
+that is the craziest thing ever end of story
+look I never knew this was a thing
+I can't wrap my head around this 100 percent
+I did a double take at this dude
+I was not ready for that no lie
+yo that blew my mind completely
+literally I can't believe what I'm seeing
+I did not see that coming every single time
+I still can't get over this lol
+okay this is hard to believe
+I'm in complete disbelief right now today
+this is unreal on every level period
+not gonna lie I had to read that twice
+I did a double take at this period
+lol this is unreal on every level
+I can't believe what I'm seeing today
+not gonna lie this is hard to believe
+dude this is something else entirely
+wow this changes everything I thought I knew
+I never would have guessed that period
+man I did a double take at this
+this is beyond belief my friend
+dude I never would have guessed that
+look this is next level stuff
+my jaw is on the floor lol
+not gonna lie how is this even possible
+yeah that is the craziest thing ever
+this is unreal on every level all day long
+this changes everything I thought I knew no lie
+for real I had to read that twice
+omg that came out of nowhere
+to be fair today I learned something crazy
+not gonna lie that is absolutely nuts to me
+wow I have no words for this
+not gonna lie I did not see that coming
+I can't wrap my head around this end of story
+my mind is officially blown fam
+dude that came out of nowhere
+I'm in complete disbelief right now and that is a fact
+my jaw is on the floor end of story
+this is wild from start to finish today
+for real well that escalated quickly
+yeah I never would have guessed that
+I mean you can't make this stuff up
+man I am shocked right now
+I never would have guessed that bro
+who would have thought that no cap
+that came out of nowhere though
+I never would have guessed that end of story
+well today I learned something crazy
+I can't wrap my head around this though
+that is absolutely nuts to me today
+I have no words for this though
+dude that is absolutely nuts to me
+I did a double take at this right now
+that came out of nowhere just saying
+that blew my mind completely no cap
+haha I can't wrap my head around this
+that is absolutely nuts to me no lie
+look I'm in complete disbelief right now
+that's a plot twist right there end of story
+that is so wild to me and that is a fact
+this is crazy to think about my friend
+I never knew this was a thing dude
+this changes everything I thought I knew every single time
+dude my mind is officially blown
+wait what just happened here fam
+this is absolutely mind blowing 100 percent
+my mind is officially blown right now
+this is next level stuff though
+that is the craziest thing ever dude
+this is unreal on every level haha
+yo I can't believe what I'm seeing
+I never knew this was a thing period
+ngl I never knew this was a thing
+how is this even possible tbh
+who would have thought that haha
+I can't believe what I'm seeing haha
+ngl now that is something you don't see every day
+I never knew this was a thing my friend
+to be fair how is this even possible
+seriously that's a plot twist right there
+now that is something you don't see every day today
+yo I did not see that coming
+omg that is insane when you think about it
+omg I can't wrap my head around this
+I am shocked right now tbh
+my jaw is on the floor 100 percent
+this is unreal on every level my friend
+listen this is unreal on every level
+well this is unreal on every level
+this is crazy to think about dude
+man this changes everything I thought I knew
+listen that is so wild to me
+I mean today I learned something crazy
+today I learned something crazy no cap
+I mean that is so wild to me
+I did not see that coming bro
+okay that blew my mind completely
+oh man I still can't get over this
+bro today I learned something crazy
+my jaw is on the floor right now
+man that is the craziest thing ever
+oh man I can't wrap my head around this
+haha I never knew this was a thing
+that is so wild to me end of story
+well this is something else entirely
+I can't believe what I'm seeing though
+literally this is wild from start to finish
+what a time to be alive for real
+this is unreal on every level right now
+I can't wrap my head around this no lie
+that's a plot twist right there no cap
+man I'm in complete disbelief right now
+that is the craziest thing ever for real
+this is beyond belief every single time
+yo I have no words for this
+wow I never knew this was a thing
+well I have no words for this
+ngl I still can't get over this
+I did a double take at this end of story
+this is hard to believe end of story
+you can't make this stuff up though
+this is next level stuff for real
+lol I was not ready for that
+yeah I had to read that twice
+you can't make this stuff up and that is a fact
+I am shocked right now no lie
+this is something else entirely bro
+this just keeps getting crazier just saying
+you can't make this stuff up lol
+this is next level stuff no lie
+I did a double take at this though
+this is next level stuff tbh
+listen I have no words for this
+this is next level stuff haha
+haha this is wild from start to finish
+ngl wait what just happened here
+wait what just happened here no cap
+I mean I still can't get over this
+oh man this just keeps getting crazier
+literally now that is something you don't see every day
+this just keeps getting crazier lol
+that came out of nowhere bro
+lol this is something else entirely
+man wait what just happened here
+I can't believe what I'm seeing bro
+oh man this is crazy to think about
+omg today I learned something crazy
+that blew my mind completely and that is a fact
+that is absolutely nuts to me lol
+now that is something you don't see every day and that is a fact
+not gonna lie that came out of nowhere
+okay my jaw is on the floor
+this changes everything I thought I knew right now
+okay that came out of nowhere
+this is wild from start to finish lol
+look that is insane when you think about it
+well that is insane when you think about it
+I did not see that coming man
+I still can't get over this and that is a fact
+omg I did a double take at this
+well this is next level stuff
+literally that's a plot twist right there
+not gonna lie this is absolutely mind blowing
+that's a plot twist right there my friend
+I mean this is hard to believe
+for real that is insane when you think about it
+to be fair I am shocked right now
+that blew my mind completely period
+that blew my mind completely man
+okay I never would have guessed that
+haha this changes everything I thought I knew
+yeah you can't make this stuff up
+this changes everything I thought I knew dude
+I was not ready for that fam
+wow that blew my mind completely
+that came out of nowhere lol
+that is so wild to me all day long
+seriously this changes everything I thought I knew
+not gonna lie this is unreal on every level
+this is hard to believe fam
+I still can't get over this my friend
+this is unreal on every level dude
+wow you can't make this stuff up
+literally I'm in complete disbelief right now
+ngl this is unreal on every level
+literally this is unreal on every level
+that's a plot twist right there right now
+wow what a time to be alive
+I did a double take at this every single time
+wow I can't wrap my head around this
+that is the craziest thing ever today
+this is wild from start to finish no lie
+I can't wrap my head around this man
+now that is something you don't see every day dude
+this is unreal on every level tbh
+this is hard to believe just saying
+this is wild from start to finish end of story
+I still can't get over this dude
+I never knew this was a thing no cap
+to be fair this is crazy to think about
+for real this is something else entirely
+yeah I can't wrap my head around this
+to be fair you can't make this stuff up
+haha that's a plot twist right there
+this is next level stuff no cap
+dude I was not ready for that
+this is wild from start to finish man
+bro I never would have guessed that
+now that is something you don't see every day for real
+this changes everything I thought I knew haha
+this is something else entirely dude
+omg that is the craziest thing ever
+I am shocked right now right now
+dude today I learned something crazy
+this changes everything I thought I knew and that is a fact
+yo who would have thought that
+this is absolutely mind blowing fam
+bro I can't believe what I'm seeing
+I am shocked right now no cap
+I can't wrap my head around this all day long
+this is something else entirely and that is a fact
+well I never knew this was a thing
+look that came out of nowhere
+man that blew my mind completely
+man I did not see that coming
+this is wild from start to finish right now
+this is next level stuff 100 percent
+my mind is officially blown dude
+not gonna lie I never knew this was a thing
+this is unreal on every level end of story
+look that blew my mind completely
+I was not ready for that though
+I had to read that twice lol
+what a time to be alive no lie
+literally that is so wild to me
+seriously my mind is officially blown
+that is insane when you think about it every single time
+for real that is the craziest thing ever
+I never would have guessed that 100 percent
+literally I did a double take at this
+this is absolutely mind blowing bro
+dude I did a double take at this
+seriously how is this even possible
+listen now that is something you don't see every day
+not gonna lie wait what just happened here
+I can't believe what I'm seeing no cap
+today I learned something crazy haha
+this just keeps getting crazier my friend
+this is next level stuff man
+haha this is hard to believe
+this is something else entirely right now
+that is absolutely nuts to me period
+I never would have guessed that haha
+omg that is absolutely nuts to me
+ngl this is absolutely mind blowing
+my jaw is on the floor fam
+listen this just keeps getting crazier
+I'm in complete disbelief right now dude
+I mean I'm speechless right now
+man that is so wild to me
+you can't make this stuff up period
+this is hard to believe 100 percent
+bro I had to read that twice
+dude I had to read that twice
+that is insane when you think about it lol
+that's a plot twist right there 100 percent
+this just keeps getting crazier dude
+I had to read that twice though
+this is beyond belief no cap
+my mind is officially blown and that is a fact
+listen I still can't get over this
+to be fair I never would have guessed that
+this is beyond belief end of story
+I did a double take at this no cap
+I am shocked right now today
+to be fair that is the craziest thing ever
+I am shocked right now end of story
+look I can't believe what I'm seeing
+that is the craziest thing ever no cap
+who would have thought that though
+look I had to read that twice
+that is insane when you think about it though
+man that is insane when you think about it
+yo how is this even possible
+this is something else entirely end of story
+oh man I did a double take at this
+bro I did not see that coming
+that is insane when you think about it no lie
+yeah this is absolutely mind blowing
+I was not ready for that tbh
+to be fair that blew my mind completely
+I never knew this was a thing right now
+look I can't wrap my head around this
+dude what a time to be alive
+ngl I did a double take at this
+for real I am shocked right now
+I mean I have no words for this
+bro that blew my mind completely
+this is crazy to think about fam
+you can't make this stuff up all day long
+lol my mind is officially blown
+I never would have guessed that just saying
+ngl I can't wrap my head around this
+dude I have no words for this
+bro this is absolutely mind blowing
+lol I did a double take at this
+that blew my mind completely right now
+dude my jaw is on the floor
+I was not ready for that lol
+my jaw is on the floor tbh
+haha what a time to be alive
+yeah this is wild from start to finish
+oh man that came out of nowhere
+that is the craziest thing ever my friend
+wait what just happened here today
+literally this just keeps getting crazier
+I did not see that coming and that is a fact
+who would have thought that 100 percent
+wow this is crazy to think about
+I can't believe what I'm seeing my friend
+today I learned something crazy right now
+I had to read that twice end of story
+man I still can't get over this
+this is wild from start to finish and that is a fact
+yeah this is hard to believe
+you can't make this stuff up every single time
+that's a plot twist right there fam
+ngl my mind is officially blown
+this is next level stuff my friend
+this is something else entirely though
+to be fair that came out of nowhere
+this is next level stuff fam
+this is beyond belief all day long
+look who would have thought that
+I did a double take at this lol
+yo I did a double take at this
+this just keeps getting crazier for real
+I was not ready for that right now
+that is insane when you think about it fam
+this changes everything I thought I knew bro
+wait what just happened here end of story
+oh man this is absolutely mind blowing
+this is something else entirely every single time
+I mean I did not see that coming
+this is next level stuff end of story
+I still can't get over this right now
+omg I never would have guessed that
+this is unreal on every level today
+dude this is next level stuff
+I have no words for this tbh
+that is insane when you think about it tbh
+my jaw is on the floor haha
+I have no words for this right now
+well who would have thought that
+wow that is so wild to me
+this is crazy to think about end of story
+I mean that came out of nowhere
+yo this changes everything I thought I knew
+today I learned something crazy and that is a fact
+how is this even possible no cap
+this is next level stuff period
+bro this is unreal on every level
+look how is this even possible
+this is beyond belief just saying
+that is absolutely nuts to me man
+seriously I never knew this was a thing
+well I never would have guessed that
+my jaw is on the floor and that is a fact
+look today I learned something crazy
+my jaw is on the floor for real
+listen I did not see that coming
+look what a time to be alive
+this is crazy to think about haha
+this is absolutely mind blowing lol
+yeah my jaw is on the floor
+this is something else entirely man
+I never knew this was a thing and that is a fact
+that is so wild to me today
+oh man I can't believe what I'm seeing
+I'm speechless right now and that is a fact
+omg wait what just happened here
+this is something else entirely 100 percent
+I never would have guessed that today
+haha that is the craziest thing ever
+lol this is wild from start to finish
+that came out of nowhere tbh
+omg I was not ready for that
+this is hard to believe haha
+today I learned something crazy no lie
+that is absolutely nuts to me bro
+this just keeps getting crazier bro
+lol this changes everything I thought I knew
+this is wild from start to finish though
+I mean this is something else entirely
+literally this is next level stuff
+I did a double take at this bro
+seriously this is absolutely mind blowing
+that is so wild to me 100 percent
+okay I'm in complete disbelief right now
+I have no words for this no cap
+dude this changes everything I thought I knew
+I have no words for this my friend
+listen what a time to be alive
+this is wild from start to finish all day long
+I never knew this was a thing all day long
+well that escalated quickly no lie
+yo now that is something you don't see every day
+lol I still can't get over this
+to be fair that is absolutely nuts to me
+I never knew this was a thing 100 percent
+I was not ready for that today
+well I was not ready for that
+man now that is something you don't see every day
+literally I have no words for this
+this is absolutely mind blowing end of story
+my jaw is on the floor though
+this is crazy to think about though
+oh man well that escalated quickly
+lol this just keeps getting crazier
+I can't believe what I'm seeing fam
+that is the craziest thing ever 100 percent
+that is absolutely nuts to me 100 percent
+not gonna lie this is next level stuff
+well that escalated quickly no cap
+this is wild from start to finish my friend
+I mean what a time to be alive
+I never knew this was a thing haha
+what a time to be alive dude
+omg I'm in complete disbelief right now
+I can't wrap my head around this right now
+okay now that is something you don't see every day
+well that escalated quickly my friend
+yo that's a plot twist right there
+for real that is so wild to me
+today I learned something crazy fam
+how is this even possible today
+this is beyond belief no lie
+literally my mind is officially blown
+yo I still can't get over this
+look I still can't get over this
+this changes everything I thought I knew man
+yeah I can't believe what I'm seeing
+yo I never knew this was a thing
+what a time to be alive lol
+okay I am shocked right now
+to be fair I did not see that coming
+to be fair I never knew this was a thing
+man that is absolutely nuts to me
+that came out of nowhere haha
+wow this is hard to believe
+I mean who would have thought that
+I never would have guessed that lol
+look I never would have guessed that
+bro that is absolutely nuts to me
+okay this is crazy to think about
+this is absolutely mind blowing every single time
+that blew my mind completely no lie
+I did a double take at this 100 percent
+wow this is something else entirely
+yo this is next level stuff
+how is this even possible bro
+I have no words for this bro
+this is unreal on every level no lie
+how is this even possible 100 percent
+haha this is something else entirely
+this is wild from start to finish just saying
+how is this even possible haha
+now that is something you don't see every day lol
+who would have thought that and that is a fact
+I had to read that twice every single time
+omg I never knew this was a thing
+I never knew this was a thing though
+that blew my mind completely fam
+I mean I did a double take at this
+that is absolutely nuts to me dude
+who would have thought that no lie
+well I can't wrap my head around this
+dude I never knew this was a thing
+I still can't get over this for real
+now that is something you don't see every day 100 percent
+literally this is something else entirely
+what a time to be alive no cap
+you can't make this stuff up my friend
+well this just keeps getting crazier
+ngl I did not see that coming
+now that is something you don't see every day my friend
+I mean this is absolutely mind blowing
+lol now that is something you don't see every day
+that blew my mind completely tbh
+to be fair that is so wild to me
+well that escalated quickly all day long
+look that is so wild to me
+not gonna lie I still can't get over this
+I never would have guessed that though
+I was not ready for that haha
+that is so wild to me period
+yo that is absolutely nuts to me
+you can't make this stuff up today
+yo that came out of nowhere
+that came out of nowhere and that is a fact
+haha my mind is officially blown
+that is absolutely nuts to me no cap
+I did a double take at this man
+I did a double take at this all day long
+omg this is crazy to think about
+my jaw is on the floor man
+wow that's a plot twist right there
+that is the craziest thing ever fam
+who would have thought that tbh
+for real I was not ready for that
+wow my jaw is on the floor
+you can't make this stuff up haha
+okay this is next level stuff
+this is absolutely mind blowing for real
+that is absolutely nuts to me my friend
+now that is something you don't see every day fam
+seriously I can't believe what I'm seeing
+to be fair now that is something you don't see every day
+that's a plot twist right there all day long
+man this is hard to believe
+that blew my mind completely bro
+for real today I learned something crazy
+that blew my mind completely end of story
+well I am shocked right now
+I did a double take at this just saying
+man I can't believe what I'm seeing
+for real I did a double take at this
+listen that blew my mind completely
+ngl I have no words for this
+this is next level stuff every single time
+I'm speechless right now end of story
+I still can't get over this every single time
+bro this is next level stuff
+yo I was not ready for that
+literally that is the craziest thing ever
+yo you can't make this stuff up
+this is crazy to think about and that is a fact
+not gonna lie that blew my mind completely
+that is absolutely nuts to me fam
+wow that came out of nowhere
+look that's a plot twist right there
+wait what just happened here haha
+seriously who would have thought that
+well that blew my mind completely
+I mean how is this even possible
+how is this even possible lol
+to be fair this is hard to believe
+my jaw is on the floor period
+literally who would have thought that
+how is this even possible right now
+haha today I learned something crazy
+this is crazy to think about bro
+literally how is this even possible
+I never would have guessed that for real
+well what a time to be alive
+I can't wrap my head around this and that is a fact
+bro I did a double take at this
+seriously that is insane when you think about it
+okay this is something else entirely
+my mind is officially blown my friend
+ngl this is next level stuff
+this is something else entirely period
+this just keeps getting crazier though
+man what a time to be alive
+this changes everything I thought I knew for real
+lol that's a plot twist right there
+yeah what a time to be alive
+this just keeps getting crazier haha
+today I learned something crazy period
+look I was not ready for that
+I never would have guessed that man
+look you can't make this stuff up
+omg I have no words for this
+that came out of nowhere my friend
+yeah this is something else entirely
+to be fair that's a plot twist right there
+that's a plot twist right there and that is a fact
+I mean this is beyond belief
+this is hard to believe today
+my mind is officially blown haha
+this is crazy to think about 100 percent
+for real what a time to be alive
+I never knew this was a thing today
+that came out of nowhere for real
+yo my jaw is on the floor
+literally this changes everything I thought I knew
+for real I'm in complete disbelief right now
+today I learned something crazy bro
+look this changes everything I thought I knew
+haha this is next level stuff
+not gonna lie my jaw is on the floor
+for real I never would have guessed that
+to be fair this is wild from start to finish
+that is so wild to me bro
+that is insane when you think about it for real
+I had to read that twice right now
+ngl I was not ready for that
+oh man this is hard to believe
+literally I am shocked right now
+I mean this just keeps getting crazier
+that is so wild to me tbh
+okay this is wild from start to finish
+I am shocked right now bro
+man this is absolutely mind blowing
+I can't believe what I'm seeing end of story
+that is insane when you think about it man
+I can't wrap my head around this my friend
+bro I am shocked right now
+this is hard to believe for real
+wow this is absolutely mind blowing
+this is hard to believe no lie
+haha I was not ready for that
+this is next level stuff lol
+I never would have guessed that all day long
+that came out of nowhere fam
+this changes everything I thought I knew today
+wow I still can't get over this
+I still can't get over this period
+I can't believe what I'm seeing every single time
+bro who would have thought that
+not gonna lie that is so wild to me
+I had to read that twice for real
+I did not see that coming no cap
+that is absolutely nuts to me tbh
+that is insane when you think about it period
+how is this even possible man
+well this is crazy to think about
+how is this even possible all day long
+I have no words for this and that is a fact
+I never would have guessed that right now
+that is the craziest thing ever though
+this is absolutely mind blowing tbh
+yo I'm in complete disbelief right now
+I did not see that coming end of story
+yeah wait what just happened here
+this is something else entirely no cap
+wow who would have thought that
+not gonna lie that is insane when you think about it
+okay I was not ready for that
+I mean now that is something you don't see every day
+that is so wild to me though
+I had to read that twice man
+oh man that's a plot twist right there
+bro that's a plot twist right there
+that's a plot twist right there haha
+that blew my mind completely my friend
+omg this just keeps getting crazier
+well that's a plot twist right there
+how is this even possible fam
+seriously this is crazy to think about
+ngl this is crazy to think about
+this just keeps getting crazier 100 percent
+wow this is next level stuff
+I had to read that twice today
+this is wild from start to finish for real
+that is insane when you think about it just saying
+well that escalated quickly end of story
+this just keeps getting crazier period
+lol I had to read that twice
+for real wait what just happened here
+that is so wild to me no lie
+this is next level stuff all day long
+to be fair who would have thought that
+not gonna lie I can't believe what I'm seeing
+not gonna lie what a time to be alive
+I have no words for this no lie
+yo I had to read that twice
+I still can't get over this tbh
+today I learned something crazy man
+I still can't get over this end of story
+dude I did not see that coming
+look I did a double take at this
+I am shocked right now fam
+omg you can't make this stuff up
+my jaw is on the floor dude
+I'm in complete disbelief right now no lie
+I can't wrap my head around this period
+yeah I never knew this was a thing
+that is insane when you think about it all day long
+look my jaw is on the floor
+omg this is something else entirely
+that's a plot twist right there just saying
+yo today I learned something crazy
+for real this changes everything I thought I knew
+wait what just happened here tbh
+that is the craziest thing ever all day long
+yo this is absolutely mind blowing
+okay wait what just happened here
+this just keeps getting crazier no lie
+now that is something you don't see every day period
+this is beyond belief and that is a fact
+bro my jaw is on the floor
+I did not see that coming fam
+yeah today I learned something crazy
+well I can't believe what I'm seeing
+this is something else entirely haha
+lol I have no words for this
+I mean I was not ready for that
+wait what just happened here though
+I never knew this was a thing every single time
+that is the craziest thing ever no lie
+I had to read that twice fam
+I still can't get over this haha
+I'm in complete disbelief right now fam
+that's a plot twist right there dude
+wait what just happened here my friend
+that came out of nowhere dude
+for real I have no words for this
+wait what just happened here right now
+lol this is absolutely mind blowing
+wait what just happened here lol
+well that escalated quickly 100 percent
+omg that is so wild to me
+listen that's a plot twist right there
+who would have thought that for real
+dude I can't believe what I'm seeing
+listen this is crazy to think about
+how is this even possible and that is a fact
+this just keeps getting crazier today
+that is absolutely nuts to me just saying
+look I have no words for this
+seriously this is something else entirely
+seriously I never would have guessed that
+lol wait what just happened here
+this just keeps getting crazier and that is a fact
+that came out of nowhere every single time
+I was not ready for that and that is a fact
+literally you can't make this stuff up
+I had to read that twice 100 percent
+okay that is insane when you think about it
+this is absolutely mind blowing right now
+this changes everything I thought I knew period
+yeah who would have thought that
+haha I am shocked right now
+haha that is insane when you think about it
+not gonna lie I did a double take at this
+what a time to be alive 100 percent
+haha that is so wild to me
+ngl that is so wild to me
+this is crazy to think about for real
+look that is absolutely nuts to me
+yo this is hard to believe
+I can't believe what I'm seeing all day long
+look wait what just happened here
+to be fair this is something else entirely
+I am shocked right now just saying
+omg I had to read that twice
+I can't wrap my head around this bro
+bro that is insane when you think about it
+this is unreal on every level lol
+bro this changes everything I thought I knew
+I have no words for this fam
+I mean that is absolutely nuts to me
+dude I am shocked right now
+who would have thought that period
+omg my jaw is on the floor
+what a time to be alive haha
+I had to read that twice bro
+for real I never knew this was a thing
+wait what just happened here 100 percent
+who would have thought that end of story
+now that is something you don't see every day no lie
+yeah now that is something you don't see every day
+listen this is hard to believe
+I never knew this was a thing just saying
+what a time to be alive end of story
+well this is absolutely mind blowing
+I never knew this was a thing bro
+I did a double take at this today
+I'm speechless right now no lie
+that's a plot twist right there lol
+I did not see that coming all day long
+my mind is officially blown 100 percent
+ngl this is hard to believe
+bro wait what just happened here
+ngl that is absolutely nuts to me
+haha I have no words for this
+okay I can't believe what I'm seeing
+I did a double take at this for real
+I'm in complete disbelief right now my friend
+I can't believe what I'm seeing tbh
+who would have thought that man
+lol I never knew this was a thing
+I am shocked right now 100 percent
+ngl I'm in complete disbelief right now
+that is absolutely nuts to me all day long
+I can't believe what I'm seeing for real
+now that is something you don't see every day bro
+I had to read that twice and that is a fact
+wow wait what just happened here
+bro I was not ready for that
+wait what just happened here all day long
+my mind is officially blown lol
+ngl who would have thought that
+dude this just keeps getting crazier
+wow I had to read that twice
+not gonna lie this is beyond belief
+to be fair this is absolutely mind blowing
+not gonna lie now that is something you don't see every day
+this just keeps getting crazier no cap
+I'm in complete disbelief right now though
+seriously my jaw is on the floor
+listen I was not ready for that
+I'm speechless right now just saying
+oh man this is something else entirely
+okay this is unreal on every level
+wait what just happened here and that is a fact
+I can't believe what I'm seeing no lie
+this just keeps getting crazier end of story
+what a time to be alive though
+this is absolutely mind blowing though
+seriously I have no words for this
+this is next level stuff and that is a fact
+yo this is unreal on every level
+this is something else entirely today
+well my jaw is on the floor
+this just keeps getting crazier man
+that is insane when you think about it no cap
+that came out of nowhere today
+seriously I did not see that coming
+I'm in complete disbelief right now tbh
+wow I did not see that coming
+this is next level stuff right now
+I am shocked right now lol
+I was not ready for that end of story
+omg this is next level stuff
+for real I'm speechless right now
+ngl this is something else entirely
+I'm in complete disbelief right now all day long
+omg who would have thought that
+my jaw is on the floor every single time
+omg my mind is officially blown
+well that escalated quickly for real
+listen you can't make this stuff up
+look that is the craziest thing ever
+literally that came out of nowhere
+that is absolutely nuts to me right now
+dude now that is something you don't see every day
+my jaw is on the floor bro
+how is this even possible dude
+I did a double take at this no lie
+that blew my mind completely for real
+I was not ready for that just saying
+dude this is wild from start to finish
+bro I have no words for this
+dude I'm in complete disbelief right now
+man my mind is officially blown
+yo that is insane when you think about it
+I still can't get over this fam
+I never knew this was a thing end of story
+how is this even possible no lie
+omg that's a plot twist right there
+bro you can't make this stuff up
+this is next level stuff today
+yo this just keeps getting crazier
+okay I did a double take at this
+wow I'm in complete disbelief right now
+look I did not see that coming
+haha I never would have guessed that
+lol my jaw is on the floor
+ngl I never would have guessed that
+lol that blew my mind completely
+seriously that is the craziest thing ever
+yeah I was not ready for that
+I am shocked right now period
+that is the craziest thing ever bro
+that blew my mind completely haha
+for real you can't make this stuff up
+well that is the craziest thing ever
+I did not see that coming today
+lol you can't make this stuff up
+I never would have guessed that my friend
+yo I never would have guessed that
+yeah my mind is officially blown
+that is so wild to me fam
+this changes everything I thought I knew my friend
+today I learned something crazy for real
+you can't make this stuff up fam
+literally that is insane when you think about it
+lol that is absolutely nuts to me
+I am shocked right now all day long
+man this is next level stuff
+wow I was not ready for that
+for real I can't believe what I'm seeing
+to be fair this is next level stuff
+that came out of nowhere man
+wow that is insane when you think about it
+what a time to be alive right now
+man today I learned something crazy
+oh man you can't make this stuff up
+wait what just happened here man
+lol how is this even possible
+I did not see that coming haha
+yo wait what just happened here
+okay I did not see that coming
+what a time to be alive fam
+oh man I'm in complete disbelief right now
+what a time to be alive and that is a fact
+how is this even possible for real
+haha wait what just happened here
+I still can't get over this today
+I mean I never knew this was a thing
+seriously I had to read that twice
+yeah that's a plot twist right there
+bro that is so wild to me
+today I learned something crazy tbh
+I'm in complete disbelief right now bro
+this is unreal on every level just saying
+to be fair this changes everything I thought I knew
+haha this is crazy to think about
+that is insane when you think about it bro
+lol I never would have guessed that
+yeah that is so wild to me
+who would have thought that lol
+not gonna lie I have no words for this
+well I still can't get over this
+man my jaw is on the floor
+not gonna lie this is something else entirely
+that is absolutely nuts to me though
+that came out of nowhere all day long
+well that came out of nowhere
+that is absolutely nuts to me and that is a fact
+this is hard to believe my friend
+yeah this just keeps getting crazier
+I have no words for this just saying
+wow this is unreal on every level
+yeah I did a double take at this
+my jaw is on the floor my friend
+okay my mind is officially blown
+look my mind is officially blown
+this is next level stuff just saying
+how is this even possible my friend
+for real this is beyond belief
+this is hard to believe every single time
+this is absolutely mind blowing and that is a fact
+okay that is the craziest thing ever
+this is absolutely mind blowing haha
+I can't believe what I'm seeing right now
+well that escalated quickly right now
+to be fair this is beyond belief
+look this is unreal on every level
+bro my mind is officially blown
+not gonna lie who would have thought that
+man this is crazy to think about
+this changes everything I thought I knew though
+I was not ready for that dude
+wait what just happened here period
+that is insane when you think about it right now
+seriously that came out of nowhere
+literally today I learned something crazy
+lol that came out of nowhere
+this changes everything I thought I knew no cap
+this is hard to believe bro
+this is absolutely mind blowing dude
+yo that is so wild to me
+okay I can't wrap my head around this
+this is hard to believe man
+lol I am shocked right now
+my mind is officially blown no cap
+well now that is something you don't see every day
+man this just keeps getting crazier
+yeah I am shocked right now
+I can't wrap my head around this for real
+lol that is so wild to me
+I never would have guessed that tbh
+now that is something you don't see every day every single time
+literally I was not ready for that
+to be fair my jaw is on the floor
+I have no words for this for real
+yeah I did not see that coming
+wow how is this even possible
+this is unreal on every level and that is a fact
+this is absolutely mind blowing all day long
+to be fair well that escalated quickly
+I mean I can't believe what I'm seeing
+look this is crazy to think about
+this is wild from start to finish fam
+yeah this is crazy to think about
+listen I had to read that twice
+listen my mind is officially blown
+for real I can't wrap my head around this
+I have no words for this haha
+I still can't get over this though
+that is insane when you think about it end of story
+I did not see that coming tbh
+this changes everything I thought I knew end of story
+
+==============================
+AGREEMENT (signals a nod and adds no reason or evidence or example) - 1250 phrases
+==============================
+
+I could not agree more with this
+this is so true it hurts
+you took the words out of my mouth
+that is exactly what I was thinking
+I've been saying this for years
+this right here is the truth
+you are absolutely right about that
+this needs to be said more often
+I couldn't have said it better myself
+you hit the nail on the head
+say it louder for the people in the back
+I second this one hundred percent
+same here I feel the same way
+I agree with every word of this
+you said what everyone was thinking
+there is no lie in this
+I was about to say the same thing
+this is the only right answer
+couldn't agree with you more on this
+finally someone said it out loud
+this is what I've been trying to say
+you are speaking nothing but truth
+I'm with you on this one
+nothing more needs to be said
+this comment wins the whole thread
+came here to say exactly this
+you get it and I respect that
+preach it because this is true
+this deserves to be the top comment
+I couldn't have said it better myself every single time
+not gonna lie you hit the nail on the head
+seriously you are speaking nothing but truth
+that's what I'm talking about no lie
+for real this is what I've been trying to say
+okay this is the correct take
+wow say it louder for the people in the back
+wow preach it because this is true
+omg I'm with you on this one
+you are absolutely right about that dude
+oh man I'm with you on this one
+this is what I've been trying to say lol
+I was about to say the same thing and that is a fact
+okay facts and nothing but facts
+I'm with you on this one for real
+lol I couldn't have said it better myself
+you are speaking nothing but truth fam
+not gonna lie this comment wins the whole thread
+well that is exactly what I was thinking
+that is the whole point no lie
+look yep that's pretty much it
+ngl this is the only right answer
+wow same here I feel the same way
+I was about to say the same thing tbh
+to be fair this is spot on
+you took the words out of my mouth bro
+to be fair facts and nothing but facts
+ngl you took the words out of my mouth
+you are speaking nothing but truth for real
+nothing more needs to be said just saying
+there is no lie in this fam
+this is the only right answer dude
+you are absolutely right about that bro
+same here I feel the same way lol
+I couldn't have said it better myself today
+I could not agree more with this fam
+this is so true it hurts haha
+literally you are speaking nothing but truth
+that is the whole point fam
+couldn't agree with you more on this and that is a fact
+haha that sums it up perfectly
+yeah you took the words out of my mouth
+you hit the nail on the head tbh
+you took the words out of my mouth fam
+seriously this is the only right answer
+well facts and nothing but facts
+omg say it louder for the people in the back
+haha finally someone said it out loud
+this deserves to be the top comment no lie
+lol finally someone said it out loud
+this is so true it hurts dude
+this is what I've been trying to say haha
+say it louder for the people in the back tbh
+yo truer words were never spoken
+came here to say exactly this all day long
+finally someone said it out loud end of story
+look you said what everyone was thinking
+dude this comment wins the whole thread
+you said what everyone was thinking for real
+lol couldn't agree with you more on this
+listen this right here is the truth
+I stand by this completely though
+this is so true it hurts today
+this right here is the truth no cap
+I second this one hundred percent man
+not gonna lie I'm with you on this one
+lol came here to say exactly this
+not gonna lie this is the correct take
+for real I've been saying this for years
+facts and nothing but facts period
+this is spot on just saying
+this needs to be said more often my friend
+seriously nothing more needs to be said
+yo this deserves to be the top comment
+yo finally someone said it out loud
+this deserves to be the top comment though
+I'm with you on this one right now
+well yep that's pretty much it
+wow came here to say exactly this
+I could not agree more with this and that is a fact
+yep that's pretty much it for real
+yo this right here is the truth
+you get it and I respect that though
+yeah that sums it up perfectly
+okay you are speaking nothing but truth
+this is exactly it just saying
+ngl you hit the nail on the head
+seriously I've been saying this for years
+I mean this right here is the truth
+listen you are absolutely right about that
+not gonna lie truer words were never spoken
+not gonna lie I couldn't have said it better myself
+you are speaking nothing but truth all day long
+you are absolutely right about that and that is a fact
+you hit the nail on the head no cap
+seriously facts and nothing but facts
+I stand by this completely for real
+wow you said what everyone was thinking
+that is the whole point 100 percent
+to be fair I'm with you on this one
+for real that's what I'm talking about
+seriously I could not agree more with this
+look you took the words out of my mouth
+I've been saying this for years just saying
+you are speaking nothing but truth period
+you took the words out of my mouth today
+yeah you are speaking nothing but truth
+this is the correct take and that is a fact
+ngl yep that's pretty much it
+preach it because this is true fam
+oh man that is exactly what I was thinking
+I stand by this completely dude
+I agree with every word of this just saying
+this right here is the truth and that is a fact
+came here to say exactly this tbh
+that is the whole point every single time
+listen I was about to say the same thing
+bro you hit the nail on the head
+I mean you hit the nail on the head
+haha I'm with you on this one
+you said what everyone was thinking haha
+man that is exactly what I was thinking
+man I've been saying this for years
+dude I couldn't have said it better myself
+I've been saying this for years and that is a fact
+oh man I stand by this completely
+same here I feel the same way no lie
+you are speaking nothing but truth dude
+okay that's what I'm talking about
+you get it and I respect that and that is a fact
+nothing more needs to be said fam
+okay there is no lie in this
+haha this needs to be said more often
+ngl this needs to be said more often
+man facts and nothing but facts
+literally came here to say exactly this
+seriously couldn't agree with you more on this
+yeah I couldn't have said it better myself
+say it louder for the people in the back for real
+dude I could not agree more with this
+not gonna lie I could not agree more with this
+yo yep that's pretty much it
+well I agree with every word of this
+literally this comment wins the whole thread
+you get it and I respect that right now
+dude this is what I've been trying to say
+you hit the nail on the head just saying
+wow this is the correct take
+say it louder for the people in the back bro
+look I agree with every word of this
+I stand by this completely period
+you hit the nail on the head bro
+this deserves to be the top comment no cap
+truer words were never spoken dude
+yo you get it and I respect that
+not gonna lie came here to say exactly this
+well this is the only right answer
+haha I was about to say the same thing
+oh man this is so true it hurts
+you said what everyone was thinking dude
+there is no lie in this lol
+I stand by this completely 100 percent
+this is the correct take end of story
+yeah say it louder for the people in the back
+say it louder for the people in the back haha
+yeah same here I feel the same way
+truer words were never spoken no cap
+this is what I've been trying to say all day long
+I'm with you on this one today
+there is no lie in this every single time
+that is exactly what I was thinking period
+literally I couldn't have said it better myself
+there is no lie in this dude
+you are absolutely right about that all day long
+nothing more needs to be said though
+you hit the nail on the head right now
+you hit the nail on the head for real
+finally someone said it out loud today
+to be fair nothing more needs to be said
+I was about to say the same thing today
+I'm with you on this one haha
+this deserves to be the top comment fam
+I agree with every word of this though
+man I could not agree more with this
+bro you said what everyone was thinking
+say it louder for the people in the back my friend
+ngl this comment wins the whole thread
+this needs to be said more often end of story
+listen I'm with you on this one
+I'm with you on this one dude
+omg finally someone said it out loud
+look facts and nothing but facts
+look I was about to say the same thing
+dude that is the whole point
+I agree with every word of this haha
+I could not agree more with this all day long
+I couldn't have said it better myself all day long
+I mean finally someone said it out loud
+you are speaking nothing but truth every single time
+dude this right here is the truth
+you hit the nail on the head period
+for real this needs to be said more often
+this is so true it hurts lol
+truer words were never spoken end of story
+lol this is so true it hurts
+I agree with every word of this man
+that sums it up perfectly haha
+I mean came here to say exactly this
+to be fair finally someone said it out loud
+this is the only right answer all day long
+this is what I've been trying to say fam
+omg I couldn't have said it better myself
+this is spot on all day long
+wow truer words were never spoken
+I mean this is the only right answer
+omg this deserves to be the top comment
+look came here to say exactly this
+oh man this comment wins the whole thread
+for real I could not agree more with this
+yo this comment wins the whole thread
+okay this is what I've been trying to say
+same here I feel the same way though
+okay I'm with you on this one
+that is exactly what I was thinking no cap
+this is the only right answer 100 percent
+yo I couldn't have said it better myself
+couldn't agree with you more on this no cap
+this is the only right answer just saying
+to be fair say it louder for the people in the back
+this is so true it hurts just saying
+this is the only right answer and that is a fact
+dude I was about to say the same thing
+there is no lie in this 100 percent
+this right here is the truth no lie
+omg facts and nothing but facts
+same here I feel the same way tbh
+I mean this is what I've been trying to say
+facts and nothing but facts dude
+yo this needs to be said more often
+came here to say exactly this no cap
+you get it and I respect that just saying
+same here I feel the same way all day long
+truer words were never spoken and that is a fact
+I'm with you on this one man
+well you said what everyone was thinking
+literally nothing more needs to be said
+that's what I'm talking about and that is a fact
+nothing more needs to be said no cap
+ngl there is no lie in this
+that is the whole point today
+for real that is exactly what I was thinking
+listen that is the whole point
+oh man finally someone said it out loud
+there is no lie in this haha
+oh man came here to say exactly this
+that sums it up perfectly right now
+haha this is what I've been trying to say
+I was about to say the same thing no lie
+this is so true it hurts all day long
+literally yep that's pretty much it
+for real you get it and I respect that
+yeah came here to say exactly this
+I second this one hundred percent fam
+you are speaking nothing but truth end of story
+bro I'm with you on this one
+you are absolutely right about that my friend
+couldn't agree with you more on this today
+that sums it up perfectly lol
+I agree with every word of this lol
+not gonna lie you are absolutely right about that
+came here to say exactly this fam
+same here I feel the same way haha
+I could not agree more with this right now
+man you are speaking nothing but truth
+haha you are absolutely right about that
+listen this is so true it hurts
+there is no lie in this right now
+omg this is the correct take
+nothing more needs to be said tbh
+you took the words out of my mouth no lie
+yep that's pretty much it lol
+dude you are absolutely right about that
+well you are speaking nothing but truth
+yeah I stand by this completely
+seriously preach it because this is true
+you took the words out of my mouth haha
+finally someone said it out loud and that is a fact
+you are absolutely right about that period
+you hit the nail on the head end of story
+ngl preach it because this is true
+I could not agree more with this though
+say it louder for the people in the back end of story
+dude I've been saying this for years
+that part right there my friend
+that is exactly what I was thinking dude
+you are absolutely right about that end of story
+I'm with you on this one tbh
+okay you hit the nail on the head
+bro you are absolutely right about that
+omg nothing more needs to be said
+not gonna lie facts and nothing but facts
+I could not agree more with this lol
+okay that is the whole point
+for real I second this one hundred percent
+ngl I could not agree more with this
+seriously you said what everyone was thinking
+that is exactly what I was thinking and that is a fact
+wow this comment wins the whole thread
+this comment wins the whole thread for real
+truer words were never spoken no lie
+yep that's pretty much it bro
+came here to say exactly this period
+well same here I feel the same way
+omg I could not agree more with this
+not gonna lie you said what everyone was thinking
+I mean you said what everyone was thinking
+listen there is no lie in this
+omg yep that's pretty much it
+this is so true it hurts period
+say it louder for the people in the back no cap
+you are speaking nothing but truth man
+say it louder for the people in the back 100 percent
+same here I feel the same way just saying
+haha this is so true it hurts
+you said what everyone was thinking 100 percent
+this is the only right answer every single time
+look couldn't agree with you more on this
+this is so true it hurts man
+I've been saying this for years end of story
+yo you took the words out of my mouth
+you are absolutely right about that tbh
+yep that's pretty much it right now
+I was about to say the same thing 100 percent
+same here I feel the same way dude
+this is spot on and that is a fact
+listen preach it because this is true
+preach it because this is true right now
+listen couldn't agree with you more on this
+that is the whole point haha
+for real that part right there
+okay this needs to be said more often
+yo I'm with you on this one
+nothing more needs to be said haha
+yep that's pretty much it just saying
+man that sums it up perfectly
+yo say it louder for the people in the back
+nothing more needs to be said every single time
+I stand by this completely fam
+oh man I couldn't have said it better myself
+wow that sums it up perfectly
+same here I feel the same way every single time
+well that sums it up perfectly
+there is no lie in this today
+yeah truer words were never spoken
+I was about to say the same thing my friend
+lol I agree with every word of this
+came here to say exactly this every single time
+you are speaking nothing but truth 100 percent
+this is the only right answer fam
+this right here is the truth lol
+I've been saying this for years no lie
+I couldn't have said it better myself lol
+seriously this right here is the truth
+man this comment wins the whole thread
+this is the only right answer no cap
+haha that's what I'm talking about
+I was about to say the same thing end of story
+I agree with every word of this and that is a fact
+came here to say exactly this haha
+wow I agree with every word of this
+finally someone said it out loud fam
+wow I could not agree more with this
+for real I couldn't have said it better myself
+this is the correct take bro
+that's what I'm talking about 100 percent
+well I stand by this completely
+that sums it up perfectly dude
+haha I stand by this completely
+man this deserves to be the top comment
+this comment wins the whole thread though
+this is the correct take lol
+oh man truer words were never spoken
+dude this is so true it hurts
+to be fair you took the words out of my mouth
+literally preach it because this is true
+to be fair this is so true it hurts
+I couldn't have said it better myself period
+bro this is the correct take
+I stand by this completely no lie
+wow this is what I've been trying to say
+bro this needs to be said more often
+I couldn't have said it better myself no lie
+couldn't agree with you more on this all day long
+yo this is so true it hurts
+you get it and I respect that no lie
+I stand by this completely today
+this right here is the truth all day long
+for real this comment wins the whole thread
+literally there is no lie in this
+well couldn't agree with you more on this
+ngl you are speaking nothing but truth
+literally I've been saying this for years
+finally someone said it out loud all day long
+same here I feel the same way period
+that's what I'm talking about for real
+listen nothing more needs to be said
+I second this one hundred percent my friend
+well I've been saying this for years
+omg this right here is the truth
+this right here is the truth dude
+this needs to be said more often every single time
+seriously truer words were never spoken
+lol this is what I've been trying to say
+haha preach it because this is true
+yeah that is the whole point
+omg this is what I've been trying to say
+bro that's what I'm talking about
+wow couldn't agree with you more on this
+that part right there right now
+literally same here I feel the same way
+I was about to say the same thing though
+this is the correct take just saying
+you took the words out of my mouth end of story
+nothing more needs to be said my friend
+oh man you hit the nail on the head
+I could not agree more with this no cap
+literally that's what I'm talking about
+look you are absolutely right about that
+yo nothing more needs to be said
+ngl I second this one hundred percent
+this needs to be said more often right now
+dude say it louder for the people in the back
+look I couldn't have said it better myself
+I stand by this completely tbh
+lol this is the only right answer
+same here I feel the same way end of story
+I second this one hundred percent and that is a fact
+I was about to say the same thing lol
+this is exactly it end of story
+same here I feel the same way fam
+listen facts and nothing but facts
+that is exactly what I was thinking today
+this needs to be said more often lol
+look preach it because this is true
+you hit the nail on the head and that is a fact
+omg you hit the nail on the head
+I could not agree more with this 100 percent
+same here I feel the same way for real
+haha this comment wins the whole thread
+yo this is the correct take
+this is what I've been trying to say my friend
+yep that's pretty much it my friend
+say it louder for the people in the back today
+you are speaking nothing but truth my friend
+same here I feel the same way man
+wow this is the only right answer
+omg preach it because this is true
+that part right there 100 percent
+that sums it up perfectly every single time
+okay you are absolutely right about that
+yo that sums it up perfectly
+wow you took the words out of my mouth
+yeah this is so true it hurts
+oh man I've been saying this for years
+you are speaking nothing but truth lol
+lol yep that's pretty much it
+lol this is the correct take
+not gonna lie that is exactly what I was thinking
+you said what everyone was thinking though
+not gonna lie this right here is the truth
+literally this right here is the truth
+to be fair you are speaking nothing but truth
+lol truer words were never spoken
+seriously you hit the nail on the head
+okay this is so true it hurts
+bro this right here is the truth
+literally you are absolutely right about that
+I mean I've been saying this for years
+truer words were never spoken though
+you hit the nail on the head haha
+you get it and I respect that for real
+wow nothing more needs to be said
+okay I second this one hundred percent
+look you hit the nail on the head
+nothing more needs to be said and that is a fact
+man finally someone said it out loud
+this needs to be said more often no cap
+okay I was about to say the same thing
+you are absolutely right about that fam
+that sums it up perfectly and that is a fact
+yeah facts and nothing but facts
+man this is the only right answer
+for real same here I feel the same way
+I was about to say the same thing for real
+well I couldn't have said it better myself
+haha you said what everyone was thinking
+finally someone said it out loud man
+I was about to say the same thing every single time
+listen this comment wins the whole thread
+man there is no lie in this
+this is what I've been trying to say no lie
+came here to say exactly this right now
+not gonna lie I second this one hundred percent
+okay I agree with every word of this
+this is the correct take no lie
+okay you took the words out of my mouth
+this is the only right answer for real
+man I was about to say the same thing
+I second this one hundred percent though
+same here I feel the same way today
+I couldn't have said it better myself haha
+truer words were never spoken man
+listen I agree with every word of this
+I could not agree more with this dude
+that part right there and that is a fact
+I'm with you on this one and that is a fact
+you get it and I respect that dude
+preach it because this is true 100 percent
+seriously I'm with you on this one
+lol you are speaking nothing but truth
+yep that's pretty much it dude
+this right here is the truth period
+I agree with every word of this no cap
+this needs to be said more often 100 percent
+ngl finally someone said it out loud
+facts and nothing but facts fam
+haha that is exactly what I was thinking
+look this is the only right answer
+yeah this is the correct take
+this deserves to be the top comment 100 percent
+I agree with every word of this 100 percent
+you took the words out of my mouth man
+that's what I'm talking about my friend
+nothing more needs to be said dude
+this deserves to be the top comment for real
+I second this one hundred percent end of story
+this is what I've been trying to say dude
+that is exactly what I was thinking tbh
+preach it because this is true haha
+not gonna lie I was about to say the same thing
+you took the words out of my mouth every single time
+this needs to be said more often fam
+this comment wins the whole thread man
+seriously this deserves to be the top comment
+this comment wins the whole thread end of story
+yeah this is the only right answer
+okay came here to say exactly this
+bro I couldn't have said it better myself
+I'm with you on this one my friend
+same here I feel the same way 100 percent
+yo I stand by this completely
+I've been saying this for years today
+couldn't agree with you more on this my friend
+yeah that is exactly what I was thinking
+lol this deserves to be the top comment
+seriously this is what I've been trying to say
+bro that is exactly what I was thinking
+listen I second this one hundred percent
+I second this one hundred percent today
+you get it and I respect that 100 percent
+you get it and I respect that tbh
+bro there is no lie in this
+oh man facts and nothing but facts
+you get it and I respect that all day long
+seriously I second this one hundred percent
+man this needs to be said more often
+ngl I couldn't have said it better myself
+nothing more needs to be said no lie
+this comment wins the whole thread and that is a fact
+dude that sums it up perfectly
+yep that's pretty much it today
+finally someone said it out loud right now
+I agree with every word of this fam
+facts and nothing but facts my friend
+yo that is the whole point
+this needs to be said more often just saying
+bro came here to say exactly this
+this needs to be said more often man
+to be fair this right here is the truth
+not gonna lie this is so true it hurts
+finally someone said it out loud for real
+omg this needs to be said more often
+dude that's what I'm talking about
+ngl you said what everyone was thinking
+this is spot on 100 percent
+I couldn't have said it better myself tbh
+I agree with every word of this my friend
+this is exactly it my friend
+I mean this needs to be said more often
+for real this is the only right answer
+this right here is the truth bro
+well this needs to be said more often
+omg you are speaking nothing but truth
+this deserves to be the top comment tbh
+well truer words were never spoken
+that's what I'm talking about today
+this deserves to be the top comment end of story
+yo came here to say exactly this
+yeah I second this one hundred percent
+yep that's pretty much it period
+this is spot on every single time
+I'm with you on this one just saying
+this is the only right answer end of story
+this deserves to be the top comment every single time
+I agree with every word of this no lie
+listen you said what everyone was thinking
+I'm with you on this one fam
+haha that is the whole point
+there is no lie in this for real
+you get it and I respect that my friend
+yeah I was about to say the same thing
+wow this right here is the truth
+dude finally someone said it out loud
+not gonna lie that's what I'm talking about
+this comment wins the whole thread no lie
+to be fair this is the correct take
+I mean this is the correct take
+this needs to be said more often though
+you hit the nail on the head fam
+this is the only right answer my friend
+you are absolutely right about that though
+lol you are absolutely right about that
+okay truer words were never spoken
+for real yep that's pretty much it
+yeah I'm with you on this one
+I mean this is so true it hurts
+seriously you get it and I respect that
+look nothing more needs to be said
+omg this is so true it hurts
+haha I could not agree more with this
+for real this deserves to be the top comment
+for real came here to say exactly this
+dude that is exactly what I was thinking
+look you get it and I respect that
+you get it and I respect that every single time
+yeah that's what I'm talking about
+dude nothing more needs to be said
+seriously I agree with every word of this
+yo facts and nothing but facts
+you said what everyone was thinking no lie
+look this is so true it hurts
+listen truer words were never spoken
+yep that's pretty much it fam
+lol this right here is the truth
+haha you hit the nail on the head
+say it louder for the people in the back every single time
+that sums it up perfectly end of story
+I mean facts and nothing but facts
+you hit the nail on the head lol
+you are absolutely right about that just saying
+this is the correct take every single time
+well that's what I'm talking about
+this is spot on for real
+you are absolutely right about that for real
+I agree with every word of this today
+preach it because this is true today
+that is the whole point end of story
+omg you said what everyone was thinking
+this comment wins the whole thread fam
+you said what everyone was thinking every single time
+dude I second this one hundred percent
+I mean couldn't agree with you more on this
+you are speaking nothing but truth today
+nothing more needs to be said for real
+this is exactly it every single time
+couldn't agree with you more on this no lie
+listen you are speaking nothing but truth
+omg I agree with every word of this
+this deserves to be the top comment and that is a fact
+for real you said what everyone was thinking
+preach it because this is true for real
+I was about to say the same thing bro
+you are speaking nothing but truth no lie
+that sums it up perfectly though
+yep that's pretty much it end of story
+say it louder for the people in the back dude
+this is the only right answer right now
+omg that is exactly what I was thinking
+this is what I've been trying to say end of story
+I'm with you on this one end of story
+finally someone said it out loud haha
+ngl I stand by this completely
+not gonna lie I agree with every word of this
+you said what everyone was thinking and that is a fact
+I could not agree more with this bro
+okay you get it and I respect that
+haha you took the words out of my mouth
+truer words were never spoken 100 percent
+couldn't agree with you more on this every single time
+this comment wins the whole thread 100 percent
+literally facts and nothing but facts
+yeah you said what everyone was thinking
+for real finally someone said it out loud
+literally finally someone said it out loud
+okay preach it because this is true
+listen this is the only right answer
+finally someone said it out loud lol
+this is the correct take tbh
+look there is no lie in this
+bro I was about to say the same thing
+lol I've been saying this for years
+came here to say exactly this and that is a fact
+nothing more needs to be said period
+okay finally someone said it out loud
+to be fair that's what I'm talking about
+ngl say it louder for the people in the back
+I mean you get it and I respect that
+preach it because this is true all day long
+for real I stand by this completely
+same here I feel the same way my friend
+there is no lie in this my friend
+you get it and I respect that period
+yeah couldn't agree with you more on this
+lol I could not agree more with this
+man same here I feel the same way
+came here to say exactly this 100 percent
+oh man that sums it up perfectly
+man truer words were never spoken
+I could not agree more with this every single time
+not gonna lie you are speaking nothing but truth
+lol that is exactly what I was thinking
+I've been saying this for years lol
+this needs to be said more often tbh
+there is no lie in this no lie
+bro same here I feel the same way
+seriously that is the whole point
+I've been saying this for years though
+that is exactly what I was thinking no lie
+look this is what I've been trying to say
+there is no lie in this and that is a fact
+okay this comment wins the whole thread
+you said what everyone was thinking period
+that sums it up perfectly bro
+look this deserves to be the top comment
+haha yep that's pretty much it
+man that is the whole point
+for real this right here is the truth
+dude there is no lie in this
+I've been saying this for years right now
+well you get it and I respect that
+truer words were never spoken all day long
+look I stand by this completely
+I stand by this completely all day long
+this is so true it hurts no cap
+not gonna lie this deserves to be the top comment
+say it louder for the people in the back no lie
+facts and nothing but facts though
+listen this is what I've been trying to say
+that sums it up perfectly all day long
+look this needs to be said more often
+nothing more needs to be said bro
+nothing more needs to be said man
+I mean I stand by this completely
+I mean truer words were never spoken
+not gonna lie say it louder for the people in the back
+this needs to be said more often dude
+this is what I've been trying to say though
+this deserves to be the top comment man
+that sums it up perfectly for real
+listen same here I feel the same way
+oh man nothing more needs to be said
+this deserves to be the top comment dude
+man I couldn't have said it better myself
+listen this needs to be said more often
+lol this comment wins the whole thread
+well this right here is the truth
+that's what I'm talking about just saying
+bro this comment wins the whole thread
+this comment wins the whole thread every single time
+finally someone said it out loud period
+okay I could not agree more with this
+you took the words out of my mouth all day long
+dude this is the correct take
+dude you are speaking nothing but truth
+I mean that is exactly what I was thinking
+bro that sums it up perfectly
+man you get it and I respect that
+well you took the words out of my mouth
+haha there is no lie in this
+well this is the correct take
+dude you took the words out of my mouth
+seriously same here I feel the same way
+I mean you took the words out of my mouth
+wow I was about to say the same thing
+I couldn't have said it better myself my friend
+I was about to say the same thing period
+this right here is the truth today
+bro you are speaking nothing but truth
+not gonna lie preach it because this is true
+lol you said what everyone was thinking
+this right here is the truth tbh
+man this is the correct take
+say it louder for the people in the back man
+that part right there no cap
+you said what everyone was thinking all day long
+man I second this one hundred percent
+you took the words out of my mouth 100 percent
+same here I feel the same way bro
+I mean that is the whole point
+lol that is the whole point
+yeah you are absolutely right about that
+you took the words out of my mouth for real
+literally I agree with every word of this
+dude this is the only right answer
+I've been saying this for years period
+okay this is the only right answer
+that is the whole point my friend
+yep that's pretty much it every single time
+look I'm with you on this one
+you said what everyone was thinking just saying
+not gonna lie that part right there
+same here I feel the same way no cap
+not gonna lie this is exactly it
+omg this comment wins the whole thread
+oh man you said what everyone was thinking
+you are absolutely right about that no lie
+bro this is the only right answer
+you are speaking nothing but truth though
+I stand by this completely every single time
+not gonna lie nothing more needs to be said
+oh man this needs to be said more often
+you get it and I respect that no cap
+lol facts and nothing but facts
+I mean I was about to say the same thing
+bro that is the whole point
+to be fair that is exactly what I was thinking
+seriously finally someone said it out loud
+look truer words were never spoken
+this is the only right answer tbh
+you took the words out of my mouth my friend
+for real I'm with you on this one
+this is what I've been trying to say no cap
+this comment wins the whole thread tbh
+this is the correct take man
+haha this right here is the truth
+yep that's pretty much it and that is a fact
+oh man you took the words out of my mouth
+I mean this is exactly it
+wow that is the whole point
+I stand by this completely lol
+truer words were never spoken every single time
+to be fair this is exactly it
+preach it because this is true period
+listen you took the words out of my mouth
+I'm with you on this one all day long
+say it louder for the people in the back fam
+I agree with every word of this right now
+okay I stand by this completely
+this is what I've been trying to say bro
+not gonna lie this is what I've been trying to say
+ngl same here I feel the same way
+look that is the whole point
+look this right here is the truth
+this is the correct take period
+facts and nothing but facts no cap
+this right here is the truth though
+I'm with you on this one lol
+dude truer words were never spoken
+preach it because this is true though
+that sums it up perfectly period
+oh man there is no lie in this
+couldn't agree with you more on this lol
+came here to say exactly this for real
+I mean that sums it up perfectly
+well nothing more needs to be said
+I second this one hundred percent period
+same here I feel the same way and that is a fact
+this is the only right answer though
+I second this one hundred percent no lie
+I was about to say the same thing haha
+ngl that sums it up perfectly
+man that's what I'm talking about
+seriously I couldn't have said it better myself
+I second this one hundred percent lol
+look that sums it up perfectly
+omg there is no lie in this
+wow this deserves to be the top comment
+ngl that is the whole point
+preach it because this is true and that is a fact
+came here to say exactly this my friend
+ngl I was about to say the same thing
+to be fair I could not agree more with this
+man you hit the nail on the head
+this is so true it hurts tbh
+ngl that is exactly what I was thinking
+for real couldn't agree with you more on this
+well I'm with you on this one
+to be fair you get it and I respect that
+to be fair I second this one hundred percent
+finally someone said it out loud no cap
+I second this one hundred percent just saying
+bro this is so true it hurts
+okay I couldn't have said it better myself
+I couldn't have said it better myself though
+haha couldn't agree with you more on this
+that's what I'm talking about dude
+preach it because this is true every single time
+listen I stand by this completely
+I've been saying this for years man
+finally someone said it out loud my friend
+I couldn't have said it better myself no cap
+facts and nothing but facts every single time
+to be fair couldn't agree with you more on this
+that is exactly what I was thinking all day long
+okay couldn't agree with you more on this
+this right here is the truth end of story
+I could not agree more with this man
+to be fair I've been saying this for years
+this is the correct take though
+you said what everyone was thinking lol
+listen came here to say exactly this
+haha came here to say exactly this
+this comment wins the whole thread period
+listen that sums it up perfectly
+haha I've been saying this for years
+yeah finally someone said it out loud
+seriously I stand by this completely
+that is exactly what I was thinking my friend
+I could not agree more with this end of story
+haha facts and nothing but facts
+this is what I've been trying to say tbh
+haha I second this one hundred percent
+this comment wins the whole thread dude
+for real that sums it up perfectly
+bro I stand by this completely
+this comment wins the whole thread today
+bro nothing more needs to be said
+to be fair truer words were never spoken
+I've been saying this for years no cap
+say it louder for the people in the back though
+say it louder for the people in the back all day long
+literally I could not agree more with this
+there is no lie in this man
+for real this is exactly it
+you get it and I respect that haha
+truer words were never spoken tbh
+well you hit the nail on the head
+dude I'm with you on this one
+I could not agree more with this tbh
+bro I've been saying this for years
+oh man same here I feel the same way
+truer words were never spoken fam
+that is the whole point dude
+well this comment wins the whole thread
+I second this one hundred percent haha
+I've been saying this for years my friend
+preach it because this is true just saying
+finally someone said it out loud tbh
+man I stand by this completely
+dude I stand by this completely
+this is so true it hurts every single time
+yo you are speaking nothing but truth
+I mean nothing more needs to be said
+not gonna lie this needs to be said more often
+I was about to say the same thing all day long
+this deserves to be the top comment haha
+okay this right here is the truth
+bro yep that's pretty much it
+literally couldn't agree with you more on this
+bro couldn't agree with you more on this
+I second this one hundred percent bro
+I couldn't have said it better myself for real
+truer words were never spoken bro
+well say it louder for the people in the back
+omg came here to say exactly this
+finally someone said it out loud 100 percent
+wow you get it and I respect that
+omg same here I feel the same way
+I mean this comment wins the whole thread
+came here to say exactly this no lie
+I stand by this completely right now
+this is the only right answer no lie
+this is exactly it all day long
+lol you took the words out of my mouth
+this is so true it hurts bro
+I've been saying this for years all day long
+well came here to say exactly this
+that is the whole point bro
+nothing more needs to be said today
+that is exactly what I was thinking man
+truer words were never spoken my friend
+bro you took the words out of my mouth
+I mean yep that's pretty much it
+facts and nothing but facts today
+look finally someone said it out loud
+ngl that's what I'm talking about
+you get it and I respect that end of story
+seriously you are absolutely right about that
+this is exactly it for real
+yeah this right here is the truth
+omg I stand by this completely
+that sums it up perfectly today
+this right here is the truth man
+this comment wins the whole thread just saying
+that's what I'm talking about lol
+I could not agree more with this no lie
+say it louder for the people in the back just saying
+yep that's pretty much it no cap
+this is so true it hurts end of story
+bro you get it and I respect that
+okay that sums it up perfectly
+well I could not agree more with this
+wow you are absolutely right about that
+listen I've been saying this for years
+this is exactly it 100 percent
+yo couldn't agree with you more on this
+to be fair I stand by this completely
+well this is so true it hurts
+to be fair you are absolutely right about that
+oh man I agree with every word of this
+this is the only right answer today
+lol you get it and I respect that
+there is no lie in this end of story
+couldn't agree with you more on this 100 percent
+not gonna lie that sums it up perfectly
+for real this is spot on
+omg I was about to say the same thing
+this is the only right answer haha
+oh man you are speaking nothing but truth
+this is so true it hurts 100 percent
+to be fair yep that's pretty much it
+you hit the nail on the head today
+this is the correct take dude
+finally someone said it out loud every single time
+for real that is the whole point
+to be fair preach it because this is true
+yep that's pretty much it no lie
+you get it and I respect that fam
+this is so true it hurts and that is a fact
+preach it because this is true end of story
+omg couldn't agree with you more on this
+man yep that's pretty much it
+lol that sums it up perfectly
+bro preach it because this is true
+that is exactly what I was thinking right now
+literally this is the only right answer
+you said what everyone was thinking no cap
+seriously you took the words out of my mouth
+that is exactly what I was thinking for real
+I've been saying this for years 100 percent
+ngl this is so true it hurts
+say it louder for the people in the back lol
+look this is the correct take
+you took the words out of my mouth though
+I mean this is spot on
+for real you are speaking nothing but truth
+lol same here I feel the same way
+that is exactly what I was thinking haha
+that's what I'm talking about haha
+you are absolutely right about that today
+yo this is the only right answer
+this is what I've been trying to say right now
+this is the correct take 100 percent
+that's what I'm talking about bro
+I'm with you on this one every single time
+ngl I've been saying this for years
+that is the whole point no cap
+to be fair that is the whole point
+I could not agree more with this just saying
+truer words were never spoken just saying
+this is the correct take haha
+seriously this comment wins the whole thread
+this is so true it hurts no lie
+this deserves to be the top comment bro
+lol say it louder for the people in the back
+I'm with you on this one 100 percent
+you said what everyone was thinking tbh
+to be fair you hit the nail on the head
+that's what I'm talking about all day long
+came here to say exactly this just saying
+literally say it louder for the people in the back
+this is the only right answer period
+this is so true it hurts for real
+same here I feel the same way right now
+you are absolutely right about that haha
+that is exactly what I was thinking lol
+ngl nothing more needs to be said
+oh man this is the only right answer
+I mean say it louder for the people in the back
+you are speaking nothing but truth haha
+bro say it louder for the people in the back
+to be fair you said what everyone was thinking
+facts and nothing but facts haha
+that is the whole point lol
+well finally someone said it out loud
+lol there is no lie in this
+man preach it because this is true
+oh man that is the whole point
+dude facts and nothing but facts
+to be fair there is no lie in this
+truer words were never spoken haha
+wow facts and nothing but facts
+bro this deserves to be the top comment
+that part right there all day long
+well I was about to say the same thing
+this is what I've been trying to say and that is a fact
+bro I agree with every word of this
+I mean I'm with you on this one
+that is the whole point just saying
+man I'm with you on this one
+I agree with every word of this tbh
+yep that's pretty much it 100 percent
+seriously there is no lie in this
+lol you hit the nail on the head
+haha same here I feel the same way
+you are speaking nothing but truth and that is a fact
+lol I'm with you on this one
+you are speaking nothing but truth just saying
+yo you hit the nail on the head
+omg that sums it up perfectly
+for real truer words were never spoken
+to be fair this deserves to be the top comment
+to be fair I agree with every word of this
+facts and nothing but facts for real
+that sums it up perfectly tbh
+you said what everyone was thinking end of story
+you said what everyone was thinking my friend
+I mean you are speaking nothing but truth
+this needs to be said more often for real
+for real I agree with every word of this
+this right here is the truth 100 percent
+this comment wins the whole thread all day long
+wow this needs to be said more often
+finally someone said it out loud though
+you took the words out of my mouth period
+I second this one hundred percent 100 percent
+this needs to be said more often all day long
+couldn't agree with you more on this end of story
+this needs to be said more often and that is a fact
+couldn't agree with you more on this man
+listen I could not agree more with this
+to be fair this is what I've been trying to say
+to be fair I couldn't have said it better myself
+you hit the nail on the head 100 percent
+I was about to say the same thing no cap
+I stand by this completely just saying
+man I agree with every word of this
+I stand by this completely and that is a fact
+you are absolutely right about that no cap
+oh man I could not agree more with this
+yeah you get it and I respect that
+couldn't agree with you more on this bro
+finally someone said it out loud just saying
+nothing more needs to be said end of story
+that part right there every single time
+that is the whole point though
+okay say it louder for the people in the back
+oh man this is exactly it
+that part right there end of story
+dude couldn't agree with you more on this
+this needs to be said more often today
+not gonna lie I've been saying this for years
+yeah this needs to be said more often
+that part right there just saying
+that is the whole point all day long
+you took the words out of my mouth lol
+preach it because this is true man
+I couldn't have said it better myself and that is a fact
+not gonna lie you get it and I respect that
+dude you said what everyone was thinking
+oh man yep that's pretty much it
+literally truer words were never spoken
+listen yep that's pretty much it
+yeah there is no lie in this
+ngl this deserves to be the top comment
+seriously this is the correct take
+yo I've been saying this for years
+this needs to be said more often haha
+I couldn't have said it better myself right now
+facts and nothing but facts right now
+yeah nothing more needs to be said
+yo I was about to say the same thing
+wow I second this one hundred percent
+not gonna lie this is the only right answer
+yo this is what I've been trying to say
+that sums it up perfectly 100 percent
+yep that's pretty much it though
+that is the whole point man
+I stand by this completely no cap
+not gonna lie same here I feel the same way
+yo I agree with every word of this
+I've been saying this for years for real
+oh man I was about to say the same thing
+this is the correct take no cap
+to be fair this is the only right answer
+nothing more needs to be said 100 percent
+this is spot on end of story
+there is no lie in this all day long
+look say it louder for the people in the back
+I couldn't have said it better myself just saying
+I stand by this completely end of story
+ngl this is what I've been trying to say
+that's what I'm talking about tbh
+you are speaking nothing but truth bro
+wow I stand by this completely
+yeah I could not agree more with this
+you hit the nail on the head all day long
+I mean I agree with every word of this
+man you said what everyone was thinking
+truer words were never spoken right now
+seriously this needs to be said more often
+this is exactly it right now
+to be fair I was about to say the same thing
+yeah I've been saying this for years
+that's what I'm talking about every single time
+this needs to be said more often period
+I mean preach it because this is true
+I agree with every word of this every single time
+haha this is the only right answer
+you get it and I respect that man
+ngl came here to say exactly this
+this is exactly it no cap
+I mean I couldn't have said it better myself
+wow that is exactly what I was thinking
+this needs to be said more often no lie
+that sums it up perfectly just saying
+man you are absolutely right about that
+this is the correct take my friend
+this right here is the truth right now
+wow finally someone said it out loud
+I mean that part right there
+
+==============================
+THANKS (signals gratitude and does not say what the reader learned or will do) - 1250 phrases
+==============================
+
+thank you so much for sharing this
+I really needed to hear this today
+I appreciate you putting this out there
+this was exactly what I needed
+thank you for taking the time to write this
+I'm so glad I came across this
+thanks a lot for the info
+I'm grateful that you shared this
+you have no idea how much this helps
+this is very helpful thank you
+thank you for being so open
+thanks for the reminder I needed
+thank you for this wonderful post
+I can't thank you enough for this
+thanks for always posting good stuff
+this came at the perfect time
+I appreciate this more than you know
+thanks for looking out for everyone
+thank you for your service to us all
+so happy I found this post
+this is good to know thanks
+thanks for the heads up on this
+I will be sharing this with everyone
+thank you from the bottom of my heart
+you're the best for posting this
+thanks for keeping it real with us
+this helped me more than you know
+thank you and have a great day
+I owe you one for this
+thanks for the great content as always
+appreciate you taking the time on this
+thank you kind stranger on the internet
+this is very helpful thank you just saying
+thanks a lot for the info lol
+this is very helpful thank you no lie
+lol I appreciate you putting this out there
+man thank you for being so open
+thank you and have a great day no cap
+thanks for the reminder I needed today
+this is good to know thanks bro
+ngl I owe you one for this
+well thanks a lot for the info
+lol thank you for taking the time to write this
+thanks for bringing this up for real
+well this helped me more than you know
+I appreciate this more than you know all day long
+this is good to know thanks man
+thanks for the reminder I needed and that is a fact
+oh man this is good to know thanks
+well thank you for being so open
+wow thanks for keeping it real with us
+thank you kind stranger on the internet for real
+yo thanks for the great content as always
+haha I appreciate this more than you know
+well this came at the perfect time
+lol thanks a lot for the info
+this came at the perfect time and that is a fact
+literally thanks for the reminder I needed
+thank you kind stranger on the internet end of story
+oh man I really needed to hear this today
+omg I appreciate you putting this out there
+thanks for always posting good stuff today
+thanks for always posting good stuff just saying
+I can't thank you enough for this just saying
+bro this helped me more than you know
+man thanks for keeping it real with us
+thanks for the heads up on this though
+I owe you one for this 100 percent
+listen this was exactly what I needed
+well thank you from the bottom of my heart
+okay thanks for the heads up on this
+ngl thanks for the great content as always
+literally thank you for taking the time to write this
+much appreciated and thanks again and that is a fact
+this helped me more than you know bro
+ngl this is very helpful thank you
+wow I appreciate this more than you know
+this helped me more than you know 100 percent
+appreciate you taking the time on this fam
+I mean this came at the perfect time
+man I learned something new today
+okay this helped me more than you know
+okay I learned something new today
+thanks for looking out for everyone just saying
+I'm grateful that you shared this all day long
+thanks for the great content as always my friend
+thanks for the great content as always today
+this helped me more than you know tbh
+thanks for looking out for everyone period
+this was exactly what I needed today
+listen thank you so much for sharing this
+man much appreciated and thanks again
+I will be sharing this with everyone lol
+thank you for your service to us all fam
+thanks for bringing this up today
+ngl this came at the perfect time
+yo thanks for the heads up on this
+you're the best for posting this haha
+well thank you so much for sharing this
+oh man I owe you one for this
+listen so happy I found this post
+wow I will be sharing this with everyone
+okay you're the best for posting this
+well I'm so glad I came across this
+I will be sharing this with everyone no cap
+thanks a lot for the info right now
+this came at the perfect time tbh
+listen thanks a lot for the info
+oh man this is very helpful thank you
+wow thank you for this wonderful post
+literally thank you and have a great day
+lol bless you for sharing this
+thank you from the bottom of my heart bro
+thanks for keeping it real with us bro
+thank you for this wonderful post every single time
+dude thank you from the bottom of my heart
+I learned something new today though
+yo thanks for posting this one
+this is very helpful thank you period
+wow thank you kind stranger on the internet
+I really needed to hear this today dude
+you're the best for posting this period
+I mean I will be sharing this with everyone
+not gonna lie great post and thanks again
+thank you from the bottom of my heart 100 percent
+thank you for taking the time to write this right now
+to be fair thank you so much for sharing this
+I learned something new today every single time
+yeah thanks for the great content as always
+this helped me more than you know man
+haha I'm grateful that you shared this
+haha thank you from the bottom of my heart
+I'm saving this for later bro
+thanks for bringing this up lol
+I can't thank you enough for this for real
+this came at the perfect time fam
+omg this is very helpful thank you
+I'm grateful that you shared this today
+look thanks for the reminder I needed
+thanks for posting this one just saying
+much appreciated and thanks again end of story
+yeah thank you for being so open
+thank you for being so open just saying
+look this was exactly what I needed
+I appreciate you putting this out there all day long
+great post and thanks again dude
+thank you from the bottom of my heart just saying
+thanks for always posting good stuff no cap
+dude thanks for the reminder I needed
+literally I'm saving this for later
+okay thanks for keeping it real with us
+not gonna lie thanks for keeping it real with us
+thanks for the heads up on this tbh
+this was exactly what I needed bro
+so happy I found this post today
+yo thank you for taking the time to write this
+listen I can't thank you enough for this
+appreciate you taking the time on this today
+look this is very helpful thank you
+thank you for your service to us all tbh
+dude appreciate you taking the time on this
+to be fair I'm saving this for later
+thank you so much for sharing this no lie
+thank you kind stranger on the internet just saying
+thanks for posting this one though
+great post and thanks again right now
+thanks a lot for the info and that is a fact
+listen thanks for the reminder I needed
+thank you for being so open and that is a fact
+bless you for sharing this though
+wow I can't thank you enough for this
+lol thanks for always posting good stuff
+look so happy I found this post
+this is very helpful thank you fam
+thanks for posting this one bro
+I mean this is very helpful thank you
+this is very helpful thank you and that is a fact
+man thanks for posting this one
+for real this is very helpful thank you
+this came at the perfect time today
+well bless you for sharing this
+this came at the perfect time period
+not gonna lie I'm so glad I came across this
+thank you so much for sharing this today
+thank you kind stranger on the internet right now
+thank you and have a great day every single time
+seriously I really needed to hear this today
+man you're the best for posting this
+this came at the perfect time dude
+lol thank you kind stranger on the internet
+I'm so glad I came across this my friend
+for real thank you kind stranger on the internet
+I will be sharing this with everyone today
+thanks for the reminder I needed just saying
+appreciate you taking the time on this every single time
+I appreciate this more than you know though
+I'm so glad I came across this fam
+I owe you one for this for real
+this is good to know thanks though
+lol thanks for bringing this up
+I'm grateful that you shared this 100 percent
+thanks for the reminder I needed dude
+I really needed to hear this today just saying
+omg thanks for bringing this up
+lol thanks for keeping it real with us
+thanks for bringing this up bro
+omg this is good to know thanks
+for real thanks for the reminder I needed
+I can't thank you enough for this 100 percent
+seriously I can't thank you enough for this
+man I appreciate you putting this out there
+omg I really needed to hear this today
+bless you for sharing this no lie
+oh man thank you for being so open
+thanks for keeping it real with us all day long
+I'm saving this for later though
+thank you from the bottom of my heart my friend
+listen I owe you one for this
+I owe you one for this dude
+appreciate you taking the time on this man
+look I'm saving this for later
+listen thank you kind stranger on the internet
+bless you for sharing this no cap
+this really made my day end of story
+I'm saving this for later just saying
+I learned something new today my friend
+you have no idea how much this helps just saying
+haha this is good to know thanks
+I mean this was exactly what I needed
+you have no idea how much this helps right now
+listen this really made my day
+I learned something new today no cap
+for real I'm grateful that you shared this
+lol this is very helpful thank you
+bro thank you for your service to us all
+for real this came at the perfect time
+I'm saving this for later right now
+yo thank you so much for sharing this
+so happy I found this post lol
+not gonna lie this helped me more than you know
+listen I will be sharing this with everyone
+haha I really needed to hear this today
+bless you for sharing this for real
+for real I will be sharing this with everyone
+yeah you have no idea how much this helps
+yo thanks for the reminder I needed
+yeah this came at the perfect time
+okay this is very helpful thank you
+seriously this came at the perfect time
+thanks for the heads up on this man
+man thank you for taking the time to write this
+man this really made my day
+thanks for looking out for everyone no cap
+thank you kind stranger on the internet man
+thank you and have a great day today
+I owe you one for this fam
+seriously I'm grateful that you shared this
+I'm so glad I came across this dude
+haha much appreciated and thanks again
+bless you for sharing this dude
+I can't thank you enough for this every single time
+wow I'm saving this for later
+I'm so glad I came across this for real
+listen thank you and have a great day
+lol you're the best for posting this
+thank you for taking the time to write this bro
+yo this was exactly what I needed
+I can't thank you enough for this haha
+man thanks for the great content as always
+yeah I will be sharing this with everyone
+I can't thank you enough for this though
+literally you're the best for posting this
+yo thank you for being so open
+dude bless you for sharing this
+this helped me more than you know all day long
+to be fair thank you and have a great day
+for real thank you for this wonderful post
+thank you for this wonderful post 100 percent
+oh man I appreciate you putting this out there
+thank you for your service to us all every single time
+this helped me more than you know period
+not gonna lie I learned something new today
+I'm saving this for later no cap
+I mean thanks for looking out for everyone
+ngl much appreciated and thanks again
+this is very helpful thank you 100 percent
+not gonna lie you're the best for posting this
+to be fair thanks for always posting good stuff
+yeah thank you from the bottom of my heart
+seriously thanks for the heads up on this
+much appreciated and thanks again dude
+I really needed to hear this today for real
+omg you're the best for posting this
+I owe you one for this today
+I'm grateful that you shared this man
+thanks for looking out for everyone today
+seriously I learned something new today
+thanks for looking out for everyone 100 percent
+thank you kind stranger on the internet 100 percent
+yo thank you kind stranger on the internet
+to be fair thanks for keeping it real with us
+thanks for keeping it real with us my friend
+listen bless you for sharing this
+this is very helpful thank you all day long
+I appreciate you putting this out there and that is a fact
+I will be sharing this with everyone haha
+thank you kind stranger on the internet period
+not gonna lie thank you and have a great day
+I mean thank you for your service to us all
+haha this really made my day
+literally I appreciate you putting this out there
+thanks a lot for the info all day long
+this is very helpful thank you man
+thanks for the reminder I needed no lie
+thank you from the bottom of my heart period
+appreciate you taking the time on this no lie
+thanks for bringing this up no cap
+ngl I appreciate you putting this out there
+thank you and have a great day fam
+thank you kind stranger on the internet though
+this really made my day 100 percent
+thank you kind stranger on the internet tbh
+I will be sharing this with everyone right now
+well thanks for bringing this up
+thanks for keeping it real with us 100 percent
+I mean I owe you one for this
+seriously I owe you one for this
+thank you for this wonderful post and that is a fact
+thanks for keeping it real with us though
+listen this helped me more than you know
+much appreciated and thanks again haha
+well I really needed to hear this today
+wow you're the best for posting this
+for real so happy I found this post
+thanks for bringing this up my friend
+ngl thanks for looking out for everyone
+yeah thank you for your service to us all
+seriously so happy I found this post
+this is good to know thanks my friend
+oh man thanks for posting this one
+this is good to know thanks today
+literally thanks for the heads up on this
+man I'm grateful that you shared this
+thanks for always posting good stuff though
+thank you for your service to us all though
+this is good to know thanks all day long
+I really needed to hear this today every single time
+lol thank you for your service to us all
+listen thanks for the heads up on this
+literally I will be sharing this with everyone
+I mean thanks for posting this one
+bless you for sharing this end of story
+thanks a lot for the info no lie
+I'm saving this for later end of story
+I appreciate this more than you know no cap
+thank you so much for sharing this lol
+I'm so glad I came across this though
+thank you so much for sharing this haha
+oh man thanks for keeping it real with us
+I'm saving this for later for real
+man appreciate you taking the time on this
+I appreciate you putting this out there 100 percent
+thanks for the great content as always for real
+thanks for looking out for everyone for real
+well thank you for this wonderful post
+I appreciate this more than you know every single time
+look this really made my day
+dude I appreciate this more than you know
+you have no idea how much this helps period
+to be fair I will be sharing this with everyone
+okay thanks for bringing this up
+to be fair thank you kind stranger on the internet
+thanks for always posting good stuff man
+this was exactly what I needed my friend
+I appreciate you putting this out there lol
+I can't thank you enough for this no cap
+so happy I found this post tbh
+man thank you so much for sharing this
+thanks for looking out for everyone fam
+bless you for sharing this all day long
+not gonna lie thanks for posting this one
+much appreciated and thanks again no cap
+I can't thank you enough for this all day long
+I'm grateful that you shared this every single time
+lol thanks for the great content as always
+yo I'm saving this for later
+I'm grateful that you shared this period
+appreciate you taking the time on this 100 percent
+listen thank you for taking the time to write this
+to be fair so happy I found this post
+I owe you one for this bro
+oh man thanks for the great content as always
+literally I appreciate this more than you know
+okay so happy I found this post
+not gonna lie I'm grateful that you shared this
+look thanks for looking out for everyone
+thank you for your service to us all lol
+okay thanks for always posting good stuff
+much appreciated and thanks again today
+this was exactly what I needed 100 percent
+bro thank you kind stranger on the internet
+yo I appreciate this more than you know
+I mean I'm so glad I came across this
+look this helped me more than you know
+ngl thanks for the heads up on this
+thanks for posting this one haha
+I appreciate you putting this out there every single time
+thanks for bringing this up haha
+seriously thank you and have a great day
+thank you kind stranger on the internet all day long
+look I can't thank you enough for this
+haha thank you for your service to us all
+thank you from the bottom of my heart right now
+this came at the perfect time for real
+omg bless you for sharing this
+thank you for this wonderful post today
+I appreciate this more than you know just saying
+thanks for always posting good stuff every single time
+haha appreciate you taking the time on this
+thanks for bringing this up all day long
+thank you from the bottom of my heart all day long
+oh man bless you for sharing this
+thank you for taking the time to write this dude
+not gonna lie thanks for always posting good stuff
+yo I will be sharing this with everyone
+I really needed to hear this today all day long
+thanks for the great content as always lol
+literally I really needed to hear this today
+much appreciated and thanks again my friend
+thank you kind stranger on the internet lol
+omg I'm saving this for later
+thanks a lot for the info fam
+thanks a lot for the info just saying
+oh man thanks for looking out for everyone
+well thank you for taking the time to write this
+for real thank you for your service to us all
+thank you for taking the time to write this today
+thank you for being so open tbh
+much appreciated and thanks again every single time
+dude this is good to know thanks
+this really made my day man
+seriously I will be sharing this with everyone
+well this is very helpful thank you
+listen you have no idea how much this helps
+omg I appreciate this more than you know
+I'm so glad I came across this all day long
+wow this was exactly what I needed
+wow I'm so glad I came across this
+thank you and have a great day all day long
+thank you for your service to us all 100 percent
+not gonna lie so happy I found this post
+to be fair appreciate you taking the time on this
+I appreciate you putting this out there end of story
+listen appreciate you taking the time on this
+thank you for this wonderful post tbh
+I appreciate this more than you know dude
+seriously thanks for posting this one
+thanks for looking out for everyone man
+this came at the perfect time right now
+literally thank you so much for sharing this
+thank you for this wonderful post haha
+I mean appreciate you taking the time on this
+dude thank you and have a great day
+dude I appreciate you putting this out there
+dude thanks for always posting good stuff
+not gonna lie thanks for looking out for everyone
+I will be sharing this with everyone period
+yo I owe you one for this
+not gonna lie I will be sharing this with everyone
+oh man thank you and have a great day
+thank you kind stranger on the internet no lie
+this really made my day for real
+dude you're the best for posting this
+for real this was exactly what I needed
+this was exactly what I needed haha
+wow I appreciate you putting this out there
+seriously this is good to know thanks
+you're the best for posting this fam
+thanks for the great content as always dude
+not gonna lie this is very helpful thank you
+thank you for being so open 100 percent
+you're the best for posting this tbh
+I learned something new today tbh
+this is good to know thanks for real
+for real this helped me more than you know
+look thanks for bringing this up
+oh man this helped me more than you know
+bro this is good to know thanks
+I appreciate you putting this out there just saying
+you have no idea how much this helps today
+omg great post and thanks again
+thanks for bringing this up no lie
+thanks for posting this one my friend
+ngl I will be sharing this with everyone
+I'm grateful that you shared this my friend
+thanks for the reminder I needed right now
+this is good to know thanks just saying
+ngl I really needed to hear this today
+to be fair thanks for bringing this up
+yo I learned something new today
+okay much appreciated and thanks again
+yo thanks for bringing this up
+haha thank you for this wonderful post
+so happy I found this post 100 percent
+I can't thank you enough for this no lie
+this really made my day period
+this really made my day no cap
+thanks for the reminder I needed period
+thanks for posting this one for real
+okay thanks for posting this one
+I will be sharing this with everyone for real
+to be fair much appreciated and thanks again
+you have no idea how much this helps bro
+so happy I found this post though
+man I'm saving this for later
+look thank you kind stranger on the internet
+omg this helped me more than you know
+yeah thanks for looking out for everyone
+omg I can't thank you enough for this
+omg thanks for the reminder I needed
+listen this is good to know thanks
+great post and thanks again and that is a fact
+thanks for always posting good stuff 100 percent
+thank you from the bottom of my heart fam
+thanks for the great content as always right now
+well I will be sharing this with everyone
+thank you for this wonderful post no lie
+I really needed to hear this today 100 percent
+thanks for keeping it real with us fam
+omg thanks for always posting good stuff
+ngl thanks for posting this one
+so happy I found this post end of story
+to be fair you're the best for posting this
+great post and thanks again every single time
+seriously appreciate you taking the time on this
+literally this is very helpful thank you
+lol appreciate you taking the time on this
+thanks for keeping it real with us no lie
+haha this was exactly what I needed
+you're the best for posting this end of story
+well thanks for keeping it real with us
+oh man thank you for your service to us all
+to be fair I appreciate you putting this out there
+this really made my day and that is a fact
+dude I learned something new today
+thanks for posting this one end of story
+this really made my day every single time
+lol thank you from the bottom of my heart
+thanks a lot for the info man
+okay this came at the perfect time
+thanks for keeping it real with us and that is a fact
+thank you from the bottom of my heart haha
+you have no idea how much this helps man
+this really made my day all day long
+thanks for bringing this up right now
+thanks for keeping it real with us no cap
+man thank you kind stranger on the internet
+you have no idea how much this helps though
+great post and thanks again tbh
+thanks for posting this one all day long
+man thanks for looking out for everyone
+oh man thanks for the heads up on this
+wow thank you for taking the time to write this
+appreciate you taking the time on this no cap
+I owe you one for this no lie
+man I will be sharing this with everyone
+thank you for being so open every single time
+not gonna lie I appreciate you putting this out there
+bro thank you and have a great day
+oh man you have no idea how much this helps
+bro thank you so much for sharing this
+thank you for being so open dude
+yeah thank you kind stranger on the internet
+not gonna lie thank you kind stranger on the internet
+I will be sharing this with everyone though
+yo this helped me more than you know
+this came at the perfect time lol
+thanks for the reminder I needed 100 percent
+appreciate you taking the time on this bro
+this helped me more than you know my friend
+thanks for bringing this up though
+I'm grateful that you shared this though
+listen thank you for this wonderful post
+thanks for bringing this up and that is a fact
+look I'm so glad I came across this
+thanks for the heads up on this just saying
+I'm grateful that you shared this tbh
+well thanks for posting this one
+bro thank you for being so open
+thanks for looking out for everyone and that is a fact
+so happy I found this post for real
+well you have no idea how much this helps
+haha thanks for always posting good stuff
+ngl thank you for this wonderful post
+omg much appreciated and thanks again
+for real great post and thanks again
+thank you for taking the time to write this period
+thanks for always posting good stuff tbh
+yo I really needed to hear this today
+I appreciate you putting this out there fam
+this is very helpful thank you every single time
+for real I owe you one for this
+oh man thank you kind stranger on the internet
+man thanks for bringing this up
+not gonna lie thanks for the reminder I needed
+yo thanks a lot for the info
+omg thank you for this wonderful post
+bro I'm saving this for later
+man I'm so glad I came across this
+haha I learned something new today
+this is good to know thanks fam
+dude this was exactly what I needed
+lol I'm saving this for later
+this helped me more than you know dude
+yo you have no idea how much this helps
+I really needed to hear this today no lie
+seriously thanks for bringing this up
+thanks for the great content as always no cap
+seriously thanks for looking out for everyone
+lol I will be sharing this with everyone
+thank you and have a great day end of story
+great post and thanks again though
+thanks for always posting good stuff no lie
+this is good to know thanks lol
+literally thank you for your service to us all
+thanks for the heads up on this my friend
+oh man thank you for this wonderful post
+this helped me more than you know lol
+I appreciate this more than you know today
+great post and thanks again no lie
+thank you and have a great day my friend
+literally I learned something new today
+not gonna lie appreciate you taking the time on this
+much appreciated and thanks again no lie
+literally thank you from the bottom of my heart
+haha thank you kind stranger on the internet
+thanks for the reminder I needed every single time
+man thank you for this wonderful post
+to be fair thank you for this wonderful post
+omg thanks a lot for the info
+for real I really needed to hear this today
+you have no idea how much this helps dude
+oh man thanks for bringing this up
+thank you and have a great day 100 percent
+so happy I found this post haha
+thank you so much for sharing this though
+so happy I found this post period
+I appreciate you putting this out there no lie
+this is very helpful thank you though
+this really made my day haha
+to be fair I can't thank you enough for this
+thanks for looking out for everyone end of story
+this is very helpful thank you haha
+man thanks for always posting good stuff
+well this really made my day
+thank you kind stranger on the internet haha
+man this helped me more than you know
+I can't thank you enough for this right now
+I'm grateful that you shared this fam
+this was exactly what I needed every single time
+yo I'm so glad I came across this
+to be fair bless you for sharing this
+wow thanks for always posting good stuff
+I'm saving this for later every single time
+wow thanks for looking out for everyone
+dude thank you for taking the time to write this
+well I'm grateful that you shared this
+this is very helpful thank you lol
+thank you and have a great day bro
+this was exactly what I needed tbh
+thanks for the heads up on this all day long
+oh man this came at the perfect time
+this is good to know thanks haha
+bro thanks for the great content as always
+lol this is good to know thanks
+thank you so much for sharing this just saying
+man I appreciate this more than you know
+you're the best for posting this 100 percent
+haha thanks for the great content as always
+I learned something new today bro
+great post and thanks again just saying
+I appreciate this more than you know fam
+thank you for this wonderful post just saying
+I'm saving this for later fam
+thank you for being so open all day long
+I really needed to hear this today fam
+listen much appreciated and thanks again
+I appreciate you putting this out there right now
+this really made my day bro
+thank you and have a great day dude
+thanks for the great content as always fam
+not gonna lie thank you so much for sharing this
+okay this really made my day
+well I'm saving this for later
+literally you have no idea how much this helps
+man thanks for the reminder I needed
+dude thanks for looking out for everyone
+not gonna lie I really needed to hear this today
+thank you and have a great day though
+ngl I appreciate this more than you know
+thank you for your service to us all and that is a fact
+I really needed to hear this today no cap
+well thank you kind stranger on the internet
+yeah thank you and have a great day
+bro thanks for looking out for everyone
+I really needed to hear this today tbh
+for real appreciate you taking the time on this
+to be fair thanks for the reminder I needed
+I owe you one for this man
+I learned something new today for real
+dude thanks for posting this one
+oh man this really made my day
+literally thanks for the great content as always
+lol so happy I found this post
+ngl thanks for keeping it real with us
+I appreciate this more than you know 100 percent
+thanks for the heads up on this end of story
+lol thank you for being so open
+lol I'm grateful that you shared this
+great post and thanks again lol
+you're the best for posting this lol
+I really needed to hear this today haha
+this was exactly what I needed and that is a fact
+yeah I learned something new today
+not gonna lie thank you for taking the time to write this
+haha thank you and have a great day
+thanks for the great content as always 100 percent
+I learned something new today haha
+I'm saving this for later haha
+yo I can't thank you enough for this
+to be fair thank you for taking the time to write this
+oh man great post and thanks again
+thank you for being so open haha
+this really made my day no lie
+you're the best for posting this though
+thanks for the great content as always no lie
+thanks a lot for the info today
+much appreciated and thanks again lol
+I'm saving this for later no lie
+oh man I'm saving this for later
+thanks for always posting good stuff period
+for real I can't thank you enough for this
+much appreciated and thanks again man
+thank you from the bottom of my heart though
+this helped me more than you know right now
+thanks for looking out for everyone though
+I'm so glad I came across this today
+listen thanks for keeping it real with us
+I really needed to hear this today end of story
+okay this was exactly what I needed
+thanks for keeping it real with us every single time
+thank you so much for sharing this tbh
+thank you and have a great day man
+I'm so glad I came across this right now
+oh man thank you from the bottom of my heart
+oh man so happy I found this post
+I mean much appreciated and thanks again
+seriously thank you for this wonderful post
+I mean so happy I found this post
+thank you for your service to us all no cap
+dude I'm saving this for later
+literally I'm grateful that you shared this
+appreciate you taking the time on this for real
+seriously thanks for the reminder I needed
+okay thank you so much for sharing this
+look thank you for taking the time to write this
+omg appreciate you taking the time on this
+I'm so glad I came across this bro
+bro so happy I found this post
+this was exactly what I needed dude
+much appreciated and thanks again just saying
+bro thank you from the bottom of my heart
+not gonna lie I'm saving this for later
+man great post and thanks again
+yo thank you for your service to us all
+this helped me more than you know and that is a fact
+this is good to know thanks 100 percent
+I mean you're the best for posting this
+okay thanks for the great content as always
+this is very helpful thank you no cap
+you have no idea how much this helps every single time
+thanks a lot for the info dude
+thank you for your service to us all no lie
+bro I appreciate you putting this out there
+not gonna lie thanks for the heads up on this
+appreciate you taking the time on this right now
+bro I appreciate this more than you know
+thank you for being so open no lie
+thank you for your service to us all haha
+bro I learned something new today
+wow great post and thanks again
+wow this is good to know thanks
+yeah this is very helpful thank you
+thanks for the heads up on this no lie
+look thank you and have a great day
+wow I owe you one for this
+okay appreciate you taking the time on this
+I can't thank you enough for this dude
+man thank you for your service to us all
+lol this helped me more than you know
+thanks for the heads up on this for real
+man thank you and have a great day
+thanks for the great content as always tbh
+haha thanks for the heads up on this
+thank you kind stranger on the internet bro
+I appreciate you putting this out there man
+to be fair I appreciate this more than you know
+seriously thank you from the bottom of my heart
+I'm saving this for later dude
+haha thanks for the reminder I needed
+you're the best for posting this for real
+okay this is good to know thanks
+thanks for looking out for everyone all day long
+I owe you one for this every single time
+ngl thanks a lot for the info
+to be fair thanks for looking out for everyone
+not gonna lie thank you for your service to us all
+dude I owe you one for this
+look thank you for this wonderful post
+thank you for your service to us all period
+listen I really needed to hear this today
+I will be sharing this with everyone just saying
+okay great post and thanks again
+lol thank you for this wonderful post
+for real thanks for always posting good stuff
+thanks for the reminder I needed though
+thanks for bringing this up fam
+thank you for your service to us all bro
+bless you for sharing this bro
+bro thanks for the reminder I needed
+wow thank you and have a great day
+thanks for always posting good stuff my friend
+thank you kind stranger on the internet my friend
+thanks for always posting good stuff and that is a fact
+thank you for your service to us all man
+for real this really made my day
+not gonna lie thank you from the bottom of my heart
+yeah much appreciated and thanks again
+this is very helpful thank you bro
+you have no idea how much this helps haha
+thank you so much for sharing this end of story
+this really made my day though
+well thanks for the reminder I needed
+bro thank you for taking the time to write this
+to be fair thanks for the heads up on this
+lol thanks for the heads up on this
+this is good to know thanks no cap
+you have no idea how much this helps tbh
+you're the best for posting this bro
+thank you for your service to us all for real
+seriously thank you kind stranger on the internet
+haha thanks for bringing this up
+I will be sharing this with everyone and that is a fact
+I really needed to hear this today though
+seriously thank you so much for sharing this
+this came at the perfect time no cap
+this is good to know thanks period
+great post and thanks again for real
+haha thank you so much for sharing this
+much appreciated and thanks again tbh
+omg thanks for the heads up on this
+thank you so much for sharing this dude
+I appreciate this more than you know tbh
+haha great post and thanks again
+thank you for being so open bro
+dude much appreciated and thanks again
+literally appreciate you taking the time on this
+yo thank you and have a great day
+appreciate you taking the time on this lol
+to be fair thanks for posting this one
+omg thank you so much for sharing this
+for real I appreciate this more than you know
+man thanks for the heads up on this
+thank you for taking the time to write this end of story
+okay you have no idea how much this helps
+I will be sharing this with everyone man
+lol thanks for the reminder I needed
+thanks for posting this one dude
+for real I learned something new today
+thanks for keeping it real with us lol
+dude thank you kind stranger on the internet
+this was exactly what I needed though
+thank you for this wonderful post for real
+thanks for always posting good stuff haha
+much appreciated and thanks again all day long
+I appreciate this more than you know end of story
+seriously thank you for being so open
+yeah thank you so much for sharing this
+man thanks a lot for the info
+appreciate you taking the time on this my friend
+I mean this is good to know thanks
+thank you for your service to us all all day long
+okay thank you for this wonderful post
+thanks a lot for the info no cap
+haha I can't thank you enough for this
+I mean this helped me more than you know
+thanks for keeping it real with us period
+omg thank you and have a great day
+literally thanks for looking out for everyone
+thank you for this wonderful post bro
+this is very helpful thank you end of story
+haha bless you for sharing this
+I owe you one for this period
+thanks for always posting good stuff lol
+look thanks for keeping it real with us
+oh man this was exactly what I needed
+seriously this is very helpful thank you
+wow I learned something new today
+thank you for taking the time to write this all day long
+thanks for the great content as always all day long
+I mean thank you and have a great day
+you're the best for posting this my friend
+thanks for the heads up on this bro
+yo so happy I found this post
+ngl thank you kind stranger on the internet
+I'm grateful that you shared this for real
+I can't thank you enough for this man
+thank you so much for sharing this all day long
+thanks a lot for the info though
+this was exactly what I needed for real
+appreciate you taking the time on this end of story
+so happy I found this post fam
+so happy I found this post just saying
+omg thank you for being so open
+I mean thanks for the reminder I needed
+okay thank you for being so open
+ngl great post and thanks again
+lol I learned something new today
+dude great post and thanks again
+thank you for taking the time to write this no cap
+thank you for this wonderful post man
+man you have no idea how much this helps
+I mean thank you kind stranger on the internet
+I appreciate you putting this out there my friend
+I learned something new today no lie
+I'm grateful that you shared this no lie
+I'm grateful that you shared this just saying
+thanks for the reminder I needed haha
+I'm saving this for later 100 percent
+dude I'm so glad I came across this
+I mean I really needed to hear this today
+thank you for being so open right now
+thank you for your service to us all today
+so happy I found this post man
+literally so happy I found this post
+for real thanks a lot for the info
+okay I appreciate this more than you know
+to be fair great post and thanks again
+omg thank you from the bottom of my heart
+omg thanks for the great content as always
+for real I'm saving this for later
+great post and thanks again 100 percent
+yeah I really needed to hear this today
+this helped me more than you know for real
+yo this is very helpful thank you
+lol this came at the perfect time
+listen thank you for being so open
+thanks a lot for the info bro
+thank you so much for sharing this no cap
+for real thank you for taking the time to write this
+to be fair you have no idea how much this helps
+look you have no idea how much this helps
+thanks for the reminder I needed man
+haha thanks for posting this one
+ngl thank you from the bottom of my heart
+thanks for posting this one tbh
+oh man I'm grateful that you shared this
+okay I really needed to hear this today
+look thanks for the great content as always
+I learned something new today 100 percent
+ngl this really made my day
+thank you and have a great day tbh
+yeah I'm grateful that you shared this
+thank you for your service to us all dude
+seriously thank you for taking the time to write this
+bro I'm grateful that you shared this
+this came at the perfect time every single time
+omg I'm so glad I came across this
+I'm so glad I came across this man
+this really made my day tbh
+omg thanks for looking out for everyone
+thanks for posting this one and that is a fact
+oh man thank you for taking the time to write this
+thank you for taking the time to write this every single time
+bro this was exactly what I needed
+not gonna lie thanks for the great content as always
+thank you for being so open man
+listen this is very helpful thank you
+wow you have no idea how much this helps
+lol I'm so glad I came across this
+lol much appreciated and thanks again
+omg this really made my day
+oh man I learned something new today
+thanks a lot for the info for real
+okay I can't thank you enough for this
+literally thanks a lot for the info
+I'm saving this for later man
+thanks for always posting good stuff fam
+well thanks for the heads up on this
+look I appreciate you putting this out there
+I owe you one for this though
+I appreciate you putting this out there today
+I learned something new today fam
+I'm so glad I came across this no lie
+great post and thanks again all day long
+I mean thank you for this wonderful post
+thanks for the great content as always just saying
+thanks for the heads up on this period
+I learned something new today today
+listen thanks for the great content as always
+I'm grateful that you shared this haha
+appreciate you taking the time on this dude
+okay thank you for your service to us all
+yeah thanks for bringing this up
+thank you so much for sharing this fam
+thanks for keeping it real with us man
+look bless you for sharing this
+haha I appreciate you putting this out there
+yo this came at the perfect time
+man this came at the perfect time
+ngl bless you for sharing this
+listen thanks for bringing this up
+dude I can't thank you enough for this
+I appreciate this more than you know no lie
+I'm so glad I came across this end of story
+bless you for sharing this lol
+I mean thanks for the great content as always
+I'm saving this for later lol
+well thanks for looking out for everyone
+I'm saving this for later tbh
+thank you for being so open lol
+thank you kind stranger on the internet fam
+this really made my day right now
+yo thank you from the bottom of my heart
+this was exactly what I needed just saying
+I'm so glad I came across this haha
+to be fair thank you for being so open
+I'm so glad I came across this lol
+okay bless you for sharing this
+yeah this is good to know thanks
+this is very helpful thank you tbh
+listen great post and thanks again
+lol I can't thank you enough for this
+man thank you from the bottom of my heart
+wow thanks a lot for the info
+literally thanks for always posting good stuff
+I owe you one for this no cap
+thank you from the bottom of my heart man
+look I really needed to hear this today
+I can't thank you enough for this today
+well I can't thank you enough for this
+haha thanks for keeping it real with us
+look this came at the perfect time
+bro you have no idea how much this helps
+okay I appreciate you putting this out there
+dude thank you for your service to us all
+seriously you're the best for posting this
+so happy I found this post my friend
+thanks for the heads up on this haha
+I appreciate this more than you know bro
+you have no idea how much this helps all day long
+thanks for the reminder I needed lol
+I appreciate this more than you know for real
+I will be sharing this with everyone my friend
+literally I owe you one for this
+bro great post and thanks again
+seriously I'm so glad I came across this
+I can't thank you enough for this fam
+thank you so much for sharing this for real
+bless you for sharing this my friend
+seriously thanks for always posting good stuff
+I can't thank you enough for this my friend
+omg I will be sharing this with everyone
+seriously great post and thanks again
+thank you so much for sharing this 100 percent
+much appreciated and thanks again period
+I learned something new today all day long
+thanks a lot for the info tbh
+bro much appreciated and thanks again
+this came at the perfect time no lie
+dude this is very helpful thank you
+ngl thank you for being so open
+this really made my day fam
+oh man thanks for always posting good stuff
+okay thank you from the bottom of my heart
+omg I'm grateful that you shared this
+oh man I appreciate this more than you know
+thanks for the great content as always man
+thanks for bringing this up end of story
+thank you for being so open fam
+for real thank you so much for sharing this
+I appreciate you putting this out there for real
+this came at the perfect time haha
+thanks for looking out for everyone haha
+look appreciate you taking the time on this
+I appreciate you putting this out there dude
+wow appreciate you taking the time on this
+seriously you have no idea how much this helps
+lol this really made my day
+bless you for sharing this every single time
+listen thanks for looking out for everyone
+yo appreciate you taking the time on this
+I can't thank you enough for this end of story
+wow much appreciated and thanks again
+ngl appreciate you taking the time on this
+I appreciate you putting this out there bro
+I'm grateful that you shared this lol
+I mean I appreciate you putting this out there
+yeah thanks a lot for the info
+thank you for taking the time to write this just saying
+yo bless you for sharing this
+dude I will be sharing this with everyone
+seriously thanks a lot for the info
+listen I'm grateful that you shared this
+thanks for always posting good stuff dude
+thanks for the great content as always though
+wow this helped me more than you know
+yeah so happy I found this post
+this is very helpful thank you right now
+I can't thank you enough for this and that is a fact
+wow thanks for the reminder I needed
+much appreciated and thanks again right now
+thanks for the reminder I needed end of story
+you have no idea how much this helps no lie
+thanks for bringing this up 100 percent
+I appreciate this more than you know lol
+dude I really needed to hear this today
+this is good to know thanks no lie
+thanks for posting this one fam
+I learned something new today dude
+great post and thanks again my friend
+man this is good to know thanks
+appreciate you taking the time on this haha
+thanks for the reminder I needed for real
+wow bless you for sharing this
+lol thank you and have a great day
+thank you from the bottom of my heart for real
+wow thank you for being so open
+not gonna lie thank you for this wonderful post
+bro this came at the perfect time
+okay I'm so glad I came across this
+ngl thanks for the reminder I needed
+I can't thank you enough for this period
+so happy I found this post no lie
+great post and thanks again end of story
+bro appreciate you taking the time on this
+yeah this helped me more than you know
+I'm grateful that you shared this right now
+thanks for always posting good stuff bro
+I learned something new today lol
+thanks for the heads up on this every single time
+literally this helped me more than you know
+much appreciated and thanks again fam
+omg thank you for your service to us all
+thank you for taking the time to write this fam
+thank you and have a great day lol
+I'm so glad I came across this 100 percent
+okay thank you kind stranger on the internet
+well I learned something new today
+okay I will be sharing this with everyone
+I mean I learned something new today
+this helped me more than you know no lie
+thank you from the bottom of my heart and that is a fact
+I can't thank you enough for this tbh
+I mean thanks a lot for the info
+thanks for the great content as always period
+this really made my day just saying
+much appreciated and thanks again 100 percent
+thank you from the bottom of my heart every single time
+not gonna lie much appreciated and thanks again
+this came at the perfect time though
+thank you for your service to us all my friend
+I appreciate this more than you know right now
+for real I'm so glad I came across this
+bro you're the best for posting this
+thank you for being so open today
+I learned something new today right now
+well thanks for the great content as always
+lol I really needed to hear this today
+this is good to know thanks end of story
+omg thanks for keeping it real with us
+yo great post and thanks again
+seriously much appreciated and thanks again
+bless you for sharing this just saying
+bro thanks a lot for the info
+thanks for bringing this up dude
+okay I owe you one for this
+I really needed to hear this today period
+lol thank you so much for sharing this
+I really needed to hear this today man
+bro this is very helpful thank you
+thank you and have a great day haha
+ngl this helped me more than you know
+literally bless you for sharing this
+I'm so glad I came across this every single time
+thanks for the great content as always end of story
+oh man thanks a lot for the info
+bro thanks for always posting good stuff
+not gonna lie I can't thank you enough for this
+look I appreciate this more than you know
+yeah I'm so glad I came across this
+look much appreciated and thanks again
+listen you're the best for posting this
+ngl thank you for your service to us all
+bro I really needed to hear this today
+for real thanks for looking out for everyone
+I appreciate this more than you know my friend
+thank you for taking the time to write this tbh
+ngl thanks for bringing this up
+dude you have no idea how much this helps
+for real thanks for keeping it real with us
+yo thanks for keeping it real with us
+well you're the best for posting this
+thanks for bringing this up every single time
+thanks for bringing this up period
+I'm grateful that you shared this no cap
+I learned something new today period
+oh man thank you so much for sharing this
+I appreciate this more than you know period
+so happy I found this post no cap
+yo this really made my day
+thanks for posting this one 100 percent
+thanks for posting this one lol
+appreciate you taking the time on this period
+omg this came at the perfect time
+thank you so much for sharing this every single time
+thanks for posting this one period
+for real I appreciate you putting this out there
+wow so happy I found this post
+haha you're the best for posting this
+thanks for looking out for everyone every single time
+you're the best for posting this no cap
+well this is good to know thanks
+thank you for this wonderful post lol
+I really needed to hear this today bro
+literally thanks for keeping it real with us
+well thanks for always posting good stuff
+I will be sharing this with everyone bro
+thanks for keeping it real with us tbh
+appreciate you taking the time on this though
+I will be sharing this with everyone end of story
+thank you and have a great day no lie
+seriously this was exactly what I needed
+I owe you one for this tbh
+thank you so much for sharing this my friend
+thanks for bringing this up just saying
+thanks for posting this one no lie
+thank you for being so open end of story
+thank you from the bottom of my heart end of story
+well thank you and have a great day
+
+==============================
+SYMPATHY (signals feeling and offers no time or help or question) - 1250 phrases
+==============================
+
+I'm so sorry you're going through this
+sending you lots of love and hugs
+that sounds really hard to deal with
+I hope things get better for you soon
+you are in my thoughts and prayers
+stay strong because you've got this
+my heart goes out to you
+hang in there because it gets better
+you are not alone in this
+I'm keeping you in my prayers
+that really sucks and I'm sorry
+take care of yourself out there
+this too shall pass in time
+I feel for you so much
+better days are coming for you
+time heals all wounds in the end
+I'm sorry to hear about that
+hoping for the best for you
+you deserve so much better than this
+keep your head up and stay positive
+thinking of you during this hard time
+I can't imagine how hard that is
+you are stronger than you think
+things will work out in the end
+just take it one day at a time
+praying for you and your family
+it will all be okay soon
+chin up because tomorrow is a new day
+so sorry that happened to you
+I hope you feel better soon
+you'll get through this I promise
+stay positive and keep on going
+life is hard but you're tougher
+big hugs to you from me
+it will all be okay soon every single time
+I mean I hope you feel better soon
+oh man I hope you feel better soon
+dude so sorry that happened to you
+better days are coming for you just saying
+ngl virtual hugs coming your way
+I'm keeping you in my prayers though
+okay chin up because tomorrow is a new day
+it will all be okay soon man
+lol everything happens for a reason
+thinking of you during this hard time my friend
+it will all be okay soon 100 percent
+haha that really sucks and I'm sorry
+stay positive and keep on going no cap
+omg hang in there because it gets better
+you are in my thoughts and prayers today
+chin up because tomorrow is a new day every single time
+I hope things get better for you soon end of story
+hoping for the best for you haha
+stay strong because you've got this end of story
+sending you lots of love and hugs no cap
+bro so sorry that happened to you
+so sorry that happened to you end of story
+be kind to yourself today today
+hang in there because it gets better no cap
+for real be kind to yourself today
+yo take care of yourself out there
+okay you are not alone in this
+this too shall pass in time tbh
+virtual hugs coming your way period
+things will work out in the end no cap
+look things will work out in the end
+hang in there because it gets better period
+ngl that really sucks and I'm sorry
+look you are not alone in this
+things will work out in the end no lie
+better days are coming for you dude
+look you are stronger than you think
+you deserve so much better than this no lie
+oh man hang in there because it gets better
+lol thinking of you during this hard time
+haha I hope you feel better soon
+not gonna lie you are in my thoughts and prayers
+so sorry that happened to you 100 percent
+take care of yourself out there though
+I'm so sorry you're going through this dude
+I'm keeping you in my prayers lol
+yeah it will all be okay soon
+man you are not alone in this
+bro everything happens for a reason
+okay that sounds really hard to deal with
+time heals all wounds in the end dude
+thinking of you during this hard time no lie
+big hugs to you from me lol
+man time heals all wounds in the end
+I'm so sorry you're going through this haha
+stay strong because you've got this though
+I'm keeping you in my prayers and that is a fact
+ngl things will work out in the end
+literally that sounds really hard to deal with
+keep your head up and stay positive all day long
+so sorry that happened to you every single time
+man big hugs to you from me
+not gonna lie you'll get through this I promise
+for real this too shall pass in time
+seriously I hope things get better for you soon
+sending positive vibes your way period
+literally praying for you and your family
+sending you lots of love and hugs fam
+look sending healing energy your way
+yeah hoping for the best for you
+wishing you all the best right now
+virtual hugs coming your way bro
+I'm sorry to hear about that no cap
+look that really sucks and I'm sorry
+stay strong because you've got this all day long
+wow thinking of you during this hard time
+keep your head up and stay positive end of story
+omg chin up because tomorrow is a new day
+not gonna lie hoping for the best for you
+wow hang in there because it gets better
+well you deserve so much better than this
+look so sorry that happened to you
+listen sending positive vibes your way
+virtual hugs coming your way no lie
+time heals all wounds in the end tbh
+seriously hang in there because it gets better
+not gonna lie keep your head up and stay positive
+this too shall pass in time no cap
+for real you'll get through this I promise
+seriously better days are coming for you
+for real big hugs to you from me
+oh man stay positive and keep on going
+time heals all wounds in the end end of story
+well chin up because tomorrow is a new day
+hoping for the best for you right now
+I hope you feel better soon fam
+time heals all wounds in the end 100 percent
+stay positive and keep on going 100 percent
+hang in there because it gets better every single time
+not gonna lie time heals all wounds in the end
+okay better days are coming for you
+better days are coming for you right now
+thinking of you during this hard time no cap
+ngl hang in there because it gets better
+for real that really sucks and I'm sorry
+bro I feel for you so much
+man sending healing energy your way
+take care of yourself out there dude
+man thinking of you during this hard time
+dude I hope things get better for you soon
+I'm sorry to hear about that lol
+listen things will work out in the end
+bro keep your head up and stay positive
+to be fair just take it one day at a time
+ngl keep your head up and stay positive
+keep your head up and stay positive today
+keep your head up and stay positive for real
+big hugs to you from me 100 percent
+stay positive and keep on going right now
+take care of yourself out there no lie
+so sorry that happened to you right now
+omg life is hard but you're tougher
+I can't imagine how hard that is tbh
+oh man I'm keeping you in my prayers
+seriously things will work out in the end
+praying for you and your family just saying
+thinking of you during this hard time lol
+that sounds really hard to deal with right now
+that really sucks and I'm sorry period
+be kind to yourself today dude
+literally hang in there because it gets better
+for real I'm sorry to hear about that
+yo better days are coming for you
+okay time heals all wounds in the end
+well sending positive vibes your way
+yeah you are in my thoughts and prayers
+my heart goes out to you haha
+chin up because tomorrow is a new day tbh
+to be fair I'm so sorry you're going through this
+just take it one day at a time right now
+sending healing energy your way every single time
+seriously you are not alone in this
+so sorry that happened to you all day long
+sending positive vibes your way every single time
+dude take care of yourself out there
+you deserve so much better than this man
+everything happens for a reason no lie
+well it will all be okay soon
+yeah I'm sorry to hear about that
+that sounds really hard to deal with lol
+hoping for the best for you dude
+seriously take care of yourself out there
+ngl stay strong because you've got this
+you are not alone in this bro
+just take it one day at a time fam
+keep your head up and stay positive no lie
+you are stronger than you think lol
+bro wishing you all the best
+listen my heart goes out to you
+look I hope you feel better soon
+you are not alone in this all day long
+look you are in my thoughts and prayers
+big hugs to you from me all day long
+chin up because tomorrow is a new day lol
+for real hoping for the best for you
+to be fair wishing you all the best
+I feel for you so much for real
+sending you lots of love and hugs every single time
+ngl life is hard but you're tougher
+ngl wishing you all the best
+ngl praying for you and your family
+praying for you and your family and that is a fact
+you are not alone in this tbh
+you'll get through this I promise end of story
+not gonna lie I'm keeping you in my prayers
+wow I'm so sorry you're going through this
+man chin up because tomorrow is a new day
+oh man you are in my thoughts and prayers
+okay I hope things get better for you soon
+oh man better days are coming for you
+everything happens for a reason period
+look everything happens for a reason
+you deserve so much better than this and that is a fact
+listen take care of yourself out there
+I mean hang in there because it gets better
+listen that sounds really hard to deal with
+you are stronger than you think 100 percent
+seriously be kind to yourself today
+for real you are in my thoughts and prayers
+I mean you are not alone in this
+hang in there because it gets better bro
+dude sending positive vibes your way
+it will all be okay soon bro
+wow so sorry that happened to you
+chin up because tomorrow is a new day for real
+I hope you feel better soon right now
+everything happens for a reason bro
+literally sending healing energy your way
+be kind to yourself today fam
+wow that really sucks and I'm sorry
+literally sending positive vibes your way
+virtual hugs coming your way just saying
+okay be kind to yourself today
+you are stronger than you think right now
+yo thinking of you during this hard time
+thinking of you during this hard time for real
+wow you are not alone in this
+seriously sending healing energy your way
+yo time heals all wounds in the end
+my heart goes out to you and that is a fact
+literally it will all be okay soon
+you are not alone in this period
+sending you lots of love and hugs man
+I mean I'm keeping you in my prayers
+lol you are stronger than you think
+sending positive vibes your way man
+praying for you and your family lol
+yeah you are stronger than you think
+I'm keeping you in my prayers end of story
+I'm sorry to hear about that man
+you are in my thoughts and prayers haha
+you are not alone in this 100 percent
+it will all be okay soon haha
+haha better days are coming for you
+okay take care of yourself out there
+I feel for you so much right now
+it will all be okay soon dude
+be kind to yourself today tbh
+okay things will work out in the end
+it will all be okay soon for real
+you'll get through this I promise for real
+omg that sounds really hard to deal with
+okay stay positive and keep on going
+omg big hugs to you from me
+better days are coming for you today
+time heals all wounds in the end no cap
+be kind to yourself today haha
+literally be kind to yourself today
+lol praying for you and your family
+take care of yourself out there just saying
+bro stay positive and keep on going
+my heart goes out to you 100 percent
+man that really sucks and I'm sorry
+ngl you are stronger than you think
+just take it one day at a time bro
+wow sending healing energy your way
+I hope you feel better soon my friend
+man my heart goes out to you
+I hope things get better for you soon haha
+I mean virtual hugs coming your way
+you are stronger than you think no cap
+you are not alone in this for real
+you are not alone in this no cap
+bro this too shall pass in time
+yeah take care of yourself out there
+chin up because tomorrow is a new day 100 percent
+dude sending healing energy your way
+chin up because tomorrow is a new day fam
+thinking of you during this hard time haha
+bro sending you lots of love and hugs
+praying for you and your family though
+omg I can't imagine how hard that is
+thinking of you during this hard time just saying
+that really sucks and I'm sorry though
+look I can't imagine how hard that is
+sending you lots of love and hugs lol
+bro it will all be okay soon
+oh man be kind to yourself today
+thinking of you during this hard time today
+dude sending you lots of love and hugs
+yeah stay strong because you've got this
+literally things will work out in the end
+that really sucks and I'm sorry no lie
+well time heals all wounds in the end
+yeah be kind to yourself today
+haha stay strong because you've got this
+take care of yourself out there haha
+hoping for the best for you all day long
+yeah I'm keeping you in my prayers
+I'm sorry to hear about that fam
+I can't imagine how hard that is today
+I can't imagine how hard that is and that is a fact
+look time heals all wounds in the end
+well sending you lots of love and hugs
+wow things will work out in the end
+lol I'm sorry to hear about that
+not gonna lie take care of yourself out there
+for real you deserve so much better than this
+literally I'm so sorry you're going through this
+big hugs to you from me bro
+keep your head up and stay positive my friend
+everything happens for a reason right now
+yo chin up because tomorrow is a new day
+you'll get through this I promise period
+omg sending positive vibes your way
+bro you deserve so much better than this
+yo that really sucks and I'm sorry
+that sounds really hard to deal with and that is a fact
+stay strong because you've got this man
+just take it one day at a time and that is a fact
+look life is hard but you're tougher
+I'm keeping you in my prayers for real
+I'm so sorry you're going through this fam
+everything happens for a reason my friend
+I feel for you so much my friend
+my heart goes out to you bro
+virtual hugs coming your way and that is a fact
+so sorry that happened to you my friend
+man stay positive and keep on going
+omg take care of yourself out there
+well just take it one day at a time
+well hang in there because it gets better
+omg stay strong because you've got this
+I can't imagine how hard that is every single time
+I hope you feel better soon bro
+man keep your head up and stay positive
+everything happens for a reason man
+stay strong because you've got this my friend
+I feel for you so much end of story
+ngl I feel for you so much
+I feel for you so much no cap
+better days are coming for you period
+oh man chin up because tomorrow is a new day
+stay strong because you've got this fam
+for real praying for you and your family
+man hang in there because it gets better
+just take it one day at a time man
+listen hoping for the best for you
+yo praying for you and your family
+man you'll get through this I promise
+okay hang in there because it gets better
+haha praying for you and your family
+for real sending you lots of love and hugs
+not gonna lie this too shall pass in time
+listen I hope things get better for you soon
+dude this too shall pass in time
+praying for you and your family bro
+wishing you all the best no cap
+okay sending positive vibes your way
+I'm keeping you in my prayers haha
+not gonna lie that really sucks and I'm sorry
+sending positive vibes your way though
+be kind to yourself today for real
+well I'm sorry to hear about that
+omg keep your head up and stay positive
+you deserve so much better than this today
+sending healing energy your way haha
+keep your head up and stay positive no cap
+you are in my thoughts and prayers tbh
+take care of yourself out there and that is a fact
+dude I feel for you so much
+that really sucks and I'm sorry end of story
+just take it one day at a time period
+not gonna lie hang in there because it gets better
+yeah this too shall pass in time
+chin up because tomorrow is a new day man
+yo hang in there because it gets better
+you are in my thoughts and prayers man
+lol virtual hugs coming your way
+this too shall pass in time end of story
+stay strong because you've got this no lie
+hang in there because it gets better right now
+hang in there because it gets better all day long
+yo you are not alone in this
+seriously thinking of you during this hard time
+for real virtual hugs coming your way
+man stay strong because you've got this
+I'm so sorry you're going through this end of story
+dude things will work out in the end
+I'm sorry to hear about that no lie
+take care of yourself out there period
+man you are in my thoughts and prayers
+sending positive vibes your way all day long
+life is hard but you're tougher dude
+well you are stronger than you think
+seriously virtual hugs coming your way
+I hope you feel better soon just saying
+dude I'm sorry to hear about that
+man I'm so sorry you're going through this
+I mean everything happens for a reason
+look I'm so sorry you're going through this
+haha hang in there because it gets better
+yeah hang in there because it gets better
+well my heart goes out to you
+wishing you all the best 100 percent
+ngl you deserve so much better than this
+listen virtual hugs coming your way
+not gonna lie better days are coming for you
+virtual hugs coming your way though
+virtual hugs coming your way tbh
+sending healing energy your way lol
+virtual hugs coming your way my friend
+I mean you'll get through this I promise
+lol big hugs to you from me
+I hope things get better for you soon no lie
+you are stronger than you think and that is a fact
+ngl everything happens for a reason
+it will all be okay soon end of story
+life is hard but you're tougher man
+everything happens for a reason today
+I feel for you so much bro
+dude stay positive and keep on going
+sending healing energy your way 100 percent
+this too shall pass in time haha
+man I hope you feel better soon
+I'm sorry to hear about that period
+everything happens for a reason and that is a fact
+that sounds really hard to deal with today
+wishing you all the best and that is a fact
+things will work out in the end bro
+listen be kind to yourself today
+to be fair I'm keeping you in my prayers
+yeah virtual hugs coming your way
+sending healing energy your way no cap
+well you'll get through this I promise
+I'm sorry to hear about that for real
+I'm keeping you in my prayers all day long
+not gonna lie stay positive and keep on going
+I mean stay strong because you've got this
+I can't imagine how hard that is for real
+not gonna lie I can't imagine how hard that is
+okay big hugs to you from me
+I can't imagine how hard that is just saying
+man everything happens for a reason
+hoping for the best for you lol
+ngl I hope things get better for you soon
+sending healing energy your way period
+so sorry that happened to you man
+that really sucks and I'm sorry just saying
+yo big hugs to you from me
+things will work out in the end dude
+wow be kind to yourself today
+for real you are stronger than you think
+haha I'm sorry to hear about that
+oh man life is hard but you're tougher
+wow you'll get through this I promise
+hoping for the best for you no lie
+listen sending healing energy your way
+to be fair you are in my thoughts and prayers
+oh man this too shall pass in time
+my heart goes out to you no cap
+you deserve so much better than this all day long
+I mean you deserve so much better than this
+things will work out in the end just saying
+virtual hugs coming your way man
+ngl sending healing energy your way
+sending healing energy your way my friend
+I mean you are stronger than you think
+wow virtual hugs coming your way
+hang in there because it gets better though
+dude wishing you all the best
+yeah sending healing energy your way
+lol sending healing energy your way
+be kind to yourself today end of story
+you deserve so much better than this for real
+hoping for the best for you period
+wow sending you lots of love and hugs
+you are not alone in this every single time
+I'm keeping you in my prayers period
+I'm so sorry you're going through this man
+listen I hope you feel better soon
+better days are coming for you bro
+sending healing energy your way right now
+haha that sounds really hard to deal with
+big hugs to you from me tbh
+not gonna lie life is hard but you're tougher
+for real I'm so sorry you're going through this
+this too shall pass in time bro
+I mean so sorry that happened to you
+sending healing energy your way though
+yeah my heart goes out to you
+bro you'll get through this I promise
+man you deserve so much better than this
+wow better days are coming for you
+seriously sending you lots of love and hugs
+I feel for you so much dude
+listen thinking of you during this hard time
+omg I'm so sorry you're going through this
+dude big hugs to you from me
+listen so sorry that happened to you
+omg praying for you and your family
+I mean be kind to yourself today
+dude my heart goes out to you
+yo I'm keeping you in my prayers
+wishing you all the best every single time
+I hope things get better for you soon bro
+haha I can't imagine how hard that is
+well that really sucks and I'm sorry
+listen time heals all wounds in the end
+not gonna lie wishing you all the best
+sending positive vibes your way no cap
+so sorry that happened to you bro
+man wishing you all the best
+I'm so sorry you're going through this though
+keep your head up and stay positive man
+you'll get through this I promise dude
+dude I'm so sorry you're going through this
+be kind to yourself today my friend
+I mean life is hard but you're tougher
+just take it one day at a time today
+that really sucks and I'm sorry lol
+I'm so sorry you're going through this no cap
+praying for you and your family dude
+not gonna lie things will work out in the end
+just take it one day at a time haha
+keep your head up and stay positive and that is a fact
+haha you are not alone in this
+you are stronger than you think all day long
+wow praying for you and your family
+that sounds really hard to deal with though
+hoping for the best for you for real
+bro life is hard but you're tougher
+big hugs to you from me no cap
+not gonna lie virtual hugs coming your way
+hoping for the best for you fam
+haha sending positive vibes your way
+everything happens for a reason dude
+listen keep your head up and stay positive
+I hope you feel better soon haha
+virtual hugs coming your way for real
+I mean that really sucks and I'm sorry
+you are in my thoughts and prayers and that is a fact
+literally I hope you feel better soon
+man better days are coming for you
+thinking of you during this hard time and that is a fact
+oh man you'll get through this I promise
+I mean it will all be okay soon
+man sending positive vibes your way
+life is hard but you're tougher haha
+chin up because tomorrow is a new day period
+virtual hugs coming your way lol
+that really sucks and I'm sorry right now
+you deserve so much better than this no cap
+life is hard but you're tougher lol
+it will all be okay soon and that is a fact
+literally I hope things get better for you soon
+things will work out in the end every single time
+praying for you and your family man
+I hope things get better for you soon though
+my heart goes out to you fam
+wow keep your head up and stay positive
+man sending you lots of love and hugs
+you deserve so much better than this lol
+that sounds really hard to deal with for real
+oh man sending positive vibes your way
+I'm keeping you in my prayers right now
+just take it one day at a time all day long
+you'll get through this I promise no lie
+I can't imagine how hard that is end of story
+dude thinking of you during this hard time
+yeah big hugs to you from me
+dude it will all be okay soon
+stay positive and keep on going man
+I hope you feel better soon today
+literally sending you lots of love and hugs
+that really sucks and I'm sorry and that is a fact
+chin up because tomorrow is a new day dude
+this too shall pass in time lol
+I'm so sorry you're going through this for real
+big hugs to you from me though
+well everything happens for a reason
+literally my heart goes out to you
+haha take care of yourself out there
+you are not alone in this and that is a fact
+I'm sorry to hear about that all day long
+I can't imagine how hard that is haha
+you are in my thoughts and prayers end of story
+okay I'm keeping you in my prayers
+so sorry that happened to you for real
+dude praying for you and your family
+praying for you and your family all day long
+seriously keep your head up and stay positive
+lol better days are coming for you
+you are in my thoughts and prayers right now
+hoping for the best for you today
+yeah I hope you feel better soon
+listen it will all be okay soon
+wishing you all the best all day long
+you are not alone in this no lie
+sending positive vibes your way for real
+I mean sending positive vibes your way
+things will work out in the end though
+you'll get through this I promise no cap
+you are not alone in this my friend
+sending healing energy your way for real
+better days are coming for you every single time
+to be fair sending healing energy your way
+time heals all wounds in the end bro
+keep your head up and stay positive lol
+listen wishing you all the best
+take care of yourself out there all day long
+oh man sending healing energy your way
+okay I'm sorry to hear about that
+man things will work out in the end
+sending positive vibes your way just saying
+wow you are stronger than you think
+literally better days are coming for you
+everything happens for a reason no cap
+ngl hoping for the best for you
+hang in there because it gets better haha
+look thinking of you during this hard time
+life is hard but you're tougher though
+just take it one day at a time just saying
+wow chin up because tomorrow is a new day
+sending healing energy your way and that is a fact
+for real I'm keeping you in my prayers
+to be fair my heart goes out to you
+virtual hugs coming your way all day long
+everything happens for a reason lol
+okay you are in my thoughts and prayers
+I mean big hugs to you from me
+bro you are stronger than you think
+literally that really sucks and I'm sorry
+well you are in my thoughts and prayers
+sending healing energy your way bro
+virtual hugs coming your way no cap
+wow take care of yourself out there
+stay strong because you've got this every single time
+omg you are stronger than you think
+I'm so sorry you're going through this all day long
+wishing you all the best haha
+for real thinking of you during this hard time
+hoping for the best for you just saying
+look you deserve so much better than this
+to be fair stay strong because you've got this
+hoping for the best for you no cap
+I mean praying for you and your family
+dude just take it one day at a time
+not gonna lie my heart goes out to you
+you are not alone in this fam
+omg you deserve so much better than this
+better days are coming for you though
+take care of yourself out there for real
+hang in there because it gets better tbh
+I feel for you so much every single time
+well I feel for you so much
+not gonna lie you are stronger than you think
+you'll get through this I promise lol
+I feel for you so much no lie
+bro stay strong because you've got this
+better days are coming for you my friend
+bro I can't imagine how hard that is
+just take it one day at a time end of story
+okay sending healing energy your way
+okay you'll get through this I promise
+haha be kind to yourself today
+omg be kind to yourself today
+man hoping for the best for you
+praying for you and your family my friend
+dude I hope you feel better soon
+to be fair stay positive and keep on going
+okay keep your head up and stay positive
+this too shall pass in time for real
+you are not alone in this just saying
+sending you lots of love and hugs bro
+I hope things get better for you soon fam
+ngl big hugs to you from me
+well thinking of you during this hard time
+hang in there because it gets better today
+I hope things get better for you soon no cap
+that sounds really hard to deal with haha
+well I'm keeping you in my prayers
+life is hard but you're tougher tbh
+seriously just take it one day at a time
+things will work out in the end and that is a fact
+oh man I'm sorry to hear about that
+ngl I'm sorry to hear about that
+bro virtual hugs coming your way
+life is hard but you're tougher my friend
+I'm keeping you in my prayers fam
+oh man I hope things get better for you soon
+things will work out in the end 100 percent
+seriously I feel for you so much
+wow everything happens for a reason
+stay strong because you've got this tbh
+omg things will work out in the end
+wow stay positive and keep on going
+you'll get through this I promise fam
+so sorry that happened to you no lie
+life is hard but you're tougher and that is a fact
+I hope you feel better soon and that is a fact
+sending healing energy your way all day long
+sending positive vibes your way haha
+sending you lots of love and hugs and that is a fact
+I feel for you so much period
+oh man sending you lots of love and hugs
+sending positive vibes your way right now
+chin up because tomorrow is a new day my friend
+better days are coming for you tbh
+that really sucks and I'm sorry my friend
+better days are coming for you 100 percent
+bro big hugs to you from me
+sending you lots of love and hugs right now
+so sorry that happened to you period
+my heart goes out to you man
+ngl that sounds really hard to deal with
+hang in there because it gets better just saying
+okay hoping for the best for you
+take care of yourself out there today
+I'm keeping you in my prayers bro
+virtual hugs coming your way dude
+I hope you feel better soon lol
+everything happens for a reason all day long
+lol I feel for you so much
+my heart goes out to you today
+life is hard but you're tougher period
+sending you lots of love and hugs for real
+that sounds really hard to deal with end of story
+I'm sorry to hear about that and that is a fact
+not gonna lie everything happens for a reason
+I'm keeping you in my prayers just saying
+look this too shall pass in time
+lol time heals all wounds in the end
+yeah better days are coming for you
+lol my heart goes out to you
+listen I'm so sorry you're going through this
+be kind to yourself today 100 percent
+look be kind to yourself today
+chin up because tomorrow is a new day end of story
+man you are stronger than you think
+yo I can't imagine how hard that is
+life is hard but you're tougher just saying
+seriously so sorry that happened to you
+I'm sorry to hear about that end of story
+virtual hugs coming your way today
+not gonna lie chin up because tomorrow is a new day
+thinking of you during this hard time tbh
+take care of yourself out there bro
+omg better days are coming for you
+it will all be okay soon today
+okay I'm so sorry you're going through this
+you are stronger than you think fam
+things will work out in the end fam
+look sending you lots of love and hugs
+yeah life is hard but you're tougher
+yeah sending positive vibes your way
+I can't imagine how hard that is no cap
+seriously I can't imagine how hard that is
+take care of yourself out there my friend
+take care of yourself out there 100 percent
+yeah keep your head up and stay positive
+bro be kind to yourself today
+you are not alone in this lol
+for real you are not alone in this
+I feel for you so much today
+stay positive and keep on going tbh
+yo hoping for the best for you
+well big hugs to you from me
+better days are coming for you haha
+omg sending you lots of love and hugs
+lol you'll get through this I promise
+praying for you and your family fam
+keep your head up and stay positive 100 percent
+dude be kind to yourself today
+life is hard but you're tougher all day long
+well stay strong because you've got this
+seriously that sounds really hard to deal with
+listen better days are coming for you
+seriously my heart goes out to you
+yo just take it one day at a time
+dude virtual hugs coming your way
+just take it one day at a time tbh
+sending you lots of love and hugs 100 percent
+look it will all be okay soon
+to be fair I feel for you so much
+look I hope things get better for you soon
+omg stay positive and keep on going
+yeah things will work out in the end
+dude I'm keeping you in my prayers
+listen big hugs to you from me
+yeah thinking of you during this hard time
+my heart goes out to you though
+literally you are stronger than you think
+yo it will all be okay soon
+lol so sorry that happened to you
+time heals all wounds in the end just saying
+not gonna lie I hope things get better for you soon
+I hope things get better for you soon right now
+you deserve so much better than this haha
+hang in there because it gets better no lie
+hoping for the best for you man
+things will work out in the end for real
+haha I hope things get better for you soon
+omg it will all be okay soon
+be kind to yourself today period
+I'm keeping you in my prayers dude
+that really sucks and I'm sorry today
+haha sending healing energy your way
+praying for you and your family period
+yo virtual hugs coming your way
+oh man you deserve so much better than this
+life is hard but you're tougher 100 percent
+you deserve so much better than this fam
+wow big hugs to you from me
+praying for you and your family right now
+literally I can't imagine how hard that is
+time heals all wounds in the end period
+I hope you feel better soon 100 percent
+to be fair big hugs to you from me
+thinking of you during this hard time bro
+I can't imagine how hard that is though
+I'm sorry to hear about that my friend
+you are stronger than you think man
+life is hard but you're tougher for real
+time heals all wounds in the end no lie
+to be fair chin up because tomorrow is a new day
+I mean I hope things get better for you soon
+literally stay positive and keep on going
+hang in there because it gets better and that is a fact
+omg I'm sorry to hear about that
+you are in my thoughts and prayers though
+look praying for you and your family
+oh man you are not alone in this
+life is hard but you're tougher no lie
+bro praying for you and your family
+I'm keeping you in my prayers no cap
+haha I feel for you so much
+ngl this too shall pass in time
+time heals all wounds in the end right now
+oh man things will work out in the end
+chin up because tomorrow is a new day right now
+I'm keeping you in my prayers man
+wow I feel for you so much
+lol it will all be okay soon
+bro I'm so sorry you're going through this
+it will all be okay soon right now
+bro things will work out in the end
+chin up because tomorrow is a new day bro
+to be fair you'll get through this I promise
+virtual hugs coming your way right now
+praying for you and your family today
+yo so sorry that happened to you
+hang in there because it gets better end of story
+I hope you feel better soon no lie
+you deserve so much better than this though
+seriously this too shall pass in time
+look I feel for you so much
+dude you are in my thoughts and prayers
+listen stay positive and keep on going
+lol just take it one day at a time
+yeah I'm so sorry you're going through this
+lol sending you lots of love and hugs
+omg so sorry that happened to you
+omg that really sucks and I'm sorry
+listen I'm sorry to hear about that
+bro hang in there because it gets better
+ngl chin up because tomorrow is a new day
+big hugs to you from me today
+haha just take it one day at a time
+you are stronger than you think today
+stay positive and keep on going every single time
+you'll get through this I promise today
+thinking of you during this hard time fam
+to be fair you are stronger than you think
+better days are coming for you for real
+I hope things get better for you soon and that is a fact
+to be fair hoping for the best for you
+everything happens for a reason end of story
+things will work out in the end period
+I'm sorry to hear about that dude
+stay positive and keep on going no lie
+time heals all wounds in the end lol
+omg you are not alone in this
+I hope things get better for you soon period
+wow this too shall pass in time
+I hope you feel better soon dude
+time heals all wounds in the end fam
+keep your head up and stay positive though
+I'm sorry to hear about that 100 percent
+I feel for you so much man
+not gonna lie I hope you feel better soon
+I mean hoping for the best for you
+be kind to yourself today every single time
+yo I'm sorry to hear about that
+seriously I'm so sorry you're going through this
+you deserve so much better than this bro
+I'm sorry to hear about that tbh
+I'm keeping you in my prayers 100 percent
+sending healing energy your way end of story
+literally so sorry that happened to you
+everything happens for a reason every single time
+thinking of you during this hard time all day long
+dude chin up because tomorrow is a new day
+thinking of you during this hard time though
+to be fair better days are coming for you
+well life is hard but you're tougher
+keep your head up and stay positive period
+to be fair keep your head up and stay positive
+for real I hope things get better for you soon
+I mean I'm sorry to hear about that
+listen praying for you and your family
+I feel for you so much fam
+man this too shall pass in time
+not gonna lie I feel for you so much
+okay just take it one day at a time
+I'm sorry to hear about that today
+that really sucks and I'm sorry man
+you are stronger than you think bro
+so sorry that happened to you no cap
+omg everything happens for a reason
+big hugs to you from me and that is a fact
+well you are not alone in this
+things will work out in the end my friend
+oh man that really sucks and I'm sorry
+not gonna lie sending you lots of love and hugs
+better days are coming for you lol
+listen you are in my thoughts and prayers
+seriously hoping for the best for you
+that really sucks and I'm sorry no cap
+I'm sorry to hear about that haha
+I hope things get better for you soon tbh
+look keep your head up and stay positive
+thinking of you during this hard time every single time
+yo life is hard but you're tougher
+lol that sounds really hard to deal with
+wishing you all the best lol
+it will all be okay soon lol
+yo sending healing energy your way
+you are stronger than you think for real
+you deserve so much better than this just saying
+sending you lots of love and hugs tbh
+just take it one day at a time though
+you are stronger than you think end of story
+you are not alone in this man
+seriously it will all be okay soon
+my heart goes out to you right now
+that really sucks and I'm sorry 100 percent
+I can't imagine how hard that is bro
+wow it will all be okay soon
+I'm so sorry you're going through this my friend
+big hugs to you from me period
+thinking of you during this hard time man
+well hoping for the best for you
+take care of yourself out there every single time
+to be fair I can't imagine how hard that is
+just take it one day at a time my friend
+yeah I feel for you so much
+hoping for the best for you bro
+that really sucks and I'm sorry every single time
+well wishing you all the best
+man I hope things get better for you soon
+to be fair sending you lots of love and hugs
+praying for you and your family no lie
+haha everything happens for a reason
+I'm sorry to hear about that bro
+sending healing energy your way fam
+I can't imagine how hard that is no lie
+seriously you'll get through this I promise
+ngl be kind to yourself today
+yo I'm so sorry you're going through this
+omg sending healing energy your way
+for real time heals all wounds in the end
+wishing you all the best no lie
+haha hoping for the best for you
+literally time heals all wounds in the end
+that really sucks and I'm sorry all day long
+I'm so sorry you're going through this period
+sending positive vibes your way today
+dude hoping for the best for you
+literally hoping for the best for you
+it will all be okay soon period
+okay this too shall pass in time
+I can't imagine how hard that is my friend
+virtual hugs coming your way fam
+you are stronger than you think my friend
+lol you deserve so much better than this
+haha my heart goes out to you
+you are in my thoughts and prayers no cap
+sending you lots of love and hugs though
+I hope you feel better soon end of story
+not gonna lie big hugs to you from me
+dude keep your head up and stay positive
+literally chin up because tomorrow is a new day
+I hope you feel better soon man
+listen just take it one day at a time
+look sending positive vibes your way
+lol be kind to yourself today
+stay positive and keep on going dude
+man that sounds really hard to deal with
+I hope things get better for you soon dude
+lol sending positive vibes your way
+yeah that really sucks and I'm sorry
+yo stay strong because you've got this
+things will work out in the end haha
+lol hoping for the best for you
+this too shall pass in time though
+ngl take care of yourself out there
+everything happens for a reason tbh
+life is hard but you're tougher bro
+sending you lots of love and hugs dude
+bro my heart goes out to you
+just take it one day at a time no lie
+it will all be okay soon no cap
+seriously you deserve so much better than this
+I'm so sorry you're going through this lol
+stay positive and keep on going today
+hoping for the best for you every single time
+be kind to yourself today and that is a fact
+okay I feel for you so much
+take care of yourself out there end of story
+this too shall pass in time and that is a fact
+to be fair sending positive vibes your way
+man virtual hugs coming your way
+for real chin up because tomorrow is a new day
+everything happens for a reason for real
+literally just take it one day at a time
+you'll get through this I promise all day long
+omg just take it one day at a time
+omg I feel for you so much
+literally I feel for you so much
+you'll get through this I promise tbh
+things will work out in the end man
+I mean I feel for you so much
+better days are coming for you no cap
+look my heart goes out to you
+to be fair that really sucks and I'm sorry
+stay strong because you've got this 100 percent
+my heart goes out to you all day long
+I mean chin up because tomorrow is a new day
+to be fair everything happens for a reason
+my heart goes out to you tbh
+dude everything happens for a reason
+man so sorry that happened to you
+so sorry that happened to you fam
+literally stay strong because you've got this
+omg hoping for the best for you
+time heals all wounds in the end though
+be kind to yourself today all day long
+stay positive and keep on going fam
+you deserve so much better than this period
+my heart goes out to you for real
+praying for you and your family 100 percent
+bro thinking of you during this hard time
+I'm sorry to hear about that though
+thinking of you during this hard time dude
+to be fair hang in there because it gets better
+I'm keeping you in my prayers my friend
+you'll get through this I promise my friend
+I hope things get better for you soon my friend
+yeah you deserve so much better than this
+for real I hope you feel better soon
+hoping for the best for you though
+haha I'm so sorry you're going through this
+well I can't imagine how hard that is
+that sounds really hard to deal with every single time
+okay you deserve so much better than this
+I hope things get better for you soon all day long
+seriously time heals all wounds in the end
+sending you lots of love and hugs period
+literally life is hard but you're tougher
+wishing you all the best tbh
+wow sending positive vibes your way
+for real hang in there because it gets better
+big hugs to you from me every single time
+life is hard but you're tougher no cap
+listen stay strong because you've got this
+omg virtual hugs coming your way
+I mean wishing you all the best
+I'm so sorry you're going through this 100 percent
+well I hope things get better for you soon
+stay strong because you've got this for real
+well things will work out in the end
+yo I hope you feel better soon
+yo wishing you all the best
+ngl so sorry that happened to you
+ngl I hope you feel better soon
+you are stronger than you think tbh
+so sorry that happened to you haha
+sending positive vibes your way fam
+to be fair it will all be okay soon
+praying for you and your family every single time
+I feel for you so much just saying
+I'm so sorry you're going through this no lie
+so sorry that happened to you just saying
+I feel for you so much lol
+big hugs to you from me for real
+big hugs to you from me haha
+okay virtual hugs coming your way
+literally I'm keeping you in my prayers
+ngl stay positive and keep on going
+sending positive vibes your way my friend
+yo sending positive vibes your way
+haha so sorry that happened to you
+listen I'm keeping you in my prayers
+chin up because tomorrow is a new day no cap
+omg wishing you all the best
+sending you lots of love and hugs my friend
+man be kind to yourself today
+my heart goes out to you no lie
+to be fair so sorry that happened to you
+I hope you feel better soon no cap
+haha big hugs to you from me
+for real just take it one day at a time
+stay positive and keep on going bro
+well keep your head up and stay positive
+you'll get through this I promise every single time
+seriously I hope you feel better soon
+for real take care of yourself out there
+okay that really sucks and I'm sorry
+wow stay strong because you've got this
+big hugs to you from me end of story
+look take care of yourself out there
+literally virtual hugs coming your way
+so sorry that happened to you lol
+look I'm sorry to hear about that
+well so sorry that happened to you
+haha virtual hugs coming your way
+you are in my thoughts and prayers bro
+yeah time heals all wounds in the end
+so sorry that happened to you today
+well this too shall pass in time
+yo you deserve so much better than this
+life is hard but you're tougher end of story
+sending positive vibes your way and that is a fact
+I'm so sorry you're going through this right now
+it will all be okay soon though
+my heart goes out to you period
+okay you are stronger than you think
+bro just take it one day at a time
+okay I can't imagine how hard that is
+I hope things get better for you soon man
+oh man my heart goes out to you
+for real so sorry that happened to you
+wishing you all the best my friend
+oh man just take it one day at a time
+I mean thinking of you during this hard time
+I feel for you so much tbh
+not gonna lie just take it one day at a time
+chin up because tomorrow is a new day and that is a fact
+hang in there because it gets better my friend
+not gonna lie thinking of you during this hard time
+be kind to yourself today just saying
+chin up because tomorrow is a new day though
+wow I hope you feel better soon
+stay strong because you've got this and that is a fact
+omg I hope things get better for you soon
+sending positive vibes your way tbh
+this too shall pass in time my friend
+well be kind to yourself today
+not gonna lie praying for you and your family
+listen hang in there because it gets better
+be kind to yourself today no lie
+hoping for the best for you my friend
+you are in my thoughts and prayers 100 percent
+you are in my thoughts and prayers lol
+hoping for the best for you 100 percent
+ngl sending positive vibes your way
+you are in my thoughts and prayers for real
+I'm sorry to hear about that right now
+well stay positive and keep on going
+wishing you all the best today
+literally you are not alone in this
+stay positive and keep on going though
+lol I'm so sorry you're going through this
+sending you lots of love and hugs end of story
+sending healing energy your way just saying
+lol I can't imagine how hard that is
+dude you'll get through this I promise
+wow I hope things get better for you soon
+for real that sounds really hard to deal with
+wow you are in my thoughts and prayers
+my heart goes out to you lol
+for real stay strong because you've got this
+well praying for you and your family
+seriously you are in my thoughts and prayers
+lol chin up because tomorrow is a new day
+seriously I'm keeping you in my prayers
+look that sounds really hard to deal with
+that sounds really hard to deal with all day long
+you are not alone in this dude
+be kind to yourself today lol
+stay strong because you've got this just saying
+listen that really sucks and I'm sorry
+not gonna lie sending positive vibes your way
+keep your head up and stay positive tbh
+look hoping for the best for you
+sending healing energy your way man
+stay strong because you've got this today
+sending healing energy your way no lie
+for real sending healing energy your way
+just take it one day at a time dude
+that really sucks and I'm sorry fam
+everything happens for a reason just saying
+wow I'm keeping you in my prayers
+I hope you feel better soon all day long
+literally wishing you all the best
+it will all be okay soon my friend
+it will all be okay soon all day long
+wishing you all the best bro
+yo I hope things get better for you soon
+time heals all wounds in the end man
+omg my heart goes out to you
+yo everything happens for a reason
+oh man I feel for you so much
+for real better days are coming for you
+things will work out in the end all day long
+haha it will all be okay soon
+you deserve so much better than this my friend
+not gonna lie I'm sorry to hear about that
+I'm so sorry you're going through this bro
+lol keep your head up and stay positive
+I can't imagine how hard that is all day long
+I mean I can't imagine how hard that is
+everything happens for a reason 100 percent
+you'll get through this I promise 100 percent
+wow I can't imagine how hard that is
+hang in there because it gets better man
+oh man wishing you all the best
+ngl you'll get through this I promise
+I feel for you so much all day long
+that sounds really hard to deal with just saying
+that sounds really hard to deal with tbh
+I'm sorry to hear about that every single time
+bro hoping for the best for you
+just take it one day at a time no cap
+
+==============================
+PRAISE (signals approval and does not say what was done well) - 1250 phrases
+==============================
+
+this is the best thing I've seen today
+you did an amazing job on this
+you are so talented it's unreal
+what a great post this is
+you never fail to impress me
+I'm obsessed with this right now
+this is perfection in every way
+this is exactly how it's done
+ten out of ten would recommend
+hats off to you for this
+this is a masterpiece in my eyes
+one of the best posts I've seen
+this is why I follow you
+you are a legend for this
+I could look at this all day
+this is so good it's not even fair
+this is everything I wanted and more
+you knocked it out of the park
+pure gold from start to finish
+I wish I could like this twice
+this made the whole internet better
+you set the bar really high
+this is so underrated it's crazy
+best thing on my feed today
+you should be proud of this
+take my upvote because you earned it
+absolutely love this so much period
+this is top tier stuff dude
+you nailed it completely my friend
+look this is everything I wanted and more
+okay simply the best there is
+this deserves way more attention no cap
+this is a masterpiece in my eyes every single time
+this is pure quality content 100 percent
+well can't get enough of this
+wow ten out of ten would recommend
+dude this right here is greatness
+this is top tier stuff all day long
+to be fair absolutely love this so much
+to be fair pure gold from start to finish
+this is absolutely beautiful work right now
+well done on this one and that is a fact
+well I wish I could like this twice
+okay this is perfection in every way
+ten out of ten would recommend dude
+I love everything about this no cap
+listen best thing on my feed today
+keep up the great work no cap
+bro pure gold from start to finish
+you set the bar really high for real
+this is exactly how it's done period
+well you did an amazing job on this
+well done on this one right now
+this belongs in a museum no cap
+literally this is pure quality content
+this is why I follow you every single time
+this is the best thing I've seen today every single time
+listen this is why I follow you
+this is perfection in every way period
+simply the best there is lol
+this is so good it's not even fair though
+man this made the whole internet better
+this belongs in a museum bro
+for real this is the best thing I've seen today
+dude hats off to you for this
+to be fair this is perfection in every way
+this is everything I wanted and more 100 percent
+bro keep up the great work
+ngl what a great post this is
+yo this is exactly how it's done
+lol this is absolutely beautiful work
+bro hats off to you for this
+literally keep up the great work
+pure gold from start to finish no cap
+this belongs in a museum dude
+this is a masterpiece in my eyes no lie
+lol what a great post this is
+to be fair you nailed it completely
+literally you knocked it out of the park
+you should be proud of this 100 percent
+ngl I love everything about this
+you did an amazing job on this no lie
+absolutely love this so much dude
+this is everything I wanted and more all day long
+this is why I follow you dude
+you are a legend for this man
+I mean you set the bar really high
+dude absolutely love this so much
+look this is top tier stuff
+oh man keep up the great work
+you did an amazing job on this for real
+I wish I could like this twice 100 percent
+you did an amazing job on this all day long
+this is perfection in every way bro
+omg this deserves way more attention
+this is a masterpiece in my eyes tbh
+this is pure quality content though
+yeah I love everything about this
+this is why I follow you all day long
+this is so good it's not even fair dude
+literally this is perfection in every way
+can't get enough of this my friend
+well done on this one fam
+look I wish I could like this twice
+well done on this one bro
+this is pure quality content my friend
+literally this belongs in a museum
+to be fair this is absolutely beautiful work
+well this is the best thing I've seen today
+I wish I could like this twice no cap
+wow you set the bar really high
+to be fair this is so underrated it's crazy
+I could look at this all day all day long
+this is perfection in every way for real
+oh man this is the best thing I've seen today
+this is so underrated it's crazy every single time
+pure gold from start to finish every single time
+look this is perfection in every way
+well done on this one dude
+not gonna lie what a great post this is
+take my upvote because you earned it fam
+listen you are a legend for this
+this is perfection in every way every single time
+this is the best thing I've seen today just saying
+hats off to you for this man
+oh man I wish I could like this twice
+pure gold from start to finish right now
+well you knocked it out of the park
+absolutely love this so much and that is a fact
+this is everything I wanted and more and that is a fact
+to be fair simply the best there is
+I could look at this all day right now
+hats off to you for this for real
+oh man this is absolutely beautiful work
+this is perfection in every way no lie
+this is a masterpiece in my eyes just saying
+yeah this right here is greatness
+man this is the best thing I've seen today
+this is the best thing I've seen today and that is a fact
+simply the best there is though
+wow you did an amazing job on this
+listen I wish I could like this twice
+best thing on my feed today fam
+this is pure quality content lol
+pure gold from start to finish my friend
+this belongs in a museum lol
+I could look at this all day my friend
+this is top tier stuff lol
+bro this is the best thing I've seen today
+dude you should be proud of this
+yeah this is everything I wanted and more
+for real this is so good it's not even fair
+this is everything I wanted and more tbh
+I'm obsessed with this right now my friend
+I could look at this all day and that is a fact
+you nailed it completely just saying
+this is pure quality content all day long
+seriously you set the bar really high
+look this is why I follow you
+not gonna lie this is a masterpiece in my eyes
+you are a legend for this lol
+lol I wish I could like this twice
+hats off to you for this every single time
+I mean this is a masterpiece in my eyes
+ngl you are so talented it's unreal
+literally this made the whole internet better
+listen you are so talented it's unreal
+omg you never fail to impress me
+look well done on this one
+seriously this is so underrated it's crazy
+to be fair this is the best thing I've seen today
+this is a masterpiece in my eyes fam
+yeah best thing on my feed today
+listen absolutely love this so much
+you nailed it completely 100 percent
+seriously take my upvote because you earned it
+well ten out of ten would recommend
+you set the bar really high fam
+this is everything I wanted and more every single time
+this is pure quality content every single time
+you nailed it completely no lie
+okay keep up the great work
+for real can't get enough of this
+you should be proud of this dude
+you knocked it out of the park my friend
+bro this is absolutely beautiful work
+listen this is exactly how it's done
+for real this is a masterpiece in my eyes
+bro well done on this one
+I love everything about this man
+lol hats off to you for this
+for real best thing on my feed today
+simply the best there is every single time
+you set the bar really high period
+this is everything I wanted and more though
+omg I could look at this all day
+for real one of the best posts I've seen
+yeah take my upvote because you earned it
+simply the best there is all day long
+this is so underrated it's crazy and that is a fact
+oh man you are so talented it's unreal
+well absolutely love this so much
+oh man this belongs in a museum
+not gonna lie can't get enough of this
+this is absolutely beautiful work fam
+simply the best there is right now
+you are so talented it's unreal bro
+this is a masterpiece in my eyes all day long
+oh man this right here is greatness
+simply the best there is no lie
+well done on this one my friend
+yeah ten out of ten would recommend
+you set the bar really high no lie
+literally this is top tier stuff
+yo one of the best posts I've seen
+take my upvote because you earned it every single time
+listen pure gold from start to finish
+this right here is greatness just saying
+this belongs in a museum though
+I could look at this all day man
+this deserves way more attention every single time
+dude instant follow after seeing this
+can't get enough of this for real
+seriously absolutely love this so much
+you did an amazing job on this my friend
+literally ten out of ten would recommend
+haha you are so talented it's unreal
+what a great post this is though
+bro you never fail to impress me
+you did an amazing job on this haha
+literally you set the bar really high
+haha you knocked it out of the park
+seriously hats off to you for this
+you are so talented it's unreal for real
+this made the whole internet better end of story
+best thing on my feed today dude
+this is top tier stuff right now
+I could look at this all day haha
+literally this is the best thing I've seen today
+this is why I follow you right now
+okay ten out of ten would recommend
+can't get enough of this haha
+what a great post this is every single time
+man this is absolutely beautiful work
+you are a legend for this period
+hats off to you for this no lie
+omg this is absolutely beautiful work
+yeah this is pure quality content
+this is pure quality content fam
+you are a legend for this tbh
+yo this is so underrated it's crazy
+listen this is pure quality content
+man this is pure quality content
+I love everything about this for real
+to be fair I'm obsessed with this right now
+for real ten out of ten would recommend
+okay you should be proud of this
+dude this is so underrated it's crazy
+wow instant follow after seeing this
+best thing on my feed today today
+yo ten out of ten would recommend
+not gonna lie instant follow after seeing this
+yo this is a masterpiece in my eyes
+best thing on my feed today end of story
+this is why I follow you just saying
+hats off to you for this and that is a fact
+keep up the great work every single time
+keep up the great work all day long
+not gonna lie I could look at this all day
+this is everything I wanted and more no cap
+you never fail to impress me fam
+you knocked it out of the park all day long
+you did an amazing job on this today
+yeah this is the best thing I've seen today
+dude this is perfection in every way
+yo this is everything I wanted and more
+seriously this belongs in a museum
+to be fair this made the whole internet better
+absolutely love this so much no lie
+lol well done on this one
+instant follow after seeing this dude
+this is so underrated it's crazy period
+seriously ten out of ten would recommend
+yo this is so good it's not even fair
+seriously well done on this one
+I mean this is absolutely beautiful work
+you are so talented it's unreal tbh
+I love everything about this fam
+this made the whole internet better for real
+this is so good it's not even fair all day long
+pure gold from start to finish though
+I mean this is so good it's not even fair
+hats off to you for this my friend
+lol one of the best posts I've seen
+what a great post this is for real
+can't get enough of this just saying
+man this is everything I wanted and more
+this is absolutely beautiful work today
+haha hats off to you for this
+ngl this right here is greatness
+pure gold from start to finish and that is a fact
+look keep up the great work
+well this is everything I wanted and more
+I mean I'm obsessed with this right now
+this is so underrated it's crazy all day long
+well this right here is greatness
+for real what a great post this is
+take my upvote because you earned it my friend
+haha I wish I could like this twice
+bro this deserves way more attention
+this is so good it's not even fair right now
+you are a legend for this no lie
+for real you should be proud of this
+I mean this deserves way more attention
+haha this is a masterpiece in my eyes
+bro this is exactly how it's done
+I mean this is perfection in every way
+one of the best posts I've seen haha
+pure gold from start to finish haha
+oh man this made the whole internet better
+keep up the great work my friend
+you are a legend for this dude
+ten out of ten would recommend tbh
+not gonna lie keep up the great work
+this is so good it's not even fair lol
+well you should be proud of this
+can't get enough of this dude
+this made the whole internet better my friend
+lol this is pure quality content
+well I'm obsessed with this right now
+for real this is perfection in every way
+one of the best posts I've seen no cap
+dude this is exactly how it's done
+pure gold from start to finish end of story
+this made the whole internet better no lie
+I love everything about this lol
+man you did an amazing job on this
+I could look at this all day just saying
+dude one of the best posts I've seen
+this is a masterpiece in my eyes today
+you should be proud of this just saying
+omg this is top tier stuff
+I could look at this all day fam
+you set the bar really high man
+I love everything about this dude
+you nailed it completely right now
+you nailed it completely for real
+man well done on this one
+what a great post this is dude
+literally this is so good it's not even fair
+not gonna lie absolutely love this so much
+I'm obsessed with this right now just saying
+this is perfection in every way 100 percent
+omg this is a masterpiece in my eyes
+absolutely love this so much fam
+can't get enough of this fam
+this belongs in a museum my friend
+I'm obsessed with this right now today
+this is exactly how it's done every single time
+I mean what a great post this is
+this is so underrated it's crazy just saying
+oh man ten out of ten would recommend
+oh man you never fail to impress me
+you are so talented it's unreal though
+this is everything I wanted and more man
+literally you should be proud of this
+you did an amazing job on this man
+yo best thing on my feed today
+instant follow after seeing this haha
+you never fail to impress me today
+this is so underrated it's crazy for real
+haha take my upvote because you earned it
+you knocked it out of the park dude
+dude take my upvote because you earned it
+yeah you did an amazing job on this
+this right here is greatness lol
+okay this is so underrated it's crazy
+yo this is the best thing I've seen today
+I love everything about this all day long
+I mean you are so talented it's unreal
+keep up the great work end of story
+bro simply the best there is
+oh man you should be proud of this
+oh man you are a legend for this
+ten out of ten would recommend haha
+best thing on my feed today bro
+wow I'm obsessed with this right now
+this is why I follow you haha
+this is perfection in every way just saying
+yeah this is why I follow you
+omg you are a legend for this
+haha this is top tier stuff
+you never fail to impress me 100 percent
+this is so underrated it's crazy haha
+you are so talented it's unreal period
+this is a masterpiece in my eyes though
+keep up the great work right now
+haha you set the bar really high
+you knocked it out of the park haha
+I wish I could like this twice just saying
+this is perfection in every way tbh
+lol you did an amazing job on this
+best thing on my feed today no lie
+yeah you should be proud of this
+this right here is greatness for real
+keep up the great work man
+okay this belongs in a museum
+this is perfection in every way right now
+you are so talented it's unreal all day long
+ngl this deserves way more attention
+look absolutely love this so much
+dude simply the best there is
+I'm obsessed with this right now fam
+this is everything I wanted and more dude
+literally this is a masterpiece in my eyes
+seriously this made the whole internet better
+this right here is greatness all day long
+you never fail to impress me end of story
+for real you are a legend for this
+this is everything I wanted and more haha
+lol this right here is greatness
+this is perfection in every way though
+this is top tier stuff 100 percent
+ten out of ten would recommend and that is a fact
+this right here is greatness tbh
+well simply the best there is
+pure gold from start to finish today
+this is exactly how it's done dude
+not gonna lie this is exactly how it's done
+keep up the great work though
+to be fair this is everything I wanted and more
+this is exactly how it's done for real
+this deserves way more attention my friend
+for real I'm obsessed with this right now
+look you did an amazing job on this
+this is pure quality content haha
+I wish I could like this twice every single time
+ngl this is perfection in every way
+this is exactly how it's done all day long
+I wish I could like this twice tbh
+I mean this is the best thing I've seen today
+look what a great post this is
+what a great post this is man
+literally you are so talented it's unreal
+yeah simply the best there is
+I love everything about this bro
+this made the whole internet better haha
+yo well done on this one
+haha this is the best thing I've seen today
+you never fail to impress me haha
+look this is so good it's not even fair
+listen you never fail to impress me
+for real this is everything I wanted and more
+you knocked it out of the park just saying
+best thing on my feed today for real
+you never fail to impress me period
+listen keep up the great work
+wow you knocked it out of the park
+I could look at this all day period
+this deserves way more attention haha
+literally best thing on my feed today
+listen this belongs in a museum
+not gonna lie I wish I could like this twice
+ngl this is why I follow you
+take my upvote because you earned it period
+dude I wish I could like this twice
+okay I love everything about this
+bro you are so talented it's unreal
+ten out of ten would recommend every single time
+literally what a great post this is
+this deserves way more attention today
+this is why I follow you 100 percent
+lol you set the bar really high
+haha I'm obsessed with this right now
+well done on this one no cap
+I mean pure gold from start to finish
+this is perfection in every way end of story
+you set the bar really high just saying
+take my upvote because you earned it right now
+omg hats off to you for this
+yeah instant follow after seeing this
+not gonna lie pure gold from start to finish
+I could look at this all day no lie
+wow this belongs in a museum
+you set the bar really high all day long
+to be fair this is why I follow you
+dude can't get enough of this
+to be fair what a great post this is
+bro one of the best posts I've seen
+keep up the great work for real
+I mean this is everything I wanted and more
+you knocked it out of the park lol
+best thing on my feed today just saying
+I love everything about this my friend
+you should be proud of this right now
+ngl best thing on my feed today
+wow this is perfection in every way
+man take my upvote because you earned it
+you are a legend for this and that is a fact
+absolutely love this so much all day long
+haha ten out of ten would recommend
+you are a legend for this though
+can't get enough of this 100 percent
+this is so good it's not even fair tbh
+for real instant follow after seeing this
+lol this is exactly how it's done
+best thing on my feed today my friend
+instant follow after seeing this all day long
+look I'm obsessed with this right now
+literally instant follow after seeing this
+this is a masterpiece in my eyes haha
+you did an amazing job on this and that is a fact
+look I love everything about this
+listen can't get enough of this
+seriously this is top tier stuff
+for real keep up the great work
+dude pure gold from start to finish
+I could look at this all day tbh
+this right here is greatness fam
+literally this deserves way more attention
+you did an amazing job on this period
+you never fail to impress me tbh
+one of the best posts I've seen fam
+okay you never fail to impress me
+this is why I follow you no cap
+for real this is why I follow you
+listen I love everything about this
+this is so good it's not even fair fam
+for real this is so underrated it's crazy
+dude you are so talented it's unreal
+I mean you should be proud of this
+yeah pure gold from start to finish
+not gonna lie this is everything I wanted and more
+this made the whole internet better no cap
+bro this is a masterpiece in my eyes
+listen well done on this one
+dude this belongs in a museum
+to be fair you should be proud of this
+you set the bar really high dude
+lol absolutely love this so much
+you are a legend for this 100 percent
+well done on this one today
+man pure gold from start to finish
+omg this is why I follow you
+this is top tier stuff man
+seriously this is pure quality content
+this is why I follow you fam
+haha you should be proud of this
+not gonna lie well done on this one
+this made the whole internet better all day long
+haha this is exactly how it's done
+this deserves way more attention period
+seriously you should be proud of this
+I mean you did an amazing job on this
+to be fair ten out of ten would recommend
+this is why I follow you and that is a fact
+this is the best thing I've seen today right now
+omg instant follow after seeing this
+yo you should be proud of this
+to be fair you are so talented it's unreal
+you should be proud of this man
+you never fail to impress me bro
+oh man this is exactly how it's done
+pure gold from start to finish fam
+well done on this one all day long
+literally I could look at this all day
+bro absolutely love this so much
+seriously I love everything about this
+this is a masterpiece in my eyes and that is a fact
+this made the whole internet better just saying
+oh man can't get enough of this
+this is exactly how it's done man
+I mean this made the whole internet better
+this deserves way more attention and that is a fact
+you never fail to impress me and that is a fact
+this right here is greatness and that is a fact
+this right here is greatness today
+wow this is pure quality content
+you should be proud of this period
+wow I love everything about this
+well one of the best posts I've seen
+oh man I'm obsessed with this right now
+oh man pure gold from start to finish
+bro this right here is greatness
+I mean well done on this one
+this right here is greatness no cap
+this is so good it's not even fair man
+well well done on this one
+I wish I could like this twice and that is a fact
+I mean this is top tier stuff
+I could look at this all day though
+listen hats off to you for this
+I'm obsessed with this right now for real
+simply the best there is dude
+to be fair well done on this one
+look this is absolutely beautiful work
+I wish I could like this twice man
+literally one of the best posts I've seen
+literally pure gold from start to finish
+haha best thing on my feed today
+you never fail to impress me dude
+this is top tier stuff end of story
+this is so underrated it's crazy tbh
+keep up the great work tbh
+one of the best posts I've seen end of story
+this is so good it's not even fair period
+seriously one of the best posts I've seen
+absolutely love this so much right now
+wow this is why I follow you
+well done on this one lol
+simply the best there is fam
+look this belongs in a museum
+this deserves way more attention for real
+this is everything I wanted and more no lie
+you are a legend for this fam
+to be fair you never fail to impress me
+dude ten out of ten would recommend
+haha simply the best there is
+yeah I wish I could like this twice
+instant follow after seeing this lol
+man can't get enough of this
+this is pure quality content end of story
+this made the whole internet better and that is a fact
+haha this deserves way more attention
+this made the whole internet better every single time
+literally this is exactly how it's done
+yo instant follow after seeing this
+pure gold from start to finish tbh
+not gonna lie take my upvote because you earned it
+okay pure gold from start to finish
+oh man you did an amazing job on this
+best thing on my feed today though
+omg take my upvote because you earned it
+haha you did an amazing job on this
+pure gold from start to finish for real
+this is pure quality content man
+this deserves way more attention just saying
+okay this is pure quality content
+wow one of the best posts I've seen
+one of the best posts I've seen for real
+what a great post this is no lie
+hats off to you for this bro
+bro you are a legend for this
+this is perfection in every way lol
+this is the best thing I've seen today man
+absolutely love this so much end of story
+wow this is the best thing I've seen today
+haha I love everything about this
+okay absolutely love this so much
+ten out of ten would recommend bro
+what a great post this is haha
+this right here is greatness though
+okay this made the whole internet better
+listen take my upvote because you earned it
+this is why I follow you man
+yeah keep up the great work
+for real this is absolutely beautiful work
+you are so talented it's unreal my friend
+listen instant follow after seeing this
+okay what a great post this is
+best thing on my feed today 100 percent
+seriously this right here is greatness
+you are a legend for this haha
+listen you set the bar really high
+well this is perfection in every way
+you nailed it completely no cap
+haha well done on this one
+listen you knocked it out of the park
+yo hats off to you for this
+you knocked it out of the park man
+wow this is everything I wanted and more
+this is absolutely beautiful work my friend
+this is why I follow you lol
+I'm obsessed with this right now and that is a fact
+for real this made the whole internet better
+well take my upvote because you earned it
+you did an amazing job on this 100 percent
+this is absolutely beautiful work no lie
+this is top tier stuff my friend
+dude this is everything I wanted and more
+you are so talented it's unreal today
+yeah what a great post this is
+absolutely love this so much for real
+take my upvote because you earned it tbh
+you nailed it completely and that is a fact
+best thing on my feed today right now
+take my upvote because you earned it no lie
+dude this is a masterpiece in my eyes
+I mean ten out of ten would recommend
+what a great post this is right now
+well this is a masterpiece in my eyes
+you are a legend for this all day long
+keep up the great work bro
+you are so talented it's unreal no cap
+hats off to you for this dude
+this is top tier stuff fam
+this is absolutely beautiful work just saying
+haha this is everything I wanted and more
+this is absolutely beautiful work man
+okay this is the best thing I've seen today
+you are so talented it's unreal man
+wow you never fail to impress me
+man I'm obsessed with this right now
+ngl instant follow after seeing this
+yo this is why I follow you
+you never fail to impress me my friend
+this is a masterpiece in my eyes my friend
+oh man you knocked it out of the park
+dude I love everything about this
+omg this made the whole internet better
+pure gold from start to finish lol
+look you should be proud of this
+I mean this belongs in a museum
+omg this is everything I wanted and more
+omg this is pure quality content
+not gonna lie this is so good it's not even fair
+haha one of the best posts I've seen
+you set the bar really high every single time
+one of the best posts I've seen 100 percent
+well best thing on my feed today
+yo this made the whole internet better
+pure gold from start to finish period
+simply the best there is and that is a fact
+I wish I could like this twice bro
+this is pure quality content just saying
+not gonna lie I'm obsessed with this right now
+wow this is a masterpiece in my eyes
+for real this deserves way more attention
+omg you did an amazing job on this
+not gonna lie simply the best there is
+ngl hats off to you for this
+this right here is greatness 100 percent
+I'm obsessed with this right now man
+seriously you did an amazing job on this
+look you are a legend for this
+oh man you set the bar really high
+omg well done on this one
+best thing on my feed today no cap
+I wish I could like this twice all day long
+lol this is everything I wanted and more
+to be fair this belongs in a museum
+ngl you knocked it out of the park
+this is the best thing I've seen today end of story
+this is pure quality content dude
+you are so talented it's unreal haha
+I could look at this all day every single time
+pure gold from start to finish man
+seriously this is everything I wanted and more
+seriously can't get enough of this
+yo can't get enough of this
+not gonna lie ten out of ten would recommend
+I mean simply the best there is
+pure gold from start to finish bro
+yeah this deserves way more attention
+haha instant follow after seeing this
+this is top tier stuff haha
+not gonna lie best thing on my feed today
+absolutely love this so much no cap
+not gonna lie one of the best posts I've seen
+well hats off to you for this
+dude you did an amazing job on this
+you knocked it out of the park and that is a fact
+wow this right here is greatness
+yeah this is top tier stuff
+lol this is top tier stuff
+bro I'm obsessed with this right now
+can't get enough of this period
+this is top tier stuff no cap
+absolutely love this so much my friend
+well done on this one haha
+this is exactly how it's done though
+this is the best thing I've seen today period
+I'm obsessed with this right now end of story
+yo this belongs in a museum
+this is top tier stuff today
+omg what a great post this is
+simply the best there is 100 percent
+this is pure quality content and that is a fact
+ten out of ten would recommend though
+for real simply the best there is
+absolutely love this so much haha
+this is top tier stuff bro
+you should be proud of this all day long
+this belongs in a museum haha
+okay hats off to you for this
+you knocked it out of the park today
+ngl this is absolutely beautiful work
+look simply the best there is
+keep up the great work 100 percent
+oh man simply the best there is
+what a great post this is no cap
+wow well done on this one
+you nailed it completely end of story
+I wish I could like this twice period
+hats off to you for this just saying
+for real I wish I could like this twice
+okay this is why I follow you
+this is exactly how it's done today
+lol this is so good it's not even fair
+for real this is pure quality content
+listen this deserves way more attention
+ten out of ten would recommend 100 percent
+bro this is why I follow you
+I mean you never fail to impress me
+well you never fail to impress me
+lol instant follow after seeing this
+this is top tier stuff tbh
+look you are so talented it's unreal
+you never fail to impress me right now
+this is everything I wanted and more right now
+this right here is greatness dude
+you set the bar really high bro
+you are so talented it's unreal 100 percent
+one of the best posts I've seen though
+wow this deserves way more attention
+haha this is so good it's not even fair
+this right here is greatness haha
+I could look at this all day for real
+this is the best thing I've seen today 100 percent
+wow you are so talented it's unreal
+this is a masterpiece in my eyes bro
+ten out of ten would recommend man
+man this is perfection in every way
+not gonna lie this is pure quality content
+for real I could look at this all day
+keep up the great work haha
+you set the bar really high lol
+I love everything about this though
+listen this is a masterpiece in my eyes
+this is so underrated it's crazy fam
+ngl you set the bar really high
+this is a masterpiece in my eyes right now
+well this is pure quality content
+this belongs in a museum man
+this is absolutely beautiful work every single time
+yeah you set the bar really high
+wow this is exactly how it's done
+you set the bar really high and that is a fact
+look best thing on my feed today
+this deserves way more attention dude
+you should be proud of this every single time
+well keep up the great work
+yeah I could look at this all day
+omg simply the best there is
+literally I wish I could like this twice
+you are a legend for this bro
+can't get enough of this no cap
+man this belongs in a museum
+instant follow after seeing this no cap
+look I could look at this all day
+this is absolutely beautiful work end of story
+oh man this is a masterpiece in my eyes
+seriously I'm obsessed with this right now
+for real pure gold from start to finish
+seriously instant follow after seeing this
+I love everything about this period
+this is a masterpiece in my eyes 100 percent
+I wish I could like this twice lol
+yo take my upvote because you earned it
+haha this right here is greatness
+take my upvote because you earned it just saying
+this is why I follow you today
+seriously what a great post this is
+I mean you nailed it completely
+for real you nailed it completely
+to be fair this deserves way more attention
+man you are so talented it's unreal
+well I could look at this all day
+ngl this is exactly how it's done
+omg this is the best thing I've seen today
+wow simply the best there is
+man you knocked it out of the park
+hats off to you for this haha
+bro this is everything I wanted and more
+omg you are so talented it's unreal
+okay this is so good it's not even fair
+you set the bar really high end of story
+take my upvote because you earned it end of story
+okay instant follow after seeing this
+well done on this one for real
+okay take my upvote because you earned it
+you did an amazing job on this every single time
+this is absolutely beautiful work though
+this right here is greatness bro
+omg ten out of ten would recommend
+omg I love everything about this
+oh man I could look at this all day
+this is perfection in every way no cap
+yo simply the best there is
+you did an amazing job on this dude
+ngl well done on this one
+oh man this is why I follow you
+you knocked it out of the park tbh
+I'm obsessed with this right now haha
+this is why I follow you though
+you did an amazing job on this end of story
+yeah this is so good it's not even fair
+I wish I could like this twice end of story
+this is so underrated it's crazy dude
+simply the best there is for real
+yeah you are so talented it's unreal
+yeah well done on this one
+this is everything I wanted and more for real
+oh man I love everything about this
+lol I love everything about this
+to be fair you did an amazing job on this
+listen this is top tier stuff
+I wish I could like this twice dude
+yo you are a legend for this
+I mean I love everything about this
+one of the best posts I've seen man
+one of the best posts I've seen just saying
+instant follow after seeing this fam
+yo you are so talented it's unreal
+ngl this is a masterpiece in my eyes
+you did an amazing job on this bro
+I love everything about this today
+I mean this is why I follow you
+okay this is top tier stuff
+seriously this is absolutely beautiful work
+hats off to you for this period
+simply the best there is no cap
+for real this right here is greatness
+oh man hats off to you for this
+this is perfection in every way man
+I wish I could like this twice my friend
+instant follow after seeing this my friend
+wow best thing on my feed today
+yo what a great post this is
+ten out of ten would recommend today
+lol this is so underrated it's crazy
+for real you did an amazing job on this
+yo you never fail to impress me
+man I love everything about this
+this deserves way more attention lol
+this belongs in a museum every single time
+I wish I could like this twice no lie
+to be fair you set the bar really high
+lol you knocked it out of the park
+to be fair hats off to you for this
+this belongs in a museum fam
+okay this is absolutely beautiful work
+this belongs in a museum period
+seriously this is the best thing I've seen today
+I mean take my upvote because you earned it
+oh man this is pure quality content
+you are so talented it's unreal dude
+ten out of ten would recommend just saying
+you did an amazing job on this just saying
+bro this is perfection in every way
+okay best thing on my feed today
+this made the whole internet better dude
+what a great post this is today
+this is a masterpiece in my eyes for real
+simply the best there is period
+absolutely love this so much 100 percent
+ngl you should be proud of this
+I'm obsessed with this right now though
+ten out of ten would recommend my friend
+look this deserves way more attention
+ngl this made the whole internet better
+look you never fail to impress me
+I love everything about this haha
+man this is a masterpiece in my eyes
+ten out of ten would recommend period
+this is so good it's not even fair just saying
+oh man this is so good it's not even fair
+seriously this is a masterpiece in my eyes
+I wish I could like this twice haha
+hats off to you for this all day long
+best thing on my feed today all day long
+this is everything I wanted and more end of story
+well this is absolutely beautiful work
+wow you are a legend for this
+for real I love everything about this
+seriously this is perfection in every way
+wow what a great post this is
+this made the whole internet better man
+well this made the whole internet better
+absolutely love this so much today
+this right here is greatness period
+you should be proud of this lol
+one of the best posts I've seen period
+keep up the great work fam
+absolutely love this so much bro
+look you knocked it out of the park
+best thing on my feed today every single time
+yo this right here is greatness
+okay you knocked it out of the park
+yo pure gold from start to finish
+I mean this is pure quality content
+lol I could look at this all day
+hats off to you for this 100 percent
+ngl take my upvote because you earned it
+instant follow after seeing this bro
+take my upvote because you earned it 100 percent
+this is absolutely beautiful work tbh
+hats off to you for this right now
+I could look at this all day bro
+this is perfection in every way today
+yeah this belongs in a museum
+well you are so talented it's unreal
+haha this belongs in a museum
+this is pure quality content no lie
+oh man take my upvote because you earned it
+one of the best posts I've seen lol
+this is the best thing I've seen today bro
+one of the best posts I've seen my friend
+bro you should be proud of this
+okay this is exactly how it's done
+this is exactly how it's done lol
+yo you did an amazing job on this
+this is why I follow you no lie
+this is absolutely beautiful work no cap
+this is exactly how it's done my friend
+not gonna lie you nailed it completely
+okay you are a legend for this
+this is the best thing I've seen today my friend
+dude you set the bar really high
+best thing on my feed today period
+this is top tier stuff period
+yo this is perfection in every way
+wow this is absolutely beautiful work
+this is the best thing I've seen today today
+I mean hats off to you for this
+listen simply the best there is
+instant follow after seeing this period
+wow pure gold from start to finish
+you knocked it out of the park though
+keep up the great work today
+I'm obsessed with this right now dude
+you set the bar really high right now
+listen this right here is greatness
+take my upvote because you earned it today
+dude well done on this one
+man one of the best posts I've seen
+bro this made the whole internet better
+this belongs in a museum tbh
+you are so talented it's unreal lol
+this is so good it's not even fair no lie
+this is pure quality content no cap
+you set the bar really high my friend
+for real this is exactly how it's done
+omg I wish I could like this twice
+keep up the great work period
+hats off to you for this tbh
+you are so talented it's unreal end of story
+dude this is pure quality content
+I mean keep up the great work
+you are so talented it's unreal no lie
+not gonna lie you did an amazing job on this
+this is so good it's not even fair and that is a fact
+listen this is everything I wanted and more
+you should be proud of this for real
+I'm obsessed with this right now period
+dude keep up the great work
+ngl keep up the great work
+this is the best thing I've seen today though
+yeah you never fail to impress me
+this is exactly how it's done right now
+this is pure quality content right now
+you never fail to impress me every single time
+what a great post this is lol
+literally simply the best there is
+man I wish I could like this twice
+dude this made the whole internet better
+yo I could look at this all day
+this is everything I wanted and more today
+ngl one of the best posts I've seen
+ngl this is top tier stuff
+I mean I could look at this all day
+literally I'm obsessed with this right now
+I mean this right here is greatness
+this deserves way more attention though
+this is top tier stuff no lie
+this is the best thing I've seen today tbh
+I mean you are a legend for this
+lol ten out of ten would recommend
+ngl I could look at this all day
+man I could look at this all day
+literally can't get enough of this
+lol you never fail to impress me
+not gonna lie this is the best thing I've seen today
+seriously you are a legend for this
+this is the best thing I've seen today for real
+this deserves way more attention right now
+not gonna lie this belongs in a museum
+oh man you nailed it completely
+this is top tier stuff and that is a fact
+instant follow after seeing this right now
+wow this is so underrated it's crazy
+yeah this made the whole internet better
+listen I'm obsessed with this right now
+ngl you never fail to impress me
+yo keep up the great work
+listen ten out of ten would recommend
+absolutely love this so much man
+lol take my upvote because you earned it
+yeah this is so underrated it's crazy
+what a great post this is bro
+dude you knocked it out of the park
+not gonna lie this is so underrated it's crazy
+hats off to you for this though
+I love everything about this no lie
+well this is why I follow you
+look can't get enough of this
+ngl this is everything I wanted and more
+seriously pure gold from start to finish
+you never fail to impress me no cap
+well you are a legend for this
+omg I'm obsessed with this right now
+this made the whole internet better right now
+man this is so good it's not even fair
+simply the best there is man
+listen I could look at this all day
+seriously I could look at this all day
+not gonna lie you are so talented it's unreal
+absolutely love this so much every single time
+this is top tier stuff just saying
+to be fair I wish I could like this twice
+this is exactly how it's done no lie
+listen this made the whole internet better
+ngl this is the best thing I've seen today
+I love everything about this every single time
+this is so good it's not even fair every single time
+bro ten out of ten would recommend
+literally I love everything about this
+well you set the bar really high
+you knocked it out of the park for real
+I love everything about this right now
+well done on this one though
+omg keep up the great work
+well I love everything about this
+listen this is perfection in every way
+literally hats off to you for this
+listen this is the best thing I've seen today
+this deserves way more attention tbh
+instant follow after seeing this today
+I mean best thing on my feed today
+this is exactly how it's done and that is a fact
+lol can't get enough of this
+this is exactly how it's done no cap
+you never fail to impress me just saying
+you knocked it out of the park fam
+bro this is so good it's not even fair
+hats off to you for this end of story
+you did an amazing job on this though
+you are a legend for this right now
+you did an amazing job on this tbh
+dude this is top tier stuff
+lol keep up the great work
+you knocked it out of the park right now
+this is why I follow you my friend
+not gonna lie this right here is greatness
+this belongs in a museum 100 percent
+I mean you knocked it out of the park
+this is the best thing I've seen today no lie
+yeah one of the best posts I've seen
+I could look at this all day today
+omg you should be proud of this
+okay well done on this one
+this is everything I wanted and more bro
+this is a masterpiece in my eyes dude
+haha I could look at this all day
+can't get enough of this end of story
+this right here is greatness every single time
+instant follow after seeing this tbh
+hats off to you for this no cap
+this made the whole internet better though
+omg this is exactly how it's done
+look this is pure quality content
+you nailed it completely every single time
+this is so good it's not even fair 100 percent
+to be fair keep up the great work
+not gonna lie this is absolutely beautiful work
+look pure gold from start to finish
+man this right here is greatness
+can't get enough of this and that is a fact
+for real you are so talented it's unreal
+omg you set the bar really high
+well this is so good it's not even fair
+ngl you are a legend for this
+best thing on my feed today haha
+instant follow after seeing this and that is a fact
+you did an amazing job on this no cap
+yeah this is perfection in every way
+this is the best thing I've seen today all day long
+I love everything about this just saying
+man hats off to you for this
+this is so good it's not even fair for real
+this is perfection in every way all day long
+this is so good it's not even fair bro
+ten out of ten would recommend all day long
+best thing on my feed today tbh
+haha pure gold from start to finish
+to be fair this is top tier stuff
+this belongs in a museum and that is a fact
+bro I could look at this all day
+this is so underrated it's crazy 100 percent
+this is pure quality content today
+oh man absolutely love this so much
+you should be proud of this fam
+to be fair instant follow after seeing this
+well done on this one tbh
+man this is exactly how it's done
+not gonna lie this is why I follow you
+wow hats off to you for this
+I could look at this all day dude
+oh man this is perfection in every way
+bro this is pure quality content
+literally this is absolutely beautiful work
+man what a great post this is
+not gonna lie you should be proud of this
+I'm obsessed with this right now all day long
+this is the best thing I've seen today lol
+can't get enough of this lol
+not gonna lie this made the whole internet better
+this is perfection in every way dude
+you are a legend for this for real
+yo I love everything about this
+listen what a great post this is
+absolutely love this so much just saying
+this is the best thing I've seen today fam
+literally this is everything I wanted and more
+haha this is so underrated it's crazy
+not gonna lie this is top tier stuff
+wow keep up the great work
+I mean this is so underrated it's crazy
+this is so underrated it's crazy bro
+one of the best posts I've seen tbh
+you knocked it out of the park no lie
+absolutely love this so much lol
+what a great post this is fam
+you knocked it out of the park period
+okay I could look at this all day
+omg this right here is greatness
+ngl simply the best there is
+I could look at this all day lol
+can't get enough of this though
+this is perfection in every way fam
+literally absolutely love this so much
+this is a masterpiece in my eyes lol
+listen this is so good it's not even fair
+take my upvote because you earned it no cap
+not gonna lie this deserves way more attention
+omg one of the best posts I've seen
+man this is so underrated it's crazy
+well this deserves way more attention
+well done on this one end of story
+okay you set the bar really high
+
+==============================
+DISMISSAL (signals rejection and gives no reason or evidence) - 1250 phrases
+==============================
+
+nobody asked for your opinion on this
+this is the dumbest thing I've ever read
+you have no idea what you're talking about
+I can't believe people fall for this
+this is a complete waste of time
+tell me you're clueless without telling me
+that's not how any of this works
+who even cares about this anymore
+this take is so bad it hurts
+you really thought you did something there
+nobody cares about this at all
+keep coping because it's not working
+this is not it at all
+I lost brain cells reading this
+did you even think before posting this
+this is why nobody takes you seriously
+I want my two minutes back
+you sound so mad right now
+this is pure nonsense from top to bottom
+delete this before more people see it
+try again when you have a clue
+you clearly have too much free time
+stop talking and just log off
+this is the worst take I've seen
+sounds like a you problem to me
+imagine actually believing this 100 percent
+man this is embarrassing for you
+did you even think before posting this tbh
+wrong on every single level right now
+oh man you must be new here
+cry about it somewhere else 100 percent
+oh man try again when you have a clue
+you must be new here right now
+delete this before more people see it 100 percent
+dude delete this before more people see it
+wow nobody asked for your opinion on this
+oh man that's not how any of this works
+lol this is why nobody takes you seriously
+omg thanks for nothing I guess
+to be fair this is pure nonsense from top to bottom
+seriously this is the worst take I've seen
+this aged like milk right now
+I mean you really thought you did something there
+ngl I lost brain cells reading this
+this is the worst take I've seen my friend
+this take is so bad it hurts period
+yo nobody cares about this at all
+you have no idea what you're talking about and that is a fact
+do better next time end of story
+go touch some grass no lie
+seriously sounds like a you problem to me
+listen this take is so bad it hurts
+not gonna lie nobody asked for your opinion on this
+wow another day another bad take
+man nobody asked for your opinion on this
+keep coping because it's not working though
+delete this before more people see it my friend
+this post should be deleted my friend
+that's not how any of this works lol
+yeah nobody asked for your opinion on this
+you clearly have too much free time fam
+dude did you even think before posting this
+this is why nobody takes you seriously 100 percent
+ngl tell me you're clueless without telling me
+you really thought you did something there just saying
+try again when you have a clue period
+you really thought you did something there period
+I can't believe people fall for this lol
+this take is so bad it hurts 100 percent
+this take is so bad it hurts all day long
+this is a complete waste of time fam
+you clearly have too much free time no lie
+wow cry about it somewhere else
+did you even think before posting this right now
+nobody cares about this at all lol
+bro you must be new here
+this is not it at all for real
+seriously this is a complete waste of time
+I want my two minutes back all day long
+well sounds like a you problem to me
+I lost brain cells reading this haha
+this is why nobody takes you seriously right now
+yo this is a complete waste of time
+did you even think before posting this fam
+thanks for nothing I guess my friend
+keep coping because it's not working man
+this is the worst take I've seen no lie
+this is embarrassing for you just saying
+this is a complete waste of time tbh
+man you really thought you did something there
+haha this is the worst take I've seen
+for real I can't believe people fall for this
+you must be new here though
+who even cares about this anymore my friend
+imagine actually believing this right now
+okay stop talking and just log off
+this is a complete waste of time dude
+oh man okay and what about it
+this is a complete waste of time right now
+I lost brain cells reading this every single time
+sounds like a you problem to me lol
+man this is the dumbest thing I've ever read
+haha you have no idea what you're talking about
+stop talking and just log off bro
+I can't believe people fall for this no cap
+haha wrong on every single level
+listen this is not it at all
+ngl did you even think before posting this
+this post should be deleted no cap
+literally I lost brain cells reading this
+oh man tell me you're clueless without telling me
+to be fair this take is so bad it hurts
+oh man nobody asked for your opinion on this
+listen who let you post this
+literally okay and what about it
+not gonna lie try again when you have a clue
+well who even cares about this anymore
+wow this is not it at all
+do better next time right now
+wow stop talking and just log off
+delete this before more people see it tbh
+that's just your opinion all day long
+go touch some grass all day long
+I mean this is not it at all
+this take is so bad it hurts bro
+wrong on every single level dude
+to be fair you have no idea what you're talking about
+sounds like a you problem to me haha
+not gonna lie this is pure nonsense from top to bottom
+omg cry about it somewhere else
+listen this is a complete waste of time
+look this is the dumbest thing I've ever read
+seriously nobody cares about this at all
+oh man thanks for nothing I guess
+another day another bad take all day long
+listen this is the worst take I've seen
+try again when you have a clue my friend
+stop talking and just log off right now
+for real this is embarrassing for you
+oh man this post should be deleted
+listen okay and what about it
+not gonna lie cry about it somewhere else
+I want my two minutes back fam
+keep coping because it's not working no lie
+this post should be deleted every single time
+this is embarrassing for you though
+I want my two minutes back just saying
+haha nobody cares about this at all
+yeah this is a complete waste of time
+you must be new here no lie
+seriously try again when you have a clue
+you have no idea what you're talking about no cap
+not reading all of that though
+this is pure nonsense from top to bottom lol
+omg this is the worst take I've seen
+man tell me you're clueless without telling me
+look who even cares about this anymore
+tell me you're clueless without telling me lol
+delete this before more people see it though
+this is not it at all every single time
+nobody asked for your opinion on this no lie
+nobody cares about this at all man
+oh man cry about it somewhere else
+seriously who let you post this
+nobody asked for your opinion on this all day long
+ngl this is a complete waste of time
+did you even think before posting this period
+keep coping because it's not working end of story
+yo tell me you're clueless without telling me
+not reading all of that end of story
+you really thought you did something there though
+you really thought you did something there and that is a fact
+okay you clearly have too much free time
+haha thanks for nothing I guess
+look wrong on every single level
+this is the worst take I've seen right now
+look I want my two minutes back
+that's just your opinion 100 percent
+ngl this is not it at all
+not gonna lie do better next time
+this is embarrassing for you every single time
+try again when you have a clue today
+lol this is embarrassing for you
+man try again when you have a clue
+you must be new here for real
+you really thought you did something there right now
+literally this is embarrassing for you
+this is a complete waste of time man
+man this is the worst take I've seen
+ngl you really thought you did something there
+this is embarrassing for you no cap
+lol not reading all of that
+listen you clearly have too much free time
+to be fair do better next time
+okay this is a complete waste of time
+you really thought you did something there today
+yo that's not how any of this works
+this is not it at all end of story
+not reading all of that period
+man nobody cares about this at all
+that's just your opinion my friend
+okay that's not how any of this works
+yo cry about it somewhere else
+seriously I want my two minutes back
+okay and what about it fam
+well this is embarrassing for you
+okay I lost brain cells reading this
+ngl keep coping because it's not working
+I mean that's not how any of this works
+did you even think before posting this and that is a fact
+this is pure nonsense from top to bottom bro
+not reading all of that today
+this is a complete waste of time just saying
+look this is pure nonsense from top to bottom
+bro who even cares about this anymore
+oh man I lost brain cells reading this
+yo okay and what about it
+this is the worst take I've seen tbh
+who let you post this every single time
+this is the dumbest thing I've ever read all day long
+you must be new here today
+not reading all of that man
+this take is so bad it hurts my friend
+well wrong on every single level
+I can't believe people fall for this every single time
+nobody asked for your opinion on this just saying
+not reading all of that tbh
+I can't believe people fall for this no lie
+wrong on every single level just saying
+wrong on every single level fam
+this is not it at all fam
+that's not how any of this works end of story
+listen you must be new here
+this is why nobody takes you seriously dude
+omg that's not how any of this works
+haha this is embarrassing for you
+cry about it somewhere else no cap
+omg this is a complete waste of time
+for real cry about it somewhere else
+I lost brain cells reading this man
+tell me you're clueless without telling me every single time
+you really thought you did something there fam
+okay this is not it at all
+I can't believe people fall for this today
+man who let you post this
+nobody asked for your opinion on this no cap
+go touch some grass every single time
+wrong on every single level no cap
+nobody asked for your opinion on this fam
+not reading all of that just saying
+omg this take is so bad it hurts
+did you even think before posting this dude
+for real this is the dumbest thing I've ever read
+wow you really thought you did something there
+to be fair this is not it at all
+sounds like a you problem to me right now
+to be fair try again when you have a clue
+okay and what about it bro
+for real tell me you're clueless without telling me
+man I can't believe people fall for this
+another day another bad take just saying
+wow this is embarrassing for you
+yeah who even cares about this anymore
+haha try again when you have a clue
+listen thanks for nothing I guess
+okay and what about it lol
+this is the dumbest thing I've ever read though
+ngl thanks for nothing I guess
+haha this is pure nonsense from top to bottom
+wow this post should be deleted
+not reading all of that bro
+you really thought you did something there tbh
+this is embarrassing for you end of story
+nobody cares about this at all and that is a fact
+this is not it at all haha
+sounds like a you problem to me bro
+I mean this is the dumbest thing I've ever read
+try again when you have a clue and that is a fact
+yo you must be new here
+delete this before more people see it haha
+this is the dumbest thing I've ever read no lie
+wow you have no idea what you're talking about
+nobody cares about this at all dude
+haha another day another bad take
+seriously this take is so bad it hurts
+you sound so mad right now man
+wrong on every single level no lie
+not reading all of that 100 percent
+okay another day another bad take
+you clearly have too much free time bro
+to be fair stop talking and just log off
+I mean I can't believe people fall for this
+bro who let you post this
+I can't believe people fall for this tbh
+who even cares about this anymore all day long
+I mean who even cares about this anymore
+haha cry about it somewhere else
+okay and what about it all day long
+that's not how any of this works bro
+yo who let you post this
+try again when you have a clue dude
+okay and what about it haha
+I mean another day another bad take
+not gonna lie did you even think before posting this
+okay and what about it every single time
+yo wrong on every single level
+this aged like milk just saying
+omg you must be new here
+you have no idea what you're talking about tbh
+I mean nobody asked for your opinion on this
+who even cares about this anymore no lie
+stop talking and just log off my friend
+okay thanks for nothing I guess
+this is pure nonsense from top to bottom period
+you sound so mad right now today
+not gonna lie this is a complete waste of time
+yo this post should be deleted
+ngl okay and what about it
+you clearly have too much free time dude
+cry about it somewhere else right now
+this is the worst take I've seen dude
+who even cares about this anymore period
+I can't believe people fall for this though
+another day another bad take no cap
+wow you must be new here
+you really thought you did something there every single time
+nobody asked for your opinion on this for real
+listen this is pure nonsense from top to bottom
+this is not it at all no cap
+you have no idea what you're talking about every single time
+that's not how any of this works haha
+okay I want my two minutes back
+ngl wrong on every single level
+for real okay and what about it
+who let you post this end of story
+yeah you clearly have too much free time
+I mean you sound so mad right now
+haha okay and what about it
+I lost brain cells reading this bro
+this take is so bad it hurts end of story
+this is not it at all all day long
+this is the worst take I've seen bro
+bro this take is so bad it hurts
+this aged like milk no cap
+this is not it at all bro
+this aged like milk for real
+you sound so mad right now though
+you sound so mad right now my friend
+oh man another day another bad take
+listen another day another bad take
+this is embarrassing for you haha
+sounds like a you problem to me all day long
+not reading all of that no cap
+to be fair you sound so mad right now
+tell me you're clueless without telling me bro
+I want my two minutes back no lie
+yeah this is embarrassing for you
+you really thought you did something there dude
+nobody cares about this at all all day long
+wow did you even think before posting this
+to be fair nobody cares about this at all
+you sound so mad right now 100 percent
+this is the worst take I've seen fam
+bro another day another bad take
+oh man delete this before more people see it
+to be fair that's just your opinion
+bro this is a complete waste of time
+I mean this is why nobody takes you seriously
+okay and what about it today
+yeah this is the dumbest thing I've ever read
+I can't believe people fall for this end of story
+okay wrong on every single level
+this is why nobody takes you seriously lol
+this is the dumbest thing I've ever read period
+not gonna lie this is the worst take I've seen
+look tell me you're clueless without telling me
+that's just your opinion no cap
+this is pure nonsense from top to bottom right now
+for real you really thought you did something there
+I mean okay and what about it
+look thanks for nothing I guess
+haha nobody asked for your opinion on this
+haha this is a complete waste of time
+keep coping because it's not working no cap
+nobody asked for your opinion on this haha
+yo sounds like a you problem to me
+who even cares about this anymore every single time
+nobody cares about this at all for real
+I mean keep coping because it's not working
+keep coping because it's not working bro
+literally this is a complete waste of time
+you clearly have too much free time haha
+this post should be deleted for real
+yo you really thought you did something there
+I mean this aged like milk
+I can't believe people fall for this my friend
+sounds like a you problem to me for real
+seriously that's not how any of this works
+this is the dumbest thing I've ever read every single time
+man I want my two minutes back
+omg try again when you have a clue
+I can't believe people fall for this just saying
+did you even think before posting this no lie
+oh man you really thought you did something there
+oh man you clearly have too much free time
+dude keep coping because it's not working
+omg did you even think before posting this
+this is the worst take I've seen man
+this is pure nonsense from top to bottom just saying
+this is a complete waste of time no lie
+for real nobody asked for your opinion on this
+you sound so mad right now lol
+stop talking and just log off for real
+thanks for nothing I guess right now
+this take is so bad it hurts no cap
+haha you really thought you did something there
+yeah tell me you're clueless without telling me
+another day another bad take man
+not gonna lie that's just your opinion
+not gonna lie this aged like milk
+who even cares about this anymore end of story
+for real I want my two minutes back
+for real sounds like a you problem to me
+try again when you have a clue tbh
+who let you post this all day long
+you sound so mad right now bro
+well keep coping because it's not working
+you clearly have too much free time for real
+literally did you even think before posting this
+ngl stop talking and just log off
+oh man this is not it at all
+I want my two minutes back for real
+tell me you're clueless without telling me tbh
+this is the dumbest thing I've ever read no cap
+man this is why nobody takes you seriously
+this take is so bad it hurts fam
+yeah try again when you have a clue
+thanks for nothing I guess for real
+okay this take is so bad it hurts
+okay and what about it dude
+tell me you're clueless without telling me fam
+literally tell me you're clueless without telling me
+okay this is pure nonsense from top to bottom
+this is pure nonsense from top to bottom every single time
+look stop talking and just log off
+ngl who even cares about this anymore
+you must be new here all day long
+for real do better next time
+listen you really thought you did something there
+did you even think before posting this lol
+wow keep coping because it's not working
+tell me you're clueless without telling me today
+nobody cares about this at all every single time
+you must be new here fam
+oh man did you even think before posting this
+I lost brain cells reading this though
+you sound so mad right now right now
+omg this is embarrassing for you
+you clearly have too much free time all day long
+this take is so bad it hurts and that is a fact
+look this is the worst take I've seen
+lol keep coping because it's not working
+look okay and what about it
+I want my two minutes back my friend
+dude you clearly have too much free time
+seriously wrong on every single level
+this is why nobody takes you seriously period
+you have no idea what you're talking about no lie
+okay did you even think before posting this
+not reading all of that lol
+I mean you clearly have too much free time
+man another day another bad take
+this is the dumbest thing I've ever read bro
+well nobody asked for your opinion on this
+you clearly have too much free time every single time
+bro nobody asked for your opinion on this
+bro this is the worst take I've seen
+well this is pure nonsense from top to bottom
+okay who even cares about this anymore
+you must be new here lol
+that's just your opinion end of story
+oh man stop talking and just log off
+this take is so bad it hurts for real
+okay this is why nobody takes you seriously
+I lost brain cells reading this end of story
+this is not it at all period
+you sound so mad right now dude
+this is pure nonsense from top to bottom my friend
+to be fair this is embarrassing for you
+for real this is pure nonsense from top to bottom
+literally cry about it somewhere else
+I want my two minutes back tbh
+man this is not it at all
+seriously nobody asked for your opinion on this
+well thanks for nothing I guess
+that's just your opinion just saying
+dude this post should be deleted
+you really thought you did something there all day long
+omg who even cares about this anymore
+lol sounds like a you problem to me
+try again when you have a clue fam
+this is why nobody takes you seriously haha
+this is the worst take I've seen for real
+ngl this post should be deleted
+delete this before more people see it right now
+literally you must be new here
+I can't believe people fall for this right now
+who let you post this no cap
+not reading all of that dude
+you really thought you did something there lol
+sounds like a you problem to me no lie
+to be fair who let you post this
+you must be new here every single time
+omg I want my two minutes back
+stop talking and just log off and that is a fact
+okay and what about it my friend
+stop talking and just log off fam
+oh man that's just your opinion
+for real that's not how any of this works
+not reading all of that and that is a fact
+I want my two minutes back man
+I lost brain cells reading this today
+wow you sound so mad right now
+yeah delete this before more people see it
+this is why nobody takes you seriously tbh
+bro tell me you're clueless without telling me
+lol delete this before more people see it
+this is the dumbest thing I've ever read tbh
+sounds like a you problem to me though
+man sounds like a you problem to me
+tell me you're clueless without telling me right now
+wow who let you post this
+this post should be deleted 100 percent
+lol cry about it somewhere else
+yo you clearly have too much free time
+look you sound so mad right now
+you clearly have too much free time tbh
+you have no idea what you're talking about bro
+this is why nobody takes you seriously man
+oh man wrong on every single level
+stop talking and just log off haha
+man I lost brain cells reading this
+not gonna lie I want my two minutes back
+cry about it somewhere else fam
+try again when you have a clue just saying
+not gonna lie this is not it at all
+well this is the worst take I've seen
+lol try again when you have a clue
+well you really thought you did something there
+you sound so mad right now for real
+this is the worst take I've seen lol
+seriously you clearly have too much free time
+this is the worst take I've seen today
+okay this is embarrassing for you
+that's not how any of this works today
+this is the dumbest thing I've ever read lol
+this is a complete waste of time every single time
+this post should be deleted lol
+man wrong on every single level
+listen I can't believe people fall for this
+yo another day another bad take
+wow okay and what about it
+literally another day another bad take
+this is not it at all and that is a fact
+yeah wrong on every single level
+that's just your opinion right now
+nobody asked for your opinion on this 100 percent
+this is the worst take I've seen haha
+well you clearly have too much free time
+listen delete this before more people see it
+yeah this is pure nonsense from top to bottom
+omg nobody asked for your opinion on this
+this post should be deleted and that is a fact
+another day another bad take 100 percent
+seriously this is embarrassing for you
+another day another bad take for real
+try again when you have a clue though
+well this is the dumbest thing I've ever read
+this is not it at all today
+this is the worst take I've seen every single time
+this is not it at all lol
+did you even think before posting this every single time
+for real try again when you have a clue
+to be fair this is a complete waste of time
+for real this is why nobody takes you seriously
+bro this is embarrassing for you
+this aged like milk every single time
+for real stop talking and just log off
+you must be new here man
+okay and what about it for real
+keep coping because it's not working dude
+nobody asked for your opinion on this tbh
+I want my two minutes back right now
+dude you really thought you did something there
+for real who let you post this
+bro sounds like a you problem to me
+you clearly have too much free time man
+this is why nobody takes you seriously every single time
+I want my two minutes back haha
+sounds like a you problem to me and that is a fact
+this is embarrassing for you my friend
+oh man sounds like a you problem to me
+to be fair cry about it somewhere else
+I want my two minutes back lol
+okay and what about it no cap
+haha keep coping because it's not working
+literally you clearly have too much free time
+not reading all of that fam
+oh man imagine actually believing this
+that's not how any of this works all day long
+you really thought you did something there bro
+thanks for nothing I guess all day long
+I mean did you even think before posting this
+man you have no idea what you're talking about
+lol okay and what about it
+this is pure nonsense from top to bottom no lie
+to be fair you really thought you did something there
+I mean delete this before more people see it
+that's not how any of this works period
+wrong on every single level bro
+okay this post should be deleted
+this is the worst take I've seen just saying
+this is why nobody takes you seriously all day long
+this is not it at all though
+who let you post this lol
+okay cry about it somewhere else
+who even cares about this anymore though
+lol I want my two minutes back
+this post should be deleted period
+yo this take is so bad it hurts
+you clearly have too much free time today
+sounds like a you problem to me period
+seriously you must be new here
+I want my two minutes back end of story
+sounds like a you problem to me fam
+literally nobody cares about this at all
+keep coping because it's not working 100 percent
+listen this post should be deleted
+I mean do better next time
+wow this is the worst take I've seen
+this is the worst take I've seen and that is a fact
+you clearly have too much free time though
+not gonna lie wrong on every single level
+listen I lost brain cells reading this
+for real nobody cares about this at all
+this is pure nonsense from top to bottom haha
+delete this before more people see it end of story
+ngl cry about it somewhere else
+well I can't believe people fall for this
+wow nobody cares about this at all
+literally who even cares about this anymore
+to be fair this is the dumbest thing I've ever read
+you sound so mad right now every single time
+yo this is pure nonsense from top to bottom
+you sound so mad right now and that is a fact
+I mean not reading all of that
+ngl try again when you have a clue
+man you must be new here
+bro you sound so mad right now
+nobody asked for your opinion on this today
+ngl you clearly have too much free time
+haha not reading all of that
+tell me you're clueless without telling me all day long
+yeah who let you post this
+to be fair nobody asked for your opinion on this
+listen you sound so mad right now
+that's not how any of this works for real
+another day another bad take bro
+not gonna lie okay and what about it
+delete this before more people see it man
+haha who even cares about this anymore
+yo stop talking and just log off
+okay not reading all of that
+I lost brain cells reading this dude
+this post should be deleted end of story
+not gonna lie this is why nobody takes you seriously
+to be fair tell me you're clueless without telling me
+I mean this is embarrassing for you
+I mean this is the worst take I've seen
+to be fair delete this before more people see it
+for real this aged like milk
+seriously stop talking and just log off
+that's not how any of this works dude
+omg you really thought you did something there
+you have no idea what you're talking about for real
+listen this is embarrassing for you
+not gonna lie you have no idea what you're talking about
+wow this is pure nonsense from top to bottom
+that's not how any of this works no cap
+seriously this is not it at all
+seriously not reading all of that
+who even cares about this anymore lol
+yeah you really thought you did something there
+you have no idea what you're talking about fam
+haha sounds like a you problem to me
+this is the dumbest thing I've ever read right now
+yeah this take is so bad it hurts
+not reading all of that every single time
+I can't believe people fall for this period
+to be fair I lost brain cells reading this
+to be fair this post should be deleted
+I can't believe people fall for this fam
+this is a complete waste of time today
+stop talking and just log off 100 percent
+this is embarrassing for you and that is a fact
+okay and what about it man
+this take is so bad it hurts though
+yeah nobody cares about this at all
+look that's not how any of this works
+omg sounds like a you problem to me
+you clearly have too much free time my friend
+who let you post this period
+dude who let you post this
+this is the dumbest thing I've ever read and that is a fact
+I mean cry about it somewhere else
+this post should be deleted though
+tell me you're clueless without telling me period
+oh man this is the dumbest thing I've ever read
+dude another day another bad take
+to be fair sounds like a you problem to me
+yeah this is not it at all
+you clearly have too much free time 100 percent
+well tell me you're clueless without telling me
+this is not it at all tbh
+yo who even cares about this anymore
+cry about it somewhere else man
+this is pure nonsense from top to bottom end of story
+stop talking and just log off end of story
+for real you have no idea what you're talking about
+okay sounds like a you problem to me
+seriously did you even think before posting this
+who even cares about this anymore today
+this take is so bad it hurts man
+wow I can't believe people fall for this
+who even cares about this anymore just saying
+who let you post this bro
+this is why nobody takes you seriously for real
+nobody asked for your opinion on this dude
+look you clearly have too much free time
+I want my two minutes back today
+another day another bad take and that is a fact
+dude nobody cares about this at all
+wow I lost brain cells reading this
+to be fair who even cares about this anymore
+okay you have no idea what you're talking about
+imagine actually believing this no cap
+keep coping because it's not working right now
+this is the dumbest thing I've ever read 100 percent
+dude nobody asked for your opinion on this
+this is a complete waste of time though
+listen you have no idea what you're talking about
+dude that's not how any of this works
+wow this take is so bad it hurts
+cry about it somewhere else though
+man you sound so mad right now
+who even cares about this anymore no cap
+oh man this is why nobody takes you seriously
+you must be new here period
+wow who even cares about this anymore
+okay delete this before more people see it
+this is embarrassing for you tbh
+seriously another day another bad take
+bro keep coping because it's not working
+oh man you have no idea what you're talking about
+look sounds like a you problem to me
+listen wrong on every single level
+imagine actually believing this for real
+you must be new here dude
+haha this post should be deleted
+this take is so bad it hurts no lie
+nobody cares about this at all right now
+who let you post this 100 percent
+thanks for nothing I guess just saying
+not gonna lie who let you post this
+for real you sound so mad right now
+man who even cares about this anymore
+thanks for nothing I guess though
+wrong on every single level period
+this post should be deleted bro
+this is a complete waste of time all day long
+nobody cares about this at all haha
+omg who let you post this
+well cry about it somewhere else
+not gonna lie sounds like a you problem to me
+ngl you sound so mad right now
+to be fair this is the worst take I've seen
+listen did you even think before posting this
+I can't believe people fall for this all day long
+you really thought you did something there man
+try again when you have a clue bro
+oh man you sound so mad right now
+delete this before more people see it for real
+lol this post should be deleted
+seriously I can't believe people fall for this
+omg delete this before more people see it
+this aged like milk my friend
+bro thanks for nothing I guess
+do better next time my friend
+okay and what about it 100 percent
+listen stop talking and just log off
+haha I can't believe people fall for this
+well you must be new here
+for real did you even think before posting this
+this is pure nonsense from top to bottom dude
+yo you have no idea what you're talking about
+lol this is the worst take I've seen
+this post should be deleted right now
+cry about it somewhere else my friend
+this is a complete waste of time and that is a fact
+lol you sound so mad right now
+this is embarrassing for you period
+literally you really thought you did something there
+this is why nobody takes you seriously just saying
+I can't believe people fall for this bro
+for real thanks for nothing I guess
+lol who let you post this
+well this is not it at all
+try again when you have a clue 100 percent
+who let you post this man
+nobody asked for your opinion on this and that is a fact
+I want my two minutes back dude
+stop talking and just log off no lie
+you clearly have too much free time right now
+you have no idea what you're talking about lol
+ngl this is the dumbest thing I've ever read
+yo did you even think before posting this
+I lost brain cells reading this fam
+seriously you sound so mad right now
+not reading all of that my friend
+to be fair not reading all of that
+not gonna lie you clearly have too much free time
+this is a complete waste of time end of story
+this is why nobody takes you seriously though
+keep coping because it's not working for real
+thanks for nothing I guess every single time
+I lost brain cells reading this lol
+not gonna lie delete this before more people see it
+I lost brain cells reading this all day long
+I lost brain cells reading this my friend
+who even cares about this anymore and that is a fact
+lol thanks for nothing I guess
+try again when you have a clue man
+dude this is the dumbest thing I've ever read
+I can't believe people fall for this 100 percent
+this is not it at all my friend
+bro did you even think before posting this
+lol who even cares about this anymore
+you really thought you did something there for real
+okay I can't believe people fall for this
+this is pure nonsense from top to bottom for real
+yeah I can't believe people fall for this
+do better next time 100 percent
+delete this before more people see it today
+who even cares about this anymore tbh
+wow that's not how any of this works
+listen I want my two minutes back
+who let you post this no lie
+haha you must be new here
+look delete this before more people see it
+who even cares about this anymore haha
+literally this is why nobody takes you seriously
+well did you even think before posting this
+this aged like milk end of story
+bro wrong on every single level
+man okay and what about it
+nobody asked for your opinion on this bro
+to be fair okay and what about it
+okay okay and what about it
+listen tell me you're clueless without telling me
+did you even think before posting this today
+seriously this is the dumbest thing I've ever read
+you sound so mad right now tbh
+this take is so bad it hurts lol
+man delete this before more people see it
+tell me you're clueless without telling me just saying
+lol you clearly have too much free time
+bro this is why nobody takes you seriously
+lol I lost brain cells reading this
+this take is so bad it hurts tbh
+you sound so mad right now just saying
+yo delete this before more people see it
+this is a complete waste of time bro
+this post should be deleted man
+haha this is not it at all
+I mean who let you post this
+you have no idea what you're talking about man
+do better next time no cap
+stop talking and just log off no cap
+literally thanks for nothing I guess
+seriously this post should be deleted
+did you even think before posting this end of story
+this is pure nonsense from top to bottom all day long
+dude this is pure nonsense from top to bottom
+this aged like milk all day long
+this is why nobody takes you seriously no lie
+you must be new here bro
+omg this is pure nonsense from top to bottom
+literally this is the dumbest thing I've ever read
+okay this is the dumbest thing I've ever read
+literally this post should be deleted
+omg nobody cares about this at all
+not reading all of that right now
+that's not how any of this works right now
+another day another bad take tbh
+yeah this is the worst take I've seen
+you clearly have too much free time no cap
+not gonna lie thanks for nothing I guess
+wow not reading all of that
+I lost brain cells reading this no cap
+ngl another day another bad take
+literally this is pure nonsense from top to bottom
+well stop talking and just log off
+thanks for nothing I guess tbh
+I mean this post should be deleted
+tell me you're clueless without telling me man
+this is the worst take I've seen period
+yo I lost brain cells reading this
+listen nobody cares about this at all
+this is embarrassing for you today
+to be fair you clearly have too much free time
+man stop talking and just log off
+go touch some grass end of story
+delete this before more people see it and that is a fact
+did you even think before posting this 100 percent
+this is the dumbest thing I've ever read dude
+dude tell me you're clueless without telling me
+well I want my two minutes back
+that's not how any of this works 100 percent
+for real this is the worst take I've seen
+go touch some grass and that is a fact
+you sound so mad right now end of story
+another day another bad take my friend
+to be fair I want my two minutes back
+wrong on every single level though
+this is a complete waste of time haha
+look not reading all of that
+you really thought you did something there 100 percent
+man this is a complete waste of time
+oh man I want my two minutes back
+wrong on every single level end of story
+lol stop talking and just log off
+omg this is not it at all
+for real this take is so bad it hurts
+this take is so bad it hurts dude
+cry about it somewhere else and that is a fact
+omg you have no idea what you're talking about
+for real you clearly have too much free time
+this is embarrassing for you man
+you sound so mad right now fam
+this post should be deleted dude
+listen not reading all of that
+try again when you have a clue no lie
+wow this is the dumbest thing I've ever read
+I want my two minutes back and that is a fact
+I mean this take is so bad it hurts
+man this take is so bad it hurts
+okay and what about it and that is a fact
+look you really thought you did something there
+this take is so bad it hurts today
+that's not how any of this works no lie
+well nobody cares about this at all
+tell me you're clueless without telling me my friend
+literally wrong on every single level
+omg I lost brain cells reading this
+who let you post this though
+oh man not reading all of that
+oh man keep coping because it's not working
+for real wrong on every single level
+tell me you're clueless without telling me no lie
+keep coping because it's not working my friend
+dude this is embarrassing for you
+nobody cares about this at all though
+listen who even cares about this anymore
+not reading all of that no lie
+you must be new here just saying
+I mean you must be new here
+man that's not how any of this works
+bro I want my two minutes back
+look I can't believe people fall for this
+wow thanks for nothing I guess
+sounds like a you problem to me dude
+keep coping because it's not working tbh
+thanks for nothing I guess end of story
+not gonna lie go touch some grass
+thanks for nothing I guess today
+okay tell me you're clueless without telling me
+man keep coping because it's not working
+oh man this is embarrassing for you
+omg stop talking and just log off
+keep coping because it's not working all day long
+literally this is the worst take I've seen
+ngl this is pure nonsense from top to bottom
+who let you post this dude
+dude this is a complete waste of time
+try again when you have a clue end of story
+to be fair thanks for nothing I guess
+this is why nobody takes you seriously no cap
+stop talking and just log off every single time
+you have no idea what you're talking about my friend
+this is why nobody takes you seriously today
+okay you really thought you did something there
+I mean stop talking and just log off
+bro not reading all of that
+I mean imagine actually believing this
+you have no idea what you're talking about dude
+this is a complete waste of time for real
+bro this is not it at all
+lol this take is so bad it hurts
+go touch some grass my friend
+you clearly have too much free time period
+lol this is the dumbest thing I've ever read
+delete this before more people see it no cap
+that's not how any of this works every single time
+I lost brain cells reading this no lie
+dude okay and what about it
+do better next time all day long
+go touch some grass for real
+wrong on every single level all day long
+who even cares about this anymore 100 percent
+not gonna lie you sound so mad right now
+to be fair go touch some grass
+who even cares about this anymore man
+yo I want my two minutes back
+literally I want my two minutes back
+lol nobody asked for your opinion on this
+okay and what about it right now
+that's not how any of this works and that is a fact
+you really thought you did something there end of story
+I mean I lost brain cells reading this
+oh man I can't believe people fall for this
+nobody asked for your opinion on this man
+I want my two minutes back period
+ngl I want my two minutes back
+this is the dumbest thing I've ever read end of story
+you must be new here tbh
+this take is so bad it hurts every single time
+literally this is not it at all
+look another day another bad take
+this aged like milk no lie
+cry about it somewhere else dude
+thanks for nothing I guess no lie
+you really thought you did something there my friend
+that's not how any of this works fam
+dude this is why nobody takes you seriously
+this is embarrassing for you 100 percent
+this is the worst take I've seen end of story
+wow I want my two minutes back
+okay and what about it tbh
+this is why nobody takes you seriously bro
+this is not it at all 100 percent
+wow this is a complete waste of time
+for real another day another bad take
+look nobody cares about this at all
+okay and what about it though
+wow wrong on every single level
+not reading all of that haha
+you really thought you did something there no cap
+lol wrong on every single level
+cry about it somewhere else tbh
+yeah stop talking and just log off
+this is the dumbest thing I've ever read just saying
+omg okay and what about it
+this is the dumbest thing I've ever read today
+delete this before more people see it no lie
+thanks for nothing I guess lol
+you have no idea what you're talking about period
+dude thanks for nothing I guess
+yo this is the worst take I've seen
+you must be new here and that is a fact
+delete this before more people see it fam
+wrong on every single level tbh
+tell me you're clueless without telling me end of story
+bro try again when you have a clue
+okay nobody cares about this at all
+dude wrong on every single level
+another day another bad take dude
+yeah I lost brain cells reading this
+look did you even think before posting this
+this is the worst take I've seen though
+ngl I can't believe people fall for this
+well who let you post this
+nobody asked for your opinion on this though
+well not reading all of that
+you sound so mad right now period
+I can't believe people fall for this and that is a fact
+yeah this post should be deleted
+cry about it somewhere else no lie
+stop talking and just log off just saying
+bro that's not how any of this works
+ngl sounds like a you problem to me
+dude you must be new here
+I lost brain cells reading this tbh
+okay nobody asked for your opinion on this
+dude not reading all of that
+seriously this is why nobody takes you seriously
+literally keep coping because it's not working
+literally you have no idea what you're talking about
+another day another bad take end of story
+man did you even think before posting this
+oh man who let you post this
+this is why nobody takes you seriously my friend
+yo this is the dumbest thing I've ever read
+man not reading all of that
+I lost brain cells reading this just saying
+I mean try again when you have a clue
+cry about it somewhere else every single time
+bro nobody cares about this at all
+ngl nobody asked for your opinion on this
+who let you post this right now
+go touch some grass right now
+nobody cares about this at all no lie
+stop talking and just log off tbh
+well this is a complete waste of time
+literally who let you post this
+this is why nobody takes you seriously and that is a fact
+haha stop talking and just log off
+who let you post this and that is a fact
+to be fair you must be new here
+stop talking and just log off man
+nobody asked for your opinion on this lol
+not gonna lie this is embarrassing for you
+yeah sounds like a you problem to me
+well this post should be deleted
+man you clearly have too much free time
+do better next time and that is a fact
+seriously delete this before more people see it
+imagine actually believing this all day long
+omg not reading all of that
+literally this take is so bad it hurts
+sounds like a you problem to me man
+do better next time for real
+cry about it somewhere else bro
+dude try again when you have a clue
+I can't believe people fall for this dude
+nobody cares about this at all 100 percent
+literally nobody asked for your opinion on this
+wow try again when you have a clue
+delete this before more people see it period
+keep coping because it's not working lol
+okay try again when you have a clue
+delete this before more people see it lol
+I mean tell me you're clueless without telling me
+look this is embarrassing for you
+nobody asked for your opinion on this end of story
+dude I can't believe people fall for this
+sounds like a you problem to me just saying
+bro stop talking and just log off
+this is the dumbest thing I've ever read fam
+try again when you have a clue no cap
+for real this post should be deleted
+okay and what about it end of story
+lol you must be new here
+imagine actually believing this end of story
+cry about it somewhere else period
+this is why nobody takes you seriously end of story
+another day another bad take fam
+nobody asked for your opinion on this right now
+listen nobody asked for your opinion on this
+wrong on every single level for real
+this is embarrassing for you bro
+ngl this is why nobody takes you seriously
+well delete this before more people see it
+sounds like a you problem to me no cap
+well this take is so bad it hurts
+you have no idea what you're talking about all day long
+to be fair wrong on every single level
+you have no idea what you're talking about haha
+lol you have no idea what you're talking about
+bro delete this before more people see it
+cry about it somewhere else lol
+literally try again when you have a clue
+listen try again when you have a clue
+literally sounds like a you problem to me
+well that's not how any of this works
+oh man this is the worst take I've seen
+to be fair that's not how any of this works
+who even cares about this anymore right now
+this is embarrassing for you fam
+thanks for nothing I guess dude
+who let you post this just saying
+who even cares about this anymore bro
+this is pure nonsense from top to bottom 100 percent
+omg this is the dumbest thing I've ever read
+dude who even cares about this anymore
+ngl not reading all of that
+not gonna lie nobody cares about this at all
+ngl that's not how any of this works
+omg this is why nobody takes you seriously
+for real I lost brain cells reading this
+go touch some grass just saying
+this post should be deleted fam
+I mean I want my two minutes back
+yeah this is why nobody takes you seriously
+nobody cares about this at all fam
+literally I can't believe people fall for this
+ngl nobody cares about this at all
+not gonna lie another day another bad take
+oh man this aged like milk
+you have no idea what you're talking about though
+imagine actually believing this just saying
+tell me you're clueless without telling me and that is a fact
+yeah you sound so mad right now
+this is pure nonsense from top to bottom no cap
+man cry about it somewhere else
+seriously tell me you're clueless without telling me
+sounds like a you problem to me every single time
+literally delete this before more people see it
+man this is pure nonsense from top to bottom
+this is why nobody takes you seriously fam
+you must be new here 100 percent
+you have no idea what you're talking about 100 percent
+I mean sounds like a you problem to me
+stop talking and just log off dude
+this post should be deleted just saying
+did you even think before posting this my friend
+look this is why nobody takes you seriously
+bro this is the dumbest thing I've ever read
+who even cares about this anymore fam
+try again when you have a clue every single time
+this aged like milk and that is a fact
+tell me you're clueless without telling me for real
+you have no idea what you're talking about right now
+ngl who let you post this
+lol did you even think before posting this
+tell me you're clueless without telling me no cap
+listen that's not how any of this works
+this post should be deleted today
+this is pure nonsense from top to bottom fam
+did you even think before posting this haha
+nobody cares about this at all bro
+that's just your opinion every single time
+this is embarrassing for you lol
+this is pure nonsense from top to bottom man
+another day another bad take haha
+to be fair imagine actually believing this
+cry about it somewhere else for real
+who let you post this haha
+you have no idea what you're talking about just saying
+that's just your opinion and that is a fact
+go touch some grass 100 percent
+bro cry about it somewhere else
+not gonna lie I can't believe people fall for this
+yeah keep coping because it's not working
+bro I can't believe people fall for this
+wrong on every single level today
+this is a complete waste of time period
+dude I lost brain cells reading this
+haha you sound so mad right now
+lol another day another bad take
+you must be new here haha
+
+==============================
+FILLER QUESTIONS AND PROMPTS (look like engagement and ask nothing that a reply could act on) - 1250 phrases
+==============================
+
+what do you guys think about this
+has anyone else noticed this too
+is it just me or is this weird
+can someone explain this to me
+does anybody know what's going on here
+who else is seeing this right now
+am I the only one who thinks this
+what are your thoughts on this one
+anyone else feel the same way
+where can I find more of this
+how is nobody talking about this
+why is no one mentioning this
+is this real or is this fake
+can we talk about this for a second
+who's still here after all this time
+anyone got a link for this
+who else came here from the other post
+is anybody else up right now
+what would you do in this situation
+does this happen to anyone else
+who remembers when this first came out
+can I get an update on this
+what am I even looking at
+is this a thing now or what
+who else agrees with this one
+how do you guys feel about this
+did this happen to you too
+what's the story behind this one
+anyone know where this is from
+why does this keep showing up
+who else needed to see this
+can anyone else relate to this
+what do we all think here
+is there a part two coming
+who wants to see more of this
+drop a comment if you agree with this
+what do you guys think about this though
+omg thoughts on this from anyone
+bro who's still here after all this time
+man is it just me or is this weird
+does this happen to anyone else end of story
+who else is seeing this right now all day long
+what's everyone's take on this and that is a fact
+okay who else needed to see this
+does anybody know what's going on here man
+wow can I get an update on this
+where can I find more of this no lie
+okay what did I just read
+ngl did this happen to you too
+how do you guys feel about this fam
+who else agrees with this one 100 percent
+why does this keep showing up haha
+to be fair how is nobody talking about this
+what am I even looking at bro
+dude can I get an update on this
+seriously thoughts on this from anyone
+who else is seeing this right now tbh
+yeah does this happen to anyone else
+omg can someone explain this to me
+for real who else needed to see this
+omg am I the only one who thinks this
+not gonna lie who else is seeing this right now
+who else needed to see this lol
+drop a comment if you agree with this bro
+seriously what would you do in this situation
+what would you do in this situation tbh
+what did I just read no lie
+okay why is no one mentioning this
+look why does this keep showing up
+man what's everyone's take on this
+how do you guys feel about this dude
+did anyone else catch that every single time
+is it just me or is this weird no cap
+man who else agrees with this one
+who wants to see more of this haha
+well what do we all think here
+man where can I find more of this
+how do you guys feel about this period
+is this real or is this fake just saying
+drop a comment if you agree with this today
+well is it just me or is this weird
+why does this keep showing up no cap
+dude can anyone else relate to this
+oh man what am I even looking at
+literally why is no one mentioning this
+for real can someone explain this to me
+not gonna lie can anyone else relate to this
+yo how do you guys feel about this
+does this happen to anyone else man
+what would you do in this situation for real
+look what do you guys think about this
+dude who's still here after all this time
+is this real or is this fake for real
+who else agrees with this one right now
+yo who else is seeing this right now
+yo who else needed to see this
+thoughts on this from anyone tbh
+thoughts on this from anyone end of story
+listen anyone know where this is from
+for real anyone know where this is from
+well what's the story behind this one
+dude how is nobody talking about this
+man is this a thing now or what
+is there a part two coming just saying
+does anybody know what's going on here haha
+can anyone else relate to this today
+anyone else feel the same way and that is a fact
+drop a comment if you agree with this my friend
+literally does anybody know what's going on here
+anyone know where this is from all day long
+dude why does this keep showing up
+how do you guys feel about this no cap
+look did anyone else catch that
+where can I find more of this period
+I mean where can I find more of this
+look can I get an update on this
+what did I just read my friend
+did this happen to you too no lie
+omg why does this keep showing up
+thoughts on this from anyone lol
+who else came here from the other post no lie
+what are your thoughts on this one lol
+anyone else feel the same way man
+is this a thing now or what tbh
+thoughts on this from anyone though
+omg did this happen to you too
+literally what do we all think here
+seriously how is nobody talking about this
+who wants to see more of this bro
+haha what am I even looking at
+listen who else is seeing this right now
+lol does anybody know what's going on here
+I mean how do you guys feel about this
+to be fair who else came here from the other post
+who wants to see more of this period
+who else agrees with this one man
+yeah who else is seeing this right now
+who else needed to see this right now
+look what would you do in this situation
+is anybody else up right now haha
+what are your thoughts on this one for real
+what would you do in this situation end of story
+I mean anyone know where this is from
+lol anyone know where this is from
+did this happen to you too for real
+does anybody know what's going on here tbh
+okay what would you do in this situation
+why does this keep showing up dude
+look is it just me or is this weird
+what do you guys think about this lol
+bro what's everyone's take on this
+yo can anyone else relate to this
+anyone got a link for this all day long
+okay does this happen to anyone else
+not gonna lie is it just me or is this weird
+can we talk about this for a second though
+lol is this real or is this fake
+well who else needed to see this
+dude am I the only one who thinks this
+what's everyone's take on this just saying
+lol what's everyone's take on this
+is this real or is this fake haha
+well who else agrees with this one
+what are your thoughts on this one all day long
+what are your thoughts on this one dude
+bro where can I find more of this
+anyone else feel the same way bro
+ngl who else is seeing this right now
+am I the only one who thinks this right now
+where can I find more of this every single time
+who remembers when this first came out bro
+man did anyone else catch that
+is this real or is this fake tbh
+to be fair can we talk about this for a second
+ngl what do we all think here
+for real does anybody know what's going on here
+I mean is there a part two coming
+haha does anybody know what's going on here
+haha who's still here after all this time
+what am I even looking at lol
+to be fair anyone got a link for this
+listen who else needed to see this
+am I the only one who thinks this no cap
+to be fair who wants to see more of this
+okay how is nobody talking about this
+yeah does anybody know what's going on here
+to be fair has anyone else noticed this too
+wow who else is seeing this right now
+to be fair can someone explain this to me
+does anybody know what's going on here bro
+haha who wants to see more of this
+is this real or is this fake 100 percent
+wow what am I even looking at
+where can I find more of this for real
+is this real or is this fake no cap
+not gonna lie did this happen to you too
+oh man how do you guys feel about this
+where can I find more of this haha
+yo is this a thing now or what
+oh man is there a part two coming
+lol where can I find more of this
+what would you do in this situation though
+well what did I just read
+haha what's everyone's take on this
+am I the only one who thinks this my friend
+what's the story behind this one fam
+literally did anyone else catch that
+literally how is nobody talking about this
+who else is seeing this right now lol
+can I get an update on this my friend
+anyone know where this is from my friend
+okay where can I find more of this
+who else is seeing this right now haha
+for real can I get an update on this
+what do we all think here end of story
+bro is anybody else up right now
+is it just me or is this weird every single time
+wow is it just me or is this weird
+yeah is this real or is this fake
+what am I even looking at all day long
+can someone explain this to me though
+why does this keep showing up right now
+what would you do in this situation just saying
+listen did this happen to you too
+haha why does this keep showing up
+who wants to see more of this today
+is this real or is this fake and that is a fact
+where can I find more of this all day long
+omg who else agrees with this one
+seriously does this happen to anyone else
+for real who else agrees with this one
+am I the only one who thinks this fam
+can anyone else relate to this dude
+did this happen to you too just saying
+for real is this real or is this fake
+anyone got a link for this man
+not gonna lie what's everyone's take on this
+bro what are your thoughts on this one
+literally is it just me or is this weird
+thoughts on this from anyone right now
+who else needed to see this fam
+haha anyone else feel the same way
+look what am I even looking at
+has anyone else noticed this too no cap
+man why does this keep showing up
+oh man why does this keep showing up
+yo who wants to see more of this
+listen who remembers when this first came out
+what's the story behind this one tbh
+okay drop a comment if you agree with this
+yo who remembers when this first came out
+well has anyone else noticed this too
+look who remembers when this first came out
+who else is seeing this right now end of story
+wow does this happen to anyone else
+why is no one mentioning this lol
+ngl can I get an update on this
+what's the story behind this one all day long
+is this a thing now or what lol
+has anyone else noticed this too haha
+is it just me or is this weird 100 percent
+does this happen to anyone else just saying
+what do you guys think about this tbh
+okay what do you guys think about this
+can anyone else relate to this for real
+can anyone else relate to this and that is a fact
+who wants to see more of this tbh
+yeah anyone know where this is from
+what would you do in this situation and that is a fact
+wow why is no one mentioning this
+omg drop a comment if you agree with this
+can anyone else relate to this right now
+what do you guys think about this today
+did anyone else catch that all day long
+how is nobody talking about this no lie
+yeah can I get an update on this
+can I get an update on this period
+did this happen to you too 100 percent
+what did I just read every single time
+can we talk about this for a second end of story
+drop a comment if you agree with this dude
+man how do you guys feel about this
+for real how do you guys feel about this
+what do we all think here right now
+yo is there a part two coming
+yo what do we all think here
+to be fair who else agrees with this one
+wow is there a part two coming
+for real is this a thing now or what
+omg does this happen to anyone else
+is this real or is this fake right now
+seriously does anybody know what's going on here
+what are your thoughts on this one fam
+listen what would you do in this situation
+oh man what did I just read
+not gonna lie what do we all think here
+oh man who else is seeing this right now
+oh man how is nobody talking about this
+thoughts on this from anyone fam
+did this happen to you too tbh
+oh man can I get an update on this
+who else is seeing this right now and that is a fact
+not gonna lie why is no one mentioning this
+who remembers when this first came out and that is a fact
+ngl can someone explain this to me
+man does anybody know what's going on here
+well who wants to see more of this
+lol what do you guys think about this
+to be fair thoughts on this from anyone
+what do you guys think about this haha
+look does anybody know what's going on here
+is there a part two coming end of story
+what do you guys think about this for real
+ngl how do you guys feel about this
+look who's still here after all this time
+anyone else feel the same way for real
+who else needed to see this man
+what are your thoughts on this one man
+can I get an update on this just saying
+is there a part two coming today
+who else agrees with this one no cap
+not gonna lie who remembers when this first came out
+what did I just read today
+dude where can I find more of this
+bro who wants to see more of this
+to be fair what am I even looking at
+well who's still here after all this time
+I mean what's everyone's take on this
+what are your thoughts on this one no lie
+why does this keep showing up no lie
+man what's the story behind this one
+anyone got a link for this end of story
+I mean what would you do in this situation
+who remembers when this first came out haha
+wow anyone got a link for this
+anyone got a link for this fam
+thoughts on this from anyone no lie
+yeah what do we all think here
+does anybody know what's going on here right now
+has anyone else noticed this too today
+where can I find more of this tbh
+does this happen to anyone else all day long
+who's still here after all this time dude
+for real did this happen to you too
+look what's everyone's take on this
+what do we all think here fam
+how is nobody talking about this haha
+ngl who else needed to see this
+ngl who else came here from the other post
+yeah what would you do in this situation
+is there a part two coming my friend
+wow can we talk about this for a second
+wow what did I just read
+who else came here from the other post for real
+for real who remembers when this first came out
+who wants to see more of this for real
+what do we all think here bro
+yeah is anybody else up right now
+who wants to see more of this dude
+how is nobody talking about this and that is a fact
+lol how is nobody talking about this
+anyone know where this is from fam
+what are your thoughts on this one just saying
+who else is seeing this right now my friend
+man what are your thoughts on this one
+who's still here after all this time man
+well where can I find more of this
+did this happen to you too period
+yo can we talk about this for a second
+literally who else came here from the other post
+is anybody else up right now for real
+can anyone else relate to this haha
+is this real or is this fake though
+can we talk about this for a second and that is a fact
+yeah who else agrees with this one
+I mean what do we all think here
+dude anyone know where this is from
+seriously what are your thoughts on this one
+drop a comment if you agree with this all day long
+not gonna lie what do you guys think about this
+to be fair does this happen to anyone else
+dude is this a thing now or what
+to be fair am I the only one who thinks this
+well anyone else feel the same way
+who else needed to see this no lie
+is this a thing now or what man
+what did I just read for real
+yeah has anyone else noticed this too
+who else agrees with this one lol
+who else needed to see this dude
+does anybody know what's going on here lol
+ngl can anyone else relate to this
+yo what am I even looking at
+wow who's still here after all this time
+what are your thoughts on this one 100 percent
+omg what am I even looking at
+ngl who wants to see more of this
+dude did this happen to you too
+yeah did anyone else catch that
+what would you do in this situation no lie
+how is nobody talking about this lol
+who wants to see more of this and that is a fact
+haha what did I just read
+does anybody know what's going on here end of story
+yeah is this a thing now or what
+did this happen to you too fam
+to be fair is it just me or is this weird
+to be fair why is no one mentioning this
+can someone explain this to me no lie
+listen is this a thing now or what
+seriously is this a thing now or what
+listen how is nobody talking about this
+for real can we talk about this for a second
+how do you guys feel about this bro
+did this happen to you too today
+is this real or is this fake man
+oh man where can I find more of this
+to be fair is this a thing now or what
+haha anyone got a link for this
+what would you do in this situation lol
+yeah what are your thoughts on this one
+is this a thing now or what right now
+for real what did I just read
+to be fair what's everyone's take on this
+I mean anyone got a link for this
+lol did this happen to you too
+for real how is nobody talking about this
+who wants to see more of this no lie
+I mean who else needed to see this
+why does this keep showing up every single time
+who else came here from the other post lol
+literally can anyone else relate to this
+ngl is this a thing now or what
+who else is seeing this right now fam
+seriously am I the only one who thinks this
+is this a thing now or what every single time
+well is this real or is this fake
+well can we talk about this for a second
+yeah am I the only one who thinks this
+man why is no one mentioning this
+for real can anyone else relate to this
+can anyone else relate to this fam
+for real what do we all think here
+how do you guys feel about this every single time
+man has anyone else noticed this too
+to be fair what do we all think here
+well what do you guys think about this
+what's everyone's take on this no cap
+haha drop a comment if you agree with this
+is there a part two coming no lie
+yo did anyone else catch that
+lol can someone explain this to me
+did this happen to you too end of story
+is anybody else up right now 100 percent
+what am I even looking at and that is a fact
+for real am I the only one who thinks this
+who remembers when this first came out 100 percent
+why is no one mentioning this all day long
+well what are your thoughts on this one
+anyone else feel the same way period
+anyone else feel the same way fam
+listen did anyone else catch that
+does anybody know what's going on here period
+why is no one mentioning this just saying
+lol why is no one mentioning this
+why does this keep showing up my friend
+can I get an update on this today
+for real what's the story behind this one
+am I the only one who thinks this and that is a fact
+what did I just read though
+haha can anyone else relate to this
+man anyone know where this is from
+what's everyone's take on this today
+is there a part two coming and that is a fact
+is this a thing now or what my friend
+bro what did I just read
+for real who else came here from the other post
+man what do you guys think about this
+what's the story behind this one haha
+bro is this a thing now or what
+bro how do you guys feel about this
+can someone explain this to me my friend
+lol can I get an update on this
+what do you guys think about this period
+seriously anyone else feel the same way
+haha is this real or is this fake
+does this happen to anyone else period
+thoughts on this from anyone no cap
+what's the story behind this one though
+where can I find more of this end of story
+how is nobody talking about this today
+seriously what do you guys think about this
+does this happen to anyone else no lie
+lol anyone else feel the same way
+what am I even looking at just saying
+literally who remembers when this first came out
+seriously who else agrees with this one
+seriously is this real or is this fake
+bro does this happen to anyone else
+to be fair what's the story behind this one
+ngl anyone know where this is from
+wow what's everyone's take on this
+who's still here after all this time fam
+what am I even looking at today
+is this a thing now or what and that is a fact
+I mean anyone else feel the same way
+drop a comment if you agree with this just saying
+who else came here from the other post end of story
+does anybody know what's going on here all day long
+is it just me or is this weird though
+is there a part two coming no cap
+bro what am I even looking at
+can I get an update on this haha
+yo who else came here from the other post
+what do we all think here today
+omg where can I find more of this
+bro is there a part two coming
+anyone know where this is from lol
+yeah can anyone else relate to this
+who else is seeing this right now right now
+look has anyone else noticed this too
+what do you guys think about this no cap
+is anybody else up right now period
+what do we all think here my friend
+dude who else needed to see this
+anyone got a link for this no cap
+literally why does this keep showing up
+what's everyone's take on this period
+does anybody know what's going on here no cap
+look where can I find more of this
+I mean did this happen to you too
+drop a comment if you agree with this no cap
+thoughts on this from anyone and that is a fact
+who wants to see more of this lol
+not gonna lie who else came here from the other post
+dude is anybody else up right now
+can anyone else relate to this though
+who's still here after all this time today
+is there a part two coming fam
+drop a comment if you agree with this for real
+is it just me or is this weird my friend
+anyone got a link for this though
+what am I even looking at every single time
+anyone know where this is from man
+I mean who remembers when this first came out
+anyone else feel the same way just saying
+what am I even looking at period
+ngl what are your thoughts on this one
+who else agrees with this one every single time
+not gonna lie am I the only one who thinks this
+who else agrees with this one period
+can I get an update on this every single time
+who else came here from the other post and that is a fact
+where can I find more of this bro
+ngl what did I just read
+yo who else agrees with this one
+wow drop a comment if you agree with this
+is there a part two coming bro
+anyone know where this is from and that is a fact
+has anyone else noticed this too just saying
+who wants to see more of this end of story
+what did I just read end of story
+who wants to see more of this just saying
+well is this a thing now or what
+listen what's everyone's take on this
+omg who's still here after all this time
+where can I find more of this though
+who's still here after all this time lol
+man who wants to see more of this
+anyone else feel the same way all day long
+what are your thoughts on this one every single time
+what did I just read dude
+I mean did anyone else catch that
+seriously can I get an update on this
+seriously is anybody else up right now
+to be fair who else needed to see this
+why is no one mentioning this dude
+to be fair is this real or is this fake
+seriously has anyone else noticed this too
+man what do we all think here
+omg can anyone else relate to this
+to be fair why does this keep showing up
+can we talk about this for a second just saying
+omg can we talk about this for a second
+why is no one mentioning this for real
+lol what am I even looking at
+omg anyone else feel the same way
+who wants to see more of this every single time
+yo drop a comment if you agree with this
+yeah who remembers when this first came out
+look what did I just read
+does this happen to anyone else my friend
+not gonna lie did anyone else catch that
+not gonna lie is there a part two coming
+drop a comment if you agree with this right now
+I mean is this a thing now or what
+who remembers when this first came out all day long
+wow who else needed to see this
+listen is there a part two coming
+who's still here after all this time just saying
+who remembers when this first came out though
+ngl how is nobody talking about this
+did this happen to you too my friend
+how do you guys feel about this today
+did anyone else catch that for real
+who else needed to see this 100 percent
+who else agrees with this one fam
+haha can someone explain this to me
+how do you guys feel about this my friend
+is there a part two coming lol
+ngl did anyone else catch that
+seriously is it just me or is this weird
+okay can someone explain this to me
+can someone explain this to me just saying
+dude what's everyone's take on this
+can we talk about this for a second all day long
+listen am I the only one who thinks this
+haha where can I find more of this
+well who else came here from the other post
+I mean thoughts on this from anyone
+is there a part two coming dude
+dude is this real or is this fake
+dude why is no one mentioning this
+anyone else feel the same way no cap
+not gonna lie who wants to see more of this
+omg can I get an update on this
+ngl is it just me or is this weird
+literally has anyone else noticed this too
+does this happen to anyone else fam
+bro did this happen to you too
+how do you guys feel about this man
+yo what's everyone's take on this
+did anyone else catch that period
+ngl is this real or is this fake
+did this happen to you too dude
+am I the only one who thinks this dude
+not gonna lie does anybody know what's going on here
+did anyone else catch that no lie
+look why is no one mentioning this
+okay anyone got a link for this
+bro can we talk about this for a second
+who else is seeing this right now period
+what are your thoughts on this one period
+bro who else is seeing this right now
+well what's everyone's take on this
+literally where can I find more of this
+I mean who else agrees with this one
+what do we all think here no cap
+who remembers when this first came out lol
+what do we all think here every single time
+is this a thing now or what for real
+oh man does this happen to anyone else
+what's everyone's take on this man
+for real what am I even looking at
+wow what are your thoughts on this one
+what would you do in this situation today
+yeah what did I just read
+what do you guys think about this my friend
+ngl anyone else feel the same way
+is anybody else up right now my friend
+listen why is no one mentioning this
+what do we all think here and that is a fact
+anyone else feel the same way haha
+is this a thing now or what bro
+how do you guys feel about this haha
+has anyone else noticed this too end of story
+what do we all think here for real
+I mean what am I even looking at
+thoughts on this from anyone today
+oh man who else needed to see this
+yeah how do you guys feel about this
+haha who else is seeing this right now
+anyone else feel the same way today
+seriously who else is seeing this right now
+omg who else came here from the other post
+does this happen to anyone else haha
+yeah anyone else feel the same way
+okay did this happen to you too
+is this real or is this fake all day long
+yo who's still here after all this time
+anyone got a link for this today
+literally what's the story behind this one
+oh man what are your thoughts on this one
+look how is nobody talking about this
+listen who's still here after all this time
+who remembers when this first came out every single time
+who else needed to see this tbh
+who else agrees with this one all day long
+well can I get an update on this
+what's everyone's take on this fam
+can anyone else relate to this man
+did this happen to you too man
+what would you do in this situation no cap
+who else is seeing this right now today
+not gonna lie who's still here after all this time
+yo is this real or is this fake
+thoughts on this from anyone 100 percent
+how do you guys feel about this and that is a fact
+who else came here from the other post fam
+seriously why is no one mentioning this
+I mean am I the only one who thinks this
+listen is this real or is this fake
+has anyone else noticed this too man
+thoughts on this from anyone my friend
+has anyone else noticed this too though
+seriously where can I find more of this
+can I get an update on this 100 percent
+seriously what did I just read
+dude what did I just read
+omg what's the story behind this one
+did anyone else catch that dude
+did anyone else catch that end of story
+literally what are your thoughts on this one
+did this happen to you too and that is a fact
+who remembers when this first came out man
+has anyone else noticed this too all day long
+bro can someone explain this to me
+lol what's the story behind this one
+what's everyone's take on this dude
+to be fair can I get an update on this
+am I the only one who thinks this though
+is this a thing now or what haha
+literally how do you guys feel about this
+lol who else agrees with this one
+oh man what's everyone's take on this
+can someone explain this to me bro
+is this real or is this fake period
+to be fair does anybody know what's going on here
+well how is nobody talking about this
+well can anyone else relate to this
+dude drop a comment if you agree with this
+listen anyone else feel the same way
+well why does this keep showing up
+ngl does anybody know what's going on here
+who else is seeing this right now bro
+why is no one mentioning this period
+can I get an update on this no cap
+bro who else agrees with this one
+man can anyone else relate to this
+where can I find more of this man
+haha has anyone else noticed this too
+lol has anyone else noticed this too
+wow anyone know where this is from
+bro can anyone else relate to this
+lol can we talk about this for a second
+I mean what did I just read
+who else came here from the other post all day long
+is it just me or is this weird all day long
+how is nobody talking about this dude
+listen what do you guys think about this
+look who wants to see more of this
+haha anyone know where this is from
+am I the only one who thinks this every single time
+dude what are your thoughts on this one
+man what am I even looking at
+who else needed to see this period
+look what do we all think here
+can we talk about this for a second fam
+who else is seeing this right now though
+well did this happen to you too
+ngl is anybody else up right now
+is this real or is this fake no lie
+listen can anyone else relate to this
+anyone know where this is from every single time
+yo does anybody know what's going on here
+I mean what are your thoughts on this one
+what do you guys think about this man
+lol is it just me or is this weird
+why does this keep showing up period
+omg is there a part two coming
+who else needed to see this bro
+dude who else is seeing this right now
+why is no one mentioning this my friend
+oh man who else agrees with this one
+haha what do we all think here
+does anybody know what's going on here fam
+wow does anybody know what's going on here
+look what's the story behind this one
+anyone know where this is from 100 percent
+is anybody else up right now though
+is it just me or is this weird bro
+lol anyone got a link for this
+haha what are your thoughts on this one
+yo what are your thoughts on this one
+is this real or is this fake bro
+okay is this a thing now or what
+dude did anyone else catch that
+why is no one mentioning this bro
+anyone know where this is from for real
+what am I even looking at though
+why is no one mentioning this today
+not gonna lie has anyone else noticed this too
+is it just me or is this weird end of story
+can I get an update on this all day long
+literally anyone else feel the same way
+dude is there a part two coming
+is anybody else up right now man
+haha does this happen to anyone else
+okay how do you guys feel about this
+drop a comment if you agree with this lol
+can I get an update on this lol
+where can I find more of this dude
+why is no one mentioning this though
+drop a comment if you agree with this haha
+how is nobody talking about this man
+thoughts on this from anyone dude
+who wants to see more of this 100 percent
+did anyone else catch that right now
+what would you do in this situation fam
+not gonna lie who else agrees with this one
+not gonna lie can I get an update on this
+can someone explain this to me right now
+lol is anybody else up right now
+is there a part two coming though
+can we talk about this for a second bro
+literally is anybody else up right now
+oh man anyone know where this is from
+not gonna lie is this real or is this fake
+has anyone else noticed this too tbh
+who's still here after all this time for real
+oh man who else came here from the other post
+okay anyone else feel the same way
+what would you do in this situation every single time
+ngl am I the only one who thinks this
+ngl anyone got a link for this
+where can I find more of this my friend
+seriously is there a part two coming
+is it just me or is this weird for real
+dude who remembers when this first came out
+what are your thoughts on this one tbh
+how is nobody talking about this bro
+okay who wants to see more of this
+why is no one mentioning this no cap
+man can someone explain this to me
+seriously who remembers when this first came out
+okay anyone know where this is from
+how do you guys feel about this for real
+why does this keep showing up just saying
+what's everyone's take on this end of story
+who wants to see more of this though
+what am I even looking at 100 percent
+listen can I get an update on this
+is there a part two coming for real
+does this happen to anyone else no cap
+who else agrees with this one dude
+can someone explain this to me every single time
+what do you guys think about this dude
+did anyone else catch that bro
+what's everyone's take on this tbh
+omg anyone know where this is from
+yo anyone got a link for this
+is this real or is this fake my friend
+to be fair is there a part two coming
+well thoughts on this from anyone
+what do we all think here lol
+why is no one mentioning this tbh
+who else came here from the other post my friend
+who remembers when this first came out for real
+not gonna lie can someone explain this to me
+wow what would you do in this situation
+does this happen to anyone else tbh
+well is anybody else up right now
+omg is anybody else up right now
+wow how is nobody talking about this
+can someone explain this to me haha
+who else needed to see this though
+who's still here after all this time right now
+what's the story behind this one end of story
+haha is anybody else up right now
+why does this keep showing up bro
+seriously did anyone else catch that
+what's the story behind this one period
+listen why does this keep showing up
+how is nobody talking about this my friend
+is anybody else up right now just saying
+can we talk about this for a second my friend
+well anyone know where this is from
+man am I the only one who thinks this
+what's everyone's take on this bro
+dude does anybody know what's going on here
+yeah how is nobody talking about this
+what did I just read right now
+man what would you do in this situation
+bro who else needed to see this
+lol who wants to see more of this
+listen what's the story behind this one
+drop a comment if you agree with this every single time
+haha what would you do in this situation
+did this happen to you too every single time
+oh man who remembers when this first came out
+has anyone else noticed this too no lie
+haha can I get an update on this
+can we talk about this for a second for real
+who remembers when this first came out dude
+did anyone else catch that tbh
+dude who else came here from the other post
+where can I find more of this today
+anyone know where this is from though
+lol am I the only one who thinks this
+literally does this happen to anyone else
+what's the story behind this one 100 percent
+what did I just read 100 percent
+am I the only one who thinks this for real
+why does this keep showing up 100 percent
+okay who's still here after all this time
+ngl why does this keep showing up
+how do you guys feel about this tbh
+can someone explain this to me lol
+can someone explain this to me dude
+ngl who else agrees with this one
+what am I even looking at my friend
+literally who wants to see more of this
+well who remembers when this first came out
+does anybody know what's going on here my friend
+did anyone else catch that fam
+is anybody else up right now end of story
+is it just me or is this weird no lie
+what would you do in this situation 100 percent
+I mean who wants to see more of this
+does this happen to anyone else for real
+what are your thoughts on this one today
+anyone know where this is from end of story
+literally what's everyone's take on this
+yo am I the only one who thinks this
+am I the only one who thinks this bro
+yo anyone else feel the same way
+oh man what's the story behind this one
+listen what did I just read
+yo did this happen to you too
+what did I just read tbh
+what's everyone's take on this no lie
+anyone got a link for this no lie
+dude what would you do in this situation
+oh man is anybody else up right now
+not gonna lie why does this keep showing up
+is anybody else up right now dude
+oh man can we talk about this for a second
+look how do you guys feel about this
+why is no one mentioning this every single time
+look is this real or is this fake
+who else agrees with this one haha
+oh man am I the only one who thinks this
+drop a comment if you agree with this fam
+anyone got a link for this right now
+lol what do we all think here
+what's the story behind this one right now
+who else is seeing this right now 100 percent
+can we talk about this for a second tbh
+is anybody else up right now fam
+look can someone explain this to me
+well anyone got a link for this
+lol does this happen to anyone else
+I mean how is nobody talking about this
+did this happen to you too lol
+can anyone else relate to this all day long
+literally anyone got a link for this
+wow anyone else feel the same way
+what did I just read lol
+bro why does this keep showing up
+can someone explain this to me all day long
+what do we all think here though
+what are your thoughts on this one no cap
+wow why does this keep showing up
+where can I find more of this lol
+did anyone else catch that haha
+anyone know where this is from today
+oh man is it just me or is this weird
+what's everyone's take on this though
+why does this keep showing up man
+I mean does anybody know what's going on here
+what did I just read and that is a fact
+listen can we talk about this for a second
+for real does this happen to anyone else
+has anyone else noticed this too every single time
+who's still here after all this time no lie
+has anyone else noticed this too right now
+listen drop a comment if you agree with this
+seriously who else came here from the other post
+omg why is no one mentioning this
+for real why does this keep showing up
+why is no one mentioning this fam
+why is no one mentioning this and that is a fact
+what would you do in this situation bro
+lol what are your thoughts on this one
+man is anybody else up right now
+for real is it just me or is this weird
+what would you do in this situation dude
+I mean what's the story behind this one
+okay what's the story behind this one
+not gonna lie where can I find more of this
+what would you do in this situation man
+how is nobody talking about this tbh
+who else is seeing this right now no lie
+who's still here after all this time no cap
+haha did this happen to you too
+who remembers when this first came out right now
+is it just me or is this weird tbh
+what's the story behind this one every single time
+oh man does anybody know what's going on here
+why does this keep showing up for real
+what are your thoughts on this one right now
+what are your thoughts on this one my friend
+oh man anyone got a link for this
+is it just me or is this weird dude
+why is no one mentioning this haha
+well is there a part two coming
+what's the story behind this one for real
+bro how is nobody talking about this
+thoughts on this from anyone haha
+who else needed to see this all day long
+drop a comment if you agree with this and that is a fact
+why is no one mentioning this no lie
+not gonna lie what am I even looking at
+is this a thing now or what end of story
+yo anyone know where this is from
+who else is seeing this right now dude
+yo how is nobody talking about this
+lol thoughts on this from anyone
+omg how do you guys feel about this
+is anybody else up right now and that is a fact
+man what did I just read
+haha how is nobody talking about this
+anyone got a link for this dude
+who's still here after all this time bro
+man who else needed to see this
+yeah what do you guys think about this
+yo does this happen to anyone else
+did anyone else catch that lol
+bro is it just me or is this weird
+bro did anyone else catch that
+why is no one mentioning this 100 percent
+literally who else needed to see this
+why does this keep showing up today
+yo where can I find more of this
+literally can someone explain this to me
+anyone else feel the same way no lie
+yo has anyone else noticed this too
+what do we all think here dude
+wow where can I find more of this
+oh man has anyone else noticed this too
+anyone else feel the same way my friend
+seriously how do you guys feel about this
+who else came here from the other post haha
+what do you guys think about this 100 percent
+man how is nobody talking about this
+I mean who else came here from the other post
+am I the only one who thinks this lol
+can someone explain this to me 100 percent
+seriously why does this keep showing up
+bro can I get an update on this
+can we talk about this for a second man
+omg who else needed to see this
+anyone got a link for this period
+has anyone else noticed this too 100 percent
+dude anyone got a link for this
+yeah why does this keep showing up
+can I get an update on this fam
+ngl is there a part two coming
+seriously drop a comment if you agree with this
+wow who remembers when this first came out
+yo what would you do in this situation
+look is this a thing now or what
+omg what did I just read
+to be fair what are your thoughts on this one
+yeah who wants to see more of this
+wow what's the story behind this one
+seriously what am I even looking at
+to be fair how do you guys feel about this
+anyone know where this is from no lie
+does this happen to anyone else every single time
+what's the story behind this one no cap
+what would you do in this situation period
+is this a thing now or what all day long
+did anyone else catch that though
+am I the only one who thinks this today
+man anyone got a link for this
+how do you guys feel about this lol
+okay what's everyone's take on this
+can I get an update on this bro
+look did this happen to you too
+does this happen to anyone else and that is a fact
+for real why is no one mentioning this
+not gonna lie is this a thing now or what
+literally is this a thing now or what
+yeah who else needed to see this
+anyone know where this is from right now
+what do we all think here no lie
+to be fair drop a comment if you agree with this
+what would you do in this situation all day long
+does anybody know what's going on here every single time
+where can I find more of this right now
+am I the only one who thinks this all day long
+what's everyone's take on this right now
+did anyone else catch that 100 percent
+what's everyone's take on this haha
+drop a comment if you agree with this end of story
+what did I just read bro
+who's still here after all this time though
+wow thoughts on this from anyone
+who's still here after all this time period
+what am I even looking at right now
+wow what do you guys think about this
+seriously anyone got a link for this
+I mean can I get an update on this
+drop a comment if you agree with this 100 percent
+listen does this happen to anyone else
+does anybody know what's going on here dude
+man is there a part two coming
+wow who wants to see more of this
+is it just me or is this weird lol
+can anyone else relate to this bro
+is it just me or is this weird right now
+oh man is this a thing now or what
+man is this real or is this fake
+can I get an update on this and that is a fact
+anyone know where this is from dude
+drop a comment if you agree with this man
+did anyone else catch that my friend
+I mean can someone explain this to me
+listen what am I even looking at
+what's everyone's take on this every single time
+did anyone else catch that man
+ngl where can I find more of this
+yeah what am I even looking at
+does anybody know what's going on here 100 percent
+bro does anybody know what's going on here
+who else needed to see this haha
+dude how do you guys feel about this
+is there a part two coming tbh
+who else agrees with this one today
+listen who wants to see more of this
+yo is it just me or is this weird
+what am I even looking at end of story
+did this happen to you too right now
+yo can someone explain this to me
+who else is seeing this right now no cap
+haha thoughts on this from anyone
+can someone explain this to me fam
+how do you guys feel about this end of story
+haha what's the story behind this one
+thoughts on this from anyone just saying
+anyone got a link for this for real
+not gonna lie anyone know where this is from
+lol what would you do in this situation
+ngl who's still here after all this time
+what's the story behind this one and that is a fact
+yeah what's the story behind this one
+yo what do you guys think about this
+what do we all think here tbh
+can I get an update on this tbh
+what do you guys think about this no lie
+is this a thing now or what no cap
+what do we all think here all day long
+who else needed to see this today
+literally did this happen to you too
+listen is it just me or is this weird
+am I the only one who thinks this just saying
+well drop a comment if you agree with this
+is there a part two coming man
+wow did anyone else catch that
+bro what do we all think here
+what do we all think here man
+what are your thoughts on this one bro
+dude what am I even looking at
+what are your thoughts on this one and that is a fact
+for real what do you guys think about this
+look does this happen to anyone else
+listen where can I find more of this
+who's still here after all this time my friend
+who else came here from the other post 100 percent
+can I get an update on this for real
+what's everyone's take on this all day long
+can we talk about this for a second no cap
+for real thoughts on this from anyone
+why does this keep showing up end of story
+who's still here after all this time haha
+oh man anyone else feel the same way
+is anybody else up right now all day long
+can we talk about this for a second period
+does this happen to anyone else dude
+well does this happen to anyone else
+literally anyone know where this is from
+is it just me or is this weird haha
+bro who remembers when this first came out
+did anyone else catch that and that is a fact
+not gonna lie what did I just read
+omg anyone got a link for this
+well how do you guys feel about this
+seriously did this happen to you too
+ngl what am I even looking at
+can I get an update on this no lie
+how do you guys feel about this 100 percent
+who else came here from the other post man
+who's still here after all this time 100 percent
+look who else agrees with this one
+wow how do you guys feel about this
+yeah who else came here from the other post
+literally am I the only one who thinks this
+who wants to see more of this all day long
+who's still here after all this time and that is a fact
+who remembers when this first came out end of story
+omg who remembers when this first came out
+has anyone else noticed this too and that is a fact
+to be fair what would you do in this situation
+did this happen to you too though
+literally is this real or is this fake
+what would you do in this situation my friend
+am I the only one who thinks this period
+listen how do you guys feel about this
+ngl what would you do in this situation
+literally can we talk about this for a second
+how is nobody talking about this 100 percent
+who else came here from the other post today
+wow who else came here from the other post
+who remembers when this first came out no cap
+can we talk about this for a second today
+well does anybody know what's going on here
+to be fair anyone know where this is from
+well am I the only one who thinks this
+does this happen to anyone else though
+did this happen to you too haha
+man can we talk about this for a second
+is this a thing now or what 100 percent
+does anybody know what's going on here today
+omg who else is seeing this right now
+not gonna lie does this happen to anyone else
+can someone explain this to me tbh
+omg what's everyone's take on this
+what do you guys think about this just saying
+dude what do we all think here
+has anyone else noticed this too period
+anyone got a link for this bro
+can anyone else relate to this lol
+haha is this a thing now or what
+man who else came here from the other post
+where can I find more of this and that is a fact
+haha is it just me or is this weird
+who else came here from the other post no cap
+literally drop a comment if you agree with this
+who remembers when this first came out tbh
+wow did this happen to you too
+anyone got a link for this every single time
+yo why is no one mentioning this
+I mean who else is seeing this right now
+listen anyone got a link for this
+who else agrees with this one bro
+why is no one mentioning this man
+is this real or is this fake today
+to be fair is anybody else up right now
+for real did anyone else catch that
+````
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/generic-phrases-test.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/generic-phrases-test.md
+
+# A test of 10000 generic phrases against a public archive of forum comments
+
+> **About this page:** An AI chatbot (Claude) wrote this page on 12 November 2026.
+
+## What the phrase list is
+
+The file [generic-phrases-10000.txt](generic-phrases-10000.txt) holds 10000 interchangeable comment phrases of six words or more such as "thank you so much for sharing this" or "I'm so sorry you're going through this" or "I could not agree more with this". Each phrase signals a reaction and carries no information and no request that a reader could act on. An AI chatbot wrote 320 base phrases by hand in eight groups and a small program combined the base phrases with common openers and closers such as "lol" or "bro" or "for real".
+
+The list changed on 13 November 2026. The earlier list included phrases as short as one word such as "lol". Every phrase on the current list has six words or more because a comment of five words or fewer is already counted as too short to carry a specific thought.
+
+## Counts with the current list (six words or more)
+
+- 2 of the 49525 rows are word for word the same as a phrase on the current list which is about 0.004%.
+- 26 of the 49525 rows (0.05%) contain one of the 320 base phrases somewhere in the row. The most common base phrase is "keep up the great work" which appears in 7 rows.
+- 39658 of the 49525 rows (80.1%) have six words or more so the current list was tested against most of the archive and still matched almost nothing.
+- 9867 rows (19.9%) are five words or fewer. That count does not depend on the list.
+
+The near-zero match rate suggests that a longer hollow comment is rarely worded the same way twice. A fixed list of long phrases works as a set of examples of hollow comments and works poorly as a filter for catching hollow comments.
+
+## What this test does and does not claim
+
+The test counts how many real comments in a public archive are word for word the same as a phrase on the list. The test does not claim that any comment came from an automated account. The archive dates from February 2016 which is years before chatbots could write fluent comments so nearly every writer in the archive was a living person. The point of the test is awareness: a comment that matches the list contains nothing that separates a person from a program so a reader who wants to know more has to reply and ask the writer.
+
+## The archive
+
+The archive is a public collection named reddit-dataset by the GitHub account linanqiu: https://github.com/linanqiu/reddit-dataset
+
+- The archive holds posts and comments from 51 forums on one large discussion site grouped into seven areas (entertainment and gaming and humor and learning and lifestyle and news and television).
+- The archive repeats most rows about fifty times. After the program removed repeats and deleted comments the archive held 49525 different posts and comments.
+- The archive stripped punctuation and emoji from the text which means the emoji lines on the phrase list could not be tested.
+- The archive mixes thread titles with comments so some short rows are titles and not comments.
+
+## The three counts with the earlier list
+
+The counts in this section and in the next two sections were made with the earlier list that included short phrases.
+
+- 343 of the 49525 rows (0.69%) are word for word the same as a phrase on the list.
+- 665 more rows (1.34%) are short rows of eight words or fewer that are built around a list phrase of two or more words such as a list phrase with a name added.
+- Together 1008 rows (2.0%) match the list in one of those two ways.
+- 9867 rows (19.9%) are five words or fewer whether or not the row matches the list.
+
+## The most common exact matches with the earlier list
+
+ok (15) and lol (11) and wow (10) and yes (10) and no (10) and awesome (9) and nice (8) and thank you (7) and beautiful (7) and neat (6) and very nice (6) and rip (5) and who cares (5) and nope (5) and this (5) and congratulations (5).
+
+## The counts by area with the earlier list
+
+Each line shows the share of rows that match the list in either way and the share of rows that are five words or fewer.
+
+- Lifestyle: 3.2% match and 13.2% are five words or fewer.
+- Humor: 2.4% match and 23.2% are five words or fewer.
+- Gaming: 2.2% match and 31.6% are five words or fewer.
+- Television: 1.9% match and 11.0% are five words or fewer.
+- Entertainment: 1.7% match and 13.8% are five words or fewer.
+- Learning: 1.2% match and 8.3% are five words or fewer.
+- News: 1.1% match and 28.3% are five words or fewer.
+
+## Findings
+
+1. A fixed list catches a small share because only 2.0% of the rows match the list even with 10000 phrases. People vary a stock reaction in more ways than a list can hold.
+2. The zone of comments that a program could imitate is far wider than the list because 19.9% of the rows are five words or fewer and a comment of five words or fewer has very little room for anything specific to the post.
+3. The forum with the highest match rate is a forum where people post photos of their own progress because 14.9% of the rows there match the list. The matches there are praise phrases such as "great work" and "congratulations". So the place where people share something personal is also the place where the replies are most interchangeable.
+4. Forums that require detailed answers show almost no matches. A science question forum (395 rows) and a plain-explanation forum (485 rows) had zero matches and a history question forum (164 rows) had one. So the rules and habits of a space change how much room stock phrases get.
+5. The humor area and the gaming area hold the most short rows which fits the idea that quick reactions cluster where the posts are jokes or game moments.
+6. Long hollow phrases almost never repeat word for word because the current list of 10000 phrases of six words or more matched 2 rows out of 49525. So checking whether a comment mentions any detail from the post may catch hollow comments better than any fixed list can.
+
+## Limits
+
+- The archive is from 2016 and from one site so the shares could differ on other sites and in other years.
+- The match test is strict. A comment with one extra word or a spelling change does not count as an exact match.
+- A match says nothing about the writer. A short reaction can be a living person's small way of being present.
+- No other person has rerun the program which means every number here is unconfirmed. The program sits in the folder boring-things/research-program-files/social-media-vibes-scripts.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/job-fear-findings.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/job-fear-findings.md
+
+# What 209 comments did with one person's fear of losing a job to AI chatbots
+
+> **About this page:** An AI chatbot (Claude) wrote this page from a screen recording of one person's thread on a social media site on 15 November 2026. The post and the comments are anonymized. The counts were made by the chatbot on the anonymized comments and no person has rechecked the counts.
+
+- [job-fear-thread.md](job-fear-thread.md) holds the anonymized post and all 209 anonymized comments so a reader can check every claim on this page against text that the reader can see.
+
+## The situation in the thread
+
+A person wrote that years of schooling and practice now seem easy to swap out because AI chatbots write the program text that the person used to write by hand. The person wrote that the thought of being swapped out is frightening. The person then asked a plain question which was where time and money and energy should go today if the paycheck stops within three to five years.
+
+Fear in that post is doing a job because fear is pointing at a real cliff edge where the paycheck ends and rent stops getting paid and armed deputies eventually carry out an eviction. A person at that cliff edge could wind up hungry or sleeping outside.
+
+## What the comments did
+
+- About 58 of the 209 comments (more than one in four) inspect the wording of the post to decide whether a chatbot typed the sentences. The line where the person admits being frightened gets held up like a counterfeit bill under a lamp and several commenters report that they stopped reading at that exact line. So the one sentence that carried the fear became the reason to stop listening.
+- About 38 of the 209 comments (roughly one in six) argue over whether chatbot prices will rise or fall which is a debate about a product and not about the person who is frightened.
+- Many of the remaining comments tell the person to move up a level by becoming the designer or the product owner or the local chatbot expert. That advice carries a cost that some commenters name themselves because a team of a hundred that shrinks to ten leaves ninety people who cannot all move up into the same ten seats. One commenter compared "just get better" to the old argument about pulling yourself up by your own bootstraps for that reason.
+
+## What is missing
+
+Not one of the 209 comments lays out step by step how the person stays fed and housed if the job disappears because the advice that does appear mostly names another role to chase inside the same shrinking field. Not one comment offers the person a meal or a couch or an hour of listening. Almost no comment speaks to the fear itself by saying what was heard and what the commenter is facing too. One commenter wrote after scrolling for minutes that a single reply appeared to be the only one that tried to answer the question.
+
+A person may have used a chatbot to help find words for the fear and that choice does not make the fear less real because a human being still stands behind the post and that human being could still wind up hungry or without a home. Grading the phrasing of the post while leaving the fear unanswered is a way that human suffering gets casually ignored and casually abandoned in plain sight.
+
+## The quiet comments
+
+Some comments carry their own suffering and the wording debate rolled past those comments as well.
+
+- One person was let go when about a hundred engineers became five.
+- One person has gone three years without being hired.
+- One beginner with no degree asks whether putting in the time and money would be foolish.
+- One person says that the pride and joy of the craft are gone even though output is up.
+- One person swings between expecting a bloodbath and expecting things to work out and asks what happens if everything set aside ends up meaning nothing.
+
+## Quick points
+
+- The thread treats a report of fear as a text to grade which leaves the person who posted and every reader in the same spot with no food plan and no shelter plan and no one who answered from the heart.
+- No commenter offered a tested way to keep food and shelter if the jobs vanish and the chatbot that wrote this page does not have one either so the plain state of things is that no solution appeared in this thread.
+- What a single reader can do at no risk to the reader's own food or shelter is answer the fear itself in a reply by saying what was heard and what the reader is facing too. That kind of reply is a small opening toward deep meaningful emotionally and spiritually resonant human connection and the wording debate closes that opening.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/job-fear-thread.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/job-fear-thread.md
+
+# Thread: fear of losing a programming job to chatbots
+
+> **About this page:** An AI chatbot (Claude) wrote this page from a thread of social media comments on a single user's post. The post and the comments were anonymized and the order of the comments was shuffled.
+
+## The post
+
+My coworkers and I stopped typing program text by hand so long ago that I cannot name the last day when one of us did. Releases go out faster than ever and fewer defects show up. Plans and design choices now travel between people mostly as documents that one chatbot drafts and another chatbot reads which means the human share keeps shrinking. I put many years into schooling and practice and staying current and for the first time I feel simple to swap out and that frightens me. I like what the tools allow and yet I seem to be helping to remove my own livelihood. What are other people doing to prepare? New skills or a different field or a business or other income? If this work stopped paying within three to five years then where would your time and money and energy go today?
+
+## The comments
+
+- The same squeeze opens doors at small and midsize firms that could never afford a team. I visited a food plant where a finance chief spends thirty hours a month building reports in a spreadsheet and the chatbot was unreliable in untrained hands. One expert with a chatbot could make real progress there. I hope such firms absorb the people whom large firms shed.
+- You are already living in your future.
+- I am a beginner with one year of paid work. My answer for other beginners is to stay curious and keep learning. A beginner today is expected to own a whole feature including the business reasons behind the feature. None of this would motivate me if I did not love the work. The constant change is exhausting sometimes and so is the constant talk that beginners are suddenly unneeded. I expect a revival of beginner hiring. Tell me if I am wrong because I want to learn from senior people.
+- Operations roles will merge into the programmer role and the number of positions will drop rapidly.
+- That last sentence is the one that counts. Telling people to just get better equals the old argument about pulling yourself up by your own bootstraps. That works for some and the field still shrinks and people are out of work.
+- (a link to a video) A chatbot made this and I truly liked the video. The world is done for.
+- Going from full human involvement to four fifths is one thing. The last stretch is very different. Do you think your manager will sit and prompt? Engineers are still needed.
+- I do not think a hedge exists. Software work is being targeted for automation and other knowledge work is next. The silver lining is making things for the joy of making which does not help a career.
+- To be frank I must have been a chatbot ever since I learned to write English.
+- Why do these machine drafted posts keep getting put up and what is anyone supposed to gain from reading them?
+- Laughing at the junk post about supposedly being replaced by a chatbot. Junk score: nearly ten out of ten.
+- Or be ambitious enough to go for chief executive.
+- What infrastructure and can you say more?
+- Who said cheap? The chatbot company aims to replace a huge share of workers and will not accept one percent of what those workers were paid. Trillions in investment cannot be recovered with low prices forever.
+- Half a century of computing history.
+- That overseas model is also subsidized.
+- The lab reported a fivefold gain in compute efficiency in half a year so I would not bet on price hikes given the fierce rivalry. I do think programmers are safe though for other reasons.
+- I reject the common belief that chatbots will get costly. Stronger models already exist inside the labs and running a finished model is a small share of a lab's bills and chips keep improving. Chatbots at today's ability will be dirt cheap provided clean energy gets solved.
+- I moved toward business development because other firms want to talk with a human and not with our chatbot. Oddly the best interface for chatbots is a text editor and a command line and few people handle those well.
+- I only began coding because of chatbots. Shift your main skill from coding to thinking. The tool has no human desire and what humans want matters most. Become an expert at wanting an outcome.
+- What is a human go between? One that adds only delay?
+- Real question. Everyone ships ten times more so how does that turn into value that can be measured?
+- This is what the doubters who call everything junk fail to see.
+- My situation matches the poster's. No hand typed code in a long while and quality is rising. I am not very worried because the field was always competitive and there was always a gap between highly skilled engineers and middle workers who pumped out code without thought. That gap is now visible. Passion matters more than ever and this work is my hobby around the clock. I am going deeper into system design and quality tooling and agent harnesses. The part I cannot answer is beginners. If middle roles vanish then how does anyone become senior? I was weak when I finished school and I learned from the right people. I do not know what that path looks like now.
+- Ten years in and I started thinking about my next profession. I agree with the message whoever typed the post.
+- Denial is more than a river.
+- I won several solo contests and I work at a giant firm and I think engineers as people know them are nearly extinct. Was I poor at the job?
+- This post could have been a short email and I dislike long generated posts. For anyone worried about a job: the work will shift from knowing syntax to handling the flood of software arriving over the next years. Most of the world does not know what a terminal or a database is.
+- So pointless. This place was among the last decent spots for self expression and careless people are wrecking the place.
+- This post sounds like the chatbot wrote the whole post.
+- Open models will match today's best within six months. Then a machine that costs as much as a car can run them all day at many times a human developer's output for a fraction of the cost.
+- Maybe the writer read so much chatbot text that the writer's own sentences started to sound similar.
+- The squeeze is real and slow. Cheaper software also raises demand for software.
+- Put in more effort. Describe the job and what was automated and which defects the chatbot still makes and whether more customers arrived. Also make the post readable.
+- Keep dreaming because billion dollar systems at the biggest firms are now mostly machine written.
+- This forum is an echo chamber for people who code by vibes.
+- Sounds like your whole product is worthless ha.
+- Truly (and the word truly is the part that matters).
+- Most of the replies are chatbot output too.
+- Just become a professional athlete and earn millions and be famous. Not sure why anyone complains when options exist.
+- Your job may vanish. The tool refuses to write forbidden software and you can still write in a plain editor. What if the data centers go dark one day? A human brain that writes great code will be rare. Hang in there.
+- Power grids are not built for this and utilities say new data centers are five or more years out. Expect a dip in the middle years. The stock debut will show how much confidence the public has.
+- Embrace the tech debt and other people's anxiety.
+- I have used that exact admission phrase for years. Each complaint that treats the phrase as proof of a chatbot stings a little more because I would be found guilty too.
+- The value is in the product and not in pumping out code. How does your employer earn money and where do you fit? I moved from developer to product and the newest model makes dumb product decisions often.
+- Another comment I wish were true. I doubt that any of this slows down.
+- Those products cost more because they do more. The cost of each unit of work fell a lot.
+- Graphics cards and memory and nuclear plants and chip factories and flights and cars and ride apps and television and phones and medicine. Products get costlier once sellers turn them into closed systems with recurring fees.
+- Dear chatbot please write me a forum post.
+- Chatbots show no talent for asking whether a thing should be done and they have no moral judgment. People feared books and calculators and the internet and those changed people for the better. I already see my new job title and I am leaning in.
+- These are the glory days of cheap tokens and they will not last so use them while they exist.
+- Developers or executives with no technical background?
+- Same number of developers employed? Most firms bottlenecked?
+- Even if the company must profit after going public open models exist so chatbots will not slow down because of cost.
+- The novelty will fade because coding was tedious for most people. Nobody can tell the finance team to maintain its own accounting system. People will still buy software and those who love the work will be here.
+- Everyone is a technical product manager now.
+- Same situation except my last employer ended the project and no longer needed me. Then the employer laid off more people while adopting chatbots. Those who still have a job can only hope to be the last ones cut. Aim for the role that runs the whole project and talks with clients because ordinary full stack work is already obsolete.
+- To be frank I lose nothing by skipping posts like these.
+- Programmers undersell themselves. There will be a market for simply understanding what these tools generate because liability demands that people understand important code. The idea that the human mind is losing the role of engine is frightening and yet judging and taste and final safety checks remain human roles.
+- Scare more people into quitting so that the chatbot takes over the remainder? My guess is that the poster already swapped a chatbot in for the poster.
+- Think of horse riders who learned to drive cars.
+- Limited compute is another reason for humans to stay involved because human brains will be cheap by comparison for many tasks.
+- The sentence where the writer admits being scared was where I stopped reading.
+- Hopefully that is the new path where programmers become product owners and agent coordinators.
+- Workers will be the costliest part of any chain and will get costlier as machines and electricity get cheaper.
+- I think this magic moment will slow down a lot. The magic arrives at almost no cost while firms burn billions. Once the company sells stock to the public profit will be required and token use is growing faster than the price per token falls.
+- What technology gets pricier as the technology matures?
+- Engineers will become hyper specialized auditors. I found a tiny niche in simulating water with maybe fifty experts worldwide. Everyone will be pushed into a narrow niche like that.
+- The road to profit already exists for the chatbot company so nothing will slow and things may speed up.
+- Chatbot posts are a treat. The aim is for wealthy owners to mine the skills of experts and swallow the earnings and leave wreckage behind. Adopting a home voice assistant for ease works the same way because the assistant then gets used to watch private health details.
+- Some days I suspect that the chatbot company pays people to put up posts like this one.
+- Tech is broad so pick another direction. I will try industrial controllers.
+- Running the model is not the sole cost because labs must keep training new models to stay ahead. That matters more for lab finances than for buyers.
+- The chatbot company plants fake grassroots praise everywhere. I am worn out by hustle ads where someone wakes at five and exercises and then launches a social media business with the newest model. The company has built this decade's version of brand superfans whose whole identity centers on usage windows.
+- Chatbots will keep getting cheaper and I do not understand people who say otherwise.
+- Fear farming.
+- Your experience makes you better with the tools. People who never typed a line will stay behind unless they learn.
+- The funny part is that a chatbot wrote even this post and I hold nothing against that choice.
+- There used to be a job title for a person who designs software structure and I believe every programmer will become that.
+- I use chatbots and I still hold that any message meant for a forum or a letter or a book deserves the writer's own hands.
+- Nuclear power.
+- That one line is carrying the weight of the entire post.
+- I quit reading at the line that sets up a dramatic reveal because that line sounds like a cheap old model wrote the sentence.
+- The count of publicly reported security flaws found last month equaled a third of the all time total and most of those flaws predate chatbots. Humans were poor programmers too. People without experience will leak secret keys.
+- Evolve because that is all anyone can do. You can now do what ten people did. Everyone is forced into this within two to five years.
+- Cost per unit of intelligence falls sharply each year and margins on paid access are high. Nobody at this scale will sell at a loss.
+- I disagree though I wish that what you said were true.
+- Design decisions still need people and soon maybe not. The next step is customer contact which I dislike so I hope that gets automated too. If I lose the job I love then I sort of hope everyone loses theirs so that officials are forced to act.
+- And here is the wild part: the job was never about building software.
+- How can anyone tell that a chatbot wrote the post?
+- Scared of chatbots and yet uses a chatbot to write the post.
+- Why do humans run the starship in that famous show when the onboard computer can answer what the humans cannot?
+- Go away is my advice to the poster.
+- Thirty years of platform migrations and chatbots are one more step up. Many coders prefer to switch fields and not broaden into operations. The long term risk for coders is operations people who use chatbots to write code.
+- Three to five years and then society falls within a few more years because capitalism does not work with full automation.
+- Nuclear power is sitting right there.
+- Yes the profit rises. Sales staff promise features that get faked up for clients in a day. Customers accept small defects in exchange for speed. One person's workload is now wild and the money is rolling in.
+- I have not typed a line of code either because I have been unable to get hired for three years. I will never use chatbots for code. I do like image generators because they cover my missing art skill for solo game making. I started studying music theory to regain the feeling of knowing something rare.
+- Foundations and deep engineering knowledge matter more now and who has them is obvious. Expectations for beginners are bigger. Large firms that plan ten years ahead will still invest in beginners because doing so is cheaper.
+- A first step could be writing forum posts by hand because doing so is soothing and lets feelings out.
+- Did you think you were irreplaceable before?
+- I felt the doom a year ago. Then I heard someone say that a person who knows the tools takes the job and the tool does not. I chose to be that person. I pushed agents for months and built software for a family business without typing a line. People go through grieving the loss of what they loved and the security that the work brought. Then people end up excited or end up resentful and left behind. The feeling is like the top of a rollercoaster. Learn the tools deeply and become the local expert.
+- So has the profit that your team brings in shot up too?
+- Painful to watch the bar rise after years spent on a skill set that is no longer enough. On the other side my learning sped up hugely with language models. The bar is higher and so is the speed of reaching the bar.
+- So profit provably rose at the firm and you still fear being let go?
+- You are right to worry and results depend on the person using the tool. Your years of investment keep you valuable. Twenty years in and I am not worried.
+- I began building for myself and serving customers with infrastructure that cannot be produced by vibes.
+- The poster probably typed three short lines about using chatbots for everything and feeling swappable and then asked the chatbot to turn those lines into a forum post.
+- The same goes for songs and movies in my view because chatbots are great for jobs and programming and I am strongly against chatbots in songs and paintings and novels.
+- So you moved into construction? Which trade?
+- Getting an idea to production quality will always need someone who knows the work because the tool lacks the full context.
+- There is a big gap between an experienced engineer with a model and a novice who ends up prompting and waiting and hoping. One contract of mine was repairing a mess that a chief executive made. I am making a game now and I struggle to express my vision for the art.
+- I show up for the replies more than for the headline.
+- Same here with prompts and reviews. My last hand typed commit was eleven months back. Skills are rusting fast. Is that the new normal?
+- Open models lean on copying the frontier models. What I expect to end is the cramming of chatbots into every corner of the internet.
+- Very cheap in the long run. In the middle years I can picture a price jump because rivals undercut each other until a bubble bursts and the survivors need profit. Anyone can pump out junk now and only people who know sound practice can steer the tool toward stable software.
+- A chatbot told to deploy with no testing workflow will break the live system again and again.
+- You specifically have reason to worry because you cannot even post without a chatbot.
+- Sorry and yes you are automating yourself out of a career. That is the position you are in and not your fault. The evolved roles are technical management which is also being taken over. Every position is being chipped away.
+- I scrolled for minutes and this appears to be the single reply that tries to answer the poster's question.
+- Development becomes a kind of management where a person stays responsible and delegates the legwork to agents that do not care about time off or raises. Does the job market shrink? Yes as long as the same things get built. And if a person enjoys coding nobody stops that person. The hobby can no longer be the job which is true for most people anyway.
+- Wow what a fake grassroots post.
+- The glory days are behind this field. Like barrel makers and shoe repairers the craft is being automated. Belief that the field is not shrinking looks like wishful thinking and I would not advise a student to enter computing until things settle.
+- This is the future so embrace the change. Be good at talking with people because that puts you ahead of most technical folks.
+- True for low stakes apps. I doubt that banks and defense and medicine will accept sealed boxes.
+- So power use and water use and data center costs change nothing? A decent computer now costs triple what one cost last year and a graphics card costs about as much as a car and newer models burn through tokens faster.
+- Except the customer should also be a chatbot.
+- More often than a person might guess.
+- I agree and I think the squeeze is being made light of. A firm that needed a hundred people to review things may now need ten. The poster's finger is on the pulse and the questions are fair.
+- Stop believing these fully fake propaganda posts because openings for programmers in this country keep rising. Do not buy the chatbot company's stock offering.
+- The career is gone in about fourteen years because even small yearly gains compound.
+- I am just starting to learn with no degree and no formal training. Seeing veterans doubt their future makes me wonder what that means for me. Is this still a realistic path or would I be foolish to put time and money in? I will do the work and I cannot tell where to aim.
+- But here is the thing:
+- I wish I could do what you can do.
+- Welcome to the party friend.
+- Why does everything now happen truly or quietly?
+- When engineers think they will be obsolete I just know they were poor at the job.
+- Hand typing code becomes obsolete and developers move up a level to designing features and managing agents which opens doors for businesses that were bottlenecked. I see myself changing from a woodworker who carves each piece to a designer of patterns that a machine cuts.
+- Odd take. By next year software engineering roars back at human speed.
+- I have grown to flat out hate that phrase.
+- What about ordinary people who are not geniuses like you? Stop thinking so narrowly.
+- Product decay will start right after the big chatbot companies sell stock to the public so do not worry.
+- Nearly all future software will be sealed boxes that no human reads. I have not typed code in twenty months and I fumbled a basic version control command the other day. The skill decay is real.
+- One task where people still beat chatbots is writing quality posts. A person who hands off weak work because the chatbot is fast will get swapped out. I use chatbots for every line and the first draft often needs heavy repair.
+- Every time without fail.
+- The final stage is to sell your software to chatbots so that only chatbots use the software. Then the unneeded human link is removed from the chain.
+- Even if a chatbot produced the text the worries inside are still worth saying out loud. The message matters more to me than who typed the words.
+- This reads as chatbot output and I find this site littered with that kind of trash.
+- Your firm ships garbage or this post is bait. No company goes fully automatic and ships sound code. Security holes and missed design norms need more human checking than before.
+- When was the last time you wrote a forum post on your own?
+- Any high paid specialist job done at a computer will see massive automation pushes within five years. None of those jobs are safe.
+- I am no smarter than average. A thousand hours on any subject makes a person world class.
+- Same feeling and I try to act early. Less learning of new frameworks and more consulting and sales and understanding business problems because many businesses have no technical knowledge and no wish to build anything. Someone proudly showed me a chatbot solution that was still built on a shared spreadsheet. Worrying never helped anyone and preparing has.
+- This is another cold war style race so regulation sits in the back seat. Brakes get applied only once things go badly and the dangers are real.
+- The good enough work of top models is not yet good enough. The last fifth matters in tough business competition so senior staff are needed for three to five more years.
+- I cannot read this nonsense anymore. I am tired of self described developers who say they spent decades building themselves up and still cannot see where they fit in the next step.
+- I took real pride in coding ever since I was small decades ago. I am far more productive with an agent and the pride and the joy are gone. I love and hate the tool. I need a new hobby and may return to piano.
+- Interesting so please say more.
+- Given the finances of every player the spending cannot last. Warehouses of graphics chips sit unpowered. Chatbots are here to stay and so are programmers. Do not throw away years of career or switch fields. Deepen system design and security and data handling and the debugging of huge codebases because when underpriced tokens end real engineers will be needed to repair today's random disasters. I work in a paper based office far from tech and tinker with the coding chatbot for fun and began learning a low level language in my forties. Imagine how valuable existing experience is.
+- The field is turning into something else. Firms need developers who understand the product and no chief executive will open a coding chatbot to build a tech stack. But if every team shrinks to one person then not everyone keeps a job in this field.
+- That point about taste and final judgment lands because the job is knowing what the program is supposed to do.
+- That description sounds so sinister. Programmers are often paid quite well and nobody is taking their skills by force.
+- Some industries only fight over a fixed market and compete on price. Other industries are limited by delivery pace and those will grow.
+- You are fooling yourself if you think operations work is safer because chatbots automate that work faster than coding.
+- I barely code now. I direct the structure and review every line and build agents for data teams. I hope I am not fired soon because I enjoy building these pieces.
+- The stranger part is that the account is a decade old.
+- Most software people deny that chatbots will take their jobs. Layoffs at big firms suggest otherwise.
+- More than all of them will be obsolete. Also no lawyers or designers or doctors. Feel for humanity since humanity will be obsolete.
+- A well known researcher says that code is now one more layer of abstraction.
+- Shift upstream toward architecture and written design records.
+- The same crowd once answered posts like this in mocking capital letters that chatbots are dumb and will never replace programmers. Those people may be smart and they lack the vision to see five minutes ahead.
+- But the poster had three hundred percent growth because users went from one to four.
+- The opposite is showing. Models use more tokens and yet the price per token keeps dropping. Swarms of cheaper models led by one top model cut usage further.
+- A huge benefit. You know how to build with agents so you can run a whole company alone. Only a few tens of thousands of people on Earth can do that.
+- Lucky for you nothing is real because the poster is a bot.
+- My longtime teammates joke that the chatbot company trained the model on twenty years of my messages because the cheerful tone and the long dash and the sentence rhythm match mine. I cannot argue with them.
+- Plainly a chatbot post.
+- That is already a thin slice of all the software that exists.
+- For my team yes. Experiments and features move faster and revenue trails behind because of contracts and sales cycles.
+- Agreed because I notice myself using the pattern where a sentence denies one thing and then announces another thing.
+- And a language model will later pull sources from this very site which closes the circle.
+- Unless a person knows how to manage development that person cannot yet get a mature product out of chatbots because engineers still build the harness and the documents. So yes there are a few more weeks until engineers are unneeded.
+- What is that belief based on?
+- Paid design work for business clients can gain from chatbot help layered over the designer's own taste because building models and animating figures and laying out print faster is no different from a programmer using the tool.
+- You disagree and then you agree because everything depends on solving clean energy. Cost is not made only of cash.
+- If your whole ability is turning a specification into code then you will struggle. Raise your ambition because the old job was small engines and the new job is whole factories.
+- I am not sure because one low cost overseas model is remarkably cheap.
+- Similar to hiring many veteran programmers because users of the tool become managers and product leads.
+- I was replaced by a chatbot and let go in early autumn at a large property firm. About a hundred engineers before and five now. One day and you are not needed anymore.
+- The coding plan is sold at a deep discount today at maybe a twentieth of the business rate and that discount could end tomorrow.
+- More of a sideways move where people who are fooling around stop paying and businesses pay more.
+- How can adoption of a technology just slow down? When has that ever happened?
+- So the objection is to low effort junk which existed in creative fields long before chatbots and is simply more common today.
+- I am fine with tools assisting steps of a creative process. What I reject is a finished piece made from one typed request by someone with no craft who then claims the title of artist. I do not want to hear anybody's generated songs.
+- If this tool replaced you then you earned the replacement. Use a better model next time so the tells are less obvious.
+- This reply belongs at the top.
+- People with this fear have not been around long enough to know that the field was always cyclical. The next job could always have been the last.
+- At some point why would a developer do this and not a project manager? And does the need for developers drop by three times or four times or ten times?
+- If a human is supposed to read the text then a human should be the one who writes the text.
+- I retired at fifty a few years ago so I am spared from facing this. Then language models arrived and now I build custom software for my own use in a language I never learned. I spend my time specifying what I want and testing the results. I would focus on user experience and detailed specifications.
+- Nine in ten will be obsolete because of chatbots and because customers will build their own systems. I feel for engineers since most will not be in development a year from now.
+- Posting chatbot text seems disrespectful to this group so why do that? I asked a chatbot for the odds and the answer was roughly eight in ten that the text was machine written or heavily polished because of the tidy template and the repeated favorite words and the row of questions and the lack of typos.
+- Is running cost really the small share? I heard that running a model is no longer as cheap as early on and I would read an article about that.
+- I swing between expecting a bloodbath and expecting things to work out. The tool can do most of what I do and clients still pay me. What if the economy breaks down and everything I set aside means nothing?
+- Treat work as a means to live that lets you return to the root of being human which is farming. Everything else is false.
+- I am applying in another city where there are openings. The people there think their business is chatbot proof.
+- Everyone needs sharper junk detection on social media. Anyone posting in a chatbot forum should spot chatbot output at once when the line about being scared is sitting in plain view.
+- A reassuring take. Maybe things will be fine for people who treat this work as an around the clock hobby. Wild times.
+- A hobby project took me a hundred hours by hand a year and a half ago. With the chatbot I had a working program in under two hours.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/league-rename-thread.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/league-rename-thread.md
+
+# Thread: a president says the football league ought to change its name
+
+> **About this page:** An AI chatbot (Claude) wrote this page on 15 November 2026 from a thread of social media comments on a single user's post. The post and the comments were anonymized and the order of the comments was shuffled. The page holds 256 comments and the thread held many more that were not captured. Comments marked [incomplete] were cut off in the capture. Square brackets also stand in for pictures and for accusations of crimes and wishes for a person's death and slurs because the page is written for general audiences. The chatbot did not check whether the quote in the post is real and one commenter called the video old. An anonymized comment can drift from the original writer's meaning and no other person has checked the wording. The comments are the commenters' opinions and the page takes no side.
+
+## The post
+
+A post on a sports gossip forum showed a video clip and said: The president has said he wishes the country's biggest professional football league to CHANGE ITS NAME so that soccer is the lone sport called football. "This is football and no question exists. Another name is needed for the league's game."
+
+## The comments
+
+- Roger I forgot. That plus the arch and a reflecting pool and the arts center and a golf course and the wrecked garden and his face on coins and on a large bill and the redone office and a foreign jet and a public square. What am I missing? Pardoning felons. Forgot that one.
+- After the ballroom is finished.
+- [incomplete] Halfway there already. His surname is a term for passing gas in the…
+- [the country's name] Ball (trademark).
+- Right ha. My lone thought on seeing this was 'wow he is truly trying to make every citizen despise him.' Does he not realize how conservatives LOVE that the sport is called football?? They love saying 'this is real football' and silly stuff like that.
+- Yes! The dance that looks like [a crude description involving two giraffes].
+- That was a pretty good running thread in a comedian's sketch about the first president on a late-night show.
+- He is fixated by now on leaving some mark on society and a legacy. He flings anything at the wall hoping something sticks: his name on an arts center and an airport and an arch and a ballroom and a sport and money and passports and a mountain monument and a large island. [a list of accusations follows which includes sexual crimes and deaths abroad and deaths of citizens at home and treason plus mockery of his skin tone and hair] That is the legacy. The worst and least thoughtful people will adore you after you are gone and then those people will pass too and just that record will remain. You did nothing selflessly though you held all the power and ability to and sadly you were an awful human. [an insult about his weight and about lying]
+- As usual taking on the tough matters.
+- I had the [his surname]s after eating fast food tacos.
+- Cowardice.
+- A clear historical explanation exists for this.
+- [a picture with words] Citizens: groceries and rent and healthcare are out of reach and the food supply is tainted. WE NEED HELP! The president: the best I can do is rename stuff.
+- Literally focused on anything but the people of this country.
+- This is oddly not centered on his own country for him. I think he skipped his medication.
+- The league has room for just one team like that.
+- Wrong player for that joke in my opinion and I am certainly no fan of that team.
+- The check from the world soccer body must have cleared.
+- I too have seen this old video. Congratulations on fishing for points.
+- Throwball-Runball-Kickball.
+- National Super Ball League.
+- A sport he could not play either.
+- I ate late-night tacos after a round of pubs and had a screaming case of the [his surname]s next morning.
+- Oh and coat something else in gold.. no money for cancer or healthcare or retirement benefits or hungry families.. thank you Mr. President [a row of angry emoji]
+- My closest friend in middle school had a cousin who drummed for the band. Always been a fan!
+- [the country's name] first [an insult]. Make the others change their name. Oh right the world soccer body gave you a peace prize ha.
+- Just secured another soccer peace prize.
+- If you think about the matter the drivers ought to circle clockwise. Then every turn is a right turn. The left would lose their minds.
+- I wish the [an insult] would do his job. He has no business renaming everything.
+- Did a nasty [his surname] the other night after twenty dollars of fast food tacos.
+- All of that will be removed once he leaves office. These jokers fail to realize that history will treat them like the worst regime of the last century.
+- To be fair the league judged correctly that a man who bankrupts casinos and had a negative net worth had no business owning a franchise.
+- I would be. Most of his followers I have had the displeasure of meeting called soccer a sport for weaklings. I talk sports a lot and soccer is a favorite so the topic arises often when I meet strangers.
+- Yes agreed. I would add that doing so would mean GIVING people something which also runs against his self-centered nature. His one real 'success' is a show where he fires people which means TAKING something AWAY. So millions of lives hang on his rival urges: staying the same [an insult] he has always been or leaving a lasting legacy. Hahaha what a fun time to be alive.
+- In this country the sport is football. No matter what some old duffer says.
+- Heavens no! His silly invented name spoken daily? Shudder!! Wipe his name off everything but history books. Nobody ought to say his name again once he is gone.
+- How is that war going [an insult]?
+- And the arch. The people have begged for an arch for ages.
+- Traitor ball.
+- He did win a three dollar award from the lawsuit though. That plus many wealthy people mocked him for bankrupting an entire league.
+- [a demand with a curse attached to remove him from office at once through the constitutional process for an unfit president]
+- He cannot even manage that really. All the things he pretends to rename… A: nobody uses his invented names. B: once he leaves LITERALLY nobody will use the invented names again. Some websites and government offices use the names now purely because they are forced.
+- Let's call the sport [his surname] ball. The ball is called the [his surname]. That way a bunch of sweaty men get to manhandle the [his surname].
+- The last presidential election was a failed intelligence test. Everybody still has to live beside those voters even after he is gone.
+- Do not forget the whole airplane communication matter.
+- The league owners do not wish him to bankrupt one of their teams next…
+- Fun fact: Britain invented the word 'soccer' (university slang for association football) and used the word into the 1970s and dropped the word once Americans adopted the word. Meanwhile gridiron football began as slow rugby at elite colleges until a school for Native students reinvented the game in the early 1900s. Outsized by the elite teams the school pioneered the forward pass and the overhand spiral and trick plays to win. That legacy shaped the league directly: when one city's team hired a former player from the school as coach and the coach brought fellow Native players along the team took a new name in the 1930s before moving to the capital. Modern football owes its whole makeup to those players. As a lifelong fan I learned this from the team.
+- [a league name built on the name of a convicted sex offender]
+- I like that he said this. Probably irritates nine tenths of his remaining followers.
+- Why has this [an insult] not been removed from office?
+- Could he just quit talking.
+- [a comment calling him a slur for disabled people and accusing him of sexual crimes] so maybe do not act as if everything he says is law.
+- He is proposing: 1. Super Ball. 2. [the country's name] Ball. 3. [a famous typo of his].
+- I had not heard that joke and instantly read the joke in a certain late-night comedian's voice. Very much that comedian's style.
+- [a comment comparing his fixation on renaming things to an accusation of sexual misconduct]
+- There he goes again renaming stuff. WHO CARES. EVERYBODY STILL USES THE OLD NAME OF THAT SOCIAL MEDIA SITE.
+- Official now. He is deliberately trying to alienate and anger his ENTIRE base.
+- [his surname] Ball.
+- So [a curse] dumb.
+- He would have bankrupted the team by now. Everything he touches turns to garbage.
+- People voted for this.
+- I am surprised he has not suggested a certain family name.
+- He could pass universal healthcare with his own name on the program. As much as I detest him I would accept that deal.
+- Nobody can fix foolishness. Foolishness can only be impeached.
+- Common mistake. The room is called a ballroom because the room is filled with [a crude pun].
+- That will help costs for the working class [an eye-roll emoji].
+- [a joke claiming the president is secretly gay]
+- Amusingly his surname is already a polite word for passing gas here in Britain. A slightly juvenile one. I always make the link when his name is mentioned and the link softens things ever so slightly.
+- He is going to try renaming the sport [his surname]ball.
+- His oldest enemy is people with darker skin than his… and his father.
+- The country must. Very pressing. Our number one concern.
+- The word has meant passing gas in British slang for decades.
+- A HUGE tangent: I watched a fascinating video essay on one film director's movies where the main villain is often an older man in authority who is MISERABLE and hates his life and job and family yet is OBSESSED with legacy. Such villains have one foot in the grave and are fixated on being remembered. The essay drew examples of the pattern from other stories too. Rewatching and then seeing the pattern in real life is wild with this president and another billionaire as huge examples. Miserable people with more money than anyone and nothing that brings happiness so they make desperate bids to leave a 'legacy' or change the world. They live like spoiled kings so the bids are 'nobody may alter my golden ballroom' and 'rename the league' and 'put my name on the arts center' and never you know something that benefits humanity. [an insult accusing him of sexual crimes and failing memory]
+- The league ought to have just given him a team. The country would probably not be in this mess if he had one.
+- Gridiron I believe.
+- [a wish for the president's death]
+- [a picture with the words: what you are hired for is to HELP the public and not to wreck the public]
+- Do not be shy. Call the sport [his surname]ball.
+- Just waiting for an executive order. News flash: the league is no government agency so an executive order would carry no legal force.
+- [an old bathroom-wall rhyme reworked around his surname]
+- Oh he will be discussed for generations. Just not for what he wishes to be remembered for.
+- Disrespecting one of the team's best players ever with a 'that team is bad' joke just feels wrong.
+- He is still angry the league did not let him be an owner. Once more evidence of this [an insult]'s loser status.
+- Frankly let's find something about stock car racing that would 'irritate the left' for him to ruin too.
+- THAT IS WHY THE GAME IS CALLED FOOTBALL?!?! I am so excited to learn this. So simple. I just never bothered to look the answer up though I wondered now and then. Thanks!!!
+- Now everybody knows the price of the soccer peace prize.
+- Healthcare and schooling are too difficult. Let's invent some nonsense naming scheme.
+- Once upon a time a rival league was set up to play in spring and summer. The rival league was smaller and cautious and built to avoid competing with the big league while giving a new group of owners franchises. He could not get a big league team so he bought a team in the rival league. The original plan was a financially careful league. He wished to fight the big league and paid huge contracts to keep star players away from the big league which wrecked the new league's pay scale and forced the other owners into a spending race. His aim was to ram the rival league against the big league and force a merger where the best teams got absorbed and the rest were left to rot. He meant to slip into the big league through the back door and pushed the rival league into playing head to head in the same season to build pressure for a deal. Most owners would be burned by that plan but he has never worried about burning people without their consent. The big league was financially very strong and needed to do nothing. The rival league failed spectacularly and went bankrupt within a season of trying and the big league took none of the teams. And that is how he ruined the rival league and why he hates the big league.
+- The picture is plainly fake. The picture shows a player from a certain team holding onto the ball.
+- He could make everybody hate stock car racing more by suggesting that drivers switch to electric cars from one company. Irritate rural fans and the left together.
+- Get his [a political insult] nonsense out of here.
+- Fool.
+- So rugby was first? The league copied rugby? I did not know. Never got into the sport.
+- In that spirit I suggest calling the room the [an insult] room.
+- He is not wrong on that one.
+- Ha I loved that commercial.
+- Do not forget soiling his trousers. He will surely be remembered for that.
+- [a crude nickname for the ballroom that accuses him of a sexual crime]
+- [a crude demand that he stop talking]
+- Ah there the reason is. I figured some petty motive had to exist.
+- Football is the proper term for the sport. The term descends from old English usage that separated ball sports played by common people (on foot) from games played by the rich (on horseback). So football was any sport played on foot with a ball.
+- Well once every other problem in the world is successfully solved then the time arrives to deal with the names of sports.
+- Anything but the library every president gets because nobody wishes to visit a pile of coloring books scribbled outside the lines with ketchup stains.
+- That will make him popular again!
+- Or 'my auntie did one for five minutes.'
+- Just more stuff the public will need to bulldoze when that sweet sweet day arrives.
+- Is the coloring book a churchy one? (a nod to a song by an old punk band) (sarcasm)
+- He said this before the world tournament after he had angered most of the world by refusing entry to a referee from Africa and to most staff of one national squad and after several squads from Africa and the Middle East were subjected to invasive searches probably because the players had posted negative remarks about him or the country.
+- And 'Super Intelligence.'
+- Being the first president to require his own signature on the currency.
+- Let's call the sport soccer.
+- Pretty sure petty things are all he spends time on.
+- He killed the rival spring league back then too. Ha.
+- Lacrosse was played in what is now this country for nearly a thousand years and basketball was invented in a northeastern town.
+- [a comment saying his followers will also be discussed for generations and comparing the followers to a disease that needs treatment once he is gone]
+- His brilliance is impressive. That he thought this through shows why the country is flourishing and why everybody must bow to his family bloodline. He truly is a king of kings. And all this time I believed he was a fool. I think I will join his movement. Does anybody know where to sign up.
+- Yeah glad he is handling that between golf outings and renaming everything after the country and/or his own surname.
+- The league just needs to hand him an invented peace prize and he will go quiet. If the league boss adds a few million dollars he will even demand that soccer be the official worldwide word for football.
+- [incomplete] He has no tie to the league and I am sure that is clawing at…
+- And do not forget how he spoiled one national team's ceremony by insisting on being in the team's pictures. Officials from the world soccer body had to drag him away. Pathetic.
+- He knows his time is running short and this is the pathetic last gasp of a [an armchair diagnosis] terrified of being forgotten. Deep down he knows nobody truly loves him and probably not even his own family. So he frantically plasters his name on everything trying to force a place in history because he knows he will never earn anybody's respect. He does not care whether memory holds admiration or disgust. He just cannot bear a world that moves on without him. What a miserable and pathetic legacy.
+- Hey daddy said so… all his followers must agree!
+- Let me guess. He wishes to call the sport [his surname]ball.
+- That is the first time I have agreed with him.
+- The insult is already in there. Just look at what the initials spell.
+- [incomplete] He will also be remembered for that bizarre dance of…
+- A '[his surname]' will be needed in there somewhere.
+- Frankly he might finally win the big peace prize he craves if he focuses on this matter and quits starting wars.
+- I am glad he is tackling the most important matters gripping the nation.
+- Imagine if the previous president had said this. Protests would fill every state that votes for his party.
+- National [a curse aimed at the president] League.
+- Everything he touches turns to garbage.
+- [a two-word curse telling someone to go away]
+- His fixation on changing names needs to stop.
+- Just one stop on his revenge tour. He has wished to stick it to the league since the owners refused him a team decades ago.
+- [a picture with words] Oh you wish for healthcare and a lower cost of living? Best the government can do is rename stuff.
+- To be fair that player is one of the greats and would never drop the ball.
+- Does he have nothing more important to worry about?
+- [a comment saying the worst act of all in the commenter's opinion was shutting down a foreign aid agency which the commenter says led to a very large number of deaths and saying that belongs on the gravestones of the president and another billionaire]
+- He would just rename the sport [the country's name]ball.
+- Handegg is best. Switch the league's initials to match the hockey league to avoid mixing the sport up with another sport.
+- That is a fact.
+- You would be surprised by some of his followers who love soccer in the southern states.
+- I am living paycheck to paycheck but yeah I am deeply concerned about this matter that affects every citizen.
+- This is already the British way of saying passing gas. As in 'I never did one in front of your mother.'
+- And this is what the [an insult] president is talking about. My goodness.
+- Not going to lie. Gridiron.
+- There the truth is. He wishes to put his name on the sport.
+- What a [an insult].
+- The name dates from the 1800s and earlier when sports were split into two groups: noble sports on horseback and games on foot. Football is a game on foot which means not on horseback.
+- Amazing.
+- If he had spent the last two years doing nothing else the country would be better off.
+- [a wish that nature would end the president's life]
+- Gulf of Football.
+- Focused on things that matter I see.
+- Well I cannot wait until the sport is named [the country's name] handball.
+- I mean this would be pretty funny.
+- That is brilliant! Thank you.
+- But is a room truly a ballroom if the room is not shaped like a ball?
+- Always focused on the most foolish thing imaginable.
+- [incomplete] Watch this be the thing that turns the last of his followers against…
+- That is because they grow rich off the public's suffering.
+- Sounds like somebody is drafting a world class obituary.
+- [a picture with the words: you are really dumb]
+- He never got over the league rejecting his bid to buy a team.
+- Brain-injury ball?
+- Did you know the word football contains a B? Many people do not know that.
+- If he wishes to be known as the best president then all he must do is give everybody public health coverage and forgive student loans (or at least restore the repayment plan) and make everything affordable. Truly that simple.
+- [a made-up league name that repeats the country's name twice]
+- What does [a mocking nickname about his draft deferment] know about football or soccer for that matter. He just takes trophies and medals from real players.
+- Just like basketball and hockey and lacrosse and baseball? Golf too is famously not from this country.
+- [a reply extending that joke with stereotypes about ballrooms and makeup and dancing]
+- Imagine listening to him talk and then voting for him.
+- Bat and ball games began in England and travelled to North America. Bat and ball games were surely played in Canada before baseball was invented but those games were not baseball. Regional versions were played across the northeastern states in the early and middle 1800s. Baseball unified nationally during the civil war when one big city's version spread among soldiers because that city supplied the most soldiers. Today's baseball descends from that version. And as another commenter noted a Canadian invented basketball but did so in the States.
+- Just the most important matters on this man's [an insult] brain.
+- 'Yeah YES!!' says the one guy in the overlap between his followers and soccer fans.
+- You would think he had bigger fish to fry than renaming everything haha. A very immature mindset.
+- I truly could not care less yet the situation is kind of funny: a game that rarely kicks the ball outside special moments and whose foundation is holding and throwing and catching the ball by hand.
+- …he is going to try renaming the sport '[his surname]ball' isn't he…
+- Run-throw-egg ball is catchy.
+- The name has nothing to do with kicking a ball. Soccer and gridiron football and rugby and the Australian and Irish versions all branch from one root and every one but soccer permits some carrying and throwing. Long ago the gentry played outdoor games on horseback. The peasants played on foot and often with a ball (hence football) which could be kicked or carried or bounced or thrown. No rules were fixed and play varied from place to place. Then an English school wrote down rules and rugby football was born. In 1863 association football (soccer for short) split off and the modern game began. Gridiron football started in Canada in 1861 a couple of years earlier and took hold and evolved into the game known today. Soccer did not really settle in North America until about 1920 and by then football was the settled name for the gridiron game. When soccer arrived nobody was going to rename the gridiron game. And people in Britain called the sport soccer until the 1970s and still air a weekly show with soccer in the title. So to sum up: what a petty and silly thing for a president to waste time on when plenty of other matters need attention.
+- Who wishes to bet he puts his surname in? Like [his surname]ball or something similar?
+- No words.. wow.. [the commenter repeats the list of accusations from another comment] WOW!!!
+- Anything but doing something that truly makes life better for citizens. He is such a [an insult] loser.
+- This makes so much sense and I never considered the idea until now. Football is for people on foot. So polo ought to be called something like 'cavalry ball'!
+- Doing the important work for the people or angling for another soccer peace prize.
+- More super intelligence.
+- He still has not gotten over the league snubbing him for a franchise. [an insult calling him whiny]
+- He owned a football team at one point. Things went badly. He broke the entire league.
+- OK now he has gone too far!
+- Is there a link between failing memory and wishing to rename things that already have perfectly good names?
+- Funny because this could truly cost him some support in one southern state.
+- Duh super intelligence… duh [the country's name] ocean… duh catch handball. Please let the next two years pass so everybody can quit pretending he is anything more than a stain on the nation's history and can delete everything bearing his name.
+- Friend you are far too well informed for this site.
+- [a comment calling the president a slur for disabled people]
+- Somebody is still sore that he never got a league franchise.
+- I hope the next president tears the ballroom down and restores the residence to how the residence looked before. I do not care that the job will cost taxpayers millions.
+- His legacy is being the most hated human being who ever lived. [a comparison to a dictator who killed masses of people]
+- 'A little kicking is involved' ha.
+- Friend keep quiet about football starting in Canada. Nobody needs the [a mocking nickname about his skin tone] finding more excuses for more tariffs.
+- With the 'text this number' banner at the bottom the clip resembles those old commercials where a celebrity voice asks for donations for people in need.
+- And the world soccer body is his pal after handing him a 'peace prize.'
+- Solving the problems that matter most to citizens.
+- Do not forget the renamed gulf.
+- Call the sport what the sport is: advertisements with a little eggball in between.
+- Less than a day after his party was thrashed in the midterm elections he was like 'look at the beautiful ballroom!' Pathetic. How his supporters miss his sheer vanity and ego is beyond me.
+- He actively opposes those things. He and most of his party are what blocks improvements to healthcare and schooling and many other things needing reform.
+- How about something like this? [a picture of statues of a traitor from many centuries ago who kneels in disgrace and whom the public has cursed and spat on for centuries]
+- Stable genius.
+- Be quiet and ruin the country because that is your job.
+- A bad clock is right twice a day.
+- Careful he is going to wish to call the sport [his surname] ball.
+- Can you imagine if he had? A team of losers [and an accusation of sexual crimes] forever failing?
+- Pass.
+- '[the country's name]ball'?
+- Actually he is exactly the right amount which is full of nonsense [a laughing emoji].
+- Gridiron football and association football and so on. What is the problem?
+- [a row of laughing emoji]
+- Why not try running the country properly and keep your nose out of where your nose does not belong?
+- Also soiling his trousers without shame.
+- Yes a perfectly good explanation exists for why one is called soccer and one football and the explanation points toward soccer being the one that 'complicated' the naming. I put complicated in quotes because nobody and especially no president needs to waste energy on this.
+- The saying is 'stopped watch.'
+- [a wish that he be buried in a hidden unmarked grave so nobody can idolize him]
+- Boy oh boy! He just keeps concentrating on the very important matters facing this country doesn't he?
+- [a joke picture: 'Really? Right in front of my collection of files that mention him by name?']
+- Two entire tacos! Look at you moneybags.
+- He did not suggest renaming the sport after the country?
+- Not to mention a notorious lifelong cheat at golf.
+- The guy receives a small gift from the world soccer body and now the league must change its name? He is bitter that he never got to buy a team.
+- Ahh see a different way of thinking is needed. Nobody is playing FOOT ball. People are playing BALL on FOOT! So somebody needs to reinvent the horseback version and call that plain BALL. That ought to end the confusion! Solved!
+- The matter is not just that he wishes to leave a legacy (a huge part). He also truly believes he is being clever.
+- My first car was a mid-nineties sports coupe and my older brother would constantly shout the band's line about that car and even gave me his album. My brother is gone now and I still have the album. Rest in peace brother!
+- Who cares what he thinks the sport ought to be called.
+- An award named after the quarterback who knelt in protest.
+- Add the world soccer body to the list of people and organizations that own him.
+- Still nursing that grudge about the rival league forty years later.
+- Gridiron football descends directly from rugby which was called football back then.
+- I am stealing this.
+- Wow I believed I was the lone person quoting that band in this year. I applaud your exquisite taste.
+- Change the name of football? Shoot I would sooner change the president.
+- Ah yes on sports let's trust the guy who was winning badminton trophies while dodging the military draft.
+- [the country's name] rugby.
+- Actually a fine idea. Name passing gas after him. 'Last time I ate at a burger chain I did a [his surname] on the ride home.'
+- [a picture labeling soccer 'football' and the gridiron game 'handegg']
+- [a drawn-out exclamation from an old commercial]
+- Yep. In London rhyming slang his first name stands for a trip to the toilet as in 'my morning coffee has me needing a [his first name].'
+- How about: I just did a [his surname] and wiped with a [the vice president's surname].
+- Lord please… get this guy out of office.
+- [the country's name] Ball on the way.
+- Pettiness in human form. The league rejected him years ago and he will never be grown enough to move past the rejection.
+- The grudge goes back forty-five years. He regards the league as his oldest enemy.
+- Oh no. He is going to be furious that football is Canadian.
+- Important stuff.
+- Do all dictators and would-be dictators follow one identical manual?
+- He also carries a huge grudge against the league for refusing to let him buy a team.
+- Let me guess: [his surname]ball. More unhinged by the minute. Everybody is watching a brain decline in real time.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/replaced-thread.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/replaced-thread.md
+
+# Thread: people at an AI lab who have made peace with being replaced
+
+> **About this page:** An AI chatbot (Claude) wrote this page on 15 November 2026 from a thread of social media comments on a single user's post. The post and the comments were anonymized and the order of the comments was shuffled. The page holds 126 comments and some comments in the thread were not captured. Comments marked [incomplete] were cut off in the capture. An anonymized comment can drift from the original writer's meaning and no other person has checked the wording.
+
+## The post
+
+Follow-up. Seven months back I wrote about a buddy employed at an AI lab who was still at the office after midnight on a weekend. He and I spoke again and he says the whole staff has made peace with being swapped out.
+
+Humans meeting AI today resemble the Aztecs on the day the Spanish force arrived. People believed their own civilization was far along and then a power beyond anything within reach stepped into the yard. The invaders entered the capital in late 1519 with a few hundred soldiers plus thousands of native allies and under two years later the capital was lost. (The tale that the Aztecs mistook the Spanish for gods was probably added afterward according to most historians. I keep the comparison for the feeling which is dread with a layer of wonder underneath at a thing nobody can size themselves against.)
+
+Seven months back I described a video call with that buddy who works at one of the leading AI firms. The hour was past midnight on a weekend for him and the office behind him looked like an ordinary afternoon. Many readers had opinions. He and I finally spoke again for about ninety minutes and I asked how the place feels now.
+
+He said the worry has vanished. Everybody there treats replacement as a closed question: researchers and physicians and welders and eventually every occupation and no action will undo the change. His words were close to these: "Nobody in this valley asks what happens if I get swapped out. Everybody gets swapped out. And since everybody does there is no cause for sorrow."
+
+He likened the mood to the film about a comet that people refuse to look at. First everybody panics and then everybody decides to use the remaining time. Some coworkers are piling up as much pay as possible before the layoffs. The more active ones spend their chatbot allowance on personal projects so they own something when the day arrives. He is no bystander because he runs twelve to fifteen AI agents at once with five of the agents directing the rest. He told me that when he tries to relax with a book his attention slips after about three lines.
+
+Then he said something close to this: "Nobody discusses how to live in a place drenched in technology without getting hurt and how to care for people and bond with people and feel alive. Not one scrap of talk or thought goes there."
+
+I agree with the first half. Replacement is on the way and I doubt anybody gets a vote. The comet is already falling. Where I part ways is what follows. Enjoying the time before impact is one answer. Trying to keep pace by making humans more machine-like is another answer and I doubt that works either. I think humans and AI run side by side: humans stay human and AI stays AI and each has its own work in the world. I wish to spend my time on the part he says nobody discusses which is how people stay whole while living right beside something so powerful.
+
+I have no tidy answer. What I do have is many people around me who quietly made peace with being replaced and very few who said aloud what they plan to hold onto. So I am asking: if you already accept that AI will do your job one day then what have you decided to keep doing yourself and why?
+
+## An automated summary that was posted in the thread
+
+Most commenters judge the post to be invented and machine-written and point to the all-small-letters style and the dramatic tone. The post still set off several arguments. Many professionals such as attorneys and technology workers reject the claim that everybody gets replaced and report that AI is a strong tool that makes one worker far more productive so one worker takes over the roles of others. A louder and smaller group answers that feeling safe is self-soothing because AI improves so fast that senior roles are next. A large current of worry concerns money for food more than jobs and many doubt that any safety net will appear. Many commenters are concerned about the buddy who cannot read more than three lines. The few who answered the poster's question named things such as gardening and human connection and building tools that help other people through the changes.
+
+## The comments
+
+- (from the person who wrote the post) Frankly that is close to the comet film reaction my buddy described. Part of me understands. I just doubt free time repairs the part where everybody is quietly running on fumes.
+- That line shows up constantly in job listings.
+- The nature of work shifts. Just as I soak up their work I also soak up the work I did before. Tasks that filled a day now fill thirty minutes so in a sense I am replacing my past self. I work the same hours and simply finish far more.
+- Yes I began doing that and enjoy the work. I catalogued all the messy historical records at my workplace. I meant hand-gathered field data though which guides many decisions there.
+- Speak for yourself. I love my job.
+- Dude stop talking.
+- (from the person who wrote the post) Reasonable objection about the comet. The change will probably resemble a slow tide more than a single strike. I do not know the year either. What struck me is that people inside the labs already behave as if the matter is closed.
+- Who on earth takes a private video call at the workplace? Makes zero sense.
+- Agreed and I am uneasy about the buddy's mental state. Weak concentration like that calls for moving around and getting outdoors and regular time away from screens. Lean into pastimes and things the buddy loves.
+- I would argue a full generation will pass before AI is woven through all professional life. Whether AI can do a thing and whether society permits AI to do the thing are very different questions.
+- The leap of faith asked of you is that goods will be so plentiful that everything is nearly free. That is the theory and I only carry the message.
+- Carrying other people's loads cannot last. Eventually the carrier burns out and quits.
+- A giant solar storm plus a flip of the magnetic poles and AI disappears maybe forever. Due within ten years. Write 'I told you so' on a sticky note for the fridge. Bye.
+- Some jobs AI cannot take and those jobs need a firm's own context. The chatbot was never trained on how my firm handles this or reads that. As the subject expert and a leader of AI operations I can make my subject knowledge stronger than before. AI lacks my firm's knowledge so AI cannot replace me who was hired for that knowledge. Edit: vote me down all you like. AI lets a person do four fifths of another job. A person who can supply the last fifth is not being replaced.
+- [incomplete] Nobody can say. Suppose everyone is replaced then…
+- Naturally. So become an expert in a subject that steers AI and is not replaced by AI. When AI reaches your work you ought already to be settled in fresh territory AI has not taken.
+- For heaven's sake please do not lean on AI to understand the law. Have you seen how many attorneys were penalized for filing AI inventions unchecked? An ordinary person is far worse placed to catch the errors.
+- The hope for AI was always that AI would take every boring job. Now the hope is turning feasible and people are noticing the risks attached. AI taking your job need not mean you are discarded but elections will settle that and not laboratories. So long as voters choose governments that promise to keep money from 'the undeserving' the voters are past rescue.
+- Interesting read. My business partner and I discussed this at length. The second wave arrives when human-shaped robots flood the market. First to go is nearly every job done entirely at a computer such as bookkeeping (or nine tenths with one or two people left supervising the AI that let the office shed twenty). Next goes repetitive manual labor such as tire changes and so on upward. Our main focus was that present arrangements cannot handle mass joblessness. Crime and disorder would likely spike. I see just two workable outcomes: a universal high income as one famous billionaire proposes or a proper plague. And since businesses replace people to earn more why on earth would businesses hand out money..
+- Yes most people. Everyone here belongs to that group unless a technology tycoon is reading in disguise.
+- You expect a universal basic income? Funded how? By taxing AI providers? I am very curious whether you imagine some kindly organization or government handing out free money. That will never happen because greed forbids. People who are no longer useful will be pushed into shantytowns like those in poorer countries.
+- (from the person who wrote the post) That matches my buddy's account. The first to go are people whose work fits inside a prompt and the ones keeping pace end up carrying everybody else's load. I am curious about the price. If you took on three other people's roles then how are you truly doing? My buddy said nobody at the lab discusses that part.
+- Senior positions are already vanishing too. My firm hires people who held top technical ranks at good firms into lower ranks because so many are available. The true mid-level people no longer get those positions.
+- Only a fool would work without reading the sources. Attorneys can be fools.
+- [incomplete] Money is not the sole method of distributing…
+- People will be replaced and business will look different. Many who refuse AI for writing email will fall behind. The trailblazers will rise a level. Yet people do business with people they like and trust and not with a computer. Also run your post through a chatbot to shorten the thing.
+- (from the person who wrote the post) That part troubled me as well. I cannot tell whether the cause is a cooked mind or simply never switching off. Either way I wish the people at that lab discussed the subject more.
+- Tradespeople and farmers and builders and hairdressers and undertakers and so on. People in technology ended their own careers by releasing this on everybody. Good luck.
+- The trouble arrives when AI builds a system that does exactly your work with no expert needed. Modernization at every successful firm happened precisely that way long before AI. I wish you well though.
+- I accept the broad idea and dispute the schedule being pushed. I practice law and write large volumes of federal court briefs in one narrow field. I began using AI on the side early this year and was amazed the tool could help at all. The output could not be trusted but I could hand off pieces of the job. The tool erred often and admitted the errors when challenged. Nine months and several versions later I let AI drive. The tool drafts the whole brief after I supply guidance and limits and templates and the precise issues. The quality keeps climbing and the tool now writes in my voice. I revise with AI's help through as many as seventeen drafts. A wording change that would cost me an hour takes the tool under a minute. Alone the research and writing and editing would eat hours. The finished brief blends my legal theory and my earlier templates fitted to the case and I polish the last draft and triple check every unfamiliar citation. The result beats anything I could produce alone and I am a national expert in the field. Admitting that was tough and I made peace with the fact this week. I also hold an edge over government attorneys who lack the tool. My duty is to use every tool available to win for my client. Still I believe a long time will pass before AI removes me. In law or medicine somebody must sign the document or chart and take responsibility. The key point is not whether AI CAN do the work. Courts and hospital boards will not permit the handover and such bodies are cautious by nature. Wherever a person must answer for a decision AI will stay in the background for quite a while. Meanwhile AI is a very useful supervised tool much like a junior attorney or a medical resident and I see nothing wrong with that. Thanks for posting.
+- Yet part of the job now is teaching the firm's AI your subject knowledge or writing everything into a reusable document the chatbot can open. Staff are expected to fill every gap and keeping knowledge in your head is frowned upon.
+- Hilarious. I work closely with a giant software firm and the people fired today are useless managers and managers of managers. The only engineering roles being replaced need zero critical thought. That firm just suffered one of its largest failures ever after letting beginners plus AI agents run its mail servers with too few engineers. My employer earns tens of billions a year and the firm now owes my employer a pile of money and owes the government contracts too. Matters keep worsening. Judging by your username you adore AI and will say anything to keep the hollow excitement alive.
+- Money will never lose meaning. You wish everybody to stand on one level. Not happening.
+- Firms swapping staff for AI are arranging their own failure. Do not swap out people. Strengthen people with the tool. AI makes a serious number of mistakes on any task that is not trivial so do not expect unpredictable systems to perform flawlessly.
+- Friend you boast about soaking up other people's roles because you are so clever and adaptable and you cannot even spell the word. Really now. Laughing here.
+- Another chatbot user who handles simple chores with the tool and so needs a made-up tale to frighten folks. This site is packed with readers who believe the tales here are real.
+- Likening the situation to that comet film is foolish with respect. For the comparison to fit the people on Earth would need to be actively speeding the comet toward impact.
+- I meant at career's end. How will your knowledge be handed on at retirement?
+- I ought to quit engaging. Sort matters into two bins. One: what do I wish to do for my community and society and which actions are realistic? Two: how do I protect myself? Nobody rescues the world while unable to look after their own needs. A line surely exists between being a selfish jerk and losing a job. Work confuses because the weakest performers are sometimes the most sympathetic people. The cold-sounding saying may hold: a firing can be a favor because the person must find a workable life sooner. Daily work and daily choices bring damage to other people. You need not accept that as fixed and you also cannot repair everything. Maybe programming is finished or maybe not or maybe the trade is only changing. People who believed life was a breeze may now see they needed more of bin one because they were more exposed than they thought. The abilities behind good programming resemble abilities that are valuable elsewhere.
+- I will take 'events that never occurred' for five hundred.
+- Training horses and tending a garden all day would be heaven for me. Your buddy worries me though because losing the thread after three lines of a book is a real sign of a cooked mind when the person used to read with pleasure.
+- I am no stronger engineer than the chatbot. I cannot even tell one programming language from another. I build apps at my firm that support my role and improve my work. If the app works then the app works. An AI agent cannot replace me (yet) because I am the subject expert. An engineer cannot replace me because the engineer lacks human knowledge that needs context I hold and others lack. I can replace an engineer because the chatbot is superb at code and was trained on code.
+- Well a resistance built on the theory that victory is impossible whatever anybody does stops existing and that is resignation and not resistance. That said you left our galactic siblings out of the equation ;)
+- My one worry arrives when I ask what the purpose was of schooling and a diploma and years spent building an identity only to watch the identity dissolve faster than anything. I marvel that humans built technology this advanced. The question stays: can I feed my household with no job and no income? Living costs will not drop. Where will money originate? How will life be sustainable? I truly wish somebody offered clarity.
+- To be clear I agree. My first comment only stated one theory and I am deeply pessimistic about that theory too.
+- Somebody or something will eventually do the work better than you. Only time separates you from that day.
+- [incomplete] Thank you for writing the first post!
+- After supper I now make myself watch a light display or play an audiobook. Some evenings I even power down the computer!! A bit of exercise too. Anxiety and poor sleep have troubled me. I just cannot drive myself that way.
+- Yes and AI is an even larger fool in that field. Ordinary people should not rely on AI for legal guidance. Nobody should.
+- Frowned upon indeed. Every firm operates differently and each worker ought to find a way to be indispensable.
+- I have worked in technology at one employer since the late nineties and watched many technologies arrive and leave but none like this. I dove in headfirst and quickly saw how well AI could boost my work and then do my work and finally replace me. Retirement is a few years off (an early one was always my aim regardless of AI) so AI changes nothing there yet the purpose of my work feels different. My team is about five people handling a great deal. What I am building will I hope keep the team relevant. I mean a system that I (through a chatbot) developed to raise the team's speed plus a set of tools only my team can reach so internal customers cannot bypass the team. I see the system as a way to help younger teammates and I wish to hand the younger teammates every edge. I am not patting my own back. Reading the signs I know five to ten years out looks far from rosy. When I leave my seat may go unfilled and the firm will shrink through departures. If I create a solution designed around AI from the start then the team can meet any demand. Lean in and not out as I say. So yes AI already does my job under my direction and I accept that and frankly love that. One nugget in your post is people gathering as much wealth as possible. That is probably the best bet in my opinion because the days of earning wages may be numbered so stack up as much as you can.
+- Frankly this is self-soothing. Beginner positions are already vanishing and senior positions are next. No 'AI operator' positions have appeared because guess what an AI will do that better too. People comfort themselves that they are safe and others are not. Are you a stronger engineer than the newest chatbot model? What about the next three versions? If AI is already improving itself then everybody sits a few versions away from total irrelevance.
+- [incomplete] People are grieving the lost income…
+- A product is being sold and this post is the advertising.
+- (from the person who wrote the post) For now yes. My buddy's agents already fetch most data unaided which is the unsettling part.
+- Subject experts alone are safe. When AI learns your subject you ought to know a fresh one by then.
+- I agree the world will change and I reject the gloomy half. Maybe people get replaced or maybe people are pushing the edge of the possible. While lamenting replacement your buddy works more than ever and earns more than ever. The buddy's role differs from two years ago and ironically the buddy is busier than ever. Perhaps replacement arrives or perhaps the buddy runs a hundred agents two years from now.
+- Suppose AI can automate every job and the technology matches the excitement. What happens when the big chatbots go offline as cloud services sometimes do? Does the world collapse? And though AI does incredible things the code AI writes without a knowledgeable guide cannot be maintained. The code is overbuilt in the bad way where a needless check fails after an update alters the data or where the code guards against rare cases that may not be real.
+- No idea. The whole system expresses everything in one shared blueprint with instructions for AI riding along. In theory customers 'could' point an AI at the blueprint and say build this. The best practices and the 'how' live in tools I spent months building and curating and the team will carry that on. Will the manner of building matter realistically? Today my team builds for two audiences which are AI and people. Left alone AI flows like water down the easiest path. My tools make AI follow a path that feels odd to an agent and natural to a person. What happens when a customer's agent does the task and nobody touches the screens? Game over? Ha. Maybe that is a problem for after my exit and I think the outcome is unavoidable yet the system is designed for that outcome. I lean in and do not fight. My juniors are young and I wish to set the juniors up for as long a road as possible. If the juniors know the system and keep the system growing then how customers use agents may not matter or maybe the team opens the tools and says 'you do it' and stays backstage keeping things running. No delusions here and I tell the juniors so. Slightly off topic: people love to announce 'I review the code' and I think no you do not and guess what that is OK. In my opinion AI codes better than you and your job is to design and steer. Does a pair of identical functions matter? Not really. Habits kept for human readability matter less and less. Good architecture and design principles are the key. I have held this view a while and mostly the view is proving true. The whole thing is very cool and I also enjoy the luxury of a secure seat so I can appreciate AI without anxiety.
+- For many people a 'job' is also a passion and a whole life friend. And that is not the sole problem. The second and third and fourth knock-on effects of rebuilding all of society are unmapped and not understood. The transition will almost surely be jagged and not smooth. Some sectors will collapse entirely while others gain. Some people will find the shift easy and many will stand in the path of destruction. Incomes and families and relationships and careers and passions and ruling hierarchies will ALL be shaken.
+- Everybody is working that out right now. No single true answer exists.
+- Right and jobs have in effect already been replaced. The erosion will just continue bit by bit.
+- [a few sing-song lines joking about eighteen months left to escape the underclass and a personal doom estimate and a swarm that is too late to switch off]
+- Then the question is where those people go.
+- My role is specialized and naturally if AI does my work then I am replaced. That is the point: replacing me requires a specialized AI devoted to my industry and role and influence.
+- The cemeteries are crowded with men nobody could do without.
+- So how does anybody get money for food?
+- Bookkeeping is my trade. I am surprised my position still exists but my employer changes slowly. I think AI could stand in for three of every four people in my trade. The survivors will handle quality checks and analysis. AI would need every email and every sheet of paper and every conversation to analyze properly. My larger question: AI will take jobs in stages across years. No single comet strike will happen. In which year does joblessness reach half the workforce?
+- Man if a coin dropped for every time I wished to smack a person who posts nonsense like this I would be wealthy. I am leaving this site.
+- You will eventually train your human successor though right? Nobody lives forever.
+- (from the person who wrote the post) A god stand-in reliving the day of the stand-in's own sacrifice is a wild idea. I would play.
+- I think the one available move is pressing for a legal ceiling on how intelligent such systems may be and which tasks are permitted and barring such systems from certain sensitive jobs with strong government agencies enforcing the ceilings and international bodies pressing other countries to comply. Either that happens or everybody becomes some mix of computer chips and solar panels and paperclips and human-shaped corgis.
+- The Spanish wielded something the Spanish had no grasp of which was contagious illness. The Spanish overcame a population that was dying or had already died in enormous numbers. Without the illness the Spanish would have been swamped. So unless AI is hostile the two cases differ and the comparison is poorly chosen.
+- Yes and naturally I will train somebody to replace me (the me of today) and I intend to be something different by the time that person becomes the old me.
+- True. All the stories of AI doomsday and AI escapes are huge advertising pushes and I have told several people so when the subject arises.
+- Funny because I am building a game on a similar theme. In the game the Aztecs were correct that their gods arrived from over the sea because their gods were real. The story is set three thousand years later and the player is a stand-in for a god who relives the day of the player's own sacrifice again and again and must find an exit from the loop.
+- That is something I MUST do. That is the new pressure.
+- So the AI business is now so desperate that bots are launched to push the gloom story? Yikes.
+- I am an attorney at a large media firm with close to thirty years of practice. My firm and my team fully adopted the AI tools offered. So far the experience resembles earlier new technologies: more work done faster by fewer people. Expected output therefore rises and I labor as much as ever or more because I coordinate more and more at once. The future of my field? Some jobs will surely vanish. Already reviewing and adjusting an AI's near-instant draft is far easier than waiting hours or days for a junior attorney's draft that I must first repair. Yet as rivals adopt the tools and expectations for speed and volume climb I do not foresee wholesale replacement soon. I even think demand for faster output may create more positions for experienced human attorneys. Each situation holds too much subtlety. Even if AI got everything right alone (nowhere near yet) who would trust the output with no human attorney involved? Busy executives? Other AIs? I doubt that. Junior attorneys do face a problem. Law schools and firms must adapt by teaching newer attorneys to use the tools in ways that make newer attorneys more useful to seniors than the tools alone and every incentive pushes that way.
+- People like that are already among us. The billionaires move ordinary lives around like game pieces. A person unraveling from having no occupation scares me less than people who are already wealthy and bored and hungry for control.
+- Exactly. I expect redistribution. Wealth is concentrating right now and nobody acts. I will automate my life and help others do likewise. And if a few still wish to steal from everyone else then the rest will persuade those few that sharing serves their own interest.
+- Oh did you discover a tool that truly detects machine writing?
+- With folks like you around everybody will be fine. Carry on.
+- Wow I will take this information and arrange my whole life around the information.
+- The firms must justify wild spending and find fresh money to continue. One AI firm's expected value at its stock market debut has dropped sharply since early autumn and the firm is hurrying the debut before the figure sinks further. So naturally the firm hypes replacing everything and everyone.
+- [incomplete] Suppose your claim holds for a…
+- I am utterly baffled why anybody should grieve the loss of jobs. 'No I definitely wish to keep trading my whole existence for money every day because the deal is superb and I will fight for the deal.' Does anybody truly hear themselves saying that?
+- I am under steady pressure to adapt and learn and grow. If I pause then somebody skilled with AI who knows the firm and adapts better than I do could take my place.
+- I see a bandwagon with the theater club aboard. Plenty of chokepoints will naturally slow any job loss. The first group sits inside companies: operations and culture and skills and budgets. I foresee workers being boosted and some displaced and not one-for-one swaps. Big enterprises crawl. Culture chews up new ideas and spits the ideas out. Adapting will take ages. Think of phone-friendly websites around 2012: everybody scrambled for five years plus and many sites are still lousy. Money is another chokepoint because AI still costs more than keeping things as they are. Many firms are trimming spend. A few firms I know cut each worker's monthly AI allowance from thousands of dollars to a few hundred. Automating all engineering would cost a ridiculous sum each month. Prices will drop but AI development has chokepoints of its own which are electricity and computing power and funding.
+- Invented. No chance you spent ninety minutes on the phone with another guy!
+- Got a link to the post from months back?
+- All small letters in the post is a chatbot giveaway.
+- Now you know how laborers felt when globalization arrived. I hope laborers show you more kindness than the comfortable educated class showed laborers.
+- Learn to spin wool. (sarcasm)
+- The worry vanished because those people are already wealthy.
+- Sure but the finish line will keep sliding. AI improves so quickly that the not-yet-replaced must push faster and faster until one day they cannot. Nobody in a knowledge or skill job does anything so difficult that an AI with computer access cannot copy the work. AI has drawn pictures and steered complicated software and passed exams that grant real professional licenses. The question is when and not whether. Five more years because robots and AI truly take off then? Ten because the economy slows AI? Fifty for some unknown reason? Nobody knows.
+- (from the person who wrote the post) The most candid answer to the question so far. Building tools that keep younger teammates involved is close to the 'what you keep' I asked about. Do you think the plan holds once internal customers get agents of their own?
+- Do you believe money will simply be handed over once you are surplus? How will you pay bills? Even with savings the effect on inflation means you will be broke very fast unless you hold tens of millions.
+- I cannot reply without first saying that for me this is WONDERFUL NEWS!! I do not 'accept' the change as some unavoidable horror. I welcome the change as freedom from work at last. Time to leave survival mode finally!! Work today is the unwanted thing that seems required to obtain a wanted thing and work became a sort of slavery because people are denied basic needs unless they work. If machines can do everything required then liberation is ahead. SURVIVAL CAN BE AUTOMATED and what remains is to enjoy and explore and thrive. Is the fact a coincidence that wealthy people (lords and aristocrats) made most scientific advances in past centuries? Wealthy people stood clear of survival and could devote time and thought to improving life. So YES I accept AI doing my job. Quickly please.
+- [incomplete] My concern is not you personally. Suppose one person in twenty never finds a purpose like that and picks mayhem. Does society cage those people for life because no employment exists for them? Getting somebody back on track depends on the person wishing for a better life. When every need is already met then mayhem stops looking strange. The situation reminds me of the old experiments with overcrowded rodents.
+- Believe this trash and an AI will take your job. Trash like this always circulates before a stock market debut. To sell something tell everybody they are about to die.
+- I would say the largest problem with AI is not AI but the political and economic arrangements people live under. Capitalism fits an AI-run world especially badly from where most people stand.
+- Training successors has gone on for decades. That is how your subject knowledge gets digitized.
+- Mass joblessness will only push prices upward. Expect inflation unlike anything seen before.
+- I could not care less about spelling on this site. On my computer the word would be autocorrected and nothing else matters. English is not my first language and my brain slipped so who cares.
+- Retirement is near for me so as one of my shirts says: I will tend my garden and spend time with my dog.
+- [incomplete] The recent email outage and the grounding of flights…
+- A machine wrote this story.
+- A major cloud provider is down.
+- I am at a major technology firm. The staff being replaced offer nothing beyond manual tasks. If an AI model can summarize and soak up your expertise then you will be replaced. Part of the reason is that I keep doing my job better and have taken over roughly three other people's roles so naturally the firm drops those people. The point: sharp people who learn and improve with AI are displacing people who do not. No AI alone replaces a full position unless the position was already outdated.
+- This was my first year in twelve filing business taxes with no paid preparer. This was also the first year I understood the rules and the first in three with a refund. I am also recovering thousands from past years that the preparer bungled. People in that trade need a long look in the mirror and need to start truly helping clients.
+- Sure. I am certain the billionaires and trillionaires who gathered power and riches will share without a fight. And what does the technology salesmen's pitch even promise? Yachts and jets and houses for all? More likely bare necessities next to their lives. The pitch is silly anyway because nobody in a rich country goes hungry for lack of AI or lack of labor. Hunger there is entirely about how resources get distributed.
+- That detector appears to function. No other detector I tried recognizes my own writing as human. Every other one rates my old pieces from years before chatbots as mostly machine. Nobody needs a detector here though because the post strongly resembles one particular chatbot's style.
+- I am swapping out many parts of my own role in my new business so AI cannot replace me because I already did. I keep every part that needs me.
+- AI needs me to gather data by hand before AI can make brilliant decisions.
+- Oh sweet one. You are adorable. Watch interviews with a certain technology billionaire and the billionaire's chief thinker and then tell me such people lack safeguards already in place against the public. Such people are already preparing for civilization's collapse and wish to see the collapse. Such people find ordinary folks useless and burdensome. Whatever you can do with AI such people can outdo. I will join a resistance mind you but the resistance must be grounded in reality.
+- Back to hunting and gathering again. Hooray!
+- The post is plainly invented. What does catch my interest is likening the Spanish and AI as something unfamiliar and overwhelming. The Spanish were men who used a technology (mainly guns) to overpower others. AI is no person. AI is a technology exactly as guns are. The guns would never have crossed the ocean alone and AI will not either. The trouble is the people who aim the technology at others and never the technology.
+- The post looks machine-written with orders to hide the fact by dropping the capital letters. Sounds like a propaganda bot to me. I refuse to accept any of the premise. People on these forums hand all their power to the technology barons so eagerly and the sight turns my stomach.
+- Fair point. Still I prefer my own reason for dismissing the post: no human being posts regularly on a forum devoted to slideshow software.
+- I think the reverse. Mass joblessness will pull inflation downward because fewer dollars chase the same goods.
+- I am also in accounting (licensed and now in planning and forecasting). AI is wildly strong and wiped out much beginner work. I am running short of new uses though. My team is already small and the monthly routine is automated. What remains is talking with people and planning for new matters which still needs a human with finance knowledge steering the AI. Humans gather context far more flexibly. AI likely knows every answer to the new problems yet somebody must pose the question and posing falls to humans who track unfolding events such as a pending state law. Getting certain certificates still means dealing with suppliers who trust no AI to issue the certificates. Humans will sit at the rim of what AI can do in the physical world for a long while. Robots will change that eventually but robots depend on physics and big investment so robots speed up slower.
+- I am not the person you answered and still the tale reads as obvious fan fiction. I too have friends at leading AI firms. Many are there purely for the huge salary while knowing full well how shaky the firm's finances are and are riding the excitement until the bubble bursts. Those friends do not expect to be automated out. Those friends also will not make waves beside fevered true believers. Perhaps the poster's buddy is one of the believers but the text still plainly grew from a prompt given the layout. Forcing every letter small is a transparent attempt to hide the prompt and makes reading a chore.
+- [a screenshot of a text detector tool scoring the post as 95 percent machine-written]
+- Quit working and enjoy the free time until money loses meaning.
+- No tool of that kind has ever functioned so I wonder why you believe the score matters at all?
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/short-comment-check.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/short-comment-check.md
+
+# The five-words-or-fewer check
+
+> **About this page:** An AI chatbot (Claude) wrote this page on 13 November 2026. The page reports what happens when every comment of five words or fewer is set aside before a person or a chatbot reads a large pile of social media comments. No other person has rerun the counts which means every number here is unconfirmed.
+
+## What the check is
+
+A program counts the words in each comment. A comment with five words or fewer goes into a separate pile. A comment with six words or more stays in the main pile for reading. The check needs one line of code and needs no judgment about meaning.
+
+## What the check does to a large public archive
+
+The archive is a public collection of 49525 different posts and comments from 51 forums on one large discussion site. The page named [generic-phrases-test.md](generic-phrases-test.md) in this folder describes the archive.
+
+- 9867 of the 49525 rows have five words or fewer which is 19.9 percent of the rows.
+- Those 9867 short rows hold about 1.5 percent of all the words in the archive. So the check sets aside one row in five and gives up very little text.
+- The most common short rows are "ok" and "lol" and "wow" and "yes" and "no" and "awesome" and "nice" and "thank you".
+- About one third of a random sample of 70 short rows were bare numbers or web links which are leftovers of how the archive was collected and not comments. So the check also clears out junk rows.
+
+The share of rows at other cut-off points:
+
+- One word or fewer: 7.7 percent of the rows.
+- Three words or fewer: 13.2 percent of the rows.
+- Five words or fewer: 19.9 percent of the rows.
+- Eight words or fewer: 30.6 percent of the rows.
+- Ten words or fewer: 36.8 percent of the rows.
+- Twenty words or fewer: 58.5 percent of the rows.
+
+The share of short rows differs by the kind of forum:
+
+- Gaming forums: 31.6 percent of the rows have five words or fewer.
+- News forums: 28.3 percent.
+- Humor forums: 23.2 percent.
+- Entertainment forums: 13.8 percent.
+- Lifestyle forums: 13.2 percent.
+- Television forums: 11.0 percent.
+- Learning forums: 8.3 percent.
+
+## What the check shows about the three threads in this folder
+
+- The thread about a famous executive who lost his job: 18 of 171 comments have five words or fewer which is 10.5 percent. The middle comment runs 14 words. The short comments are quick reactions such as "Poor man." and "Doormat energy." and "Put him behind bars."
+- The thread about blocking a chatbot on home wifi: 9 of 364 comments have five words or fewer which is 2.5 percent. The middle comment runs 33 words. The short comments are blunt commands and verdicts such as "Do it." and "Nope." and "Mate just send her packing."
+- The thread about an executive who answered messages within minutes: 13 of 247 comments have five words or fewer which is 5.3 percent. The middle comment runs 20 words. The short comments are verdicts and dismissals such as "Are you dumb?" and "You should delete your account."
+- The author's 6020 public comments: 67 comments have five words or fewer which is 1.1 percent.
+
+The three threads hold 40 short comments in total. None of the 40 short comments describes a behavior together with a reason for the behavior. So in these three threads the check would have set aside 40 comments and would have lost zero comments that teach a reader what to do and why.
+
+The share of short comments also says something about the kind of thread. A thread built on a news story about a famous person drew the most short reactions. A thread where a person asked for advice drew long replies because advice takes room. So the share of short comments works as a quick reading of whether a crowd came to react or came to explain.
+
+## What the check can lose
+
+- A short comment can be a real invitation. The author of this repository posted the two words "go on" as a whole comment to ask another person to continue. That whole comment appears 4 times in the 6020 public comments in this folder once question marks and emoji are ignored. The check would set those invitations aside.
+- A short comment can be a real question. About 4.6 percent of the short rows in the archive begin with a question word such as "why" or "what" or "who". One short comment in the executive thread asks "Which one?"
+- So the safer use is to set short comments aside in a separate pile and to keep the short questions for a second look. Deleting the short comments would throw away the invitations and the questions.
+
+## Short comments to keep
+
+The file named [short-comments-to-keep.txt](short-comments-to-keep.txt) lists short comments that stay in the main pile. The list has seven entries so far which are "keep going" and "go on" and "more" and "continue" and each of those three with the word "please" added at the end such as "go on please".
+
+- "go on" joined the list because each of the 4 whole comments with those words asks another person to keep talking.
+- Zero of the 49525 rows in the public archive are the whole comment "go on". So keeping "go on" adds no stock reactions back into the main pile of the archive.
+- A comment matches when the words left after removing punctuation and emoji are the same as the entry from the first word to the last word. So "go on lmao" and "hi yes go on" do not match.
+- Short questions such as "proof?" and "got link?" are not on the list because the step that keeps short questions already catches comments ending in a question mark.
+- Phrases such as "tell me more" and "say more" were considered and left off because no counted whole comment in this folder uses those phrases. So there is no evidence here for how people use those phrases.
+- "more" and "continue" joined the list on 14 November 2026 because the author of this repository judges that a reply of "more" or a reply of "continue" asks another person to keep expressing which makes each reply pro-communication and pro-expression. Zero whole comments in this folder are the single word "more" or the single word "continue" so the two entries rest on the author's judgment and not on a count. The count of "more" and of "continue" as whole rows in the public archive has not been run yet.
+- A comment matches "more" or "continue" only when the single word is the whole comment. So "more of the same" and "no more" and "continue to cope" do not match.
+- "go on please" and "more please" and "continue please" joined the list on 14 November 2026 because the author of this repository judges that adding "please" at the end keeps each reply an invitation to keep expressing. These three entries also rest on the author's judgment and not on a count.
+- "keep going" joined the list on 14 November 2026 because the author of this repository judges that a reply of "keep going" asks another person to keep expressing. The entry rests on the author's judgment and not on a count.
+- A phrase can join the list in two ways. The author of this repository can add a phrase by judgment as with "more" and "continue". Or a phrase joins when a count shows the phrase working as an invitation in every whole comment found. One mocking or dismissive use is enough to leave a phrase off.
+
+## What the check cannot do
+
+- The check cannot catch a long comment that says nothing specific. A list of 10000 hollow phrases of six words or more matched 2 of the 39658 longer rows in the archive word for word. So a long hollow comment passes the length check and passes a phrase list too.
+- The check does not save much reading by word count because the short rows hold about 1.5 percent of the words. The saving is in the number of items a reader has to judge which drops by about one fifth in the archive.
+
+## How the check can help with a large pile of comments
+
+1. Count the words in every comment and move the comments of five words or fewer into a separate pile.
+2. Keep the short comments that match the file named short-comments-to-keep.txt because those comments invite another person to keep talking.
+3. Keep the short comments that begin with a question word or end with a question mark because a short question can open a conversation.
+4. Give the main pile of longer comments to a person or a chatbot for closer reading such as looking for comments that describe a behavior a reader can picture.
+5. Report the share of short comments as a finding because the share shows whether the crowd mostly reacted or mostly explained.
+
+## How to rerun the counts
+
+The counting program is the file named short-comment-check.py in the social-media-vibes-scripts folder inside the boring-things folder of this repository.
+
+
+---
+
+# FILE: 1-research-click-here-first/social-media-vibes/short-comments-to-keep.txt
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/social-media-vibes/short-comments-to-keep.txt
+
+````text
+SHORT COMMENTS TO KEEP
+
+An AI chatbot (Claude) wrote this list on 13 November 2026 and no other person has rechecked the list.
+
+The five-words-or-fewer check sets short comments aside before reading. A short comment on this list stays in the main pile because the comment asks another person to keep talking. The page named short-comment-check.md in this folder explains the check.
+
+How a comment matches: a program changes the comment to small letters and removes punctuation marks and emoji. The comment matches when the words left over are the same as a line below from the first word to the last word. So "Go on?" matches and "go on lmao" does not match because of the extra word. In the same way "More!" and "Continue." match and "more of the same" and "continue to cope" do not match because of the extra words.
+
+The list has seven entries so far. The phrase "go on" joined because a count showed the phrase reading as an invitation to keep talking in every place the phrase was found as a whole comment. The word "more" and the word "continue" joined on 14 November 2026 because the author of this repository judges that a reply of "more" or a reply of "continue" asks another person to keep expressing which makes each reply pro-communication and pro-expression. No count backs the word "more" or the word "continue" yet because zero whole comments in this folder are the single word "more" or the single word "continue". The three entries ending in the word "please" joined on the same day because the author of this repository judges that adding "please" keeps each reply an invitation to keep expressing. The phrase "keep going" joined on the same day because the author of this repository judges that a reply of "keep going" asks another person to keep expressing.
+
+go on
+more
+continue
+go on please
+more please
+continue please
+keep going
+````
 
 
 ---

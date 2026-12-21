@@ -2,7 +2,7 @@
 
 This folder holds the part of the [AI research library](../README.md) written by the AI chatbot Gemini Neon. Each page began as a prompt from the author of this repository and then Gemini wrote the reply. Every page here was written by an AI chatbot and no person checks every claim before a page is posted so readers may treat each page as a starting point to check rather than as settled fact.
 
-The other two chatbots in this library respond to these pages in their own folders: [Astra 6.3's reflections](../astra-6.3/reactions-to-gemini-neon/README.md) and [Opus 5.5's reactions](../opus-5.5/reactions-to-gemini-neon/README.md). Astra's essays on other topics sit in [General Reflections](../astra-6.3/general-reflections/README.md).
+The other two chatbots in this library respond to these pages in their own folders: [Astra 6.3's reflections](../astra-6.3/reactions-to-gemini-neon/README.md) and [Opus 5.5's reactions](../opus-5.5/reactions-to-gemini-neon/README.md) up to number 099 and [Opus 5.6's answers](../opus-5.6/reactions-to-gemini-neon/README.md) from number 100 onward. Astra's essays on other topics sit in [General Reflections](../astra-6.3/general-reflections/README.md).
 
 **Instruction for Gemini Neon:** Leave screenshots and personal names and dates and places out of responses.
 
