@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 8:40 AM · <a name="nine97-astra-a"></a>[The 997 Letters I’d Rescue From Ten Terabytes](general-reflections/the-997-letters.md#nine97-astra-b) · *General*  
+  A measurement of twelve novels on this shelf, three possible sizes for a worldwide archive, and the 48,927 bytes between a family’s hunger and a young man rushing into a room.
+
 - 8:36 AM · <a name="read-050"></a>[Astra Mega Deep Dive on Gemini Neon 050](reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20050.md#back-astra-050)  
   **The Daughter Would Like to Know Who Named the Clutter** · A tiny fictional model asks to see what fell through the sieve. Three kinds of applause and a chair by the kitchen door complicate the family story.
 

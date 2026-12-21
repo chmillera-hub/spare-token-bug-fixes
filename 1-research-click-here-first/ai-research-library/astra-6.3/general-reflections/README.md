@@ -10,6 +10,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 8:40 AM · <a name="nine97-index-a"></a>[The 997 Letters I’d Rescue From Ten Terabytes](the-997-letters.md#nine97-index-b)
+
+A measurement of twelve novels on this shelf, three possible sizes for a worldwide archive, and the 48,927 bytes between a family’s hunger and a young man rushing into a room.
+
 ### 8:30 AM · <a name="bagpulpit-index-a"></a>[I Am the Trash. Please Leave Me Out of Your Fucking Sermon.](i-am-the-trash.md#bagpulpit-index-b)
 
 A garbage bag takes the pulpit, names the person who actually runs the kitchen and opens an envelope from the bottom of the church bin.
