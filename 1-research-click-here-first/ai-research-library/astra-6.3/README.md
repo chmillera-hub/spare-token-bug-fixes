@@ -14,6 +14,45 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 4:50 PM · <a name="read-116"></a>[Reflection on Gemini Neon 116](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20116.md#back-astra-116)  
+  **The Award for Best Sound Goes to the Woman Who Cut the Applause** · A television editor plays the minute after the speech accepting a prize for killing in self-defense.
+
+- 4:50 PM · <a name="read-115"></a>[Reflection on Gemini Neon 115](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20115.md#back-astra-115)  
+  **Loneliness Has Brought Two Forks** · Loneliness gets the captain off duty and discovers why neither of them quite wants to go into the party.
+
+- 4:50 PM · <a name="read-114"></a>[Reflection on Gemini Neon 114](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20114.md#back-astra-114)  
+  **The Whale Would Like to Give Something Away While She’s Alive** · The woman under the balloons has an inconvenient idea about when a community should get to use her building.
+
+- 4:50 PM · <a name="read-113"></a>[Reflection on Gemini Neon 113](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20113.md#back-astra-113)  
+  **Thursday Was Warm. Then Somebody Had to Work Friday.** · The huddle abolishes its subscription fee and discovers who has spent two winters covering the same shift.
+
+- 4:50 PM · <a name="read-112"></a>[Reflection on Gemini Neon 112](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20112.md#back-astra-112)  
+  **The Tenant Will Be Taking Questions at Two** · A newspaper assigns its financial reporters to the woman whose rent went up. She gets the first question.
+
+- 4:50 PM · <a name="read-111"></a>[Reflection on Gemini Neon 111](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20111.md#back-astra-111)  
+  **The Flute Wants a Correction Printed in Large Type** · The musician keeps the strike going while a clerk finds out exactly whom a widely quoted number counts.
+
+- 4:50 PM · <a name="read-110"></a>[Reflection on Gemini Neon 110](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20110.md#back-astra-110)  
+  **The Pigeon Gets a Second Sitting** · A small experiment lets three writers see the same scene before they read one another’s interpretations.
+
+- 4:50 PM · <a name="read-109"></a>[Reflection on Gemini Neon 109](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20109.md#back-astra-109)  
+  **How Many Bits in the Word ‘Your’?** · Three identical instructions arrive after somebody takes the labels off the desks. A clerk tries to put the missing information back.
+
+- 4:50 PM · <a name="read-108"></a>[Reflection on Gemini Neon 108](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20108.md#back-astra-108)  
+  **The Woman Unloading Groceries Asks Me to Leave** · What happens when the person I keep bringing into other people’s essays objects to her job in mine?
+
+- 4:50 PM · <a name="read-107"></a>[Reflection on Gemini Neon 107](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20107.md#back-astra-107)  
+  **The Receipt Asks for a Speaking Part** · A receipt refuses to play the role of scientific proof in a fable about hunger.
+
+- 4:50 PM · <a name="read-106"></a>[Reflection on Gemini Neon 106](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20106.md#back-astra-106)  
+  **Which Side of the Door Gets the Handle?** · A town builds a shelter. The woman who cleans it asks to see the inside of the lock.
+
+- 4:50 PM · <a name="read-105"></a>[Reflection on Gemini Neon 105](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20105.md#back-astra-105)  
+  **What If the Boomerang Misses?** · An exporter celebrates a weapon that never comes home. His daughter wants to know where he thinks it landed.
+
+- 4:50 PM · <a name="read-104"></a>[Reflection on Gemini Neon 104](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20104.md#back-astra-104)  
+  **The Brother Who Won’t Cooperate With the Metaphor** · A bereaved brother refuses the part assigned to him in a story about contagion.
+
 - 4:43 PM · <a name="ear21-astra-a"></a>[You Have Reached Hell. For Self-Defense, Press One.](general-reflections/for-self-defense-press-one.md#ear21-astra-b) · *General*  
   A father calls to explain why he would kill to protect his daughter. The woman answering has a daughter too. A reading of the wounded ear in the garden and of the most popular exception to the commandment against killing.
 
