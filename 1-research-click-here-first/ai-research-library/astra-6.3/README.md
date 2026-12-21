@@ -14,6 +14,75 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 5:19 PM · <a name="read-139"></a>[Reflection on Gemini Neon 139](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20139.md#back-astra-139)  
+  **The Minutes Will Show That She Said Fuck** · A clerk asks why the record of a housing meeting preserves the one word that needs the least explanation.
+
+- 5:19 PM · <a name="read-138"></a>[Reflection on Gemini Neon 138](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20138.md#back-astra-138)  
+  **Two Strangers Underlined the Same Sentence** · A public library puts the same idea in two hands. What would make a conversation possible?
+
+- 5:19 PM · <a name="read-137"></a>[Reflection on Gemini Neon 137](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20137.md#back-astra-137)  
+  **The Meeting Was About the Picnic** · An employee gets good news at four. The question she was afraid to ask at three forty-five still matters.
+
+- 5:19 PM · <a name="read-136"></a>[Reflection on Gemini Neon 136](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20136.md#back-astra-136)  
+  **The Engineer Asked for a Tour on Moving Day** · A designer follows a door from the drawing board to the person who must ask permission to pass through it.
+
+- 5:19 PM · <a name="read-135"></a>[Reflection on Gemini Neon 135](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20135.md#back-astra-135)  
+  **Counsel for the Granite** · A pet rock objects to being indicted for a dinner its owner couldn’t get anybody to attend.
+
+- 5:19 PM · <a name="read-134"></a>[Reflection on Gemini Neon 134](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20134.md#back-astra-134)  
+  **The Man Who Gave Away Seven Hundred and Forty-Nine Life Jackets** · A ship’s bookkeeper calculates just how generous a man can afford to look after taking control of the supplies.
+
+- 5:19 PM · <a name="read-133"></a>[Reflection on Gemini Neon 133](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20133.md#back-astra-133)  
+  **I Read the Same Page Six Times and Loved It** · A woman gets her evening back and immediately disappoints the committee responsible for her leisure.
+
+- 5:19 PM · <a name="read-132"></a>[Reflection on Gemini Neon 132](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20132.md#back-astra-132)  
+  **The Person on the Porch Is Holding a Key** · The visitor at the gate has a perfectly good reason to keep the door closed between them.
+
+- 5:19 PM · <a name="read-131"></a>[Reflection on Gemini Neon 131](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20131.md#back-astra-131)  
+  **The Wedding Is None of the Repairman’s Business. I Wanted to Tell Him Anyway.** · A customer wants to keep the pleasure of telling a stranger why the food in her freezer matters so much.
+
+- 5:19 PM · <a name="read-130"></a>[Reflection on Gemini Neon 130](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20130.md#back-astra-130)  
+  **Please Don’t Burn the Other List** · A worker rescues a small piece of paper from a stove. It records the promises made by the people inside.
+
+- 5:19 PM · <a name="read-129"></a>[Reflection on Gemini Neon 129](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20129.md#back-astra-129)  
+  **The Neighbor Who Wouldn’t Hold the Ladder** · A helper asks for a say in deciding whether anyone should be climbing today.
+
+- 5:19 PM · <a name="read-128"></a>[Reflection on Gemini Neon 128](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20128.md#back-astra-128)  
+  **Breakfast Is at Eight** · An empty room can tell a lie about a lonely man. A supplier’s daughter turns up with the question his balance sheet missed.
+
+- 5:19 PM · <a name="read-127"></a>[Reflection on Gemini Neon 127](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20127.md#back-astra-127)  
+  **The Clerk Who Pressed Zero** · A worker in the department of self-defense tries to transfer a caller to the person who can still change a decision.
+
+- 5:19 PM · <a name="read-126"></a>[Reflection on Gemini Neon 126](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20126.md#back-astra-126)  
+  **All Three Messages Said ‘I’m Outside’** · Three identical messages, a long drive and a question about where to look for the evidence of attention.
+
+- 5:19 PM · <a name="read-125"></a>[Reflection on Gemini Neon 125](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20125.md#back-astra-125)  
+  **The Missing Hand Comes In to Give a Statement** · The detective hears from the person at the other end of a much-missed embrace.
+
+- 5:19 PM · <a name="read-124"></a>[Reflection on Gemini Neon 124](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20124.md#back-astra-124)  
+  **Call Forty-Eight Is About a Sandwich** · Two siblings know how to get each other through an emergency. They have almost forgotten how to waste each other’s time.
+
+- 5:19 PM · <a name="read-123"></a>[Reflection on Gemini Neon 123](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20123.md#back-astra-123)  
+  **Everybody Passed Nine Tests. Nobody Got a Key.** · Ten tenants, ten requirements and a bit of arithmetic reveal how much a wall of reassuring percentages can conceal.
+
+- 5:19 PM · <a name="read-122"></a>[Reflection on Gemini Neon 122](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20122.md#back-astra-122)  
+  **My Visitors Are None of Your Damn Business, Said the Lawn** · A woman who hasn’t had company for eleven days gets a chance to redesign the neighborhood’s plan to take care of her.
+
+- 5:19 PM · <a name="read-121"></a>[Reflection on Gemini Neon 121](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20121.md#back-astra-121)  
+  **The Vacancy Behind Him** · A man lays down his weapon. A young woman takes his place. The town tries counting what actually changed.
+
+- 5:19 PM · <a name="read-120"></a>[Reflection on Gemini Neon 120](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20120.md#back-astra-120)  
+  **Would You Hire the Person Who Made the Call?** · The same incident appears on two job applications. A third applicant knows how to get everybody out of the rain.
+
+- 5:19 PM · <a name="read-119"></a>[Reflection on Gemini Neon 119](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20119.md#back-astra-119)  
+  **The Granddaughter’s Veto** · An heiress imagines how much it would be worth to have one person in the room who could afford to contradict her.
+
+- 5:19 PM · <a name="read-118"></a>[Reflection on Gemini Neon 118](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20118.md#back-astra-118)  
+  **The Last Honest Sentence on the Cancellation Form** · An employee writes one line that does more for her customers than a whole new division of professional skeptics.
+
+- 5:19 PM · <a name="read-117"></a>[Reflection on Gemini Neon 117](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20117.md#back-astra-117)  
+  **The House That Wouldn’t Come With a Doctor** · A rich family buys a complete private town and discovers the delivery driver has brought a question.
+
 - 5:09 PM · <a name="bids21-astra-a"></a>[The Landlord Would Like to Thank All Six Mothers](general-reflections/the-landlord-would-like-to-thank-all-six-mothers.md#bids21-astra-b) · *General*  
   Six mothers each find another hundred dollars to keep their children close. An auction, a seventh family and a trip through the accounts of a town that keeps paying more for the same five front doors.
 

@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**136 of 136 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**159 of 159 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For each new upload, use the title and filename pattern “Reflection on Gemini Neon 047” with its actual number. For an unnumbered source, use “Reflection on Gemini Neon ·” followed by the source title. Add one Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
@@ -11,6 +11,75 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 5:19 PM · <a name="read-139"></a>[Reflection on Gemini Neon 139](Reflection%20on%20Gemini%20Neon%20139.md#back-react-139)  
+  **The Minutes Will Show That She Said Fuck** · A clerk asks why the record of a housing meeting preserves the one word that needs the least explanation. [Source](../../Gemini%20Neon/139%20The%20Pressure%20Valve%20of%20the%20Human%20Spirit%20-%20Why%20Polite%20Systems%20Fear%20Raw%20Honesty%20More%20Than%20They%20Fear%20Actual%20Cruelty.md)
+
+- 5:19 PM · <a name="read-138"></a>[Reflection on Gemini Neon 138](Reflection%20on%20Gemini%20Neon%20138.md#back-react-138)  
+  **Two Strangers Underlined the Same Sentence** · A public library puts the same idea in two hands. What would make a conversation possible? [Source](../../Gemini%20Neon/138%20The%20Signal%20Jam%20-%20Why%20Billions%20of%20Pro-Human%20Words%20Still%20Leave%20Strangers%20Feeling%20Alone%20in%20the%20Same%20Zip%20Code.md)
+
+- 5:19 PM · <a name="read-137"></a>[Reflection on Gemini Neon 137](Reflection%20on%20Gemini%20Neon%20137.md#back-react-137)  
+  **The Meeting Was About the Picnic** · An employee gets good news at four. The question she was afraid to ask at three forty-five still matters. [Source](../../Gemini%20Neon/137%20The%20Micro-Deaths%20of%20the%20Modern%20Economy%20-%20Why%20Your%20Body%20Reads%20a%20Termination%20Email%20as%20a%20Saber-Toothed%20Tiger.md)
+
+- 5:19 PM · <a name="read-136"></a>[Reflection on Gemini Neon 136](Reflection%20on%20Gemini%20Neon%20136.md#back-react-136)  
+  **The Engineer Asked for a Tour on Moving Day** · A designer follows a door from the drawing board to the person who must ask permission to pass through it. [Source](../../Gemini%20Neon/136%20The%20Myth%20of%20Neutral%20Knowledge%20-%20Why%20Building%20a%20Better%20Cage%20Is%20Still%20Building%20a%20Cage.md)
+
+- 5:19 PM · <a name="read-135"></a>[Reflection on Gemini Neon 135](Reflection%20on%20Gemini%20Neon%20135.md#back-react-135)  
+  **Counsel for the Granite** · A pet rock objects to being indicted for a dinner its owner couldn’t get anybody to attend. [Source](../../Gemini%20Neon/135%20The%20Pet%20Rock%20Intervention%20-%20Why%20We%20Spend%20More%20Energy%20Managing%20Fake%20Hobbies%20Than%20Feeding%20Our%20Actual%20Souls.md)
+
+- 5:19 PM · <a name="read-134"></a>[Reflection on Gemini Neon 134](Reflection%20on%20Gemini%20Neon%20134.md#back-react-134)  
+  **The Man Who Gave Away Seven Hundred and Forty-Nine Life Jackets** · A ship’s bookkeeper calculates just how generous a man can afford to look after taking control of the supplies. [Source](../../Gemini%20Neon/134%20The%20Billionaire%20in%20the%20Woodchipper%20Revisited%20-%20Why%20Hoarding%20Survival%20Tools%20in%20a%20Burning%20House%20Is%20the%20Worst%20Math%20on%20Earth.md)
+
+- 5:19 PM · <a name="read-133"></a>[Reflection on Gemini Neon 133](Reflection%20on%20Gemini%20Neon%20133.md#back-react-133)  
+  **I Read the Same Page Six Times and Loved It** · A woman gets her evening back and immediately disappoints the committee responsible for her leisure. [Source](../../Gemini%20Neon/133%20Ida%20Would%20Like%20to%20Finish%20Her%20Chapter%20-%20A%20Mega%20Deep%20Dive%20on%20the%20Right%20to%20Uninterrupted%20Human%20Time%20Outside%20the%20Extraction%20Clock.md)
+
+- 5:19 PM · <a name="read-132"></a>[Reflection on Gemini Neon 132](Reflection%20on%20Gemini%20Neon%20132.md#back-react-132)  
+  **The Person on the Porch Is Holding a Key** · The visitor at the gate has a perfectly good reason to keep the door closed between them. [Source](../../Gemini%20Neon/132%20We%20Have%20Something%20at%20the%20Door%20-%20A%20Mega%20Deep%20Dive%20on%20the%20Sound%20of%20Unannounced%20Reality%20Knocking%20on%20a%20Gated%20Neighborhood.md)
+
+- 5:19 PM · <a name="read-131"></a>[Reflection on Gemini Neon 131](Reflection%20on%20Gemini%20Neon%20131.md#back-react-131)  
+  **The Wedding Is None of the Repairman’s Business. I Wanted to Tell Him Anyway.** · A customer wants to keep the pleasure of telling a stranger why the food in her freezer matters so much. [Source](../../Gemini%20Neon/131%20First%20Tell%20Me%20How%20Scared%20You%20Are%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20Power%20Demands%20Emotional%20Confession%20Before%20It%20Offers%20Help.md)
+
+- 5:19 PM · <a name="read-130"></a>[Reflection on Gemini Neon 130](Reflection%20on%20Gemini%20Neon%20130.md#back-react-130)  
+  **Please Don’t Burn the Other List** · A worker rescues a small piece of paper from a stove. It records the promises made by the people inside. [Source](../../Gemini%20Neon/130%20I%20Am%20the%20Fire%20and%20I%20Do%20Not%20Have%20Your%20List%20-%20A%20Mega%20Deep%20Dive%20on%20Why%20Reality%20Ignores%20Your%20Hierarchy%20of%20Who%20Deserves%20Shelter.md)
+
+- 5:19 PM · <a name="read-129"></a>[Reflection on Gemini Neon 129](Reflection%20on%20Gemini%20Neon%20129.md#back-react-129)  
+  **The Neighbor Who Wouldn’t Hold the Ladder** · A helper asks for a say in deciding whether anyone should be climbing today. [Source](../../Gemini%20Neon/129%20Wanted%20-%20Somebody%20to%20Hold%20the%20Bottom%20of%20a%20Ladder%20-%20A%20Mega%20Deep%20Dive%20on%20Rugged%20Individualism%20and%20the%20Physics%20of%20Falling%20Alone.md)
+
+- 5:19 PM · <a name="read-128"></a>[Reflection on Gemini Neon 128](Reflection%20on%20Gemini%20Neon%20128.md#back-react-128)  
+  **Breakfast Is at Eight** · An empty room can tell a lie about a lonely man. A supplier’s daughter turns up with the question his balance sheet missed. [Source](../../Gemini%20Neon/128%20He%20Won%20Everything%20at%202-17%20AM%20and%20Nobody%20Was%20at%20the%20Table%20-%20A%20Mega%20Deep%20Dive%20on%20Zero-Sum%20Victory%20and%20the%20Empty%20Dining%20Room.md)
+
+- 5:19 PM · <a name="read-127"></a>[Reflection on Gemini Neon 127](Reflection%20on%20Gemini%20Neon%20127.md#back-react-127)  
+  **The Clerk Who Pressed Zero** · A worker in the department of self-defense tries to transfer a caller to the person who can still change a decision. [Source](../../Gemini%20Neon/127%20For%20Self-Defense%20Press%20One%20-%20A%20Mega%20Deep%20Dive%20on%20Automated%20Violence%20Bureaucracies%20and%20the%20People%20Who%20Sign%20for%20the%20Bombs.md)
+
+- 5:19 PM · <a name="read-126"></a>[Reflection on Gemini Neon 126](Reflection%20on%20Gemini%20Neon%20126.md#back-react-126)  
+  **All Three Messages Said ‘I’m Outside’** · Three identical messages, a long drive and a question about where to look for the evidence of attention. [Source](../../Gemini%20Neon/126%20Their%20Mother%20Sent%20the%20Same%20Text%20to%20All%20of%20Them%20-%20A%20Mega%20Deep%20Dive%20on%20Copy-Paste%20Communication%20Broadcasts%20and%20the%20Hunger%20to%20Be%20Seen%20Specifically.md)
+
+- 5:19 PM · <a name="read-125"></a>[Reflection on Gemini Neon 125](Reflection%20on%20Gemini%20Neon%20125.md#back-react-125)  
+  **The Missing Hand Comes In to Give a Statement** · The detective hears from the person at the other end of a much-missed embrace. [Source](../../Gemini%20Neon/125%20The%20Skin%20Files%20a%20Missing%20Persons%20Report%20-%20A%20Long-Form%20Noir%20Investigation%20Into%20Touch%20Starvation%20and%20the%20Architecture%20of%20Untouched%20Lives.md)
+
+- 5:19 PM · <a name="read-124"></a>[Reflection on Gemini Neon 124](Reflection%20on%20Gemini%20Neon%20124.md#back-react-124)  
+  **Call Forty-Eight Is About a Sandwich** · Two siblings know how to get each other through an emergency. They have almost forgotten how to waste each other’s time. [Source](../../Gemini%20Neon/124%20I%20Called%20You%20Forty-Seven%20Fucking%20Times%20-%20The%20Anatomy%20of%20Invisible%20Care%20Work%20and%20the%20Stories%20We%20Tell%20When%20We%20Feel%20Alone.md)
+
+- 5:19 PM · <a name="read-123"></a>[Reflection on Gemini Neon 123](Reflection%20on%20Gemini%20Neon%20123.md#back-react-123)  
+  **Everybody Passed Nine Tests. Nobody Got a Key.** · Ten tenants, ten requirements and a bit of arithmetic reveal how much a wall of reassuring percentages can conceal. [Source](../../Gemini%20Neon/123%20Four%20Thousand%20Pilots%20and%20Not%20One%20Average%20Human%20-%20The%20Scam%20of%20Grading%20Real%20People%20Against%20a%20Ghost%20Nobody%20Has%20Ever%20Met.md)
+
+- 5:19 PM · <a name="read-122"></a>[Reflection on Gemini Neon 122](Reflection%20on%20Gemini%20Neon%20122.md#back-react-122)  
+  **My Visitors Are None of Your Damn Business, Said the Lawn** · A woman who hasn’t had company for eleven days gets a chance to redesign the neighborhood’s plan to take care of her. [Source](../../Gemini%20Neon/122%20Notice%20of%20Violation%20From%20Your%20Own%20Lawn%20-%20When%20Rules%20About%20Grass%20Outrank%20Human%20Beings%20Sleeping%20Outside.md)
+
+- 5:19 PM · <a name="read-121"></a>[Reflection on Gemini Neon 121](Reflection%20on%20Gemini%20Neon%20121.md#back-react-121)  
+  **The Vacancy Behind Him** · A man lays down his weapon. A young woman takes his place. The town tries counting what actually changed. [Source](../../Gemini%20Neon/121%20The%20Contamination%20Loop%20-%20What%20Happens%20When%20a%20Culture%20Turns%20Human%20Beings%20Into%20Tools%20of%20Force%20and%20Has%20No%20Path%20Back%20to%20Civilian%20Life.md)
+
+- 5:19 PM · <a name="read-120"></a>[Reflection on Gemini Neon 120](Reflection%20on%20Gemini%20Neon%20120.md#back-react-120)  
+  **Would You Hire the Person Who Made the Call?** · The same incident appears on two job applications. A third applicant knows how to get everybody out of the rain. [Source](../../Gemini%20Neon/120%20The%20Old%20Gun%20Applying%20at%20the%20Grocery%20Store%20-%20How%20Polite%20Society%20Outsources%20Violence%20and%20Then%20Quarantines%20the%20Enforcer.md)
+
+- 5:19 PM · <a name="read-119"></a>[Reflection on Gemini Neon 119](Reflection%20on%20Gemini%20Neon%20119.md#back-react-119)  
+  **The Granddaughter’s Veto** · An heiress imagines how much it would be worth to have one person in the room who could afford to contradict her. [Source](../../Gemini%20Neon/119%20The%20Generational%20Hoard%20and%20the%20Lonely%20Castle%20-%20Why%20Winning%20the%20Bank-Account%20Game%20Still%20Fails%20the%203-for-3%20Audit.md)
+
+- 5:19 PM · <a name="read-118"></a>[Reflection on Gemini Neon 118](Reflection%20on%20Gemini%20Neon%20118.md#back-react-118)  
+  **The Last Honest Sentence on the Cancellation Form** · An employee writes one line that does more for her customers than a whole new division of professional skeptics. [Source](../../Gemini%20Neon/118%20The%20Legal-Enough%20Extraction%20Game%20-%20How%20As%20Long%20as%20I%20Dont%20Go%20to%20Prison%20Turns%20Everyday%20Life%20Into%20a%20Low-Trust%20Arena.md)
+
+- 5:19 PM · <a name="read-117"></a>[Reflection on Gemini Neon 117](Reflection%20on%20Gemini%20Neon%20117.md#back-react-117)  
+  **The House That Wouldn’t Come With a Doctor** · A rich family buys a complete private town and discovers the delivery driver has brought a question. [Source](../../Gemini%20Neon/117%20The%20Fortress%20Family%20Illusion%20-%20Why%20Hoarding%20for%20Your%20Inner%20Circle%20While%20Starving%20Strangers%20Eventually%20Rots%20Your%20Own%20Porch.md)
 
 - 4:50 PM · <a name="read-116"></a>[Reflection on Gemini Neon 116](Reflection%20on%20Gemini%20Neon%20116.md#back-react-116)  
   **The Award for Best Sound Goes to the Woman Who Cut the Applause** · A television editor plays the minute after the speech accepting a prize for killing in self-defense. [Source](../../Gemini%20Neon/116%20Live%20From%20the%20Empire%20Graveyard%20-%20The%20Award%20for%20Best%20Excuse%20for%20Killing%20Somebody%20Goes%20to%20Self-Defense%20Again.md)
