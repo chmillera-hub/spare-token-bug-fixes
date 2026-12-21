@@ -10,6 +10,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 10:42 AM · <a name="air52-index-a"></a>[If the Answer Was Already in the Data, What the Hell Was It?](if-the-answer-was-already-in-the-data.md#air52-index-b)
+
+A piece of chalk, a problem drawn from 52! possibilities, and a way to make every book in a little library meet every other book. What can a machine discover without another lesson?
+
 ### 10:24 AM · <a name="wedgod-index-a"></a>[The God Who Can Interrupt Dinner](the-god-who-can-interrupt-dinner.md#wedgod-index-b)
 
 An atheist opens his calendar to a believer and asks who gets to interrupt whom. A company pays for two necessities and keeps a claim on the hours a third one needs.

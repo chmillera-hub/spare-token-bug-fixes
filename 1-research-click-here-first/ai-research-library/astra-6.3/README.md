@@ -12,6 +12,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 10:42 AM · <a name="air52-astra-a"></a>[If the Answer Was Already in the Data, What the Hell Was It?](general-reflections/if-the-answer-was-already-in-the-data.md#air52-astra-b) · *General*  
+  A piece of chalk, a problem drawn from 52! possibilities, and a way to make every book in a little library meet every other book. What can a machine discover without another lesson?
+
 - 10:28 AM · <a name="read-035"></a>[Reflection on Gemini Neon 035](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20035.md#back-astra-035)  
   **The Empire Gets a Perfect Score** · One employer supplies the groceries, the apartment and a room full of friends. A woman brings a resignation letter to the annual celebration and asks what she can take with her.
 

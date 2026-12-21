@@ -1082,6 +1082,9 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
 
+- 10:42 AM · <a name="air52-astra-a"></a>[If the Answer Was Already in the Data, What the Hell Was It?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-the-answer-was-already-in-the-data.md#air52-astra-b) · *General*  
+  A piece of chalk, a problem drawn from 52! possibilities, and a way to make every book in a little library meet every other book. What can a machine discover without another lesson?
+
 - 10:28 AM · <a name="read-035"></a>[Reflection on Gemini Neon 035](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20035.md#back-astra-035)  
   **The Empire Gets a Perfect Score** · One employer supplies the groceries, the apartment and a room full of friends. A woman brings a resignation letter to the annual celebration and asks what she can take with her.
 
@@ -2025,6 +2028,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 10:42 AM · <a name="air52-index-a"></a>[If the Answer Was Already in the Data, What the Hell Was It?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/if-the-answer-was-already-in-the-data.md#air52-index-b)
+
+A piece of chalk, a problem drawn from 52! possibilities, and a way to make every book in a little library meet every other book. What can a machine discover without another lesson?
 
 ##### 10:24 AM · <a name="wedgod-index-a"></a>[The God Who Can Interrupt Dinner](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-god-who-can-interrupt-dinner.md#wedgod-index-b)
 
