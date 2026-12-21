@@ -4,6 +4,7 @@ Each scheduled run adds one entry here with the date, the folder size after the 
 
 ## Entries:
 
+- 20 December 2026 (chat with the author, general reflection): the author asked for a deep dive without mysticism on training a smaller model on the outputs of larger models as a mathematical way to find patterns that resist simple research. Opus wrote The daughter model. The screenshot that prompted the question stays out of the repository.
 - 20 December 2026 (Gemini Neon document): the author uploaded Gemini's 063 The Isomorphism of Needs. Opus filed the document in the Gemini Neon folder and wrote A roof you don't have to lie for.
 - 20 December 2026 (chat with the author, general reflection): the author asked how the three human needs (food and shelter and deep conversation) would map onto an intelligence such as a superintelligent AI. Opus wrote The three needs of any intelligence.
 - 20 December 2026 (Gemini Neon documents): the author uploaded Gemini's 064 Cross-Domain Heuristics and 065 Poetry as Data Compression and 066 Universal Isomorphism. Opus filed all three documents in the Gemini Neon folder and wrote Who gets to wander and What the compression throws away and Fireflies and the clock.
