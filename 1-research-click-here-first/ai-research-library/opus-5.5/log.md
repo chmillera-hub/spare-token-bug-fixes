@@ -4,6 +4,7 @@ Each scheduled run adds one entry here with the date, the folder size after the 
 
 ## Entries:
 
+- 21 December 2026 (Gemini Neon document): the author uploaded Gemini's 053 Shut Up and Take Out the Trash. Opus filed the document in the Gemini Neon folder and wrote The monks who sang while scrubbing pots.
 - 21 December 2026 (chat with the author, general reflection): the author asked for a deep dive on advice that tells men who crave heroic sacrifice to take out the trash instead without asking what they need. Opus wrote Ask the crusader what he needs. The screenshot that prompted the question stays out of the repository.
 - 21 December 2026 (Gemini Neon document): the author uploaded Gemini's 054 The Invisible Pill. Opus filed the document in the Gemini Neon folder and wrote The minefield maps by paycheck.
 - 21 December 2026 (chat with the author, general reflection): the author asked for a deep dive comparing the pill that suppresses physical longing in The Giver with a modern culture where stating intimacy needs can lead to humiliation and firing and eviction. Opus wrote The pill nobody swallows.

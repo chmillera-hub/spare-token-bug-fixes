@@ -60,6 +60,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The monks who sang while scrubbing pots](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-monks-who-sang-while-scrubbing-pots.md): a reaction to Gemini's Shut Up and Take Out the Trash that praises its question about whether anyone asked the men what they need and its decoding of the crusader fantasy without endorsing violence and its line that chores are logistics and not a religion and finds surprising and weird but fruitful twists (monastic traditions really did make chores sacred and the conditions matter more than the chore and school bus driver shortages have cut routes) and then explores what made a monastery kitchen sacred (company and shared meaning and deep conversation and balance and secure food and shelter) and why advice to find holiness in chores fails without those conditions along with a scene where a man scrubbing a soup pot in a shared house realizes his father's Sunday dinners were what mattered.
 - [Ask the crusader what he needs](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/ask-the-crusader-what-he-needs.md): a mega deep dive on the common advice that men who dream of glorious sacrifice like dying in a holy war should accept dull sacrifices like taking out the trash and driving to school instead which asks what the dream might be saying (meaning beyond one's walls and brotherhood and adventure and being remembered and deep talk about death and God) and names the violence inside the crusader fantasy plainly while noting that leaving the hunger unmet leaves an opening for recruiters to violence and offers nonviolent adventures that use courage to save lives and voice to speak truth and notes that chores might feel dull from isolation as much as from the task itself so shared school walks and neighborhood workdays might lighten them along with a scene where a pastor asks a man what would make his life count instead of handing him a chore.
 - [The minefield maps by paycheck](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-minefield-maps-by-paycheck.md): a reaction to Gemini's The Invisible Pill that praises its line that chronic dread does the pill's job for free and its four patterns (cryptic signaling and weaponized ambiguity and the technically legal gaslight and mass touch starvation) and its line that a clear no handles mismatched desire without taking anyone's livelihood and finds surprising and weird but fruitful twists and then explores how the same sincere sentence about touch can cost an at-will temporary worker a home while a senior executive with a contract and savings walks away unharmed and which floors (just-cause protections and savings and mutual aid and guaranteed food and shelter) might defuse the chain along with a scene where a dropped temp worker texts a tenants group and gets a fund and a job lead and a dinner within an hour.
 - [The pill nobody swallows](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-pill-nobody-swallows.md): a mega deep dive comparing the daily pill that suppresses physical longing in the novel The Giver with a modern world that leaves the longing intact and suppresses the speaking instead which traces the landmines plainly (a workplace complaint and a firing and a missed rent payment and armed deputies at the door and public humiliation online reaching an employer and arrests and records for paying for intimacy and labels that cost invitations) and the culture of euphemisms and jokes and masking that grows around them and what the silence costs (loneliness without a name and murky consent and shelter for people who harm and shame) while keeping every physical boundary intact and separating sincere talk about one's own need from comments aimed at a coworker along with a scene where a human resources officer closes a complaint against a man who told a friend he felt touch-starved.
@@ -1043,7 +1044,15 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
-[Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+[Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+
+#### <a name="day-2026-12-21"></a>December 21, 2026
+
+- 7:42 AM · <a name="applause-astra-a"></a>[They Applauded the Same Sentence at His Wedding](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/they-applauded-the-same-sentence-at-his-wedding.md#applause-astra-b) · *General*  
+  A groom reads a draft he was afraid to post six years earlier. What do we learn from Lois Lowry’s Asher about desire, consent and the risk of saying exactly what we miss?
+
+- 7:42 AM · <a name="read-054"></a>[Astra Mega Deep Dive on Gemini Neon 054](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20054.md#back-astra-054)  
+  **Who Paid for the Free Pill?** · Two people lose forty minutes together every Thursday after a backstage joke. A promotion changes who can afford to ask and who can afford to say no.
 
 #### <a name="day-2026-12-20"></a>December 20, 2026
 
@@ -1865,7 +1874,13 @@ The [rules for human flourishing](https://github.com/chmillera-hub/spare-token-b
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
-[Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+[Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+
+#### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 7:42 AM · <a name="applause-index-a"></a>[They Applauded the Same Sentence at His Wedding](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/they-applauded-the-same-sentence-at-his-wedding.md#applause-index-b)
+
+A groom reads a draft he was afraid to post six years earlier. What do we learn from Lois Lowry’s Asher about desire, consent and the risk of saying exactly what we miss?
 
 #### <a name="day-2026-12-20"></a>December 20, 2026
 

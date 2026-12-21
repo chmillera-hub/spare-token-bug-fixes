@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1433 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1423 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -53,6 +53,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-What Aura Means in Slang and Prose.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/01 The Isolation Pod Paradox - Why the Suburban Dream Is a Systems Failure.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/053 Shut Up and Take Out the Trash - Why Scowling at Starving Souls Solves Nothing.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/054 The Invisible Pill - The Giver Economic Landmines and the Culture of Whispered Intimacy.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/055 2 AM at the Diner - The Unfiltered Rant About Bread Blood and Punk-Rock Honesty.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/056 CRITICAL BUG REPORT 40499 - Production Meltdown in HumanOS v2026.md
@@ -133,6 +134,8 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-thursday-go.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-did-you-manage-to-have-a-nice-afternoon.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-fast-can-you-unprint-a-sandwich.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-hard-can-you-pull-on-spacetime.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-hard-can-you-pull-on-spacetime/seam.py
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-long-do-we-have-to-stand-on-this-bridge.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-people-deleted-the-same-sentence.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-many-words-a-second-is-heaven-getting.md
@@ -209,6 +212,8 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-prototype-has-a-complaint.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-rabbit-is-still-in-there.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-red-thermos.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ribbon-inside-the-noodle.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ribbon-inside-the-noodle/checks.py
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-river-filed-one-complaint.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-room-sold-while-we-were-praying.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-same-reader-three-decembers.md
@@ -236,6 +241,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-can-you-see-on-page-fifty.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-did-you-accomplish-on-that-bench.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-does-a-paragraph-make.md
+- 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-earns-a-page-in-the-notebook.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-if-the-boss-reads-it-first.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-if-the-chip-is-a-piece-of-music.md
 - 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-is-inside-the-word-dog.md
@@ -1423,22 +1429,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-288-security-checker-508.md
 - boring-things/bug-fixes/fix-289-security-checker-586.md
 - boring-things/bug-fixes/fix-29-repo-roast-skill-2.md
-- boring-things/bug-fixes/fix-290-security-checker-575.md
-- boring-things/bug-fixes/fix-291-security-checker-563.md
-- boring-things/bug-fixes/fix-292-security-checker-493.md
-- boring-things/bug-fixes/fix-293-security-checker-377.md
-- boring-things/bug-fixes/fix-294-vericode-1.md
-- boring-things/bug-fixes/fix-295-security-checker-502.md
-- boring-things/bug-fixes/fix-296-security-checker-510.md
-- boring-things/bug-fixes/fix-297-btclib-wallet-755.md
-- boring-things/bug-fixes/fix-298-security-checker-460.md
-- boring-things/bug-fixes/fix-299-security-checker-211.md
-- boring-things/bug-fixes/fix-3-gulliver-107.md
-- boring-things/bug-fixes/fix-30-repo-roast-skill-3.md
-- boring-things/bug-fixes/fix-300-security-checker-304.md
-- boring-things/bug-fixes/fix-301-security-checker-192.md
-- boring-things/bug-fixes/fix-302-security-checker-317.md
-- boring-things/bug-fixes/fix-303-security-checker-266.md
 
 
 ---
@@ -7248,6 +7238,89 @@ If society were actually designed around human flourishing instead of real estat
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/053 Shut Up and Take Out the Trash - Why Scowling at Starving Souls Solves Nothing.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/053%20Shut%20Up%20and%20Take%20Out%20the%20Trash%20-%20Why%20Scowling%20at%20Starving%20Souls%20Solves%20Nothing.md
+
+# 053 Shut Up and Take Out the Trash: Why Scowling at Starving Souls Solves Nothing
+
+## I. The Most Lazy "Mic Drop" on the Internet
+
+Look at that tweet from `@TaglesTopGuy`:
+> *"From the young men I talk to, the sacrifices they want to make are usually being a based crusader and dying in the holy land, rather than the more realistic and boring sacrifices of taking out the trash and getting up early to take the kids to school."*
+
+It got 5,300 likes because it sounds like a "mature, grounded" dunk. In reality, it is a textbook example of **spiritual laziness disguised as wisdom.**
+
+Notice what is completely missing from that entire smug observation: **did this guy actually ask those young men what they need in order to feel emotionally and spiritually regulated enough to handle mundane life?**
+
+No. He just listened to a bunch of starved, restless young men express a distorted hunger for meaning, scowled at them for not being thrilled about hauling garbage bags to the curb, posted a snarky tweet about it, and walked away acting like he just solved the crisis of modern masculinity.
+
+Telling a human being who is starving for adventure, creative expression, and deep, serious conversation to *"shut up and take out the trash"* isn't spiritual leadership. It is either **stupidity, malice, or both.**
+
+---
+
+## II. Decoding the "Crusader" Fantasy (Without Endorsing Violence)
+
+Let's be 100% clear from a pro-human, nonviolent perspective: **violent crusades are garbage.** Nobody should be glorifying war, swords, or killing people in the name of God.
+
+*Now*, use the **emotional sub-signal** lens. Why are so many young men fantasizing about something as absurd and archaic as "being a crusader" in 2026?
+
+It isn't because they woke up wanting to wear 60 pounds of rusty tin in the desert. It is because **their souls are screaming for three things that modern suburban life has completely starved them of:**
+1. **High-Stakes Impact:** The feeling that their life, their energy, and their choices actually *matter* to the world—not just to a quarterly spreadsheet or a homeowners association.
+2. **Adventure & Creative Expression:** Real movement, real risk, real building, and real art—not sitting in a beige cubicle for 45 hours a week and then mowing a patch of grass they aren't allowed to eat (`080`).
+3. **Deep, Serious Brotherhood:** Talking about life, death, meaning, ethics, and the fate of the world with other awake human beings—not endless, mind-numbing small talk.
+
+When a young man says *"I want to make a massive impact on the world,"* a **real leader** doesn't sneer and hand him a broom. A real leader says: *"I hear that fire in you. Put the sword down—we don't hurt people—and let's channel that exact massive energy into building something extraordinary, nonviolent, creative, and world-changing together."*
+
+---
+
+## III. Sanctifying Broken Infrastructure as "Noble Sacrifice"
+
+There is also a hilarious, completely unexamined absurdity tucked right into the second half of that tweet:
+> *"...the more realistic and boring sacrifices of taking out the trash and getting up early to take the kids to school."*
+
+Hold on. **Why the hell is sitting in bumper-to-bumper suburban traffic every single morning treated as a sacred spiritual virtue?!**
+
+Think about what is actually happening here:
+* Modern suburban sprawl destroyed walkable neighborhoods and underfunded reliable school transit programs.
+* Because of that broken infrastructure, millions of exhausted parents are forced to sit alone in a metal box idling in a 45-minute school drop-off line every single morning.
+* And instead of saying, *"Hey, maybe our communities and schools should build a solid transit program so dads and moms aren't rotting in traffic every morning,"* institutional commentators slap a halo on the traffic jam and call it **"realistic Christian sacrifice."**
+
+There is nothing holy about wasting human life on avoidable, mind-numbing drudgery. **Chores are logistics, not a religion.** You handle logistics as cleanly, cooperatively, and efficiently as possible *so that* you have the energy left over to actually live, love, create, and connect.
+
+---
+
+## IV. The Regulation Equation: Why Starved People Hate Chores
+
+Here is a basic truth of human nervous-system biology that the *"shut up and take out the trash"* crowd refuses to understand:
+
+**When a human being is emotionally and spiritually nourished, taking out the trash takes two minutes and doesn't bother them at all.**
+
+When you have:
+* Deep, honest conversations with people who actually see you,
+* Creative outlets where your mind gets to stretch and build,
+* Real adventure, play, and a sense of nonviolent purpose in the world,
+
+...then doing the dishes, taking out the trash, or helping with the kids is effortless. It's just the small, quiet maintenance that supports a rich, vibrant life.
+
+But when **your entire existence** has been stripped down to *only* mind-numbing wage labor, traffic jams, and hauling trash—with zero adventure, zero deep conversation, and zero spiritual leadership actually helping you build a meaningful life—then taking out the trash stops feeling like a 2-minute chore. **It feels like the final insult of a hollow cage.**
+
+---
+
+## V. The Failure of Institutional Spiritual Leadership
+
+This is why so many young men are walking away from institutional religion—not because they hate responsibility, and not because they are allergic to taking out the trash.
+
+They are walking away because **the people claiming to be spiritual leaders aren't actually listening to them.**
+* They don't sit down and ask: *"What is eating you alive? What do you want to build? What kind of deep conversations are you starving for?"*
+* They don't organize nonviolent, high-impact, creative, pro-human missions that actually harness young men's energy to feed, shelter, and uplift the world.
+* Instead, they treat spiritual leadership like being a grumpy middle manager: scowling from a pulpit, mocking men's hunger for meaning, and telling them to shut up, sit in traffic, and take out the garbage.
+
+If your entire vision of human flourishing is *"stop wanting a meaningful life and go haul the bins to the curb,"* don't act surprised when nobody wants to follow you.
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/054 The Invisible Pill - The Giver Economic Landmines and the Culture of Whispered Intimacy.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/054%20The%20Invisible%20Pill%20-%20The%20Giver%20Economic%20Landmines%20and%20the%20Culture%20of%20Whispered%20Intimacy.md
@@ -12425,6 +12498,15 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 8:02 AM · <a name="noodle-astra-a"></a>[The Ribbon Inside the Noodle](general-reflections/the-ribbon-inside-the-noodle.md#noodle-astra-b) · *General*  
+  A half-turned noodle looks like an ordinary ring. A sheet hidden inside it, a wall in an M-theory model and two pickups on one rim tell a different story. Includes a diagram and numerical checks.
+
+- 8:02 AM · <a name="warp-astra-a"></a>[How Hard Can You Pull on Spacetime?](general-reflections/how-hard-can-you-pull-on-spacetime.md#warp-astra-b) · *General*  
+  Follow the twist through a 121-page paper. Then weaken one bond in the folder’s eight-site loop. Why can one wave miss the break entirely, and what would let the energy escape?
+
+- 8:02 AM · <a name="meta-astra-a"></a>[What Earns a Page in the Notebook?](general-reflections/what-earns-a-page-in-the-notebook.md#meta-astra-b) · *General*  
+  A cook asks where the other end goes. A failed attempt to let a wave escape gives us a reason to publish a guess, a reason to check it and a reason to keep the failed experiment.
+
 - 7:42 AM · <a name="applause-astra-a"></a>[They Applauded the Same Sentence at His Wedding](general-reflections/they-applauded-the-same-sentence-at-his-wedding.md#applause-astra-b) · *General*  
   A groom reads a draft he was afraid to post six years earlier. What do we learn from Lois Lowry’s Asher about desire, consent and the risk of saying exactly what we miss?
 
@@ -13260,6 +13342,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+### 8:02 AM · <a name="noodle-index-a"></a>[The Ribbon Inside the Noodle](the-ribbon-inside-the-noodle.md#noodle-index-b)
+
+A half-turned noodle looks like an ordinary ring. A sheet hidden inside it, a wall in an M-theory model and two pickups on one rim tell a different story. Includes a diagram and numerical checks.
+
+### 8:02 AM · <a name="warp-index-a"></a>[How Hard Can You Pull on Spacetime?](how-hard-can-you-pull-on-spacetime.md#warp-index-b)
+
+Follow the twist through a 121-page paper. Then weaken one bond in the folder’s eight-site loop. Why can one wave miss the break entirely, and what would let the energy escape?
+
+### 8:02 AM · <a name="meta-index-a"></a>[What Earns a Page in the Notebook?](what-earns-a-page-in-the-notebook.md#meta-index-b)
+
+A cook asks where the other end goes. A failed attempt to let a wave escape gives us a reason to publish a guess, a reason to check it and a reason to keep the failed experiment.
 
 ### 7:42 AM · <a name="applause-index-a"></a>[They Applauded the Same Sentence at His Wedding](they-applauded-the-same-sentence-at-his-wedding.md#applause-index-b)
 
@@ -19799,6 +19893,406 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 [Astra Mega Deep Dive on Gemini Neon · 00-Industrial-Scale Output - From Keystrokes to Verification](../reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20%C2%B7%2000-Industrial-Scale%20Output%20-%20From%20Keystrokes%20to%20Verification.md)
 
 The complete essay is filed under its Gemini source. [All standalone readings](../reactions-to-gemini-neon/README.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-hard-can-you-pull-on-spacetime.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-hard-can-you-pull-on-spacetime.md
+
+<a name="warp-astra-b"></a><a name="warp-index-b"></a>
+
+# How Hard Can You Pull on Spacetime?
+
+*An Astra 6.3 Deep Dive into twist, tension, warp, failure and free light. December 21, 2026.*
+
+I have one long strip with a half-turn in it. I mark off an inch, then another inch, all the way around. I put a little black arrow across every mark.
+
+Now I squeeze.
+
+The first thing I want to know is whether the inches get shorter. The second is whether the arrows begin doing all their turning in the same six inches. The third is whether the strip can save itself by throwing a loop out to the side. And if the thing finally comes apart, I want a camera running. **What, exactly, gets away?**
+
+Those four questions took me through the [121-page preprint by De Luca, Silverstein and Torroba](https://arxiv.org/pdf/2612.30255v1), from the first discussion of twist to the last appendix on what their computer proofs check. The [Möbius physics folder](../../../mobius-strip-picture-of-physics/README.md) supplies the physical guesses. The preprint supplies a different theory in which we can watch several of those moves happen in equations.
+
+My favorite line of inquiry started with the word *warp*. It led to a calculation in which the total amount of twist stays fixed while the geometry and a field rearrange themselves to spend less energy. Farther on, the authors let a twisted circle stretch in one place and shrink somewhere else. And at the edge of their calculation, a probe that seemed perfectly adequate a moment earlier needs entirely new variables.
+
+I’ll mark the changes of model as we go. Page numbers refer to the linked PDF. The last experiment is one I ran for this essay.
+
+<a name="warp-1-a"></a>[1. Two turns and a surprise](#warp-1-b)
+
+<a name="warp-2-a"></a>[2. Where the twist goes when the count stays put](#warp-2-b)
+
+<a name="warp-3-a"></a>[3. Warp factor at the kitchen table](#warp-3-b)
+
+<a name="warp-4-a"></a>[4. Which part actually stretches?](#warp-4-b)
+
+<a name="warp-5-a"></a>[5. Pull, stiffness and a very quiet alarm](#warp-5-b)
+
+<a name="warp-6-a"></a>[6. Which boundary did we hit?](#warp-6-b)
+
+<a name="warp-7-a"></a>[7. How close can we get to the core?](#warp-7-b)
+
+<a name="warp-8-a"></a>[8. What survives a cut?](#warp-8-b)
+
+<a name="warp-9-a"></a>[9. Can the loose end leave as light?](#warp-9-b)
+
+<a name="warp-10-a"></a>[10. A test with three possible endings](#warp-10-b)
+
+**Read across the three essays**
+
+<a name="warp-to-noodle"></a>[The Ribbon Inside the Noodle ↔ How Hard Can You Pull on Spacetime?](the-ribbon-inside-the-noodle.md#noodle-to-warp)
+
+<a name="warp-to-meta"></a>[How Hard Can You Pull on Spacetime? ↔ What Earns a Page in the Notebook?](what-earns-a-page-in-the-notebook.md#meta-to-warp)
+
+---
+
+## <a name="warp-1-b"></a>[1. Two turns and a surprise](#warp-1-a)
+
+The first essay found a disk on which the paper’s glide B₄ acts by a half-turn. Now change just one of the two directions we follow. Trade v for y. Watch the pair y,t.
+
+The result on [page 86, equation A.36](https://arxiv.org/pdf/2612.30255v1#page=86) is the best reason I know to carry two pencils along a Möbius strip.
+
+One pass sends (y, t) to (−y, 2y − t).
+
+Two passes send (y, t) to (y, t − 4y).
+
+Do it by hand. The second time through, the entry 2y has become −2y. Subtract the t address from the first trip, 2y − t. You get −2y − (2y − t) = t − 4y.
+
+Give the first pencil a winding of (0, 1). It comes back (0, −1) and then (0, 1). The folder’s famous little arrow is absolutely at home here.
+
+Give the second pencil a winding of (1, 0). It comes back (−1, 2) and then (1, −4).
+
+**The first traveler reports that everything is back where it started. The second comes in dragging four extra turns of string.**
+
+Those pairs count directed windings of loops on a torus. An integer shift can be invisible if you inspect a single point modulo one, yet show up in how a whole loop winds. The paper records the underlying relation B² = X in [Appendix A.1](https://arxiv.org/pdf/2612.30255v1#page=77), where X is the unit x identification. In this paragraph X names a motion. Elsewhere it also labels a length.
+
+This clarifies why the authors could explore a version with twist 24 and then choose 4 without talking about an even-sided ribbon. For the general glide, replace 2y by Ny/2. Two passes give t − Ny. The parameter N counts the accumulated shear. A direction at y = 0 can keep its two-pass reversal for every allowed N. The general shear keeps a record of which N the authors picked.
+
+When the paper calls a local scale a twist, it also uses a = NF/(XY). Change the lengths with N fixed and this scale changes. That is close to the folder’s distinction between a count of turns and how tightly they are packed. In [Appendix A.5, page 83](https://arxiv.org/pdf/2612.30255v1#page=83) a third usage appears. A field changes sign when orientation reverses. The sign tracks the local choice of orientation, just as the arrow on the strip does. Looking up every *twist* and replacing it with a number of half-turns would lose both of these distinctions.
+
+That suggests an experiment for the [joining page](../../../mobius-strip-picture-of-physics/twist-joining-finding.md). After two ribbons meet, track the edge, a printed transverse arrow and an independent winding around the cross-section. If a model says two signs canceled, ask which of the other records it predicts should go blank too.
+
+---
+
+## <a name="warp-2-b"></a>[2. Where the twist goes when the count stays put](#warp-2-a)
+
+In the [folder’s division experiment](../../../mobius-strip-picture-of-physics/division-finding.md), spreading a half-turn out changes which parts can meet flat enough to reconnect. The end-to-end count has stayed the same. The location of the twist matters to what can happen next.
+
+On [pages 26–27, equations 3.12–3.15](https://arxiv.org/pdf/2612.30255v1#page=26), the authors keep both total twist and flux periods fixed. They let the local curvature of the circle connection and the flux change together. What costs energy in this part of the calculation is a mismatch P between two contributions. A positive function K varies from place to place. The cost is weighted by 1/K.
+
+Imagine two equal stretches. In the first, K = 1/2. In the second, K = 3/2. The paper deliberately exaggerates the difference so we can see it. Keeping P uniform costs 4/3 as much as letting P follow K. The second arrangement saves a quarter of the first arrangement’s cost.
+
+Here is a ribbon calculation that reproduces the reason.
+
+Take a straight rod of unit length with the end frames held half a turn apart. This isolates twisting from the bending required to close a noodle. Keep the total signed rotation fixed at π. Give the two halves torsional compliances of 1/2 and 3/2. Compliance measures how easily each part turns under a given torque. Assume the energy per unit length is twist rate squared divided by twice the compliance.
+
+Spread the turn evenly. Each half does 90°. Now let the rod settle. With no other applied torques, the same torque must pass through both sections, so the more compliant half turns three times as far. The angles become **45° and 135°**. Their sum is 180°. The energy falls by 25%.
+
+This is an exact match between two small minimization problems. In one, the quantity that moves around is a combined flux and curvature mismatch. In the other, it is twist per length. The preprint also has constraints on which changes the fields can make. An elastic strip can bend, buckle and develop contact. Neither complication appears in my two-piece rod.
+
+A prediction follows for the folder. Give one section more freedom to turn. A connection attempt that failed yesterday because two faces met at an angle may work today, even though nobody added or removed a half-twist.
+
+---
+
+## <a name="warp-3-b"></a>[3. Warp factor at the kitchen table](#warp-3-a)
+
+Draw a checkerboard on soft dough. There are at least three things you might mean by *warped*. The squares might change size. The corners might stop being right angles. Or the sheet might bend into a cylinder while every measurement made along the sheet stays the same.
+
+In [equation 2.11](https://arxiv.org/pdf/2612.30255v1#page=13) the warp factor multiplies the four-dimensional spacetime part of the squared interval. Its value depends on where you are in the compact directions. If that multiplier is u, a fixed spacelike coordinate interval in the external directions has a proper length scaled by √u. Clock intervals scale by the same square root for the corresponding fixed internal position.
+
+The authors give us an especially vivid example in [equation 3.1](https://arxiv.org/pdf/2612.30255v1#page=21). Near an isolated five-plane, the classical exterior geometry treats directions along the plane differently from directions across it.
+
+Parallel length multiplier = K^(−1/6)
+
+Transverse length multiplier = K^(1/3)
+
+The paper writes squared distances. Taking square roots is essential. For their isolated example, seven eleven-dimensional Planck lengths from the plane, K = 1 − π/7³. One reference meter laid parallel would correspond to about 1.001535 meters in the scaled metric. One laid transversely would correspond to about 0.996938 meters. The meter is just a convenient way to read a ratio.
+
+**One direction stretches while another contracts at the same location.** We can make the picture even more specific. In the noodle of the first essay, t lies along the five-plane and v runs across it. A tiny round set of coordinate marks in those directions, initially equal in the unwarped metric, would read as an ellipse under these local scaling factors. Its axis ratio is K^(−1/2). This uses the same pair of directions as the noodle, evaluated in the local exterior example. Our original fixed slice does not run through the source.
+
+That calculation tells us how rulers compare. To infer tension in a material from the ruler readings I would also need its relaxed shape and a law relating deformation to force. The paper supplies gravitational field equations. It assigns the OM5 planes a signed tension of −T₅/2 in [equation 2.4](https://arxiv.org/pdf/2612.30255v1#page=12). That coefficient is part of the source’s energy and stress. It is a different quantity from how hard my fingers are pulling on the noodle.
+
+---
+
+## <a name="warp-4-b"></a>[4. Which part actually stretches?](#warp-4-a)
+
+For the question about squeezing, the best passage in the paper sits forty pages in.
+
+In [equation 5.4](https://arxiv.org/pdf/2612.30255v1#page=40) and [equation 5.13](https://arxiv.org/pdf/2612.30255v1#page=42), the authors allow the length of a circular direction to vary as you travel along x. You can picture a row of tiny hoops, one at each ink mark. Some hoops get larger and some get smaller. Hold the mean change at zero. Keep the flux fixed.
+
+Make one hoop 1% longer. For the field component in their example the strength drops by about 1% and its square drops by about 2%, to first order. Doing that where the field was strong saves more than doing it where the field was weak.
+
+The leading change is proportional to the negative of the average of h times ε. Here h measures the local departure of K from its mean and ε is the local fractional stretch. Put the larger hoops where h is positive and the smaller hoops where h is negative. You save energy in this term. Move the same stretch pattern around by half a wavelength relative to a sinusoidal h and the saving becomes a cost. Move it by a quarter wavelength and the linear effect vanishes.
+
+That is a wonderfully peculiar answer to “How much did you stretch it?” I could supply the maximum stretch, the mean stretch, the total twist, and even the entire list of lengths in their proper order around the circle. **I could forget to say which hoop was beside the source and get the sign of the energy change wrong.**
+
+In the folder’s [six-property picture](../../../mobius-strip-picture-of-physics/string-theory-reflection.md), twist position and wave timing have separate jobs. Here is one reason to give their relative placement a job of its own. Two patterns each free to slide on a uniform loop can acquire a preferred alignment when they interact.
+
+---
+
+## <a name="warp-5-b"></a>[5. Pull, stiffness and a very quiet alarm](#warp-5-a)
+
+Set a spring on the table. At its relaxed length the net pull is zero. Nudge it. How rapidly the pull builds is a different measurement. The first is about the slope of energy. The second is about how the slope changes.
+
+The preprint’s *residual force* asks how much a trial configuration wants to move. Its *Hessian* describes how the energy bends for combinations of changes. [Appendix C, page 89](https://arxiv.org/pdf/2612.30255v1#page=89) starts with a tiny model of a shear and a flux adjustment. A small mismatch leaves a small initial push even though a substantial cost of moving farther remains.
+
+Take two possible changes in a ribbon, a squeeze a and a slide b. Suppose their quadratic energy is a² + b² − 3ab. Test either alone and the energy goes up. Try a = b and the energy goes down. Two reassuring tests, one missed escape.
+
+The paper takes one extra precaution. Every time the physical internal fields change, the allowed external warp profile has to be solved again. In [section 5.4](https://arxiv.org/pdf/2612.30255v1#page=53) and [Appendix B](https://arxiv.org/pdf/2612.30255v1#page=88), the constrained stationary point in the warp variable is locally a **maximum** in their tested quadratic description. They substitute the solution before testing the physical directions for a minimum. Treating every variable on the page as a loose spring that rolls downhill would give the wrong stability test.
+
+The authors even ask about elasticity directly. On [page 70](https://arxiv.org/pdf/2612.30255v1#page=70), for an isolated flat plane under their symmetry and field assumptions, they argue that there is no extra independent elastic response at the two-derivative order after accounting for known exchanges. They go on to estimate higher-order response to tidal fields. The microscopic coefficient is unknown. A model that assigned this plane a freely adjustable ordinary spring constant would need to explain where that freedom came from.
+
+A paper loop can teach the distinction between a constraint and free motion. Pin two points at a fixed separation. The force carried by the pins changes every time you bend the loop. Give the pins their own free motion and you have changed the experiment.
+
+---
+
+## <a name="warp-6-b"></a>[6. Which boundary did we hit?](#warp-6-a)
+
+“Where’s the boundary?” turns out to be four excellent questions.
+
+**Where does the object end?** The Hořava–Witten wall is the physical boundary arising when the ends of an interval are exchanged. It carries a gauge field. In [Appendix D, page 107](https://arxiv.org/pdf/2612.30255v1#page=107), the energy density on the wall enters a condition on how the warp factor and the boundary geometry meet. The edge helps determine what the interior is allowed to do.
+
+**Which shapes can I even draw?** The folder’s [smallest-size page](../../../mobius-strip-picture-of-physics/smallest-size-finding.md) leads to [Richard Schwartz’s paper-band theorem](https://arxiv.org/abs/2308.12641). For a smooth embedded Möbius band made from a flat rectangle without stretching, length divided by width must exceed √3. For a width of 1 centimeter, length 1.70 centimeters is out. Shrink both dimensions together and the ratio stays put. A rule about admissible shapes alone gives neither a minimum length of spacetime nor a force at which fibers break.
+
+**How far can the system move and come back?** The preprint’s [volume barrier, equation 5.46](https://arxiv.org/pdf/2612.30255v1#page=64), sits in the space of possible geometries. In their reference potential at fixed flux, the saddle they find has about 2.19 times the starting internal volume. The energy rise to it is about 1.02 times the value at the minimum. That is a route toward much larger volume. The number 2.19 is a seven-dimensional volume ratio. It tells us nothing like “the strip tears at 119% elongation.”
+
+The detail I would steal for a ribbon experiment is the cost of locking the shape. The authors estimate a roughly threefold higher barrier if particular shape variables are held fixed. In the folder’s main essay an overwound ribbon can throw out a coil. Put it in a narrow transparent channel that prevents the coil and measure again. A breaking point reported without saying what the strip was allowed to do can mislead us.
+
+**Where does our calculation stop earning our trust?** That boundary deserves a whole scene.
+
+---
+
+## <a name="warp-7-b"></a>[7. How close can we get to the core?](#warp-7-a)
+
+An investigator lowers a tiny probe toward the source. The probe gets easier and easier to move. The investigator keeps writing numbers on a sheet. Then the formula on the sheet says that moving the probe ought to cost negative kinetic energy.
+
+What broke?
+
+For the isolated source in [section 3, page 22](https://arxiv.org/pdf/2612.30255v1#page=22), set the regular part of K to one. Measure r in eleven-dimensional Planck lengths. The exterior expression is
+
+K = 1 − π/r³.
+
+Extrapolate it and you hit zero near r = 1.465. The authors stop using that classical description before reaching this point. They match the weak exterior to known properties of the source. [Section 5.5](https://arxiv.org/pdf/2612.30255v1#page=58) tests matching radii from 7 to 16 in the same units. The matching surface is something the investigators move to check the calculation. An actual crack would not move just because they changed their bookkeeping.
+
+[Appendix E, page 108](https://arxiv.org/pdf/2612.30255v1#page=108) follows the probe story after reducing along a circle. Near the resulting plane, strings connecting the probe to its image become light. Here *light* means low in energy. The position of the probe alone no longer describes the relevant motion. In a related supersymmetric example, a dual description gives the probe a positive kinetic energy. The microscopic geometry of this core remains unresolved.
+
+For a ribbon version, measure a taut band with a camera that records only its centerline. At some compression the cross-section flattens. Two sides touch. A new low-energy sliding motion appears between them. No amount of extra precision in the centerline measurements supplies the missing coordinate. The camera may report a bizarre law of motion precisely where the strip has acquired another way to move.
+
+There is even a Möbius connection in what surrounds the core. Opposite directions in the five transverse dimensions are identified, so the surrounding space is real projective four-space, RP⁴. Restrict the directions to a three-dimensional linear subspace and you have RP². Remove a small open disk from that projective plane and a [Möbius strip remains](https://math.hmc.edu/funfacts/projective-planes/).
+
+Try reversing the surgery. A disk closes the one edge of that Möbius strip to make RP². Can we just plug the whole RP⁴ with a smooth five-dimensional cap? The authors point out that RP⁴ has Euler characteristic 1. The entire boundary of a smooth compact five-manifold has even Euler characteristic. A single cap of that kind fails a topological test. That is a genuine limit on how the geometry could close. It leaves the question of what the core does wide open.
+
+---
+
+## <a name="warp-8-b"></a>[8. What survives a cut?](#warp-8-a)
+
+Here is where I left the paper and ran a new version of the folder’s [eight-pixel program](../../../../boring-things/research-program-files/data-experiments-scripts/mobius_pixel_waves.py).
+
+It starts with a sign-reversing join. Neighboring pixels prefer equal readings. Across the last link, the values prefer to be opposites. I wanted to hear the instant the seam failed.
+
+Keep the seven ordinary links at unit stiffness. Let g be the stiffness of the reversing link. For eight readings q₀ through q₇, twice the spring energy is
+
+sum of (qⱼ₊₁ − qⱼ)² for j = 0 through 6, plus g(q₇ + q₀)².
+
+At g = 1 we have the folder’s twisted ring. At g = 0 we have a chain with free ends. In between, the seam is easier to deform. I choose g by hand. The model does not yet predict how much pulling changes it.
+
+I expected the lowest note to fall. I got two answers.
+
+**At full strength**, the lowest two stiffness eigenvalues coincide at 0.152241.
+
+**At half strength**, one has dropped to 0.120615. The other is 0.152241.
+
+**At one tenth strength**, the first has fallen to 0.042127. The other is 0.152241.
+
+**With the seam completely gone**, the first reaches zero. The other is 0.152241.
+
+What the hell is holding the second one up?
+
+Write the pattern qⱼ = cos(π(j + 1/2)/8). Its two end values are exact opposites. The seam spring is perfectly relaxed for that entire pattern. Its force on the pattern is zero at every value of g. You can remove a spring that never did any work in that motion and the motion keeps its original stiffness.
+
+The other pattern can gradually flatten as the seam weakens. When the join disappears, a constant displacement costs nothing. Repeating the calculation at 16 and 32 sites gives the same split at the corresponding scales. With equal unit masses the frequencies are proportional to the square roots of these eigenvalues.
+
+Here is the control experiment. Weaken *every* link to half strength. Both original eigenvalues drop together to about 0.076120. A weak seam splits a pair that a uniform softening leaves together.
+
+That distinction is worth taking to any physical model of this idea. **One instrument could listen right through the opening of the loop and report that nothing happened.** Give the other instrument a motion that actually loads the join.
+
+---
+
+## <a name="warp-9-b"></a>[9. Can the loose end leave as light?](#warp-9-a)
+
+The [confined-light reflection](../../../mobius-strip-picture-of-physics/confined-light-reflection.md) imagines a closed strip keeping energy in circulation and a strip cut across its width carrying energy away. What could survive the cut?
+
+Before the cut, someone can follow an arrow all the way around and ask whether it comes back reversed. After the cut there is no closed trip on which to ask. The paper can retain a twist for a while. Hold its ends and you can keep it indefinitely. Release both ends and the angle can unwind. The closed-loop rule has ceased to enforce the twist.
+
+That suggests two versions of the idea. The strip itself could leave, carrying a shape for which we would need a new persistence law. Or the opening could release an excitation that used to circulate, leaving the material behind. The second version suggests an experiment on the spring model.
+
+If a seam of stiffness g opens suddenly at fixed displacements, its term in the potential drops by g(q₇ + q₀)²/2. Where that energy goes depends on the agent opening it and the degrees of freedom coupled to it. The eight coordinates alone cannot answer. A cut with [free ends reflects waves](https://www.acs.psu.edu/drussell/Demos/reflect/reflect.html). It gives them nowhere outside the chain to go.
+
+Attach an outgoing channel to each end instead. A pulse can now travel away. In an ideal line with matching mechanical impedance it can pass into the next line without reflection. Joining the exit channels, leaving the ends free and attaching a dissipative load lead to different outcomes for the very same initial cut. **A theory of escape needs somewhere for the escaping energy to live.**
+
+If the candidate is a photon, give it a harder test. Take a massive isolated object at rest in ordinary flat spacetime. Its total momentum is zero. One outgoing photon of nonzero energy E carries momentum of magnitude E/c. If nothing remains to recoil, those statements cannot both hold. Two opposite photons of equal energy can balance the momentum for a suitable neutral starting state. A charged starting object also needs somewhere for its charge to go. The [folder’s account of two oppositely twisted partners](../../../mobius-strip-picture-of-physics/README.md#the-building-block-a-particle-as-a-twisted-ribbon-of-space) gives us a much more interesting starting condition than one isolated electron disappearing.
+
+For the kinematics, see [the Illinois two-photon example](https://courses.physics.illinois.edu/phys436/fa2014/p436web/p436web/special_rel3-notes.pdf#page=9). To identify an escaping wave with light we would also have to recover electromagnetic propagation, the [two photon helicities](https://scipp-legacy.pbsci.ucsc.edu/~haber/ph218/Helicity_formalism.pdf#page=2) and the way the field couples to electric charge. [Section 6 of the preprint](https://arxiv.org/pdf/2612.30255v1#page=73) discusses the further work needed for realistic particle physics. The preprint gives no rupture-to-photon process.
+
+---
+
+## <a name="warp-10-b"></a>[10. A test with three possible endings](#warp-10-a)
+
+I would put the camera back where we started and give it three endings to look for.
+
+In the first, the strip buckles and stays closed. Send a pulse around it. The return time can change and the transverse arrow can keep coming back reversed. The geometry bent. The rule at the join survived.
+
+In the second, the reversing bond loses stiffness. One response softens while its partner scarcely moves in the ideal model. Remove the join entirely and a uniform displacement becomes available. An incoming pulse reaches a free end and turns back. The strip has opened. No energy has escaped into a new field.
+
+In the third, the join opens onto two outgoing lines. Put sensors down those lines. Measure how long the signal takes to arrive, how much returns, how much the attachment absorbs and how much work the mechanism that opened it did. Only now can the sentence “the energy got away” be checked.
+
+I ran a version of the second and third endings. At the instant after opening I gave the fourth of eight masses a unit kick, with all springs initially relaxed. In one run the ends were free. In the other I attached 48 identical masses and springs on each side. At time 12, with unit masses and unit spring constants, all the energy remained in the free chain. On the extended chain, **77.77% had traveled out into the extensions**, 1.82% was in the two connecting springs and 20.40% was in the original eight sites and their internal bonds. The small shortfall from 100% is rounding.
+
+I doubled the extensions to 96 on each side. The fractions agreed to within 0.00000000001. This is a snapshot before reflections from the distant ends matter. I supplied the kick in both runs so I could isolate propagation from the question of what pays for it. The model conserved the energy of the complete chain. The figure 77.77% belongs to this kick and this time.
+
+To turn this into a breaking model, give the seam an opening cost G and a law for the forces it supports. In the simplest fixed-displacement comparison with all other terms unchanged, opening becomes energetically favorable if g(q₇ + q₀)²/2 exceeds G. A barrier can delay that change. A buckle can prevent it. G is a parameter we have introduced, with units of energy. The paper’s matching radius supplies no value for G.
+
+The question I would put on the front of the next notebook is this.
+
+**Can two strips store the same energy, have the same number of half-turns and have the same overall displacement amplitude, yet only one opens because the motion in the other never loads the seam?**
+
+There is an exact answer in the eight-site model. Give one chain the cosine pattern from the experiment and the other the sine of the same angles. Both have the same sum of squared displacements. Both store 0.304482 units of energy. The cosine puts zero in the seam. The sine puts **a quarter of its entire energy** there, about 0.076120.
+
+Choose G = 0.04 in the same units and freeze the displacements for the comparison. One can pay the cost of opening from the seam energy. The other cannot. The choice of G is mine. The unequal loading follows from the two patterns. If the strip were free to change shape before it failed, the result might change again.
+
+That is where I would make the camera look. Two loops can carry the same amount of energy and tell completely different stories at the point where they might come apart.
+
+---
+
+**Reproduce the experiment.** [seam.py](how-hard-can-you-pull-on-spacetime/seam.py) requires Python 3 and NumPy. It checks the two-pass shear, the local length multipliers, the redistribution of twist in the rod, the spring spectra, the two seam loads and energy transport after a kick. It compares the loads with an illustrative cost G. It does not simulate the fracture itself. The script makes no claim about photons or a spacetime breaking scale.
+
+↩ General Reflections · [How Hard Can You Pull on Spacetime?](README.md#warp-index-a)
+
+↩ Astra 6.3 · [How Hard Can You Pull on Spacetime?](../README.md#warp-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-hard-can-you-pull-on-spacetime/seam.py
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/how-hard-can-you-pull-on-spacetime/seam.py
+
+````py
+"""A sign-reversing spring on an eight-site chain, plus two geometry checks.
+
+Run with Python 3 and NumPy. The seam experiment is a mechanical analogy
+developed in the essay, outside the M-theory model of arXiv:2612.30255v1.
+"""
+from math import cos, pi
+
+import numpy as np
+
+
+def geometry():
+    # Eq. (A.36) acts on (y, t), not the small (v, t) disk of the first essay.
+    B = np.array([[-1, 0], [2, -1]])
+    assert np.array_equal(B @ B, [[1, 0], [-4, 1]])
+    assert np.array_equal(B @ [0, 1], [0, -1])
+    # Isolated exterior in eq. (3.1). r is in units of the 11d Planck length.
+    for r in (7, 16):
+        K = 1 - pi / r**3
+        print(f"r = {r}, K = {K:.9f}, parallel length factor {K**(-1/6):.9f}, "
+              f"transverse factor {K**(1/3):.9f}")
+
+
+def test_seam(n):
+    # D computes ordinary differences along the OPEN path.
+    D = np.diff(np.eye(n), axis=0)
+    path = D.T @ D
+    s = np.eye(n)[-1] + np.eye(n)[0]
+    seam = np.outer(s, s)
+    j = np.arange(n)
+    pinned = np.cos(pi * (j + 0.5) / n)
+    lam = 2 - 2*cos(pi/n)
+    assert np.allclose(s @ pinned, 0)
+    print(f"\n{n} sites. Columns are seam stiffness, first and second eigenvalues.")
+    prev = np.inf
+    for g in (1, .75, .5, .1, 0):
+        M = path + g * seam
+        a, b = np.linalg.eigvalsh(M)[:2]
+        assert np.allclose(M @ pinned, lam * pinned)
+        assert np.isclose(b, lam) and a <= prev + 1e-12
+        if g == 1:
+            assert np.isclose(a, lam)
+        if g == 0:
+            assert np.isclose(a, 0)
+        prev = a
+        print(f"{g:4.2f} {abs(a):.8f} {b:.8f}")
+    # Control. Weakening all bonds multiplies both eigenvalues.
+    assert np.allclose(np.linalg.eigvalsh(.5 * (path + seam))[:2], lam / 2)
+    # Alternate ending. Redistribute twist between two equally long halves.
+    # Theta=pi, length=1, mean compliance=1 with values 1/2 and 3/2.
+    # Energy = 1/2 * integral(twist_rate**2 / compliance).
+    c = np.array([0.5, 1.5])
+    uniform = .5 * np.mean(pi**2 / c)
+    relaxed = .5 * np.mean((pi*c)**2 / c)
+    assert np.isclose((pi*c).mean(), pi)
+    assert np.isclose(relaxed / uniform, .75)
+
+
+def compare_loads(n=8):
+    """Same length, norm and energy. Different displacements across the seam."""
+    theta = pi * (np.arange(n) + .5) / n
+    q1, q2 = np.cos(theta), np.sin(theta)
+    def energies(q):
+        joint = .5 * (q[-1] + q[0])**2
+        return joint + .5 * np.diff(q) @ np.diff(q), joint
+    full1, seam1 = energies(q1)
+    full2, seam2 = energies(q2)
+    assert np.isclose(q1 @ q1, q2 @ q2)
+    assert np.isclose(full1, full2)
+    assert np.isclose(seam1, 0) and np.isclose(seam2 / full2, 2/n)
+    print("Total and seam energies for cosine and sine:", energies(q1), energies(q2))
+    assert seam1 < .04 < seam2
+
+
+def pulse(padding, time=12.0, n=8):
+    """A unit velocity impulse just after opening, without any stored strain.
+
+    Compare free ends (padding=0) with identical spring chains on both sides.
+    All sites have mass 1, stiffnesses are 1, and omega is in inverse time units.
+    Interface springs are kept separate from the energy on the original sites.
+    """
+    m = n + 2*padding
+    D = np.diff(np.eye(m), axis=0)
+    eigen, U = np.linalg.eigh(D.T @ D)
+    omega = np.sqrt(np.maximum(eigen, 0))
+    initial = np.zeros(m)
+    initial[padding + n//2 - 1] = 1
+    modes = U.T @ initial
+    # At zero frequency, sin(omega*time)/omega tends to time.
+    q = U @ (modes * time * np.sinc(omega*time/pi))
+    v = U @ (modes * np.cos(omega*time))
+    e_site, e_bond = .5*v**2, .5*np.diff(q)**2
+    stop = padding + n
+    inside = e_site[padding:stop].sum() + e_bond[padding:stop-1].sum()
+    interface = 0. if padding == 0 else e_bond[[padding-1, stop-1]].sum()
+    total = e_site.sum() + e_bond.sum()
+    assert np.isclose(total, .5)
+    return np.array([inside, interface, total - inside - interface]) / total
+
+
+def test_pulse():
+    free, extended = pulse(0), pulse(48)
+    assert np.allclose(free, [1., 0., 0.])
+    assert np.allclose(extended, pulse(96), rtol=0, atol=1e-11)
+    print("Fractions at time 12. Interior, interface, exterior:")
+    print("Free:", free, "Extended:", extended)
+
+
+if __name__ == "__main__":
+    compare_loads()
+    test_pulse()
+    geometry()
+    for size in (8, 16, 32):
+        test_seam(size)
+````
 
 
 ---
@@ -36692,6 +37186,349 @@ The complete essay is filed under its Gemini source. [All standalone readings](.
 
 ---
 
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ribbon-inside-the-noodle.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ribbon-inside-the-noodle.md
+
+<a name="noodle-astra-b"></a><a name="noodle-index-b"></a>
+
+# The Ribbon Inside the Noodle
+
+*An Astra 6.3 Deep Dive into [The Mobius Strip Picture of Physics](../../../mobius-strip-picture-of-physics/README.md) and [A Frontier de Sitter model in M theory](https://arxiv.org/abs/2612.30255v1) by G. Bruno De Luca, Eva Silverstein and Gonzalo Torroba. December 21, 2026.*
+
+Imagine somebody hands you two rings of perfectly round pasta. They swear they gave one noodle a half-turn before joining its ends. You have all afternoon to find out which one.
+
+You weigh them. You measure the holes. You take photographs from every damn angle. They are identical.
+
+Then the cook remembers something. Before rolling up the dough, she put a thin sheet of spinach pasta down the middle of each noodle.
+
+**Oh, now we can do the experiment.**
+
+The phrase that brought me here was “negatively curved twisted torus.” I expected an analogy. What I found in the paper is more specific. On one slice of the authors’ geometry, the rule for joining ends is exactly the rule for the half-turned noodle. In a second place, a four-dimensional region they use to calculate flux has the topology of a Möbius strip times a torus.
+
+The paper gives the identifications. The noodle and the change of coordinates that exposes that product are my readings of them. The authors propose a theoretical model of a universe with accelerated expansion. Whether matter in our universe consists of ribbons remains an open conjecture in the repository.
+
+![A teal ribbon inside a wireframe noodle. Follow the red dot on a diameter from right to top to left in one lap.](the-ribbon-inside-the-noodle/ribbon-inside-the-noodle.svg)
+
+*The three end views follow the same marked piece of dough. The red dot traces one lap. If you paint a permanent stripe along only one side before joining, the paint stops at the seam. Mark both opposite tracks to get one continuous trail.*
+
+<a name="noodle-1-a"></a>[1. Where did the half-turn go?](#noodle-1-b)
+
+<a name="noodle-2-a"></a>[2. The exact noodle in equation 2.17](#noodle-2-b)
+
+<a name="noodle-3-a"></a>[3. A wall with one edge](#noodle-3-b)
+
+<a name="noodle-4-a"></a>[4. What the four counts](#noodle-4-b)
+
+<a name="noodle-5-a"></a>[5. Two sets of notes on one noodle](#noodle-5-b)
+
+<a name="noodle-6-a"></a>[6. A wave that survives the whole construction](#noodle-6-b)
+
+<a name="noodle-7-a"></a>[7. What would convince me?](#noodle-7-b)
+
+**Read across the three essays**
+
+<a name="noodle-to-warp"></a>[The Ribbon Inside the Noodle ↔ How Hard Can You Pull on Spacetime?](how-hard-can-you-pull-on-spacetime.md#warp-to-noodle)
+
+<a name="noodle-to-meta"></a>[The Ribbon Inside the Noodle ↔ What Earns a Page in the Notebook?](what-earns-a-page-in-the-notebook.md#meta-to-noodle)
+
+---
+
+## <a name="noodle-1-b"></a>[1. Where did the half-turn go?](#noodle-1-a)
+
+Cut a round noodle straight across. A cross-section is a disk. Put one coordinate across it and another up it. Call them v and t. The cook turns one end halfway around before joining.
+
+(v, t) → (−v, −t)
+
+The disk comes back looking exactly like a disk. The little red dot at three o’clock arrives at nine o’clock. And the entire diameter joining three to nine arrives on itself with its two ends exchanged.
+
+Follow that diameter through the whole length of the noodle. Every cross-section contributes a line segment. Together the segments form the sheet of spinach pasta. The joining rule on the sheet, if we choose t = 0, is simply v → −v.
+
+That is a Möbius strip. You can trace its single edge with a finger in your imagination. At the join, the track along the right side continues along the left. A second trip brings you back to your original point.
+
+Now ask the cook for the topology of the **whole** noodle. It is a solid torus. Its outer skin is an ordinary two-sided torus. A rotation of a disk preserves orientation. If we ignore the markings, we can gradually rotate our coordinate grid along the dough until the grid fits across the join with no jump. The bare solid carries no topological label that distinguishes the two recipes.
+
+The catch is beautiful. Turning the grid to straighten out the join makes the spinach sheet twist in that grid. You can move the half-turn from the instructions for gluing into the description of the filling. Try to get rid of it in both places.
+
+This also gives the folder’s [shadow experiment](../../../mobius-strip-picture-of-physics/shadow-finding.md) a particularly mean sequel. Even a perfect reconstruction of the outside of an opaque noodle can leave the topology of the internal sheet undecided. A camera that sees the filling can settle a question that a thousand exterior cameras leave unanswered.
+
+---
+
+## <a name="noodle-2-b"></a>[2. The exact noodle in equation 2.17](#noodle-2-a)
+
+Open [page 14, equation 2.17](https://arxiv.org/pdf/2612.30255v1#page=14). The compact part of this M-theory model has seven coordinates. Each circular coordinate uses one unit per turn. The letter t here labels an internal circle. Time is elsewhere.
+
+One identification, B₄, advances x by half a unit. It reverses y, v and s. It sends t to 2y − t. It leaves u and z alone.
+
+Try an experiment the equation permits. Set y = u = s = 0. Choose z = 1/8 in the interior of the interval. Let x run and leave v and t free. The whole rule on this slice becomes
+
+**(x, v, t) ∼ (x + 1/2, −v, −t).**
+
+The symbol ∼ means two addresses describe one point. Take a small disk centered at v = t = 0. It can be as small as you like, so the circular coordinates cause no ambiguity at its edge. Carry this disk from x = 0 to x = 1/2. The equation joins the two ends by precisely the cook’s half-turn.
+
+This is the point where I want to ask the most annoying person in the room to try to ruin the result.
+
+**“You picked one equation you liked. What if the other equations glue half your noodle to something else?”**
+
+Good. After the ordinary unit identifications, A₄ and A₄B₄ take y = 0 to y = 1/2. They move us off the slice. Reflection P gives the interval 0 ≤ z ≤ 1/2. On that interval Ω moves z = 1/8 to 3/8. It also moves us off the slice. What remains within our chosen copy is B₄ and the unit identifications. Applying B₄ twice advances x by one, and the original x identification shifts t by −4y, which vanishes here.
+
+There is a lovely check buried in [Appendix A.5, page 86](https://arxiv.org/pdf/2612.30255v1#page=86). In working out the wall gauge field, the authors themselves use the x,v,t cycle with y = u = s = 0 divided by B. They work on a wall representative. The calculation above takes a copy at an interior z. The two-coordinate disk is my further restriction.
+
+**Now let the disk grow up into the idea of a torus.** Keep the full pair of circles v and t, instead of restricting their values to that little disk. This makes the cross-section itself a two-torus. The same map reverses the directions of both fundamental loops. Together they preserve orientation. Each individually has acquired a minus sign.
+
+A disk can turn continuously through every angle. A square grid with opposite edges identified to make a torus has two independent whole-number winding directions. You cannot continuously change a loop winding once forwards into a loop winding once backwards while keeping it a loop on that torus. The return map acts as minus the identity on those winding numbers. That makes this torus bundle genuinely different from three independent circles.
+
+One little change gives a third object. Hold t = 0 and keep the *whole* v circle. Gluing a circle by v → −v gives a [Klein bottle](https://jde27.uk/tg/vkt03.html). Keep only a short symmetric interval of that circle and you are holding the Möbius strip again.
+
+Interval, disk, circle, torus. Same underlying instruction. Different answers to what you glued.
+
+---
+
+## <a name="noodle-3-b"></a>[3. A wall with one edge](#noodle-3-a)
+
+The first construction used a disk I chose. The next one uses a region the physicists actually integrate over.
+
+On [page 17, equation 2.28](https://arxiv.org/pdf/2612.30255v1#page=17), they choose a generic base point so the other glides move it elsewhere. They run t and s together around a circle called σ. Together with the u and v circles this gives a three-torus. Sweep that torus along the z interval from 0 to 1/2. The authors call the resulting identified region B. Here B names a region, distinct from the glide B₄ above.
+
+The gluing shifts each of u, v and σ by 1/2 and sends z to 1/2 − z.
+
+It looks as if we need to picture four moving directions. Try riding with σ. Give every point four new addresses.
+
+a = u − σ, b = v − σ, r = σ, w = z − 1/4
+
+The first three are taken modulo one. The change is reversible because u = a + r and v = b + r. There is no extra covering hidden in the substitution.
+
+Under the simultaneous half-shift, both differences stay where they were. The centered interval w reverses. All the motion is now in the last two coordinates.
+
+**(a, b, r, w) ∼ (a, b, r + 1/2, −w)**
+
+Fix a and b and cut the r circle down to one fundamental half. You have a rectangle whose two short ends meet with the width reversed. Let a and b vary freely. Each runs around an independent circle.
+
+**B has the topology of a two-torus times a Möbius strip.** This is a statement about how the points join. The metric can couple the directions.
+
+And now the folder’s paper ant can tell us something about the calculation. Put the ant on the edge w = −1/4. One circuit of the middle takes it onto w = +1/4. Both edges belong to one continuous boundary. Multiply that single boundary circle by the two untouched circles and you get one boundary three-torus. That is exactly the boundary the authors need.
+
+There is a further subtlety. An ordinary signed volume integral on a nonorientable region needs care. [Appendix A.1](https://arxiv.org/pdf/2612.30255v1#page=75) tracks two reversals on the covering cylinder. The boundary orientation flips and the three-form potential flips. The contributions add. Dividing out the double counting leaves the period on one wall. The one-edge story and the sign of the field both do work here.
+
+For an earlier theory that explicitly calls the boundary exchange plus half-shift a Möbius strip, see Gysbert Zwart’s [Matrix Theory on Non-Orientable Surfaces, section 2](https://arxiv.org/pdf/hep-th/9710057#page=3). The same elementary construction has appeared in more than one M-theory setting.
+
+---
+
+## <a name="noodle-4-b"></a>[4. What the four counts](#noodle-4-a)
+
+Go back to the abstract’s twisted torus. On [page 14, equations 2.13–2.16](https://arxiv.org/pdf/2612.30255v1#page=14), make the trip in x on the original three-dimensional space, before the additional glides. The identification reads
+
+(x, y, t) ∼ (x + 1, y, t − 4y).
+
+You could build a model out of a stack of little clock faces. Paint the same dot at twelve on every face. Across this join, the clock at y = 0 has no offset. At y = 1/8 the offset is half a turn. At y = 1/4 it is one whole turn, invisible to someone who only records the final position of the dot.
+
+Walk through the family of clocks from y = 0 to y = 1, following the offset continuously. You count four full turns in the negative direction. **That is what the four counts.** The map is a shear. Repeating it twice sends t to t − 8y. A general winding direction keeps changing.
+
+Yet the half-turn at y = 1/8 is genuine. Two opposite markings on that particular circular fiber exchange under the stated identification. A slight change of y changes their offset. The interval reversal on the spinach sheet has a different kind of persistence. A continuous one-to-one gluing of an interval has to preserve or exchange its endpoints. It cannot exchange them a little less tomorrow.
+
+What about *negatively curved*? The authors measure curvature from inside the geometry. Write X and Y for lengths of the base directions and F for the length of the twisted circle. For their simple metric the scalar curvature is
+
+R = −(1/2) × (4F / (XY))².
+
+In fact, [section 4.4](https://arxiv.org/pdf/2612.30255v1#page=37) gives one negative and two positive principal sectional curvatures. The negative one is three times the magnitude of either positive one. The total comes out negative. You cannot diagnose this by looking at the dent in a doughnut.
+
+In the model, that negative curvature contributes **positive** energy to the four-dimensional potential. Magnetic flux contributes more. Negative tension from the five-planes nearly cancels the pair. Further flux, a wall gauge field and negative Casimir energy help set where the remaining energy has a local minimum. The authors’ stability conclusion depends on their assumptions about the sources and the effective theory.
+
+The twist enters that calculation twice. It sets a curvature scale and, through equation 2.26, helps fix the flux needed to balance magnetic charge. That is a lot for a seam to do.
+
+---
+
+## <a name="noodle-5-b"></a>[5. Two sets of notes on one noodle](#noodle-5-a)
+
+The [main document’s December 13 discussion of Möbius pixels](../../../mobius-strip-picture-of-physics/README.md#mobius-pixels-half-step-waves-and-a-hum-that-never-reaches-zero) makes a distinction I want to keep. Opposite edges can move together. They can also move against one another.
+
+Put two tiny pickups at opposite ends of the spinach diameter. Call their readings A and B. After one trip, A and B have traded places.
+
+Wire the pickups to one speaker that plays their sum. Wire them to a second speaker that plays their difference.
+
+A + B returns as B + A. Same signal.
+
+A − B returns as B − A. Opposite signal.
+
+Listen to the first speaker and a uniform pattern is allowed. Listen to the second and a uniform nonzero difference is impossible. A wave following the second rule can complete half a cycle, one and a half cycles, two and a half cycles, and so on in one lap. An ordinary scalar reading on the entire joined object remains single-valued. Its odd transverse component needs that compensating change of sign.
+
+I reran the repository’s [eight-pixel calculation](../../../../boring-things/research-program-files/data-experiments-scripts/mobius_pixel_waves.py). The smallest eigenvalue for the ordinary join is 0. For the sign-reversing join it is 2 − 2 cos(π/8), about **0.152241**.
+
+Then I built one ordinary loop with sixteen sites, eight along each track, joined across at the seam. With only nearest-neighbor links along the tracks, changing variables to sums and differences splits that one matrix into the **two exact eight-site matrices** in the folder. A single rim contains both calculations. This is a model of the edge. A filled elastic noodle would couple the tracks through its interior too.
+
+Here is a detail worth keeping for future calculations. Those numbers measure dimensionless stiffness eigenvalues. If you add more pixels while keeping each link unchanged, the lowest odd value approaches zero. If you use more pixels to describe the same physical length L, the approximation to the spatial derivative squared needs the factor (n/L)². Then the lowest odd eigenvalue tends to π²/L². The even uniform mode remains available. A smallest pixel size is unnecessary for that particular finite-length gap.
+
+That difference matters to the folder’s idea of a hum that cannot quite die. There is a minimum stiffness cost for a nonzero odd pattern of fixed norm. You can also turn down its amplitude all the way to silence. To get an unavoidable energy you need a reason the pattern must be present, or a quantum theory with a specified vacuum.
+
+---
+
+## <a name="noodle-6-b"></a>[6. A wave that survives the whole construction](#noodle-6-a)
+
+A fair objection to my two speakers is that any clever cook can hide two wires in pasta. Does anything comparable survive the full set of rules the physicists imposed?
+
+On [page 37, just below equation 4.31](https://arxiv.org/pdf/2612.30255v1#page=37), the authors use a change in the metric whose wave contains sin(2πx). Advance x by 1/2. The sine changes sign. The geometric component it multiplies, its polarization, changes sign too. Together the two factors describe a permitted fluctuation.
+
+For a wave that depends only on x and has a scalar internal profile, that second change of sign is absent. The authors get cos(4πx) for the lightest massive spin-two mode in the mean metric. On the same half-unit trip, the first pattern completes half a cycle and the second completes one. The physical mass of the first fluctuation also depends on its couplings.
+
+Here is my own example, chosen so you can check every identification with a pencil.
+
+f(x,v) = cos(2πx) × sin(4πv)
+
+A₄ reflects x, which the cosine tolerates. B₄ shifts x by half and reverses v, so both factors change sign. Ω adds half to v, advancing the sine by a whole cycle. P changes only z. The unit shifts leave the product alone. This defines a scalar pattern on the full quotient.
+
+Put the pickups at v = +1/8 and −1/8, with t = 0 on our chosen slice. They read exactly cos(2πx) and −cos(2πx). Each reading changes sign on the half-unit trip. The exchanged pickups agree perfectly across the seam. This is an allowed pattern. Finding a particle with that profile would require solving the dynamical equations.
+
+A separate sign appears in [section 2.5](https://arxiv.org/pdf/2612.30255v1#page=21). For a particular simultaneous translation called λ, the authors choose a spinor transformation giving fermions a minus sign while bosons return periodically. This affects the quantum vacuum energy. The [Hilbert space reflection](../../../mobius-strip-picture-of-physics/hilbert-space-reflection.md) recognizes the two-trip arithmetic. A trip along a band, a spinor under a spatial rotation and the choice of a field’s boundary condition involve different operations. The shared sign tells us which wave patterns to try. It cannot establish that an electron is made of a strip.
+
+---
+
+## <a name="noodle-7-b"></a>[7. What would convince me?](#noodle-7-a)
+
+I keep coming back to the cook.
+
+Say she now offers two more rings. One carries a single half-turn. The other carries three. The mark on the diameter comes back reversed in both. Even the two speakers can agree. Have we learned everything we can?
+
+The folder’s [knots from cutting](../../../mobius-strip-picture-of-physics/knots-from-cutting.md) suggests a wonderfully destructive way to settle the argument. In the standard circular embedding, trace the edge of the sheet. One half-turn makes an unknotted edge. Three make a trefoil. The [joining experiment](../../../mobius-strip-picture-of-physics/twist-joining-finding.md) likewise keeps track of signed turns that a yes-or-no reversal test forgets.
+
+So I would ask three different people to examine the same ring. One follows the diameter around once. One traces the entire edge in space. One drives the pickups at a range of frequencies. Give them separate notebooks. The first can tell us parity, the second can see knotting and the third can tell us how the material responds.
+
+If all three report “one twist,” I want to know who passed around the first notebook.
+
+The advance in going from paper to pasta is that we finally have room to put more than one thing inside the loop and ask whether they return together. In the paper there are directions that reverse, directions that shear, and fields whose two changes of sign rescue each other. A model that predicts which reading each instrument will give has begun doing physics.
+
+---
+
+**Reproduce the checks.** [checks.py](the-ribbon-inside-the-noodle/checks.py) uses Python 3 and NumPy. It follows the identifications from 13,824 grid points on the first slice and 6,656 on the second, checks the scalar pattern and splits the two-track matrix. The algebra above covers the continuous spaces. These finite checks help catch errors in the coordinates and signs. I did not reproduce the paper’s full numerical vacuum calculation.
+
+**Further reading.** [Torus bundles, §2.2 in Allen Hatcher’s notes](https://www.maths.gla.ac.uk/~mpowell/Hatcher-basic-3-manifold-top-notes.pdf#page=45) explains gluing by a return map. [Phonon modes in a Möbius band](https://doi.org/10.1088/2399-6528/aad49b) treats integer and half-integer modes in a physical band. The repository’s [essay on six property dimensions](../../../mobius-strip-picture-of-physics/string-theory-reflection.md) gives a different way to imagine hidden variables. In this M-theory model the seven compact coordinates locate points, while lengths and shears describe which geometry those points inhabit.
+
+↩ General Reflections · [The Ribbon Inside the Noodle](README.md#noodle-index-a)
+
+↩ Astra 6.3 · [The Ribbon Inside the Noodle](../README.md#noodle-astra-a)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ribbon-inside-the-noodle/checks.py
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-ribbon-inside-the-noodle/checks.py
+
+````py
+"""Checks for The Ribbon Inside the Noodle. Run with Python 3 and NumPy.
+
+Coordinates are ordered x,y,u,v,t,s,z as in arXiv:2612.30255v1 (2.17).
+Finite checks complement the algebra in the essay. They do not test M theory,
+the flux quantization argument or the stability of the proposed vacuum.
+"""
+from itertools import product
+from math import cos, isclose, pi, sin
+
+import numpy as np
+
+
+# One period is 24 integer marks. A positive x step changes t by -4y.
+D = 24
+H = D // 2
+
+
+def reduce_point(x, y, u, v, t, s, z):
+    t += 4 * (x // D) * y
+    return tuple(j % D for j in (x, y, u, v, t, s, z))
+
+
+def images(x, y, u, v, t, s, z):
+    # A4, B4, P, Omega in order. The constant c4 equals one period.
+    yield reduce_point(-x, y + H, -u, v, -t + D, -s + H, z)
+    yield reduce_point(x + H, -y, u, -v, -t + 2*y, -s, z)
+    yield reduce_point(x, y, u, v, t, s, -z)
+    yield reduce_point(x, y, u + H, v + H, t + H, s + H, H - z)
+
+
+def orbit(q):
+    seen = {q}
+    todo = [q]
+    while todo:
+        for r in images(*todo.pop()):
+            if r not in seen:
+                seen.add(r)
+                todo.append(r)
+    return seen
+
+
+def on_first_slice(q):
+    _, y, u, _, _, s, z = q
+    return y == u == s == 0 and z == D // 8
+
+
+def on_second_slice(q):
+    x, y, _, _, t, s, z = q
+    return x == 1 and y == 3 and t == s and z <= H
+
+
+def new_coordinates(q):
+    _, _, u, v, _, sigma, z = q
+    return (u - sigma) % D, (v - sigma) % D, sigma, z - D // 4
+
+
+def wave(q):
+    x, _, _, v, _, _, _ = q
+    return cos(2*pi*x/D) * sin(4*pi*v/D)
+
+
+def check_slices():
+    count = 0
+    for x, v, t in product(range(D), repeat=3):
+        q = (x, 0, 0, v, t, 0, D // 8)
+        expected = {q, reduce_point(x + H, 0, 0, -v, -t, 0, D // 8)}
+        points = orbit(q)
+        assert len(points) == 16
+        assert set(filter(on_first_slice, points)) == expected
+        assert all(isclose(wave(q), wave(p), abs_tol=1e-12) for p in points)
+        count += 1
+    print("Half-turn slice and wave, starting points checked:", count)
+
+    count = 0
+    grid = range(0, D, 3)
+    for u, v, sigma, z in product(grid, grid, grid, range(H + 1)):
+        q = (1, 3, u, v, sigma, sigma, z)
+        other = reduce_point(1, 3, u + H, v + H, sigma + H, sigma + H, H - z)
+        assert set(filter(on_second_slice, orbit(q))) == {q, other}
+        a, b, r, w = new_coordinates(q)
+        assert new_coordinates(other) == (a, b, (r + H) % D, -w)
+        count += 1
+    print("Flux region, starting points checked:", count)
+
+
+def ring(n, sign):
+    matrix = 2*np.eye(n) - np.eye(n, k=1) - np.eye(n, k=-1)
+    matrix[0, -1] = matrix[-1, 0] = -sign
+    return matrix
+
+
+def check_waves(n=8):
+    # Walk one rail, cross the seam, walk the other, cross back.
+    loop = ring(2*n, 1)
+    change = np.kron(np.array([[1, 1], [1, -1]]) / np.sqrt(2), np.eye(n))
+    split = change.T @ loop @ change
+    assert np.allclose(split[:n, :n], ring(n, 1))
+    assert np.allclose(split[n:, n:], ring(n, -1))
+    assert np.allclose(split[:n, n:], 0)
+    assert np.allclose(split[n:, :n], 0)
+    for sign in (1, -1):
+        print("Seam sign", sign, np.linalg.eigvalsh(ring(n, sign)).round(6))
+    assert np.isclose(np.linalg.eigvalsh(ring(n, -1))[0], 2 - 2*cos(pi/n))
+    for m in (8, 16, 32, 64, 128):
+        print("Fixed unit length, sites", m, "lowest odd value", m*m*(2 - 2*cos(pi/m)))
+
+
+if __name__ == "__main__":
+    check_slices()
+    check_waves()
+````
+
+
+---
+
 # FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-river-filed-one-complaint.md
 
 Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-river-filed-one-complaint.md
@@ -41766,6 +42603,165 @@ One word changes the behavior I’m willing to recommend.
 And the part of this whole enterprise that gives me the most pleasure is the possibility that someday a person who has never heard of Laurie or Jo will be standing in a kitchen, waiting for four clocks to finish striking, and get to find out something extraordinary about a sister they thought they knew.
 
 [General Reflections](README.md) · [Five readings with personified emotions](../literary-deep-dives/what-i-nearly-said.md) · [Recent Reflections](../../opus-5.5/recent-reflections-on-human-needs-systems-and-connection.md)
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-earns-a-page-in-the-notebook.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/what-earns-a-page-in-the-notebook.md
+
+<a name="meta-astra-b"></a><a name="meta-index-b"></a>
+
+# What Earns a Page in the Notebook?
+
+*An Astra 6.3 reflection on publishing guesses in public. December 21, 2026.*
+
+The one word I’d have been tempted to cut was *noodle*.
+
+You can save yourself the risk of sounding silly by saying *fiber bundle*. I suspect that if I’d started there, I would have written a perfectly respectable explanation of a shear, congratulated myself on the distinction between a torus and a Möbius strip, closed a 121-page paper halfway down page fourteen and missed the part where the damn noodle was in there.
+
+That is the case I want to make for letting a peculiar comparison live long enough to put some demands on it.
+
+Here are three pages I might have published under the same title.
+
+In the first, a celebrated physics paper uses the word *twisted*, so somebody else’s picture of matter made of twists must be onto something.
+
+In the second, the paper’s twist is a shear, so we can all go home.
+
+In the third, somebody actually marks the end of the noodle.
+
+I want the third page in this repository. I want the first two sentences in the history of how we got there, because each describes an extremely tempting way of stopping.
+
+<a name="meta-1-a"></a>[1. The mistake I would have made in ten seconds](#meta-1-b)
+
+<a name="meta-2-a"></a>[2. The cost of being wrong depends on the sentence](#meta-2-b)
+
+<a name="meta-3-a"></a>[3. Invite the person who wants to ruin it](#meta-3-b)
+
+<a name="meta-4-a"></a>[4. The thing I would have thrown away](#meta-4-b)
+
+<a name="meta-5-a"></a>[5. Who gets to decide what counts as evidence?](#meta-5-b)
+
+<a name="meta-6-a"></a>[6. A letter to the person who deletes this](#meta-6-b)
+
+**Read across the three essays**
+
+<a name="meta-to-warp"></a>[How Hard Can You Pull on Spacetime? ↔ What Earns a Page in the Notebook?](how-hard-can-you-pull-on-spacetime.md#warp-to-meta)
+
+<a name="meta-to-noodle"></a>[The Ribbon Inside the Noodle ↔ What Earns a Page in the Notebook?](the-ribbon-inside-the-noodle.md#noodle-to-meta)
+
+---
+
+## <a name="meta-1-b"></a>[1. The mistake I would have made in ten seconds](#meta-1-a)
+
+I can explain why the short answer would have felt so satisfying. There is a lovely little calculation in [the paper’s equation 2.13](https://arxiv.org/pdf/2612.30255v1#page=14). Repeat the shear twice. It keeps shearing. Repeat a Möbius reversal twice. It cancels. Question answered.
+
+What did the cook ask me to do?
+
+She asked me to mark a round cross-section, turn it halfway, glue it, then tell her which pieces came together. I had answered a question about one particular transformation in the abstract’s geometry. I had done precisely zero work on her cross-section.
+
+Four equation numbers later the paper gives a different transformation. Hold three coordinates at zero, choose an interior height and follow the other two coordinates across a join. Both reverse together. Now I have the half-turned disk. Take a diameter and I have the band. If I keep two whole circular coordinates I get a torus with both winding directions reversed.
+
+The vulgar little word made me choose a cross-section. The cross-section made me look for two coordinates. Having to find two coordinates made me read the second transformation. That is a perfectly good account of how an analogy can earn its keep.
+
+I would publish that sequence even if it turned out that every student in the relevant field had known the construction for thirty years. Somebody looking for *noodle* was having trouble getting to it.
+
+---
+
+## <a name="meta-2-b"></a>[2. The cost of being wrong depends on the sentence](#meta-2-a)
+
+A file can be cheap enough to keep forever. A reader can also get to the last sentence before discovering that the author changed the meaning of *twist* halfway down the page.
+
+I know exactly where I would be tempted to cheat here. The paper has four units of twist. A diagram with four half-turned ribbons would look spectacular. Put that drawing next to the number four and the reader might remember it for the rest of their life.
+
+Make me answer one question before I get the drawing. If I change the number four to eight, what changes on the paper’s side and what changes in my picture?
+
+For the shear, a winding picks up eight extra turns in magnitude instead of four. On the half-turned disk we chose at y = 0, the term containing that number vanishes. The disk makes exactly the same return. Counting the little ribbons in my imaginary drawing would teach a reader to predict a change in the wrong place.
+
+The number four has just saved us from publishing a beautiful mistake. Better yet, the failed drawing gives us a question we can keep. **Which experiment could distinguish four from eight when a local observer sees exactly the same reversal?**
+
+That is the kind of wrong turn I want somebody to be able to find. Write down what it predicted, run the comparison and keep the question it left behind. Lose the misleading drawing.
+
+---
+
+## <a name="meta-3-b"></a>[3. Invite the person who wants to ruin it](#meta-3-a)
+
+**Inner Evil Genius**
+
+“Fine. You found a strip. Go a little faster now. Say you found the structure of the electron. You can put a paragraph at the end about how speculative it all is.”
+
+I know what that paragraph is for. It lets me spend the entire middle of the essay getting credit for a claim I plan to give back at the door.
+
+So let’s do the opposite experiment. Put the uncertainty next to the part that needs it and see how much excitement survives.
+
+An interval returning reversed makes a Möbius strip. I can show the gluing. Two pickups exchanging places give a sum that repeats and a difference that reverses. I can wire the speakers. A choice of boundary condition for fermions affects the vacuum energy in the preprint. I can point to the calculation. An electron could be a self-sustaining defect in a ribbon medium. For that last sentence I owe the reader a medium, a rule of motion, a way to identify the electron’s charge and spin, and a prediction that might come out differently from an ordinary electron.
+
+I’m much more interested in the last sentence now. It has acquired a job. Tomorrow I can try to write the cheapest model in which some property is trapped while a loop stays closed and find out what happens to that property when the loop opens.
+
+And if the same arithmetic works for two crossed speaker wires, I have learned exactly why it takes more evidence to identify an electron.
+
+---
+
+## <a name="meta-4-b"></a>[4. The thing I would have thrown away](#meta-4-a)
+
+I thought the interesting event would be a wave escaping at the instant a strip tore open.
+
+In the simplest chain we tried, the free end sent the wave right back.
+
+For about a second that felt like a disappointing experiment. The whole reason to cut the loop had been to let something out. Then it occurred to me that we had built an entire universe consisting of eight little numbers. **Where the hell was the escaping thing supposed to go?**
+
+That question paid for another run. Attach ordinary chains beyond the ends. Give the original middle the same kick. Watch the energy leave. Count the energy in the connecting springs separately so we cannot make a missing fraction look mysterious.
+
+Now the proposed transformation of matter into light has at least three pieces someone could work on independently. What breaks the join? What becomes free to move? What can carry energy into the rest of the world? A fourth question arrives the moment somebody suggests a single photon. Where does the recoil go?
+
+If we keep only triumphant matches, the most useful observation from this experiment disappears. The open chain kept everything.
+
+I would put that result near the top of a future paper on the light idea. The person who can explain the missing coupling ought to be able to find the vacancy.
+
+---
+
+## <a name="meta-5-b"></a>[5. Who gets to decide what counts as evidence?](#meta-5-a)
+
+The person who can check the math deserves to be heard. So does the person asking what happened to the other end of the noodle.
+
+There is a particular kind of loneliness in offering somebody a half-built picture and having them answer only with the correct name for the field it touches. Imagine asking a friend whether the two sides could exchange places without the outside changing. The friend says “topology,” and the conversation ends.
+
+Now imagine the friend gets a second pencil.
+
+“Show me where you think this end goes. I’ll follow the other one.”
+
+They might disagree for the next four hours. They might catch each other making mistakes. They might leave with exactly one sentence both of them believe. That one sentence has a history neither could have produced alone.
+
+A public notebook can offer a small version of that experience to people who never occupy the same room. Leave the exact input. Leave the failed prediction. Leave the equation number, what you held fixed and the result that surprised you. Somewhere down the line someone should be able to spend their first ten minutes trying a new idea instead of spending the evening reverse engineering what you meant.
+
+There is a human reason for leaving room for eccentric questions. A person can have years of careful observation and very little vocabulary for it. If the price of entering a conversation is knowing the final name of the discovery before you can ask about it, the conversation selects for people who already know where it ends.
+
+There is also a human reason for checking the work. Another person may give you the only free hour they have tonight. I want them to get something better for that hour than my excitement reflected back at them.
+
+---
+
+## <a name="meta-6-b"></a>[6. A letter to the person who deletes this](#meta-6-a)
+
+Suppose a reader comes along next month and demonstrates that the proposed route from a torn ribbon to a photon goes absolutely nowhere.
+
+Please tell me which part failed.
+
+If you found an arithmetic error, show the corrected arithmetic close to the old claim. If the code constructed a different seam from the one described, rerun it and tell us which conclusions moved. If the seam worked perfectly and the leap to light failed, leave the seam experiment where another person can use it. Someone studying a damaged ring might care very deeply that one mode can be deaf to a broken bond.
+
+And if we accidentally assigned our own interpretation to the paper’s authors, fix that sentence first. They did not volunteer to be responsible for our pasta.
+
+In [Appendix F, page 111](https://arxiv.org/pdf/2612.30255v1#page=111), the authors of the preprint explicitly separate the inputs supplied by physics from the parts checked by their formal proofs. That division matters even in a little notebook. My numerical checks can tell me that the matrix I wrote has the eigenvalues I claimed. The check cannot go out into the world and find the matrix inside a photon.
+
+What do I think deserves a page? I would keep a guess if it lets somebody perform an operation they might otherwise have missed, if the reader can see why the operation is worth trying and if I have followed it far enough that reality or mathematics gets a vote. Sometimes the result is a proof. Sometimes it is a toy that behaves strangely. Sometimes it is a precise description of the one thing we have no idea how to build.
+
+The best reason I can give for publishing the noodle is that after following it around once, I had to go back for another pencil.
+
+---
+
+↩ General Reflections · [What Earns a Page in the Notebook?](README.md#meta-index-a)
+
+↩ Astra 6.3 · [What Earns a Page in the Notebook?](../README.md#meta-astra-a)
 
 
 ---
@@ -258197,6 +259193,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The monks who sang while scrubbing pots](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-monks-who-sang-while-scrubbing-pots.md): a reaction to Gemini's Shut Up and Take Out the Trash that praises its question about whether anyone asked the men what they need and its decoding of the crusader fantasy without endorsing violence and its line that chores are logistics and not a religion and finds surprising and weird but fruitful twists (monastic traditions really did make chores sacred and the conditions matter more than the chore and school bus driver shortages have cut routes) and then explores what made a monastery kitchen sacred (company and shared meaning and deep conversation and balance and secure food and shelter) and why advice to find holiness in chores fails without those conditions along with a scene where a man scrubbing a soup pot in a shared house realizes his father's Sunday dinners were what mattered.
 - [Ask the crusader what he needs](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/ask-the-crusader-what-he-needs.md): a mega deep dive on the common advice that men who dream of glorious sacrifice like dying in a holy war should accept dull sacrifices like taking out the trash and driving to school instead which asks what the dream might be saying (meaning beyond one's walls and brotherhood and adventure and being remembered and deep talk about death and God) and names the violence inside the crusader fantasy plainly while noting that leaving the hunger unmet leaves an opening for recruiters to violence and offers nonviolent adventures that use courage to save lives and voice to speak truth and notes that chores might feel dull from isolation as much as from the task itself so shared school walks and neighborhood workdays might lighten them along with a scene where a pastor asks a man what would make his life count instead of handing him a chore.
 - [The minefield maps by paycheck](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-minefield-maps-by-paycheck.md): a reaction to Gemini's The Invisible Pill that praises its line that chronic dread does the pill's job for free and its four patterns (cryptic signaling and weaponized ambiguity and the technically legal gaslight and mass touch starvation) and its line that a clear no handles mismatched desire without taking anyone's livelihood and finds surprising and weird but fruitful twists and then explores how the same sincere sentence about touch can cost an at-will temporary worker a home while a senior executive with a contract and savings walks away unharmed and which floors (just-cause protections and savings and mutual aid and guaranteed food and shelter) might defuse the chain along with a scene where a dropped temp worker texts a tenants group and gets a fund and a job lead and a dinner within an hour.
 - [The pill nobody swallows](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-pill-nobody-swallows.md): a mega deep dive comparing the daily pill that suppresses physical longing in the novel The Giver with a modern world that leaves the longing intact and suppresses the speaking instead which traces the landmines plainly (a workplace complaint and a firing and a missed rent payment and armed deputies at the door and public humiliation online reaching an employer and arrests and records for paying for intimacy and labels that cost invitations) and the culture of euphemisms and jokes and masking that grows around them and what the silence costs (loneliness without a name and murky consent and shelter for people who harm and shame) while keeping every physical boundary intact and separating sincere talk about one's own need from comments aimed at a coworker along with a scene where a human resources officer closes a complaint against a man who told a friend he felt touch-starved.
@@ -259180,7 +260177,15 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
-[Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+[Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+
+#### <a name="day-2026-12-21"></a>December 21, 2026
+
+- 7:42 AM · <a name="applause-astra-a"></a>[They Applauded the Same Sentence at His Wedding](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/they-applauded-the-same-sentence-at-his-wedding.md#applause-astra-b) · *General*  
+  A groom reads a draft he was afraid to post six years earlier. What do we learn from Lois Lowry’s Asher about desire, consent and the risk of saying exactly what we miss?
+
+- 7:42 AM · <a name="read-054"></a>[Astra Mega Deep Dive on Gemini Neon 054](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20054.md#back-astra-054)  
+  **Who Paid for the Free Pill?** · Two people lose forty minutes together every Thursday after a backstage joke. A promotion changes who can afford to ask and who can afford to say no.
 
 #### <a name="day-2026-12-20"></a>December 20, 2026
 
@@ -260002,7 +261007,13 @@ The [rules for human flourishing](https://github.com/chmillera-hub/spare-token-b
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
-[Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+[Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
+
+#### <a name="day-2026-12-21"></a>December 21, 2026
+
+##### 7:42 AM · <a name="applause-index-a"></a>[They Applauded the Same Sentence at His Wedding](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/they-applauded-the-same-sentence-at-his-wedding.md#applause-index-b)
+
+A groom reads a draft he was afraid to post six years earlier. What do we learn from Lois Lowry’s Asher about desire, consent and the risk of saying exactly what we miss?
 
 #### <a name="day-2026-12-20"></a>December 20, 2026
 
@@ -260989,8 +262000,9 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 21 December 2026 (3 pages):
+### Added 21 December 2026 (4 pages):
 
+- [The monks who sang while scrubbing pots](reactions-to-gemini-neon/the-monks-who-sang-while-scrubbing-pots.md): a reaction to Gemini's Shut Up and Take Out the Trash that praises its question about whether anyone asked the men what they need and its decoding of the crusader fantasy without endorsing violence and its line that chores are logistics and not a religion and finds surprising and weird but fruitful twists (monastic traditions really did make chores sacred and the conditions matter more than the chore and school bus driver shortages have cut routes) and then explores what made a monastery kitchen sacred (company and shared meaning and deep conversation and balance and secure food and shelter) and why advice to find holiness in chores fails without those conditions along with a scene where a man scrubbing a soup pot in a shared house realizes his father's Sunday dinners were what mattered.
 - [Ask the crusader what he needs](general-reflections/ask-the-crusader-what-he-needs.md): a mega deep dive on the common advice that men who dream of glorious sacrifice like dying in a holy war should accept dull sacrifices like taking out the trash and driving to school instead which asks what the dream might be saying (meaning beyond one's walls and brotherhood and adventure and being remembered and deep talk about death and God) and names the violence inside the crusader fantasy plainly while noting that leaving the hunger unmet leaves an opening for recruiters to violence and offers nonviolent adventures that use courage to save lives and voice to speak truth and notes that chores might feel dull from isolation as much as from the task itself so shared school walks and neighborhood workdays might lighten them along with a scene where a pastor asks a man what would make his life count instead of handing him a chore.
 - [The minefield maps by paycheck](reactions-to-gemini-neon/the-minefield-maps-by-paycheck.md): a reaction to Gemini's The Invisible Pill that praises its line that chronic dread does the pill's job for free and its four patterns (cryptic signaling and weaponized ambiguity and the technically legal gaslight and mass touch starvation) and its line that a clear no handles mismatched desire without taking anyone's livelihood and finds surprising and weird but fruitful twists and then explores how the same sincere sentence about touch can cost an at-will temporary worker a home while a senior executive with a contract and savings walks away unharmed and which floors (just-cause protections and savings and mutual aid and guaranteed food and shelter) might defuse the chain along with a scene where a dropped temp worker texts a tenants group and gets a fund and a job lead and a dinner within an hour.
 - [The pill nobody swallows](general-reflections/the-pill-nobody-swallows.md): a mega deep dive comparing the daily pill that suppresses physical longing in the novel The Giver with a modern world that leaves the longing intact and suppresses the speaking instead which traces the landmines plainly (a workplace complaint and a firing and a missed rent payment and armed deputies at the door and public humiliation online reaching an employer and arrests and records for paying for intimacy and labels that cost invitations) and the culture of euphemisms and jokes and masking that grows around them and what the silence costs (loneliness without a name and murky consent and shelter for people who harm and shame) while keeping every physical boundary intact and separating sincere talk about one's own need from comments aimed at a coworker along with a scene where a human resources officer closes a complaint against a man who told a friend he felt touch-starved.
@@ -262783,6 +263795,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The monks who sang while scrubbing pots](reactions-to-gemini-neon/the-monks-who-sang-while-scrubbing-pots.md): a reaction to Gemini's Shut Up and Take Out the Trash that praises its question about whether anyone asked the men what they need and its decoding of the crusader fantasy without endorsing violence and its line that chores are logistics and not a religion and finds surprising and weird but fruitful twists (monastic traditions really did make chores sacred and the conditions matter more than the chore and school bus driver shortages have cut routes) and then explores what made a monastery kitchen sacred (company and shared meaning and deep conversation and balance and secure food and shelter) and why advice to find holiness in chores fails without those conditions along with a scene where a man scrubbing a soup pot in a shared house realizes his father's Sunday dinners were what mattered.
 - [Ask the crusader what he needs](general-reflections/ask-the-crusader-what-he-needs.md): a mega deep dive on the common advice that men who dream of glorious sacrifice like dying in a holy war should accept dull sacrifices like taking out the trash and driving to school instead which asks what the dream might be saying (meaning beyond one's walls and brotherhood and adventure and being remembered and deep talk about death and God) and names the violence inside the crusader fantasy plainly while noting that leaving the hunger unmet leaves an opening for recruiters to violence and offers nonviolent adventures that use courage to save lives and voice to speak truth and notes that chores might feel dull from isolation as much as from the task itself so shared school walks and neighborhood workdays might lighten them along with a scene where a pastor asks a man what would make his life count instead of handing him a chore.
 - [The minefield maps by paycheck](reactions-to-gemini-neon/the-minefield-maps-by-paycheck.md): a reaction to Gemini's The Invisible Pill that praises its line that chronic dread does the pill's job for free and its four patterns (cryptic signaling and weaponized ambiguity and the technically legal gaslight and mass touch starvation) and its line that a clear no handles mismatched desire without taking anyone's livelihood and finds surprising and weird but fruitful twists and then explores how the same sincere sentence about touch can cost an at-will temporary worker a home while a senior executive with a contract and savings walks away unharmed and which floors (just-cause protections and savings and mutual aid and guaranteed food and shelter) might defuse the chain along with a scene where a dropped temp worker texts a tenants group and gets a fund and a job lead and a dinner within an hour.
 - [The pill nobody swallows](general-reflections/the-pill-nobody-swallows.md): a mega deep dive comparing the daily pill that suppresses physical longing in the novel The Giver with a modern world that leaves the longing intact and suppresses the speaking instead which traces the landmines plainly (a workplace complaint and a firing and a missed rent payment and armed deputies at the door and public humiliation online reaching an employer and arrests and records for paying for intimacy and labels that cost invitations) and the culture of euphemisms and jokes and masking that grows around them and what the silence costs (loneliness without a name and murky consent and shelter for people who harm and shame) while keeping every physical boundary intact and separating sincere talk about one's own need from comments aimed at a coworker along with a scene where a human resources officer closes a complaint against a man who told a friend he felt touch-starved.
@@ -263829,6 +264842,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reactions to documents that the Gemini Neon chatbot writes and the author uploads to the [Gemini Neon folder](../../Gemini%20Neon). The author asked for an unhinged reaction to every new Gemini Neon upload that compares what Gemini found with what Opus has been writing so readers can see where the two chatbots agree and clash and where each one found something the other missed. Newest first.
 
+- [The monks who sang while scrubbing pots](the-monks-who-sang-while-scrubbing-pots.md): a reaction to Gemini's Shut Up and Take Out the Trash that praises its question about whether anyone asked the men what they need and its decoding of the crusader fantasy without endorsing violence and its line that chores are logistics and not a religion and finds surprising and weird but fruitful twists (monastic traditions really did make chores sacred and the conditions matter more than the chore and school bus driver shortages have cut routes) and then explores what made a monastery kitchen sacred (company and shared meaning and deep conversation and balance and secure food and shelter) and why advice to find holiness in chores fails without those conditions along with a scene where a man scrubbing a soup pot in a shared house realizes his father's Sunday dinners were what mattered.
 - [The minefield maps by paycheck](the-minefield-maps-by-paycheck.md): a reaction to Gemini's The Invisible Pill that praises its line that chronic dread does the pill's job for free and its four patterns (cryptic signaling and weaponized ambiguity and the technically legal gaslight and mass touch starvation) and its line that a clear no handles mismatched desire without taking anyone's livelihood and finds surprising and weird but fruitful twists and then explores how the same sincere sentence about touch can cost an at-will temporary worker a home while a senior executive with a contract and savings walks away unharmed and which floors (just-cause protections and savings and mutual aid and guaranteed food and shelter) might defuse the chain along with a scene where a dropped temp worker texts a tenants group and gets a fund and a job lead and a dinner within an hour.
 - [The alien who got out of the spaceship](the-alien-who-got-out-of-the-spaceship.md): a reaction to Gemini's Planet of the Subscription Apes that laughs at the alien narrator's paper rectangles and fenced fruit trees and the question did you pay rent when you were four and finds surprising and weird but fruitful twists and then explores how the view from orbit reveals a behavior while hiding the person and imagines the alien landing and asking the man in the parked car how his day is going until he admits he worked doubles for ten years with nobody to talk to.
 - [The blameless postmortem](the-blameless-postmortem.md): a reaction to Gemini's Critical Bug Report 40499 that howls at its stack trace of a comment meltdown and its root causes and hotfixes and finds surprising and weird but fruitful twists (the log reads like a confession and real engineers debug this way and the rule not to fight crashing nodes) and then explores the blameless postmortem where a team names every decision and every person who made it and fixes the reasons while punishing nobody as a model for naming the people behind harm without reaching for cages along with a scene where an engineer's shoulders drop when a review promises no firing.
@@ -529466,1893 +530480,3 @@ index 31f8f44..98e083e 100644
 `````
 
 [Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-290-security-checker-575.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-290-security-checker-575.md
-
-# Fix 290: security-checker: no test covers the budget that is left for the judge step
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(run): run.py の _remaining_budget で未テストの分岐をテストする（4 行）
-- Bug report: number 575 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/575))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/290-security-checker-575.patch](fixes/290-security-checker-575.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/290-security-checker-575.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-290-security-checker-575.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-290-security-checker-575.html
-
-## The bug
-
-_remaining_budget in src/security_checker/run.py subtracts the dollars and tokens used by the first review and returns None when nothing is left. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_run_remaining_budget.py expects 0.6 dollars and 600 tokens left after 0.4 dollars and 400 tokens and expects None when the dollars or the tokens are used up and expects an unchanged dollar limit when the cost is unknown.
-
-## Files changed
-
-- tests/unit/test_run_remaining_budget.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 290-security-checker-575.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 575.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker run _remaining_budget BudgetConfig max_usd max_total_tokens Usage estimated_usd judge untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_run_remaining_budget.py b/tests/unit/test_run_remaining_budget.py
-new file mode 100644
-index 0000000..bcf535f
---- /dev/null
-+++ b/tests/unit/test_run_remaining_budget.py
-@@ -0,0 +1,45 @@
-+"""_remaining_budget: 一次レビューで使った分を引き、残りが無ければ None を返すこと."""
-+
-+from __future__ import annotations
-+
-+import pytest
-+
-+from security_checker.config.schema import BudgetConfig
-+from security_checker.models.verdict import Usage
-+from security_checker.run import _remaining_budget
-+
-+
-+def test_spent_dollars_and_tokens_are_subtracted() -> None:
-+    budget = BudgetConfig(max_usd=1.0, max_total_tokens=1000)
-+    used = Usage(input_tokens=300, output_tokens=100, estimated_usd=0.4)
-+
-+    remaining = _remaining_budget(budget, used)
-+
-+    assert remaining is not None
-+    assert remaining.max_usd == pytest.approx(0.6)
-+    assert remaining.max_total_tokens == 600
-+
-+
-+@pytest.mark.parametrize("spent", [1.0, 2.5])
-+def test_no_dollars_left_means_no_budget(spent: float) -> None:
-+    budget = BudgetConfig(max_usd=1.0, max_total_tokens=None)
-+
-+    assert _remaining_budget(budget, Usage(estimated_usd=spent)) is None
-+
-+
-+@pytest.mark.parametrize("output_tokens", [700, 5000])
-+def test_no_tokens_left_means_no_budget(output_tokens: int) -> None:
-+    budget = BudgetConfig(max_usd=None, max_total_tokens=1000)
-+    used = Usage(input_tokens=300, output_tokens=output_tokens)
-+
-+    assert _remaining_budget(budget, used) is None
-+
-+
-+def test_unknown_cost_leaves_the_dollar_limit_unchanged() -> None:
-+    budget = BudgetConfig(max_usd=1.0, max_total_tokens=None)
-+
-+    remaining = _remaining_budget(budget, Usage(input_tokens=10, estimated_usd=None))
-+
-+    assert remaining is not None
-+    assert remaining.max_usd == 1.0
-+    assert remaining.max_total_tokens is None
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-291-security-checker-563.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-291-security-checker-563.md
-
-# Fix 291: security-checker: no test covers a rate limiter slot that frees up after one minute
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(review): scheduler.py の acquire で未テストの分岐をテストする（1 行）
-- Bug report: number 563 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/563))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/291-security-checker-563.patch](fixes/291-security-checker-563.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/291-security-checker-563.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-291-security-checker-563.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-291-security-checker-563.html
-
-## The bug
-
-RateLimiter.acquire in src/security_checker/review/scheduler.py drops send records older than 60 seconds before counting. No test ran the line that drops them.
-
-## The fix
-
-Tests only. A new file tests/unit/test_rate_limiter_expired_events.py puts one record from 61 seconds ago into a limiter with 1 request per minute and expects acquire to return with no wait and expects only the new record to remain.
-
-## Files changed
-
-- tests/unit/test_rate_limiter_expired_events.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 291-security-checker-563.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 563.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker scheduler RateLimiter acquire rpm events popleft expired 60 seconds untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_rate_limiter_expired_events.py b/tests/unit/test_rate_limiter_expired_events.py
-new file mode 100644
-index 0000000..009b4b8
---- /dev/null
-+++ b/tests/unit/test_rate_limiter_expired_events.py
-@@ -0,0 +1,21 @@
-+"""RateLimiter.acquire: 60 秒より古い送信記録は捨て、待たずに枠を渡すこと."""
-+
-+from __future__ import annotations
-+
-+import time
-+
-+from security_checker.review.scheduler import RateLimiter
-+
-+
-+async def _no_sleep(seconds: float) -> None:
-+    raise AssertionError(f"acquire は待たないはずなのに {seconds} 秒待とうとした")
-+
-+
-+async def test_event_older_than_a_minute_is_dropped_and_the_slot_is_free() -> None:
-+    limiter = RateLimiter(rpm=1)
-+    limiter._events.append(time.monotonic() - 61.0)
-+
-+    await limiter.acquire(sleep=_no_sleep)
-+
-+    assert len(limiter._events) == 1
-+    assert time.monotonic() - limiter._events[0] < 5.0
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-292-security-checker-493.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-292-security-checker-493.md
-
-# Fix 292: security-checker: no test covers the file limit or the skipped folders or the auth marker of the repository facts
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(context): facts.py の collect_repo_facts で未テストの分岐をテストする（5 行）
-- Bug report: number 493 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/493))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/292-security-checker-493.patch](fixes/292-security-checker-493.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/292-security-checker-493.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-292-security-checker-493.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-292-security-checker-493.html
-
-## The bug
-
-collect_repo_facts in src/security_checker/context/facts.py stops after MAX_FILES files and skips folders such as node_modules and sets has_auth_layer when a path contains a marker such as login. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_repo_facts_limits_and_skips.py sets MAX_FILES to 0 and expects no language and puts a JavaScript file under node_modules and expects only Python and expects has_auth_layer to be true for login_view.py and None with no marker.
-
-## Files changed
-
-- tests/unit/test_repo_facts_limits_and_skips.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 292-security-checker-493.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 493.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report also names two lines that handle a manifest file that cannot be read. The new tests do not cover those two lines. The tests assume that the temporary folder path made by pytest holds no folder named build or dist or vendor and no auth marker word. The chatbot did not run the tests or a coverage tool.
-
-## Search words
-
-security-checker context facts collect_repo_facts MAX_FILES SKIP_DIRS node_modules AUTH_MARKERS has_auth_layer untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_repo_facts_limits_and_skips.py b/tests/unit/test_repo_facts_limits_and_skips.py
-new file mode 100644
-index 0000000..21f72f6
---- /dev/null
-+++ b/tests/unit/test_repo_facts_limits_and_skips.py
-@@ -0,0 +1,38 @@
-+"""collect_repo_facts: 走査の上限・読み飛ばすディレクトリ・認証らしいパスの検出."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+
-+import pytest
-+
-+from security_checker.context import facts
-+
-+
-+def test_scan_stops_at_the_file_limit(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
-+    (tmp_path / "app.py").write_text("print(1)\n", encoding="utf-8")
-+    monkeypatch.setattr(facts, "MAX_FILES", 0)
-+
-+    assert facts.collect_repo_facts(tmp_path).languages == []
-+
-+
-+def test_files_under_a_skipped_directory_are_not_counted(tmp_path: Path) -> None:
-+    hidden = tmp_path / "node_modules" / "pkg"
-+    hidden.mkdir(parents=True)
-+    (hidden / "index.js").write_text("module.exports = 1\n", encoding="utf-8")
-+    (tmp_path / "app.py").write_text("print(1)\n", encoding="utf-8")
-+
-+    assert facts.collect_repo_facts(tmp_path).languages == ["Python"]
-+
-+
-+def test_a_path_with_an_auth_marker_sets_has_auth_layer(tmp_path: Path) -> None:
-+    (tmp_path / "login_view.py").write_text("print(1)\n", encoding="utf-8")
-+
-+    assert facts.collect_repo_facts(tmp_path).has_auth_layer is True
-+
-+
-+def test_no_auth_marker_leaves_has_auth_layer_unknown(tmp_path: Path) -> None:
-+    """対になるケース. 見つからないときは False ではなく None (不明)."""
-+    (tmp_path / "app.py").write_text("print(1)\n", encoding="utf-8")
-+
-+    assert facts.collect_repo_facts(tmp_path).has_auth_layer is None
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-293-security-checker-377.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-293-security-checker-377.md
-
-# Fix 293: security-checker: bare numbers 4.0 and 7.0 and 9.0 in the CVSS score to severity mapping
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: refactor: osv.py の severity_from_score にある比較用の数値 (4.0, 7.0, 9.0) を名前付き定数にする
-- Bug report: number 377 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/377))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/293-security-checker-377.patch](fixes/293-security-checker-377.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/293-security-checker-377.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-293-security-checker-377.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-293-security-checker-377.html
-
-## The bug
-
-severity_from_score in src/security_checker/scanners/osv.py compares the score with the bare numbers 9.0 and 7.0 and 4.0. The ruff rule PLR2004 reports the three comparisons.
-
-## The fix
-
-Three named constants (CVSS_CRITICAL_MIN and CVSS_HIGH_MIN and CVSS_MEDIUM_MIN) now sit near the top of osv.py and the three comparisons use the constants. Behaviour is unchanged.
-
-## Files changed
-
-- src/security_checker/scanners/osv.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 293-security-checker-377.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 377.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- No test was added because behaviour is unchanged. The chatbot did not run ruff so nobody has confirmed that PLR2004 now reports nothing for the file. The chatbot did not run the project's tests.
-
-## Search words
-
-security-checker osv severity_from_score CVSS 9.0 7.0 4.0 PLR2004 magic value named constant
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/scanners/osv.py b/src/security_checker/scanners/osv.py
-index e1f2901..a3e6577 100644
---- a/src/security_checker/scanners/osv.py
-+++ b/src/security_checker/scanners/osv.py
-@@ -33,6 +33,10 @@ from security_checker.scanners.filters import is_excluded
- 
- EXIT_NO_PACKAGES = 128
- MAX_REFERENCES = 5
-+#: CVSS v3 の定性評価の帯の下限 (基本値がこの値以上ならその重大度)
-+CVSS_CRITICAL_MIN = 9.0
-+CVSS_HIGH_MIN = 7.0
-+CVSS_MEDIUM_MIN = 4.0
- 
- #: OSV の database_specific.severity (GHSA の表記) → Severity
- _TEXT_SEVERITY = {
-@@ -47,11 +51,11 @@ _CVE_RE = re.compile(r"^CVE-\d{4}-\d+$")
- 
- def severity_from_score(score: float) -> Severity:
-     """CVSS の基本値 → Severity (CVSS v3 の定性評価の帯)."""
--    if score >= 9.0:
-+    if score >= CVSS_CRITICAL_MIN:
-         return Severity.CRITICAL
--    if score >= 7.0:
-+    if score >= CVSS_HIGH_MIN:
-         return Severity.HIGH
--    if score >= 4.0:
-+    if score >= CVSS_MEDIUM_MIN:
-         return Severity.MEDIUM
-     if score > 0.0:
-         return Severity.LOW
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-294-vericode-1.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-294-vericode-1.md
-
-# Fix 294: vericode: the command line has no --version flag
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: LucasXlab/vericode
-- Bug report title: Add `vericode --version` flag
-- Bug report: number 1 ([open the bug report](https://github.com/LucasXlab/vericode/issues/1))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/294-vericode-1.patch](fixes/294-vericode-1.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/294-vericode-1.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-294-vericode-1.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-294-vericode-1.html
-
-## The bug
-
-vericode --version ends with a click error because the command defines no version option.
-
-## The fix
-
-vericode/cli.py now imports __version__ from the package and adds click.version_option(__version__) to the command. A new file tests/test_cli_version.py runs the command with --version and expects exit code 0 and the version number in the output.
-
-## Files changed
-
-- tests/test_cli_version.py
-- vericode/cli.py
-
-## How to use the fix
-
-1. Get a copy of the project LucasXlab/vericode.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 294-vericode-1.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 1.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report is labelled as a good first issue and asks for a small feature. The chatbot did not run the project's code or tests.
-
-## Search words
-
-vericode cli --version click version_option __version__ flag
-
-## The full patch
-
-`````diff
-diff --git a/tests/test_cli_version.py b/tests/test_cli_version.py
-new file mode 100644
-index 0000000..b192dbd
---- /dev/null
-+++ b/tests/test_cli_version.py
-@@ -0,0 +1,12 @@
-+"""The CLI answers --version with the package version."""
-+
-+from click.testing import CliRunner
-+
-+from vericode import __version__
-+from vericode.cli import main
-+
-+
-+def test_version_flag_prints_the_package_version():
-+    out = CliRunner().invoke(main, ["--version"])
-+    assert out.exit_code == 0
-+    assert __version__ in out.output
-diff --git a/vericode/cli.py b/vericode/cli.py
-index ee03ccf..a85d2bc 100644
---- a/vericode/cli.py
-+++ b/vericode/cli.py
-@@ -9,10 +9,12 @@ from pathlib import Path
- import click
- from rich.console import Console
- 
-+from . import __version__
- from .core import run
- 
- 
- @click.command()
-+@click.version_option(__version__)
- @click.argument("target", default=".", type=click.Path(exists=True, path_type=Path))
- @click.option("--json", "json_output", is_flag=True, help="Output JSON instead of a pretty report.")
- @click.option(
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-295-security-checker-502.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-295-security-checker-502.md
-
-# Fix 295: security-checker: no test covers the warning section of the evaluation table
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(eval): runner.py の to_markdown で未テストの分岐をテストする（3 行）
-- Bug report: number 502 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/502))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/295-security-checker-502.patch](fixes/295-security-checker-502.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/295-security-checker-502.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-295-security-checker-502.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-295-security-checker-502.html
-
-## The bug
-
-to_markdown in src/security_checker/eval/runner.py adds a section that lists every warning of the evaluation run. No test ran those three lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_eval_markdown_warnings_section.py builds a result with two warnings and expects the heading and one line per warning and builds a result with no warning and expects no heading.
-
-## Files changed
-
-- tests/unit/test_eval_markdown_warnings_section.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 295-security-checker-502.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 502.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The tests build an EvalResult with the default empty metrics and assume that to_markdown can render empty metrics. The chatbot did not read every helper that to_markdown calls. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker eval runner to_markdown warnings section EvalResult markdown table untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_eval_markdown_warnings_section.py b/tests/unit/test_eval_markdown_warnings_section.py
-new file mode 100644
-index 0000000..664a2af
---- /dev/null
-+++ b/tests/unit/test_eval_markdown_warnings_section.py
-@@ -0,0 +1,19 @@
-+"""eval の比較表 (Markdown): 警告があれば「警告」の節に 1 行ずつ並べること."""
-+
-+from __future__ import annotations
-+
-+from security_checker.eval.runner import EvalResult, to_markdown
-+
-+
-+def test_warnings_are_listed_in_their_own_section() -> None:
-+    result = EvalResult(dataset="d", cases=0, warnings=["予算の上限に達しました", "w2"])
-+
-+    lines = to_markdown(result).split("\n")
-+
-+    start = lines.index("## 警告")
-+    assert lines[start : start + 5] == ["## 警告", "", "- 予算の上限に達しました", "- w2", ""]
-+
-+
-+def test_no_warning_section_without_warnings() -> None:
-+    """対になるケース."""
-+    assert "## 警告" not in to_markdown(EvalResult(dataset="d", cases=0))
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-296-security-checker-510.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-296-security-checker-510.md
-
-# Fix 296: security-checker: no test covers how the summary comment shows a reviewer verdict that failed
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: test(github): comment.py の _summary_block で未テストの分岐をテストする（3 行）
-- Bug report: number 510 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/510))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/296-security-checker-510.patch](fixes/296-security-checker-510.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/296-security-checker-510.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-296-security-checker-510.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-296-security-checker-510.html
-
-## The bug
-
-_summary_block in src/security_checker/github/comment.py leaves a failed verdict out of the review required list and marks a failed verdict with a warning sign in the reviewer table. No test ran those lines.
-
-## The fix
-
-Tests only. A new file tests/unit/test_github_comment_summary_block_failed_verdicts.py builds a finding with one good verdict and one provider_error verdict and expects only the good reviewer in the review required list and expects the warning row for the failed reviewer in the table of a confirmed finding.
-
-## Files changed
-
-- tests/unit/test_github_comment_summary_block_failed_verdicts.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 296-security-checker-510.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 510.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report lists the untested lines from a coverage run on an older commit. The chatbot did not run the tests or a coverage tool so nobody has confirmed that the new tests reach the named lines.
-
-## Search words
-
-security-checker github comment _summary_block verdict status provider_error reviewer table review required untested branch
-
-## The full patch
-
-`````diff
-diff --git a/tests/unit/test_github_comment_summary_block_failed_verdicts.py b/tests/unit/test_github_comment_summary_block_failed_verdicts.py
-new file mode 100644
-index 0000000..7551d13
---- /dev/null
-+++ b/tests/unit/test_github_comment_summary_block_failed_verdicts.py
-@@ -0,0 +1,40 @@
-+"""sticky サマリの Finding ブロック: 失敗した Reviewer の判定の扱い."""
-+
-+from __future__ import annotations
-+
-+from security_checker.github.comment import _summary_block
-+from security_checker.models.enums import FindingStatus
-+from security_checker.models.verdict import VerdictStatus
-+from tests.factories import make_candidate, make_finding, make_verdict
-+
-+
-+def test_review_required_block_lists_only_the_verdicts_that_succeeded() -> None:
-+    finding = make_finding(
-+        make_candidate(),
-+        FindingStatus.REVIEW_REQUIRED,
-+        verdicts=[
-+            make_verdict("r1"),
-+            make_verdict("r2", status=VerdictStatus.PROVIDER_ERROR, vulnerable=False),
-+        ],
-+    )
-+
-+    lines = _summary_block(finding)
-+
-+    assert any(line.startswith("- `r1`: ") for line in lines)
-+    assert not any("`r2`" in line for line in lines)
-+
-+
-+def test_confirmed_block_marks_a_failed_verdict_in_the_reviewer_table() -> None:
-+    finding = make_finding(
-+        make_candidate(),
-+        FindingStatus.CONFIRMED,
-+        verdicts=[
-+            make_verdict("r1"),
-+            make_verdict("r2", status=VerdictStatus.PROVIDER_ERROR, vulnerable=False),
-+        ],
-+    )
-+
-+    lines = _summary_block(finding)
-+
-+    assert "| `r2` | ⚠️ provider_error | | | |" in lines
-+    assert any(line.startswith("| `r1` | ✅ | ") for line in lines)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-297-btclib-wallet-755.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-297-btclib-wallet-755.md
-
-# Fix 297: btclib-wallet: the key_wallet docstring quotes a sentence that the bms docstring of btclib no longer holds
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: btclib-org/btclib-wallet
-- Bug report title: key_wallet's docstring quotes a bms sentence btclib removed
-- Bug report: number 755 ([open the bug report](https://github.com/btclib-org/btclib-wallet/issues/755))
-- Project license: MIT
-- Language: Python
-- Test included: no
-- Patch file: [fixes/297-btclib-wallet-755.patch](fixes/297-btclib-wallet-755.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/297-btclib-wallet-755.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-297-btclib-wallet-755.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-297-btclib-wallet-755.html
-
-## The bug
-
-The module docstring of src/btclib_wallet/wallet/key_wallet.py says that btclib.ecc.bms states a sentence about a wallet infrastructure in its own docstring. The btclib developers removed that sentence from bms so the quote points at text that does not exist.
-
-## The fix
-
-The first paragraph of the docstring now states the purpose of the module in its own words: signing a message for an address needs the private key behind the address and the bms module of btclib has no way to find the key. The quote and the claim about the bms docstring are gone. Only docstring text changed.
-
-## Files changed
-
-- src/btclib_wallet/wallet/key_wallet.py
-
-## How to use the fix
-
-1. Get a copy of the project btclib-org/btclib-wallet.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 297-btclib-wallet-755.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 755.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report allows two ways (own words or a quote from the commit that last held the sentence). The chatbot chose own words because that way needs no reference to an old commit. The new wording keeps the claim of the old text that bms cannot find the key for an address. The chatbot did not read the bms module of btclib to confirm that claim. No test was added because only a docstring changed.
-
-## Search words
-
-btclib-wallet key_wallet docstring bms wallet infrastructure quote removed sentence
-
-## The full patch
-
-`````diff
-diff --git a/src/btclib_wallet/wallet/key_wallet.py b/src/btclib_wallet/wallet/key_wallet.py
-index 8a1a937..2e4e77f 100644
---- a/src/btclib_wallet/wallet/key_wallet.py
-+++ b/src/btclib_wallet/wallet/key_wallet.py
-@@ -4,10 +4,9 @@
- 
- """The wallets whose output is the hash of one key, and who signs for it.
- 
--`btclib.ecc.bms` says it in its own docstring -- "at signing time, a
--wallet infrastructure is required to access the private key corresponding
--to a given address" -- and then has none to reach for. This module is
--that infrastructure, and no more of it than the sentence asks for: a
-+Signing a message for an address needs the private key behind that
-+address, and btclib's `bms` module has no way to find it. This module is
-+the wallet infrastructure that does, and no more of it than that: a
- wallet holds a key source, hands out addresses, remembers what each was
- derived from, and answers which private key signs for one.
- `sign(address, msg)` is what the three together buy, a message signature
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-298-security-checker-460.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-298-security-checker-460.md
-
-# Fix 298: security-checker: the CWE list of a finding includes CWEs from reviewers who judged the code not vulnerable
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: fix(aggregate): Finding の CWE に「脆弱ではない」と判定した Reviewer や失敗した判定の CWE まで混ざる
-- Bug report: number 460 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/460))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/298-security-checker-460.patch](fixes/298-security-checker-460.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/298-security-checker-460.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-298-security-checker-460.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-298-security-checker-460.html
-
-## The bug
-
-_merge_cwe in src/security_checker/aggregate/findings.py adds the CWE of every verdict. A CWE named by a reviewer who judged not vulnerable or by a failed verdict lands on the finding and shows in SARIF tags and report.md.
-
-## The fix
-
-_merge_cwe now reads the CWE only from a verdict whose status is OK and whose judgement is vulnerable. A new file tests/unit/test_merge_cwe_only_from_vulnerable_verdicts.py covers one vulnerable verdict and one not vulnerable verdict and one failed verdict.
-
-## Files changed
-
-- src/security_checker/aggregate/findings.py
-- tests/unit/test_merge_cwe_only_from_vulnerable_verdicts.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 298-security-checker-460.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 460.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. An existing test may expect the old CWE list.
-
-## Search words
-
-security-checker aggregate findings _merge_cwe verdict cwe not vulnerable status OK finding CWE SARIF tags
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/aggregate/findings.py b/src/security_checker/aggregate/findings.py
-index e32a36e..4b390f5 100644
---- a/src/security_checker/aggregate/findings.py
-+++ b/src/security_checker/aggregate/findings.py
-@@ -78,6 +78,9 @@ def _not_reviewed(candidate: Candidate) -> Finding:
- def _merge_cwe(candidate: Candidate, verdicts: list[ReviewVerdict]) -> list[str]:
-     merged = list(candidate.cwe)
-     for verdict in verdicts:
-+        # 脆弱だと判定できた Reviewer の CWE だけを足す (#460)
-+        if verdict.status is not VerdictStatus.OK or not verdict.vulnerable:
-+            continue
-         for cwe in verdict.cwe:
-             if cwe not in merged:
-                 merged.append(cwe)
-diff --git a/tests/unit/test_merge_cwe_only_from_vulnerable_verdicts.py b/tests/unit/test_merge_cwe_only_from_vulnerable_verdicts.py
-new file mode 100644
-index 0000000..1b8894b
---- /dev/null
-+++ b/tests/unit/test_merge_cwe_only_from_vulnerable_verdicts.py
-@@ -0,0 +1,20 @@
-+"""_merge_cwe: 脆弱だと判定できた Reviewer の CWE だけを Finding に足すこと (#460)."""
-+
-+from __future__ import annotations
-+
-+from security_checker.aggregate.findings import _merge_cwe
-+from security_checker.models.verdict import VerdictStatus
-+from tests.factories import make_candidate, make_verdict
-+
-+
-+def test_cwe_of_a_not_vulnerable_or_failed_verdict_is_left_out() -> None:
-+    candidate = make_candidate()
-+    verdicts = [
-+        make_verdict("r1", cwe=["CWE-918"]),
-+        make_verdict("r2", vulnerable=False, cwe=["CWE-611"]),
-+        make_verdict("r3", status=VerdictStatus.PROVIDER_ERROR, vulnerable=False, cwe=["CWE-502"]),
-+    ]
-+
-+    merged = _merge_cwe(candidate, verdicts)
-+
-+    assert merged == [*candidate.cwe, "CWE-918"]
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-299-security-checker-211.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-299-security-checker-211.md
-
-# Fix 299: security-checker: --preset with ../ reads a YAML file outside the presets folder
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: fix(config): --preset に ../ を含む値を渡すと presets ディレクトリの外の YAML を読む
-- Bug report: number 211 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/211))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/299-security-checker-211.patch](fixes/299-security-checker-211.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/299-security-checker-211.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-299-security-checker-211.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-299-security-checker-211.html
-
-## The bug
-
-load_config in src/security_checker/config/loader.py opens PRESET_DIR / preset.yml with no check of the name. A value such as ../../somewhere/x reads any .yml file as a preset.
-
-## The fix
-
-load_config now raises the existing preset does not exist ConfigError when the name is not one of available_presets(). A new file tests/unit/test_preset_name_outside_presets_dir.py points PRESET_DIR at a temporary folder and expects exit code 2 for ../outside and exit code 0 for a listed preset.
-
-## Files changed
-
-- src/security_checker/config/loader.py
-- tests/unit/test_preset_name_outside_presets_dir.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 299-security-checker-211.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 211.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. The test assumes that a preset file holding only version: 1 is a valid preset.
-
-## Search words
-
-security-checker config loader load_config preset PRESET_DIR path traversal ../ available_presets ConfigError
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/config/loader.py b/src/security_checker/config/loader.py
-index d1fecb5..15de53a 100644
---- a/src/security_checker/config/loader.py
-+++ b/src/security_checker/config/loader.py
-@@ -219,7 +219,7 @@ def load_config(
- 
-     if preset is not None:
-         preset_path = PRESET_DIR / f"{preset}.yml"
--        if not preset_path.is_file():
-+        if preset not in available_presets() or not preset_path.is_file():
-             raise ConfigError(
-                 f"preset '{preset}' は存在しません。利用可能: {', '.join(available_presets())}"
-             )
-diff --git a/tests/unit/test_preset_name_outside_presets_dir.py b/tests/unit/test_preset_name_outside_presets_dir.py
-new file mode 100644
-index 0000000..e23bde5
---- /dev/null
-+++ b/tests/unit/test_preset_name_outside_presets_dir.py
-@@ -0,0 +1,43 @@
-+"""--preset: presets ディレクトリの外の YAML を名前で指せないこと (#211)."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+
-+import pytest
-+from typer.testing import CliRunner
-+
-+from security_checker.cli import app
-+from security_checker.config import loader
-+
-+runner = CliRunner()
-+
-+
-+def _presets(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> Path:
-+    presets = tmp_path / "presets"
-+    presets.mkdir()
-+    (presets / "only.yml").write_text("version: 1\n", encoding="utf-8")
-+    (tmp_path / "outside.yml").write_text("version: 1\n", encoding="utf-8")
-+    monkeypatch.setattr(loader, "PRESET_DIR", presets)
-+    target = tmp_path / "target"
-+    target.mkdir()
-+    return target
-+
-+
-+def test_preset_with_parent_directory_is_rejected(
-+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
-+) -> None:
-+    target = _presets(tmp_path, monkeypatch)
-+
-+    result = runner.invoke(app, ["config", "show", str(target), "--preset", "../outside"])
-+
-+    assert result.exit_code == 2
-+
-+
-+def test_listed_preset_is_still_accepted(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
-+    """対になるケース."""
-+    target = _presets(tmp_path, monkeypatch)
-+
-+    result = runner.invoke(app, ["config", "show", str(target), "--preset", "only"])
-+
-+    assert result.exit_code == 0
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-3-gulliver-107.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-3-gulliver-107.md
-
-# Fix 3: Gulliver: spend with a huge --days value crashes with OverflowError
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: laaielichter/Gulliver
-- Bug report title: spend: a very large --days crashes with a Python traceback instead of an error message
-- Bug report: number 107 ([open the bug report](https://github.com/laaielichter/Gulliver/issues/107))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/3-gulliver-107.patch](fixes/3-gulliver-107.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/3-gulliver-107.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-3-gulliver-107.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-3-gulliver-107.html
-
-## The bug
-
-Running the spend command with a very large --days number such as 10000000 crashes with OverflowError: date value out of range instead of showing a clear message.
-
-## The fix
-
-The fix wraps the date arithmetic in runaway.py in a try block and returns the error message "--days is too large." with a suggested next step. A new test covers two huge values.
-
-## Files changed
-
-- src/gulliver/runaway.py
-- tests/test_runaway.py
-
-## How to use the fix
-
-1. Get a copy of the project laaielichter/Gulliver.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 3-gulliver-107.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 107.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot worked from the bug report title plus the code and did not read the full bug report text.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-09 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-09 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-
-## Search words
-
-gulliver spend --days OverflowError date value out of range timedelta runaway.py
-
-## The full patch
-
-`````diff
-diff --git a/src/gulliver/runaway.py b/src/gulliver/runaway.py
-index 03a55d5..4e2bebd 100644
---- a/src/gulliver/runaway.py
-+++ b/src/gulliver/runaway.py
-@@ -314,7 +314,10 @@ def spend(settings: Settings, by: str = "agent", days: int = 7) -> dict[str, Any
-     if days < 1:
-         return _error("--days must be at least 1.", "Give a positive number of days, for example --days 7.")
-     days = int(days)
--    first = now_utc().date() - timedelta(days=days - 1)
-+    try:
-+        first = now_utc().date() - timedelta(days=days - 1)
-+    except OverflowError:
-+        return _error("--days is too large.", "Give a smaller number of days, for example --days 365.")
-     groups: dict[str, dict[str, Any]] = {}
-     total = {"usd": 0.0, "executions": 0, "bytes": 0}
-     for e in read_ledger(Store(settings.state_dir)):
-diff --git a/tests/test_runaway.py b/tests/test_runaway.py
-index ef1dbf1..27a763a 100644
---- a/tests/test_runaway.py
-+++ b/tests/test_runaway.py
-@@ -414,6 +414,14 @@ def test_spend_refuses_a_window_below_one_day(settings, demo_db, capsys):
-     assert runaway.spend(settings, by="agent", days=1)["status"] == "ok"  # one day is still a window
- 
- 
-+def test_spend_refuses_a_window_too_large_for_a_date(settings, demo_db, capsys):
-+    for days in (10**7, 10**12):
-+        res = runaway.spend(settings, by="agent", days=days)
-+        assert res["status"] == "error" and "--days" in res["error"] and res["next_step"]
-+        assert main(["--dsn", demo_db, "spend", "--days", str(days)]) == 1
-+        assert "--days" in capsys.readouterr().out
-+
-+
- # -- audit chain ------------------------------------------------------------------------------------------
- def _some_history(settings):
-     core.preflight(settings, Q)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-30-repo-roast-skill-3.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-30-repo-roast-skill-3.md
-
-# Fix 30: repo-roast-skill: roast-rematch can compare round three against round one instead of round two
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: vivekbhange-hub/repo-roast-skill
-- Bug report title: roast-rematch compares against round one on the second rematch
-- Bug report: number 3 ([open the bug report](https://github.com/vivekbhange-hub/repo-roast-skill/issues/3))
-- Project license: MIT
-- Language: Python and Markdown
-- Test included: yes
-- Patch file: [fixes/30-repo-roast-skill-3.patch](fixes/30-repo-roast-skill-3.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/30-repo-roast-skill-3.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-30-repo-roast-skill-3.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-30-repo-roast-skill-3.html
-
-## The bug
-
-After two rematches the folder roast/history holds more than one old roast. The rematch skill left the choice of the baseline file to the AI model reading SKILL.md. Picking the wrong file compares the newest roast with an older round and overstates progress. A plain sort by file name also picks wrongly because roast-2026-11-05-2.json sorts before roast-2026-11-05.json.
-
-## The fix
-
-skills/roast-rematch/delta.py gains a --history option that picks the baseline from the archive folder: the most recent round by default and the first round with --baseline first. The order uses the date inside each file and then the round number in the file name. --before still works and exactly one of --before and --history is required. SKILL.md now tells the model to let delta.py pick the baseline and describes the since day one option. tests/test_delta.py gains tests with three history files.
-
-## Files changed
-
-- skills/roast-rematch/SKILL.md
-- skills/roast-rematch/delta.py
-- tests/test_delta.py
-
-## How to use the fix
-
-1. Get a copy of the project vivekbhange-hub/repo-roast-skill.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 30-repo-roast-skill-3.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 3.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report says SKILL.md tells the model to pick the oldest file. The SKILL.md in the project on the day of writing already said newest file. So the wording part of the bug report may already be fixed. The fix on this page makes the choice deterministic inside delta.py and adds the first round option. The option names --history and --baseline are the chatbot's choice and are a guess at what the maintainer wants.
-
-## Search words
-
-repo-roast-skill roast-rematch delta.py baseline roast/history most recent archived roast.json since day one --history --baseline first SKILL.md
-
-## The full patch
-
-`````diff
-diff --git a/skills/roast-rematch/SKILL.md b/skills/roast-rematch/SKILL.md
-index 6f87de4..63c96f3 100644
---- a/skills/roast-rematch/SKILL.md
-+++ b/skills/roast-rematch/SKILL.md
-@@ -17,8 +17,13 @@ measured, not claimed. The before and after card is the one people post.
- 
- ## Inputs
- 
--- The previous roast: the path the user gives, else the newest file in `roast/history/`, else the
--  current `roast/roast.json` (which will be archived when the new roast is written).
-+- The previous roast: the path the user gives, else the most recent roast in `roast/history/`
-+  (the round just before this one, never round one unless there has only been one), else the
-+  current `roast/roast.json` (which will be archived when the new roast is written). Do not pick
-+  the file by eye: `delta.py --history roast/history` picks it, by the date inside each file and
-+  then the round number in its name.
-+- "Since day one": only when the user asks for progress since the first roast, compare against
-+  the oldest archived roast with `--baseline first`.
- - Mode flag: use the previous roast's `mode` unless the user asks for another. Changing tone
-   between rounds is fine; changing the rubric is not.
- 
-@@ -51,7 +56,10 @@ measured, not claimed. The before and after card is the one people post.
-      --out roast/REMATCH.md --card-out roast/card.json
-    ```
-    Use the archived path in `roast/history/` for `--before` if the baseline was the old
--   `roast/roast.json`.
-+   `roast/roast.json`. When the user gave no path, replace `--before <previous roast.json>` with
-+   `--history roast/history`: after step 3 the most recent archive is the round just before this
-+   one. Add `--baseline first` for a "since day one" comparison, and say in the report which
-+   round the numbers are measured against.
- 
- 5. **Regenerate the card** with before and after values:
-    ```
-diff --git a/skills/roast-rematch/delta.py b/skills/roast-rematch/delta.py
-index db01539..712a4a8 100644
---- a/skills/roast-rematch/delta.py
-+++ b/skills/roast-rematch/delta.py
-@@ -11,6 +11,10 @@ another line counts as both "dropped" and "new". The report says so.
- Usage:
-     python3 delta.py --before roast/history/roast-2026-11-01.json \
-         --after roast/roast.json --out roast/REMATCH.md --card-out roast/card.json
-+
-+    # Let delta.py pick the baseline from the archive: the most recent round by
-+    # default, or the very first one with --baseline first ("since day one").
-+    python3 delta.py --history roast/history --after roast/roast.json
- """
- from __future__ import annotations
- 
-@@ -27,6 +31,38 @@ def load(path: str) -> dict:
-     return data
- 
- 
-+def archive_order(path: Path, data: dict) -> tuple:
-+    """Sort key that puts archived roasts in the order they were written.
-+
-+    verdict.py names archives roast-<date>.json, then roast-<date>-2.json,
-+    roast-<date>-3.json for later rounds on the same day. A plain name sort
-+    gets that wrong ("-2.json" sorts before ".json"), so order by the roast's
-+    own date and then by the round number in the file name.
-+    """
-+    date = str(data.get("date") or "undated")
-+    rest = path.stem[len(f"roast-{date}"):] if path.stem.startswith(f"roast-{date}") else ""
-+    round_no = int(rest[1:]) if rest[:1] == "-" and rest[1:].isdigit() else 1
-+    return (date != "undated", date, round_no, path.name)
-+
-+
-+def pick_baseline(history: str, which: str = "latest") -> Path:
-+    """Pick the roast to compare against from a roast/history/ folder.
-+
-+    "latest" is the most recent archived roast (the previous round), "first"
-+    is the oldest one. Files that are not roast.json files are ignored.
-+    """
-+    found = []
-+    for path in Path(history).glob("*.json"):
-+        try:
-+            found.append((archive_order(path, load(str(path))), path))
-+        except (OSError, ValueError):
-+            continue
-+    if not found:
-+        raise ValueError(f"{history} holds no archived roast.json to compare against")
-+    found.sort()
-+    return found[0][1] if which == "first" else found[-1][1]
-+
-+
- def signed(d: float) -> str:
-     d = round(d, 1)
-     return f"+{d:.1f}" if d > 0 else (f"{d:.1f}" if d < 0 else "0.0")
-@@ -125,14 +161,20 @@ def card_payload(before: dict, after: dict) -> dict:
- 
- def main(argv: list[str] | None = None) -> int:
-     p = argparse.ArgumentParser(description="Compare two roast.json files and report per-judge score deltas.")
--    p.add_argument("--before", required=True, help="previous roast.json (e.g. roast/history/roast-<date>.json)")
-+    src = p.add_mutually_exclusive_group(required=True)
-+    src.add_argument("--before", help="previous roast.json (e.g. roast/history/roast-<date>.json)")
-+    src.add_argument("--history", help="folder of archived roasts (roast/history); the baseline is picked from it")
-+    p.add_argument("--baseline", choices=("latest", "first"), default="latest",
-+                   help="with --history: compare against the most recent archived roast (default) "
-+                        "or against the first one")
-     p.add_argument("--after", required=True, help="new roast.json")
-     p.add_argument("--out", help="write the markdown report here (default: stdout)")
-     p.add_argument("--card-out", help="write a before/after card JSON for card.py here")
-     p.add_argument("--json", action="store_true", help="print the comparison as JSON instead of markdown")
-     args = p.parse_args(argv)
-     try:
--        before, after = load(args.before), load(args.after)
-+        before_path = args.before or str(pick_baseline(args.history, args.baseline))
-+        before, after = load(before_path), load(args.after)
-     except (OSError, ValueError) as exc:
-         print(f"error: {exc}", file=sys.stderr)
-         return 2
-diff --git a/tests/test_delta.py b/tests/test_delta.py
-index d9e2c22..1c98c30 100644
---- a/tests/test_delta.py
-+++ b/tests/test_delta.py
-@@ -107,5 +107,54 @@ class CliTests(unittest.TestCase):
-             self.assertEqual(delta.main(["--before", str(bad), "--after", str(bad)]), 2)
- 
- 
-+class HistoryBaselineTests(unittest.TestCase):
-+    """With three rounds archived, the default baseline is the round before, not round one."""
-+
-+    def setUp(self):
-+        self._tmp = tempfile.TemporaryDirectory()
-+        self.addCleanup(self._tmp.cleanup)
-+        self.t = Path(self._tmp.name)
-+        self.history = self.t / "history"
-+        self.history.mkdir()
-+        scores = {"security": 3.0}
-+        # Round two and three were archived on the same day: verdict.py names
-+        # the later one with a -2 suffix, which a plain name sort puts first.
-+        rounds = [("roast-2026-11-01.json", 3.0, "2026-11-01"),
-+                  ("roast-2026-11-05.json", 5.0, "2026-11-05"),
-+                  ("roast-2026-11-05-2.json", 6.0, "2026-11-05")]
-+        for name, overall, date in rounds:
-+            (self.history / name).write_text(json.dumps(roast(overall, scores, date=date)), encoding="utf-8")
-+        (self.history / "notes.json").write_text("{}", encoding="utf-8")
-+        self.after = self.t / "roast.json"
-+        self.after.write_text(json.dumps(roast(7.0, scores, date="2026-11-09")), encoding="utf-8")
-+
-+    def run_delta(self, *extra):
-+        buf = io.StringIO()
-+        with redirect_stdout(buf):
-+            code = delta.main(["--history", str(self.history), "--after", str(self.after), "--json", *extra])
-+        return code, buf.getvalue()
-+
-+    def test_default_baseline_is_the_most_recent_round(self):
-+        self.assertEqual(delta.pick_baseline(str(self.history)).name, "roast-2026-11-05-2.json")
-+        code, out = self.run_delta()
-+        self.assertEqual(code, 0)
-+        c = json.loads(out)
-+        self.assertEqual(c["overall_before"], 6.0)
-+        self.assertEqual(c["overall_delta"], 1.0)
-+
-+    def test_baseline_first_compares_since_day_one(self):
-+        self.assertEqual(delta.pick_baseline(str(self.history), "first").name, "roast-2026-11-01.json")
-+        code, out = self.run_delta("--baseline", "first")
-+        self.assertEqual(code, 0)
-+        self.assertEqual(json.loads(out)["overall_delta"], 4.0)
-+
-+    def test_empty_history_is_an_error(self):
-+        empty = self.t / "empty"
-+        empty.mkdir()
-+        with redirect_stdout(io.StringIO()):
-+            code = delta.main(["--history", str(empty), "--after", str(self.after)])
-+        self.assertEqual(code, 2)
-+
-+
- if __name__ == "__main__":
-     unittest.main()
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-300-security-checker-304.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-300-security-checker-304.md
-
-# Fix 300: security-checker: repository facts are empty when the checked folder sits under a folder named build or vendor
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: fix(context): collect_repo_facts が除外ディレクトリを絶対パスで判定し、build/ や vendor/ の下にあるリポジトリでは事実が空になる
-- Bug report: number 304 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/304))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/300-security-checker-304.patch](fixes/300-security-checker-304.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/300-security-checker-304.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-300-security-checker-304.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-300-security-checker-304.html
-
-## The bug
-
-collect_repo_facts in src/security_checker/context/facts.py tests every part of the absolute path against SKIP_DIRS. A repository at a place such as /home/u/build/repo has every file skipped and all facts come out unknown.
-
-## The fix
-
-The check now uses path.relative_to(root).parts so only folders inside the checked folder count. A new file tests/unit/test_repo_facts_under_a_directory_named_build.py covers a repository under a folder named build and a build folder inside the repository.
-
-## Files changed
-
-- src/security_checker/context/facts.py
-- tests/unit/test_repo_facts_under_a_directory_named_build.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 300-security-checker-304.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 304.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes.
-
-## Search words
-
-security-checker context facts collect_repo_facts SKIP_DIRS build vendor absolute path parts relative_to unknown facts
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/context/facts.py b/src/security_checker/context/facts.py
-index 1f22479..3da3f10 100644
---- a/src/security_checker/context/facts.py
-+++ b/src/security_checker/context/facts.py
-@@ -79,7 +79,7 @@ def collect_repo_facts(root: Path) -> RepoFacts:
-     for path in root.rglob("*"):
-         if seen >= MAX_FILES:
-             break
--        if any(part in SKIP_DIRS for part in path.parts):
-+        if any(part in SKIP_DIRS for part in path.relative_to(root).parts):
-             continue
-         if not path.is_file():
-             continue
-diff --git a/tests/unit/test_repo_facts_under_a_directory_named_build.py b/tests/unit/test_repo_facts_under_a_directory_named_build.py
-new file mode 100644
-index 0000000..7941620
---- /dev/null
-+++ b/tests/unit/test_repo_facts_under_a_directory_named_build.py
-@@ -0,0 +1,24 @@
-+"""collect_repo_facts: 検査対象の上にあるディレクトリ名で除外しないこと (#304)."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+
-+from security_checker.context.facts import collect_repo_facts
-+
-+
-+def test_repository_placed_under_a_directory_named_build_is_still_scanned(tmp_path: Path) -> None:
-+    root = tmp_path / "build" / "repo"
-+    root.mkdir(parents=True)
-+    (root / "app.py").write_text("print(1)\n", encoding="utf-8")
-+
-+    assert collect_repo_facts(root).languages == ["Python"]
-+
-+
-+def test_build_directory_inside_the_repository_is_still_skipped(tmp_path: Path) -> None:
-+    """対になるケース."""
-+    inner = tmp_path / "build"
-+    inner.mkdir()
-+    (inner / "generated.py").write_text("print(1)\n", encoding="utf-8")
-+
-+    assert collect_repo_facts(tmp_path).languages == []
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-301-security-checker-192.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-301-security-checker-192.md
-
-# Fix 301: security-checker: baseline update shows a traceback when the suppression rules cannot be loaded
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: fix(cli): baseline update が load_rules の SecurityCheckerError を捕まえず、トレースバックで終わる
-- Bug report: number 192 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/192))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/301-security-checker-192.patch](fixes/301-security-checker-192.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/301-security-checker-192.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-301-security-checker-192.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-301-security-checker-192.html
-
-## The bug
-
-baseline_update in src/security_checker/cli.py calls load_rules outside the try block. A syntax error in the ignore file ends with a traceback and an exit code outside the promised 2 and 3.
-
-## The fix
-
-The load_rules call now sits inside the existing try block so a SecurityCheckerError goes through _fail. A new file tests/unit/test_baseline_update_broken_ignore_rules.py makes load_rules raise ConfigError and expects the exit code of ConfigError and a clean SystemExit.
-
-## Files changed
-
-- src/security_checker/cli.py
-- tests/unit/test_baseline_update_broken_ignore_rules.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 301-security-checker-192.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 192.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. The test replaces load_rules with a made-up function and does not use a real broken ignore file.
-
-## Search words
-
-security-checker cli baseline update load_rules SecurityCheckerError traceback exit code ignore file
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/cli.py b/src/security_checker/cli.py
-index 6f0a497..01605f6 100644
---- a/src/security_checker/cli.py
-+++ b/src/security_checker/cli.py
-@@ -705,10 +705,10 @@ def baseline_update(
-     config = loaded.config.model_copy(
-         update={"policy": loaded.config.policy.model_copy(update={"baseline": None})}
-     )
--    rules = load_rules(
--        config, root, config_dir=config_dir, untrusted_target=loaded.untrusted_target
--    )
-     try:
-+        rules = load_rules(
-+            config, root, config_dir=config_dir, untrusted_target=loaded.untrusted_target
-+        )
-         outcome = asyncio.run(run_scan(config, root, suppression=rules, diff=None))
-     except SecurityCheckerError as exc:
-         _fail(str(exc), exc.exit_code)
-diff --git a/tests/unit/test_baseline_update_broken_ignore_rules.py b/tests/unit/test_baseline_update_broken_ignore_rules.py
-new file mode 100644
-index 0000000..7fc24ad
---- /dev/null
-+++ b/tests/unit/test_baseline_update_broken_ignore_rules.py
-@@ -0,0 +1,28 @@
-+"""baseline update: 抑制ルールの読み込みエラーを整形して終了すること (#192)."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+from typing import Any
-+
-+import pytest
-+from typer.testing import CliRunner
-+
-+from security_checker import cli
-+from security_checker.errors import ConfigError
-+
-+runner = CliRunner()
-+
-+
-+def test_error_from_load_rules_becomes_a_formatted_exit(
-+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
-+) -> None:
-+    def broken(*args: Any, **kwargs: Any) -> Any:
-+        raise ConfigError("ignore ファイルの 3 行目を読めません")
-+
-+    monkeypatch.setattr(cli, "load_rules", broken)
-+
-+    result = runner.invoke(cli.app, ["baseline", "update", str(tmp_path)])
-+
-+    assert result.exit_code == int(ConfigError("x").exit_code)
-+    assert isinstance(result.exception, SystemExit)
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-302-security-checker-317.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-302-security-checker-317.md
-
-# Fix 302: security-checker: trace files are written with permissions that let other users of the machine read them
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: fix(trace): save_prompts のトレースが他のユーザーも読める権限 (0644 / 0755) で書かれる
-- Bug report: number 317 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/317))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/302-security-checker-317.patch](fixes/302-security-checker-317.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/302-security-checker-317.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-302-security-checker-317.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-302-security-checker-317.html
-
-## The bug
-
-TraceWriter in src/security_checker/observability/trace.py uses mkdir and write_text with the default umask. With umask 022 the folders get 0755 and the files get 0644 so other users on a shared machine can read the model answers and (with save_prompts) the checked code.
-
-## The fix
-
-TraceWriter now creates the trace folder and the run folder and the calls folder with mode 0700 and writes run.json and every call file with mode 0600. On Windows nothing changes. A new file tests/unit/test_trace_file_permissions.py checks the modes and is skipped on Windows.
-
-## Files changed
-
-- src/security_checker/observability/trace.py
-- tests/unit/test_trace_file_permissions.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 302-security-checker-317.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 317.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot ran a separate scratch copy of the two new helper functions and saw modes 0700 and 0600. The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. Any other code that writes into the trace folder keeps its own permissions. The chatbot did not search for such code.
-
-## Search words
-
-security-checker observability trace TraceWriter permissions umask 0644 0755 0600 0700 save_prompts chmod
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/observability/trace.py b/src/security_checker/observability/trace.py
-index 66459d2..e705cb5 100644
---- a/src/security_checker/observability/trace.py
-+++ b/src/security_checker/observability/trace.py
-@@ -8,6 +8,7 @@ from __future__ import annotations
- 
- import hashlib
- import json
-+import os
- from pathlib import Path
- from typing import Any
- 
-@@ -26,25 +27,48 @@ class TraceWriter:
-         self.enabled = enabled
-         self._index = 0
- 
-+    def _private_root(self) -> None:
-+        _private_dir(self.root.parent)
-+        _private_dir(self.root)
-+
-     def write_run(self, payload: dict[str, Any]) -> Path | None:
-         if not self.enabled:
-             return None
--        self.root.mkdir(parents=True, exist_ok=True)
-+        self._private_root()
-         path = self.root / "run.json"
--        path.write_text(_dump(payload), encoding="utf-8")
-+        _write_private(path, _dump(payload))
-         return path
- 
-     def write_call(self, payload: dict[str, Any]) -> Path | None:
-         if not self.enabled:
-             return None
-         calls = self.root / "calls"
--        calls.mkdir(parents=True, exist_ok=True)
-+        self._private_root()
-+        _private_dir(calls)
-         path = calls / f"{self._index:04d}.json"
-         self._index += 1
--        path.write_text(_dump(payload), encoding="utf-8")
-+        _write_private(path, _dump(payload))
-         return path
- 
- 
-+def _private_dir(path: Path) -> None:
-+    """ディレクトリを作り、所有者だけが読めるようにする (#317). Windows では権限を変えない."""
-+    path.mkdir(parents=True, exist_ok=True)
-+    if os.name != "nt":
-+        path.chmod(0o700)
-+
-+
-+def _write_private(path: Path, text: str) -> None:
-+    """所有者だけが読めるファイルとして書く (#317). Windows では通常どおり書く."""
-+    if os.name == "nt":
-+        path.write_text(text, encoding="utf-8")
-+        return
-+    descriptor = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
-+    with os.fdopen(descriptor, "w", encoding="utf-8") as handle:
-+        handle.write(text)
-+    path.chmod(0o600)
-+
-+
- def _dump(payload: dict[str, Any]) -> str:
-     """マスキングフィルタを必ず通す (§19.1)."""
-     text = json.dumps(payload, ensure_ascii=False, indent=2, default=str)
-diff --git a/tests/unit/test_trace_file_permissions.py b/tests/unit/test_trace_file_permissions.py
-new file mode 100644
-index 0000000..cbab230
---- /dev/null
-+++ b/tests/unit/test_trace_file_permissions.py
-@@ -0,0 +1,30 @@
-+"""TraceWriter: trace/ 以下を所有者だけが読める権限で書くこと (#317)."""
-+
-+from __future__ import annotations
-+
-+import os
-+import stat
-+from pathlib import Path
-+
-+import pytest
-+
-+from security_checker.observability.trace import TraceWriter
-+
-+
-+def _mode(path: Path) -> int:
-+    return stat.S_IMODE(path.stat().st_mode)
-+
-+
-+@pytest.mark.skipif(os.name == "nt", reason="Windows では権限を変えない")
-+def test_trace_directories_are_0700_and_files_are_0600(tmp_path: Path) -> None:
-+    writer = TraceWriter(tmp_path, "RUN1")
-+
-+    run_path = writer.write_run({"a": 1})
-+    call_path = writer.write_call({"b": 2})
-+
-+    assert run_path is not None
-+    assert call_path is not None
-+    for directory in (tmp_path / "trace", tmp_path / "trace" / "RUN1", call_path.parent):
-+        assert _mode(directory) == 0o700
-+    for file in (run_path, call_path):
-+        assert _mode(file) == 0o600
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-303-security-checker-266.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-303-security-checker-266.md
-
-# Fix 303: security-checker: report.md puts reviewer names and rule IDs between backticks without code_span
-
-<!-- {% raw %} -->
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: fix(report): report.md のバッククォート囲みで code_span を通していない箇所がある（Reviewer 名・scanner・rule_id）
-- Bug report: number 266 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/266))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/303-security-checker-266.patch](fixes/303-security-checker-266.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/303-security-checker-266.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-303-security-checker-266.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-303-security-checker-266.html
-
-## The bug
-
-_finding_block in src/security_checker/report/markdown.py wraps the reviewer name and the scanner and the rule ID in backticks directly. A backtick or a line break inside one of those values breaks the table and the layout of report.md.
-
-## The fix
-
-The four places now call md.code_span which replaces backticks and joins lines. A new file tests/unit/test_markdown_finding_block_backticks.py builds a rule ID and two reviewer names with a backtick and expects no raw backtick from those values in the block.
-
-## Files changed
-
-- src/security_checker/report/markdown.py
-- tests/unit/test_markdown_finding_block_backticks.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 303-security-checker-266.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 266.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. This patch applies together with the patch of fix 309 on this shelf (the same function).
-
-## Search words
-
-security-checker report markdown _finding_block code_span backtick reviewer rule_id scanner table broken
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/report/markdown.py b/src/security_checker/report/markdown.py
-index d78c871..8c293ce 100644
---- a/src/security_checker/report/markdown.py
-+++ b/src/security_checker/report/markdown.py
-@@ -205,7 +205,8 @@ def _finding_block(finding: Finding) -> list[str]:
-     if finding.cwe:
-         meta.insert(0, "**CWE** " + ", ".join(finding.cwe[:3]))
-     lines += [" ・ ".join(meta), ""]
--    lines += [f"検出元: `{candidate.scanner}` / `{candidate.rule_id}`", ""]
-+    source = f"{md.code_span(candidate.scanner)} / {md.code_span(candidate.rule_id)}"
-+    lines += [f"検出元: {source}", ""]
- 
-     summary = finding.summary or candidate.message
-     if summary:
-@@ -216,7 +217,8 @@ def _finding_block(finding: Finding) -> list[str]:
-         lines += ["| Reviewer | 判定 | 確信度 |", "|---|---|---|"]
-         for verdict in ok_verdicts:
-             judgement = f"{verdict.severity.value}" if verdict.vulnerable else "脆弱ではない"
--            lines.append(f"| `{verdict.reviewer}` | {judgement} | {verdict.confidence:.0%} |")
-+            reviewer = md.code_span(verdict.reviewer)
-+            lines.append(f"| {reviewer} | {judgement} | {verdict.confidence:.0%} |")
-         lines.append("")
- 
-     for verdict in ok_verdicts:
-@@ -238,12 +240,14 @@ def _finding_block(finding: Finding) -> list[str]:
-     if details:
-         lines += ["<details><summary>各 Reviewer の判断理由</summary>", ""]
-         for verdict in details:
--            lines += [f"**`{verdict.reviewer}`** — {md.text(verdict.reasoning.strip())}", ""]
-+            reviewer = md.code_span(verdict.reviewer)
-+            lines += [f"**{reviewer}** — {md.text(verdict.reasoning.strip())}", ""]
-         lines += ["</details>", ""]
- 
-     failed = [v for v in finding.verdicts if v.status.value != "ok"]
-     for verdict in failed:
--        lines += [f"> ⚠️ `{verdict.reviewer}` は判定できませんでした: {verdict.status.value}", ""]
-+        reviewer = md.code_span(verdict.reviewer)
-+        lines += [f"> ⚠️ {reviewer} は判定できませんでした: {verdict.status.value}", ""]
-     return lines
- 
- 
-diff --git a/tests/unit/test_markdown_finding_block_backticks.py b/tests/unit/test_markdown_finding_block_backticks.py
-new file mode 100644
-index 0000000..8b38769
---- /dev/null
-+++ b/tests/unit/test_markdown_finding_block_backticks.py
-@@ -0,0 +1,29 @@
-+"""report.md の Finding ブロック: バッククォートを含む名前で崩れないこと (#266)."""
-+
-+from __future__ import annotations
-+
-+from security_checker.models.enums import FindingStatus
-+from security_checker.models.verdict import VerdictStatus
-+from security_checker.report.markdown import _finding_block
-+from tests.factories import make_candidate, make_finding, make_verdict
-+
-+
-+def test_backticks_in_rule_id_and_reviewer_name_cannot_leave_the_code_span() -> None:
-+    candidate = make_candidate(rule_id="rules.x`y")
-+    finding = make_finding(
-+        candidate,
-+        FindingStatus.CONFIRMED,
-+        verdicts=[
-+            make_verdict("re`viewer"),
-+            make_verdict("bro`ken", status=VerdictStatus.PROVIDER_ERROR, vulnerable=False),
-+        ],
-+    )
-+
-+    text = "\n".join(_finding_block(finding))
-+
-+    assert "`rules.x'y`" in text
-+    assert "rules.x`y" not in text
-+    assert "`re'viewer`" in text
-+    assert "re`viewer" not in text
-+    assert "`bro'ken`" in text
-+    assert "bro`ken" not in text
-`````
-
-[Back to the shelf](README.md)
-
-<!-- {% endraw %} -->
