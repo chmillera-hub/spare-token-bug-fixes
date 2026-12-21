@@ -10,6 +10,9 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
+### Added 21 December 2026 (1 pages):
+
+- [The pill nobody swallows](general-reflections/the-pill-nobody-swallows.md): a mega deep dive comparing the daily pill that suppresses physical longing in the novel The Giver with a modern world that leaves the longing intact and suppresses the speaking instead which traces the landmines plainly (a workplace complaint and a firing and a missed rent payment and armed deputies at the door and public humiliation online reaching an employer and arrests and records for paying for intimacy and labels that cost invitations) and the culture of euphemisms and jokes and masking that grows around them and what the silence costs (loneliness without a name and murky consent and shelter for people who harm and shame) while keeping every physical boundary intact and separating sincere talk about one's own need from comments aimed at a coworker along with a scene where a human resources officer closes a complaint against a man who told a friend he felt touch-starved.
 ### Revised 20 December 2026 (33 pages, newest change first):
 
 These pages were changed on this day after they were first added, for example with a new section that predicts or branches a story and compares it with what really happened.

@@ -1,11 +1,33 @@
 # Everything in one file part 2 of 4
 
-This part joins 120 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-20 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 142 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- boring-things/bug-fixes/fix-313-security-checker-328.md
+- boring-things/bug-fixes/fix-314-security-checker-305.md
+- boring-things/bug-fixes/fix-315-security-checker-235.md
+- boring-things/bug-fixes/fix-316-security-checker-221.md
+- boring-things/bug-fixes/fix-317-security-checker-228.md
+- boring-things/bug-fixes/fix-318-security-checker-271.md
+- boring-things/bug-fixes/fix-319-security-checker-200.md
+- boring-things/bug-fixes/fix-32-kraft-1347.md
+- boring-things/bug-fixes/fix-320-security-checker-290.md
+- boring-things/bug-fixes/fix-321-security-checker-207.md
+- boring-things/bug-fixes/fix-322-security-checker-701.md
+- boring-things/bug-fixes/fix-323-security-checker-576.md
+- boring-things/bug-fixes/fix-324-security-checker-598.md
+- boring-things/bug-fixes/fix-325-security-checker-601.md
+- boring-things/bug-fixes/fix-326-DL_bathy-37.md
+- boring-things/bug-fixes/fix-327-bastproxy-307.md
+- boring-things/bug-fixes/fix-328-eDB-108.md
+- boring-things/bug-fixes/fix-329-security-checker-209.md
+- boring-things/bug-fixes/fix-33-dawnmere-16.md
+- boring-things/bug-fixes/fix-330-security-checker-214.md
+- boring-things/bug-fixes/fix-331-security-checker-613.md
+- boring-things/bug-fixes/fix-332-security-checker-597.md
 - boring-things/bug-fixes/fix-333-security-checker-624.md
 - boring-things/bug-fixes/fix-334-security-checker-648.md
 - boring-things/bug-fixes/fix-335-security-checker-670.md
@@ -126,6 +148,2852 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-313-security-checker-328.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-313-security-checker-328.md
+
+# Fix 313: security-checker: the evaluation table embeds model text and names with no cleaning
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(eval): 比較表 (Markdown) が LLM の summary をそのまま埋め込み、report.md・PR コメントと同じ無害化を通していない
+- Bug report: number 328 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/328))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/313-security-checker-328.patch](fixes/313-security-checker-328.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/313-security-checker-328.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-313-security-checker-328.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-313-security-checker-328.html
+
+## The bug
+
+to_markdown in src/security_checker/eval/runner.py puts the summary written by the model and the warnings and the dataset name and the reviewer names into the Markdown table as they are. report.md and the PR comment clean the same kinds of text.
+
+## The fix
+
+to_markdown now passes the summary and every warning through md.text and wraps the dataset name and every reviewer name with md.code_span. A new file tests/unit/test_eval_markdown_sanitized.py covers a dataset name and a reviewer name with a backtick and a warning with an HTML tag.
+
+## Files changed
+
+- src/security_checker/eval/runner.py
+- tests/unit/test_eval_markdown_sanitized.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 313-security-checker-328.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 328.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. The heading and the reviewer line now show the names inside backticks so an existing test that compares those two lines may need an update. The new test does not cover the summary line. The test assumes that md.text neutralises an HTML tag.
+
+## Search words
+
+security-checker eval runner to_markdown sanitize md.text code_span summary warnings dataset reviewer markdown injection
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/eval/runner.py b/src/security_checker/eval/runner.py
+index bd36a9c..262b3b1 100644
+--- a/src/security_checker/eval/runner.py
++++ b/src/security_checker/eval/runner.py
+@@ -27,6 +27,7 @@ from security_checker.models.candidate import Candidate
+ from security_checker.models.finding import Finding
+ from security_checker.models.task import ReviewTask
+ from security_checker.observability.cost import PriceTable
++from security_checker.report import sanitize as md
+ from security_checker.run import (
+     ReviewerSetup,
+     build_reviewers,
+@@ -160,9 +161,9 @@ def to_markdown(result: EvalResult) -> str:
+     """人間が読む比較表 (§27.3). 数字を隠さない."""
+     metrics = result.metrics
+     lines = [
+-        f"# 評価結果: {result.dataset}",
++        f"# 評価結果: {md.code_span(result.dataset)}",
+         "",
+-        f"- Reviewer: {', '.join(result.reviewers) or '(なし)'}",
++        f"- Reviewer: {', '.join(md.code_span(name) for name in result.reviewers) or '(なし)'}",
+         f"- 集約戦略: {result.aggregation}",
+         f"- ケース数: {metrics.cases} "
+         f"(採点外: エラー {metrics.errors} / 未レビュー {metrics.not_reviewed})",
+@@ -204,12 +205,13 @@ def to_markdown(result: EvalResult) -> str:
+         by_id = {outcome.case_id: outcome for outcome in result.outcomes}
+         for case_id in metrics.missed_case_ids:
+             outcome = by_id[case_id]
+-            lines.append(f"- `{case_id}` — {outcome.summary or '(要約なし)'}")
++            summary = md.text(outcome.summary) if outcome.summary else "(要約なし)"
++            lines.append(f"- `{case_id}` — {summary}")
+         lines.append("")
+ 
+     if result.warnings:
+         lines += ["## 警告", ""]
+-        lines += [f"- {message}" for message in result.warnings]
++        lines += [f"- {md.text(message)}" for message in result.warnings]
+         lines.append("")
+ 
+     return "\n".join(lines)
+diff --git a/tests/unit/test_eval_markdown_sanitized.py b/tests/unit/test_eval_markdown_sanitized.py
+new file mode 100644
+index 0000000..d4b2627
+--- /dev/null
++++ b/tests/unit/test_eval_markdown_sanitized.py
+@@ -0,0 +1,20 @@
++"""eval の比較表 (Markdown): 名前と警告を無害化して埋め込むこと (#328)."""
++
++from __future__ import annotations
++
++from security_checker.eval.runner import EvalResult, to_markdown
++
++
++def test_names_and_warnings_cannot_inject_markup() -> None:
++    result = EvalResult(
++        dataset="data`set",
++        cases=0,
++        reviewers=["re`viewer"],
++        warnings=["<img src=x onerror=alert(1)>"],
++    )
++
++    text = to_markdown(result)
++
++    assert "# 評価結果: `data'set`" in text
++    assert "- Reviewer: `re'viewer`" in text
++    assert "<img src=x" not in text
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-314-security-checker-305.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-314-security-checker-305.md
+
+# Fix 314: security-checker: auto language detection gives zh_TW and zh_CN the same language and drops @latin
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(language): auto でロケールから言語を推定するとき、地域と文字体系を捨てる（zh_TW も zh_CN も「Chinese」になる）
+- Bug report: number 305 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/305))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/314-security-checker-305.patch](fixes/314-security-checker-305.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/314-security-checker-305.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-314-security-checker-305.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-314-security-checker-305.html
+
+## The bug
+
+_tag_from_locale in src/security_checker/language.py keeps only the language part of the locale. zh_TW and zh_CN both become zh (Chinese) and sr_RS@latin becomes sr. A reader of traditional Chinese can get a report in simplified Chinese.
+
+## The fix
+
+_tag_from_locale now returns zh-Hant for the regions TW and HK and MO and zh-Hans for every other zh locale and maps @latin and @cyrillic to -Latn and -Cyrl. LANGUAGE_NAMES gains zh-hant and zh-hans. The patch updates one line of tests/unit/test_language.py (zh_CN now gives zh-Hans) and adds tests/unit/test_language_auto_keeps_script.py.
+
+## Files changed
+
+- src/security_checker/language.py
+- tests/unit/test_language.py
+- tests/unit/test_language_auto_keeps_script.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 314-security-checker-305.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 305.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot ran a separate scratch copy of the new function against the eleven locales of the new test and all eleven gave the expected tag. The chatbot did not run the project's tests. The names Traditional Chinese and Simplified Chinese in LANGUAGE_NAMES are the chatbot's wording. A tag such as sr-Latn has no entry in LANGUAGE_NAMES so the prompt names the tag.
+
+## Search words
+
+security-checker language auto locale zh_TW zh_CN zh-Hant zh-Hans @latin @cyrillic _tag_from_locale LANGUAGE_NAMES
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/language.py b/src/security_checker/language.py
+index 2473d2e..6c10302 100644
+--- a/src/security_checker/language.py
++++ b/src/security_checker/language.py
+@@ -38,6 +38,8 @@ LANGUAGE_NAMES = {
+     "tr": "Turkish",
+     "vi": "Vietnamese",
+     "zh": "Chinese (中文)",
++    "zh-hans": "Simplified Chinese (简体中文)",
++    "zh-hant": "Traditional Chinese (繁體中文)",
+ }
+ 
+ 
+@@ -53,14 +55,33 @@ def resolve_language(configured: str, environ: Mapping[str, str] | None = None)
+     return DEFAULT_LANGUAGE
+ 
+ 
++#: 繁体字を使う地域. それ以外の zh は簡体字として扱う (#305)
++_TRADITIONAL_CHINESE_REGIONS = frozenset({"tw", "hk", "mo"})
++#: ロケールの修飾子 (@latin など) から決める文字体系
++_SCRIPT_BY_MODIFIER = {"latin": "Latn", "cyrillic": "Cyrl"}
++
++
+ def _tag_from_locale(value: str | None) -> str | None:
+-    """`ja_JP.UTF-8` → `ja`. ロケール未設定 (C / POSIX) は不明として扱う."""
++    """`ja_JP.UTF-8` → `ja`. ロケール未設定 (C / POSIX) は不明として扱う.
++
++    中国語は地域から文字体系を決め (`zh_TW` → `zh-Hant`)、`@latin` / `@cyrillic` は
++    `-Latn` / `-Cyrl` として残す (#305)。
++    """
+     if not value:
+         return None
+-    head = value.split(".")[0].split("@")[0].strip()
++    body, _, modifier = value.partition("@")
++    head = body.split(".")[0].strip()
+     if head.lower() in NEUTRAL_LOCALES:
+         return None
+-    return head.replace("_", "-").split("-")[0].lower() or None
++    parts = head.replace("_", "-").split("-")
++    language = parts[0].lower()
++    if not language:
++        return None
++    if language == "zh":
++        region = parts[1].lower() if len(parts) > 1 else ""
++        return "zh-Hant" if region in _TRADITIONAL_CHINESE_REGIONS else "zh-Hans"
++    script = _SCRIPT_BY_MODIFIER.get(modifier.strip().lower())
++    return f"{language}-{script}" if script else language
+ 
+ 
+ def language_name(tag: str) -> str:
+diff --git a/tests/unit/test_language.py b/tests/unit/test_language.py
+index 0ea204a..b283c1a 100644
+--- a/tests/unit/test_language.py
++++ b/tests/unit/test_language.py
+@@ -21,7 +21,7 @@ def test_explicit_setting_ignores_the_environment():
+         ("ja_JP.UTF-8", "ja"),
+         ("ja", "ja"),
+         ("ko_KR.UTF-8", "ko"),
+-        ("zh_CN.UTF-8", "zh"),
++        ("zh_CN.UTF-8", "zh-Hans"),
+         ("en_US.UTF-8", "en"),
+         ("pt_BR@euro", "pt"),
+     ],
+diff --git a/tests/unit/test_language_auto_keeps_script.py b/tests/unit/test_language_auto_keeps_script.py
+new file mode 100644
+index 0000000..39e650d
+--- /dev/null
++++ b/tests/unit/test_language_auto_keeps_script.py
+@@ -0,0 +1,33 @@
++"""auto の言語推定: 中国語の文字体系と @latin / @cyrillic を落とさないこと (#305)."""
++
++from __future__ import annotations
++
++import pytest
++
++from security_checker.language import language_name, resolve_language
++
++
++@pytest.mark.parametrize(
++    ("locale", "tag"),
++    [
++        ("zh_TW.UTF-8", "zh-Hant"),
++        ("zh_HK", "zh-Hant"),
++        ("zh_MO.UTF-8", "zh-Hant"),
++        ("zh_CN.UTF-8", "zh-Hans"),
++        ("zh_SG", "zh-Hans"),
++        ("zh", "zh-Hans"),
++        ("sr_RS@latin", "sr-Latn"),
++        ("sr_RS.UTF-8@latin", "sr-Latn"),
++        ("uz_UZ@cyrillic", "uz-Cyrl"),
++        ("ja_JP.UTF-8", "ja"),
++        ("de_DE@euro", "de"),
++    ],
++)
++def test_auto_resolves_the_locale_to_a_tag_with_its_script(locale: str, tag: str) -> None:
++    assert resolve_language("auto", {"LANG": locale}) == tag
++
++
++def test_the_two_chinese_scripts_have_different_names() -> None:
++    assert language_name("zh-Hant") != language_name("zh-Hans")
++    assert language_name("zh-Hant") != "zh-Hant"
++    assert language_name("zh-Hans") != "zh-Hans"
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-315-security-checker-235.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-315-security-checker-235.md
+
+# Fix 315: security-checker: an evaluation case with no rationale loads silently although the docs call rationale required
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(eval): ground_truth.rationale は「必須」と書かれているのに、省略しても黙って読み込める
+- Bug report: number 235 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/235))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/315-security-checker-235.patch](fixes/315-security-checker-235.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/315-security-checker-235.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-315-security-checker-235.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-315-security-checker-235.html
+
+## The bug
+
+GroundTruth.rationale in src/security_checker/eval/dataset.py defaults to an empty string. docs/evaluation.md says rationale is required and that broken cases are errors yet a case with no rationale loads with no warning.
+
+## The fix
+
+rationale is now a required field with a minimum length of 1 so a missing or empty rationale ends in the existing ConfigError for a broken case. A new file tests/unit/test_eval_dataset_rationale_required.py uses the case from the bug report.
+
+## Files changed
+
+- src/security_checker/eval/dataset.py
+- tests/unit/test_eval_dataset_rationale_required.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 315-security-checker-235.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 235.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. A rationale made only of spaces still loads. The bug report says all 100 bundled cases hold a rationale and the chatbot did not check the 100 files.
+
+## Search words
+
+security-checker eval dataset GroundTruth rationale required Field min_length ConfigError load_dataset missing
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/eval/dataset.py b/src/security_checker/eval/dataset.py
+index afc618b..b47877e 100644
+--- a/src/security_checker/eval/dataset.py
++++ b/src/security_checker/eval/dataset.py
+@@ -28,7 +28,7 @@ class GroundTruth(BaseModel):
+     cwe: list[str] = Field(default_factory=list)
+     severity: Severity = Severity.NONE
+     #: なぜその正解なのか. 評価レポートに載せて、ラベルの妥当性を後から検証できるようにする
+-    rationale: str = ""
++    rationale: str = Field(min_length=1)
+ 
+ 
+ class CaseCandidate(BaseModel):
+diff --git a/tests/unit/test_eval_dataset_rationale_required.py b/tests/unit/test_eval_dataset_rationale_required.py
+new file mode 100644
+index 0000000..0fee241
+--- /dev/null
++++ b/tests/unit/test_eval_dataset_rationale_required.py
+@@ -0,0 +1,43 @@
++"""評価データセット: ground_truth.rationale の省略と空文字をエラーにすること (#235)."""
++
++from __future__ import annotations
++
++from pathlib import Path
++
++import pytest
++
++from security_checker.errors import ConfigError
++from security_checker.eval.dataset import load_dataset
++
++CASE = """\
++candidate:
++  scanner: semgrep
++  rule_id: python.lang.security.dangerous-subprocess-use
++  path: app/upload.py
++  start_line: 12
++code: |
++  import subprocess
++ground_truth:
++  vulnerable: true
++  severity: high
++"""
++
++
++def _dataset(tmp_path: Path, extra: str) -> Path:
++    cases = tmp_path / "cases"
++    cases.mkdir()
++    (cases / "x.yaml").write_text(CASE + extra, encoding="utf-8")
++    return tmp_path
++
++
++@pytest.mark.parametrize("extra", ["", '  rationale: ""\n'])
++def test_missing_or_empty_rationale_is_a_config_error(tmp_path: Path, extra: str) -> None:
++    with pytest.raises(ConfigError):
++        load_dataset(_dataset(tmp_path, extra))
++
++
++def test_case_with_a_rationale_still_loads(tmp_path: Path) -> None:
++    """対になるケース."""
++    dataset = load_dataset(_dataset(tmp_path, "  rationale: 引数が利用者の入力から来る\n"))
++
++    assert dataset.cases[0].ground_truth.rationale == "引数が利用者の入力から来る"
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-316-security-checker-221.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-316-security-checker-221.md
+
+# Fix 316: security-checker: LC_ALL=C is ignored and the report language comes from LANG
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(language): `LC_ALL=C` を明示しても `LANG` の言語でレポートを書かせる
+- Bug report: number 221 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/221))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/316-security-checker-221.patch](fixes/316-security-checker-221.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/316-security-checker-221.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-316-security-checker-221.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-316-security-checker-221.html
+
+## The bug
+
+resolve_language in src/security_checker/language.py skips a locale variable whose value is C or POSIX and reads the next variable. A user who sets LC_ALL=C on purpose still gets the report in the language of LANG.
+
+## The fix
+
+resolve_language now stops at the first locale variable that is not empty. A value of C or POSIX gives the default (English). Only an empty or unset variable moves on to the next one. The docstring states the rule. A new file tests/unit/test_language_explicit_c_locale.py covers both cases.
+
+## Files changed
+
+- src/security_checker/language.py
+- tests/unit/test_language_explicit_c_locale.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 316-security-checker-221.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 221.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. This patch applies together with the patch of fix 314 on this shelf (the same file).
+
+## Search words
+
+security-checker language resolve_language LC_ALL=C LANG locale POSIX default English auto first non-empty variable
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/language.py b/src/security_checker/language.py
+index 2473d2e..c34bddd 100644
+--- a/src/security_checker/language.py
++++ b/src/security_checker/language.py
+@@ -42,14 +42,18 @@ LANGUAGE_NAMES = {
+ 
+ 
+ def resolve_language(configured: str, environ: Mapping[str, str] | None = None) -> str:
+-    """設定値を実際の言語タグに解決する. `auto` のときだけ環境を見る."""
++    """設定値を実際の言語タグに解決する. `auto` のときだけ環境を見る.
++
++    空でない最初のロケール変数で判定を打ち切る (#221)。その値が C / POSIX なら既定 (英語)。
++    変数が空・未設定のときだけ次の変数を見る。
++    """
+     if configured != AUTO:
+         return configured
+     source = environ if environ is not None else os.environ
+     for variable in LOCALE_VARS:
+-        tag = _tag_from_locale(source.get(variable))
+-        if tag is not None:
+-            return tag
++        value = source.get(variable)
++        if value:
++            return _tag_from_locale(value) or DEFAULT_LANGUAGE
+     return DEFAULT_LANGUAGE
+ 
+ 
+diff --git a/tests/unit/test_language_explicit_c_locale.py b/tests/unit/test_language_explicit_c_locale.py
+new file mode 100644
+index 0000000..a4e2a77
+--- /dev/null
++++ b/tests/unit/test_language_explicit_c_locale.py
+@@ -0,0 +1,21 @@
++"""auto の言語推定: 空でない最初のロケール変数で打ち切ること (#221)."""
++
++from __future__ import annotations
++
++import pytest
++
++from security_checker.language import resolve_language
++
++
++@pytest.mark.parametrize("neutral", ["C", "POSIX", "C.UTF-8"])
++def test_explicit_c_locale_wins_over_a_later_variable(neutral: str) -> None:
++    environ = {"LC_ALL": neutral, "LANG": "ja_JP.UTF-8"}
++
++    assert resolve_language("auto", environ) == "en"
++
++
++def test_empty_variable_falls_through_to_the_next_one() -> None:
++    """対になるケース. 空・未設定のときだけ次の変数を見る."""
++    environ = {"LC_ALL": "", "LANG": "ja_JP.UTF-8"}
++
++    assert resolve_language("auto", environ) == "ja"
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-317-security-checker-228.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-317-security-checker-228.md
+
+# Fix 317: security-checker: the --exclude help does not say that the option replaces the default excludes
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: docs(cli): `--exclude` の help が、既定の除外（vendor・node_modules など）を置き換えることを書いていない
+- Bug report: number 228 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/228))
+- Project license: MIT
+- Language: Python
+- Test included: no
+- Patch file: [fixes/317-security-checker-228.patch](fixes/317-security-checker-228.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/317-security-checker-228.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-317-security-checker-228.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-317-security-checker-228.html
+
+## The bug
+
+The help of --exclude for scan and review in src/security_checker/cli.py says only exclude pattern (may be given more than once). The option replaces the excludes from the settings and the defaults (vendor and node_modules and others) and the help does not say so.
+
+## The fix
+
+Both help texts now say that the option replaces the settings and the default target.exclude and does not add to them (the wording the bug report gives).
+
+## Files changed
+
+- src/security_checker/cli.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 317-security-checker-228.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 228.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- No test was added because only two help texts changed. The bug report also raises a possible new option --exclude-add as something to consider. This patch does not add an option.
+
+## Search words
+
+security-checker cli --exclude help replaces default excludes target.exclude vendor node_modules scan review
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/cli.py b/src/security_checker/cli.py
+index 6f0a497..abc0d87 100644
+--- a/src/security_checker/cli.py
++++ b/src/security_checker/cli.py
+@@ -232,7 +232,11 @@ def scan(
+         typer.Option("--strict/--no-strict", help="スキャナの失敗を exit 3 にする (既定: 有効)"),
+     ] = None,
+     exclude: Annotated[
+-        list[str] | None, typer.Option("--exclude", help="除外パターン (複数指定可)")
++        list[str] | None,
++        typer.Option(
++            "--exclude",
++            help="除外パターン (複数指定可)。設定と既定の target.exclude を置き換える (追加ではない)",
++        ),
+     ] = None,
+     output_dir: Annotated[
+         Path | None,
+@@ -302,7 +306,11 @@ def review(
+         int | None, typer.Option("--max-candidates", min=1, help="レビューする候補の上限")
+     ] = None,
+     exclude: Annotated[
+-        list[str] | None, typer.Option("--exclude", help="除外パターン (複数指定可)")
++        list[str] | None,
++        typer.Option(
++            "--exclude",
++            help="除外パターン (複数指定可)。設定と既定の target.exclude を置き換える (追加ではない)",
++        ),
+     ] = None,
+     output_dir: Annotated[
+         Path | None,
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-318-security-checker-271.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-318-security-checker-271.md
+
+# Fix 318: security-checker: semgrep severities CRITICAL and HIGH and MEDIUM are all treated as low
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(scanners): semgrep の重大度 CRITICAL / HIGH / MEDIUM を知らず、すべて low として扱う
+- Bug report: number 271 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/271))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/318-security-checker-271.patch](fixes/318-security-checker-271.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/318-security-checker-271.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-318-security-checker-271.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-318-security-checker-271.html
+
+## The bug
+
+SEVERITY_MAP in src/security_checker/scanners/semgrep.py knows only ERROR and WARNING and INFO. Newer semgrep rules report CRITICAL or HIGH or MEDIUM or LOW and every one of those falls back to low. A critical finding can pass a gate set to high.
+
+## The fix
+
+The table now maps CRITICAL and HIGH and MEDIUM and LOW to the same levels and keeps ERROR and WARNING and INFO. A value outside the table (a missing value included) now adds a parse warning and counts as medium like the osv and trivy parsers do. The line about semgrep in docs/DESIGN.md names the new values. A new file tests/unit/test_semgrep_severity_levels.py covers all seven values and three unknown ones.
+
+## Files changed
+
+- docs/DESIGN.md
+- src/security_checker/scanners/semgrep.py
+- tests/unit/test_semgrep_severity_levels.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 318-security-checker-271.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 271.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. The bug report asks for the new cases inside tests/unit/test_semgrep_parser.py. The chatbot put them in a new file to keep the patch free of collisions. A result with no severity at all now gives a warning and medium where the old code gave low with no warning.
+
+## Search words
+
+security-checker semgrep SEVERITY_MAP CRITICAL HIGH MEDIUM LOW severity low parse_semgrep unknown severity medium warning
+
+## The full patch
+
+`````diff
+diff --git a/docs/DESIGN.md b/docs/DESIGN.md
+index 869c899..841445d 100644
+--- a/docs/DESIGN.md
++++ b/docs/DESIGN.md
+@@ -551,7 +551,7 @@ v1 の最大のバグは **「ツールが失敗しても findings 0 件とし
+ 
+ | Scanner | 対象 | 主な正規化 |
+ |---|---|---|
+-| `semgrep` | SAST | `results[].extra.severity` (ERROR/WARNING/INFO) → Severity、`check_id` → rule_id、`extra.metadata.cwe` を Candidate.cwe に |
++| `semgrep` | SAST | `results[].extra.severity` (CRITICAL/HIGH/MEDIUM/LOW、旧形式の ERROR/WARNING/INFO) → Severity、`check_id` → rule_id、`extra.metadata.cwe` を Candidate.cwe に |
+ | `gitleaks` | Secret | `--report-format json`。**検出値(`Secret`/`Match`)は Candidate に載せない**(§19) |
+ | `osv-scanner` | 依存 CVE | `results[].packages[].vulnerabilities[]` を CVE 単位に展開。`database_specific.severity` と CVSS から Severity 決定 |
+ | `trivy` | IaC / 設定 | `config` スキャンモード。`Misconfigurations[]` を正規化 |
+diff --git a/src/security_checker/scanners/semgrep.py b/src/security_checker/scanners/semgrep.py
+index ac8f80c..d08cdc6 100644
+--- a/src/security_checker/scanners/semgrep.py
++++ b/src/security_checker/scanners/semgrep.py
+@@ -29,6 +29,10 @@ from security_checker.scanners.filters import is_excluded
+ CWE_RE = re.compile(r"CWE-\d+")
+ 
+ SEVERITY_MAP = {
++    "CRITICAL": Severity.CRITICAL,
++    "HIGH": Severity.HIGH,
++    "MEDIUM": Severity.MEDIUM,
++    "LOW": Severity.LOW,
+     "ERROR": Severity.HIGH,
+     "WARNING": Severity.MEDIUM,
+     "INFO": Severity.LOW,
+@@ -108,10 +112,14 @@ def parse_semgrep(
+         message = extra.get("message")
+         message_text = message.strip() if isinstance(message, str) else check_id
+         severity_raw = extra.get("severity")
+-        severity = SEVERITY_MAP.get(
+-            severity_raw.upper() if isinstance(severity_raw, str) else "",
+-            Severity.LOW,
+-        )
++        severity = SEVERITY_MAP.get(severity_raw.upper() if isinstance(severity_raw, str) else "")
++        if severity is None:
++            # 表に無い重大度を黙って low にしない (#271). osv・trivy と同じく不明は medium
++            warnings.append(
++                f"semgrep: {check_id} ({path}) の重大度 {severity_raw!r} は未知のため、"
++                "medium として扱います"
++            )
++            severity = Severity.MEDIUM
+         confidence_raw = metadata.get("confidence")
+         confidence = (
+             CONFIDENCE_MAP.get(confidence_raw.upper()) if isinstance(confidence_raw, str) else None
+diff --git a/tests/unit/test_semgrep_severity_levels.py b/tests/unit/test_semgrep_severity_levels.py
+new file mode 100644
+index 0000000..9d6cf81
+--- /dev/null
++++ b/tests/unit/test_semgrep_severity_levels.py
+@@ -0,0 +1,56 @@
++"""parse_semgrep: semgrep の重大度 7 種類の対応と、表に無い値の扱い (#271)."""
++
++from __future__ import annotations
++
++from pathlib import Path
++from typing import Any
++
++import pytest
++
++from security_checker.models.enums import Severity
++from security_checker.scanners.semgrep import parse_semgrep
++
++ROOT = Path("/repo")
++
++
++def _payload(severity: object) -> dict[str, Any]:
++    return {
++        "results": [
++            {
++                "check_id": "rules.example",
++                "path": "app.py",
++                "start": {"line": 3},
++                "end": {"line": 3},
++                "extra": {"severity": severity, "message": "m", "lines": "x = 1"},
++            }
++        ]
++    }
++
++
++@pytest.mark.parametrize(
++    ("raw", "expected"),
++    [
++        ("CRITICAL", Severity.CRITICAL),
++        ("HIGH", Severity.HIGH),
++        ("MEDIUM", Severity.MEDIUM),
++        ("LOW", Severity.LOW),
++        ("ERROR", Severity.HIGH),
++        ("WARNING", Severity.MEDIUM),
++        ("INFO", Severity.LOW),
++        ("critical", Severity.CRITICAL),
++    ],
++)
++def test_known_severity_is_mapped_without_a_warning(raw: str, expected: Severity) -> None:
++    candidates, warnings = parse_semgrep(_payload(raw), ROOT)
++
++    assert [candidate.severity_reported for candidate in candidates] == [expected]
++    assert warnings == []
++
++
++@pytest.mark.parametrize("raw", ["EXPERIMENT", "INVENTORY", None])
++def test_unknown_severity_becomes_medium_with_a_warning(raw: object) -> None:
++    candidates, warnings = parse_semgrep(_payload(raw), ROOT)
++
++    assert [candidate.severity_reported for candidate in candidates] == [Severity.MEDIUM]
++    assert len(warnings) == 1
++    assert "rules.example" in warnings[0]
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-319-security-checker-200.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-319-security-checker-200.md
+
+# Fix 319: security-checker: providers check starts a new event loop for every reviewer
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(cli): providers check が Reviewer ごとに asyncio.run を呼び、Provider を閉じる前にイベントループが変わる
+- Bug report: number 200 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/200))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/319-security-checker-200.patch](fixes/319-security-checker-200.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/319-security-checker-200.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-319-security-checker-200.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-319-security-checker-200.html
+
+## The bug
+
+providers_check in src/security_checker/cli.py calls asyncio.run once per reviewer. Each call closes its event loop while a provider may still hold connections that belong to that loop.
+
+## The fix
+
+The loop over the reviewers now runs inside one coroutine and providers_check calls asyncio.run once. The output per reviewer and the exit code are unchanged. A new file tests/unit/test_providers_check_single_event_loop.py replaces check_reviewer and expects both reviewers to be checked inside the same event loop.
+
+## Files changed
+
+- src/security_checker/cli.py
+- tests/unit/test_providers_check_single_event_loop.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 319-security-checker-200.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 200.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. The reviewers are still checked one after another. The bug report mentions asyncio.gather as an option and this patch does not use gather. The bug report also says that a provider is not closed before the loop ends. This patch does not add a close call.
+
+## Search words
+
+security-checker cli providers check asyncio.run event loop per reviewer closed loop provider aclose single loop
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/cli.py b/src/security_checker/cli.py
+index 6f0a497..dd227ab 100644
+--- a/src/security_checker/cli.py
++++ b/src/security_checker/cli.py
+@@ -855,17 +855,22 @@ def providers_check(
+             ExitCode.CONFIG_ERROR,
+         )
+     console = Console()
+-    failed = False
+-    for reviewer in reviewers:
+-        result = asyncio.run(check_reviewer(reviewer, probe=not no_probe))
+-        mark = "[green]✓[/green]" if result.ok else "[red]✗[/red]"
+-        console.print(f"{mark} [bold]{result.name}[/bold] ({result.transport})")
+-        for step in result.steps:
+-            step_mark = "[green]ok[/green]" if step.ok else "[red]NG[/red]"
+-            console.print(f"    {step.label:<8} {step_mark}  {step.detail}", highlight=False)
+-        for suggestion in result.suggestions:
+-            console.print(f"    [yellow]→[/yellow] {suggestion}", highlight=False)
+-        failed = failed or not result.ok
++    async def check_all() -> bool:
++        """全 Reviewer を 1 つのイベントループの中で順に確かめる (#200)."""
++        failed = False
++        for reviewer in reviewers:
++            result = await check_reviewer(reviewer, probe=not no_probe)
++            mark = "[green]✓[/green]" if result.ok else "[red]✗[/red]"
++            console.print(f"{mark} [bold]{result.name}[/bold] ({result.transport})")
++            for step in result.steps:
++                step_mark = "[green]ok[/green]" if step.ok else "[red]NG[/red]"
++                console.print(f"    {step.label:<8} {step_mark}  {step.detail}", highlight=False)
++            for suggestion in result.suggestions:
++                console.print(f"    [yellow]→[/yellow] {suggestion}", highlight=False)
++            failed = failed or not result.ok
++        return failed
++
++    failed = asyncio.run(check_all())
+     raise typer.Exit(code=int(ExitCode.EXECUTION_ERROR if failed else ExitCode.OK))
+ 
+ 
+diff --git a/tests/unit/test_providers_check_single_event_loop.py b/tests/unit/test_providers_check_single_event_loop.py
+new file mode 100644
+index 0000000..f051783
+--- /dev/null
++++ b/tests/unit/test_providers_check_single_event_loop.py
+@@ -0,0 +1,48 @@
++"""providers check: 全 Reviewer を 1 回の asyncio.run の中で確かめること (#200)."""
++
++from __future__ import annotations
++
++import asyncio
++from pathlib import Path
++from types import SimpleNamespace
++from typing import Any
++
++import pytest
++from typer.testing import CliRunner
++
++from security_checker import cli
++
++runner = CliRunner()
++
++CONFIG = (
++    "version: 1\n"
++    "scanners:\n  semgrep: { enabled: false }\n  gitleaks: { enabled: false }\n"
++    "reviewers:\n"
++    "  - name: r1\n    transport: http\n    dialect: openai_chat\n"
++    "    base_url: http://127.0.0.1:9/v1\n    model: m\n"
++    "  - name: r2\n    transport: http\n    dialect: openai_chat\n"
++    "    base_url: http://127.0.0.1:9/v1\n    model: m\n"
++)
++
++
++def test_two_reviewers_are_checked_inside_one_event_loop(
++    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
++) -> None:
++    (tmp_path / "security-checker.yml").write_text(CONFIG, encoding="utf-8")
++    loops: list[asyncio.AbstractEventLoop] = []
++
++    async def fake_check(reviewer: Any, *, probe: bool) -> Any:
++        loops.append(asyncio.get_running_loop())
++        return SimpleNamespace(
++            ok=True, name=reviewer.name, transport="http", steps=[], suggestions=[]
++        )
++
++    monkeypatch.setattr(cli, "check_reviewer", fake_check)
++
++    result = runner.invoke(cli.app, ["providers", "check", "--path", str(tmp_path)])
++
++    assert result.exit_code == 0
++    assert len(loops) == 2
++    assert loops[0] is loops[1]
++    assert "r1" in result.stdout
++    assert "r2" in result.stdout
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-32-kraft-1347.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-32-kraft-1347.md
+
+# Fix 32: kraft docs: the storage guide's policy.yaml block reads like a whole file
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: itsOmidKarami/kraft
+- Bug report title: Docs: the storage guide's policy.yaml block reads like a whole file
+- Bug report: number 1347 ([open the bug report](https://github.com/itsOmidKarami/kraft/issues/1347))
+- Project license: Apache-2.0
+- Language: Markdown (docs)
+- Test included: no
+- Patch file: [fixes/32-kraft-1347.patch](fixes/32-kraft-1347.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/32-kraft-1347.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-32-kraft-1347.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-32-kraft-1347.html
+
+## The bug
+
+The guide section Limit the disk worktrees use shows a storage block captioned config/policy.yaml. A reader can take the block for the whole file. Kraft refuses a policy.yaml that has no default key.
+
+## The fix
+
+docsite/content/3.guides/4.run/05.logs-and-disk-space.md now says in both places to edit the existing policy.yaml in ~/.kraft/config/ (or $KRAFT_HOME/config/) and that the storage block is already in the file commented out and to uncomment the block and not replace the file. The YAML examples and captions are kept.
+
+## Files changed
+
+- docsite/content/3.guides/4.run/05.logs-and-disk-space.md
+
+## How to use the fix
+
+1. Get a copy of the project itsOmidKarami/kraft.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 32-kraft-1347.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 1347.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- This fix changes documentation only so no test is included. The project's docs checks (just ci-checks) were not run. The bug report asks people to comment on the bug report before starting and the chatbot made no comment. Anyone who sends this fix should comment first.
+
+## Search words
+
+kraft docs logs-and-disk-space policy.yaml storage worktrees limit quota auto_cleanup default key uncomment KRAFT_HOME
+
+## The full patch
+
+`````diff
+diff --git a/docsite/content/3.guides/4.run/05.logs-and-disk-space.md b/docsite/content/3.guides/4.run/05.logs-and-disk-space.md
+index b701600..fcff66d 100644
+--- a/docsite/content/3.guides/4.run/05.logs-and-disk-space.md
++++ b/docsite/content/3.guides/4.run/05.logs-and-disk-space.md
+@@ -105,7 +105,13 @@ item's documents and session logs stay readable on its page.
+ _Added in 2.1_
+ 
+ Without a limit, worktrees use disk until you notice. Set one in `policy.yaml`
+-and Kraft tells you before the disk is full, and holds new starts at the limit:
++and Kraft tells you before the disk is full, and holds new starts at the limit.
++
++Edit the `policy.yaml` you already have, in `~/.kraft/config/` (or
++`$KRAFT_HOME/config/` if you set `KRAFT_HOME`). The `storage:` block is already
++in it, commented out: uncomment it and set your sizes. Don't replace the file
++with the block below. It is one part of the file, and Kraft refuses a
++`policy.yaml` without its `default:` key.
+ 
+ ```yaml [config/policy.yaml]
+ storage:
+@@ -167,7 +173,10 @@ preview refuses one: it has no worktree to reclaim.
+ 
+ An instance left running unattended can sit held with nobody to clean up. Add
+ `auto_cleanup` and Kraft archives finished items itself when worktrees pass
+-the limit:
++the limit. It goes in the same `storage:` block of your existing `policy.yaml`
++in `~/.kraft/config/` (or `$KRAFT_HOME/config/`). The seeded file has the
++`auto_cleanup` lines there too, commented out: uncomment them rather than
++replace the file with this block.
+ 
+ ```yaml [config/policy.yaml]
+ storage:
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-320-security-checker-290.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-320-security-checker-290.md
+
+# Fix 320: security-checker: internal Japanese docstrings are sent to the model inside the answer schema
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(review): 応答スキーマの description に pydantic の docstring（日本語の内部メモ）が入り、そのまま LLM に送られる
+- Bug report: number 290 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/290))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/320-security-checker-290.patch](fixes/320-security-checker-290.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/320-security-checker-290.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-320-security-checker-290.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-320-security-checker-290.html
+
+## The bug
+
+_harden in src/security_checker/review/structured.py removes title from the schema and keeps description. pydantic fills description from the docstrings of the classes so internal notes in Japanese go into the prompt and into the schema sent to the provider.
+
+## The fix
+
+_harden now also removes every description that is a text value. A field that is itself named description would stay because its value is a schema object. A new file tests/unit/test_verdict_schema_has_no_descriptions.py walks the schema and expects no description text.
+
+## Files changed
+
+- src/security_checker/review/structured.py
+- tests/unit/test_verdict_schema_has_no_descriptions.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 320-security-checker-290.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 290.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. The schema is pasted into the prompt so this patch changes the prompt text. The bug report offers an optional second step (English descriptions written with Field). This patch does not add that step. An existing test that compares the full schema may need an update.
+
+## Search words
+
+security-checker review structured verdict_schema _harden description docstring pydantic schema prompt json_schema
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/review/structured.py b/src/security_checker/review/structured.py
+index eb316a0..1947bdd 100644
+--- a/src/security_checker/review/structured.py
++++ b/src/security_checker/review/structured.py
+@@ -54,6 +54,9 @@ def _harden(node: Any) -> Any:
+             # 求める実装があるため、省略可能な項目も null 許容にしたうえで必須にする。
+             hardened["required"] = sorted(hardened["properties"])
+         hardened.pop("title", None)
++        # docstring 由来の description (内部メモ) をモデルに送らない (#290)
++        if isinstance(hardened.get("description"), str):
++            del hardened["description"]
+         return hardened
+     if isinstance(node, list):
+         return [_harden(item) for item in node]
+diff --git a/tests/unit/test_verdict_schema_has_no_descriptions.py b/tests/unit/test_verdict_schema_has_no_descriptions.py
+new file mode 100644
+index 0000000..b54a653
+--- /dev/null
++++ b/tests/unit/test_verdict_schema_has_no_descriptions.py
+@@ -0,0 +1,31 @@
++"""verdict_schema: docstring 由来の description をスキーマに残さないこと (#290)."""
++
++from __future__ import annotations
++
++from collections.abc import Iterator
++from typing import Any
++
++from security_checker.review.structured import verdict_schema
++
++
++def _descriptions(node: Any) -> Iterator[str]:
++    if isinstance(node, dict):
++        for key, value in node.items():
++            if key == "description" and isinstance(value, str):
++                yield value
++            else:
++                yield from _descriptions(value)
++    elif isinstance(node, list):
++        for item in node:
++            yield from _descriptions(item)
++
++
++def test_schema_sent_to_the_model_holds_no_description_text() -> None:
++    assert list(_descriptions(verdict_schema())) == []
++
++
++def test_schema_still_lists_the_judgement_fields() -> None:
++    """対になるケース. 項目そのものは消さない."""
++    properties = verdict_schema()["properties"]
++
++    assert {"vulnerable", "severity", "confidence", "reasoning"} <= set(properties)
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-321-security-checker-207.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-321-security-checker-207.md
+
+# Fix 321: security-checker: an unexpected exception ends with exit code 1 which also means a policy violation
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(cli): 想定外の例外が exit 1 になり、「ツールが壊れた」がポリシー違反と区別できない
+- Bug report: number 207 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/207))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/321-security-checker-207.patch](fixes/321-security-checker-207.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/321-security-checker-207.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-321-security-checker-207.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-321-security-checker-207.html
+
+## The bug
+
+main in src/security_checker/cli.py catches only SecurityCheckerError. Any other exception ends the program with a traceback and exit code 1 so a broken tool looks the same as a policy violation to a CI job.
+
+## The fix
+
+main now catches every other Exception and prints the traceback to standard error and ends with the execution error code (3). KeyboardInterrupt is not caught. A new file tests/unit/test_main_unexpected_exception_exit_code.py makes the app raise RuntimeError and expects exit code 3 and the error text on standard error.
+
+## Files changed
+
+- src/security_checker/cli.py
+- tests/unit/test_main_unexpected_exception_exit_code.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 321-security-checker-207.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 207.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. The bug report also asks to save the traceback into the trace folder when the folder is usable. This patch does not do that part. This patch and the patch of fix 304 on this shelf change neighbouring lines of main and do not apply together.
+
+## Search words
+
+security-checker cli main unexpected exception exit code 1 3 EXECUTION_ERROR traceback policy violation
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/cli.py b/src/security_checker/cli.py
+index 6f0a497..6b938fc 100644
+--- a/src/security_checker/cli.py
++++ b/src/security_checker/cli.py
+@@ -11,6 +11,7 @@ import json
+ import os
+ import shlex
+ import sys
++import traceback
+ from pathlib import Path
+ from typing import Annotated, Any, NoReturn
+ 
+@@ -984,6 +985,10 @@ def main() -> None:
+     except SecurityCheckerError as exc:  # pragma: no cover - 最後の砦
+         err_console.print(f"[bold red]エラー:[/bold red] {redact_known_patterns(str(exc))}")
+         sys.exit(int(exc.exit_code))
++    except Exception:
++        # 想定外の例外は「ツールが壊れた」(exit 3). ポリシー違反 (exit 1) と区別する (#207)
++        traceback.print_exc()
++        sys.exit(int(ExitCode.EXECUTION_ERROR))
+ 
+ 
+ if __name__ == "__main__":  # pragma: no cover
+diff --git a/tests/unit/test_main_unexpected_exception_exit_code.py b/tests/unit/test_main_unexpected_exception_exit_code.py
+new file mode 100644
+index 0000000..640c084
+--- /dev/null
++++ b/tests/unit/test_main_unexpected_exception_exit_code.py
+@@ -0,0 +1,23 @@
++"""main: 想定外の例外は exit 3 で終わり、スタックトレースを標準エラーに出すこと (#207)."""
++
++from __future__ import annotations
++
++import pytest
++
++from security_checker import cli
++from security_checker.errors import ExitCode
++
++
++def test_unexpected_exception_ends_with_the_execution_error_code(
++    monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
++) -> None:
++    def broken() -> None:
++        raise RuntimeError("scanner exploded")
++
++    monkeypatch.setattr(cli, "app", broken)
++
++    with pytest.raises(SystemExit) as excinfo:
++        cli.main()
++
++    assert excinfo.value.code == int(ExitCode.EXECUTION_ERROR)
++    assert "scanner exploded" in capsys.readouterr().err
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-322-security-checker-701.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-322-security-checker-701.md
+
+# Fix 322: security-checker: scanner error output goes into report.json with keys and proxy passwords in clear text
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(report): ScannerRun.stderr_excerpt を伏せずに report.json に書いている
+- Bug report: number 701 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/701))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/322-security-checker-701.patch](fixes/322-security-checker-701.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/322-security-checker-701.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-322-security-checker-701.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-322-security-checker-701.html
+
+## The bug
+
+excerpt in src/security_checker/scanners/base.py copies the first 2000 characters of the scanner stderr into stderr_excerpt as they are. The text can hold a token from a file that failed to parse or a proxy URL with a password and lands in report.json and the CI artifact.
+
+## The fix
+
+excerpt now passes the text through redact_known_patterns and masks the password part of scheme://user:password@host before cutting the text. The user name and the host stay. A new file tests/unit/test_scanner_stderr_excerpt_is_redacted.py covers a GitHub token and a proxy URL and a text with no secret.
+
+## Files changed
+
+- src/security_checker/scanners/base.py
+- tests/unit/test_scanner_stderr_excerpt_is_redacted.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 322-security-checker-701.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 701.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot ran a separate scratch copy of the URL pattern against six made-up lines and the pattern masked only the two passwords. The chatbot did not run the project's tests. The test assumes that redact_known_patterns hides at least part of a token that starts with ghp_.
+
+## Search words
+
+security-checker scanners base excerpt stderr_excerpt redact_known_patterns proxy url password report.json token leak
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/scanners/base.py b/src/security_checker/scanners/base.py
+index bb8f154..6f39125 100644
+--- a/src/security_checker/scanners/base.py
++++ b/src/security_checker/scanners/base.py
+@@ -8,6 +8,7 @@
+ from __future__ import annotations
+ 
+ import asyncio
++import re
+ import shutil
+ import subprocess
+ import time
+@@ -18,6 +19,7 @@ from typing import Any, ClassVar, Protocol
+ from pydantic import BaseModel, ConfigDict
+ 
+ from security_checker.config.schema import ScannerConfig
++from security_checker.context.redact import redact_known_patterns
+ from security_checker.models.candidate import Candidate
+ from security_checker.models.enums import Category, ScanStatus
+ from security_checker.scanners.untrusted import UntrustedOverrides
+@@ -157,13 +159,18 @@ def probe_command(command: str, version_args: tuple[str, ...] = ("--version",))
+     return ToolStatus(available=True, version=version)
+ 
+ 
++#: URL に埋め込まれた資格情報 (scheme://user:password@host) の password の部分 (#701)
++_URL_PASSWORD_RE = re.compile(r"(?P<head>[A-Za-z][A-Za-z0-9+.\-]*://[^\s/:@]+:)[^\s/@]+(?=@)")
++
++
+ def excerpt(data: bytes, limit: int = STDERR_EXCERPT_LIMIT) -> str | None:
+-    """stderr の先頭を安全に抜き出す."""
++    """stderr の先頭を安全に抜き出す. 既知形式のキーと URL のパスワードは伏せる (#701)."""
+     if not data:
+         return None
+     text = data.decode("utf-8", "replace").strip()
+     if not text:
+         return None
++    text = _URL_PASSWORD_RE.sub(r"\g<head>****", redact_known_patterns(text))
+     return text if len(text) <= limit else text[:limit] + " …(truncated)"
+ 
+ 
+diff --git a/tests/unit/test_scanner_stderr_excerpt_is_redacted.py b/tests/unit/test_scanner_stderr_excerpt_is_redacted.py
+new file mode 100644
+index 0000000..fc8c583
+--- /dev/null
++++ b/tests/unit/test_scanner_stderr_excerpt_is_redacted.py
+@@ -0,0 +1,24 @@
++"""excerpt: スキャナの stderr に含まれる既知形式のキーと URL のパスワードを伏せること (#701)."""
++
++from __future__ import annotations
++
++from security_checker.scanners.base import excerpt
++
++
++def test_known_key_and_url_password_are_masked() -> None:
++    key = "ghp_" + "a1B2" * 9
++    stderr = f"parse error near {key}\nproxy https://user:p4ssw0rd@proxy.example:8080 refused"
++
++    text = excerpt(stderr.encode())
++
++    assert text is not None
++    assert key not in text
++    assert "p4ssw0rd" not in text
++    assert "https://user:****@proxy.example:8080 refused" in text
++
++
++def test_text_without_secrets_is_unchanged() -> None:
++    """対になるケース. ポート番号や SSH 形式の URL は伏せない."""
++    stderr = b"  failed: https://example.com:8080/a@b and git@github.com:o/r.git\n"
++
++    assert excerpt(stderr) == "failed: https://example.com:8080/a@b and git@github.com:o/r.git"
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-323-security-checker-576.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-323-security-checker-576.md
+
+# Fix 323: security-checker: no test covers a scanner command that runs past its timeout
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: test(scanners): base.py の run_command で未テストの分岐をテストする（4 行）
+- Bug report: number 576 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/576))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/323-security-checker-576.patch](fixes/323-security-checker-576.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/323-security-checker-576.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-323-security-checker-576.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-323-security-checker-576.html
+
+## The bug
+
+run_command in src/security_checker/scanners/base.py kills the child process and returns a timed_out result when the command runs past timeout_s. No test ran those four lines.
+
+## The fix
+
+Tests only. A new file tests/unit/test_run_command_timeout.py starts a Python child that sleeps 60 seconds with a timeout of 1 second and expects timed_out to be true and no exit code and empty output.
+
+## Files changed
+
+- tests/unit/test_run_command_timeout.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 323-security-checker-576.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 576.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The test starts a real Python child process and takes about one second. The bug report asks for fakes in place of external commands and the chatbot treated the Python interpreter that runs the tests as acceptable. The chatbot did not run the tests or a coverage tool.
+
+## Search words
+
+security-checker scanners base run_command timeout TimeoutError kill wait timed_out CommandResult untested branch
+
+## The full patch
+
+`````diff
+diff --git a/tests/unit/test_run_command_timeout.py b/tests/unit/test_run_command_timeout.py
+new file mode 100644
+index 0000000..c5805a0
+--- /dev/null
++++ b/tests/unit/test_run_command_timeout.py
+@@ -0,0 +1,19 @@
++"""run_command: タイムアウトしたら子プロセスを止め、timed_out の結果を返すこと."""
++
++from __future__ import annotations
++
++import sys
++from pathlib import Path
++
++from security_checker.scanners.base import run_command
++
++
++async def test_command_that_outlives_the_timeout_is_reported_as_timed_out(tmp_path: Path) -> None:
++    argv = [sys.executable, "-c", "import time; time.sleep(60)"]
++
++    result = await run_command(argv, cwd=tmp_path, timeout_s=1)
++
++    assert result.timed_out is True
++    assert result.exit_code is None
++    assert result.stdout == b""
++    assert result.stderr == b""
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-324-security-checker-598.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-324-security-checker-598.md
+
+# Fix 324: security-checker: the PR summary comment says nothing about scanners that were skipped
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(github): PR コメントのサマリが skipped のスキャナを警告せず、未導入の観点が検査されていないことが分からない
+- Bug report: number 598 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/598))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/324-security-checker-598.patch](fixes/324-security-checker-598.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/324-security-checker-598.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-324-security-checker-598.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-324-security-checker-598.html
+
+## The bug
+
+_scanner_warnings in src/security_checker/github/comment.py warns only about failed scanners. A skipped scanner (not installed for example) gives no line so the PR summary hides that one kind of check did not run.
+
+## The fix
+
+_scanner_warnings now adds one line per skipped scanner with the scanner name and the reason when the run holds one. The lines for failed scanners are unchanged and come first. A new file tests/unit/test_github_comment_skipped_scanner.py covers skipped scanners with and without a reason and a failed scanner.
+
+## Files changed
+
+- src/security_checker/github/comment.py
+- tests/unit/test_github_comment_skipped_scanner.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 324-security-checker-598.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 598.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. The wording of the new line follows the example in the bug report.
+
+## Search words
+
+security-checker github comment _scanner_warnings skipped scanner not installed summary PR comment ScanStatus SKIPPED
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/github/comment.py b/src/security_checker/github/comment.py
+index 274992a..ab0a059 100644
+--- a/src/security_checker/github/comment.py
++++ b/src/security_checker/github/comment.py
+@@ -167,11 +167,17 @@ def _counts_line(report: Report) -> list[str]:
+ 
+ def _scanner_warnings(report: Report) -> list[str]:
+     """壊れた事実を隠さない (§7.2)."""
+-    return [
++    lines = [
+         f"⚠️ `{run.scanner}` が失敗したため、この観点の検査は行われていません。"
+         for run in report.scanners
+         if run.status is ScanStatus.FAILED
+     ]
++    # skipped (未導入など) も、検査していない観点として 1 行で知らせる (#598)
++    for run in report.scanners:
++        if run.status is ScanStatus.SKIPPED:
++            reason = f"（{md.text(run.reason)}）" if run.reason else ""
++            lines.append(f"⏭️ {md.code_span(run.scanner)} は実行されていません{reason}")
++    return lines
+ 
+ 
+ def _summary_block(finding: Finding) -> list[str]:
+diff --git a/tests/unit/test_github_comment_skipped_scanner.py b/tests/unit/test_github_comment_skipped_scanner.py
+new file mode 100644
+index 0000000..aa2bfa5
+--- /dev/null
++++ b/tests/unit/test_github_comment_skipped_scanner.py
+@@ -0,0 +1,43 @@
++"""sticky サマリ: skipped のスキャナを 1 行で知らせること (#598)."""
++
++from __future__ import annotations
++
++from security_checker.github.comment import _scanner_warnings
++from security_checker.models.enums import Category, ScanStatus
++from security_checker.models.report import ScannerRun
++from tests.factories import make_report
++
++
++def _run(name: str, status: ScanStatus, reason: str | None = None) -> ScannerRun:
++    return ScannerRun(scanner=name, category=Category.SAST, status=status, reason=reason)
++
++
++def test_skipped_scanner_is_listed_with_its_reason() -> None:
++    report = make_report(
++        [],
++        scanners=[
++            _run("semgrep", ScanStatus.OK),
++            _run("osv", ScanStatus.SKIPPED, "osv-scanner が見つかりません"),
++            _run("trivy", ScanStatus.SKIPPED),
++        ],
++    )
++
++    lines = _scanner_warnings(report)
++
++    assert lines == [
++        "⏭️ `osv` は実行されていません（osv-scanner が見つかりません）",
++        "⏭️ `trivy` は実行されていません",
++    ]
++
++
++def test_failed_scanner_keeps_its_warning_and_comes_first() -> None:
++    report = make_report(
++        [],
++        scanners=[_run("osv", ScanStatus.SKIPPED), _run("semgrep", ScanStatus.FAILED)],
++    )
++
++    lines = _scanner_warnings(report)
++
++    assert len(lines) == 2
++    assert lines[0].startswith("⚠️ `semgrep` が失敗したため")
++    assert lines[1] == "⏭️ `osv` は実行されていません"
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-325-security-checker-601.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-325-security-checker-601.md
+
+# Fix 325: security-checker: the PR summary calls false positives suppressed which reads like baseline suppression
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(github): サマリの「false positive (suppressed)」の表記が、baseline などの抑制と紛らわしい
+- Bug report: number 601 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/601))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/325-security-checker-601.patch](fixes/325-security-checker-601.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/325-security-checker-601.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-325-security-checker-601.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-325-security-checker-601.html
+
+## The bug
+
+_counts_line in src/security_checker/github/comment.py prints N false positive (suppressed). The word suppressed is also the word for candidates removed by the baseline or an ignore rule so a reader cannot tell the two apart and the real suppressed count is not shown.
+
+## The fix
+
+The count line now reads N false positive (PR には非表示) and a separate line shows 抑制 N 件 when candidates were suppressed (the wording the bug report gives). The example in docs/DESIGN.md uses the new wording. A new file tests/unit/test_github_comment_counts_wording.py covers both lines.
+
+## Files changed
+
+- docs/DESIGN.md
+- src/security_checker/github/comment.py
+- tests/unit/test_github_comment_counts_wording.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 325-security-checker-601.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 601.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. The new line for suppressed candidates appears only when the report holds findings. A scan with no review keeps its one-line output.
+
+## Search words
+
+security-checker github comment _counts_line false positive suppressed wording baseline ignore count PR summary
+
+## The full patch
+
+`````diff
+diff --git a/docs/DESIGN.md b/docs/DESIGN.md
+index 869c899..9fd98bf 100644
+--- a/docs/DESIGN.md
++++ b/docs/DESIGN.md
+@@ -1878,7 +1878,7 @@ HTML コメントのマーカー `<!-- security-checker:summary:v2 -->` で自
+ <!-- security-checker:summary:v2 -->
+ ## 🛡 AI Security Review
+ 
+-**1 confirmed** · 0 likely · **1 review required** · 10 false positive (suppressed)
++**1 confirmed** · 0 likely · **1 review required** · 10 false positive (PR には非表示)
+ Reviewers: `alpha`, `beta` · Aggregation: consensus (2 of 2)
+ ⚠️ trivy が失敗したため、設定ファイルの検査は行われていません。
+ 
+diff --git a/src/security_checker/github/comment.py b/src/security_checker/github/comment.py
+index 274992a..41ef521 100644
+--- a/src/security_checker/github/comment.py
++++ b/src/security_checker/github/comment.py
+@@ -140,7 +140,7 @@ def _counts_line(report: Report) -> list[str]:
+         f"**{counts.get('confirmed', 0)} confirmed**",
+         f"{counts.get('likely', 0)} likely",
+         f"**{counts.get('review_required', 0)} review required**",
+-        f"{counts.get('false_positive', 0)} false positive (suppressed)",
++        f"{counts.get('false_positive', 0)} false positive (PR には非表示)",
+     ]
+     lines = [" · ".join(parts)]
+     for status, label in (
+@@ -150,6 +150,9 @@ def _counts_line(report: Report) -> list[str]:
+     ):
+         if counts.get(status.value):
+             lines.append(f"⚠️ {label} {counts[status.value]} 件 (「問題なし」ではありません)")
++    if report.suppressed:
++        # 誤検知 (false positive) と、baseline / ignore による抑制を別の言葉で出す (#601)
++        lines.append(f"抑制 {len(report.suppressed)} 件")
+     reviewers = ", ".join(f"`{run.name}`" for run in report.reviewers)
+     strategy = next(
+         (f.aggregation.strategy for f in report.findings if f.aggregation is not None), None
+diff --git a/tests/unit/test_github_comment_counts_wording.py b/tests/unit/test_github_comment_counts_wording.py
+new file mode 100644
+index 0000000..e68a745
+--- /dev/null
++++ b/tests/unit/test_github_comment_counts_wording.py
+@@ -0,0 +1,38 @@
++"""sticky サマリの件数の行: 誤検知と抑制 (baseline / ignore) を別の言葉で出すこと (#601)."""
++
++from __future__ import annotations
++
++from security_checker.github.comment import _counts_line
++from security_checker.models.enums import FindingStatus
++from security_checker.models.finding import SuppressionReason
++from security_checker.models.report import SuppressedCandidate
++from tests.factories import make_candidate, make_finding, make_report
++
++
++def test_false_positives_and_suppressed_candidates_use_different_words() -> None:
++    candidate = make_candidate("c1")
++    suppressed = [
++        SuppressedCandidate(candidate=make_candidate("s1"), reason=SuppressionReason.BASELINE),
++        SuppressedCandidate(candidate=make_candidate("s2"), reason=SuppressionReason.IGNORE_FILE),
++    ]
++    report = make_report(
++        [candidate],
++        [make_finding(candidate, FindingStatus.FALSE_POSITIVE)],
++        suppressed=suppressed,
++    )
++
++    lines = [line.rstrip() for line in _counts_line(report)]
++
++    assert "1 false positive (PR には非表示)" in lines[0]
++    assert "(suppressed)" not in lines[0]
++    assert "抑制 2 件" in lines
++
++
++def test_no_suppressed_line_without_suppressed_candidates() -> None:
++    """対になるケース."""
++    candidate = make_candidate("c1")
++    report = make_report([candidate], [make_finding(candidate, FindingStatus.FALSE_POSITIVE)])
++
++    lines = [line.rstrip() for line in _counts_line(report)]
++
++    assert not any(line.startswith("抑制") for line in lines)
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-326-DL_bathy-37.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-326-DL_bathy-37.md
+
+# Fix 326: DL_bathy: set_reproducible switches cudnn.benchmark on which undoes deterministic training
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: buckai-observatory/DL_bathy
+- Bug report title: set_reproducible enables cudnn.benchmark, which undoes deterministic training
+- Bug report: number 37 ([open the bug report](https://github.com/buckai-observatory/DL_bathy/issues/37))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/326-DL_bathy-37.patch](fixes/326-DL_bathy-37.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/326-DL_bathy-37.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-326-DL_bathy-37.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-326-DL_bathy-37.html
+
+## The bug
+
+set_reproducible in dl_bathy/train.py sets torch.backends.cudnn.deterministic to True and on the next line sets cudnn.benchmark to True. With benchmark on cuDNN may pick a different algorithm from run to run.
+
+## The fix
+
+set_reproducible now sets cudnn.benchmark to False. A new file tests/test_set_reproducible.py calls the function and expects deterministic to be True and benchmark to be False.
+
+## Files changed
+
+- dl_bathy/train.py
+- tests/test_set_reproducible.py
+
+## How to use the fix
+
+1. Get a copy of the project buckai-observatory/DL_bathy.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 326-DL_bathy-37.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 37.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report also offers an optional call to torch.use_deterministic_algorithms. This patch does not add that call. Training on a GPU may run slower with benchmark off. The chatbot did not run the project's code or tests.
+
+## Search words
+
+DL_bathy set_reproducible cudnn.benchmark deterministic torch reproducible training seed
+
+## The full patch
+
+`````diff
+diff --git a/dl_bathy/train.py b/dl_bathy/train.py
+index 61c494f..6eef9df 100644
+--- a/dl_bathy/train.py
++++ b/dl_bathy/train.py
+@@ -57,7 +57,7 @@ def set_reproducible(seed=42):
+     torch.cuda.manual_seed(seed)
+     torch.cuda.manual_seed_all(seed)
+     torch.backends.cudnn.deterministic = True
+-    torch.backends.cudnn.benchmark     = True
++    torch.backends.cudnn.benchmark     = False
+ 
+ 
+ # =============================================================================
+diff --git a/tests/test_set_reproducible.py b/tests/test_set_reproducible.py
+new file mode 100644
+index 0000000..69188a5
+--- /dev/null
++++ b/tests/test_set_reproducible.py
+@@ -0,0 +1,13 @@
++import pytest
++
++torch = pytest.importorskip("torch")
++pytest.importorskip("segmentation_models_pytorch")
++
++from dl_bathy.train import set_reproducible
++
++
++def test_set_reproducible_keeps_cudnn_deterministic():
++    set_reproducible(7)
++
++    assert torch.backends.cudnn.deterministic is True
++    assert torch.backends.cudnn.benchmark is False
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-327-bastproxy-307.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-327-bastproxy-307.md
+
+# Fix 327: bastproxy: the Clients table shows the text Term Type in place of the terminal type of the client
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: endavis/bastproxy
+- Bug report title: bug: the Clients table shows the literal text "Term Type" instead of the client's terminal type
+- Bug report: number 307 ([open the bug report](https://github.com/endavis/bastproxy/issues/307))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/327-bastproxy-307.patch](fixes/327-bastproxy-307.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/327-bastproxy-307.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-327-bastproxy-307.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-327-bastproxy-307.html
+
+## The bug
+
+_api_client_list_formatted in src/bastproxy/plugins/core/clients/plugin/_clients.py fills the Term Type column with the fixed text Term Type for every client.
+
+## The fix
+
+The column now shows client.writer.get_extra_info("TERM") and shows - when the client reported no terminal type (the behaviour the bug report asks for). The stub client of the existing test file gains a writer and a new file tests/plugins/core/clients/test_clients_term_type.py covers a client that reported xterm and a client that reported nothing.
+
+## Files changed
+
+- src/bastproxy/plugins/core/clients/plugin/_clients.py
+- tests/plugins/core/clients/test_clients_formatted.py
+- tests/plugins/core/clients/test_clients_term_type.py
+
+## How to use the fix
+
+1. Get a copy of the project endavis/bastproxy.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 327-bastproxy-307.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 307.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not run the project's code or tests. The new tests import the stub helper from the existing test file test_clients_formatted.py.
+
+## Search words
+
+bastproxy clients show Term Type column terminal type TTYPE telnetlib3 get_extra_info TERM
+
+## The full patch
+
+`````diff
+diff --git a/src/bastproxy/plugins/core/clients/plugin/_clients.py b/src/bastproxy/plugins/core/clients/plugin/_clients.py
+index b300601..3d4662e 100644
+--- a/src/bastproxy/plugins/core/clients/plugin/_clients.py
++++ b/src/bastproxy/plugins/core/clients/plugin/_clients.py
+@@ -297,7 +297,7 @@ class ClientPlugin(BasePlugin):
+                 "state": "Active",
+                 "address": client.addr,
+                 "port": client.port,
+-                "term_type": "Term Type",
++                "term_type": client.writer.get_extra_info("TERM") or "-",
+                 "connected": client.connected_length,
+                 "view_only": str(client.view_only),
+             }
+diff --git a/tests/plugins/core/clients/test_clients_formatted.py b/tests/plugins/core/clients/test_clients_formatted.py
+index 0769296..9338fbb 100644
+--- a/tests/plugins/core/clients/test_clients_formatted.py
++++ b/tests/plugins/core/clients/test_clients_formatted.py
+@@ -16,7 +16,13 @@ def _stub(banned: dict[str, Any] | None = None, permbanips: list[str] | None = N
+     stub = MagicMock()
+     stub.plugin_id = PID
+     stub.clients = {
+-        "uuid1": SimpleNamespace(addr="10.0.0.5", port=4242, connected_length="1m", view_only=False)
++        "uuid1": SimpleNamespace(
++            addr="10.0.0.5",
++            port=4242,
++            connected_length="1m",
++            view_only=False,
++            writer=SimpleNamespace(get_extra_info=lambda _name: None),
++        )
+     }
+     stub.banned = banned or {}
+ 
+diff --git a/tests/plugins/core/clients/test_clients_term_type.py b/tests/plugins/core/clients/test_clients_term_type.py
+new file mode 100644
+index 0000000..4ed3ef5
+--- /dev/null
++++ b/tests/plugins/core/clients/test_clients_term_type.py
+@@ -0,0 +1,38 @@
++"""Tests for the Term Type column of the Clients table (#307)."""
++
++from types import SimpleNamespace
++
++from bastproxy.plugins.core.clients.plugin._clients import ClientPlugin
++from tests.plugins.core.clients.test_clients_formatted import _stub
++
++
++def _client(term: str | None) -> SimpleNamespace:
++    return SimpleNamespace(
++        addr="::1",
++        port=49276,
++        connected_length="18s",
++        view_only=False,
++        writer=SimpleNamespace(get_extra_info=lambda name: term if name == "TERM" else None),
++    )
++
++
++def _client_row(term: str | None) -> str:
++    stub = _stub()
++    stub.clients = {"uuid1": _client(term)}
++    rows = [line for line in ClientPlugin._api_client_list_formatted(stub) if "49276" in line]
++    assert len(rows) == 1
++    return rows[0]
++
++
++def test_reported_terminal_type_is_shown() -> None:
++    row = _client_row("xterm")
++
++    assert "xterm" in row
++    assert "Term Type" not in row
++
++
++def test_missing_terminal_type_is_a_dash() -> None:
++    row = _client_row(None)
++
++    assert "Term Type" not in row
++    assert "-" in row
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-328-eDB-108.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-328-eDB-108.md
+
+# Fix 328: eDB: the key-value prefix scan treats _ and % as wildcards and ignores letter case
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: embeddedos-org/eDB
+- Bug report title: KV prefix scan treats `_` and `%` as wildcards and ignores case: list_keys("user_") also returns userX, users and User_2
+- Bug report: number 108 ([open the bug report](https://github.com/embeddedos-org/eDB/issues/108))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/328-eDB-108.patch](fixes/328-eDB-108.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/328-eDB-108.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-328-eDB-108.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-328-eDB-108.html
+
+## The bug
+
+KeyValueStore.list_keys in src/edb/core/keyvalue.py filters with SQL LIKE and does not escape the prefix. list_keys("user_") also returns userX and users and User_2 because _ matches any character and LIKE ignores the case of ASCII letters.
+
+## The fix
+
+list_keys now compares the first characters of the key with the prefix through substr(key 1 n) = prefix. The comparison is exact and case sensitive and has no wildcard. A new file tests/unit/test_unit_kv_prefix_exact.py uses the six keys and the three prefixes from the bug report.
+
+## Files changed
+
+- src/edb/core/keyvalue.py
+- tests/unit/test_unit_kv_prefix_exact.py
+
+## How to use the fix
+
+1. Get a copy of the project embeddedos-org/eDB.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 328-eDB-108.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 108.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot ran the same SQL against a real SQLite database in a separate scratch script and got the three expected lists from the bug report. The chatbot did not run the project's code or tests. A full scan of the table now happens for a prefix because substr cannot use the key index.
+
+## Search words
+
+eDB KeyValueStore list_keys prefix LIKE underscore percent wildcard case insensitive kv keys
+
+## The full patch
+
+`````diff
+diff --git a/src/edb/core/keyvalue.py b/src/edb/core/keyvalue.py
+index a98baf6..2b204bf 100644
+--- a/src/edb/core/keyvalue.py
++++ b/src/edb/core/keyvalue.py
+@@ -76,8 +76,10 @@ class KeyValueStore:
+         now = time.time()
+         if prefix:
+             rows = self._e.execute(
+-                "SELECT key FROM _kv WHERE key LIKE ? AND (expires_at IS NULL OR expires_at >= ?)",
+-                (prefix + "%", now),
++                # exact, case-sensitive prefix match: LIKE would treat _ and % as wildcards
++                "SELECT key FROM _kv WHERE substr(key, 1, ?) = ? "
++                "AND (expires_at IS NULL OR expires_at >= ?)",
++                (len(prefix), prefix, now),
+             ).fetchall()
+         else:
+             rows = self._e.execute(
+diff --git a/tests/unit/test_unit_kv_prefix_exact.py b/tests/unit/test_unit_kv_prefix_exact.py
+new file mode 100644
+index 0000000..e8da5bb
+--- /dev/null
++++ b/tests/unit/test_unit_kv_prefix_exact.py
+@@ -0,0 +1,29 @@
++import pytest
++
++from edb.core.engine import StorageEngine
++from edb.core.keyvalue import KeyValueStore
++
++
++@pytest.fixture
++def kv_store():
++    store = KeyValueStore(StorageEngine(":memory:"))
++    for key in ["user_1", "userX", "User_2", "users", "a%b", "abc"]:
++        store.set(key, 1)
++    return store
++
++
++@pytest.mark.parametrize(
++    ("prefix", "expected"),
++    [
++        ("user_", ["user_1"]),
++        ("User", ["User_2"]),
++        ("a%", ["a%b"]),
++        ("user", ["userX", "user_1", "users"]),
++    ],
++)
++def test_list_keys_matches_the_prefix_exactly(kv_store, prefix, expected):
++    assert sorted(kv_store.list_keys(prefix)) == expected
++
++
++def test_list_keys_without_a_prefix_returns_every_key(kv_store):
++    assert len(kv_store.list_keys()) == 6
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-329-security-checker-209.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-329-security-checker-209.md
+
+# Fix 329: security-checker: init --stdout mixes the detection list into the YAML on standard output
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(cli): `init --stdout` が検出結果の一覧も標準出力に書き、`> security-checker.yml` が YAML として読めない
+- Bug report: number 209 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/209))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/329-security-checker-209.patch](fixes/329-security-checker-209.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/329-security-checker-209.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-329-security-checker-209.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-329-security-checker-209.html
+
+## The bug
+
+init in src/security_checker/cli.py prints the list of detected tools to standard output and then prints the generated YAML to the same stream when --stdout is set. Redirecting the output to a file gives a file that is not valid YAML.
+
+## The fix
+
+With --stdout the detection list and every other message of init now go to standard error and only the YAML goes to standard output. Without --stdout nothing changes. A new file tests/unit/test_init_stdout_only_yaml.py runs the command from the bug report and expects standard output to parse as YAML.
+
+## Files changed
+
+- src/security_checker/cli.py
+- tests/unit/test_init_stdout_only_yaml.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 329-security-checker-209.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 209.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. The test uses the command line from the bug report and assumes that the command needs no answer from a person.
+
+## Search words
+
+security-checker cli init --stdout YAML detections standard output stderr redirect invalid yaml
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/cli.py b/src/security_checker/cli.py
+index 6f0a497..d7436c2 100644
+--- a/src/security_checker/cli.py
++++ b/src/security_checker/cli.py
+@@ -550,7 +550,8 @@ def init(
+     root = path.expanduser().resolve()
+     if not root.is_dir():
+         _fail(f"ディレクトリが見つかりません: {path}", ExitCode.CONFIG_ERROR)
+-    console = Console()
++    # --stdout では YAML だけを標準出力に出し、検出結果の一覧などは標準エラーに回す (#209)
++    console = Console(stderr=True) if stdout else Console()
+ 
+     usable = _print_detections(console, detect_all())
+     blocks: list[dict[str, Any]] = []
+diff --git a/tests/unit/test_init_stdout_only_yaml.py b/tests/unit/test_init_stdout_only_yaml.py
+new file mode 100644
+index 0000000..9b7b547
+--- /dev/null
++++ b/tests/unit/test_init_stdout_only_yaml.py
+@@ -0,0 +1,21 @@
++"""init --stdout: 標準出力には YAML だけを出し、検出結果の一覧は標準エラーに回すこと (#209)."""
++
++from __future__ import annotations
++
++from pathlib import Path
++
++import yaml
++from typer.testing import CliRunner
++
++from security_checker.cli import app
++
++runner = CliRunner()
++
++
++def test_stdout_holds_only_the_generated_yaml(tmp_path: Path) -> None:
++    result = runner.invoke(app, ["init", str(tmp_path), "--command", "mycmd --x", "--stdout"])
++
++    assert result.exit_code == 0
++    assert "環境を検出しています" not in result.stdout
++    assert "環境を検出しています" in result.stderr
++    assert isinstance(yaml.safe_load(result.stdout), dict)
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-33-dawnmere-16.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-33-dawnmere-16.md
+
+# Fix 33: dawnmere: uninstall says 'add this by hand' for a config file with comments and does not say what to remove
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Hadeva-Dev/dawnmere
+- Bug report title: uninstall: for a config file with comments, say exactly what to remove
+- Bug report: number 16 ([open the bug report](https://github.com/Hadeva-Dev/dawnmere/issues/16))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/33-dawnmere-16.patch](fixes/33-dawnmere-16.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/33-dawnmere-16.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-33-dawnmere-16.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-33-dawnmere-16.html
+
+## The bug
+
+dawnmere uninstall leaves a config file alone when the file has comments. The printed line reused the wording from setup (add this by hand) and did not name the entry to take out.
+
+## The fix
+
+unplan() in cli/src/lflabs_memory_cli/apps.py now turns the skip reason into uninstall wording that names what to remove: the lflabs-memory key under mcpServers for an MCP file and the mcp_servers.lflabs-memory table for the Codex file and the hooks whose command runs lflabs-memory for a hooks file. uninstall.py prints that text. Setup's wording is untouched. test_uninstall_leaves_jsonc_alone checks the new wording and a new test covers a hooks file.
+
+## Files changed
+
+- cli/src/lflabs_memory_cli/apps.py
+- cli/src/lflabs_memory_cli/uninstall.py
+- cli/tests/test_uninstall.py
+
+## How to use the fix
+
+1. Get a copy of the project Hadeva-Dev/dawnmere.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 33-dawnmere-16.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 16.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The printed line is: ~/.cursor/mcp.json is not plain JSON (comments?), so it was left alone: remove "lflabs-memory" from "mcpServers" by hand. The bug report gives its wording only as an example so the exact words are the chatbot's choice. The bug report says the tests need an engine project that is not public yet. Nobody ran the tests.
+
+## Search words
+
+dawnmere uninstall jsonc comments left alone add this by hand remove lflabs-memory mcpServers hooks.json Cursor Codex
+
+## The full patch
+
+`````diff
+diff --git a/cli/src/lflabs_memory_cli/apps.py b/cli/src/lflabs_memory_cli/apps.py
+index 1641d35..1029a3c 100644
+--- a/cli/src/lflabs_memory_cli/apps.py
++++ b/cli/src/lflabs_memory_cli/apps.py
+@@ -246,6 +246,23 @@ def _drop_toml(text, block):
+     return out, removed
+ 
+ 
++def _by_hand(entry):
++    """What to take out of a file that could not be rewritten, named so the user can find it."""
++    kind = entry["kind"]
++    if kind == "codex-toml":
++        return f"remove the [mcp_servers.{SERVER}] table by hand"
++    if kind == "mcp-json":
++        return f'remove "{SERVER}" from "{entry.get("key", "mcpServers")}" by hand'
++    return f"remove the hooks whose command runs {ENGINE} by hand"
++
++
++def _left_alone(skip, entry):
++    """A Skip in uninstall's words. The reason is kept; setup's "add this by hand" ending is replaced by what to
++    remove."""
++    why = str(skip).split(": left alone")[0]
++    return f"{why}, so it was left alone: {_by_hand(entry)}"
++
++
+ def unplan(entry, h=None):
+     """The plan that takes our entry out of one file (entry: an install.json file record, or one found by discovery:
+     {"path", "kind", "added", "created"})."""
+@@ -282,7 +299,7 @@ def unplan(entry, h=None):
+         return Plan(app, kind, path, "remove", f"remove {n} memory hook" + ("s" if n > 1 else ""),
+                     new=edits.dump_json(new, old), old=old)
+     except Skip as e:
+-        return Plan(app, kind, path, "error", str(e))
++        return Plan(app, kind, path, "error", _left_alone(e, entry))
+ 
+ 
+ def discover(h=None):
+diff --git a/cli/src/lflabs_memory_cli/uninstall.py b/cli/src/lflabs_memory_cli/uninstall.py
+index 01d9ef3..608712f 100644
+--- a/cli/src/lflabs_memory_cli/uninstall.py
++++ b/cli/src/lflabs_memory_cli/uninstall.py
+@@ -62,7 +62,7 @@ def _file(entry, rep):
+     if p.state == "gone":
+         return rep.row(label, "gone", f"{short(path)}: {p.note}")
+     if p.state == "error":
+-        return rep.row(label, "error", f"{short(path)}: {p.note}; remove the {SERVER} entries by hand")
++        return rep.row(label, "error", f"{short(path)} {p.note}")
+     try:
+         backup = edits.write(path, p.new, p.old)
+     except edits.Skip as e:
+diff --git a/cli/tests/test_uninstall.py b/cli/tests/test_uninstall.py
+index dae98f9..0fcae5c 100644
+--- a/cli/tests/test_uninstall.py
++++ b/cli/tests/test_uninstall.py
+@@ -113,7 +113,27 @@ def test_uninstall_leaves_jsonc_alone(mac):
+     out = []
+     assert uninstall.main(out=out.append) == 1
+     assert (home / ".cursor/mcp.json").read_text() == jsonc
+-    assert "by hand" in "\n".join(out)
++    said = "\n".join(out)
++    assert ('.cursor/mcp.json is not plain JSON (comments?), so it was left alone: '
++            'remove "lflabs-memory" from "mcpServers" by hand') in said
++    assert "add this by hand" not in said, "that is setup's wording"
++
++
++def test_uninstall_names_the_hooks_to_remove_from_a_jsonc_hooks_file(mac):
++    home = mac.home
++    seed(home)
++    fake_setup(home)
++    layout.install_json().unlink()
++    jsonc = ('// mine\n{"version": 1, "hooks": {"sessionStart": '
++             '[{"command": "lflabs-memory hook-cursor-start", "timeout": 10}]}}\n')
++    (home / ".cursor/hooks.json").write_text(jsonc)
++    out = []
++    assert uninstall.main(out=out.append) == 1
++    assert (home / ".cursor/hooks.json").read_text() == jsonc
++    said = "\n".join(out)
++    assert ".cursor/hooks.json is not plain JSON (comments?), so it was left alone: " \
++           "remove the hooks whose command runs lflabs-memory by hand" in said
++    assert "add this by hand" not in said and "add the hook by hand" not in said
+ 
+ 
+ def test_uninstall_asks_before_deleting_memory(mac, monkeypatch):
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-330-security-checker-214.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-330-security-checker-214.md
+
+# Fix 330: security-checker: providers check and baseline update hide the warnings about settings that have no effect
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(cli): `providers check` と `baseline update` が設定の警告（受け付けたが効かない項目）を表示しない
+- Bug report: number 214 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/214))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/330-security-checker-214.patch](fixes/330-security-checker-214.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/330-security-checker-214.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-330-security-checker-214.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-330-security-checker-214.html
+
+## The bug
+
+load_config collects warnings about settings that are accepted and have no effect. scan and review and config show and eval show them. providers_check and baseline_update in src/security_checker/cli.py show them nowhere so a mistyped reviewer setting gets a green check mark.
+
+## The fix
+
+A new helper _print_config_warnings prints the warnings to standard error and both commands call the helper right after loading the settings. A new file tests/unit/test_cli_config_warnings_providers_check_baseline_update.py uses the reviewer from the bug report (an http reviewer with a command) and expects the warning from both commands.
+
+## Files changed
+
+- src/security_checker/cli.py
+- tests/unit/test_cli_config_warnings_providers_check_baseline_update.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 330-security-checker-214.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 214.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. The bug report also asks to use one shared function in every command that loads the settings. This patch adds the function and uses the function in the two commands that showed no warnings. The other commands keep their own code. This patch and the patch of fix 307 on this shelf change neighbouring lines of providers_check and do not apply together.
+
+## Search words
+
+security-checker cli providers check baseline update loaded.warnings config warnings stderr unimplemented settings
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/cli.py b/src/security_checker/cli.py
+index 6f0a497..bb41fcf 100644
+--- a/src/security_checker/cli.py
++++ b/src/security_checker/cli.py
+@@ -497,6 +497,12 @@ def _reviewer_block(name: str, command: list[str]) -> dict[str, Any]:
+     }
+ 
+ 
++def _print_config_warnings(loaded: LoadedConfig) -> None:
++    """受け付けたが効かない設定の警告を標準エラーに出す (P9, #214)."""
++    for message in loaded.warnings:
++        err_console.print(f"[yellow]警告[/yellow]: {message}", highlight=False)
++
++
+ def _print_detections(console: Console, detections: list[Detection]) -> list[Detection]:
+     """検出結果を表示する. 推奨マークは付けず、検出順のまま並べる (§9.8)."""
+     console.print("環境を検出しています…\n")
+@@ -697,6 +703,7 @@ def baseline_update(
+     if not root.is_dir():
+         _fail(f"検査対象が見つかりません: {path}", ExitCode.CONFIG_ERROR)
+     loaded = _load(root, config_path, None, {})
++    _print_config_warnings(loaded)
+     config_dir = loaded.config_path.parent if loaded.config_path is not None else root
+     configured = loaded.config.policy.baseline
+     destination = output or (config_dir / (configured or DEFAULT_BASELINE))
+@@ -848,6 +855,7 @@ def providers_check(
+     """
+     root = path.expanduser().resolve()
+     loaded = _load(root, config_path, None, {})
++    _print_config_warnings(loaded)
+     reviewers = [r for r in loaded.config.reviewers if name is None or r.name == name]
+     if not reviewers:
+         _fail(
+diff --git a/tests/unit/test_cli_config_warnings_providers_check_baseline_update.py b/tests/unit/test_cli_config_warnings_providers_check_baseline_update.py
+new file mode 100644
+index 0000000..c697064
+--- /dev/null
++++ b/tests/unit/test_cli_config_warnings_providers_check_baseline_update.py
+@@ -0,0 +1,52 @@
++"""providers check / baseline update: 受け付けたが効かない設定の警告を出すこと (#214)."""
++
++from __future__ import annotations
++
++from pathlib import Path
++from types import SimpleNamespace
++from typing import Any
++
++import pytest
++from typer.testing import CliRunner
++
++from security_checker import cli
++
++runner = CliRunner()
++
++CONFIG = (
++    "version: 1\n"
++    "scanners:\n  semgrep: { enabled: false }\n  gitleaks: { enabled: false }\n"
++    "reviewers:\n"
++    "  - name: r1\n    transport: http\n    dialect: openai_chat\n"
++    "    base_url: http://127.0.0.1:9/v1\n    model: m\n"
++    "    command: [\"x\"]\n"
++)
++
++
++def test_providers_check_prints_the_config_warnings(
++    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
++) -> None:
++    (tmp_path / "security-checker.yml").write_text(CONFIG, encoding="utf-8")
++
++    async def fake_check(reviewer: Any, *, probe: bool) -> Any:
++        return SimpleNamespace(
++            ok=True, name=reviewer.name, transport="http", steps=[], suggestions=[]
++        )
++
++    monkeypatch.setattr(cli, "check_reviewer", fake_check)
++
++    result = runner.invoke(
++        cli.app, ["providers", "check", "--path", str(tmp_path), "--no-probe"]
++    )
++
++    assert "警告" in result.stderr
++    assert "command" in result.stderr
++
++
++def test_baseline_update_prints_the_config_warnings(tmp_path: Path) -> None:
++    (tmp_path / "security-checker.yml").write_text(CONFIG, encoding="utf-8")
++
++    result = runner.invoke(cli.app, ["baseline", "update", str(tmp_path)])
++
++    assert "警告" in result.stderr
++    assert "command" in result.stderr
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-331-security-checker-613.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-331-security-checker-613.md
+
+# Fix 331: security-checker: the warning about files written by a reviewer stops at 20 and hides how many more there are
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: feat(providers): process transport の書き込み検知で、20 件を超えた分の件数も報告する
+- Bug report: number 613 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/613))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/331-security-checker-613.patch](fixes/331-security-checker-613.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/331-security-checker-613.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-331-security-checker-613.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-331-security-checker-613.html
+
+## The bug
+
+created_paths in src/security_checker/providers/process/sandbox.py stops listing after 20 entries and does not say whether more exist. A reviewer that wrote hundreds of files gives the same warning as one that wrote 20.
+
+## The fix
+
+created_paths now counts every entry and adds one last entry such as ほか 5 件 when more than 20 exist. The first 20 entries are unchanged. A new file tests/unit/test_created_paths_reports_the_rest.py covers 25 files and exactly 20 files.
+
+## Files changed
+
+- src/security_checker/providers/process/sandbox.py
+- tests/unit/test_created_paths_reports_the_rest.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 331-security-checker-613.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 613.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. The last entry is a count and not a path. The two callers the chatbot found join the entries into a warning text and store the list in the trace.
+
+## Search words
+
+security-checker providers process sandbox created_paths CREATED_PATHS_LIMIT 20 remaining count warning reviewer wrote files
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/providers/process/sandbox.py b/src/security_checker/providers/process/sandbox.py
+index c5c8d73..fc85ae2 100644
+--- a/src/security_checker/providers/process/sandbox.py
++++ b/src/security_checker/providers/process/sandbox.py
+@@ -171,11 +171,15 @@ def created_paths(cwd: Path) -> tuple[str, ...]:
+     (§25.2 の契約テスト 9 番)。絶対パスでこの外に書かれた場合は検知できない。
+     """
+     found: list[str] = []
++    total = 0
+     for path in sorted(cwd.rglob("*")):
+-        suffix = "/" if path.is_dir() else ""
+-        found.append(path.relative_to(cwd).as_posix() + suffix)
+-        if len(found) >= CREATED_PATHS_LIMIT:
+-            break
++        total += 1
++        if len(found) < CREATED_PATHS_LIMIT:
++            suffix = "/" if path.is_dir() else ""
++            found.append(path.relative_to(cwd).as_posix() + suffix)
++    if total > CREATED_PATHS_LIMIT:
++        # 上限を超えた分は件数だけを知らせる (#613)
++        found.append(f"ほか {total - CREATED_PATHS_LIMIT} 件")
+     return tuple(found)
+ 
+ 
+diff --git a/tests/unit/test_created_paths_reports_the_rest.py b/tests/unit/test_created_paths_reports_the_rest.py
+new file mode 100644
+index 0000000..a86102c
+--- /dev/null
++++ b/tests/unit/test_created_paths_reports_the_rest.py
+@@ -0,0 +1,32 @@
++"""created_paths: 上限を超えた分の件数も最後の 1 件として返すこと (#613)."""
++
++from __future__ import annotations
++
++from pathlib import Path
++
++from security_checker.providers.process.sandbox import CREATED_PATHS_LIMIT, created_paths
++
++
++def _fill(cwd: Path, count: int) -> None:
++    for index in range(count):
++        (cwd / f"file{index:03d}.txt").write_text("x", encoding="utf-8")
++
++
++def test_more_files_than_the_limit_end_with_the_remaining_count(tmp_path: Path) -> None:
++    _fill(tmp_path, CREATED_PATHS_LIMIT + 5)
++
++    found = created_paths(tmp_path)
++
++    assert len(found) == CREATED_PATHS_LIMIT + 1
++    assert found[0] == "file000.txt"
++    assert found[-1] == "ほか 5 件"
++
++
++def test_exactly_the_limit_has_no_extra_entry(tmp_path: Path) -> None:
++    """対になるケース."""
++    _fill(tmp_path, CREATED_PATHS_LIMIT)
++
++    found = created_paths(tmp_path)
++
++    assert len(found) == CREATED_PATHS_LIMIT
++    assert all(name.startswith("file") for name in found)
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-332-security-checker-597.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-332-security-checker-597.md
+
+# Fix 332: security-checker: the PR summary says no problems when every review failed
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: Sh1n1230/security-checker
+- Bug report title: fix(github): レビューが全件失敗 (error / not_reviewed) だと has_problems が偽になり、PR にコメントが付かない
+- Bug report: number 597 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/597))
+- Project license: MIT
+- Language: Python
+- Test included: yes
+- Patch file: [fixes/332-security-checker-597.patch](fixes/332-security-checker-597.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/332-security-checker-597.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-332-security-checker-597.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-332-security-checker-597.html
+
+## The bug
+
+has_problems and render_summary in src/security_checker/github/comment.py look only at confirmed and likely and review required findings. When every candidate ended as error or not reviewed or inconclusive the summary shows the green no problems line and the comment may not be posted at all.
+
+## The fix
+
+has_problems is now true when at least one finding is error or not reviewed or inconclusive. In that case the body shows a warning line that says some candidates could not be reviewed in place of the green line. A new file tests/unit/test_github_comment_all_reviews_failed.py covers the three states and a report with only false positives.
+
+## Files changed
+
+- src/security_checker/github/comment.py
+- tests/unit/test_github_comment_all_reviews_failed.py
+
+## How to use the fix
+
+1. Get a copy of the project Sh1n1230/security-checker.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 332-security-checker-597.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 597.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. The wording of the warning line follows the bug report.
+
+## Search words
+
+security-checker github comment has_problems render_summary error not_reviewed inconclusive no problems all reviews failed
+
+## The full patch
+
+`````diff
+diff --git a/src/security_checker/github/comment.py b/src/security_checker/github/comment.py
+index 274992a..6afafef 100644
+--- a/src/security_checker/github/comment.py
++++ b/src/security_checker/github/comment.py
+@@ -95,10 +95,19 @@ def visible_findings(report: Report) -> list[Finding]:
+ def has_problems(report: Report) -> bool:
+     """サマリで「問題あり」として扱うか. 判定前の候補 (scan のみ) も含める."""
+     if report.findings:
+-        return bool(visible_findings(report))
++        return bool(visible_findings(report)) or _has_unreviewed(report)
+     return bool(report.candidates)
+ 
+ 
++def _has_unreviewed(report: Report) -> bool:
++    """レビューできなかった候補があるか. あれば「問題なし」とは言えない (#597)."""
++    unreviewed = (FindingStatus.ERROR, FindingStatus.NOT_REVIEWED, FindingStatus.INCONCLUSIVE)
++    return any(
++        finding.suppressed is None and finding.status in unreviewed
++        for finding in report.findings
++    )
++
++
+ # --- sticky サマリ ---------------------------------------------------------------
+ 
+ 
+@@ -111,7 +120,9 @@ def render_summary(report: Report, *, report_url: str | None = None) -> str:
+ 
+     if report.findings:
+         shown = visible_findings(report)
+-        if not shown:
++        if not shown and _has_unreviewed(report):
++            lines += ["⚠️ レビューできなかった候補があります。", ""]
++        elif not shown:
+             lines += ["✅ 問題は検出されませんでした。", ""]
+         ordered = sorted(shown, key=lambda f: (_SUMMARY_ORDER.index(f.status), -f.severity.order))
+         for finding in ordered[:MAX_SUMMARY_FINDINGS]:
+diff --git a/tests/unit/test_github_comment_all_reviews_failed.py b/tests/unit/test_github_comment_all_reviews_failed.py
+new file mode 100644
+index 0000000..13ee257
+--- /dev/null
++++ b/tests/unit/test_github_comment_all_reviews_failed.py
+@@ -0,0 +1,39 @@
++"""sticky サマリ: レビューできなかった候補だけのときに「問題なし」と言わないこと (#597)."""
++
++from __future__ import annotations
++
++import pytest
++
++from security_checker.github.comment import has_problems, render_summary
++from security_checker.models.enums import FindingStatus
++from tests.factories import make_candidate, make_finding, make_report
++
++CLEAN = "✅ 問題は検出されませんでした。"
++UNREVIEWED = "⚠️ レビューできなかった候補があります。"
++
++
++@pytest.mark.parametrize(
++    "status",
++    [FindingStatus.ERROR, FindingStatus.NOT_REVIEWED, FindingStatus.INCONCLUSIVE],
++)
++def test_unreviewed_findings_count_as_problems(status: FindingStatus) -> None:
++    candidate = make_candidate("c1")
++    report = make_report([candidate], [make_finding(candidate, status)])
++
++    body = render_summary(report)
++
++    assert has_problems(report) is True
++    assert UNREVIEWED in body
++    assert CLEAN not in body
++
++
++def test_only_false_positives_are_still_clean() -> None:
++    """対になるケース."""
++    candidate = make_candidate("c1")
++    report = make_report([candidate], [make_finding(candidate, FindingStatus.FALSE_POSITIVE)])
++
++    body = render_summary(report)
++
++    assert has_problems(report) is False
++    assert CLEAN in body
++    assert UNREVIEWED not in body
+`````
+
+[Back to the shelf](README.md)
 
 
 ---
