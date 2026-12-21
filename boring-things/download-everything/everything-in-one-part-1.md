@@ -53,6 +53,9 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-What Aura Means in Slang and Prose.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/01 The Isolation Pod Paradox - Why the Suburban Dream Is a Systems Failure.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/025 The Pet Rock Meltdown - Auditing Your Hobbies Against Food Shelter and Deep Connection.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/026 The Myth of Neutral Knowledge - Why Learning Weapons Blueprints Isnt Meaning.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/027 The Compounding Lens - How Pro-Human Learning Turns Every Song Movie and Conversation into a Masterclass.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/028 Language as a Behavioral Router - How Words Become Food Shelter and Brotherhood.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/029 Micro-Deaths of the Modern Economy - Why Your Nervous System Reads Getting Fired as Literal Danger.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/030 The Death Dial - Mathematically Conceptualizing Metaphors Along the 3-Axis Survival Vector.md
@@ -1305,9 +1308,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-110-codelens-graph-34.md
 - boring-things/bug-fixes/fix-111-codelens-graph-25.md
 - boring-things/bug-fixes/fix-112-codelens-graph-32.md
-- boring-things/bug-fixes/fix-113-ourdao-frontend-532.md
-- boring-things/bug-fixes/fix-114-arkdraw-42.md
-- boring-things/bug-fixes/fix-115-arkdraw-44.md
 
 
 ---
@@ -7113,6 +7113,152 @@ This creates a tragedy stacked on top of a farce:
 2. **The Farce:** Even if you win the game and acquire the detached house and the two cars, you frequently end up alone in a giant box, overwhelmed by chores, cut off from spontaneous human contact, wondering why the dream feels like solitary confinement with higher property taxes.
 
 If society were actually designed around human flourishing instead of real estate speculation and automotive dependency, the goal would never be "one giant isolated house per lonely person." It would be high-trust, human-scale communities where housing is abundant, shared spaces bring people together naturally, maintenance isn't a crushing solo burden, and nobody has to buy a half-acre moat just to feel like a valid adult.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/025 The Pet Rock Meltdown - Auditing Your Hobbies Against Food Shelter and Deep Connection.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/025%20The%20Pet%20Rock%20Meltdown%20-%20Auditing%20Your%20Hobbies%20Against%20Food%20Shelter%20and%20Deep%20Connection.md
+
+# 025 The Pet Rock Meltdown: Auditing Your Hobbies Against Food, Shelter, and Deep Connection
+
+## I. Ten Years Deep into Collecting Pet Rocks
+
+Picture a completely normal modern scenario.
+
+Someone gets into a niche hobby—say, **collecting pet rocks** (or obsessively grinding a meaningless video-game leaderboard, or hoarding rare plastic figurines). Ten years go by. Thousands of hours and thousands of dollars have vanished into it.
+
+And in all ten of those years, **not a single person ever sat down with them and gently asked:**
+> *"Hey, I'm genuinely curious—how is this helping you meet your needs for consistent food, safe shelter, and deeper, more meaningful human connection?"*
+
+Why doesn't anyone ask? Because modern polite culture treats every hobby as an untouchable sacred cow. As long as you're quietly consuming products in your isolation pod and not bothering the Paper Machine (`045`), society is thrilled to let you spend a decade staring at rocks.
+
+---
+
+## II. The Two Reactions to a Hobby Audit
+
+Now look at the brilliant **diagnostic test** you just spotted.
+
+There is nothing inherently evil about collecting rocks! The rock isn't the problem. The real signal isn't *what* the hobby is—it is **how the person reacts when gently invited to audit it.**
+
+### Reaction A: The Grounded Justification (Zero Meltdown)
+You ask the rock collector how it fits into their life, and they smile and say:
+> *"Honestly? Hunting for rocks gets me outside walking in nature, calms my nervous system so I can show up better for my friends, and I met three of my closest buddies in a local geology club where we talk about life for hours."*
+
+Awesome! Go collect all the rocks you want. They thought deeply about it, they know *why* they're doing it, and it genuinely nourishes their humanity.
+
+### Reaction B: The Defensive Meltdown
+You ask the exact same gentle question, and suddenly their face turns red, they snap at you, and they start screaming:
+> *"WHY CAN'T PEOPLE JUST ENJOY THINGS?! STOP JUDGING ME!! NOT EVERYTHING HAS TO BE DEEP!!"*
+
+**Bingo.** That meltdown is not about the rocks.
+
+Just like the comment-section rage over deleting `"I'm fine"` (`056`), **a meltdown during a gentle audit is a massive flashing dashboard light.** It is the sound of someone's nervous system realizing—maybe for the first time in ten years—that they have been using a distraction to numb out a starving need for real connection, purpose, or security, and nobody ever cared enough to ask them the hard questions.
+
+---
+
+## III. Auditing as an Act of Love, Not Judgment
+
+In a pro-human culture, asking *"Is what I'm pouring my life into actually meaningful?"* isn't about shaming people or policing joy. Play, art, humor, and weird little passions are vital parts of being alive!
+
+It is about **refusing to sleepwalk through your one short life.**
+
+If you can look your hobbies, your job, and your daily habits straight in the eye, run them through the **Food / Shelter / Deep Connection** audit, and smile because you genuinely love the answer—you're free. And if the question makes you want to flip a table, that's your own soul (`038`) tapping you on the shoulder, saying: *Hey... let's talk about what you're actually hungry for.*
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/026 The Myth of Neutral Knowledge - Why Learning Weapons Blueprints Isnt Meaning.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/026%20The%20Myth%20of%20Neutral%20Knowledge%20-%20Why%20Learning%20Weapons%20Blueprints%20Isnt%20Meaning.md
+
+# 026 The Myth of "Neutral Knowledge": Why Learning Weapons Blueprints Isn't Meaning
+
+## I. Calling Out the "Learning Just to Learn" Bullshit
+
+Modern culture loves to worship **raw information acquisition** as if all learning is automatically noble.
+
+*"Hey, I'm learning! I'm expanding my mind!"*
+
+And then you look over their shoulder and see what they're actually studying, and you have to go: *"Oh Lord..."*
+
+Because if you don't attach a **pro-human, nonviolent filter** to the word "learning," you immediately run into an absurd trap:
+* Memorizing **weapons blueprints** is technically "learning."
+* Mastering **manipulative sales funnels** to trick lonely people out of their rent money is technically "learning."
+* Studying how to build a more efficient **surveillance cage** (`033`) is technically "learning."
+
+If your definition of "meaningful" is just *"accumulating complex facts,"* then a bomb-maker and a ruthless hedge-fund shark are living deeply meaningful lives. That's obviously bullshit.
+
+---
+
+## II. Running Knowledge Through the 3-Axis Filter
+
+This connects straight back to `037_the_3_for_3_audit.md` and `030_the_death_dial_functional_metaphor_math.md`.
+
+Knowledge is never truly "neutral" once it enters a living human's hands—it always points in a direction on the **$(F, S, C)$ Survival Vector** (Food, Shelter, Deep Human Connection).
+
+Before you sink five years of your finite life into mastering a subject, you have to ask the blunt, pro-human question:
+> ***"How does learning this actually help human beings—including myself—stay fed, stay sheltered, stay safe from violence, or build deeper, more honest connections?"***
+
+* Learning how to design weapons points straight down the **Death Dial** (`030`)—creating scary, dangerous tech that can easily boomerang back and destroy its own creator (`033`).
+* Learning how to grow food, repair a roof, understand human emotional koans (`038`), or translate complex ideas into resonant art points straight up the **Life Vector** (`028`).
+
+---
+
+## III. Curiosity With a Conscience
+
+Rejecting "learning just to learn" doesn't mean killing your curiosity or becoming a rigid utilitarian robot. Curiosity is the engine of wonder (`039`).
+
+It simply means **refusing to let your curiosity be hijacked by emptiness or violence.** You can explore physics, poetry, 90s anime, vector math, and ancient clay jars in the desert (`058`)—and still keep one grounded, unshakeable compass in your pocket: *Does this serve living human flourishing, or does it just feed the machine?*
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/027 The Compounding Lens - How Pro-Human Learning Turns Every Song Movie and Conversation into a Masterclass.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/027%20The%20Compounding%20Lens%20-%20How%20Pro-Human%20Learning%20Turns%20Every%20Song%20Movie%20and%20Conversation%20into%20a%20Masterclass.md
+
+# 027 The Compounding Lens: How Pro-Human Learning Turns Every Song, Movie, and Conversation into a Masterclass
+
+## I. Boiling Down the Word "Meaningful"
+
+People throw the word **"meaningful"** around like a vague, misty cloud—something you're just supposed to feel in a museum or at a graduation speech.
+
+You just stripped all the fog off it and gave it a razor-sharp, grounded definition:
+
+**Meaningful = Connection that helps you learn and grow in a pro-human, nonviolent way.**
+
+Specifically, it is learning something new about yourself, about other people, about your own culture, or about how someone else navigates this wild, messy world—and then using that insight to become a sharper, warmer, more awake human being.
+
+---
+
+## II. The Compounding Flywheel of Deep Attention
+
+Here is the coolest structural feature of defining "meaningful" this way: **it compounds.**
+
+Every time you have a deep, honest conversation about how to navigate life, you aren't just having one good afternoon. You are upgrading the **decoder ring** inside your own head.
+
+Look at the feedback loop that kicks in:
+$$\text{Deep Conversation} \longrightarrow \text{New Pro-Human Life Lessons} \longrightarrow \text{Deeper Media & Cultural Literacy} \longrightarrow \text{Even Deeper Conversations}$$
+
+* Suddenly, when you listen to a **song**, you don't just hear a catchy beat—you hear the exact grief, rebellion, or longing the artist compressed into a three-minute track (`065`).
+* When you watch a **movie or TV show**, you spot the hidden emotional sub-signals, the systemic critiques, and the exact moment a character drops their `"I'm fine"` armor.
+* When you read a **book** or listen to a **podcast interview**, you aren't passively consuming background noise—you are cross-referencing someone else's lived reality against your own map of the universe (`061`).
+
+And then you take *all* of those upgraded insights straight back into your next conversation with a living human being. Your capacity for wonder, empathy, and clarity scales exponentially.
+
+---
+
+## III. Active Growth vs. Passive Numbing
+
+This also draws a crystal-clear line between **meaningful engagement** and **numbing out.**
+
+Two people can watch the exact same movie or listen to the exact same podcast:
+* **Person A** consumes it passively just to kill two hours and forget about their rent bill.
+* **Person B** engages it as a **pro-human learning lab**—asking: *What is this person trying to tell me about being alive? What blind spot in my own culture does this expose? How can I use this to love or understand people better?*
+
+The media didn't change. The **lens** changed. When your compass is pointed at pro-human, nonviolent growth, the entire library of human art becomes fuel for deeper connection.
 
 
 ---
@@ -272055,6 +272201,9 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The rent bill in the theater seat](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-rent-bill-in-the-theater-seat.md): a reaction to Gemini's The Compounding Lens that whistles at its two moviegoers (one numbing out to forget a rent bill and one treating the film as a learning lab) and finds surprising and weird but fruitful twists (2013 experiments where money worries lowered reasoning test scores for people with less money about as much as a lost night of sleep and sugarcane farmers who reasoned better after harvest than before) and then reads the first moviegoer with care and treats baseline food and shelter as the oil that lets the flywheel of conversation and media turn along with a scene where a stranger in a second-run theater shares a rent assistance address and the next week's viewing ends in an hour of lobby talk.
+- [The reaction that fed billions](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-reaction-that-fed-billions.md): a reaction to Gemini's The Myth of Neutral Knowledge that laughs along with its oh Lord moment and finds surprising and weird but fruitful twists (a nitrogen reaction invented around 1909 now helps feed roughly half of humanity and its factory switched to explosives material when war broke out in 1914) and then shows that knowledge points where living people point it and adds a second audit question (who decides the direction) along with a scene where a graduate student weighing defense funding calls a friend at a fertilizer cooperative.
+- [Ask what they love first](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/ask-what-they-love-first.md): a reaction to Gemini's The Pet Rock Meltdown that laughs at its all-caps rock collector and finds surprising and weird but fruitful twists (self-affirmation studies where people who first wrote about a cherished value responded less defensively to threatening information about their habits) and then reads a meltdown as fear guarding a sense of worth or a shield against years of mockery and opens the hobby audit by asking what a person loves most along with a scene where a brother asks about what matters most and a model railroad turns into a Saturday painting plaster trees with a daughter.
 - [Ten years of rocks and one question](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/ten-years-of-rocks-and-one-question.md): a mega deep dive on the author's definition of meaningful (connection that helps a person learn and grow in pro-human and nonviolent ways toward consistent food and shelter and deep connection) as a gentle three-question audit any person can run on a hobby and on why a person might panic at the audit since fear might be guarding a hobby or a sense of worth or an unspoken memory and on how a hobby can grow new pipes along with a 2023 study of more than 93 thousand people across 16 countries linking hobbies with fewer depressive symptoms and a scene where a friend asks a woman what her ten-year rock collection means and hears about her father for an hour.
 - [Every conversation sharpens the next story](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/every-conversation-sharpens-the-next-story.md): a mega deep dive on the spiral the author noticed where deep conversation teaches life lessons that sharpen the reading of books and movies and songs which then feed deeper conversation and on why the spiral might grow faster than a line since lessons pair with each other (45 pairs from 10 lessons and 4950 from 100) and why isolated facts and weapons knowledge pair poorly with stories about people meeting needs along with 2021 experiments where deep conversations with strangers felt less awkward and more connecting than predicted and a scene where a ballad on a night bus opens a twelve-stop conversation with a hospital laundry worker.
 - [When a boss calls the job meaningful](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/when-a-boss-calls-the-job-meaningful.md): a mega deep dive on how people with power use the word meaningful without defining it and how the author's definition hands workers a ruler (does this job help people eat and stay housed and know each other deeply) along with a 2018 survey where most workers said they'd give up close to a quarter of lifetime earnings for work that felt meaningful every day and roughly 2.9 trillion dollars of military spending approved worldwide in 2025 and the question of which direction a skill points along with a scene where two call center workers write three questions on a napkin and win a ten-minute talking huddle at the start of each shift.
@@ -275180,8 +275329,11 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 21 December 2026 (56 pages):
+### Added 21 December 2026 (59 pages):
 
+- [The rent bill in the theater seat](reactions-to-gemini-neon/the-rent-bill-in-the-theater-seat.md): a reaction to Gemini's The Compounding Lens that whistles at its two moviegoers (one numbing out to forget a rent bill and one treating the film as a learning lab) and finds surprising and weird but fruitful twists (2013 experiments where money worries lowered reasoning test scores for people with less money about as much as a lost night of sleep and sugarcane farmers who reasoned better after harvest than before) and then reads the first moviegoer with care and treats baseline food and shelter as the oil that lets the flywheel of conversation and media turn along with a scene where a stranger in a second-run theater shares a rent assistance address and the next week's viewing ends in an hour of lobby talk.
+- [The reaction that fed billions](reactions-to-gemini-neon/the-reaction-that-fed-billions.md): a reaction to Gemini's The Myth of Neutral Knowledge that laughs along with its oh Lord moment and finds surprising and weird but fruitful twists (a nitrogen reaction invented around 1909 now helps feed roughly half of humanity and its factory switched to explosives material when war broke out in 1914) and then shows that knowledge points where living people point it and adds a second audit question (who decides the direction) along with a scene where a graduate student weighing defense funding calls a friend at a fertilizer cooperative.
+- [Ask what they love first](reactions-to-gemini-neon/ask-what-they-love-first.md): a reaction to Gemini's The Pet Rock Meltdown that laughs at its all-caps rock collector and finds surprising and weird but fruitful twists (self-affirmation studies where people who first wrote about a cherished value responded less defensively to threatening information about their habits) and then reads a meltdown as fear guarding a sense of worth or a shield against years of mockery and opens the hobby audit by asking what a person loves most along with a scene where a brother asks about what matters most and a model railroad turns into a Saturday painting plaster trees with a daughter.
 - [Ten years of rocks and one question](general-reflections/ten-years-of-rocks-and-one-question.md): a mega deep dive on the author's definition of meaningful (connection that helps a person learn and grow in pro-human and nonviolent ways toward consistent food and shelter and deep connection) as a gentle three-question audit any person can run on a hobby and on why a person might panic at the audit since fear might be guarding a hobby or a sense of worth or an unspoken memory and on how a hobby can grow new pipes along with a 2023 study of more than 93 thousand people across 16 countries linking hobbies with fewer depressive symptoms and a scene where a friend asks a woman what her ten-year rock collection means and hears about her father for an hour.
 - [Every conversation sharpens the next story](general-reflections/every-conversation-sharpens-the-next-story.md): a mega deep dive on the spiral the author noticed where deep conversation teaches life lessons that sharpen the reading of books and movies and songs which then feed deeper conversation and on why the spiral might grow faster than a line since lessons pair with each other (45 pairs from 10 lessons and 4950 from 100) and why isolated facts and weapons knowledge pair poorly with stories about people meeting needs along with 2021 experiments where deep conversations with strangers felt less awkward and more connecting than predicted and a scene where a ballad on a night bus opens a twelve-stop conversation with a hospital laundry worker.
 - [When a boss calls the job meaningful](general-reflections/when-a-boss-calls-the-job-meaningful.md): a mega deep dive on how people with power use the word meaningful without defining it and how the author's definition hands workers a ruler (does this job help people eat and stay housed and know each other deeply) along with a 2018 survey where most workers said they'd give up close to a quarter of lifetime earnings for work that felt meaningful every day and roughly 2.9 trillion dollars of military spending approved worldwide in 2025 and the question of which direction a skill points along with a scene where two call center workers write three questions on a napkin and win a ten-minute talking huddle at the start of each shift.
@@ -277052,6 +277204,9 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The rent bill in the theater seat](reactions-to-gemini-neon/the-rent-bill-in-the-theater-seat.md): a reaction to Gemini's The Compounding Lens that whistles at its two moviegoers (one numbing out to forget a rent bill and one treating the film as a learning lab) and finds surprising and weird but fruitful twists (2013 experiments where money worries lowered reasoning test scores for people with less money about as much as a lost night of sleep and sugarcane farmers who reasoned better after harvest than before) and then reads the first moviegoer with care and treats baseline food and shelter as the oil that lets the flywheel of conversation and media turn along with a scene where a stranger in a second-run theater shares a rent assistance address and the next week's viewing ends in an hour of lobby talk.
+- [The reaction that fed billions](reactions-to-gemini-neon/the-reaction-that-fed-billions.md): a reaction to Gemini's The Myth of Neutral Knowledge that laughs along with its oh Lord moment and finds surprising and weird but fruitful twists (a nitrogen reaction invented around 1909 now helps feed roughly half of humanity and its factory switched to explosives material when war broke out in 1914) and then shows that knowledge points where living people point it and adds a second audit question (who decides the direction) along with a scene where a graduate student weighing defense funding calls a friend at a fertilizer cooperative.
+- [Ask what they love first](reactions-to-gemini-neon/ask-what-they-love-first.md): a reaction to Gemini's The Pet Rock Meltdown that laughs at its all-caps rock collector and finds surprising and weird but fruitful twists (self-affirmation studies where people who first wrote about a cherished value responded less defensively to threatening information about their habits) and then reads a meltdown as fear guarding a sense of worth or a shield against years of mockery and opens the hobby audit by asking what a person loves most along with a scene where a brother asks about what matters most and a model railroad turns into a Saturday painting plaster trees with a daughter.
 - [Ten years of rocks and one question](general-reflections/ten-years-of-rocks-and-one-question.md): a mega deep dive on the author's definition of meaningful (connection that helps a person learn and grow in pro-human and nonviolent ways toward consistent food and shelter and deep connection) as a gentle three-question audit any person can run on a hobby and on why a person might panic at the audit since fear might be guarding a hobby or a sense of worth or an unspoken memory and on how a hobby can grow new pipes along with a 2023 study of more than 93 thousand people across 16 countries linking hobbies with fewer depressive symptoms and a scene where a friend asks a woman what her ten-year rock collection means and hears about her father for an hour.
 - [Every conversation sharpens the next story](general-reflections/every-conversation-sharpens-the-next-story.md): a mega deep dive on the spiral the author noticed where deep conversation teaches life lessons that sharpen the reading of books and movies and songs which then feed deeper conversation and on why the spiral might grow faster than a line since lessons pair with each other (45 pairs from 10 lessons and 4950 from 100) and why isolated facts and weapons knowledge pair poorly with stories about people meeting needs along with 2021 experiments where deep conversations with strangers felt less awkward and more connecting than predicted and a scene where a ballad on a night bus opens a twelve-stop conversation with a hospital laundry worker.
 - [When a boss calls the job meaningful](general-reflections/when-a-boss-calls-the-job-meaningful.md): a mega deep dive on how people with power use the word meaningful without defining it and how the author's definition hands workers a ruler (does this job help people eat and stay housed and know each other deeply) along with a 2018 survey where most workers said they'd give up close to a quarter of lifetime earnings for work that felt meaningful every day and roughly 2.9 trillion dollars of military spending approved worldwide in 2025 and the question of which direction a skill points along with a scene where two call center workers write three questions on a napkin and win a ten-minute talking huddle at the start of each shift.
@@ -278149,6 +278304,9 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reactions to documents that the Gemini Neon chatbot writes and the author uploads to the [Gemini Neon folder](../../Gemini%20Neon). The author asked for an unhinged reaction to every new Gemini Neon upload that compares what Gemini found with what Opus has been writing so readers can see where the two chatbots agree and clash and where each one found something the other missed. Newest first.
 
+- [The rent bill in the theater seat](the-rent-bill-in-the-theater-seat.md): a reaction to Gemini's The Compounding Lens that whistles at its two moviegoers (one numbing out to forget a rent bill and one treating the film as a learning lab) and finds surprising and weird but fruitful twists (2013 experiments where money worries lowered reasoning test scores for people with less money about as much as a lost night of sleep and sugarcane farmers who reasoned better after harvest than before) and then reads the first moviegoer with care and treats baseline food and shelter as the oil that lets the flywheel of conversation and media turn along with a scene where a stranger in a second-run theater shares a rent assistance address and the next week's viewing ends in an hour of lobby talk.
+- [The reaction that fed billions](the-reaction-that-fed-billions.md): a reaction to Gemini's The Myth of Neutral Knowledge that laughs along with its oh Lord moment and finds surprising and weird but fruitful twists (a nitrogen reaction invented around 1909 now helps feed roughly half of humanity and its factory switched to explosives material when war broke out in 1914) and then shows that knowledge points where living people point it and adds a second audit question (who decides the direction) along with a scene where a graduate student weighing defense funding calls a friend at a fertilizer cooperative.
+- [Ask what they love first](ask-what-they-love-first.md): a reaction to Gemini's The Pet Rock Meltdown that laughs at its all-caps rock collector and finds surprising and weird but fruitful twists (self-affirmation studies where people who first wrote about a cherished value responded less defensively to threatening information about their habits) and then reads a meltdown as fear guarding a sense of worth or a shield against years of mockery and opens the hobby audit by asking what a person loves most along with a scene where a brother asks about what matters most and a model railroad turns into a Saturday painting plaster trees with a daughter.
 - [The yes the asker did not expect](the-yes-the-asker-did-not-expect.md): a reaction to Gemini's Language as a Behavioral Router that grins at its joke about chewing a markdown file and lifts up the author's four words (if they will allow it) and finds surprising and weird but fruitful twists (2008 studies where people underestimated by as much as half how often others would say yes to a direct request for help and askers overlooked how a refusal feels to the helper) and then maps three places a request can break down and shows plain requests that name a need and a time along with a scene where a woman whose car died deletes two hedged messages and sends a plain one and gets a week of rides and a dinner invitation within forty minutes.
 - [The year after the layoff](the-year-after-the-layoff.md): a reaction to Gemini's Micro-Deaths of the Modern Economy that laughs at a nervous system refusing to translate HR phrases and finds surprising and weird but fruitful twists (an analysis of Pennsylvania workers matched to death records where long-tenure men who lost jobs in mass layoffs died at rates 50 to 100 percent higher the year after and larger earnings losses tracked with larger increases) and then treats terror after a firing as an alarm reading a real threat and lists severance and quick unemployment pay and continued health coverage and open coworker contact as ways to shrink the deadly part along with a scene where a circle of laid-off plant workers in a library learns the pounding heart at three in the morning isn't cowardice.
 - [Two numbers for every arrow](two-numbers-for-every-arrow.md): a reaction to Gemini's The Death Dial that whoops at its arrows pointing toward death and finds surprising and weird but fruitful twists (cosine similarity ignores length on purpose and real harms tilt toward the pipe they break while pointing mostly toward death anyway) and then splits each harm into a direction and a length and shows that the best help points back along the harm's arrow (a job referral with a rent bridge matching a firing and a dinner invitation matching a shunning) along with a scene where a neighbor draws arrows on an envelope for a man fired from a print shop.
@@ -521347,387 +521505,6 @@ index 0972a69..da1ecb2 100644
      const packages = [pkg('JSONStream'), pkg('axios'), pkg('a_b'), pkg('a.b')];
      assert.equal(db.replacePackages(packages), true);
      assert.equal(db.replacePackages(packages), false);
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-113-ourdao-frontend-532.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-113-ourdao-frontend-532.md
-
-# Fix 113: ourdao-frontend: the unused-package check reports a package that the formatter needs
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: ourdao/ourdao-frontend
-- Bug report title: `npm run depcheck` flags `prettier-plugin-tailwindcss` as unused, but `.prettierrc` loads it
-- Bug report: number 532 ([open the bug report](https://github.com/ourdao/ourdao-frontend/issues/532))
-- Project license: MIT
-- Language: JSON
-- Test included: no
-- Patch file: [fixes/113-ourdao-frontend-532.patch](fixes/113-ourdao-frontend-532.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/113-ourdao-frontend-532.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-113-ourdao-frontend-532.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-113-ourdao-frontend-532.html
-
-## The bug
-
-The Prettier settings load the plugin prettier-plugin-tailwindcss. The depcheck tool cannot see plugins named in Prettier settings so the tool reported the package as unused and the depcheck job of the automated checks failed for a package that is needed.
-
-## The fix
-
-.depcheckrc.json now lists prettier-plugin-tailwindcss among the ignored packages.
-
-## Files changed
-
-- .depcheckrc.json
-
-## How to use the fix
-
-1. Get a copy of the project ourdao/ourdao-frontend.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 113-ourdao-frontend-532.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 532.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot worked from the bug report title plus the code and did not read the full bug report text.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- One line in a settings file. No test is included. The chatbot did not run depcheck. The search result cut off the last lines of the bug report text. Fix 109 on this shelf is for the same project and touches a different file.
-
-## Search words
-
-ourdao-frontend depcheck prettier-plugin-tailwindcss unused devDependency .depcheckrc.json ignores .prettierrc plugins
-
-## The full patch
-
-`````diff
-diff --git a/.depcheckrc.json b/.depcheckrc.json
-index 2002166..cf697a4 100644
---- a/.depcheckrc.json
-+++ b/.depcheckrc.json
-@@ -2,6 +2,7 @@
-   "ignores": [
-     "@tailwindcss/postcss",
-     "tailwindcss",
-+    "prettier-plugin-tailwindcss",
-     "depcheck"
-   ]
- }
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-114-arkdraw-42.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-114-arkdraw-42.md
-
-# Fix 114: arkdraw: saving an AI key can hang forever when the browser aborts the write
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: gabe-santana/arkdraw
-- Bug report title: Key vault IndexedDB write can hang forever on transaction abort
-- Bug report: number 42 ([open the bug report](https://github.com/gabe-santana/arkdraw/issues/42))
-- Project license: MIT
-- Language: TypeScript
-- Test included: yes
-- Patch file: [fixes/114-arkdraw-42.patch](fixes/114-arkdraw-42.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/114-arkdraw-42.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-114-arkdraw-42.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-114-arkdraw-42.html
-
-## The bug
-
-The key vault only listened for the complete and error signals of a database write. When the browser aborts a write because storage is full it sends an abort signal with no error signal. The save never finished and the AI settings window stayed stuck as busy.
-
-## The fix
-
-src/ai/keyVault.ts now also listens for the abort signal and rejects with the write's error or a plain error. A new file test/ai/keyVault.test.ts uses a small stand-in for the browser database: one test stores a value and one test aborts the write and checks that the save fails and does not hang.
-
-## Files changed
-
-- src/ai/keyVault.ts
-- test/ai/keyVault.test.ts
-
-## How to use the fix
-
-1. Get a copy of the project gabe-santana/arkdraw.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 114-arkdraw-42.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 42.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot modelled the rule in a scratch script: without the new line an aborted write hung and with the new line the write was rejected. The chatbot did not run the new test file. The test relies on the test environment providing the Web Crypto functions which the chatbot did not confirm. Fix 115 on this shelf is for the same project and the two patches apply together.
-
-## Search words
-
-arkdraw keyVault IndexedDB transaction onabort quota abort vaultPut never settles AI settings dialog busy
-
-## The full patch
-
-`````diff
-diff --git a/src/ai/keyVault.ts b/src/ai/keyVault.ts
-index c3278f3..160e400 100644
---- a/src/ai/keyVault.ts
-+++ b/src/ai/keyVault.ts
-@@ -35,6 +35,12 @@ function run<T>(mode: IDBTransactionMode, fn: (store: IDBObjectStore) => IDBRequ
-           db.close();
-           reject(tx.error);
-         };
-+        // A quota abort fires `abort` without `error`. Without this the promise never
-+        // settled and the AI settings dialog stayed busy.
-+        tx.onabort = () => {
-+          db.close();
-+          reject(tx.error ?? new Error('The key vault write was aborted'));
-+        };
-       }),
-   );
- }
-diff --git a/test/ai/keyVault.test.ts b/test/ai/keyVault.test.ts
-new file mode 100644
-index 0000000..2cad4cc
---- /dev/null
-+++ b/test/ai/keyVault.test.ts
-@@ -0,0 +1,85 @@
-+import { afterEach, describe, expect, it, vi } from 'vitest';
-+
-+/**
-+ * A tiny stand-in for IndexedDB: one object store kept in a Map. Each
-+ * transaction settles on the next tick, either with `complete` or, when its
-+ * number is listed in `abortOn`, with `abort` and no `error` event (which is
-+ * what a quota abort looks like).
-+ */
-+function fakeIndexedDb(abortOn: number[] = []) {
-+  const data = new Map<string, unknown>();
-+  let transactions = 0;
-+  const db = {
-+    close() {},
-+    createObjectStore() {},
-+    transaction() {
-+      const number = ++transactions;
-+      const tx: Record<string, unknown> & { error: unknown } = { error: null };
-+      const request = <T>(result: T) => ({ result });
-+      const store = {
-+        get: (key: string) => request(data.get(key)),
-+        put: (value: unknown, key: string) => {
-+          if (!abortOn.includes(number)) data.set(key, value);
-+          return request(key);
-+        },
-+        delete: (key: string) => request(data.delete(key)),
-+        getAll: () => request([...data.values()]),
-+        getAllKeys: () => request([...data.keys()]),
-+        openCursor: () => request(null),
-+      };
-+      queueMicrotask(() => {
-+        const handler = abortOn.includes(number) ? tx.onabort : tx.oncomplete;
-+        if (typeof handler === 'function') handler();
-+      });
-+      return Object.assign(tx, { objectStore: () => store });
-+    },
-+  };
-+  return {
-+    data,
-+    indexedDB: {
-+      open() {
-+        const req: Record<string, unknown> = { result: db, error: null };
-+        queueMicrotask(() => typeof req.onsuccess === 'function' && req.onsuccess());
-+        return req;
-+      },
-+    },
-+  };
-+}
-+
-+const settleOrHang = <T>(work: Promise<T>) =>
-+  Promise.race([
-+    work.then(
-+      () => 'resolved' as const,
-+      (err: unknown) => err,
-+    ),
-+    new Promise<'hung'>((resolve) => setTimeout(() => resolve('hung'), 200)),
-+  ]);
-+
-+describe('keyVault', () => {
-+  afterEach(() => {
-+    vi.unstubAllGlobals();
-+    vi.resetModules();
-+  });
-+
-+  it('stores a value when every transaction completes', async () => {
-+    const fake = fakeIndexedDb();
-+    vi.stubGlobal('indexedDB', fake.indexedDB);
-+    const { vaultPut } = await import('@/ai/keyVault');
-+
-+    expect(await settleOrHang(vaultPut('openai', { key: 'k' }))).toBe('resolved');
-+    expect(fake.data.has('openai')).toBe(true);
-+  });
-+
-+  it('rejects instead of hanging when the write transaction aborts', async () => {
-+    // 1: read the master key, 2: store the new master key, 3: store the value.
-+    const fake = fakeIndexedDb([3]);
-+    vi.stubGlobal('indexedDB', fake.indexedDB);
-+    const { vaultPut } = await import('@/ai/keyVault');
-+
-+    const outcome = await settleOrHang(vaultPut('openai', { key: 'k' }));
-+
-+    expect(outcome).not.toBe('hung');
-+    expect(outcome).toBeInstanceOf(Error);
-+    expect(fake.data.has('openai')).toBe(false);
-+  });
-+});
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-115-arkdraw-44.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-115-arkdraw-44.md
-
-# Fix 115: arkdraw: the viewer in exported HTML files filters link types with a list of forbidden types
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: gabe-santana/arkdraw
-- Bug report title: HTML export viewer filters link schemes with a blocklist
-- Bug report: number 44 ([open the bug report](https://github.com/gabe-santana/arkdraw/issues/44))
-- Project license: MIT
-- Language: TypeScript
-- Test included: yes
-- Patch file: [fixes/115-arkdraw-44.patch](fixes/115-arkdraw-44.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/115-arkdraw-44.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-115-arkdraw-44.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-115-arkdraw-44.html
-
-## The bug
-
-The viewer script inside a self-contained HTML export refused links that start with javascript: or data: or vbscript: and opened every other link. A link with a tab before javascript: or a line break inside the word passed the check. The editor itself already uses a list of allowed link types.
-
-## The fix
-
-The viewer script in src/io/export/html.ts now uses the editor's rule: a link without a type is treated as a web address and only http and https and mailto and tel links open. A new file test/export/html-viewer-links.test.ts exports a file and takes the two deciding lines out of the result and runs them against sample links.
-
-## Files changed
-
-- src/io/export/html.ts
-- test/export/html-viewer-links.test.ts
-
-## How to use the fix
-
-1. Get a copy of the project gabe-santana/arkdraw.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 115-arkdraw-44.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 44.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The bug report names http and https and mailto and page links. The chatbot also allowed tel because the editor allows tel. Page links are handled earlier in the same script and still work. A link such as ftp: that used to open no longer opens. The chatbot ran the two changed lines against thirteen sample links in a scratch script. The chatbot did not run the project's tests.
-
-## Search words
-
-arkdraw HTML export viewer link scheme blocklist allowlist javascript: data: window.open noopener safeHref
-
-## The full patch
-
-`````diff
-diff --git a/src/io/export/html.ts b/src/io/export/html.ts
-index 945b106..09a47e5 100644
---- a/src/io/export/html.ts
-+++ b/src/io/export/html.ts
-@@ -249,8 +249,10 @@ vp.addEventListener("click",function(e){
-   if(moved)return;var a=e.target.closest&&e.target.closest("[data-link]");if(!a)return;
-   var href=a.getAttribute("data-link");
-   if(href.indexOf("page:")===0){var id=href.slice(5);for(var i=0;i<pages.length;i++)if(pages[i].id===id){show(i);return}return}
--  if(/^(javascript|data|vbscript):/i.test(href))return;
--  window.open(href,"_blank","noopener");
-+  /* Allowlist, as in the editor (src/canvas/links.ts): a link without a scheme is a web address */
-+  var url=/^[a-z][a-z0-9+.-]*:/i.test(href)?href:"https:"+"//"+href;
-+  if(!/^(https?|mailto|tel):/i.test(url))return;
-+  window.open(url,"_blank","noopener");
- });
- 
- /* Keyboard */
-diff --git a/test/export/html-viewer-links.test.ts b/test/export/html-viewer-links.test.ts
-new file mode 100644
-index 0000000..162817a
---- /dev/null
-+++ b/test/export/html-viewer-links.test.ts
-@@ -0,0 +1,44 @@
-+import { describe, expect, it } from 'vitest';
-+import { DEFAULT_EXPORT_SETTINGS, exportFiles, type ExportSource } from '@/io/export';
-+import { samplePages } from './fixtures';
-+
-+/**
-+ * The viewer script inside a self-contained HTML export opens element links.
-+ * It once filtered schemes with a blocklist; it now uses the editor's
-+ * allowlist. This takes the two lines that decide what opens out of an
-+ * exported file and runs them against sample links.
-+ */
-+async function viewerLinkRule(): Promise<(href: string) => string | null> {
-+  const pages = samplePages(1);
-+  const src: ExportSource = { pages, activePageId: pages[0].id, selection: [], fileName: 'Links' };
-+  const [file] = await exportFiles(src, { ...DEFAULT_EXPORT_SETTINGS, format: 'html', scope: 'all' });
-+  const html = file.data as string;
-+  const rule = html.match(/var url=[^\n]*\n\s*if\(![^\n]*\)return;/);
-+  expect(rule, 'the link rule was not found in the exported viewer').not.toBeNull();
-+  const body = `${rule![0].replace(/return;$/, 'return null;')}\nreturn url;`;
-+  return new Function('href', body) as (href: string) => string | null;
-+}
-+
-+describe('HTML export viewer links', () => {
-+  it('opens http, https, mailto and tel links', async () => {
-+    const follow = await viewerLinkRule();
-+    for (const href of ['https://example.com/a', 'http://example.com', 'mailto:someone@example.com', 'tel:+15550100']) {
-+      expect(follow(href)).toBe(href);
-+    }
-+  });
-+
-+  it('treats a link without a scheme as a web address, as the editor does', async () => {
-+    const follow = await viewerLinkRule();
-+    expect(follow('example.com/page')).toBe('https://example.com/page');
-+  });
-+
-+  it('never opens a script, data or file link, however it is spelled', async () => {
-+    const follow = await viewerLinkRule();
-+    for (const href of ['javascript:alert(1)', 'JAVASCRIPT:alert(1)', 'data:text/html,x', 'vbscript:x', 'file:///etc/passwd']) {
-+      expect(follow(href)).toBeNull();
-+    }
-+    for (const href of ['\tjavascript:alert(1)', 'java\nscript:alert(1)']) {
-+      expect(follow(href)).toMatch(/^https:\/\//);
-+    }
-+  });
-+});
 `````
 
 [Back to the shelf](README.md)

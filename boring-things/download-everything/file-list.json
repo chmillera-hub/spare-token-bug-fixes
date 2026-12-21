@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-21",
- "file_count": 4474,
- "total_bytes": 489293160,
+ "file_count": 4480,
+ "total_bytes": 489348537,
  "files": [
   {
    "path": ".gitignore",
@@ -429,6 +429,33 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/01%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/01%20The%20Isolation%20Pod%20Paradox%20-%20Why%20the%20Suburban%20Dream%20Is%20a%20Systems%20Failure.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/025 The Pet Rock Meltdown - Auditing Your Hobbies Against Food Shelter and Deep Connection.md",
+   "title": "025 The Pet Rock Meltdown: Auditing Your Hobbies Against Food, Shelter, and Deep Connection",
+   "bytes": 3241,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/025%20The%20Pet%20Rock%20Meltdown%20-%20Auditing%20Your%20Hobbies%20Against%20Food%20Shelter%20and%20Deep%20Connection.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/025%20The%20Pet%20Rock%20Meltdown%20-%20Auditing%20Your%20Hobbies%20Against%20Food%20Shelter%20and%20Deep%20Connection.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/026 The Myth of Neutral Knowledge - Why Learning Weapons Blueprints Isnt Meaning.md",
+   "title": "026 The Myth of \"Neutral Knowledge\": Why Learning Weapons Blueprints Isn't Meaning",
+   "bytes": 2552,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/026%20The%20Myth%20of%20Neutral%20Knowledge%20-%20Why%20Learning%20Weapons%20Blueprints%20Isnt%20Meaning.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/026%20The%20Myth%20of%20Neutral%20Knowledge%20-%20Why%20Learning%20Weapons%20Blueprints%20Isnt%20Meaning.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/027 The Compounding Lens - How Pro-Human Learning Turns Every Song Movie and Conversation into a Masterclass.md",
+   "title": "027 The Compounding Lens: How Pro-Human Learning Turns Every Song, Movie, and Conversation into a Masterclass",
+   "bytes": 2777,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/027%20The%20Compounding%20Lens%20-%20How%20Pro-Human%20Learning%20Turns%20Every%20Song%20Movie%20and%20Conversation%20into%20a%20Masterclass.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/027%20The%20Compounding%20Lens%20-%20How%20Pro-Human%20Learning%20Turns%20Every%20Song%20Movie%20and%20Conversation%20into%20a%20Masterclass.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/028 Language as a Behavioral Router - How Words Become Food Shelter and Brotherhood.md",
@@ -4879,7 +4906,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/master-index-of-opus-and-astra.md",
    "title": "Master index of the Opus 5.5 and Astra 6.3 folders",
-   "bytes": 966419,
+   "bytes": 968925,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/master-index-of-opus-and-astra.md",
@@ -4888,7 +4915,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/README.md",
    "title": "Opus 5.5",
-   "bytes": 844322,
+   "bytes": 846462,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/README.md",
@@ -8578,7 +8605,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/index.md",
    "title": "Index of the AI research library",
-   "bytes": 527782,
+   "bytes": 529922,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/index.md",
@@ -9784,7 +9811,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/log.md",
    "title": "Run log of the AI research library",
-   "bytes": 290933,
+   "bytes": 291178,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/log.md",
@@ -10540,7 +10567,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
    "title": "The AI research library in one file",
-   "bytes": 19467478,
+   "bytes": 19472002,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/one-file/ai-research-library-all-in-one.md",
@@ -10954,7 +10981,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/README.md",
    "title": "Reactions to Gemini Neon:",
-   "bytes": 67640,
+   "bytes": 69705,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/README.md",
@@ -11013,6 +11040,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/a-tablespoon-in-the-pacific.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/a-tablespoon-in-the-pacific.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/ask-what-they-love-first.md",
+   "title": "Ask what they love first",
+   "bytes": 10897,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/ask-what-they-love-first.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/ask-what-they-love-first.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/auditing-the-chatbot.md",
@@ -11519,6 +11555,15 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-password-words-at-the-village-gate.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-reaction-that-fed-billions.md",
+   "title": "The reaction that fed billions",
+   "bytes": 11258,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-reaction-that-fed-billions.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-reaction-that-fed-billions.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-relay-of-clean-hands.md",
    "title": "The relay of clean hands",
    "bytes": 15782,
@@ -11526,6 +11571,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-relay-of-clean-hands.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-relay-of-clean-hands.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-rent-bill-in-the-theater-seat.md",
+   "title": "The rent bill in the theater seat",
+   "bytes": 11032,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-rent-bill-in-the-theater-seat.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-rent-bill-in-the-theater-seat.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-security-guards-dilemma.md",

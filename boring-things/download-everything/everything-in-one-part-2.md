@@ -1,11 +1,14 @@
 # Everything in one file part 2 of 4
 
-This part joins 361 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 364 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
 ## List of the joined files in this part
 
+- boring-things/bug-fixes/fix-113-ourdao-frontend-532.md
+- boring-things/bug-fixes/fix-114-arkdraw-42.md
+- boring-things/bug-fixes/fix-115-arkdraw-44.md
 - boring-things/bug-fixes/fix-116-mfeflow-99.md
 - boring-things/bug-fixes/fix-117-maximem-synap-core-21.md
 - boring-things/bug-fixes/fix-118-codelens-graph-36.md
@@ -367,6 +370,387 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/research-program-files/prime-richness-scripts/half-dial-scripts/README.md
 - boring-things/research-program-files/social-media-vibes-scripts/mini-model/README.md
 - boring-things/traffic-log.md
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-113-ourdao-frontend-532.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-113-ourdao-frontend-532.md
+
+# Fix 113: ourdao-frontend: the unused-package check reports a package that the formatter needs
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: ourdao/ourdao-frontend
+- Bug report title: `npm run depcheck` flags `prettier-plugin-tailwindcss` as unused, but `.prettierrc` loads it
+- Bug report: number 532 ([open the bug report](https://github.com/ourdao/ourdao-frontend/issues/532))
+- Project license: MIT
+- Language: JSON
+- Test included: no
+- Patch file: [fixes/113-ourdao-frontend-532.patch](fixes/113-ourdao-frontend-532.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/113-ourdao-frontend-532.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-113-ourdao-frontend-532.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-113-ourdao-frontend-532.html
+
+## The bug
+
+The Prettier settings load the plugin prettier-plugin-tailwindcss. The depcheck tool cannot see plugins named in Prettier settings so the tool reported the package as unused and the depcheck job of the automated checks failed for a package that is needed.
+
+## The fix
+
+.depcheckrc.json now lists prettier-plugin-tailwindcss among the ignored packages.
+
+## Files changed
+
+- .depcheckrc.json
+
+## How to use the fix
+
+1. Get a copy of the project ourdao/ourdao-frontend.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 113-ourdao-frontend-532.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 532.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot worked from the bug report title plus the code and did not read the full bug report text.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- One line in a settings file. No test is included. The chatbot did not run depcheck. The search result cut off the last lines of the bug report text. Fix 109 on this shelf is for the same project and touches a different file.
+
+## Search words
+
+ourdao-frontend depcheck prettier-plugin-tailwindcss unused devDependency .depcheckrc.json ignores .prettierrc plugins
+
+## The full patch
+
+`````diff
+diff --git a/.depcheckrc.json b/.depcheckrc.json
+index 2002166..cf697a4 100644
+--- a/.depcheckrc.json
++++ b/.depcheckrc.json
+@@ -2,6 +2,7 @@
+   "ignores": [
+     "@tailwindcss/postcss",
+     "tailwindcss",
++    "prettier-plugin-tailwindcss",
+     "depcheck"
+   ]
+ }
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-114-arkdraw-42.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-114-arkdraw-42.md
+
+# Fix 114: arkdraw: saving an AI key can hang forever when the browser aborts the write
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: gabe-santana/arkdraw
+- Bug report title: Key vault IndexedDB write can hang forever on transaction abort
+- Bug report: number 42 ([open the bug report](https://github.com/gabe-santana/arkdraw/issues/42))
+- Project license: MIT
+- Language: TypeScript
+- Test included: yes
+- Patch file: [fixes/114-arkdraw-42.patch](fixes/114-arkdraw-42.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/114-arkdraw-42.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-114-arkdraw-42.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-114-arkdraw-42.html
+
+## The bug
+
+The key vault only listened for the complete and error signals of a database write. When the browser aborts a write because storage is full it sends an abort signal with no error signal. The save never finished and the AI settings window stayed stuck as busy.
+
+## The fix
+
+src/ai/keyVault.ts now also listens for the abort signal and rejects with the write's error or a plain error. A new file test/ai/keyVault.test.ts uses a small stand-in for the browser database: one test stores a value and one test aborts the write and checks that the save fails and does not hang.
+
+## Files changed
+
+- src/ai/keyVault.ts
+- test/ai/keyVault.test.ts
+
+## How to use the fix
+
+1. Get a copy of the project gabe-santana/arkdraw.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 114-arkdraw-42.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 42.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The chatbot modelled the rule in a scratch script: without the new line an aborted write hung and with the new line the write was rejected. The chatbot did not run the new test file. The test relies on the test environment providing the Web Crypto functions which the chatbot did not confirm. Fix 115 on this shelf is for the same project and the two patches apply together.
+
+## Search words
+
+arkdraw keyVault IndexedDB transaction onabort quota abort vaultPut never settles AI settings dialog busy
+
+## The full patch
+
+`````diff
+diff --git a/src/ai/keyVault.ts b/src/ai/keyVault.ts
+index c3278f3..160e400 100644
+--- a/src/ai/keyVault.ts
++++ b/src/ai/keyVault.ts
+@@ -35,6 +35,12 @@ function run<T>(mode: IDBTransactionMode, fn: (store: IDBObjectStore) => IDBRequ
+           db.close();
+           reject(tx.error);
+         };
++        // A quota abort fires `abort` without `error`. Without this the promise never
++        // settled and the AI settings dialog stayed busy.
++        tx.onabort = () => {
++          db.close();
++          reject(tx.error ?? new Error('The key vault write was aborted'));
++        };
+       }),
+   );
+ }
+diff --git a/test/ai/keyVault.test.ts b/test/ai/keyVault.test.ts
+new file mode 100644
+index 0000000..2cad4cc
+--- /dev/null
++++ b/test/ai/keyVault.test.ts
+@@ -0,0 +1,85 @@
++import { afterEach, describe, expect, it, vi } from 'vitest';
++
++/**
++ * A tiny stand-in for IndexedDB: one object store kept in a Map. Each
++ * transaction settles on the next tick, either with `complete` or, when its
++ * number is listed in `abortOn`, with `abort` and no `error` event (which is
++ * what a quota abort looks like).
++ */
++function fakeIndexedDb(abortOn: number[] = []) {
++  const data = new Map<string, unknown>();
++  let transactions = 0;
++  const db = {
++    close() {},
++    createObjectStore() {},
++    transaction() {
++      const number = ++transactions;
++      const tx: Record<string, unknown> & { error: unknown } = { error: null };
++      const request = <T>(result: T) => ({ result });
++      const store = {
++        get: (key: string) => request(data.get(key)),
++        put: (value: unknown, key: string) => {
++          if (!abortOn.includes(number)) data.set(key, value);
++          return request(key);
++        },
++        delete: (key: string) => request(data.delete(key)),
++        getAll: () => request([...data.values()]),
++        getAllKeys: () => request([...data.keys()]),
++        openCursor: () => request(null),
++      };
++      queueMicrotask(() => {
++        const handler = abortOn.includes(number) ? tx.onabort : tx.oncomplete;
++        if (typeof handler === 'function') handler();
++      });
++      return Object.assign(tx, { objectStore: () => store });
++    },
++  };
++  return {
++    data,
++    indexedDB: {
++      open() {
++        const req: Record<string, unknown> = { result: db, error: null };
++        queueMicrotask(() => typeof req.onsuccess === 'function' && req.onsuccess());
++        return req;
++      },
++    },
++  };
++}
++
++const settleOrHang = <T>(work: Promise<T>) =>
++  Promise.race([
++    work.then(
++      () => 'resolved' as const,
++      (err: unknown) => err,
++    ),
++    new Promise<'hung'>((resolve) => setTimeout(() => resolve('hung'), 200)),
++  ]);
++
++describe('keyVault', () => {
++  afterEach(() => {
++    vi.unstubAllGlobals();
++    vi.resetModules();
++  });
++
++  it('stores a value when every transaction completes', async () => {
++    const fake = fakeIndexedDb();
++    vi.stubGlobal('indexedDB', fake.indexedDB);
++    const { vaultPut } = await import('@/ai/keyVault');
++
++    expect(await settleOrHang(vaultPut('openai', { key: 'k' }))).toBe('resolved');
++    expect(fake.data.has('openai')).toBe(true);
++  });
++
++  it('rejects instead of hanging when the write transaction aborts', async () => {
++    // 1: read the master key, 2: store the new master key, 3: store the value.
++    const fake = fakeIndexedDb([3]);
++    vi.stubGlobal('indexedDB', fake.indexedDB);
++    const { vaultPut } = await import('@/ai/keyVault');
++
++    const outcome = await settleOrHang(vaultPut('openai', { key: 'k' }));
++
++    expect(outcome).not.toBe('hung');
++    expect(outcome).toBeInstanceOf(Error);
++    expect(fake.data.has('openai')).toBe(false);
++  });
++});
+`````
+
+[Back to the shelf](README.md)
+
+
+---
+
+# FILE: boring-things/bug-fixes/fix-115-arkdraw-44.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-115-arkdraw-44.md
+
+# Fix 115: arkdraw: the viewer in exported HTML files filters link types with a list of forbidden types
+
+Status: UNSENT and UNTESTED. Free to take.
+
+- Project: gabe-santana/arkdraw
+- Bug report title: HTML export viewer filters link schemes with a blocklist
+- Bug report: number 44 ([open the bug report](https://github.com/gabe-santana/arkdraw/issues/44))
+- Project license: MIT
+- Language: TypeScript
+- Test included: yes
+- Patch file: [fixes/115-arkdraw-44.patch](fixes/115-arkdraw-44.patch)
+- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/115-arkdraw-44.patch
+- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-115-arkdraw-44.md
+- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-115-arkdraw-44.html
+
+## The bug
+
+The viewer script inside a self-contained HTML export refused links that start with javascript: or data: or vbscript: and opened every other link. A link with a tab before javascript: or a line break inside the word passed the check. The editor itself already uses a list of allowed link types.
+
+## The fix
+
+The viewer script in src/io/export/html.ts now uses the editor's rule: a link without a type is treated as a web address and only http and https and mailto and tel links open. A new file test/export/html-viewer-links.test.ts exports a file and takes the two deciding lines out of the result and runs them against sample links.
+
+## Files changed
+
+- src/io/export/html.ts
+- test/export/html-viewer-links.test.ts
+
+## How to use the fix
+
+1. Get a copy of the project gabe-santana/arkdraw.
+2. Download the patch file from the direct download address shown near the top of this page.
+3. Run: git apply 115-arkdraw-44.patch
+4. Run the project's own tests.
+5. Read the project's contribution rules and then open a pull request that mentions bug report 44.
+
+## Warnings
+
+- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
+- Nobody has run the fix against the project's own test suite.
+- The chatbot read the full bug report text and could not read the comments under the bug report.
+- Nobody has checked whether someone else already sent a fix for the same bug.
+- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
+- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
+- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
+- The bug report names http and https and mailto and page links. The chatbot also allowed tel because the editor allows tel. Page links are handled earlier in the same script and still work. A link such as ftp: that used to open no longer opens. The chatbot ran the two changed lines against thirteen sample links in a scratch script. The chatbot did not run the project's tests.
+
+## Search words
+
+arkdraw HTML export viewer link scheme blocklist allowlist javascript: data: window.open noopener safeHref
+
+## The full patch
+
+`````diff
+diff --git a/src/io/export/html.ts b/src/io/export/html.ts
+index 945b106..09a47e5 100644
+--- a/src/io/export/html.ts
++++ b/src/io/export/html.ts
+@@ -249,8 +249,10 @@ vp.addEventListener("click",function(e){
+   if(moved)return;var a=e.target.closest&&e.target.closest("[data-link]");if(!a)return;
+   var href=a.getAttribute("data-link");
+   if(href.indexOf("page:")===0){var id=href.slice(5);for(var i=0;i<pages.length;i++)if(pages[i].id===id){show(i);return}return}
+-  if(/^(javascript|data|vbscript):/i.test(href))return;
+-  window.open(href,"_blank","noopener");
++  /* Allowlist, as in the editor (src/canvas/links.ts): a link without a scheme is a web address */
++  var url=/^[a-z][a-z0-9+.-]*:/i.test(href)?href:"https:"+"//"+href;
++  if(!/^(https?|mailto|tel):/i.test(url))return;
++  window.open(url,"_blank","noopener");
+ });
+ 
+ /* Keyboard */
+diff --git a/test/export/html-viewer-links.test.ts b/test/export/html-viewer-links.test.ts
+new file mode 100644
+index 0000000..162817a
+--- /dev/null
++++ b/test/export/html-viewer-links.test.ts
+@@ -0,0 +1,44 @@
++import { describe, expect, it } from 'vitest';
++import { DEFAULT_EXPORT_SETTINGS, exportFiles, type ExportSource } from '@/io/export';
++import { samplePages } from './fixtures';
++
++/**
++ * The viewer script inside a self-contained HTML export opens element links.
++ * It once filtered schemes with a blocklist; it now uses the editor's
++ * allowlist. This takes the two lines that decide what opens out of an
++ * exported file and runs them against sample links.
++ */
++async function viewerLinkRule(): Promise<(href: string) => string | null> {
++  const pages = samplePages(1);
++  const src: ExportSource = { pages, activePageId: pages[0].id, selection: [], fileName: 'Links' };
++  const [file] = await exportFiles(src, { ...DEFAULT_EXPORT_SETTINGS, format: 'html', scope: 'all' });
++  const html = file.data as string;
++  const rule = html.match(/var url=[^\n]*\n\s*if\(![^\n]*\)return;/);
++  expect(rule, 'the link rule was not found in the exported viewer').not.toBeNull();
++  const body = `${rule![0].replace(/return;$/, 'return null;')}\nreturn url;`;
++  return new Function('href', body) as (href: string) => string | null;
++}
++
++describe('HTML export viewer links', () => {
++  it('opens http, https, mailto and tel links', async () => {
++    const follow = await viewerLinkRule();
++    for (const href of ['https://example.com/a', 'http://example.com', 'mailto:someone@example.com', 'tel:+15550100']) {
++      expect(follow(href)).toBe(href);
++    }
++  });
++
++  it('treats a link without a scheme as a web address, as the editor does', async () => {
++    const follow = await viewerLinkRule();
++    expect(follow('example.com/page')).toBe('https://example.com/page');
++  });
++
++  it('never opens a script, data or file link, however it is spelled', async () => {
++    const follow = await viewerLinkRule();
++    for (const href of ['javascript:alert(1)', 'JAVASCRIPT:alert(1)', 'data:text/html,x', 'vbscript:x', 'file:///etc/passwd']) {
++      expect(follow(href)).toBeNull();
++    }
++    for (const href of ['\tjavascript:alert(1)', 'java\nscript:alert(1)']) {
++      expect(follow(href)).toMatch(/^https:\/\//);
++    }
++  });
++});
+`````
+
+[Back to the shelf](README.md)
 
 
 ---
