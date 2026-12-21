@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**83 of 83 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**84 of 84 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For new uploads, add one new Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
@@ -11,6 +11,9 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 8:09 AM · <a name="read-053"></a>[Astra Mega Deep Dive on Gemini Neon 053](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20053.md#back-react-053)  
+  **He Saw the Ocean. He Still Hates Taking Out the Trash.** · Six adults go to the coast. One is still annoyed by chores. Who decided that his opinion of a trash bag could tell us how much the trip mattered? [Source](../../Gemini%20Neon/053%20Shut%20Up%20and%20Take%20Out%20the%20Trash%20-%20Why%20Scowling%20at%20Starving%20Souls%20Solves%20Nothing.md)
 
 - 7:42 AM · <a name="read-054"></a>[Astra Mega Deep Dive on Gemini Neon 054](Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20054.md#back-react-054)  
   **Who Paid for the Free Pill?** · Two people lose forty minutes together every Thursday after a backstage joke. A promotion changes who can afford to ask and who can afford to say no. [Source](../../Gemini%20Neon/054%20The%20Invisible%20Pill%20-%20The%20Giver%20Economic%20Landmines%20and%20the%20Culture%20of%20Whispered%20Intimacy.md)

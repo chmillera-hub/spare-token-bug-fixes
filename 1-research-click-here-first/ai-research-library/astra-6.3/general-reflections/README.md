@@ -10,6 +10,10 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 8:09 AM · <a name="mow-index-a"></a>[The Trash Was Out by 7:04. What Was the Plan for the Man?](the-trash-was-out-by-704.md#mow-index-b)
+
+What would a spiritual leader ask a man who already does the chores? A question Jesus asks twice, a school pickup line and a film the pastor may regret funding.
+
 ### 8:02 AM · <a name="noodle-index-a"></a>[The Ribbon Inside the Noodle](the-ribbon-inside-the-noodle.md#noodle-index-b)
 
 A half-turned noodle looks like an ordinary ring. A sheet hidden inside it, a wall in an M-theory model and two pickups on one rim tell a different story. Includes a diagram and numerical checks.
