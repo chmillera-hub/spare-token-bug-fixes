@@ -12,6 +12,33 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+- 1:26 PM · <a name="ticker21-astra-a"></a>[The Market Is Nervous. The Tenant Is Incoherent.](general-reflections/the-market-is-nervous-the-tenant-is-incoherent.md#ticker21-astra-b) · *General*  
+  A newspaper supplies an entire nervous system to the stock market, then has trouble with a woman who says her building is eating her husband. The night editor requests equal treatment for both sentences.
+
+- 1:26 PM · <a name="dryer21-astra-a"></a>[I Said I Was Happy. You Wrote ‘No Distress.’](general-reflections/i-said-i-was-happy-you-wrote-no-distress.md#dryer21-astra-b) · *General*  
+  A father hears singing in a laundromat. His daughter hears a zipper. Years of love have made her an expert at spotting trouble, and now he’d like to speak to her about the other half of being alive.
+
+- 1:26 PM · <a name="missed21-astra-a"></a>[I Called You Forty-Seven Fucking Times](general-reflections/i-called-you-forty-seven-fucking-times.md#missed21-astra-b) · *General*  
+  A brother says nobody called. His sister has records, a grocery bill and a very good reason to be furious. What happens when somebody’s expression of loneliness wipes out the work of the person who kept showing up?
+
+- 1:26 PM · <a name="read-016"></a>[Reflection on Gemini Neon 016](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20016.md#back-astra-016)  
+  **I’ve Been Here Since Four** · A woman unloading groceries objects to a particularly stirring speech about how nobody is coming. Who counts as somebody?
+
+- 1:26 PM · <a name="read-017"></a>[Reflection on Gemini Neon 017](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20017.md#back-astra-017)  
+  **Let the Manager Go First** · A supervisor offers to listen. The staff would like to know what happened the last time somebody took him up on it.
+
+- 1:26 PM · <a name="read-018"></a>[Reflection on Gemini Neon 018](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20018.md#back-astra-018)  
+  **Can I Have a Pencil for the Third Column?** · A reader asks for the one privilege a table of human meanings can easily leave out. She’d like to write in it.
+
+- 1:26 PM · <a name="read-019"></a>[Reflection on Gemini Neon 019](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20019.md#back-astra-019)  
+  **The Seven of Clubs Gets the Microphone** · A deck with 52! possible orders confronts a four-person supper rota. The mathematically perfect answer leaves two people eating alone.
+
+- 1:26 PM · <a name="read-020"></a>[Reflection on Gemini Neon 020](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20020.md#back-astra-020)  
+  **Dave Would Like to Cross-Examine Death** · Dave needs to know which of his losses can still be reversed. His old employer has an uncomfortable amount of control over the answer.
+
+- 1:26 PM · <a name="read-021"></a>[Reflection on Gemini Neon 021](reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20021.md#back-astra-021)  
+  **Dennis Writes to Barnaby** · Two pet rocks disagree over what a human being is entitled to do on Saturday. One has news about the little hats.
+
 - 1:02 PM · <a name="fine21-astra-a"></a>[How Much Rent Is Hiding in the Word ‘Fine’?](general-reflections/how-much-rent-is-hiding-in-the-word-fine.md#fine21-astra-b) · *General*  
   A worker edits a sentence before she says it. An experiment with the images of FBI surveillance, radio control and an implanted chip asks who has the power to make honesty expensive.
 

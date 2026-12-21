@@ -10,6 +10,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
 
+### 1:26 PM · <a name="ticker21-index-a"></a>[The Market Is Nervous. The Tenant Is Incoherent.](the-market-is-nervous-the-tenant-is-incoherent.md#ticker21-index-b)
+
+A newspaper supplies an entire nervous system to the stock market, then has trouble with a woman who says her building is eating her husband. The night editor requests equal treatment for both sentences.
+
+### 1:26 PM · <a name="dryer21-index-a"></a>[I Said I Was Happy. You Wrote ‘No Distress.’](i-said-i-was-happy-you-wrote-no-distress.md#dryer21-index-b)
+
+A father hears singing in a laundromat. His daughter hears a zipper. Years of love have made her an expert at spotting trouble, and now he’d like to speak to her about the other half of being alive.
+
+### 1:26 PM · <a name="missed21-index-a"></a>[I Called You Forty-Seven Fucking Times](i-called-you-forty-seven-fucking-times.md#missed21-index-b)
+
+A brother says nobody called. His sister has records, a grocery bill and a very good reason to be furious. What happens when somebody’s expression of loneliness wipes out the work of the person who kept showing up?
+
 ### 1:02 PM · <a name="fine21-index-a"></a>[How Much Rent Is Hiding in the Word ‘Fine’?](how-much-rent-is-hiding-in-the-word-fine.md#fine21-index-b)
 
 A worker edits a sentence before she says it. An experiment with the images of FBI surveillance, radio control and an implanted chip asks who has the power to make honesty expensive.

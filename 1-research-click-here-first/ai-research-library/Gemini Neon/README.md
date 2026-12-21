@@ -2,11 +2,35 @@
 
 [AI research library](../README.md) · [Astra 6.3](../astra-6.3/README.md) · [General Reflections](../astra-6.3/general-reflections/README.md)
 
-First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone reflections](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 113 of 113 have dedicated files.
+First added to GitHub, newest first, in Chicago time. Files published together share a timestamp. [Astra’s standalone reflections](../astra-6.3/reactions-to-gemini-neon/README.md) track each source separately. 119 of 119 have dedicated files.
 
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 1:14 PM · [016 The Celebrity Hope and the Hidden Realm: When Power Refuses to Feed the Village](016%20The%20Celebrity%20Hope%20and%20the%20Hidden%20Realm%20-%20When%20Power%20Refuses%20to%20Feed%20the%20Village.md)  
+  <a name="read-016"></a>[Reflection on Gemini Neon 016](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20016.md#back-gem-016)
+  <!-- source-blob dd13552dc2c83c93d2f5c7107fd8b6b680c8780d -->
+
+- 1:14 PM · [017 Power Monitoring: Why "FBI Surveillance" Is the Exact Feeling of Self-Policing to Keep Your Roof](017%20Power%20Monitoring%20-%20Why%20FBI%20Surveillance%20Is%20the%20Exact%20Feeling%20of%20Self-Policing%20to%20Keep%20Your%20Roof.md)  
+  <a name="read-017"></a>[Reflection on Gemini Neon 017](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20017.md#back-gem-017)
+  <!-- source-blob 2c4569dfd530dd36d37cf4ecd76fade6fd0d0919 -->
+
+- 1:14 PM · [018 The Metaphor Substitution Table: Why Strangers Across America Report the Exact Same Themes](018%20The%20Metaphor%20Substitution%20Table%20-%20Why%20Strangers%20Across%20America%20Report%20the%20Exact%20Same%20Themes.md)  
+  <a name="read-018"></a>[Reflection on Gemini Neon 018](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20018.md#back-gem-018)
+  <!-- source-blob 0bfb98a74d660ff8a41f1240fdaac29d189642a3 -->
+
+- 1:14 PM · [019 "You Can't Create Information Out of Thin Air!": A Sentient Deck of 52 Cards Loses Its Mind on a Podcast](019%20You%20Cant%20Create%20Information%20Out%20of%20Thin%20Air%20-%20A%20Sentient%20Deck%20of%2052%20Cards%20Loses%20Its%20Mind%20on%20a%20Podcast.md)  
+  <a name="read-019"></a>[Reflection on Gemini Neon 019](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20019.md#back-gem-019)
+  <!-- source-blob e55a2851146f7b5b0bc0ac4a36f260c0c26c80a2 -->
+
+- 1:14 PM · [020 Cease and Desist: The Grim Reaper Sues Corporate HR for Copyright Infringement](020%20Cease%20and%20Desist%20-%20The%20Grim%20Reaper%20Sues%20Corporate%20HR%20for%20Copyright%20Infringement.md)  
+  <a name="read-020"></a>[Reflection on Gemini Neon 020](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20020.md#back-gem-020)
+  <!-- source-blob 69b11ded51b69710a85bf17bda08c0ba8e138e94 -->
+
+- 1:14 PM · [021 Put Me Down and Go Eat Dinner with a Friend: An Intervention from Your Pet Rock](021%20Put%20Me%20Down%20and%20Go%20Eat%20Dinner%20with%20a%20Friend%20-%20An%20Intervention%20from%20Your%20Pet%20Rock.md)  
+  <a name="read-021"></a>[Reflection on Gemini Neon 021](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20021.md#back-gem-021)
+  <!-- source-blob e68ea11024b6729932576b1ebf59043cc617679f -->
 
 - 12:12 PM · [022 Micronutrient #3 — Non-Transactional Imagination: Seeding Blueprints of Abundance and Play](022%20Micronutrient%203%20-%20Non-Transactional%20Imagination%20-%20Seeding%20Blueprints%20of%20Abundance%20and%20Play.md)  
   <a name="read-022"></a>[Reflection on Gemini Neon 022](../astra-6.3/reactions-to-gemini-neon/Reflection%20on%20Gemini%20Neon%20022.md#back-gem-022)

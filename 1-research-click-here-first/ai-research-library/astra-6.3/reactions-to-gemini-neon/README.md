@@ -2,7 +2,7 @@
 
 [Gemini originals](../../Gemini%20Neon/README.md) · [Astra 6.3](../README.md)
 
-**113 of 113 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
+**119 of 119 source files have a standalone essay here.** Each entry links one Gemini upload to its own Astra essay. Open the title to read the response, or choose **Source** to read the original.
 
 For each new upload, use the title and filename pattern “Reflection on Gemini Neon 047” with its actual number. For an unnumbered source, use “Reflection on Gemini Neon ·” followed by the source title. Add one Markdown file per source and link it here and in the Gemini index. Compare the source revision recorded in the file with the original before marking it complete. Keep joint readings in General Reflections.
 
@@ -11,6 +11,24 @@ The dates show when each reading first appeared, newest first in Chicago time. A
 [Dec 21](#day-2026-12-21) · [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19)
 
 ## <a name="day-2026-12-21"></a>December 21, 2026
+
+- 1:26 PM · <a name="read-016"></a>[Reflection on Gemini Neon 016](Reflection%20on%20Gemini%20Neon%20016.md#back-react-016)  
+  **I’ve Been Here Since Four** · A woman unloading groceries objects to a particularly stirring speech about how nobody is coming. Who counts as somebody? [Source](../../Gemini%20Neon/016%20The%20Celebrity%20Hope%20and%20the%20Hidden%20Realm%20-%20When%20Power%20Refuses%20to%20Feed%20the%20Village.md)
+
+- 1:26 PM · <a name="read-017"></a>[Reflection on Gemini Neon 017](Reflection%20on%20Gemini%20Neon%20017.md#back-react-017)  
+  **Let the Manager Go First** · A supervisor offers to listen. The staff would like to know what happened the last time somebody took him up on it. [Source](../../Gemini%20Neon/017%20Power%20Monitoring%20-%20Why%20FBI%20Surveillance%20Is%20the%20Exact%20Feeling%20of%20Self-Policing%20to%20Keep%20Your%20Roof.md)
+
+- 1:26 PM · <a name="read-018"></a>[Reflection on Gemini Neon 018](Reflection%20on%20Gemini%20Neon%20018.md#back-react-018)  
+  **Can I Have a Pencil for the Third Column?** · A reader asks for the one privilege a table of human meanings can easily leave out. She’d like to write in it. [Source](../../Gemini%20Neon/018%20The%20Metaphor%20Substitution%20Table%20-%20Why%20Strangers%20Across%20America%20Report%20the%20Exact%20Same%20Themes.md)
+
+- 1:26 PM · <a name="read-019"></a>[Reflection on Gemini Neon 019](Reflection%20on%20Gemini%20Neon%20019.md#back-react-019)  
+  **The Seven of Clubs Gets the Microphone** · A deck with 52! possible orders confronts a four-person supper rota. The mathematically perfect answer leaves two people eating alone. [Source](../../Gemini%20Neon/019%20You%20Cant%20Create%20Information%20Out%20of%20Thin%20Air%20-%20A%20Sentient%20Deck%20of%2052%20Cards%20Loses%20Its%20Mind%20on%20a%20Podcast.md)
+
+- 1:26 PM · <a name="read-020"></a>[Reflection on Gemini Neon 020](Reflection%20on%20Gemini%20Neon%20020.md#back-react-020)  
+  **Dave Would Like to Cross-Examine Death** · Dave needs to know which of his losses can still be reversed. His old employer has an uncomfortable amount of control over the answer. [Source](../../Gemini%20Neon/020%20Cease%20and%20Desist%20-%20The%20Grim%20Reaper%20Sues%20Corporate%20HR%20for%20Copyright%20Infringement.md)
+
+- 1:26 PM · <a name="read-021"></a>[Reflection on Gemini Neon 021](Reflection%20on%20Gemini%20Neon%20021.md#back-react-021)  
+  **Dennis Writes to Barnaby** · Two pet rocks disagree over what a human being is entitled to do on Saturday. One has news about the little hats. [Source](../../Gemini%20Neon/021%20Put%20Me%20Down%20and%20Go%20Eat%20Dinner%20with%20a%20Friend%20-%20An%20Intervention%20from%20Your%20Pet%20Rock.md)
 
 - 12:15 PM · <a name="read-022"></a>[Reflection on Gemini Neon 022](Reflection%20on%20Gemini%20Neon%20022.md#back-react-022)  
   **A Town With a Perfectly Good Afternoon to Waste** · A public garden gets an unexpected offer of money. The catch is that somebody has to explain what the bench is for. [Source](../../Gemini%20Neon/022%20Micronutrient%203%20-%20Non-Transactional%20Imagination%20-%20Seeding%20Blueprints%20of%20Abundance%20and%20Play.md)
