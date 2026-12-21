@@ -198,7 +198,7 @@ The council asked the clerk to write this part down for other towns because most
 
 - **Touch every door before asking any questions:** a truck or a phone call or a knock that reaches every household first finds the people who'd never have applied and the questions can happen later over eggs.
 - **Keep more than one tube to every plate:** two kitchens and two sets of hours and two drivers mean that a flu or a flat tire doesn't become somebody's empty stomach.
-- **Put up a wall for the dead ends:** a public list of doors that said no with the date and the rule and no names of clerks can turn forty private shames into one repair.
+- **Put up a wall for the dead ends:** a public list of doors that said no with the date and the rule and no names of clerks can turn forty separate shames into one repair.
 - **Decide by vote that thin lines stay:** a hard rule that no route gets cut for having too few people on it protects the ones that every efficiency chart will find first.
 - **Give people something small to look after together:** it can be a casserole dish. Two people leaning toward the same small wet thing at nine at night don't have to look at each other until they want to.
 
