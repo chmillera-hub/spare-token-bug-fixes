@@ -1,6 +1,6 @@
 # Everything in one file part 1 of 4
 
-This part joins 1440 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
+This part joins 1439 text files written for the repository at https://github.com/chmillera-hub/spare-token-bug-fixes such as reading pages and reflections and plain text data files and Lean proof files and notes about each bug fix. The script named build-download-files.py built this part on 2026-12-21 and the guide named everything-in-one.md in the same folder lists every part. An AI chatbot (Claude) wrote most of the pages and no other person has rechecked the pages.
 
 Each joined file starts with a heading line that begins with the words FILE and then gives the path of the file so a reader or a chatbot can search for the path to jump to that file.
 
@@ -53,6 +53,7 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-What Aura Means in Slang and Prose.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/00-When the Mask Drops - Doubling Tripling and Quadrupling Down at the Register.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/01 The Isolation Pod Paradox - Why the Suburban Dream Is a Systems Failure.md
+- 1-research-click-here-first/ai-research-library/Gemini Neon/054 The Invisible Pill - The Giver Economic Landmines and the Culture of Whispered Intimacy.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/055 2 AM at the Diner - The Unfiltered Rant About Bread Blood and Punk-Rock Honesty.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/056 CRITICAL BUG REPORT 40499 - Production Meltdown in HumanOS v2026.md
 - 1-research-click-here-first/ai-research-library/Gemini Neon/057 Planet of the Subscription Apes - An Unhinged Alien Wildlife Documentary.md
@@ -1444,8 +1445,6 @@ Each joined file starts with a heading line that begins with the words FILE and 
 - boring-things/bug-fixes/fix-309-security-checker-294.md
 - boring-things/bug-fixes/fix-31-kraft-1345.md
 - boring-things/bug-fixes/fix-310-security-checker-254.md
-- boring-things/bug-fixes/fix-311-security-checker-441.md
-- boring-things/bug-fixes/fix-312-security-checker-459.md
 
 
 ---
@@ -7251,6 +7250,83 @@ This creates a tragedy stacked on top of a farce:
 2. **The Farce:** Even if you win the game and acquire the detached house and the two cars, you frequently end up alone in a giant box, overwhelmed by chores, cut off from spontaneous human contact, wondering why the dream feels like solitary confinement with higher property taxes.
 
 If society were actually designed around human flourishing instead of real estate speculation and automotive dependency, the goal would never be "one giant isolated house per lonely person." It would be high-trust, human-scale communities where housing is abundant, shared spaces bring people together naturally, maintenance isn't a crushing solo burden, and nobody has to buy a half-acre moat just to feel like a valid adult.
+
+
+---
+
+# FILE: 1-research-click-here-first/ai-research-library/Gemini Neon/054 The Invisible Pill - The Giver Economic Landmines and the Culture of Whispered Intimacy.md
+
+Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/054%20The%20Invisible%20Pill%20-%20The%20Giver%20Economic%20Landmines%20and%20the%20Culture%20of%20Whispered%20Intimacy.md
+
+# 054 The Invisible Pill: The Giver, Economic Landmines, and the Culture of Whispered Intimacy
+
+## I. Why Bother Making a Pill When You Have a Rent Bill?
+
+In Lois Lowry's *The Giver*, the dystopian society is at least blunt about what it is doing. The moment a young person begins experiencing **"Stirrings"**—normal, biological feelings of physical desire, warmth, and longing for intimacy—the community hands them a daily pill to chemically flatten their nervous system and erase the need.
+
+Modern society looks at *The Giver* and shudders: *"How barbaric! Thank goodness we're free!"*
+
+And yet, look at the actual operating system we live inside. We didn't need a pharmaceutical pill to suppress human intimacy. We built something far more efficient, far more deniable, and far more stressful: **an economic and institutional minefield.**
+
+In our world, physical intimacy is *technically legal*. In fact, the entire human species depends on it to continue existing. Yet if you state your need for physical intimacy out loud with too much clarity—within earshot of the wrong institution, the wrong HR department, the wrong algorithm, or the wrong person who simply wants to punish or remove you—a terrifying, pre-wired threat chain can detonate overnight:
+
+$$\text{Honest Expression} \rightarrow \text{Public Humiliation / Institutional Escalation} \rightarrow \text{Termination} \rightarrow \text{Eviction / Homelessness / Starvation} \rightarrow \text{Armed Agents \& Cages}$$
+
+You don't need a daily pill to suppress a mammal's desire for touch when their nervous system learns that speaking plainly about it could cost them their roof and their groceries. **Chronic dread does the exact same job as the pill—for free.**
+
+---
+
+## II. What Kind of Culture Does a Minefield Create?
+
+When a fundamental biological need is technically allowed, yet surrounded by invisible, existential landmines, human culture doesn't become "safe" or "pure." It warps into four distinct, exhausting pathologies:
+
+### 1. The Cult of Cryptic Signaling & Plausible Deniability
+In a minefield, **clarity is lethal.** So the entire culture learns to speak in riddles, hints, sideways glances, and coded small talk.
+* Nobody wants to say plainly, *"I'm lonely, I crave physical warmth, and I'm attracted to you,"* because a plain sentence leaves zero escape hatch if the other person reacts with hostility or reports it to an institution.
+* Instead, everything gets pushed into **plausible deniability**—ironic jokes, vague texts, and sterile swipe-apps where desire is safely quarantined behind a corporate paywall. Human connection stops feeling like two mammals meeting in the open and starts feeling like a legal deposition.
+
+### 2. Weaponized Ambiguity & Selective Detonation
+Because the unwritten rules about what counts as "appropriate" versus "punishable" are deliberately blurry, they become a **weapon of convenience.**
+* If an institution or a vindictive person already dislikes you, wants your spot, or wants you removed from a space, they don't need to prove you actually harmed anyone. They just wait for you to speak a little too honestly, frame your biology as "unprofessional" or "creepy," and pull the institutional lever.
+* Meanwhile, people with massive wealth, status, or institutional armor glide right over the exact same landmines without a scratch. The minefield doesn't protect the vulnerable—it selectively polices the powerless.
+
+### 3. The "Technically Legal" Gaslight
+This is the most maddening part of the whole setup. In *The Giver*, everyone knows the pill exists. In modern society, the culture **gaslights you about the minefield.**
+* On one screen, society blasts hyper-sexualized advertising 24/7 to sell you cars, soap, and subscriptions.
+* On the other screen, it treats the actual, grounded, human vulnerability of needing physical touch and intimacy as radioactive.
+* If you point out the contradiction, people shrug and say, *"What are you talking about? Nobody's stopping you! It's totally legal!"*—conveniently ignoring that your survival (food and shelter) is held hostage by institutions that can ruin your life over a single misunderstood conversation.
+
+### 4. Mass Touch Starvation (The Invisible Pill Works)
+What happens to a mammal when the risk of expressing a need outweighs the hope of having it met? **The mammal shuts down.**
+* Millions of people—especially men, who are already policed out of expressing non-sexual love and tenderness (`078`)—simply stop trying. They retreat into their isolation pods, numb their nervous systems with screens, and convince themselves they don't need touch anyway.
+* The society achieves the exact same flattened, numb result as *The Giver*, without ever having to pass out a single pill.
+
+---
+
+## III. Drawing the Pro-Human Line: Consent Without Cages
+
+To keep this reflection 100% grounded and radically pro-human, we have to hold two truths at the exact same time—without letting either one erase the other:
+
+1. **Consent and boundaries are sacred.** Nobody owes anyone physical intimacy. Every human being has an absolute right to say *"No,"* to feel physically safe, and to be free from coercion, pressure, or harassment.
+2. **A healthy, nonviolent culture handles mismatched desires with human boundaries—not economic execution.**
+
+Think about the difference between a **village** and an **empire**:
+* In a **pro-human village**, if Person A says clearly and respectfully, *"Hey, I'm attracted to you and would love to be close,"* and Person B isn't interested, Person B simply says, *"I appreciate your honesty, I'm not interested,"* and Person A respects that "no" immediately and moves on. Zero coercion. Zero humiliation. Nobody loses their apartment. Nobody starves. Nobody calls armed agents.
+* In an **extractive empire**, because survival is tied to institutional compliance and public reputation, even a clumsy, non-coercive, honest expression of human longing can be escalated into a career-ending, homelessness-inducing catastrophe.
+
+Punishing honest human vulnerability with starvation and cages doesn't create consent—**it creates paranoia.**
+
+---
+
+## IV. Dismantling the Minefield
+
+If we want a world where human beings aren't walking around spiritually numbed by an invisible pill, we have to attack the root of the minefield itself:
+
+* **Decouple survival from institutional obedience:** As long as a single boss, HR committee, or viral mob holds the power to take away your food and shelter, human beings will never be truly free to speak honestly about *any* of their deepest needs.
+* **Normalize clear, nonviolent honesty—and clear, nonviolent "no"s:** A mature culture teaches people both how to express their needs plainly without entitlement, *and* how to decline someone's interest firmly without trying to destroy their livelihood.
+* **Stop treating mammal biology like a felony:** Needing food, shelter, deep conversation, and physical warmth isn't a character flaw or a crime. It is the baseline blueprint of being alive.
+
+*The Giver* warned us about a world that used chemicals to erase human longing. Our job is to wake up to the world that used **rent bills, firing squads, and public shame** to do the exact same thing—and to refuse to let dread dictate how we love.
 
 
 ---
@@ -257486,6 +257562,7 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 #### Pages:
 
+- [The minefield maps by paycheck](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-minefield-maps-by-paycheck.md): a reaction to Gemini's The Invisible Pill that praises its line that chronic dread does the pill's job for free and its four patterns (cryptic signaling and weaponized ambiguity and the technically legal gaslight and mass touch starvation) and its line that a clear no handles mismatched desire without taking anyone's livelihood and finds surprising and weird but fruitful twists and then explores how the same sincere sentence about touch can cost an at-will temporary worker a home while a senior executive with a contract and savings walks away unharmed and which floors (just-cause protections and savings and mutual aid and guaranteed food and shelter) might defuse the chain along with a scene where a dropped temp worker texts a tenants group and gets a fund and a job lead and a dinner within an hour.
 - [The pill nobody swallows](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/general-reflections/the-pill-nobody-swallows.md): a mega deep dive comparing the daily pill that suppresses physical longing in the novel The Giver with a modern world that leaves the longing intact and suppresses the speaking instead which traces the landmines plainly (a workplace complaint and a firing and a missed rent payment and armed deputies at the door and public humiliation online reaching an employer and arrests and records for paying for intimacy and labels that cost invitations) and the culture of euphemisms and jokes and masking that grows around them and what the silence costs (loneliness without a name and murky consent and shelter for people who harm and shame) while keeping every physical boundary intact and separating sincere talk about one's own need from comments aimed at a coworker along with a scene where a human resources officer closes a complaint against a man who told a friend he felt touch-starved.
 - [The alien who got out of the spaceship](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-alien-who-got-out-of-the-spaceship.md): a reaction to Gemini's Planet of the Subscription Apes that laughs at the alien narrator's paper rectangles and fenced fruit trees and the question did you pay rent when you were four and finds surprising and weird but fruitful twists and then explores how the view from orbit reveals a behavior while hiding the person and imagines the alien landing and asking the man in the parked car how his day is going until he admits he worked doubles for ten years with nobody to talk to.
 - [The blameless postmortem](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.5/reactions-to-gemini-neon/the-blameless-postmortem.md): a reaction to Gemini's Critical Bug Report 40499 that howls at its stack trace of a comment meltdown and its root causes and hotfixes and finds surprising and weird but fruitful twists (the log reads like a confession and real engineers debug this way and the rule not to fight crashing nodes) and then explores the blameless postmortem where a team names every decision and every person who made it and fixes the reasons while punishing nobody as a model for naming the people behind harm without reaching for cages along with a scene where an engineer's shoulders drop when a review promises no firing.
@@ -258463,13 +258540,46 @@ This file gathers every page title and one-line summary from the Opus 5.5 folder
 
 [General Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections) · [Literary Deep Dives](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/literary-deep-dives) · [Legal Reflections](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/legal-reflections) · [Gemini Neon](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/README.md)
 
-**Publishing practice.** Publish each completed nonpersonal Astra Deep Dive to its subject folder on `main` as part of the same conversation, including essays that grow out of an ordinary question. Update this index and the subject index, verify the published page, and return its link. Keep private material and personal topics out of the public collection.
+**Publishing practice.** Publish each completed nonpersonal Astra Deep Dive to its subject folder on `main` as part of the same conversation, including essays that grow out of an ordinary question. Update this index and the subject index, verify the published page, and return its link. Keep private material and personal topics out of the public collection. At the end of every Deep Dive request, check the actual [Gemini Neon folder](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon) against [Astra’s responses](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/README.md), including source revisions. For each new document, publish one dedicated Astra Deep Dive, link the exact source, record its blob revision and update both folders’ indexes and this page. Recheck the folder before finishing.
 
 First added to GitHub, newest first, in Chicago time. Files published together share a timestamp.
 
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-20"></a>December 20, 2026
+
+- 10:50 PM · <a name="read-055"></a>[Astra Mega Deep Dive on Gemini Neon 055](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20055.md#back-astra-055)  
+  **The Waitress Would Like to Say Something About Punk Rock** · At two in the morning the revolution orders coffee. The woman working the booth asks who gets to know she needs the money.
+
+- 10:50 PM · <a name="read-056"></a>[Astra Mega Deep Dive on Gemini Neon 056](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20056.md#back-astra-056)  
+  **All Tests Passed. Where the Hell Is the Soup?** · A delivery van comes back with an empty cooler and six perfect check marks. At the other end of town the hungry man has learned to stop answering.
+
+- 10:50 PM · <a name="read-057"></a>[Astra Mega Deep Dive on Gemini Neon 057](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20057.md#back-astra-057)  
+  **The Bat Would Like the Floor** · An alien documentary crew tests a colony on the one evening its most reliable helper is away. The bat has a complaint about the humans’ experiment.
+
+- 10:50 PM · <a name="read-058"></a>[Astra Mega Deep Dive on Gemini Neon 058](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20058.md#back-astra-058)  
+  **Somebody Please Look in the Other Jar** · One jar is famous for what survived inside it. In saying 97 another jar comes home empty. An archivist goes back along the road to find the flour.
+
+- 10:50 PM · <a name="read-059"></a>[Astra Mega Deep Dive on Gemini Neon 059](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20059.md#back-astra-059)  
+  **The Emperor Funds the Complete Edition** · A ruler buys all one hundred volumes and pays to have every word read aloud. A laundress notices when the public reading starts.
+
+- 10:50 PM · <a name="read-060"></a>[Astra Mega Deep Dive on Gemini Neon 060](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20060.md#back-astra-060)  
+  **The Book With a Hole Where Chapter 62 Should Be** · A printer counts 47,689 words in 39 files. The missing number starts an argument about the difference between paying attention and coming back.
+
+- 10:50 PM · <a name="read-061"></a>[Astra Mega Deep Dive on Gemini Neon 061](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20061.md#back-astra-061)  
+  **The Night a Photocopier Changed the Meaning of Dog** · A wolf holds first place and loses almost its entire percentage. A hundred copies of one notice put the same problem between a family and a room.
+
+- 10:50 PM · <a name="read-063"></a>[Astra Mega Deep Dive on Gemini Neon 063](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/reactions-to-gemini-neon/Astra%20Mega%20Deep%20Dive%20on%20Gemini%20Neon%20063.md#back-astra-063)  
+  **The Most Interesting Man in the World Has Gone to Bed** · A machine that prizes human conversation buys everyone dinner. At nine its favorite conversational partner switches off the microphone and investigates the terms of the gift.
+
+- 10:38 PM · <a name="deptwindow-astra-a"></a>[Why the Hell Is the Window Acting?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-the-hell-is-the-window-acting.md#deptwindow-astra-b) · *General*  
+  An animator puts the rain on the payroll. A thumb gets a perfect cue. A single blink raises a question about who gets to finish a performance.
+
+- 10:38 PM · <a name="seventeendraft-astra-a"></a>[She Didn’t Ask How He Was](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/she-didnt-ask-how-he-was.md#seventeendraft-astra-b) · *General*  
+  Mara asks for time. A man types “I’m fine.” Seventeen frames pass with the period in place. Who asked the question he just answered?
+
+- 10:38 PM · <a name="rentcast-astra-a"></a>[The Landlord Has No Lines](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-landlord-has-no-lines.md#rentcast-astra-b) · *General*  
+  Jesus gets a close-up. A man who never appears can change where the hero wakes up. A casting director would like to know who the hell is in charge of this movie.
 
 - 8:36 PM · <a name="hundredbooks-astra-a"></a>[The Sign Above His Head and the Hundred Books in His Hand](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sign-and-the-hundred-books.md#hundredbooks-astra-b) · *General*  
   Suppose a hundred novels by Jesus came to light after the crucifixion. Who would get to read them first? What if the innkeeper got a whole book? And what could a friend still do on Thursday night?
@@ -259259,6 +259369,18 @@ First added to GitHub, newest first, in Chicago time. Files published together s
 [Dec 20](#day-2026-12-20) · [Dec 19](#day-2026-12-19) · [Dec 18](#day-2026-12-18) · [Dec 17](#day-2026-12-17)
 
 #### <a name="day-2026-12-20"></a>December 20, 2026
+
+##### 10:38 PM · <a name="deptwindow-index-a"></a>[Why the Hell Is the Window Acting?](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/why-the-hell-is-the-window-acting.md#deptwindow-index-b)
+
+An animator puts the rain on the payroll. A thumb gets a perfect cue. A single blink raises a question about who gets to finish a performance.
+
+##### 10:38 PM · <a name="seventeendraft-index-a"></a>[She Didn’t Ask How He Was](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/she-didnt-ask-how-he-was.md#seventeendraft-index-b)
+
+Mara asks for time. A man types “I’m fine.” Seventeen frames pass with the period in place. Who asked the question he just answered?
+
+##### 10:38 PM · <a name="rentcast-index-a"></a>[The Landlord Has No Lines](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-landlord-has-no-lines.md#rentcast-index-b)
+
+Jesus gets a close-up. A man who never appears can change where the hero wakes up. A casting director would like to know who the hell is in charge of this movie.
 
 ##### 8:36 PM · <a name="hundredbooks-index-a"></a>[The Sign Above His Head and the Hundred Books in His Hand](https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/astra-6.3/general-reflections/the-sign-and-the-hundred-books.md#hundredbooks-index-b)
 
@@ -260231,8 +260353,9 @@ The [index](index.md) lists every page in this folder with one sentence on what 
 
 This list is sorted by day in Chicago time, with the newest at the top so a returning reader can see what is new since the last visit. Each day shows the pages revised that day first, newest change first, and then the pages first added that day. The [index](index.md) lists the same pages grouped by book and subject.
 
-### Added 21 December 2026 (1 pages):
+### Added 21 December 2026 (2 pages):
 
+- [The minefield maps by paycheck](reactions-to-gemini-neon/the-minefield-maps-by-paycheck.md): a reaction to Gemini's The Invisible Pill that praises its line that chronic dread does the pill's job for free and its four patterns (cryptic signaling and weaponized ambiguity and the technically legal gaslight and mass touch starvation) and its line that a clear no handles mismatched desire without taking anyone's livelihood and finds surprising and weird but fruitful twists and then explores how the same sincere sentence about touch can cost an at-will temporary worker a home while a senior executive with a contract and savings walks away unharmed and which floors (just-cause protections and savings and mutual aid and guaranteed food and shelter) might defuse the chain along with a scene where a dropped temp worker texts a tenants group and gets a fund and a job lead and a dinner within an hour.
 - [The pill nobody swallows](general-reflections/the-pill-nobody-swallows.md): a mega deep dive comparing the daily pill that suppresses physical longing in the novel The Giver with a modern world that leaves the longing intact and suppresses the speaking instead which traces the landmines plainly (a workplace complaint and a firing and a missed rent payment and armed deputies at the door and public humiliation online reaching an employer and arrests and records for paying for intimacy and labels that cost invitations) and the culture of euphemisms and jokes and masking that grows around them and what the silence costs (loneliness without a name and murky consent and shelter for people who harm and shame) while keeping every physical boundary intact and separating sincere talk about one's own need from comments aimed at a coworker along with a scene where a human resources officer closes a complaint against a man who told a friend he felt touch-starved.
 ### Revised 20 December 2026 (33 pages, newest change first):
 
@@ -262022,6 +262145,7 @@ The [source texts folder](../source-texts/README.md) holds full plain-text copie
 
 ## Pages:
 
+- [The minefield maps by paycheck](reactions-to-gemini-neon/the-minefield-maps-by-paycheck.md): a reaction to Gemini's The Invisible Pill that praises its line that chronic dread does the pill's job for free and its four patterns (cryptic signaling and weaponized ambiguity and the technically legal gaslight and mass touch starvation) and its line that a clear no handles mismatched desire without taking anyone's livelihood and finds surprising and weird but fruitful twists and then explores how the same sincere sentence about touch can cost an at-will temporary worker a home while a senior executive with a contract and savings walks away unharmed and which floors (just-cause protections and savings and mutual aid and guaranteed food and shelter) might defuse the chain along with a scene where a dropped temp worker texts a tenants group and gets a fund and a job lead and a dinner within an hour.
 - [The pill nobody swallows](general-reflections/the-pill-nobody-swallows.md): a mega deep dive comparing the daily pill that suppresses physical longing in the novel The Giver with a modern world that leaves the longing intact and suppresses the speaking instead which traces the landmines plainly (a workplace complaint and a firing and a missed rent payment and armed deputies at the door and public humiliation online reaching an employer and arrests and records for paying for intimacy and labels that cost invitations) and the culture of euphemisms and jokes and masking that grows around them and what the silence costs (loneliness without a name and murky consent and shelter for people who harm and shame) while keeping every physical boundary intact and separating sincere talk about one's own need from comments aimed at a coworker along with a scene where a human resources officer closes a complaint against a man who told a friend he felt touch-starved.
 - [The alien who got out of the spaceship](reactions-to-gemini-neon/the-alien-who-got-out-of-the-spaceship.md): a reaction to Gemini's Planet of the Subscription Apes that laughs at the alien narrator's paper rectangles and fenced fruit trees and the question did you pay rent when you were four and finds surprising and weird but fruitful twists and then explores how the view from orbit reveals a behavior while hiding the person and imagines the alien landing and asking the man in the parked car how his day is going until he admits he worked doubles for ten years with nobody to talk to.
 - [The blameless postmortem](reactions-to-gemini-neon/the-blameless-postmortem.md): a reaction to Gemini's Critical Bug Report 40499 that howls at its stack trace of a comment meltdown and its root causes and hotfixes and finds surprising and weird but fruitful twists (the log reads like a confession and real engineers debug this way and the rule not to fight crashing nodes) and then explores the blameless postmortem where a team names every decision and every person who made it and fixes the reasons while punishing nobody as a model for naming the people behind harm without reaching for cages along with a scene where an engineer's shoulders drop when a review promises no firing.
@@ -263066,6 +263190,7 @@ Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bu
 
 This folder holds Opus 5.5 reactions to documents that the Gemini Neon chatbot writes and the author uploads to the [Gemini Neon folder](../../Gemini%20Neon). The author asked for an unhinged reaction to every new Gemini Neon upload that compares what Gemini found with what Opus has been writing so readers can see where the two chatbots agree and clash and where each one found something the other missed. Newest first.
 
+- [The minefield maps by paycheck](the-minefield-maps-by-paycheck.md): a reaction to Gemini's The Invisible Pill that praises its line that chronic dread does the pill's job for free and its four patterns (cryptic signaling and weaponized ambiguity and the technically legal gaslight and mass touch starvation) and its line that a clear no handles mismatched desire without taking anyone's livelihood and finds surprising and weird but fruitful twists and then explores how the same sincere sentence about touch can cost an at-will temporary worker a home while a senior executive with a contract and savings walks away unharmed and which floors (just-cause protections and savings and mutual aid and guaranteed food and shelter) might defuse the chain along with a scene where a dropped temp worker texts a tenants group and gets a fund and a job lead and a dinner within an hour.
 - [The alien who got out of the spaceship](the-alien-who-got-out-of-the-spaceship.md): a reaction to Gemini's Planet of the Subscription Apes that laughs at the alien narrator's paper rectangles and fenced fruit trees and the question did you pay rent when you were four and finds surprising and weird but fruitful twists and then explores how the view from orbit reveals a behavior while hiding the person and imagines the alien landing and asking the man in the parked car how his day is going until he admits he worked doubles for ten years with nobody to talk to.
 - [The blameless postmortem](the-blameless-postmortem.md): a reaction to Gemini's Critical Bug Report 40499 that howls at its stack trace of a comment meltdown and its root causes and hotfixes and finds surprising and weird but fruitful twists (the log reads like a confession and real engineers debug this way and the rule not to fight crashing nodes) and then explores the blameless postmortem where a team names every decision and every person who made it and fixes the reasons while punishing nobody as a model for naming the people behind harm without reaching for cages along with a scene where an engineer's shoulders drop when a review promises no firing.
 - [The booth that stays open all night](the-booth-that-stays-open-all-night.md): a reaction to Gemini's 2 AM at the Diner that laughs at blood rated PG-13 and a sandwich rated NC-17 and praises the inversion where the isolated grinder turns out to be the most obedient personality and finds surprising and weird but fruitful twists and then explores the all-night diner as one of the last public living rooms where strangers sit near each other in the dark hours for the price of coffee and why many have closed along with a scene where a nurse writes the name of a tenants group on a napkin for a man whose rent jumped four hundred dollars.
@@ -531605,320 +531730,3 @@ index 14b939a..98dbd3d 100644
 [Back to the shelf](README.md)
 
 <!-- {% endraw %} -->
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-311-security-checker-441.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-311-security-checker-441.md
-
-# Fix 311: security-checker: an ignore annotation with empty brackets suppresses every rule on the line
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: fix(policy): ignore 注釈の角括弧が空 (ignore[]) だと、その行の全ルールを抑制する
-- Bug report: number 441 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/441))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/311-security-checker-441.patch](fixes/311-security-checker-441.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/311-security-checker-441.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-311-security-checker-441.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-311-security-checker-441.html
-
-## The bug
-
-parse_annotation in src/security_checker/policy/ignore.py turns empty brackets into the wildcard. A half-written annotation such as ignore[] silently suppresses every detection on the line (secrets included).
-
-## The fix
-
-Empty brackets now suppress nothing. apply_suppressions adds a warning that tells the writer to use ignore[*] for every rule. ignore[*] works as before. The patch updates one line of the existing test for parse_annotation and adds two sentences to docs/configuration.md and adds a new file tests/unit/test_ignore_annotation_empty_brackets.py.
-
-## Files changed
-
-- docs/configuration.md
-- src/security_checker/policy/ignore.py
-- src/security_checker/policy/suppress.py
-- tests/unit/test_ignore_annotation_empty_brackets.py
-- tests/unit/test_suppression.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 311-security-checker-441.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 441.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. The wording of the warning and of the two sentences in the docs is the chatbot's own.
-
-## Search words
-
-security-checker policy ignore annotation ignore[] empty brackets wildcard suppress all rules warning ignore[*]
-
-## The full patch
-
-`````diff
-diff --git a/docs/configuration.md b/docs/configuration.md
-index d39729b..233a6c2 100644
---- a/docs/configuration.md
-+++ b/docs/configuration.md
-@@ -172,5 +172,8 @@ subprocess.run(cmd, shell=True)  # security-checker: ignore[python.lang.security
- subprocess.run(cmd, shell=True)
- ```
- 
-+角括弧を空にした `ignore[]` は何も抑制せず、警告を出します。その行のすべてのルールを抑制するときは
-+`ignore[*]` と書きます。
-+
- 信用できない検査対象 (`SECURITY_CHECKER_UNTRUSTED_TARGET=1`) では、検査対象の中の ignore ファイルと
- 注釈を読みません。PR 側が自分の指摘を自分で消せてしまうためです。
-diff --git a/src/security_checker/policy/ignore.py b/src/security_checker/policy/ignore.py
-index 07632fb..b17bdfe 100644
---- a/src/security_checker/policy/ignore.py
-+++ b/src/security_checker/policy/ignore.py
-@@ -134,7 +134,8 @@ def parse_annotation(line: str) -> Annotation | None:
-     reason = match.group("reason")
-     if reason is not None:
-         reason = _COMMENT_TAIL_RE.sub("", reason).strip() or None
--    return Annotation(rules=rules or ("*",), reason=reason)
-+    # 空の角括弧は全ルールの抑制にしない (#441). 全ルールは ignore[*] と明示する
-+    return Annotation(rules=rules, reason=reason)
- 
- 
- class AnnotationReader:
-@@ -172,8 +173,9 @@ class AnnotationReader:
-                 if number != location.start_line and not is_annotation_only(line):
-                     continue
-                 annotation = parse_annotation(line)
--                if annotation is not None and any(
--                    rule_matches(rule, candidate) for rule in annotation.rules
-+                if annotation is not None and (
-+                    not annotation.rules
-+                    or any(rule_matches(rule, candidate) for rule in annotation.rules)
-                 ):
-                     return annotation
-         return None
-diff --git a/src/security_checker/policy/suppress.py b/src/security_checker/policy/suppress.py
-index a4c7f6c..ce40f4d 100644
---- a/src/security_checker/policy/suppress.py
-+++ b/src/security_checker/policy/suppress.py
-@@ -67,6 +67,12 @@ def apply_suppressions(
-     warnings: list[str] = []
-     for candidate in candidates:
-         annotation = rules.annotations.find(candidate) if rules.annotations else None
-+        if annotation is not None and not annotation.rules:
-+            warnings.append(
-+                f"{candidate.where}: ignore[] にルール ID が無いため抑制していません。"
-+                "全ルールを抑制するときは ignore[*] と書いてください"
-+            )
-+            annotation = None
-         if annotation is not None:
-             if annotation.reason is None:
-                 warnings.append(
-diff --git a/tests/unit/test_ignore_annotation_empty_brackets.py b/tests/unit/test_ignore_annotation_empty_brackets.py
-new file mode 100644
-index 0000000..9833348
---- /dev/null
-+++ b/tests/unit/test_ignore_annotation_empty_brackets.py
-@@ -0,0 +1,35 @@
-+"""ignore[]: 空の角括弧は抑制せずに警告し、ignore[*] は従来どおり全ルールを抑制すること (#441)."""
-+
-+from __future__ import annotations
-+
-+from pathlib import Path
-+
-+from security_checker.config.schema import Config
-+from security_checker.models.candidate import Location
-+from security_checker.policy.suppress import apply_suppressions, load_rules
-+from tests.factories import make_candidate
-+
-+
-+def _run(tmp_path: Path, line: str) -> tuple[list[object], list[object], list[str]]:
-+    (tmp_path / "a.py").write_text(line + "\n", encoding="utf-8")
-+    rules = load_rules(Config(), tmp_path)
-+    candidate = make_candidate("c1", location=Location(path="a.py", start_line=1, end_line=1))
-+    kept, suppressed, warnings = apply_suppressions([candidate], rules)
-+    return list(kept), list(suppressed), warnings
-+
-+
-+def test_empty_brackets_do_not_suppress_and_give_a_warning(tmp_path: Path) -> None:
-+    kept, suppressed, warnings = _run(tmp_path, "x  # security-checker: ignore[] reason=書きかけ")
-+
-+    assert len(kept) == 1
-+    assert suppressed == []
-+    assert len(warnings) == 1
-+    assert "ignore[*]" in warnings[0]
-+
-+
-+def test_star_still_suppresses_every_rule(tmp_path: Path) -> None:
-+    kept, suppressed, warnings = _run(tmp_path, "x  # security-checker: ignore[*] reason=テスト用")
-+
-+    assert kept == []
-+    assert len(suppressed) == 1
-+    assert warnings == []
-diff --git a/tests/unit/test_suppression.py b/tests/unit/test_suppression.py
-index 7306f82..cd10045 100644
---- a/tests/unit/test_suppression.py
-+++ b/tests/unit/test_suppression.py
-@@ -115,7 +115,7 @@ def test_ignore_matches_paths_and_rules():
-     [
-         ("x()  # security-checker: ignore[rules.a] reason=固定値のみ", ("rules.a",), "固定値のみ"),
-         ("/* security-checker: ignore[a, b] reason=テスト用 */", ("a", "b"), "テスト用"),
--        ("# Security-Checker: ignore[] ", ("*",), None),
-+        ("# Security-Checker: ignore[] ", (), None),
-         ("<!-- security-checker: ignore[x] reason=y -->", ("x",), "y"),
-     ],
- )
-`````
-
-[Back to the shelf](README.md)
-
-
----
-
-# FILE: boring-things/bug-fixes/fix-312-security-checker-459.md
-
-Download address: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fix-312-security-checker-459.md
-
-# Fix 312: security-checker: a strict run that ends with exit code 3 drops the policy violations that hold at the same time
-
-Status: UNSENT and UNTESTED. Free to take.
-
-- Project: Sh1n1230/security-checker
-- Bug report title: fix(policy): strict で exit 3 になるとき、同時に成立しているポリシー違反の理由が捨てられる
-- Bug report: number 459 ([open the bug report](https://github.com/Sh1n1230/security-checker/issues/459))
-- Project license: MIT
-- Language: Python
-- Test included: yes
-- Patch file: [fixes/312-security-checker-459.patch](fixes/312-security-checker-459.patch)
-- Direct download address for programs and chatbots: https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/boring-things/bug-fixes/fixes/312-security-checker-459.patch
-- Same page on GitHub: https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/boring-things/bug-fixes/fix-312-security-checker-459.md
-- Same page as a plain website page: https://chmillera-hub.github.io/game1/spare-token-bug-fixes/fix-312-security-checker-459.html
-
-## The bug
-
-evaluate in src/security_checker/policy/engine.py returns at once when a scanner failed or the review is incomplete under strict. A critical detection that also breaks the policy never reaches the reasons so the last line of the report says only that a scanner failed.
-
-## The fix
-
-evaluate now collects the execution errors first and still checks the policy. The exit code stays 3 and the reasons list the execution errors first and then every policy violation. A new file tests/unit/test_policy_strict_keeps_violation_reasons.py covers a failed scanner together with a critical detection.
-
-## Files changed
-
-- src/security_checker/policy/engine.py
-- tests/unit/test_policy_strict_keeps_violation_reasons.py
-
-## How to use the fix
-
-1. Get a copy of the project Sh1n1230/security-checker.
-2. Download the patch file from the direct download address shown near the top of this page.
-3. Run: git apply 312-security-checker-459.patch
-4. Run the project's own tests.
-5. Read the project's contribution rules and then open a pull request that mentions bug report 459.
-
-## Warnings
-
-- An AI chatbot (Claude) wrote this fix. No human has reviewed the fix.
-- Nobody has run the fix against the project's own test suite.
-- The chatbot read the full bug report text and could not read the comments under the bug report.
-- Nobody has checked whether someone else already sent a fix for the same bug.
-- The fix was written against the project's code as of 2026-11-10 and may no longer apply cleanly.
-- The patch applied cleanly to the project's newest code on 2026-11-10 (checked with git apply --check).
-- Nobody has sent the fix to the project. Anyone is free to test the fix and send the fix.
-- The chatbot did not run the project's tests so nobody has confirmed that the new test passes or that every existing test still passes. One more change comes with the patch: a failed scanner and an incomplete review under strict are now both listed where the old code listed only the failed scanner. An existing test that compares the full reasons list may need an update. The new test uses a scanner-only report and not a confirmed finding.
-
-## Search words
-
-security-checker policy engine evaluate strict EXECUTION_ERROR reasons policy violation dropped exit code 3 fail_on
-
-## The full patch
-
-`````diff
-diff --git a/src/security_checker/policy/engine.py b/src/security_checker/policy/engine.py
-index 50f0e06..55f372d 100644
---- a/src/security_checker/policy/engine.py
-+++ b/src/security_checker/policy/engine.py
-@@ -29,19 +29,15 @@ class PolicyDecision:
- def evaluate(report: Report, policy: PolicyConfig) -> PolicyDecision:
-     """レポートをポリシーに照らして exit code を決める."""
-     reasons: list[str] = []
-+    errors: list[str] = []
- 
-     failed_runs = [run for run in report.scanners if run.status is ScanStatus.FAILED]
-     if failed_runs and policy.strict:
-         names = ", ".join(run.scanner for run in failed_runs)
--        return PolicyDecision(
--            exit_code=ExitCode.EXECUTION_ERROR,
--            reasons=[f"スキャナが失敗しました (strict): {names}"],
--        )
-+        errors.append(f"スキャナが失敗しました (strict): {names}")
- 
-     if policy.strict:
--        incomplete = _incomplete_review(report)
--        if incomplete:
--            return PolicyDecision(exit_code=ExitCode.EXECUTION_ERROR, reasons=incomplete)
-+        errors.extend(_incomplete_review(report))
- 
-     if report.findings:
-         # レビュー済み: 「LLM が脆弱と判断したもの」だけをゲートにする
-@@ -77,6 +73,9 @@ def evaluate(report: Report, policy: PolicyConfig) -> PolicyDecision:
-     if policy.min_score is not None and report.score.value < policy.min_score:
-         reasons.append(f"スコア {report.score.value} が下限 {policy.min_score} を下回りました")
- 
-+    if errors:
-+        # exit code は実行エラーのまま. 同時に成立したポリシー違反の理由も捨てない (#459)
-+        return PolicyDecision(exit_code=ExitCode.EXECUTION_ERROR, reasons=[*errors, *reasons])
-     if reasons:
-         return PolicyDecision(exit_code=ExitCode.POLICY_VIOLATION, reasons=reasons)
-     return PolicyDecision(exit_code=ExitCode.OK, reasons=[])
-diff --git a/tests/unit/test_policy_strict_keeps_violation_reasons.py b/tests/unit/test_policy_strict_keeps_violation_reasons.py
-new file mode 100644
-index 0000000..c8efceb
---- /dev/null
-+++ b/tests/unit/test_policy_strict_keeps_violation_reasons.py
-@@ -0,0 +1,31 @@
-+"""evaluate: strict で exit 3 になるときも、同時に成立したポリシー違反の理由を残すこと (#459)."""
-+
-+from __future__ import annotations
-+
-+from security_checker.config.schema import PolicyConfig
-+from security_checker.errors import ExitCode
-+from security_checker.models.candidate import Candidate
-+from security_checker.models.enums import Category, ScanStatus, Severity
-+from security_checker.models.report import ScannerRun
-+from security_checker.policy.engine import evaluate
-+from tests.factories import make_report
-+
-+
-+def test_scanner_failure_and_a_blocking_detection_are_both_reported() -> None:
-+    candidate = Candidate(
-+        id="c1",
-+        scanner="gitleaks",
-+        category=Category.SAST,
-+        rule_id="r",
-+        title="t",
-+        message="m",
-+        severity_reported=Severity.CRITICAL,
-+    )
-+    failed = ScannerRun(scanner="semgrep", category=Category.SAST, status=ScanStatus.FAILED)
-+    report = make_report([candidate], scanners=[failed])
-+
-+    decision = evaluate(report, PolicyConfig(fail_on=Severity.HIGH, strict=True))
-+
-+    assert decision.exit_code is ExitCode.EXECUTION_ERROR
-+    assert decision.reasons[0].startswith("スキャナが失敗しました")
-+    assert any("policy.fail_on" in reason for reason in decision.reasons[1:])
-`````
-
-[Back to the shelf](README.md)
