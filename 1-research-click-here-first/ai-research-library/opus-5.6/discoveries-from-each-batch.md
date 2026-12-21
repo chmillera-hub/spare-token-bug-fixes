@@ -4,6 +4,19 @@
 
 This page lists what each batch of deep dives taught about emotions and food and shelter and deep human connection. The newest batch sits at the top.
 
+## The fifth batch on borrowed ideas and messages with the names left off:
+
+- **A person can look after a place for years as a way to stay out of an empty kitchen:** the stripes on the lawn began the same week the second pair of feet stopped. A chore can be grief with a motor on it.
+- **Two people can mow toward each other every Saturday and only nod:** the engine is the thing to turn off. The question *what's with the clover* was forty feet away for six years.
+- ***Our hands are tied* is worth checking by counting the hands:** the rule that seemed to be weather had a page saying four people could waive it with a vote.
+- **Being near people and being talked to are two separate needs:** somebody with a book in a full cabin might be the opposite of lonely and she might go home to a silence that hurts. Both can be true on the same Tuesday.
+- **A person looks up when she's been left alone long enough to have something to spend:** what drew Ida out was a warm seat and a paid deckhand and three weeks of a man asking nothing of her.
+- **A message with the names left off can reach everybody or nobody:** *somebody should* leaves a place that no one has to stand in. *Go see about everybody who isn't you* gives each reader a job.
+- **The person sent to check on others is on the others' lists too:** each of three grown children believed that the message was about the other two. Two arrows were pointing at each of them the whole time.
+- **A number can shut somebody out without meaning to:** *the other two* told a fourth child that he'd been left off. *All the rest of you* would've had him in it.
+- **The smallest case is the one to check:** if a person takes herself off the list and nobody's left then better wording won't help. Somebody has to put her on theirs.
+- **An open place in a sentence is a kindness when the writer means to find out who sat down in it:** the notice on the door and the sign on the stairs both said *you.* One of them was waiting to see a face.
+
 ## The fourth batch on weapons and the good guys who carry them:
 
 - **Every weapon on a long enough trip has been held by the good guy:** a rifle's work history reads *defense* on every line and each line was hired to stop the next one. The word stays the same while the hands change.

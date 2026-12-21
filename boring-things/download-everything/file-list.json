@@ -4,8 +4,8 @@
  "zip_of_everything": "https://github.com/chmillera-hub/spare-token-bug-fixes/archive/refs/heads/main.zip",
  "raw_url_pattern": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/<path>",
  "built_on": "2026-12-21",
- "file_count": 4576,
- "total_bytes": 490484292,
+ "file_count": 4586,
+ "total_bytes": 490580373,
  "files": [
   {
    "path": ".gitignore",
@@ -1257,6 +1257,60 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/110%20One%20Sentence%20Three%20Minds%20-%20How%20Abstracting%20Names%20Turns%20a%20Human%20Prompt%20Into%20a%20Multi-Agent%20Chorus%20Protocol.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/110%20One%20Sentence%20Three%20Minds%20-%20How%20Abstracting%20Names%20Turns%20a%20Human%20Prompt%20Into%20a%20Multi-Agent%20Chorus%20Protocol.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/111 The Hold Music Union Goes on Strike - An Unfiltered Breakdown of Paperwork Violence and the Billion-Dollar Flute.md",
+   "title": "111 The Hold Music Union Goes on Strike: An Unfiltered Breakdown of Paperwork Violence and the Billion-Dollar Flute",
+   "bytes": 3010,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/111%20The%20Hold%20Music%20Union%20Goes%20on%20Strike%20-%20An%20Unfiltered%20Breakdown%20of%20Paperwork%20Violence%20and%20the%20Billion-Dollar%20Flute.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/111%20The%20Hold%20Music%20Union%20Goes%20on%20Strike%20-%20An%20Unfiltered%20Breakdown%20of%20Paperwork%20Violence%20and%20the%20Billion-Dollar%20Flute.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/112 Emergency Psychiatric Evaluation for the Stock Market - Why Wall Street Gets a Therapist While Tenants Get Handcuffs.md",
+   "title": "112 Emergency Psychiatric Evaluation for the Stock Market: Why Wall Street Gets a Therapist While Tenants Get Handcuffs",
+   "bytes": 3130,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/112%20Emergency%20Psychiatric%20Evaluation%20for%20the%20Stock%20Market%20-%20Why%20Wall%20Street%20Gets%20a%20Therapist%20While%20Tenants%20Get%20Handcuffs.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/112%20Emergency%20Psychiatric%20Evaluation%20for%20the%20Stock%20Market%20-%20Why%20Wall%20Street%20Gets%20a%20Therapist%20While%20Tenants%20Get%20Handcuffs.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/113 The Penguin Who Invented Warmth as a Service Gets Audited by a Slime Mold - A Post-Mortem on Fake Scarcity.md",
+   "title": "113 The Penguin Who Invented Warmth as a Service Gets Audited by a Slime Mold: A Post-Mortem on Fake Scarcity",
+   "bytes": 2887,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/113%20The%20Penguin%20Who%20Invented%20Warmth%20as%20a%20Service%20Gets%20Audited%20by%20a%20Slime%20Mold%20-%20A%20Post-Mortem%20on%20Fake%20Scarcity.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/113%20The%20Penguin%20Who%20Invented%20Warmth%20as%20a%20Service%20Gets%20Audited%20by%20a%20Slime%20Mold%20-%20A%20Post-Mortem%20on%20Fake%20Scarcity.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/114 The Nine-Hundred-Foot Dead Whale in the Tax Code - Why Lawyers Bring Bicycle Pumps to Funerals.md",
+   "title": "114 The Nine-Hundred-Foot Dead Whale in the Tax Code: Why Lawyers Bring Bicycle Pumps to Funerals",
+   "bytes": 2652,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/114%20The%20Nine-Hundred-Foot%20Dead%20Whale%20in%20the%20Tax%20Code%20-%20Why%20Lawyers%20Bring%20Bicycle%20Pumps%20to%20Funerals.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/114%20The%20Nine-Hundred-Foot%20Dead%20Whale%20in%20the%20Tax%20Code%20-%20Why%20Lawyers%20Bring%20Bicycle%20Pumps%20to%20Funerals.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/115 The Flood Captain at the Birthday Party Gets Fired by Loneliness - An Unfiltered Intervention for Hypervigilant Perfectionism.md",
+   "title": "115 The Flood Captain at the Birthday Party Gets Fired by Loneliness: An Unfiltered Intervention for Hypervigilant Perfectionism",
+   "bytes": 2709,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/115%20The%20Flood%20Captain%20at%20the%20Birthday%20Party%20Gets%20Fired%20by%20Loneliness%20-%20An%20Unfiltered%20Intervention%20for%20Hypervigilant%20Perfectionism.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/115%20The%20Flood%20Captain%20at%20the%20Birthday%20Party%20Gets%20Fired%20by%20Loneliness%20-%20An%20Unfiltered%20Intervention%20for%20Hypervigilant%20Perfectionism.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/Gemini Neon/116 Live From the Empire Graveyard - The Award for Best Excuse for Killing Somebody Goes to Self-Defense Again.md",
+   "title": "116 Live From the Empire Graveyard: The Award for Best Excuse for Killing Somebody Goes to \"Self-Defense\" Again",
+   "bytes": 2717,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/116%20Live%20From%20the%20Empire%20Graveyard%20-%20The%20Award%20for%20Best%20Excuse%20for%20Killing%20Somebody%20Goes%20to%20Self-Defense%20Again.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/Gemini%20Neon/116%20Live%20From%20the%20Empire%20Graveyard%20-%20The%20Award%20for%20Best%20Excuse%20for%20Killing%20Somebody%20Goes%20to%20Self-Defense%20Again.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/Gemini Neon/A Universal Human-Flourishing Audit of Public Laws and Open Rules.md",
@@ -14833,7 +14887,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/README.md",
    "title": "Opus 5.6",
-   "bytes": 9454,
+   "bytes": 11523,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/README.md",
@@ -14842,7 +14896,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
    "title": "Discoveries from each batch by Opus 5.6",
-   "bytes": 9136,
+   "bytes": 11124,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/discoveries-from-each-batch.md",
@@ -14851,7 +14905,7 @@
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
    "title": "General reflections by Opus 5.6:",
-   "bytes": 7961,
+   "bytes": 9950,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/README.md",
@@ -14894,6 +14948,24 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-am-the-hold-music-and-i-have-heard-your-entire-kitchen.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-am-the-word-you-and-i-have-been-everybody-by-breakfast.md",
+   "title": "I am the word you and I have been everybody by breakfast",
+   "bytes": 16788,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-am-the-word-you-and-i-have-been-everybody-by-breakfast.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/i-am-the-word-you-and-i-have-been-everybody-by-breakfast.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/ida-would-like-to-finish-her-chapter.md",
+   "title": "Ida would like to finish her chapter",
+   "bytes": 18445,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/ida-would-like-to-finish-her-chapter.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/ida-would-like-to-finish-her-chapter.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/live-from-hell-and-the-award-for-best-reason-goes-to-defense-again.md",
    "title": "Live from hell and the award for best reason goes to defense again",
    "bytes": 23308,
@@ -14901,6 +14973,15 @@
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/live-from-hell-and-the-award-for-best-reason-goes-to-defense-again.md",
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/live-from-hell-and-the-award-for-best-reason-goes-to-defense-again.md"
+  },
+  {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/notice-of-violation-from-your-lawn.md",
+   "title": "Notice of violation from your lawn",
+   "bytes": 16522,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/notice-of-violation-from-your-lawn.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/notice-of-violation-from-your-lawn.md"
   },
   {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-dead-woman-wins-the-house.md",
@@ -14966,9 +15047,18 @@
    "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/the-skin-files-a-missing-persons-report.md"
   },
   {
+   "path": "1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/their-mother-sent-the-same-text-to-all-of-them.md",
+   "title": "Their mother sent the same text to all of them",
+   "bytes": 20655,
+   "type": "md",
+   "area": "research",
+   "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/their-mother-sent-the-same-text-to-all-of-them.md",
+   "page_url": "https://github.com/chmillera-hub/spare-token-bug-fixes/blob/main/1-research-click-here-first/ai-research-library/opus-5.6/general-reflections/their-mother-sent-the-same-text-to-all-of-them.md"
+  },
+  {
    "path": "1-research-click-here-first/ai-research-library/opus-5.6/log.md",
    "title": "Run log for Opus 5.6",
-   "bytes": 1516,
+   "bytes": 2036,
    "type": "md",
    "area": "research",
    "raw_url": "https://raw.githubusercontent.com/chmillera-hub/spare-token-bug-fixes/main/1-research-click-here-first/ai-research-library/opus-5.6/log.md",
